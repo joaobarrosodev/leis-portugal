@@ -6,7 +6,7 @@ a) Diretamente ("gestão direta"), através dos seus serviços, incluindo o seu 
 
 b) Em regime de gestão partilhada com os Estados-Membros ("gestão partilhada"); ou
 
-c) Indiretamente ("gestão indireta"), caso tal esteja previsto no ato de base ou nos casos referidos no artigo 54 n.º 2, primeiro parágrafo, alíneas a) a d), confiando tarefas de execução orçamental: i) a países terceiros ou a organismos por eles designados, ii) a organizações internacionais e respetivas agências, iii) ao BEI e ao Fundo Europeu de Investimento, iv) a organismos referidos nos artigos 208.º e 209.º, v) a organismos de direito público, vi) a organismos regidos pelo direito privado investidos de uma missão de serviço público, na medida em que prestem garantias financeiras adequadas, vii) a organismos regidos pelo direito privado de um Estado-Membro incumbidos de executar uma parceria público-privada e que prestem garantias financeiras adequadas, viii) a pessoas às quais tenha sido confiada a execução de ações específicas no domínio da PESC de acordo com o título V do TUE, e que estejam identificadas no ato de base relevante.
+c) Indiretamente ("gestão indireta"), caso tal esteja previsto no ato de base ou nos casos referidos no artigo 54 n.º 2, primeiro parágrafo, alíneas a) a d), confiando tarefas de execução orçamental:
 
 i) a países terceiros ou a organismos por eles designados,
 

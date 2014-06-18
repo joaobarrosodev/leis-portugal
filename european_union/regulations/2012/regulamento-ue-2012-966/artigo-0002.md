@@ -8,7 +8,7 @@ b) «Instituição», o Parlamento Europeu, o Conselho Europeu, o Conselho, a Co
 
 c) «Orçamento», o instrumento que, para cada exercício, prevê e autoriza o conjunto das receitas e despesas consideradas necessárias para a União;
 
-d) «Ato de base», um ato jurídico que prevê a base legal para uma ação e para a execução da despesa correspondente inscrita no orçamento. Um ato de base pode assumir uma das seguintes formas: i) Em aplicação do Tratado sobre o Funcionamento da União Europeia (TFUE) e do Tratado que institui a Comunidade Europeia da Energia Atómica (Tratado Euratom), a forma de um regulamento, de uma diretiva ou de uma decisão na aceção do artigo 288.º do TFUE, ou ii) Em aplicação do título V do Tratado da União Europeia (TUE), uma das formas indicadas no artigo 26.º, n.º 2, no artigo 28.º, n.º 1, no artigo 29.º, no artigo 31.º, n.º 2, no artigo 33.º e no artigo 37.º do TUE. As recomendações e os pareceres não constituem atos de base;
+d) «Ato de base», um ato jurídico que prevê a base legal para uma ação e para a execução da despesa correspondente inscrita no orçamento.
 
 i) Em aplicação do Tratado sobre o Funcionamento da União Europeia (TFUE) e do Tratado que institui a Comunidade Europeia da Energia Atómica (Tratado Euratom), a forma de um regulamento, de uma diretiva ou de uma decisão na aceção do artigo 288.º do TFUE, ou
 
@@ -38,7 +38,7 @@ o) «Instrumento de partilha de riscos», um instrumento financeiro que permite 
 
 p) "Instrumentos financeiros", medidas de apoio financeiro adotadas pela União e financiadas pelo orçamento a título complementar, destinadas a realizar um ou mais objetivos específicos da União. Esses instrumentos podem revestir a forma de investimentos em capitais próprios ou quase-capital, empréstimos, garantias ou outros instrumentos de partilha de riscos, e, se adequado, podem ser conjugados com subvenções;
 
-q) «Estatuto do Pessoal», o Estatuto dos Funcionários da União Europeia e o Regime Aplicável aos Outros Agentes da União Europeia estabelecidos no Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho [([^9])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr9-L_2012298PT.01000101-E0009);
+q) «Estatuto do Pessoal», o Estatuto dos Funcionários da União Europeia e o Regime Aplicável aos Outros Agentes da União Europeia estabelecidos no Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0009));
 
 r) «Controlo», uma medida tomada para proporcionar uma segurança razoável quanto à eficácia, eficiência e economia das operações, à fiabilidade das informações financeiras, à preservação dos ativos e da informação, à prevenção, deteção e correção de fraudes e irregularidades e respetivo seguimento, e à gestão adequada do risco associado à legalidade e regularidade das operações subjacentes, tendo em conta o caráter plurianual dos programas e a natureza dos pagamentos em causa. Os controlos podem implicar diversas verificações e a aplicação das políticas e dos procedimentos necessários para a consecução dos objetivos descritos na primeira frase;
 

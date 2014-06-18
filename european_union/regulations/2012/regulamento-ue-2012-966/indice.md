@@ -632,7 +632,7 @@
 
 ## TÍTULO II
 
-### FUNDOS ESTRUTURAIS, FUNDO DE COESÃO, FUNDO EUROPEU DAS PESCAS, FUNDO EUROPEU AGRÍCOLA DE DESENVOLVIMENTO RURAL E FUNDOS DO ESPAÇO DE LIBERDADE, DE SEGURANÇA E DE JUSTIÇA GERIDOS EM REGIME DE GESTÃO PARTILHADA
+### FUNDOS ESTRUTURAIS, FUNDO DE COESÃO, FUNDO EUROPEU DAS PESCAS, FUNDO EUROPEU AGRÍCOLA DE DESENVOLVIMENTO RURAL, FUNDOS DO ESPAÇO DE LIBERDADE, DE SEGURANÇA E DE JUSTIÇA GERIDOS EM REGIME DE GESTÃO PARTILHADA E MECANISMO INTERLIGAR A EUROPA
 
 [Artigo 175.º — Disposições especiais](artigo-0175.md)
 
@@ -641,6 +641,8 @@
 [Artigo 177.º — Pagamentos de contribuições, pagamentos intermédios e reembolsos](artigo-0177.md)
 
 [Artigo 178.º — Anulação de dotações](artigo-0178.md)
+
+[Artigo 178.º-A — Transição das dotações de autorização do Mecanismo Interligar a Europa](artigo-0178-a.md)
 
 [Artigo 179.º — Transferência de dotações](artigo-0179.md)
 
@@ -770,64 +772,76 @@
 
 [Artigo 214.º — Entrada em vigor](artigo-0214.md)
 
+[ANEXO](anexo/anexo.md)
+
+[DECLARAÇÃO COMUM SOBRE QUESTÕES RELATIVAS AO QFP](anexo/declaracao-comum-sobre-questoes-relativas-ao-qfp.md)
+
+[DECLARAÇÃO COMUM SOBRE AS DESPESAS IMOBILIÁRIAS, COM REFERÊNCIA AO ARTIGO 203.O](anexo/declaracao-comum-sobre-as-despesas-imobiliarias-com-referenc.md)
+
+[DECLARAÇÃO COMUM DO PARLAMENTO EUROPEU, DO CONSELHO E DA COMISSÃO SOBRE O ARTIGO 203.º, N.º 3](anexo/declaracao-comum-do-parlamento-europeu-do-conselho-e-da-comi.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc1-L_2012298PT.01000101-E0001) [JO C 145 de 3.6.2010, p. 1](http://publications.europa.eu/resource/oj/JOC_2010_145_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0001)) JO C 145 de 3.6.2010, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc2-L_2012298PT.01000101-E0002) Posição do Parlamento Europeu de 23 de outubro de 2012 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 25 de outubro de 2012
+> ([^2^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 23 de outubro de 2012 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 25 de outubro de 2012
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc3-L_2012298PT.01000101-E0003) [JO L 248 de 16.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_248_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0003)) JO L 248 de 16.9.2002, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc4-L_2012298PT.01000101-E0004) [JO L 357 de 31.12.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_357_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0004)) JO L 357 de 31.12.2002, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc5-L_2012298PT.01000101-E0005) [JO L 124 de 20.5.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_124_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0005)) JO L 124 de 20.5.2003, p. 36.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc6-L_2012298PT.01000101-E0006) [JO L 161 de 26.6.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_161_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0006)) JO L 161 de 26.6.1999, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc7-L_2012298PT.01000101-E0007) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0007)) JO L 8 de 12.1.2001, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc8-L_2012298PT.01000101-E0008) [JO C 215 de 21.7.2011, p. 13](http://publications.europa.eu/resource/oj/JOC_2011_215_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0008)) JO C 215 de 21.7.2011, p. 13.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc9-L_2012298PT.01000101-E0009) [JO L 56 de 4.3.1968, p. 1](http://publications.europa.eu/resource/oj/JOL_1968_056_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0009)) JO L 56 de 4.3.1968, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc10-L_2012298PT.01000101-E0010) [JO L 124 de 8.6.1971, p. 1](http://publications.europa.eu/resource/oj/JOL_1971_124_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0010)) JO L 124 de 8.6.1971, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc11-L_2012298PT.01000101-E0011) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0011)) JO L 281 de 23.11.1995, p. 31.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc12-L_2012298PT.01000101-E0012) [JO L 130 de 31.5.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_130_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0012)) JO L 130 de 31.5.2000, p. 1.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc13-L_2012298PT.01000101-E0013) [JO L 209 de 2.8.1997, p. 6](http://publications.europa.eu/resource/oj/JOL_1997_209_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0013)) JO L 209 de 2.8.1997, p. 6.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc14-L_2012298PT.01000101-E0014) [JO L 201 de 3.8.2010, p. 30](http://publications.europa.eu/resource/oj/JOL_2010_201_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0014)) JO L 201 de 3.8.2010, p. 30.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc15-L_2012298PT.01000101-E0015) [JO L 163 de 23. 6. 2007, p. 17](http://publications.europa.eu/resource/oj/JOL_2007_163_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0015)) JO L 163 de 23. 6. 2007, p. 17.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc16-L_2012298PT.01000101-E0016) [JO L 11 de 16.1.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_011_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0016)) JO L 11 de 16.1.2003, p. 1.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc17-L_2012298PT.01000101-E0017) [JO L 134 de 30.4.2004, p. 114](http://publications.europa.eu/resource/oj/JOL_2004_134_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0017)) JO L 134 de 30.4.2004, p. 114.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc18-L_2012298PT.01000101-E0018) [JO L 292 de 15.11.1996, p. 2](http://publications.europa.eu/resource/oj/JOL_1996_292_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0018)) JO L 292 de 15.11.1996, p. 2.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc19-L_2012298PT.01000101-E0019) [JO L 209 de 11.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_209_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0019)) JO L 209 de 11.8.2005, p. 1.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc20-L_2012298PT.01000101-E0020) [JO L 297 de 15.11.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_297_R_TOC).
+> ([^20^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0020)) JO L 297 de 15.11.2003, p. 1.
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc21-L_2012298PT.01000101-E0021) [JO L 347 de 11.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_347_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0021)) JO L 347 de 11.12.2006, p. 1.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc22-L_2012298PT.01000101-E0022) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
+> ([^22^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0022)) JO L 55 de 28.2.2011, p. 13.
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc23-L_2012298PT.01000101-E0023) [JO L 136 de 31.5.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_136_R_TOC).
+> ([^23^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0023)) JO L 136 de 31.5.1999, p. 1.
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc24-L_2012298PT.01000101-E0024) [JO L 30 de 31.1.2009, p. 16](http://publications.europa.eu/resource/oj/JOL_2009_030_R_TOC).
+> ([^24^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0024)) JO L 30 de 31.1.2009, p. 16.
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc25-L_2012298PT.01000101-E0025) [JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC).
+> ([^25^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0025)) JO L 277 de 21.10.2005, p. 1.
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc26-L_2012298PT.01000101-E0026) [JO L 210 de 31.7.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC).
+> ([^26^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0026)) JO L 210 de 31.7.2006, p. 1.
 
-> [(^27^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc27-L_2012298PT.01000101-E0027) [JO L 210 de 31.7.2006, p. 12](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC).
+> ([^27^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0027)) JO L 210 de 31.7.2006, p. 12.
 
-> [(^28^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc28-L_2012298PT.01000101-E0028) [JO L 210 de 31.7.2006, p. 25](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC).
+> ([^28^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0028)) JO L 210 de 31.7.2006, p. 25.
 
-> [(^29^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc29-L_2012298PT.01000101-E0029) [JO L 210 de 31.7.2006, p. 79](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC).
+> ([^29^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0029)) JO L 210 de 31.7.2006, p. 79.
 
-> [(^30^)](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntc30-L_2012298PT.01000101-E0030) [JO L 223 de 15.8.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_223_R_TOC).
+> ([^30^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0030)) JO L 223 de 15.8.2006, p. 1.
+
+> ([^31^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0031)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (JO L 347 de 20.12.2013, p. 320).
+
+> ([^32^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0032)) Regulamento (UE) n.º 1316/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que cria o Mecanismo Interligar a Europa, altera o Regulamento (UE) n.º 913/2010 e revoga os Regulamentos (CE) n.º 680/2007 e (CE) n.º 67/2010 (JO L 348 de 20.12.2013, p. 129).

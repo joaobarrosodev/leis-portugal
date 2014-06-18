@@ -38,7 +38,7 @@ ii) a suspensão seja necessária para impedir um prejuízo significativo para o
 
 a) Um relatório sobre a execução das tarefas que lhes foram confiadas;
 
-b) As contas relativas às despesas efetuadas no âmbito da execução das tarefas que lhes foram confiadas. Essas contas são acompanhadas por uma declaração de gestão que ateste que, segundo os responsáveis pela gestão dos fundos: i) as informações são apresentadas corretamente e são completas e exatas, ii) as despesas foram utilizadas para os fins previstos, definidos nos acordos de delegação ou, consoante o caso, nas regras setoriais relevantes, iii) os sistemas de controlo estabelecidos oferecem as garantias necessárias quanto à legalidade e regularidade das operações subjacentes;
+b) As contas relativas às despesas efetuadas no âmbito da execução das tarefas que lhes foram confiadas. Essas contas são acompanhadas por uma declaração de gestão que ateste que, segundo os responsáveis pela gestão dos fundos:
 
 i) as informações são apresentadas corretamente e são completas e exatas,
 

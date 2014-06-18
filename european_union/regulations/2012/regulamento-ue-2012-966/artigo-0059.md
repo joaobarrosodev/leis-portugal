@@ -34,7 +34,7 @@ d) Asseguram a publicação *ex post* nos termos do artigo 35.º, n.º 2. O trat
 
 5. Os organismos designados nos termos do n.º 3 apresentam à Comissão, até de 15 de fevereiro do exercício seguinte:
 
-a) As contas relativas às despesas efetuadas, durante o período de referência relevante definido nas regras setoriais, no âmbito da execução das suas tarefas, que tenham sido apresentadas para reembolso à Comissão. Essas contas incluem pré-financiamentos e montantes relativamente aos quais estão em curso ou foram concluídos processos de recuperação. São acompanhadas por uma declaração de gestão que ateste que, segundo os responsáveis pela gestão dos fundos: i) as informações são apresentadas corretamente e são completas e exatas, ii) as despesas foram utilizadas para os fins previstos, definidos nas regras setoriais, iii) os sistemas de controlo estabelecidos oferecem as garantias necessárias quanto à legalidade e à regularidade das operações subjacentes;
+a) As contas relativas às despesas efetuadas, durante o período de referência relevante definido nas regras setoriais, no âmbito da execução das suas tarefas, que tenham sido apresentadas para reembolso à Comissão. Essas contas incluem pré-financiamentos e montantes relativamente aos quais estão em curso ou foram concluídos processos de recuperação. São acompanhadas por uma declaração de gestão que ateste que, segundo os responsáveis pela gestão dos fundos:
 
 i) as informações são apresentadas corretamente e são completas e exatas,
 

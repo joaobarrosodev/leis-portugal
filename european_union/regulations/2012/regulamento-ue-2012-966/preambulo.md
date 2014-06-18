@@ -2,911 +2,312 @@ de 25 de outubro de 2012
 
 relativo às disposições financeiras aplicáveis ao orçamento geral da União e que revoga o Regulamento (CE, Euratom) n.º 1605/2002
 
-| **PARTE I** | **DISPOSIÇÕES GERAIS** | 17 |
-| --- | --- | --- |
-
-| TÍTULO I | OBJECTO, ÂMBITO DE APLICAÇÃO E DEFINIÇÕES | 17 |
-| --- | --- | --- |
-
-| Artigo 1.º | Objeto | 17 |
-| --- | --- | --- |
-
-| Artigo 2.º | Definições | 17 |
-| --- | --- | --- |
-
-| Artigo 3.º | Conformidade do direito derivado com o presente regulamento | 18 |
-| --- | --- | --- |
-
-| Artigo 4.º | Prazos, datas e termos | 18 |
-| --- | --- | --- |
-
-| Artigo 5.º | Proteção de dados pessoais | 18 |
-| --- | --- | --- |
-
-| TÍTULO II | PRINCÍPIOS ORÇAMENTAIS | 18 |
-| --- | --- | --- |
-
-| Artigo 6.º | Respeito dos princípios orçamentais | 18 |
-| --- | --- | --- |
-
-| **Capítulo 1** | **Princípios da unicidade e da verdade orçamental** | 18 |
-| --- | --- | --- |
-
-| Artigo 7.º | Âmbito do orçamento | 18 |
-| --- | --- | --- |
-
-| Artigo 8.º | Regras específicas sobre os princípios da unicidade e da verdade orçamental | 18 |
-| --- | --- | --- |
-
-| **Capítulo 2** | **Princípio da anualidade** | 19 |
-| --- | --- | --- |
-
-| Artigo 9.º | Definição | 19 |
-| --- | --- | --- |
-
-| Artigo 10.º | Tipos de dotações | 19 |
-| --- | --- | --- |
-
-| Artigo 11.º | Regras contabilísticas aplicáveis às receitas e às dotações | 19 |
-| --- | --- | --- |
-
-| Artigo 12.º | Autorização para dotações | 19 |
-| --- | --- | --- |
-
-| Artigo 13.º | Anulação e transição de dotações | 19 |
-| --- | --- | --- |
-
-| Artigo 14.º | Regras de transição das receitas afetadas | 20 |
-| --- | --- | --- |
-
-| Artigo 15.º | Anulação de autorizações | 20 |
-| --- | --- | --- |
-
-| Artigo 16.º | Regras aplicáveis em caso de atraso na adoção do orçamento | 20 |
-| --- | --- | --- |
-
-| **Capítulo 3** | **Princípio do equilíbrio** | 21 |
-| --- | --- | --- |
-
-| Artigo 17.º | Definição e âmbito de aplicação | 21 |
-| --- | --- | --- |
-
-| Artigo 18.º | Saldo do exercício | 21 |
-| --- | --- | --- |
-
-| **Capítulo 4** | **Princípio da unidade de conta** | 21 |
-| --- | --- | --- |
-
-| Artigo 19.º | Utilização do euro | 21 |
-| --- | --- | --- |
-
-| **Capítulo 5** | **Princípio da universalidade** | 21 |
-| --- | --- | --- |
-
-| Artigo 20.º | Definição e âmbito de aplicação | 21 |
-| --- | --- | --- |
-
-| Artigo 21.ª | Receitas afetadas | 21 |
-| --- | --- | --- |
-
-| Artigo 22.º | Liberalidades | 22 |
-| --- | --- | --- |
-
-| Artigo 23.º | Regras das deduções e da compensação das taxas de câmbio | 22 |
-| --- | --- | --- |
-
-| **Capítulo 6** | **Princípio da especificação** | 23 |
-| --- | --- | --- |
-
-| Artigo 24.º | Disposições gerais | 23 |
-| --- | --- | --- |
-
-| Artigo 25.º | Transferências efetuadas pelas instituições, com exceção da Comissão | 23 |
-| --- | --- | --- |
-
-| Artigo 26.º | Transferências efetuadas pela Comissão | 23 |
-| --- | --- | --- |
-
-| Artigo 27.º | Propostas de transferências submetidas à apreciação do Parlamento Europeu e do Conselho pelas instituições | 23 |
-| --- | --- | --- |
-
-| Artigo 28.º | Regras específicas relativas às transferências | 24 |
-| --- | --- | --- |
-
-| Artigo29.º | Transferências sujeitas a disposições especiais | 24 |
-| --- | --- | --- |
-
-| **Capítulo 7** | **Princípio da boa gestão financeira** | 24 |
-| --- | --- | --- |
-
-| Artigo 30.º | Princípios da economia, da eficiência e da eficácia | 24 |
-| --- | --- | --- |
-
-| Artigo 31.º | Ficha financeira obrigatória | 25 |
-| --- | --- | --- |
-
-| Artigo 32.º | Controlo interno da execução do orçamento | 25 |
-| --- | --- | --- |
-
-| Artigo 33.º | Sistemas de controlo económicos | 26 |
-| --- | --- | --- |
-
-| **Capítulo 8** | **Princípio da transparência** | 26 |
-| --- | --- | --- |
-
-| Artigo 34.º | Publicação das contas, dos orçamentos e dos relatórios | 26 |
-| --- | --- | --- |
-
-| Artigo 35.º | Publicação de informações sobre os destinatários e de outras informações | 26 |
-| --- | --- | --- |
-
-| TÍTULO III | ELABORAÇÃO E ESTRUTURA DO ORÇAMENTO | 26 |
-| --- | --- | --- |
-
-| **Capítulo 1** | **Elaboração do orçamento** | 26 |
-| --- | --- | --- |
-
-| Artigo 36.º | Mapas previsionais das receitas e despesas | 26 |
-| --- | --- | --- |
-
-| Artigo 37.º | Orçamento previsional dos organismos referidos no artigo 208.º | 26 |
-| --- | --- | --- |
-
-| Artigo 38.º | Projeto de orçamento | 26 |
-| --- | --- | --- |
-
-| Artigo 39.º | Carta retificativa do projeto de orçamento | 29 |
-| --- | --- | --- |
-
-| Artigo 40.º | Obrigações dos Estados-Membros decorrentes da adoção do orçamento | 29 |
-| --- | --- | --- |
-
-| Artigo 41.º | Projetos de orçamentos retificativos | 29 |
-| --- | --- | --- |
-
-| Artigo 42.º | Transmissão antecipada dos mapas previsionais e dos projetos de orçamento | 29 |
-| --- | --- | --- |
-
-| **Capítulo 2** | **Estrutura e apresentação do orçamento** | 29 |
-| --- | --- | --- |
-
-| Artigo 43.º | Estrutura do orçamento | 29 |
-| --- | --- | --- |
-
-| Artigo 44.º | Nomenclatura orçamental | 29 |
-| --- | --- | --- |
-
-| Artigo 45.º | Proibição de receitas negativas | 30 |
-| --- | --- | --- |
-
-| Artigo 46.º | Dotações provisionais | 30 |
-| --- | --- | --- |
-
-| Artigo 47.º | Reserva negativa | 30 |
-| --- | --- | --- |
-
-| Artigo 48.º | Reserva para ajudas de emergência | 30 |
-| --- | --- | --- |
-
-| Artigo 49.º | Apresentação do orçamento | 30 |
-| --- | --- | --- |
-
-| Artigo 50.º | Regras relativas aos quadros de pessoal | 32 |
-| --- | --- | --- |
-
-| **Capítulo 3** | **Disciplina orçamental** | 32 |
-| --- | --- | --- |
-
-| Artigo 51.º | Conformidade com o quadro financeiro plurianual | 32 |
-| --- | --- | --- |
-
-| Artigo 52.º | Conformidade dos atos da União com o orçamento | 32 |
-| --- | --- | --- |
-
-| TÍTULO IV | EXECUÇÃO DO ORÇAMENTO | 32 |
-| --- | --- | --- |
-
-| **Capítulo 1** | **Disposições gerais** | 32 |
-| --- | --- | --- |
-
-| Artigo 53.º | Execução do orçamento de acordo com o princípio da boa gestão financeira | 32 |
-| --- | --- | --- |
-
-| Artigo 54.º | Ato de base e exceções | 32 |
-| --- | --- | --- |
-
-| Artigo 55.º | Execução do orçamento pelas instituições, com exceção da Comissão | 33 |
-| --- | --- | --- |
-
-| Artigo 56.º | Delegação dos poderes de execução do orçamento | 33 |
-| --- | --- | --- |
-
-| Artigo 57.º | Conflitos de interesses | 33 |
-| --- | --- | --- |
-
-| **Capítulo 2** | **Modalidades de execução** | 34 |
-| --- | --- | --- |
-
-| Artigo 58.º | Modalidades de execução orçamental | 34 |
-| --- | --- | --- |
-
-| Artigo 59.º | Gestão partilhada com os Estados-Membros | 35 |
-| --- | --- | --- |
-
-| Artigo 60.º | Gestão indireta | 36 |
-| --- | --- | --- |
-
-| Artigo 61.º | Avaliações *ex ante* e acordos de delegação | 38 |
-| --- | --- | --- |
-
-| Artigo 62.º | Agências de execução | 38 |
-| --- | --- | --- |
-
-| Artigo 63.º | Limites da delegação de poderes | 38 |
-| --- | --- | --- |
-
-| **Capítulo 3** | **Intervenientes financeiros** | 38 |
-| --- | --- | --- |
-
-| Secção 1 | Princípio da separação de funções | 38 |
-| --- | --- | --- |
-
-| Artigo 64.º | Separação de funções | 38 |
-| --- | --- | --- |
-
-| Secção 2 | Gestor orçamental | 38 |
-| --- | --- | --- |
-
-| Artigo 65.º | O gestor orçamental | 38 |
-| --- | --- | --- |
-
-| Artigo 66.º | Poderes e funções do gestor orçamental | 39 |
-| --- | --- | --- |
-
-| Artigo 67.º | Poderes e funções dos chefes das delegações da União | 40 |
-| --- | --- | --- |
-
-| Secção 3 | Contabilista | 41 |
-| --- | --- | --- |
-
-| Artigo 68.º | Poderes e funções do contabilista | 41 |
-| --- | --- | --- |
-
-| Artigo 69.º | Poderes que podem ser delegados pelo gestor orçamental | 42 |
-| --- | --- | --- |
-
-| Secção 4 | Gestor de fundos para adiantamentos | 42 |
-| --- | --- | --- |
-
-| Artigo 70.º | Fundos para adiantamentos | 42 |
-| --- | --- | --- |
-
-| **Capítulo 4** | **Responsabilidade dos intervenientes financeiros** | 42 |
-| --- | --- | --- |
-
-| Secção 1 | Regras gerais | 42 |
-| --- | --- | --- |
-
-| Artigo 71.º | Revogação da delegação e suspensão das funções dos intervenientes financeiros | 42 |
-| --- | --- | --- |
-
-| Artigo 72.º | Responsabilidade do gestor orçamental por atividades ilegais, fraude ou corrupção | 42 |
-| --- | --- | --- |
-
-| Secção 2 | Regras aplicáveis aos gestores orçamentais competentes | 42 |
-| --- | --- | --- |
-
-| Artigo 73.º | Regras aplicáveis aos gestores orçamentais | 42 |
-| --- | --- | --- |
-
-| Secção 3 | Regras aplicáveis aos contabilistas e aos gestores de fundos para adiantamentos | 43 |
-| --- | --- | --- |
-
-| Artigo 74.º | Regras aplicáveis aos contabilistas | 43 |
-| --- | --- | --- |
-
-| Artigo 75.º | Regras aplicáveis aos gestores de fundos para adiantamentos | 44 |
-| --- | --- | --- |
-
-| **Capítulo 5** | **Operações relativas às receitas** | 44 |
-| --- | --- | --- |
-
-| Secção 1 | Colocação à disposição de recursos próprios | 44 |
-| --- | --- | --- |
-
-| Artigo 76.º | Recursos próprios | 44 |
-| --- | --- | --- |
-
-| Secção 2 | Previsão de créditos | 44 |
-| --- | --- | --- |
-
-| Artigo 77.º | Previsão de créditos | 44 |
-| --- | --- | --- |
-
-| Secção 3 | Apuramento de créditos | 44 |
-| --- | --- | --- |
-
-| Artigo 78.º | Apuramento de créditos | 44 |
-| --- | --- | --- |
-
-| Secção 4 | Emissão de ordens de cobrança | 45 |
-| --- | --- | --- |
-
-| Artigo 79.º | Emissão de ordens de cobrança | 45 |
-| --- | --- | --- |
-
-| Secção 5 | Cobrança | 45 |
-| --- | --- | --- |
-
-| Artigo 80.º | Regras relativas à cobrança | 45 |
-| --- | --- | --- |
-
-| Artigo 81.º | Prazo de prescrição | 45 |
-| --- | --- | --- |
-
-| Artigo 82.º | Tratamento nacional dos créditos da União | 46 |
-| --- | --- | --- |
-
-| Artigo 83.º | Multas, sanções pecuniárias e juros vencidos impostos pela Comissão | 46 |
-| --- | --- | --- |
-
-| **Capítulo 6** | **Operações relativas às despesas** | 46 |
-| --- | --- | --- |
-
-| Artigo 84.º | Decisões de financiamento | 46 |
-| --- | --- | --- |
-
-| Secção 1 | Autorização das despesas | 46 |
-| --- | --- | --- |
-
-| Artigo 85.º | Tipos de autorizações | 46 |
-| --- | --- | --- |
-
-| Artigo 86.º | Regras aplicáveis às autorizações | 47 |
-| --- | --- | --- |
-
-| Artigo87.º | Verificações aplicáveis às autorizações | 47 |
-| --- | --- | --- |
-
-| Secção 2 | Liquidação das despesas | 47 |
-| --- | --- | --- |
-
-| Artigo 88.º | Liquidação das despesas | 47 |
-| --- | --- | --- |
-
-| Secção 3 | Emissão de ordens de pagamento | 48 |
-| --- | --- | --- |
-
-| Artigo 89.º | Emissão de ordens de pagamento | 48 |
-| --- | --- | --- |
-
-| Secção 4 | Pagamento das despesas | 48 |
-| --- | --- | --- |
-
-| Artigo 90.º | Tipos de pagamentos | 48 |
-| --- | --- | --- |
-
-| Artigo 91.º | Pagamento limitado aos fundos disponíveis | 48 |
-| --- | --- | --- |
-
-| Secção 5 | Prazos das operações relativas às despesas | 48 |
-| --- | --- | --- |
-
-| Artigo 92.º | Prazos | 48 |
-| --- | --- | --- |
-
-| **Capítulo 7** | **Sistemas informáticos e administração em linha** | 49 |
-| --- | --- | --- |
-
-| Artigo 93.º | Gestão eletrónica das operações | 49 |
-| --- | --- | --- |
-
-| Artigo 94.º | Transmissão de documentos | 49 |
-| --- | --- | --- |
-
-| Artigo 95.º | Administração em linha | 49 |
-| --- | --- | --- |
-
-| **Capítulo 8** | **Princípios administrativos** | 49 |
-| --- | --- | --- |
-
-| Artigo 96.º | Boa administração | 49 |
-| --- | --- | --- |
-
-| Artigo 97.º | Indicação das vias de recurso | 49 |
-| --- | --- | --- |
-
-| **Capítulo 9** | **Auditor interno** | 50 |
-| --- | --- | --- |
-
-| Artigo 98.º | Nomeação do auditor interno | 50 |
-| --- | --- | --- |
-
-| Artigo 99.º | Poderes e funções do auditor interno | 50 |
-| --- | --- | --- |
-
-| Artigo 100.º | Independência do auditor interno | 50 |
-| --- | --- | --- |
-
-| TÍTULO V | CONTRATAÇÃO PÚBLICA | 51 |
-| --- | --- | --- |
-
-| **Capítulo 1** | **Disposições gerais** | 51 |
-| --- | --- | --- |
-
-| Secção 1 | Âmbito de aplicação e princípios de adjudicação | 51 |
-| --- | --- | --- |
-
-| Artigo 101.º | Definição de contratos públicos | 51 |
-| --- | --- | --- |
-
-| Artigo 102.º | Princípios aplicáveis aos contratos públicos | 51 |
-| --- | --- | --- |
-
-| Secção 2 | Publicação | 51 |
-| --- | --- | --- |
-
-| Artigo 103.º | Publicação dos contratos públicos | 51 |
-| --- | --- | --- |
-
-| Secção 3 | Procedimentos para a formação de contratos públicos | 51 |
-| --- | --- | --- |
-
-| Artigo 104.º | Procedimentos para a formação de contratos públicos | 51 |
-| --- | --- | --- |
-
-| Artigo 105.º | Conteúdo dos documentos dos convites à apresentação de propostas | 52 |
-| --- | --- | --- |
-
-| Artigo 106.º | Critérios de exclusão da participação em procedimentos para a formação de contratos públicos | 52 |
-| --- | --- | --- |
-
-| Artigo 107.º | Critérios de exclusão da adjudicação | 53 |
-| --- | --- | --- |
-
-| Artigo 108.º | Base de dados central sobre as exclusões | 53 |
-| --- | --- | --- |
-
-| Artigo 109.º | Sanções administrativas e financeiras | 54 |
-| --- | --- | --- |
-
-| Artigo 110.º | Critérios de adjudicação dos contratos públicos | 54 |
-| --- | --- | --- |
-
-| Artigo 111.º | Apresentação de propostas | 54 |
-| --- | --- | --- |
-
-| Artigo 112.º | Princípios da igualdade de tratamento e da transparência | 55 |
-| --- | --- | --- |
-
-| Artigo 113.º | Decisão de adjudicação | 55 |
-| --- | --- | --- |
-
-| Artigo 114.º | Anulação do procedimento para a formação dos contratos públicos | 55 |
-| --- | --- | --- |
-
-| Secção 4 | Garantias e medidas corretivas | 55 |
-| --- | --- | --- |
-
-| Artigo 115.º | Garantias | 55 |
-| --- | --- | --- |
-
-| Artigo 116.º | Erros, irregularidades e fraude no procedimento | 56 |
-| --- | --- | --- |
-
-| **Capítulo 2** | **Disposições aplicáveis aos contratos adjudicados pelas instituições por conta própria** | 56 |
-| --- | --- | --- |
-
-| Artigo 117.º | Entidade adjudicante | 56 |
-| --- | --- | --- |
-
-| Artigo 118.º | Limiares aplicáveis | 56 |
-| --- | --- | --- |
-
-| Artigo 119.º | Regras de participação nos convites à apresentação de propostas | 56 |
-| --- | --- | --- |
-
-| Artigo 120.º | Regras de contratação pública da Organização Mundial do Comércio | 56 |
-| --- | --- | --- |
-
-| TÍTULO VI | SUBVENÇÕES | 57 |
-| --- | --- | --- |
-
-| **Capítulo 1** | **Âmbito e forma das subvenções** | 57 |
-| --- | --- | --- |
-
-| Artigo 121.º | Âmbito das subvenções | 57 |
-| --- | --- | --- |
-
-| Artigo 122.º | Beneficiários | 57 |
-| --- | --- | --- |
-
-| Artigo 123.º | Formas das subvenções | 58 |
-| --- | --- | --- |
-
-| Artigo 124.º | Montantes únicos, custos unitários e financiamento a taxa fixa | 58 |
-| --- | --- | --- |
-
-| **Capítulo 2** | **Princípios** | 59 |
-| --- | --- | --- |
-
-| Artigo 125.º | Princípios gerais aplicáveis às subvenções | 59 |
-| --- | --- | --- |
-
-| Artigo 126.º | Custos elegíveis | 59 |
-| --- | --- | --- |
-
-| Artigo 127.º | Cofinanciamento em espécie | 60 |
-| --- | --- | --- |
-
-| Artigo 128.º | Transparência | 61 |
-| --- | --- | --- |
-
-| Artigo 129.º | Princípio da concessão não cumulativa | 61 |
-| --- | --- | --- |
-
-| Artigo 130.º | Princípio da não retroatividade | 61 |
-| --- | --- | --- |
-
-| **Capítulo 3** | **Procedimento de concessão** | 62 |
-| --- | --- | --- |
-
-| Artigo 131.º | Pedidos de subvenção | 62 |
-| --- | --- | --- |
-
-| Artigo 132.º | Critérios de seleção e de concessão | 62 |
-| --- | --- | --- |
-
-| Artigo 133.º | Procedimento de avaliação | 62 |
-| --- | --- | --- |
-
-| **Capítulo 4** | **Pagamento e controlo** | 63 |
-| --- | --- | --- |
-
-| Artigo 134.º | Garantia de pré-financiamento | 63 |
-| --- | --- | --- |
-
-| Artigo 135.º | Pagamento das subvenções e controlos | 63 |
-| --- | --- | --- |
-
-| Artigo 136.º | Prazos de conservação de registos | 64 |
-| --- | --- | --- |
-
-| **Capítulo 5** | **Execução** | 64 |
-| --- | --- | --- |
-
-| Artigo 137.º | Contratos de execução e apoio financeiro a terceiros | 64 |
-| --- | --- | --- |
-
-| TÍTULO VII | PRÉMIOS | 64 |
-| --- | --- | --- |
-
-| Artigo 138.º | Regras gerais | 64 |
-| --- | --- | --- |
-
-| TÍTULO VIII | INSTRUMENTOS FINANCEIROS | 65 |
-| --- | --- | --- |
-
-| Artigo 139.º | Âmbito de aplicação | 65 |
-| --- | --- | --- |
-
-| Artigo 140.º | Princípios e condições aplicáveis aos instrumentos financeiros | 65 |
-| --- | --- | --- |
-
-| TÍTULO IX | PRESTAÇÃO DE CONTAS E CONTABILIDADE | 67 |
-| --- | --- | --- |
-
-| **Capítulo 1** | **Prestação de contas** | 67 |
-| --- | --- | --- |
-
-| Artigo 141.º | Estrutura das contas | 67 |
-| --- | --- | --- |
-
-| Artigo 142.º | Relatório sobre a gestão orçamental e financeira | 67 |
-| --- | --- | --- |
-
-| Artigo 143.º | Regras contabilísticas | 67 |
-| --- | --- | --- |
-
-| Artigo 144.º | Princípios contabilísticos | 67 |
-| --- | --- | --- |
-
-| Artigo 145.º | Demonstrações financeiras | 68 |
-| --- | --- | --- |
-
-| Artigo 146.º | Relatórios de execução orçamental | 68 |
-| --- | --- | --- |
-
-| Artigo 147.º | Contas provisórias | 68 |
-| --- | --- | --- |
-
-| Artigo 148.º | Aprovação das contas consolidadas definitivas | 68 |
-| --- | --- | --- |
-
-| **Capítulo 2** | **Informação sobre a execução do orçamento** | 69 |
-| --- | --- | --- |
-
-| Artigo 149.º | Relatório sobre as garantias orçamentais e os riscos | 69 |
-| --- | --- | --- |
-
-| Artigo 150.º | Informações sobre a execução do orçamento | 69 |
-| --- | --- | --- |
-
-| **Capítulo 3** | **Contabilidade** | 69 |
-| --- | --- | --- |
-
-| Secção 1 | Disposições gerais | 69 |
-| --- | --- | --- |
-
-| Artigo 151.º | Sistema contabilístico | 69 |
-| --- | --- | --- |
-
-| Artigo 152.º | Requisitos comuns do sistema contabilístico das instituições | 69 |
-| --- | --- | --- |
-
-| Secção 2 | Contabilidade geral | 69 |
-| --- | --- | --- |
-
-| Artigo 153.º | Contabilidade geral | 69 |
-| --- | --- | --- |
-
-| Artigo 154.º | Lançamentos na contabilidade geral | 69 |
-| --- | --- | --- |
-
-| Artigo 155.º | Correções contabilísticas | 70 |
-| --- | --- | --- |
-
-| Secção 3 | Contabilidade orçamental | 70 |
-| --- | --- | --- |
-
-| Artigo 156.º | Contabilidade orçamental | 70 |
-| --- | --- | --- |
-
-| **Capítulo 4** | **Inventário do imobilizado** | 70 |
-| --- | --- | --- |
-
-| Artigo 157.º | Inventário | 70 |
-| --- | --- | --- |
-
-| TÍTULO X | AUDITORIA EXTERNA E QUITAÇÃO | 70 |
-| --- | --- | --- |
-
-| **Capítulo 1** | **Auditoria externa** | 70 |
-| --- | --- | --- |
-
-| Artigo 158.º | Auditoria externa do Tribunal de Contas | 70 |
-| --- | --- | --- |
-
-| Artigo 159.º | Regras e procedimentos em matéria de auditoria | 70 |
-| --- | --- | --- |
-
-| Artigo 160.º | Verificações dos títulos e fundos | 70 |
-| --- | --- | --- |
-
-| Artigo 161.º | Direito de acesso do Tribunal de Contas | 71 |
-| --- | --- | --- |
-
-| Artigo 162.º | Relatório anual do Tribunal de Contas | 71 |
-| --- | --- | --- |
-
-| Artigo 163.º | Relatórios especiais do Tribunal de Contas | 72 |
-| --- | --- | --- |
-
-| **Capítulo 2** | **Quitação** | 72 |
-| --- | --- | --- |
-
-| Artigo 164.º | Calendário do procedimento de quitação | 72 |
-| --- | --- | --- |
-
-| Artigo 165.º | Procedimento de quitação | 72 |
-| --- | --- | --- |
-
-| Artigo 166.º | Medidas de seguimento | 72 |
-| --- | --- | --- |
-
-| Artigo 167.º | Disposições específicas relativas ao SEAE | 72 |
-| --- | --- | --- |
-
-| **PARTE II** | **DISPOSIÇÕES ESPECIAIS** | 73 |
-| --- | --- | --- |
-
-| TÍTULO I | FUNDO EUROPEU AGRÍCOLA DE GARANTIA | 73 |
-| --- | --- | --- |
-
-| Artigo 168.º | Disposições específicas relativas ao Fundo Europeu Agrícola de Garantia | 73 |
-| --- | --- | --- |
-
-| Artigo 169.º | Autorização das dotações do FEAGA | 73 |
-| --- | --- | --- |
-
-| Artigo 170.º | Autorizações provisionais globais das dotações do FEAGA | 73 |
-| --- | --- | --- |
-
-| Artigo 171.º | Programação e calendário das autorizações orçamentais do FEAGA | 73 |
-| --- | --- | --- |
-
-| Artigo 172.º | Contabilidade das despesas do FEAGA | 74 |
-| --- | --- | --- |
-
-| Artigo 173.º | Transferência das dotações do FEAGA | 74 |
-| --- | --- | --- |
-
-| Artigo 174.º | Receitas afetadas do FEAGA | 74 |
-| --- | --- | --- |
-
-| TÍTULO II | FUNDOS ESTRUTURAIS, FUNDO DE COESÃO, FUNDO EUROPEU DAS PESCAS, FUNDO EUROPEU AGRÍCOLA DE DESENVOLVIMENTO RURAL E FUNDOS DO ESPAÇO DE LIBERDADE, DE SEGURANÇA E DE JUSTIÇA GERIDOS EM REGIME DE GESTÃO PARTILHADA | 74 |
-| --- | --- | --- |
-
-| Artigo 175.º | Disposições especiais | 74 |
-| --- | --- | --- |
-
-| Artigo 176.º | Respeito dos montantes das dotações para autorizações | 74 |
-| --- | --- | --- |
-
-| Artigo 177.º | Pagamentos de contribuições, pagamentos intermédios e reembolsos | 74 |
-| --- | --- | --- |
-
-| Artigo 178.º | Anulação de dotações | 75 |
-| --- | --- | --- |
-
-| Artigo 179.º | Transferência de dotações | 75 |
-| --- | --- | --- |
-
-| Artigo 180.º | Gestão, seleção e auditoria | 75 |
-| --- | --- | --- |
-
-| TÍTULO III | INVESTIGAÇÃO | 75 |
-| --- | --- | --- |
-
-| Artigo 181.º | Fundos de investigação | 75 |
-| --- | --- | --- |
-
-| Artigo 182.º | Autorizações do fundo de investigação | 76 |
-| --- | --- | --- |
-
-| Artigo 183.º | Centro Comum de Investigação | 76 |
-| --- | --- | --- |
-
-| TÍTULO IV | AÇÕES EXTERNAS | 77 |
-| --- | --- | --- |
-
-| **Capítulo 1** | **Disposições gerais** | 77 |
-| --- | --- | --- |
-
-| Artigo 184.º | Ações externas | 77 |
-| --- | --- | --- |
-
-| **Capítulo 2** | **Execução das ações** | 77 |
-| --- | --- | --- |
-
-| Secção 1 | Disposições gerais | 77 |
-| --- | --- | --- |
-
-| Artigo 185.º | Execução de ações externas | 77 |
-| --- | --- | --- |
-
-| Secção 2 | Apoio orçamental e fundos fiduciários multidoadores | 77 |
-| --- | --- | --- |
-
-| Artigo 186.º | Recurso ao apoio orçamental | 77 |
-| --- | --- | --- |
-
-| Artigo 187.º | Fundos fiduciários da União para as ações externas | 77 |
-| --- | --- | --- |
-
-| Secção 3 | Outras modalidades de gestão | 79 |
-| --- | --- | --- |
-
-| Artigo 188.º | Execução das ações externas através da gestão indireta | 79 |
-| --- | --- | --- |
-
-| Artigo 189.º | Acordos de financiamento para a execução das ações externas | 79 |
-| --- | --- | --- |
-
-| **Capítulo 3** | **Contratação pública** | 79 |
-| --- | --- | --- |
-
-| Artigo 190.º | Contratação pública para as ações externas | 79 |
-| --- | --- | --- |
-
-| Artigo 191.º | Regras de participação em convites à apresentação de propostas | 80 |
-| --- | --- | --- |
-
-| **Capítulo 4** | **Subvenções** | 80 |
-| --- | --- | --- |
-
-| Artigo 192.º | Financiamento integral das ações externas | 80 |
-| --- | --- | --- |
-
-| Artigo 193.º | Regras aplicáveis às subvenções de ações externas | 80 |
-| --- | --- | --- |
-
-| **Capítulo 5** | **Auditoria das contas** | 80 |
-| --- | --- | --- |
-
-| Artigo 194.º | Auditorias da União no âmbito das ações externas | 80 |
-| --- | --- | --- |
-
-| TÍTULO V | SERVIÇOS E ORGANISMOS EUROPEUS | 80 |
-| --- | --- | --- |
-
-| Artigo 195.º | Serviços e organismos europeus | 80 |
-| --- | --- | --- |
-
-| Artigo 196.º | Dotações relativas aos serviços e organismos europeus | 80 |
-| --- | --- | --- |
-
-| Artigo 197.º | Gestor orçamental dos serviços e organismos europeus | 81 |
-| --- | --- | --- |
-
-| Artigo 198.º | Contabilidade dos serviços e organismos europeus interinstitucionais | 81 |
-| --- | --- | --- |
-
-| Artigo 199.º | Delegação de poderes de gestor orçamental nos serviços e organismos europeus interinstitucionais | 81 |
-| --- | --- | --- |
-
-| Artigo 200.º | Serviços prestados a terceiros | 81 |
-| --- | --- | --- |
-
-| TÍTULO VI | DOTAÇÕES ADMINISTRATIVAS | 81 |
-| --- | --- | --- |
-
-| Artigo 201.º | Disposições gerais | 81 |
-| --- | --- | --- |
-
-| Artigo 202.º | Autorizações | 81 |
-| --- | --- | --- |
-
-| Artigo 203.º | Disposições específicas relativas às dotações administrativas | 81 |
-| --- | --- | --- |
-
-| TÍTULO VII | PERITOS | 83 |
-| --- | --- | --- |
-
-| Artigo 204.º | Peritos externos remunerados | 83 |
-| --- | --- | --- |
-
-| **PARTE III** | **DISPOSIÇÕES FINAIS E TRANSITÓRIAS** | 83 |
-| --- | --- | --- |
-
-| Artigo 205.º | Disposições transitórias | 83 |
-| --- | --- | --- |
-
-| Artigo 206.º | Pedidos de informação do Parlamento Europeu e do Conselho | 83 |
-| --- | --- | --- |
-
-| Artigo 207.º | Limiares e montantes | 83 |
-| --- | --- | --- |
-
-| Artigo 208.º | Regulamento financeiro-quadro dos organismos criados ao abrigo do TFUE e do Tratado Euratom | 83 |
-| --- | --- | --- |
-
-| Artigo 209.º | Regulamento financeiro-tipo para os organismos resultantes de parcerias público-privadas | 84 |
-| --- | --- | --- |
-
-| Artigo 210.º | Exercício da delegação | 84 |
-| --- | --- | --- |
-
-| Artigo 211.º | Revisão | 84 |
-| --- | --- | --- |
-
-| Artigo 212.º | Revogação | 84 |
-| --- | --- | --- |
-
-| Artigo 213.º | Revisão relativa ao SEAE | 85 |
-| --- | --- | --- |
-
-| Artigo 214.º | Entrada em vigor | 85 |
-| --- | --- | --- |
-
-| ANEXO | TABELA DE CORRESPONDÊNCIA | 86 |
-| --- | --- | --- |
-
-Declaração comum sobre questões relativas ao QFP 95
-
-Declaração comum sobre as despesas imobiliárias, com referência ao artigo 203.º 95
-
-Declaração comum do Parlamento Europeu, do Conselho e da Comissão sobre o artigo 203.º, n.º 3 96
+| **ÍNDICE** |  |
+| --- | --- |
+| **PARTE I** | **DISPOSIÇÕES GERAIS** |
+| TÍTULO I | OBJECTO, ÂMBITO DE APLICAÇÃO E DEFINIÇÕES |
+| Artigo 1.º | Objeto |
+| Artigo 2.º | Definições |
+| Artigo 3.º | Conformidade do direito derivado com o presente regulamento |
+| Artigo 4.º | Prazos, datas e termos |
+| Artigo 5.º | Proteção de dados pessoais |
+| TÍTULO II | PRINCÍPIOS ORÇAMENTAIS |
+| Artigo 6.º | Respeito dos princípios orçamentais |
+| **Capítulo 1** | **Princípios da unicidade e da verdade orçamental** |
+| Artigo 7.º | Âmbito do orçamento |
+| Artigo 8.º | Regras específicas sobre os princípios da unicidade e da verdade orçamental |
+| **Capítulo 2** | **Princípio da anualidade** |
+| Artigo 9.º | Definição |
+| Artigo 10.º | Tipos de dotações |
+| Artigo 11.º | Regras contabilísticas aplicáveis às receitas e às dotações |
+| Artigo 12.º | Autorização para dotações |
+| Artigo 13.º | Anulação e transição de dotações |
+| Artigo 14.º | Regras de transição das receitas afetadas |
+| Artigo 15.º | Anulação de autorizações |
+| Artigo 16.º | Regras aplicáveis em caso de atraso na adoção do orçamento |
+| **Capítulo 3** | **Princípio do equilíbrio** |
+| Artigo 17.º | Definição e âmbito de aplicação |
+| Artigo 18.º | Saldo do exercício |
+| **Capítulo 4** | **Princípio da unidade de conta** |
+| Artigo 19.º | Utilização do euro |
+| **Capítulo 5** | **Princípio da universalidade** |
+| Artigo 20.º | Definição e âmbito de aplicação |
+| Artigo 21.ª | Receitas afetadas |
+| Artigo 22.º | Liberalidades |
+| Artigo 23.º | Regras das deduções e da compensação das taxas de câmbio |
+| **Capítulo 6** | **Princípio da especificação** |
+| Artigo 24.º | Disposições gerais |
+| Artigo 25.º | Transferências efetuadas pelas instituições, com exceção da Comissão |
+| Artigo 26.º | Transferências efetuadas pela Comissão |
+| Artigo 27.º | Propostas de transferências submetidas à apreciação do Parlamento Europeu e do Conselho pelas instituições |
+| Artigo 28.º | Regras específicas relativas às transferências |
+| Artigo29.º | Transferências sujeitas a disposições especiais |
+| **Capítulo 7** | **Princípio da boa gestão financeira** |
+| Artigo 30.º | Princípios da economia, da eficiência e da eficácia |
+| Artigo 31.º | Ficha financeira obrigatória |
+| Artigo 32.º | Controlo interno da execução do orçamento |
+| Artigo 33.º | Sistemas de controlo económicos |
+| **Capítulo 8** | **Princípio da transparência** |
+| Artigo 34.º | Publicação das contas, dos orçamentos e dos relatórios |
+| Artigo 35.º | Publicação de informações sobre os destinatários e de outras informações |
+| TÍTULO III | ELABORAÇÃO E ESTRUTURA DO ORÇAMENTO |
+| **Capítulo 1** | **Elaboração do orçamento** |
+| Artigo 36.º | Mapas previsionais das receitas e despesas |
+| Artigo 37.º | Orçamento previsional dos organismos referidos no artigo 208.º |
+| Artigo 38.º | Projeto de orçamento |
+| Artigo 39.º | Carta retificativa do projeto de orçamento |
+| Artigo 40.º | Obrigações dos Estados-Membros decorrentes da adoção do orçamento |
+| Artigo 41.º | Projetos de orçamentos retificativos |
+| Artigo 42.º | Transmissão antecipada dos mapas previsionais e dos projetos de orçamento |
+| **Capítulo 2** | **Estrutura e apresentação do orçamento** |
+| Artigo 43.º | Estrutura do orçamento |
+| Artigo 44.º | Nomenclatura orçamental |
+| Artigo 45.º | Proibição de receitas negativas |
+| Artigo 46.º | Dotações provisionais |
+| Artigo 47.º | Reserva negativa |
+| Artigo 48.º | Reserva para ajudas de emergência |
+| Artigo 49.º | Apresentação do orçamento |
+| Artigo 50.º | Regras relativas aos quadros de pessoal |
+| **Capítulo 3** | **Disciplina orçamental** |
+| Artigo 51.º | Conformidade com o quadro financeiro plurianual |
+| Artigo 52.º | Conformidade dos atos da União com o orçamento |
+| TÍTULO IV | EXECUÇÃO DO ORÇAMENTO |
+| **Capítulo 1** | **Disposições gerais** |
+| Artigo 53.º | Execução do orçamento de acordo com o princípio da boa gestão financeira |
+| Artigo 54.º | Ato de base e exceções |
+| Artigo 55.º | Execução do orçamento pelas instituições, com exceção da Comissão |
+| Artigo 56.º | Delegação dos poderes de execução do orçamento |
+| Artigo 57.º | Conflitos de interesses |
+| **Capítulo 2** | **Modalidades de execução** |
+| Artigo 58.º | Modalidades de execução orçamental |
+| Artigo 59.º | Gestão partilhada com os Estados-Membros |
+| Artigo 60.º | Gestão indireta |
+| Artigo 61.º | Avaliações *ex ante* e acordos de delegação |
+| Artigo 62.º | Agências de execução |
+| Artigo 63.º | Limites da delegação de poderes |
+| **Capítulo 3** | **Intervenientes financeiros** |
+| Secção 1 | Princípio da separação de funções |
+| Artigo 64.º | Separação de funções |
+| Secção 2 | Gestor orçamental |
+| Artigo 65.º | O gestor orçamental |
+| Artigo 66.º | Poderes e funções do gestor orçamental |
+| Artigo 67.º | Poderes e funções dos chefes das delegações da União |
+| Secção 3 | Contabilista |
+| Artigo 68.º | Poderes e funções do contabilista |
+| Artigo 69.º | Poderes que podem ser delegados pelo gestor orçamental |
+| Secção 4 | Gestor de fundos para adiantamentos |
+| Artigo 70.º | Fundos para adiantamentos |
+| **Capítulo 4** | **Responsabilidade dos intervenientes financeiros** |
+| Secção 1 | Regras gerais |
+| Artigo 71.º | Revogação da delegação e suspensão das funções dos intervenientes financeiros |
+| Artigo 72.º | Responsabilidade do gestor orçamental por atividades ilegais, fraude ou corrupção |
+| Secção 2 | Regras aplicáveis aos gestores orçamentais competentes |
+| Artigo 73.º | Regras aplicáveis aos gestores orçamentais |
+| Secção 3 | Regras aplicáveis aos contabilistas e aos gestores de fundos para adiantamentos |
+| Artigo 74.º | Regras aplicáveis aos contabilistas |
+| Artigo 75.º | Regras aplicáveis aos gestores de fundos para adiantamentos |
+| **Capítulo 5** | **Operações relativas às receitas** |
+| Secção 1 | Colocação à disposição de recursos próprios |
+| Artigo 76.º | Recursos próprios |
+| Secção 2 | Previsão de créditos |
+| Artigo 77.º | Previsão de créditos |
+| Secção 3 | Apuramento de créditos |
+| Artigo 78.º | Apuramento de créditos |
+| Secção 4 | Emissão de ordens de cobrança |
+| Artigo 79.º | Emissão de ordens de cobrança |
+| Secção 5 | Cobrança |
+| Artigo 80.º | Regras relativas à cobrança |
+| Artigo 81.º | Prazo de prescrição |
+| Artigo 82.º | Tratamento nacional dos créditos da União |
+| Artigo 83.º | Multas, sanções pecuniárias e juros vencidos impostos pela Comissão |
+| **Capítulo 6** | **Operações relativas às despesas** |
+| Artigo 84.º | Decisões de financiamento |
+| Secção 1 | Autorização das despesas |
+| Artigo 85.º | Tipos de autorizações |
+| Artigo 86.º | Regras aplicáveis às autorizações |
+| Artigo87.º | Verificações aplicáveis às autorizações |
+| Secção 2 | Liquidação das despesas |
+| Artigo 88.º | Liquidação das despesas |
+| Secção 3 | Emissão de ordens de pagamento |
+| Artigo 89.º | Emissão de ordens de pagamento |
+| Secção 4 | Pagamento das despesas |
+| Artigo 90.º | Tipos de pagamentos |
+| Artigo 91.º | Pagamento limitado aos fundos disponíveis |
+| Secção 5 | Prazos das operações relativas às despesas |
+| Artigo 92.º | Prazos |
+| **Capítulo 7** | **Sistemas informáticos e administração em linha** |
+| Artigo 93.º | Gestão eletrónica das operações |
+| Artigo 94.º | Transmissão de documentos |
+| Artigo 95.º | Administração em linha |
+| **Capítulo 8** | **Princípios administrativos** |
+| Artigo 96.º | Boa administração |
+| Artigo 97.º | Indicação das vias de recurso |
+| **Capítulo 9** | **Auditor interno** |
+| Artigo 98.º | Nomeação do auditor interno |
+| Artigo 99.º | Poderes e funções do auditor interno |
+| Artigo 100.º | Independência do auditor interno |
+| TÍTULO V | CONTRATAÇÃO PÚBLICA |
+| **Capítulo 1** | **Disposições gerais** |
+| Secção 1 | Âmbito de aplicação e princípios de adjudicação |
+| Artigo 101.º | Definição de contratos públicos |
+| Artigo 102.º | Princípios aplicáveis aos contratos públicos |
+| Secção 2 | Publicação |
+| Artigo 103.º | Publicação dos contratos públicos |
+| Secção 3 | Procedimentos para a formação de contratos públicos |
+| Artigo 104.º | Procedimentos para a formação de contratos públicos |
+| Artigo 105.º | Conteúdo dos documentos dos convites à apresentação de propostas |
+| Artigo 106.º | Critérios de exclusão da participação em procedimentos para a formação de contratos públicos |
+| Artigo 107.º | Critérios de exclusão da adjudicação |
+| Artigo 108.º | Base de dados central sobre as exclusões |
+| Artigo 109.º | Sanções administrativas e financeiras |
+| Artigo 110.º | Critérios de adjudicação dos contratos públicos |
+| Artigo 111.º | Apresentação de propostas |
+| Artigo 112.º | Princípios da igualdade de tratamento e da transparência |
+| Artigo 113.º | Decisão de adjudicação |
+| Artigo 114.º | Anulação do procedimento para a formação dos contratos públicos |
+| Secção 4 | Garantias e medidas corretivas |
+| Artigo 115.º | Garantias |
+| Artigo 116.º | Erros, irregularidades e fraude no procedimento |
+| **Capítulo 2** | **Disposições aplicáveis aos contratos adjudicados pelas instituições por conta própria** |
+| Artigo 117.º | Entidade adjudicante |
+| Artigo 118.º | Limiares aplicáveis |
+| Artigo 119.º | Regras de participação nos convites à apresentação de propostas |
+| Artigo 120.º | Regras de contratação pública da Organização Mundial do Comércio |
+| TÍTULO VI | SUBVENÇÕES |
+| **Capítulo 1** | **Âmbito e forma das subvenções** |
+| Artigo 121.º | Âmbito das subvenções |
+| Artigo 122.º | Beneficiários |
+| Artigo 123.º | Formas das subvenções |
+| Artigo 124.º | Montantes únicos, custos unitários e financiamento a taxa fixa |
+| **Capítulo 2** | **Princípios** |
+| Artigo 125.º | Princípios gerais aplicáveis às subvenções |
+| Artigo 126.º | Custos elegíveis |
+| Artigo 127.º | Cofinanciamento em espécie |
+| Artigo 128.º | Transparência |
+| Artigo 129.º | Princípio da concessão não cumulativa |
+| Artigo 130.º | Princípio da não retroatividade |
+| **Capítulo 3** | **Procedimento de concessão** |
+| Artigo 131.º | Pedidos de subvenção |
+| Artigo 132.º | Critérios de seleção e de concessão |
+| Artigo 133.º | Procedimento de avaliação |
+| **Capítulo 4** | **Pagamento e controlo** |
+| Artigo 134.º | Garantia de pré-financiamento |
+| Artigo 135.º | Pagamento das subvenções e controlos |
+| Artigo 136.º | Prazos de conservação de registos |
+| **Capítulo 5** | **Execução** |
+| Artigo 137.º | Contratos de execução e apoio financeiro a terceiros |
+| TÍTULO VII | PRÉMIOS |
+| Artigo 138.º | Regras gerais |
+| TÍTULO VIII | INSTRUMENTOS FINANCEIROS |
+| Artigo 139.º | Âmbito de aplicação |
+| Artigo 140.º | Princípios e condições aplicáveis aos instrumentos financeiros |
+| TÍTULO IX | PRESTAÇÃO DE CONTAS E CONTABILIDADE |
+| **Capítulo 1** | **Prestação de contas** |
+| Artigo 141.º | Estrutura das contas |
+| Artigo 142.º | Relatório sobre a gestão orçamental e financeira |
+| Artigo 143.º | Regras contabilísticas |
+| Artigo 144.º | Princípios contabilísticos |
+| Artigo 145.º | Demonstrações financeiras |
+| Artigo 146.º | Relatórios de execução orçamental |
+| Artigo 147.º | Contas provisórias |
+| Artigo 148.º | Aprovação das contas consolidadas definitivas |
+| **Capítulo 2** | **Informação sobre a execução do orçamento** |
+| Artigo 149.º | Relatório sobre as garantias orçamentais e os riscos |
+| Artigo 150.º | Informações sobre a execução do orçamento |
+| **Capítulo 3** | **Contabilidade** |
+| Secção 1 | Disposições gerais |
+| Artigo 151.º | Sistema contabilístico |
+| Artigo 152.º | Requisitos comuns do sistema contabilístico das instituições |
+| Secção 2 | Contabilidade geral |
+| Artigo 153.º | Contabilidade geral |
+| Artigo 154.º | Lançamentos na contabilidade geral |
+| Artigo 155.º | Correções contabilísticas |
+| Secção 3 | Contabilidade orçamental |
+| Artigo 156.º | Contabilidade orçamental |
+| **Capítulo 4** | **Inventário do imobilizado** |
+| Artigo 157.º | Inventário |
+| TÍTULO X | AUDITORIA EXTERNA E QUITAÇÃO |
+| **Capítulo 1** | **Auditoria externa** |
+| Artigo 158.º | Auditoria externa do Tribunal de Contas |
+| Artigo 159.º | Regras e procedimentos em matéria de auditoria |
+| Artigo 160.º | Verificações dos títulos e fundos |
+| Artigo 161.º | Direito de acesso do Tribunal de Contas |
+| Artigo 162.º | Relatório anual do Tribunal de Contas |
+| Artigo 163.º | Relatórios especiais do Tribunal de Contas |
+| **Capítulo 2** | **Quitação** |
+| Artigo 164.º | Calendário do procedimento de quitação |
+| Artigo 165.º | Procedimento de quitação |
+| Artigo 166.º | Medidas de seguimento |
+| Artigo 167.º | Disposições específicas relativas ao SEAE |
+| **PARTE II** | **DISPOSIÇÕES ESPECIAIS** |
+| TÍTULO I | FUNDO EUROPEU AGRÍCOLA DE GARANTIA |
+| Artigo 168.º | Disposições específicas relativas ao Fundo Europeu Agrícola de Garantia |
+| Artigo 169.º | Autorização das dotações do FEAGA |
+| Artigo 170.º | Autorizações provisionais globais das dotações do FEAGA |
+| Artigo 171.º | Programação e calendário das autorizações orçamentais do FEAGA |
+| Artigo 172.º | Contabilidade das despesas do FEAGA |
+| Artigo 173.º | Transferência das dotações do FEAGA |
+| Artigo 174.º | Receitas afetadas do FEAGA |
+| TÍTULO II | FUNDOS ESTRUTURAIS, FUNDO DE COESÃO, FUNDO EUROPEU DAS PESCAS, FUNDO EUROPEU AGRÍCOLA DE DESENVOLVIMENTO RURAL, FUNDOS DO ESPAÇO DE LIBERDADE, DE SEGURANÇA E DE JUSTIÇA GERIDOS EM REGIME DE GESTÃO PARTILHADA E MECANISMO INTERLIGAR A EUROPA |
+| Artigo 175.º | Disposições especiais |
+| Artigo 176.º | Respeito dos montantes das dotações para autorizações |
+| Artigo 177.º | Pagamentos de contribuições, pagamentos intermédios e reembolsos |
+| Artigo 178.º | Anulação de dotações |
+| Artigo 178.º-A | Transição das dotações de autorização do Mecanismo Interligar a Europa |
+| Artigo 179.º | Transferência de dotações |
+| Artigo 180.º | Gestão, seleção e auditoria |
+| TÍTULO III | INVESTIGAÇÃO |
+| Artigo 181.º | Fundos de investigação |
+| Artigo 182.º | Autorizações do fundo de investigação |
+| Artigo 183.º | Centro Comum de Investigação |
+| TÍTULO IV | AÇÕES EXTERNAS |
+| **Capítulo 1** | **Disposições gerais** |
+| Artigo 184.º | Ações externas |
+| **Capítulo 2** | **Execução das ações** |
+| Secção 1 | Disposições gerais |
+| Artigo 185.º | Execução de ações externas |
+| Secção 2 | Apoio orçamental e fundos fiduciários multidoadores |
+| Artigo 186.º | Recurso ao apoio orçamental |
+| Artigo 187.º | Fundos fiduciários da União para as ações externas |
+| Secção 3 | Outras modalidades de gestão |
+| Artigo 188.º | Execução das ações externas através da gestão indireta |
+| Artigo 189.º | Acordos de financiamento para a execução das ações externas |
+| **Capítulo 3** | **Contratação pública** |
+| Artigo 190.º | Contratação pública para as ações externas |
+| Artigo 191.º | Regras de participação em convites à apresentação de propostas |
+| **Capítulo 4** | **Subvenções** |
+| Artigo 192.º | Financiamento integral das ações externas |
+| Artigo 193.º | Regras aplicáveis às subvenções de ações externas |
+| **Capítulo 5** | **Auditoria das contas** |
+| Artigo 194.º | Auditorias da União no âmbito das ações externas |
+| TÍTULO V | SERVIÇOS E ORGANISMOS EUROPEUS |
+| Artigo 195.º | Serviços e organismos europeus |
+| Artigo 196.º | Dotações relativas aos serviços e organismos europeus |
+| Artigo 197.º | Gestor orçamental dos serviços e organismos europeus |
+| Artigo 198.º | Contabilidade dos serviços e organismos europeus interinstitucionais |
+| Artigo 199.º | Delegação de poderes de gestor orçamental nos serviços e organismos europeus interinstitucionais |
+| Artigo 200.º | Serviços prestados a terceiros |
+| TÍTULO VI | DOTAÇÕES ADMINISTRATIVAS |
+| Artigo 201.º | Disposições gerais |
+| Artigo 202.º | Autorizações |
+| Artigo 203.º | Disposições específicas relativas às dotações administrativas |
+| TÍTULO VII | PERITOS |
+| Artigo 204.º | Peritos externos remunerados |
+| **PARTE III** | **DISPOSIÇÕES FINAIS E TRANSITÓRIAS** |
+| Artigo 205.º | Disposições transitórias |
+| Artigo 206.º | Pedidos de informação do Parlamento Europeu e do Conselho |
+| Artigo 207.º | Limiares e montantes |
+| Artigo 208.º | Regulamento financeiro-quadro dos organismos criados ao abrigo do TFUE e do Tratado Euratom |
+| Artigo 209.º | Regulamento financeiro-tipo para os organismos resultantes de parcerias público-privadas |
+| Artigo 210.º | Exercício da delegação |
+| Artigo 211.º | Revisão |
+| Artigo 212.º | Revogação |
+| Artigo 213.º | Revisão relativa ao SEAE |
+| Artigo 214.º | Entrada em vigor |
+| ANEXO | TABELA DE CORRESPONDÊNCIA |
+|  | Declaração comum sobre questões relativas ao QFP |
+|  | Declaração comum sobre as despesas imobiliárias, com referência ao artigo 203.º |
+|  | Declaração comum do Parlamento Europeu, do Conselho e da Comissão sobre o artigo 203.º, n.º 3 |
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
@@ -916,13 +317,11 @@ Tendo em conta a proposta da Comissão Europeia,
 
 Após transmissão do projeto de ato legislativo aos parlamentos nacionais,
 
-Tendo em conta o parecer do Tribunal de Contas [([^1])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr1-L_2012298PT.01000101-E0001),
+Tendo em conta o parecer do Tribunal de Contas ([^1^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0001)),
 
-Deliberando de acordo com o processo legislativo ordinário [([^2])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr2-L_2012298PT.01000101-E0002),
+Deliberando de acordo com o processo legislativo ordinário ([^2^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) O Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias [([^3])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr3-L_2012298PT.01000101-E0003), foi substancialmente alterado em diversas ocasiões. Uma vez que devem ser introduzidas novas alterações, nomeadamente para ter em conta a entrada em vigor do Tratado de Lisboa, o Regulamento (CE, Euratom) n.º 1605/2002 deverá ser revogado e substituído, por razões de clareza, pelo presente regulamento.
+(1) O Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^3^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0003)), foi substancialmente alterado em diversas ocasiões. Uma vez que devem ser introduzidas novas alterações, nomeadamente para ter em conta a entrada em vigor do Tratado de Lisboa, o Regulamento (CE, Euratom) n.º 1605/2002 deverá ser revogado e substituído, por razões de clareza, pelo presente regulamento.
 
 (2) O Regulamento (CE, Euratom) n.º 1605/2002 estabeleceu os princípios orçamentais e as regras financeiras que regem a elaboração e a execução do orçamento geral da União (o "orçamento"), asseguram o rigor e a eficácia da gestão, o controlo e a proteção dos interesses financeiros da União, bem como uma maior transparência, a respeitar em todos os atos jurídicos e por todas as instituições. Os princípios fundamentais, o quadro conceptual e a estrutura do referido regulamento, bem como as regras de base da gestão orçamental e financeira, deverão ser mantidos. As exceções a esses princípios fundamentais deverão ser revistas e simplificadas na medida do possível, tendo em conta a sua relevância ao longo do tempo, o seu valor acrescentado para o orçamento e os encargos que impõem às partes interessadas. É necessário manter e reforçar os elementos fundamentais das regras financeiras: o papel dos agentes financeiros, a integração dos controlos dos serviços operacionais, os auditores internos, a orçamentação por atividades, a modernização das regras e princípios contabilísticos e os princípios de base para as subvenções.
 
@@ -930,7 +329,7 @@ Considerando o seguinte:
 
 (4) Tendo em conta a experiência e a prática, deverão ser incluídas regras no presente regulamento para acompanhar a evolução das exigências da execução do orçamento, tais como o cofinanciamento com outros doadores, para aumentar a eficácia da ajuda externa, para facilitar a utilização de instrumentos financeiros específicos, incluindo os acordados com o Banco Europeu de Investimento (BEI), e para facilitar a execução orçamental através de parcerias público-privadas (PPP).
 
-(5) O Regulamento (CE, Euratom) n.º 1605/2002 limitava-se a enunciar os grandes princípios orçamentais e as regras financeiras de base conformes com os Tratados, enquanto as disposições de aplicação foram estabelecidas no Regulamento (CE, Euratom) n.º 2342/2002 da Comissão, de 23 de dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias [([^4])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr4-L_2012298PT.01000101-E0004), a fim de assegurar uma melhor hierarquização das normas e de melhorar a legibilidade do Regulamento (CE, Euratom) n.º 1605/2002. Nos termos do artigo 290.º do TFUE, um ato legislativo pode delegar na Comissão o poder de adotar atos não legislativos apenas para complementar ou alterar certos elementos não essenciais desse ato legislativo. Em consequência, certas disposições do Regulamento (CE, Euratom) n.º 2342/2002 deverão ser integradas no presente regulamento.
+(5) O Regulamento (CE, Euratom) n.º 1605/2002 limitava-se a enunciar os grandes princípios orçamentais e as regras financeiras de base conformes com os Tratados, enquanto as disposições de aplicação foram estabelecidas no Regulamento (CE, Euratom) n.º 2342/2002 da Comissão, de 23 de dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^4^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0004)), a fim de assegurar uma melhor hierarquização das normas e de melhorar a legibilidade do Regulamento (CE, Euratom) n.º 1605/2002. Nos termos do artigo 290.º do TFUE, um ato legislativo pode delegar na Comissão o poder de adotar atos não legislativos apenas para complementar ou alterar certos elementos não essenciais desse ato legislativo. Em consequência, certas disposições do Regulamento (CE, Euratom) n.º 2342/2002 deverão ser integradas no presente regulamento.
 
 (6) A cooperação policial e judicial em matéria penal tornou-se parte integrante de outras políticas e ações internas da União. As disposições financeiras específicas aplicáveis a este domínio de ação deixam assim de se justificar e não deverão, por conseguinte, ser incluídas no presente regulamento.
 
@@ -1004,7 +403,7 @@ Considerando o seguinte:
 
 (41) A experiência adquirida com a utilização de montantes fixos ou com o financiamento a taxas fixas revelou que essas formas de financiamento simplificaram significativamente os procedimentos administrativos e reduziram substancialmente o risco de erro. Além disso, comprovou-se que o financiamento baseado nos resultados é adequado para determinados tipos de ações. Neste contexto, as condições de utilização de formas simplificadas de subvenções determinadas com base em montantes fixos, em custos unitários e em taxas fixas deverão ser mais flexíveis. Mais concretamente, os montantes determinados pela aplicação de uma abordagem beneficiário a beneficiário deverão ser permitidos, inclusive nos casos em que sejam declarados pelo beneficiário de acordo com as práticas habituais em matéria de contabilidade de custos, a fim de aliviar os ónus administrativos e os custos suportados pelo beneficiário especificamente para efeitos de prestação de informação financeira à União.
 
-(42) A fim de eliminar os obstáculos à participação nos programas de subvenção da União de pessoas com os conhecimentos especializados necessários mas cuja remuneração não assume a forma de um salário, como acontece, nomeadamente, com as pessoas que trabalham no âmbito de pequenas estruturas, as regras de concessão de subvenções deverão ter em conta os sistemas de remuneração específicos aplicados pelas pequenas e médias empresas (PME), nos termos da Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas [([^5])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr5-L_2012298PT.01000101-E0005).
+(42) A fim de eliminar os obstáculos à participação nos programas de subvenção da União de pessoas com os conhecimentos especializados necessários mas cuja remuneração não assume a forma de um salário, como acontece, nomeadamente, com as pessoas que trabalham no âmbito de pequenas estruturas, as regras de concessão de subvenções deverão ter em conta os sistemas de remuneração específicos aplicados pelas pequenas e médias empresas (PME), nos termos da Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^5^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0005)).
 
 (43) Os princípios da inexistência de fins lucrativos e do cofinanciamento deverão ser adaptados em função da experiência, da prática e de interpretações e formas de aplicação divergentes, o que dá origem a erros e, ocasionalmente, provoca efeitos contraproducentes. Mais concretamente, a definição de lucro deverá centrar-se nos custos elegíveis e nas receitas que os financiam especificamente, a fim de simplificar a apresentação de relatórios pelos beneficiários e de os encorajar a diversificarem as suas fontes de financiamento. Além disso, a Comissão não deverá presumir que os outros doadores não recuperarão os excedentes gerados pelas suas próprias contribuições e, por conseguinte, só deverá recuperar uma percentagem de lucro proporcional às subvenções que concedeu. Por último, o princípio da degressividade não se revelou um instrumento eficaz para limitar o risco de dependência dos beneficiários de subvenções de funcionamento de fundos da União. Além disso, a aplicabilidade do princípio da degressividade sofreu uma redução considerável na sequência da necessária introdução de exceções numa série de atos básicos e no caso de formas simplificadas de subvenções. Tendo em conta estes inconvenientes, o requisito de degressividade aplicável às subvenções de funcionamento deverá ser suprimido.
 
@@ -1048,7 +447,7 @@ Considerando o seguinte:
 
 (63) No que diz respeito às informações que devem ser apresentadas pela Comissão no contexto do processo de quitação, a Comissão deverá nomeadamente transmitir ao Parlamento Europeu e ao Conselho um relatório de avaliação das finanças da União nos termos do artigo 318.º do TFUE.
 
-(64) No que diz respeito às disposições específicas do presente regulamento relativas aos fundos estruturais, aos fundos de coesão, ao Fundo Europeu das Pescas, ao Fundo Europeu Agrícola de Desenvolvimento Rural e aos fundos do espaço de liberdade, segurança e justiça geridos em regime de gestão partilhada, é conveniente manter o reembolso dos pré-financiamentos e a reconstituição de dotações nas condições previstas na Declaração da Comissão anexa ao Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de junho de 1999, que estabelece disposições gerais sobre os fundos estruturais [([^6])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr6-L_2012298PT.01000101-E0006). Além disso, a título de derrogação à regra de transição, a Comissão deverá ser autorizada a transitar dotações para autorizações disponíveis no final do exercício, resultantes de reembolsos de pré-financiamentos, até ao encerramento do programa, e a utilizar essas dotações para autorizações quando já não estiverem disponíveis outras dotações para autorizações.
+(64) No que diz respeito às disposições específicas do presente regulamento relativas aos fundos estruturais, aos fundos de coesão, ao Fundo Europeu das Pescas, ao Fundo Europeu Agrícola de Desenvolvimento Rural e aos fundos do espaço de liberdade, segurança e justiça geridos em regime de gestão partilhada, é conveniente manter o reembolso dos pré-financiamentos e a reconstituição de dotações nas condições previstas na Declaração da Comissão anexa ao Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de junho de 1999, que estabelece disposições gerais sobre os fundos estruturais ([^6^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0006)). Além disso, a título de derrogação à regra de transição, a Comissão deverá ser autorizada a transitar dotações para autorizações disponíveis no final do exercício, resultantes de reembolsos de pré-financiamentos, até ao encerramento do programa, e a utilizar essas dotações para autorizações quando já não estiverem disponíveis outras dotações para autorizações.
 
 (65) É necessário clarificar a participação do Centro Comum de Investigação (CCI) nos procedimentos para a formação de contratos públicos e de concessão de subvenções. Além disso, a fim de executar eficazmente as atividades associadas, as receitas decorrentes da participação nesses procedimentos deverão ser consideradas, a título excecional, como receitas afetadas externas.
 
@@ -1076,6 +475,6 @@ Considerando o seguinte:
 
 (77) O presente regulamento deverá entrar em vigor no dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia*, a fim de permitir a adoção atempada dos atos delegados ao abrigo do presente regulamento. A entrada em vigor atempada do presente regulamento é necessária para a aplicação das regras constantes dos atos delegados a partir de 1 de janeiro de 2013, a fim de evitar as dificuldades associadas a uma modificação das regras financeiras durante o exercício orçamental.
 
-(78) A Autoridade Europeia para a Proteção de Dados foi consultada nos termos do artigo 28.º, n.º 2, do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados [([^7])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr7-L_2012298PT.01000101-E0007), e emitiu parecer em 15 de Abril de 2011 [([^8])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr8-L_2012298PT.01000101-E0008),
+(78) A Autoridade Europeia para a Proteção de Dados foi consultada nos termos do artigo 28.º, n.º 2, do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados ([^7^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0007)), e emitiu parecer em 15 de Abril de 2011 ([^8^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0008)),
 
 ADOTARAM O PRESENTE REGULAMENTO:

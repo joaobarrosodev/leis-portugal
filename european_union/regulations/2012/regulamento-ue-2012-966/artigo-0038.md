@@ -20,7 +20,7 @@ A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º 
 
 a) Sendo caso disso, as razões pelas quais o projeto de orçamento contém previsões diferentes das elaboradas pelas outras instituições;
 
-b) Todos os documentos de trabalho que considere úteis relativos ao quadro de pessoal das instituições e às contribuições concedidas pela Comissão aos organismos referidos no artigo 208.º e às escolas europeias. Estes documentos de trabalho, dos quais deve constar o último quadro de pessoal autorizado, apresentam: i) O conjunto do pessoal empregado pela União, incluindo as suas entidades juridicamente distintas, repartido por tipos de contrato, ii) Uma declaração sobre a política em matéria de lugares e de pessoal externo e de equilíbrio de género; iii) O número de lugares efetivamente ocupados no início do ano em que o projeto de orçamento é apresentado, indicando a sua distribuição por graus e unidades administrativas, iv) A lista dos lugares repartidos por domínios de intervenção, v) Relativamente a cada categoria de pessoal externo, a estimativa inicial do número de equivalentes a tempo inteiro com base nas dotações autorizadas, bem como o número de pessoas efetivamente em serviço no início do ano em que o projeto de orçamento é apresentado, indicando a sua distribuição por grupos de funções e, se for caso disso, por graus;
+b) Todos os documentos de trabalho que considere úteis relativos ao quadro de pessoal das instituições e às contribuições concedidas pela Comissão aos organismos referidos no artigo 208.º e às escolas europeias. Estes documentos de trabalho, dos quais deve constar o último quadro de pessoal autorizado, apresentam:
 
 i) O conjunto do pessoal empregado pela União, incluindo as suas entidades juridicamente distintas, repartido por tipos de contrato,
 
@@ -34,13 +34,13 @@ v) Relativamente a cada categoria de pessoal externo, a estimativa inicial do n�
 
 c) Um documento de trabalho sobre o plano de execução das dotações para o exercício e sobre o mapa das autorizações por liquidar, sobre os organismos a que se refere o artigo 208.º e as escolas europeias, e sobre os projetos-piloto e as ações preparatórias;
 
-d) No que diz respeito ao financiamento de organizações internacionais, um documento de trabalho que contenha: i) Uma síntese de todas as contribuições, com uma repartição por programas ou fundos da União e por organizações internacionais, ii) Uma exposição dos motivos por que o financiamento das organizações internacionais em causa foi mais eficiente para a União do que a opção de agir diretamente;
+d) No que diz respeito ao financiamento de organizações internacionais, um documento de trabalho que contenha:
 
 i) Uma síntese de todas as contribuições, com uma repartição por programas ou fundos da União e por organizações internacionais,
 
 ii) Uma exposição dos motivos por que o financiamento das organizações internacionais em causa foi mais eficiente para a União do que a opção de agir diretamente;
 
-e) Fichas de atividade ou outros documentos relevantes que contenham: i) Informações sobre a realização dos objetivos específicos, mensuráveis, realizáveis, pertinentes e calendarizados anteriormente fixados para as diferentes atividades, bem como sobre os novos objetivos medidos por indicadores, ii) Uma justificação completa, incluindo uma análise de custo-benefício relativamente às alterações propostas no nível das dotações, iii) Uma motivação clara da intervenção a nível da União em conformidade, nomeadamente, com o princípio da subsidiariedade, iv) Informações sobre as taxas de execução da atividade do exercício anterior e sobre as taxas de execução para o exercício em curso, v) Um resumo dos resultados da avaliação, quando relevantes para as alterações orçamentais, vi) Informações sobre os prémios com valor unitário de 1 000 000 EUR ou mais;
+e) Fichas de atividade ou outros documentos relevantes que contenham:
 
 i) Informações sobre a realização dos objetivos específicos, mensuráveis, realizáveis, pertinentes e calendarizados anteriormente fixados para as diferentes atividades, bem como sobre os novos objetivos medidos por indicadores,
 
@@ -84,7 +84,7 @@ f) As despesas administrativas decorrentes de comissões de gestão e de outros 
 
 6. A Comissão junta igualmente ao projeto de orçamento outros documentos de trabalho que considere úteis para fundamentar os seus pedidos orçamentais.
 
-7. Nos termos do artigo 8.º, n.º 5, da Decisão 2010/427/UE do Conselho, de 26 de julho de 2010, que estabelece a organização e o funcionamento do Serviço Europeu para a Ação Externa [([^14])](http://publications.europa.eu/resource/cellar/6e42ca04-1e94-11e2-91ce-01aa75ed71a1.0019.04/DOC_1#ntr14-L_2012298PT.01000101-E0014), e a fim de garantir a transparência orçamental no domínio da ação externa da União, a Comissão transmite ao Parlamento Europeu e ao Conselho, juntamente com o projeto de orçamento, um documento de trabalho no qual apresenta circunstanciadamente:
+7. Nos termos do artigo 8.º, n.º 5, da Decisão 2010/427/UE do Conselho, de 26 de julho de 2010, que estabelece a organização e o funcionamento do Serviço Europeu para a Ação Externa ([^14^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0014)), e a fim de garantir a transparência orçamental no domínio da ação externa da União, a Comissão transmite ao Parlamento Europeu e ao Conselho, juntamente com o projeto de orçamento, um documento de trabalho no qual apresenta circunstanciadamente:
 
 a) Todas as despesas administrativas e operacionais relacionadas com a ação externa da União, incluindo as missões da Política Externa e de Segurança Comum (PESC) e da Política Comum de Segurança e Defesa, financiadas pelo orçamento;
 

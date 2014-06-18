@@ -4,7 +4,7 @@
 
 a) Pagamento da integralidade dos montantes devidos;
 
-b) Pagamento dos montantes devidos de acordo com as seguintes modalidades: i) um pré-financiamento, eventualmente fracionado em vários pagamentos, após a assinatura do acordo de delegação, do contrato ou da convenção de subvenção, ou após a notificação da decisão de subvenção, ii) um ou vários pagamentos intermédios como contrapartida de uma execução parcial da ação, iii) um pagamento do saldo dos montantes devidos quando a ação tiver sido integralmente executada.
+b) Pagamento dos montantes devidos de acordo com as seguintes modalidades:
 
 i) um pré-financiamento, eventualmente fracionado em vários pagamentos, após a assinatura do acordo de delegação, do contrato ou da convenção de subvenção, ou após a notificação da decisão de subvenção,
 

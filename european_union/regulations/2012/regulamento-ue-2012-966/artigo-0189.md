@@ -16,7 +16,7 @@ a) Em caso de ações com vários doadores;
 
 b) Em caso de contratos específicos relativos à auditoria e à avaliação;
 
-c) Nas seguintes circunstâncias excecionais: i) aditamentos a contratos já celebrados, ii) contratos específicos a celebrar após a rescisão antecipada de um contrato existente, iii) mudança da entidade encarregada da execução das tarefas.
+c) Nas seguintes circunstâncias excecionais:
 
 i) aditamentos a contratos já celebrados,
 

@@ -10,7 +10,7 @@ a) Uma justificação da adequação dessas formas de financiamento tendo em con
 
 b) A identificação dos custos ou categorias de custos cobertos pelos montantes únicos, pelos custos unitários ou pelo financiamento a taxa fixa, que excluem as despesas não elegíveis de acordo com as regras aplicáveis da União;
 
-c) Uma descrição dos métodos de determinação dos montantes únicos, dos custos unitários ou do financiamento a taxa fixa, e das condições para garantir razoavelmente a conformidade com os princípios da inexistência de fins lucrativos e do cofinanciamento e para evitar o duplo financiamento de custos. Esses métodos baseiam-se: i) em dados estatísticos ou meios objetivos semelhantes, ou ii) numa abordagem beneficiário a beneficiário, por referência a dados históricos do beneficiário certificados ou suscetíveis de ser auditados ou às suas práticas habituais de contabilidade analítica.
+c) Uma descrição dos métodos de determinação dos montantes únicos, dos custos unitários ou do financiamento a taxa fixa, e das condições para garantir razoavelmente a conformidade com os princípios da inexistência de fins lucrativos e do cofinanciamento e para evitar o duplo financiamento de custos. Esses métodos baseiam-se:
 
 i) em dados estatísticos ou meios objetivos semelhantes, ou
 
