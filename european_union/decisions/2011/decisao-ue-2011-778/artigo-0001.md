@@ -12,4 +12,4 @@ a) Às batatas de semente das variedades «Atlantic», «Donna», «Kennebec», 
 
 b) Às batatas de semente que, além das exigências estabelecidas nos anexos I, II e IV da Directiva 2000/29/CE, satisfaçam as condições previstas nos artigos 2.º a 13.º da presente decisão;
 
-c) Na época de comercialização das batatas de 1 de Dezembro a 31 de Março de cada ano, até 31 de Março de 2014.
+c) Na época de comercialização das batatas de 1 de dezembro a 31 de março de cada ano, até 31 de março de 2024.

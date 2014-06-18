@@ -8,7 +8,7 @@ b) A quantidade;
 
 c) A data de importação declarada;
 
-d) Os nomes e endereços dos estabelecimentos dos importadores das batatas de semente e os produtores, armazéns colectivos ou centros de distribuição enumerados em conformidade com o artigo 1.º da Directiva 93/50/CEE da Comissão [([^4])](http://publications.europa.eu/resource/cellar/6e854950-8cd2-442e-9938-46ca31506a4b.0006.03/DOC_1#ntr4-L_2011317PT.01003701-E0004).
+d) Os nomes e endereços dos estabelecimentos dos importadores das batatas de semente e os produtores, armazéns colectivos ou centros de distribuição enumerados em conformidade com o artigo 1.º da Directiva 93/50/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/2e30cc5e-8862-4e6b-bf87-2a9249d6b738.0014.02/DOC_1#E0004)).
 
 O Estado-Membro em causa deve comunicar sem demora estes dados e quaisquer modificações subsequentes à Comissão.
 

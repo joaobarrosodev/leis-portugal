@@ -12,13 +12,11 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade [([^1])](http://publications.europa.eu/resource/cellar/6e854950-8cd2-442e-9938-46ca31506a4b.0006.03/DOC_1#ntr1-L_2011317PT.01003701-E0001), nomeadamente o artigo 15.º, n.º 1,
-
-Considerando o seguinte:
+Tendo em conta a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^1^](http://publications.europa.eu/resource/cellar/2e30cc5e-8862-4e6b-bf87-2a9249d6b738.0014.02/DOC_1#E0001)), nomeadamente o artigo 15.º, n.º 1,
 
 (1) Nos termos da Directiva 2000/29/CE, as batatas de semente originárias do continente americano não podem ser introduzidas na União. Porém, a directiva permite derrogações a essa regra, desde que não existam riscos de propagação de organismos prejudiciais.
 
-(2) A Decisão 2003/61/CE da Comissão, de 27 de Janeiro de 2003, que autoriza determinados Estados-Membros a prever derrogações temporárias de certas disposições da Directiva 2000/29/CE do Conselho relativamente às batatas de semente originárias de determinadas províncias do Canadá [([^2])](http://publications.europa.eu/resource/cellar/6e854950-8cd2-442e-9938-46ca31506a4b.0006.03/DOC_1#ntr2-L_2011317PT.01003701-E0002) foi, por diversas vezes, consideravelmente alterada. Uma vez que Portugal solicitou uma nova prorrogação dessas derrogações e deverão ser feitas outras alterações, essa decisão deve ser substituída.
+(2) A Decisão 2003/61/CE da Comissão, de 27 de Janeiro de 2003, que autoriza determinados Estados-Membros a prever derrogações temporárias de certas disposições da Directiva 2000/29/CE do Conselho relativamente às batatas de semente originárias de determinadas províncias do Canadá ([^2^](http://publications.europa.eu/resource/cellar/2e30cc5e-8862-4e6b-bf87-2a9249d6b738.0014.02/DOC_1#E0002)) foi, por diversas vezes, consideravelmente alterada. Uma vez que Portugal solicitou uma nova prorrogação dessas derrogações e deverão ser feitas outras alterações, essa decisão deve ser substituída.
 
 (3) O Canadá está agora totalmente indemne do viróide do afuselamento do tubérculo da batateira, mas não se encontra ainda completamente indemne de *Clavibacter michiganensis* (Smith) Davis et al. ssp. *sepedonicu*s (Spieckermann e Kotthoff) Davis et al. («*Clavibacter michiganensis*»).
 
