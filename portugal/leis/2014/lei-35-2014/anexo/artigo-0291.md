@@ -1,0 +1,9 @@
+###### Artigo 291.º — Situações de caducidade
+
+O vínculo de emprego público caduca, nomeadamente, nos seguintes casos:
+
+a) Com a verificação do seu termo;
+
+b) Em caso de impossibilidade superveniente, absoluta e definitiva de o trabalhador prestar o seu trabalho;
+
+c) Com a reforma ou aposentação do trabalhador, por velhice ou invalidez, ou, em qualquer caso, quando o trabalhador completar 70 anos de idade.

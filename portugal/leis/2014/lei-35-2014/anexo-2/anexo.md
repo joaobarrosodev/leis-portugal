@@ -1,0 +1,5 @@
+## Anexo — Caracterização das carreiras gerais
+
+(a que se refere o n.º 2 do artigo 88.º)
+
+(ver documento original)
