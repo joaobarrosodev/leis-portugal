@@ -6,6 +6,6 @@
 
 3. Todos os controlos são efectuados de acordo com normas de auditoria internacionalmente aceites.
 
-4. Não obstante os n.º 1, 2 e 3, caso as funções de um AECT a que se referem os primeiro e segundo parágrafos do n.º 3 do artigo 7.º abranjam acções co-financiadas pela Comunidade, é aplicável a legislação relativa ao controlo dos fundos proporcionados pela Comunidade.
+4. Não obstante o disposto nos n.^os^ 1, 2 e 3 do presente artigo, sempre que as funções de um AECT referidas no artigo 7.º, n.º 3, abranjam ações cofinanciadas pela União, é aplicável a lei relevante relativa ao controlo dos fundos da União.
 
 5. O Estado-Membro onde o AECT tiver a sua sede estatutária informa os restantes Estados-Membros interessados de quaisquer dificuldades que possam surgir durante os controlos.

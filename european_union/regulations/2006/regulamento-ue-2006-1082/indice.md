@@ -8,7 +8,11 @@
 
 [Artigo 3.º — Composição do AECT](artigo-0003.md)
 
+[Artigo 3.º-A — Adesão de membros de países terceiros ou de países ou territórios ultramarinos (PTU)](artigo-0003-a.md)
+
 [Artigo 4.º — Constituição do AECT](artigo-0004.md)
+
+[Artigo 4.º-A — Participação de membros de PTU](artigo-0004-a.md)
 
 [Artigo 5.º — Aquisição de personalidade jurídica e publicação no Jornal Oficial](artigo-0005.md)
 
@@ -34,20 +38,22 @@
 
 [Artigo 16.º — Disposições finais](artigo-0016.md)
 
-[Artigo 17.º — Relatório e revisão](artigo-0017.md)
+[Artigo 17.º — Relatório](artigo-0017.md)
+
+[Artigo 17.º-A — Exercício da delegação](artigo-0017-a.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+## ANEXO
+
+### Modelo das informações a apresentar nos termos do artigo 5.º, n.º 2
+
+[CONSTITUIÇÃO DE UM AGRUPAMENTO EUROPEU DE COOPERAÇÃO TERRITORIAL (AECT)](anexo/constituicao-de-um-agrupamento-europeu-de-cooperacao-territo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/acdd8b05-2e72-4cf7-a792-8c64be31c329.0017.03/DOC_1#ntc1-L_2006210PT.01001901-E0001) [JO C 255 de 14.10.2005, p. 76](http://publications.europa.eu/resource/oj/JOC_2005_255_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/848b78a1-f2fc-11e3-831f-01aa75ed71a1.0015.02/DOC_3#src.E0001)) Diretiva 2004/17/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação de contratos nos sectores da água, da energia, dos transportes e dos serviços postais (JO L 134 de 30.4.2004, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/acdd8b05-2e72-4cf7-a792-8c64be31c329.0017.03/DOC_1#ntc2-L_2006210PT.01001901-E0002) [JO C 71 de 22.3.2005, p. 46](http://publications.europa.eu/resource/oj/JOC_2005_071_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/848b78a1-f2fc-11e3-831f-01aa75ed71a1.0015.02/DOC_3#src.E0002)) Diretiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços (JO L 134 de 30.4.2004, p. 114).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/acdd8b05-2e72-4cf7-a792-8c64be31c329.0017.03/DOC_1#ntc3-L_2006210PT.01001901-E0003) Parecer do Parlamento Europeu de 6 de Julho de 2005 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 12 de Junho de 2006 (ainda não publicada no Jornal Oficial) e posição do Parlamento Europeu de 4 de Julho de 2006 (ainda não publicada no Jornal Oficial).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/acdd8b05-2e72-4cf7-a792-8c64be31c329.0017.03/DOC_1#ntc4-L_2006210PT.01001901-E0004) Ver página 25 do presente Jornal Oficial.
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/acdd8b05-2e72-4cf7-a792-8c64be31c329.0017.03/DOC_1#ntc5-L_2006210PT.01001901-E0005) Ver página 1 do presente Jornal Oficial.
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/acdd8b05-2e72-4cf7-a792-8c64be31c329.0017.03/DOC_1#ntc6-L_2006210PT.01001901-E0006) [JO L 134 de 30.4.2004, p. 114](http://publications.europa.eu/resource/oj/JOL_2004_134_R_TOC). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2083/2005 da Comissão ([JO L 333 de 20.12.2005, p. 28](http://publications.europa.eu/resource/oj/JOL_2005_333_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/848b78a1-f2fc-11e3-831f-01aa75ed71a1.0015.02/DOC_3#src.E0003)) Regulamento (UE) n.º 1299/2013 do Parlamento Europeu e do Conselho, de 17 de Dezembro de 2013, relativo às disposições específicas aplicáveis ao apoio prestado pelo Fundo Europeu de Desenvolvimento Regional ao objetivo da Cooperação Territorial Europeia (JO 347, de 20.12.2013, p. 259).

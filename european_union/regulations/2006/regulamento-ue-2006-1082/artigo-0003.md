@@ -1,15 +1,21 @@
 ###### Artigo 3.º — Composição do AECT
 
-1. O AECT é constituído por membros, dentro dos limites das competências que lhes são atribuídas pela lei nacional, pertencentes a uma ou mais das seguintes categorias:
+1.
 
-a) Estados-Membros;
+Podem ser membros de AECT as seguintes entidades:
+
+a) Estados-Membros ou autoridades a nível nacional;
 
 b) Autoridades regionais;
 
 c) Autoridades locais;
 
-d) Organismos de direito público, na acepção do segundo parágrafo do ponto 9) do artigo 1.º da Directiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços [([^6])](http://publications.europa.eu/resource/cellar/acdd8b05-2e72-4cf7-a792-8c64be31c329.0017.03/DOC_1#ntr6-L_2006210PT.01001901-E0006).
+d) Empresas públicas, na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2004/17/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/848b78a1-f2fc-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0001)), ou organismos de direito público, na aceção do artigo 1.º, n.º 9, segundo parágrafo, da Diretiva 2004/18/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/848b78a1-f2fc-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0002));
+
+e) Empresas encarregadas das operações de serviços de interesse económico geral de acordo com a legislação da União e a legislação nacional aplicáveis;
+
+f) Autoridades nacionais, regionais ou locais, ou organismos ou empresas, equivalentes aos referidos nas alíneas d) e e), de países terceiros, sob reserva das condições estabelecidas no artigo 3.º-A.
 
 Podem igualmente ser membros as associações constituídas por entidades pertencentes a uma ou mais destas categorias.
 
-2. O AECT é constituído por membros situados no território de, pelo menos, dois Estados-Membros.
+2. O AECT é constituído por membros situados no território de, pelo menos, dois Estados-Membros, exceto nos casos previstos no artigo 3.º-A, n.^os^ 2 e 5.

@@ -1,21 +1,25 @@
 ###### Artigo 9.º — Estatutos
 
-1. Os estatutos do AECT são aprovados pelos seus membros, deliberando por unanimidade, com base no convénio.
+1. Os estatutos do AECT são aprovados pelos seus membros, deliberando por unanimidade, com base e nos termos do respetivo convénio.
 
-2. Os estatutos do AECT devem incluir, no mínimo, todas as disposições do convénio, juntamente com o seguinte:
+2.
 
-a) Disposições em matéria de funcionamento dos órgãos do AECT e as respectivas competências, bem como o número de representantes dos membros nos órgãos pertinentes;
+Os estatutos do AECT devem especificar, no mínimo, o seguinte:
 
-b) Procedimentos de tomada de decisões do AECT;
+a) As disposições em matéria de funcionamento dos seus órgãos e as respetivas competências, bem como o número de representantes dos membros nos órgãos relevantes;
 
-c) Língua ou línguas de trabalho;
+b) Os procedimentos de tomada de decisões;
 
-d) Mecanismos de funcionamento, designadamente no que respeita à gestão do pessoal, às regras de recrutamento e à natureza dos contratos do pessoal;
+c) A língua ou línguas de trabalho;
 
-e) Regime de contribuição financeira dos membros e normas contabilísticas e orçamentais aplicáveis, nomeadamente em questões financeiras, de cada um dos membros do AECT em relação ao agrupamento;
+d) As disposições relativas ao seu funcionamento;
 
-f) Disposições relativas à responsabilidade que impende sobre os membros por força do n.º 2 do artigo 12.º;
+e) Os procedimentos no que respeita à gestão e ao recrutamento do pessoal;
 
-g) As autoridades responsáveis pela designação de auditores independentes externos; e
+f) O regime de contribuição financeira dos membros;
 
-h) Procedimentos de alteração dos estatutos, que devem respeitar as obrigações estabelecidas nos artigos 4.º e 5.º
+g) As normas contabilísticas e orçamentais aplicáveis aos seus membros;
+
+h) A designação do auditor externo independente das respetivas contas; e
+
+i) os procedimentos de alteração dos estatutos, que devem respeitar as obrigações estabelecidas nos artigos 4.º e 5.º.
