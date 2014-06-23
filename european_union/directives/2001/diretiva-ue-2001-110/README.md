@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-01-12 | Directiva 2001/110/CE do Conselho, de 20 de Dezembro de 2001 |
+| 2014-06-23 | DIRETIVA 2014/63/UE |
