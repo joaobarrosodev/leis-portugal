@@ -10,6 +10,9 @@
 | Acetato de flugestona | Acetato de flugestona | Ovinos, caprinos | 0,5 μg/kg 0,5 μg/kg 0,5 μg/kg 0,5 1 μg/kg 1 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | Exclusivamente para utilização intravaginal com fins zootécnicos | Agentes que actuam sobre o sistema reprodutor |
 | Acetato de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Acetato de medroxiprogesterona | NÃO SE APLICA | Ovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização intravaginal com fins zootécnicos | NENHUMA ENTRADA |
+| [▼M34](http://publications.europa.eu/resource/celex/32014R0200) |  |  |  |  |  |  |
+| Acetato de triptorrelina | NÃO APLICÁVEL | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO APLICÁVEL | NENHUMA ENTRADA | Agentes que atuam sobre o sistema reprodutor |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Acetato de zinco | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Acetilcisteína | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Acetilmetionina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -512,7 +515,9 @@
 | Isoleucina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Isopropanol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Isoxsuprina | NÃO SE APLICA | Bovinos, equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso terapêutico em conformidade com a Directiva 96/22/CEE do Conselho | NENHUMA ENTRADA |
-| Ivermectina | 22,23-Di-hidro-avermectina B1a | Todos os mamíferos destinados à produção de alimentos | 100 μg/kg 100 μg/kg 30 μg/kg | Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de leite para consumo humano. | Agentes antiparasitários/Agentes activos contra endo- e ectoparasitas |
+| [▼M36](http://publications.europa.eu/resource/celex/32014R0418) |  |  |  |  |  |  |
+| Ivermectina | 22, 23-Di-hidro-avermectina B 1a | Todos os mamíferos destinados à produção de alimentos | 30 μg/kg 100 μg/kg 100 μg/kg 30 μg/kg | Músculo Tecido adiposo Fígado Rim | Para suínos, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/agentes ativos contra endo- e ectoparasitas |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Jecoris oleum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | *Juniperi fructus* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Lachnanthes tinctoria* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por mil | NENHUMA ENTRADA |
@@ -797,9 +802,15 @@
 | Tiamulina | Galinhas | 1 000 μg/kg | Ovos |  |  |  |
 | Tianfenicol | Tianfenicol | Todas as espécies destinadas à produção de alimentos | 50 μg/kg 50 μg/kg 50 μg/kg 50 μg/kg 50 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-infecciosos/antibióticos |
 | Tiaprost | NÃO SE APLICA | Bovinos, ovinos, suínos, equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M2](http://publications.europa.eu/resource/celex/32010R0759) |  |  |  |  |  |  |
-| Tildipirosina | Tildipirosina | Bovinos, caprinos | 400 μg/kg 200 μg/kg 2 000 μg/kg 3 000 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano. O LMR estabelecido para o músculo não deve ser aplicado ao local de injecção, onde os limites de resíduos não devem exceder 11 500 μg/kg. Os LMR provisórios expiram em 1 de Janeiro de 2012. | Macrólido |
-| Suínos | 1 200 μg/kg 800 μg/kg 5 000 μg/kg 10 000 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | O LMR estabelecido para o músculo não deve ser aplicado ao local de injecção, onde os limites de resíduos não devem exceder 7 500 μg/kg. Os LMR provisórios expiram em 1 de Janeiro de 2012. |  |  |  |
+| [▼M35](http://publications.europa.eu/resource/celex/32014R0201) |  |  |  |  |  |  |
+| Tildipirosina | Tildipirosina | Bovinos, caprinos | 400 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano. | Agentes anti-infeciosos/antibióticos |
+| 200 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 2 000 μg/kg | Fígado |  |  |  |  |  |
+| 3 000 μg/kg | Rim |  |  |  |  |  |
+| Suínos | 1 200 μg/kg | Músculo |  |  |  |  |
+| 800 μg/kg | Pele e tecido adiposo em proporções normais |  |  |  |  |  |
+| 5 000 μg/kg | Fígado |  |  |  |  |  |
+| 10 000 μg/kg | Rim |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Tiliae flos* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Tilmicosina | Tilmicosina | Aves de capoeira | 75 μg/kg 75 μg/kg 1 000 μg/kg 250 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano | Agentes anti-infecciosos/antibióticos |
