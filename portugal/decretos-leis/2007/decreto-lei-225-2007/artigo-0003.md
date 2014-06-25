@@ -16,4 +16,6 @@ b) Quando, em áreas sensíveis, o sobreequipamento não implique a instalação
 
 6 - A potência de injecção atribuída à central eólica mantém-se inalterada não obstante o sobreequipamento.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 94/2014 - Diário da República n.º 119/2014, Série I de 2014-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2014-25676941), em vigor a partir de 2014-06-25
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 51/2010 - Diário da República n.º 98/2010, Série I de 2010-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2010-614841), em vigor a partir de 2010-05-25
