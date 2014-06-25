@@ -4,7 +4,7 @@
 
 a) Que sejam empresas participantes de pelo menos uma empresa de seguros, uma empresa de resseguros ou uma empresa de seguros ou de resseguros de um país terceiro;
 
-b) Cuja empresa mãe seja uma sociedade gestora de participações no sector dos seguros, ou uma empresa de seguros ou de resseguros de um país terceiro;
+b) Cuja empresa mãe seja uma sociedade gestora de participações no setor dos seguros, uma companhia financeira mista ou uma empresa de seguros ou de resseguros de um país terceiro;
 
 c) Cuja empresa mãe seja uma sociedade gestora de participações mista de seguros.
 
@@ -16,7 +16,9 @@ b) As empresas participantes da empresa de seguros ou da empresa de resseguros;
 
 c) As empresas participadas de uma empresa participante da empresa de seguros ou da empresa de resseguros.
 
-3 - O exercício da supervisão complementar não implica que o Instituto de Seguros de Portugal supervisione as empresas de seguros ou de resseguros de um país terceiro, as sociedades gestoras de participações no sector dos seguros ou as sociedades gestoras de participações mistas de seguros, individualmente consideradas.
+3 - O exercício da supervisão complementar não implica que o Instituto de Seguros de Portugal supervisione as empresas de seguros ou de resseguros de um país terceiro, as sociedades gestoras de participações no setor dos seguros, as companhias financeiras mistas ou as sociedades gestoras de participações mistas de seguros, individualmente consideradas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 91/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2014-25676934), em vigor a partir de 2014-06-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 

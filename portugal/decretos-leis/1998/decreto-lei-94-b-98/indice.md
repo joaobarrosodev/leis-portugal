@@ -628,11 +628,11 @@
 
 [Artigo 172.º-F — Requisito de solvência corrigido](artigo-0172-f.md)
 
-[Artigo 172.º-G — Supervisão complementar de empresas de seguros ou de resseguros que sejam filiais de uma sociedade gestora de participações no sector dos seguros ou de uma empresa de seguros ou de resseguros de um país terceiro.](artigo-0172-g.md)
+[Artigo 172.º-G — Supervisão complementar de empresas de seguros ou de resseguros que sejam filiais de uma sociedade gestora de participações no setor dos seguros, de uma companhia financeira mista ou de uma empresa de seguros ou de resseguros de um país terceiro.](artigo-0172-g.md)
 
 [Artigo 172.º-H — Órgãos de administração e de fiscalização das sociedades gestoras de participações no sector dos seguros](artigo-0172-h.md)
 
-[Artigo 172.º-I — Supervisão complementar de empresas de seguros que sejam filiais de uma companhia financeira mista](artigo-0172-i.md)
+[Artigo 172.º-I — Nível de aplicação no que respeita às companhias financeiras mistas](artigo-0172-i.md)
 
 ### Capítulo VII — Regime fiscal
 
