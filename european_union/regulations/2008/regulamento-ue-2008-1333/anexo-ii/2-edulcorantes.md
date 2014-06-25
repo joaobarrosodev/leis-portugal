@@ -24,3 +24,6 @@
 | E 966 | Lactitol |
 | E 967 | Xilitol |
 | E 968 | Eritritol |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |
+| E 969 | Advantame |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |

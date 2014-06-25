@@ -71,18 +71,19 @@
 | 07.1.1 | Pão preparado exclusivamente com os seguintes ingredientes: farinha de trigo, água, fermento ou massa levedada, sal |
 | 07.1.2 | *Pain courant français; Friss búzakenyér, fehér és félbarna kenyerek* |
 | 07.2 | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Produtos de padaria e pastelaria fina**◄** |
-| **08.** | **Carne** |
-| 08.1 | Carne não transformada |
-| 08.1.1 | Carne não transformada, excepto preparados de carne tal como definidos no Regulamento (CE) n.º 853/2004 |
-| 08.1.2 | Preparados de carne, tal como definidos no Regulamento (CE) n.º 853/2004 |
-| 08.2 | Carne transformada |
-| 08.2.1 | Carne transformada não tratada termicamente |
-| 08.2.2 | Carne transformada tratada termicamente |
-| 08.2.3 | Invólucros, revestimentos e elementos decorativos para carne |
-| 08.2.4 | Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos |
-| 08.2.4.1 | Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes) |
-| 08.2.4.2 | Produtos tradicionais curados a seco (processo de cura a seco que consiste na aplicação a seco de uma mistura de cura que contém nitritos e/ou nitratos, sal e outros componentes na superfície da carne, seguida de um período de estabilização/maturação) |
-| 08.2.4.3 | Outros produtos tradicionais curados (processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injectada no produto antes da cozedura) |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |
+| 08. | **Carne** |
+| 08.1 | Carne fresca, exceto preparados de carne tal como definidos no Regulamento (CE) n.º 853/2004 |
+| 08.2 | Preparados de carne, na aceção do Regulamento (CE) n.º 853/2004 |
+| 08.3 | Produtos à base de carne |
+| 08.3.1 | Produtos à base de carne não tratados termicamente |
+| 08.3.2 | Produtos à base carne submetidos a tratamento térmico |
+| 08.3.3 | Invólucros, revestimentos e elementos decorativos para carne |
+| 08.3.4 | Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos |
+| 08.3.4.1 | Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes) |
+| 08.3.4.2 | Produtos tradicionais curados a seco (processo de cura a seco que consiste na aplicação a seco de uma mistura de cura que contém nitritos e/ou nitratos, sal e outros componentes na superfície da carne, seguida de um período de estabilização/maturação) |
+| 08.3.4.3 | Outros produtos tradicionais curados (processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injetada no produto antes da cozedura) |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | **09.** | **Peixe e produtos da pesca** |
 | 09.1 | Peixe e produtos da pesca não transformados |
 | 09.1.1 | Peixe não transformado |
@@ -116,16 +117,16 @@
 | 12.9 | Produtos proteicos, excepto os produtos abrangidos pela categoria 1.8 |
 | **13.** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Directiva 2009/39/CE** |
 | 13.1 | Alimentos destinados a lactentes e crianças jovens |
-| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0053) |
+| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/a31029db-7921-4ed1-a186-66807580f641.0014.02/DOC_1#E0057) |
 | 13.1.2 | Fórmulas de transição, tal como definidas na Directiva 2006/141/CE |
-| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0054) |
+| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/a31029db-7921-4ed1-a186-66807580f641.0014.02/DOC_1#E0058) |
 | 13.1.4 | Outros alimentos destinados a crianças jovens |
-| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0055), e fórmulas especiais para lactentes |
+| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/a31029db-7921-4ed1-a186-66807580f641.0014.02/DOC_1#E0059), e fórmulas especiais para lactentes |
 | 13.1.5.1 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes |
 | 13.1.5.2 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE |
 | 13.2 | Alimentos dietéticos destinados a fins medicinais específicos, tal como definidos na Directiva 1999/21/CE (excepto os produtos da categoria 13.1.5) |
 | 13.3 | Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele) |
-| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0056) |
+| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/a31029db-7921-4ed1-a186-66807580f641.0014.02/DOC_1#E0060) |
 | **14.** | **Bebidas** |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.1.1 | Água, incluindo águas minerais naturais, tal como definidas na Directiva 2009/54/CE, águas de nascente e todas as outras águas engarrafadas ou embaladas |
@@ -151,9 +152,9 @@
 | 15.1 | Aperitivos à base de batata, cereais, farinha ou amido |
 | 15.2 | Frutos de casca rija transformados |
 | **16.** | **Sobremesas, excepto produtos abrangidos pelas categorias 1, 3 e 4** |
-| **17.** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE do Parlamento Europeu e do Conselho** [(^5^)](http://publications.europa.eu/resource/cellar/565259f1-02d3-11e4-831f-01aa75ed71a1.0014.02/DOC_1#E0057), **excepto suplementos alimentares destinados a lactentes e crianças jovens** |
+| **17.** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE do Parlamento Europeu e do Conselho** [(^5^)](http://publications.europa.eu/resource/cellar/a31029db-7921-4ed1-a186-66807580f641.0014.02/DOC_1#E0061), **excepto suplementos alimentares destinados a lactentes e crianças jovens** |
 | 17.1 | Suplementos alimentares que se apresentam em forma sólida, incluindo cápsulas, comprimidos e formas semelhantes, excepto as formas para mastigar |
 | 17.2 | Suplementos alimentares que se apresentam em forma líquida |
 | 17.3 | Suplementos alimentares que se apresentam em forma de xarope ou para mastigar |
 | **18.** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, excepto géneros alimentícios destinados a lactentes e crianças jovens** |
-| (^1^)JO L 401 de 30.12.2006, p. 1. (^2^)JO L 339 de 6.12.2006, p. 16. (^3^)JO L 91 de 7.4.1999, p. 29. (^4^)JO L 16 de 21.1.2009, p. 3. (^5^)JO L 183 de 12.7.2002, p. 51. |  |
+| (^1^) JO L 401 de 30.12.2006, p. 1. (^2^) JO L 339 de 6.12.2006, p. 16. (^3^) JO L 91 de 7.4.1999, p. 29. (^4^) JO L 16 de 21.1.2009, p. 3. (^5^) JO L 183 de 12.7.2002, p. 51. |  |

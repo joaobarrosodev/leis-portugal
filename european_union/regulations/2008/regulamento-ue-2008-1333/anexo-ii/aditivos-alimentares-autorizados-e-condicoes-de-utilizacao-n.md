@@ -77,6 +77,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -451,6 +454,8 @@
 | E 962 | Sal de aspartame-acessulfame | 800 | (11)b (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -599,6 +604,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 10 |  | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
 | E 962 | Sal de aspartame-acessulfame | 200 | (11)a (49) (50) | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 3 |  | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -677,6 +685,9 @@
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 32 |  | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente fruta com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
@@ -780,6 +791,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente com valor energético reduzido |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -841,6 +855,8 @@
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente doces, geleias e citrinadas com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -913,6 +929,8 @@
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente doces, geleias e citrinadas com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -984,6 +1002,8 @@
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente pastas de barrar à base de fruta seca, com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -1060,6 +1080,8 @@
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 20 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (*) E 170, E 500 - 504, E 524 - 528 e E 530: 7 % em relação ao resíduo seco isento de matéria gorda, expressos em carbonatos de potássio |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
@@ -1147,6 +1169,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 20 |  | Unicamente produtos à base de cacau ou fruta seca, com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar à base de cacau Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | E 964 | Xarope de poliglicitol | 800 000 |  | Unicamente rebuçados de mascar sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
@@ -1166,12 +1190,18 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 951 | Aspartame | 2 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 300 | (52) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 955 | Sucralose | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 150 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 20 |  | Unicamente produtos de confeitaria à base de amido, com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
@@ -1188,6 +1218,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos de confeitaria sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 2 500 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
 | E 951 | Aspartame | 6 000 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 3 000 | (52) | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
@@ -1199,12 +1232,18 @@
 | E 961 | Neotame | 200 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
 | E 961 | Neotame | 3 |  | Unicamente mini-rebuçados para refrescar o hálito e pastilhas para a garganta muito aromatizadas, sem adição de açúcar, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 2 500 | (11)a (49) (50) | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 60 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 951 | Aspartame | 2 000 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
 | E 955 | Sucralose | 1 000 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 670 | (60) | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 20 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1204 | Pululana | *quantum satis* |  | Unicamente mini-rebuçados para refrescar o hálito sob a forma de filme |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -1273,6 +1312,9 @@
 | E 959 | Neo-hesperidina DC | 150 | (12) | Unicamente produtos com adição de açúcar ou polióis, como intensificador de sabor |  |
 | E 957 | Taumatina | 10 | (12) | Unicamente produtos com adição de açúcar ou polióis, como intensificador de sabor |  |
 | E 961 | Neotame | 3 | (12) | Unicamente produtos com adição de açúcar ou polióis, como intensificador de sabor |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 200 |  | Unicamente produtos com adição de açúcares ou polióis, como intensificador de sabor |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 2 000 |  | Unicamente produtos sem adição de açúcar |  |
 | E 951 | Aspartame | 5 500 |  | Unicamente produtos sem adição de açúcar |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 1 200 | (52) | Unicamente produtos sem adição de açúcar |  |
@@ -1286,6 +1328,8 @@
 | E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) | Unicamente produtos sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 400 |  | Unicamente produtos sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1518 | Triacetato de glicerilo (triacetina) | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -1383,6 +1427,9 @@
 | E 961 | Neotame | 65 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 2 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 20 |  | Unicamente produtos de confeitaria à base de amido, com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 500 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 951 | Aspartame | 1 000 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 500 | (52) | Unicamente produtos de confeitaria sem adição de açúcar |  |
@@ -1394,6 +1441,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos de confeitaria sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 500 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 951 | Aspartame | 2 000 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 500 | (52) | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1405,6 +1455,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 20 |  | Unicamente produtos à base de cacau ou fruta seca, com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 350 |  | Unicamente molhos |  |
 | E 951 | Aspartame | 350 |  | Unicamente molhos |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 160 | (52) | Unicamente molhos |  |
@@ -1413,6 +1466,9 @@
 | E 961 | Neotame | 12 |  | Unicamente molhos |  |
 | E 961 | Neotame | 2 |  | Unicamente molhos como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)b (49) (50) | Unicamente molhos |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 4 |  | Unicamente molhos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -1483,6 +1539,8 @@
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente cereais ou produtos à base de cereais para pequeno-almoço, com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -1688,6 +1746,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 60 |  | Unicamente hóstias e obreias (*essoblaten*) |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente hóstias e obreias (*essoblaten*) |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente hóstias e obreias |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 1 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
 | E 951 | Aspartame | 1 700 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
 | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 600 | (51) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
@@ -1698,6 +1759,8 @@
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 17 |  | Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -1722,37 +1785,80 @@
 | (81): O total de fosfatos não deve exceder o teor máximo para o E 338 - 452 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **08** | **Carne** |  |  |  |  |
-| **08.1** | **Carne não transformada** |  |  |  |  |
-| **08.1.1** | **Carne não transformada, excepto preparados de carne tal como definidos no Regulamento (CE) n.º 853/2004** |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) ————— |  |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| **08.1** | **Carne fresca, exceto preparados de carne tal como definidos no Regulamento (CE) n.º 853/2004** |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | *quantum satis* |  | Unicamente para efeitos de marcação de salubridade |  |
 | E 133 | Azul brilhante FCF | *quantum satis* |  | Unicamente para efeitos de marcação de salubridade |  |
 | E 155 | Castanho HT | *quantum satis* |  | Unicamente para efeitos de marcação de salubridade |  |
-| **08.1.2** | **Preparados de carne, tal como definidos no Regulamento (CE) n.º 853/2004** |  |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne; nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspecto típico |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| **08.2** | **Preparados de carne, na aceção do Regulamento (CE) n.º 853/2004** |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 100 | Curcumina | 20 |  | Unicamente produtos de tipo *merguez*, salsicha fresca,*butifarra fresca, longaniza fresca* e*chorizo fresco* |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne (nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspeto típico), produtos de tipo *merguez*, salsicha fresca*, mici, butifarra fresca, longaniza fresca, chorizo fresco, cevapcici* e *pljeskavice* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 25 |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne; nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspecto típico |  |
-| E 150a-d | Caramelos | *quantum satis* |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne; nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspecto típico |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 150a-d | Caramelos | *quantum satis* |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne (nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspeto típico), produtos de tipo *merguez*, salsicha fresca*, mici, butifarra fresca, longaniza fresca* e*chorizo fresco* |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 160c | Extrato de pimentão | 10 |  | Unicamente produtos de tipo *merguez*, salsicha fresca, *butifarra fresca, longaniza fresca, chorizo fresco, bifteki, soutzoukaki* e*kebap* |  |
+| E 162 | Vermelho de beterraba | *quantum satis* |  | Unicamente produtos de tipo *merguez*, salsicha fresca,*butifarra fresca, longaniza fresca* e*chorizo fresco* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente *breakfast sausages; burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente salsicha fresca, *longaniza fresca, butifarra fresca* |  |
-| [▼M20](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
-| E 261 | Acetatos de potássio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada Período de aplicação: A partir de 6 de fevereiro de 2013 |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 249-250 | Nitritos | 150 | (7) (7') | Unicamente *lomo de cerdo adobado, pincho moruno, careta de cerdo adobada, costilla de cerdo adobada, Kasseler, Bräte,* *Surfleisch, toorvorst, šašlõkk, ahjupraad, kiełbasa surowa biała, kiełbasa surowa metka* e*tatar wołowy (danie tatarskie)* |  |
+| E 260 | Ácido acético | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 261 | Acetato de potássio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 263 | Acetato de cálcio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 270 | Ácido láctico | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 302 | Ascorbato de cálcio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 325 | Lactato de sódio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 326 | Lactato de potássio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 327 | Lactato de cálcio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 330 | Ácido cítrico | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 331 | Citratos de sódio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 332 | Citratos de potássio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 333 | Citratos de cálcio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 338-452 | Ácido fosfórico — fosfatos — di-, tri- e polifosfatos | 5 000 | (1) (4) | Unicamente *breakfast sausages*: neste produto, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo ao produto o seu aspeto típico; fiambre cinzento salgado de Natal finlandês,*burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne, *Kasseler, Bräte,* *Surfleisch, toorvorst, šašlõkk* e*ahjupraad* |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 401 | Alginato de sódio | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap,* *gyros* e *souvlaki* |  |
+| E 402 | Alginato de potássio | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap, gyros* e *souvlaki* |  |
+| E 403 | Alginato de amónio | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap, gyros* e *souvlaki* |  |
+| E 404 | Alginato de cálcio | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap, gyros* e *souvlaki* |  |
+| E 407 | Carragenina | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap, gyros* e *souvlaki* |  |
+| E 407a | Algas *Eucheuma* transformadas | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap*, *gyros* e *souvlaki* |  |
+| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap, gyros* e *souvlaki* |  |
+| E 412 | Goma de guar | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap, gyros* e *souvlaki* |  |
+| E 413 | Tragacanto (goma adragante) | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap*, *gyros* e *souvlaki* |  |
+| E 415 | Goma xantana | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap, gyros* e *souvlaki* |  |
+| E 500 | Carbonatos de sódio | *quantum satis* |  | Unicamente preparados de carne de aves de capoeira, *mici, bifteki, soutzoukaki, kebap, seftalia, ćevapčići* e*pljeskavice* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada |  |
-| E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente *gehakt* e preparados pré-embalados de carne fresca picada |  |
-| E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente *gehakt* e preparados pré-embalados de carne fresca picada |  |
-| E 302 | Ascorbato de cálcio | *quantum satis* |  | Unicamente *gehakt* e preparados pré-embalados de carne fresca picada |  |
-| E 325 | Lactato de sódio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada |  |
-| E 326 | Lactato de potássio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada |  |
-| E 330 | Ácido cítrico | *quantum satis* |  | Unicamente *gehakt* e preparados pré-embalados de carne fresca picada |  |
-| E 331 | Citratos de sódio | *quantum satis* |  | Unicamente *gehakt* e preparados pré-embalados de carne fresca picada |  |
-| E 332 | Citratos de potássio | *quantum satis* |  | Unicamente *gehakt* e preparados pré-embalados de carne fresca picada |  |
-| E 333 | Citratos de cálcio | *quantum satis* |  | Unicamente *gehakt* e preparados pré-embalados de carne fresca picada |  |
-| E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente *breakfast sausages*; neste produto, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo ao produto o seu aspecto típico |  |
 | E 553b | Talco | *quantum satis* |  | Unicamente tratamento da superfície de enchidos |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| E 1414 | Fosfato de diamido acetilado | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas, *gyros, souvlaki, bifteki, soutzoukaki, kebap* e*seftalia* |  |
+| E 1442 | Fosfato de hidroxipropildiamido | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas, *gyros, souvlaki, bifteki, soutzoukaki, kebap* e*seftalia* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
-| **08.2** | **Carne transformada** |  |  |  |  |
-| **08.2.1** | **Carne transformada não tratada termicamente** |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| (7): Teor máximo que pode ser adicionado durante o fabrico |  |  |  |  |  |
+| (7): O teor máximo é expresso em nitrito de sódio |  |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| **08.3** | **Produtos à base de carne** |  |  |  |  |
+| **08.3.1** | **Produtos à base de carne não submetidos a tratamento térmico** |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 100 | Curcumina | 20 |  | Unicamente enchidos |  |
 | E 100 | Curcumina | *quantum satis* |  | Unicamente *pasturmas* |  |
@@ -1804,8 +1910,9 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| **08.3.2** | **Produtos à base carne submetidos a tratamento térmico** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **08.2.2** | **Carne transformada tratada termicamente** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Excepto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 100 | Curcumina | 20 |  | Unicamente enchidos, patês e terrinas de carne |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
@@ -1825,6 +1932,8 @@
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente *aspic* |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | E 235 | Natamicina | 1 | (8) | Unicamente tratamento da superfície de enchidos curados e secos |  |
+| [▼M41](http://publications.europa.eu/resource/celex/32014R0506) |  |  |  |  |  |
+| E 243 | Arginato de etil-lauroílo | 160 |  | Exceto enchidos emulsionados, enchidos fumados e pasta de fígado |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 249-250 | Nitritos | 150 | (7) (59) | Excepto produtos à base de carne esterilizados (Fo > 3,00) |  |
 | E 249-250 | Nitritos | 100 | (7) (58) (59) | Unicamente produtos à base de carne esterilizados (Fo > 3,00) |  |
@@ -1859,8 +1968,9 @@
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| **08.3.3** | **Invólucros, revestimentos e elementos decorativos para carne** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **08.2.3** | **Invólucros, revestimentos e elementos decorativos para carne** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | quantum satis |  | Excepto o revestimento externo comestível de *pasturmas* |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
@@ -1903,9 +2013,10 @@
 | (78): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M34](http://publications.europa.eu/resource/celex/32013R1069) |  |  |  |  |  |
 | (80): A transferência para o produto final não deve exceder 250 mg/kg |  |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| **08.3.4** | **Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos** |  |  |  |  |
+| **08.3.4.1** | **Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes)** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **08.2.4** | **Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos** |  |  |  |  |
-| **08.2.4.1** | **Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes)** |  |  |  |  |
 | E 249-250 | Nitritos | 175 | (39) | **Unicamente *Wiltshire bacon* e produtos semelhantes**: a carne é injectada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos. |  |
 | E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *Wiltshire bacon* e produtos semelhantes**: a carne é injectada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos. |  |
 | E 249-250 | Nitritos | 100 | (39) | **Unicamente *Wiltshire ham* e produtos semelhantes**: a carne é injectada com uma solução de cura seguida de cura por imersão durante 3 a 10 dias. A solução de salmoura para a imersão inclui também fermentos microbiológicos. |  |
@@ -1924,7 +2035,9 @@
 | (39): Teor residual máximo, nível de resíduos no final do processo de produção |  |  |  |  |  |
 | (40): Sem nitritos adicionados |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
-| **08.2.4.2** | **Produtos tradicionais curados a seco (processo de cura a seco que consiste na aplicação a seco de uma mistura de cura que contém nitritos e/ou nitratos, sal e outros componentes na superfície da carne, seguida de um período de estabilização/maturação)** |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| **08.3.4.2** | **Produtos tradicionais curados a seco (processo de cura a seco que consiste na aplicação a seco de uma mistura de cura que contém nitritos e/ou nitratos, sal e outros componentes na superfície da carne, seguida de um período de estabilização/maturação)** |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 249-250 | Nitritos | 175 | (39) | **Unicamente *dry cured bacon* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias. |  |
 | E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *dry cured bacon* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias. |  |
 | E 249-250 | Nitritos | 100 | (39) | **Unicamente *dry cured ham* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias. |  |
@@ -1938,7 +2051,9 @@
 | (39): Teor residual máximo, nível de resíduos no final do processo de produção |  |  |  |  |  |
 | (40): Sem nitritos adicionados |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez. |  |  |  |  |  |
-| **08.2.4.3** | **Outros produtos tradicionais curados (processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injectada no produto antes da cozedura)** |  |  |  |  |
+| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
+| **08.3.4.3** | **Outros produtos tradicionais curados (processos de cura por imersão e cura a seco utilizados em combinação ou quando esteja incluído nitrito e/ou nitrato num produto composto, ou quando a solução de cura for injetada no produto antes da cozedura)** |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 249-250 | Nitritos | 50 | (39) | **Unicamente *rohschinken, trocken-/nassgepökelt* e produtos semelhantes**: processos de cura por imersão e cura a seco utilizados em combinação (sem injecção da solução de cura). Período de cura de aproximadamente 14 a 35 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
 | E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *rohschinken, trocken-/nassgepökelt* e produtos semelhantes**: processos de cura por imersão e cura a seco utilizados em combinação (sem injecção da solução de cura). Período de cura de aproximadamente 14 a 35 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
 | E 249-250 | Nitritos | 50 | (39) | **Unicamente *jellied veal and brisket***: injecção de solução de cura seguida, após um mínimo de 2 dias, de cozedura em água a ferver durante 3 horas, no máximo. |  |
@@ -2105,6 +2220,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 10 |  | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
 | E 962 | Sal de aspartame-acessulfame | 200 | (11)a | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 3 |  | Unicamente conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) | Unicamente produtos enlatados à base de crustáceos; surimi e produtos semelhantes |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente pastas de peixe e de crustáceos; crustáceos e moluscos transformados, congelados e ultracongelados |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 75 |  | Unicamente conservas de peixe, crustáceos e moluscos, em lata ou em frasco |  |
@@ -2258,6 +2376,9 @@
 | E 501 | Carbonatos de potássio | *quantum satis* |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
 | E 640 | Glicina e seu sal de sódio | *quantum satis* |  |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
@@ -2310,6 +2431,9 @@
 | E 577 | Gluconato de potássio | *quantum satis* |  |  |  |
 | E 578 | Gluconato de cálcio | *quantum satis* |  |  |  |
 | E 640 | Glicina e seu sal de sódio | *quantum satis* |  |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1200 | Polidextrose | *quantum satis* |  |  |  |
 | E 1521 | Polietilenoglicol | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -2364,6 +2488,9 @@
 | E 577 | Gluconato de potássio | *quantum satis* |  |  |  |
 | E 578 | Gluconato de cálcio | *quantum satis* |  |  |  |
 | E 640 | Glicina e seu sal de sódio | *quantum satis* |  |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1200 | Polidextrose | *quantum satis* |  |  |  |
 | E 1201 | Polivinilpirrolidona | *quantum satis* |  |  |  |
 | E 1202 | Polivinilpolipirrolidona | *quantum satis* |  |  |  |
@@ -2469,6 +2596,9 @@
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
 | E 961 | Neotame | 12 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)b (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 4 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -2505,6 +2635,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 5 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 962 | Sal de aspartame-acessulfame | 110 | (11)b (49) (50) | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 2 |  | Unicamente sopas com valor energético reduzido |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -2563,6 +2696,9 @@
 | E 961 | Neotame | 12 |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)b (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 4 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -2590,6 +2726,9 @@
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente *Feinkostsalat* |  |
 | E 961 | Neotame | 12 |  | Unicamente *Feinkostsalat* |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)b (49) (50) | Unicamente *Feinkostsalat* |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 4 |  | Unicamente *Feinkostsalat* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
@@ -2905,6 +3044,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 450 | (11)a (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 960 | Advantame | 10 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -2949,6 +3091,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 26 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 450 | (11)a (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 960 | Advantame | 8 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -3021,6 +3166,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 6 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
@@ -3085,6 +3233,9 @@
 | E 961 | Neotame | 20 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 2 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 6 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 999 | Extracto de quilaia | 200 | (45) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -3133,7 +3284,11 @@
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | **14.2** | **Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico** |  |  |  |  |
 | **14.2.1** | **Cerveja e bebidas à base de malte** |  |  |  |  |
-| E 150a-d | Caramelos | *quantum satis* |  | Unicamente cerveja |  |
+| [▼M40](http://publications.europa.eu/resource/celex/32014R0505) |  |  |  |  |  |
+| E 150a,b,d | Caramelo simples, Caramelo sulfítico cáustico e Caramelo sulfítico de amónia | quantum satis |  |  |  |
+| E 150c | Caramelo de amónia | 6 000 |  |  |  |
+| E 150c | Caramelo de amónia | 9 500 |  | Unicamente *Bière de table/Tafelbier/Table beer* (com um teor original de mosto inferior a 6 %); *brown ale, porter, stout* e *old ale* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 200 | (1) (2) | Unicamente cerveja sem álcool; cerveja em barril, contendo mais de 0,5 % de açúcares fermentáveis e/ou sumos ou concentrados de fruta adicionados |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente cerveja em barril, contendo mais de 0,5 % de açúcares fermentáveis e/ou sumos ou concentrados de fruta adicionados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 20 | (3) |  |  |
@@ -3154,12 +3309,17 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 6 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; « Bière de table/Tafelbier/Table Beer »(com um teor original do mosto inferior a 6 %) com exclusão da« Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 mili-equivalentes, expressos em NaOH; cervejas pretas do tipo« oud bruin» |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 25 | (52) | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 951 | Aspartame | 25 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 955 | Sucralose | 10 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 10 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 961 | Neotame | 1 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 962 | Sal de aspartame-acessulfame | 25 | (11)b (49) (50) | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 0,5 |  | Unicamente cerveja com valor energético reduzido |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32012R0471) |  |  |  |  |  |
 | E 1105 | Lisozima | *quantum satis* |  | Unicamente em cervejas que não sejam pasteurizadas nem esterilizadas por filtração Período de aplicação: A partir de 25 de junho de 2012 |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012R0470) |  |  |  |  |  |
@@ -3210,6 +3370,9 @@
 | E 959 | Neo-hesperidina DC | 20 |  |  |  |
 | E 961 | Neotame | 20 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 6 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 999 | Extracto de quilaia | 200 | (45) | Excepto *cidre bouché* |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -3473,6 +3636,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 6 |  |  |  |
 | [▼M24](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
 | E 1105 | Lisozima | *quantum satis* |  | Unicamente *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3533,6 +3698,9 @@
 | E 961 | Neotame | 18 |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)b (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 5 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -3576,6 +3744,9 @@
 | E 961 | Neotame | 18 |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)b (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 5 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -3643,6 +3814,8 @@
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: A partir de 29 de novembro de 2012 |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -3711,6 +3884,9 @@
 | E 961 | Neotame | 60 |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 20 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1201 | Polivinilpirrolidona | *quantum satis* |  | Unicamente géneros alimentícios em comprimidos e drageias |  |
 | E 1202 | Polivinilpolipirrolidona | *quantum satis* |  | Unicamente géneros alimentícios em comprimidos e drageias |  |
 | E 1203 | Poli(álcool vinílico) (PVA) | 18 000 |  | Unicamente em cápsulas e comprimidos |  |
@@ -3778,6 +3954,9 @@
 | E 961 | Neotame | 20 |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 6 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
@@ -3840,6 +4019,9 @@
 | E 961 | Neotame | 185 |  |  |  |
 | E 961 | Neotame | 2 |  | Unicamente suplementos alimentares à base de vitaminas e/ou de minerais, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) |  |  |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 969 | Advantame | 55 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
