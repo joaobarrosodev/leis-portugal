@@ -10,4 +10,8 @@
 
 5 - As autoridades de supervisão nacionais cooperam com o Comité Conjunto das Autoridades Europeias de Supervisão e facultam todas as informações necessárias ao cumprimento das suas obrigações.
 
+6 - A cooperação e coordenação entre as autoridades de supervisão, incluindo as autoridades de supervisão relevantes de países terceiros, se for caso disso, são asseguradas através dos colégios de autoridades de supervisão criados nos subsetores relevantes.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2014-25676934), em vigor a partir de 2014-06-25.
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07

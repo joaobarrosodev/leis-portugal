@@ -8,4 +8,6 @@
 
 4 - Nos restantes casos, o cálculo realiza-se segundo o método a decidir pelo coordenador, após consulta das restantes autoridades de supervisão relevantes e do conglomerado financeiro.
 
-5 - Todas as entidades do conglomerado financeiro que integram o sector financeiro são incluídas no cálculo da adequação de fundos próprios, na forma e na medida definidas no anexo.
+5 - As companhias financeiras mistas e todas as entidades do conglomerado financeiro que integram o setor financeiro são incluídas no cálculo da adequação de fundos próprios, na forma e na medida definidas no anexo ao presente decreto-lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2014-25676934), em vigor a partir de 2014-06-25.

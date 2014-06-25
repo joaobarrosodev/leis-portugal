@@ -10,11 +10,11 @@ b) Quando um conglomerado financeiro não seja liderado por uma entidade regulam
 
 i) Quando a empresa-mãe de uma entidade regulamentada seja uma companhia financeira mista, a função de coordenador é desempenhada pela autoridade de supervisão que autorizou essa entidade;
 
-ii) Quando várias entidades regulamentadas sediadas na União Europeia tenham como empresa-mãe a mesma companhia financeira mista e uma dessas entidades tenha sido autorizada no Estado membro em que a companhia financeira mista tem a sua sede, a função de coordenador é desempenhada pela autoridade de supervisão que autorizou a referida entidade regulamentada;
+ii) Quando pelo menos duas entidades regulamentadas sediadas na União Europeia tenham como empresa-mãe a mesma companhia financeira mista e uma dessas entidades tenha sido autorizada no Estado-Membro em que a companhia financeira mista tem a sua sede, a função de coordenador é desempenhada pela autoridade de supervisão que autorizou a referida entidade regulamentada;
 
 iii) Quando várias entidades regulamentadas que operam em diferentes subsectores financeiros tenham sido autorizadas no Estado membro em que a companhia financeira mista que lidera o conglomerado financeiro tem a sua sede, a função de coordenador é desempenhada pela autoridade de supervisão da entidade regulamentada que opera no subsector financeiro de maior dimensão;
 
-iv) Quando várias entidades regulamentadas sediadas na União Europeia tenham como empresa-mãe a mesma companhia financeira mista e nenhuma dessas entidades regulamentadas tenha sido autorizada no Estado membro em que a companhia financeira mista tem a sua sede, a função de coordenador é desempenhada pela autoridade de supervisão que autorizou a entidade regulamentada com o total do balanço mais elevado do subsector financeiro de maior dimensão;
+iv) Quando pelo menos duas entidades regulamentadas sediadas na União Europeia tenham como empresa-mãe a mesma companhia financeira mista e nenhuma dessas entidades regulamentadas tenha sido autorizada no Estado-Membro em que a companhia financeira mista tem a sua sede, a função de coordenador é desempenhada pela autoridade de supervisão que autorizou a entidade regulamentada com o total do balanço mais elevado do subsetor financeiro de maior dimensão;
 
 v) Quando o conglomerado financeiro seja liderado por várias companhias financeiras mistas sediadas em diferentes Estados membros e exista uma entidade regulamentada em cada um destes Estados membros, a função de coordenador é desempenhada pela autoridade de supervisão da entidade regulamentada com o total do balanço mais elevado, se essas entidades operarem no mesmo subsector financeiro, ou pela autoridade de supervisão da entidade regulamentada que opera no subsector financeiro de maior dimensão;
 
@@ -25,5 +25,7 @@ vi) Quando o conglomerado financeiro seja um grupo sem uma empresa-mãe, ou em q
 4 - Nos casos referidos no número anterior, antes de tomarem uma decisão, as autoridades de supervisão relevantes dão ao conglomerado financeiro a oportunidade de se pronunciar sobre essa nomeação.
 
 5 - A identidade do coordenador é publicada no sítio na Internet do Comité Conjunto das Autoridades Europeias de Supervisão.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2014-25676934), em vigor a partir de 2014-06-25.
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07

@@ -47,3 +47,5 @@ c) No caso das sociedades gestoras de fundos de investimento mobiliário, o requ
 a) Aplicam-se aos fundos próprios e aos requisitos de solvência das entidades não regulamentadas do sector financeiro as regras sectoriais aplicáveis às entidades regulamentadas do subsector em que se incluam;
 
 b) As companhias financeiras mistas estão sujeitas ao requisito de solvência nocional calculado em conformidade com as regras sectoriais do subsector mais importante do conglomerado financeiro.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 91/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2014-25676934), em vigor a partir de 2014-06-25.
