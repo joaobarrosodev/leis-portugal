@@ -1,0 +1,17 @@
+###### Artigo 11.º — Entrada em vigor
+
+A presente lei entra em vigor no primeiro dia do mês seguinte à data da sua publicação.
+
+Aprovada em 2 de maio de 2014.
+
+A Presidente da Assembleia da República, Maria da Assunção A. Esteves.
+
+Promulgada em 17 de junho de 2014.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendada em 19 de junho de 2014.
+
+O Primeiro-Ministro, Pedro Passos Coelho.
