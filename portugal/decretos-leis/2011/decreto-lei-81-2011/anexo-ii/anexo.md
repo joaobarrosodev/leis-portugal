@@ -170,9 +170,9 @@ Figura 6
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/2011/06/11700/0348303583.pdf)
 
-10 - Tractores de via estreita
+10 - Tratores de via estreita e tratores da categoria T4.3
 
-10.1 - As exigências do artigo 15.º do presente decreto-lei não se aplicam à zona situada abaixo de um plano inclinado a 45º para trás, transversalmente em relação ao sentido da marcha, e que passa por um ponto situado 240 mm atrás do ponto índice do banco, conforme figura 7 ao presente anexo.
+10.1. - No caso de tratores de via estreita e de tratores da categoria T4.3, os requisitos do n.º 8 não são aplicáveis à zona situada abaixo de um plano inclinado a 45º para trás, transversalmente em relação ao sentido da marcha, e que passa por um ponto situado a 230 mm atrás do ponto índice do banco, conforme figura 7 ao presente anexo.
 
 10.2 - Se existirem quaisquer pontos perigosos nessa zona, devem ser apostos os correspondentes avisos no tractor.
 
@@ -441,3 +441,5 @@ e) O nível das estruturas de protecção contra a queda de objectos, se as houv
 26 - Trabalho com pulverizadores
 
 26.1 - No manual do utilizador deve ser indicado o nível de protecção contra substâncias perigosas em conformidade com a norma EN 15695-1:2009.
+
+> Alterado pelo/a [Decreto-Lei n.º 53/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2013-260417), publicado em 2013-04-17.

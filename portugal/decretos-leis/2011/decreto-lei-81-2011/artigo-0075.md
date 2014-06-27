@@ -27,3 +27,9 @@
 13 - Por «ponto de referência do banco» entende-se o ponto de referência determinado segundo o método descrito no anexo xli ao presente decreto-lei, do qual faz parte integrante.
 
 14 - Por «plano de referência» entende-se o plano paralelo ao plano longitudinal médio do tractor que passa pelo ponto de referência do banco.
+
+15 - O presente capítulo aplica-se a tratores das categorias T1, T3 e T4, tal como definidos no anexo II do Regulamento da Homologação de Tratores Agrícolas ou Florestais, Seus Reboques e Máquinas Intermutáveis Rebocadas, e dos Sistemas, Componentes e Unidades Técnicas aprovado pelo Decreto-Lei n.º 74/2005, de 24 de março, alterado pelos Decretos-Leis n.os 89/2006, de 24 de Maio, e 227/2007, de 4 de junho.
+
+16 - O presente capítulo não é aplicável aos tratores da categoria T4.3, nos quais o ponto de referência do banco do condutor, conforme estabelecido no artigo 11.º, esteja a uma distância superior a 100 mm do plano longitudinal médio do trator.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 53/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2013-260417), publicado em 2013-04-17.
