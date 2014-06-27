@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-02-16 | REGULAMENTO DE EXECUÇÃO (UE) N. o 129/2013 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 426/2013 |
 | 2013-11-16 | Regulamento de Execução (UE) n. o 1147/2013 |
+| 2014-06-27 | leis-portugal (ato por identificar) |
