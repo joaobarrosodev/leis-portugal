@@ -1,0 +1,9 @@
+###### Artigo 39.º — Proteção dos interesses financeiros da União
+
+1. No quadro da execução das medidas financiadas ao abrigo do presente regulamento, a Comissão deve tomar medidas adequadas que garantam a proteção dos interesses financeiros da União Europeia mediante a aplicação de medidas preventivas contra a fraude, a corrupção e outras atividades ilegais, a realização de verificações eficazes, e, caso se detetem irregularidades, a recuperação dos montantes pagos indevidamente e, se for caso disso, a aplicação de sanções efetivas, proporcionadas e dissuasivas.
+
+2. A Comissão, ou os seus representantes, e o Tribunal de Contas dispõem de poderes para auditar, com base em documentos ou no local, todos os beneficiários de subvenções, entidades de execução, contratantes e subcontratantes que tenham recebido fundos da União ao abrigo do presente regulamento.
+
+O Organismo Europeu de Luta Antifraude (OLAF) está autorizado a efetuar inspeções e verificações no local em relação aos operadores económicos abrangidos direta ou indiretamente por tais financiamentos, em conformidade com os procedimentos estabelecidos no Regulamento (Euratom, CE) n.º 2185/96 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/7797d9e3-87aa-416b-a78d-38df57bd922a.0013.02/DOC_1#E0024)), a fim de verificar a existência de fraudes, atos de corrupção ou quaisquer outras atividades ilegais que prejudiquem os interesses financeiros da União e estejam ligados a uma convenção ou decisão de subvenção ou a um contrato relativo a um financiamento concedido pela União.
+
+Sem prejuízo do primeiro e segundo parágrafos, os acordos de cooperação com países terceiros e organizações internacionais, assim como as convenções e decisões de subvenção e os contratos resultantes da execução do presente regulamento habilitam expressamente a Comissão, o Tribunal de Contas e o OLAF a proceder a essas auditorias, inspeções e verificações no local.
