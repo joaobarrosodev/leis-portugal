@@ -16,11 +16,11 @@ A componente horizontal, segundo o eixo longitudinal do veículo, é representad
 
 Para a ligação mecânica vale a expressão:
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/06/11700/0348303583.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2014/06/12100/0340803420.pdf)
 
-A componente vertical perpendicular ao plano da via é constituída pela carga vertical estática S.
+As componentes da força vertical perpendiculares ao plano da via são expressas pela carga vertical estática S (Kg).
 
-As cargas tecnicamente admissíveis são especificadas pelo fabricante.
+As massas tecnicamente admissíveis M(índice T) e M(índice R) são especificadas pelo fabricante em toneladas.
 
 3 - Realização do ensaio:
 
@@ -40,4 +40,8 @@ Para peças de aço ou aço vazado, o número de ciclos de carga deve ser de 2.1
 
 Se as peças de ligação mecânica incluírem molas e ou amortecedores, estes não são desmontados durante o ensaio, podendo no entanto ser substituídos se se avariarem por terem sido expostos a solicitações que não sejam habituais durante o serviço (por exemplo, transmissão de calor). No protocolo de ensaio deve descrever-se o seu comportamento antes, durante e depois do ensaio.
 
-3.2 - Forças de ensaio. - A força de ensaio é a resultante geométrica das componentes vertical e horizontal da carga [(ver documento original)](https://files.diariodarepublica.pt/1s/2011/06/11700/0348303583.pdf).
+3.2- Forças de ensaio. - A força de ensaio é a resultante geométrica das componentes vertical e horizontal da carga:
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2014/06/12100/0340803420.pdf)
+
+> Alterado pelo/a [Decreto-Lei n.º 97/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2014-25345582), publicado em 2014-06-26.

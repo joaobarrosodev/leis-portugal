@@ -6,12 +6,14 @@ a) Marca de fabrico ou marca comercial;
 
 b) Símbolo de homologação CE de acordo com o modelo apresentado no anexo xxxiv ao presente decreto-lei, do qual faz parte integrante;
 
-c) Em caso de verificação da resistência em conformidade com o anexo xxxi ao presente decreto-lei, relativo ao ensaio dinâmico, deve ser tido em consideração:
+c) Em caso de verificação da resistência em conformidade com o anexo XXXI ao presente decreto-lei (ensaio dinâmico):
 
-i) Valor D admissível;
+i) O valor admissível de D (kN);
 
-ii) Valor S carga vertical estática;
+ii) O valor da carga vertical estática S (kg);
 
-d) Em caso de verificação da resistência em conformidade com o anexo xxxii ao presente decreto-lei, relativo ao ensaio estático, deve ser tido em consideração a massa rebocável e carga vertical no ponto de engate S.
+d) Em caso de verificação da resistência em conformidade com o anexo XXXII ao presente decreto-lei (ensaio estático), a massa rebocável T (toneladas) e carga vertical no ponto de engate S (kg).
 
 2 - As indicações devem ser bem visíveis, facilmente legíveis e apostas de forma duradoura.
+
+> Alterado pelo/a [Decreto-Lei n.º 97/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2014-25345582), publicado em 2014-06-26.

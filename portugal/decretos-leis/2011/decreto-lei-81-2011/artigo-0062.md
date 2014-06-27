@@ -18,9 +18,9 @@
 
 9 - Os ângulos de rotação não devem ser atingidos simultaneamente.
 
-10 - Os engates de cavilhão devem permitir uma rotação axial do olhal de, pelo menos, 90º para a direita ou para a esquerda em torno do eixo longitudinal do engate, que deve ser travado por um momento de imobilização de 30 Nm a 150 Nm.
+10 - Os engates de cavilhão devem permitir uma rotação axial do olhal de pelo menos 90º, para a direita ou para a esquerda, em torno do eixo longitudinal do engate, que deve ser travado por um momento de imobilização de 30 a 150 Nm.
 
-11 - O gancho deve permitir uma rotação axial do olhal de, pelo menos, 20º para a direita ou para a esquerda em torno do eixo longitudinal do gancho.
+11 - O gancho de reboque, o engate de boca de lobo sem rotação, o engate do tipo esfera e o engate do tipo cabeçote devem permitir uma rotação axial do olhal de pelo menos 20º, para a direita ou para a esquerda, em torno do eixo longitudinal do engate.
 
 12 - Desde que, no mínimo, uma ligação mecânica tenha recebido uma homologação CE, são autorizados, durante um período de 10 anos, a contar da data de aplicação do decreto-lei, os outros tipos de ligação mecânica e de engate utilizados nos Estados membros, sem invalidar a homologação CE do tractor, sob a condição de a sua montagem não pôr em causa as homologações parciais.
 
@@ -31,3 +31,5 @@ a) «Ligações mecânicas entre tractores e veículos rebocados», as unidades 
 b) «Tipo de ligação mecânica entre tractor e veículo rebocado», constituintes que não apresentem diferenças em diversos aspectos importantes, como o tipo do dispositivo de ligação, o olhal de acoplamento, a forma exterior, as dimensões ou o modo de operação, nomeadamente o funcionamento automático ou não automático, o material e o valor de D, nos termos da definição dada no anexo xxxi ao presente decreto-lei, para o ensaio efectuado segundo o método dinâmico, ou a massa rebocável, tal como se encontra definida no anexo xxxii ao presente decreto-lei, do qual faz parte integrante, para os ensaios efectuados segundo o método estático, bem como a carga vertical no ponto de engate;
 
 c) «Centro de referência do dispositivo de ligação mecânica», ponto do eixo do cavilhão equidistante das extremidades no caso do engate de boca de lobo e o ponto resultante da intersecção do plano de simetria do gancho com a geratriz da parte côncava desse gancho ao nível de contacto com a argola, quando está na posição de tracção.
+
+> Alterado pelo/a [Decreto-Lei n.º 97/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2014-25345582), publicado em 2014-06-26.

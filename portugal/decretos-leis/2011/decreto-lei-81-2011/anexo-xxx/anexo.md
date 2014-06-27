@@ -14,6 +14,26 @@ Dispositivo de engate automático, com cavilha cilíndrica
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/2011/06/11700/0348303583.pdf)
 
+Figura 1c
+
+Dispositivo de engate automático, com cavilha dentada
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2014/06/12100/0340803420.pdf)
+
+Figura 1d
+
+Engate de boca de lobo sem rotação
+
+(correspondente à norma ISO 6489-5:2011)
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2014/06/12100/0340803420.pdf)
+
+Quadro 1
+
+Formas e dimensões dos engates de boca de lobo do reboque ou da alfaia
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2014/06/12100/0340803420.pdf)
+
 Figura 2
 
 Engate não automático à norma ISO 6489/II de Outubro de 1980
@@ -22,18 +42,26 @@ Engate não automático à norma ISO 6489/II de Outubro de 1980
 
 Figura 3
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/06/11700/0348303583.pdf)
+Barra oscilante
 
-Entre os pontos X e Y nenhum ponto do gancho deve ficar fora do raio r.
+Corresponde à norma ISO 6489, parte 3, de junho de 2004
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2014/06/12100/0340803420.pdf)
 
 Figura 4
 
-Barra oscilante
+Engate do tipo esfera
 
-Corresponde à norma ISO 6489/III
+(correspondente à norma ISO 24347:2005)
 
-Ângulo de rotação nos termos dos n.os 2.8 e 2.9
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2014/06/12100/0340803420.pdf)
 
-Corresponde à norma ISO 6489/I de Outubro de 1980
+Figura 5
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/06/11700/0348303583.pdf)
+Engate do tipo cabeçote
+
+(correspondente à norma ISO 6489-4:2004)
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2014/06/12100/0340803420.pdf)
+
+> Alterado pelo/a [Decreto-Lei n.º 97/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2014-25345582), publicado em 2014-06-26.

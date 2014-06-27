@@ -32,8 +32,10 @@ Não se deve verificar qualquer rotura para valores iguais ou inferiores à carg
 
 1.4.2.2 - O valor da deformação permanente observado não deve exceder 25 % da deformação elástica máxima observada.
 
-1.5 - Antes do ensaio referido no n.º 1.4.2 deve efectuar-se um ensaio que consiste em aplicar de modo gradual e crescente, ao centro de referência do dispositivo de engate, e partir de uma carga inicial de 500 daN, uma carga vertical fixada em três vezes a carga vertical máxima admissível indicada pelo fabricante.
+1.5 - Antes do ensaio referido no ponto 1.4.2, deve efetuar-se um ensaio que consiste em aplicar, de modo gradual e crescente, ao centro de referência do dispositivo de ligação, e a partir de uma carga inicial de 500 daN, uma carga vertical fixada em três vezes a carga vertical máxima admissível (em daN, igual a g . S/10) recomendada pelo fabricante.
 
-Durante o ensaio, a deformação do gancho não deve exceder 10 % da deformação máxima elástica observada.
+Durante o ensaio, a deformação do dispositivo de ligação não deve exceder 10 % da deformação máxima elástica observada.
 
-A verificação efectuar-se-á depois de anulada a carga vertical e restabelecida a pré-carga de 500 daN.
+A verificação é efetuada depois de anulada a carga vertical (em daN, igual a g . S/10) e restabelecida a pré-carga de 500 daN.
+
+> Alterado pelo/a [Decreto-Lei n.º 97/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2014-25345582), publicado em 2014-06-26.

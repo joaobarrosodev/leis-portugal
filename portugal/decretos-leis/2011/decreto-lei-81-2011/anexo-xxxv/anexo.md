@@ -4,13 +4,13 @@ Modelo de ficha de homologação CE
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/2011/06/11700/0348303583.pdf)
 
-Dados sobre a concessão, a recusa ou a suspensão da homologação CE ou sobre a extensão da homologação CE de um tipo determinado de dispositivo de ligação (gancho, engate de boca de lobo ou barra oscilante) no respeitante à sua resistência e dimensões e à carga vertical no ponto de engate.
+COMUNICAÇÃO RELATIVA À CONCESSÃO, À RECUSA, À REVOGAÇÃO OU À EXTENSÃO DA HOMOLOGAÇÃO CE DE UM COMPONENTE NO QUE DIZ RESPEITO À SUA RESISTÊNCIA E ÀS DIMENSÕES E À CARGA VERTICAL NO PONTO DE ENGATE DE UM TIPO DE DISPOSITIVO DE LIGAÇÃO (ENGATE DE BOCA DE LOBO, ENGATE DE BOCA DE LOBO SEM ROTAÇÃO, GANCHO DE REBOQUE, BARRA OSCILANTE, ENGATE DO TIPO ESFERA E ENGATE DO TIPO CABEÇOTE.)
 
 Número de homologação CE:... extensão (1) n.º: ...
 
 1 - Marca de fábrica ou marca comercial: ...
 
-2 - Tipo de dispositivo de ligação: gancho/engate de boca de lobo/barra oscilante (2).
+2 - Tipo de dispositivo de ligação (engate de boca de lobo, engate de boca de lobo sem rotação, gancho de reboque, barra oscilante, engate do tipo esfera, engate do tipo cabeçote) (2).
 
 3 - Nome e endereço do fabricante do dispositivo de ligação: ...
 
@@ -18,17 +18,17 @@ Número de homologação CE:... extensão (1) n.º: ...
 
 5 - O dispositivo de ligação foi sujeito a um ensaio dinâmico estático (2) e homologado para os seguintes valores: ...
 
-5.1 - No caso de ensaio dinâmico:
+5.1- No caso de ensaio dinâmico:
 
-Valor D: ...(KN)
+Valor D:... (kN)
 
-Carga vertical no ponto de engate: ...(daN)
+Carga vertical no ponto de engate (S):... (Kg)
 
-5.2 - No caso de ensaio estático:
+5.2- No caso e ensaio estático:
 
-Massa rebocável: ...(Kg)
+Massa rebocável T: ... (toneladas)
 
-Carga vertical no ponto de engate: ... (daN)
+Carga vertical no ponto de engate (S):... (Kg)
 
 6 - Data de apresentação para homologação CE: ...
 
@@ -51,3 +51,5 @@ Carga vertical no ponto de engate: ... (daN)
 (1) Eventualmente, indicar se se trata de uma primeira, segunda, terceira, etc., extensão da homologação CE inicial.
 
 (2) Riscar o que não interessa.
+
+> Alterado pelo/a [Decreto-Lei n.º 97/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2014-25345582), publicado em 2014-06-26.
