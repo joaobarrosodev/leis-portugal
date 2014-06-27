@@ -18,7 +18,7 @@
 
 [Artigo 7.º — Responsabilidade](artigo-0007.md)
 
-[Artigo 8.º — Publicitação das decisões](artigo-0008.md)
+[Artigo 8.º — Publicitação da atividade](artigo-0008.md)
 
 [Artigo 9.º — Direito de inscrição](artigo-0009.md)
 
@@ -159,3 +159,5 @@
 [Artigo 66.º — Norma revogatória](artigo-0066.md)
 
 [Artigo 67.º — Entrada em vigor](artigo-0067.md)
+
+[Assinatura](assinatura.md)

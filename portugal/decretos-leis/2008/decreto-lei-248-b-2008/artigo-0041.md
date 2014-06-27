@@ -1,10 +1,10 @@
 ###### Artigo 41.º — Direcção
 
-1 - A direcção é o órgão colegial de administração da federação desportiva, sendo integrada pelo presidente e pelos membros designados por nomeação daquele ou por eleição nos termos estatutários.
+1 - A direção é o órgão colegial de administração da federação desportiva, sendo integrada pelo presidente e pelos membros eleitos nos termos estatutários.
 
 2 - Compete à direcção administrar a federação, incumbindo-lhe, designadamente:
 
-a) Aprovar os regulamentos;
+a) Aprovar os regulamentos e publicitá-los, nos termos do artigo 8.º;
 
 b) Organizar as selecções nacionais;
 
@@ -21,3 +21,9 @@ g) Administrar os negócios da federação em matérias que não sejam especialm
 h) Zelar pelo cumprimento dos estatutos e das deliberações dos órgãos da federação.
 
 3 - O presidente da liga profissional, quando houver, é, por inerência, vice-presidente da federação e integra a direcção.
+
+4 - O órgão de administração da liga profissional integra um membro da direção da federação desportiva, indicado por esta.
+
+5 - Em caso de vacatura do cargo de um dos membros da direção e inexistindo suplentes na lista eleita, a direção deve propor à Assembleia Geral um substituto, que é por esta eleito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2014 - Diário da República n.º 118/2014, Série I de 2014-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2014-25676922), em vigor a partir de 2014-06-28

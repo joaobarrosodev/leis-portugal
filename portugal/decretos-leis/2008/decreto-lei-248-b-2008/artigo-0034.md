@@ -18,4 +18,8 @@ g) Quaisquer outras que não caibam na competência específica dos demais órg�
 
 2 - Por requerimento subscrito por um mínimo de 20 % dos delegados à assembleia geral pode ser solicitada a apreciação, para efeitos de cessação da sua vigência ou de aprovação de alterações, de todos os regulamentos federativos, com excepção dos referidos na alínea e) do número anterior.
 
-3 - O requerimento referido no número anterior deve ser apresentado no prazo de 30 dias após a aprovação do regulamento em causa e a respectiva aprovação só pode produzir efeitos a partir do início da época desportiva seguinte.
+3 - O requerimento referido no número anterior deve ser apresentado no prazo de 30 dias após a publicitação, nos termos do artigo 8.º, da aprovação do regulamento em causa.
+
+4 - A aprovação de alterações a qualquer regulamento federativo só pode produzir efeitos a partir do início da época desportiva seguinte, salvo quando decorrer de imposição legal, judicial ou administrativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2014 - Diário da República n.º 118/2014, Série I de 2014-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2014-25676922), em vigor a partir de 2014-06-28

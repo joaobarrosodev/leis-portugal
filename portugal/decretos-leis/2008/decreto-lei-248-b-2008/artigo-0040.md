@@ -14,8 +14,10 @@ d) Convocar as reuniões da direcção e dirigir os respectivos trabalhos, caben
 
 e) Solicitar ao presidente da mesa da assembleia geral a convocação de reuniões extraordinárias deste órgão;
 
-f) Participar, quando o entenda conveniente, nas reuniões de quaisquer órgãos federativos de que não seja membro, podendo intervir na discussão sem direito a voto;
+f) (Revogada).
 
 g) Assegurar a organização e o bom funcionamento dos serviços;
 
 h) Contratar e gerir o pessoal ao serviço da federação.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 93/2014 - Diário da República n.º 118/2014, Série I de 2014-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2014-25676922), em vigor a partir de 2014-06-28

@@ -16,8 +16,12 @@ b) 7,5 % dos delegados representam os árbitros;
 
 c) 7,5 % dos delegados representam os treinadores.
 
-4 - Nas federações desportivas de modalidades individuais o número de delegados representantes de clubes ou das respectivas associações distritais e regionais não pode ser superior a 70 %, cabendo a cada uma dessas entidades idêntico número de delegados, devendo os restantes 30 % ser distribuídos de entre praticantes, treinadores e árbitros ou juízes nos termos do número anterior.
+4 - No caso de federação desportiva em que não existam árbitros e ou treinadores, a respetiva percentagem é repartida proporcionalmente pelos demais representantes referidos no número anterior.
 
-5 - Salvo o disposto no artigo seguinte, os delegados referidos nos números anteriores são eleitos por e de entre os clubes ou os agentes desportivos das respectivas categorias.
+5 - Nas federações desportivas de modalidades individuais o número de delegados representantes de clubes ou das respectivas associações distritais e regionais não pode ser superior a 70 %, cabendo a cada uma dessas entidades idêntico número de delegados, devendo os restantes 30 % ser distribuídos de entre praticantes, treinadores e árbitros ou juízes nos termos do número anterior.
 
-6 - As percentagens referidas no presente artigo reportam-se sempre em relação à totalidade dos membros da assembleia geral, devendo, no respectivo cômputo, se o número de delegados exceder o número exacto de unidades, ser arredondado para a unidade imediatamente superior ou inferior consoante atingir ou não as cinco décimas, sem prejuízo do disposto no n.º 1 do artigo anterior.
+6 - Salvo o disposto no artigo seguinte, os delegados referidos nos números anteriores são eleitos por e de entre os clubes ou os agentes desportivos das respectivas categorias.
+
+7 - As percentagens referidas no presente artigo reportam-se sempre em relação à totalidade dos membros da assembleia geral, devendo, no respectivo cômputo, se o número de delegados exceder o número exacto de unidades, ser arredondado para a unidade imediatamente superior ou inferior consoante atingir ou não as cinco décimas, sem prejuízo do disposto no n.º 1 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2014 - Diário da República n.º 118/2014, Série I de 2014-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2014-25676922), em vigor a partir de 2014-06-28

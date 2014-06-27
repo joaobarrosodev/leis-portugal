@@ -14,4 +14,6 @@ e) Exigência de processo disciplinar para a aplicação de sanções quando est
 
 f) Consagração das garantias de defesa do arguido, designadamente exigindo que a acusação seja suficientemente esclarecedora dos factos determinantes do exercício do poder disciplinar e estabelecendo a obrigatoriedade de audiência do arguido nos casos em que seja necessária a instauração de processo disciplinar;
 
-g) Garantia de recurso seja ou não obrigatória a instauração de processo disciplinar.
+g) Garantia de recurso para o conselho de justiça, seja ou não obrigatória a instauração de processo disciplinar, quando estejam em causa decisões disciplinares relativas a questões emergentes da aplicação das normas técnicas e disciplinares diretamente respeitantes à prática da própria competição desportiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2014 - Diário da República n.º 118/2014, Série I de 2014-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2014-25676922), em vigor a partir de 2014-06-28
