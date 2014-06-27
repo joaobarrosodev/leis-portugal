@@ -1,3 +1,0 @@
-###### Artigo 10.º — Produção de cânhamo
-
-Para efeitos do artigo 39.º do Regulamento (CE) n.º 73/2009, o pagamento dos direitos referentes às superfícies de cânhamo está sujeito à utilização de sementes das variedades que, em 15 de março do ano a título do qual o pagamento é concedido, constem do «Catálogo comum das variedades das espécies de plantas agrícolas», publicado em conformidade com o artigo 17.º da Diretiva 2002/53/CE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/0041937b-5a67-4481-b833-c3ce74d0b8ed.0018.03/DOC_1#E0017)). As sementes devem ser certificadas de acordo com a Diretiva 2002/57/CE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/0041937b-5a67-4481-b833-c3ce74d0b8ed.0018.03/DOC_1#E0018)).
