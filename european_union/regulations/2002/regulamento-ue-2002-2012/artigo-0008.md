@@ -1,11 +1,23 @@
 ###### Artigo 8.º
 
-1. A subvenção deve ser utilizada no prazo de um ano a contar da data do seu desembolso pela Comissão. Nos termos do presente regulamento, a parte da subvenção que eventualmente não tenha sido utilizada nesse prazo será recuperada pela Comissão junto do Estado beneficiário.
+1. A contribuição financeira do Fundo é utilizada no prazo de dezoito meses a contar da data do desembolso pela Comissão do montante total do auxílio. Qualquer parte da contribuição financeira que não tenha sido utilizada nesse prazo ou que tenha sido utilizada para operações não elegíveis é recuperada pela Comissão junto do Estado beneficiário.
 
-Os Estados beneficiários devem procurar obter todas as compensações possíveis junto de terceiros.
+2. Os Estados beneficiários procuram obter todas as compensações possíveis junto de terceiros.
 
-2. O mais tardar seis meses após o termo do prazo de um ano a contar da data de desembolso da subvenção, o Estado beneficiário apresenta um relatório sobre a execução financeira da subvenção, com um mapa fundamentado das despesas e indicação de todas as outras fontes de financiamento das operações em causa, incluindo reembolsos de seguros e indemnizações obtidas de terceiros. O relatório deve mencionar as medidas de prevenção decididas e previstas pelo Estado beneficiário, a fim de limitar os prejuízos e evitar, tanto quanto possível, a repetição de catástrofes semelhantes.
+3. O mais tardar seis meses após o termo do prazo de dezoito meses a que se refere o n.º 1, o Estado beneficiário apresenta um relatório sobre a execução da contribuição financeira do Fundo, juntamente com um mapa fundamentado das despesas e indicação de todas as outras fontes de financiamento das operações em causa, incluindo reembolsos de seguros e indemnizações obtidas de terceiros.
 
-Concluído este procedimento, a Comissão dá por terminada a intervenção do fundo.
+O relatório de execução deve especificar:
 
-3. Se o custo da reparação dos prejuízos for posteriormente coberto por terceiros, a Comissão reclamará ao Estado beneficiário o reembolso do montante correspondente da subvenção atribuída.
+a) As medidas de prevenção tomadas ou previstas pelo Estado beneficiário, a fim de limitar os prejuízos futuros e evitar, tanto quanto possível, a repetição de catástrofes naturais semelhantes, incluindo a utilização dos Fundos Europeus Estruturais e de Investimento para este efeito;
+
+b) O estado de execução da legislação aplicável da União sobre prevenção e gestão dos riscos de catástrofe;
+
+c) A experiência adquirida com a catástrofe natural ocorrida e as medidas tomadas ou propostas para assegurar a proteção ambiental e para fazer face às alterações climáticas e às catástrofes naturais; e
+
+d) Outras informações pertinentes sobre as medidas de prevenção e de atenuação tomadas, relacionadas com a natureza da catástrofe natural.
+
+O relatório de execução deve ser acompanhado do parecer de um organismo de auditoria independente, emitido em conformidade com as normas internacionais de auditoria, estabelecendo que a declaração justificativa das despesas é verdadeira e está correta e que a contribuição financeira do Fundo foi executada de forma legal e regular, nos termos do artigo 59.º, n.º 5, e do artigo 60.º, n.º 5, do Regulamento (UE, Euratom) n.º 966/2012.
+
+Uma vez concluído o procedimento a que se refere o primeiro parágrafo, a Comissão dá por terminada a intervenção do Fundo.
+
+4. Se o custo da reparação dos prejuízos for posteriormente coberto por terceiros, a Comissão reclama ao Estado beneficiário o reembolso do montante correspondente da contribuição financeira do Fundo.

@@ -1,3 +1,5 @@
 ###### Artigo 9.º
 
-Os montantes referidos nos pedidos de auxílio e nas decisões de atribuição da subvenção a título do fundo, bem como no acordo financeiro, nos relatórios e em quaisquer outros documentos relacionados, são expressos em euros.
+Os montantes referidos nos pedidos de contribuição financeira do Fundo e nas decisões de execução a que se refere o artigo 4.º, n.º 4, bem como no acordo de delegação, nos relatórios e noutros documentos conexos, são expressos em euros.
+
+Os montantes das despesas realizadas em moeda nacional são convertidos em euros às taxas de câmbio publicadas na série C do *Jornal Oficial da União Europeia* no dia em que a Comissão tiver adotado o ato de execução correspondente. Caso não seja publicada nenhuma taxa de câmbio no *Jornal Oficial da União Europeia* no dia em que a Comissão tiver adotado esse ato de execução, a conversão é efetuada com base na média das taxas contabilísticas mensais fixadas pela Comissão e determinadas durante esse período. Esta taxa de câmbio única é utilizada ao longo de toda a execução da contribuição financeira do Fundo e serve de base para o relatório final de execução, para a declaração sobre a execução e para os elementos exigidos, nos termos do artigo 59.º, n.º 5, ou do artigo 60.º, n.º 5, do Regulamento (UE, Euratom) n.º 966/2012, da contribuição financeira.

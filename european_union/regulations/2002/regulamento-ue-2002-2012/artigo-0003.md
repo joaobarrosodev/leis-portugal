@@ -1,15 +1,31 @@
 ###### Artigo 3.º
 
-1. O auxílio do fundo assume a forma de subvenção. Por cada catástrofe identificada, é atribuída uma subvenção única a um Estado beneficiário.
+1. O auxílio assume a forma de uma contribuição financeira do Fundo. Por cada catástrofe natural, é concedida uma única contribuição financeira a um Estado elegível.
 
-2. O fundo tem por objectivo complementar os esforços dos Estados em causa e cobrir uma parte das suas despesas públicas para ajudar o Estado beneficiário a realizar as operações essenciais de urgência a seguir indicadas, em função da natureza da catástrofe:
+2. O Fundo tem por objetivo complementar os esforços dos Estados em causa e cobrir uma parte das suas despesas públicas para ajudar o Estado elegível a realizar, em função da natureza da catástrofe natural, as operações essenciais de emergência e recuperação a seguir indicadas:
 
-a) Restabelecimento imediato do funcionamento das infra-estruturas e equipamentos nos domínios da energia, do abastecimento de água e das águas residuais, das telecomunicações, dos transportes, da saúde e do ensino;
+a) Restabelecimento do funcionamento das infraestruturas e equipamentos nos domínios da energia, do abastecimento de água e das águas residuais, das telecomunicações, dos transportes, da saúde e do ensino;
 
-b) Execução de medidas provisórias de alojamento e prestação dos serviços de socorro destinados a prover às necessidades imediatas da população atingida;
+b) Fornecimento de alojamento provisório e financiamento de serviços de socorro para prover às necessidades da população atingida;
 
-c) Criação imediata de condições de segurança das infra-estruturas de prevenção e medidas de protecção imediata do património cultural;
+c) Criação de condições de segurança das infraestruturas de prevenção e medidas de proteção do património cultural;
 
-d) Limpeza imediata das áreas sinistradas, incluindo zonas naturais.
+d) Limpeza das áreas sinistradas, incluindo as zonas naturais, em sintonia, se adequado, com abordagens baseadas nos ecossistemas, e recuperação imediata das zonas naturais afetadas para evitar os efeitos imediatos da erosão do solo.
 
-3. Os pagamentos do fundo limitam-se, em princípio, a medidas financeiras para compensar prejuízos que não são cobertos por seguros e serão recuperados se a reparação dos prejuízos for subsequentemente paga por terceiros, nos termos do artigo 8.o
+Para efeitos da alínea a), entende-se por «restabelecimento do funcionamento» a reposição das infraestruturas e dos equipamentos nas condições anteriores à ocorrência da catástrofe natural. Caso não seja juridicamente possível ou não se justifique economicamente restabelecer a situação anterior à ocorrência da catástrofe natural, ou caso o Estado beneficiário decida relocalizar ou melhorar a funcionalidade da infraestrutura ou dos equipamentos afetados, a fim de melhorar a sua capacidade para resistir a futuras catástrofes naturais, a contribuição do Fundo para os custos do restabelecimento só pode cobrir o custo estimado para repor o *statu quo ante*.
+
+Os custos excedentários são financiados pelo próprio Estado beneficiário ou, se possível, a partir de outros fundos da União.
+
+Para efeitos da alínea b), entende-se por «alojamento provisório» o alojamento disponibilizado até que a população em causa possa regressar às suas habitações originais após a sua reparação ou reconstrução.
+
+3. Os pagamentos do Fundo limitam-se a medidas financeiras para compensar prejuízos que não são cobertos por seguros e que são recuperados se a reparação dos prejuízos for subsequentemente paga por terceiros, nos termos do artigo 8.º, n.º 4.
+
+4. O imposto sobre o valor acrescentado (IVA) não constitui uma despesa elegível de uma operação, a não ser que não seja recuperável nos termos da legislação nacional em matéria de IVA.
+
+5. A assistência técnica no âmbito da gestão, acompanhamento, informação e comunicação, resolução de litígios, controlo e auditoria, não é elegível para contribuição financeira do Fundo.
+
+Os custos relativos à preparação e execução das operações a que se refere o n.º 2, inclusive os custos relativos a peritagens técnicas essenciais, são elegíveis como parte dos custos do projeto.
+
+6. No caso de as operações a que se refere o n.º 2 gerarem receitas com uma contribuição financeira do Fundo, a contribuição financeira total do Fundo não pode ser exceder os custos líquidos totais das operações de emergência e recuperação que são suportados pelo Estado beneficiário. O Estado beneficiário deve incluir uma declaração para esse efeito no relatório apresentado sobre a execução da contribuição financeira do Fundo nos termos do artigo 8.º, n.º 3.
+
+7. Em 1 de outubro de cada ano, pelo menos um quarto do montante anual do Fundo deverá permanecer disponível a fim de cobrir necessidades que possam surgir até ao final do ano.
