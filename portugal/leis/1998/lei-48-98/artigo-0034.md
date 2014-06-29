@@ -11,3 +11,5 @@ b) Além de determinar o alcance dos efeitos jurídicos a produzir, a integraç�
 c) A integração nas categorias previstas no sistema de gestão territorial deverá fazer-se no prazo de dois anos a contar da entrada em vigor da presente lei, findo o qual deixam de vincular os particulares todos os instrumentos de natureza legal ou regulamentar com incidência territorial que não se enquadrem no elenco típico legalmente estabelecido.
 
 3 - No prazo máximo de 180 dias, o Governo definirá em diploma próprio o procedimento a adoptar.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29

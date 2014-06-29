@@ -13,3 +13,5 @@ c) As alterações aos regimes aplicáveis à elaboração, aprovação, execuç
 a) O regime dos instrumentos de política de solos, destinado a proporcionar as adequadas condições para a elaboração, desenvolvimento e execução dos instrumentos de planeamento territorial;
 
 b) O regime dos instrumentos de transformação da estrutura fundiária, da iniciativa da Administração Pública, necessários à execução dos instrumentos de planeamento territorial.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29

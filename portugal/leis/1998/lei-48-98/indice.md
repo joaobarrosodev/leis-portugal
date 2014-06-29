@@ -4,6 +4,8 @@
 
 ### Capítulo I — Princípios e objectivos
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Objecto](artigo-0002.md)
@@ -17,6 +19,8 @@
 [Artigo 6.º — Objectivos do ordenamento do território e do urbanismo](artigo-0006.md)
 
 ### Capítulo II — Sistema de gestão territorial
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
 
 [Artigo 7.º — Caracterização do sistema](artigo-0007.md)
 
@@ -34,6 +38,8 @@
 
 ### Capítulo III — Regime de uso do solo e execução dos instrumentos de planeamento territorial
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 14.º — Uso do solo e das águas](artigo-0014.md)
 
 [Artigo 15.º — Classificação e qualificação do solo](artigo-0015.md)
@@ -45,6 +51,8 @@
 [Artigo 18.º — Compensação e indemnização](artigo-0018.md)
 
 ### Capítulo IV — Regime dos instrumentos de gestão territorial
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
 
 [Artigo 19.º — Regime jurídico](artigo-0019.md)
 
@@ -66,11 +74,15 @@
 
 ### Capítulo V — Avaliação da política de ordenamento do território
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 28.º — Relatórios sobre o estado do ordenamento do território](artigo-0028.md)
 
 [Artigo 29.º — Acompanhamento da política de ordenamento do território](artigo-0029.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
 
 [Artigo 30.º — Aplicação directa](artigo-0030.md)
 

@@ -11,3 +11,5 @@ b) O âmbito regional, que define o quadro estratégico para o ordenamento do es
 c) O âmbito municipal, que define, de acordo com as directrizes de âmbito nacional e regional e com opções próprias de desenvolvimento estratégico, o regime de uso do solo e a respectiva programação.
 
 3 - O sistema de gestão territorial concretiza a interacção coordenada dos seus diversos âmbitos, através de um conjunto coerente e racional de instrumentos de gestão territorial.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29

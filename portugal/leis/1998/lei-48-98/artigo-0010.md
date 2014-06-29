@@ -15,3 +15,5 @@ c) A elaboração dos planos sectoriais vise a necessária compatibilização co
 4 - Os planos especiais de ordenamento do território traduzem um compromisso recíproco de compatibilização com o programa nacional da política de ordenamento do território e os planos regionais de ordenamento do território e prevalecem sobre os planos municipais e intermunicipais.
 
 5 - Na elaboração de novos instrumentos de gestão territorial devem ser identificados e ponderados os planos, programas e projectos com incidência na área a que respeitam, já existentes ou em preparação, e asseguradas as necessárias compatibilizações.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29

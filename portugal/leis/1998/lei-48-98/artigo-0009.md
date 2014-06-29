@@ -19,3 +19,5 @@ c) O plano de pormenor, que define com detalhe o uso de qualquer área delimitad
 3 - São instrumentos de política sectorial os planos com incidência territorial da responsabilidade dos diversos sectores da administração central, nomeadamente nos domínios dos transportes, das comunicações, da energia e recursos geológicos, da educação e da formação, da cultura, da saúde, da habitação, do turismo, da agricultura, do comércio e indústria, das florestas e do ambiente.
 
 4 - Constituem instrumentos de natureza especial os planos especiais de ordenamento do território.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
