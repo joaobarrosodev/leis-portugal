@@ -14,4 +14,6 @@
 
 7 - Nas regiões autónomas, a competência atribuída no n.º 5 ao Ministro da Habitação e Obras Públicas cabe aos órgãos de governo próprio da região.
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 313/80 - Diário da República n.º 190/1980, Série I de 1980-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/313-1980-471105), em vigor a partir de 1980-08-20

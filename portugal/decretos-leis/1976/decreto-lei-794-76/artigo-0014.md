@@ -11,3 +11,5 @@ b) A cada aglomerado urbano com mais de 25000 habitantes;
 c) A qualquer outro aglomerado urbana para o qual se considere conveniente a criação dessa zona.
 
 3. A zona de defesa e contrôle urbanos poderá ser estabelecida para uma área que abranja um conjunto de aglomerados, sempre que tal se mostre conveniente para o ordenado desenvolvimento da região.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29

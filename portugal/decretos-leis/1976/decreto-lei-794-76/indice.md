@@ -4,6 +4,8 @@
 
 ### Capítulo I — Princípios gerais
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º](artigo-0002.md)
@@ -17,6 +19,8 @@
 [Artigo 6.º](artigo-0006.md)
 
 ### Capítulo II — Medidas preventivas
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
 
 [Artigo 7.º](artigo-0007.md)
 
@@ -34,6 +38,8 @@
 
 ### Capítulo III — Zona de defesa e «contrôle» urbanos
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 14.º](artigo-0014.md)
 
 [Artigo 15.º](artigo-0015.md)
@@ -46,6 +52,8 @@
 
 ### Capítulo IV — Constituição do direito de superfície
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 19.º](artigo-0019.md)
 
 [Artigo 20.º](artigo-0020.md)
@@ -53,6 +61,8 @@
 [Artigo 21.º](artigo-0021.md)
 
 ### Capítulo V — Associação da Administração com os proprietários
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
 
 [Artigo 22.º](artigo-0022.md)
 
@@ -66,11 +76,15 @@
 
 ### Capítulo VI — Direito de preferência da Administração na alienação de terrenos a edifícios
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 27.º](artigo-0027.md)
 
 [Artigo 28.º](artigo-0028.md)
 
 ### Capítulo VII — Cedência de direitos sobre terrenos pela Administração
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
 
 [Artigo 29.º](artigo-0029.md)
 
@@ -92,6 +106,8 @@
 
 ### Capítulo IX — Restrições à demolição de edifícios
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 36.º](artigo-0036.md)
 
 [Artigo 37.º](artigo-0037.md)
@@ -99,6 +115,8 @@
 [Artigo 38.º](artigo-0038.md)
 
 ### Capítulo X — Restrições à utilização de edifícios para actividades comerciais ou industriais e profissões liberais
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
 
 [Artigo 39.º](artigo-0039.md)
 
@@ -122,6 +140,8 @@
 
 ### Capítulo XII — Disposições diversas sobre expropriações e obrigatoriedade de construção
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 47.º](artigo-0047.md)
 
 [Artigo 48.º](artigo-0048.md)
@@ -134,6 +154,8 @@
 
 ### Capítulo XIII — Realojamento
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 52.º](artigo-0052.md)
 
 [Artigo 53.º](artigo-0053.md)
@@ -144,6 +166,8 @@
 
 ### Capítulo XIV — Fundo municipal de urbanização
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 [Artigo 56.º](artigo-0056.md)
 
 [Artigo 57.º](artigo-0057.md)
@@ -151,6 +175,8 @@
 [Artigo 58.º](artigo-0058.md)
 
 ### Capítulo XV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
 
 [Artigo 59.º](artigo-0059.md)
 

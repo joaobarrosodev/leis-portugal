@@ -9,3 +9,5 @@ a) Confiando-lhes a elaboração de planos, projectos ou estudos ou a execução
 b) Cedendo-lhes terrenos ou direitos sobre eles para a execução de empreendimentos compreendidos em planos por ela aprovados;
 
 c) confiando-lhes a realização, sem encargos para a Administração ou com a sua participação, de obras de urbanização projectadas para terrenos já adquiridos e a construção, para venda ou arrendamento, dos edifícios a erigir na área.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29

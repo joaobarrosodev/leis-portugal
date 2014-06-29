@@ -15,3 +15,5 @@ c) Os prédios urbanos que devam ser reconstruídos ou remodelados, em razão da
 4. Na concessão de licença para as mesmas obras, será fixado prazo para a respectiva conclusão, em função das circunstâncias, prazo esse também prorrogável por motivo justificado.
 
 5. Se as obras não forem concluídas dentro do prazo para tal concedido, proceder-se-á à expropriação por utilidade pública.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29

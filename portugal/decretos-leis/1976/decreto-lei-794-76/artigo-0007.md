@@ -7,3 +7,5 @@
 3. No caso referido no número anterior, o plano fica suspenso, total ou parcialmente, consoante a área abrangida pelas medidas e as providências nelas estabelecidas.
 
 4. O recurso às medidas preventivas deve ser limitado aos casos em que, fundadamente, se receie que os prejuízos resultantes da possível alteração das circunstâncias locais sejam socialmente mais relevantes do que os inerentes à adopção das medidas.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29

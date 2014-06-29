@@ -13,3 +13,5 @@ c) A edifícios para habitação própria, ainda que em regime de propriedade ho
 3. O direito de superfície sobre terrenos destinados aos restantes empreendimentos será cedido mediante hasta pública.
 
 4. A distribuição, pelos diversos interessados, dos terrenos destinados a edifícios compreendidos nas alíneas b) e c) do n.º 1 e no n.º 2 será objecto, de regulamento.
+
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29

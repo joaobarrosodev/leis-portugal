@@ -6,4 +6,6 @@
 
 3. Para os efeitos da parte final dos n.ºs 1 e 3 do artigo 20.º, observar-se-á o estabelecido nos artigos 9.º e 10.º do Decreto n.º 182/72, de 30 de Maio.
 
+> Revogado pelo/a Artigo 83.º do/a [Lei n.º 31/2014 - Diário da República n.º 104/2014, Série I de 2014-05-30](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), em vigor a partir de 2014-06-29
+
 > Retificado pelo/a [Rectificação - Diário da República n.º 23/1977, Série I de 1977-01-28](https://diariodarepublica.pt/dr/detalhe/rectificacao/1977-138342), em vigor a partir de 1977-01-28
