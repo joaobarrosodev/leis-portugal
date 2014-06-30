@@ -10,9 +10,9 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#E0001)),
 
-(1) A Directiva 92/34/CEE do Conselho, de 28 de Abril de 1992, relativa à comercialização de material de propagação de fruteiras e de fruteiras destinados à produção de frutos ([^2^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#E0002)) foi por diversas vezes alterada de forma substancial ([^3^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#E0003)). Efectuando-se agora novas alterações, por uma questão de clareza, deverá proceder-se a uma reformulação da referida directiva.
+(1) A Directiva 92/34/CEE do Conselho, de 28 de Abril de 1992, relativa à comercialização de material de propagação de fruteiras e de fruteiras destinados à produção de frutos ([^2^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#E0002)) foi por diversas vezes alterada de forma substancial ([^3^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#E0003)). Efectuando-se agora novas alterações, por uma questão de clareza, deverá proceder-se a uma reformulação da referida directiva.
 
 (2) A produção de frutos ocupa um lugar importante na agricultura da Comunidade.
 
@@ -20,7 +20,7 @@ Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa
 
 (4) A existência de condições harmonizadas a nível comunitário garante que os compradores recebem, em toda a Comunidade, materiais de propagação e fruteiras em bom estado fitossanitário e de boa qualidade.
 
-(5) Na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes com a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^4^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#E0004)).
+(5) Na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes com a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^4^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#E0004)).
 
 (6) Convém estabelecer normas comunitárias para as espécies e géneros de fruteiras que se revistam de especial importância económica na Comunidade, prevendo um procedimento comunitário que permita posteriormente aditar outros géneros e espécies à lista de géneros e espécies a que é aplicável a presente directiva. Os géneros e espécies enumerados nessa lista deverão ser os que são geralmente cultivados nos Estados-Membros e para cujos materiais de propagação e/ou fruteiras exista um mercado substancial que abranja mais do que um Estado-Membro.
 
@@ -32,7 +32,7 @@ Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa
 
 (10) É compatível com a prática agrícola corrente exigir que os materiais de propagação e as fruteiras sejam submetidos a exame oficial ou sejam examinados sob supervisão oficial, tal como previsto para outras espécies abrangidas pela legislação comunitária.
 
-(11) Os materiais de propagação e fruteiras geneticamente modificados não deverão ser colocados no mercado, e as variedades de frutos não deverão ser oficialmente registadas, a menos que tenham sido tomadas todas as medidas adequadas para evitar quaisquer riscos para a saúde humana e o ambiente, tal como referido na Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^5^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#E0005)), e no Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho, de 22 de Setembro de 2003, relativo a géneros alimentícios e alimentos para animais geneticamente modificados ([^6^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#E0006)).
+(11) Os materiais de propagação e fruteiras geneticamente modificados não deverão ser colocados no mercado, e as variedades de frutos não deverão ser oficialmente registadas, a menos que tenham sido tomadas todas as medidas adequadas para evitar quaisquer riscos para a saúde humana e o ambiente, tal como referido na Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^5^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#E0005)), e no Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho, de 22 de Setembro de 2003, relativo a géneros alimentícios e alimentos para animais geneticamente modificados ([^6^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#E0006)).
 
 (12) Importa assegurar a preservação e a utilização sustentável da diversidade genética. Deverão ser tomadas, em sintonia com outras disposições comunitárias relevantes, medidas adequadas de conservação da biodiversidade para garantir a conservação das variedades existentes.
 
@@ -64,7 +64,7 @@ Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa
 
 (26) A fim de evitar perturbações no comércio, convém permitir que os Estados-Membros deverão poder autorizar a comercialização, no seu território, durante um período transitório, de materiais certificados e materiais CAC (*Conformitas Agraria Communitatis*) colhidos de materiais de origem existentes e já certificados ou aceites como materiais CAC à data de aplicação da presente directiva, mesmo que esses materiais não satisfaçam as novas condições.
 
-(27) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/d3f16992-0dd6-4654-ba9e-56dc3841c7f0.0018.03/DOC_1#E0007)).
+(27) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#E0007)).
 
 (28) A presente directiva não deverá prejudicar as obrigações dos Estados-Membros relativas aos prazos de transposição para o direito interno e de aplicação das directivas indicados na parte B do anexo II,
 

@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Comité
 
-1. A Comissão é assistida pelo Comité Permanente dos Materiais de Propagação e Fruteiras, a seguir designado «comité».
+1. A Comissão é assistida pelo Comité Permanente dos Vegetais, Animais e Alimentos para Consumo Humano e Animal instituído pelo artigo 58.º, n.º 1, do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#E0008)). Esse Comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#E0009)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE.
 
