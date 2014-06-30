@@ -36,16 +36,28 @@
 
 [Artigo 11.º](artigo-0011.md)
 
+[Artigo 11.º-A — Exercício da delegação](artigo-0011-a.md)
+
 [Artigo 12.º](artigo-0012.md)
+
+## ANEXO I
+
+### PAÍSES PARCEIROS E RESPECTIVAS AUTORIDADES DE LICENCIAMENTO DESIGNADAS
+
+[ANEXO II](anexo-ii/anexo.md)
+
+[ANEXO III](anexo-iii/anexo.md)
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b3e32c4b-574f-4421-8e47-22fb888a8c13.0016.03/DOC_1#ntc1-L_2005347PT.01000101-E0001) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0001)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/b3e32c4b-574f-4421-8e47-22fb888a8c13.0016.03/DOC_1#ntc2-L_2005347PT.01000101-E0002) [JO L 253 de 11.10.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_253_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 883/2005 ([JO L 148 de 11.6.2005, p. 5](http://publications.europa.eu/resource/oj/JOL_2005_148_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0002)) JO L 253 de 11.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 883/2005 (JO L 148 de 11.6.2005, p. 5).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/b3e32c4b-574f-4421-8e47-22fb888a8c13.0016.03/DOC_1#ntc3-L_2005347PT.01000101-E0003) [JO L 302 de 19.10.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_302_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 648/2005 do Parlamento Europeu e do Conselho ([JO L 117 de 4.5.2005, p. 13](http://publications.europa.eu/resource/oj/JOL_2005_117_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0003)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 648/2005 do Parlamento Europeu e do Conselho (JO L 117 de 4.5.2005, p. 13).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/b3e32c4b-574f-4421-8e47-22fb888a8c13.0016.03/DOC_1#ntc4-L_2005347PT.01000101-E0004) [JO L 61 de 3.3.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_061_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1332/2005 da Comissão ([JO L 215 de 19.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_215_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0004)) Regulamento (CE) n.º 338/97 do Conselho, de 9 de dezembro de 1996, relativo à proteção de espécies da fauna e da flora selvagens através do controlo do comércio (JO L 61 de 3.3.1997, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/b3e32c4b-574f-4421-8e47-22fb888a8c13.0016.03/DOC_1#ntc5-L_2005347PT.01000101-E0005) [JO L 145 de 31.5.2001, p. 43](http://publications.europa.eu/resource/oj/JOL_2001_145_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0005)) JO L 145 de 31.5.2001, p. 43.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0006)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

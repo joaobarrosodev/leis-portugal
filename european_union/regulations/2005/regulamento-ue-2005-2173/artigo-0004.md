@@ -2,6 +2,10 @@
 
 1. São proibidas as importações para a Comunidade de produtos de madeira exportados de países parceiros, a menos que a expedição seja coberta por uma licença FLEGT.
 
-2. Os sistemas em vigor que garantam a legalidade e o seguimento fiável dos produtos de madeira exportados de países parceiros podem formar a base da licença FLEGT, desde que tenham sido avaliados e aprovados nos termos do n.º 2 do artigo 11.º, de molde a fornecer as garantias necessárias quanto à legalidade dos produtos de madeira em causa.
+2. A fim de fornecer as garantias necessárias quanto à legalidade dos produtos de madeira em causa, a Comissão avalia os mecanismos existentes que garantem a legalidade e o seguimento fiável dos produtos de madeira exportados de países parceiros e adota atos de execução para os aprovar. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 11.º, n.º 3.
 
-3. Os produtos de madeira das espécies enumeradas nos anexos A, B e C do Regulamento (CE) n.º 338/97 do Conselho, de 9 de Dezembro de 1996, relativo à protecção de espécies da fauna e da flora selvagens através do controlo do seu comércio [([^4])](http://publications.europa.eu/resource/cellar/b3e32c4b-574f-4421-8e47-22fb888a8c13.0016.03/DOC_1#ntr4-L_2005347PT.01000101-E0004), estão isentos do requisito estabelecido no n.º 1 do presente artigo. A Comissão reexaminará esta isenção nos termos do n.º 3 do artigo 11.º, em 30 de Dezembro de 2010.
+Os mecanismos aprovados pela Comissão podem servir de base a uma licença FLEGT.
+
+3. Os produtos de madeira das espécies enumeradas nos anexos A, B e C do Regulamento (CE) n.º 338/97 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#E0004)), estão isentos do requisito estabelecido no n.º 1 do presente artigo.
+
+A Comissão reexamina essa isenção, tendo em conta a evolução do mercado e a experiência adquirida com a aplicação do presente regulamento, informa o Parlamento Europeu e o Conselho sobre as suas conclusões e, se necessário, apresenta propostas legislativas adequadas.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-31 | Regulamento (CE) n. o 2173/2005 do Conselho, de 20 de Dezembro de 2005 |
+| 2014-06-30 | REGULAMENTO (UE) N. o 657/2014 |

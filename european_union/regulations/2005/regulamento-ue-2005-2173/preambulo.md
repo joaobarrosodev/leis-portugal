@@ -8,8 +8,6 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Considerando o seguinte:
-
 (1) O Conselho e o Parlamento Europeu acolheram favoravelmente a comunicação da Comissão ao Conselho e ao Parlamento Europeu sobre o plano de acção da União Europeia relativo à aplicação da legislação, à governação e ao comércio no sector florestal (FLEGT), que constitui uma primeira etapa na luta contra o problema urgente da exploração madeireira ilegal e do comércio que lhe está associado.
 
 (2) O plano de acção põe a tónica nas reformas de governação e no reforço das capacidades, com o apoio de acções destinadas a desenvolver a cooperação multilateral e de medidas complementares do lado da procura destinadas a reduzir o consumo de madeira ilegalmente abatida e a contribuir para o objectivo mais vasto de gestão sustentável das florestas nos países produtores de madeira.
@@ -34,6 +32,6 @@ Considerando o seguinte:
 
 (12) As alterações dos anexos I, II e III deverão consistir em medidas de execução de carácter técnico e a sua aprovação deverá ser confiada à Comissão para simplificar e acelerar o processo. Tais alterações deverão incluir códigos de mercadorias das posições de 4 dígitos ou das subposições de seis dígitos da actual versão do anexo I do Sistema Harmonizado de Designação e de Codificação de Mercadorias.
 
-(13) As medidas necessárias à aplicação do presente regulamento deverão ser adoptadas em conformidade com a Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^1])](http://publications.europa.eu/resource/cellar/b3e32c4b-574f-4421-8e47-22fb888a8c13.0016.03/DOC_1#ntr1-L_2005347PT.01000101-E0001). As medidas sujeitas ao procedimento de Comité de Regulamentação deverão ser distinguidas das medidas sujeitas ao procedimento de Comité de Gestão, sendo o procedimento do Comité de Gestão o mais adequado em alguns casos tendo em vista uma maior eficácia,
+(13) As medidas necessárias à aplicação do presente regulamento deverão ser adoptadas em conformidade com a Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^1^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#E0001)). As medidas sujeitas ao procedimento de Comité de Regulamentação deverão ser distinguidas das medidas sujeitas ao procedimento de Comité de Gestão, sendo o procedimento do Comité de Gestão o mais adequado em alguns casos tendo em vista uma maior eficácia,
 
 ADOPTOU O PRESENTE REGULAMENTO:

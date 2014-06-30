@@ -18,4 +18,4 @@ Será autorizada a importação de produtos de madeira cobertos por uma licença
 
 8. Cada Estado-Membro estabelece as sanções aplicáveis em caso de violação das disposições do presente regulamento. Essas sanções devem ser eficazes, proporcionais e dissuasivas.
 
-9. A Comissão adoptará as regras pormenorizadas de aplicação do presente artigo nos termos do n.º 3 do artigo 11.º
+9. A fim de assegurar condições uniformes para a execução do presente artigo, a Comissão adota, por meio de atos de execução, as modalidades processuais e os documentos de formato normalizado, incluindo os suportes possíveis. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 11.º, n.º 3.
