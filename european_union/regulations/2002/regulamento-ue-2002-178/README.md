@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-04-28 | REGULAMENTO (CE) N. o 1642/2003 e mais 1 ato |
 | 2008-03-25 | REGULAMENTO (CE) N. o 202/2008 |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
+| 2014-06-30 | REGULAMENTO (UE) N. o 652/2014 |
