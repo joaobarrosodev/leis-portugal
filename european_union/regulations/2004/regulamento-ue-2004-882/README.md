@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-09-23 | leis-portugal (ato por identificar) |
 | 2012-01-01 | REGULAMENTO (UE) N. o 563/2012 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
+| 2014-06-30 | REGULAMENTO (UE) N. o 652/2014 |
