@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-08-13 | Directiva 98/56/CE do Conselho de 20 de Julho de 1998 |
 | 2003-07-10 | leis-portugal (ato por identificar) |
+| 2014-06-30 | REGULAMENTO (CE) N. o 806/2003 e mais 2 atos |
