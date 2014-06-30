@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-06-18 | eu:celex:32009D0470:por |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
+| 2014-06-30 | leis-portugal (ato por identificar) |

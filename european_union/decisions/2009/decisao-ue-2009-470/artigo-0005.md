@@ -1,3 +1,0 @@
-###### Artigo 5.º
-
-Os Estados-Membros podem atribuir fundos, no âmbito dos programas operacionais elaborados de acordo com o artigo 17.º do Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas ([^12^](http://publications.europa.eu/resource/cellar/84ad79f5-a641-42cb-9536-cae41f324883.0018.03/DOC_1#E0012)), para a erradicação de doenças exóticas em animais da aquicultura enunciadas no n.º 1 do artigo 3.º da presente decisão, nos termos dos n.^os^ 4, 5 e 6 do artigo 3.º da presente decisão, desde que sejam respeitadas as medidas mínimas de controlo e erradicação previstas na secção 3 do capítulo V da Directiva 2006/88/CE.
