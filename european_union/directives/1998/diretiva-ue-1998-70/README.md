@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-06-25 | leis-portugal (ato por identificar) |
 | 2011-06-22 | DIRECTIVA 2011/63/UE DA COMISSÃO de 1 de Junho de 2011 |
+| 2014-07-01 | DIRETIVA 2014/77/UE |

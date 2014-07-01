@@ -12,7 +12,7 @@ d) O aumento da utilização de detergentes nos combustíveis;
 
 e) A utilização de aditivos metálicos distintos do MMT nos combustíveis.
 
-f) O volume total dos componentes utilizados na gasolina e no gasóleo rodoviário, tendo em conta a legislação ambiental comunitária, nomeadamente os objectivos da Directiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2000, que estabelece um quadro de acção comunitária no domínio da política da água ([^23^](http://publications.europa.eu/resource/cellar/188d0609-3fef-4f6e-b0da-9b5e6211818f.0018.03/DOC_1#E0023)), e das directivas dela decorrentes;
+f) O volume total dos componentes utilizados na gasolina e no gasóleo rodoviário, tendo em conta a legislação ambiental comunitária, nomeadamente os objectivos da Directiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2000, que estabelece um quadro de acção comunitária no domínio da política da água ([^23^](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0023)), e das directivas dela decorrentes;
 
 g) As repercussões do objectivo de redução das emissões de gases com efeito de estufa referido no n.º 2 do artigo 7.º-A no regime de comércio de licenças de emissão;
 

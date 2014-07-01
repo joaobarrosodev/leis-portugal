@@ -1,6 +1,6 @@
 ## ANEXO III
 
-| Teor de bioetanol (% v/v) | Valores autorizados, por derrogação, para a tensão de vapor (kPa) [(^1^)](http://publications.europa.eu/resource/cellar/188d0609-3fef-4f6e-b0da-9b5e6211818f.0018.03/DOC_1#E0033) |
+| Teor de bioetanol (% v/v) | Valores autorizados, por derrogação, para a tensão de vapor (kPa) [(^1^)](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0033) |
 | --- | --- |
 | 0 | 0 |
 | 1 | 3,7 |
