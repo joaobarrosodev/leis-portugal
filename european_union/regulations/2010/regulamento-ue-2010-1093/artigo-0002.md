@@ -8,9 +8,9 @@ a) O Comité Europeu do Risco Sistémico (ESRB), para a execução das atribuiç
 
 b) A Autoridade;
 
-c) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^41^](http://publications.europa.eu/resource/cellar/07babbb5-dd7f-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0041));
+c) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^41^](http://publications.europa.eu/resource/cellar/525ca5c6-f30a-4563-a188-75b59cdec9ae.0015.02/DOC_1#E0041));
 
-d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^42^](http://publications.europa.eu/resource/cellar/07babbb5-dd7f-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0042));
+d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^42^](http://publications.europa.eu/resource/cellar/525ca5c6-f30a-4563-a188-75b59cdec9ae.0015.02/DOC_1#E0042));
 
 e) O Comité Conjunto das Autoridades Europeias de Supervisão (Comité Conjunto), para a execução das atribuições especificadas nos artigos 54.º a 57.º do presente regulamento, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010;
 

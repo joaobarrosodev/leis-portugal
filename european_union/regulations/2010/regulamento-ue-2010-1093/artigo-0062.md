@@ -1,6 +1,6 @@
 ###### Artigo 62.º — Orçamento da Autoridade
 
-1. As receitas da Autoridade, organismo europeu na acepção do artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^44^](http://publications.europa.eu/resource/cellar/07babbb5-dd7f-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0044)) (a seguir designado por «Regulamento Financeiro») provêm, nomeadamente, de uma qualquer combinação das seguintes fontes:
+1. As receitas da Autoridade, organismo europeu na acepção do artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^46^](http://publications.europa.eu/resource/cellar/525ca5c6-f30a-4563-a188-75b59cdec9ae.0015.02/DOC_1#E0046)) (a seguir designado por «Regulamento Financeiro») provêm, nomeadamente, de uma qualquer combinação das seguintes fontes:
 
 a) Contribuições obrigatórias das autoridades públicas nacionais competentes para a supervisão das instituições financeiras, prestadas de acordo com uma fórmula baseada na ponderação de votos prevista no n.º 3 do artigo 3.º do Protocolo (n.º 36) relativo às disposições transitórias. Para efeitos do presente artigo, o n.º 3 do artigo 3.º do Protocolo (n.º 36) relativo às disposições transitórias continua aplicável depois da data-limite de 31 de Outubro de 2014 nele estabelecida;
 
