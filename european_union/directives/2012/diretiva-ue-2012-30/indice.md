@@ -116,28 +116,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0001)) JO C 132 de 3.5.2011, p. 113.
+> ([^1^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0001)) JO C 132 de 3.5.2011, p. 113.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0002)) Posição do Parlamento Europeu de 15 de novembro de 2011 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 10 de outubro de 2012.
+> ([^2^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 15 de novembro de 2011 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 10 de outubro de 2012.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0003)) JO L 26 de 31.1.1977, p. 1. Nota: o título da Diretiva 77/91/CEE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 58.º, segundo parágrafo, do Tratado.
+> ([^3^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0003)) JO L 26 de 31.1.1977, p. 1. Nota: o título da Diretiva 77/91/CEE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 58.º, segundo parágrafo, do Tratado.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0004)) Ver parte A do Anexo II.
+> ([^4^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0004)) Ver parte A do Anexo II.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0005)) JO L 65 de 14.3.1968, p. 8.
+> ([^5^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0005)) JO L 65 de 14.3.1968, p. 8.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0006)) JO L 258 de 1.10.2009, p. 11. Nota: o título da Diretiva 2009/101/CE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 48.º, segundo parágrafo, do Tratado.
+> ([^6^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0006)) JO L 258 de 1.10.2009, p. 11. Nota: o título da Diretiva 2009/101/CE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 48.º, segundo parágrafo, do Tratado.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0007)) JO L 96 de 12.4.2003, p. 16.
+> ([^7^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0007)) JO L 96 de 12.4.2003, p. 16.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0008)) JO L 336 de 23.12.2003, p. 33.
+> ([^8^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0008)) JO L 336 de 23.12.2003, p. 33.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0009)) JO L 162 de 30.4.2004, p. 70.
+> ([^9^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0009)) JO L 162 de 30.4.2004, p. 70.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0010)) Colet. 2008, pág. I-3189.
+> ([^10^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0010)) Colet. 2008, pág. I-3189.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0011)) JO L 145 de 30.4.2004, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0011)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0012)) JO L 157 de 9.6.2006, p. 87.
+> ([^12^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0012)) JO L 157 de 9.6.2006, p. 87.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/a0b4c64f-7a97-4b85-ab16-991f88c81e33.0018.03/DOC_1#src.E0013)) JO L 193 de 18.7.1983, p. 1. Nota: o título da Diretiva 83/349/CEE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 54.º, n.º 3, alínea g), do Tratado.
+> ([^13^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0013)) JO L 193 de 18.7.1983, p. 1. Nota: o título da Diretiva 83/349/CEE foi adaptado de modo a ter em conta a renumeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 5.º do Tratado de Lisboa: a referência original era ao artigo 54.º, n.º 3, alínea g), do Tratado.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/55430ac4-6982-4c3a-9bce-9f492a62ad65.0015.02/DOC_1#src.E0014)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).
