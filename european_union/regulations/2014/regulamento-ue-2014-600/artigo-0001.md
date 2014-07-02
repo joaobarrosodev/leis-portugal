@@ -14,7 +14,7 @@ e) A poderes de intervenção das autoridades competentes, da ESMA e da EBA sobr
 
 f) À prestação de serviços de investimento ou exercício de atividades de investimento por empresas de países terceiros com ou sem sucursais, na sequência de uma decisão de equivalência aplicável adotada pela Comissão, com ou sem o estabelecimento de sucursais.
 
-2. O presente regulamento é aplicável às empresas de investimento, autorizadas nos termos da Diretiva 2014/65/UE e às instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho [([^19])](http://publications.europa.eu/resource/cellar/3b729ddf-f1f7-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr19-L_2014173PT.01008401-E0019) que prestem serviços de investimento e/ou exerçam atividades de investimento e aos operadores de mercado, incluindo as plataformas de negociação que operem.
+2. O presente regulamento é aplicável às empresas de investimento, autorizadas nos termos da Diretiva 2014/65/UE e às instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0019)) que prestem serviços de investimento e/ou exerçam atividades de investimento e aos operadores de mercado, incluindo as plataformas de negociação que operem.
 
 3. O Título V do presente regulamento é igualmente aplicável a todas as contrapartes financeiras definidas no artigo 2.º, ponto 8, do Regulamento (UE) n.º 648/2012, e a todas as contrapartes não financeiras abrangidas pelo artigo 10.º, n.º 1, alínea b), do mesmo regulamento.
 

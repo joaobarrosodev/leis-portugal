@@ -18,7 +18,7 @@ a) Os espaços ou organizações de negociação desse país terceiro estão suj
 
 b) O quadro legal prevê um sistema efetivamente equivalente para permitir às CCP e às plataformas de negociação autorizadas ao abrigo de regimes estrangeiros o acesso às CCP e às plataformas de negociação estabelecidas nesse país terceiro;
 
-c) O quadro legal e de supervisão desse país terceiro prevê um sistema efetivamente equivalente que permite às CCP e às plataformas de negociação autorizadas em jurisdições estrangeiras, em condições justas, razoáveis e não discriminatórias, o acesso efetivo a: i) preços e dados relevantes e informações sobre a composição, metodologia e fixação de preços dos índices de referência para fins de compensação e negociação; e ii) licenças,
+c) O quadro legal e de supervisão desse país terceiro prevê um sistema efetivamente equivalente que permite às CCP e às plataformas de negociação autorizadas em jurisdições estrangeiras, em condições justas, razoáveis e não discriminatórias, o acesso efetivo a:
 
 i) preços e dados relevantes e informações sobre a composição, metodologia e fixação de preços dos índices de referência para fins de compensação e negociação; e
 

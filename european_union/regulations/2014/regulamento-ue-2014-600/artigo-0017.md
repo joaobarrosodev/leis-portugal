@@ -6,7 +6,7 @@
 
 3. A fim de assegurar a avaliação eficaz de ações, certificados de depósito, ETF, certificados e outros instrumentos financeiros similares e maximizar a possibilidade de as empresas de investimento obterem as melhores condições para os seus clientes, a Comissão adota atos delegados nos termos do artigo 50.º a fim de especificar o seguinte:
 
-a) Os critérios que especifiquem as circunstâncias em que a oferta de preço é publicada de forma regular e contínua e é facilmente acessível, a que se refere o artigo 15.º, n.º 1, bem como os meios através dos quais as empresas de investimento podem satisfazer a obrigação de tornarem públicas as suas ofertas de preço, que incluem as seguintes possibilidades: i) através das infraestruturas de um mercado regulamentado que tenha admitido o instrumento financeiro em causa à negociação; ii) através de um APA; iii) através de mecanismos próprios;
+a) Os critérios que especifiquem as circunstâncias em que a oferta de preço é publicada de forma regular e contínua e é facilmente acessível, a que se refere o artigo 15.º, n.º 1, bem como os meios através dos quais as empresas de investimento podem satisfazer a obrigação de tornarem públicas as suas ofertas de preço, que incluem as seguintes possibilidades:
 
 i) através das infraestruturas de um mercado regulamentado que tenha admitido o instrumento financeiro em causa à negociação;
 

@@ -4,7 +4,7 @@
 
 a) Sistemas que efetuem o encontro de ordens com base num método de negociação através do qual o preço do instrumento financeiro a que se refere o artigo 3.º, n.º 1, é obtido junto da plataforma de negociação em que esse instrumento financeiro foi admitido à negociação em primeiro lugar ou do mercado mais relevante em termos de liquidez, caso esse preço de referência seja objeto de divulgação generalizada e seja considerado pelos participantes no mercado como um preço de referência fiável. O recurso continuado a esta dispensa fica sujeito às condições estabelecidas no artigo 5.º;
 
-b) Sistemas que formalizem transações negociadas que: i) sejam efetuadas dentro do intervalo corrente ponderado pelo volume refletido na carteira de ordens ou nas ofertas de preço dos criadores de mercado da plataforma de negociação que operam esse sistema, sujeitas às condições estabelecidas no artigo 5.º; ou ii) sejam constituídas por ações, certificados de depósito, ETF, certificados ou outros instrumentos financeiros similares ilíquidos não abrangidos pela aceção de mercado líquido, e sejam negociadas dentro de uma percentagem correspondente a um preço de referência adequado, sendo essa percentagem e esse preço de referência previamente fixados pelo operador do sistema, ou iii) estejam sujeitas a condições que não sejam o preço corrente de mercado desse instrumento financeiro;
+b) Sistemas que formalizem transações negociadas que:
 
 i) sejam efetuadas dentro do intervalo corrente ponderado pelo volume refletido na carteira de ordens ou nas ofertas de preço dos criadores de mercado da plataforma de negociação que operam esse sistema, sujeitas às condições estabelecidas no artigo 5.º; ou
 

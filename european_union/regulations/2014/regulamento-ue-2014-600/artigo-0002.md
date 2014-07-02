@@ -34,9 +34,9 @@
 
 16) «Plataforma de negociação»: uma plataforma de negociação tal como definida no artigo 4.º, n.º 1, ponto 24, da Diretiva 2014/65/UE;
 
-17) «Mercado líquido»: a) Para efeitos dos artigos 9.º, 11.º e 18.º, um mercado de instrumentos financeiros ou de uma categoria de instrumentos financeiros, com compradores e vendedores disponíveis e dispostos, de forma contínua, e o mercado é avaliado segundo os critérios a seguir enunciados, tendo em conta as estruturas de mercado específicas do instrumento financeiro em causa ou da categoria de instrumentos financeiros em causa: i) frequência e volume médios das transações em diversas condições de mercado, tendo em conta a natureza e o ciclo de vida dos produtos da categoria de instrumentos financeiros; ii) número e tipo de participantes no mercado, incluindo o rácio entre os participantes no mercado e os instrumentos financeiros negociados para um dado produto; iii) valor médio dos intervalos de preço («*spreads*»), quando disponível; b) Para efeitos dos artigos 4.º, 5.º e 14.º, um mercado de um instrumento financeiro que é negociado diariamente e o mercado é avaliado segundo os critérios a seguir enunciados: i) volume de ações em circulação (*free-float*); ii) número diário médio das transações nesses instrumentos financeiros; iii) volume de negócios diário médio desses instrumentos financeiros;
+17) «Mercado líquido»:
 
-a) Para efeitos dos artigos 9.º, 11.º e 18.º, um mercado de instrumentos financeiros ou de uma categoria de instrumentos financeiros, com compradores e vendedores disponíveis e dispostos, de forma contínua, e o mercado é avaliado segundo os critérios a seguir enunciados, tendo em conta as estruturas de mercado específicas do instrumento financeiro em causa ou da categoria de instrumentos financeiros em causa: i) frequência e volume médios das transações em diversas condições de mercado, tendo em conta a natureza e o ciclo de vida dos produtos da categoria de instrumentos financeiros; ii) número e tipo de participantes no mercado, incluindo o rácio entre os participantes no mercado e os instrumentos financeiros negociados para um dado produto; iii) valor médio dos intervalos de preço («*spreads*»), quando disponível;
+a) Para efeitos dos artigos 9.º, 11.º e 18.º, um mercado de instrumentos financeiros ou de uma categoria de instrumentos financeiros, com compradores e vendedores disponíveis e dispostos, de forma contínua, e o mercado é avaliado segundo os critérios a seguir enunciados, tendo em conta as estruturas de mercado específicas do instrumento financeiro em causa ou da categoria de instrumentos financeiros em causa:
 
 i) frequência e volume médios das transações em diversas condições de mercado, tendo em conta a natureza e o ciclo de vida dos produtos da categoria de instrumentos financeiros;
 
@@ -44,7 +44,7 @@ ii) número e tipo de participantes no mercado, incluindo o rácio entre os part
 
 iii) valor médio dos intervalos de preço («*spreads*»), quando disponível;
 
-b) Para efeitos dos artigos 4.º, 5.º e 14.º, um mercado de um instrumento financeiro que é negociado diariamente e o mercado é avaliado segundo os critérios a seguir enunciados: i) volume de ações em circulação (*free-float*); ii) número diário médio das transações nesses instrumentos financeiros; iii) volume de negócios diário médio desses instrumentos financeiros;
+b) Para efeitos dos artigos 4.º, 5.º e 14.º, um mercado de um instrumento financeiro que é negociado diariamente e o mercado é avaliado segundo os critérios a seguir enunciados:
 
 i) volume de ações em circulação (*free-float*);
 
@@ -54,7 +54,7 @@ iii) volume de negócios diário médio desses instrumentos financeiros;
 
 18) «Autoridade competente»: uma autoridade competente tal como definida no artigo 2.º, n.º 1, ponto 26, da Diretiva 2014/65/UE;
 
-19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho [([^20])](http://publications.europa.eu/resource/cellar/3b729ddf-f1f7-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr20-L_2014173PT.01008401-E0020);
+19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0020));
 
 20) «Sucursal»: uma sucursal tal como definida no artigo 4.º, n.º 1, ponto 30, da Diretiva 2014/65/UE;
 
@@ -98,15 +98,15 @@ iii) volume de negócios diário médio desses instrumentos financeiros;
 
 40) «Acordo de interoperabilidade»: um acordo de interoperabilidade tal como definido no artigo 2.º, n.º 12, do Regulamento (UE) n.º 648/2012;
 
-41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho [([^21])](http://publications.europa.eu/resource/cellar/3b729ddf-f1f7-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr21-L_2014173PT.01008401-E0021), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho [([^22])](http://publications.europa.eu/resource/cellar/3b729ddf-f1f7-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr22-L_2014173PT.01008401-E0022), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho [([^23])](http://publications.europa.eu/resource/cellar/3b729ddf-f1f7-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr23-L_2014173PT.01008401-E0023) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho [([^24])](http://publications.europa.eu/resource/cellar/3b729ddf-f1f7-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr24-L_2014173PT.01008401-E0024);
+41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0021)), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0022)), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0023)) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0024));
 
 42) «Empresa de um país terceiro»: uma empresa de um país terceiro tal como definida no artigo 4.º, n.º 1, ponto 57, da Diretiva 2014/65/UE;
 
-43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho [([^25])](http://publications.europa.eu/resource/cellar/3b729ddf-f1f7-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr25-L_2014173PT.01008401-E0025);
+43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0025));
 
-44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho [([^26])](http://publications.europa.eu/resource/cellar/3b729ddf-f1f7-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr26-L_2014173PT.01008401-E0026);
+44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0026));
 
-45) «Fragmentação da liquidez»: uma situação em que: a) Os participantes numa plataforma de negociação estão impossibilitados de concluir uma transação com um ou mais participantes na mesma plataforma devido à ausência de acordos de compensação acessíveis a todos os participantes; ou b) Um membro compensador ou os seus clientes se veem forçados a deter as suas posições num instrumento financeiro em mais do que uma CCP, ficando assim limitada a possibilidade de compensação dos riscos financeiros;
+45) «Fragmentação da liquidez»: uma situação em que:
 
 a) Os participantes numa plataforma de negociação estão impossibilitados de concluir uma transação com um ou mais participantes na mesma plataforma devido à ausência de acordos de compensação acessíveis a todos os participantes; ou
 

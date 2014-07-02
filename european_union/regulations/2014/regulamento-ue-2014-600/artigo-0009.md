@@ -28,7 +28,7 @@ b) O intervalo dos preços de compra e venda ou das ofertas de preço e a profun
 
 c) As ordens de volume elevado e o tipo e volume mínimo das ordens incluídas num sistema de gestão de ordens na pendência de divulgação, relativamente às quais a divulgação pré-negociação possa ser dispensada nos termos do n.º 1, para cada categoria de instrumento financeiro em causa;
 
-d) O volume específico do instrumento financeiro a que se refere o n.º 1, alínea b), e a definição de sistemas de negociação de solicitação de ofertas de preço e de voz relativamente aos quais a divulgação pré-negociação possa ser dispensada nos termos do n.º 1; Quando determinar o volume específico do instrumento financeiro que exponha os fornecedores de liquidez a um grau indevido de risco e tiver em conta se os participantes no mercado em causa são investidores não profissionais ou profissionais, nos termos do n.º 1, alínea b), a ESMA tem em conta os seguintes fatores: i) se, para esses volumes, os fornecedores de liquidez terão a capacidade de cobrir os seus riscos; ii) se o mercado do instrumento financeiro, ou categoria de instrumentos financeiros, for parcialmente constituído por investidores não profissionais, o valor médio das transações efetuadas por esses investidores;
+d) O volume específico do instrumento financeiro a que se refere o n.º 1, alínea b), e a definição de sistemas de negociação de solicitação de ofertas de preço e de voz relativamente aos quais a divulgação pré-negociação possa ser dispensada nos termos do n.º 1;
 
 i) se, para esses volumes, os fornecedores de liquidez terão a capacidade de cobrir os seus riscos;
 

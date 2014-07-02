@@ -8,7 +8,7 @@ b) Um determinado tipo de atividade ou prática financeira.
 
 2. Uma autoridade competente pode tomar as medidas a que se refere o n.º 1 se tiver motivos razoáveis para considerar que:
 
-a) Alternativamente i) um instrumento financeiro, depósito estruturado ou uma atividade ou prática suscita preocupações significativas quanto à proteção dos investidores ou constitui uma ameaça ao funcionamento ordenado e à integridade dos mercados financeiros ou dos mercados de mercadorias ou à estabilidade de todo o sistema financeiro ou de parte dele pelo menos num Estado-Membro; ou ii) um derivado tem efeitos prejudiciais sobre o mecanismo de formação de preços do mercado subjacente;
+a) Alternativamente
 
 i) um instrumento financeiro, depósito estruturado ou uma atividade ou prática suscita preocupações significativas quanto à proteção dos investidores ou constitui uma ameaça ao funcionamento ordenado e à integridade dos mercados financeiros ou dos mercados de mercadorias ou à estabilidade de todo o sistema financeiro ou de parte dele pelo menos num Estado-Membro; ou
 
