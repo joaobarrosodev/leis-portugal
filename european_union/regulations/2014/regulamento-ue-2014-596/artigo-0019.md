@@ -52,7 +52,7 @@ a) O penhor ou o empréstimo de instrumentos financeiros por uma pessoa referida
 
 b) As operações realizadas por qualquer pessoa que, a título profissional, prepare ou execute as operações ou por outrem atuando por conta de um dirigente ou pessoa com este estreitamente relacionada, conforme referido no n.º 1, inclusive no âmbito da gestão discricionária;
 
-c) As operações efetuadas ao abrigo de uma apólice de seguro de vida, definidas em conformidade com a Diretiva 2009/138/CE do Parlamento Europeu e do Conselho [([^26])](http://publications.europa.eu/resource/cellar/329793ac-f1f6-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr26-L_2014173PT.01000101-E0026), quando: i) o titular da apólice seja um dirigente ou uma pessoa com este estreitamente relacionada, tal como referido no n.º 1, ii) o risco de investimento seja suportado pelo titular da apólice, bem como iii) o titular da apólice tenha o poder ou a capacidade de decisão de tomar decisões de investimento relativas a instrumentos específicos nessa apólice de seguro de vida ou a executar operações relativas a instrumentos específicos dessa apólice de seguro de vida.
+c) As operações efetuadas ao abrigo de uma apólice de seguro de vida, definidas em conformidade com a Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0026)), quando:
 
 i) o titular da apólice seja um dirigente ou uma pessoa com este estreitamente relacionada, tal como referido no n.º 1,
 

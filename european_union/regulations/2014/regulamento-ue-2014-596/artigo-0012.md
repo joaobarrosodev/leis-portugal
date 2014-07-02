@@ -2,7 +2,7 @@
 
 1. Para efeitos do presente regulamento, manipulação de mercado engloba as seguintes atividades:
 
-a) Realizar operações, colocar uma ordem ou qualquer outra conduta que: i) dê ou seja idónea para dar indicações falsas ou enganosas no que respeita à oferta, à procura ou ao preço de instrumentos financeiros, de um contrato de mercadorias à vista com eles relacionado ou de um produto leiloado baseado em licenças de emissão, ou ii) assegure ou seja idónea para assegurar o preço de um ou mais instrumentos financeiros de contratos de mercadorias à vista com eles relacionados ou de um produto leiloado baseado em licenças de emissão a um nível anormal ou artificial; exceto se a pessoa que realizou as operações colocou as ordens ou praticou outra conduta faça prova de que essa operação, ordem ou conduta tiveram lugar por razões legítimas e se encontram em conformidade com as práticas de mercado aceites, definidas nos termos do artigo 13.º;
+a) Realizar operações, colocar uma ordem ou qualquer outra conduta que:
 
 i) dê ou seja idónea para dar indicações falsas ou enganosas no que respeita à oferta, à procura ou ao preço de instrumentos financeiros, de um contrato de mercadorias à vista com eles relacionado ou de um produto leiloado baseado em licenças de emissão, ou
 
@@ -20,7 +20,7 @@ a) O facto de uma pessoa, ou pessoas agindo de forma concertada, assegurarem uma
 
 b) Comprar ou vender instrumentos financeiros no momento da abertura ou do fecho do mercado tendo, ou sendo idónea para ser ter, por efeito induzir em erro os investidores que agem com base nos preços apresentados, incluindo os preços de abertura ou de fecho;
 
-c) Colocar ordens numa plataforma de negociação, incluindo o seu cancelamento ou alteração, por meio de qualquer mecanismo de negociação, incluindo meios eletrónicos como estratégias de negociação algorítmica e de alta frequência, tendo um dos efeitos referidos no n.º 1, alíneas a) ou b): i) perturbar ou atrasar o funcionamento do sistema de negociação da plataforma de negociação, ou que seja idónea para o fazer, ii) dificultar a identificação por outras pessoas de ordens verdadeiras no sistema de negociação da plataforma de negociação, ou que seja idónea para o fazer, nomeadamente através da introdução de ordens que resultem na sobrecarga ou desestabilização do livro de ofertas, ou iii) gerar, ou ser idónea para gerar, uma indicação falsa ou enganosa sobre a oferta ou a procura, ou o preço, de um instrumento financeiro, nomeadamente através da introdução colocação ou execução de ordens para iniciar ou exacerbar uma tendência;
+c) Colocar ordens numa plataforma de negociação, incluindo o seu cancelamento ou alteração, por meio de qualquer mecanismo de negociação, incluindo meios eletrónicos como estratégias de negociação algorítmica e de alta frequência, tendo um dos efeitos referidos no n.º 1, alíneas a) ou b):
 
 i) perturbar ou atrasar o funcionamento do sistema de negociação da plataforma de negociação, ou que seja idónea para o fazer,
 

@@ -10,7 +10,7 @@ a) Difere a publicação da decisão até ao momento em que cessem as razões pa
 
 b) Publica a decisão de forma anónima, em conformidade com a legislação nacional, se essa publicação garantir uma proteção eficaz dos dados pessoais em causa;
 
-c) Não publica a decisão no caso de a autoridade competente considerar que publicação de acordo com as alíneas a) e b) é insuficiente para garantir: i) que a estabilidade dos mercados financeiros não seja posta em causa, ou ii) a proporcionalidade da publicação dessas decisões em relação a sanções consideradas menos graves.
+c) Não publica a decisão no caso de a autoridade competente considerar que publicação de acordo com as alíneas a) e b) é insuficiente para garantir:
 
 i) que a estabilidade dos mercados financeiros não seja posta em causa, ou
 

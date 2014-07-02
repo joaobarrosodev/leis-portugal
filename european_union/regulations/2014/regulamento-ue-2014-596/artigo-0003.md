@@ -6,7 +6,7 @@
 
 2) «Empresa de investimento», uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2014/65/UE;
 
-3) «Instituição de crédito», uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho [([^18])](http://publications.europa.eu/resource/cellar/329793ac-f1f6-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr18-L_2014173PT.01000101-E0018);
+3) «Instituição de crédito», uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0018));
 
 4) «Instituição Financeira», uma instituição financeira na aceção do artigo 4.º, n.º 1, ponto 26, do Regulamento (UE) n.º 575/2013;
 
@@ -28,13 +28,13 @@
 
 13) «Pessoa», qualquer pessoa singular ou coletiva;
 
-14) «Mercadoria», uma mercadoria na aceção do artigo 2.º, n.º 1, do Regulamento (CE) n.º 1287/2006 da Comissão [([^19])](http://publications.europa.eu/resource/cellar/329793ac-f1f6-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr19-L_2014173PT.01000101-E0019);
+14) «Mercadoria», uma mercadoria na aceção do artigo 2.º, n.º 1, do Regulamento (CE) n.º 1287/2006 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0019));
 
 15) «Contrato de mercadorias à vista», um contrato de fornecimento de uma mercadoria negociada num mercado à vista que é imediatamente entregue quando a transação é liquidada, bem como um contrato para o fornecimento de uma mercadoria que não seja um instrumentos financeiro, incluindo um contrato a prazo liquidado mediante uma entrega física;
 
 16) «Mercado à vista», qualquer mercado de mercadorias em que estas são vendidas contra pagamento em numerário e imediatamente entregues quando a transação é liquidada, bem como outros mercados não financeiros, como os mercados a prazo de mercadorias;
 
-17) «Programa de recompra», a negociação sobre ações próprias, nos termos dos artigos 21.º a 27.º da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho [([^20])](http://publications.europa.eu/resource/cellar/329793ac-f1f6-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr20-L_2014173PT.01000101-E0020);
+17) «Programa de recompra», a negociação sobre ações próprias, nos termos dos artigos 21.º a 27.º da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0020));
 
 18) «Negociação algorítmica», a negociação algorítmica na aceção do artigo 4.º, n.º 1, ponto 39, da Diretiva 2014/65/UE;
 
@@ -48,15 +48,15 @@
 
 23) «Autoridade reguladora nacional», uma autoridade reguladora nacional na aceção do artigo 2.º, n.º 10, do Regulamento (UE) n.º 1227/2011;
 
-24) «Instrumentos derivados», instrumentos derivados na aceção do artigo 2.º, n.º 1, ponto 30, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho [([^21])](http://publications.europa.eu/resource/cellar/329793ac-f1f6-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr21-L_2014173PT.01000101-E0021);
+24) «Instrumentos derivados», instrumentos derivados na aceção do artigo 2.º, n.º 1, ponto 30, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0021));
 
-25) «Dirigente», uma pessoa no seio de um emitente, um participante no mercado de licenças de emissão ou outra entidade referida no artigo 19.º, n.º 10, que seja: a) Membro dos órgãos de administração, de gestão ou supervisão dessa entidade, ou b) Um responsável de alto nível que, não sendo membro dos órgãos mencionados na alínea a), possui um acesso regular à informação privilegiada relativa, direta ou indiretamente, a essa entidade e o poder de tomar decisões de gestão que afetem a evolução futura e as perspetivas empresariais dessa entidade;
+25) «Dirigente», uma pessoa no seio de um emitente, um participante no mercado de licenças de emissão ou outra entidade referida no artigo 19.º, n.º 10, que seja:
 
 a) Membro dos órgãos de administração, de gestão ou supervisão dessa entidade, ou
 
 b) Um responsável de alto nível que, não sendo membro dos órgãos mencionados na alínea a), possui um acesso regular à informação privilegiada relativa, direta ou indiretamente, a essa entidade e o poder de tomar decisões de gestão que afetem a evolução futura e as perspetivas empresariais dessa entidade;
 
-26) «Pessoas estreitamente relacionadas», pessoas que sejam: a) O cônjuge da pessoa ou qualquer parceiro dessa pessoa considerada pela legislação nacional como equivalente a um cônjuge; b) Filhos a cargo de acordo com a legislação nacional; c) Outros familiares da pessoa, que coabitem com essa pessoa durante, pelo menos, um ano à data da operação em causa; ou d) Uma pessoa coletiva, um fundo fiduciário ou uma sociedade de pessoas, cujas responsabilidades de gestão sejam exercidas pela pessoa com responsabilidades de gestão ou pela pessoa referida nas alíneas a), b) e c), que seja, direta ou indiretamente, controlada por essa pessoa, a qual é constituída em benefício dessa pessoa, ou cujos interesses económicos sejam substancialmente equivalentes aos dessa pessoa;
+26) «Pessoas estreitamente relacionadas», pessoas que sejam:
 
 a) O cônjuge da pessoa ou qualquer parceiro dessa pessoa considerada pela legislação nacional como equivalente a um cônjuge;
 
@@ -66,7 +66,7 @@ c) Outros familiares da pessoa, que coabitem com essa pessoa durante, pelo menos
 
 d) Uma pessoa coletiva, um fundo fiduciário ou uma sociedade de pessoas, cujas responsabilidades de gestão sejam exercidas pela pessoa com responsabilidades de gestão ou pela pessoa referida nas alíneas a), b) e c), que seja, direta ou indiretamente, controlada por essa pessoa, a qual é constituída em benefício dessa pessoa, ou cujos interesses económicos sejam substancialmente equivalentes aos dessa pessoa;
 
-27) «Registos de tráfego de dados», os registos de «tráfego de dados» na aceção do artigo 2.º, segundo parágrafo, alínea b), da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho [([^22])](http://publications.europa.eu/resource/cellar/329793ac-f1f6-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr22-L_2014173PT.01000101-E0022);
+27) «Registos de tráfego de dados», os registos de «tráfego de dados» na aceção do artigo 2.º, segundo parágrafo, alínea b), da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0022));
 
 28) «Pessoas que, a título profissional, preparem ou executem operações», uma pessoa envolvida, a título profissional, na receção e transmissão de ordens ou na execução de operações sobre instrumentos financeiros;
 
@@ -80,7 +80,7 @@ d) Uma pessoa coletiva, um fundo fiduciário ou uma sociedade de pessoas, cujas 
 
 33) «Negociação de alta frequência», técnica de negociação algorítmica de alta frequência na aceção do artigo 4.º, n.º 1, ponto 40, da Diretiva 2014/65/UE;
 
-34) «Informações recomendando ou sugerindo uma estratégia de investimento» significa informação: i) emitida por um analista independente, uma empresa de investimento, uma instituição de crédito, qualquer outra pessoa cuja atividade principal seja formular recomendações de investimento ou uma pessoa singular que trabalhe para eles ao abrigo de um contrato de trabalho ou de outra forma e que, direta ou indiretamente, formule propostas de investimento específicas sobre um instrumento financeiro ou um emitente, ou ii) elaborada por outras pessoas para além das referidas na subalínea i), na qual seja diretamente proposta uma decisão de investimento específica sobre um instrumento financeiro;
+34) «Informações recomendando ou sugerindo uma estratégia de investimento» significa informação:
 
 i) emitida por um analista independente, uma empresa de investimento, uma instituição de crédito, qualquer outra pessoa cuja atividade principal seja formular recomendações de investimento ou uma pessoa singular que trabalhe para eles ao abrigo de um contrato de trabalho ou de outra forma e que, direta ou indiretamente, formule propostas de investimento específicas sobre um instrumento financeiro ou um emitente, ou
 
@@ -90,7 +90,7 @@ ii) elaborada por outras pessoas para além das referidas na subalínea i), na q
 
 2. Para efeitos do artigo 5.º, aplicam-se as seguintes definições:
 
-a) «Valores mobiliários»: i) ações e outros valores mobiliários equivalentes a ações, ii) obrigações ou outras formas de títulos de dívida, ou iii) títulos de dívida convertíveis ou passíveis de troca por ações ou por outros valores mobiliários equivalentes a ações;
+a) «Valores mobiliários»:
 
 i) ações e outros valores mobiliários equivalentes a ações,
 
@@ -98,7 +98,7 @@ ii) obrigações ou outras formas de títulos de dívida, ou
 
 iii) títulos de dívida convertíveis ou passíveis de troca por ações ou por outros valores mobiliários equivalentes a ações;
 
-b) «Instrumentos associados», os instrumentos financeiros a seguir enumerados, incluindo os que não são admitidos à negociação ou que sejam negociados numa plataforma de negociação ou que não foram objeto de um pedido de admissão à negociação nessas plataformas»: i) contratos ou direitos de subscrição, aquisição ou alienação de valores mobiliários relevantes, ii) instrumentos financeiros derivados sobre valores mobiliários, iii) quando os valores mobiliários forem instrumentos de dívida convertíveis ou passíveis de troca, os valores mobiliários em que esses instrumentos podem ser convertidos ou trocados, iv) instrumentos emitidos ou garantidos pelo emitente ou garante de valores mobiliários e cujo preço de mercado é idóneo para influenciar consideravelmente o preço destes valores mobiliários ou vice-versa, v) quando os valores mobiliários forem equivalentes a ações, as ações representadas por esses valores mobiliários (e quaisquer outros valores mobiliários equivalentes a essas ações);
+b) «Instrumentos associados», os instrumentos financeiros a seguir enumerados, incluindo os que não são admitidos à negociação ou que sejam negociados numa plataforma de negociação ou que não foram objeto de um pedido de admissão à negociação nessas plataformas»:
 
 i) contratos ou direitos de subscrição, aquisição ou alienação de valores mobiliários relevantes,
 

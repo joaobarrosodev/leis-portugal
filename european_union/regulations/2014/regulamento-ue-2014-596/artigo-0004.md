@@ -28,7 +28,7 @@ b) A forma e condições de compilação, publicação e manutenção da lista n
 
 A ESMA deve apresentar à Comissão esses projetos de normas técnicas regulamentares até 3 de julho de 2015.
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho [([^23])](http://publications.europa.eu/resource/cellar/329793ac-f1f6-11e3-8cd4-01aa75ed71a1.0019.03/DOC_1#ntr23-L_2014173PT.01000101-E0023).
+É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0023)).
 
 5. Para garantir condições uniformes de aplicação do presente artigo, a ESMA elabora projetos de normas técnicas de execução com vista a determinar a data, o formato e o modelo da apresentação das notificações nos termos dos n.^os^ 1 e 2.
 

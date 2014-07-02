@@ -11,19 +11,3 @@
 Quando nas disposições do presente regulamento se faça referência a OTFs, a mercados de PME em crescimento, a licenças de emissão ou a produtos leiloados com base nestas, essas disposições não se aplicam a OTFs, a mercados de PME em crescimento, a licenças de emissão ou a produtos leiloados com base nestas até 3 de janeiro de 2017.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados Membros.
-
-Feito em Estrasburgo, em 16 de abril de 2014.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**M. SCHULZ**
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**D. KOURKOULAS**
-
----
