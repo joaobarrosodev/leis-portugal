@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1982-12-31 | Sexta Directiva 82/891/CEE do Conselho, de 17 de Dezembro de 1982 |
 | 2007-12-07 | DIRECTIVA 2007/63/CE |
 | 2009-10-22 | DIRECTIVA 2009/109/CE |
+| 2014-07-02 | DIRETIVA 2014/59/UE |

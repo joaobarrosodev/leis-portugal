@@ -6,4 +6,4 @@
 
 3. Se os Estados-membros permitirem, para as sociedades indicadas no n.º 1, a operação pela qual uma cisão mediante incorporação, definida no n.º 1 do artigo 2.º, é combinada com uma cisão mediante constituição de uma ou mais novas sociedades, definida no n.º 1 do artigo 21.º, submeterão esta operação às disposições do capítulo I e do artigo 22.º.
 
-4. Serão aplicáveis os n.^os^ 2 e 3 do artigo 1.º da Directiva n.º 78/855/CEE.
+4. É aplicável o artigo 1.º, n.^os^ 2, 3 e 4, da Diretiva 2011/35/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/48b160ca-829b-49f4-a5e6-aab6cbe9071e.0015.02/DOC_1#E0010)).
