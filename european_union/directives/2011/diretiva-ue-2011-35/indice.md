@@ -108,24 +108,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0001)) JO C 51 de 17.2.2011, p. 36.
+> ([^1^](http://publications.europa.eu/resource/cellar/81479984-f38f-47f1-b9c2-9b0b50fcbb40.0015.02/DOC_2#src.E0001)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0002)) Posição do Parlamento Europeu de 18 de Janeiro de 2011 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 21 de Março de 2011.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0003)) JO L 295 de 20.10.1978, p. 36.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0004)) Ver parte A do anexo I.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0005)) JO 2 de 15.1.1962, p. 36/62.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0006)) JO L 65 de 14.3.1968, p. 8.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0007)) JO L 26 de 31.1.1977, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0008)) JO L 222 de 14.8.1978, p. 11.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0009)) JO L 82 de 22.3.2001, p. 16.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0010)) JO L 258 de 1.10.2009, p. 11.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/5dd7c3e9-b4d6-4d8d-998c-4e04ce0fd9bf.0018.03/DOC_1#src.E0011)) JO L 390 de 31.12.2004, p. 38.
+> ([^2^](http://publications.europa.eu/resource/cellar/81479984-f38f-47f1-b9c2-9b0b50fcbb40.0015.02/DOC_2#src.E0002)) JO L 390 de 31.12.2004, p. 38.
