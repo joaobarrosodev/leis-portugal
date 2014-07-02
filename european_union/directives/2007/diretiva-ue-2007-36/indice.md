@@ -50,20 +50,22 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/2624447f-8c17-4208-8889-a98c49d39339.0018.02/DOC_1#ntc1-L_2007184PT.01001701-E0001) [JO C 318 de 23.12.2006, p. 42](http://publications.europa.eu/resource/oj/JOC_2006_318_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0001)) JO C 318 de 23.12.2006, p. 42.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/2624447f-8c17-4208-8889-a98c49d39339.0018.02/DOC_1#ntc2-L_2007184PT.01001701-E0002) Parecer do Parlamento Europeu de 15 de Fevereiro de 2007 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 12 de Junho de 2007.
+> ([^2^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 15 de Fevereiro de 2007 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 12 de Junho de 2007.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/2624447f-8c17-4208-8889-a98c49d39339.0018.02/DOC_1#ntc3-L_2007184PT.01001701-E0003) [JO C 104 E de 30.4.2004, p. 714](http://publications.europa.eu/resource/oj/JOC_2004_104_E_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0003)) JO C 104 E de 30.4.2004, p. 714.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/2624447f-8c17-4208-8889-a98c49d39339.0018.02/DOC_1#ntc4-L_2007184PT.01001701-E0004) [JO L 184 de 6.7.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_184_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE ([JO L 79 de 24.3.2005, p. 9](http://publications.europa.eu/resource/oj/JOL_2005_079_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0004)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE (JO L 79 de 24.3.2005, p. 9).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/2624447f-8c17-4208-8889-a98c49d39339.0018.02/DOC_1#ntc5-L_2007184PT.01001701-E0005) [JO L 390 de 31.12.2004, p. 38](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 38.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/2624447f-8c17-4208-8889-a98c49d39339.0018.02/DOC_1#ntc6-L_2007184PT.01001701-E0006) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0006)) JO C 321 de 31.12.2003, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/2624447f-8c17-4208-8889-a98c49d39339.0018.02/DOC_1#ntc7-L_2007184PT.01001701-E0007) [JO L 375 de 31.12.1985, p. 3](http://publications.europa.eu/resource/oj/JOL_1985_375_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0007)) JO L 375 de 31.12.1985, p. 3.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/2624447f-8c17-4208-8889-a98c49d39339.0018.02/DOC_1#ntc8-L_2007184PT.01001701-E0008) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0008)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/2624447f-8c17-4208-8889-a98c49d39339.0018.02/DOC_1#ntc9-L_2007184PT.01001701-E0009) [JO L 142 de 30.4.2004, p. 12](http://publications.europa.eu/resource/oj/JOL_2004_142_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0009)) JO L 145 de 30.4.2004, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/bf77e87c-b83f-4d78-823f-9e80adc6e48f.0015.02/DOC_1#src.E0010)) JO L 142 de 30.4.2004, p. 12.
