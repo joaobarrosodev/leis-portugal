@@ -6,9 +6,9 @@
 
 2) «Sistemas de proteção institucional» ou «SPI», os sistemas de proteção institucional a que se refere o artigo 113.º, n.º 7, do Regulamento (UE) n.º 575/2013;
 
-3) «Depósito», os saldos credores resultantes de fundos existentes numa conta ou de situações transitórias decorrentes de operações bancárias normais, que a instituição de crédito é obrigada a reembolsar nas condições legais e contratuais aplicáveis, incluindo depósitos a prazo e depósitos de poupança, mas excluindo os saldos credores caso: a) A sua existência só possa ser demonstrada por um instrumento financeiro na aceção do artigo 4.º, ponto 17, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho [([^14])](http://publications.europa.eu/resource/cellar/76aafc94-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr14-L_2014173PT.01014901-E0014), a menos que se trate de um produto de poupança representado por um certificado de depósito emitido à ordem de uma pessoa nomeada e já existente num Estado-Membro em 2 de julho de 2014, b) O seu capital não seja reembolsável pelo valor nominal, c) O seu capital só seja reembolsável pelo valor nominal no âmbito de uma garantia ou acordo específicos, facultados pela instituição de crédito ou por terceiros;
+3) «Depósito», os saldos credores resultantes de fundos existentes numa conta ou de situações transitórias decorrentes de operações bancárias normais, que a instituição de crédito é obrigada a reembolsar nas condições legais e contratuais aplicáveis, incluindo depósitos a prazo e depósitos de poupança, mas excluindo os saldos credores caso:
 
-a) A sua existência só possa ser demonstrada por um instrumento financeiro na aceção do artigo 4.º, ponto 17, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho [([^14])](http://publications.europa.eu/resource/cellar/76aafc94-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr14-L_2014173PT.01014901-E0014), a menos que se trate de um produto de poupança representado por um certificado de depósito emitido à ordem de uma pessoa nomeada e já existente num Estado-Membro em 2 de julho de 2014,
+a) A sua existência só possa ser demonstrada por um instrumento financeiro na aceção do artigo 4.º, ponto 17, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3c0c373a-4830-4c20-b572-652278b74011.0015.02/DOC_2#E0001)), a menos que se trate de um produto de poupança representado por um certificado de depósito emitido à ordem de uma pessoa nomeada e já existente num Estado-Membro em 2 de julho de 2014,
 
 b) O seu capital não seja reembolsável pelo valor nominal,
 
@@ -22,7 +22,7 @@ c) O seu capital só seja reembolsável pelo valor nominal no âmbito de uma gar
 
 7) «Conta coletiva», uma conta aberta em nome de duas ou mais pessoas, ou sobre a qual duas ou mais pessoas têm direitos, que são exercidos através da assinatura de uma ou mais dessas pessoas;
 
-8) «Depósito indisponível», um depósito que, tendo-se vencido e sendo exigível, não tenha sido pago por uma instituição de crédito ao abrigo das condições legais e contratuais aplicáveis, caso: a) As autoridades administrativas pertinentes tenham determinado que, na sua opinião, a instituição de crédito em causa não parece ter, nesse momento, por razões diretamente relacionadas com a sua situação financeira, possibilidade de restituir os depósitos, nem perspetivas de vir a poder fazê-lo, ou b) Uma autoridade judicial tenha proferido uma decisão, por razões diretamente relacionadas com a situação financeira da instituição de crédito, que tenha por efeito suspender os direitos dos depositantes a reclamarem créditos sobre a instituição;
+8) «Depósito indisponível», um depósito que, tendo-se vencido e sendo exigível, não tenha sido pago por uma instituição de crédito ao abrigo das condições legais e contratuais aplicáveis, caso:
 
 a) As autoridades administrativas pertinentes tenham determinado que, na sua opinião, a instituição de crédito em causa não parece ter, nesse momento, por razões diretamente relacionadas com a sua situação financeira, possibilidade de restituir os depósitos, nem perspetivas de vir a poder fazê-lo, ou
 
@@ -36,7 +36,7 @@ b) Uma autoridade judicial tenha proferido uma decisão, por razões diretamente
 
 12) «Recursos financeiros disponíveis», numerário, depósitos e ativos de baixo risco que possam ser liquidados num prazo não superior ao referido no artigo 8.º, n.º 1, e compromissos de pagamento até ao limite fixado no artigo 10.º, n.º 3;
 
-13) «Compromissos de pagamento», compromissos de pagamento de uma instituição de crédito para com um SGD plenamente garantidos desde que a garantia: a) Consista em ativos de baixo risco, b) Esteja livre de direitos de terceiros e à disposição do SGD;
+13) «Compromissos de pagamento», compromissos de pagamento de uma instituição de crédito para com um SGD plenamente garantidos desde que a garantia:
 
 a) Consista em ativos de baixo risco,
 

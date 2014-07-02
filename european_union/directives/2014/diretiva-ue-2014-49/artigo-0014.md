@@ -26,4 +26,4 @@ A inexistência de acordos desse tipo não afeta os direitos dos depositantes no
 
 Os Estados-Membros informam a Comissão e a EBA da identidade das suas autoridades designadas até 3 de julho de 2015.
 
-8. A EBA coopera com o Comité Europeu do Risco Sistémico (ESRB), criado pelo Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/76aafc94-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr17-L_2014173PT.01014901-E0017), na análise do risco sistémico dos SGD.
+8. A EBA coopera com o Comité Europeu do Risco Sistémico (ESRB), criado pelo Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/3c0c373a-4830-4c20-b572-652278b74011.0015.02/DOC_2#E0004)), na análise do risco sistémico dos SGD.

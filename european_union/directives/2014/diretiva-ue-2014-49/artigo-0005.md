@@ -14,7 +14,7 @@ e) Os depósitos de empresas de investimento na aceção do artigo 4.º, n.º 1,
 
 f) Os depósitos cujo titular nunca tenha sido identificado nos termos do artigo 9.º, n.º 1, da Diretiva 2005/60/CE, quando tiverem ficado indisponíveis;
 
-g) Os depósitos de empresas de seguros e de empresas de resseguros a que se refere o artigo 13.º, pontos 1 a 6, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho [([^15])](http://publications.europa.eu/resource/cellar/76aafc94-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr15-L_2014173PT.01014901-E0015);
+g) Os depósitos de empresas de seguros e de empresas de resseguros a que se refere o artigo 13.º, pontos 1 a 6, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/3c0c373a-4830-4c20-b572-652278b74011.0015.02/DOC_2#E0002));
 
 h) Os depósitos de organismos de investimento coletivo;
 
