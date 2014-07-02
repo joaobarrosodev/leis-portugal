@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-06-30 | leis-portugal (ato por identificar) |
+| 2014-07-02 | DIRECTIVA 2009/44/CE e mais 1 ato |

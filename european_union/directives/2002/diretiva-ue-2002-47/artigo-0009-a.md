@@ -1,3 +1,3 @@
-###### Artigo 9.º-A — Directiva 2008/48/CE
+###### Artigo 9.º-A — Diretivas 2008/48/CE e 2014/59/UE
 
-O disposto na presente directiva não prejudica a Directiva 2008/48/CE.
+A presente diretiva aplica-se sem prejuízo das Diretivas 2008/48/CE e 2014/59/UE.

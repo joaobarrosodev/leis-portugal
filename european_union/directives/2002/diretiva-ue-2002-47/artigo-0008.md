@@ -14,7 +14,7 @@ a) A obrigação de prestar uma garantia financeira ou uma garantia financeira a
 
 b) O direito de retirar a garantia financeira, prestando, a título de substituição ou de troca, uma garantia financeira de valor equivalente,
 
-3. os Estados-Membros asseguram que a prestação da garantia financeira, da garantia financeira adicional ou da garantia financeira de substituição ou alternativa a título de tal obrigação ou direito não seja considerada inválida ou anulada ou declarada nula unicamente com base nos seguintes motivos:
+os Estados-Membros asseguram que a prestação da garantia financeira, da garantia financeira adicional ou da garantia financeira de substituição ou alternativa a título de tal obrigação ou direito não seja considerada inválida ou anulada ou declarada nula unicamente com base nos seguintes motivos:
 
 i) essa prestação ter sido realizada no dia da abertura de um processo de liquidação ou de medidas de saneamento, mas antes de proferidos o despacho ou a sentença respectivos, ou no decorrer de um período determinado anterior e definido por referência à abertura do processo de liquidação ou a medidas de saneamento ou por referência à elaboração de qualquer despacho ou sentença, à tomada de qualquer outra medida ou à ocorrência de qualquer outro facto no decurso desse processo ou dessas medidas, e/ou
 
