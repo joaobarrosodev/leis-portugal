@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-07-01 | Directiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de Junho de 2011 |
 | 2013-06-20 | DIRETIVA 2013/14/UE |
+| 2014-07-02 | DIRETIVA 2014/65/UE |

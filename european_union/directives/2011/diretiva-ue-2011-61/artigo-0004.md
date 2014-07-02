@@ -18,7 +18,7 @@ e) «Relações estreitas», uma situação em que duas ou mais pessoas singular
 
 i) uma participação, nomeadamente o facto de uma delas deter, directamente ou através de uma relação de controlo, 20 % ou mais dos direitos de voto ou do capital de uma empresa,
 
-ii) uma relação de controlo, ou seja, a relação entre uma empresa-mãe e uma filial, nos casos referidos no artigo 1.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^22^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#E0022)), ou uma relação da mesma natureza entre uma pessoa singular ou colectiva e uma empresa; para efeitos da presente alínea, uma filial de uma empresa filial deve também ser considerada filial da empresa-mãe a que pertençam ambas as filiais;
+ii) uma relação de controlo, ou seja, a relação entre uma empresa-mãe e uma filial, nos casos referidos no artigo 1.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^22^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0022)), ou uma relação da mesma natureza entre uma pessoa singular ou colectiva e uma empresa; para efeitos da presente alínea, uma filial de uma empresa filial deve também ser considerada filial da empresa-mãe a que pertençam ambas as filiais;
 
 f) «Autoridades competentes», as autoridades nacionais dos Estados-Membros que exercem, por força de lei ou regulamento, a supervisão dos GFIAs;
 
@@ -92,9 +92,11 @@ iii) um Estado-Membro, diferente do Estado-Membro de origem, no qual um GFIA da 
 
 iv) um Estado-Membro, diferente do Estado-Membro de referência, no qual um GFIA extra-UE gere FIAs da UE,
 
-v) um Estado-Membro, diferente do Estado-Membro de referência, no qual um GFIA extra-UE comercializa unidades de participação ou acções de um FIA da UE, ou
+v) um Estado-Membro, diferente do Estado-Membro de referência, no qual um GFIA extra-UE comercializa unidades de participação ou acções de um FIA da UE,ou
 
-vi) um Estado-Membro, diferente do Estado-Membro de referência, no qual um GFIA extra-UE comercializa unidades de participação ou acções de um FIA extra-UE;
+vi) um Estado-Membro, diferente do Estado-Membro de referência, no qual um GFIA extra-UE comercializa unidades de participação ou acções de um FIA extra-UE, ou
+
+vii) um Estado-Membro, diferente do Estado-Membro de origem, em que um GFIA da UE presta os serviços referidos no artigo 6.º, n.º 4;
 
 s) «Capital inicial», os fundos referidos nas alíneas a) e b) do primeiro parágrafo do artigo 57.º da Directiva 2006/48/CE;
 
@@ -138,11 +140,11 @@ a-L) «Autoridades de supervisão», em relação a FIAs extra-UE, as autoridade
 
 a-M) «Autoridades de supervisão», em relação a GFIAs extra-UE, as autoridades nacionais de um país terceiro habilitadas por lei ou regulamento a supervisionar GFIAs;
 
-a-N) «Entidade com fins específicos de titularização», uma entidade cujo único objectivo consiste em realizar uma ou mais titularizações, na acepção do n.º 2 do artigo 1.º do Regulamento (CE) n.º 24/2009 do Banco Central Europeu, de 19 de Dezembro de 2008, relativo às estatísticas dos activos e passivos das sociedades de titularização envolvidas em operações de titularização ([^23^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#E0023)) e outras actividades destinadas à consecução do mesmo objectivo;
+a-N) «Entidade com fins específicos de titularização», uma entidade cujo único objectivo consiste em realizar uma ou mais titularizações, na acepção do n.º 2 do artigo 1.º do Regulamento (CE) n.º 24/2009 do Banco Central Europeu, de 19 de Dezembro de 2008, relativo às estatísticas dos activos e passivos das sociedades de titularização envolvidas em operações de titularização ([^23^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0023)) e outras actividades destinadas à consecução do mesmo objectivo;
 
 a-O) «OICVM», um organismo de investimento colectivo em valores mobiliários autorizado ao abrigo do artigo 5.º da Directiva 2009/65/CE.
 
-2. Para efeitos do disposto na alínea a-D) do n.º 1 do presente artigo, são aplicáveis, com as necessárias adaptações, os artigos 13.º a 16.º da Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das sociedades de investimento e das instituições de crédito ([^24^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#E0024)).
+2. Para efeitos do disposto na alínea a-D) do n.º 1 do presente artigo, são aplicáveis, com as necessárias adaptações, os artigos 13.º a 16.º da Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das sociedades de investimento e das instituições de crédito ([^24^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0024)).
 
 3. A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas destinadas a especificar:
 

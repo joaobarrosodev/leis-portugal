@@ -20,6 +20,6 @@ Nenhum investidor num FIA pode beneficiar de tratamento preferencial, excepto ca
 
 a) Não podem investir a totalidade ou parte da carteira de um cliente em unidades de participação ou acções de FIAs por si geridos, salvo com o consentimento geral prévio do cliente;
 
-b) Ficam sujeitos, no que se refere aos serviços previstos no n.º 4 do artigo 6.º, ao disposto na Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^25^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#E0025)).
+b) Ficam sujeitos, no que se refere aos serviços previstos no n.º 4 do artigo 6.º, ao disposto na Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^25^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0025)).
 
 3. A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas destinadas a especificar os critérios a utilizar pelas autoridades competentes para avaliar se os GFIAs cumprem as obrigações decorrentes do n.º 1.

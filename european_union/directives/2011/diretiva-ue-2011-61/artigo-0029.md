@@ -12,7 +12,7 @@ a) Os acontecimentos importantes ocorridos depois do encerramento do exercício;
 
 b) A evolução previsível da empresa;
 
-c) No que respeita à aquisição de acções próprias, as informações a que se refere o n.º 2 do artigo 22.º da Directiva 77/91/CEE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/17d43ac9-ab80-43cf-be6e-dc90330c2d0d.0018.03/DOC_1#E0029)).
+c) No que respeita à aquisição de acções próprias, as informações a que se refere o n.º 2 do artigo 22.º da Directiva 77/91/CEE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0029)).
 
 3. O GFIA que gere o FIA em causa deve:
 
