@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Artigo 1.º — Objeto e âmbito](anexo-i/artigo-0001.md)
@@ -74,6 +76,12 @@
 
 [Artigo 29.º — Prazos](anexo-i/artigo-0029.md)
 
+[TABELA I](tabela-i/anexo.md)
+
+[TABELA II](tabela-ii/anexo.md)
+
+[TABELA III](tabela-iii/anexo.md)
+
 [Anexo II](anexo-ii/anexo.md)
 
 [Artigo 1.º — Objeto e âmbito](anexo-ii/artigo-0001.md)
@@ -133,3 +141,9 @@
 [Artigo 28.º — Comunicação à Direção-Geral do Ensino Superior](anexo-ii/artigo-0028.md)
 
 [Artigo 29.º — Prazos](anexo-ii/artigo-0029.md)
+
+[TABELA I](tabela-i-2/anexo.md)
+
+[TABELA II](tabela-ii-2/anexo.md)
+
+[TABELA III](tabela-iii-2/anexo.md)
