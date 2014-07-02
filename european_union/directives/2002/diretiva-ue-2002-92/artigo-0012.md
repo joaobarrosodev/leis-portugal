@@ -10,15 +10,13 @@ c) De qualquer participação, directa ou indirecta, superior a 10 % nos direito
 
 d) De qualquer participação, directa ou indirecta, superior a 10 % nos direitos de voto ou no capital do mediador de seguros detida por uma determinada empresa de seguros, ou pela empresa-mãe de uma determinada empresa de seguros;
 
-e) Dos procedimentos, referidos no artigo 10.o, que permitem aos clientes e a outras partes interessadas apresentarem reclamações contra mediadores de seguros e, eventualmente, dos procedimentos extrajudiciais de reclamação e recurso referidos no artigo 11.o
+e) Dos procedimentos, referidos no artigo 10.º, que permitem aos clientes e a outras partes interessadas apresentarem reclamações contra mediadores de seguros e, eventualmente, dos procedimentos extrajudiciais de reclamação e recurso referidos no artigo 11.º
 
-Além disso, o mediador de seguros deve indicar ao cliente, no que se refere ao contrato que é fornecido:
-
-i) Se baseia os seus conselhos na obrigação de fornecer uma análise imparcial prevista no n.o 2; ou
+i) Se baseia os seus conselhos na obrigação de fornecer uma análise imparcial prevista no n.º 2; ou
 
 ii) Se tem a obrigação contratual de exercer a actividade de mediação de seguros exclusivamente com uma ou mais empresas de seguros. Nesse caso e a pedido do cliente, deve também informá-lo dos nomes dessas empresas de seguros; ou
 
-iii) Se não tem a obrigação contratual de exercer a actividade de mediação de seguros exclusivamente com uma ou mais empresas de seguros e se não baseia os seus conselhos na obrigação de fornecer uma análise imparcial prevista no n.o 2. Nesse caso e a pedido do cliente, deve também informá-lo dos nomes das empresas de seguros com as quais trabalha.
+iii) Se não tem a obrigação contratual de exercer a actividade de mediação de seguros exclusivamente com uma ou mais empresas de seguros e se não baseia os seus conselhos na obrigação de fornecer uma análise imparcial prevista no n.º 2. Nesse caso e a pedido do cliente, deve também informá-lo dos nomes das empresas de seguros com as quais trabalha.
 
 Nos casos em que se preveja que determinada informação é dada apenas a pedido do cliente, este deve ser notificado do direito de pedir essa informação.
 
@@ -26,9 +24,9 @@ Nos casos em que se preveja que determinada informação é dada apenas a pedido
 
 3. Antes da celebração de qualquer contrato de seguro, o mediador de seguros deve, tendo em conta especialmente as informações fornecidas pelo cliente, especificar pelo menos as exigências e as necessidades do cliente e as razões que nortearam os conselhos dados quanto a um determinado produto. Essas informações são ajustadas de acordo com a complexidade do contrato de seguro proposto.
 
-4. As informações a que se referem os n.os 1, 2 e 3 não têm de ser prestadas pelos mediadores de seguros se estes desenvolverem actividades de mediação que digam respeito à cobertura de grandes riscos; os mediadores de resseguros também estão dispensados de prestar essas informações.
+4. As informações a que se referem os n.^os^ 1, 2 e 3 não têm de ser prestadas pelos mediadores de seguros se estes desenvolverem actividades de mediação que digam respeito à cobertura de grandes riscos; os mediadores de resseguros também estão dispensados de prestar essas informações.
 
-5. Os Estados-Membros podem manter ou aprovar disposições mais estritas em relação às exigências em matéria de informação previstas no n.o 1, desde que essas disposições sejam conformes com o direito comunitário.
+5. Os Estados-Membros podem manter ou aprovar disposições mais estritas em relação às exigências em matéria de informação previstas no n.º 1, desde que essas disposições sejam conformes com o direito comunitário.
 
 Os Estados-Membros comunicam à Comissão as disposições nacionais a que se refere o primeiro parágrafo.
 
