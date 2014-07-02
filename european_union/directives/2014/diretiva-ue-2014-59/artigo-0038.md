@@ -38,7 +38,7 @@ d) Logo que tiver concluído a sua avaliação, a autoridade competente notifica
 
 e) Se a autoridade competente aprovar a transferência de ações ou de outros instrumentos de propriedade para o adquirente, considera-se que os direitos de voto associados a essas ações ou a outros instrumentos de propriedade ficam plenamente conferidos ao adquirente imediatamente após a receção, pela autoridade de resolução e pelo adquirente, da notificação de aprovação;
 
-f) Se a autoridade competente se opuser à transferência de ações ou de outros instrumentos de propriedade para o adquirente: i) os direitos de voto associados a essas ações ou a outros instrumentos de propriedade, conforme previsto na alínea b), continuam plenamente em vigor e a produzir efeitos, ii) a autoridade de resolução pode exigir que o adquirente proceda à alienação dessas ações ou de outros instrumentos de propriedade dentro de um período de inibição fixado pela autoridade de resolução tendo em conta as condições vigentes no mercado, e iii) se o adquirente não concluir essa alienação dentro do período de inibição fixado pela autoridade de resolução, a autoridade competente, com o consentimento da autoridade de resolução, pode impor ao adquirente sanções e outras medidas por incumprimento dos requisitos de aquisição ou alienação de participações qualificadas previstos nos artigos 66.º, 67.º e 68.º da Diretiva 2013/36/UE.
+f) Se a autoridade competente se opuser à transferência de ações ou de outros instrumentos de propriedade para o adquirente:
 
 i) os direitos de voto associados a essas ações ou a outros instrumentos de propriedade, conforme previsto na alínea b), continuam plenamente em vigor e a produzir efeitos,
 

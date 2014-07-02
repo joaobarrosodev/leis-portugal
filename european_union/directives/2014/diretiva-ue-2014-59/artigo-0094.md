@@ -16,7 +16,7 @@ A decisão deve tomar devidamente em conta os interesses de cada Estado-Membro e
 
 4. Os Estados-Membros asseguram que as autoridades de resolução disponham, no mínimo, de poderes para os seguintes fins:
 
-a) Exercer os poderes de resolução em relação a: i) ativos de uma instituição ou empresa-mãe de um país terceiro localizados no seu Estado-Membro ou regidos pela sua legislação, ii) direitos ou responsabilidades de uma instituição de um país terceiro contabilizados pela sucursal na União localizada no seu Estado-Membro ou regida pela sua legislação, ou ainda quando os créditos relacionados com esses direitos e responsabilidades tenham força executória no seu Estado-Membro;
+a) Exercer os poderes de resolução em relação a:
 
 i) ativos de uma instituição ou empresa-mãe de um país terceiro localizados no seu Estado-Membro ou regidos pela sua legislação,
 

@@ -38,7 +38,7 @@ g) Uma descrição dos processos para a determinação do valor e da viabilidade
 
 h) Uma descrição pormenorizada das disposições destinadas a garantir que as informações obrigatórias nos termos do artigo 11.º sejam atualizadas e estejam sempre à disposição das autoridades de resolução;
 
-i) Uma explicação da autoridade de resolução sobre a forma como as opções de resolução poderão ser financiadas sem pressupor nenhum dos seguintes elementos: i) apoio financeiro público extraordinário para além da utilização dos mecanismos de financiamento previstos nos termos do artigo 100.º; ii) assistência sob a forma de liquidez em caso de emergência da parte de um banco central; ou iii) assistência sob a forma de liquidez da parte de um banco central em condições não convencionais, em termos de constituição de garantias, de prazos e de taxa de juro;
+i) Uma explicação da autoridade de resolução sobre a forma como as opções de resolução poderão ser financiadas sem pressupor nenhum dos seguintes elementos:
 
 i) apoio financeiro público extraordinário para além da utilização dos mecanismos de financiamento previstos nos termos do artigo 100.º;
 

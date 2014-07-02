@@ -6,7 +6,7 @@
 
 a) Recapitalizar uma instituição ou uma entidade referida no artigo 1.º, alíneas b), c) ou d), da presente diretiva que preencha as condições para desencadear a resolução na medida suficiente para restabelecer a sua capacidade de cumprir as condições de autorização (na medida em que essas condições se apliquem à entidade) e de continuar a exercer as atividades para as quais foi autorizada nos termos da Diretiva 2013/36/UE ou da Diretiva 2014/65/UE, nos casos em que a entidade tenha sido autorizada ao abrigo dessas diretivas, e para sustentar a confiança suficiente dos mercados na instituição ou na entidade;
 
-b) Converter em capitais próprios ou reduzir o montante de capital dos créditos ou instrumentos de dívida transferidos: i) para uma instituição de transição, a fim de garantir a disponibilidade de capital para essa instituição de transição, ou ii) ao abrigo do instrumento de alienação da atividade ou do instrumento de segregação de ativos.
+b) Converter em capitais próprios ou reduzir o montante de capital dos créditos ou instrumentos de dívida transferidos:
 
 i) para uma instituição de transição, a fim de garantir a disponibilidade de capital para essa instituição de transição, ou
 

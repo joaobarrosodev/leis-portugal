@@ -24,7 +24,7 @@ d) Identificar medidas, nomeadamente a separação jurídica e económica de fun
 
 e) Definir medidas suplementares, não previstas na presente diretiva, que a autoridade de resolução a nível do grupo tencione aplicar na resolução do grupo;
 
-f) Identificar de que modo as medidas de resolução poderão ser financiadas e, se isso for requerido do mecanismo de financiamento, estabelecer princípios para a partilha de responsabilidades por esse financiamento entre as fontes de financiamento em diferentes Estados-Membros. Os planos de resolução não devem pressupor nenhum dos seguintes elementos: i) apoio financeiro público extraordinário para além da utilização dos mecanismos de financiamento previstos nos termos do artigo 100.º; ii) assistência sob a forma de liquidez em caso de emergência da parte de um banco central; ou iii) assistência sob a forma de liquidez da parte de um banco central em condições não convencionais, em termos de constituição de garantias, de prazos e de taxa de juro.
+f) Identificar de que modo as medidas de resolução poderão ser financiadas e, se isso for requerido do mecanismo de financiamento, estabelecer princípios para a partilha de responsabilidades por esse financiamento entre as fontes de financiamento em diferentes Estados-Membros. Os planos de resolução não devem pressupor nenhum dos seguintes elementos:
 
 i) apoio financeiro público extraordinário para além da utilização dos mecanismos de financiamento previstos nos termos do artigo 100.º;
 

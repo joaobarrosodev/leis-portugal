@@ -20,7 +20,7 @@ b) Os ativos da instituição são, ou existem elementos objetivos que permitem 
 
 c) A instituição é incapaz ou existem elementos objetivos que permitem concluir que irá ser, dentro de pouco tempo, incapaz de pagar as suas dívidas e outras obrigações na data de vencimento;
 
-d) É requerido apoio financeiro público extraordinário, exceto quando, para prevenir ou remediar uma perturbação grave da economia de um Estado-Membro e para preservar a estabilidade financeira, o apoio financeiro público extraordinário assumir uma das seguintes formas: i) uma garantia do Estado para apoiar a utilização de linhas de crédito disponibilizadas por bancos centrais nas condições aplicadas pelos bancos centrais, ii) uma garantia estatal de novos instrumentos de passivo emitidos, ou iii) uma entrada de fundos próprios ou a compra de instrumentos de capital a preços e em condições que não confiram vantagens à instituição, caso não se verifiquem, no momento em que o apoio público é concedido, as circunstâncias referidas nas alíneas a), b) ou c) do presente número, nem as circunstâncias referidas no artigo 59.º, n.º 3.
+d) É requerido apoio financeiro público extraordinário, exceto quando, para prevenir ou remediar uma perturbação grave da economia de um Estado-Membro e para preservar a estabilidade financeira, o apoio financeiro público extraordinário assumir uma das seguintes formas:
 
 i) uma garantia do Estado para apoiar a utilização de linhas de crédito disponibilizadas por bancos centrais nas condições aplicadas pelos bancos centrais,
 

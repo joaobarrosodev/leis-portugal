@@ -12,7 +12,7 @@ b) Uma entidade de um grupo, que inclua disposições de incumprimento cruzado.
 
 3. Desde que as obrigações substantivas previstas no contrato, incluindo as obrigações de pagamento e de entrega e a prestação de garantias, continuem a ser realizadas, uma medida de prevenção de crises ou uma medida de gestão de crises, incluindo a ocorrência de factos diretamente ligados à aplicação dessa medida, não permite, por si só, que alguém:
 
-a) Exerça direitos de rescisão, suspensão, modificação, compensação ou novação, inclusive em relação a um contrato celebrado por: i) uma filial, cujas obrigações sejam garantidas ou de outra forma suportadas por uma entidade do grupo, ou ii) uma entidade de um grupo, que inclua disposições de incumprimento cruzado;
+a) Exerça direitos de rescisão, suspensão, modificação, compensação ou novação, inclusive em relação a um contrato celebrado por:
 
 i) uma filial, cujas obrigações sejam garantidas ou de outra forma suportadas por uma entidade do grupo, ou
 
@@ -26,4 +26,4 @@ c) Afete os direitos contratuais da instituição ou da entidade a que se refere
 
 5. Uma suspensão ou restrição nos termos dos artigos 69.º, 70.º ou 71.º não constitui incumprimento de uma obrigação contratual para efeitos dos n.^os^ 1 e 2 do presente artigo.
 
-6. As disposições do presente artigo são consideradas normas de aplicação imediata na aceção do artigo 9.º do Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho [([^34])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr34-L_2014173PT.01019001-E0034).
+6. As disposições do presente artigo são consideradas normas de aplicação imediata na aceção do artigo 9.º do Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho ([^34^](http://publications.europa.eu/resource/cellar/b737398a-da32-4ee3-8e53-20bd2dde01a9.0001.02/DOC_1#E0034)).

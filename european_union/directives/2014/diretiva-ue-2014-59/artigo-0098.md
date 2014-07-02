@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros asseguram que as suas autoridades de resolução, as autoridades competentes e os ministérios competentes só troquem informações confidenciais, incluindo planos de recuperação, com as autoridades de países terceiros relevantes se estiverem preenchidas as seguintes condições:
 
-a) As autoridades do país terceiro em causa estiverem sujeitas a requisitos e normas de sigilo profissional consideradas equivalentes, na opinião de todas as autoridades em causa, pelo menos às impostas pelo artigo 84.º. Caso o intercâmbio de informações diga respeito a dados pessoais, o tratamento e a transmissão desses dados a autoridades de países terceiros são regidos pelo direito da União e pelo direito nacional aplicável à proteção de dados;
+a) As autoridades do país terceiro em causa estiverem sujeitas a requisitos e normas de sigilo profissional consideradas equivalentes, na opinião de todas as autoridades em causa, pelo menos às impostas pelo artigo 84.º.
 
 b) As informações forem necessárias para o desempenho de funções de resolução pelas autoridades dos países terceiros relevantes, nos termos da legislação nacional, comparáveis às previstas na presente diretiva e, sob reserva da alínea a) do presente número, não forem utilizadas para outros fins.
 

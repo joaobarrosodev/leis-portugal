@@ -4,7 +4,7 @@
 
 a) Se for caso disso, do montante pelo qual os passivos elegíveis devem ser objeto de redução a fim de garantir que o valor patrimonial líquido da instituição objeto de resolução seja igual a zero; e
 
-b) Se for caso disso, do montante pelo qual os passivos elegíveis devem ser convertidos em ações ou noutros tipos de instrumentos de capital a fim de restabelecer os rácios de fundos próprios principais de nível 1: i) da instituição objeto de resolução, ou ii) da instituição de transição.
+b) Se for caso disso, do montante pelo qual os passivos elegíveis devem ser convertidos em ações ou noutros tipos de instrumentos de capital a fim de restabelecer os rácios de fundos próprios principais de nível 1:
 
 i) da instituição objeto de resolução, ou
 

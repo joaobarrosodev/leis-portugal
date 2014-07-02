@@ -8,7 +8,7 @@ a) Depósitos cobertos;
 
 b) Passivos garantidos, incluindo as obrigações cobertas e os passivos sob a forma de instrumentos financeiros utilizados para efeitos de cobertura de risco que fazem parte integrante da garantia global (*cover pool*) e que, segundo a legislação nacional, estão garantidos de uma forma similar às obrigações cobertas;
 
-c) Passivos decorrentes da detenção, pela instituição ou entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), da presente diretiva, de ativos ou de dinheiro pertencentes a clientes, incluindo ativos ou dinheiro detidos em nome de OICVM, na aceção do artigo 1.º, n.º 2, da Diretiva 2009/65/CE, ou de FIA, na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho [([^31])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr31-L_2014173PT.01019001-E0031), desde que esses clientes estejam protegidos ao abrigo do regime de insolvência aplicável;
+c) Passivos decorrentes da detenção, pela instituição ou entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), da presente diretiva, de ativos ou de dinheiro pertencentes a clientes, incluindo ativos ou dinheiro detidos em nome de OICVM, na aceção do artigo 1.º, n.º 2, da Diretiva 2009/65/CE, ou de FIA, na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/b737398a-da32-4ee3-8e53-20bd2dde01a9.0001.02/DOC_1#E0031)), desde que esses clientes estejam protegidos ao abrigo do regime de insolvência aplicável;
 
 d) Passivos decorrentes de uma relação fiduciária entre a instituição ou a entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), (na qualidade de agente fiduciário), e outra pessoa (na qualidade de beneficiário), desde que esse beneficiário esteja protegido ao abrigo do regime de insolvência aplicável ou do direito civil aplicável;
 
@@ -16,7 +16,7 @@ e) Passivos perante instituições, com exceção das entidades que fazem parte 
 
 f) Passivos com um prazo de vencimento restante inferior a sete dias, devidos a sistemas ou a operadores de sistemas designados nos termos da Diretiva 98/26/CE ou aos seus participantes, e decorrentes da participação nesses sistemas;
 
-g) Passivos perante as seguintes pessoas: i) trabalhadores, em relação ao vencimento, prestações de pensão ou outras remunerações fixas vencidos, excluindo a componente variável da remuneração não regulamentada por convenções coletivas de trabalho, ii) credores comerciais, em consequência do fornecimento à instituição ou à entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), de bens ou serviços, críticos para o seu funcionamento corrente, incluindo serviços informáticos, serviços de utilidade pública e o arrendamento, reparação e manutenção de instalações, iii) autoridades fiscais e de segurança social, desde que esses passivos sejam privilegiados ao abrigo do direito aplicável, iv) sistemas de garantia de depósitos decorrentes de contribuições devidas nos termos da Diretiva 2014/49/EU.
+g) Passivos perante as seguintes pessoas:
 
 i) trabalhadores, em relação ao vencimento, prestações de pensão ou outras remunerações fixas vencidos, excluindo a componente variável da remuneração não regulamentada por convenções coletivas de trabalho,
 

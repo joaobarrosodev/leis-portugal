@@ -2,14 +2,18 @@
 
 O Regulamento (UE) n.º 1093/2010 é alterado do seguinte modo:
 
-1) No artigo 4.º, o n.º 2 passa a ter a seguinte redação: «2) «Autoridade competente», i) uma autoridade competente na aceção do artigo 4.º, n.º 1, ponto 40, do Regulamento (UE) n.º 575/2013, e na aceção das Diretivas 2007/64/CE e 2009/110/CE, ii) no que respeita às Diretivas 2002/65/CE e 2005/60/CE, as autoridades competentes para assegurar o cumprimento dos requisitos previstos nessas diretivas pelas instituições de crédito e pelas instituições financeiras, iii) no que respeita à Diretiva 2014/49/UE do Parlamento Europeu e do Conselho[([^*11])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr*11-L_2014173PT.01019001-E0046), uma autoridade designada na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva, iv) no que respeita à Diretiva 2014/59/UE do Parlamento Europeu e do Conselho[([^*12])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr*12-L_2014173PT.01019001-E0047), a autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva. [(^*11^)](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntc*11-L_2014173PT.01019001-E0046) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos ([JO L 173, de 12.6.2014, p. 149](http://publications.europa.eu/resource/oj/JOL_2014_173_R_TOC))." [(^*12^)](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntc*12-L_2014173PT.01019001-E0047) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([JO L 173, de 12.6.2014, p. 190](http://publications.europa.eu/resource/oj/JOL_2014_173_R_TOC)).» "
+1) No artigo 4.º, o n.º 2 passa a ter a seguinte redação:
+
+«2) “Autoridade competente”,
 
 i) uma autoridade competente na aceção do artigo 4.º, n.º 1, ponto 40, do Regulamento (UE) n.º 575/2013, e na aceção das Diretivas 2007/64/CE e 2009/110/CE,
 
 ii) no que respeita às Diretivas 2002/65/CE e 2005/60/CE, as autoridades competentes para assegurar o cumprimento dos requisitos previstos nessas diretivas pelas instituições de crédito e pelas instituições financeiras,
 
-iii) no que respeita à Diretiva 2014/49/UE do Parlamento Europeu e do Conselho[([^*11])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr*11-L_2014173PT.01019001-E0046), uma autoridade designada na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva,
+iii) no que respeita à Diretiva 2014/49/UE do Parlamento Europeu e do Conselho ([^46^](http://publications.europa.eu/resource/cellar/b737398a-da32-4ee3-8e53-20bd2dde01a9.0001.02/DOC_1#E0046)), uma autoridade designada na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva,
 
-iv) no que respeita à Diretiva 2014/59/UE do Parlamento Europeu e do Conselho[([^*12])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr*12-L_2014173PT.01019001-E0047), a autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva.
+iv) no que respeita à Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^47^](http://publications.europa.eu/resource/cellar/b737398a-da32-4ee3-8e53-20bd2dde01a9.0001.02/DOC_1#E0047)), a autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva.
 
-2) Ao artigo 40.º, n.º 6, é aditado o seguinte parágrafo: «Para efeitos de deliberações no âmbito da Diretiva 2014/59/UE, o membro do Conselho de Supervisores referido no n.º 1, alínea b), pode ser acompanhado, se necessário, por um representante da autoridade de resolução em cada Estado-Membro, sem direito a voto.».
+2) Ao artigo 40.º, n.º 6, é aditado o seguinte parágrafo:
+
+«Para efeitos de deliberações no âmbito da Diretiva 2014/59/UE, o membro do Conselho de Supervisores referido no n.º 1, alínea b), pode ser acompanhado, se necessário, por um representante da autoridade de resolução em cada Estado-Membro, sem direito a voto.».

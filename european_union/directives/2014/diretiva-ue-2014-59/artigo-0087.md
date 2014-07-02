@@ -18,7 +18,7 @@ g) Devem ser devidamente tidos em conta os interesses de cada Estado-Membro em q
 
 h) Devem ser devidamente tidos em conta os objetivos de equilibrar os interesses dos diferentes Estados-Membros implicados e de evitar prejudicar injustamente ou proteger injustamente os interesses de determinados Estados-Membros, nomeadamente evitar uma repartição injusta dos encargos pelos Estados-Membros;
 
-i) A obrigação prevista na presente diretiva de consultar uma autoridade antes de tomar uma decisão ou uma medida deve incluir pelo menos a obrigação de consultar essa autoridade sobre os elementos da decisão ou da medida proposta que tenham ou possam ter: i) efeito na empresa-mãe na União, na filial ou na sucursal, e ii) impacto na estabilidade do Estado-Membro em que a empresa-mãe na União, a filial ou a sucursal está estabelecida ou situada;
+i) A obrigação prevista na presente diretiva de consultar uma autoridade antes de tomar uma decisão ou uma medida deve incluir pelo menos a obrigação de consultar essa autoridade sobre os elementos da decisão ou da medida proposta que tenham ou possam ter:
 
 i) efeito na empresa-mãe na União, na filial ou na sucursal, e
 

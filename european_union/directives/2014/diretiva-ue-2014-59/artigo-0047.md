@@ -4,7 +4,7 @@
 
 a) Extinguir as ações ou os outros instrumentos de propriedade existentes, ou transferi-los para os credores afetados pela recapitalização interna;
 
-b) Desde que, de acordo com a avaliação efetuada ao abrigo do artigo 36.º, a instituição objeto de resolução tenha um valor líquido positivo, diluir a participação dos acionistas e dos titulares de outros instrumentos de propriedade, existente em consequência da conversão de: i) instrumentos de capital relevantes emitidos pela instituição no exercício do poder referido no artigo 59.º, n.º 2, ou ii) passivos elegíveis emitidos pela instituição objeto de resolução no exercício do poder referido no artigo 63.º, n.º 1, alínea f).
+b) Desde que, de acordo com a avaliação efetuada ao abrigo do artigo 36.º, a instituição objeto de resolução tenha um valor líquido positivo, diluir a participação dos acionistas e dos titulares de outros instrumentos de propriedade, existente em consequência da conversão de:
 
 i) instrumentos de capital relevantes emitidos pela instituição no exercício do poder referido no artigo 59.º, n.º 2, ou
 

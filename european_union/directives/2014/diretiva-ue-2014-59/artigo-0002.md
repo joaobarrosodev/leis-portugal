@@ -42,7 +42,7 @@
 
 20) «Poder de resolução», um poder referido nos artigos 63.º a 72.º;
 
-21) «Autoridade competente», uma autoridade competente na aceção do artigo 4.º, n.º 1, ponto 40, do Regulamento (UE) n.º 575/2013, incluindo o Banco Central Europeu no que diz respeito às funções específicas que lhe são atribuídas pelo Regulamento (UE) n.º 1024/2013 do Conselho [([^25])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr25-L_2014173PT.01019001-E0025);
+21) «Autoridade competente», uma autoridade competente na aceção do artigo 4.º, n.º 1, ponto 40, do Regulamento (UE) n.º 575/2013, incluindo o Banco Central Europeu no que diz respeito às funções específicas que lhe são atribuídas pelo Regulamento (UE) n.º 1024/2013 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/b737398a-da32-4ee3-8e53-20bd2dde01a9.0001.02/DOC_1#E0025));
 
 22) «Ministérios competentes», os ministérios das finanças, ou outros ministérios dos Estados-Membros, responsáveis pelas decisões económicas, financeiras e orçamentais a nível nacional no âmbito das competências nacionais, designados nos termos do artigo 3.º, n.º 5;
 
@@ -84,7 +84,7 @@
 
 41) «Plano de resolução», um plano de resolução elaborado para uma instituição nos termos do artigo 10.º;
 
-42) «Resolução de um grupo»: a) A adoção de medidas de resolução ao nível de uma empresa-mãe ou de uma instituição sujeita a supervisão consolidada, ou b) A aplicação coordenada de instrumentos de resolução e o exercício coordenado de poderes de resolução por várias autoridades de resolução em relação às entidades de um grupo que preenchem as condições para desencadear a resolução;
+42) «Resolução de um grupo»:
 
 a) A adoção de medidas de resolução ao nível de uma empresa-mãe ou de uma instituição sujeita a supervisão consolidada, ou
 
@@ -196,17 +196,17 @@ b) A aplicação coordenada de instrumentos de resolução e o exercício coorde
 
 95) «Depósitos elegíveis», depósitos elegíveis na aceção do artigo 2.º, n.º 1, ponto 4, da Diretiva 2014/49/UE;
 
-96) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho [([^26])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr26-L_2014173PT.01019001-E0026);
+96) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/b737398a-da32-4ee3-8e53-20bd2dde01a9.0001.02/DOC_1#E0026));
 
-97) «Acordo de garantia financeira com transferência de titularidade», um acordo de garantia financeira com transferência de titularidade na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho [([^27])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr27-L_2014173PT.01019001-E0027);
+97) «Acordo de garantia financeira com transferência de titularidade», um acordo de garantia financeira com transferência de titularidade na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/b737398a-da32-4ee3-8e53-20bd2dde01a9.0001.02/DOC_1#E0027));
 
 98) «Convenção de compensação e de novação» (*netting agreement*), um acordo ao abrigo do qual determinados créditos ou obrigações podem ser convertidos num único crédito líquido, incluindo convenções de compensação e de novação com vencimento antecipado (*close-out netting agreements*) nos termos dos quais, caso ocorra um acontecimento que desencadeia a execução (independentemente da forma como esteja definido e do lugar onde esteja definido), as obrigações das partes são antecipadas, passando a ser imediatamente devidas, ou são extintas e, em qualquer dos casos, são convertidas num único crédito líquido, ou por ele substituídas, incluindo a «cláusula de compensação com vencimento antecipado» (*close-out netting provisions*) na aceção do artigo 2.º, n.º 1, alínea n), subalínea i), da Diretiva 2002/47/CE e a «compensação» na aceção do artigo 2.º, alínea k), da Diretiva 98/26/CE;
 
 99) «Acordo de compensação recíproca», um acordo nos termos do qual dois ou mais créditos ou obrigações entre uma instituição objeto de resolução e uma contraparte podem ser compensados entre si;
 
-100) «Contratos financeiros», os seguintes contratos e acordos: a) Contratos sobre valores mobiliários, nomeadamente: i) contratos para a aquisição, alienação ou empréstimo de um valor, de um conjunto de valores ou de um índice de valores mobiliários; ii) opções sobre um valor, um conjunto de valores ou um índice de valores mobiliários; iii) operações de recompra ou de revenda de um valor, de um conjunto de valores ou de um índice de valores mobiliários; b) Contratos sobre mercadorias, nomeadamente: i) contratos para a aquisição, alienação ou empréstimo de uma mercadoria, de um conjunto de mercadorias ou de um índice de mercadorias para entrega futura; ii) opções sobre uma mercadoria, um conjunto de mercadorias ou um índice de mercadorias; iii) operações de recompra ou de revenda de uma mercadoria, de um conjunto de mercadorias ou de um índice de mercadorias; c) Contratos de futuros e a prazo, incluindo contratos (com exceção dos contratos sobre mercadorias) de compra, venda ou transferência de uma mercadoria ou de um bem de outro tipo, de um serviço, de um direito ou de um interesse, por um determinado preço, numa data futura; d) Acordos de swap, nomeadamente: i) swaps e opções relacionados com taxas de juro; acordos sobre operações cambiais à vista ou não; divisas; ações ou índices de ações; dívida ou índices de dívida; mercadorias ou índices de mercadorias; condições meteorológicas; emissões ou inflação; ii) swaps de crédito, margem de crédito ou retorno total; iii) acordos ou operações semelhantes a um dos acordos referidos nas subalíneas i) ou ii) transacionados de forma recorrente nos mercados de swaps e derivados; e) Acordos de contração de empréstimos interbancários quando o prazo do empréstimo for igual ou inferior a três meses; f) Acordos-quadro respeitantes a todos os tipos de contratos ou acordos referidos nas alíneas a) a e);
+100) «Contratos financeiros», os seguintes contratos e acordos:
 
-a) Contratos sobre valores mobiliários, nomeadamente: i) contratos para a aquisição, alienação ou empréstimo de um valor, de um conjunto de valores ou de um índice de valores mobiliários; ii) opções sobre um valor, um conjunto de valores ou um índice de valores mobiliários; iii) operações de recompra ou de revenda de um valor, de um conjunto de valores ou de um índice de valores mobiliários;
+a) Contratos sobre valores mobiliários, nomeadamente:
 
 i) contratos para a aquisição, alienação ou empréstimo de um valor, de um conjunto de valores ou de um índice de valores mobiliários;
 
@@ -214,7 +214,7 @@ ii) opções sobre um valor, um conjunto de valores ou um índice de valores mob
 
 iii) operações de recompra ou de revenda de um valor, de um conjunto de valores ou de um índice de valores mobiliários;
 
-b) Contratos sobre mercadorias, nomeadamente: i) contratos para a aquisição, alienação ou empréstimo de uma mercadoria, de um conjunto de mercadorias ou de um índice de mercadorias para entrega futura; ii) opções sobre uma mercadoria, um conjunto de mercadorias ou um índice de mercadorias; iii) operações de recompra ou de revenda de uma mercadoria, de um conjunto de mercadorias ou de um índice de mercadorias;
+b) Contratos sobre mercadorias, nomeadamente:
 
 i) contratos para a aquisição, alienação ou empréstimo de uma mercadoria, de um conjunto de mercadorias ou de um índice de mercadorias para entrega futura;
 
@@ -224,7 +224,7 @@ iii) operações de recompra ou de revenda de uma mercadoria, de um conjunto de 
 
 c) Contratos de futuros e a prazo, incluindo contratos (com exceção dos contratos sobre mercadorias) de compra, venda ou transferência de uma mercadoria ou de um bem de outro tipo, de um serviço, de um direito ou de um interesse, por um determinado preço, numa data futura;
 
-d) Acordos de swap, nomeadamente: i) swaps e opções relacionados com taxas de juro; acordos sobre operações cambiais à vista ou não; divisas; ações ou índices de ações; dívida ou índices de dívida; mercadorias ou índices de mercadorias; condições meteorológicas; emissões ou inflação; ii) swaps de crédito, margem de crédito ou retorno total; iii) acordos ou operações semelhantes a um dos acordos referidos nas subalíneas i) ou ii) transacionados de forma recorrente nos mercados de swaps e derivados;
+d) Acordos de swap, nomeadamente:
 
 i) swaps e opções relacionados com taxas de juro; acordos sobre operações cambiais à vista ou não; divisas; ações ou índices de ações; dívida ou índices de dívida; mercadorias ou índices de mercadorias; condições meteorológicas; emissões ou inflação;
 
@@ -244,11 +244,11 @@ f) Acordos-quadro respeitantes a todos os tipos de contratos ou acordos referido
 
 104) «Depositante», um depositante na aceção do artigo 2.º, n.º 1, ponto 6, da Diretiva 2014/49/UE;
 
-105) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho [([^28])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr28-L_2014173PT.01019001-E0028);
+105) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/b737398a-da32-4ee3-8e53-20bd2dde01a9.0001.02/DOC_1#E0028));
 
 106) «Autoridade macroprudencial nacional designada», a autoridade encarregada de aplicar a política macroprudencial a que se refere a recomendação B1 da Recomendação do Comité Europeu do Risco Sistémico, de 22 de dezembro de 2011, sobre o mandato macroprudencial das autoridades nacionais (ESRB/2011/3);
 
-107) «Micro, pequenas e médias empresas», as micro, pequenas e médias empresas definidas em função do critério do volume de negócios anual referido no artigo 2.º, n.º 1, do anexo da Recomendação 2003/361/CE da Comissão [([^29])](http://publications.europa.eu/resource/cellar/d108610e-f1f7-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr29-L_2014173PT.01019001-E0029);
+107) «Micro, pequenas e médias empresas», as micro, pequenas e médias empresas definidas em função do critério do volume de negócios anual referido no artigo 2.º, n.º 1, do anexo da Recomendação 2003/361/CE da Comissão ([^29^](http://publications.europa.eu/resource/cellar/b737398a-da32-4ee3-8e53-20bd2dde01a9.0001.02/DOC_1#E0029));
 
 108) «Mercado regulamentado», um mercado regulamentado na aceção do artigo 4.º, n.º 1, ponto 21, da Diretiva 2014/65/UE.
 

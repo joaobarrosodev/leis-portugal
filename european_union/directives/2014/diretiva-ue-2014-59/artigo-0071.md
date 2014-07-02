@@ -8,7 +8,7 @@ a) As obrigações previstas nesse contrato sejam garantidas ou de outra forma s
 
 b) Os direitos de rescisão previstos nesse contrato sejam exclusivamente baseados na liquidação nos termos do regime de insolvência aplicável ou na situação financeira da instituição objeto de resolução; e
 
-c) Se tiverem sido exercidos ou puderem vir a ser exercidos poderes de transferência em relação à instituição objeto de resolução: i) todos os ativos e passivos da filial relativos a esse contrato tenham sido ou possam vir a ser transferidos e assumidos pelo destinatário, ou ii) a autoridade de resolução preste de qualquer outra forma proteção adequada às obrigações previstas no contrato.
+c) Se tiverem sido exercidos ou puderem vir a ser exercidos poderes de transferência em relação à instituição objeto de resolução:
 
 i) todos os ativos e passivos da filial relativos a esse contrato tenham sido ou possam vir a ser transferidos e assumidos pelo destinatário, ou
 
