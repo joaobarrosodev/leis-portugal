@@ -1,0 +1,3 @@
+###### Artigo 15.º — Cumprimento das obrigações
+
+Quem tenha cumprido uma obrigação em benefício de uma instituição de crédito que não seja uma pessoa colectiva e seja objecto de um processo de liquidação aberto noutro Estado-Membro, e o devesse ter feito em benefício do liquidatário desse processo, ficará liberado quando não tenha tido conhecimento da abertura do processo. Quem tenha cumprido a referida obrigação antes da execução das medidas de publicidade referidas no artigo 13.º presume-se, até prova em contrário, não ter tido conhecimento da abertura do processo de liquidação; quem a tenha cumprido após a execução das medidas de publicidade previstas no artigo 13.º presume-se, até prova em contrário, ter tido conhecimento da abertura do processo.

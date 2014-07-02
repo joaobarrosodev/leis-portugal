@@ -1,0 +1,5 @@
+###### Artigo 8.º — Sucursais de instituições de crédito de países terceiros
+
+1. As autoridades administrativas ou judiciais do Estado-Membro de acolhimento de uma sucursal de uma instituição de crédito com sede estatutária fora da Comunidade devem informar sem demora, por todos os meios adequados, as autoridades competentes dos outros Estados-Membros de acolhimento onde a instituição tenha criado sucursais constantes da lista referida no artigo 11.º da Directiva 2000/12/CE, lista essa que é publicada anualmente no *Jornal Oficial das Comunidades Europeias*, da sua decisão de aprovar quaisquer medidas de saneamento e dos efeitos concretos que essas medidas poderão acarretar, se possível antes de serem aprovadas ou, não sendo possível, imediatamente depois. A comunicação é efectuada pelas autoridades competentes do Estado-Membro de acolhimento cujas autoridades administrativas ou judiciais tenham decidido a aplicação da medida.
+
+2. As autoridades administrativas ou judiciais referidas no n.º 1 esforçar-se-ão por coordenar as suas acções.
