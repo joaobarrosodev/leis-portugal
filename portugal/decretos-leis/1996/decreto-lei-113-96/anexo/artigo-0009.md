@@ -1,13 +1,27 @@
 ###### Artigo 9.º
 
-1 - As acções da classe A apenas poderão ser transmitidas a favor dos demais accionistas da mesma classe de acções, a favor das entidades referidas no n.º 5 do artigo 6.º e, sempre sem prejuízo do aí disposto, no caso de cisão ou fusão de uma sociedade detentora desta classe de acções, para as sociedades que resultem dessa fusão ou cisão.
+1 - (Revogado.)
 
-2 - A transmissão de acções em violação do disposto no número anterior é nula.
+2 - (Revogado.)
 
-3 - Existe direito de preferência na transmissão de acções da classe A, primeiro, a favor da sociedade e, depois, a favor dos accionistas titulares da mesma classe de acções, devendo o alienante informar, por escrito, a sociedade desse facto, indicando o adquirente, o preço oferecido e, se este não for em dinheiro, o seu equivalente em dinheiro, bem como as demais condições de venda.
+3 - A transmissão de ações fica subordinada ao consentimento da sociedade.
 
-4 - A sociedade, caso não pretenda exercer o direito de venda, o que deverá decidir no prazo de 60 dias contados da data de recepção daquela comunicação, comunicará a todos os accionistas titulares da mesma classe de acções a informação recebida, tendo estes um prazo de 30 dias a contar da sua recepção para declararem se exercem o direito de preferência na aquisição das acções.
+4 - Existe direito de preferência dos acionistas na transmissão de ações, devendo o alienante informar cada um dos demais acionistas, por escrito desse facto, indicando o adquirente, o preço oferecido e, se este não for em dinheiro, o seu equivalente em dinheiro, bem como as demais condições de venda.
 
-5 - Querendo vários accionistas preferir, as acções alienadas serão distribuídas a cada um, incluindo o respectivo adquirente, se já for accionista, na proporção das respectivas participações sociais.
+5 - Querendo o acionista transmitir ações, deve pedir o consentimento, por escrito, à sociedade, mediante carta registada com aviso de receção, identificando o previsto adquirente, indicando as contrapartidas oferecidas e a respetiva valoração, bem como as demais condições da projetada transmissão.
 
-6 - A sociedade, primeiro, e, depois, todos os accionistas, seja qual for a classe de acções de que sejam titulares, têm direito de preferência na alienação de acções nominativas da classe B, estando o respectivo exercício sujeito, com as devidas adaptações, às mesmas condições estabelecidas no número anterior.
+6 - A sociedade, deve pronunciar-se sobre o pedido de consentimento no prazo de 60 dias contados da data de receção da carta mencionada no número anterior.
+
+7 - Se a sociedade, não se pronunciar dentro do prazo referido no número anterior, e sempre sem prejuízo do direito de preferência dos outros acionistas regulado no presente artigo, é livre a transmissão das ações.
+
+8 - É lícito recusar o pedido de consentimento com fundamento em qualquer interesse relevante da sociedade, devendo indicar-se sempre na deliberação o motivo da recusa.
+
+9 - No caso de recusar licitamente o consentimento, a sociedade, fica obrigada a adquirir as ações por outra pessoa nas condições de preço e pagamento do negócio para que foi solicitado o consentimento.
+
+10 - No caso previsto no número anterior, tratando-se de transmissão a título gratuito, ou provando a sociedade, que naquele negócio houve simulação de preço, a aquisição faz-se pelo valor real, determinado nos termos previstos no n.º 2 do artigo 105.º do Código das Sociedades Comerciais.
+
+11 - A sociedade, caso aceite o pedido de consentimento ou caso não se pronuncie sobre o mesmo dentro do prazo referido no n.º 6, comunica a todos os acionistas titulares do direito de preferência na transmissão das ações em causa, a informação recebida, tendo estes um prazo de 30 dias a contar da sua receção para declararem se exercem o direito de preferência na aquisição de ações.
+
+12 - Querendo vários acionistas preferir, as ações alienadas são distribuídas a cada um, incluindo ao primitivo adquirente, se já for acionista, na proporção das respetivas participações sociais.
+
+> Alterado pelo/a [Decreto-Lei n.º 103/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2014-25345605), publicado em 2014-07-02.

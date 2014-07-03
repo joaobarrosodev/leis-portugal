@@ -1,3 +1,5 @@
 ###### Artigo 4.º
 
-No exercício da sua actividade a sociedade pode participar, originária ou derivadamente, no capital de outras sociedades, ainda que com objecto social diferente, ou ser parte em agrupamentos complementares de empresas, associações em participação ou consórcios, desde que devidamente autorizada pela concedente e a actividade possa ser considerada como acessória ou complementar do seu objecto social.
+No exercício da sua atividade a sociedade pode participar em quaisquer outras sociedades, ou entidades de natureza não societária, com objeto similar ou complementar do seu, desde que devidamente autorizada pela concedente.
+
+> Alterado pelo/a [Decreto-Lei n.º 103/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2014-25345605), publicado em 2014-07-02.
