@@ -18,6 +18,12 @@
 
 [Artigo 8.º](artigo-0008.md)
 
+[Artigo 9.º](artigo-0009.md)
+
+[Artigo 10.º](artigo-0010.md)
+
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
@@ -83,6 +89,8 @@
 [Artigo 24.º](anexo/artigo-0024.md)
 
 [Artigo 25.º](anexo/artigo-0025.md)
+
+[Artigo 25.º-A](anexo/artigo-0025-a.md)
 
 ### Capítulo IV — Disposições finais
 

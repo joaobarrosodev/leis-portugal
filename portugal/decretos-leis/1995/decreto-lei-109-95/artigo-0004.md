@@ -47,3 +47,5 @@ s) IPE Capital ou fundo por si gerido, 10000 acções da classe B.
 5 - Sem prejuízo do disposto no n.º 3, as acções da classe A poderão ser convertidas em acções da classe B, a pedido do seu titular e mediante prévia deliberação favorável da assembleia geral.
 
 6 - Todas as transmissões ou onerações de qualquer natureza das acções da sociedade feitas até 1 de Janeiro de 1999 carecem da autorização do concedente.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 107/2014 - Diário da República n.º 125/2014, Série I de 2014-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2014-25345609), em vigor a partir de 2014-07-03
