@@ -22,6 +22,12 @@
 
 [Artigo 10.º — Regime da concessão do sistema de Lisboa e do Oeste](artigo-0010.md)
 
+[Artigo 10.º-A — Conselho consultivo](artigo-0010-a.md)
+
+[Artigo 10.º-B — Caução referente à exploração](artigo-0010-b.md)
+
+[Artigo 10.º-C — Recolha seletiva](artigo-0010-c.md)
+
 [Artigo 11.º — Contrato de concessão do sistema de Lisboa e do Oeste](artigo-0011.md)
 
 [Artigo 12.º — Utilizadores do sistema de Lisboa e do Oeste](artigo-0012.md)
@@ -31,6 +37,8 @@
 [Artigo 14.º — Primeira convocatória da assembleia geral](artigo-0014.md)
 
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo
 
@@ -97,6 +105,8 @@
 #### Secção IV — Fiscalização da sociedade
 
 [Artigo 24.º — Órgão de fiscalização](anexo/artigo-0024.md)
+
+[Artigo 24.º-A — Conselho consultivo](anexo/artigo-0024-a.md)
 
 ### Capítulo V — Disposições finais
 

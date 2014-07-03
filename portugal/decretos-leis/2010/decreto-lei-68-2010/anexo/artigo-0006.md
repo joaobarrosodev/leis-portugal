@@ -9,3 +9,5 @@
 4 - Caso as acções da classe A possam, pela ocorrência de qualquer facto, designadamente pela ocorrência de qualquer das situações referidas no n.º 1 do artigo 9.º, passar a representar uma percentagem do capital social com direito a voto inferior à referida no n.º 1 do presente artigo, a VALORSUL, S. A., deve proceder imediatamente a um aumento de capital social por emissão dessa classe de acções, de forma a garantir o cumprimento daquela percentagem.
 
 5 - As deliberações de aumento de capital devem prever para os accionistas preferentes um prazo de realização das entradas não inferior a 60 dias.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 108/2014 - Diário da República n.º 125/2014, Série I de 2014-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2014-25345610), em vigor a partir de 2014-07-03

@@ -1,7 +1,15 @@
 ###### Artigo 3.º — Objecto social
 
-1 - A VALORSUL, S. A., tem por objecto social exclusivo a exploração e gestão do sistema multimunicipal de triagem, recolha, valorização e tratamento de resíduos sólidos urbanos das regiões de Lisboa e do Oeste, abreviadamente designado por sistema de Lisboa e do Oeste, integrando como utilizadores originários os municípios de Alcobaça, Alenquer, Amadora, Arruda dos Vinhos, Azambuja, Bombarral, Cadaval, Caldas da Rainha, Lisboa, Loures, Lourinhã, Nazaré, Óbidos, Odivelas, Peniche, Rio Maior, Sobral de Monte Agraço, Torres Vedras e Vila Franca de Xira.
+1 - A VALORSUL, S. A., tem por objeto social a exploração e gestão, em regime de serviço público, do sistema multimunicipal de tratamento e recolha seletiva de resíduos urbanos das regiões de Lisboa e do Oeste, abreviadamente designado por sistema de Lisboa e do Oeste.
 
-2 - A exploração e a gestão referidas no número anterior incluem o projecto, a construção, extensão, reparação, renovação, manutenção e melhoria das obras e equipamentos necessários para o desenvolvimento das actividades previstas nos números anteriores.
+2 - A exploração e a gestão referidas no número anterior compreendem:
 
-3 - A VALORSUL, S. A., pode, desde que para o efeito esteja habilitada, exercer outras actividades para além daquelas que constituem o objecto da concessão, desde que consideradas acessórias ou complementares e devidamente autorizadas pelo concedente, nomeadamente a actividade de promoção da recolha dos resíduos sólidos urbanos produzidos na área dos municípios utilizadores.
+a) A conceção e construção de todas as instalações necessárias ao tratamento de resíduos urbanos gerados nas áreas dos municípios utilizadores, incluindo, nomeadamente, a construção de centrais de processamento, a construção de aterros e de estações de transferência, respetivos acessos e sua extensão, reparação e renovação de acordo com as exigências técnicas e com os parâmetros de sanidade e qualidade ambiental exigíveis;
+
+b) A aquisição, manutenção e renovação de todos os equipamentos e meios de transporte necessários ao tratamento dos resíduos urbanos que deva receber;
+
+c) O fornecimento, instalação, gestão, exploração, manutenção e renovação dos equipamentos necessários à recolha seletiva colocados em espaço público e ou privado de utilização pública.
+
+3 - A VALORSUL, S. A., pode, desde que para o efeito esteja habilitada, exercer outras atividades para além daquelas que constituem o objeto da concessão, desde que consideradas complementares ou outras atividades nos termos do contrato de concessão e mediante autorização do concedente.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 108/2014 - Diário da República n.º 125/2014, Série I de 2014-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2014-25345610), em vigor a partir de 2014-07-03

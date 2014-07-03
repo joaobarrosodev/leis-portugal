@@ -1,13 +1,15 @@
 ###### Artigo 13.º — Disposições transitórias
 
-1 - Os sistemas multimunicipais substituídos pelo sistema de Lisboa e do Oeste consideram-se extintos na data da outorga do contrato de concessão previsto no presente decreto-lei, cessando, também, por caducidade, os respectivos contratos de concessão, sem prejuízo de serem, naquele, devidamente regulados os direitos adquiridos na vigência destes.
+1 - [Revogado].
 
-2 - Até à data da outorga do contrato de concessão previsto no presente decreto-lei, o regime de prestação de serviços, pela VALORSUL, S. A., aos municípios utilizadores dos sistemas multimunicipais substituídos pelo sistema de Lisboa e do Oeste, continua a processar-se nos termos em que as concessionárias extintas, VALORSUL - Valorização e Tratamento de Resíduos Sólidos da Área Metropolitana de Lisboa (Norte), S. A., e RESIOESTE - Valorização e Tratamento de Resíduos Sólidos, S. A., o vêm fazendo.
+2 - [Revogado].
 
-3 - A partir da data da outorga do contrato de concessão, o regime de prestação de serviços, pela VALORSUL, S. A., aos utilizadores do sistema de Lisboa e do Oeste passa a processar-se nos termos previstos no mesmo, mantendo-se em vigor, até serem substituídos, os contratos de entrega, recepção e promoção de recolha selectiva ou de recolha indiferenciada, celebrados entre os utilizadores e as concessionárias extintas, considerando-se as menções feitas nestes contratos aos respectivos contratos de concessão como efectuadas ao contrato de concessão do sistema de Lisboa e do Oeste e prevalecendo os termos e condições deste sobre o clausulado dos mesmos.
+3 - Mantêm-se em vigor, até serem substituídos, os contratos de entrega, receção e promoção de recolha seletiva ou de recolha indiferenciada, celebrados antes da entrada em vigor do presente decreto-lei, entre os utilizadores e as concessionárias por ele extintas, considerando-se as menções feitas nestes contratos aos respetivos contratos de concessão como efetuadas ao contrato de concessão do sistema de Lisboa e do Oeste e prevalecendo os termos e condições deste sobre o clausulado dos mesmos.
 
-4 - Na data da assinatura do contrato de concessão, o Estado promove a liberação imediata das cauções anteriormente prestadas pelas VALORSUL - Valorização e Tratamento de Resíduos Sólidos da Área Metropolitana de Lisboa (Norte), S. A., e RESIOESTE - Valorização e Tratamento de Resíduos Sólidos, S. A., no âmbito dos contratos de concessão dos sistemas multimunicipais substituídos pelo sistema de Lisboa e do Oeste.
+4 - [Revogado].
 
-5 - Pode ser transmitida à concessionária, nos termos que vierem a ser fixados no contrato de concessão, e com efeitos a partir da data do início da mesma, a posição contratual dos municípios utilizadores, incluindo associações de municípios e empresas do sector empresarial local, nos contratos respeitantes à exploração do sistema de Lisboa e do Oeste, identificados no contrato de concessão.
+5 - [Revogado].
 
-6 - Caso a assembleia geral da VALORSUL, S. A., delibere a distribuição de dividendos respeitantes a ganhos de produtividade relativos aos exercícios anuais vencidos até à data da outorga do contrato de concessão previsto no presente decreto-lei, eles são apenas atribuídos aos accionistas integrantes, nesses exercícios, da concessionária extinta relativamente à qual, no âmbito do respectivo contrato de concessão, tais ganhos de produtividade foram obtidos e nas respectivas proporções.
+6 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2014 - Diário da República n.º 125/2014, Série I de 2014-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2014-25345610), em vigor a partir de 2014-07-03

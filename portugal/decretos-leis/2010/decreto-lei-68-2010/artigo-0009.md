@@ -1,9 +1,11 @@
 ###### Artigo 9.º — Atribuição da concessão do sistema de Lisboa e do Oeste
 
-1 - A exploração e a gestão do sistema de Lisboa e do Oeste são atribuídas, em regime de concessão, à VALORSUL, S. A.
+1 - A exploração e gestão do sistema de Lisboa e do Oeste são atribuídas em regime de concessão exclusiva à VALORSUL S. A., até 31 de dezembro de 2034.
 
-2 - A atribuição opera-se mediante outorga do contrato de concessão referido no artigo 11.º
+2 - [Revogado].
 
-3 - A exploração e a gestão referidas no n.º 1 abrangem a concepção, a construção das obras e equipamentos, bem como a sua exploração, reparação, renovação e manutenção.
+3 - [Revogado].
 
-4 - O concedente fixa, no contrato de concessão, o respectivo prazo, entre o limite mínimo de 15 anos e o limite máximo de 25 anos, tendo em atenção os novos investimentos de expansão ou de modernização do sistema de Lisboa e do Oeste previstos no contrato de concessão e que fiquem a cargo da concessionária.
+4 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2014 - Diário da República n.º 125/2014, Série I de 2014-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2014-25345610), em vigor a partir de 2014-07-03
