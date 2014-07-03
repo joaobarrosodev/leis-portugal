@@ -1,17 +1,19 @@
 ###### Artigo 10.º — Regime da concessão do sistema do Norte Central
 
-1 - A RESINORTE, S. A., enquanto concessionária referida no n.º 1 do artigo anterior, instala os órgãos ou sistemas que se revelem necessários para o bom funcionamento do sistema do Norte Central e que decorram do contrato de concessão.
+1 - (Revogado.)
 
-2 - O sistema do Norte Central tem a configuração constante do projecto global previsto no contrato de concessão e pode ser desenvolvido por fases, com as adaptações técnicas que o seu desenvolvimento aconselhar.
+2 - (Revogado.)
 
-3 - As tarifas a cobrar aos utilizadores são aprovadas pelo concedente, após emissão de parecer do Instituto Regulador de Águas e Resíduos, I. P.
+3 - (Revogado.)
 
-4 - O investimento a cargo da concessionária é objecto de remuneração adequada, nos termos a fixar no contrato de concessão, ponderando a sua repercussão nas tarifas.
+4 - (Revogado.)
 
-5 - A concessão referida no n.º 1 do artigo anterior rege-se pelo presente decreto-lei, pela Lei n.º 88-A/97, de 25 de Julho, pelos Decretos-Leis n.os 379/93, de 5 de Novembro, e 294/94, de 16 de Novembro, pelo respectivo contrato de concessão e, de um modo geral, pelas disposições legais e regulamentares respeitantes às actividades compreendidas no seu objecto.
+5 - A concessão referida no n.º 1 do artigo anterior rege-se pelo presente decreto-lei, pela Lei n.º 88-A/97, de 25 de julho, alterada pelas Leis n.os 17/2012, de 26 de abril, e 35/2013, de 11 de junho, pelas disposições aplicáveis do Decreto-Lei n.º 92/2013, de 11 de julho, pelas bases que a regem e demais legislação aplicável à atividade concessionada e pelo respetivo contrato.
 
-6 - A RESINORTE, S. A., identifica as infra-estruturas e outros meios e direitos dos municípios utilizadores, incluindo associações de municípios e empresas do sector empresarial local, que se revelem necessários ou úteis ao bom funcionamento do sistema do Norte Central que, mediante afectação, passam a integrá-lo, enquanto se mantiver tal necessidade ou utilidade.
+6 - (Revogado.)
 
-7 - A transmissão prevista no número anterior efectiva-se mediante a elaboração de um auto de entrega.
+7 - (Revogado.)
 
-8 - O presente decreto-lei constitui, sem necessidade de apresentação de qualquer outro documento e com dispensa de trato sucessivo, título necessário e suficiente para os registos em nome da RESINORTE, S. A., dos direitos mencionados no n.º 6, que devem ser realizados a seu requerimento.
+8 - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 106/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2014-25345608), publicado em 2014-07-02.

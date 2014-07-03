@@ -1,3 +1,5 @@
 ###### Artigo 14.º — Primeira convocatória da assembleia geral
 
-Considera-se convocada a assembleia geral da RESINORTE, S. A., sem necessidade de cumprimento dos requisitos mencionados no artigo anterior dos seus estatutos, para o 10.º dia posterior à data da entrada em vigor do presente decreto-lei, ou para o 1.º dia útil subsequente, pelas 17 horas, com o objectivo de eleger os órgãos sociais da RESINORTE, S. A., e aprovar o respectivo estatuto remuneratório.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 106/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2014-25345608), publicado em 2014-07-02.

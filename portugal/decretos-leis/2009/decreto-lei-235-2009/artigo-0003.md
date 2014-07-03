@@ -1,5 +1,5 @@
 ###### Artigo 3.º — Alargamento do sistema do Norte Central
 
-1 - O sistema do Norte Central pode ser alargado a outros municípios, mediante reconhecimento de interesse público justificativo.
+(Revogado.)
 
-2 - O interesse público referido no número anterior é reconhecido por despacho do membro do Governo responsável pela área do ambiente, sob proposta da sociedade concessionária do sistema do Norte Central e ouvidos os seus municípios utilizadores.
+> Revogado pelo/a [Decreto-Lei n.º 106/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2014-25345608), publicado em 2014-07-02.

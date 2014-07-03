@@ -1,3 +1,5 @@
 ###### Artigo 11.º — Contrato de concessão do sistema do Norte Central
 
-Fica o membro do Governo responsável pela área do ambiente autorizado a celebrar em nome e representação do Estado o contrato de concessão do sistema do Norte Central.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 106/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2014-25345608), publicado em 2014-07-02.

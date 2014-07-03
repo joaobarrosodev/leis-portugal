@@ -1,7 +1,9 @@
 ###### Artigo 9.º — Atribuição da concessão do sistema do Norte Central
 
-1 - A exploração e gestão do sistema do Norte Central são atribuídas, em regime de concessão, à RESINORTE, S. A., com exclusividade e até 31 de Dezembro de 2039.
+1 - A exploração e gestão do sistema do Norte Central é atribuída em regime de concessão exclusiva à RESINORTE S.A., até 31 de dezembro de 2034.
 
-2 - A atribuição opera-se mediante outorga do contrato de concessão referido no artigo 11.º
+2 - (Revogado.)
 
-3 - A exploração e a gestão referidas no n.º 1 abrangem a concepção, a construção das obras e equipamentos, bem como a sua exploração, reparação, renovação e manutenção.
+3 - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 106/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2014-25345608), publicado em 2014-07-02.

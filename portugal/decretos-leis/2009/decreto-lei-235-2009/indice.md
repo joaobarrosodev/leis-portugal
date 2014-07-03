@@ -22,6 +22,10 @@
 
 [Artigo 10.º — Regime da concessão do sistema do Norte Central](artigo-0010.md)
 
+[Artigo 10.º-A — Conselho consultivo](artigo-0010-a.md)
+
+[Artigo 10.º-B — Caução referente à exploração](artigo-0010-b.md)
+
 [Artigo 11.º — Contrato de concessão do sistema do Norte Central](artigo-0011.md)
 
 [Artigo 12.º — Utilizadores do sistema do Norte Central](artigo-0012.md)
@@ -97,6 +101,8 @@
 #### SECÇÃO IV — Fiscalização da RESINORTE, S. A.
 
 [Artigo 24.º — Órgão de fiscalização](anexo/artigo-0024.md)
+
+[Artigo 24.º-A — Conselho consultivo](anexo/artigo-0024-a.md)
 
 ### CAPÍTULO V — Disposições finais
 

@@ -4,6 +4,8 @@
 
 2 - O disposto no n.º 3 do artigo 4.º aplica-se aos estatutos aprovados no número anterior, com as devidas alterações.
 
-3 - As alterações aos estatutos processam-se nos termos da lei comercial.
+3 - A RESINORTE, S.A., rege-se pelo presente decreto-lei, pelos seus estatutos e pela lei comercial.
 
-4 - A RESINORTE, S. A., rege-se pelo presente decreto-lei, pelos seus estatutos e pelo regime jurídico do sector empresarial do Estado, aprovado pelo Decreto-Lei n.º 558/99, de 17 de Dezembro.
+4 - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 106/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2014-25345608), publicado em 2014-07-02.
