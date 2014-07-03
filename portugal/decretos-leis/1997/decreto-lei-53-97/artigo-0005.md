@@ -1,5 +1,9 @@
 ###### Artigo 5.º
 
-1 - O exclusivo da exploração e gestão do sistema multimunicipal da margem sul do Tejo é adjudicado em regime de concessão, nos termos do [Decreto-Lei n.º 294/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1994-534587), de 16 de Novembro, à AMARSUL - Valorização e Tratamento de Resíduos Sólidos, S. A., por um prazo de 25 anos.
+1 - A exploração e gestão do sistema multimunicipal da margem sul do Tejo é atribuída em regime de concessão exclusiva à AMARSUL - Valorização e Tratamento de Resíduos Sólidos, S.A., até 31 de dezembro de 2034.
 
-2 - A atribuição opera-se mediante celebração do contrato de concessão referido no artigo 7.º
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 104/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2014-25345606), publicado em 2014-07-02.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 104/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2014-25345606), publicado em 2014-07-02.

@@ -1,5 +1,7 @@
 ###### Artigo 12.º
 
-1 - São órgãos da sociedade a assembleia geral e o conselho de administração e o revisor oficial de contas.
+1 - São órgãos sociais a assembleia geral, o conselho de administração, o conselho fiscal e um revisor oficial de contas ou uma sociedade de revisores oficiais de contas que não seja membro daquele órgão.
 
 2 - Os membros da mesa da assembleia geral e do conselho de administração e o revisor oficial de contas são eleitos em assembleia geral por períodos de três anos e podem ser reconduzidos uma ou mais vezes, contando-se como completo o ano civil em que foram eleitos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 104/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2014-25345606), publicado em 2014-07-02.

@@ -1,3 +1,5 @@
 ###### Artigo 27.º
 
-A assembleia geral da sociedade fica convocada para se reunir, na sede social, pelas 15 horas do 8.º dia útil após a publicação do presente diploma, para eleição dos titulares dos cargos sociais e aprovação do respectivo estatuto remuneratório.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 104/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2014-25345606), publicado em 2014-07-02.
