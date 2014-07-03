@@ -1,8 +1,8 @@
 ###### Artigo 2.º
 
-1 - O sistema poderá ser alargado a outros municípios, mediante reconhecimento de interesse público justificativo.
+(Revogado.)
 
-2 - O interesse público referido no número anterior é reconhecido por despacho do Ministro do Ambiente e do Ordenamento do Território, sob proposta da sociedade concessionária do sistema e uma vez ouvidos os municípios integrantes do mesmo.
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 104/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2014-25345606), publicado em 2014-07-02.
 
 Visto e aprovado em Conselho de Ministros de 28 de Fevereiro de 2002. - António Manuel de Oliveira Guterres - Guilherme d'Oliveira Martins - José Sócrates Carvalho Pinto de Sousa.
 
