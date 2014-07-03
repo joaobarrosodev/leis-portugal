@@ -1,11 +1,13 @@
 ###### Artigo 8.º
 
-1 - As acções da classe A serão sempre nominativas; as acções da classe B serão nominativas, podendo, no entanto, ser convertidas ao portador, a pedido do accionista e mediante deliberação da assembleia geral.
+1 - As ações são nominativas e assumem a forma escritural ou titulada.
 
 2 - Serão emitidos títulos que poderão representar 1, 5, 10, 100, 1000, 10000 ou 100000 acções, os quais poderão, em qualquer altura e a requerimento de qualquer accionista, que suportará o respectivo custo, ser substituídos por agrupamento ou divisão.
 
-3 - Os títulos representativos das acções deverão mencionar a classe de acções que incorporam.
+3 - (Revogado.)
 
 4 - Os títulos serão assinados por dois administradores, podendo a assinatura ser de chancela por eles autorizada.
 
 5 - Mediante prévia deliberação dos accionistas, é autorizada a emissão de acções escriturais ou a conversão de acções tituladas em escriturais, nos termos da legislação aplicável.
+
+> Alterado pelo/a [Decreto-Lei n.º 100/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2014-25345602), publicado em 2014-07-02.

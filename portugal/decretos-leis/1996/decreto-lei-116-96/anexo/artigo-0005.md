@@ -1,5 +1,7 @@
 ###### Artigo 5.º
 
-1 - O capital social é de 150000000$00, encontrando-se realizado em 40000000$00, devendo o remanescente, na importância de 105000000$00, ser realizado em dinheiro, por uma ou mais vezes, até três anos contados da constituição da sociedade, de acordo com as chamadas do conselho de administração, feitas por escrito, mediante carta registada com aviso de recepção, com a antecedência mínima de 60 dias relativamente ao momento da realização das entradas.
+1 - O capital social é de (euro) 2 000 000,00, encontrando-se integralmente realizado.
 
-2 - O capital social é representado por 150000 acções da classe A, com o valor nominal de 1000$00 cada uma.
+2 - O capital social é representado por 400.000 ações com o valor nominal de (euro)5,00 cada uma.
+
+> Alterado pelo/a [Decreto-Lei n.º 100/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2014-25345602), publicado em 2014-07-02.

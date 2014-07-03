@@ -16,6 +16,10 @@
 
 [Artigo 7.º](artigo-0007.md)
 
+[Artigo 8.º](artigo-0008.md)
+
+[Artigo 9.º](artigo-0009.md)
+
 ## ANEXO
 
 [CAPÍTULO I](anexo/capitulo-i.md)
@@ -81,6 +85,8 @@
 #### SECÇÃO IV — Fiscalização da sociedade
 
 [Artigo 25.º](anexo/artigo-0025.md)
+
+[Artigo 25.º-A](anexo/artigo-0025-a.md)
 
 ### CAPÍTULO IV — Disposições finais
 
