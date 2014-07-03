@@ -1,11 +1,13 @@
 ###### Artigo 4.º
 
-1 - A concessionária instalará os equipamentos e implementará os processos que se revelem necessários para o bom funcionamento do sistema e que decorram do contrato de concessão.
+1 - (Revogado.)
 
-2 - O sistema terá a configuração constante do projecto global previsto no contrato de concessão e poderá ser desenvolvido por fases, com as adaptações técnicas que o seu desenvolvimento aconselhar.
+2 - (Revogado.)
 
-3 - As tarifas a cobrar aos utilizadores serão aprovadas pelo concedente, após emissão de parecer do Instituto Regulador de Águas e Resíduos.
+3 - (Revogado.)
 
-4 - O investimento a cargo da concessionária será objecto de remuneração adequada, nos termos a fixar no contrato de concessão, ponderando a sua repercussão nas tarifas.
+4 - (Revogado.)
 
-5 - A concessão a que o presente diploma se refere rege-se por este, pela [Lei n.º 88-A/97](https://diariodarepublica.pt/dr/detalhe/lei/88-a-1997-243731), de 25 de Julho, pelas disposições aplicáveis dos Decretos-Leis n.os [379/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/379-1993-665155), de 5 de Novembro, e [294/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1994-534587), de 16 de Novembro, pelo respectivo contrato e, de um modo geral, pelas disposições legais e regulamentares respeitantes às actividades compreendidas no seu objecto.
+5 - A concessão referida no n.º 1 do artigo anterior rege-se pelo presente decreto-lei, pela Lei n.º 88-A/97, de 25 de julho, alterada pelas Leis n.os 17/2012, de 26 de abril, e 35/2013, de 11 de junho, pelas disposições aplicáveis do Decreto-Lei n.º 92/2013, de 11 de julho, pelas bases que a regem e demais legislação aplicável à atividade concessionada e pelo respetivo contrato.
+
+> Alterado pelo/a [Decreto-Lei n.º 98/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2014-25345600), publicado em 2014-07-02.

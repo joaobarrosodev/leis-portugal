@@ -1,5 +1,5 @@
 ###### Artigo 5.º
 
-1 - No contrato de concessão outorga, em representação do Estado, o Ministro do Ambiente e do Ordenamento do Território.
+(Revogado.)
 
-2 - À data da celebração do contrato de concessão deve encontrar-se constituída a caução para garantia do cumprimento dos deveres contratuais emergentes da concessão, no valor de 50000000$00.
+> Revogado pelo/a [Decreto-Lei n.º 98/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2014-25345600), publicado em 2014-07-02.
