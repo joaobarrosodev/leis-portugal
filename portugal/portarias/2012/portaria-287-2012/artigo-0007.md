@@ -2,8 +2,10 @@
 
 As clínicas ou consultórios médicos devem conservar durante os períodos constantes da lei vigente os seguintes documentos:
 
-a) O registo nominativo dos cuidados de saúde efetuados;
+a) Os processos clínicos dos utentes;
 
-b) Os resultados das vistorias realizadas pela ARS ou outras entidades;
+b) (Revogada)
 
-c) Os contratos celebrados com terceiros relativos às atividades identificadas no artigo 12.º do presente diploma.
+c) Os contratos, ou extratos de contratos, celebrados com terceiros relativos às atividades identificadas no artigo 12.º do presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 136-B/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-b-2014-25345134), em vigor a partir de 2014-07-04

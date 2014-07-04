@@ -42,6 +42,8 @@
 
 [Artigo 15.º — Especificações técnicas](artigo-0015.md)
 
+[Artigo 15.º-A — Consultórios médicos não licenciados](artigo-0015-a.md)
+
 ### Capítulo VI — Disposições finais
 
 [Artigo 16.º — Outros serviços de ação médica](artigo-0016.md)
@@ -50,7 +52,11 @@
 
 [Artigo 18.º — Início de vigência](artigo-0018.md)
 
-[Anexo I — (a que se refere o artigo 15.º)](anexo-i-a/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo I-A — Clínicas médicas](anexo-i-a/anexo.md)
+
+[Anexo I-B — Consultórios médicos](anexo-i-b/anexo.md)
 
 [Anexo II — Climatização](anexo-ii/anexo.md)
 
@@ -61,3 +67,5 @@
 [Anexo V — Equipamento sanitário](anexo-v/anexo.md)
 
 [Anexo VI — Equipamento médico e equipamento geral](anexo-vi/anexo.md)
+
+[Anexo VII — Gases medicinais e aspiração](anexo-vii/anexo.md)

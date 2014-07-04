@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Normas genéricas de construção, segurança e privacidade
 
-1 - A construção deve contemplar a eliminação de barreiras arquitetónicas, nos termos da lei.
+1 - A construção deve contemplar a eliminação de barreiras arquitetónicas, nos termos das normas técnicas sobre acessibilidades, em vigor.
 
 2 - A sinalética deve ser concebida de forma a ser compreendida pelos utentes.
 
@@ -14,6 +14,8 @@
 
 7 - As clínicas ou consultórios médicos devem garantir as condições que permitam o respeito pela privacidade e dignidade dos utentes.
 
-8 - Os equipamentos de suporte vital e de emergência devem estar acessíveis e funcionais e devem ser objeto de ensaios regulares documentados.
+8 - Os equipamentos de suporte vital e de emergência exigíveis devem estar acessíveis e funcionais e devem ser objeto de ensaios regulares documentados.
 
 9 - A zona de armazenamento de medicamentos deve estar identificada e possuir monitorização das condições de temperatura e humidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 136-B/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-b-2014-25345134), em vigor a partir de 2014-07-04
