@@ -12,7 +12,7 @@ b) O trabalhador abrangido pelo Programa promova a denúncia do contrato de trab
 
 c) O empregador e o trabalhador abrangido pelo Programa façam cessar o contrato de trabalho por acordo.
 
-4 - O empregador deve restituir a totalidade do apoio financeiro respeitante ao trabalhador abrangido pelo projeto aprovado em candidatura, em relação ao qual se verifique uma das seguintes situações:
+4 - O empregador deve restituir a totalidade do apoio financeiro respeitante ao trabalhador abrangido pela candidatura aprovada em relação ao qual se verifique uma das seguintes situações:
 
 a) Despedimentos coletivo, por extinção de posto de trabalho ou por inadaptação, bem como despedimento por facto imputável ao trabalhador que seja declarado ilícito ou cessação do contrato de trabalho durante o período experimental por iniciativa do empregador, efetuados durante o período de aplicação do Programa;
 
@@ -23,5 +23,7 @@ c) Incumprimento da obrigação de prestação de formação.
 5 - O IEFP, I. P., deve notificar a entidade empregadora da decisão que põe termo à atribuição do apoio financeiro, indicando a data em que deixa de existir fundamento para a respetiva atribuição, com a consequente obrigação de restituição dos montantes recebidos a partir desse momento.
 
 6 - A restituição deve ser efetuada no prazo de 60 dias consecutivos contados a partir da notificação referida no número anterior, sob pena de pagamento de juros de mora à taxa legal em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 136-A/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-a-2014-25345133), em vigor a partir de 2014-07-04
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873), em vigor a partir de 2013-07-13

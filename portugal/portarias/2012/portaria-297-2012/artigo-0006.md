@@ -8,7 +8,7 @@
 
 4 - Desde que devidamente fundamentado em sede de candidatura os empregadores podem:
 
-a) Identificar outras UFCD integradas em referenciais de formação de qualquer área de educação e formação do CNQ que se revelem mais ajustadas aos objetivos do projeto que pretendam desenvolver;
+a) Identificar outras UFCD integradas em referenciais de formação de qualquer área de educação e formação do CNQ que se revelem mais ajustadas às características dos trabalhadores abrangidos;
 
 b) Apresentar um plano de formação que contemple formação não disponível no CNQ, desde que não ultrapasse 25% da duração total da formação.
 
@@ -16,6 +16,8 @@ b) Apresentar um plano de formação que contemple formação não disponível n
 
 6 - A formação pode, ainda, ser realizada por outras entidades formadoras certificadas.
 
-7 - Os percursos de formação podem integrar uma componente de formação prática em contexto de trabalho com uma duração até 25 % do total da carga horária do percurso de formação desde que a duração total da formação não ultrapasse o limite de 600 horas, em condições a definir em sede de regulamento específico.
+7 - Os percursos de formação podem integrar uma componente de formação prática em contexto de trabalho com uma duração até 50% do total da carga horária do percurso de formação desde que a duração total da formação não ultrapasse o limite de 600 horas, em condições a definir em sede de regulamento específico.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 136-A/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-a-2014-25345133), em vigor a partir de 2014-07-04
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873), em vigor a partir de 2013-07-13

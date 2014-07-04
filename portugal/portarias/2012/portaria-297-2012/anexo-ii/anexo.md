@@ -2,54 +2,54 @@
 
 Percursos-tipo (a que se refere o n.º 3 do artigo 6.º)
 
-(ver documento original)
-
 Turismo - Percurso 1
 
-(Ver documento orginal)
+(ver documento original)
 
 Serviço de Andares - Percurso 2
 
-(Ver documento orginal)
+(ver documento original)
 
-Serviço de Restaurante - Percurso 3
+Serviço de Restaurante/Bar - Percurso 3
 
-(Ver documento orginal)
+(ver documento original)
 
-Serviço de Bar - Percurso 4
+Técnicas de Serviço de Restaurante/Bar - Percurso 4
 
-(Ver documento orginal)
+(ver documento original)
 
 Pastelaria - Percurso 5
 
-(Ver documento orginal)
+(ver documento original)
 
 Receção Hoteleira - Percurso 6
 
-(Ver documento orginal)
+(ver documento original)
 
 Cozinha - Percurso 7
 
-(Ver documento orginal)
+(ver documento original)
 
 Construção Civil - Percurso 8
 
-(Ver documento orginal)
+(ver documento original)
 
-Atividades de Comércio - Percurso 9
+Atividade de Comércio - Percurso 9
 
-(Ver documento orginal)
+(ver documento original)
 
 Atividades Administrativas - Percurso 10
 
-(Ver documento orginal)
+(ver documento original)
 
 Atividades Desportivas - Percurso 11
 
-(Ver documento orginal)
+(ver documento original)
 
 Atividades de Animação - Percurso 12
 
-(Ver documento orginal)
+(ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 136-A/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-a-2014-25345133), em vigor a partir de 2014-07-04
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873), em vigor a partir de 2013-07-13
