@@ -1,8 +1,8 @@
 ###### Artigo 49.º — Direitos dos requerentes
 
-1 - Sem prejuízo do disposto nos artigos seguintes, os requerentes de asilo ou de protecção subsidiária beneficiam das seguintes garantias:
+1 - Sem prejuízo do disposto nos artigos seguintes, os requerentes de asilo ou de proteção subsidiária beneficiam das seguintes garantias:
 
-a) Serem informados de imediato ou, quando o pedido tenha sido entregue através de outra entidade, até cinco dias a contar do registo do pedido, numa língua que compreendam, dos direitos que lhe assistem e das obrigações a que estão sujeitos em matéria de acolhimento, designadamente sobre:
+a) Serem informados de imediato ou, quando o pedido tenha sido entregue através de outra entidade, até cinco dias a contar do registo do pedido, numa língua que compreendam ou seja razoável presumir que compreendam, dos direitos que lhe assistem e das obrigações a que estão sujeitos em matéria de acolhimento, designadamente sobre:
 
 i) Os prazos e meios ao dispor para cumprimento do dever de apresentação dos elementos pertinentes para apreciação do pedido;
 
@@ -12,22 +12,28 @@ iii) As organizações ou os grupos de pessoas que prestam assistência jurídic
 
 iv) As organizações que os podem apoiar ou informar relativamente às condições de acolhimento disponíveis, incluindo a assistência médica;
 
-v) As consequências do eventual incumprimento das obrigações e falta de cooperação previstas no artigo seguinte;
+v) As consequências do eventual incumprimento dos deveres e falta de cooperação previstos no artigo 15.º;
 
-b) Serem informados quanto à decisão sobre a admissibilidade do pedido e respectivo teor, ainda que por intermédio de mandatário judicial, caso se tenham feito assistir por advogado;
+b) Serem informados no momento da recolha dos seus dados dactiloscópicos, numa língua que compreendam ou seja razoável presumir que compreendam, sobre a finalidade a que se destina o tratamento dos seus dados pessoais, bem como de todos os outros direitos das pessoas titulares de dados previstos no Regulamento (UE) n.º 603/2013, do Parlamento Europeu e do Conselho, de 26 de junho, relativo à criação do sistema «Eurodac» de comparação de impressões digitais;
 
-c) Beneficiar, sempre que necessário, dos serviços de um intérprete para os assistirem na formalização do pedido e durante o respectivo procedimento;
+c) Serem informados quanto à decisão sobre a admissibilidade do pedido e respetivo teor, ainda que por intermédio de mandatário judicial, caso se tenham feito assistir por advogado;
 
-d) Beneficiar de apoio judiciário nos termos da lei.
+d) Beneficiar, sempre que necessário, dos serviços de um intérprete para os assistirem na formalização do pedido e durante o respetivo procedimento;
 
-2 - Sem prejuízo do disposto na alínea a) do número anterior, o Serviço de Estrangeiros e Fronteiras fornece ao requerente de asilo ou de protecção subsidiária um folheto informativo numa língua que este possa entender, sem prejuízo de a mesma informação poder ser também prestada oralmente.
+e) Beneficiar de aconselhamento jurídico gratuito em todas as fases do procedimento, a prestar por entidade pública ou organização não governamental com a qual tenha sido celebrado protocolo;
 
-3 - Há recurso a um intérprete para os efeitos da alínea b) do n.º 1 sempre que o requerente não conheça ou não domine a língua portuguesa ou nos casos especialmente previstos na lei processual penal.
+f) Beneficiar de apoio judiciário nos termos da lei.
 
-4 - O ACNUR e o Conselho Português para os Refugiados podem proporcionar aconselhamento jurídico directo aos requerentes de asilo ou de protecção subsidiária em todas as fases do procedimento.
+2 - Sem prejuízo do disposto na alínea a) do número anterior, o SEF fornece ao requerente de asilo ou de proteção subsidiária um folheto informativo numa língua que este possa entender, sem prejuízo de a mesma informação poder ser também prestada oralmente.
 
-5 - Os advogados ou outros consultores que representem o requerente de asilo ou de protecção subsidiária têm acesso às informações constantes do seu processo, salvo se a respectiva divulgação puser em risco a segurança nacional, a segurança das fontes da informação ou da pessoa a quem aquela respeita ou se ficar comprometida a análise do pedido ou as relações internacionais do Estado Português.
+3 - (Revogado.)
 
-6 - Os advogados ou outros consultores que representem o requerente de asilo ou de protecção subsidiária têm ainda direito de acesso a zonas vedadas, como locais de detenção ou de trânsito, para poder prestar àquele o devido aconselhamento, podendo as visitas ser limitadas desde que a limitação de acesso esteja prevista por lei e seja absolutamente necessária para a segurança, a ordem pública, gestão administrativa da zona ou para garantir uma apreciação eficaz do pedido e tal limitação não restrinja gravemente ou impossibilite esse acesso do advogado ou outros consultores que representem o requerente.
+4 - (Revogado.)
 
-7 - Os requerentes de asilo ou de protecção subsidiária podem fazer-se acompanhar, na prestação de declarações a que se refere o artigo 16.º, de advogado ou outro consultor, bem como de representantes do ACNUR ou do Conselho Português para os Refugiados, sem prejuízo da respectiva ausência não obstar à realização desse acto processual.
+5 - Os advogados que representem o requerente de asilo ou de proteção subsidiária têm acesso às informações constantes do seu processo.
+
+6 - Os advogados do requerente, os representantes do ACNUR, o CPR enquanto organização não governamental que atue em seu nome e os representantes de outras organizações não governamentais que desenvolvam atividades nesta área têm ainda direito de acesso a zonas vedadas, como locais de detenção ou de trânsito, para poderem prestar àquele o devido aconselhamento.
+
+7 - Na prestação de declarações a que se refere o artigo 16.º, os requerentes de asilo ou de proteção subsidiária podem fazer-se acompanhar de advogado, sem prejuízo de a respetiva ausência não obstar à realização desse ato processual.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

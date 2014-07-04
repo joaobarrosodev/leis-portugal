@@ -22,37 +22,43 @@
 
 [Artigo 8.º — Protecção sur place](artigo-0008.md)
 
-[Artigo 9.º — Exclusão e recusa do asilo e protecção subsidiária](artigo-0009.md)
+[Artigo 9.º — Exclusão do asilo e proteção subsidiária](artigo-0009.md)
 
 ### Capítulo III — Procedimento
 
 #### Secção I — Disposições comuns
 
-[Artigo 10.º — Pedido de asilo](artigo-0010.md)
+[Artigo 10.º — Pedido de proteção internacional](artigo-0010.md)
 
 [Artigo 11.º — Direito de permanência no território nacional](artigo-0011.md)
 
-[Artigo 12.º — Efeitos do pedido de asilo sobre infracções relativas à entrada no País](artigo-0012.md)
+[Artigo 12.º — Efeitos do pedido de proteção internacional sobre infrações relativas à entrada no país](artigo-0012.md)
 
 [Artigo 13.º — Apresentação do pedido](artigo-0013.md)
 
 [Artigo 14.º — Comprovativo de apresentação do pedido e informações](artigo-0014.md)
 
-[Artigo 15.º — Conteúdo do pedido](artigo-0015.md)
+[Artigo 15.º — Deveres dos requerentes de proteção internacional](artigo-0015.md)
+
+[Artigo 15.º-A — Tradução de documentos](artigo-0015-a.md)
 
 [Artigo 16.º — Declarações](artigo-0016.md)
 
 [Artigo 17.º — Relatório](artigo-0017.md)
 
+[Artigo 17.º-A — Garantias processuais especiais](artigo-0017-a.md)
+
 [Artigo 18.º — Apreciação do pedido](artigo-0018.md)
 
 [Artigo 19.º — Tramitação acelerada](artigo-0019.md)
+
+[Artigo 19.º-A — Pedidos inadmissíveis](artigo-0019-a.md)
 
 [Artigo 20.º — Competência para apreciar e decidir](artigo-0020.md)
 
 [Artigo 21.º — Efeitos da decisão](artigo-0021.md)
 
-[Artigo 22.º — Impugnação judicial](artigo-0022.md)
+[Artigo 22.º — Impugnação jurisdicional](artigo-0022.md)
 
 #### Secção II — Pedidos apresentados nos postos de fronteira
 
@@ -60,11 +66,13 @@
 
 [Artigo 24.º — Apreciação do pedido e decisão](artigo-0024.md)
 
-[Artigo 25.º — Impugnação judicial](artigo-0025.md)
+[Artigo 25.º — Impugnação jurisdicional](artigo-0025.md)
 
 [Artigo 26.º — Efeitos do pedido e da decisão](artigo-0026.md)
 
-#### Secção III — Instrução do procedimento de asilo
+#### Secção III — Instrução do procedimento
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04
 
 [Artigo 27.º — Autorização de residência provisória](artigo-0027.md)
 
@@ -72,7 +80,7 @@
 
 [Artigo 29.º — Decisão](artigo-0029.md)
 
-[Artigo 30.º — Impugnação judicial](artigo-0030.md)
+[Artigo 30.º — Impugnação jurisdicional](artigo-0030.md)
 
 [Artigo 31.º — Efeitos da decisão de recusa](artigo-0031.md)
 
@@ -82,33 +90,49 @@
 
 [Artigo 33.º — Apresentação de um pedido subsequente](artigo-0033.md)
 
+#### Secção V — Reinstalação de refugiados
+
+[Artigo 33.º-A — Apresentação de um pedido na sequência de uma decisão de afastamento](artigo-0033-a.md)
+
 [Artigo 34.º — Aplicação extensiva](artigo-0034.md)
 
-#### Secção V — Reinstalação de refugiados
+#### Secção VI — Reinstalação de refugiados
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04
 
 [Artigo 35.º — Pedido de reinstalação](artigo-0035.md)
 
-### Capítulo IV — Procedimento especial de determinação do Estado responsável pela análise do pedido de asilo
+#### Secção VII — Regime de colocação ou manutenção em centro de instalação temporária
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04
+
+[Artigo 35.º-A — Colocação ou manutenção em centro de instalação temporária](artigo-0035-a.md)
+
+[Artigo 35.º-B — Condições de colocação ou manutenção em centro de instalação temporária](artigo-0035-b.md)
+
+### Capítulo IV — Procedimento especial de determinação do Estado responsável pela análise do pedido de proteção internacional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04
 
 [Artigo 36.º — Determinação do Estado responsável](artigo-0036.md)
 
-[Artigo 37.º — Pedido de asilo apresentado em Portugal](artigo-0037.md)
+[Artigo 37.º — Pedido de proteção internacional apresentado em Portugal](artigo-0037.md)
 
 [Artigo 38.º — Execução da decisão de transferência](artigo-0038.md)
 
 [Artigo 39.º — Suspensão do prazo para a decisão](artigo-0039.md)
 
-[Artigo 40.º — Pedido de asilo apresentado em outro Estado membro da União Europeia](artigo-0040.md)
+[Artigo 40.º — Pedido de proteção internacional apresentado em outro Estado membro da União Europeia](artigo-0040.md)
 
 ### Capítulo V — Perda do direito de protecção internacional
 
-[Artigo 41.º](artigo-0041.md)
+[Artigo 41.º — Causas de cessação, revogação, supressão ou recusa de renovação do direito de protecção internacional](artigo-0041.md)
 
 [Artigo 42.º — Efeitos da perda do direito de protecção internacional](artigo-0042.md)
 
-[Artigo 43.º — Competência para declarar a perda do direito de protecção internacional e expulsão](artigo-0043.md)
+[Artigo 43.º — Competência para declarar a perda do direito de proteção internacional e o afastamento do território nacional](artigo-0043.md)
 
-[Artigo 44.º — Impugnação judicial](artigo-0044.md)
+[Artigo 44.º — Impugnação jurisdicional](artigo-0044.md)
 
 [Artigo 45.º — Comunicações](artigo-0045.md)
 
@@ -217,3 +241,5 @@
 [Artigo 88.º — Norma revogatória](artigo-0088.md)
 
 [Artigo 89.º — Entrada em vigor](artigo-0089.md)
+
+[Assinatura](assinatura.md)

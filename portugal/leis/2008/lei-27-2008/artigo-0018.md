@@ -1,18 +1,24 @@
 ###### Artigo 18.º — Apreciação do pedido
 
-1 - Na apreciação de cada pedido de asilo, compete ao Serviço de Estrangeiros e Fronteiras analisar todos os elementos pertinentes, designadamente as declarações do requerente proferidas nos termos dos artigos anteriores e toda a informação disponível.
+1 - Na apreciação de cada pedido de proteção internacional, compete ao SEF analisar todos os elementos pertinentes, designadamente as declarações do requerente, proferidas nos termos dos artigos anteriores, e toda a informação disponível.
 
-2 - Na apreciação do pedido, o Serviço de Estrangeiros e Fronteiras tem em conta especialmente:
+2 - Na apreciação do pedido, o SEF tem em conta especialmente:
 
-a) Os factos pertinentes respeitantes ao país de origem à data da decisão sobre o pedido, incluindo a respectiva legislação e regulamentação e as garantias da sua aplicação;
+a) Os factos pertinentes respeitantes ao país de origem, obtidos junto de fontes como o Gabinete Europeu de Apoio em matéria de Asilo, o ACNUR e organizações de direitos humanos relevantes, à data da decisão sobre o pedido, incluindo a respetiva legislação e regulamentação e as garantias da sua aplicação;
 
 b) A situação e circunstâncias pessoais do requerente, por forma a apreciar, com base nessa situação pessoal, se este sofreu ou pode sofrer perseguição ou ofensa grave;
 
-c) Se as actividades do requerente, desde que deixou o seu país de origem, tinham por fim único ou principal criar as condições necessárias para requerer protecção internacional, por forma a apreciar se essas actividades o podem expor a perseguição ou ofensa grave, em caso de regresso àquele país;
+c) Se as atividades do requerente, desde que deixou o seu país de origem, tinham por fim único ou principal criar as condições necessárias para requerer proteção internacional, por forma a apreciar se essas atividades o podem expor a perseguição ou ofensa grave, em caso de regresso àquele país;
 
-d) Se é razoável prever que o requerente se pode valer da protecção de outro país do qual possa reivindicar a cidadania.
+d) Se é razoável prever que o requerente se pode valer da proteção de outro país do qual possa reivindicar a cidadania;
 
-3 - Constitui um indício sério do receio fundado de ser perseguido ou do risco de sofrer ofensa grave, o facto de o requerente já ter sido perseguido ou directamente ameaçado de perseguição ou ter sofrido ou sido directamente ameaçado de ofensa grave, excepto se existirem motivos fundados para considerar que os fundamentos dessa perseguição ou ofensa grave cessaram e não se repetirão.
+e) A possibilidade de proteção interna se, numa parte do país de origem, o requerente:
+
+i) Não tiver receio fundado de ser perseguido ou não se encontrar perante um risco real de ofensa grave; ou
+
+ii) Tiver acesso a proteção contra a perseguição ou ofensa grave, tal como definida no artigo 5.º e no n.º 2 do artigo 7.º, puder viajar e ser admitido de forma regular e com segurança nessa parte do país e tiver expectativas razoáveis de nela poder instalar-se.
+
+3 - Constitui um indício sério do receio fundado de ser perseguido ou do risco de sofrer ofensa grave, o facto de o requerente já ter sido perseguido ou diretamente ameaçado de perseguição ou ter sofrido ou sido diretamente ameaçado de ofensa grave, exceto se existirem motivos fundados para considerar que os fundamentos dessa perseguição ou ofensa grave cessaram e não se repetirão.
 
 4 - As declarações do requerente devem ser confirmadas mediante prova documental ou outros meios de prova admitidos em direito, a não ser que estejam reunidas cumulativamente as seguintes condições:
 
@@ -25,3 +31,5 @@ c) As declarações prestadas pelo requerente forem consideradas coerentes, plau
 d) O pedido tiver sido apresentado com a maior brevidade possível, a menos que o requerente apresente justificação suficiente para que tal não tenha acontecido;
 
 e) Tenha sido apurada a credibilidade geral do requerente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

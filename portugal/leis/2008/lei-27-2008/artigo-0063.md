@@ -1,5 +1,7 @@
 ###### Artigo 63.º — Garantias
 
-1 - As decisões negativas relativas à concessão de benefícios ao abrigo da presente lei ou as decisões tomadas nos termos do artigo 60.º que afectem individualmente requerentes de asilo ou de protecção subsidiária são passíveis de exercício das garantias administrativas e jurisdicionais gerais.
+1 - As decisões proferidas nos termos do artigo 60.º que afetem individualmente requerentes de asilo ou de proteção subsidiária são passíveis de exercício das garantias administrativas e jurisdicionais e, quando impugnadas perante os tribunais administrativos, têm os efeitos previstos, respetivamente, nos n.os 1 e 2 do artigo 30.º
 
-2 - As modalidades de acesso à assistência jurídica, nos casos acima referidos, são regidas pela legislação relativa ao acesso à justiça.
+2 - As modalidades de apoio judiciário são regidas pela legislação aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

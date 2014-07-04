@@ -1,3 +1,5 @@
 ###### Artigo 66.º — Informação
 
-No acto da notificação de concessão do estatuto de refugiado ou de protecção subsidiária, o Serviço de Estrangeiros e Fronteiras informa o beneficiário dos direitos e as obrigações relativos ao respectivo estatuto, numa língua que este possa compreender.
+Na notificação de concessão do estatuto de refugiado ou de proteção subsidiária, o SEF informa o beneficiário dos direitos e deveres relativos ao respetivo estatuto, numa língua que este compreenda ou seja razoável presumir que compreenda.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

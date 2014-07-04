@@ -16,4 +16,8 @@ e) Acções judiciais ou sanções por recusa de cumprir o serviço militar numa
 
 f) Actos cometidos especificamente em razão do género ou contra menores.
 
-3 - As informações necessárias para a tomada de decisões sobre o estatuto de refugiado não podem ser obtidas de tal forma que os agentes de perseguição fiquem informados sobre o facto de o estatuto do asilado estar a ser considerado ou colocar em perigo a integridade física do asilado ou da sua família em Portugal ou no Estado de origem.
+3 - As informações necessárias para a tomada de decisões sobre o estatuto de proteção internacional não podem ser obtidas de tal forma que os agentes de perseguição fiquem informados sobre o facto de o estatuto estar a ser considerado ou que coloque em perigo a integridade física do requerente ou da sua família em Portugal ou no Estado de origem.
+
+4 - Para efeitos do reconhecimento do direito de asilo tem de existir um nexo entre os motivos da perseguição e os atos de perseguição referidos no n.º 1 ou a falta de proteção em relação a tais atos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

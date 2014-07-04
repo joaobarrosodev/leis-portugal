@@ -1,15 +1,33 @@
 ###### Artigo 79.º — Menores não acompanhados
 
-1 - Sem prejuízo das medidas tutelares aplicáveis ao abrigo da legislação tutelar de menores, os menores que sejam requerentes ou beneficiários de asilo ou de protecção subsidiária, podem ser representados por entidade ou organização não governamental ou por qualquer outra forma de representação legalmente admitida.
+1 - Os menores que sejam requerentes ou beneficiários de proteção internacional devem ser representados por entidade ou organização não governamental, ou por qualquer outra forma de representação legalmente admitida, sem prejuízo das medidas tutelares aplicáveis ao abrigo da legislação tutelar de menores, sendo disso informado o menor.
 
-2 - As necessidades dos menores devem ser tomadas em consideração através do respectivo tutor ou representante designado, sendo objecto de avaliação periódica por parte das autoridades competentes e as suas opiniões devem ser tidas em conta, em função da sua idade e grau de maturidade.
+2 - Incumbe ao SEF comunicar o pedido apresentado por menor ou incapaz ao tribunal competente, para efeito de representação, para que o requerente menor ou incapaz possa exercer os direitos e cumprir os deveres previstos na lei.
 
-3 - Para efeitos dos números anteriores, aplicam-se aos menores não acompanhados as regras constantes do artigo anterior, desde que são autorizados a entrar no território nacional até ao momento em que têm de o deixar.
+3 - O representante deve ser informado pelo SEF, atempadamente, do momento e da prestação de declarações a que se refere o artigo 16.º, para estar presente, podendo intervir na mesma.
 
-4 - Os menores não acompanhados, com idade igual ou superior a 16 anos, podem ser colocados em centros de acolhimento de adultos requerentes de asilo.
+4 - O SEF deve providenciar que o representante tenha a oportunidade de informar o menor não acompanhado do significado e das eventuais consequências da entrevista pessoal e, se adequado, da forma de se preparar para a mesma.
 
-5 - Com o objectivo de proteger os interesses superiores do menor não acompanhado, o Serviço de Estrangeiros e Fronteiras, em articulação com as outras entidades envolvidas no procedimento e o Ministério dos Negócios Estrangeiros, deve envidar todos os esforços para encontrar os membros da sua família.
+5 - O SEF pode exigir a presença do menor não acompanhado na entrevista pessoal mesmo que o representante esteja presente.
 
-6 - Nos casos em que a vida ou a integridade física de um menor ou dos seus parentes próximos esteja em risco, designadamente se ficaram no país de origem, a recolha, o tratamento e a divulgação de informações respeitantes a essas pessoas são realizados a título confidencial, para evitar comprometer a sua segurança.
+6 - Para determinar a idade do menor não acompanhado, o SEF pode recorrer a perícia médica, através de exame pericial não invasivo, presumindo-se que o requerente é menor se subsistirem fundadas dúvidas.
 
-7 - O pessoal que trabalha com menores não acompanhados deve ter formação adequada às necessidades dos menores e está sujeito ao dever de confidencialidade no que respeita às informações de que tome conhecimento no exercício das suas funções.
+7 - Os menores não acompanhados devem ser informados de que a sua idade vai ser determinada através de um exame pericial, devendo o respetivo representante dar consentimento para esse efeito.
+
+8 - A recusa em realizar exame pericial não determina o indeferimento do pedido de proteção internacional, nem obsta a que seja proferida decisão sobre o mesmo.
+
+9 - Aos pedidos apresentados por menores não acompanhados é aplicável o disposto nas alíneas g) do n.º 1 do artigo 19.º e b), e) e f) do n.º 1 do artigo 19.º-A.
+
+10 - Os menores não acompanhados com idade igual ou superior a 16 anos apenas podem ser colocados em centros de acolhimento de adultos requerentes de proteção internacional quando isso for do seu superior interesse.
+
+11 - Nos casos em que a vida ou a integridade física de um menor ou dos seus parentes próximos esteja em risco, designadamente se estes se encontrarem no país de origem, a recolha, o tratamento e a divulgação de informações respeitantes a essas pessoas são realizados a título confidencial, para evitar comprometer a sua segurança.
+
+12 - O pessoal envolvido na análise dos pedidos de proteção internacional abrangendo menores não acompanhados deve ter formação adequada às necessidades específicas dos menores e está sujeito ao dever de confidencialidade no que respeita às informações de que tome conhecimento no exercício das suas funções.
+
+13 - As comissões de proteção de crianças e jovens em perigo com responsabilidades na proteção e salvaguarda dos menores não acompanhados que aguardam uma decisão sobre o repatriamento podem apresentar um pedido de proteção internacional em nome do menor não acompanhado, se em resultado da avaliação da respetiva situação pessoal considerarem que o menor pode necessitar dessa proteção.
+
+14 - Com o objetivo de proteger os interesses superiores do menor não acompanhado, o SEF, em articulação com as outras entidades envolvidas no procedimento e com o ministério responsável pela área dos negócios estrangeiros, deve iniciar o processo para encontrar os membros da família.
+
+15 - Caso já tenha sido concedida proteção internacional e a procura referida no número anterior ainda não tenha sido iniciada, deve dar-se início àquele processo o mais rapidamente possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

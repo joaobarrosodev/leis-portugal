@@ -1,5 +1,7 @@
 ###### Artigo 47.º — Proibição de expulsar ou repelir
 
-1 - Da expulsão do beneficiário de protecção internacional, nos termos do artigo 42.º, não pode resultar a sua colocação em território de país onde a sua liberdade fique em risco por qualquer das causas que, de acordo com o artigo 3.º, possam constituir fundamento para a concessão de asilo ou de qualquer forma violem a proibição de expulsar e de repelir (princípio de non-refoulement) em conformidade com as obrigações internacionais do Estado Português.
+1 - Quando a perda do direito de proteção internacional determina a abertura de processo tendente ao afastamento coercivo, este obedece ao princípio da não repulsão definido na alínea aa) do n.º 1 do artigo 2.º
 
 2 - Ninguém será devolvido, afastado extraditado ou expulso para um país onde seja submetido a torturas ou a tratamentos cruéis ou degradantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

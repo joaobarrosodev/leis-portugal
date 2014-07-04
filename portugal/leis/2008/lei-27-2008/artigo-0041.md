@@ -1,35 +1,37 @@
-###### Artigo 41.º
-
-Causas de cessação, revogação, supressão ou recusa de renovação do direito de protecção internacional
+###### Artigo 41.º — Causas de cessação, revogação, supressão ou recusa de renovação do direito de protecção internacional
 
 1 - O direito de asilo cessa quando o estrangeiro ou o apátrida:
 
-a) Decida voluntariamente valer-se de novo da protecção do país de que tem nacionalidade;
+a) Decida voluntariamente valer-se de novo da proteção do país de que tem nacionalidade;
 
 b) Tendo perdido a sua nacionalidade, a recupere voluntariamente;
 
-c) Adquira uma nova nacionalidade e goze da protecção do país cuja nacionalidade adquiriu;
+c) Adquira uma nova nacionalidade e goze da proteção do país cuja nacionalidade adquiriu;
 
 d) Regresse voluntariamente ao país que abandonou ou fora do qual permaneceu por receio de ser perseguido;
 
-e) Não possa continuar a recusar valer-se da protecção do país de que tem a nacionalidade, por terem deixado de existir as circunstâncias segundo as quais foi reconhecido como refugiado;
+e) Não possa continuar a recusar valer-se da proteção do país de que tem a nacionalidade, por terem deixado de existir as circunstâncias segundo as quais foi reconhecido como refugiado;
 
-f) Tratando-se de pessoa sem nacionalidade, esteja em condições de regressar ao país em que tinha a sua residência habitual, por terem deixado de existir as circunstâncias segundo as quais foi reconhecido como refugiado;
+f) Tratando-se de apátrida, esteja em condições de regressar ao país em que tinha a sua residência habitual, por terem deixado de existir as circunstâncias segundo as quais foi reconhecido como refugiado;
 
 g) Renuncie expressamente ao direito de asilo.
 
-2 - O estrangeiro ou o apátrida deixa de ser elegível para protecção subsidiária quando as circunstâncias que levaram à sua concessão tiverem cessado ou se tiverem alterado a tal ponto que a protecção já não seja necessária.
+2 - A proteção subsidiária cessa quando as circunstâncias que levaram à sua concessão já não se verifiquem ou se tiverem alterado a tal ponto que a proteção já não seja necessária.
 
-3 - Para efeitos do disposto nas alíneas e) e f) do n.º 1 e no n.º 2, e sem prejuízo do disposto no artigo 47.º, a cessação só pode ser declarada caso o Serviço de Estrangeiros e Fronteiras conclua que a alteração das circunstâncias no Estado da nacionalidade ou residência habitual do beneficiário do direito de asilo ou de protecção subsidiária é suficientemente significativa e duradoura para afastar o receio fundado de perseguição ou o risco de sofrer ofensa grave.
+3 - Para efeitos do disposto nas alíneas e) e f) do n.º 1 e no n.º 2, e sem prejuízo do disposto no artigo 47.º, a cessação só pode ser declarada caso o SEF conclua que a alteração das circunstâncias no Estado da nacionalidade ou residência habitual do beneficiário do direito de asilo ou de proteção subsidiária é suficientemente significativa e duradoura para afastar o receio fundado de perseguição ou o risco de sofrer ofensa grave.
 
-4 - É revogada, suprimida ou recusada a renovação do direito de asilo ou de protecção subsidiária quando se verifique que o estrangeiro ou apátrida:
+4 - As alíneas e) e f) do n.º 1 não se aplicam ao refugiado que possa invocar razões imperiosas relacionadas com perseguições anteriores para recusar valer-se da proteção do país da sua nacionalidade ou, na eventualidade de ser apátrida, do seu antigo país de residência habitual.
 
-a) Deveria ter sido ou possa ser excluído do direito de beneficiar do direito de asilo ou de protecção subsidiária, nos termos do artigo 9.º;
+5 - É revogada, suprimida ou recusada a renovação do direito de asilo ou de proteção subsidiária quando se verifique que o estrangeiro ou apátrida:
 
-b) Tenha deturpado ou omitido factos, incluindo a utilização de documentos falsos, decisivos para beneficiar do direito de asilo ou de protecção subsidiária;
+a) Deveria ter sido ou possa ser excluído do direito de beneficiar do direito de asilo ou de proteção subsidiária, nos termos do artigo 9.º;
+
+b) Tenha deturpado ou omitido factos, incluindo a utilização de documentos falsos, decisivos para beneficiar do direito de asilo ou de proteção subsidiária;
 
 c) Representa um perigo para a segurança interna;
 
 d) Tendo sido condenado por sentença transitada em julgado por crime doloso de direito comum punível com pena de prisão superior a três anos, represente um perigo para a segurança interna ou para a ordem pública.
 
-5 - O Serviço de Estrangeiros e Fronteiras notifica o beneficiário do início e do resultado do procedimento, que pode pronunciar-se no prazo de oito dias e comunica-o, simultaneamente, ao representante do ACNUR e ao Conselho Português para os Refugiados, que podem, querendo, pronunciar-se no mesmo prazo.
+6 - Para efeitos de audiência prévia, o SEF notifica o beneficiário do projeto de decisão, o qual se pode pronunciar no prazo de oito dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

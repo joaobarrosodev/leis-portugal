@@ -1,3 +1,5 @@
 ###### Artigo 62.º — Pessoal e recursos
 
-As autoridades e outras organizações referidas no artigo anterior devem fornecer aos seus funcionários formação de base adequada às necessidades dos requerentes de asilo ou de protecção subsidiária de ambos os sexos.
+As autoridades e outras organizações referidas no artigo anterior devem fornecer aos seus funcionários formação de base adequada às necessidades dos requerentes de proteção internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

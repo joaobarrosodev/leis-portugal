@@ -1,9 +1,17 @@
 ###### Artigo 1.º — Objecto
 
-1 - A presente lei estabelece as condições e procedimentos de concessão de asilo ou protecção subsidiária e os estatutos de requerente de asilo, de refugiado e de protecção subsidiária, transpondo para a ordem jurídica interna as seguintes directivas comunitárias:
+1 - A presente lei estabelece as condições e procedimentos de concessão de asilo ou proteção subsidiária e os estatutos de requerente de asilo, de refugiado e de proteção subsidiária, transpondo para a ordem jurídica interna as seguintes diretivas comunitárias:
 
-a) Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0083" title="Link para Directiva da Comunidade Europeia">2004/83/CE</a>, do Conselho, de 29 de Abril, que estabelece normas mínimas relativas às condições a preencher por nacionais de países terceiros ou apátridas para poderem beneficiar do estatuto de refugiado ou de pessoa que, por outros motivos, necessite de protecção internacional, bem como relativas ao respectivo estatuto e ao conteúdo da protecção concedida;
+a) Diretiva n.º 2004/83/CE, do Conselho, de 29 de abril, que estabelece normas mínimas relativas às condições a preencher por nacionais de países terceiros ou apátridas para poderem beneficiar do estatuto de refugiado ou de pessoa que, por outros motivos, necessite de proteção internacional, bem como relativas ao respetivo estatuto e ao conteúdo da proteção concedida;
 
-b) Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0085" title="Link para Directiva da Comunidade Europeia">2005/85/CE</a>, do Conselho, de 1 de Dezembro, relativa a normas mínimas aplicáveis ao procedimento de concessão e perda do estatuto de refugiado.
+b) Diretiva n.º 2005/85/CE, do Conselho, de 1 de dezembro, relativa a normas mínimas aplicáveis ao procedimento de concessão e perda do estatuto de refugiado;
 
-2 - Simultaneamente, procede-se à consolidação no direito nacional da transposição da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0009" title="Link para Directiva da Comunidade Europeia">2003/9/CE</a>, do Conselho, de 27 de Janeiro, efectuada pela Lei n.º 20/2006, de 23 de Junho, que estabelece as normas mínimas em matéria de acolhimento de requerentes de asilo nos Estados membros.
+c) Diretiva n.º 2011/95/UE, do Conselho, de 13 de dezembro, que estabelece normas relativas às condições a preencher pelos nacionais de países terceiros ou por apátridas para poderem beneficiar de proteção internacional, a um estatuto uniforme para refugiados ou pessoas elegíveis para proteção subsidiária e ao conteúdo da proteção concedida;
+
+d) Diretiva n.º 2013/32/UE, do Parlamento Europeu e do Conselho, de 26 de junho, relativa a procedimentos comuns de concessão e retirada do estatuto de proteção internacional;
+
+e) Diretiva n.º 2013/33/UE, do Parlamento Europeu e do Conselho, de 26 de junho, que estabelece normas em matéria de acolhimento dos requerentes de proteção internacional.
+
+2 - Simultaneamente, procede-se à consolidação no direito nacional da transposição da Diretiva n.º 2003/9/CE, do Conselho, de 27 de janeiro, efetuada pela Lei n.º 20/2006, de 23 de junho, que estabelece as normas mínimas em matéria de acolhimento de requerentes de asilo nos Estados membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

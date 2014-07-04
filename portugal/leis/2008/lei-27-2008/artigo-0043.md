@@ -1,5 +1,9 @@
-###### Artigo 43.º — Competência para declarar a perda do direito de protecção internacional e expulsão
+###### Artigo 43.º — Competência para declarar a perda do direito de proteção internacional e o afastamento do território nacional
 
-1 - Sem prejuízo do número seguinte compete ao membro do Governo responsável pela área da administração interna, sob proposta do director nacional do Serviço de Estrangeiros e Fronteiras, declarar a perda do direito de protecção internacional.
+1 - Compete ao membro do Governo responsável pela área da administração interna, sob proposta do diretor nacional do SEF, declarar a perda do direito de proteção internacional.
 
-2 - Quando a perda do direito de protecção internacional constitua causa de expulsão, a decisão é judicial, sendo aplicáveis, com as devidas adaptações, as disposições da Lei n.º 23/2007, de 4 de Julho, respeitantes à imposição da pena acessória de expulsão e à medida autónoma de expulsão judicial.
+2 - A declaração prevista no número anterior deve ser notificada ao requerente, numa língua que compreenda ou seja razoável presumir que compreenda.
+
+3 - O representante do ACNUR ou o CPR enquanto organização não governamental que atue em seu nome são informados da declaração de perda do direito de proteção internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04

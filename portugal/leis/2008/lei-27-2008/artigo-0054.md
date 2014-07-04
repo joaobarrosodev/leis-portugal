@@ -2,8 +2,10 @@
 
 1 - Aos requerentes de asilo ou de protecção subsidiária a quem já foi emitida autorização de residência provisória é assegurado o acesso ao mercado de trabalho, nos termos da lei geral, cessando, a partir do exercício de emprego remunerado, a aplicação do regime de apoio social previsto no artigo 56.º
 
-2 - O acesso ao mercado de trabalho apenas está interdito aos requerentes de asilo ou de protecção subsidiária durante o período que medeia a apresentação do pedido e a decisão sobre a sua admissibilidade, salvo se o requerente for titular de uma autorização de residência ou outro título habilitante de permanência em território nacional que lhe permita exercer uma actividade profissional, subordinada ou não.
+2 - (Revogado.)
 
-3 - O período de interdição do acesso ao mercado de trabalho referido no número anterior não pode ser superior a 20 dias a contar da data da apresentação do pedido.
+3 - (Revogado.)
 
-4 - Nos casos de impugnação judicial de uma decisão negativa proferida pelo membro do Governo responsável pela área da administração interna, o direito de acesso ao mercado de trabalho mantém-se até o requerente ser notificado de uma decisão judicial negativa.
+4 - Nos casos de impugnação jurisdicional de decisão de recusa de proteção internacional, o direito de acesso ao mercado de trabalho mantém-se até à prolação da respetiva sentença que julgue improcedente o pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2014 - Diário da República n.º 85/2014, Série I de 2014-05-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2014-25343767), em vigor a partir de 2014-07-04
