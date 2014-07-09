@@ -1,5 +1,3 @@
-#### PORTUGAL
+### PORTUGAL
 
-— Processo de insolvência
-
-— Processo de falência
+— Processo de insolvência,

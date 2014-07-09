@@ -1,5 +1,7 @@
-#### LUXEMBOURG
+### LUXEMBOURG
 
-–– Faillite
+— Faillite,
 
-–– Régime spécial de liquidation du notariat
+— Régime spécial de liquidation du notariat,
+
+— Liquidation judiciaire dans le cadre du surendettement,

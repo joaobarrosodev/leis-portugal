@@ -1,5 +1,5 @@
-#### LIETUVA
+### LIETUVA
 
-— Bankrutuojančių įmonių administratorius
+— Bankroto administratorius,
 
-— Restruktūrizuojamų įmonių administratorius
+— Restruktūrizavimo administratorius,

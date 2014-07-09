@@ -1,9 +1,5 @@
-#### PORTUGAL
+### PORTUGAL
 
-— Administrador da insolvência
+— Administrador de insolvência,
 
-— Gestor judicial
-
-— Liquidatário judicial
-
-— Comissão de credores
+— Administrador judicial provisório,

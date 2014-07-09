@@ -1,9 +1,7 @@
-#### POLSKA
+### POLSKA
 
-— Postępowanie upadłościowe
+— Postępowanie naprawcze,
 
-— Postępowanie układowe
+— Upadłość obejmująca likwidację,
 
-— Upadłość obejmująca likwidację
-
-— Upadłość z możliwością zawarcia układu
+— Upadłość z możliwością zawarcia układu,

@@ -1,5 +1,3 @@
-#### POLSKA
+### POLSKA
 
-–– Postępowanie upadłościowe
-
-–– Upadłość obejmująca likwidację
+— Upadłość obejmująca likwidację,
