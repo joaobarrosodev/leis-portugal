@@ -7,3 +7,5 @@
 3 - As acções são nominativas, não podendo ser convertidas em acções ao portador, ficando desde já autorizada, nos termos da legislação aplicável, a emissão ou conversão de acções escriturais, as quais seguem o regime das acções nominativas.
 
 4 - As acções representativas do capital social pertencem exclusivamente ao Estado, a pessoas colectivas de direito público, a empresas públicas ou a sociedades de capitais exclusivamente públicos.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10

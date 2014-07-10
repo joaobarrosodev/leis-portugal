@@ -24,4 +24,6 @@ j) Emitir parecer vinculativo sobre as pessoas indigitadas para os cargos de pro
 
 2 - Os órgãos sociais da sociedade, assim como os responsáveis pelas áreas da programação e da informação, devem colaborar com o conselho de opinião na prossecução das suas competências.
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

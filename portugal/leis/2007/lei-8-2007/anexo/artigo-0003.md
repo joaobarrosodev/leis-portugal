@@ -11,3 +11,5 @@ b) Produção e disponibilização ao público de bens relacionados com a activi
 c) Prestação de serviços de consultoria técnica e de formação profissional e cooperação com outras entidades, nacionais ou estrangeiras, especialmente com entidades congéneres dos países de expressão portuguesa;
 
 d) Participação em investimentos na produção de obras cinematográficas e audiovisuais.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10

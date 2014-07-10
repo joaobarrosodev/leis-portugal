@@ -40,7 +40,11 @@
 
 ## Anexo — Estatutos da Rádio e Televisão de Portugal, S. A.
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
+
 ### Capítulo I — Denominação, sede, duração e objecto
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
 
 [Artigo 1.º — Forma e denominação](anexo/artigo-0001.md)
 
@@ -54,15 +58,23 @@
 
 ### Capítulo II — Do capital social e acções
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
+
 [Artigo 6.º — Capital social, acções e representação do Estado](anexo/artigo-0006.md)
 
 ### Capítulo III — Órgãos da sociedade
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
 
 [Artigo 7.º — Órgãos sociais](anexo/artigo-0007.md)
 
 #### Secção II — Assembleia geral
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
 
 [Artigo 8.º — Composição e funcionamento](anexo/artigo-0008.md)
 
@@ -73,6 +85,8 @@
 [Artigo 11.º — Reuniões](anexo/artigo-0011.md)
 
 #### Secção III — Conselho de administração
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
 
 [Artigo 12.º — Composição](anexo/artigo-0012.md)
 
@@ -88,15 +102,21 @@
 
 #### Secção IV — Fiscal único
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
+
 [Artigo 18.º — Função](anexo/artigo-0018.md)
 
 [Artigo 19.º — Competências](anexo/artigo-0019.md)
 
 #### Secção V — Secretário da sociedade
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
+
 [Artigo 20.º — Secretário](anexo/artigo-0020.md)
 
 ### Capítulo IV — Conselho de opinião
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
 
 [Artigo 21.º — Composição](anexo/artigo-0021.md)
 
@@ -105,6 +125,8 @@
 [Artigo 23.º — Reuniões](anexo/artigo-0023.md)
 
 ### Capítulo V — Provedores
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
 
 [Artigo 24.º — Designação](anexo/artigo-0024.md)
 
@@ -116,10 +138,14 @@
 
 ### Capítulo VI — Dos exercícios sociais e aplicação de resultados
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
+
 [Artigo 28.º — Planos](anexo/artigo-0028.md)
 
 [Artigo 29.º — Aplicação de lucros](anexo/artigo-0029.md)
 
 ### Capítulo VII — Pessoal
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
 
 [Artigo 30.º — Regime](anexo/artigo-0030.md)

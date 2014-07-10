@@ -39,3 +39,5 @@ q) Dois membros de reconhecido mérito, cooptados pelos restantes membros do con
 3 - Os membros do conselho de opinião exercem as suas funções por períodos de quatro anos, renováveis.
 
 4 - Os membros do conselho de opinião são independentes no exercício das suas funções, quer perante os demais órgãos estatutários da Rádio e Televisão de Portugal, S. A., quer perante as entidades que os designam.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10

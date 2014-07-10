@@ -21,3 +21,5 @@ h) Nomear e destituir os responsáveis pelos conteúdos da programação e da in
 i) Constituir mandatários com os poderes que julgue convenientes;
 
 j) Exercer as demais competências que lhe sejam atribuídas por lei ou pela assembleia geral.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10

@@ -9,3 +9,5 @@
 4 - A Assembleia da República, a Entidade Reguladora para a Comunicação Social e o conselho de opinião da Rádio e Televisão de Portugal, S. A., aferem, no âmbito das respectivas competências, do cumprimento dos objectivos e obrigações do serviço público por parte da Rádio e Televisão de Portugal, S. A.
 
 5 - A Rádio e Televisão de Portugal, S. A., deve assegurar a contribuição dos centros regionais e das delegações para a respectiva programação e informação.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10

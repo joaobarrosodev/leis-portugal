@@ -10,4 +10,6 @@
 
 5 - Os Estatutos da Rádio e Televisão de Portugal, S. A., são publicados em anexo à presente lei, dela fazendo parte integrante.
 
-6 - As disposições estatutárias relativas à composição, designação, inamovibilidade e competências do conselho de administração, às competências dos directores de programação e de informação, ao conselho de opinião, aos provedores do ouvinte e do telespectador e ao acompanhamento parlamentar da actividade da Rádio e Televisão de Portugal, S. A., apenas podem ser alteradas por lei.
+6 - As disposições estatutárias relativas à composição, designação, inamovibilidade e competências do conselho geral independente, à composição, designação, destituição e competências do conselho de administração, às competências dos diretores de programação e de informação, ao conselho de opinião, aos provedores do ouvinte e do telespectador e ao acompanhamento parlamentar da atividade da Rádio e Televisão de Portugal, S. A., apenas podem ser alteradas por lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 39/2014 - Diário da República n.º 130/2014, Série I de 2014-07-09](https://diariodarepublica.pt/dr/detalhe/lei/39-2014-25345892), em vigor a partir de 2014-07-10
