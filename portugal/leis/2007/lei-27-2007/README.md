@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-07-30 | Lei n.º 27/2007 |
 | 2011-05-11 | Lei n.º 8/2011 |
+| 2014-07-10 | Lei n.º 40/2014 |
