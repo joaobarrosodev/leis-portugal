@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-27 | Directiva 2006/118/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006 |
+| 2014-07-11 | DIRETIVA 2014/80/UE DA COMISSÃO de 20 de junho de 2014 |

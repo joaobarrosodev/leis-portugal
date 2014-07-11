@@ -1,6 +1,10 @@
-###### Artigo 6.º — Medidas para prevenir ou limitar a introdução de poluentes nas águas subterrâneas
+###### Artigo 6.º
 
-1. Para alcançar o objectivo de prevenir ou limitar a introdução de poluentes nas águas subterrâneas estabelecido nos termos do artigo 4.º, n.º 1, alínea b), subalínea i), da Directiva 2000/60/CE, os Estados-Membros devem assegurar que o programa de medidas estabelecido em conformidade com o artigo 11.º dessa directiva inclua:
+Medidas para prevenir ou limitar a introdução de poluentes nas águas subterrâneas
+
+1.
+
+Para alcançar o objectivo de prevenir ou limitar a introdução de poluentes nas águas subterrâneas estabelecido nos termos do artigo 4.º, n.º 1, alínea b), subalínea i), da Directiva 2000/60/CE, os Estados-Membros devem assegurar que o programa de medidas estabelecido em conformidade com o artigo 11.º dessa directiva inclua:
 
 a) Todas as medidas necessárias que visem prevenir a introdução de quaisquer substâncias perigosas em águas subterrâneas, sem prejuízo dos n.ºs 2 e 3. Na identificação de tais substâncias, os Estados-Membros devem ter designadamente em conta as substâncias perigosas pertencentes a famílias ou grupos de poluentes referidos nos pontos 1 a 6 do Anexo VIII da Directiva 2000/60/CE, bem como as substâncias pertencentes a famílias ou grupos de poluentes referidos nos pontos 7 a 9 do mesmo anexo quando estas sejam consideradas perigosas;
 
@@ -10,7 +14,9 @@ Para efeitos de estabelecimento das medidas referidas nas alíneas a) ou b), os 
 
 2. Sempre que seja tecnicamente possível, deve ser tida em conta a introdução de poluentes provenientes de fontes difusas com impacto sobre o estado químico das águas subterrâneas.
 
-3. Sem prejuízo de quaisquer outros requisitos mais rigorosos noutra legislação comunitária, os Estados-Membros podem isentar das medidas previstas no n.º 1 a introdução de poluentes que seja:
+3.
+
+Sem prejuízo de quaisquer outros requisitos mais rigorosos noutra legislação comunitária, os Estados-Membros podem isentar das medidas previstas no n.º 1 a introdução de poluentes que seja:
 
 a) Resultado de descargas directas autorizadas nos termos da alínea j) do n.º 3 do artigo 11.º da Directiva 2000/60/CE;
 
@@ -20,7 +26,7 @@ c) Consequência de acidentes ou de circunstâncias excepcionais de causa natura
 
 d) Resultado da recarga artificial ou do aumento das massas de águas subterrâneas autorizados nos termos da alínea f) do n.º 3 do artigo 11.º da Directiva 2000/60/CE;
 
-e) Considerada pelas autoridades competentes como tecnicamente impossível de prevenir ou limitar sem recurso a: i) Medidas susceptíveis de aumentar os riscos para a saúde humana ou para a qualidade do ambiente no seu conjunto; ou ii) Medidas desproporcionadamente onerosas para remover quantidades de poluentes do solo ou subsolo contaminado ou para controlar por qualquer outra forma a respectiva percolação no referido solo ou subsolo; ou
+e) Considerada pelas autoridades competentes como tecnicamente impossível de prevenir ou limitar sem recurso a:
 
 i) Medidas susceptíveis de aumentar os riscos para a saúde humana ou para a qualidade do ambiente no seu conjunto; ou
 
