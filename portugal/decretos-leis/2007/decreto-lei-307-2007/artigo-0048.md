@@ -30,11 +30,13 @@ m) A abertura, ou o funcionamento, de postos farmacêuticos móveis em violaçã
 
 2 - Sem prejuízo das demais sanções que ao caso couberem, constitui contraordenação muito grave, punível com coima de (euro) 2000 a (euro) 3740 ou de (euro) 2000 a (euro) 44 890, consoante o agente seja pessoa singular ou coletiva, o facto de:
 
-a) A propriedade da farmácia pertencer a pessoa coletiva que não assuma a forma de sociedade comercial ou que não adote o regime fiscal das sociedades comerciais, em violação do n.º 1 ou do n.º 3 do artigo 14.º, sem prejuízo do disposto no artigo 59.º-A;
+a) (Revogada);
 
 b) As ações da sociedade comercial proprietária da farmácia, ou de sociedade que direta ou indiretamente participe no capital daquela, não serem nominativas, em violação do n.º 2 do artigo 14.º
 
 3 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109/2014 - Diário da República n.º 131/2014, Série I de 2014-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2014-25345909), em vigor a partir de 2014-07-11, produz efeitos a partir de 2014-06-30
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06, produz efeitos a partir de 2013-08-04
 
