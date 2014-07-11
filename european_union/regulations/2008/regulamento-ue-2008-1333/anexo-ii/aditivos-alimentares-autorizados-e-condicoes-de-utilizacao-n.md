@@ -3897,6 +3897,8 @@
 | E 1207 | Copolímero de metacrilato aniónico | 100 000 |  |  |  |
 | [▼M37](http://publications.europa.eu/resource/celex/32014R0264) |  |  |  |  |  |
 | E 1208 | Copolímero de acetato de vinilo-polivinilpirrolidona | 100 000 |  |  |  |
+| [▼M43](http://publications.europa.eu/resource/celex/32014R0685) |  |  |  |  |  |
+| E 1209 | Copolímero de enxerto de álcool polivinílico-polietilenoglicol | 100 000 |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 1505 | Citrato trietílico | 3 500 |  | Unicamente em cápsulas e comprimidos |  |
 | E 1521 | Polietilenoglicol | 10 000 |  | Unicamente em cápsulas e comprimidos |  |

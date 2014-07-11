@@ -149,8 +149,8 @@
 | E 1442 | Fosfato de hidroxipropildiamido | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 1450 | Octenilsuccinato de amido sódico | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 1451 | Amido oxidado acetilado | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
-| E 1520 | Propano-1,2-diol (propilenoglicol) | 500 g/kg | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/a31029db-7921-4ed1-a186-66807580f641.0014.02/DOC_1#E0066) | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/a31029db-7921-4ed1-a186-66807580f641.0014.02/DOC_1#E0066) | Sim, unicamente como agente de transporte |
-| (^1^) Incluindo enzimas autorizadas como aditivos alimentares (^2^) Teor máximo a partir de todas as fontes em géneros alimentícios 3 000 mg/kg (estremes ou em combinação com E 1505, E 1517 e E 1518). No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |  |  |  |  |  |
+| E 1520 | Propano-1,2-diol (propilenoglicol) | 500 g/kg | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/1a382e00-88d8-4dfc-a08b-68bf740d784b.0014.02/DOC_1#E0066) | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/1a382e00-88d8-4dfc-a08b-68bf740d784b.0014.02/DOC_1#E0066) | Sim, unicamente como agente de transporte |
+| (^1^)Incluindo enzimas autorizadas como aditivos alimentares (^2^)Teor máximo a partir de todas as fontes em géneros alimentícios 3 000 mg/kg (estremes ou em combinação com E 1505, E 1517 e E 1518). No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |  |  |  |  |  |
 
 (1) Os aditivos alimentares constantes da parte 6, quadro 1, do presente anexo, geralmente autorizados em géneros alimentícios ao abrigo do princípio geral *quantum satis*, inscritos no anexo II, parte C, ponto 1, grupo I, foram incluídos como aditivos alimentares nas enzimas alimentares ao abrigo do princípio geral *quantum satis*, salvo indicação em contrário.
 
