@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Diplomas da Assembleia da República](artigo-0011.md)
 
+[Artigo 11.º-A — Leis consolidantes](artigo-0011-a.md)
+
 [Artigo 12.º — Diplomas legislativos do Governo](artigo-0012.md)
 
 [Artigo 13.º — Propostas de lei](artigo-0013.md)
