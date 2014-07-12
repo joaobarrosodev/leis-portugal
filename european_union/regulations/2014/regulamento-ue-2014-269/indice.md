@@ -104,8 +104,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/433ed979-0847-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0001)) Ver página 16 do presente Jornal Oficial.
+> ([^1^](http://publications.europa.eu/resource/cellar/fcd3a2a0-8999-4ebd-90c5-848c13a3393e.0015.02/DOC_1#src.E0001)) Ver página 16 do presente Jornal Oficial.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/433ed979-0847-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/fcd3a2a0-8999-4ebd-90c5-848c13a3393e.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/433ed979-0847-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0003)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
+> ([^3^](http://publications.europa.eu/resource/cellar/fcd3a2a0-8999-4ebd-90c5-848c13a3393e.0015.02/DOC_1#src.E0003)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
