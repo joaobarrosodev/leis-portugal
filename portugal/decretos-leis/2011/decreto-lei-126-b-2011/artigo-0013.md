@@ -30,4 +30,6 @@ l) Assegurar o apoio técnico ao utilizador na área das tecnologias de informa�
 
 4 - A DGIE é dirigida por um diretor-geral, coadjuvado por dois subdiretores-gerais, cargos de direção superior de 1.º e 2.º graus, respetivamente.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 112/2014 - Diário da República n.º 132/2014, Série I de 2014-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2014-25345903), em vigor a partir de 2014-07-12
+
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 161-A/2013 - Diário da República n.º 233/2013, 1º Suplemento, Série I de 2013-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-a-2013-263689), em vigor a partir de 2013-12-03
