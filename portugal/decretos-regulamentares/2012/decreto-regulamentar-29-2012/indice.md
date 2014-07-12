@@ -22,6 +22,8 @@
 
 [Artigo 9.º-A — Comissão mista](artigo-0009-a.md)
 
+[Artigo 9.º-B — Estatuto remuneratório dos chefes de equipas multidisciplinares](artigo-0009-b.md)
+
 [Artigo 10.º — Sucessão](artigo-0010.md)
 
 [Artigo 11.º — Critérios de seleção de pessoal](artigo-0011.md)
