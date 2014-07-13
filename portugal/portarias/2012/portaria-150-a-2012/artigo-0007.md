@@ -11,3 +11,5 @@
 5 - Se do pagamento em numerário da remuneração do Estado resultar o incumprimento dos níveis mínimos de fundos próprios, designadamente de Core Tier 1, [] a instituição tem a faculdade de o substituir, na medida do necessário, por pagamento em espécie através da entrega de novas ações ordinárias da instituição beneficiária.
 
 6 - A determinação do valor das ações a entregar para cumprimento do disposto no número anterior será fixada por despacho do membro do Governo responsável pela área das finanças pela aplicação de um desconto sobre o preço de mercado das ações à data do pagamento da remuneração, tendo em conta as orientações comunitárias.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 140/2014 - Diário da República n.º 129/2014, Série I de 2014-07-08](https://diariodarepublica.pt/dr/detalhe/portaria/140-2014-25345645), em vigor a partir de 2014-07-13

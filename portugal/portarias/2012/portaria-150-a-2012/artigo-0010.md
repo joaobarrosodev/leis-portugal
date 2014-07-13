@@ -5,3 +5,5 @@
 2 - Sem prejuízo do disposto no número anterior, os instrumentos financeiros a que este se refere podem prever, nas condições contratuais de emissão, a sua conversão em novas ações especiais ou ordinárias da instituição beneficiária.
 
 3 - Na determinação do número de ações a entregar ao Estado para cumprimento do disposto nos números anteriores, o preço das ações é determinado por despacho do membro do Governo responsável pela área das finanças pela aplicação de um desconto sobre os valores de mercado à data da conversão, de acordo com as orientações comunitárias.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 140/2014 - Diário da República n.º 129/2014, Série I de 2014-07-08](https://diariodarepublica.pt/dr/detalhe/portaria/140-2014-25345645), em vigor a partir de 2014-07-13

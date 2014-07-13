@@ -13,3 +13,5 @@
 6 - O disposto nos números anteriores é aplicável, com as necessárias adaptações, à tomada firme ou garantia de colocação, no todo ou em parte, pelo Estado, que cobrará uma comissão de tomada firme ou garantia de colocação a fixar pelo membro do Governo responsável pela área das finanças, em linha com as condições de mercado prevalecentes, no despacho a que se refere o n.º 1 do artigo 13.º da Lei n.º 63-A/2008.
 
 7 - Para efeitos da emissão do anúncio referido no n.º 4 do presente artigo o Banco de Portugal comunica de imediato ao membro do Governo responsável pela área das finanças os planos de recapitalização que lhe sejam apresentados pelas instituições de crédito, nos termos do artigo 9.º da Lei n.º 63-A/2008, sem prejuízo da comunicação pela instituição de crédito à CMVM da informação relevante nos termos do regime relativo à informação privilegiada previsto no artigo 248.º do Código dos Valores Mobiliários.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 140/2014 - Diário da República n.º 129/2014, Série I de 2014-07-08](https://diariodarepublica.pt/dr/detalhe/portaria/140-2014-25345645), em vigor a partir de 2014-07-13

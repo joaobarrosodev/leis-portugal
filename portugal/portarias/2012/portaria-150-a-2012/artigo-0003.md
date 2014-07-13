@@ -14,4 +14,6 @@ b) Demonstrações financeiras intercalares da instituição beneficiária, prep
 
 5 - Se no entender do Banco de Portugal for viável a realização atempada de certificação legal de contas por revisor oficial de contas da instituição e ou de relatório de auditoria ou de revisão limitada por auditor externo, nos termos e para os efeitos da alínea b) do n.º 3 e do n.º 4, o Banco de Portugal pode exigir que estes sejam realizados.
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 140/2014 - Diário da República n.º 129/2014, Série I de 2014-07-08](https://diariodarepublica.pt/dr/detalhe/portaria/140-2014-25345645), em vigor a partir de 2014-07-13
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 421-A/2012 - Diário da República n.º 247/2012, 1º Suplemento, Série I de 2012-12-21](https://diariodarepublica.pt/dr/detalhe/portaria/421-a-2012-448164), em vigor a partir de 2012-12-22

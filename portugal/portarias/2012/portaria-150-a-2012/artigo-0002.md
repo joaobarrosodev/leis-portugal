@@ -39,3 +39,5 @@ m) Cópia das atas com as deliberações previstas, quando aplicável, no n.º 2
 7 - Na proposta de decisão prevista no artigo 12.º, n.º 2, da Lei n.º 63-A/2008, e sem prejuízo do disposto no n.º 3 do mesmo artigo, o Banco de Portugal deverá enunciar as razões que demonstrem a viabilidade da instituição de crédito beneficiária, pronunciando-se igualmente sobre as previsões de retorno do investimento público e sobre as condições da sua adequada remuneração, tendo em vista uma adequada proteção dos interesses dos contribuintes.
 
 8 - À informação contida nos planos de recapitalização apresentados pelas instituições de crédito ao Banco de Portugal, nos termos referidos no presente artigo, é garantida proteção adequada com vista a salvaguardar a respetiva confidencialidade.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 140/2014 - Diário da República n.º 129/2014, Série I de 2014-07-08](https://diariodarepublica.pt/dr/detalhe/portaria/140-2014-25345645), em vigor a partir de 2014-07-13

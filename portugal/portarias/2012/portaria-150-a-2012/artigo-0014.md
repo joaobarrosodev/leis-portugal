@@ -4,4 +4,6 @@
 
 2 - Nos casos em que haja recurso a investimento público, o Estado reterá, na respetiva operação, o montante equivalente aos custos e despesas suportadas até à data do investimento público, que libertará após prova do pagamento integral pelas instituições beneficiárias dos encargos referidos no número anterior, podendo, alternativamente, exigir a constituição de garantia bastante para o efeito.
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 140/2014 - Diário da República n.º 129/2014, Série I de 2014-07-08](https://diariodarepublica.pt/dr/detalhe/portaria/140-2014-25345645), em vigor a partir de 2014-07-13
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 421-A/2012 - Diário da República n.º 247/2012, 1º Suplemento, Série I de 2012-12-21](https://diariodarepublica.pt/dr/detalhe/portaria/421-a-2012-448164), em vigor a partir de 2012-12-22
