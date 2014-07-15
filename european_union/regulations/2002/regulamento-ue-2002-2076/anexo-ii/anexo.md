@@ -20,7 +20,7 @@
 | Bromopropilato | Bélgica | Feijão |
 | Itália | Pomóideas, vinhas |  |
 | Espanha | Limões, tomates, pomóideas, vinhas |  |
-| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/ea1c96ae-8b9e-46a2-8a2a-94ee6d565973.0015.02/DOC_1#E0009)] | Países Baixos | Frutos |
+| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/2a6b800d-2ec2-4298-b97d-bd04316289df.0015.02/DOC_1#E0009)] | Países Baixos | Frutos |
 | Cartape | Itália | Pomóideas, prunóideas, tomates, beringelas, pimentos, melões, aboborinhas, plantas ornamentais |
 | Quinometionato | Grécia | Melão, melancia |
 | Espanha | Cucurbitáceas |  |
@@ -97,7 +97,7 @@
 | França | Aipos, lentilhas, alhos franceses |  |
 | Piridafentião | Espanha | Vinhas, prados, limões |
 | Resmetrina | Reino Unido | Cogumelos |
-| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/ea1c96ae-8b9e-46a2-8a2a-94ee6d565973.0015.02/DOC_1#E0009) | Áustria | Silvicultura |
+| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/2a6b800d-2ec2-4298-b97d-bd04316289df.0015.02/DOC_1#E0009) | Áustria | Silvicultura |
 | Setoxidime | Áustria | Morangos |
 | Bélgica | Alhos franceses, feijão, couves |  |
 | Itália | Produtos hortícolas |  |
@@ -106,7 +106,7 @@
 | Irlanda | Couves, couves-de-bruxelas, couves-galegas |  |
 | Tiossulfato de sódio e prata | Dinamarca | Flores de corte, plantas em vasos |
 | Sulfotepe | Alemanha | Plantas ornamentais e produtos hortícolas em estufa |
-| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/ea1c96ae-8b9e-46a2-8a2a-94ee6d565973.0015.02/DOC_1#E0009) | Irlanda | Como desinfectante |
+| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/2a6b800d-2ec2-4298-b97d-bd04316289df.0015.02/DOC_1#E0009) | Irlanda | Como desinfectante |
 | Reino Unido | Como desinfectante |  |
 | Temefos | Espanha | Arroz |
 | Terbacil | Espanha | Hortelãs |

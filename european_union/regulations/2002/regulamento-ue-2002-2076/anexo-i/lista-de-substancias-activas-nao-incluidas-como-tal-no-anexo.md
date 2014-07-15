@@ -174,8 +174,6 @@ DADZ (dietilditiocarbamato de zinco)
 
 Dalapão
 
-Delta-endotoxina de Bacillus thuringiensis
-
 Demetão-S-metilo
 
 Demetão-S-metilsulfona
