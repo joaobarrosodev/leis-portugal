@@ -128,36 +128,118 @@
 
 [Artigo 39.º](artigo-0039.md)
 
+## ANEXO I
+
+### MODELO COMUNITÁRIO DE CARTA DE MAQUINISTA E DE CERTIFICADO COMPLEMENTAR HARMONIZADO
+
+[1. CARACTERÍSTICAS DA CARTA DE MAQUINISTA](anexo-i/1-caracteristicas-da-carta-de-maquinista.md)
+
+[2. CONTEÚDO DA CARTA DE MAQUINISTA](anexo-i/2-conteudo-da-carta-de-maquinista.md)
+
+[3. CERTIFICADO](anexo-i/3-certificado.md)
+
+[4. DADOS MÍNIMOS CONSTANTES DOS REGISTOS NACIONAIS](anexo-i/4-dados-minimos-constantes-dos-registos-nacionais.md)
+
+## ANEXO II
+
+### REQUISITOS MÉDICOS
+
+[1. REQUISITOS GERAIS](anexo-ii/1-requisitos-gerais.md)
+
+[2. CONTEÚDO MÍNIMO DO EXAME ANTES DA NOMEAÇÃO](anexo-ii/2-conteudo-minimo-do-exame-antes-da-nomeacao.md)
+
+[3. EXAMES PERIÓDICOS APÓS A NOMEAÇÃO](anexo-ii/3-exames-periodicos-apos-a-nomeacao.md)
+
+## ANEXO III
+
+[MÉTODO DE FORMAÇÃO](anexo-iii/metodo-de-formacao.md)
+
+## ANEXO IV
+
+[CONHECIMENTOS PROFISSIONAIS GERAIS E REQUISITOS RELATIVOS À CARTA DE MAQUINISTA](anexo-iv/conhecimentos-profissionais-gerais-e-requisitos-relativos-a.md)
+
+## ANEXO V
+
+[CONHECIMENTOS PROFISSIONAIS RELATIVOS AO MATERIAL CIRCULANTE E REQUISITOS RELATIVOS AO CERTIFICADO](anexo-v/conhecimentos-profissionais-relativos-ao-material-circulante.md)
+
+[1. ENSAIOS E VERIFICAÇÕES PRESCRITOS ANTES DA PARTIDA](anexo-v/1-ensaios-e-verificacoes-prescritos-antes-da-partida.md)
+
+[2. CONHECIMENTO DO MATERIAL CIRCULANTE](anexo-v/2-conhecimento-do-material-circulante.md)
+
+[3. TESTE DOS TRAVÕES](anexo-v/3-teste-dos-travoes.md)
+
+[4. MODO DE FUNCIONAMENTO E VELOCIDADE MÁXIMA DO COMBOIO EM FUNÇÃO DAS CARACTERÍSTICAS DA LINHA](anexo-v/4-modo-de-funcionamento-e-velocidade-maxima-do-comboio-em-fu.md)
+
+[5. CONDUÇÃO DO COMBOIO DE FORMA A NÃO DEGRADAR AS INSTALAÇÕES NEM O MATERIAL](anexo-v/5-conducao-do-comboio-de-forma-a-nao-degradar-as-instalacoes.md)
+
+[6. ANOMALIAS](anexo-v/6-anomalias.md)
+
+[7. INCIDENTES E ACIDENTES DE FUNCIONAMENTO, INCÊNDIOS E ACIDENTES COM PESSOAS](anexo-v/7-incidentes-e-acidentes-de-funcionamento-incendios-e-aciden.md)
+
+[8. CONDIÇÕES DE REARRANQUE APÓS INCIDENTE COM O MATERIAL CIRCULANTE](anexo-v/8-condicoes-de-rearranque-apos-incidente-com-o-material-circ.md)
+
+[9. IMOBILIZAÇÃO DO COMBOIO](anexo-v/9-imobilizacao-do-comboio.md)
+
+## ANEXO VI
+
+### CONHECIMENTOS PROFISSIONAIS RELATIVOS ÀS INFRA-ESTRUTURAS E REQUISITOS RELATIVOS AO CERTIFICADO
+
+### Matérias relativas às infra-estruturas
+
+[1. TESTE DOS TRAVÕES](anexo-vi/1-teste-dos-travoes.md)
+
+[2. TIPO DE ANDAMENTO E VELOCIDADE MÁXIMA DO COMBOIO EM FUNÇÃO DAS CARACTERÍSTICAS DA LINHA](anexo-vi/2-tipo-de-andamento-e-velocidade-maxima-do-comboio-em-funcao.md)
+
+[3. CONHECIMENTO DA LINHA](anexo-vi/3-conhecimento-da-linha.md)
+
+[4. REGULAMENTAÇÃO DE SEGURANÇA](anexo-vi/4-regulamentacao-de-seguranca.md)
+
+[5. CONDUÇÃO DO COMBOIO](anexo-vi/5-conducao-do-comboio.md)
+
+[6. ANOMALIAS](anexo-vi/6-anomalias.md)
+
+[7. INCIDENTES E ACIDENTES DE FUNCIONAMENTO, INCÊNDIOS E ACIDENTES COM PESSOAS](anexo-vi/7-incidentes-e-acidentes-de-funcionamento-incendios-e-aciden.md)
+
+[8. TESTES LINGUÍSTICOS](anexo-vi/8-testes-linguisticos.md)
+
+## ANEXO VII
+
+[FREQUÊNCIA DOS EXAMES](anexo-vii/frequencia-dos-exames.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc1-L_2007315PT.01005101-E0001) [JO C 221 de 8.9.2005, p. 64](http://publications.europa.eu/resource/oj/JOC_2005_221_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0001)) JO C 221 de 8.9.2005, p. 64.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc2-L_2007315PT.01005101-E0002) [JO C 71 de 22.3.2005, p. 26](http://publications.europa.eu/resource/oj/JOC_2005_071_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0002)) JO C 71 de 22.3.2005, p. 26.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc3-L_2007315PT.01005101-E0003) Parecer do Parlamento Europeu de 28 de Setembro de 2005 ([JO C 227 E de 21.9.2006, p. 464](http://publications.europa.eu/resource/oj/JOC_2006_227_E_TOC)), posição comum do Conselho de 14 de Setembro de 2006 ([JO C 289 E de 28.11.2006, p. 42](http://publications.europa.eu/resource/oj/JOC_2006_289_E_TOC)), posição do Parlamento Europeu de 18 de Janeiro de 2007 (ainda não publicada no Jornal Oficial), resolução legislativa do Parlamento Europeu de 25 de Setembro de 2007 e decisão do Conselho de 26 de Setembro de 2007.
+> ([^3^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 28 de Setembro de 2005 (JO C 227 E de 21.9.2006, p. 464), posição comum do Conselho de 14 de Setembro de 2006 (JO C 289 E de 28.11.2006, p. 42), posição do Parlamento Europeu de 18 de Janeiro de 2007 (ainda não publicada no Jornal Oficial), resolução legislativa do Parlamento Europeu de 25 de Setembro de 2007 e decisão do Conselho de 26 de Setembro de 2007.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc4-L_2007315PT.01005101-E0004) [JO L 164 de 30.4.2004, p. 44](http://publications.europa.eu/resource/oj/JOL_2004_164_R_TOC). Rectificação no [JO L 220 de 21.6.2004, p. 16](http://publications.europa.eu/resource/oj/JOL_2004_220_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0004)) JO L 164 de 30.4.2004, p. 44. Rectificação no JO L 220 de 21.6.2004, p. 16.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc5-L_2007315PT.01005101-E0005) [JO L 237 de 24.8.1991, p. 25](http://publications.europa.eu/resource/oj/JOL_1991_237_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2006/103/CE ([JO L 363 de 20.12.2006, p. 344](http://publications.europa.eu/resource/oj/JOL_2006_363_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0005)) JO L 237 de 24.8.1991, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2006/103/CE (JO L 363 de 20.12.2006, p. 344).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc6-L_2007315PT.01005101-E0006) [JO L 195 de 27.7.2005, p. 18](http://publications.europa.eu/resource/oj/JOL_2005_195_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0006)) JO L 195 de 27.7.2005, p. 18.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc7-L_2007315PT.01005101-E0007) [JO L 235 de 17.9.1996, p. 6](http://publications.europa.eu/resource/oj/JOL_1996_235_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE da Comissão ([JO L 141 de 2.6.2007, p. 63](http://publications.europa.eu/resource/oj/JOL_2007_141_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0007)) JO L 235 de 17.9.1996, p. 6. Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE da Comissão (JO L 141 de 2.6.2007, p. 63).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc8-L_2007315PT.01005101-E0008) [JO L 110 de 20.4.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_110_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE da Comissão.
+> ([^8^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0008)) JO L 110 de 20.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE da Comissão.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc9-L_2007315PT.01005101-E0009) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC). Directiva alterada pelo Regulamento (CE) n.º 1882/2003 ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0009)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc10-L_2007315PT.01005101-E0010) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0010)) JO L 8 de 12.1.2001, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc11-L_2007315PT.01005101-E0011) [JO L 255 de 30.9.2005, p. 22](http://publications.europa.eu/resource/oj/JOL_2005_255_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2006/100/CE do Conselho ([JO L 363 de 20.12.2006, p. 141](http://publications.europa.eu/resource/oj/JOL_2006_363_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0011)) JO L 255 de 30.9.2005, p. 22. Directiva com a última redacção que lhe foi dada pela Directiva 2006/100/CE do Conselho (JO L 363 de 20.12.2006, p. 141).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc12-L_2007315PT.01005101-E0012) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC). Decisão alterada pela Decisão 2006/512/CE ([JO L 200 de 22.7.2006, p. 11](http://publications.europa.eu/resource/oj/JOL_2006_200_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc13-L_2007315PT.01005101-E0013) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0013)) JO C 321 de 31.12.2003, p. 1.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc14-L_2007315PT.01005101-E0014) [JO L 75 de 15.3.2001, p. 29](http://publications.europa.eu/resource/oj/JOL_2001_075_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2004/49/CE.
+> ([^14^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0014)) JO L 75 de 15.3.2001, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2004/49/CE.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc15-L_2007315PT.01005101-E0015) [JO L 164 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_164_R_TOC). Rectificação no [JO L 220 de 21.6.2004, p. 3](http://publications.europa.eu/resource/oj/JOL_2004_220_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0015)) JO L 164 de 30.4.2004, p. 1. Rectificação no JO L 220 de 21.6.2004, p. 3.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/40923248-5509-41b9-9c89-4b6fdeb2ba80.0018.02/DOC_1#ntc16-L_2007315PT.01005101-E0016) [JO L 199 de 31.7.1985, p. 56](http://publications.europa.eu/resource/oj/JOL_1985_199_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0016)) JO L 199 de 31.7.1985, p. 56.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/965cc9e7-be95-4752-ad1b-2c4193c585cf.0015.02/DOC_1#src.E0017)) *Quadro Europeu Comum de Referência para as Línguas: Aprendizagem, ensino, avaliação, 2001* (Edições ASA — ISBN 972-41-27 46-X). Igualmente disponível no sítio *web* do Cedefop:
+
+> http://europass.cedefop.europa.eu/pt/resources/european-language-levels-cefr

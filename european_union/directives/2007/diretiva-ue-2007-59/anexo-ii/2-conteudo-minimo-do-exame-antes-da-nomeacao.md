@@ -1,0 +1,5 @@
+### 2. CONTEÚDO MÍNIMO DO EXAME ANTES DA NOMEAÇÃO
+
+2.1. Exames médicos: — exame médico geral, — exame das funções sensoriais (visão, audição, percepção cromática), — análises de sangue ou urina, que pesquisem nomeadamente a presença de diabetes *mellitus*, na medida do que for necessário para julgar da aptidão física do candidato, — electrocardiograma (EGC) em repouso, — pesquisa de substâncias psicotrópicas, tais como drogas ou medicação psicotrópica e abuso de álcool, susceptíveis de pôr em causa a aptidão para o trabalho, — cognitivos: atenção e concentração; memória; percepção; raciocínio; comunicação, — comunicação, — psicomotores: tempo de reacção, coordenação das mãos.
+
+2.2. Exames psicológicos profissionais O objectivo dos exames psicológicos profissionais consiste em auxiliar a nomeação e a gestão do pessoal. Ao determinar o conteúdo da avaliação psicológica, o exame deve certificar-se de que o candidato a maquinista não sofre de claras deficiências psicológicas profissionais, particularmente a nível das suas capacidades operacionais ou de algum factor relevante da personalidade, susceptíveis de interferir no seguro exercício das suas obrigações.
