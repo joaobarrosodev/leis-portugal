@@ -59,3 +59,5 @@
 ### Capítulo V — Disposições finais
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
