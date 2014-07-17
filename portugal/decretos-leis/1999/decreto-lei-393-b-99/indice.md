@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 113/2014 - Diário da República n.º 135/2014, Série I de 2014-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), em vigor a partir de 2014-07-17
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito e aplicação](artigo-0002.md)
@@ -18,6 +20,8 @@
 
 ### Capítulo II — Disposições especiais
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 113/2014 - Diário da República n.º 135/2014, Série I de 2014-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), em vigor a partir de 2014-07-17
+
 [Secção I](seccao-i.md)
 
 [Artigo 7.º — Âmbito](artigo-0007.md)
@@ -28,6 +32,8 @@
 
 #### Secção II — Titulares de cursos superiores, médios e pós-secundários
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 113/2014 - Diário da República n.º 135/2014, Série I de 2014-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), em vigor a partir de 2014-07-17
+
 [Artigo 10.º — Âmbito](artigo-0010.md)
 
 [Artigo 11.º — Cursos a que se podem candidatar](artigo-0011.md)
@@ -35,6 +41,8 @@
 [Artigo 12.º — Seriação](artigo-0012.md)
 
 #### Secção III — Estudantes de sistemas de ensino superior estrangeiro
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 113/2014 - Diário da República n.º 135/2014, Série I de 2014-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), em vigor a partir de 2014-07-17
 
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 401/2007 - Diário da República n.º 68/2007, Série I de 2007-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/401-2007-520215), em vigor a partir de 2007-04-06
 
@@ -47,6 +55,8 @@
 [Artigo 15.º — Seriação](artigo-0015.md)
 
 ### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 113/2014 - Diário da República n.º 135/2014, Série I de 2014-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), em vigor a partir de 2014-07-17
 
 [Artigo 16.º — Curso congénere](artigo-0016.md)
 

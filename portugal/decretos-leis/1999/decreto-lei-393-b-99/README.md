@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-03-22 | Decreto-Lei n.º 64/2006 |
 | 2006-05-28 | Decreto-Lei n.º 88/2006 |
 | 2007-04-06 | Portaria n.º 401/2007 e mais 1 ato |
+| 2014-07-17 | Decreto-Lei n.º 113/2014 |
