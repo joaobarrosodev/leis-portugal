@@ -1,25 +1,11 @@
 ###### Artigo 6.º
 
-1. A partir de 1 de Janeiro de 1998, a autoridade competente deve emitir um passaporte para cada animal que tenha de ser identificado em conformidade com o disposto no artigo 4.º, no prazo de 14 dias a contar da notificação do seu nascimento, ou, no que respeita aos animais importados de países terceiros, no prazo de 14 dias após a notificação da sua reidentificação pelo Estado-Membro em causa, em conformidade com o n.º 3 do artigo 4.º A autoridade competente, desde que observe as mesmas condições, pode emitir passaportes para animais provenientes de outros Estados-Membros. Nesse caso, o passaporte que acompanha o animal à sua chegada deve ser entregue à autoridade competente, que o devolverá ao Estado-Membro de emissão.
+1. Se um Estado-Membro não proceder ao intercâmbio eletrónico de dados com outros Estados-Membros no quadro do sistema de intercâmbio eletrónico de dados referido no artigo 5.º:
 
-A autoridade competente na República Checa, na Estónia, em Chipre, na Letónia, na Lituânia, na Hungria, em Malta, na Polónia, na Eslovénia ou na Eslováquia deve, a partir da data da adesão, emitir um passaporte para cada animal que tenha de ser identificado em conformidade com o disposto no artigo 4.º, no prazo de 14 dias a contar da notificação do seu nascimento, ou, no que respeita aos animais importados de países terceiros, no prazo de 14 dias a contar da notificação da sua reidentificação pelo Estado-Membro em causa, nos termos do n.º 3 do artigo 4.º
+a) A autoridade competente desse Estado-Membro emite um passaporte para cada animal destinado ao comércio intra-União, com base nas informações constantes da base de dados informatizada desse Estado-Membro;
 
-A autoridade competente na Bulgária e na Roménia deve, a partir da data da adesão, emitir um passaporte para cada animal que tenha de ser identificado nos termos do disposto no artigo 4.º, no prazo de 14 dias a contar da notificação do seu nascimento, ou, no que respeita aos animais importados de países terceiros, no prazo de 14 dias a contar da notificação da sua reidentificação pelo Estado-Membro em causa, nos termos do n.º 3 do artigo 4.º.
+b) Os animais para os quais tiverem sido emitidos passaportes devem ser acompanhados pelo passaporte respetivo sempre que forem transferidos entre Estados-Membros;
 
-A autoridade competente na Croácia deve, a partir da data da adesão, emitir um passaporte para cada animal que tenha de ser identificado nos termos do disposto no artigo 4.º, no prazo de 14 dias a contar da notificação do seu nascimento, ou, se se tratar de animais importados de países terceiros, no prazo de 14 dias a contar da notificação da sua reidentificação pelo Estado-Membro em causa, nos termos do artigo 4.º, n.º 3.
+c) Após a chegada dos animais à exploração de destino, os passaportes que os acompanham devem ser entregues à autoridade competente do Estado-Membro em que a exploração de destino está situada.
 
-Contudo, a pedido de um Estado-Membro e nos termos do n.º 2 do artigo 23.º, a Comissão pode determinar as circunstâncias em que o prazo máximo pode ser prorrogado.
-
-2. O animal deve ser acompanhado do respectivo passaporte em todas as suas deslocações.
-
-3. Em derrogação ao disposto no n.º 1, primeiro período, e no n.º 2, os Estados-Membros:
-
-— que disponham de uma base de dados informatizada que a Comissão considere plenamente operacional em conformidade com o disposto no artigo 5.º, podem estabelecer que o passaporte apenas deva ser emitido em relação aos animais destinados a trocas comerciais intracomunitárias e que os animais apenas devam ser acompanhados dos respectivos passaportes quando sejam transferidos do território desse Estado-Membro paia o território de outro Estado-Membro, caso em que o passaporte deve conter informação proveniente da base de dados informatizada.
-
-— Nesses Estados-Membros, o passaporte que acompanha um animal importado de outro Estado-Membro deve ser entregue à autoridade competente aquando da sua chegada,
-
-— podem, até 1 de Janeiro de 2000, autorizar a emissão de passaportes colectivos para efectivos que circulem no interior do Estado-Membro em causa, desde que tais efectivos tenham a mesma origem e o mesmo destino e sejam acompanhados de um certificado veterinário.
-
-4. Em caso de morte de um animal, o detentor deve devolver o passaporte do animal à autoridade competente no prazo de sete dias após a sua morte. Se o animal for enviado para o matadouro, o operador do matadouro será responsável pela devolução do passaporte à autoridade competente.
-
-5. No que respeita aos animais exportados para países terceiros, o último detentor deve entregar o passaporte à autoridade competente do local de onde o animal for exportado.
+2. A fim de permitir assegurar a rastreabilidade dos movimentos dos animais para a exploração de origem situada num Estado-Membro, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 22.º-B, para estabelecer regras relativas às informações provenientes da base de dados informatizada que devem constar do passaporte do animal, incluindo as medidas transitórias requeridas para a sua introdução.

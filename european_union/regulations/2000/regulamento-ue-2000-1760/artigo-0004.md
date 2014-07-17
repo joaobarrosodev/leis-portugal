@@ -1,33 +1,51 @@
-###### Artigo 4.º
+###### Artigo 4.º — Obrigação de identificar animais
 
-1. Todos os animais de uma exploração nascidos ou destinados a trocas comerciais intracomunitárias após 31 de Dezembro de 1997, devem ser identificados através de uma marca auricular, aprovada pela autoridade competente, aplicada a cada orelha.[**►A1**](http://publications.europa.eu/resource/celex/12003T) Todos os animais de uma exploração na República Checa, na Estónia, em Chipre, na Letónia, na Lituânia, na Hungria, em Malta, na Polónia, na Eslovénia ou na Eslováquia, nascidos até à data da adesão ou destinados a trocas comerciais intracomunitárias após essa data, devem ser identificados através de uma marca auricular, aprovada pela autoridade competente, aplicada a cada orelha.**◄** [**►M1**](http://publications.europa.eu/resource/celex/32006R1791) Todos os animais de uma exploração na Bulgária ou na Roménia, nascidos até à data da adesão ou destinados a trocas comerciais intracomunitárias após essa data, devem ser identificados através de uma marca auricular, aprovada pela autoridade competente, aplicada a cada orelha.**◄** [**►M2**](http://publications.europa.eu/resource/celex/32013R0517) Todos os animais de uma exploração na Croácia, nascidos até à data da adesão ou destinados a trocas comerciais intracomunitárias após essa data, devem ser identificados através de uma marca auricular, aprovada pela autoridade competente, aplicada a cada orelha.**◄** Ambas as marcas auriculares devem ostentar o mesmo código único de identificação, o que permitirá identificar individualmente cada animal, assim como a exploração em que nasceu.
+1. Todos os animais de uma exploração devem ser identificados pelo menos através de dois meios de identificação elencados no Anexo –I, nos termos das regras adotadas nos termos do n.º 3 e aprovadas pela autoridade competente. Pelo menos um dos meios de identificação deve estar visível e possuir um código de identificação visível.
 
-Em derrogação a este requisito, os animais nascidos antes de 1 de Janeiro de 1998, destinados a trocas comerciais intracomunitárias após essa data, podem ser identificados até 1 de Setembro de 1998 em conformidade com o disposto na Directiva 92/102/CEE. Em derrogação ao primeiro parágrafo, os animais nascidos antes de 1 de Janeiro de 1998, destinados, após essa data, a trocas comerciais intracomunitárias com vista ao abate imediato, podem ser identificados até 1 de Setembro de 1999 em conformidade com o disposto na Directiva 92/102/CEE.
+O primeiro parágrafo não é aplicável aos animais nascidos antes de 1 de janeiro de 1998 e que não se destinam ao comércio no interior da União. Esses animais devem ser identificados por, pelo menos, um meio de identificação.
 
-Os bovinos destinados a acontecimentos culturais e desportivos (excepto feiras e exposições) podem ser identificados não através de uma marca auricular, mas sim por um regime de identificação que ofereça garantias equivalentes e tenha sido reconhecido pela Comissão.
+A fim de assegurar a adaptação ao progresso técnico, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 22.º-B, no que diz respeito à adição de meios de identificação à lista estabelecida no Anexo –I, garantindo simultaneamente a interoperabilidade dos mesmos.
 
-2. A marca auricular deve ser aplicada num prazo a determinar pelo Estado-Membro, contado a partir da data do nascimento do animal e, em qualquer caso, antes de o animal abandonar a exploração em que nasceu. Esse prazo não deve ser superior a 30 dias, até 31 de Dezembro de 1999, nem superior a 20 dias, após essa data.
+Os meios de identificação devem ser atribuídos à exploração, distribuídos e aplicados aos animais de forma a determinar pela autoridade competente.
 
-Contudo, a pedido de um Estado-Membro e nos termos do n.º 2 do artigo 23.º, a Comissão pode determinar as circunstâncias em que os Estados-Membros podem prorrogar o prazo máximo.
+Os dois meios de identificação, autorizados nos termos dos atos delegados e dos atos de execução adotados nos termos do n.º 3 e do presente número e que são aplicados a um animal, devem possuir o mesmo código de identificação único, o que, em conjugação com o registo dos animais, permitirá identificar individualmente cada animal e a exploração em que nasceu.
 
-Nenhum animal nascido após 31 de Dezembro de 1997 pode ser transferido de exploração a menos que tenha sido identificado em conformidade com o disposto no presente artigo.
+2. Não obstante o disposto no n.º 1, se os carateres que compõem o código de identificação do animal não permitirem a aplicação de um identificador eletrónico com o mesmo código de identificação único, o Estado-Membro em causa pode autorizar que, sob a supervisão da sua autoridade competente, o segundo meio de identificação tenha um código diferente, desde que estejam preenchidas cada uma das seguintes condições:
 
-Nenhum animal nascido na República Checa, na Estónia, em Chipre, na Letónia, na Lituânia, na Hungria, em Malta, na Polónia, na Eslovénia ou na Eslováquia após a data da adesão pode ser transferido de uma exploração a menos que tenha sido identificado em conformidade com o disposto no presente artigo.
+a) O animal tenha nascido antes da data de entrada em vigor dos atos de execução referidos no n.º 3, segundo parágrafo, alínea c);
 
-Nenhum animal nascido na Bulgária ou na Roménia após a data da adesão pode ser transferido de uma exploração a menos que tenha sido identificado em conformidade com o disposto no presente artigo.
+b) A plena rastreabilidade seja assegurada;
 
-Nenhum animal nascido na Croácia após a data da adesão pode ser transferido de uma exploração, a menos que tenha sido identificado em conformidade com o disposto no presente artigo.
+c) A identificação individual do animal, incluindo a exploração em que nasceu, seja possível;
 
-3. Todos os animais importados de países terceiros que tenham passado os controlos estabelecidos na Directiva 91/496/CEE e permaneçam no território comunitário devem ser identificados na exploração de destino através de uma marca auricular que observe os requisitos do presente artigo, dentro de um prazo a determinar pelo Estado-Membro, nunca superior a 20 dias após os referidos controlos, e, em todo o caso, antes de abandonarem a exploração.
+d) O animal não se destine ao comércio dentro da União.
 
-Contudo, não é necessário identificar o animal se a exploração de destino for um matadouro situado no Estado-Membro em que tais controlos são efectuados e se o animal for abatido no prazo de 20 dias após os mesmos controlos.
+3. Para assegurar as adequadas rastreabilidade e adaptabilidade ao progresso técnico, bem como o funcionamento otimizado do sistema de identificação, a Comissão adota atos delegados, nos termos do artigo 22.º-B, no que se refere aos requisitos aplicáveis aos meios de identificação estabelecidos no Anexo –I, assim como as medidas transitórias necessárias à introdução de um determinado meio de identificação.
 
-A identificação original estabelecida pelo país terceiro deve ser registada na base de dados informatizada prevista no artigo 5.º ou, caso se não encontre ainda plenamente operacional, nos registos previstos no artigo 3.º, juntamente com o código de identificação atribuído pelo Estado-Membro de destino.
+Com base nas normas ISO relevantes ou outras normas técnicas internacionais adotadas por organismos de normalização internacionalmente reconhecidos, desde que essas normas internacionais consigam assegurar, pelo menos, um nível mais elevado de desempenho e fiabilidade do que as normas ISO, a Comissão fixa, por meio de atos de execução, as regras necessárias relativas:
 
-4. Todos os animais provenientes de outros Estados-Membros devem conservar as respectivas marcas auriculares originais.
+a) Ao modelo e à conceção dos meios de identificação;
 
-5. Nenhuma marca auricular pode ser removida ou substituída sem a autorização da autoridade competente.
+b) Aos procedimentos técnicos de aplicação da identificação eletrónica dos bovinos; e
 
-6. As marcas auriculares devem ser atribuídas à exploração, distribuídas e aplicadas aos animais de acordo com a forma estipulada pela autoridade competente.
+c) À configuração do código de identificação.
 
-7. Até 31 de Dezembro de 2001, o Parlamento Europeu e o Conselho, agindo com base num relatório da Comissão acompanhado de eventuais propostas e nos termos do artigo 95.º do Tratado, tomarão uma decisão sobre a viabilidade da introdução de medidas de identificação electrónica, tendo em conta os progressos alcançados neste domínio.
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 23.º, n.º 2.
+
+4. A partir de 18 de julho de 2019, os Estados-Membros asseguram dispor da infraestrutura necessária para garantir a identificação dos animais através de um identificador eletrónico como um meio de identificação oficial nos termos do presente regulamento.
+
+A partir de 18 de julho de 2019, os Estados-Membros podem adotar disposições nacionais para tornar obrigatória a utilização de um identificador eletrónico como um dos dois meios de identificação previstos no n.º 1.
+
+Os Estados-Membros que façam uso da opção referida no segundo parágrafo devem fornecer à Comissão o texto das referidas disposições nacionais e disponibilizar esta informação na Internet. A Comissão assiste os Estados-Membros na divulgação ao público dessas informações, fornecendo no seu sítio Internet as ligações para os sítios Internet relevantes dos Estados-Membros.
+
+5. Não obstante o disposto no n.º 1, os bovinos destinados a acontecimentos culturais e desportivos, com exceção de feiras e exposições, podem ser identificados por meios de identificação alternativos que ofereçam garantias normativas equivalentes às previstas no referido número.
+
+As explorações que utilizem meios de identificação alternativos referidos no primeiro parágrafo são registadas na base de dados informatizada prevista no artigo 5.º.
+
+A Comissão fixa, por meio de atos de execução, as regras necessárias relativas a esse registo. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 23.º, n.º 2.
+
+A fim de assegurar a rastreabilidade com base em normas de identificação equivalentes às previstas no n.º 1, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 22.º-B, no que diz respeito aos requisitos relativos aos meios de identificação alternativos referidos no primeiro parágrafo, incluindo as medidas transitórias necessárias à respetiva introdução.
+
+A Comissão pode adotar, por meio de atos de execução, as regras relativas ao modelo e à conceção dos meios de identificação alternativos referidos no primeiro parágrafo, incluindo as medidas de transição necessárias para a sua introdução. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 23.º, n.º 2.
+
+6. Os Estados-Membros devem comunicar-se mutuamente e comunicar à Comissão o modelo dos meios de identificação utilizado nos respetivos territórios e disponibilizar esta informação na Internet. A Comissão assiste os Estados-Membros na divulgação ao público dessas informações, fornecendo no seu sítio Internet as ligações para os sítios Internet dos Estados-Membros.

@@ -2,7 +2,7 @@
 
 Para efeitos do disposto no presente título, entende-se por:
 
-— «animal», um bovino na acepção do n.º 2, alíneas b) e c), artigo 2.º da Directiva 64/432/CEE ([^17^](http://publications.europa.eu/resource/cellar/cf6b506c-0219-41eb-a4a2-97d34adf0014.0018.02/DOC_1#E0017)),
+— «animal», um bovino na aceção do artigo 2.º, n.º 2, alíneas b) e c), da Diretiva 64/432/CEE, incluindo os animais que façam parte de acontecimentos culturais e desportivos,
 
 — «exploração», qualquer estabelecimento, construção, ou, no caso de uma exploração agrícola ao ar livre, qualquer local situado no território de um Estado-Membro, em que os animais abrangidos pelo presente regulamento sejam alojados, criados ou mantidos,
 

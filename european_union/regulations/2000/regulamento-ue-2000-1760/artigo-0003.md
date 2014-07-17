@@ -2,7 +2,7 @@
 
 O regime de identificação e registo de bovinos deve incluir os seguintes elementos:
 
-a) Marcas auriculares para identificar individualmente os animais;
+a) Meios de identificação para identificar individualmente os animais;
 
 b) Bases de dados informatizadas;
 

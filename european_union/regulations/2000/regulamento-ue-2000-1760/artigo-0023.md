@@ -2,11 +2,11 @@
 
 1. A Comissão é assistida:
 
-a) Na execução do artigo 10.º, pelo Comité do Fundo Europeu de Orientação e Garantia Agrícola, a que se refere o artigo 11.º do Regulamento (CE) n.º 1258/1999 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/cf6b506c-0219-41eb-a4a2-97d34adf0014.0018.02/DOC_1#E0018));
+a) Na execução do artigo 10.º, pelo Comité do Fundo Europeu de Orientação e Garantia Agrícola, a que se refere o artigo 11.º do Regulamento (CE) n.º 1258/1999 do Conselho ([^17^](http://publications.europa.eu/resource/cellar/b9647902-45e3-4c88-940c-c11468811852.0014.02/DOC_1#E0017));
 
-b) Na execução do artigo 19.º, pelo Comité de Gestão de Carne de Bovino, criado no artigo 42.º do Regulamento (CE) n.º 1254/1999 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/cf6b506c-0219-41eb-a4a2-97d34adf0014.0018.02/DOC_1#E0019));
+b) Na execução do artigo 19.º, pelo Comité de Gestão de Carne de Bovino, criado no artigo 42.º do Regulamento (CE) n.º 1254/1999 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/b9647902-45e3-4c88-940c-c11468811852.0014.02/DOC_1#E0018));
 
-c) Na execução do artigo 22.º, pelo Comité Veterinário Permanente, criado pela Decisão 68/361/CEE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/cf6b506c-0219-41eb-a4a2-97d34adf0014.0018.02/DOC_1#E0020)).
+c) Na execução do artigo 22.º, pelo Comité Veterinário Permanente, criado pela Decisão 68/361/CEE do Conselho ([^19^](http://publications.europa.eu/resource/cellar/b9647902-45e3-4c88-940c-c11468811852.0014.02/DOC_1#E0019)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no artigo 8.º da mesma.
 

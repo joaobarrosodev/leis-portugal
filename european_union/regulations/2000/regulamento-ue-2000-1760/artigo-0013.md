@@ -12,13 +12,7 @@ b) O número de aprovação do matadouro em que o animal ou grupo de animais foi
 
 c) O número de aprovação do estabelecimento de desmancha em que a carcaça ou grupo de carcaças foi desmanchado e o Estado-Membro ou país terceiro em que se encontra estabelecido. A indicação deve ser feita nos seguintes termos: «Desmancha em: (nome do Estado-Membro ou do país terceiro) (número da aprovação)».
 
-3. No entanto, até 31 de Dezembro de 2001, os Estados-Membros que disponham de dados suficientes no regime de identificação e registo de bovinos, previsto no título I, podem decidir que, no que respeita à carne de bovino de animais nascidos, criados e abatidos nos seus territórios, os rótulos devam incluir igualmente elementos de informação suplementares.
-
-4. O regime obrigatório previsto no n.º 3 não deve conduzir à perturbação do comércio entre os Estados-Membros.
-
-As medidas de implementação aplicáveis nos Estados-Membros que pretendem aplicar o disposto no n.º 3 requerem a aprovação prévia da Comissão.
-
-a) A partir de 1 de Janeiro de 2002, os operadores e organizações devem incluir igualmente nos rótulos as seguintes indicações:
+a) Os operadores e organizações devem incluir igualmente nos rótulos as seguintes indicações:
 
 i) o Estado-Membro ou o país terceiro de nascimento,
 
@@ -31,3 +25,7 @@ b) Contudo, se a carne de bovino provier de animais nascidos, criados e abatidos
 i) no mesmo Estado-Membro, a indicação pode ser «origem: (nome do Estado-Membro)»,
 
 ii) num mesmo país terceiro, a indicação pode ser «origem: (nome do país terceiro)».
+
+6. A fim de evitar a repetição desnecessária da indicação no rótulo da carne de bovino dos Estados-Membros ou países terceiros de criação, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 22.º-B, no que respeita a uma apresentação simplificada nos casos em que os animais permanecem muito brevemente no Estado-Membro ou país terceiro de nascimento ou de abate.
+
+A Comissão, por meio de atos de execução, adota regras relativas à dimensão máxima e à composição do grupo de animais a que se referem o n.º 1 e o n.º 2, alínea a), tendo em consideração as limitações em termos de homogeneidade dos grupos de animais de onde provêm as carnes cortadas e as aparas de carne. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 23.º, n.º 2.
