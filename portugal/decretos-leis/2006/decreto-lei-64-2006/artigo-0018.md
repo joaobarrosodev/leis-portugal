@@ -13,3 +13,5 @@ a) Alunos provenientes de cursos de especialização tecnológica;
 b) Alunos que tenham sido aprovados nas provas reguladas pelo presente decreto-lei.
 
 5 - Esgotado o limite a que se refere o n.º 3, a instituição de ensino superior pode requerer, excepcional e fundamentadamente, o aumento do limite das respectivas vagas nos termos da legislação em vigor.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 113/2014 - Diário da República n.º 135/2014, Série I de 2014-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), em vigor a partir de 2014-07-17

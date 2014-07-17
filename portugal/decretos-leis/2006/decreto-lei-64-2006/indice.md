@@ -32,6 +32,8 @@
 
 [Artigo 11.º — Classificação](artigo-0011.md)
 
+[Artigo 11.º-A — Processo individual do estudante](artigo-0011-a.md)
+
 [Artigo 12.º — Efeitos e validade](artigo-0012.md)
 
 [Artigo 13.º — Creditação](artigo-0013.md)
@@ -57,3 +59,5 @@
 [Artigo 22.º — Disposição revogatória](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
