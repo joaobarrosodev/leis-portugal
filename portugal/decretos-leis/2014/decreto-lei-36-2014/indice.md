@@ -30,6 +30,8 @@
 
 [Artigo 11.º — Financiamento](artigo-0011.md)
 
+[Artigo 11.º-A — Processo individual do estudante](artigo-0011-a.md)
+
 [Artigo 12.º — Integração social e cultural](artigo-0012.md)
 
 [Artigo 13.º — Reingresso, mudança de curso e transferência](artigo-0013.md)
@@ -47,3 +49,5 @@
 [Artigo 18.º — Norma transitória](artigo-0018.md)
 
 [Artigo 19.º — Produção de efeitos](artigo-0019.md)
+
+[Assinatura](assinatura.md)
