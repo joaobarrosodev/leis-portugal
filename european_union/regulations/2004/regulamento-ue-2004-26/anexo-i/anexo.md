@@ -1,28 +1,28 @@
 ## ANEXO I
 
-| Nome da zona | Número máximo de caracteres | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0009) E(squerda)/D(ireita) | Definição e observações |
+| Nome da zona | Número máximo de caracteres | Alinhamento [(^1^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0009) E(squerda)/D(ireita) | Definição e observações |
 | --- | --- | --- | --- |
 | País de registo | 3 | — | Estado-Membro (código Alpha-3 ISO) em que o navio está registado para a pesca nos termos do Regulamento (CE) n.º 2371/2002. Trata-se sempre do país declarante |
-| CFR [(^2^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0010) | 12 | — | (*C*ommunity *F*leet *R*egister number). Número único de identificação de um navio de pesca. Estado-Membro (código Alpha-3 ISO) seguido de uma cadeia identificadora (9 caracteres). Uma cadeia inferior a 9 caracteres deve ser completada com zeros à esquerda |
+| CFR [(^2^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0010) | 12 | — | (*C*ommunity *F*leet *R*egister number). Número único de identificação de um navio de pesca. Estado-Membro (código Alpha-3 ISO) seguido de uma cadeia identificadora (9 caracteres). Uma cadeia inferior a 9 caracteres deve ser completada com zeros à esquerda |
 | Código do acontecimento | 3 | — | Código de identificação do tipo de acontecimento declarado. (quadro 1) |
-| Data do acontecimento [(^3^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0011) | 8 | — | Data (AAAAMMDD) em que ocorreu o acontecimento |
+| Data do acontecimento [(^3^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0011) | 8 | — | Data (AAAAMMDD) em que ocorreu o acontecimento |
 | Indicador de licença | 1 | — | Navio que dispõe de uma licença de pesca nos termos do Regulamento (CE) n.º 3690/93: *Y*(Sim)/*N*(Não) |
 | Número de registo | 14 | E |  |
 | Marcação externa | 14 | E | Nos termos do Regulamento (CEE) n.º 1381/87 |
 | Nome do navio | 40 | E |  |
-| Porto de registo | 5 | E | Codificação nacional [(^4^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0012) |
-| Indicativo IRCS | 1 | — | Navio com rádio internacional a bordo: *Y*(Sim)/*N*(Não)/*U*(Desconhecido) [(^7^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0015) |
+| Porto de registo | 5 | E | Codificação nacional [(^4^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0012) |
+| Indicativo IRCS | 1 | — | Navio com rádio internacional a bordo: *Y*(Sim)/*N*(Não)/*U*(Desconhecido) [(^7^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0015) |
 | IRCS | 7 | E | (*I*nternational *R*adio *C*all *S*ign). Indicativo rádio internacional |
 | Indicador VMS | 1 | — | (*V*essel *M*onitoring *S*ystem). Navio que dispõe de um dispositivo de localização por satélite nos termos do artigo 22.º do Regulamento (CE) n.º 2371/2002: *Y*(Sim)/*N*(Não) |
-| Arte de pesca principal [(^5^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0013) | 3 | E | Codificação da arte de pesca principal (quadro 3) |
+| Arte de pesca principal [(^5^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0013) | 3 | E | Codificação da arte de pesca principal (quadro 3) |
 | Arte de pesca secundária | 3 | E | Codificação da arte de pesca secundária (quadro 3) |
-| LOA [(^6^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0014) | 6 | D | (*L*ength *O*ver*A*ll). Comprimento de fora a fora em metros, definido nos termos do Regulamento (CE) n.º 2930/86 |
-| LBP [(^6^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0014) | 6 | D | (*L*ength *B*etween *P*erpendiculars). Comprimento entre perpendiculares em metros, definido nos termos do Regulamento (CE) n.º 2930/86 |
-| Arqueação GT [(^6^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0014) | 8 | D | Em GT, definida nos termos do Regulamento (CE) n.º 2930/86 |
-| Outra arqueação [(^6^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0014) | 8 | D | Em toneladas, nos termos da Convenção de Oslo ou de acordo com uma definição a precisar pelo Estado-Membro |
-| GTs [(^6^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0014) | 7 | D | Em GT, aumento de arqueação autorizado por razões de segurança nos termos do artigo 11.º do Regulamento (CE) n.º 2371/2002 |
-| Potência principal [(^6^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0014) | 8 | D | Em kW, nos termos do Regulamento (CE) n.º 2930/86 |
-| Potência auxiliar [(^6^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0014) | 8 | D | Em kW. Compreende toda a potência instalada não incluída na rubrica «Potência principal» |
+| LOA [(^6^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0014) | 6 | D | (*L*ength *O*ver*A*ll). Comprimento de fora a fora em metros, definido nos termos do Regulamento (CE) n.º 2930/86 |
+| LBP [(^6^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0014) | 6 | D | (*L*ength *B*etween *P*erpendiculars). Comprimento entre perpendiculares em metros, definido nos termos do Regulamento (CE) n.º 2930/86 |
+| Arqueação GT [(^6^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0014) | 8 | D | Em GT, definida nos termos do Regulamento (CE) n.º 2930/86 |
+| Outra arqueação [(^6^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0014) | 8 | D | Em toneladas, nos termos da Convenção de Oslo ou de acordo com uma definição a precisar pelo Estado-Membro |
+| GTs [(^6^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0014) | 7 | D | Em GT, aumento de arqueação autorizado por razões de segurança nos termos do artigo 11.º do Regulamento (CE) n.º 2371/2002 |
+| Potência principal [(^6^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0014) | 8 | D | Em kW, nos termos do Regulamento (CE) n.º 2930/86 |
+| Potência auxiliar [(^6^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0014) | 8 | D | Em kW. Compreende toda a potência instalada não incluída na rubrica «Potência principal» |
 | Material do casco | 1 | — | Codificação (quadro 4) |
 | Ano de entrada em serviço | 4 | — | Nos termos do Regulamento (CE) n.º 2930/86 |
 | Mês de entrada em serviço | 2 | — | Nos termos do Regulamento (CE) n.º 2930/86 |
@@ -53,6 +53,56 @@ Quadro 1 Codificação do tipo de acontecimento
 | Saída da frota | Demolição, naufrágio | DES |
 | Alteração de actividade | RET |  |
 | Exportação, transferência intracomunitária | EXP |  |
+
+Quadro 1-A Códigos de país dos Estados-Membros
+
+Estado-Membro Código do país
+
+Belgique/België BEL
+
+България BGR
+
+Danmark DNK
+
+Deutschland DEU
+
+Eesti EST
+
+Éire/Ireland IRL
+
+Ελλάδα GRC
+
+España ESP
+
+France FRA
+
+Hrvatska HRV
+
+Italia ITA
+
+Κύπρος CYP
+
+Latvija LVA
+
+Lietuva LTU
+
+Malta MLT
+
+Nederland NLD
+
+Polska POL
+
+Portugal PRT
+
+România ROM
+
+Slovenija SVN
+
+Suomi/Finland FIN
+
+Sverige SWE
+
+United Kingdom GBR
 
 Quadro 2 Data de recenseamento fixada por país
 
@@ -106,9 +156,10 @@ Quadro 3 Codificação das artes de pesca
 | Palangres fundeados | LLS | S | D |  |
 | Palangres de deriva | LLD | S | P |  |
 | Corricos | LTL | M | P |  |
-| Arte de pesca desconhecida [(^1^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0016) |  | NK |  |  |
-| Nenhuma arte [(^2^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0017) |  | NO |  |  |
-| (^1^)Não válido para os navios da frota ou declarados a partir de 1 de Janeiro de 2003. (^2^)Válido unicamente para a arte de pesca secundária. |  |  |  |  |
+| Instrumentos para aferrar e para causar ferimentos | Arpões | HAR | M | P |
+| Arte de pesca desconhecida [(^1^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0016) |  | NK |  |  |
+| Nenhuma arte [(^2^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0017) |  | NO |  |  |
+| (^1^)Não válido para os navios da frota ou declarados a partir de 1 de janeiro de 2003. (^2^)Válido unicamente para a arte de pesca secundária. |  |  |  |  |
 
 Quadro 4 Codificação do material do casco
 
@@ -117,19 +168,42 @@ Quadro 4 Codificação do material do casco
 | Metal | 2 |
 | Fibra de vidro/plástico | 3 |
 | Outro | 4 |
-| Desconhecido [(^1^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0018) | 5 |
+| Desconhecido [(^1^)](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0018) | 5 |
 | (^1^)Não válido para os navios da frota ou declarados a partir de 1.1.2003. |  |
 
 Quadro 5 Codificação da segmentação
 
-| Data do acontecimento anterior a 31.12.2002 | Codificação POP |  |
-| --- | --- | --- |
-| Data do acontecimento posterior a 1.1.2003 | Frota metropolitana | MFL |
-| Região ultraperiférica [(^1^)](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0019) | França | Codificação POP IV |
-| Portugal | Codificação POP IV |  |
-| Espanha | CAN1 a CANn |  |
-| Aquicultura | AQU |  |
-| (^1^)Codificação provisória sob reserva da adopção de uma segmentação para as ilhas Canárias e de segmentações diferentes das dos POP IV para as regiões ultraperiféricas da França e de Portugal na sequência da adopção do projecto de regulamento do Conselho relativo à gestão das frotas de pesca registadas nas regiões ultraperiféricas [COM(2003)175 final]. |  |  |
+| 1. *Data do acontecimento anterior a 31.12.2002* |  |
+| --- | --- |
+| Frota | Códigos do segmento |
+| Estados-Membros | Códigos POP |
+| 2. *Data do acontecimento posterior a 1.1.2003* |  |
+| Segmentos de frota | Códigos do segmento |
+| **Continente** | MFL |
+| **Aquicultura** | AQU |
+| **Espanha — regiões ultraperiféricas:** |  |
+| Ilhas Canárias. Comprimento < 12 m. Águas da UE | CA1 |
+| Ilhas Canárias. Comprimento > 12 m. Águas da UE | CA2 |
+| Ilhas Canárias. Comprimento > 12 m. Águas internacionais e de países terceiros | CA3 |
+| **França — regiões ultraperiféricas:** |  |
+| Reunião. Espécies demersais e pelágicas. Comprimento < 12m | 4FC |
+| Reunião. Espécies pelágicas. Comprimento > 12m | 4FD |
+| Guiana francesa. Espécies demersais e pelágicas. Comprimento < 12m | 4FF |
+| Guiana francesa. Navios de pesca do camarão. | 4FG |
+| Guiana francesa. Espécies pelágicas. Navios de pesca do largo. | 4FH |
+| Martinica. Espécies demersais e pelágicas. Comprimento < 12m | 4FJ |
+| Martinica. Espécies pelágicas. Comprimento > 12m | 4FK |
+| Guadalupe. Espécies demersais e pelágicas. Comprimento < 12m | 4FL |
+| Guadalupe. Espécies pelágicas. Comprimento > 12m | 4FM |
+| Maiote. Cercadores | 4FN |
+| Maiote. Palangreiros mecânicos < 23 m. | 4FO |
+| Maiote. Espécies demersais e pelágicas. Navios < 10 m | 4FP |
+| **Portugal — regiões ultraperiféricas:** |  |
+| Madeira. Espécies demersais. Comprimento < 12m | 4K6 |
+| Madeira. Espécies demersais e pelágicas. Comprimento > 12m | 4K7 |
+| Madeira. Espécies pelágicas. Comprimento > 12m | 4K8 |
+| Açores. Espécies demersais. Comprimento < 12m | 4K9 |
+| Açores. Espécies demersais e pelágicas. Comprimento > 12m | 4KA |
 
 Quadro 6 Codificação do tipo de exportação
 

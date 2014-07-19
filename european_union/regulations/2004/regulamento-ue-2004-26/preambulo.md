@@ -6,7 +6,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da política comum das pescas ([^1^](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0001)), e, nomeadamente, os n.^os^ 3 e 4 do seu artigo 15.º,
+Tendo em conta o Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da política comum das pescas ([^1^](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0001)), e, nomeadamente, os n.^os^ 3 e 4 do seu artigo 15.º,
 
 (1) Para efeitos da aplicação da política comum da pesca, em conformidade com o artigo 15.º do Regulamento (CE) n.º 2371/2002, é necessário que cada Estado-Membro mantenha um ficheiro de todos os navios de pesca que arvorem o seu pavilhão e a Comissão elabore, com base nesses ficheiros nacionais, um ficheiro da frota de pesca comunitária.
 
@@ -16,7 +16,7 @@ Tendo em conta o Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro 
 
 (4) Para assegurar a actualização regular do ficheiro da frota comunitária, é necessário definir os procedimentos de transmissão à Comissão dos dados constantes do ficheiro de cada Estado-Membro.
 
-(5) As características e marcas exteriores registadas no ficheiro mantido por cada Estado-Membro devem ser mencionadas em conformidade com o disposto no Regulamento (CEE) n.º 2930/86 do Conselho, de 22 de Setembro de 1986, que define as características dos navios de pesca ([^2^](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0002)), alterado pelo Regulamento (CE) n.º 3259/94 ([^3^](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0003)), e no Regulamento (CEE) n.º 1381/87 da Comissão, de 20 de Maio de 1987, que estabelece regras de execução relativas à marcação e à documentação dos navios de pesca ([^4^](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0004)).
+(5) As características e marcas exteriores registadas no ficheiro mantido por cada Estado-Membro devem ser mencionadas em conformidade com o disposto no Regulamento (CEE) n.º 2930/86 do Conselho, de 22 de Setembro de 1986, que define as características dos navios de pesca ([^2^](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0002)), alterado pelo Regulamento (CE) n.º 3259/94 ([^3^](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0003)), e no Regulamento (CEE) n.º 1381/87 da Comissão, de 20 de Maio de 1987, que estabelece regras de execução relativas à marcação e à documentação dos navios de pesca ([^4^](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0004)).
 
 (6) Os Estados-Membros devem velar permanente pela qualidade dos dados que figuram no seu ficheiro nacional, que serão verificados pela Comissão assim que recebidos.
 
@@ -24,9 +24,9 @@ Tendo em conta o Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro 
 
 (8) Para garantir uma aplicação eficaz do presente regulamento e simplificar a gestão dos dados, é conveniente definir instrumentos de comunicação a utilizar entre os Estados-Membros e a Comissão.
 
-(9) Deve prever-se que a Comissão garanta aos Estados-Membros o acesso à integralidade dos dados do ficheiro da frota de pesca comunitária, no respeito das disposições relativas à protecção dos dados pessoais resultante do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0005)).
+(9) Deve prever-se que a Comissão garanta aos Estados-Membros o acesso à integralidade dos dados do ficheiro da frota de pesca comunitária, no respeito das disposições relativas à protecção dos dados pessoais resultante do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0005)).
 
-(10) Tendo em conta as alterações introduzidas pelo artigo 15.º do Regulamento (CE) n.º 2371/2002 no modo de gestão dos ficheiros dos navios de pesca, é necessário revogar o Regulamento (CE) n.º 2090/98 da Comissão, de 30 de Setembro de 1998, relativo ao ficheiro comunitário dos navios de pesca ([^6^](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0006)), alterado pelo Regulamento (CE) n.º 839/2002 ([^7^](http://publications.europa.eu/resource/cellar/2770a992-ea1c-423c-ae6e-c7ecee95885f.0018.03/DOC_1#E0007)).
+(10) Tendo em conta as alterações introduzidas pelo artigo 15.º do Regulamento (CE) n.º 2371/2002 no modo de gestão dos ficheiros dos navios de pesca, é necessário revogar o Regulamento (CE) n.º 2090/98 da Comissão, de 30 de Setembro de 1998, relativo ao ficheiro comunitário dos navios de pesca ([^6^](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0006)), alterado pelo Regulamento (CE) n.º 839/2002 ([^7^](http://publications.europa.eu/resource/cellar/fff86353-8a77-4071-aee8-9243844bb169.0015.02/DOC_1#E0007)).
 
 (11) As medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão das Pescas e da Aquicultura,
 
