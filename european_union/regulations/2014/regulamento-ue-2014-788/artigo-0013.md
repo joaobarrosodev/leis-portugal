@@ -1,0 +1,3 @@
+###### Artigo 13.º — Pedidos de informação
+
+A fim de esclarecer os factos para efeitos do artigo 12.º, a Comissão poderá requerer por escrito à organização reconhecida que lhe apresente explicações, oralmente ou por escrito, elementos concretos ou documentos específicos, num prazo definido, que não será, em caso algum, inferior a quatro semanas. Nesse caso, a Comissão informa a organização reconhecida das sanções pecuniárias temporárias e das coimas que lhe poderão ser aplicadas caso não dê seguimento ao pedido, incorra em atraso injustificado na prestação das informações ou forneça à Comissão informações deliberadamente incorretas, incompletas ou enganadoras.

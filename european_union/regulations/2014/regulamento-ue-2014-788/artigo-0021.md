@@ -1,0 +1,3 @@
+###### Artigo 21.º — Cobrança das coimas e sanções pecuniárias
+
+A Comissão procede à cobrança das coimas e das sanções pecuniárias emitindo uma ordem de cobrança e uma nota de débito, endereçadas à organização reconhecida em causa, em conformidade com os artigos 78.º a 80.º e o artigo 83.º do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho [([^6])](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntr6-L_2014214PT.01001201-E0006) e os artigos 80.º a 92.º do Regulamento Delegado (UE) n.º 1268/2012 da Comissão [([^7])](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntr7-L_2014214PT.01001201-E0007).
