@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-02-06 | Despacho n.º 1941-A/2014 |
+| 2014-07-22 | Despacho n.º 9478/2014 |
