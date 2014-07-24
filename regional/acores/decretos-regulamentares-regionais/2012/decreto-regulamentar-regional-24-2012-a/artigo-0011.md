@@ -1,17 +1,5 @@
 ###### Artigo 11.º — Competências do Secretário Regional da Educação, Ciência e Cultura
 
-O Secretário Regional da Educação, Ciência e Cultura exerce as suas competências nas seguintes matérias:
+(Revogado.)
 
-a) Educação;
-
-b) Formação profissional inicial, incluindo supervisão das escolas profissionais;
-
-c) Ciência;
-
-d) Cultura;
-
-e) Desporto;
-
-f) Juventude;
-
-g) Relações com a Universidade dos Açores e demais entidades de formação superior.
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 12/2014/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2014-55021043), publicado em 2014-07-24.

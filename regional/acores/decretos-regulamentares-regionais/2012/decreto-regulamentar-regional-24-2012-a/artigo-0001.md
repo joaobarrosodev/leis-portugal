@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Constituição do Governo Regional
 
-O Governo Regional é constituído pelo Presidente do Governo Regional, pelo Vice-Presidente do Governo Regional, pelos secretários regionais e pelo subsecretário regional, previstos no presente diploma.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 12/2014/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2014-55021043), publicado em 2014-07-24.

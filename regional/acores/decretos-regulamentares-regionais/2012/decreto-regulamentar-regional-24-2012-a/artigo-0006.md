@@ -1,3 +1,5 @@
 ###### Artigo 6.º — Substituição do Presidente do Governo Regional
 
-O Presidente do Governo Regional será substituído, nas suas ausências e impedimentos, pelo Vice-Presidente do Governo Regional ou pelo secretário regional que indicar.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 12/2014/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2014-55021043), publicado em 2014-07-24.

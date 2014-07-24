@@ -1,5 +1,5 @@
 ###### Artigo 7.º — Competências dos membros do Governo Regional
 
-1 - O Vice-Presidente do Governo Regional e os secretários regionais possuem as competências próprias que a lei lhes atribui e as que lhes forem delegadas pelo Conselho do Governo Regional ou por despacho do Presidente do Governo Regional.
+(Revogado.)
 
-2 - O Subsecretário Regional da Presidência para as Relações Externas possui as competências previstas no presente diploma e as que lhe forem delegadas pelo Conselho do Governo Regional ou por despacho do Presidente do Governo Regional.
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 12/2014/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2014-55021043), publicado em 2014-07-24.

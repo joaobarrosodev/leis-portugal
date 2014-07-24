@@ -1,19 +1,5 @@
 ###### Artigo 9.º — Competências do Secretário Regional da Solidariedade Social
 
-O Secretário Regional da Solidariedade Social exerce a sua competência nas seguintes matérias:
+(Revogado.)
 
-a) Emergência Social;
-
-b) Habitação;
-
-c) Solidariedade Social;
-
-d) Segurança Social;
-
-e) Relações com IPSS's;
-
-f) Políticas de igualdade de género, igualdade perante o trabalho e combate às discriminações;
-
-g) Voluntariado;
-
-h) Natalidade.
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 12/2014/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2014-55021043), publicado em 2014-07-24.

@@ -1,3 +1,5 @@
 ###### Artigo 18.º — Reafetação de pessoal e património
 
-Até à aprovação das orgânicas e das listas nominativas de afetação de pessoal dos departamentos governamentais criados pelo presente diploma, a reafetação de pessoal e património é efetuada através de despacho conjunto do Vice-Presidente do Governo Regional e dos membros do Governo Regional envolvidos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 12/2014/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2014-55021043), publicado em 2014-07-24.

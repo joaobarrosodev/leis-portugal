@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-11-27 | Decreto Regulamentar Regional n.º 24/2012/A |
+| 2014-07-24 | Decreto Regulamentar Regional n.º 12/2014/A |
