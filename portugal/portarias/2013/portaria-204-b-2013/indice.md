@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Certificação](artigo-0010.md)
 
+[Artigo 10.º-A — Reconhecimento, validação e certificação de competências](artigo-0010-a.md)
+
 [Artigo 11.º — Direitos do estagiário](artigo-0011.md)
 
 [Artigo 12.º — Bolsa de estágio](artigo-0012.md)
@@ -40,7 +42,7 @@
 
 [Artigo 19.º — Incumprimento](artigo-0019.md)
 
-[Artigo 20.º — Regulamentação específica](artigo-0020.md)
+[Artigo 20.º — Execução, regulamentação e avaliação](artigo-0020.md)
 
 [Artigo 21.º — Financiamento comunitário](artigo-0021.md)
 

@@ -1,36 +1,32 @@
 ###### Artigo 15.º — Comparticipação financeira
 
-1 - O pagamento do valor correspondente às bolsas de estágio referidas no artigo 12.º é comparticipado pelo IEFP integralmente nas seguintes situações:
+1 - O custo com as bolsas de estágio referidas no artigo 12.º é comparticipado pelo IEFP em 80% nas seguintes situações:
 
-a) Primeiro estagiário, no âmbito de candidaturas apresentadas até 31 de dezembro de 2014, no caso de entidades promotoras com 10 trabalhadores ou menos ou no caso das entidades referidas na alínea b) do n.º 1 do artigo 4.º, desde que não tenham já obtido idênticas condições de apoio noutro estágio financiado por fundos públicos;
+a) Pessoas coletivas de natureza privada sem fins lucrativos;
 
-b) Estágios que se enquadrem nas áreas constantes do anexo iii da presente portaria e no anexo i da Portaria n.º 1193/2003, de 13 de outubro, que define o 'Repertório de atividades artesanais', relativamente aos primeiros 10 estagiários por entidade no âmbito de candidaturas apresentadas até 31 de dezembro de 2014;
+b) Estágios no âmbito do regime previsto no artigo 17.º;
 
-c) Estágios desenvolvidos, no âmbito de candidaturas apresentadas até 31 de dezembro de 2014, por:
+c) No primeiro estágio, desenvolvido por entidade promotora com 10 ou menos trabalhadores, referente à primeira candidatura a esta Medida e desde que não tenha já obtido condições de apoio mais favoráveis noutro estágio financiado pelo IEFP;
 
-i. Instituições particulares de solidariedade social registadas ou reconhecidas pela Direção-Geral da Segurança Social e entidades a estas equiparadas;
+d) Revogada.
 
-ii. Associações mutualistas;
+2 - Em todas as situações não abrangidas pelo disposto no número anterior, o custo com as bolsas de estágio referidas no artigo 12.º é comparticipado pelo IEFP em 65 % do respetivo valor.
 
-iii. Estabelecimentos de apoio social.
+3 - As percentagens de comparticipação referidas nos números anteriores são acrescidas de 15 pontos percentuais, no caso de estagiários previstos nas alíneas c), f), g) e h) do n.º 1 do artigo 3.º.
 
-d) Estágios desenvolvidos por hospitais, E.P.E..
+4 - O IEFP comparticipa as seguintes despesas:
 
-2 - Em todas as situações não abrangidas pelo disposto no número anterior, o pagamento do valor correspondente às bolsas de estágio referidas no artigo 12.º é comparticipado pelo IEFP em 80 % do respetivo valor.
+a) Alimentação;
 
-3 - A comparticipação referida no número anterior é majorada em 10 pontos percentuais, no caso de estagiário com deficiência e incapacidade.
+b) Transporte, nas situações previstas no artigo 14.º;
 
-4 - O IEFP comparticipa:
+c) Seguro de acidentes de trabalho.
 
-a) O subsídio de alimentação, até ao valor fixado para a generalidade dos trabalhadores que exercem funções públicas;
-
-b) As despesas ou subsídio de transporte, na totalidade, nas situações previstas no artigo 14.º;
-
-c) O prémio do seguro de acidentes de trabalho, até ao valor correspondente a 3% do valor total da bolsa de estágio referida na alínea c) do n.º 1 do artigo 12.º, reportado ao período de duração do estágio respetivo.
-
-5 - A comparticipação financeira do IEFP, I.P. prevista no presente artigo pode ser substituída, mediante despacho do membro do Governo responsável pela área do emprego, por uma forma de comparticipação baseada na modalidade de custos unitários, por mês e por estágio.
+5 - A comparticipação financeira do IEFP prevista no presente artigo é efetuada com base na modalidade de custos unitários, por mês e por estágio, nos termos definidos por despacho do membro do Governo responsável pela área do emprego.
 
 > Nota: [Artigo 2.º, Portaria n.º 20-A/2014 - Diário da República n.º 21/2014, 1º Suplemento, Série I de 2014-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/20-a-2014-398489) A redação dada pela Portaria n.º 375/2013, de 27 de dezembro a este artigo, aplica-se a todas as candidaturas que venham a ser decididas após a sua entrada em vigor (01-01-2014), independentemente da data da respetiva apresentação.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 149-B/2014 - Diário da República n.º 141/2014, 1º Suplemento, Série I de 2014-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/149-b-2014-55021052), em vigor a partir de 2014-07-25
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 20-A/2014 - Diário da República n.º 21/2014, 1º Suplemento, Série I de 2014-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/20-a-2014-398489), em vigor a partir de 2014-01-31
 

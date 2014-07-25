@@ -10,8 +10,14 @@ c) Ter a situação contributiva regularizada perante a administração fiscal e
 
 d) Não se encontrar em situação de incumprimento no que respeita a apoios financeiros concedidos pelo IEFP;
 
-e) Ter a situação regularizada em matéria de restituições no âmbito do financiamento pelo Fundo Social Europeu;
+e) Não ter situações respeitantes a salários em atraso, com a exceção das situações previstas nos n.os 2 e 3 do artigo 4.º;
 
-f) Dispor de contabilidade organizada de acordo com o previsto na lei, quando aplicável.
+f) Ter a situação regularizada em matéria de restituições no âmbito do financiamento pelo Fundo Social Europeu;
 
-2 - A observância dos requisitos previstos no número anterior é exigida no momento da apresentação da candidatura e durante o período de duração do apoio financeiro.
+g) Dispor de contabilidade organizada de acordo com o previsto na lei, quando aplicável;
+
+h) Não ter sido condenada em processo-crime ou contraordenacional por violação, praticada com dolo ou negligência grosseira, de legislação de trabalho sobre discriminação no trabalho e emprego, nos últimos 2 anos, salvo se, de sanção aplicada no âmbito desse processo resultar o prazo superior, caso em que se aplica este último.
+
+2 - A observância dos requisitos previstos nos números anteriores é exigida no momento da apresentação da candidatura e durante o período de duração do apoio financeiro.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 149-B/2014 - Diário da República n.º 141/2014, 1º Suplemento, Série I de 2014-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/149-b-2014-55021052), em vigor a partir de 2014-07-25

@@ -7,3 +7,7 @@
 3 - Não são abrangidos pela presente portaria os estágios curriculares de quaisquer cursos.
 
 4 - Não são igualmente abrangidos pela presente portaria os estágios cujo plano requeira perfil de formação e competências nas áreas da medicina e da enfermagem.
+
+5 - Esta Medida poderá ser utilizada no desenvolvimento de estágios para acesso a profissões reguladas, sem prejuízo de decisões próprias das Associações Públicas Profissionais.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 149-B/2014 - Diário da República n.º 141/2014, 1º Suplemento, Série I de 2014-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/149-b-2014-55021052), em vigor a partir de 2014-07-25
