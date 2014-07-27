@@ -48,6 +48,8 @@ v) atmosferas potencialmente explosivas.
 
 A informação referida nos números 1, 2 e 3 deve ser aposta de forma durável na placa sinalética do motor ou junto da mesma.
 
+Se a dimensão da placa sinalética impedir a aposição de todas as informações previstas no ponto 1, deve inscrever-se apenas a eficiência nominal (η) correspondente à carga e à tensão nominais (UN).
+
 A informação constante dos números 1 a 12 não tem de ser publicada no sítio *web* de acesso livre do fabricante de motores que não sejam de série e cuja concepção mecânica e eléctrica especial seja determinada pelas solicitações específicas do cliente. A informação sobre a obrigação de equipar os motores que não cumpram o nível de eficiência IE3 com um variador de velocidade deve constar de forma bem visível na placa sinalética e na documentação técnica do motor:
 
 a) A partir de 1 de Janeiro de 2015, para os motores de potência efectiva entre 7,5 e 375 kW;

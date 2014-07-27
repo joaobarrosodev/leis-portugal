@@ -1,27 +1,25 @@
-###### Artigo 1.º — Objecto e âmbito de aplicação
+###### Artigo 1.º — Objeto e âmbito de aplicação
 
-1. O presente regulamento define requisitos de concepção ecológica para a colocação no mercado e a entrada em serviço de motores, inclusive quando integrados noutros produtos.
+1. O presente regulamento define os requisitos de conceção ecológica para a colocação no mercado e a entrada em serviço de motores, inclusive os integrados noutros produtos.
 
 2. O presente regulamento não é aplicável:
 
 a) Aos motores concebidos para funcionar inteiramente imersos num líquido;
 
-b) Aos motores totalmente integrados em produtos (como, por exemplo, sistemas de transmissão, bombas, ventoinhas ou compressores), de tal modo que o seu desempenho energético não pode ser testado de forma independente do desempenho energético do produto no seu todo;
+b) Aos motores totalmente integrados em produtos (por exemplo, sistemas de transmissão, bombas, ventoinhas ou compressores), de tal modo que o seu desempenho energético não possa ser testado de forma independente do desempenho energético desses produtos;
 
-c) Aos motores especificamente concebidos para funcionar:
+c) Aos motores concebidos para funcionar exclusivamente:
 
-i) a altitudes superiores a 1 000 metros acima do nível do mar;
+i) a altitudes superiores a 4 000 metros acima do nível do mar,
 
-ii) em locais onde a temperatura ambiente exceda 40 °C;
+ii) em locais onde a temperatura ambiente exceda 60 °C,
 
-iii) a temperaturas máximas superiores a 400 °C;
+iii) a temperaturas máximas superiores a 400 °C,
 
-iv) [**►C1**](http://publications.europa.eu/resource/celex/32009R0640R%2802%29) em locais onde a temperatura ambiente seja inferior a - 15 °C, para qualquer motor, ou a 0 °C, para motores com sistema de arrefecimento a água;**◄**
+iv) em locais onde a temperatura ambiente seja inferior a – 30 °C, para qualquer motor, ou a 0 °C, para os motores com sistema de arrefecimento a água,
 
-v) em condições tais que a temperatura da água de arrefecimento à entrada no produto seja inferior a 5 °C ou superior a 25 °C.
+v) em condições tais que a temperatura da água de arrefecimento à entrada no produto seja inferior a 0 °C ou superior a 32 °C, ou
 
-vi) em atmosferas potencialmente explosivas, tal como definidas na Directiva 94/9/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/2f6abfe6-6030-42ae-8ce5-90e0e327b8fc.0018.03/DOC_1#E0005));
+vi) em atmosferas potencialmente explosivas, tal como definidas na Diretiva 94/9/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/3fa8c1d0-054c-458b-9b3f-14ee387545d0.0015.02/DOC_1#E0005));
 
-d) Aos motores-freio;
-
-2. com excepção dos seguintes requisitos de informação constantes dos números 3 a 6 do ponto 2 do anexo 1.
+d) Aos motores-freio,
