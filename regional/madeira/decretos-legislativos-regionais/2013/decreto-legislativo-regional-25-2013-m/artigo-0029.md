@@ -4,12 +4,14 @@ Para a satisfação de necessidades temporárias das escolas, os docentes são o
 
 a) Docentes de carreira das escolas que tenham sido objeto de extinção, fusão, suspensão ou reestruturação desde que, por esse motivo, tenham perdido a sua componente letiva;
 
-b) Docentes de carreira de escola com ausência de componente letiva;
+b) Docentes de carreira a quem não é possível atribuir pelo menos seis horas de componente letiva;
 
 c) Docentes de carreira de zona pedagógica com vista à sua afetação nas escolas das respetivas zonas e do quadro de vinculação da RAM;
 
 d) Docentes de carreira que pretendam exercer transitoriamente funções docentes noutra escola;
 
-e) Candidatos não colocados no concurso externo, no ano da sua realização;
+e) Candidatos não colocados no concurso externo;
 
 f) Candidatos à contratação inicial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

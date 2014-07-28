@@ -7,3 +7,7 @@
 3 - Nos casos em que a apresentação por motivo de férias, maternidade, doença ou outro motivo previsto na lei não puder ser presencial, deve o candidato colocado, no 1.º dia útil do mês de setembro, por si ou por interposta pessoa, comunicar o facto à escola com apresentação, no prazo de cinco dias úteis, do respetivo documento comprovativo.
 
 4 - Os docentes de carreira integrados na reserva de recrutamento sem serviço atribuído devem apresentar-se no 1.º dia útil do mês de setembro, na última escola onde exerceram funções, a aguardar nova colocação.
+
+5 - Aos docentes de carreira dos quadros de zona pedagógica e de vinculação que aguardam colocação é-lhes aplicável o disposto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

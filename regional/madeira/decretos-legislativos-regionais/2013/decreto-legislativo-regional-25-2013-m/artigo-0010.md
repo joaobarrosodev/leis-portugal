@@ -6,7 +6,7 @@ a) A classificação profissional, obtida de acordo com a legislação em vigor 
 
 b) Com o resultado da divisão por 365, com arredondamento às milésimas, da soma:
 
-i) Do número de dias de serviço docente ou equiparado avaliado com a menção qualitativa mínima de Bom, nos termos do Estatuto, contado a partir do dia 1 de setembro do ano civil em que o docente obteve qualificação profissional para o grupo de recrutamento a que é opositor até ao dia 31 de agosto do ano imediatamente anterior ao da data de abertura do concurso;
+i) O número de dias de serviço docente ou equiparado avaliado com a menção qualitativa mínima de Bom, nos termos do Estatuto, contado a partir do dia 1 de setembro do ano civil em que o docente obteve qualificação profissional para o grupo de recrutamento a que é opositor até ao dia 31 de agosto do ano imediatamente anterior ao da data de abertura do concurso, ou 31 de agosto do próprio ano no caso do concurso externo a que se refere o n.º 12 do artigo 42.º do presente diploma;
 
 ii) Aos docentes de carreira, o tempo de serviço é contado desde a última avaliação mínima de Bom obtida no último momento em que foi avaliado nos termos do Estatuto;
 
@@ -21,3 +21,5 @@ d) A majoração referida na alínea anterior não é cumulativa com os efeitos 
 3 - Para efeitos de aplicação do presente artigo, é contado como tempo de serviço o prestado como docente em regime de contrato de trabalho a termo resolutivo, ainda que não satisfaça a verificação do requisito do tempo mínimo exigido para a avaliação de desempenho.
 
 4 - Para efeitos da graduação profissional dos candidatos opositores ao grupo de recrutamento de educação e ensino especial, é aplicável o disposto no presente artigo, bem como nos artigos 11.º e 12.º, relevando para a classificação profissional a obtida pelo docente no curso de formação especializada que o qualifica para o ensino de crianças e jovens com deficiência ou com outras necessidades educativas especiais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

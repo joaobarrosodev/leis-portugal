@@ -32,4 +32,10 @@ b) O disposto no Decreto Legislativo Regional n.º 15/2011/M, de 10 de agosto, p
 
 c) A apresentação da fotocópia simples da declaração emitida onde o serviço foi prestado, ou pelo serviço com competência para o certificar, para os candidatos com tempo de serviço docente, prestado até 31 de agosto do ano imediatamente anterior à data de abertura do concurso, relevante para efeitos de graduação e que não possa ser apurado através de registo biográfico.
 
-7 - A falta de habilitação determina a nulidade da colocação e da subsequente relação jurídica de emprego, a declarar pelo diretor regional dos Recursos Humanos e da Administração Educativa.
+7 - Os candidatos ao concurso externo que se encontrem a completar um dos limites previstos no n.º 2 do artigo 42.º, para efeitos de candidatura, o tempo de serviço é contado até ao dia 31 de agosto desse ano.
+
+8 - No caso dos candidatos referidos no número anterior não completarem os limites previstos no n.º 2 do artigo 42.º, a candidatura ao concurso externo é nula, mantendo-se a candidatura apresentada para efeitos da 2.ª prioridade do concurso externo e do concurso para satisfação de necessidades temporárias, nos termos do n.º 6 do artigo 4.º
+
+9 - A falta de habilitação determina a nulidade da colocação e da subsequente relação jurídica de emprego, a declarar pelo diretor regional dos Recursos Humanos e da Administração Educativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

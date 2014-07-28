@@ -1,9 +1,11 @@
 ###### Artigo 21.º — Deveres de aceitação e apresentação
 
-O não cumprimento dos deveres de aceitação e apresentação é considerado, para todos os efeitos legais, como não aceitação da colocação e determina a:
+Sem prejuízo do disposto no artigo 20.º, o não cumprimento dos deveres de aceitação e apresentação é considerado, para todos os efeitos legais, como não aceitação da colocação e determina a:
 
 a) Anulação da colocação obtida;
 
 b) Instauração de processo disciplinar aos docentes de carreira;
 
-c) Impossibilidade dos docentes não integrados na carreira serem colocados mediante os concursos de contratação inicial e reserva de recrutamento, no respetivo ano escolar e no seguinte sem prejuízo de poderem ser opositores ao concurso externo no ano da sua realização.
+c) Impossibilidade dos docentes não integrados na carreira serem colocados em exercício de funções docentes nesse ano através dos procedimentos concursais regulados no presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

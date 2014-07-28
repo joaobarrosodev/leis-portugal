@@ -1,5 +1,7 @@
 ###### Artigo 38.º — Constituição de reserva
 
-1 - Os candidatos indicados nas alíneas a) e b) do n.º 1 do artigo 31.º e dos n.os 1 e 4 do artigo 35.º integram a reserva de recrutamento, com vista à satisfação das necessidades transitórias.
+1 - Os candidatos indicados nas alíneas a) e b) do n.º 1 do artigo 31.º e nos n.os 1 e 5 do artigo 35.º integram a reserva de recrutamento, com vista à satisfação de necessidades transitórias, em horários temporários, surgidos após a contratação inicial.
 
-2 - Aos docentes colocados ao abrigo do concurso de reserva de recrutamento é aplicado o disposto no n.º 3 do artigo 31.º e o n.º 5 do artigo 35.º, de modo a garantir a continuidade pedagógica.
+2 - Aos docentes de carreira colocados ao abrigo do concurso de reserva de recrutamento é aplicado o disposto nos n.os 4 e 6 do artigo 31.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

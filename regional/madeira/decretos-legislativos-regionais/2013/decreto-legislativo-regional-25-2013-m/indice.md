@@ -156,4 +156,6 @@
 
 [Artigo 57.º — Entrada em vigor](artigo-0057.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 43.º)](anexo/anexo.md)

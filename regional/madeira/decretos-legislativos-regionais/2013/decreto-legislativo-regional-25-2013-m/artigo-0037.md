@@ -4,4 +4,6 @@
 
 2 - Das listas de colocação, ordenação e exclusão, publicadas na página da Internet da Direção Regional dos Recursos Humanos e da Administração Educativa, pode ser interposto recurso hierárquico disponibilizado naquela página, em formulário eletrónico, sem efeito suspensivo, a apresentar no prazo de cinco dias úteis.
 
-3 - Os candidatos cuja colocação seja objeto de renovação são retirados das listas ordenadas definitivas.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28
