@@ -2,22 +2,34 @@
 
 Sem prejuízo de planos municipais de ordem inferior, ficam sujeitas às seguintes regras:
 
-1) Loteamentos urbanos destinados à habitação, comércio e serviços e equipamentos:
+1) Loteamentos urbanos destinados à habitação, comércio, indústria compatível com o uso habitacional, serviços e equipamento:
 
-Densidade máxima - 40 fogos/ha;
+COS - 0,50;
 
-Índice máximo de construção - 0,4;
+CAS - 0,35;
 
 Altura máxima dos edifícios - três pisos;
 
-Estacionamento - conforme o disposto na [Portaria n.º 1182/92](https://diariodarepublica.pt/dr/detalhe/portaria/1182-1992-624389), de 22 de Dezembro;
+Respeito pelo disposto na [Portaria n.º 1182/92](https://diariodarepublica.pt/dr/detalhe/portaria/1182-1992-624389), de 22 de Dezembro;
 
-2) Construção em lotes ou parcelas já existentes (preenchimento de espaços intersticiais):
+2) Construção, alteração, ampliação e reconstrução em lotes ou parcelas já existentes:
 
-Área mínima da parcela ou lote - 300 m2;
+a) Número máximo de pisos - três. Tratando-se de empreendimentos turísticos, admite-se, pontualmente, um piso acima do estipulado para as restantes construções;
 
-Frente mínima - 15 m;
+b) Infra-estruturas ligadas à rede pública;
 
-Número máximo de pisos - três;
+c) Estacionamentos - um lugar por fogo, salvo em casos devidamente justificados da sua impossibilidade, aplicável somente a construções novas. Tratando-se de empreendimentos turísticos, o estacionamento tem que cumprir o estabelecido em portaria. Para os estabelecimentos hoteleiros de 1 a 3 estrelas e para os hotéis rurais a dotação mínima de estacionamentos é de 20 % das unidades de alojamento, situado no empreendimento ou na sua proximidade.
 
-Infra-estruturas ligadas à rede.
+3) (Revogado.)
+
+4) Loteamentos urbanos destinados à habitação social, regem-se pelos seguintes condicionalismos:
+
+COS - 1,00;
+
+CAS - 0,60;
+
+Altura máxima dos edifícios - três pisos;
+
+Respeito pelo disposto na [Portaria n.º 1182/92](https://diariodarepublica.pt/dr/detalhe/portaria/1182-1992-624389), de 22 de Dezembro.
+
+> Alterado pelo/a [Aviso n.º 8690/2014](https://diariodarepublica.pt/dr/detalhe/aviso/8690-2014-55029527), publicado em 2014-07-29.

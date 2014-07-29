@@ -2,30 +2,40 @@
 
 Sem prejuízo de planos municipais de ordem inferior ficam sujeitas às seguintes regras:
 
-1) Operações de loteamento:
+1) Loteamentos urbanos destinados à habitação, comércio, indústria compatível com o uso habitacional, serviços e equipamentos:
 
-Densidade máxima - 20 fogos ha;
+COS - 0,30;
 
-Índice máximo de construção - 0,2;
+CAS - 0,25;
 
 Altura máxima dos edifícios - dois pisos;
 
-2) É permitida a reconstrução e ampliação de habitação desde que:
+Respeito pelo disposto na [Portaria n.º 1182/92](https://diariodarepublica.pt/dr/detalhe/portaria/1182-1992-624389), de 22 de Dezembro;
 
-Não seja ultrapassado o número máximo de dois pisos ou 6,5 m de cércea, salvo casos pontuais resultantes da topografia do terreno;
+2) É permitida a construção, reconstrução, alteração e ampliação de edifícios desde que:
 
-O aumento da superfície de pavimento não exceda 50% da superfície existente e desde que a área total construída não exceda 250 m2, exceptuando-se os edifícios que já tenham área superior, caso em que não será permitido qualquer aumento de área;
+a) Não seja ultrapassado o número máximo de dois pisos ou 7,0 m de cércea, salvo situações pontuais resultantes da topografia do terreno. No caso de se tratar de empreendimentos turísticos, admite-se pontualmente, um piso acima do estipulado para as restantes construções;
 
-Sejam mantidas as características arquitectónicas e construtivas preexistentes;
+b) Sejam mantidas as características arquitectónicas e construtivas preexistentes;
 
-3) A construção de unidades hoteleiras é permitida desde que não sejam ultrapassados os seguintes valores:
+c) Estacionamento - um lugar por fogo, salvo em casos devidamente justificados da sua impossibilidade, aplicável somente a construções novas. Tratando-se de empreendimentos turísticos, o estacionamento tem que cumprir o estabelecido em portaria. Para os estabelecimentos hoteleiros de 1 a 3 estrelas e para os hotéis rurais a dotação mínima de estacionamentos é de 20 % das unidades de alojamento, situado no empreendimento ou na sua proximidade.
 
-Índice de construção - 0,2;
-
-Número máximo de pisos - três;
+3) (Revogado.)
 
 4) Infra-estruturas:
 
-Rede pública ou sistemas autónomos de acordo com legislação específica;
+Água - rede pública ou sistema autónomo de acordo com a legislação específica, desde que não seja possível ligar à rede pública, mas com possibilidade de ligação no futuro;
 
-Esgotos - são permitidos sistemas autónomos ou individuais ou colectivos com possibilidade de ligação à rede pública.
+Esgotos - são permitidos sistemas autónomos ou individuais ou colectivos, desde que não seja possível ligação à rede pública, mas com possibilidade de ligação no futuro;
+
+5) Loteamentos urbanos destinados à habitação social, regem-se pelos seguintes condicionalismos:
+
+COS - 0,70;
+
+CAS - 0,40;
+
+Altura máxima dos edifícios - três pisos;
+
+Respeito pelo disposto na [Portaria n.º 1182/92](https://diariodarepublica.pt/dr/detalhe/portaria/1182-1992-624389), de 22 de Dezembro.
+
+> Alterado pelo/a [Aviso n.º 8690/2014](https://diariodarepublica.pt/dr/detalhe/aviso/8690-2014-55029527), publicado em 2014-07-29.
