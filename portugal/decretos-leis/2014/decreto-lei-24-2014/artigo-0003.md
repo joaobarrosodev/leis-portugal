@@ -32,10 +32,12 @@ h) «Estabelecimento comercial», quaisquer instalações imóveis de venda a re
 
 i) «Fornecedor de bens ou prestador de serviços», a pessoa singular ou coletiva, pública ou privada, que, num contrato com um consumidor, atue no âmbito da sua atividade profissional, ou através de outro profissional, que atue em seu nome ou por sua conta;
 
-j) «Leilão», o método de venda em que os bens ou serviços são oferecidos pelo fornecedor aos consumidores, que compareçam ou não pessoalmente no local, através de um procedimento de licitação transparente dirigido por um leiloeiro, e em que o adjudicatário fica vinculado à aquisição dos bens ou serviços;
+j) 'Hasta pública', o método de venda em que os bens ou serviços são oferecidos pelo fornecedor aos consumidores, que compareçam ou não pessoalmente no local, através de um procedimento de licitação transparente dirigido por um leiloeiro, e em que o adjudicatário fica vinculado à aquisição dos bens ou serviços;
 
 k) «Operador de técnica de comunicação», qualquer pessoa singular ou coletiva, pública ou privada, que tenha por atividade profissional disponibilizar a fornecedores uma ou mais técnicas de comunicação à distância;
 
 l) «Suporte duradouro», qualquer instrumento, designadamente o papel, a chave Universal Serial Bus (USB), o Compact Disc Read-Only Memory (CD-ROM), o Digital Versatile Disc (DVD), os cartões de memória ou o disco rígido do computador, que permita ao consumidor ou ao fornecedor de bens ou prestador do serviço armazenar informações que lhe sejam pessoalmente dirigidas, e, mais tarde, aceder-lhes pelo tempo adequado à finalidade das informações, e que possibilite a respetiva reprodução inalterada;
 
 m) «Técnica de comunicação à distância», qualquer meio que, sem a presença física e simultânea do fornecedor de bens ou prestador do serviço e do consumidor, possa ser utilizado tendo em vista a celebração do contrato entre as referidas partes.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2014 - Diário da República n.º 143/2014, Série I de 2014-07-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2014-55021031), em vigor a partir de 2014-07-29

@@ -24,7 +24,7 @@ h) Fornecimento de gravações áudio ou vídeo seladas ou de programas informá
 
 i) Fornecimento de um jornal, periódico ou revista, com exceção dos contratos de assinatura para o envio dessas publicações;
 
-j) Celebrados em leilão;
+j) Celebrados em hasta pública;
 
 k) Fornecimento de alojamento, para fins não residenciais, transporte de bens, serviços de aluguer de automóveis, restauração ou serviços relacionados com atividades de lazer se o contrato previr uma data ou período de execução específicos;
 
@@ -37,3 +37,5 @@ ii) O consumidor reconhecer que o seu consentimento implica a perda do direito d
 m) Prestação de serviços de reparação ou de manutenção a executar no domicílio do consumidor, a pedido deste.
 
 2 - No caso dos contratos previstos na alínea m) do número anterior, é aplicável o direito de livre resolução relativamente a serviços prestados além dos especificamente solicitados pelo consumidor ou a fornecimento de bens diferentes das peças de substituição imprescindíveis para efetuar a manutenção ou reparação.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2014 - Diário da República n.º 143/2014, Série I de 2014-07-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2014-55021031), em vigor a partir de 2014-07-29

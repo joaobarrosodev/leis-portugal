@@ -12,7 +12,7 @@
 
 a) Relativos à execução dos serviços durante o prazo de livre resolução, se:
 
-i) O prestador do serviço não tiver cumprido o dever de informação pré-contratual previsto nas alíneas h) ou j) do n.º 1 do artigo 4.º, ou
+i) O prestador do serviço não tiver cumprido o dever de informação pré-contratual previsto nas alíneas j) ou m) do n.º 1 do artigo 4.º, ou
 
 ii) O consumidor não tiver solicitado expressamente o início do serviço durante o prazo de livre resolução; ou
 
@@ -25,3 +25,5 @@ ii) O consumidor não tiver reconhecido que perde o seu direito de livre resolu�
 iii) O fornecedor de bens não tiver fornecido a confirmação do consentimento prévio e expresso do consumidor.
 
 6 - O presente artigo aplica-se aos contratos de fornecimento de água, gás ou eletricidade, caso não sejam postos à venda em volume ou quantidade limitados, ou de aquecimento urbano.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2014 - Diário da República n.º 143/2014, Série I de 2014-07-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2014-55021031), em vigor a partir de 2014-07-29

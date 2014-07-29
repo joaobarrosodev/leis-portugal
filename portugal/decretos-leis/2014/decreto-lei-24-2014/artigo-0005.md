@@ -12,6 +12,8 @@
 
 6 - Em caso de comunicação por via telefónica, a identidade do fornecedor do bem ou prestador de serviços ou do profissional que atue em seu nome ou por sua conta e o objetivo comercial da chamada devem ser explicitamente comunicados no início de qualquer contacto com o consumidor.
 
-7 - Quando o contrato for celebrado por telefone, o consumidor só fica vinculado depois de assinar a oferta ou enviar o seu consentimento escrito ao fornecedor de bens ou prestador de serviços.
+7 - Quando o contrato for celebrado por telefone, o consumidor só fica vinculado depois de assinar a oferta ou enviar o seu consentimento escrito ao fornecedor de bens ou prestador de serviços, exceto nos casos em que o primeiro contacto telefónico seja efetuado pelo próprio consumidor.
 
 8 - Se o fornecedor de bens ou prestador de serviços não observar o disposto nos n.os 2, 3 e 4, o consumidor não fica vinculado ao contrato.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2014 - Diário da República n.º 143/2014, Série I de 2014-07-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2014-55021031), em vigor a partir de 2014-07-29

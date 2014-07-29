@@ -26,4 +26,8 @@ j) Contratos de fornecimento de géneros alimentícios, bebidas ou outros bens d
 
 l) Contratos em que intervenha um titular de cargo público obrigado por lei à autonomia e imparcialidade, bem como ao fornecimento de todas as informações jurídicas necessárias, garantindo que o consumidor apenas celebra o contrato após ponderação e com pleno conhecimento das suas consequências jurídicas;
 
-m) Contratos de serviços de transporte de passageiros com exceção do disposto nos n.os 2, 3 e 4 do artigo 5.º
+m) Contratos de serviços de transporte de passageiros com exceção do disposto nos n.os 2, 3 e 4 do artigo 5.º;
+
+n) Contratos celebrados fora do estabelecimento comercial para aquisição de assinaturas de publicações periódicas, definidas nos termos da Lei n.º 2/99, de 13 de janeiro, alterada pelas Leis n.os 18/2003, de 11 de junho, e 19/2012, de 8 de maio, quando o pagamento a efetuar pelo consumidor não exceda (euro) 40.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 47/2014 - Diário da República n.º 143/2014, Série I de 2014-07-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2014-55021031), em vigor a partir de 2014-07-29

@@ -9,3 +9,5 @@
 4 - O dever de restituição ao consumidor não prejudica o direito de regresso da entidade bancária ou financeira contra os autores da fraude ou contra o fornecedor do bem ou do serviço, quando se demonstre que este conhecia ou, atentas as circunstâncias do caso, devesse conhecer que tal utilização era fraudulenta.
 
 5 - É nula qualquer disposição contrária ao regime constante dos n.os 2, 3 e 4.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 47/2014 - Diário da República n.º 143/2014, Série I de 2014-07-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2014-55021031), em vigor a partir de 2014-07-29

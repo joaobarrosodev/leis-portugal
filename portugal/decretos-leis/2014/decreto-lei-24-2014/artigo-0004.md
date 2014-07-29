@@ -56,6 +56,8 @@ z) A possibilidade de acesso a um mecanismo extrajudicial de reclamação e recu
 
 5 - As informações a que se refere o n.º 1 são, no caso dos contratos celebrados fora do estabelecimento comercial, fornecidas em papel ou, se o consumidor concordar, noutro suporte duradouro.
 
-6 - No caso de leilões, as informações previstas nas alíneas a) e b) do n.º 1 podem ser substituídas pelos elementos equivalentes relativos ao leiloeiro.
+6 - No caso das hastas públicas, as informações previstas nas alíneas a) e b) do n.º 1 podem ser substituídas pelos elementos equivalentes relativos ao leiloeiro.
 
 7 - Incumbe ao fornecedor de bens ou prestador de serviços a prova do cumprimento dos deveres de informação estabelecidos no presente artigo.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2014 - Diário da República n.º 143/2014, Série I de 2014-07-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2014-55021031), em vigor a partir de 2014-07-29
