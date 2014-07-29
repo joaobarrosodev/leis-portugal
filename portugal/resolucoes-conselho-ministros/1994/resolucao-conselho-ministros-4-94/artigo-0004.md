@@ -40,10 +40,30 @@ Sótãos não habitáveis;
 
 m) «Densidade bruta», quociente entre o número de fogos, ou habitantes, e a área total do terreno onde estes se localizam, nela se incluindo os espaços verdes públicos e de utilização colectiva, infra-estruturas, designadamente arruamentos viários e pedonais, e os espaços destinados a equipamentos;
 
-n) «Índice de construção bruta», quociente entre a área total de pavimentos e a área total do terreno onde se localizam as construções, nela se incluindo os espaços verdes públicos e de utilização colectiva, infra-estruturas, designadamente arruamentos viários e pedonais, e os espaços destinados a equipamentos;
+n) «CAS», coeficiente de afectação do solo, é o quociente entre a área total de implantação e a área urbanizável;
 
-o) «Índice de implantação líquido», relação entra a área de implantação da construção e a área total do terreno que lhe está afecta indicada em termos de percentagem;
+o) «COS», coeficiente de ocupação do solo, é o quociente entre a área total de construção e a área urbanizável;
 
-p) «Índice de ocupação volumétrico (m3/m2) ou índice volumétrico», relação entre o volume da construção acima do solo e a área do terreno, que lhe está afecta.
+p) «CIS», coeficiente de impermeabilização do solo, é o quociente entre a área total de impermeabilização e a área urbanizável;
+
+q) «Índice de ocupação volumétrico (m3/m2) ou índice volumétrico», relação entre o volume da construção acima do solo e a área do terreno que lhe está afecta;
+
+r) «Número de pisos», número de pisos acima da cota média do terreno. Os pisos totalmente em cave não são contabilizados para o número total de pisos;
+
+s) «Implantação máxima», quociente entre a área total de implantação e a área do terreno;
+
+t) «Construção máxima», quociente entre a área máxima de construção e a área do terreno;
+
+u) «Impermeabilização máxima», quociente entre a área total de impermeabilização e a área total do terreno;
+
+v) «Área total do terreno (AT)», área global que se considera em qualquer apreciação de carácter urbanístico e que consta da descrição matricial;
+
+x) «Área urbanizável (AU)», área de parte ou da totalidade de um ou mais prédios a infra-estrutura, ou susceptível de ocupação para efeitos de construção, excluindo, designadamente, as áreas da RAN e da REN;
+
+y) «Área total de construção (ATC)», somatório das áreas brutas de todos os pisos dos edifícios, acima e abaixo do solo, excluindo as garagens, quando situadas totalmente em cave, superfícies de serviços técnicos (postos de transformação, central térmica, central de bombagem) e galerias exteriores públicas, arruamentos ou outros espaços livres de uso público, cobertos pela edificação;
+
+z) «Área total de implantação (ATI)», somatório das áreas resultantes da projecção horizontal de todos os edifícios sobre o terreno, excluindo varandas e platibandas.
 
 2 - Os parâmetros e índices urbanísticos aplicam-se às áreas ou parcelas dos espaços urbanos, dos espaços urbanizáveis e zonas de ocupação turística, depois de descontadas as áreas de condicionantes de outra natureza.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 106/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/106-1999-559024), publicado em 1999-09-22.

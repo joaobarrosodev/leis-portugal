@@ -20,7 +20,7 @@ d) Novas construções quando não se trate de construção, alteração ou ampl
 
 a) Em nenhum caso é permitida a descarga directa de águas residuais nas linhas de água e de drenagem natural;
 
-b) Todos os efluentes domésticos serão obrigatoriamente ligados à rede pública ou objecto de tratamento completo em instalação própria;
+b) Todos os efluentes domésticos serão obrigatoriamente ligados à rede pública ou sistemas autónomos individuais;
 
 c) O licenciamento de novas actividades nesta área carece de apresentação prévia do projecto das instalações de tratamento de efluentes, referidas na alínea anterior.
 
@@ -32,9 +32,9 @@ a) A rede viária deve ser hierarquizada, não sendo os caminhos de peões reves
 
 b) Os edifícios e infra-estruturas deverão ser enquadrados correctamente na paisagem e respeitarão a topografia, rede de drenagem e coberto vegetal;
 
-c) A rede eléctrica deverá privilegiar o abastecimento mediante a implantação de cabos subterrâneos;
+c) A rede eléctrica deverá, sempre que possível, privilegiar o abastecimento mediante a implantação de cabos subterrâneos;
 
-d) O abastecimento domiciliário de água deverá recorrer às redes e não às captações de carácter individual;
+d) O abastecimento domiciliário de água deverá prever sistema autónomo individual de acordo com a legislação em vigor, com possibilidade no futuro de ligação à rede;
 
 e) No arranjo dos espaços exteriores deverá optar-se por espécies clímace.
 
@@ -45,3 +45,13 @@ a) São interditas alterações ao carácter fisiográfico das margens da albufe
 b) É interdito o acesso e o estacionamento automóvel, à excepção de veículos de emergência;
 
 c) Altura máxima das construções dos equipamentos de apoio e infra-estruturas - 4 m.
+
+6 - Nas áreas fora da REN os índices para a recuperação, reconstrução, alteração e ampliação de edifícios existentes destinados à habitação, equipamentos, comércio, turismo rural, agro-turismo e turismo de habitação são os seguintes:
+
+6.1 - Para edifícios destinados a turismo rural, agro-turismo, turismo de habitação ou equipamentos, deverá ser cumprido o estipulado no artigo 23.º, n.os 5 e 5.1;
+
+6.2 - Para edifícios destinados a habitação, deverá ser cumprido o estipulado no artigo 23.º, n.os 5 e 5.2;
+
+6.3 - Para edifícios destinados a comércio, deverá ser cumprido o estipulado no artigo 23.º, n.os 5 e 5.3.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 106/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/106-1999-559024), publicado em 1999-09-22.

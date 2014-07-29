@@ -26,13 +26,13 @@ Depósitos enterrados de hidrocarbonetos líquidos e de resíduos tóxicos.
 
 A partir de 1000 m de raio - sem condicionamentos.
 
-3 - Os perímetros de protecção a captações subterrâneas são de dois tipos:
+4 - Os perímetros de protecção a captações subterrâneas são de dois tipos:
 
-a) Perímetros de protecção próxima, um raio de 20 m em torno da captação;
+a) Perímetros de protecção próxima, num raio de 20 m em torno da captação;
 
 b) Perímetros de protecção à distância, num raio de 100 m em torno da captação.
 
-3.1 - Nos perímetros de protecção próxima não devem existir:
+4.1 - Nos perímetros de protecção próxima não devem existir:
 
 a) Depressões onde se possam acumular águas pluviais;
 
@@ -48,7 +48,7 @@ f) Culturas adubadas, estrumadas ou regadas;
 
 g) Outras captações.
 
-3.2 - Nos perímetros de protecção à distância não devem existir:
+4.2 - Nos perímetros de protecção à distância não devem existir:
 
 a) Sumidouros de águas negras abertas na camada aquífera captada;
 
@@ -58,8 +58,10 @@ c) Rega com águas negras;
 
 d) A menos que providos de esgoto distante ou tratamento completo:
 
-Nitreiros, currais, estábulos, matadouros, etc.;
+Nitreiras, currais, estábulos, matadouros, etc.;
 
 Instalações sanitárias;
 
 Indústrias com efluentes poluentes.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 106/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/106-1999-559024), publicado em 1999-09-22.

@@ -4,21 +4,27 @@
 
 2 - Por razões ponderosas demonstradas pelo interessado podem, excepcionalmente, ser autorizadas edificações isoladas desde que daí não resultem derrogações ao presente Regulamento.
 
-3 - Nos casos previstos no número anterior, as autorizações só poderão ter lugar para construções destinadas a habitação, comércio, serviços e equipamentos, em parcelas já constituídas ou resultantes de destaque nos termos da legislação em vigor desde que:
+3 - Nos casos previstos no número anterior, as autorizações só poderão ter lugar para construções destinadas a habitação, turismo, comércio, serviços e equipamentos, em parcelas já constituídas ou resultantes de destaque nos termos da legislação em vigor, desde que:
 
-Área mínima da parcela - 1000 m2;
+3.1 - Para edifícios destinados a turismo rural, agro-turismo, turismo de habitação ou equipamentos, deverá ser cumprido o estipulado no artigo 23.º, n.os 5 e 5.1, alíneas a) e c);
 
-Superfície máxima de pavimento - 250 m2;
+3.2 - Para edifícios destinados a habitação, deverá ser cumprido o estipulado no artigo 23.º, n.os 5 e 5.2, alíneas a), c), d) e f);
 
-Acesso por caminho público;
+3.3 - Para edifícios destinados a comércio e serviços, deverá ser cumprido o estipulado no artigo 23.º, n.os 5 e 5.3, alíneas a) e c);
 
-Infra-estruturas:
+3.4 - Construções de apoio à actividade agrícola ou florestal:
 
-Água - rede pública ou sistemas autónomos de acordo com legislação específica em vigor;
+a) Número máximo de pisos - um;
 
-Esgoto - admitem-se sistemas autónomos individuais com possibilidade de ligação futura à rede púbica.
+b) Superfície máxima de pavimento - 100 m2;
 
-4 - As principais áreas de edificação dispersa são as delimitadas na carta de ordenamento, que a seguir se discriminam:
+3.5 - Infra-estruturas:
+
+Água - rede pública ou sistema autónomo de acordo com legislação específica em vigor;
+
+Esgotos - admitem-se sistemas autónomos individuais com possibilidade de ligação futura à rede pública.
+
+4 - As principais áreas de edificação dispersa são as delimitadas na carta de ordenamento que a seguir se discriminam:
 
 Venda;
 
@@ -30,7 +36,7 @@ Brejão;
 
 Portela da Viúva;
 
-Cordo do Vale;
+Corgo do Vale;
 
 Barracão;
 
@@ -50,24 +56,36 @@ Farelo;
 
 Pocilgais;
 
-Umbria.
+Umbria;
+
+Alto.
 
 5 - É interdito o loteamento urbano.
 
-6 - É permitida a reconstrução, alteração e ampliação de edifícios existentes destinados a habitação, turismo rural, agro-turismo ou turismo de habitação, desde que:
+6 - É permitida a reconstrução, alteração, recuperação e ampliação de edifícios existentes desde que:
 
-a) Número máximo de pisos - dois ou 6,5 m de cércea, salvo casos pontuais resultantes da topografia do terreno;
+6.1 - Para edifícios destinados a turismo rural, agro-turismo, turismo de habitação ou equipamentos, deverá ser cumprido o estipulado no artigo 23.º, n.os 5 e 5.1;
 
-b) A superfície de pavimento poderá ser acrescida desde que o total da construção não exceda 250 m2, exceptuando-se:
+6.2 - Para edifícios destinados a habitação, deverá ser cumprido o estipulado no artigo 23.º, n.os 5 e 5.2;
 
-Os edifícios habitacionais que já tenham área superior, caso em que não será permitido qualquer aumento de área;
+6.3 - Para edifícios destinados a comércio e serviços, deverá ser cumprido o estipulado no artigo 23.º, n.os 5 e 5.3;
 
-Os edifícios destinados a turismo rural, agro-turismo e turismo de habitação, regulados por legislação específica;
+6.4 - Construções de apoio à actividade agrícola ou florestal, deverá ser cumprido o estipulado no artigo 26.º, n.º 2, alínea g);
 
-c) Infra-estruturas:
+6.5 - É permitida a utilização de construções existentes para indústrias destinadas à fabricação de produtos à base de carnes, de fabrico tradicional, desde que a potência a utilizar seja a mesma das indústrias compatíveis com o espaço urbano:
 
-Água de rede pública;
+a) É permitido somente um piso;
 
-Esgoto - rede pública ou sistema autónomo;
+b) Sejam mantidas as características arquitectónicas e construtivas existentes;
 
-d) Em nenhum caso é permitida a descarga de águas residuais nas linhas de água e de drenagem natural.
+c) A superfície de pavimento poderá ser acrescida, desde que o total não exceda 150 m2;
+
+d) No caso de o edifício já possuir área superior, não poderá ser aumentado;
+
+6.6 - Infra-estruturas:
+
+Água - rede pública ou sistema autónomo de acordo com legislação específica em vigor;
+
+Esgotos - admitem-se sistemas autónomos individuais com possibilidade de ligação futura à rede pública.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 106/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/106-1999-559024), publicado em 1999-09-22.
