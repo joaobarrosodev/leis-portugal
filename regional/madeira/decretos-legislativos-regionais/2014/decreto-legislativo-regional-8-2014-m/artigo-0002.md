@@ -1,0 +1,3 @@
+###### Artigo 2.º — Adaptação de regime
+
+O [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, alterado pelo [Decreto-Lei n.º 137/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2010-306615), de 28 de dezembro, e pelas Leis n.os [64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, e [66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, aplica-se na administração regional autónoma da Madeira, com as adaptações constantes dos artigos seguintes.
