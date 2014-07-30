@@ -1,27 +1,31 @@
 ### 1. Indicadores relativos aos acidentes
 
-1.1. Número total e relativo (por km-comboio) de acidentes significativos e discriminação pelos seguintes tipos de acidentes:
+1.1. Número total e relativo (por comboio.km) de acidentes significativos, com valores discriminados pelos seguintes tipos de acidente:
 
-— colisões de comboios, incluindo colisões com obstáculos dentro do gabarito,
+— colisão de comboio com veículo ferroviário,
 
-— descarrilamentos de comboios,
+— colisão de comboio com objeto dentro do gabari de obstáculos,
 
-— acidentes em passagens de nível, incluindo acidentes que envolvam peões,
+— descarrilamento de comboio,
 
-— acidentes com pessoas provocados por material circulante em movimento, exceptuando suicídios,
+— acidente em passagem de nível, inclusive com peões, com valores discriminados pelos cinco tipos de passagem de nível definidos no ponto 6.2,
 
-— incêndios no material circulante,
+— acidente com pessoas envolvendo material circulante em movimento, excetuando suicídio e tentativa de suicídio,
 
-— outros.
+— incêndio no material circulante,
 
-1.2. Número total e relativo (por km-comboio) de feridos graves e de mortos por tipo de acidente, discriminados pelas seguintes categorias:
+— outro.
 
-— passageiros (igualmente em relação ao número total de quilómetros-passageiro e de quilómetros-comboio de passageiros),
+1.2. Número total e relativo (por comboio.km) de feridos graves e mortos por tipo de acidente, com valores discriminados pelas seguintes categorias:
 
-— trabalhadores, incluindo o pessoal de entidades contratadas,
+— passageiro (igualmente em relação ao número total de passageiros.km e de comboios de passageiros.km),
 
-— utilizadores de passagens de nível,
+— trabalhador ou subcontratado,
 
-— pessoas não autorizadas nas instalações ferroviárias,
+— utilizador de passagem de nível,
 
-— outros.
+— intruso,
+
+— outra pessoa, numa plataforma,
+
+— outra pessoa, fora de uma plataforma.

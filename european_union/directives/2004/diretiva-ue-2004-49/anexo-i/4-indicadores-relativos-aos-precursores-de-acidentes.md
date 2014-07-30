@@ -1,15 +1,19 @@
 ### 4. Indicadores relativos aos precursores de acidentes
 
-Número total e relativo (por km-comboio) de:
+Número total e relativo (por comboio.km) de precursores de acidentes e valores discriminados pelos seguintes tipos de precursor:
 
-— carris partidos;
+— carril partido,
 
-— deformações da via;
+— garrote ou outra deformação da via,
 
-— falhas na sinalização;
+— falha na sinalização contrária à segurança,
 
-— ultrapassagens de sinais fechados;
+— ultrapassagem de sinal fechado com passagem por um ponto de perigo,
 
-— rodas partidas e eixos partidos no material circulante em serviço.
+— ultrapassagem de sinal fechado sem passagem por um ponto de perigo,
 
-Todos os precursores, provoquem ou não acidentes, devem ser comunicados. Os precursores que provoquem um acidente devem ser comunicados no âmbito dos ICS relativos aos precursores; os acidentes ocorridos, se forem significativos, devem ser comunicados no âmbito dos ICS relativos aos acidentes mencionados no ponto 1.
+— roda partida em material circulante ao serviço,
+
+— eixo partido em material circulante ao serviço.
+
+Todos os precursores, tenham ou não sido causa de acidente, devem ser comunicados. (Um precursor que tenha sido causa de acidente significativo deve também ser comunicado no âmbito dos indicadores relativos aos precursores; um precursor que não tenha sido causa de acidente significativo deve ser comunicado apenas no âmbito dos indicadores relativos aos precursores.)
