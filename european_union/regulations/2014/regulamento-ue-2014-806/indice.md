@@ -1,0 +1,329 @@
+# Regulamento (UE) n. ° 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014
+
+[preambulo](preambulo.md)
+
+## PARTE I
+
+### DISPOSIÇÕES GERAIS
+
+[Artigo 1.º — Objeto](artigo-0001.md)
+
+[Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
+
+[Artigo 3.º — Definições](artigo-0003.md)
+
+[Artigo 4.º — Estados-Membros participantes](artigo-0004.md)
+
+[Artigo 5.º — Relação com a Diretiva 2014/59/UE e legislação nacional aplicável](artigo-0005.md)
+
+[Artigo 6.º — Princípios gerais](artigo-0006.md)
+
+[Artigo 7.º — Divisão de competências no âmbito do MUR](artigo-0007.md)
+
+## PARTE II
+
+### DISPOSIÇÕES ESPECÍFICAS
+
+## TÍTULO I
+
+### FUNÇÕES NO ÂMBITO DO MUR E DAS REGRAS PROCESSUAIS
+
+## CAPÍTULO 1
+
+### Planeamento da resolução
+
+[Artigo 8.º — Planos de resolução elaborados pelo CUR](artigo-0008.md)
+
+[Artigo 9.º — Planos de resolução elaborados pelas autoridades nacionais de resolução](artigo-0009.md)
+
+[Artigo 10.º — Avaliação da resolubilidade](artigo-0010.md)
+
+[Artigo 11.º — Obrigações simplificadas para determinadas instituições](artigo-0011.md)
+
+[Artigo 12.º — Requisito mínimo de fundos próprios e de passivos elegíveis](artigo-0012.md)
+
+## CAPÍTULO 2
+
+### Intervenção precoce
+
+[Artigo 13.º — Intervenção precoce](artigo-0013.md)
+
+## CAPÍTULO 3
+
+### Resolução
+
+[Artigo 14.º — Objetivos da resolução](artigo-0014.md)
+
+[Artigo 15.º — Princípios gerais que regem a resolução](artigo-0015.md)
+
+[Artigo 16.º — Resolução de instituições financeiras e empresas-mãe](artigo-0016.md)
+
+[Artigo 17.º — Ordem de prioridade dos créditos](artigo-0017.md)
+
+[Artigo 18.º — Procedimento de resolução](artigo-0018.md)
+
+[Artigo 19.º — Auxílios estatais e auxílios do Fundo](artigo-0019.md)
+
+[Artigo 20.º — Avaliação para fins de resolução](artigo-0020.md)
+
+[Artigo 21.º — Redução ou conversão de instrumentos de capital](artigo-0021.md)
+
+[Artigo 22.º — Princípios gerais aplicáveis aos instrumentos de resolução](artigo-0022.md)
+
+[Artigo 23.º — Programa de resolução](artigo-0023.md)
+
+[Artigo 24.º — Instrumento de alienação da atividade](artigo-0024.md)
+
+[Artigo 25.º — Instrumento de criação de uma instituição de transição](artigo-0025.md)
+
+[Artigo 26.º — Instrumento de segregação de ativos](artigo-0026.md)
+
+[Artigo 27.º — Instrumento de recapitalização interna (bail-in)](artigo-0027.md)
+
+[Artigo 28.º — Acompanhamento por parte do CUR](artigo-0028.md)
+
+[Artigo 29.º — Execução das decisões nos termos do presente regulamento](artigo-0029.md)
+
+## CAPÍTULO 4
+
+### Cooperação
+
+[Artigo 30.º — Obrigação de cooperação e intercâmbio de informações no âmbito do MUR](artigo-0030.md)
+
+[Artigo 31.º — Cooperação no âmbito do MUR](artigo-0031.md)
+
+[Artigo 32.º — Consulta e cooperação com Estados-Membros não participantes e países terceiros](artigo-0032.md)
+
+[Artigo 33.º — Reconhecimento e execução dos procedimentos de resolução de países terceiros](artigo-0033.md)
+
+## CAPÍTULO 5
+
+### Poderes de investigação
+
+[Artigo 34.º — Pedidos de informação](artigo-0034.md)
+
+[Artigo 35.º — Investigações gerais](artigo-0035.md)
+
+[Artigo 36.º — Inspeções no local](artigo-0036.md)
+
+[Artigo 37.º — Autorização das autoridades judiciais](artigo-0037.md)
+
+## CAPÍTULO 6
+
+### Sanções
+
+[Artigo 38.º — Coimas](artigo-0038.md)
+
+[Artigo 39.º — Sanções pecuniárias compulsórias](artigo-0039.md)
+
+[Artigo 40.º — Audição das pessoas sujeitas ao processo](artigo-0040.md)
+
+[Artigo 41.º — Divulgação, natureza, execução e afetação das multas e sanções pecuniárias compulsórias](artigo-0041.md)
+
+## PARTE III
+
+### QUADRO INSTITUCIONAL
+
+## TÍTULO I
+
+### O CONSELHO ÚNICO DE RESOLUÇÃO
+
+[Artigo 42.º — Estatuto jurídico](artigo-0042.md)
+
+[Artigo 43.º — Composição](artigo-0043.md)
+
+[Artigo 44.º — Observância do direito da União](artigo-0044.md)
+
+[Artigo 45.º — Responsabilidade](artigo-0045.md)
+
+[Artigo 46.º — Parlamentos nacionais](artigo-0046.md)
+
+[Artigo 47.º — Independência](artigo-0047.md)
+
+[Artigo 48.º — Sede](artigo-0048.md)
+
+## TÍTULO II
+
+### SESSÃO PLENÁRIA DO CUR
+
+[Artigo 49.º — Participação nas sessões plenárias](artigo-0049.md)
+
+[Artigo 50.º — Competências](artigo-0050.md)
+
+[Artigo 51.º — Reunião do CUR em sessão plenária](artigo-0051.md)
+
+[Artigo 52.º — Disposições gerais relativas ao processo de decisão](artigo-0052.md)
+
+## TÍTULO III
+
+### SESSÃO EXECUTIVA DO CUR
+
+[Artigo 53.º — Participação nas sessões executivas](artigo-0053.md)
+
+[Artigo 54.º — Competências](artigo-0054.md)
+
+[Artigo 55.º — Tomada de decisões](artigo-0055.md)
+
+## TÍTULO IV
+
+### PRESIDENTE
+
+[Artigo 56.º — Nomeação e funções](artigo-0056.md)
+
+## TÍTULO V
+
+### DISPOSIÇÕES FINANCEIRAS
+
+## CAPÍTULO I
+
+### Disposições gerais
+
+[Artigo 57.º — Recursos](artigo-0057.md)
+
+[Artigo 58.º — Orçamento](artigo-0058.md)
+
+[Artigo 59.º — Parte I do orçamento relativa à administração do CUR](artigo-0059.md)
+
+[Artigo 60.º — Parte II do orçamento, relativa ao Fundo](artigo-0060.md)
+
+[Artigo 61.º — Elaboração e execução do orçamento](artigo-0061.md)
+
+[Artigo 62.º — Auditoria interna e controlo](artigo-0062.md)
+
+[Artigo 63.º — Execução do orçamento, apresentação das contas e quitação](artigo-0063.md)
+
+[Artigo 64.º — Regras financeiras](artigo-0064.md)
+
+[Artigo 65.º — Contribuições para as despesas administrativas do CUR](artigo-0065.md)
+
+[Artigo 66.º — Medidas antifraude](artigo-0066.md)
+
+## CAPÍTULO 2
+
+### O Fundo Único de Resolução
+
+## Secção 1
+
+### Constituição do Fundo
+
+[Artigo 67.º — Disposições gerais](artigo-0067.md)
+
+[Artigo 68.º — Obrigatoriedade de criar mecanismos de financiamento da resolução](artigo-0068.md)
+
+[Artigo 69.º — Nível-alvo](artigo-0069.md)
+
+[Artigo 70.º — Contribuições ex ante](artigo-0070.md)
+
+[Artigo 71.º — Contribuições extraordinárias ex post](artigo-0071.md)
+
+[Artigo 72.º — Contração voluntária de empréstimos entre mecanismos de financiamento da resolução](artigo-0072.md)
+
+[Artigo 73.º — Meios alternativos de financiamento](artigo-0073.md)
+
+[Artigo 74.º — Acesso aos mecanismos de financiamento](artigo-0074.md)
+
+## Secção 2
+
+### Administração do Fundo
+
+[Artigo 75.º — Investimentos](artigo-0075.md)
+
+## Secção 3
+
+### Utilização do Fundo
+
+[Artigo 76.º — Missão do Fundo](artigo-0076.md)
+
+[Artigo 77.º — Utilização do Fundo](artigo-0077.md)
+
+[Artigo 78.º — Mutualização dos mecanismos nacionais de financiamento em caso de resolução de um grupo que envolva instituições de Estados-Membros não participantes](artigo-0078.md)
+
+[Artigo 79.º — Utilização dos sistemas de garantia de depósitos no contexto de uma resolução](artigo-0079.md)
+
+## TÍTULO VI
+
+### OUTRAS DISPOSIÇÕES
+
+[Artigo 80.º — Privilégios e imunidades](artigo-0080.md)
+
+[Artigo 81.º — Regime linguístico](artigo-0081.md)
+
+[Artigo 82.º — Pessoal](artigo-0082.md)
+
+[Artigo 83.º — Intercâmbio de pessoal](artigo-0083.md)
+
+[Artigo 84.º — Comités internos](artigo-0084.md)
+
+[Artigo 85.º — Câmara de recurso](artigo-0085.md)
+
+[Artigo 86.º — Recursos perante o Tribunal de Justiça](artigo-0086.md)
+
+[Artigo 87.º — Responsabilidade do CUR](artigo-0087.md)
+
+[Artigo 88.º — Segredo profissional e intercâmbio de informações](artigo-0088.md)
+
+[Artigo 89.º — Proteção de dados](artigo-0089.md)
+
+[Artigo 90.º — Acesso aos documentos](artigo-0090.md)
+
+[Artigo 91.º — Regras de segurança em matéria de proteção das informações classificadas e das informações sensíveis não classificadas](artigo-0091.md)
+
+[Artigo 92.º — Tribunal de Contas](artigo-0092.md)
+
+## PARTE IV
+
+### COMPETÊNCIAS DE EXECUÇÃO E DISPOSIÇÕES FINAIS
+
+[Artigo 93.º — Exercício da delegação](artigo-0093.md)
+
+[Artigo 94.º — Avaliação](artigo-0094.md)
+
+[Artigo 95.º — Alteração ao Regulamento (UE) n.º 1093/2010](artigo-0095.md)
+
+[Artigo 96.º — Substituição dos mecanismos nacionais de financiamento dos procedimentos de resolução](artigo-0096.md)
+
+[Artigo 97.º — Acordo de sede e condições de funcionamento](artigo-0097.md)
+
+[Artigo 98.º — Início das atividades do CUR](artigo-0098.md)
+
+[Artigo 99.º — Entrada em vigor](artigo-0099.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0001)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0002)) Diretiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de março de 1997, relativa aos sistemas de indemnização dos investidores (JO L 84 de 26.3.1997, p. 22).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0003)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho de 15 de maio de 2014 relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (OJ L 173 de 12.6.2014, p. 349).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0004)) Diretiva 2001/23/CE do Conselho, de 12 de março de 2001, relativa à aproximação das legislações dos Estados-Membros respeitantes à manutenção dos direitos dos trabalhadores em caso de transferência de empresas ou de estabelecimentos, ou de partes de empresas ou de estabelecimentos (JO L 82 de 22.3.2001, p. 16).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0005)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0006)) Diretiva 98/26/CE do Parlamento Europeu e do Conselho, de 19 de maio de 1998, relativa ao caráter definitivo da liquidação nos sistemas de pagamentos e de liquidação de valores mobiliários (JO L 166 de 11.6.1998, p. 45).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0007)) Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho, de 29 de fevereiro de 1968, que fixa o Estatuto dos Funcionários das Comunidades Europeias assim como o Regime aplicável aos outros agentes destas Comunidades, e institui medidas especiais temporariamente aplicáveis aos funcionários da Comissão (JO L 56 de 4.3.1968, p. 1).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0008)) Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo às disposições financeiras aplicáveis ao orçamento geral da União e que revoga o Regulamento (CE, Euratom) n.º 1605/2002 (JO L 298 de 26.10.2012, p. 1).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0009)) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho (JO L 248 de 18.9.2013, p. 1).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0010)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).
+
+> ([^11^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0011)) Regulamento n.º 1 do Conselho, que estabelece o regime linguístico da Comunidade Económica Europeia (JO 17 de 6.10.1958, p. 385).
+
+> ([^12^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0012)) Regulamento n.º 422/67/CEE, 5/67/Euratom do Conselho, de 25 de julho de 1967, que fixa o regime pecuniário do presidente e dos membros da Comissão, do presidente, dos juízes, dos advogados-gerais e do escrivão do Tribunal de Justiça, do presidente, dos membros e do escrivão do Tribunal Geral, bem como do presidente, dos membros e do escrivão do Tribunal da Função Pública Europeia (JO 187 de 8.8.1967, p. 1).
+
+> ([^13^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0013)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
+
+> ([^14^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0014)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0015)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0016)) Decisão 2001/844/CE, CECA, Euratom da Comissão, de 29 de novembro de 2001, que altera o seu Regulamento Interno (JO L 317 de 3.12.2001, p. 1).
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0017)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (OJ L 173 de 12.6.2014, p. 149).
+
+> ([^*2^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0018)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho,de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/CE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (OJ L 173 de 12.6.2014, p. 190).
+
+> ([^*3^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#src.E0019)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformespara a resolução de instituições de crédito e de certas empresas de investimentono quadro de um Mecanismo Único de Resoluçãoe de um Fundo Único de Resolução bancáriae que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1)».
