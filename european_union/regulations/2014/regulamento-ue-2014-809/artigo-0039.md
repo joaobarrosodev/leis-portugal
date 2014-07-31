@@ -1,0 +1,9 @@
+###### Artigo 39.º — Verificação das condições de elegibilidade
+
+1. A elegibilidade das parcelas agrícolas é verificada por meios apropriados. Essa verificação deve incluir igualmente uma verificação da cultura, se for caso disso. Para o efeito, deve ser pedida, se necessário, a apresentação de provas suplementares.
+
+2. Em relação aos prados permanentes suscetíveis de servir de pasto e que fazem parte das práticas locais estabelecidas quando a erva e outras forrageiras herbáceas não sejam tradicionalmente predominantes nas zonas de pastagem, se for caso disso, o coeficiente de redução, em conformidade com disposto no artigo 32.º, n.º 5, do Regulamento (UE) n.º 1307/2013, pode ser aplicado à superfície elegível, medida em conformidade com o artigo 38.º do presente regulamento. Em caso de utilização em comum de superfícies, as autoridades competentes procedem à sua repartição entre os beneficiários interessados proporcionalmente à utilização ou ao direito de utilização dessas superfícies.
+
+3. Os elementos paisagísticos declarados pelos beneficiários como superfície de interesse ecológico que não são incluídos na superfície elegível, em conformidade com os artigos 9.º e 10.º do Regulamento Delegado (UE) n.º 640/2014, devem ser verificados de acordo com os mesmos princípios aplicáveis à área elegível.
+
+4. Relativamente ao controlo das medidas de desenvolvimento rural e se os Estados-Membros ditarem que certos elementos de um controlo no local podem ser realizados com base numa amostra, esta deve garantir um nível fiável e representativo de controlo. Os Estados-Membros fixam os critérios para a seleção da amostra. Se os controlos realizados relativamente a essa amostra revelarem a existência de casos de incumprimento, a dimensão e o âmbito da amostra são alargados em conformidade.
