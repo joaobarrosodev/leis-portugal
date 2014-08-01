@@ -13,3 +13,5 @@
 6 - Com a resposta o arguido pode apresentar o rol das testemunhas e juntar documentos, requerendo também quaisquer diligências.
 
 7 - A falta de resposta dentro do prazo marcado vale como efectiva audiência do arguido para todos os efeitos legais.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

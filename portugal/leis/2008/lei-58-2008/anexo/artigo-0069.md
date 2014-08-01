@@ -11,3 +11,5 @@
 5 - É correspondentemente aplicável o disposto nos n.os 7 e 8 do artigo 6.º
 
 6 - Quando, no processo de averiguações, sejam detectados indícios de violação de outros deveres funcionais por parte de quaisquer intervenientes nos processos de avaliação do desempenho, o instrutor participa-os ao dirigente máximo do órgão ou serviço para efeitos de eventual instauração do correspondente procedimento de inquérito ou disciplinar.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

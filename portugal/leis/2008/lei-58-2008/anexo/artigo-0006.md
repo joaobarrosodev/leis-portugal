@@ -21,3 +21,5 @@ c) À data da instauração dos processos e procedimento referidos nas alíneas 
 7 - A prescrição do procedimento disciplinar referida no número anterior suspende-se durante o tempo em que, por força de decisão jurisdicional ou de apreciação jurisdicional de qualquer questão, a marcha do correspondente processo não possa começar ou continuar a ter lugar.
 
 8 - A prescrição volta a correr a partir do dia em que cesse a causa da suspensão.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

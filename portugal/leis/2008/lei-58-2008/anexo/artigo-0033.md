@@ -9,3 +9,5 @@
 4 - A passagem de certidões é autorizada pelo instrutor até ao termo da fase de defesa do arguido, sendo gratuita quando requerida por este.
 
 5 - Ao arguido que divulgue matéria de natureza secreta, nos termos do presente artigo, é instaurado, por esse facto, novo procedimento disciplinar.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

@@ -11,3 +11,5 @@
 5 - As participações ou queixas verbais são sempre reduzidas a escrito por quem as receba.
 
 6 - Quando conclua que a participação é infundada e dolosamente apresentada no intuito de prejudicar o trabalhador ou que contém matéria difamatória ou injuriosa, a entidade competente para punir participa o facto criminalmente, sem prejuízo de instauração de procedimento disciplinar quando o participante seja trabalhador a que o presente Estatuto é aplicável.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

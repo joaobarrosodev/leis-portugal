@@ -20,13 +20,19 @@
 
 ## Anexo — ESTATUTO DISCIPLINAR DOS TRABALHADORES QUE EXERCEM FUNÇÕES PÚBLICAS
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ### Capítulo I — Âmbito de aplicação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 1.º — Âmbito de aplicação subjectivo](anexo/artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação objectivo](anexo/artigo-0002.md)
 
 ### Capítulo II — Princípios fundamentais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 3.º — Infracção disciplinar](anexo/artigo-0003.md)
 
@@ -42,6 +48,8 @@
 
 ### Capítulo III — Penas disciplinares e seus efeitos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 9.º — Escala das penas](anexo/artigo-0009.md)
 
 [Artigo 10.º — Caracterização das penas](anexo/artigo-0010.md)
@@ -52,11 +60,15 @@
 
 ### Capítulo IV — Competência disciplinar
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 13.º — Princípio geral](anexo/artigo-0013.md)
 
 [Artigo 14.º — Competência para aplicação das penas](anexo/artigo-0014.md)
 
 ### Capítulo V — Factos a que são aplicáveis as penas
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 15.º — Repreensão escrita](anexo/artigo-0015.md)
 
@@ -84,7 +96,11 @@
 
 ### Capítulo VI — Procedimento disciplinar
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 27.º — Formas de processo](anexo/artigo-0027.md)
 
@@ -112,11 +128,17 @@
 
 #### Secção II — Procedimento disciplinar comum
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposição geral
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 39.º — Início e termo da instrução](anexo/artigo-0039.md)
 
 ##### Subsecção II — Fase de instrução do processo
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 40.º — Participação ou queixa](anexo/artigo-0040.md)
 
@@ -138,6 +160,8 @@
 
 ##### Subsecção III — Fase de defesa do arguido
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 49.º — Notificação da acusação](anexo/artigo-0049.md)
 
 [Artigo 50.º — Incapacidade física ou mental](anexo/artigo-0050.md)
@@ -150,9 +174,13 @@
 
 ##### Subsecção IV — Fase de relatório final
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 54.º — Relatório final do instrutor](anexo/artigo-0054.md)
 
 ##### Subsecção V — Fase de decisão disciplinar e sua execução
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 55.º — Decisão](anexo/artigo-0055.md)
 
@@ -163,6 +191,8 @@
 [Artigo 58.º — Início de produção de efeitos das penas](anexo/artigo-0058.md)
 
 ##### Subsecção VI — Impugnações
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 59.º — Meios impugnatórios](anexo/artigo-0059.md)
 
@@ -180,7 +210,11 @@
 
 #### Secção III — Procedimento disciplinar especial
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Processos de inquérito e de sindicância
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 66.º — Inquérito e sindicância](anexo/artigo-0066.md)
 
@@ -190,6 +224,8 @@
 
 ##### Subsecção II — Processo de averiguações
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 69.º — Instauração](anexo/artigo-0069.md)
 
 [Artigo 70.º — Tramitação](anexo/artigo-0070.md)
@@ -197,6 +233,8 @@
 [Artigo 71.º — Relatório e decisão](anexo/artigo-0071.md)
 
 ##### Subsecção III — Revisão do procedimento disciplinar
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 72.º — Requisitos da revisão](anexo/artigo-0072.md)
 
@@ -212,9 +250,13 @@
 
 #### Secção IV — Reabilitação
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 78.º — Regime aplicável](anexo/artigo-0078.md)
 
 ### Capítulo VII — Multas
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 79.º — Destino das multas](anexo/artigo-0079.md)
 

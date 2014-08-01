@@ -45,3 +45,5 @@ c) O prazo referido no n.º 4 do artigo 55.º conta-se a partir da data da entra
 13 - Os anteriormente designados processos por falta de assiduidade são automaticamente convertidos em processos disciplinares comuns.
 
 14 - Os anteriormente designados processos de averiguações são automaticamente convertidos em processos de inquérito.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

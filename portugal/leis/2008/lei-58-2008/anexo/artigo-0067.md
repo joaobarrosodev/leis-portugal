@@ -9,3 +9,5 @@
 4 - No prazo de quarenta e oito horas após a recepção da queixa, o sindicante notifica o queixoso, marcando-lhe dia, hora e local para prestar declarações.
 
 5 - A publicação dos anúncios pela imprensa é obrigatória para os periódicos a que sejam remetidos, aplicando-se, em caso de recusa, a pena correspondente ao crime de desobediência qualificada, sendo a despesa a que dê causa documentada pelo sindicante, para efeitos de pagamento.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

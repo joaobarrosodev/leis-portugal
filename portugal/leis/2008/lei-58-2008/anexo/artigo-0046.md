@@ -11,3 +11,5 @@
 5 - As diligências que tenham de ser feitas fora do lugar onde corra o processo disciplinar podem ser requisitadas à respectiva autoridade administrativa ou policial.
 
 6 - Durante a fase de instrução e até à elaboração do relatório final, podem ser ouvidos, a requerimento do arguido, representantes da associação sindical a que o mesmo pertença.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

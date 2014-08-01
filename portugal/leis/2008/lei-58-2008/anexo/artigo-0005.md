@@ -9,3 +9,5 @@
 4 - Quando a ordem ou instrução sejam dadas com menção de cumprimento imediato e sem prejuízo do disposto nos n.os 1 e 2, a comunicação referida na parte final do número anterior é efectuada após a execução da ordem ou instrução.
 
 5 - Cessa o dever de obediência sempre que o cumprimento das ordens ou instruções implique a prática de qualquer crime.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

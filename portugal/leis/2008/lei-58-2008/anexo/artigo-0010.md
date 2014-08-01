@@ -13,3 +13,5 @@
 6 - A pena de despedimento por facto imputável ao trabalhador consiste no afastamento definitivo do órgão ou serviço do trabalhador contratado, cessando a relação jurídica de emprego público.
 
 7 - A pena de cessação da comissão de serviço consiste na cessação compulsiva do exercício de cargo dirigente ou equiparado.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

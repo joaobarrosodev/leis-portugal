@@ -15,3 +15,5 @@ c) À reconstituição da situação jurídico-funcional actual hipotética do t
 4 - O montante do subsídio de desemprego eventualmente auferido pelo trabalhador é deduzido na compensação, devendo o órgão ou serviço entregar essa quantia à segurança social.
 
 5 - É ainda deduzido na compensação o montante da remuneração respeitante ao período decorrido desde a data de produção de efeitos do acto de aplicação da pena até 30 dias antes da data da sua impugnação jurisdicional quando esta não tenha tido lugar nos 30 dias subsequentes àquela data de produção de efeitos.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

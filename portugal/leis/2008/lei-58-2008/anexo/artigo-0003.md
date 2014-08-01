@@ -41,3 +41,5 @@ j) O dever de pontualidade.
 10 - O dever de correcção consiste em tratar com respeito os utentes dos órgãos ou serviços e os restantes trabalhadores e superiores hierárquicos.
 
 11 - Os deveres de assiduidade e de pontualidade consistem em comparecer ao serviço regular e continuamente e nas horas que estejam designadas.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
