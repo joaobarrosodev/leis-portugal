@@ -13,3 +13,5 @@ Foram observados os procedimentos decorrentes da Lei n.º 23/98, de 23 de Maio, 
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido pelo artigo 12.º do Decreto-Lei n.º 259/98, de 18 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
