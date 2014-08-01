@@ -31,3 +31,5 @@ i) Em caso de acidente ou de risco de acidente iminente.
 4 - Salvo quando expressamente previsto em instrumento de regulamentação colectiva de trabalho, o período de referência apenas pode ser alterado durante a sua execução quando justificado por circunstâncias objectivas e o total de horas de trabalho prestadas for inferior ou igual às que teriam sido realizadas caso não vigorasse um regime de adaptabilidade.
 
 5 - Nas semanas em que a duração do trabalho seja inferior a trinta e cinco horas, a redução diária não pode ser superior a duas horas mas as partes podem também acordar na redução da semana de trabalho em dias ou meios dias, sem prejuízo do direito ao subsídio de refeição.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

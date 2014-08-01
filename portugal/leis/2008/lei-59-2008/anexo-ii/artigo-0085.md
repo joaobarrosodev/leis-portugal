@@ -13,3 +13,5 @@ a) Prova do carácter inadiável e imprescindível da assistência;
 b) Declaração de que os outros membros do agregado familiar, caso exerçam actividade profissional, não faltaram pelo mesmo motivo ou estão impossibilitados de prestar a assistência.
 
 5 - As faltas previstas neste artigo não determinam a perda de quaisquer direitos e são consideradas como prestação efectiva de serviço, sendo-lhes aplicável o disposto nos n.os 2 e 4 do artigo 84.º
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

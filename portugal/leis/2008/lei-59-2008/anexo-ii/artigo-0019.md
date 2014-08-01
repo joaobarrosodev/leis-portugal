@@ -17,3 +17,5 @@ d) As medidas preventivas e de protecção previstas.
 4 - O organismo do ministério responsável pela área laboral competente em matéria de segurança, higiene e saúde no trabalho pode determinar que a notificação seja feita em impresso de modelo apropriado ao tratamento informático dos seus elementos.
 
 5 - Se houver modificações substanciais nos procedimentos com possibilidade de repercussão na saúde dos trabalhadores, deve ser feita, com quarenta e oito horas de antecedência, uma nova notificação.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

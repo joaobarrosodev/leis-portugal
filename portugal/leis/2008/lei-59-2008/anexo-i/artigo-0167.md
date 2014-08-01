@@ -27,3 +27,5 @@ e) Actividades em que o processo de trabalho não possa ser interrompido por mot
 f) Investigação e desenvolvimento.
 
 5 - O disposto na alínea c) do n.º 3 é extensivo aos casos de acréscimo prevísivel de actividade no turismo.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

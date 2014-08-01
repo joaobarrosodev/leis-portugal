@@ -23,3 +23,5 @@ d) Medidas técnicas e de organização tomadas para prevenir a exposição dos 
 5 - O organismo referido no n.º 3 confirma a recepção da comunicação com as informações necessárias, indicando, sendo caso disso, as medidas complementares de protecção dos trabalhadores que a entidade empregadora pública deve aplicar.
 
 6 - A entidade empregadora pública deve, sempre que for solicitado, facultar às entidades fiscalizadoras os documentos referidos nos números anteriores.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

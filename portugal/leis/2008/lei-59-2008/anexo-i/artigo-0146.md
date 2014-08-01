@@ -11,3 +11,5 @@
 5 - São ainda calculados em proporção do período normal de trabalho semanal do trabalhador a tempo parcial os suplementos remuneratórios devidos pelo exercício de funções em postos de trabalho que apresentem condições mais exigentes de forma permanente, bem como os prémios de desempenho, previstos na lei ou em instrumento de regulamentação colectiva de trabalho.
 
 6 - O trabalhador a tempo parcial tem ainda direito a subsídio de refeição, excepto quando a sua prestação de trabalho diário seja inferior a metade da duração diária do trabalho a tempo completo, sendo então calculado em proporção do respectivo período normal de trabalho semanal.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

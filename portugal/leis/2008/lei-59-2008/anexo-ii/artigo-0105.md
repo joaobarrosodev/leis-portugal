@@ -29,3 +29,5 @@ c) Horas de início e termo dos períodos normais de trabalho, com indicação d
 d) Dias de descanso do pessoal de cada turno.
 
 4 - A composição dos turnos, de harmonia com a respectiva escala, se a houver, é registada em livro próprio ou em suporte informático e faz parte integrante do mapa de horário de trabalho.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

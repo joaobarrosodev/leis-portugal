@@ -13,3 +13,5 @@
 6 - O documento referido no número anterior deve ser acompanhado de declaração do trabalhador da qual conste que ele é o familiar em melhores condições para a prestação do acompanhamento ou assistência e a indicação da sua ligação familiar com o doente.
 
 7 - A contagem das faltas para assistência a menores é suspensa nos casos previstos no n.º 2 do artigo 31.º do Regime e retomada após a alta do internamento.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

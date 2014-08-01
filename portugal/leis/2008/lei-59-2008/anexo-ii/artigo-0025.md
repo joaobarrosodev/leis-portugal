@@ -9,3 +9,5 @@ b) Colocar à disposição dos trabalhadores referidos na alínea anterior vestu
 c) Impedir a exposição permanente e limitá-la ao estritamente necessário para cada trabalhador;
 
 d) Impedir que qualquer trabalhador não protegido permaneça na área afectada.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

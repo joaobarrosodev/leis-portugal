@@ -21,3 +21,5 @@ h) Adoptar, no que se refere à higiene, segurança e saúde no trabalho, as med
 i) Fornecer ao trabalhador a informação e a formação adequadas à prevenção de riscos de acidente e doença;
 
 j) Manter permanentemente actualizado o registo do pessoal em cada um dos seus órgãos ou serviços, com indicação dos nomes, datas de nascimento e admissão, modalidades dos contratos, categorias, promoções, remunerações, datas de início e termo das férias e faltas que impliquem perda da remuneração ou diminuição dos dias de férias.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

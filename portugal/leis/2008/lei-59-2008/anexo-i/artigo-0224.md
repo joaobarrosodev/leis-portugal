@@ -61,3 +61,5 @@ b) Às informações técnicas provenientes de serviços de inspecção e outros
 8 - A entidade empregadora pública deve informar os serviços e os técnicos qualificados exteriores ao órgão ou serviço que exerçam actividades de segurança, higiene e saúde no trabalho sobre os factores que reconhecida ou presumivelmente afectam a segurança e saúde dos trabalhadores e as matérias referidas nas alíneas a) do n.º 1 e f) do n.º 3 deste artigo.
 
 9 - O órgão ou serviço em cujas instalações os trabalhadores prestam serviço deve informar as respectivas entidades empregadoras públicas sobre as matérias referidas nas alíneas a) do n.º 1 e f) do n.º 3 deste artigo, devendo também ser assegurada informação aos trabalhadores.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

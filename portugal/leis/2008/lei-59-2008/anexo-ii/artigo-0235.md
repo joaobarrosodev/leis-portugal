@@ -21,3 +21,5 @@ f) Quaisquer medidas de que resulte uma diminuição substancial do número de t
 4 - Quando seja solicitada a prestação de informação sobre as matérias relativamente às quais seja requerida a emissão de parecer ou quando haja lugar à realização de reunião nos termos do n.º 1 do artigo 233.º, o prazo conta-se a partir da prestação das informações ou da realização da reunião.
 
 5 - Decorridos os prazos referidos nos n.os 2 e 3 sem que o parecer tenha sido entregue à entidade que o tiver solicitado considera-se preenchida a exigência referida no n.º 1.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

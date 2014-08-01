@@ -21,3 +21,5 @@ a) Características dos equipamentos e utensílios a utilizar na avaliação das
 b) Procedimentos no domínio da metrologia relativos aos equipamentos e utensílios referidos na alínea anterior.
 
 5 - Constituem elementos de apreciação no domínio da qualidade técnica dos procedimentos as especificações do manual referido na alínea m) do n.º 3 do artigo 148.º
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

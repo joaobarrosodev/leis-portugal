@@ -36,4 +36,6 @@ o) As que por lei forem como tal qualificadas, designadamente as previstas nos D
 
 4 - São consideradas injustificadas as faltas não previstas nos n.os 2 e 3.
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 > Alterado pelo/a Artigo 26.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, Suplemento n.º 1, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29

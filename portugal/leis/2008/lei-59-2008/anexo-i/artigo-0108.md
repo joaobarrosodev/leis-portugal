@@ -15,3 +15,5 @@ c) Atribuir-se ao trabalhador uma compensação durante o período de limitaçã
 4 - São deduzidas no montante da compensação referida no número anterior as importâncias percebidas pelo trabalhador no exercício de qualquer actividade profissional iniciada após a cessação do contrato até ao montante fixado nos termos da alínea c) do n.º 2.
 
 5 - Tratando-se de trabalhador afecto ao exercício de actividades cuja natureza suponha especial relação de confiança ou com acesso a informação particularmente sensível no plano da concorrência, a limitação a que se refere o n.º 2 pode ser prolongada até três anos.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

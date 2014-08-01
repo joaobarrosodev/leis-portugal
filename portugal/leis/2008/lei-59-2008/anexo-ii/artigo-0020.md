@@ -11,3 +11,5 @@
 5 - A entidade empregadora pública deve atender, na avaliação dos riscos, aos resultados disponíveis de qualquer vigilância da saúde já efectuada aos eventuais efeitos sobre a saúde de trabalhadores particularmente sensíveis aos riscos a que estejam expostos, bem como identificar os trabalhadores que necessitem de medidas de protecção especiais.
 
 6 - O resultado da avaliação dos riscos deve constar de documento escrito.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

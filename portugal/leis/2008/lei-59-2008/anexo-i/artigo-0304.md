@@ -21,3 +21,5 @@ b) Por dispor de um dos seus membros durante metade do seu período normal de tr
 5 - Os membros das entidades referidas no n.º 1 ficam obrigados, para além do limite aí estabelecido, e ressalvado o disposto nos n.os 2 a 4, à prestação de trabalho nas condições normais.
 
 6 - Não pode haver lugar a acumulação de crédito de horas pelo facto de um trabalhador pertencer a mais de uma das entidades referidas no n.º 1.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

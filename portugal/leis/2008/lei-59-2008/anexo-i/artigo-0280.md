@@ -25,3 +25,5 @@ b) Alteração substancial e duradoura das condições de trabalho no exercício
 c) Falta não culposa de pagamento pontual da remuneração.
 
 4 - Para apreciação da justa causa deve atender-se ao grau de lesão dos interesses do trabalhador e às demais circunstâncias que no caso se mostrem relevantes.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

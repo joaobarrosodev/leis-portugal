@@ -39,3 +39,5 @@ b) As pessoas, singulares ou colectivas, mandatadas pelas direcções das associ
 8 - A revogação do mandato só é eficaz após comunicação escrita à outra parte até à data da assinatura do acordo colectivo de trabalho.
 
 9 - Para efeitos do disposto no n.º 6, é representante da entidade empregadora pública, tenha ou não personalidade jurídica, o respectivo dirigente máximo ou aquele no qual tenha sido delegada tal competência.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

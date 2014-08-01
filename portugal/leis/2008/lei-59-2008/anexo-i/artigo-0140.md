@@ -17,3 +17,5 @@ c) Observância dos períodos normais de trabalho acordados.
 5 - A isenção não prejudica o direito aos dias de descanso semanal obrigatório, aos feriados obrigatórios e aos dias e meios dias de descanso complementar nem ao descanso diário a que se refere o n.º 1 do artigo 138.º, excepto nos casos previstos no n.º 2 desse artigo e no n.º 1 do artigo 139.º
 
 6 - Nos casos previstos nos n.os 2 do artigo 138.º e 1 do artigo 139.º, deve ser observado um período de descanso que permita a recuperação do trabalhador entre dois pe-ríodos diários de trabalho consecutivos.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

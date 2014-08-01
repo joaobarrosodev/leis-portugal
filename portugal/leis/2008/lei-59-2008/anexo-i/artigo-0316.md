@@ -15,3 +15,5 @@ b) Remete certidão ou fotocópia certificada da acta da assembleia constituinte
 5 - As associações sindicais só podem iniciar o exercício das respectivas actividades depois da publicação dos estatutos no Boletim do Trabalho e Emprego ou, na falta desta, depois de decorridos 30 dias após o registo.
 
 6 - O ministério responsável pela área laboral remete, oficiosamente, ao membro do Governo responsável pela área da Administração Pública cópia dos estatutos da associação sindical.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

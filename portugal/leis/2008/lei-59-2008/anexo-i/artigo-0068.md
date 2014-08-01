@@ -25,3 +25,5 @@ j) O instrumento de regulamentação colectiva de trabalho aplicável, quando se
 2 - A entidade empregadora pública deve ainda prestar ao trabalhador a informação relativa a outros direitos e deveres que decorram do contrato.
 
 3 - A informação sobre os elementos referidos na segunda parte da alínea c) e nas alíneas f), g), h) e i) do n.º 1 pode ser substituída pela referência às disposições pertinentes da lei ou do instrumento de regulamentação colectiva de trabalho aplicável.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

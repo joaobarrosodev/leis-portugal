@@ -7,3 +7,5 @@ a) Cinco dias consecutivos por falecimento de cônjuge não separado de pessoas 
 b) Dois dias consecutivos por falecimento de outro parente ou afim na linha recta ou em 2.º grau da linha colateral.
 
 2 - Aplica-se o disposto na alínea a) do número anterior ao falecimento de pessoa que viva em união de facto ou economia comum com o trabalhador nos termos previstos em legislação especial.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

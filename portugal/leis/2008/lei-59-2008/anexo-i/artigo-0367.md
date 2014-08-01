@@ -7,3 +7,5 @@
 3 - Os direitos decorrentes de acordo colectivo de trabalho só podem ser reduzidos por novo acordo de cujo texto conste, em termos expressos, o seu carácter globalmente mais favorável.
 
 4 - No caso previsto no número anterior, o novo acordo colectivo de trabalho prejudica os direitos decorrentes de acordo anterior, salvo se, no novo acordo, forem expressamente ressalvados pelas partes.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

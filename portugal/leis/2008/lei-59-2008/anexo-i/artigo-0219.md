@@ -17,3 +17,5 @@ e) A outros descontos ou deduções previstos na lei.
 3 - Com excepção da alínea a), os descontos referidos no número anterior não podem exceder, no seu conjunto, um sexto da remuneração.
 
 4 - Os preços de refeições ou de outros fornecimentos ao trabalhador, quando relativos à utilização de cooperativas de consumo, podem, obtido o acordo destas e dos trabalhadores, ser descontados na remuneração em percentagem superior à mencionada no número anterior.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

@@ -9,3 +9,5 @@
 4 - Após a decisão da admissão de cada lista, o presidente da comissão eleitoral atribui-lhe uma letra do alfabeto de acordo com a ordem de apresentação.
 
 5 - As listas devem ser imediatamente afixadas, em locais apropriados, no órgão ou serviço, estabelecimento periférico e unidade orgânica desconcentrada.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

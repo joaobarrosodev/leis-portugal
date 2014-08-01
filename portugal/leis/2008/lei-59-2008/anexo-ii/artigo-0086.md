@@ -9,3 +9,5 @@
 4 - Quando não seja possível a aplicação do disposto nos números anteriores, o trabalhador é dispensado por uma só vez ou interpoladamente em cada semana, em termos idênticos ao previsto na lei para a frequência de aulas no regime do trabalhador-estudante.
 
 5 - A dispensa para amamentação ou aleitação, prevista no artigo 30.º do Regime, pode ser acumulada com a jornada contínua e o horário de trabalhador-estudante, não podendo implicar no total uma redução superior a duas horas diárias.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

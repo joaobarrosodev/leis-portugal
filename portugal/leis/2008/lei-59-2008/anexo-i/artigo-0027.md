@@ -13,3 +13,5 @@ c) Decisão conjunta dos pais.
 3 - No caso previsto na alínea b) do número anterior, o período mínimo de licença assegurado ao pai é de 30 dias.
 
 4 - A morte ou incapacidade física ou psíquica da mãe não trabalhadora durante o período de 120 dias imediatamente a seguir ao parto confere ao pai os direitos previstos nos n.os 2 e 3.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

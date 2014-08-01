@@ -11,3 +11,5 @@ a) Acordos colectivos de carreira - os acordos aplicáveis a uma carreira ou a u
 b) Acordos colectivos de entidade empregadora pública - os acordos aplicáveis a uma entidade empregadora pública, com ou sem personalidade jurídica.
 
 4 - Os instrumentos de regulamentação colectiva de trabalho não negociais são o regulamento de extensão e a decisão de arbitragem necessária.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

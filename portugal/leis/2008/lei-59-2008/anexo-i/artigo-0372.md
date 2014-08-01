@@ -11,3 +11,5 @@
 5 - Os árbitros enviam o texto da decisão às partes e à Direcção-Geral da Administração e do Emprego Público, para efeitos de depósito e publicação, no prazo de 15 dias a contar da decisão.
 
 6 - O regime geral da arbitragem voluntária é subsidiariamente aplicável.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

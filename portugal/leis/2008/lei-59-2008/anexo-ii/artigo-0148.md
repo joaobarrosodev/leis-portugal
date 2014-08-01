@@ -37,3 +37,5 @@ l) Inventário dos equipamentos de protecção individual a utilizar em certas t
 m) Manual de procedimentos no âmbito da gestão do serviço, nomeadamente sobre a política de qualidade, o planeamento das actividades e a política de subcontratação, bem como no âmbito dos procedimentos técnicos nas áreas de actividade para que se requer autorização, com referência aos diplomas aplicáveis, a guias de procedimentos de organismos internacionais reconhecidos, a códigos de boas práticas e a listas de verificação.
 
 4 - Se for requerida autorização para determinadas actividades de risco elevado, o requerimento deve ser acompanhado de elementos comprovativos de que a qualificação dos recursos humanos e os utensílios e equipamentos são adequados às mesmas.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

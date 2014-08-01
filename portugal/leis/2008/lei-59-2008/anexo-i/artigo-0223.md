@@ -21,3 +21,5 @@ f) Em caso de perigo grave e iminente, não sendo possível estabelecer contacto
 4 - As medidas e actividades relativas à segurança, higiene e saúde no trabalho não implicam encargos financeiros para os trabalhadores, sem prejuízo da responsabilidade disciplinar e civil emergente do incumprimento culposo das respectivas obrigações.
 
 5 - As obrigações dos trabalhadores no domínio da segurança e saúde nos locais de trabalho não excluem a responsabilidade da entidade empregadora pública pela segurança e a saúde daqueles em todos os aspectos relacionados com o trabalho.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

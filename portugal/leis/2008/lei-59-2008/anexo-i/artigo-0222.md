@@ -41,3 +41,5 @@ a) O órgão ou serviço em cujas instalações os trabalhadores prestam serviç
 b) Nos restantes casos, as várias entidades empregadoras públicas, que devem coordenar-se para a organização das actividades de segurança, higiene e saúde no trabalho, sem prejuízo das obrigações de cada entidade empregadora pública relativamente aos respectivos trabalhadores.
 
 5 - A entidade empregadora pública deve, no órgão ou serviço, observar as prescrições legais e as estabelecidas em instrumentos de regulamentação colectiva de trabalho, assim como as directrizes da Autoridade para as Condições de Trabalho e outras entidades competentes respeitantes à segurança, higiene e saúde no trabalho.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

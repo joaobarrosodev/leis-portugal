@@ -57,3 +57,5 @@ c) 1 membro quando se trate de união de âmbito distrital ou regional e represe
 12 - Para os efeitos previstos na alínea b) do número anterior, deve atender-se ao número de trabalhadores filiados nas associações que fazem parte daquelas estruturas de representação colectiva de trabalhadores.
 
 13 - A Direcção-Geral da Administração e do Emprego Público, bem como entidade em que esta em razão da especificidade das carreiras delegue essa função, mantém actualizado mecanismos de acompanhamento e controlo do sistema de créditos previstos nos números anteriores.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

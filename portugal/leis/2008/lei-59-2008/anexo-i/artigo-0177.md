@@ -9,3 +9,5 @@
 4 - Terminando o impedimento antes de decorrido o período anteriormente marcado, o trabalhador deve gozar os dias de férias ainda compreendidos neste, aplicando-se quanto à marcação dos dias restantes o disposto no número anterior.
 
 5 - Nos casos em que a cessação do contrato esteja sujeita a aviso prévio, a entidade empregadora pública pode determinar que o período de férias seja antecipado para o momento imediatamente anterior à data prevista para a cessação do contrato.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

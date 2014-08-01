@@ -15,3 +15,5 @@ b) Por uma das partes, no caso de falta de resposta à proposta de celebração 
 5 - No caso de a conciliação não ter sido requerida nos termos do n.º 3, a Direcção-Geral da Administração e do Emprego Público deve ser informada pelas partes do início e do termo do respectivo procedimento.
 
 6 - No procedimento conciliatório é sempre dada prioridade à definição das matérias sobre as quais o mesmo vai incidir.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

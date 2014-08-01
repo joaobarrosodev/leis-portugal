@@ -23,3 +23,5 @@ g) Identificação da entidade que autorizou a contratação.
 4 - Quando o contrato não contenha a assinatura das partes ou qualquer das indicações referidas no n.º 2, a entidade empregadora pública deve proceder à sua correcção, no prazo de 30 dias a contar de requerimento do trabalhador para o efeito.
 
 5 - Sem prejuízo do disposto no n.º 1, os membros do Governo responsáveis pelas áreas das finanças e da Administração Pública podem, por portaria, aprovar modelos oficiais de contratos, bem como prever a sua informatização e desmaterialização.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

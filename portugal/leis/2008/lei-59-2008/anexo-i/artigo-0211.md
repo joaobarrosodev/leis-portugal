@@ -19,3 +19,5 @@ c) 20 % e 15 %, quando o regime de turnos for semanal, total ou parcial.
 6 - O acréscimo remuneratório inclui o que fosse devido por trabalho nocturno mas não afasta o que seja devido por prestação de trabalho extraordinário.
 
 7 - O acréscimo remuneratório é considerado para efeitos de quotização para o regime de protecção social aplicável e de cálculo da correspondente pensão de reforma ou de aposentação.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

@@ -25,3 +25,5 @@ c) Serviços externos.
 9 - Os serviços organizados em qualquer das modalidades referidas no n.º 1 devem ter capacidade para exercer as actividades principais de segurança, higiene e saúde no trabalho.
 
 10 - A utilização de serviços partilhados ou de serviços externos não isenta a entidade empregadora pública das responsabilidades que lhe são atribuídas pela legislação sobre segurança, higiene e saúde no trabalho.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

@@ -13,3 +13,5 @@
 6 - Nos estabelecimentos periféricos ou unidades orgânicas desconcentradas, a votação realiza-se em todos eles no mesmo dia, horário e nos mesmos termos.
 
 7 - Quando, devido ao trabalho por turno ou outros motivos, não seja possível respeitar o disposto no número anterior, a abertura das urnas de voto para o respectivo apuramento deve ser simultânea em todos os estabelecimentos periféricos ou unidades orgânicas desconcentradas.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

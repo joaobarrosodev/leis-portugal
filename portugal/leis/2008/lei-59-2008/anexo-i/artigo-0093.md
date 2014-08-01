@@ -37,3 +37,5 @@ c) Os trabalhadores que se encontrem a exercer funções noutra carreira, catego
 4 - No caso da alínea e) do n.º 1, o contrato, incluindo as suas renovações, não pode ter duração superior a um ano.
 
 5 - Os contratos para o exercício de funções nos órgãos ou serviços referidos na alínea l) do n.º 1 são obrigatoriamente celebrados a termo resolutivo nos termos previstos em lei especial.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

@@ -27,3 +27,5 @@ a) Dividido em dois períodos imediatamente anteriores ou posteriores ao dia de 
 b) Meio dia imediatamente anterior ou posterior ao dia de descanso semanal obrigatório, sendo o tempo restante deduzido na duração do período normal de trabalho dos restantes dias úteis, sem prejuízo da duração do período normal de trabalho semanal.
 
 6 - Sempre que seja possível, a entidade empregadora pública deve proporcionar aos trabalhadores que pertençam ao mesmo agregado familiar o descanso semanal nos mesmos dias.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

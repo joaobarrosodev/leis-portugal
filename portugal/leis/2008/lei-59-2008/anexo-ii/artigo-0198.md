@@ -11,3 +11,5 @@
 5 - Sem prejuízo do disposto no número seguinte, não havendo justa causa ou motivo justificativo, o trabalhador despedido tem o direito de optar entre a reintegração no órgão ou serviço e uma indemnização calculada nos termos previstos no n.º 1 do artigo 278.º do Regime ou estabelecida em instrumento de regulamentação colectiva de trabalho, e nunca inferior à remuneração base correspondente a seis meses.
 
 6 - No caso de despedimento decidido em procedimento disciplinar, a indemnização em substituição da reintegração a que se refere o número anterior é calculada nos termos previstos no Estatuto Disciplinar dos Trabalhadores que Exercem Funções Públicas.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

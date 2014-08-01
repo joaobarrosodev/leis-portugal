@@ -17,3 +17,5 @@ b) À lei do Estado em que esteja situado o órgão ou serviço onde o trabalhad
 6 - Para efeito do disposto no número anterior, deve ter-se em conta a natureza e o objecto das disposições imperativas, bem como as consequências resultantes tanto da aplicação como da não aplicação de tais preceitos.
 
 7 - A escolha pelas partes da lei aplicável ao contrato não pode ter como consequência privar o trabalhador da protecção que lhe garantem as disposições imperativas deste Regime caso fosse a lei portuguesa a aplicável nos termos do n.º 2.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

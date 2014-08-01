@@ -15,3 +15,5 @@ c) A informação e consulta sobre as decisões susceptíveis de desencadear mud
 4 - As informações são-lhes prestadas, por escrito, no prazo de 10 dias, salvo se, pela sua complexidade, se justificar prazo maior, que nunca deve ser superior a 30 dias.
 
 5 - Quando esteja em causa a tomada de decisões por parte da entidade empregadora pública no exercício dos poderes de direcção e de organização decorrentes do contrato de trabalho, os procedimentos de informação e consulta deverão ser conduzidos, por ambas as partes, no sentido de alcançar, sempre que possível, o consenso.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

@@ -15,3 +15,5 @@
 7 - Em caso de incumprimento das obrigações previstas no artigo anterior e nos n.os 1 e 2, bem como de oposição, sem motivo atendível, à fiscalização referida nos n.os 4, 5 e 6, os dias de alegada doença são considerados dias de férias.
 
 8 - O desenvolvimento do disposto no presente artigo consta do anexo ii, «Regulamento».
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

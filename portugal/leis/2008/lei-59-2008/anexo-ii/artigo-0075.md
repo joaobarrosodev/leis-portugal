@@ -19,3 +19,5 @@ c) Adiam a aplicação de métodos de selecção em procedimento concursal, os q
 6 - Durante as licenças previstas nos artigos 34.º e 35.º do Regime, o trabalhador tem direito a aceder à informação periódica emitida pela entidade empregadora pública para o conjunto dos trabalhadores.
 
 7 - O início do exercício efectivo de funções que devesse ocorrer durante o período das licenças por maternidade, por paternidade e por adopção é transferido para o termo das mesmas, produzindo o contrato por tempo indeterminado todos os efeitos, designadamente de antiguidade, a partir da data de publicação do respectivo extracto.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

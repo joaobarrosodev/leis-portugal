@@ -11,3 +11,5 @@ b) Depois das consultas referidas no artigo 269.º do Regime, no despedimento po
 3 - A acção a que se refere o n.º 6 do artigo 42.º do Regime deve ser intentada nos 30 dias subsequentes à notificação do parecer prévio desfavorável ao despedimento emitido pela entidade que tenha competência na área da igualdade de oportunidades entre homens e mulheres.
 
 4 - O pai tem direito, durante o gozo da licença por paternidade, à mesma protecção no despedimento de trabalhadora grávida, puérpera ou lactante.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

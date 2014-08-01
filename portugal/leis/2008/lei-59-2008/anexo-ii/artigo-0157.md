@@ -39,3 +39,5 @@ d) Lista das situações de baixa por doença e do número de dias de ausência 
 e) Lista das medidas, propostas ou recomendações formuladas pelos serviços de segurança e saúde no trabalho.
 
 4 - Se as actividades referidas nos números anteriores implicarem a adopção de medidas cuja concretização dependa essencialmente de outros responsáveis do órgão ou serviço, os serviços de segurança, higiene e saúde no trabalho devem informá-los sobre as mesmas e cooperar na sua execução.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

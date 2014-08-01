@@ -21,3 +21,5 @@ a) A introdução de novos processos de trabalho, de novas tecnologias ou equipa
 b) A situação de inadaptação não tenha sido determinada pela falta de condições de segurança, higiene e saúde no trabalho imputável à entidade empregadora pública;
 
 c) Seja posta à disposição do trabalhador a compensação devida.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

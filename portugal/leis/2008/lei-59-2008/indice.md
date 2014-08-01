@@ -56,7 +56,11 @@
 
 ## Anexo I — REGIME
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ## Título I — Fontes e aplicação do direito
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 1.º — Fontes específicas](anexo-i/artigo-0001.md)
 
@@ -70,11 +74,19 @@
 
 ## Título II — Contrato
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 #### Secção I — Sujeitos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Direitos de personalidade
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 6.º — Liberdade de expressão e de opinião](anexo-i/artigo-0006.md)
 
@@ -92,7 +104,11 @@
 
 ##### Subsecção II — Igualdade e não discriminação
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Divisão I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 13.º — Direito à igualdade no acesso ao emprego e no trabalho](anexo-i/artigo-0013.md)
 
@@ -105,6 +121,8 @@
 [Artigo 17.º — Obrigação de indemnização](anexo-i/artigo-0017.md)
 
 ##### Divisão II — Igualdade e não discriminação em função do sexo
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 18.º — Acesso ao emprego, actividade profissional e formação](anexo-i/artigo-0018.md)
 
@@ -119,6 +137,8 @@
 [Artigo 23.º — Legislação complementar](anexo-i/artigo-0023.md)
 
 ##### Subsecção III — Protecção da maternidade e da paternidade
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 24.º — Maternidade e paternidade](anexo-i/artigo-0024.md)
 
@@ -162,11 +182,15 @@
 
 ##### Subsecção IV — Trabalhador com capacidade de trabalho reduzida
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 44.º — Princípio geral](anexo-i/artigo-0044.md)
 
 [Artigo 45.º — Legislação complementar](anexo-i/artigo-0045.md)
 
 ##### Subsecção V — Trabalhador com deficiência ou doença crónica
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 46.º — Igualdade de tratamento](anexo-i/artigo-0046.md)
 
@@ -181,6 +205,8 @@
 [Artigo 51.º — Medidas de protecção](anexo-i/artigo-0051.md)
 
 ##### Subsecção VI — Trabalhador-estudante
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 52.º — Noção](anexo-i/artigo-0052.md)
 
@@ -198,6 +224,8 @@
 
 ##### Subsecção VII — Trabalhador estrangeiro
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 59.º — Âmbito](anexo-i/artigo-0059.md)
 
 [Artigo 60.º — Igualdade de tratamento](anexo-i/artigo-0060.md)
@@ -210,17 +238,25 @@
 
 #### Secção II — Formação do contrato
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Negociação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 64.º — Culpa na formação do contrato](anexo-i/artigo-0064.md)
 
 ##### Subsecção II — Contrato de adesão
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 65.º — Contrato de adesão](anexo-i/artigo-0065.md)
 
 [Artigo 66.º — Cláusulas contratuais gerais](anexo-i/artigo-0066.md)
 
 ##### Subsecção III — Informação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 67.º — Dever de informação](anexo-i/artigo-0067.md)
 
@@ -234,9 +270,13 @@
 
 ##### Subsecção IV — Forma
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 72.º — Forma](anexo-i/artigo-0072.md)
 
 #### Secção III — Período experimental
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 73.º — Noção](anexo-i/artigo-0073.md)
 
@@ -252,6 +292,8 @@
 
 #### Secção IV — Objecto
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 79.º — Objecto do contrato](anexo-i/artigo-0079.md)
 
 [Artigo 80.º — Autonomia técnica](anexo-i/artigo-0080.md)
@@ -259,6 +301,8 @@
 [Artigo 81.º — Título profissional](anexo-i/artigo-0081.md)
 
 #### Secção V — Invalidade do contrato
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 82.º — Invalidade parcial do contrato](anexo-i/artigo-0082.md)
 
@@ -270,7 +314,11 @@
 
 #### Secção VI — Direitos, deveres e garantias das partes
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 86.º — Princípio geral](anexo-i/artigo-0086.md)
 
@@ -282,11 +330,17 @@
 
 ##### Subsecção II — Formação profissional
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 90.º — Princípio geral](anexo-i/artigo-0090.md)
 
 #### Secção VII — Cláusulas acessórias
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Termo
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 91.º — Princípio geral](anexo-i/artigo-0091.md)
 
@@ -294,7 +348,11 @@
 
 ##### Subsecção II — Termo resolutivo
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Divisão I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 93.º — Pressupostos do contrato](anexo-i/artigo-0093.md)
 
@@ -318,6 +376,8 @@
 
 ##### Divisão II — Termo certo
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 103.º — Duração](anexo-i/artigo-0103.md)
 
 [Artigo 104.º — Renovação do contrato](anexo-i/artigo-0104.md)
@@ -326,11 +386,15 @@
 
 ##### Divisão III — Termo incerto
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 106.º — Pressupostos](anexo-i/artigo-0106.md)
 
 [Artigo 107.º — Duração](anexo-i/artigo-0107.md)
 
 ##### Subsecção III — Cláusulas de limitação da liberdade de trabalho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 108.º — Pacto de não concorrência](anexo-i/artigo-0108.md)
 
@@ -340,7 +404,11 @@
 
 ### Capítulo II — Prestação do trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 111.º — Princípio geral](anexo-i/artigo-0111.md)
 
@@ -354,11 +422,17 @@
 
 #### Secção II — Local de trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 116.º — Noção](anexo-i/artigo-0116.md)
 
 #### Secção III — Duração e organização do tempo de trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Noções e princípios gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 117.º — Tempo de trabalho](anexo-i/artigo-0117.md)
 
@@ -379,6 +453,8 @@
 [Artigo 125.º — Registo](anexo-i/artigo-0125.md)
 
 ##### Subsecção II — Limites à duração do trabalho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 126.º — Limites máximos dos períodos normais de trabalho](anexo-i/artigo-0126.md)
 
@@ -406,6 +482,8 @@
 
 ##### Subsecção III — Horário de trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 132.º — Definição do horário de trabalho](anexo-i/artigo-0132.md)
 
 [Artigo 133.º — Horário de trabalho e períodos de funcionamento e de atendimento](anexo-i/artigo-0133.md)
@@ -428,6 +506,8 @@
 
 ##### Subsecção IV — Trabalho a tempo parcial
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 142.º — Noção](anexo-i/artigo-0142.md)
 
 [Artigo 143.º — Liberdade de celebração](anexo-i/artigo-0143.md)
@@ -444,6 +524,8 @@
 
 ##### Subsecção V — Trabalho por turnos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 149.º — Noção](anexo-i/artigo-0149.md)
 
 [Artigo 150.º — Organização](anexo-i/artigo-0150.md)
@@ -453,6 +535,8 @@
 [Artigo 152.º — Registo dos trabalhadores em regime de turnos](anexo-i/artigo-0152.md)
 
 ##### Subsecção VI — Trabalho nocturno
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 153.º — Noção](anexo-i/artigo-0153.md)
 
@@ -465,6 +549,8 @@
 [Artigo 157.º — Garantia](anexo-i/artigo-0157.md)
 
 ##### Subsecção VII — Trabalho extraordinário
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 158.º — Noção](anexo-i/artigo-0158.md)
 
@@ -484,11 +570,15 @@
 
 ##### Subsecção VIII — Descanso semanal
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 166.º — Semana de trabalho e descanso semanal](anexo-i/artigo-0166.md)
 
 [Artigo 167.º — Duração do descanso semanal obrigatório](anexo-i/artigo-0167.md)
 
 ##### Subsecção IX — Feriados
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 168.º — Feriados obrigatórios](anexo-i/artigo-0168.md)
 
@@ -497,6 +587,8 @@
 [Artigo 170.º — Imperatividade](anexo-i/artigo-0170.md)
 
 ##### Subsecção X — Férias
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 171.º — Direito a férias](anexo-i/artigo-0171.md)
 
@@ -526,6 +618,8 @@
 
 ##### Subsecção XI — Faltas
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 184.º — Noção](anexo-i/artigo-0184.md)
 
 [Artigo 185.º — Tipos de faltas](anexo-i/artigo-0185.md)
@@ -547,6 +641,8 @@
 [Artigo 193.º — Efeitos das faltas no direito a férias](anexo-i/artigo-0193.md)
 
 #### Secção IV — Teletrabalho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 194.º — Noção](anexo-i/artigo-0194.md)
 
@@ -572,7 +668,11 @@
 
 ### Capítulo III — Remuneração e outras atribuições patrimoniais
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 205.º — Princípios gerais](anexo-i/artigo-0205.md)
 
@@ -594,15 +694,21 @@
 
 #### Secção II — Determinação do valor da remuneração
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 214.º — Princípios gerais](anexo-i/artigo-0214.md)
 
 [Artigo 215.º — Cálculo do valor da remuneração horária](anexo-i/artigo-0215.md)
 
 #### Secção III — Retribuição mínima
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 216.º — Retribuição mínima mensal garantida](anexo-i/artigo-0216.md)
 
 #### Secção IV — Cumprimento
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 217.º — Forma do cumprimento](anexo-i/artigo-0217.md)
 
@@ -610,11 +716,15 @@
 
 #### Secção V — Garantias
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 219.º — Compensações e descontos](anexo-i/artigo-0219.md)
 
 [Artigo 220.º — Insusceptibilidade de cessão](anexo-i/artigo-0220.md)
 
 ### Capítulo IV — Segurança, higiene e saúde no trabalho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 221.º — Princípios gerais](anexo-i/artigo-0221.md)
 
@@ -636,9 +746,15 @@
 
 ### Capítulo V — Vicissitudes contratuais
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Redução da actividade e suspensão do contrato
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 230.º — Factos que determinam a redução ou a suspensão](anexo-i/artigo-0230.md)
 
@@ -646,17 +762,23 @@
 
 ##### Subsecção II — Suspensão do contrato por facto respeitante ao trabalhador
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 232.º — Factos determinantes](anexo-i/artigo-0232.md)
 
 [Artigo 233.º — Regresso do trabalhador](anexo-i/artigo-0233.md)
 
 ##### Subsecção III — Licenças
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 234.º — Concessão e recusa da licença](anexo-i/artigo-0234.md)
 
 [Artigo 235.º — Efeitos](anexo-i/artigo-0235.md)
 
 ##### Subsecção IV — Pré-reforma
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 236.º — Noção de pré-reforma](anexo-i/artigo-0236.md)
 
@@ -674,7 +796,11 @@
 
 ### Capítulo VI — Incumprimento do contrato
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 243.º — Princípio geral](anexo-i/artigo-0243.md)
 
@@ -682,11 +808,17 @@
 
 #### Secção II — Prescrição
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 245.º — Prescrição e regime de provas dos créditos resultantes do contrato](anexo-i/artigo-0245.md)
 
 ### Capítulo VII — Cessação do contrato
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 246.º — Proibição de despedimento sem justa causa](anexo-i/artigo-0246.md)
 
@@ -700,6 +832,8 @@
 
 #### Secção II — Caducidade
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 251.º — Causas de caducidade](anexo-i/artigo-0251.md)
 
 [Artigo 252.º — Caducidade do contrato a termo certo](anexo-i/artigo-0252.md)
@@ -709,6 +843,8 @@
 [Artigo 254.º — Reforma por velhice](anexo-i/artigo-0254.md)
 
 #### Secção III — Revogação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 255.º — Cessação por acordo](anexo-i/artigo-0255.md)
 
@@ -722,9 +858,15 @@
 
 #### Secção IV — Cessação por iniciativa da entidade empregadora pública
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Resolução
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Divisão I — Despedimento por inadaptação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 259.º — Noção](anexo-i/artigo-0259.md)
 
@@ -746,7 +888,11 @@
 
 ##### Subsecção II — Procedimento
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Divisão I — Despedimento por inadaptação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 268.º — Comunicações](anexo-i/artigo-0268.md)
 
@@ -755,6 +901,8 @@
 [Artigo 270.º — Decisão](anexo-i/artigo-0270.md)
 
 ##### Subsecção III — Ilicitude do despedimento
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 271.º — Princípio geral](anexo-i/artigo-0271.md)
 
@@ -776,7 +924,11 @@
 
 #### Secção V — Cessação por iniciativa do trabalhador
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Resolução
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 280.º — Regras gerais](anexo-i/artigo-0280.md)
 
@@ -792,6 +944,8 @@
 
 ##### Subsecção II — Denúncia
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 286.º — Aviso prévio](anexo-i/artigo-0286.md)
 
 [Artigo 287.º — Falta de cumprimento do prazo de aviso prévio](anexo-i/artigo-0287.md)
@@ -800,13 +954,23 @@
 
 ## Título III — Direito colectivo
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ## Subtítulo I — Sujeitos
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 ### Capítulo I — Estruturas de representação colectiva dos trabalhadores
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Princípios
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 289.º — Estruturas de representação colectiva dos trabalhadores](anexo-i/artigo-0289.md)
 
@@ -815,6 +979,8 @@
 [Artigo 291.º — Proibição de actos discriminatórios](anexo-i/artigo-0291.md)
 
 ##### Subsecção II — Protecção especial dos representantes dos trabalhadores
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 292.º — Crédito de horas](anexo-i/artigo-0292.md)
 
@@ -826,13 +992,19 @@
 
 ##### Subsecção III — Informação e consulta
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 296.º — Deveres de informação e consulta](anexo-i/artigo-0296.md)
 
 [Artigo 297.º — Justificação e controlo](anexo-i/artigo-0297.md)
 
 #### Secção II — Comissões de trabalhadores
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Constituição, estatutos e eleição das comissões e das subcomissões de trabalhadores
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 298.º — Princípios gerais](anexo-i/artigo-0298.md)
 
@@ -846,6 +1018,8 @@
 
 ##### Subsecção II — Direitos em geral
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 303.º — Direitos das comissões e das subcomissões de trabalhadores](anexo-i/artigo-0303.md)
 
 [Artigo 304.º — Crédito de horas](anexo-i/artigo-0304.md)
@@ -858,7 +1032,11 @@
 
 #### Secção III — Associações sindicais
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposições preliminares
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 308.º — Direito de associação sindical](anexo-i/artigo-0308.md)
 
@@ -871,6 +1049,8 @@
 [Artigo 312.º — Liberdade sindical individual](anexo-i/artigo-0312.md)
 
 ##### Subsecção II — Organização sindical
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 313.º — Auto-regulamentação, eleição e gestão](anexo-i/artigo-0313.md)
 
@@ -900,6 +1080,8 @@
 
 ##### Subsecção III — Quotização sindical
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 326.º — Garantias](anexo-i/artigo-0326.md)
 
 [Artigo 327.º — Carteiras profissionais](anexo-i/artigo-0327.md)
@@ -909,6 +1091,8 @@
 [Artigo 329.º — Declaração, pedido e revogação](anexo-i/artigo-0329.md)
 
 ##### Subsecção IV — Exercício da actividade sindical no órgão ou serviço
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 330.º — Acção sindical no órgão ou serviço](anexo-i/artigo-0330.md)
 
@@ -930,13 +1114,21 @@
 
 ##### Subsecção V — Membros da direcção das associações sindicais
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 339.º — Crédito de horas e faltas dos membros da direcção](anexo-i/artigo-0339.md)
 
 ## Subtítulo II — Instrumentos de regulamentação colectiva de trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ### Capítulo I — Princípios gerais
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 340.º — Forma](anexo-i/artigo-0340.md)
 
@@ -946,6 +1138,8 @@
 
 #### Secção II — Concorrência e articulação entre instrumentos de regulamentação colectiva de trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 343.º — Articulação entre acordos colectivos de trabalho](anexo-i/artigo-0343.md)
 
 [Artigo 344.º — Instrumentos de regulamentação colectiva de trabalho não negociais](anexo-i/artigo-0344.md)
@@ -954,11 +1148,17 @@
 
 ### Capítulo II — Acordo colectivo de trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Princípio geral
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 346.º — Promoção da contratação colectiva](anexo-i/artigo-0346.md)
 
 #### Secção II — Legitimidade, representação, objecto e conteúdo
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 347.º — Legitimidade e representação](anexo-i/artigo-0347.md)
 
@@ -969,6 +1169,8 @@
 [Artigo 350.º — Conteúdo obrigatório](anexo-i/artigo-0350.md)
 
 #### Secção III — Negociação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 351.º — Proposta](anexo-i/artigo-0351.md)
 
@@ -982,6 +1184,8 @@
 
 #### Secção IV — Depósito
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 356.º — Depósito](anexo-i/artigo-0356.md)
 
 [Artigo 357.º — Recusa de depósito](anexo-i/artigo-0357.md)
@@ -989,6 +1193,8 @@
 [Artigo 358.º — Alteração dos acordos](anexo-i/artigo-0358.md)
 
 #### Secção V — Âmbito pessoal
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 359.º — Princípio da filiação](anexo-i/artigo-0359.md)
 
@@ -999,6 +1205,8 @@
 [Artigo 362.º — Efeitos da sucessão nas atribuições](anexo-i/artigo-0362.md)
 
 #### Secção VI — Âmbito temporal
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 363.º — Vigência](anexo-i/artigo-0363.md)
 
@@ -1012,17 +1220,25 @@
 
 #### Secção VII — Cumprimento
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 368.º — Execução](anexo-i/artigo-0368.md)
 
 [Artigo 369.º — Incumprimento](anexo-i/artigo-0369.md)
 
 ### Capítulo III — Acordo de adesão
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 370.º — Adesão a acordos colectivos de trabalho e a decisões arbitrais](anexo-i/artigo-0370.md)
 
 ### Capítulo IV — Arbitragem
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Arbitragem voluntária
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 371.º — Admissibilidade](anexo-i/artigo-0371.md)
 
@@ -1031,6 +1247,8 @@
 [Artigo 373.º — Efeitos da decisão arbitral](anexo-i/artigo-0373.md)
 
 #### Secção II — Arbitragem necessária
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 374.º — Funcionamento](anexo-i/artigo-0374.md)
 
@@ -1042,6 +1260,8 @@
 
 ### Capítulo V — Regulamento de extensão
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 378.º — Extensão de acordos colectivos de trabalho ou decisões arbitrais](anexo-i/artigo-0378.md)
 
 [Artigo 379.º — Competência](anexo-i/artigo-0379.md)
@@ -1052,17 +1272,27 @@
 
 ### Capítulo VI — Publicação e entrada em vigor
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 382.º — Publicação e entrada em vigor dos instrumentos de regulamentação colectiva de trabalho](anexo-i/artigo-0382.md)
 
 ## Subtítulo III — Conflitos colectivos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ### Capítulo I — Resolução de conflitos colectivos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Princípio geral
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 383.º — Boa fé](anexo-i/artigo-0383.md)
 
 #### Secção II — Conciliação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 384.º — Admissibilidade](anexo-i/artigo-0384.md)
 
@@ -1074,6 +1304,8 @@
 
 #### Secção III — Mediação
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 388.º — Admissibilidade](anexo-i/artigo-0388.md)
 
 [Artigo 389.º — Funcionamento](anexo-i/artigo-0389.md)
@@ -1082,9 +1314,13 @@
 
 #### Secção IV — Arbitragem
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 391.º — Arbitragem](anexo-i/artigo-0391.md)
 
 ### Capítulo II — Greve
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 392.º — Direito à greve](anexo-i/artigo-0392.md)
 
@@ -1120,7 +1356,11 @@
 
 ## Anexo II — REGULAMENTO
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ### Capítulo I — Direitos de personalidade
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 1.º — Dados biométricos](anexo-ii/artigo-0001.md)
 
@@ -1130,13 +1370,21 @@
 
 ### Capítulo II — Igualdade e não discriminação
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 4.º — Âmbito](anexo-ii/artigo-0004.md)
 
 #### Secção II — Igualdade e não discriminação
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 5.º — Dever de informação](anexo-ii/artigo-0005.md)
 
@@ -1150,7 +1398,11 @@
 
 ##### Subsecção II — Igualdade e não discriminação em função do sexo
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Divisão I — Princípios gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 10.º — Formação profissional](anexo-ii/artigo-0010.md)
 
@@ -1164,15 +1416,21 @@
 
 ##### Divisão II — Protecção do património genético
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 15.º — Agentes susceptíveis de implicar riscos para o património genético](anexo-ii/artigo-0015.md)
 
 ##### Divisão III — Actividades proibidas que envolvam agentes biológicos, físicos ou químicos proibidos
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 16.º — Agentes biológicos, físicos ou químicos proibidos](anexo-ii/artigo-0016.md)
 
 [Artigo 17.º — Utilizações permitidas de agentes proibidos](anexo-ii/artigo-0017.md)
 
 ##### Divisão IV — Actividades condicionadas que envolvam agentes biológicos, físicos ou químicos condicionados
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 18.º — Disposições gerais](anexo-ii/artigo-0018.md)
 
@@ -1204,11 +1462,15 @@
 
 ##### Divisão V — Actividades condicionadas que envolvam agentes biológicos condicionados
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 32.º — Avaliação dos riscos](anexo-ii/artigo-0032.md)
 
 [Artigo 33.º — Vacinação dos trabalhadores](anexo-ii/artigo-0033.md)
 
 ##### Divisão VI — Actividades condicionadas que envolvam agentes químicos condicionados
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 34.º — Avaliação dos riscos](anexo-ii/artigo-0034.md)
 
@@ -1224,11 +1486,17 @@
 
 ### Capítulo III — Protecção da maternidade e da paternidade
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 40.º — Âmbito](anexo-ii/artigo-0040.md)
 
 #### Secção II — Licenças, dispensas e faltas
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 41.º — Dever de informação](anexo-ii/artigo-0041.md)
 
@@ -1254,6 +1522,8 @@
 
 #### Secção III — Regimes de trabalho especiais
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 52.º — Trabalho a tempo parcial](anexo-ii/artigo-0052.md)
 
 [Artigo 53.º — Flexibilidade de horário](anexo-ii/artigo-0053.md)
@@ -1268,7 +1538,11 @@
 
 #### Secção IV — Actividades condicionadas ou proibidas
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Actividades condicionadas à trabalhadora grávida, puérpera ou lactante
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 58.º — Actividades condicionadas](anexo-ii/artigo-0058.md)
 
@@ -1282,6 +1556,8 @@
 
 ##### Subsecção II — Actividades proibidas a trabalhadora grávida
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 63.º — Actividades proibidas](anexo-ii/artigo-0063.md)
 
 [Artigo 64.º — Agentes físicos](anexo-ii/artigo-0064.md)
@@ -1294,11 +1570,15 @@
 
 ##### Subsecção III — Actividades proibidas à trabalhadora lactante
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 68.º — Agentes e condições de trabalho](anexo-ii/artigo-0068.md)
 
 [Artigo 69.º — Condições de trabalho](anexo-ii/artigo-0069.md)
 
 #### Secção V — Protecção no trabalho e no despedimento
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 70.º — Protecção no trabalho](anexo-ii/artigo-0070.md)
 
@@ -1307,6 +1587,8 @@
 [Artigo 72.º — Protecção no despedimento](anexo-ii/artigo-0072.md)
 
 #### Secção VI — Disposições comuns
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 73.º — Extensão de direitos atribuídos aos progenitores](anexo-ii/artigo-0073.md)
 
@@ -1320,6 +1602,8 @@
 
 #### Secção VII — Protecção social
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 78.º — Subsídio](anexo-ii/artigo-0078.md)
 
 [Artigo 79.º — Subsídio em caso de faltas para assistência](anexo-ii/artigo-0079.md)
@@ -1332,17 +1616,23 @@
 
 ##### Subsecção I — Licenças, dispensas e faltas
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 83.º — Efeitos das licenças por maternidade, paternidade e adopção](anexo-ii/artigo-0083.md)
 
 [Artigo 84.º — Efeitos das dispensas e faltas](anexo-ii/artigo-0084.md)
 
 ##### Subsecção II — Regime de trabalho especial
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 85.º — Faltas para assistência a membros do agregado familiar](anexo-ii/artigo-0085.md)
 
 [Artigo 86.º — Trabalho a tempo parcial e flexibilidade de horário](anexo-ii/artigo-0086.md)
 
 ### Capítulo IV — Trabalhador-estudante
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 87.º — Âmbito](anexo-ii/artigo-0087.md)
 
@@ -1366,6 +1656,8 @@
 
 ### Capítulo V — Trabalhadores estrangeiros e apátridas
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 97.º — Âmbito](anexo-ii/artigo-0097.md)
 
 [Artigo 98.º — Formalidades](anexo-ii/artigo-0098.md)
@@ -1373,6 +1665,8 @@
 [Artigo 99.º — Comunicação da celebração e da cessação](anexo-ii/artigo-0099.md)
 
 ### Capítulo VI — Taxa social única
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 100.º — Âmbito](anexo-ii/artigo-0100.md)
 
@@ -1384,6 +1678,8 @@
 
 ### Capítulo VII — Mapas de horário de trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 104.º — Âmbito](anexo-ii/artigo-0104.md)
 
 [Artigo 105.º — Mapa de horário de trabalho](anexo-ii/artigo-0105.md)
@@ -1393,6 +1689,8 @@
 [Artigo 107.º — Alteração do mapa de horário de trabalho](anexo-ii/artigo-0107.md)
 
 ### Capítulo VIII — Condições ou garantias da prestação do trabalho nocturno
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 108.º — Âmbito](anexo-ii/artigo-0108.md)
 
@@ -1404,6 +1702,8 @@
 
 ### Capítulo IX — Registo do trabalho extraordinário
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 112.º — Âmbito](anexo-ii/artigo-0112.md)
 
 [Artigo 113.º — Registo](anexo-ii/artigo-0113.md)
@@ -1412,11 +1712,17 @@
 
 ### Capítulo X — Fiscalização de doenças durante as férias
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 115.º — Âmbito](anexo-ii/artigo-0115.md)
 
 #### Secção II — Verificação da situação de doença por médico designado pela segurança social
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 116.º — Requerimento](anexo-ii/artigo-0116.md)
 
@@ -1424,9 +1730,13 @@
 
 #### Secção III — Verificação da situação de doença por médico designado pela entidade empregadora pública
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 118.º — Designação de médico](anexo-ii/artigo-0118.md)
 
 #### Secção IV — Reavaliação da situação de doença
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 119.º — Comissão de reavaliação](anexo-ii/artigo-0119.md)
 
@@ -1435,6 +1745,8 @@
 [Artigo 121.º — Procedimento](anexo-ii/artigo-0121.md)
 
 #### Secção V — Disposições comuns
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 122.º — Impossibilidade de comparência ao exame médico](anexo-ii/artigo-0122.md)
 
@@ -1446,9 +1758,13 @@
 
 #### Secção VI — Taxas
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 126.º — Taxas](anexo-ii/artigo-0126.md)
 
 ### Capítulo XI — Faltas para assistência à família
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 127.º — Âmbito](anexo-ii/artigo-0127.md)
 
@@ -1458,17 +1774,25 @@
 
 ### Capítulo XII — Fiscalização de doença
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 130.º — Âmbito](anexo-ii/artigo-0130.md)
 
 [Artigo 131.º — Regime](anexo-ii/artigo-0131.md)
 
 ### Capítulo XIII — Segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 132.º — Âmbito](anexo-ii/artigo-0132.md)
 
 #### Secção II — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 133.º — Conceitos](anexo-ii/artigo-0133.md)
 
@@ -1482,13 +1806,21 @@
 
 #### Secção III — Serviços de segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 138.º — Âmbito](anexo-ii/artigo-0138.md)
 
 ##### Subsecção II — Organização dos serviços
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Divisão I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 139.º — Modalidades](anexo-ii/artigo-0139.md)
 
@@ -1500,19 +1832,27 @@
 
 ##### Divisão II — Serviços internos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 143.º — Serviços internos](anexo-ii/artigo-0143.md)
 
 [Artigo 144.º — Taxas de incidência e de gravidade de acidentes de trabalho](anexo-ii/artigo-0144.md)
 
 ##### Divisão III — Serviços partilhados
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 145.º — Serviços partilhados](anexo-ii/artigo-0145.md)
 
 ##### Divisão IV — Serviços externos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 146.º — Serviços externos](anexo-ii/artigo-0146.md)
 
 ##### Divisão V — Autorização de serviços externos
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 147.º — Autorização](anexo-ii/artigo-0147.md)
 
@@ -1532,17 +1872,25 @@
 
 ##### Divisão VI — Qualificação dos restantes serviços
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 155.º — Qualificação](anexo-ii/artigo-0155.md)
 
 ##### Subsecção III — Funcionamento dos serviços de segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Divisão I — Princípios gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 156.º — Objectivos](anexo-ii/artigo-0156.md)
 
 [Artigo 157.º — Actividades principais](anexo-ii/artigo-0157.md)
 
 ##### Divisão II — Segurança e higiene no trabalho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 158.º — Actividades técnicas](anexo-ii/artigo-0158.md)
 
@@ -1551,6 +1899,8 @@
 [Artigo 160.º — Informação técnica](anexo-ii/artigo-0160.md)
 
 ##### Divisão III — Saúde no trabalho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 161.º — Vigilância da saúde](anexo-ii/artigo-0161.md)
 
@@ -1566,11 +1916,15 @@
 
 ##### Divisão IV — Acompanhamento e auditoria dos serviços externos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 167.º — Acompanhamento](anexo-ii/artigo-0167.md)
 
 [Artigo 168.º — Auditoria](anexo-ii/artigo-0168.md)
 
 ##### Subsecção IV — Informação e consulta e deveres dos trabalhadores
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 169.º — Informação e consulta](anexo-ii/artigo-0169.md)
 
@@ -1579,6 +1933,8 @@
 [Artigo 171.º — Deveres dos trabalhadores](anexo-ii/artigo-0171.md)
 
 ##### Subsecção V — Disposições finais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 172.º — Médico do trabalho](anexo-ii/artigo-0172.md)
 
@@ -1598,11 +1954,17 @@
 
 #### Secção IV — Representantes dos trabalhadores para a segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposição geral
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 180.º — Âmbito](anexo-ii/artigo-0180.md)
 
 ##### Subsecção II — Eleição dos representantes dos trabalhadores para a segurança, higiene e saúde no trabalho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 181.º — Capacidade eleitoral](anexo-ii/artigo-0181.md)
 
@@ -1636,6 +1998,8 @@
 
 ##### Subsecção III — Protecção dos representantes dos trabalhadores para a segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 196.º — Crédito de horas](anexo-ii/artigo-0196.md)
 
 [Artigo 197.º — Faltas](anexo-ii/artigo-0197.md)
@@ -1646,6 +2010,8 @@
 
 ##### Subsecção IV — Direitos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 200.º — Apoio aos representantes dos trabalhadores](anexo-ii/artigo-0200.md)
 
 [Artigo 201.º — Reuniões com os órgãos de direcção do órgão ou serviço](anexo-ii/artigo-0201.md)
@@ -1654,17 +2020,25 @@
 
 ##### Subsecção V — Informação e consulta
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 203.º — Deveres de informação e consulta](anexo-ii/artigo-0203.md)
 
 [Artigo 204.º — Justificação e controlo](anexo-ii/artigo-0204.md)
 
 ### Capítulo XIV — Comissões de trabalhadores: constituição, estatutos e eleição
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 205.º — Âmbito](anexo-ii/artigo-0205.md)
 
 #### Secção II — Constituição e estatutos da comissão de trabalhadores
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 206.º — Constituição da comissão de trabalhadores e aprovação dos estatutos](anexo-ii/artigo-0206.md)
 
@@ -1692,6 +2066,8 @@
 
 #### Secção III — Eleição da comissão e das subcomissões de trabalhadores
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 218.º — Regras gerais da eleição](anexo-ii/artigo-0218.md)
 
 [Artigo 219.º — Publicidade do resultado da eleição](anexo-ii/artigo-0219.md)
@@ -1701,6 +2077,8 @@
 [Artigo 221.º — Duração dos mandatos](anexo-ii/artigo-0221.md)
 
 #### Secção IV — Constituição e estatutos da comissão coordenadora
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 222.º — Constituição e estatutos](anexo-ii/artigo-0222.md)
 
@@ -1712,11 +2090,15 @@
 
 #### Secção V — Eleição da comissão coordenadora
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 226.º — Eleição](anexo-ii/artigo-0226.md)
 
 [Artigo 227.º — Início de funções](anexo-ii/artigo-0227.md)
 
 #### Secção VI — Registo e publicação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 228.º — Registo](anexo-ii/artigo-0228.md)
 
@@ -1726,17 +2108,25 @@
 
 ### Capítulo XV — Direitos das comissões e subcomissões de trabalhadores
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 231.º — Âmbito](anexo-ii/artigo-0231.md)
 
 #### Secção II — Direitos em geral
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 232.º — Direitos das comissões e das subcomissões de trabalhadores](anexo-ii/artigo-0232.md)
 
 [Artigo 233.º](anexo-ii/artigo-0233.md)
 
 #### Secção III — Informação e consulta
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 234.º — Conteúdo do direito a informação](anexo-ii/artigo-0234.md)
 
@@ -1746,6 +2136,8 @@
 
 #### Secção IV — Exercício do controlo de gestão no órgão ou serviço
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 237.º — Finalidade do controlo de gestão](anexo-ii/artigo-0237.md)
 
 [Artigo 238.º — Conteúdo do controlo de gestão](anexo-ii/artigo-0238.md)
@@ -1754,7 +2146,11 @@
 
 ### Capítulo XVI — Exercício da actividade sindical
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Actos eleitorais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 240.º — Âmbito](anexo-ii/artigo-0240.md)
 
@@ -1770,6 +2166,8 @@
 
 #### Secção II — Reuniões de trabalhadores
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 246.º — Âmbito](anexo-ii/artigo-0246.md)
 
 [Artigo 247.º — Convocação de reuniões de trabalhadores](anexo-ii/artigo-0247.md)
@@ -1777,6 +2175,8 @@
 [Artigo 248.º — Procedimento](anexo-ii/artigo-0248.md)
 
 ### Capítulo XVII — Associações sindicais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 249.º — Âmbito](anexo-ii/artigo-0249.md)
 
@@ -1790,11 +2190,17 @@
 
 ### Capítulo XVIII — Arbitragem necessária
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 254.º — Âmbito](anexo-ii/artigo-0254.md)
 
 #### Secção II — Designação de árbitros
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 255.º — Escolha dos árbitros](anexo-ii/artigo-0255.md)
 
@@ -1805,6 +2211,8 @@
 [Artigo 258.º — Notificações e comunicações](anexo-ii/artigo-0258.md)
 
 #### Secção III — Árbitros
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 259.º — Listas de árbitros](anexo-ii/artigo-0259.md)
 
@@ -1822,7 +2230,11 @@
 
 #### Secção IV — Do funcionamento da arbitragem
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 266.º — Supletividade](anexo-ii/artigo-0266.md)
 
@@ -1840,6 +2252,8 @@
 
 ##### Subsecção II — Audição das partes
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 273.º — Início da arbitragem](anexo-ii/artigo-0273.md)
 
 [Artigo 274.º — Audição das partes](anexo-ii/artigo-0274.md)
@@ -1850,11 +2264,15 @@
 
 ##### Subsecção III — Tentativa de acordo
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 277.º — Tentativa de acordo](anexo-ii/artigo-0277.md)
 
 [Artigo 278.º — Redução ou extinção da arbitragem](anexo-ii/artigo-0278.md)
 
 ##### Subsecção IV — Instrução
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 279.º — Instrução](anexo-ii/artigo-0279.md)
 
@@ -1862,9 +2280,13 @@
 
 ##### Subsecção V — Decisão
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 281.º — Decisão](anexo-ii/artigo-0281.md)
 
 ##### Subsecção VI — Apoio técnico e administrativo
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 282.º — Apoio técnico](anexo-ii/artigo-0282.md)
 
@@ -1878,21 +2300,33 @@
 
 ### Capítulo XIX — Arbitragem dos serviços mínimos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 287.º — Âmbito](anexo-ii/artigo-0287.md)
 
 #### Secção II — Designação de árbitros
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 288.º — Constituição do colégio arbitral](anexo-ii/artigo-0288.md)
 
 #### Secção III — Do funcionamento da arbitragem
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 289.º — Impedimento e suspeição](anexo-ii/artigo-0289.md)
 
 ##### Subsecção II — Audição das partes
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 290.º — Início e desenvolvimento da arbitragem](anexo-ii/artigo-0290.md)
 
@@ -1904,6 +2338,8 @@
 
 ##### Subsecção III — Decisão
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 294.º — Decisão](anexo-ii/artigo-0294.md)
 
 [Artigo 295.º — Designação dos trabalhadores](anexo-ii/artigo-0295.md)
@@ -1911,6 +2347,8 @@
 [Artigo 296.º — Subsidiariedade](anexo-ii/artigo-0296.md)
 
 ### Capítulo XX — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 297.º — Atribuições](anexo-ii/artigo-0297.md)
 

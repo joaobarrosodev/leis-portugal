@@ -7,3 +7,5 @@
 3 - O Estado pode apoiar as estruturas de representação colectiva dos trabalhadores, nos termos previstos na lei.
 
 4 - O Estado não pode discriminar as estruturas de representação colectiva dos trabalhadores relativamente a quaisquer outras entidades associativas.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

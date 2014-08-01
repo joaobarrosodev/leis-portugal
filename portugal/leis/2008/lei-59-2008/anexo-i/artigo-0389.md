@@ -19,3 +19,5 @@
 9 - Decorrido o prazo fixado no número anterior, o mediador comunica, em simultâneo, a cada uma das partes, no prazo de cinco dias, a aceitação ou recusa das partes.
 
 10 - O mediador está obrigado a guardar sigilo de todas as informações colhidas no decurso do procedimento que não sejam conhecidas da outra parte.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

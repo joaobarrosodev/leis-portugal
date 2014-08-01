@@ -17,3 +17,5 @@ a) Quando se trate de trabalhadores que ocupem postos de trabalho de motoristas 
 b) Em circunstâncias excepcionais e delimitadas no tempo, mediante autorização do membro do Governo competente ou, quando esta não for possível, mediante confirmação da mesma entidade, a proferir nos 15 dias posteriores à ocorrência.
 
 3 - O limite máximo a que se refere a alínea a) do n.º 1 pode ser aumentado até duzentas horas por ano, por instrumento de regulamentação colectiva de trabalho.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

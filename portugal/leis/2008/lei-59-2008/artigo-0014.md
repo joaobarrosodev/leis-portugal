@@ -13,3 +13,5 @@ a) A alteração do mapa de pessoal do órgão ou serviço, de forma a prever aq
 b) A imediata publicitação de procedimento concursal para recrutamento de trabalhadores com relação jurídica de emprego público por tempo indeterminado;
 
 5 - O procedimento concursal para recrutamento de trabalhadores com relação jurídica de emprego público por tempo determinado ou determinável ou sem relação jurídica de emprego público previamente estabelecida depende de parecer favorável dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública, nos termos previstos no n.º 6 do artigo 6.º da Lei n.º 12-A/2008, de 27 de Fevereiro.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

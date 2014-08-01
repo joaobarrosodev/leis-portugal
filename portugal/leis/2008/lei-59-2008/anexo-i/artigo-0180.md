@@ -7,3 +7,5 @@
 3 - Da aplicação do disposto nos números anteriores ao contrato cuja duração não atinja, por qualquer causa, 12 meses não pode resultar um período de férias superior ao proporcional à duração do vínculo, sendo esse período considerado para efeitos de remuneração, subsídio e antiguidade.
 
 4 - O disposto no número anterior aplica-se ainda sempre que o contrato cesse no ano subsequente ao da admissão.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

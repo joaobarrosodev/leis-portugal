@@ -19,3 +19,5 @@ d) Provar que o outro progenitor informou a respectiva entidade empregadora, pú
 5 - Se a mãe ou o pai trabalhar a tempo parcial, a dispensa diária para amamentação ou aleitação é reduzida na proporção do respectivo período normal de trabalho, não podendo ser inferior a trinta minutos.
 
 6 - Na situação referida no número anterior, a dispensa diária é gozada em período não superior a uma hora e, sendo caso disso, num segundo período com a duração remanescente, salvo se outro regime for acordado com a entidade empregadora pública.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

@@ -9,3 +9,5 @@
 4 - No caso previsto no número anterior, o trabalhador não pode retomar antecipadamente a prestação de trabalho a tempo completo quando, nos termos da alínea d) do n.º 1 do artigo 93.º, se tenha verificado a sua substituição por um trabalhador contratado a termo certo e enquanto esta durar.
 
 5 - O prazo previsto no n.º 3 pode ser elevado por instrumento de regulamentação colectiva de trabalho ou por acordo entre as partes.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

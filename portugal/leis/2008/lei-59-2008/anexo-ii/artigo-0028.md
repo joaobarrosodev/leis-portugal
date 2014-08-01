@@ -31,3 +31,5 @@ c) Rever as medidas tomadas para eliminar ou reduzir os riscos, tendo em conta o
 8 - Devem ser prestados ao trabalhador informações e conselho sobre a vigilância da saúde a que deve ser submetido depois de terminar a exposição aos riscos.
 
 9 - O médico responsável pela vigilância da saúde deve comunicar ao organismo do ministério responsável pela área laboral competente em matéria de segurança, higiene e saúde no trabalho os casos de cancro identificados como resultantes da exposição a um agente biológico, físico ou químico susceptível de implicar riscos para o património genético.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

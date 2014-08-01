@@ -9,3 +9,5 @@
 4 - A eleição dos membros da comissão de trabalhadores e das subcomissões de trabalhadores decorre em simultâneo, sendo aplicável o disposto nos artigos 210.º a 214.º, com as necessárias adaptações.
 
 5 - Na falta da comissão eleitoral eleita nos termos dos estatutos, a mesma é constituída por um representante de cada uma das listas concorrentes e igual número de representantes dos trabalhadores que convocaram a eleição.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

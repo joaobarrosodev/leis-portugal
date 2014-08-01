@@ -21,3 +21,5 @@ c) Provar que o seu cônjuge informou a respectiva entidade empregadora, públic
 7 - Em caso de internamento hospitalar do candidato à adopção ou do adoptando, o período de licença é suspenso pelo tempo de duração do internamento, mediante comunicação daquele à respectiva entidade empregadora pública, acompanhada de declaração passada pelo estabelecimento hospitalar.
 
 8 - O trabalhador candidato a adoptante não tem direito a licença por adopção do filho do cônjuge ou de pessoa que com ele viva em união de facto.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

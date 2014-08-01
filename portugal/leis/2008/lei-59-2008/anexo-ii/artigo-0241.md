@@ -19,3 +19,5 @@ e) Dispensa de serviço aos trabalhadores que participem em actividades de fisca
 4 - As dispensas de serviço previstas no n.º 1 são equiparadas a serviço efectivo, para todos os efeitos legais.
 
 5 - O exercício dos direitos previstos no presente artigo só pode ser impedido com fundamento, expresso e por escrito, em grave prejuízo para a realização do interesse público.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
