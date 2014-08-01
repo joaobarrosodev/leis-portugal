@@ -23,3 +23,5 @@ a) Caducidade por impossibilidade superveniente, absoluta e definitiva de a enti
 b) Despedimento por inadaptação.
 
 10 - Para os efeitos previstos no RCTFP, a inexistência de alternativas à cessação do contrato ou de outros postos de trabalho compatíveis com a categoria ou com a qualificação profissional do trabalhador é justificada através de declaração emitida pela entidade gestora da mobilidade.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

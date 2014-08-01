@@ -13,3 +13,5 @@ b) Os respectivos trabalhadores se devam encontrar sujeitos a deveres funcionais
 c) Para integração em tais carreiras, e em qualquer das categorias em que se desdobrem, seja exigida, em regra, a aprovação em curso de formação específico de duração não inferior a seis meses ou a aquisição de certo grau académico ou de certo título profissional.
 
 4 - A aprovação e a aquisição referidas na alínea c) do número anterior podem ter lugar durante o período experimental com que se inicia a nomeação ou o contrato.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

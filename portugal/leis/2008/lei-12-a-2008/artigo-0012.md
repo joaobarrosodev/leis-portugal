@@ -21,3 +21,5 @@
 10 - O tempo de serviço decorrido no período experimental que se tenha concluído sem sucesso é contado, sendo o caso, na carreira e categoria às quais o trabalhador regressa.
 
 11 - As regras previstas na lei geral sobre procedimento concursal para efeitos de recrutamento de trabalhadores são aplicáveis, com as necessárias adaptações, à constituição, composição, funcionamento e competência do júri, bem como à homologação e impugnação administrativa dos resultados da avaliação final.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

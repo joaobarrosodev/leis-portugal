@@ -29,3 +29,5 @@ b) Os serviços que não tenham quadro de pessoal aprovado devem elaborar mapas 
 10 - O incumprimento das revisões previstas nos artigos 101.º, 107.º e 112.º da presente lei determina a não actualização dos montantes dos suplementos remuneratórios previstos no artigo 112.º, a partir da data da entrada em vigor do RCTFP, e a redução dos orçamentos dos serviços em que são abonados, no montante total correspondente aos abonos a realizar no exercício orçamental corrente.
 
 11 - Os regimes que decorrem do presente artigo prevalecem sobre quaisquer leis especiais vigentes à data de entrada em vigor da presente lei.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

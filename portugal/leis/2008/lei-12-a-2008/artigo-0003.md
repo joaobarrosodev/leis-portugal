@@ -16,4 +16,6 @@ c) Dos instrumentos e normativos especiais previstos em diploma próprio.
 
 5 - Sem prejuízo do disposto no n.º 2 do artigo anterior, a presente lei não é aplicável às entidades públicas empresariais nem aos gabinetes de apoio quer dos membros do Governo quer dos titulares dos órgãos referidos nos n.os 2 e 3.
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 > Alterado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 47/2013 - Diário da República n.º 67/2013, Série I de 2013-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2013-259966), em vigor a partir de 2013-05-01

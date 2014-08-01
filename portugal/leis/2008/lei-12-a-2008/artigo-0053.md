@@ -20,6 +20,8 @@ a) Nos procedimentos concursais para constituição de relações jurídicas de 
 
 b) Nos procedimentos concursais para constituição de relações jurídicas de emprego público por tempo determinado ou determinável, abertos ao abrigo do disposto no n.º 5 do artigo 6.º, pode ser aplicado apenas o método de selecção avaliação curricular, sem prejuízo do disposto em lei especial.
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 > Alterado pelo/a Artigo 33.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 22-A/2008 - Diário da República n.º 81/2008, 1º Suplemento, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-2008-249529)

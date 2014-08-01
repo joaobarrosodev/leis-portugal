@@ -20,4 +20,6 @@ g) Do compromisso de cessação imediata da função ou actividade acumulada no 
 
 3 - Compete aos titulares de cargos dirigentes, sob pena de cessação da comissão de serviço, nos termos do respectivo estatuto, verificar da existência de situações de acumulação de funções não autorizadas, bem como fiscalizar, em geral, a estrita observância das garantias de imparcialidade no desempenho de funções públicas.
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 34/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/34-2010-344267), em vigor a partir de 2010-11-01

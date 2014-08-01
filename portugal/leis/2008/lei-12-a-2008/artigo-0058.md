@@ -41,3 +41,5 @@ b) Sendo o caso, nas despesas de administração de subsistemas de saúde da fun
 15 - Quando um trabalhador de órgão ou serviço deva exercer funções em central sindical ou confederação patronal, ou em entidade privada com representatividade equiparada nos sectores económico e social, o acordo pode prever que continue a ser remunerado, bem como as correspondentes comparticipações asseguradas, pelo órgão ou serviço.
 
 16 - No caso previsto no número anterior, o número máximo de trabalhadores cedidos é de quatro por cada central sindical e de dois por cada uma das restantes entidades.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

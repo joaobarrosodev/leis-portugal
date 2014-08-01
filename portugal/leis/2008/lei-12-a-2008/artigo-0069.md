@@ -11,3 +11,5 @@ b) Nenhum nível remuneratório correspondente às posições das várias catego
 c) Excepcionalmente, o nível correspondente à última posição remuneratória de uma categoria pode ser idêntico ao da primeira posição da categoria imediatamente superior;
 
 d) Tratando-se de carreiras unicategoriais, os intervalos entre aqueles níveis são constantes.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

@@ -113,3 +113,5 @@ bh) O Decreto-Lei n.º 149/2002, de 21 de Maio;
 bi) O Decreto-Lei n.º 101/2003, de 23 de Maio;
 
 bj) O artigo 6.º da Lei n.º 99/2003, de 27 de Agosto.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

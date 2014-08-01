@@ -4,6 +4,8 @@
 
 ## Título I — Objecto e âmbito de aplicação
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação subjectivo](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Âmbito de aplicação objectivo](artigo-0003.md)
 
 ## Título II — Gestão dos recursos humanos
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 4.º — Planificação da actividade e dos recursos](artigo-0004.md)
 
@@ -22,17 +26,27 @@
 
 ## Título III — Regimes de vinculação
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ### Capítulo I — Constituição da relação jurídica de emprego público
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Requisitos relativos ao trabalhador
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 8.º — Requisitos](artigo-0008.md)
 
 #### Secção II — Modalidades da relação jurídica de emprego público
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 9.º — Modalidades](artigo-0009.md)
 
 #### Secção III — Nomeação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 10.º — Âmbito da nomeação](artigo-0010.md)
 
@@ -56,6 +70,8 @@
 
 #### Secção IV — Contrato
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 20.º — Âmbito do contrato](artigo-0020.md)
 
 [Artigo 21.º — Modalidades do contrato](artigo-0021.md)
@@ -64,11 +80,15 @@
 
 #### Secção V — Comissão de serviço
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 23.º — Duração e renovação](artigo-0023.md)
 
 [Artigo 24.º — Posse](artigo-0024.md)
 
 ### Capítulo II — Garantias de imparcialidade
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 25.º — Incompatibilidades e impedimentos](artigo-0025.md)
 
@@ -84,6 +104,8 @@
 
 ### Capítulo III — Cessação da relação jurídica de emprego público
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 31.º — Disposições gerais](artigo-0031.md)
 
 [Artigo 32.º — Cessação da nomeação](artigo-0032.md)
@@ -94,11 +116,15 @@
 
 ### Capítulo IV — Contratos de prestação de serviços
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 35.º — Âmbito dos contratos de prestação de serviços](artigo-0035.md)
 
 [Artigo 36.º — Incumprimento do âmbito da celebração](artigo-0036.md)
 
 ### Capítulo V — Publicitação das modalidades de vinculação
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 37.º — Publicação](artigo-0037.md)
 
@@ -106,13 +132,21 @@
 
 ## Título IV — Regime de carreiras
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ### Capítulo I — Âmbito de aplicação do regime de carreiras
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 39.º — Âmbito de aplicação](artigo-0039.md)
 
 ### Capítulo II — Carreiras
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Organização das carreiras
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 40.º — Integração em carreiras](artigo-0040.md)
 
@@ -134,9 +168,13 @@
 
 #### Secção II — Carreiras gerais
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 49.º — Enumeração e caracterização](artigo-0049.md)
 
 ### Capítulo III — Recrutamento
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 50.º — Procedimento concursal](artigo-0050.md)
 
@@ -155,6 +193,8 @@
 [Artigo 57.º — Formação profissional](artigo-0057.md)
 
 ### Capítulo IV — Mobilidade geral
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 58.º — Cedência de interesse público](artigo-0058.md)
 
@@ -176,15 +216,23 @@
 
 ## Título V — Regime de remunerações
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 ### Capítulo I — Remunerações
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 #### Secção I — Componentes da remuneração
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 66.º — Direito à remuneração](artigo-0066.md)
 
 [Artigo 67.º — Componentes da remuneração](artigo-0067.md)
 
 #### Secção II — Remuneração base
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 68.º — Tabela remuneratória única](artigo-0068.md)
 
@@ -198,9 +246,13 @@
 
 #### Secção III — Suplementos remuneratórios
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 73.º — Condições de atribuição dos suplementos remuneratórios](artigo-0073.md)
 
 #### Secção IV — Prémios de desempenho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 74.º — Preparação da atribuição](artigo-0074.md)
 
@@ -210,6 +262,8 @@
 
 ### Capítulo II — Descontos
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 [Artigo 77.º — Enumeração](artigo-0077.md)
 
 [Artigo 78.º — Descontos obrigatórios](artigo-0078.md)
@@ -217,6 +271,8 @@
 [Artigo 79.º — Descontos facultativos](artigo-0079.md)
 
 ## Título VI — Regime jurídico-funcional das modalidades de constituição da relação jurídica de emprego público
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
 
 [Artigo 80.º — Fontes normativas da nomeação](artigo-0080.md)
 

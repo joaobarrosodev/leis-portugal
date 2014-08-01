@@ -11,3 +11,5 @@ c) Trabalhadores integrados em outras carreiras;
 d) Sendo o caso, trabalhadores que exerçam os respectivos cargos em comissão de serviço ou que sejam sujeitos de outras relações jurídicas de emprego público por tempo determinado ou determinável e indivíduos sem relação jurídica de emprego público previamente estabelecida.
 
 2 - Na falta de lei especial em contrário, quando se trate de categorias superiores de carreiras pluricategoriais, podem candidatar-se ao procedimento, para além dos referidos no número anterior, trabalhadores integrados na mesma carreira, em diferente categoria, do órgão ou serviço em causa, que se encontrem a cumprir ou a executar idêntica atribuição, competência ou actividade.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

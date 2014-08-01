@@ -11,3 +11,5 @@ b) Dentro do mesmo órgão ou serviço ou entre dois órgãos ou serviços;
 c) Abrangendo indistintamente trabalhadores em actividade ou que se encontrem colocados em situação de mobilidade especial;
 
 d) A tempo inteiro ou a tempo parcial, conforme o acordado entre os sujeitos que devam dar o seu acordo.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

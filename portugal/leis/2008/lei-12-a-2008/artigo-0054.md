@@ -11,3 +11,5 @@ c) A ordenação final dos candidatos é unitária, ainda que lhes tenham sido a
 d) O recrutamento efectua-se pela ordem decrescente da ordenação final dos candidatos colocados em situação de mobilidade especial e, esgotados estes, dos restantes candidatos.
 
 2 - A tramitação do procedimento concursal, incluindo a do destinado a constituir reservas de recrutamento em cada órgão ou serviço ou em entidade centralizada, é regulamentada por portaria do membro do Governo responsável pela área da Administração Pública ou, tratando-se de carreira especial relativamente à qual aquela tramitação se revele desadequada, por portaria deste membro do Governo e daquele cujo âmbito de competência abranja órgão ou serviço em cujo mapa de pessoal se contenha a previsão da carreira.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

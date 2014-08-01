@@ -8,4 +8,6 @@
 
 4 - As leis especiais de revisão dos regimes de vinculação, de carreiras e de remunerações referidas no número anterior obedecem aos princípios subjacentes aos artigos 4.º a 8.º, n.os 1 a 3 do artigo 9.º, artigos 25.º a 31.º, 40.º e 41.º, n.os 1 a 4 do artigo 42.º, n.os 1 e 2 do artigo 43.º, n.º 1 do artigo 45.º, artigos 46.º, 47.º e 50.º, n.os 1 e 3 do artigo 66.º, artigo 67.º, n.os 1 e 2 do artigo 68.º, n.º 1 do artigo 69.º, artigos 70.º, 72.º, 73.º, 76.º a 79.º, 83.º e 84.º, n.º 1 do artigo 88.º, artigos 101.º a 103.º, n.os 1 a 3 do artigo 104.º, artigo 109.º, n.º 1 do artigo 112.º, artigos 113.º e 114.º, n.os 1 a 3 e 6 a 10 do artigo 117.º e artigo 118.º, com as adaptações impostas pela organização das Forças Armadas ou da Guarda Nacional Republicana e pelas competências dos correspondentes órgãos e serviços.
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 22-A/2008 - Diário da República n.º 81/2008, 1º Suplemento, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-2008-249529)

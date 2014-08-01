@@ -29,3 +29,5 @@ b) Da sociedade em cujo capital detenha, directa ou indirectamente, por si mesmo
 6 - Para efeitos do disposto no Código do Procedimento Administrativo, os trabalhadores devem comunicar ao respectivo superior hierárquico, antes de tomadas as decisões, praticados os actos ou celebrados os contratos referidos nos n.os 1 e 2, a existência das situações referidas no n.º 4.
 
 7 - É aplicável, com as necessárias adaptações, o disposto no artigo 51.º do Código do Procedimento Administrativo.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01

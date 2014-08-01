@@ -13,3 +13,5 @@
 6 - Os artigos 50.º a 53.º, o n.º 1 do artigo 54.º e os artigos 55.º a 57.º produzem efeitos na data da entrada em vigor da portaria prevista no n.º 2 do artigo 54.º
 
 7 - As restantes disposições da presente lei produzem efeitos na data de entrada em vigor do RCTFP.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01
