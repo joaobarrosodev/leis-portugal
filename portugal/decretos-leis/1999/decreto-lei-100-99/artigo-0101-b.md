@@ -18,4 +18,6 @@ c) Que se mantenham na situação de licença sem vencimento desde a data da reo
 
 > Nota: [Artigo 79.º, Decreto-Lei n.º 29-A/2011 - Diário da República n.º 42/2011, 1º Suplemento, Série I de 2011-03-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-a-2011-144217) O disposto no presente artigo, aplica-se aos trabalhadores ali mencionados que se mantenham em situação de licença sem vencimento ou remuneração à data de entrada em vigor do presente decreto-lei.
 
+> Revogado pelo/a Artigo 44.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 > Aditado pelo/a Artigo 79.º do/a [Decreto-Lei n.º 29-A/2011 - Diário da República n.º 42/2011, 1º Suplemento, Série I de 2011-03-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-a-2011-144217), com efeitos a partir de 2011-01-01.

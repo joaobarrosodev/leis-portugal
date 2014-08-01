@@ -9,3 +9,5 @@
 4 - À licença prevista no presente artigo aplica-se o disposto nos n.os 4, 5 e 6 do artigo 77.º e no n.º 3 do artigo 82.º
 
 5 - A concessão de licença por período superior a dois anos determina a abertura de vaga, tendo o funcionário, no momento do regresso, direito a ser provido em vaga da sua categoria e ficando como supranumerário do quadro enquanto a mesma não ocorrer.
+
+> Revogado pelo/a Artigo 44.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.

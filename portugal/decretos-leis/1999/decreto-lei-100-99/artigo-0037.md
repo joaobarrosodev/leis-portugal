@@ -5,3 +5,5 @@
 2 - Se a junta médica considerar o interessado apto para regressar ao serviço, as faltas dadas no período de tempo que mediar entre o termo do período de 60 dias e o parecer da junta são consideradas justificadas por doença.
 
 3 - Para efeitos do disposto no artigo anterior, o período de 60 dias consecutivos de faltas conta-se seguidamente mesmo nos casos em que haja transição de um ano civil para o outro.
+
+> Revogado pelo/a Artigo 44.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.

@@ -35,3 +35,5 @@ Especial destaque merece, ainda, o tratamento dado às ausências por greve, que
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 76/98, de 19 de Setembro, e nos termos da alínea b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 44.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.

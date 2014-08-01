@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-01 | Lei n.º 64-A/2008 e mais 1 ato |
 | 2013-01-01 | Lei n.º 66-B/2012 e mais 1 ato |
 | 2013-03-12 | Decreto-Lei n.º 36/2013 |
+| 2014-08-01 | Lei n.º 35/2014 |

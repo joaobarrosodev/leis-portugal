@@ -19,3 +19,5 @@ b) Requerer a passagem à situação de licença sem vencimento até 90 dias, po
 7 - O regresso ao serviço do funcionário que tenha passado a qualquer das situações de licença previstas na alínea b) do n.º 1 não está sujeito ao decurso de qualquer prazo.
 
 8 - Os processos de aposentação previstos neste artigo têm prioridade absoluta sobre quaisquer outros, devendo tal prioridade ser invocada pelos serviços quando da remessa do respectivo processo à Caixa Geral de Aposentações.
+
+> Revogado pelo/a Artigo 44.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.

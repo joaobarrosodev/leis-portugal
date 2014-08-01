@@ -10,4 +10,6 @@
 
 5 - A entidade empregadora procede, mensalmente, à comunicação das faltas ocorridas ao abrigo do artigo anterior, nos termos a definir pela CGA.
 
+> Revogado pelo/a Artigo 44.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 > Aditado pelo/a [Decreto-Lei n.º 36/2013 - Diário da República n.º 49/2013, Série I de 2013-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2013-258755), em vigor a partir de 2013-03-12.

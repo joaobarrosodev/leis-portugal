@@ -14,4 +14,6 @@
 
 7 - O documento comprovativo da doença pode ainda ser remetido por via electrónica pelas entidades referidas nos n.os 2, 3 e 4, no momento da certificação da situação de doença, ao serviço em que o funcionário ou agente exerce funções ou a organismo ao qual seja cometida a competência de recolha centralizada de tais documentos, sendo de imediato facultado ao funcionário ou agente cópia do referido documento ou documento comprovativo desse envio.
 
+> Revogado pelo/a Artigo 44.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 181/2007 - Diário da República n.º 89/2007, Série I de 2007-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2007-520848), em vigor a partir de 2007-06-01.

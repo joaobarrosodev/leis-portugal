@@ -16,6 +16,8 @@
 
 8 - O despacho previsto no número anterior é proferido até dezembro de cada ano, podendo abranger apenas determinadas unidades orgânicas ou estabelecimentos no âmbito do serviço, não prejudicando o direito a férias já adquirido.
 
+> Revogado pelo/a Artigo 44.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 > Alterado pelo/a [Lei n.º 66/2012 - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), em vigor a partir de 2013-01-01.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 117/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), em vigor a partir de 1999-08-16.
