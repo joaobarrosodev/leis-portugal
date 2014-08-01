@@ -8,7 +8,7 @@ a) Registos referidos no artigo 7.º, incluindo registos financeiros, tais como 
 
 b) Utilização dos produtos subvencionados em conformidade com o presente regulamento, nomeadamente se existirem indícios de eventuais irregularidades.
 
-2-A Nos casos em que um requerente referido no artigo 6.º, n.º 2, alíneas a) a d), e na alínea e), subalínea ii), solicita ajuda, a verificação administrativa deve incluir a verificação do fornecimento dos bens e da prestação dos serviços e da veracidade das despesas objecto de pedidos.
+2-A. Nos casos em que um requerente referido no artigo 6.º, n.º 2, alíneas a) a d), e na alínea e), subalínea ii), solicita ajuda, a verificação administrativa deve incluir a verificação do fornecimento dos bens e da prestação dos serviços e da veracidade das despesas objecto de pedidos.
 
 3. [**►M2**](http://publications.europa.eu/resource/celex/32011R1208) O número total de verificações *in loco* efectuadas em relação a cada período compreendido entre 1 de Agosto e 31 de Julho deve abranger, pelo menos, 5 % da ajuda distribuída a nível nacional e, pelo menos, 5 % de todos os requerentes referidos no artigo 6.º, n.º 2, alíneas a) a d), e na alínea e), subalínea i).**◄**
 
@@ -42,6 +42,6 @@ ii) A natureza e extensão das verificações efectuadas;
 
 iii) Observações e constatações.
 
-9. Para efeitos da recuperação de pagamentos indevidos, aplicam-se *mutatis mutandis* os n.^os^ 1, 3, 4 e 8 do artigo 73.º do Regulamento (CE) n.º 796/2004 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/ab0fd3db-72f2-422d-8b67-425deb0557ec.0018.03/DOC_1#E0005)).
+9. Para efeitos da recuperação de pagamentos indevidos, aplicam-se *mutatis mutandis* os n.^os^ 1, 3, 4 e 8 do artigo 73.º do Regulamento (CE) n.º 796/2004 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/5e4e9ea2-e15a-4c31-a317-e160d1391293.0014.02/DOC_1#E0006)).
 
 10. Sem prejuízo do artigo 9.º, em caso de fraude ou de negligência grave por que seja responsável, o requerente paga, além dos montantes correspondentes à recuperação de pagamentos indevidos em conformidade com o n.º 9, um montante igual à diferença entre o montante pago inicialmente e o montante a que tenha direito.
