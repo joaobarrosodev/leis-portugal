@@ -9,3 +9,5 @@
 4 - Na negociação suplementar a parte governamental será constituída por membro ou membros do Governo, sendo obrigatoriamente presidida pelo que for responsável pela Administração Pública e, no caso das negociações sectoriais, pelo que for responsável pelo sector.
 
 5 - Finda a negociação suplementar sem obtenção de acordo, o Governo toma a decisão que entender adequada, sem prejuízo do disposto no n.º 3 do artigo 5.º
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.

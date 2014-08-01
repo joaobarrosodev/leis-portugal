@@ -9,3 +9,5 @@
 4 - Das reuniões havidas são elaboradas actas, subscritas pelas partes, donde constará um resumo do que tiver ocorrido, designadamente os pontos em que não se tenha obtido acordo.
 
 5 - As negociações sectoriais iniciam-se em qualquer altura do ano e têm a duração que for acordada entre as partes, aplicando-se-lhes os princípios constantes dos números anteriores.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.

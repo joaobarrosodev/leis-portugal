@@ -49,3 +49,5 @@ m) Na elaboração da legislação respeitante ao regime geral ou especial da fu
 12 - O prazo para apreciação escrita dos projectos de diploma por parte das associações sindicais nunca pode ser inferior a 20 dias a contar da sua recepção por parte da associação sindical, salvo acordo expresso em contrário.
 
 13 - O prazo previsto no número anterior é, porém, contado a partir do dia útil imediatamente seguinte ao do recebimento das informações solicitadas ao abrigo do n.º 3 do artigo 3.º
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
