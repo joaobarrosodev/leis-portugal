@@ -29,3 +29,5 @@ j) Os postos de turismo.
 4 - Relativamente a certos grupos profissionais que exerçam funções nos serviços de regime de funcionamento especial, pode, em alternativa, ser determinada a adopção do regime previsto nos n.os 2 a 4 do artigo anterior por despacho do dirigente máximo do serviço.
 
 5 - O regime da semana de cinco dias deve ser progressivamente estendido aos serviços com regime de funcionamento especial, por portaria do membro do Governo competente, do Ministro das Finanças e do membro do Governo que tutela a Administração Pública, desde que daí não resulte o encerramento dos serviços aos utentes nem agravamento dos encargos com o pessoal.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.

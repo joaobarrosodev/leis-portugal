@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-08-18 | Decreto-Lei n.º 169/2006 |
 | 2009-01-01 | Lei n.º 64-A/2008 |
 | 2013-01-01 | Lei n.º 66/2012 |
+| 2014-08-01 | Lei n.º 35/2014 |

@@ -7,3 +7,5 @@
 3 - Pode ser fixado para os funcionários e agentes portadores de deficiência, pelo respectivo dirigente máximo e a pedido do interessado, mais do que um intervalo de repouso e com duração diferente da prevista no número anterior, mas sem exceder no total o limite nele estabelecido.
 
 4 - Ao pessoal encarregado da limpeza dos serviços deve ser fixado um horário especial que recaia apenas num dos períodos do dia e evite a completa coincidência do exercício das suas funções com os períodos normais do serviço ou plataformas fixas.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objecto, âmbito e princípios gerais
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Período de funcionamento](artigo-0002.md)
@@ -18,7 +20,11 @@
 
 ### Capítulo II — Duração do trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 #### Secção I — Regime geral da duração de trabalho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
 
 [Artigo 7.º — Duração semanal do trabalho](artigo-0007.md)
 
@@ -28,6 +34,8 @@
 
 #### Secção II — Regimes especiais da duração de trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 [Artigo 10.º — Regime dos serviços de funcionamento especial](artigo-0010.md)
 
 [Artigo 11.º — Regime do trabalho a tempo parcial](artigo-0011.md)
@@ -36,13 +44,19 @@
 
 ### Capítulo III — Regimes de trabalho e condições da sua prestação
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 #### Secção I — Princípios gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
 
 [Artigo 13.º — Horário de trabalho](artigo-0013.md)
 
 [Artigo 14.º — Modo de verificação dos deveres de assiduidade e de pontualidade](artigo-0014.md)
 
 #### Secção II — Modalidades de horário de trabalho
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
 
 [Artigo 15.º — Modalidades de horário](artigo-0015.md)
 
@@ -62,13 +76,19 @@
 
 #### Secção III — Não sujeição a horário de trabalho e isenção de horário de trabalho
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 [Artigo 23.º — Não sujeição a horário de trabalho](artigo-0023.md)
 
 [Artigo 24.º — Isenção de horário de trabalho](artigo-0024.md)
 
 ### Capítulo IV — Trabalho extraordinário, nocturno, em dias de descanso e em feriados
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 #### Secção I — Trabalho extraordinário
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
 
 [Artigo 25.º — Noção](artigo-0025.md)
 
@@ -86,19 +106,27 @@
 
 #### Secção II — Trabalho nocturno
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 [Artigo 32.º — Noção e regime](artigo-0032.md)
 
 #### Secção III — Trabalho em dias de descanso semanal, de descanso complementar e em feriados
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 [Artigo 33.º — Regime](artigo-0033.md)
 
 #### Secção IV — Autorização e responsabilização
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
 
 [Artigo 34.º — Autorização](artigo-0034.md)
 
 [Artigo 35.º — Responsabilização](artigo-0035.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
 
 [Artigo 36.º — Cálculo da remuneração horária normal](artigo-0036.md)
 

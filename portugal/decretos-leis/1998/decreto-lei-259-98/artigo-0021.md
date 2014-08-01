@@ -26,4 +26,6 @@ c) 20% a 15% quando o regime de turnos for semanal total ou parcial.
 
 10 - O subsídio de um turno está sujeito ao desconto da quota legal para a Caixa Geral de Aposentações e intervém no cálculo da pensão de aposentação pela forma prevista na alínea b) do n.º 1 do artigo 47.º do Estatuto da Aposentação.
 
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
+
 > Retificado pelo/a [Declaração de Rectificação n.º 13-E/98 - Diário da República n.º 200/1998, 2º Suplemento, Série I-A de 1998-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-e-1998-574712), em vigor a partir de 1998-08-31.

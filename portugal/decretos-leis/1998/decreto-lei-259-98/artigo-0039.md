@@ -29,3 +29,5 @@ b) Não podem ser prestados, por dia, mais de nove horas de trabalho, no caso de
 10 - O crédito de não trabalho de três dias, referido no número anterior, que não foi usado até ao termo do ano civil de 1996, por razões de conveniência de serviço ou interesse relevante do próprio trabalhador, deve ser gozado durante o ano civil de 1997.
 
 11 - Os créditos de não trabalho que não foram usados até ao termo do ano civil de 1996 podem ser gozados seguida ou interpoladamente, repartidos por meios dias ou não, e ser associados ao gozo de férias ou a um período de faltas, de qualquer natureza, mantendo-se, também, o direito ao subsídio de refeição.
+
+> Revogado pelo/a Artigo 42.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
