@@ -2,7 +2,7 @@
 
 1 - O Fundo tem por objecto garantir o reembolso de depósitos constituídos nas instituições de crédito que nele participem.
 
-2 - O Fundo pode, ainda, intervir no âmbito da execução de medidas de resolução, nos casos referidos no n.º 7 do artigo 145.º-F e no n.º 7 do artigo 145.º-H, de acordo com o regime previsto no artigo 167.º-A.
+2 - O Fundo pode, ainda, intervir no âmbito da execução de medidas de resolução, nos termos do n.º 8 do artigo 145.º-F e do n.º 7 do artigo 145.º-H e de acordo com o regime previsto no artigo 167.º-A.
 
 3 - O Fundo pode, igualmente, prestar assistência financeira ao Fundo de Garantia do Crédito Agrícola Mútuo quando os recursos financeiros deste se mostrem insuficientes para o cumprimento das suas obrigações relacionadas com o reembolso de depósitos.
 
@@ -11,6 +11,8 @@
 5 - São abrangidos pelo disposto no número anterior os fundos representados por certificados de depósito emitidos pela instituição de crédito, mas não os representados por outros títulos de dívida por ela emitidos nem os débitos emergentes de aceites próprios ou de promissórias em circulação.
 
 6 - Não são abrangidas pelo disposto no n.º 4 os saldos credores ou créditos que resultem de quaisquer operações de investimento, incluindo aquelas em que o reembolso do capital, acrescido de eventuais remunerações, apenas é garantido ao abrigo de um compromisso contratual específico, acordado com a instituição de crédito ou com uma terceira entidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114-A/2014 - Diário da República n.º 147/2014, 1º Suplemento, Série I de 2014-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-a-2014-55068738), em vigor a partir de 2014-08-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
