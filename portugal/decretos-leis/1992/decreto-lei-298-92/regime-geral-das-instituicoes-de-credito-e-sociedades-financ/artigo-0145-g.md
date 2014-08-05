@@ -16,7 +16,7 @@
 
 8 - O banco de transição pode iniciar a sua actividade sem prévio cumprimento dos requisitos legais relacionados com o registo comercial e demais procedimentos formais previstos por lei, sem prejuízo do posterior cumprimento dos mesmos no mais breve prazo possível.
 
-9 - O Banco de Portugal define, por aviso, as regras aplicáveis à criação e ao funcionamento dos bancos de transição.
+9 - O Banco de Portugal desenvolve por aviso as regras aplicáveis aos bancos de transição.
 
 10 - O Código das Sociedades Comerciais é aplicável aos bancos de transição, com as adaptações necessárias aos objectivos e à natureza destas instituições.
 
@@ -27,5 +27,7 @@
 13 - O banco de transição deve obedecer, no desenvolvimento da sua actividade, a critérios de gestão que assegurem a manutenção de baixos níveis de risco.
 
 14 - A transferência, parcial ou total, de activos, passivos, elementos extrapatrimoniais e activos sob gestão de uma instituição de crédito para um ou mais bancos de transição para o efeito constituídos é comunicada à Autoridade da Concorrência, bem como a eventual prorrogação do prazo previsto no n.º 12, mas atendendo à sua transitoriedade não consubstancia uma operação de concentração de empresas para efeitos da legislação aplicável em matéria de concorrência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114-B/2014 - Diário da República n.º 148/2014, 1º Suplemento, Série I de 2014-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-b-2014-55069677), em vigor a partir de 2014-08-05
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
