@@ -168,6 +168,10 @@ Captação QA6
 
 (ver documento original)
 
+Captação QA6A
+
+(ver documento original)
+
 Captação QA7
 
 (ver documento original)
@@ -321,3 +325,5 @@ Captação ES9
 Captação ES11
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 152/2014 - Diário da República n.º 148/2014, Série I de 2014-08-04](https://diariodarepublica.pt/dr/detalhe/portaria/152-2014-55068743), em vigor a partir de 2014-08-05
