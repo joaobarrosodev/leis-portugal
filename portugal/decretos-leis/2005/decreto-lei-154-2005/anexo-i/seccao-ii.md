@@ -2,7 +2,7 @@
 
 a) Insectos, ácaros e nemátodos em qualquer fase do seu desenvolvimento
 
-1 - Globodera pallida (Stone) Behrens.
+1 - (Revogado).
 
 2 - Globodera rostochiensis (Wollenweber) Behrens.
 
@@ -45,3 +45,5 @@ d) Vírus e organismos afins
 2 - Apricot chlorotic leafroll mycoplasm.
 
 3 - Pear decline mycoplasm.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2014 - Diário da República n.º 149/2014, Série I de 2014-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2014-55076558), em vigor a partir de 2014-08-06
