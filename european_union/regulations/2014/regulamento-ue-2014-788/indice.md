@@ -78,16 +78,16 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2014214PT.01001201-E0001) [JO L 131 de 28.5.2009, p. 11](http://publications.europa.eu/resource/oj/JOL_2009_131_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/52cb2acc-7b92-4903-b1ed-5ed97d72ab8c.0015.02/DOC_1#src.E0001)) JO L 131 de 28.5.2009, p. 11.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2014214PT.01001201-E0002) [JO L 324 de 29.11.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_324_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/52cb2acc-7b92-4903-b1ed-5ed97d72ab8c.0015.02/DOC_1#src.E0002)) JO L 324 de 29.11.2002, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2014214PT.01001201-E0003) [JO L 131 de 28.5.2009, p. 47](http://publications.europa.eu/resource/oj/JOL_2009_131_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/52cb2acc-7b92-4903-b1ed-5ed97d72ab8c.0015.02/DOC_1#src.E0003)) JO L 131 de 28.5.2009, p. 47.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2014214PT.01001201-E0004) [JO L 162 de 25.6.2009, p. 6](http://publications.europa.eu/resource/oj/JOL_2009_162_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/52cb2acc-7b92-4903-b1ed-5ed97d72ab8c.0015.02/DOC_1#src.E0004)) JO L 162 de 25.6.2009, p. 6.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2014214PT.01001201-E0005) [JO L 131 de 28.5.2009, p. 57](http://publications.europa.eu/resource/oj/JOL_2009_131_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/52cb2acc-7b92-4903-b1ed-5ed97d72ab8c.0015.02/DOC_1#src.E0005)) JO L 131 de 28.5.2009, p. 57.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2014214PT.01001201-E0006) [JO L 298 de 26.10.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_298_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/52cb2acc-7b92-4903-b1ed-5ed97d72ab8c.0015.02/DOC_1#src.E0006)) JO L 298 de 26.10.2012, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2014214PT.01001201-E0007) [JO L 362 de 31.12.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_362_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/52cb2acc-7b92-4903-b1ed-5ed97d72ab8c.0015.02/DOC_1#src.E0007)) JO L 362 de 31.12.2012, p. 1.

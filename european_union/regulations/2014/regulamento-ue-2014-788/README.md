@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-07-19 | Regulamento (UE) n. ° 788/2014 da Comissão, de 18 de julho de 2014 |
+| 2014-08-08 | leis-portugal (ato por identificar) |

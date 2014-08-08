@@ -8,9 +8,7 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo às regras comuns para as organizações de vistoria e inspeção de navios [([^1])](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntr1-L_2014214PT.01001201-E0001), nomeadamente o artigo 14.º, n.º 2,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo às regras comuns para as organizações de vistoria e inspeção de navios ([^1^](http://publications.europa.eu/resource/cellar/52cb2acc-7b92-4903-b1ed-5ed97d72ab8c.0015.02/DOC_1#E0001)), nomeadamente o artigo 14.º, n.º 2,
 
 (1) Os artigos 6.º e 7.º do Regulamento (CE) n.º 391/2009 habilitam a Comissão a aplicar coimas e sanções pecuniárias temporárias a organizações reconhecidas, definidas no artigo 2.º do regulamento, ou a retirar-lhes o reconhecimento, a fim de assegurar a observância dos critérios e obrigações estabelecidos no regulamento com o claro objetivo de remover qualquer ameaça potencial à segurança ou ao ambiente.
 
@@ -38,6 +36,6 @@ Considerando o seguinte:
 
 (13) A aplicação do presente regulamento requer a cooperação eficaz dos Estados-Membros interessados, da Comissão e da Agência Europeia da Segurança Marítima. É necessário, portanto, precisar os direitos e obrigações de cada parte no quadro dos procedimentos previstos no presente regulamento, a fim de assegurar a eficácia dos processos de investigação, decisão e acompanhamento, em conformidade com os artigos 6.º e 7.º do Regulamento (CE) n.º 391/2009.
 
-(14) As medidas previstas no presente regulamento estão em conformidade com o parecer do Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), instituído pelo Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho [([^2])](http://publications.europa.eu/resource/cellar/d73fb329-0f00-11e4-a7d0-01aa75ed71a1.0018.03/DOC_1#ntr2-L_2014214PT.01001201-E0002),
+(14) As medidas previstas no presente regulamento estão em conformidade com o parecer do Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), instituído pelo Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/52cb2acc-7b92-4903-b1ed-5ed97d72ab8c.0015.02/DOC_1#E0002)),
 
 ADOTOU O PRESENTE REGULAMENTO:
