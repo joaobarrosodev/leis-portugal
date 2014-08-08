@@ -10,4 +10,14 @@
 
 5 - Na ausência de definição da época balnear de uma água balnear nos termos dos números anteriores, a mesma decorre entre 1 de junho e 30 de setembro de cada ano.
 
+6 - Fora da duração da época balnear, é permitido o funcionamento das concessões balneares, e respetivos serviços complementares e ou acessórios, durante os períodos temporais que para o efeito sejam requeridos pelos respetivos concessionários.
+
+7 - O requerimento referido no número anterior é dirigido ao Capitão do Porto territorialmente competente, considerando-se tacitamente deferido caso não seja objeto de decisão no prazo de 10 dias a contar da data da sua receção pelo Capitão do Porto, podendo apenas ser indeferido com fundamento na, ou em situações de, interdição da praia.
+
+8 - O requerimento previsto no número anterior, bem como o correspondente procedimento, referidos nos n.os 6 e 7, não estão sujeitos ao pagamento de qualquer taxa ou emolumento.
+
+9 - Fora do período da época balnear, e mesmo que se verifique o funcionamento de concessões balneares, não há obrigatoriedade de se proceder à análise de qualidade das águas balneares, nem pende sobre o concessionário de praia qualquer obrigação de assegurar a vigilância da praia e ou a existência de meios de salvamento e assistência a banhistas, sendo, no entanto, obrigatória a informação ao público, através da instalação de sinalização adequada no apoio de praia acerca da ausência daqueles.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 121/2014 - Diário da República n.º 151/2014, Série I de 2014-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2014-55235835), em vigor a partir de 2014-08-08
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2012-177865), em vigor a partir de 2012-05-24
