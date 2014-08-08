@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-03-02 | Decreto-Lei n.º 44/2002 |
 | 2012-11-01 | Decreto-Lei n.º 235/2012 |
+| 2014-08-08 | Decreto-Lei n.º 121/2014 |

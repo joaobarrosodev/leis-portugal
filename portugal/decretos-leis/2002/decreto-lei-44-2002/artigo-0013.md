@@ -108,8 +108,10 @@ c) Dar parecer sobre os processos de delimitação do domínio público hídrico
 
 d) Fiscalizar e promover as medidas cautelares que assegurem a preservação e defesa do património cultural subaquático, sem prejuízo das competências legalmente atribuídas a outros órgãos de tutela;
 
-e) Publicar os editais de praia, estabelecendo os instrumentos de regulamentação conexos com a actividade balnear e a assistência aos banhistas nas praias, designadamente no respeitante a vistorias dos apoios de praia.
+e) Publicar os editais de praia, estabelecendo os instrumentos de regulamentação conexos com a atividade balnear e a assistência a banhistas nas praias, designadamente no respeitante a vistorias dos apoios de praia, em termos a fixar por portaria dos membros do Governo responsáveis pelas áreas da defesa nacional e do ambiente.
 
 9 - Compete ao capitão do porto, no âmbito da pesca, da aquicultura e das actividades conexas, executar as competências previstas em legislação específica.
 
 10 - Compete ainda ao capitão do porto exercer as demais competências previstas em leis especiais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 121/2014 - Diário da República n.º 151/2014, Série I de 2014-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2014-55235835), em vigor a partir de 2014-08-08
