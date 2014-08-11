@@ -6,7 +6,7 @@ a) Colocar no mercado apenas os equipamentos conformes com o disposto no present
 
 b) Certificar-se de que o fabricante aplicou o procedimento de avaliação da conformidade adequado, antes de colocarem os EEE no mercado;
 
-c) Certificar-se, antes de colocarem os EEE no mercado, de que o fabricante elaborou a documentação técnica e respeitou os requisitos previstos nas alíneas f) e g) do n.º 1 do artigo 7.º, bem como se os EEE ostentam a marcação «CE» e vêm acompanhados dos documentos necessários;
+c) Certificar-se, antes de colocarem os EEE no mercado, de que o fabricante elaborou a documentação técnica e respeitou os requisitos previstos nas alíneas g) e h) do n.º 1 do artigo 7.º, bem como se os EEE ostentam a marcação «CE» e vêm acompanhados dos documentos necessários;
 
 d) Indicar o seu nome, nome comercial registado ou marca registada e o endereço de contacto nos EEE ou, se tal não for possível, na embalagem ou num documento que acompanhe o EEE;
 
@@ -25,3 +25,5 @@ j) Cooperar com a entidade competente, a pedido desta, em qualquer ação para a
 2 - Para efeitos do disposto na alínea d) do número anterior, pode ser aplicada legislação específica caso preveja disposições relativas à afixação do nome e endereço do importador que sejam pelo menos tão rigorosas.
 
 3 - A pedido da entidade competente ou das autoridades de fiscalização, os importadores devem ainda traduzir para língua portuguesa toda a informação e documentação necessárias para demonstrar a conformidade dos EEE com o disposto no presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2014 - Diário da República n.º 150/2014, Série I de 2014-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2014-55235780), em vigor a partir de 2014-08-11

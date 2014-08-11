@@ -64,6 +64,8 @@
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Aplicações isentas da restrição prevista no n.º 1 do artigo 5.º](anexo-i/anexo.md)
 
 [Anexo II — Aplicações isentas da restrição prevista no n.º 1 do artigo 5.º no que respeita aos dispositivos médicos e aos instrumentos de monitorização e controlo](anexo-ii/anexo.md)
