@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-07-02 | Directiva 2009/71/Euratom do Conselho, de 25 de Junho de 2009 |
+| 2014-08-14 | Diretiva 2014/87/Euratom do Conselho de 8 de julho de 2014 |

@@ -1,11 +1,23 @@
 ###### Artigo 6.º — Titulares das licenças
 
-1. Os Estados-Membros asseguram que a principal responsabilidade pela segurança de uma instalação nuclear incumba ao titular da licença. Essa responsabilidade não pode ser delegada.
+Os Estados-Membros asseguram que o quadro nacional exige que:
 
-2. Os Estados-Membros asseguram-se da existência de um quadro nacional que exija que os titulares das licenças analisem, verifiquem e melhorem continuamente, na medida do razoável e sob a supervisão da autoridade reguladora competente, a segurança nuclear das suas instalações nucleares, de forma sistemática e verificável.
+a) A principal responsabilidade pela segurança nuclear de uma instalação nuclear incumba ao titular da licença. Essa responsabilidade não pode ser delegada e inclui a responsabilidade pelas atividades de contratantes e subcontratantes cujas atividades possam afetar a segurança nuclear de uma instalação nuclear;
 
-3. As avaliações referidas no n.º 2 devem incluir a verificação das medidas existentes para a prevenção de acidentes e a minoração das suas consequências, incluindo a verificação das barreiras físicas e dos procedimentos administrativos de protecção a efectuar pelo titular da licença que teriam de falhar para que os trabalhadores e a população em geral fossem significativamente afectados pelas radiações ionizantes.
+b) Ao apresentar um pedido de licença, o requerente seja obrigado a apresentar uma demonstração de segurança nuclear. O âmbito e o nível de pormenor da demonstração devem ser proporcionais à potencial magnitude e à natureza do perigo relevante para a instalação nuclear e o respetivo local;
 
-4. Os Estados-Membros garantem que o quadro nacional existente exija que os titulares das licenças instituam e ponham em prática sistemas de gestão da segurança que dêem a devida prioridade à segurança nuclear e sejam periodicamente verificados pela autoridade reguladora competente.
+c) Os titulares das licenças avaliem e verifiquem regularmente e melhorem continuamente, na medida do razoavelmente exequível, a segurança nuclear das suas instalações nucleares, de forma sistemática e verificável. Isso deve incluir a verificação das medidas existentes para a prevenção de acidentes e a minoração das suas consequências, incluindo a verificação da aplicação das disposições de defesa em profundidade;
 
-5. Os Estados-Membros asseguram-se da existência de um quadro nacional que exija que os titulares das licença prevejam e mantenham os recursos financeiros e humanos adequados para desempenhar as suas obrigações relativamente à segurança nuclear de uma instalação nuclear, tal como previsto nos n.^os^ 1 a 4.
+d) Os titulares das licenças instituam e ponham em prática sistemas de gestão da segurança que deem a devida prioridade à segurança nuclear;
+
+e) Os titulares das licenças prevejam procedimentos e mecanismos adequados de emergência *in situ*, incluindo orientações para a gestão de acidentes graves ou disposições equivalentes, de modo a responder eficazmente aos acidentes, a fim de prevenir ou atenuar as suas consequências. Em particular, esses procedimentos e mecanismos devem:
+
+i) ser coerentes com outros procedimentos operativos e ser periodicamente objeto de exercícios para verificar a sua viabilidade,
+
+ii) destinar-se a fazer frente aos acidentes e acidentes graves que possam ocorrer em todos os modos de funcionamento e aos que impliquem ou afetem simultaneamente várias unidades,
+
+iii) prever dispositivos para receber assistência externa,
+
+iv) ser revistos periodicamente e regularmente atualizados, tendo em conta a experiência dos exercícios e os ensinamentos retirados dos acidentes;
+
+f) Os titulares das licenças prevejam e mantenham recursos financeiros e recursos humanos com as adequadas habilitações e competências, necessários para cumprir as suas obrigações relativamente à segurança nuclear de uma instalação nuclear. Os titulares de licenças asseguram que os contratantes e subcontratantes sob a sua responsabilidade, e cujas atividades possam afetar a segurança nuclear de uma instalação nuclear, disponham dos recursos humanos necessários com as adequadas habilitações e competências para cumprirem as suas obrigações.

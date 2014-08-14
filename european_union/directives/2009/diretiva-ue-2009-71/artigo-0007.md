@@ -1,3 +1,3 @@
-###### Artigo 7.º — Qualificações e competências em matéria de segurança
+###### Artigo 7.º — Competências e qualificações em matéria de segurança nuclear
 
-Os Estados-Membros velam por que o quadro nacional existente preveja que sejam tomadas disposições em matéria de educação e formação por todas as partes para o seu pessoal com responsabilidades relacionadas com a segurança nuclear das instalações nucleares a fim de preservar e desenvolver qualificações e competências no domínio da segurança nuclear.
+Os Estados-Membros velam por que o quadro nacional preveja que todas as partes adotem disposições em matéria de formação para o seu pessoal que tenha responsabilidades relacionadas com a segurança nuclear das instalações nucleares, a fim de obter, preservar e desenvolver qualificações e competências em matéria de segurança nuclear e de preparação para situações de emergência *in situ*.
