@@ -2,7 +2,7 @@
 
 1. Sempre que uma sociedade-mãe ou o seu estabelecimento estável, em virtude da associação da sociedade-mãe com a sociedade sua afiliada, obtenha lucros distribuídos de outra forma que não seja por ocasião da liquidação desta última, o Estado-Membro da sociedade-mãe e o Estado-Membro do estabelecimento estável da sociedade-mãe:
 
-a) Abstêm-se de tributar esses lucros; ou
+a) Abstêm-se de tributar esses lucros na medida em que não sejam dedutíveis pela filial, e tributam esses lucros na medida em que sejam dedutíveis pela filial, ou
 
 b) Tributam esses lucros autorizando a sociedade-mãe e o estabelecimento estável a deduzirem do montante do imposto devido a fracção do imposto sobre as sociedades paga sobre tais lucros pela sociedade afiliada e por qualquer sociedade subafiliada, na condição de cada sociedade e respectiva sociedade subafiliada estarem abrangidas pelas definições constantes do artigo 2.º e satisfazerem em cada nível os requisitos previstos no artigo 3.º, até ao limite do montante correspondente do imposto devido.
 
