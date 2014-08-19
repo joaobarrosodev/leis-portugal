@@ -28,6 +28,8 @@ f) Por um representante de cada uma das outras duas Autoridades Europeias de Sup
 
 Para efeitos de deliberações no âmbito da Diretiva 2014/59/UE, o membro do Conselho de Supervisores referido no n.º 1, alínea b), pode ser acompanhado, se necessário, por um representante da autoridade de resolução em cada Estado-Membro, sem direito a voto.
 
+Para os efeitos da Diretiva 2014/59/UE, o presidente do Conselho Único de Resolução tem o estatuto de observador junto do Conselho de Supervisores.
+
 7. O Conselho de Supervisores pode decidir convidar observadores para as suas reuniões.
 
 O Director Executivo pode participar nas reuniões do Conselho de Supervisores, sem direito a voto.

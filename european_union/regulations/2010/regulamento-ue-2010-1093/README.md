@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-10-30 | REGULAMENTO (UE) N. o 1022/2013 |
 | 2014-03-20 | DIRETIVA 2014/17/UE |
 | 2014-07-02 | DIRETIVA 2014/59/UE |
+| 2014-08-19 | REGULAMENTO (UE) N. o 806/2014 |
