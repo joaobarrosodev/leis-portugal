@@ -4,9 +4,11 @@
 
 2 - À categoria de técnico de apoio parlamentar correspondem nove posições remuneratórias e à de técnico de apoio parlamentar-coordenador quatro posições.
 
-3 - O acesso à categoria de técnico de apoio parlamentar-coordenador efetiva-se através de procedimento concursal, com exceção do posicionamento decorrente do disposto no n.º 2 do artigo 59.º
+3 - O acesso à categoria de técnico de apoio parlamentar-coordenador efetiva-se através de procedimento concursal, com exceção do posicionamento decorrente do disposto no n.º 3 do artigo 59.º
 
 4 - Podem candidatar-se à categoria de técnico de apoio parlamentar-coordenador os técnicos de apoio parlamentar posicionados, pelo menos, na 6.ª posição remuneratória que tenham, nos 10 anos anteriores, obtido avaliação positiva de desempenho de funções na Assembleia Legislativa da Região Autónoma da Madeira.
+
+> Retificado pelo/a [Declaração de Retificação n.º 57/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/57-2012-176366), produz efeitos a partir de 2012-08-14
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 
