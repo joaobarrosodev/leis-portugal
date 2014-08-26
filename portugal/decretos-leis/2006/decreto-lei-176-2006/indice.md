@@ -496,6 +496,10 @@
 
 [Artigo 181.º-A — Sanções acessórias](artigo-0181-a.md)
 
+[Artigo 181.º-B — Volume de negócios](artigo-0181-b.md)
+
+[Artigo 181.º-C — Critérios de graduação da medida da coima](artigo-0181-c.md)
+
 [Artigo 182.º — Regras especiais sobre publicidade](artigo-0182.md)
 
 [Artigo 183.º — Processo de contra-ordenação](artigo-0183.md)

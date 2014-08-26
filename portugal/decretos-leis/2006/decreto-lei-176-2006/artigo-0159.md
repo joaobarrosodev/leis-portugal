@@ -20,9 +20,11 @@ d) Mapa das despesas e eventuais receitas e respectivos documentos justificativo
 
 6 - Toda e qualquer associação, ou qualquer outro tipo de entidade, independentemente da sua natureza ou forma, designadamente representativa de determinado grupo de doentes, associação ou sociedade médica de cariz científico ou de estudos clínicos, ou ainda toda e qualquer entidade, pessoa coletiva ou singular, que receba subsídio, patrocínio, subvenção ou qualquer outro valor, bem ou direito avaliável em dinheiro, nos termos do número anterior, fica obrigada a comunicar esse facto, no prazo de 30 dias, ao INFARMED, I.P., em local apropriado da página eletrónica desta Autoridade Nacional, bem como a referenciar o facto em todo o documento destinado a divulgação pública que emita no âmbito da sua atividade.
 
-7 - Não se consideram abrangidos pelo dever de comunicação previsto no número anterior a retribuição e outras prestações regulares e periódicas, em dinheiro ou em espécie, a que o sujeito tenha direito como contrapartida da prestação de trabalho de natureza subordinada, nem as remunerações devidas pela prestação de trabalho sem subordinação, quando o prestador dependa economicamente do beneficiário da atividade.
+7 - Não se consideram abrangidos pelos deveres de comunicação previstos nos números anteriores a retribuição e outras prestações regulares e periódicas, em dinheiro ou em espécie, a que o sujeito tenha direito como contrapartida da prestação de trabalho de natureza subordinada, nem as remunerações devidas pela prestação de trabalho sem subordinação, quando o prestador dependa economicamente do beneficiário da atividade.
 
 8 - O INFARMED, I.P., disponibiliza na sua página eletrónica a informação prevista nos números anteriores.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 51/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/51-2014-56346571), em vigor a partir de 2014-08-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 
