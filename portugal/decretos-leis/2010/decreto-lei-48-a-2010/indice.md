@@ -110,6 +110,10 @@
 
 [Artigo 30.º — Sanções](anexo-i/artigo-0030.md)
 
+[Artigo 30.º-A — Volume de negócios](anexo-i/artigo-0030-a.md)
+
+[Artigo 30.º-B — Critérios de graduação da medida da coima](anexo-i/artigo-0030-b.md)
+
 ### Capítulo III — Disposição final
 
 [Artigo 31.º — Dispensa de medicamentos](anexo-i/artigo-0031.md)
