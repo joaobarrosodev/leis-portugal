@@ -1,6 +1,6 @@
 ###### Artigo 61.º — Infracções e coimas
 
-1 - Constitui contra-ordenação, punível com coima de (euro) 2000 a (euro) 3740 ou até (euro) 44 890, consoante o agente seja pessoa singular ou pessoa colectiva:
+1 - Constitui contraordenação, punível com coima entre (euro) 2 000 e 15 % do volume de negócios do responsável ou (euro) 180 000, consoante o que for inferior:
 
 a) A colocação no mercado, a entrada em serviço e a comercialização de dispositivos que não cumpram os requisitos essenciais previstos no presente decreto-lei;
 
@@ -83,6 +83,8 @@ qq) O incumprimento do disposto no presente decreto-lei relativamente ao exercí
 rr) O incumprimento do disposto nos artigos 67.º e 68.º
 
 2 - A negligência e a tentativa são puníveis, sendo os montantes mínimos e máximos da coima reduzidos a metade dos valores fixados nos números anteriores.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 51/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/51-2014-56346571), em vigor a partir de 2014-08-26
 
 > Alterado pelo/a Artigo 54.º do/a [Lei n.º 21/2014 - Diário da República n.º 75/2014, Série I de 2014-04-16](https://diariodarepublica.pt/dr/detalhe/lei/21-2014-25344024), em vigor a partir de 2014-06-15
 

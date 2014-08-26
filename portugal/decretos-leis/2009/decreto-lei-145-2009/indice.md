@@ -158,6 +158,10 @@
 
 [Artigo 61.º — Infracções e coimas](artigo-0061.md)
 
+[Artigo 61.º-A — Volume de negócios](artigo-0061-a.md)
+
+[Artigo 61.º-B — Critérios de graduação da medida da coima](artigo-0061-b.md)
+
 [Artigo 62.º — Regras especiais sobre publicidade](artigo-0062.md)
 
 [Artigo 63.º — Procedimento de contra-ordenação e aplicação de coimas](artigo-0063.md)
