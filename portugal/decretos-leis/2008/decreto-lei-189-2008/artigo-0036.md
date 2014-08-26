@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Infracções graves
 
-1 - Sem prejuízo da responsabilidade criminal ou civil a que possa haver lugar, são consideradas infracções graves, puníveis com coima de (euro) 1000 a (euro) 3740 ou a (euro) 44 850, consoante o agente seja pessoa singular ou colectiva:
+1 - Sem prejuízo da responsabilidade criminal, disciplinar, civil e das sanções ou medidas administrativas a cuja aplicação houver lugar, são consideradas contraordenações graves, puníveis com coima entre (euro) 2 000 e 10 % do volume de negócios do responsável ou (euro) 120 000, consoante o que for inferior:
 
 a) O incumprimento, pelas entidades responsáveis pela colocação no mercado nacional, das obrigações que sobre elas recaem nos termos do Decreto-Lei n.º 312/2002, de 20 de Dezembro, especialmente as previstas no n.º 3 do seu artigo 2.º;
 
@@ -23,5 +23,7 @@ i) A violação pelo profissional de saúde ou pelo técnico especialista de est
 2 - A negligência é punível, sendo os limites respectivos da coima reduzidos a metade.
 
 3 - Se o infractor for uma pessoa singular, são reduzidos em um terço os montantes máximo e mínimo, caso a infracção prevista na alínea h) do n.º 1 seja praticada por técnico especialista de estética.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 51/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/51-2014-56346571), em vigor a partir de 2014-08-26
 
 > Retificado pelo/a [Declaração de Rectificação n.º 69/2008 - Diário da República n.º 227/2008, Série I de 2008-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/69-2008-439811), produz efeitos a partir de 2008-09-25

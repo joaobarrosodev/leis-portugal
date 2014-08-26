@@ -92,6 +92,10 @@
 
 [Artigo 37.º — Outras infracções](artigo-0037.md)
 
+[Artigo 37.º-A — Volume de negócios](artigo-0037-a.md)
+
+[Artigo 37.º-B — Critérios de graduação da medida da coima](artigo-0037-b.md)
+
 [Artigo 38.º — Procedimento de contra-ordenação](artigo-0038.md)
 
 [Artigo 39.º — Destino das coimas](artigo-0039.md)
