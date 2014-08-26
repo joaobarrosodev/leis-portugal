@@ -50,6 +50,10 @@
 
 [Artigo 19.º — Contra-ordenações](artigo-0019.md)
 
+[Artigo 19.º-A — Volume de negócios](artigo-0019-a.md)
+
+[Artigo 19.º-B — Critérios de graduação da medida da coima](artigo-0019-b.md)
+
 [Artigo 20.º — Procedimento de contra-ordenação e aplicação de coimas](artigo-0020.md)
 
 [Artigo 21.º — Recursos](artigo-0021.md)
