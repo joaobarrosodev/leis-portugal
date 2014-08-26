@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Contra-ordenações](artigo-0007.md)
 
+[Artigo 7.º-A — Volume de negócios](artigo-0007-a.md)
+
 [Artigo 8.º — Regulamentação](artigo-0008.md)
 
 [Artigo 9.º — Âmbito territorial de aplicação](artigo-0009.md)
