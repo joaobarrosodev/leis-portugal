@@ -126,6 +126,10 @@
 
 [Artigo 50.º — Contra-ordenação específica](artigo-0050.md)
 
+[Artigo 50.º-A — Volume de negócios](artigo-0050-a.md)
+
+[Artigo 50.º-B — Critérios de graduação da medida da coima](artigo-0050-b.md)
+
 [Artigo 51.º — Processamento](artigo-0051.md)
 
 [Artigo 52.º — Destino das coimas](artigo-0052.md)

@@ -1,6 +1,6 @@
 ###### Artigo 48.º — Contraordenações muito graves
 
-1 - Sem prejuízo das demais sanções que ao caso couberem, constitui contraordenação punível com coima de (euro) 2000 a (euro) 3740 ou de (euro) 2000 a (euro) 44 890, consoante o agente seja pessoa singular ou coletiva:
+1 - Sem prejuízo das demais sanções que ao caso couberem, constitui contraordenação muito grave, punível com coima entre (euro) 2 000 e 20 % do volume de negócios do responsável ou (euro) 100 000, consoante o que for inferior:
 
 a) A violação do dever de dispensa dos medicamentos, de acordo com as exigências aplicáveis, previsto nos n.os 1 a 3 do artigo 6.º;
 
@@ -28,13 +28,15 @@ l) A não manutenção da farmácia em funcionamento na sequência da notificaç
 
 m) A abertura, ou o funcionamento, de postos farmacêuticos móveis em violação do disposto no artigo 44.º
 
-2 - Sem prejuízo das demais sanções que ao caso couberem, constitui contraordenação muito grave, punível com coima de (euro) 2000 a (euro) 3740 ou de (euro) 2000 a (euro) 44 890, consoante o agente seja pessoa singular ou coletiva, o facto de:
+2 - Sem prejuízo das demais sanções que ao caso couberem, constitui contraordenação muito grave, punível com coima entre (euro) 2 000 e 30 % do volume de negócios do responsável ou (euro) 120 000, consoante o que for inferior, o facto de:
 
-a) (Revogada);
+a) (Revogado);
 
 b) As ações da sociedade comercial proprietária da farmácia, ou de sociedade que direta ou indiretamente participe no capital daquela, não serem nominativas, em violação do n.º 2 do artigo 14.º
 
 3 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 51/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/51-2014-56346571), em vigor a partir de 2014-08-26
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109/2014 - Diário da República n.º 131/2014, Série I de 2014-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2014-25345909), em vigor a partir de 2014-07-11, produz efeitos a partir de 2014-06-30
 
