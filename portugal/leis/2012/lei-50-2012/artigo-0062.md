@@ -36,4 +36,8 @@ a) Definição das atividades a integrar ou a internalizar;
 
 b) Listagem dos postos de trabalho indispensáveis para a prossecução das atividades a integrar ou a internalizar, identificando a carreira e as áreas funcional, habilitacional e geográfica, quando necessárias;
 
-c) Previsão das disponibilidades orçamentais necessárias, nos termos da Lei n.º 8/2012, de 21 de fevereiro, que «Aprova as regras aplicáveis à assunção de compromissos e aos pagamentos em atraso das entidades públicas».
+c) Previsão das disponibilidades orçamentais necessárias, nos termos da Lei n.º 8/2012, de 21 de fevereiro, que «Aprova as regras aplicáveis à assunção de compromissos e aos pagamentos em atraso das entidades públicas.
+
+13 - Para efeitos de candidatura aos procedimentos concursais referidos no n.º 8, os trabalhadores cedidos ao abrigo e nos termos do n.º 6 são equiparados a candidatos com relação jurídica de emprego público por tempo indeterminado previamente estabelecida.
+
+> Alterado pelo/a Artigo 51.º do/a [Lei n.º 53/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/53-2014-56346573), em vigor a partir de 2014-08-26

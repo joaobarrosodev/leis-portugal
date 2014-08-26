@@ -150,6 +150,8 @@
 
 [Artigo 65.º — Internalização](artigo-0065.md)
 
+[Artigo 65.º-A — Internalização e integração no município](artigo-0065-a.md)
+
 [Artigo 66.º — Alienação obrigatória das participações locais](artigo-0066.md)
 
 [Artigo 67.º — Comunicação à Inspeção-Geral de Finanças](artigo-0067.md)
@@ -165,3 +167,5 @@
 [Artigo 71.º — Norma revogatória](artigo-0071.md)
 
 [Artigo 72.º — Entrada em vigor](artigo-0072.md)
+
+[Assinatura](assinatura.md)
