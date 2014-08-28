@@ -1,0 +1,3 @@
+###### Artigo 75.º — Revisão
+
+Até 18 de setembro de 2019, a Comissão avalia a aplicação do presente regulamento e elabora um relatório geral sobre o mesmo. Esse relatório avalia, em especial, as questões a que se refere o artigo 74.º, n.º 1, alíneas a) a k), a eventual existência de outros obstáculos materiais à concorrência relativamente aos serviços abrangidos pelo presente regulamento que sejam tratados de modo insuficiente e a eventual necessidade de novas medidas para limitar o impacto nos contribuintes do incumprimento por parte das CSDs. A Comissão apresenta esse relatório ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.
