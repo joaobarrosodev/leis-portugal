@@ -1,0 +1,5 @@
+###### Artigo 21.º — Alteração das notificações
+
+1. Caso verifique ou tenha sido informada de que um organismo notificado deixou de cumprir os requisitos estabelecidos no anexo III, ou de que não está a cumprir as suas obrigações nos termos da presente diretiva, a autoridade notificadora deve restringir, suspender ou retirar a notificação, consoante o caso, em função da gravidade do incumprimento desses requisitos ou dessas obrigações. A autoridade notificadora deve informar imediatamente desse facto a Comissão e os outros Estados-Membros, através do sistema de informação disponibilizado pela Comissão para esse efeito.
+
+2. Em caso de restrição, suspensão ou retirada de uma notificação, ou caso o organismo notificado tenha cessado a atividade, o Estado-Membro notificador deve tomar as medidas necessárias para garantir que os processos do referido organismo sejam tratados por outro organismo notificado ou disponibilizados às autoridades notificadoras e às autoridades de fiscalização do mercado competentes, se estas o solicitarem.
