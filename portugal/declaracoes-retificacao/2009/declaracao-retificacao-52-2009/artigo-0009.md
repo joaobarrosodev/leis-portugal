@@ -17,3 +17,7 @@ e) Ratificar os tratados internacionais em que o Estado assume responsabilidades
 f) Presidir ao Conselho Superior de Defesa Nacional;
 
 g) Nomear e exonerar, sob proposta do Governo, o Chefe do Estado-Maior-General das Forças Armadas, bem como, ouvido o Chefe do Estado-Maior-General das Forças Armadas, os Chefes do Estado-Maior da Armada, do Exército e da Força Aérea.
+
+h) Nomear e exonerar, sob proposta do Governo, os comandantes ou representantes militares junto das organizações internacionais de que Portugal faça parte, bem como os oficiais generais, comandantes de força naval, terrestre ou aérea, designados para o cumprimento de missões internacionais naquele quadro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 5/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2014-56384876), em vigor a partir de 2014-08-30
