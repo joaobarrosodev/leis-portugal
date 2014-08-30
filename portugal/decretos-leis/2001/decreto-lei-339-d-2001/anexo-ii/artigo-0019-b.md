@@ -26,7 +26,7 @@ x) Elaborar, em conjunto com a DGEG, os relatórios de monitorização da segura
 
 xi) Elaborar outros relatórios previstos na legislação em matéria de petróleo bruto e produtos de petróleo, em articulação, se necessário, com a DGEG;
 
-xii) Apoiar a execução de programas de controlo de qualidade dos carburantes fornecidos para consumo;
+xii) Executar programas de controlo de qualidade dos carburantes fornecidos para consumo;
 
 xiii) Apreciar e propor as respostas às consultas e reclamações sobre aspetos da sua competência referentes à produção, transporte, distribuição e comercialização de produtos de petróleo, bem como sobre as várias atividades da cadeia de valor do mercado do GPL canalizado;
 
@@ -44,23 +44,25 @@ i) Promover a redução das emissões de gases com efeito de estufa através do 
 
 ii) Acompanhar ativamente a definição das políticas de promoção dos biocombustíveis e de outros combustíveis renováveis, em matéria de regulamentação, especificações técnicas e obrigações de incorporação;
 
-iii) Promover e participar na elaboração de legislação, regulamentação e especificações técnicas relativa a biocombustíveis, nomeadamente as decorrentes da transposição de diretivas comunitárias;
+iii) Promover e participar na elaboração de legislação, regulamentação e especificações técnicas relativas a biocombustíveis, nomeadamente as decorrentes da transposição de diretivas comunitárias;
 
 iv) Assegurar a qualidade e homogeneidade na incorporação de biocombustíveis em combustíveis fósseis e o cumprimento das respetivas especificações técnicas, previstas em legislação específica;
 
 v) Emitir os títulos de biocombustíveis (Tdb) e gerir o sistema de certificação, bem como supervisionar e controlar o cumprimento das obrigações de incorporação de biocombustíveis;
 
-vi) Monitorizar o cumprimento das obrigações de produção e venda de biocombustíveis e das metas de incorporação de biocombustíveis em gasóleo e gasolina rodoviários;
+vi) Monitorizar o cumprimento das metas de incorporação de biocombustíveis em gasóleo e gasolina rodoviários e informar a DGEG para efeitos do disposto no artigo 23.º do Decreto-Lei n.º 117/2010, de 25 de outubro, alterado pelos Decretos-Leis n.os 6/2012, de 17 de janeiro, e 224/2012, de 16 de outubro;
 
-vii) Fiscalizar o controlo do cumprimento das obrigações previstas nos artigos 6.º e 7.º do Decreto-Lei n.º 62/2006, de 21 de março, alterado pelos Decretos-Leis n.os 89/2008, de 30 de maio, 206/2008, de 23 de outubro, 49/2009, de 26 de fevereiro, e 117/2010, de 25 de outubro, no Decreto-Lei n.º 49/2009, de 26 de fevereiro, e no Decreto-Lei n.º 117/2010, de 25 de outubro, alterado pelos Decretos-Leis n.os 6/2012, de 17 de janeiro, e 224/2012, de 16 de outubro;
+vii) Fiscalizar o controlo do cumprimento das obrigações previstas no artigo 6.º do Decreto-Lei n.º 62/2006, de 21 de março, alterado pelos Decretos-Leis n.os 89/2008, de 30 de maio, 206/2008, de 23 de outubro, 49/2009, de 26 de fevereiro, 117/2010, de 25 de outubro, e no Decreto-Lei n.º 117/2010, de 25 de outubro, alterado pelos Decretos-Leis n.os 6/2012, de 17 de janeiro, e 224/2012, de 16 de outubro, com exceção das obrigações previstas nos artigos 19.º, 22.º e 23.º;
 
 viii) Coordenar o processo de verificação do cumprimento dos critérios de sustentabilidade, nomeadamente exercendo as competências previstas para a Entidade Coordenadora do Cumprimento de Critérios de Estabilidade (ECS) previstas no artigo 20.º do Decreto-Lei n.º 117/2010, de 25 de outubro, alterado pelos Decretos-Leis n.os 6/2012, de 17 de janeiro, e 224/2012, de 16 de outubro, e na Portaria n.º 8/2012, de 4 de janeiro;
+
+ix) Realizar estudos e projetos de investigação no domínio dos biocombustíveis;
 
 c) Compete à unidade de reservas petrolíferas prevista no artigo 15.º-B:
 
 i) Constituir e manter ou contratar a manutenção à sua ordem de reservas estratégicas de petróleo bruto e de produtos de petróleo, em instalações próprias ou arrendadas;
 
-ii) Prosseguir estratégias de gestão técnica e financeiras adequadas à otimização dos custos, com salvaguarda da eficiência operacional e das boas práticas ambientais;
+ii) Prosseguir estratégias de gestão técnica e financeira adequadas à otimização dos custos, com salvaguarda da eficiência operacional e das boas práticas ambientais;
 
 iii) Fiscalizar o cumprimento das obrigações relativas à constituição de reservas de segurança de produtos de petróleo;
 
@@ -95,5 +97,9 @@ x) Incentivar o uso de novas tecnologias para o aproveitamento de recursos petro
 xi) Apoiar os trabalhos de elaboração e revisão dos instrumentos de gestão e ordenamento territorial e pronunciar-se sobre estudos de avaliação ou incidência ambiental;
 
 xii) Recolher, tratar, organizar e integrar a informação técnica resultante das atividades de prospeção, pesquisa, desenvolvimento e exploração de recursos petrolíferos, em articulação com a DGEG, com vista à constituição de um acervo documental atualizado que possibilite o conhecimento das respetivas características e perspetivas de desenvolvimento, bem como a disponibilização de informação técnica atualizada a empresas do setor petrolífero e a instituições.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 130/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2014-56384882), em vigor a partir de 2014-08-30
+
+> Retificado pelo/a [Declaração de Retificação n.º 9-A/2014 - Diário da República n.º 32/2014, 1º Suplemento, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-a-2014-585223), em vigor a partir de 2013-12-17
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 165/2013 - Diário da República n.º 243/2013, Série I de 2013-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938), em vigor a partir de 2013-12-17

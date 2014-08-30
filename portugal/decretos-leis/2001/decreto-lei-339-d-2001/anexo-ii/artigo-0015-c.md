@@ -20,6 +20,8 @@ h) Elaborar um plano de intervenção, em colaboração com a DGEG, nos termos d
 
 i) Colaborar na execução da política de gestão das reservas dos produtos petrolíferos definida pelo Governo;
 
-j) Monitorizar as reservas, solicitando aos operadores obrigados o cumprimento das obrigações de informação previstas na lei, bem como mantendo um registo atualizado das reservas de segurança, e assegurando o respetivo interface com as instâncias comunitárias.
+j) Monitorizar as reservas, solicitando aos operadores obrigados o cumprimento das obrigações de informação previstas na lei e mantendo um registo atualizado das reservas de segurança.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 130/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2014-56384882), em vigor a partir de 2014-08-30
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 165/2013 - Diário da República n.º 243/2013, Série I de 2013-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938), em vigor a partir de 2013-12-17
