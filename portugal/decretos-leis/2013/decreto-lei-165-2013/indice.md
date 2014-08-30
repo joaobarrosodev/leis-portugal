@@ -70,6 +70,10 @@
 
 [Artigo 27.º — Instrução do processo, aplicação e distribuição do produto das coimas](artigo-0027.md)
 
+[Artigo 27.º-A — Sucessão](artigo-0027-a.md)
+
+[Artigo 27.º-B — Critérios de seleção do pessoal](artigo-0027-b.md)
+
 ### Capítulo VIII — Disposições finais e transitórias
 
 [Artigo 28.º — Norma revogatória](artigo-0028.md)
@@ -77,6 +81,8 @@
 [Artigo 29.º — Republicação](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor e produção de efeitos](artigo-0030.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Cálculo do equivalente de petróleo bruto do consumo interno](anexo-i/anexo.md)
 

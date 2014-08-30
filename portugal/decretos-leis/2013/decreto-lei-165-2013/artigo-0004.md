@@ -304,7 +304,7 @@ e) O produto das taxas, coimas e outros valores de natureza pecuniária que, nos
 
 f) Os montantes pecuniários devidos pela outorga de contratos de prospeção, pesquisa, desenvolvimento e exploração de recursos petrolíferos, na percentagem que vier a ser definida por despacho do membro do Governo responsável pela área da energia.
 
-2 - Não constitui rendimento da ENMC, E.P.E., o produto da venda de reservas de segurança que sejam aplicadas na aquisição de novas reservas, na amortização de dívida nos cinco exercícios seguintes ao da sua venda ou na dotação extraordinária do fundo a que se refere o n.º 4 do artigo anterior, devendo a diferença entre aquele produto e o custo das reservas vendidas ser contabilizado numa conta específica de «Outras Reservas».
+2 - Não constitui rendimento da ENMC, E.P.E., o produto da venda de reservas de segurança que sejam aplicadas na aquisição de novas reservas, na amortização de dívida nos cinco exercícios seguintes ao da sua venda ou na dotação extraordinária do fundo a que se refere o n.º 4 do artigo 20.º, devendo a diferença entre aquele produto e o custo das reservas vendidas ser contabilizado numa conta específica de «Outras Reservas».
 
 Artigo 22.º
 
@@ -362,7 +362,7 @@ Artigo 26.º
 
 3 - Em caso de atraso no pagamento das prestações pelos operadores obrigados, são devidos juros anuais correspondentes à taxa legalmente estabelecida ou, na sua falta, à EURIBOR a um mês acrescida de três pontos percentuais, durante o período em mora.
 
-4 - Verificando-se incumprimento do pagamento superior a 45 dias, a ENMC, E.P.E., pode propor a despacho dos membros do Governo responsáveis pelas áreas das finanças e da energia a suspensão do despacho de produtos a introduzir no mercado pelo operador em incumprimento, até comunicação pela ENMC, E.P.E., de terem sido satisfeitos os respetivos débitos, bem como de ter sido prestada a caução que for exigida nos termos do número seguinte.
+4 - Verificando-se incumprimento do pagamento superior a 45 dias, a ENMC, E.P.E., pode propor a despacho dos membros do Governo responsáveis pelas áreas das finanças e da energia a suspensão da introdução de produtos de petróleo no mercado nacional pelo operador em incumprimento, até comunicação pela ENMC, E.P.E., de terem sido satisfeitos os respetivos débitos, bem como de ter sido prestada a caução que for exigida nos termos do número seguinte.
 
 5 - Quando os operadores obrigados retomem a sua atividade, interrompida anteriormente por penalização devida a incumprimento a elas imputável, pode a ENMC, E.P.E., exigir a prestação prévia de uma caução.
 
@@ -407,3 +407,5 @@ b) Examinar livros, documentos e arquivos relativos às matérias inspecionadas;
 c) Proceder à selagem provisória de quaisquer instalações ou equipamentos, quando isso se mostre necessário, por razões de segurança, face às infrações detetadas;
 
 d) Solicitar o apoio das autoridades administrativas e policiais para cumprimento das respetivas funções, nomeadamente para a selagem definitiva de instalações e levantamento de autos de notícia por infração de normas aplicáveis.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 9-A/2014 - Diário da República n.º 32/2014, 1º Suplemento, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-a-2014-585223), produz efeitos a partir de 2013-12-17

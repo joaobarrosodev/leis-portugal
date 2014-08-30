@@ -2,7 +2,7 @@
 
 1 - A obrigação de constituição de reservas estratégicas pela ENMC, E.P.E., abrange:
 
-a) A obrigação de substituição parcial dos operadores obrigados, prevista no artigo seguinte;
+a) A obrigação de substituição parcial dos operadores obrigados, prevista no artigo 13.º;
 
 b) A substituição da parte remanescente da obrigação cometida aos operadores obrigados que não disponham de armazenagem própria suficiente para o cumprimento das suas obrigações;
 
@@ -39,3 +39,5 @@ a) Em instalações adquiridas ou construídas pela ENMC, E.P.E.;
 b) Nos depósitos ou instalações logísticas existentes no território nacional, mediante contratação com as entidades que deles disponham;
 
 c) Em outros Estados-Membros, nos termos previstos no artigo 20.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 9-A/2014 - Diário da República n.º 32/2014, 1º Suplemento, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-a-2014-585223), produz efeitos a partir de 2013-12-17

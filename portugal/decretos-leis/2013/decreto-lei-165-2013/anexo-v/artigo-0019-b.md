@@ -44,7 +44,7 @@ i) Promover a redução das emissões de gases com efeito de estufa através do 
 
 ii) Acompanhar ativamente a definição das políticas de promoção dos biocombustíveis e de outros combustíveis renováveis, em matéria de regulamentação, especificações técnicas e obrigações de incorporação;
 
-iii) Promover e participar na elaboração de legislação, regulamentação e especificações técnicas relativa a biocombustíveis, nomeadamente as decorrentes da transposição de diretivas comunitárias;
+iii) Promover e participar na elaboração de legislação, regulamentação e especificações técnicas relativas a biocombustíveis, nomeadamente as decorrentes da transposição de diretivas comunitárias;
 
 iv) Assegurar a qualidade e homogeneidade na incorporação de biocombustíveis em combustíveis fósseis e o cumprimento das respetivas especificações técnicas, previstas em legislação específica;
 
@@ -60,7 +60,7 @@ c) Compete à unidade de reservas petrolíferas prevista no artigo 15.º-B:
 
 i) Constituir e manter ou contratar a manutenção à sua ordem de reservas estratégicas de petróleo bruto e de produtos de petróleo, em instalações próprias ou arrendadas;
 
-ii) Prosseguir estratégias de gestão técnica e financeiras adequadas à otimização dos custos, com salvaguarda da eficiência operacional e das boas práticas ambientais;
+ii) Prosseguir estratégias de gestão técnica e financeira adequadas à otimização dos custos, com salvaguarda da eficiência operacional e das boas práticas ambientais;
 
 iii) Fiscalizar o cumprimento das obrigações relativas à constituição de reservas de segurança de produtos de petróleo;
 
@@ -95,3 +95,5 @@ x) Incentivar o uso de novas tecnologias para o aproveitamento de recursos petro
 xi) Apoiar os trabalhos de elaboração e revisão dos instrumentos de gestão e ordenamento territorial e pronunciar-se sobre estudos de avaliação ou incidência ambiental;
 
 xii) Recolher, tratar, organizar e integrar a informação técnica resultante das atividades de prospeção, pesquisa, desenvolvimento e exploração de recursos petrolíferos, em articulação com a DGEG, com vista à constituição de um acervo documental atualizado que possibilite o conhecimento das respetivas características e perspetivas de desenvolvimento, bem como a disponibilização de informação técnica atualizada a empresas do setor petrolífero e a instituições.
+
+> Retificado pelo/a [Declaração de Retificação n.º 9-A/2014 - Diário da República n.º 32/2014, 1º Suplemento, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-a-2014-585223), produz efeitos a partir de 2013-12-17
