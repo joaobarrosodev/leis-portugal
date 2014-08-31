@@ -38,6 +38,8 @@ e) Tiver como resultado o suicídio da vítima.
 
 8 - O consentimento da vítima dos crimes previstos nos números anteriores não exclui em caso algum a ilicitude do facto.
 
+> Rectificado pelo/a [Declaração de Retificação n.º 39/2013 - Diário da República n.º 192/2013, Série I de 2013-10-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2013-500187), em vigor a partir de 2013-08-28
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2013 - Diário da República n.º 162/2013, Série I de 2013-08-23](https://diariodarepublica.pt/dr/detalhe/lei/60-2013-499058), em vigor a partir de 2013-08-28
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

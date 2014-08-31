@@ -866,7 +866,7 @@
 
 [Artigo 315.º — Sabotagem contra a defesa nacional](codigo-penal/artigo-0315.md)
 
-[Artigo 316.º — Violação de segredo de Estado](codigo-penal/artigo-0316.md)
+[Artigo 316.º — Violação do segredo de Estado](codigo-penal/artigo-0316.md)
 
 [Artigo 317.º — Espionagem](codigo-penal/artigo-0317.md)
 
@@ -1055,3 +1055,13 @@
 #### Secção VI — Disposição geral
 
 [Artigo 386.º — Conceito de funcionário](codigo-penal/artigo-0386.md)
+
+## Título VI — Dos crimes contra animais de companhia
+
+> Aditado pelo/a Artigo 1.º do/a [Lei n.º 69/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/lei/69-2014-56384878), em vigor a partir de 2014-10-01
+
+[Artigo 387.º — Maus tratos a animais de companhia](codigo-penal/artigo-0387.md)
+
+[Artigo 388.º — Abandono de animais de companhia.](codigo-penal/artigo-0388.md)
+
+[Artigo 389.º — Conceito de animal de companhia](codigo-penal/artigo-0389.md)

@@ -24,9 +24,11 @@ i) Utilizar veneno ou qualquer outro meio insidioso;
 
 j) Agir com frieza de ânimo, com reflexão sobre os meios empregados ou ter persistido na intenção de matar por mais de vinte e quatro horas;
 
-l) Praticar o facto contra membro de órgão de soberania, do Conselho de Estado, Representante da República, magistrado, membro de órgão do governo próprio das Regiões Autónomas, Provedor de Justiça, governador civil, membro de órgão das autarquias locais ou de serviço ou organismo que exerça autoridade pública, comandante de força pública, jurado, testemunha, advogado, todos os que exerçam funções no âmbito de procedimentos de resolução extrajudicial de conflitos, agente das forças ou serviços de segurança, funcionário público, civil ou militar, agente de força pública ou cidadão encarregado de serviço público, docente, examinador ou membro de comunidade escolar, ou ministro de culto religioso, juiz ou árbitro desportivo sob a jurisdição das federações desportivas, no exercício das suas funções ou por causa delas;
+l) Praticar o facto contra membro de órgão de soberania, do Conselho de Estado, Representante da República, magistrado, membro de órgão do governo próprio das regiões autónomas, Provedor de Justiça, membro de órgão das autarquias locais ou de serviço ou organismo que exerça autoridade pública, comandante de força pública, jurado, testemunha, advogado, solicitador, agente de execução, administrador judicial, todos os que exerçam funções no âmbito de procedimentos de resolução extrajudicial de conflitos, agente das forças ou serviços de segurança, funcionário público, civil ou militar, agente de força pública ou cidadão encarregado de serviço público, docente, examinador ou membro de comunidade escolar, ou ministro de culto religioso, juiz ou árbitro desportivo sob a jurisdição das federações desportivas, no exercício das suas funções ou por causa delas;
 
 m) Ser funcionário e praticar o facto com grave abuso de autoridade.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 59/2014 - Diário da República n.º 163/2014, Série I de 2014-08-26](https://diariodarepublica.pt/dr/detalhe/lei/59-2014-56351550), em vigor a partir de 2014-08-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2013-258498), em vigor a partir de 2013-03-23
 
