@@ -12,7 +12,7 @@ b) Os quatro coordenadores nacionais de programas verticais de saúde relativas 
 
 a) O Alto Comissariado da Saúde, sendo as suas atribuições integradas na Direcção-Geral da Saúde, com excepção das atribuições no domínio da avaliação do PNS, que são integradas no Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.;
 
-b) A Autoridade para os Serviços de Sangue e da Transplantação, sendo as suas atribuições integradas no Instituto Português do Sangue e da Transplantação, I. P., com excepção das atribuições que são integradas na Direcção-Geral da Saúde, nos seguintes domínios:
+b) A Autoridade para os Serviços de Sangue e da Transplantação, sendo as suas atribuições integradas no Instituto Português do Sangue e da Transplantação, I. P., com excepção das atribuições que são integradas na Direcção-Geral da Saúde nos seguintes domínios:
 
 i) Da qualidade, segurança e autorização de unidades, serviços e processos em relação à dádiva, colheita, análise, processamento, preservação, armazenamento e distribuição de sangue humano, de componentes sanguíneos, de órgãos, tecidos e células de origem humana;
 
@@ -37,3 +37,5 @@ b) O Instituto Português do Sangue, I. P., que passa a designar-se Instituto Po
 c) As ARS Norte, I. P., ARS Centro, I. P., e a ARS Lisboa e Vale do Tejo, I. P., que transferem, respectivamente, as atribuições dos Centros de Histocompatibilidade do Norte, do Centro e do Sul para o Instituto Português do Sangue e da Transplantação, I. P.
 
 5 - São ainda objecto de reestruturação os demais serviços e organismos referidos nos artigos 4.º a 6.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 12/2012 - Diário da República n.º 41/2012, Série I de 2012-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2012-542430), em vigor a partir de 2012-01-03

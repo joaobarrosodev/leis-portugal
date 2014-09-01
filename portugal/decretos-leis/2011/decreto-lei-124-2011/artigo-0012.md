@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Direcção-Geral da Saúde
 
-1 - A DGS, abreviadamente designada por DGS, tem por missão regulamentar, orientar e coordenar as actividades de promoção da saúde e prevenção da doença, definir as condições técnicas para a adequada prestação de cuidados de saúde, planear e programar a política nacional para a qualidade no sistema de saúde, bem como assegurar a elaboração e execução do Plano Nacional de Saúde (PNS) e, ainda, a coordenação das relações internacionais do MS.
+1 - A Direcção-Geral de Saúde, abreviadamente designada por DGS, tem por missão regulamentar, orientar e coordenar as actividades de promoção da saúde e prevenção da doença, definir as condições técnicas para a adequada prestação de cuidados de saúde, planear e programar a política nacional para a qualidade no sistema de saúde, bem como assegurar a elaboração e execução do Plano Nacional de Saúde (PNS) e, ainda, a coordenação das relações internacionais do MS.
 
 2 - A DGS prossegue, designadamente, as seguintes atribuições:
 
@@ -26,4 +26,4 @@ j) Assegurar a coordenação nacional da definição e desenvolvimento de progra
 
 3 - A DGS é dirigida por um director-geral, coadjuvado por dois subdirectores-gerais, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
 
-> Nota: [Artigo 17.º, Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019) a alteração ao presente artigo, produz efeitos com a entrada em vigor da Lei do Orçamento do Estado para 2023.
+> Retificado pelo/a [Declaração de Retificação n.º 12/2012 - Diário da República n.º 41/2012, Série I de 2012-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2012-542430), em vigor a partir de 2012-01-03
