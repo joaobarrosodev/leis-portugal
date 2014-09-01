@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Estatutos da Autoridade
 
-São aprovados os Estatutos da Autoridade, os quais constam de anexo ao presente diploma, de que fazem parte integrante.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), publicado em 2014-08-18.
