@@ -1298,7 +1298,7 @@
 
 [Artigo 501.º — Sobrevigência e caducidade de convenção colectiva](anexo/artigo-0501.md)
 
-[Artigo 502.º — Cessação da vigência de convenção colectiva](anexo/artigo-0502.md)
+[Artigo 502.º — Cessação e suspensão da vigência de convenção coletiva](anexo/artigo-0502.md)
 
 [Artigo 503.º — Sucessão de convenções colectivas](anexo/artigo-0503.md)
 
