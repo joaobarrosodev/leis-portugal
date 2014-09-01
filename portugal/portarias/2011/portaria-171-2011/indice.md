@@ -9,3 +9,5 @@
 [Artigo 3.º — Devolução ao mar](artigo-0003.md)
 
 [Artigo 4.º — Revogação](artigo-0004.md)
+
+[Assinatura](assinatura.md)
