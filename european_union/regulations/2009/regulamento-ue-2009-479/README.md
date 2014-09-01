@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-06-10 | Regulamento (CE) n. o 479/2009 do Conselho, de 25 de Maio de 2009 |
 | 2010-08-19 | REGULAMENTO (UE) N. o 679/2010 |
+| 2014-09-01 | REGULAMENTO (UE) N. o 220/2014 |

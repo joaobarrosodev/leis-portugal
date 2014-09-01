@@ -74,16 +74,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0001)) Parecer emitido em 21 de Outubro de 2008 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/e3fe5f09-0fe5-4f34-b0dc-d9fb48a70d08.0015.02/DOC_1#src.E0001)) Parecer emitido em 21 de Outubro de 2008 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0002)) JO C 88 de 9.4.2008, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/e3fe5f09-0fe5-4f34-b0dc-d9fb48a70d08.0015.02/DOC_1#src.E0002)) JO C 88 de 9.4.2008, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0003)) JO L 332 de 31.12.1993, p. 7.
+> ([^3^](http://publications.europa.eu/resource/cellar/e3fe5f09-0fe5-4f34-b0dc-d9fb48a70d08.0015.02/DOC_1#src.E0003)) JO L 332 de 31.12.1993, p. 7.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0004)) Ver anexo I.
+> ([^4^](http://publications.europa.eu/resource/cellar/e3fe5f09-0fe5-4f34-b0dc-d9fb48a70d08.0015.02/DOC_1#src.E0004)) Ver anexo I.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0005)) JO L 310 de 30.11.1996, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/e3fe5f09-0fe5-4f34-b0dc-d9fb48a70d08.0015.02/DOC_1#src.E0005)) JO L 310 de 30.11.1996, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0006)) JO L 112 de 29.4.1997, p. 56.
+> ([^6^](http://publications.europa.eu/resource/cellar/e3fe5f09-0fe5-4f34-b0dc-d9fb48a70d08.0015.02/DOC_1#src.E0006)) JO L 112 de 29.4.1997, p. 56.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/4bfefccf-acd6-420b-b8ed-03e703b09ca5.0018.03/DOC_1#src.E0007)) JO L 87 de 31.3.2009, p. 164.
+> ([^7^](http://publications.europa.eu/resource/cellar/e3fe5f09-0fe5-4f34-b0dc-d9fb48a70d08.0015.02/DOC_1#src.E0007)) JO L 87 de 31.3.2009, p. 164.
