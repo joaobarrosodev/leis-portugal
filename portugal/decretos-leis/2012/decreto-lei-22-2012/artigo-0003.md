@@ -34,7 +34,7 @@ o) Afectar recursos financeiros, mediante a celebração, acompanhamento e revis
 
 p) Elaborar programas funcionais de estabelecimentos de saúde;
 
-q) Licenciar as unidades privadas prestadoras de cuidados de saúde e as unidades da área das dependências e comportamentos aditivos do sector social e privado;
+q) (Revogada.)
 
 r) Emitir pareceres sobre planos directores de unidades de saúde, bem como sobre a criação, modificação e fusão de serviços;
 
@@ -42,6 +42,4 @@ s) Emitir pareceres sobre a aquisição e expropriação de terrenos e edifício
 
 3 - Para a prossecução das suas atribuições, as ARS, I. P., podem colaborar entre si e com outras entidades do sector público ou privado, com ou sem fins lucrativos, nos termos da legislação em vigor.
 
-> Nota: [Artigo 20.º, Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049) A alteração ao presente artigo produz efeitos na data de entrada em vigor da Lei do Orçamento do Estado para 2024.
-
-> Nota: [Artigo 17.º, Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019) a alteração ao presente artigo, produz efeitos com a entrada em vigor da Lei do Orçamento do Estado para 2023.
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 127/2014 - Diário da República n.º 161/2014, Série I de 2014-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2014-56304801), em vigor a partir de 2014-09-01

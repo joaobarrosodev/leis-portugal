@@ -15,5 +15,3 @@ Assim, as Administrações Regionais de Saúde reestruturam o seu modelo de func
 Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 16.º da Lei n.º 3/2004, de 15 de Janeiro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 29.º, Decreto-Lei n.º 54/2024 - Diário da República n.º 173/2024, Série I de 2024-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776) A revogação do presente diploma não prejudica o exercício das competências legalmente previstas até à conclusão dos processos de fusão e reestruturação previstos no Decreto-Lei n.º 54/2024
