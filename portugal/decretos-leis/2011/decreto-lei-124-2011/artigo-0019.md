@@ -14,12 +14,10 @@ d) Orientar, prestar apoio técnico e avaliar o desempenho das instituições e 
 
 e) Afectar recursos financeiros às instituições e serviços prestadores de cuidados de saúde integrados ou financiados pelo SNS e acompanhar e avaliar o seu desempenho, de acordo com as orientações definidas pela ACSS, I. P.;
 
-f) Licenciar as unidades privadas prestadoras de cuidados de saúde nos termos da lei;
+f) (Revogada);
 
 g) Desenvolver, consolidar e participar na gestão da Rede Nacional de Cuidados Continuados Integrados, de acordo com as orientações definidas.
 
 3 - As ARS, I. P., são dirigidas por um conselho directivo, constituído por um presidente, um vice-presidente e dois vogais, nas ARS do Norte, do Centro e de Lisboa e Vale do Tejo, e um presidente e dois vogais nas ARS do Alentejo e do Algarve.
 
-> Nota: [Artigo 20.º, Decreto-Lei n.º 89/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049) A alteração ao presente artigo, produz efeitos na data de entrada em vigor da Lei do Orçamento do Estado para 2024.
-
-> Nota: [Artigo 17.º, Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019) a alteração ao presente artigo, produz efeitos com a entrada em vigor da Lei do Orçamento do Estado para 2023.
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 127/2014 - Diário da República n.º 161/2014, Série I de 2014-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2014-56304801), em vigor a partir de 2014-09-01
