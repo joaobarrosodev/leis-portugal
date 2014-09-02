@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Forças Armadas
 
-1 - As Forças Armadas Portuguesas são um pilar essencial da Defesa Nacional e constituem a estrutura do Estado que tem como missão fundamental garantir a defesa militar da República.
+1 - As Forças Armadas Portuguesas são um pilar essencial da defesa nacional e constituem a estrutura do Estado que tem como missão fundamental garantir a defesa militar da República.
 
 2 - As Forças Armadas obedecem aos órgãos de soberania competentes, nos termos da Constituição e da lei, e integram-se na administração directa do Estado, através do Ministério da Defesa Nacional.
 
@@ -14,14 +14,18 @@ c) Governo;
 
 d) Conselho Superior de Defesa Nacional;
 
-e) Conselho Superior Militar.
+e) (Revogada).
 
 4 - O Ministro da Defesa Nacional é politicamente responsável pela elaboração e execução da componente militar da política de defesa nacional, pela administração das Forças Armadas e resultados do seu emprego.
 
-5 - Além dos referidos nos números anteriores, os órgãos do Estado directamente responsáveis pelas Forças Armadas e pela componente militar da defesa nacional são os seguintes:
+5 - Além dos órgãos referidos nos números anteriores, são diretamente responsáveis pelas Forças Armadas e pela componente militar da defesa nacional:
 
-a) Conselho de Chefes de Estado-Maior;
+a) (Revogada);
 
 b) Chefe do Estado-Maior-General das Forças Armadas;
 
-c) Chefes de Estado-Maior da Armada, do Exército e da Força Aérea.
+c) Os Chefes do Estado-Maior da Armada, do Exército e da Força Aérea.
+
+6 - Constituem ainda órgãos de consulta em matéria de defesa nacional o Conselho Superior Militar e o Conselho de Chefes de Estado-Maior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929), em vigor a partir de 2014-09-02

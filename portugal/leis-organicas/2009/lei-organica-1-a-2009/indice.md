@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Sistema de forças e dispositivo de forças](artigo-0005.md)
 
+[Artigo 5.º-A — Efetivos militares](artigo-0005-a.md)
+
 [Artigo 6.º — Princípios gerais de organização](artigo-0006.md)
 
 [Artigo 7.º — Estrutura das Forças Armadas](artigo-0007.md)
@@ -42,13 +44,15 @@
 
 [Artigo 15.º — Organização dos ramos das Forças Armadas](artigo-0015.md)
 
-#### Secção IV — Chefes do Estado-Maior dos ramos
+#### Secção IV — Chefes de Estado-Maior dos ramos
 
-[Artigo 16.º — Chefes do Estado-Maior dos ramos](artigo-0016.md)
+> Alterado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929)
 
-[Artigo 17.º — Competências dos Chefes do Estado-Maior dos ramos](artigo-0017.md)
+[Artigo 16.º — Chefes de Estado-Maior dos ramos](artigo-0016.md)
 
-[Artigo 18.º — Nomeação dos Chefes do Estado-Maior dos ramos](artigo-0018.md)
+[Artigo 17.º — Competências dos Chefes de Estado-Maior dos ramos](artigo-0017.md)
+
+[Artigo 18.º — Nomeação dos Chefes de Estado-Maior dos ramos](artigo-0018.md)
 
 #### Secção V — Órgãos militares de conselho
 
@@ -66,7 +70,7 @@
 
 ### Capítulo IV — Nomeações e promoções
 
-[Artigo 23.º — Regras comuns quanto à nomeação dos Chefes do Estado-Maior](artigo-0023.md)
+[Artigo 23.º — Regras comuns quanto à nomeação dos Chefes de Estado-Maior](artigo-0023.md)
 
 [Artigo 24.º — Nomeações](artigo-0024.md)
 
@@ -81,3 +85,5 @@
 [Artigo 28.º — Norma revogatória](artigo-0028.md)
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
+
+[Assinatura](assinatura.md)

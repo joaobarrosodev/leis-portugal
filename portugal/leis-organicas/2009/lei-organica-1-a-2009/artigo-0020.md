@@ -2,8 +2,10 @@
 
 1 - Em cada um dos ramos das Forças Armadas existe um conselho superior do ramo, presidido pelo respectivo Chefe do Estado-Maior.
 
-2 - Existem ainda conselhos de classes na Armada, conselhos de armas e de serviços no Exército e conselhos de especialidade na Força Aérea.
+2 - Outros órgãos de conselho dos ramos, designadamente os conselhos de classes na Marinha, os conselhos de armas e de serviços no Exército e os conselhos de especialidade na Força Aérea, são definidos em lei especial.
 
-3 - Os conselhos referidos no número anterior integram sempre membros eleitos, os quais nunca são em número inferior a 50 %.
+3 - (Revogado).
 
-4 - A composição, competência e modo de funcionamento dos conselhos referidos no n.º 2 são definidos em lei especial.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929), em vigor a partir de 2014-09-02

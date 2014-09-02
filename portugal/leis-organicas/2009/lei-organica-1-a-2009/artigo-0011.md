@@ -2,9 +2,9 @@
 
 1 - Compete ao Chefe do Estado-Maior-General das Forças Armadas:
 
-a) Planear, dirigir e controlar a execução da estratégia da defesa militar, superiormente aprovada, assegurando a articulação entre os níveis político-estratégico e estratégico-operacional, em estreita ligação com os chefes de estado-maior dos ramos;
+a) Planear, dirigir e controlar a execução da estratégia da defesa militar, superiormente aprovada, assegurando a articulação entre os níveis político-estratégico e estratégico-operacional, em estreita ligação com os Chefes de Estado-Maior dos ramos;
 
-b) Assegurar a direcção e supervisão das operações militares aos níveis estratégico e operacional;
+b) Assegurar o comando das operações militares aos níveis estratégico e operacional;
 
 c) Presidir ao Conselho de Chefes de Estado-Maior, dispondo de voto de qualidade;
 
@@ -18,33 +18,35 @@ g) No âmbito da programação militar:
 
 i) Elaborar, sob a directiva de planeamento do Ministro da Defesa Nacional, os anteprojectos de propostas de lei de programação militar e de lei de programação de infra-estruturas militares, respeitante ao EMGFA;
 
-ii) Após deliberação do Conselho de Chefes de Estado-Maior, emitir parecer sobre o anteprojecto de proposta de lei de programação militar, a remeter a Conselho Superior Militar e após aprovada a lei, acompanhar a correspondente execução, sem prejuízo das competências específicas de outros órgãos e serviços do Ministério da Defesa Nacional;
+ii) Acompanhar a execução da lei de programação militar, sem prejuízo das competências específicas de outros órgãos e serviços do Ministério da Defesa Nacional;
 
-h) Gerir os sistemas de comando, controlo, comunicações e informação militares de âmbito operacional, incluindo a respectiva segurança e definição de requisitos operacionais e técnicos, em observância da política integradora estabelecida pelo ministério para toda a área dos Sistemas de Informação e Tecnologias de Informação e Comunicação (SI/TIC) no universo da Defesa Nacional;
+h) Gerir, em coordenação com os ramos, os sistemas de comando, controlo, comunicações e informação militares, incluindo a respetiva segurança e definição dos requisitos operacionais e técnicos, em observância da política integradora estabelecida para a área dos sistemas de informação e tecnologias de informação e comunicação no universo da defesa nacional;
 
-i) Dirigir o Centro de Informações e Segurança Militares de natureza estratégico-militar e operacional, em proveito do planeamento e conduta das missões cometidas às Forças Armadas e das acções necessárias à garantia da segurança militar, em articulação com os chefes de estado-maior dos ramos, designadamente nos aspectos relativos à uniformização da respectiva doutrina e procedimentos e à formação de recursos humanos;
+i) Assegurar o serviço de comunicações e sistemas de informação e o funcionamento do centro de ciberdefesa;
 
-j) Coordenar, no âmbito das suas competências e sob orientação do Ministro da Defesa Nacional, a participação das Forças Armadas no plano externo, designadamente nas relações com organismos militares de outros países ou internacionais e outras actividades de natureza militar, nos planos bilateral e multilateral, incluindo a coordenação da participação dos ramos das Forças Armadas em acções conjuntas de cooperação técnico-militar em compromissos decorrentes dos respectivos programas quadro coordenados pela Direcção-Geral de Política de Defesa Nacional;
+j) Dirigir o órgão de informações e de segurança militares de natureza estratégico-militar e operacional, em proveito do planeamento e conduta das missões cometidas às Forças Armadas e das ações necessárias à garantia da segurança militar, em articulação com os Chefes de Estado-Maior dos ramos, designadamente nos aspetos relativos à definição da arquitetura de dados geoespaciais, à uniformização da respetiva doutrina e procedimentos e à formação de recursos humanos;
+
+k) Dirigir, no âmbito das suas competências e sob orientação do Ministro da Defesa Nacional, a participação das Forças Armadas no plano externo, designadamente nas relações com organismos militares internacionais ou de outros países, e outras atividades de natureza militar, nos planos bilateral e multilateral, incluindo a participação dos ramos das Forças Armadas em ações conjuntas de cooperação técnico-militar em compromissos decorrentes dos respetivos programas-quadro coordenados pela Direção-Geral de Política de Defesa Nacional;
 
 l) Dirigir a acção dos representantes militares em representações diplomáticas no estrangeiro, sem prejuízo da sua dependência funcional da Direcção-Geral de Política de Defesa Nacional;
 
 m) Planear e dirigir o treino operacional conjunto e formular orientações para o treino a seguir nos exercícios combinados;
 
-n) Dirigir a concepção e os processos de aprovação, ratificação e implementação da doutrina militar conjunta e conjunta/combinada, em articulação com os Chefes de Estado-Maior dos ramos;
+n) Dirigir a conceção e os processos de aprovação, ratificação e implementação da doutrina militar conjunta e combinada, em articulação com os Chefes de Estado-Maior dos ramos;
 
-o) Dirigir o ensino superior militar conjunto, ministrado no Instituto de Estudos Superiores Militares, em articulação com os Chefes do Estado-Maior dos ramos, no sentido de promover a doutrina e a formação militar conjunta dos oficiais das Forças Armadas;
+o) Dirigir o ensino superior militar, em coordenação com os Chefes de Estado-Maior dos ramos e o Comandante-Geral da Guarda Nacional Republicana, no sentido de promover a doutrina e a formação militar dos oficiais das Forças Armadas e da Guarda Nacional Republicana;
 
-p) Dirigir a assistência hospitalar prestada pelo Hospital das Forças Armadas, em articulação com os Chefes do Estado-Maior dos ramos, em observância das políticas de saúde no âmbito militar aprovadas pelo Ministro da Defesa Nacional;
+p) Dirigir a assistência hospitalar prestada pelos órgãos do serviço de saúde militar, designadamente pelo Hospital das Forças Armadas, em observância das políticas de saúde no âmbito militar aprovadas pelo Ministro da Defesa Nacional;
 
-q) Dirigir os órgãos colocados na sua dependência, designadamente praticar os actos de gestão relativamente ao pessoal militar e civil que integra aqueles órgãos, sem prejuízo da competência dos Chefes do Estado-Maior dos ramos a que o pessoal militar pertence;
+q) Dirigir as unidades, estabelecimentos e órgãos colocados na sua dependência, designadamente praticar os atos de gestão relativamente ao pessoal militar e civil que integra aqueles órgãos, sem prejuízo da competência dos Chefes de Estado-Maior dos ramos a que o pessoal militar pertence;
 
-r) Exercer as atribuições que lhe cabem no âmbito da justiça militar e administrar a disciplina nos órgãos de si dependentes;
+r) Exercer as atribuições que lhe cabem no âmbito da justiça militar e administrar a disciplina nas unidades, estabelecimentos e órgãos de si dependentes;
 
 s) Submeter ao Ministro da Defesa Nacional os assuntos de carácter geral, específicos dos órgãos colocados na sua dependência;
 
 t) Propor o estabelecimento de restrições ao exercício do direito de propriedade, relativamente a zonas confinantes com organizações ou instalações militares na sua dependência ou de interesse para a Defesa Nacional;
 
-u) Estudar e planear a preparação da passagem das Forças Armadas para o estado de guerra, nomeadamente quanto à mobilização e requisição militares e a forma de participação das componentes não militares da defesa nacional no apoio às operações militares, sem prejuízo e em articulação com os demais serviços competentes do Ministério da Defesa Nacional;
+u) Estudar e planear a preparação da passagem das Forças Armadas para o estado de guerra, nomeadamente quanto à mobilização e requisição militares, e a forma de participação das componentes não militares da defesa nacional no apoio às operações militares, em articulação com os serviços competentes do Ministério da Defesa Nacional;
 
 v) Dirigir as operações abrangidas pela alínea anterior em estado de guerra, nos casos e nos termos da legislação aplicável;
 
@@ -60,16 +62,20 @@ c) Propor ao Ministro da Defesa Nacional o emprego das Forças Armadas na satisf
 
 d) Assegurar, com o Secretário-Geral do Sistema de Segurança Interna, a articulação operacional relativa à cooperação entre as Forças Armadas e as forças e os serviços de segurança para os efeitos previstos na alínea e) do n.º 1 do artigo 4.º;
 
-e) Dar parecer sobre os projectos de orçamento anual das Forças Armadas nos aspectos que tenham incidência sobre a capacidade operacional das forças;
+e) Definir as condições do emprego de forças e meios da componente operacional do sistema de forças no cumprimento das missões e tarefas referidas nas alíneas e) e f) do n.º 1 do artigo 4.º;
 
-f) Propor a constituição e extinção de comandos chefes e forças conjuntas;
+f) Propor a constituição e extinção de forças conjuntas;
 
-g) Propor ao Ministro da Defesa Nacional a nomeação e a exoneração dos comandantes dos comandos operacionais, dos directores do Instituto de Estudos Superiores Militares e Hospital das Forças Armadas e do chefe do Centro de Informações e Segurança Militares;
+g) Dar parecer sobre os projetos de orçamento anual e quadro orçamental plurianual da defesa nacional, nos aspetos que tenham incidência sobre a capacidade operacional das forças;
 
-h) Propor ao Governo, através do Ministro da Defesa Nacional, as nomeações e exonerações que são formuladas por sua iniciativa;
+h) Propor ao Ministro da Defesa Nacional medidas e ações visando a gestão sustentada e sustentável dos recursos afetos às Forças Armadas no seu conjunto;
 
-i) Propor ao Ministro da Defesa Nacional os níveis de prontidão e de sustentação das forças;
+i) Propor ao Ministro da Defesa Nacional a nomeação e a exoneração dos comandantes dos comandos operacionais e dos comandantes, diretores ou chefes dos órgãos referidos nas alíneas a), b) e d) do n.º 1 e na alínea a) do n.º 2 do artigo 9.º;
 
-j) Definir as condições do emprego de forças e meios afectos à componente operacional do sistema de forças no cumprimento das missões e tarefas referidas nas alíneas e) e f) do n.º 1 do artigo 4.º;
+j) Propor ao Governo, através do Ministro da Defesa Nacional, as nomeações e exonerações que são formuladas por sua iniciativa, designadamente dos comandantes ou representantes militares junto das organizações internacionais de que Portugal faça parte, e dos oficiais generais, comandantes de força naval, terrestre ou aérea, para o cumprimento de missões internacionais;
 
-l) Aprovar e ratificar a doutrina militar conjunta e conjunta/combinada.
+k) Propor ao Ministro da Defesa Nacional os níveis de prontidão e de sustentação das forças;
+
+l) Aprovar e ratificar a doutrina militar conjunta e combinada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929), em vigor a partir de 2014-09-02

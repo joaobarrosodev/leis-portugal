@@ -1,4 +1,4 @@
-###### Artigo 17.º — Competências dos Chefes do Estado-Maior dos ramos
+###### Artigo 17.º — Competências dos Chefes de Estado-Maior dos ramos
 
 1 - Compete aos Chefes do Estado-Maior de cada ramo, sem prejuízo do disposto no artigo 11.º:
 
@@ -8,9 +8,9 @@ b) Assegurar a geração, a preparação, o aprontamento e a sustentação das f
 
 c) Certificar as forças do respectivo ramo;
 
-d) Exercer o comando das forças e meios que integram a componente operacional do sistema de forças nacional pertencentes ao seu ramo, como comandantes subordinados do Chefe do Estado-Maior-General das Forças Armadas para a actividade operacional e sem prejuízo das atribuições específicas que lhes sejam cometidas nos termos da lei, com exclusão das forças conjuntas e dos contingentes e forças nacionais que forem colocados ou constituídos sob comando operacional directo do Chefe do Estado-Maior-General das Forças Armadas, enquanto se mantiverem nessa situação;
+d) Exercer o comando das forças e meios que integram a componente operacional do sistema de forças pertencentes ao seu ramo, sempre que não estejam empenhados em missões da responsabilidade direta do Chefe do Estado-Maior-General das Forças Armadas;
 
-e) Manter o Chefe do Estado-Maior-General das Forças Armadas permanentemente informado sobre a prontidão e o empenhamento de forças e meios afectos à componente operacional do sistema de forças;
+e) Manter o Chefe do Estado-Maior-General das Forças Armadas permanentemente informado sobre a prontidão e o empenhamento de forças e meios da componente operacional do sistema de forças;
 
 f) Definir a doutrina operacional específica do ramo adequada à doutrina militar conjunta estabelecida;
 
@@ -20,7 +20,7 @@ h) Assegurar a condução das actividades de cooperação técnico-militar nos p
 
 i) Planear e executar, de acordo com as orientações estabelecidas, as actividades de treino operacional combinado de carácter bilateral.
 
-2 - Compete ainda aos Chefes do Estado-Maior dos ramos:
+2 - Compete ainda aos Chefes de Estado-Maior dos ramos:
 
 a) Formular e propor a estratégia estrutural do respectivo ramo, a sua transformação e a estratégia genética associada aos sistemas de armas necessários ao seu reequipamento, em ciclo com as directivas ministeriais;
 
@@ -36,4 +36,6 @@ f) Exercer as atribuições que lhe cabem no âmbito da justiça militar e admin
 
 g) Propor o estabelecimento de restrições ao exercício do direito de propriedade, relativamente a zonas confinantes com organizações ou instalações do respectivo ramo ou de interesse para a defesa nacional;
 
-h) Submeter ao Ministro da Defesa Nacional os assuntos de carácter geral, específicos do ramo respectivo, não relacionados com as competências próprias do Chefe do Estado-Maior-General das Forças Armadas.
+h) Submeter ao Ministro da Defesa Nacional os assuntos específicos do ramo respetivo não relacionados com as competências próprias do Chefe do Estado-Maior-General das Forças Armadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929), em vigor a partir de 2014-09-02

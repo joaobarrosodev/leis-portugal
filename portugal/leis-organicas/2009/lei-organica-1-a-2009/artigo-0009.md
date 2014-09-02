@@ -1,37 +1,39 @@
 ###### Artigo 9.º — Organização do Estado-Maior-General das Forças Armadas
 
-1 - O EMGFA é chefiado pelo Chefe de Estado-Maior-General das Forças Armadas e compreende:
+1 - O EMGFA é chefiado pelo Chefe do Estado-Maior-General das Forças Armadas e compreende:
 
-a) O Estado-Maior Conjunto;
+a) O comando conjunto para as operações militares;
 
-b) O Comando Operacional Conjunto;
+b) Os comandos dos Açores e da Madeira;
 
-c) Os Comandos Operacionais de natureza conjunta dos Açores e da Madeira;
+c) Os órgãos de direção e de estado-maior;
 
-d) Os comandos-chefes que, em estado de Guerra eventualmente se constituam na dependência do Chefe de Estado-Maior-General das Forças Armadas;
+d) O órgão de informações e de segurança militares;
 
-e) O Centro de Informações e Segurança Militares;
+e) A Direção de Saúde Militar;
 
 f) Os órgãos de apoio geral.
 
-2 - No âmbito do EMGFA inserem-se ainda como órgãos na dependência directa do Chefe de Estado-Maior-General das Forças Armadas e regulados por legislação própria:
+2 - No âmbito do EMGFA inserem-se ainda na dependência direta do Chefe do Estado-Maior-General das Forças Armadas, regulados por legislação própria:
 
-a) O Instituto de Estudos Superiores Militares;
+a) O Instituto Universitário Militar;
 
-b) O Hospital das Forças Armadas.
+b) As missões militares no estrangeiro.
 
-3 - O Estado-Maior Conjunto, abreviadamente designado por EMC, constitui o órgão de planeamento e de apoio à decisão do Chefe do Estado-Maior-General das Forças Armadas, incluindo para a prospectiva estratégica militar e doutrina militar conjunta, bem como para a componente militar das relações externas de Defesa.
+3 - O comando conjunto para as operações militares assegura o exercício do comando operacional das forças e meios da componente operacional do sistema de forças, pelo Chefe do Estado-Maior-General das Forças Armadas, em todo o tipo de situações e para as missões das Forças Armadas, com exceção das reguladas por legislação própria e atribuídas aos ramos, bem como a ligação com as forças e serviços de segurança e outros organismos do Estado relacionados com a segurança e defesa e a proteção civil, no âmbito das suas atribuições.
 
-4 - O Comando Operacional Conjunto, abreviadamente designado por COC, dotado das valências necessárias de comando, controlo, comunicações e sistemas de informação, é o órgão permanente para o exercício, por parte do Chefe de Estado-Maior-General das Forças Armadas, do comando de nível operacional das forças e meios da componente operacional em todo o tipo de situações e para as missões específicas das Forças Armadas consideradas no seu conjunto, com excepção das missões particulares aprovadas, de missões reguladas por legislação própria e de outras missões de natureza operacional que sejam atribuídas aos ramos.
+4 - Os comandos dos Açores e da Madeira destinam-se a assegurar o planeamento, o treino operacional conjunto e o emprego operacional das forças e meios que lhes forem atribuídos.
 
-5 - O COC assegura ainda a ligação com as forças e serviços de segurança e outros organismos do Estado relacionados com a segurança e defesa e a Protecção Civil, no âmbito das suas atribuições.
+5 - Os órgãos de direção e de estado-maior, de natureza conjunta, asseguram o planeamento de nível estratégico militar e o apoio à decisão do Chefe do Estado-Maior-General das Forças Armadas.
 
-6 - Para os efeitos previstos nos n.os 4 e 5, o COC articula-se funcionalmente e em permanência, com os comandos de componente dos ramos, incluindo para as tarefas de coordenação administrativo-logística, sem prejuízo das competências próprias dos chefes de estado-maior dos ramos.
+6 - O órgão de informações e de segurança militares assegura a produção de informações necessárias ao cumprimento das missões das Forças Armadas e à garantia da segurança militar.
 
-7 - Os Comandos Operacionais dos Açores e da Madeira, abreviadamente designados, respectivamente, por COA e COM, são órgãos de comando e controlo de natureza conjunta dependentes, para o emprego operacional, do COC, com o objectivo de efectuarem o planeamento, o treino operacional conjunto e o emprego operacional das forças e meios que lhes forem atribuídos.
+7 - A Direção de Saúde Militar assegura o apoio ao Chefe do Estado-Maior-General das Forças Armadas no âmbito da saúde militar, bem como a direção e execução da assistência hospitalar prestada pelos órgãos de saúde militar, designadamente pelo Hospital das Forças Armadas.
 
-8 - Em estado de guerra, podem ser constituídos, na dependência do Chefe de Estado-Maior-General das Forças Armadas, comandos-chefes com o objectivo de permitir a conduta de operações militares, dispondo os respectivos comandantes das competências, forças e meios que lhes forem outorgados por carta de comando.
+8 - (Revogado).
 
-9 - O Centro de Informações e Segurança Militares é responsável pela produção de informações necessárias ao cumprimento das missões das Forças Armadas e à garantia da segurança militar.
+9 - (Revogado).
 
-10 - Os órgãos de apoio geral asseguram os apoios administrativo-logísticos necessários ao funcionamento do EMGFA.
+10 - Os órgãos de apoio geral asseguram o apoio logístico, administrativo e financeiro necessários ao funcionamento do EMGFA.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929), em vigor a partir de 2014-09-02
