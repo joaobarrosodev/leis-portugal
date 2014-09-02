@@ -6,7 +6,7 @@ a) Do regime de acidentes de trabalho e doenças profissionais estabelecido no D
 
 b) Do regime previsto no Decreto-Lei n.º 43/76, de 20 de janeiro, relativamente aos militares qualificados deficientes das Forças Armadas ao abrigo daquele diploma.
 
-2 - O disposto no artigo 3.º-A da Lei n.º 60/2005, de 29 de dezembro, na redação dada pela presente lei, tem caráter excecional e imperativo, prevalecendo sobre quaisquer outras normas, gerais ou especiais, contrárias e sobre instrumentos de regulamentação coletiva de trabalho e contratos de trabalho, não podendo ser afastado ou modificado pelos mesmos, com exceção dos regimes não transitórios previstos no Decreto-Lei n.º 229/2005, de 29 de dezembro, e dos regimes estatutariamente previstos para:
+2 - O disposto no artigo 3.º-A da Lei n.º 60/2005, de 29 de dezembro, na redação dada pela presente lei, tem caráter excecional e imperativo, prevalecendo sobre quaisquer outras normas, gerais ou especiais, contrárias e sobre instrumentos de regulamentação coletiva de trabalho e contratos de trabalho, não podendo ser afastado ou modificado pelos mesmos, com exceção dos regimes não transitórios previstos no Decreto-Lei n.º 229/2005, de 29 de dezembro, do regime especial de aposentação previsto no artigo 2.º da Lei n.º 77/2009, de 13 de agosto, e dos regimes estatutariamente previstos para:
 
 a) Os militares das Forças Armadas, da Guarda Nacional Republicana, da Polícia Marítima e outro pessoal militarizado;
 
@@ -17,3 +17,5 @@ c) O pessoal de investigação criminal da Polícia Judiciária;
 d) O pessoal do corpo da guarda prisional.
 
 3 - O regime de suspensão da pensão previsto no artigo 79.º do Estatuto da Aposentação, aprovado pelo Decreto-Lei n.º 498/72, de 9 de dezembro, na redação dada pela presente lei, bem como o disposto no artigo 5.º, aplica-se às situações de exercício de funções constituídas ou renovadas a partir da entrada em vigor da presente lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei/71-2014-56384931), em vigor a partir de 2014-09-02, com efeitos a partir de 2014-03-07.
