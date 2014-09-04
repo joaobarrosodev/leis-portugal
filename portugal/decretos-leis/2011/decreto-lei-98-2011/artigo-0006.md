@@ -1,7 +1,9 @@
-###### Artigo 6.º — Presidente
+###### Artigo 6.º — Conselho diretivo
 
-1 - Compete ao presidente dirigir e a orientar acção dos órgãos e serviços do IPDJ. I. P., nos termos das competências que lhe sejam conferidas por lei ou que nele sejam delegadas ou subdelegadas.
+1 - O conselho diretivo é composto por um presidente, um vice-presidente e por dois vogais.
 
-2 - Ao presidente compete, também, representar o IPDJ, I. P., e zelar pela transparência, equilíbrio financeiro e regular funcionamento da instituição.
+2 - Sem prejuízo das competências conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao conselho diretivo orientar e gerir a atividade do IPDJ, I.P.
 
-3 - Compete ainda ao presidente elaborar pareceres, estudos e informações que lhe sejam solicitados pelo membro do Governo da tutela, bem como sobre matérias relativas à articulação das atribuições do IPDJ, I. P., com outros órgãos e serviços da Administração Pública.
+3 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 132/2014 - Diário da República n.º 169/2014, Série I de 2014-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2014-56396777), em vigor a partir de 2014-09-04

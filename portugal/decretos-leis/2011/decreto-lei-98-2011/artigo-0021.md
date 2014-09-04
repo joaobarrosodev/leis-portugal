@@ -1,5 +1,7 @@
-###### Artigo 21.º — Criação ou comparticipação em outras entidades
+###### Artigo 21.º — Criação ou participação em outras entidades
 
-1 - Para a prossecução das suas atribuições pode o IPDJ, I. P., mediante prévia autorização dos membros do Governo responsáveis pelas áreas das finanças e da tutela, criar entidades de direito privado ou participar na sua criação, bem como adquirir participações em sociedades, associações, fundações e outras entidades públicas ou privadas, nacionais ou estrangeiras.
+1 - A criação, participação na criação, aquisição ou aumento de participação em entes de direito privado por parte do IPDJ, I.P., apenas se pode verificar em situações excecionais quando, cumulativamente, seja fundamentadamente demonstrada a imprescindibilidade para a prossecução das suas atribuições e seja obtida autorização prévia dos membros do Governo responsáveis pelas áreas das finanças e do desporto e juventude, nos termos do artigo 13.º da Lei n.º 3/2004, de 15 de janeiro.
 
-2 - O aumento das participações de que o IPDJ, I. P., seja titular, está sujeita aos mesmos requisitos e formalidades referidos no número anterior para a entrada inicial.
+2 - A participação em associações, fundações e outras entidades públicas ou privadas, nacionais ou estrangeiras, que se revele imprescindível para a prossecução das atribuições do IPDJ, I.P., carece, igualmente, de prévia autorização dos membros do Governo responsáveis pelas áreas das finanças e do desporto e juventude.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 132/2014 - Diário da República n.º 169/2014, Série I de 2014-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2014-56396777), em vigor a partir de 2014-09-04

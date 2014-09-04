@@ -1,10 +1,10 @@
-###### Artigo 9.º — Conselho consultivo do IPDJ, I. P.
+###### Artigo 9.º — Conselho consultivo
 
-1 - O conselho consultivo do IPDJ, I. P., é o órgão de consulta, apoio e participação na definição das linhas gerais de actuação do Instituto e nas decisões do presidente.
+1 - O conselho consultivo é o órgão de consulta, apoio e participação na definição das linhas gerais de atuação do IPDJ, I.P., e nas tomadas de decisão do conselho diretivo.
 
-2 - O conselho consultivo do IPDJ, I. P., tem a seguinte composição:
+2 - O conselho consultivo tem a seguinte composição:
 
-a) O presidente do IPDJ, I. P., que preside;
+a) O presidente do conselho diretivo, que preside;
 
 b) Um representante designado pela Associação Nacional de Municípios Portugueses;
 
@@ -35,3 +35,5 @@ b) Os demais assuntos que lhe sejam submetidos pelo presidente.
 6 - O conselho consultivo elabora o seu regulamento interno.
 
 7 - O conselho consultivo pode funcionar em plenário ou em secções especializadas de desporto ou juventude.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 132/2014 - Diário da República n.º 169/2014, Série I de 2014-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2014-56396777), em vigor a partir de 2014-09-04
