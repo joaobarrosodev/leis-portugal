@@ -10,19 +10,19 @@
 
 [Artigo 3.º — Missão](artigo-0003.md)
 
-[Artigo 4.º — Atribuições](artigo-0004.md)
+[Artigo 4.º — Missão e atribuições](artigo-0004.md)
 
 ### Capítulo II — Organização e funcionamento
 
 [Artigo 5.º — Órgãos](artigo-0005.md)
 
-[Artigo 6.º — Presidente](artigo-0006.md)
+[Artigo 6.º — Conselho diretivo](artigo-0006.md)
 
 [Artigo 7.º — Vice-presidentes](artigo-0007.md)
 
 [Artigo 8.º — Fiscal único](artigo-0008.md)
 
-[Artigo 9.º — Conselho consultivo do IPDJ, I. P.](artigo-0009.md)
+[Artigo 9.º — Conselho consultivo](artigo-0009.md)
 
 [Artigo 10.º — Organização interna](artigo-0010.md)
 
@@ -50,7 +50,9 @@
 
 [Artigo 20.º — Apoio material e financeiro](artigo-0020.md)
 
-[Artigo 21.º — Criação ou comparticipação em outras entidades](artigo-0021.md)
+[Artigo 21.º — Criação ou participação em outras entidades](artigo-0021.md)
+
+[Artigo 21.º-A — MOVIJOVEM](artigo-0021-a.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
@@ -65,3 +67,5 @@
 [Artigo 26.º — Norma revogatória](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)
