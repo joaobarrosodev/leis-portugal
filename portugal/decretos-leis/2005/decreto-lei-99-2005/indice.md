@@ -42,9 +42,11 @@
 
 [Artigo 8.º — Peso bruto máximo dos veículos](anexo-i/artigo-0008.md)
 
-[Artigo 8.º-A — Transporte de material lenhoso, papel, pasta de papel e produtos cerâmicos](anexo-i/artigo-0008-a.md)
+[Artigo 8.º-A — Transporte de material lenhoso, papel, pasta de papel, produtos cerâmicos, ácido tereftálico, produtos siderúrgicos, produtos minérios, produtos vitivinícolas, frutas e produtos hortícolas e pecuários, incluindo os transformados](anexo-i/artigo-0008-a.md)
 
 [Artigo 8.º-B — Peso bruto máximo das máquinas](anexo-i/artigo-0008-b.md)
+
+[Artigo 8.º-C — Transporte de produtos vitivinícolas, frutas e produtos hortícolas, pecuários e cereais](anexo-i/artigo-0008-c.md)
 
 [Artigo 9.º — Peso bruto máximo por eixo](anexo-i/artigo-0009.md)
 
