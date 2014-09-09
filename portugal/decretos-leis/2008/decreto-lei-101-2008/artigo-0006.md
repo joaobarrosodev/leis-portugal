@@ -9,3 +9,5 @@ b) A violação do disposto no n.º 2 do artigo 2.º e nas alíneas b) a d) do n
 2 - Se as infracções forem imputadas a pessoas colectivas, os limites mínimos e máximos das coimas são elevados para o dobro.
 
 3 - A negligência é punível.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 135/2014 - Diário da República n.º 172/2014, Série I de 2014-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2014-56479736), em vigor a partir de 2014-09-09.

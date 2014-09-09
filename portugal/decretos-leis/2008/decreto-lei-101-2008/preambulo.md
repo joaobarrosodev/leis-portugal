@@ -9,3 +9,5 @@ Foram ouvidos o Conselho de Segurança Privada e as entidades nele representadas
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 135/2014 - Diário da República n.º 172/2014, Série I de 2014-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2014-56479736), em vigor a partir de 2014-09-09.

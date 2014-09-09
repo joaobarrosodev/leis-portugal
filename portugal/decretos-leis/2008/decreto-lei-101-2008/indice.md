@@ -1,6 +1,6 @@
 # Decreto-Lei n.º 101/2008
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Artigo 1.º — Sistemas de segurança privada](artigo-0001.md)
 
