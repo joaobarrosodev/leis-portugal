@@ -16,4 +16,8 @@ e) A normalização de procedimentos normativos em sede de segurança informáti
 
 f) O apoio técnico aos centros de dados dos serviços de informações e ao departamento comum de segurança na prossecução das respectivas atribuições de auditoria interna;
 
-g) Outras acções e procedimentos respeitantes a tecnologias de informação e comunicações.
+g) O apoio técnico permanente, prioritário e imediato ao Conselho de Fiscalização do SIRP, através de, pelo menos, dois elementos;
+
+h) Outras acções e procedimentos respeitantes a tecnologias de informação e comunicações.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei/50-2014-56057576), em vigor a partir de 2014-09-12

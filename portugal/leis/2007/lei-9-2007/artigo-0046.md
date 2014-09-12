@@ -4,4 +4,8 @@
 
 2 - Os despachos de nomeação e exoneração não carecem de publicação no Diário da República.
 
-3 - Os funcionários e agentes do SIED, do SIS e das estruturas comuns não podem exercer qualquer outra actividade profissional, pública ou privada, remunerada ou gratuita, salvo, nos casos do SIED e do SIS, mediante autorização prévia dos respectivos directores e, no das estruturas comuns, do Secretário-Geral, em caso de actividade docente ou de investigação ou outras actividades que não colidam com os interesses dos serviços.
+3 - Os diretores do SIED e do SIS não podem exercer qualquer outra atividade profissional, pública ou privada, remunerada ou gratuita, salvo autorização do Secretário-Geral, em caso de atividade docente ou de investigação ou outras atividades de natureza idêntica que não colidam com os interesses dos serviços.
+
+4 - Os funcionários e agentes do SIED, do SIS e das estruturas comuns não podem exercer qualquer outra actividade profissional, pública ou privada, remunerada ou gratuita, salvo, nos casos do SIED e do SIS, mediante autorização prévia dos respectivos directores e, no das estruturas comuns, do Secretário-Geral, em caso de actividade docente ou de investigação ou outras actividades que não colidam com os interesses dos serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei/50-2014-56057576), em vigor a partir de 2014-09-12

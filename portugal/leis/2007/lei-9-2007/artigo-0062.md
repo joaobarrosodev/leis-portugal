@@ -16,6 +16,12 @@ f) Submeter-se voluntária e expressamente aos deveres impostos pela Lei Quadro 
 
 g) Apresentar declaração do património e dos rendimentos, nos termos previstos na lei para o controlo público da riqueza dos titulares de cargos políticos.
 
+h) Apresentar junto do Secretário-Geral um registo de interesses completo e mantê-lo atualizado, nos termos previstos na Lei Quadro do SIRP.
+
 2 - O requisito especial de provimento previsto na alínea b) do número anterior não se aplica ao recrutamento para os lugares de pessoal dirigente.
 
 3 - As declarações a que se refere a alínea g) do n.º 1 são apresentadas antes do início de funções e depois do mesmo e fazem parte do processo individual de cada funcionário ou agente, que fica sujeito ao regime de confidencialidade.
+
+4 - O registo previsto na alínea h) do n.º 1 é apresentado junto do Secretário-Geral, antes do início de funções, desde logo no processo de recrutamento ou nomeação, e depois do início de funções fica sujeito ao regime estabelecido na Lei Quadro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei/50-2014-56057576), em vigor a partir de 2014-09-12

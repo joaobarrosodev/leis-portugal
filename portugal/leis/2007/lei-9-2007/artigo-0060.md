@@ -1,6 +1,6 @@
 ###### Artigo 60.º — Pessoal dirigente e de chefia
 
-1 - Os lugares de director do SIED e do SIS são providos por despacho do Primeiro-Ministro, ouvido o Secretário-Geral, devendo a escolha recair em indivíduos de reconhecida idoneidade cívica, elevada competência profissional, habilitados com licenciatura e que possuam experiência válida para o exercício das funções.
+1 - Os lugares de diretor do SIED e de diretor do SIS são providos por despacho do Primeiro-Ministro, ouvido o Secretário-Geral do SIRP, na sequência da audição prevista na Lei Quadro do SIRP, devendo a escolha recair em indivíduos de reconhecida idoneidade e no pleno gozo dos seus direitos civis e políticos, de elevada competência profissional, habilitados com licenciatura, que possuam experiência válida para o exercício do cargo, cujo perfil dê garantias de respeitar, durante o exercício de funções e após a cessação destas, os deveres decorrentes do cargo, nomeadamente os de independência, imparcialidade e discrição, e que cumpram os requisitos especiais que lhes forem aplicáveis e exigidos nos termos da Lei Quadro do SIRP e da presente lei.
 
 2 - Os lugares de director-adjunto do SIED e do SIS são providos por despacho do Secretário-Geral, sob proposta do director, devendo a escolha recair em indivíduos de reconhecida idoneidade cívica, elevada competência profissional, habilitados com licenciatura e que possuam experiência válida para o exercício das funções.
 
@@ -15,3 +15,5 @@
 7 - Após três anos de exercício continuado de funções em determinado departamento ou área, os directores de departamento e de área do SIED e do SIS e os directores de departamento e de área das estruturas comuns podem, em obediência a um regime de rotatividade, ser nomeados por despacho do Secretário-Geral para outras funções em departamento ou área diversos.
 
 8 - Os funcionários e agentes do SIED, do SIS e das estruturas comuns nomeados dirigentes de qualquer dos serviços ou estruturas comuns mantêm direito ao lugar no serviço de origem, salvaguardando-se igualmente os direitos de promoção e progressão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei/50-2014-56057576), em vigor a partir de 2014-09-12

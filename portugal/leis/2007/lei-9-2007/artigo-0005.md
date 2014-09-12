@@ -1,7 +1,9 @@
 ###### Artigo 5.º — Actividades classificadas
 
-1 - As actividades do Secretário-Geral, do seu Gabinete, do SIED, do SIS e das estruturas comuns são consideradas, para todos os efeitos, classificadas e de interesse para a salvaguarda da independência nacional, dos interesses nacionais e da segurança externa e interna do Estado Português.
+1 - (Revogado.)
 
-2 - São abrangidos pelo segredo de Estado os registos, documentos e dossiers, bem como os resultados das análises e os elementos conservados nos centros de dados do SIED e do SIS e nos arquivos do Gabinete do Secretário-Geral, do SIED, do SIS e das estruturas comuns, respeitantes às matérias constantes da Lei Quadro do SIRP.
+2 - (Revogado.)
 
 3 - Toda a actividade de pesquisa, análise, interpretação, classificação e conservação de informações desenvolvida no âmbito do SIRP está sujeita ao dever de sigilo, nos termos definidos pela Lei Quadro do SIRP.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei/50-2014-56057576), em vigor a partir de 2014-09-12

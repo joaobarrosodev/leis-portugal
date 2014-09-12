@@ -195,3 +195,5 @@
 [Artigo 71.º — Disposições transitórias](artigo-0071.md)
 
 [Artigo 72.º — Norma revogatória](artigo-0072.md)
+
+[Assinatura](assinatura.md)
