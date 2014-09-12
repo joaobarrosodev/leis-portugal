@@ -1,6 +1,18 @@
 ###### Artigo 3.º
 
-1. O Anexo I inclui as pessoas singulares responsáveis por ações ou políticas, ou que apoiem ativamente ou apliquem tais ações ou políticas, as quais comprometam ou ameacem a integridade territorial, a soberania e a independência da Ucrânia, ou a estabilidade ou segurança no país, ou obstruam o trabalho desenvolvido pelas organizações internacionais na Ucrânia, bem como as pessoas singulares ou coletivas, entidades ou organismos a elas associadas, ou ainda as pessoas coletivas, entidades ou organismos presentes na Crimeia ou em Sebastopol cujo direito de propriedade tenha sido transferido ao arrepio da legislação ucraniana, ou as pessoas coletivas, entidades ou organismos que tenham beneficiado dessa transferência.
+1.
+
+O anexo I enumera:
+
+a) As pessoas singulares responsáveis por ações ou políticas que comprometem ou ameaçam a integridade territorial, a soberania e a independência da Ucrânia, ou a estabilidade ou segurança do país, que apoiam ativamente ou aplicam tais ações ou políticas ou que impedem o trabalho das organizações internacionais na Ucrânia, e as pessoas singulares ou coletivas, entidades ou organismos a elas associados;
+
+b) As pessoas coletivas, entidades ou organismos que apoiam, material ou financeiramente, ações que comprometam ou ameacem a integridade territorial, a soberania e a independência da Ucrânia;
+
+c) As pessoas coletivas, entidades ou organismos presentes na Crimeia ou em Sebastopol cujo direito de propriedade tenha sido transferido ao arrepio da legislação ucraniana, ou as pessoas coletivas, entidades ou organismos que tenham beneficiado dessa transferência;
+
+d) As pessoas singulares ou coletivas, entidades ou organismos que prestem um apoio ativo, material ou financeiro aos decisores russos responsáveis pela anexação da Crimeia e de Sebastopol ou pela desestabilização do leste da Ucrânia, ou que obtenham benefícios destes últimos, ou
+
+e) As pessoas singulares ou coletivas, entidades ou organismos que realizam transações com os grupos separatistas na região de Donbass, na Ucrânia.
 
 2. O Anexo I indica os motivos que justificam a inclusão na lista das pessoas singulares ou coletivas, entidades e organismos em causa.
 

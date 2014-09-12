@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-03-21 | Regulamento de Execução (UE) n. o 284/2014 |
 | 2014-05-12 | Regulamento de Execução (UE) n. o 433/2014 e mais 2 atos |
 | 2014-07-12 | REGULAMENTO DE EXECUÇÃO (UE) N. o 577/2014 e mais 1 ato |
+| 2014-09-12 | M7 e mais 5 atos |
