@@ -22,11 +22,15 @@ g) Dirigir a actividade dos centros de dados do Serviço de Informações Estrat
 
 h) Nomear e exonerar, sob proposta dos respectivos directores, o pessoal do Serviço de Informações Estratégicas de Defesa e do Serviço de Informações de Segurança, com excepção daquele cuja designação compete ao Primeiro-Ministro;
 
-i) Exercer o poder disciplinar dentro dos limites que a lei determinar;
+i) Criar, gerir, analisar e manter atualizado e sigiloso o registo de interesses a efetuar pelos funcionários, agentes e dirigentes dos serviços de informações, das estruturas comuns e do gabinete do Secretário-Geral;
 
-j) Orientar a elaboração dos orçamentos do Serviço de Informações Estratégicas de Defesa e do Serviço de Informações de Segurança;
+j) Exercer o poder disciplinar dentro dos limites que a lei determinar;
+
+k) Orientar a elaboração dos orçamentos do Serviço de Informações Estratégicas de Defesa e do Serviço de Informações de Segurança;
 
 l) Aprovar os relatórios anuais do Serviço de Informações Estratégicas de Defesa e do Serviço de Informações de Segurança.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 4/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575), em vigor a partir de 2014-09-12
 
 > Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 2004-11-11
 

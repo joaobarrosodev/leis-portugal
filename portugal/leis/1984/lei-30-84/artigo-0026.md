@@ -8,7 +8,11 @@
 
 4- A fiscalização exerce-se através de verificações periódicas dos programas, dados e informações por amostragem, fornecidos sem referência nominativa.
 
-5 - A Comissão de Fiscalização de Dados deve ordenar o cancelamento ou rectificação de dados recolhidos que envolvam violação dos direitos, liberdades e garantias consignados na Constituição e na lei e, se for caso disso, exercer a correspondente acção penal.
+5 - A fiscalização exerce-se igualmente pelo acesso a dados e informações com referência nominativa, particularmente quando a Comissão de Fiscalização de Dados entenda estar perante denúncia ou suspeita fundamentada da sua recolha ilegítima ou infundada.
+
+6 - A Comissão de Fiscalização de Dados deve ordenar o cancelamento ou rectificação de dados recolhidos que envolvam violação dos direitos, liberdades e garantias consignados na Constituição e na lei e, se for caso disso, exercer a correspondente acção penal.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 4/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575), em vigor a partir de 2014-09-12
 
 > Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 2004-11-11
 

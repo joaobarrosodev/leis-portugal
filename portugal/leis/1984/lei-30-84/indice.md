@@ -22,6 +22,8 @@
 
 [Artigo 8.º — Conselho de Fiscalização do Sistema de Informações da República Portuguesa](artigo-0008.md)
 
+[Artigo 8.º-A — Registo de interesses](artigo-0008-a.md)
+
 [Artigo 9.º — Competência](artigo-0009.md)
 
 [Artigo 10.º — (Posse e renúncia)](artigo-0010.md)
@@ -84,7 +86,19 @@
 
 [Artigo 32.º — Segredo de Estado](artigo-0032.md)
 
+[Artigo 32.º-A — Regime do segredo de Estado](artigo-0032-a.md)
+
 [Artigo 33.º — Prestação de depoimento ou de declarações](artigo-0033.md)
+
+[Artigo 33.º-A — Colisão entre segredo de Estado e direito de defesa](artigo-0033-a.md)
+
+[Artigo 33.º-B — Procedimentos de segurança](artigo-0033-b.md)
+
+[Artigo 33.º-C — Registo de interesses](artigo-0033-c.md)
+
+[Artigo 33.º-D — Impedimentos](artigo-0033-d.md)
+
+[Artigo 33.º-E — Responsabilidade](artigo-0033-e.md)
 
 ### Capítulo VI — Disposições finais
 
