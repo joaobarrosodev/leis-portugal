@@ -186,7 +186,9 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | **01.7.2** | **Queijos curados** |  |  |  |  |
 | E 1105 | Lisozima | *quantum satis* |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 125 |  | Unicamente queijo de pasta vermelha marmoreada (ou jaspeada) |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 125 | (83) | Unicamente queijo de pasta vermelha marmoreada (ou jaspeada) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 140 | Clorofilas e clorofilinas | *quantum satis* |  | Unicamente Sage derby |  |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente Sage derby |  |
 | E 153 | Carvão vegetal | *quantum satis* |  | Unicamente Morbier |  |
@@ -218,6 +220,9 @@
 | (8): mg/dm^2^ de superfície, ausente a 5 mm de profundidade |  |  |  |  |  |
 | (29): Esta substância pode encontrar-se naturalmente presente em alguns queijos como resultado dos processos de fermentação |  |  |  |  |  |
 | (30): No leite para queijo ou teor equivalente no caso de ser adicionado após a remoção do soro lácteo e a adição de água |  |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| (83): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 3,2 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.3** | **Casca de queijo comestível** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
@@ -1796,8 +1801,8 @@
 | **08.2** | **Preparados de carne, na aceção do Regulamento (CE) n.º 853/2004** |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 100 | Curcumina | 20 |  | Unicamente produtos de tipo *merguez*, salsicha fresca,*butifarra fresca, longaniza fresca* e*chorizo fresco* |  |
-| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne (nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspeto típico), produtos de tipo *merguez*, salsicha fresca*, mici, butifarra fresca, longaniza fresca, chorizo fresco, cevapcici* e *pljeskavice* |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (66) | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne (nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspeto típico), produtos de tipo *merguez*, salsicha fresca, *mici, butifarra fresca, longaniza fresca, chorizo fresco, cevapcici* e *pljeskavice* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 25 |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne; nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspecto típico |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
@@ -1855,6 +1860,8 @@
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | (7): Teor máximo que pode ser adicionado durante o fabrico |  |  |  |  |  |
 | (7): O teor máximo é expresso em nitrito de sódio |  |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3** | **Produtos à base de carne** |  |  |  |  |
 | **08.3.1** | **Produtos à base de carne não submetidos a tratamento térmico** |  |  |  |  |
@@ -2106,7 +2113,8 @@
 | **09.2** | **Peixe e produtos da pesca transformados, incluindo moluscos e crustáceos** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
-| Grupo III | Corantes com um teor máximo em combinação | 500 |  | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 | (84) | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | E 100 | Curcumina | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2115,8 +2123,9 @@
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 200 | (63) | Unicamente em sucedâneos de salmão à base de *Theragra chalcogramma* e *Pollachius virens* |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (35) (85) | Unicamente pastas de peixe e de crustáceos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | E 122 | Azorubina, carmosina | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
@@ -2248,11 +2257,15 @@
 | (63): A quantidade total de E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M33](http://publications.europa.eu/resource/celex/32013R1068) |  |  |  |  |  |
 | (79): O teor máximo é aplicável à soma de E 450, E 451 e E 452 utilizados estremes ou em combinação |  |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| (84): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 4 mg/kg. Em derrogação a esta regra, o teor máximo para os substitutos de salmão, unicamente, é de 5,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| (85): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 2 mg/kg, apenas em pastas de peixe. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09.3** | **Ovas de peixe** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Unicamente ovas de peixe transformadas |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto ovas de esturjão (caviar) |  |
-| Grupo III | Corantes com um teor máximo em combinação | 300 |  | Excepto ovas de esturjão (caviar) |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 300 | (86) | Exceto ovas de esturjão (caviar) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 200 | (61) | Exceto ovas de esturjão (caviar) |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 200 | (61) | Exceto ovas de esturjão (caviar) |  |
@@ -2276,6 +2289,8 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (68): Teor máximo para o alumínio proveniente de lacas de alumínio de E 123 amarante: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| (86): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 3 mg/kg. Em derrogação a esta regra, o teor máximo para os produtos pasteurizados, unicamente, é de 50 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **10** | **Ovos e ovoprodutos** |  |  |  |  |
 | **10.1** | **Ovos não transformados** |  |  |  |  |
@@ -3437,7 +3452,8 @@
 | Grupo I | Aditivos |  |  | Excepto *Whisky* ou *Whiskey*; os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados, excepto em licores |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 | (87) | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin, Sambuca, Maraschino, Marrasquino* ou *Maraskino* e *Mistrà* |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 180 | (61) | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 100 | (61) | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
@@ -3464,6 +3480,8 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| (87): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.7** | **Produtos aromatizados à base de vinho, tal como definidos no Regulamento (CEE) nº 1601/91** |  |  |  |  |
 | **14.2.7.1** | **Vinho aromatizado** |  |  |  |  |
@@ -3481,8 +3499,9 @@
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) | Exceto *americano*, *bitter vino* |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (27) | Unicamente *bitter vino* |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (26) (27) (87) | Unicamente *americano, bitter vino* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | E 122 | Azorubina, carmosina | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | E 123 | Amarante | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
@@ -3513,6 +3532,8 @@
 | (27): Em *bitter vino*, os aditivos E 100, E 101, E 102, E 104, E 110, E 120, E 122, E 123, E 124 e E 129 são autorizados estremes ou em combinação |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| (87): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.7.2** | **Bebidas aromatizadas à base de vinho** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
@@ -3528,8 +3549,9 @@
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) | Excepto *bitter soda, sangría, clarea, zurra* |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (28) | Unicamente *bitter soda* |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (28) (87) | Unicamente *bitter soda* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 100 | (28) | Unicamente *bitter soda* |  |
 | E 122 | Azorubina, carmosina | 100 | (28) | Unicamente *bitter soda* |  |
 | E 123 | Amarante | 100 | (28) | Unicamente *bitter soda* |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
@@ -3557,11 +3579,14 @@
 | (28): Em *bitter soda*, os aditivos E 100, E 101, E 102, E 104, E 110, E 120, E 122, E 123, E 124 e E 129 são autorizados estremes ou em combinação |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| (87): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.7.3** | **Cocktails aromatizados de produtos vitivinícolas** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 | (87) |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 50 | (61) |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) |  |  |
@@ -3584,12 +3609,14 @@
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| (87): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínioPara efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.8** | **Outras bebidas alcoólicas, incluindo misturas de bebidas alcoólicas com bebidas não-alcoólicas e bebidas espirituosas contendo menos de 15 % de álcool** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| [▼M24](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool, *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 200 | (87) | Unicamente bebidas alcoólicas com menos de 15 % de álcool e *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 180 | (61) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 100 | (61) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
@@ -3659,6 +3686,8 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M28](http://publications.europa.eu/resource/celex/32013R0739) |  |  |  |  |  |
 | (80): Os requisitos de rotulagem estabelecidos no Regulamento (CE) n.º 608/2004 da Comissão (JO L 97 de 1.4.2004, p. 44) não são aplicáveis. |  |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
+| (87): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **15** | **Aperitivos e salgadinhos prontos a comer** |  |  |  |  |
 | **15.1** | **Aperitivos à base de batata, cereais, farinha ou amido** |  |  |  |  |

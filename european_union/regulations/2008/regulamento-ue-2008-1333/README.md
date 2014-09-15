@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-04-14 | REGULAMENTO (UE) N. o 264/2014 e mais 1 ato |
 | 2014-06-25 | Regulamento (UE) n. o 497/2014 e mais 3 atos |
 | 2014-07-11 | REGULAMENTO (UE) N. o 685/2014 |
+| 2014-09-15 | REGULAMENTO (UE) N. o 923/2014 |
