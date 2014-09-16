@@ -8,6 +8,10 @@
 
 [Artigo 3.º — Norma revogatória](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — REGULAMENTO RELATIVO A DETERMINADOS ELEMENTOS E CARACTERÍSTICAS DOS VEÍCULOS A MOTOR DE DUAS E TRÊS RODAS](anexo/anexo.md)
+
 ### Capítulo I — Âmbito, concessão de homologação e equivalências
 
 [Artigo 1.º — Definição e âmbito de aplicação](anexo/artigo-0001.md)
@@ -90,6 +94,16 @@
 
 #### Secção I — Homologação de um tipo de dispositivo de iluminação e de sinalização luminosa
 
+[Artigo 33.º — Tipo de dispositivo](anexo/artigo-0033.md)
+
+[Artigo 34.º — Pedido de homologação](anexo/artigo-0034.md)
+
+[Artigo 35.º — Marcação e inscrições sobre os dispositivos](anexo/artigo-0035.md)
+
+[Artigo 36.º — Homologação de um dispositivo](anexo/artigo-0036.md)
+
+[Artigo 37.º — Cores das luzes](anexo/artigo-0037.md)
+
 ##### Subsecção I — Exigências mínimas para a verificação aquando do controlo da qualidade pelo fabricante
 
 [Artigo 38.º — Disposições gerais](anexo/artigo-0038.md)
@@ -145,6 +159,16 @@
 [Artigo 61.º — Ficha de informações e certificado de homologação](anexo/artigo-0061.md)
 
 #### Secção III — Homologação de faróis dos veículos a motor de duas ou três rodas
+
+[Artigo 62.º — Definições](anexo/artigo-0062.md)
+
+[Artigo 63.º — Faróis](anexo/artigo-0063.md)
+
+[Artigo 64.º — Faróis para ciclomotores](anexo/artigo-0064.md)
+
+[Artigo 65.º — Faróis para motociclos e triciclos](anexo/artigo-0065.md)
+
+[Artigo 66.º — Faróis com lâmpadas de incandescência de halogéneo de categorias diferentes da HS(índice 1), para motociclos e triciclos](anexo/artigo-0066.md)
 
 ##### Subsecção I — Faróis para ciclomotores
 
@@ -235,6 +259,16 @@
 [Artigo 103.º — Disposições especiais](anexo/artigo-0103.md)
 
 #### Secção II — Saliências exteriores dos veículos a motor de três rodas, dos quadriciclos ligeiros e dos quadriciclos
+
+[Artigo 104.º — Generalidades](anexo/artigo-0104.md)
+
+[Artigo 105.º — Âmbito de aplicação](anexo/artigo-0105.md)
+
+[Artigo 106.º — Definições](anexo/artigo-0106.md)
+
+[Artigo 107.º — Disposições gerais](anexo/artigo-0107.md)
+
+[Artigo 108.º — Ficha de informações e certificado de homologação](anexo/artigo-0108.md)
 
 ##### Subsecção I — Disposições especiais
 
@@ -638,6 +672,8 @@
 
 #### Secção II — Prescrições relativas aos ciclomotores de duas rodas
 
+[Artigo 280.º — Definições](anexo/artigo-0280.md)
+
 ##### Subsecção I — Homologação no que diz respeito ao nível sonoro e ao dispositivo de escape de origem, enquanto unidade técnica, de um modelo de ciclomotor de duas rodas
 
 [Artigo 281.º — Ruído do ciclomotor em marcha](anexo/artigo-0281.md)
@@ -691,6 +727,8 @@
 [Artigo 304.º — Avaliação da emissão de poluentes dos veículos equipados com sistema silencioso de substituição](anexo/artigo-0304.md)
 
 [Artigo 305.º — Ficha de informações e certificado de homologação](anexo/artigo-0305.md)
+
+[Artigo 306.º — Definições](anexo/artigo-0306.md)
 
 [Secção III — Prescrições relativas aos motociclos](anexo/seccao-iii.md)
 
@@ -749,6 +787,8 @@
 [Artigo 331.º — Ficha de informações e certificado de homologação](anexo/artigo-0331.md)
 
 #### Secção IV — Prescrições relativas aos ciclomotores de três rodas e aos triciclos
+
+[Artigo 332.º — Definições](anexo/artigo-0332.md)
 
 ##### Subsecção I — Homologação no que diz respeito ao nível sonoro e ao dispositivo de escape de origem, enquanto unidade técnica, de um modelo de ciclomotor de três rodas ou de triciclo
 
@@ -957,3 +997,5 @@
 [Artigo 422.º — Ficha de informações e certificado de homologação de dispositivo de lava-vidros](anexo/artigo-0422.md)
 
 [Artigo 423.º — Ficha de informações e certificado de homologação de dispositivo de degelo e de desembaciamento](anexo/artigo-0423.md)
+
+[ANEXOS](anexos/anexo.md)

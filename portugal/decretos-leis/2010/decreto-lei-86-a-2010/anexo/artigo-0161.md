@@ -30,8 +30,10 @@ a) É necessário apenas um ensaio no caso de o resultado obtido para cada polue
 
 b) No caso de o requisito constante do número anterior não ser satisfeito, são efectuados apenas dois ensaios se se satisfizerem as presentes condições para cada um dos poluentes, sendo V(índice 1) (igual ou menor que) 0,85 L; V(índice 1) + V(índice 2) (igual ou menor que) 1,70 L e V(índice 2) (igual ou menor que) L.
 
-12 - Os dados registados são inscritos nas secções relevantes do documento, referidas no anexo VI-A do Regulamento da Homologação de Veículos a Motor de Duas e Três Rodas e Respectivo Indicador de Velocidade.
+12 - Os dados registados são inscritos nas secções pertinentes do documento, referidas no anexo VI-A do Regulamento da Homologação de Veículos a Motor de Duas e Três Rodas e Respetivo Indicador de Velocidade, devendo o número da norma Euro adequado ser inscrito no ponto 46.2 do anexo IV daquele regulamento, em conformidade com as regras aí definidas.
 
 13 - Em alternativa ao procedimento de ensaio previsto no n.º 1 do presente artigo, o fabricante pode utilizar o procedimento de ensaio previsto no Regulamento Técnico Global (RTG) n.º 2 da UNECE para os motociclos.
 
 14 - No caso de se recorrer ao procedimento de ensaio previsto no RTG n.º 2, o veículo respeita os limites de emissões estabelecidos na linha C do quadro constante do ponto 1 do anexo XXXVII-A do presente Regulamento e demais disposições do presente Regulamento, salvo o disposto nos n.os 2 a 6 do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16
