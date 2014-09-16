@@ -8,11 +8,15 @@
 
 [Artigo 3.º — Produção de efeitos](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO RELATIVO A INSTALAÇÃO DOS DISPOSITIVOS DE ILUMINAÇÃO E DE SINALIZAÇÃO LUMINOSA NOS VEÍCULOS A MOTOR DE DUAS OU TRÊS RODAS
 
 ### Capítulo I — Âmbito de aplicação, definições e prescrições gerais
 
 #### Secção I — Do âmbito de aplicação e das definições
+
+[Artigo 1.º — Âmbito](anexo/artigo-0001.md)
 
 ##### Subsecção I — Das definições gerais
 
@@ -280,6 +284,10 @@
 
 [Artigo 109.º — Avisador de accionamento](anexo/artigo-0109.md)
 
+[Artigo 109.º-A — Outros requisitos](anexo/artigo-0109-a.md)
+
+[Artigo 109.º-B — Condições de ensaio](anexo/artigo-0109-b.md)
+
 ##### Subsecção III — Das luzes indicadoras de mudança de direcção
 
 [Artigo 110.º — Número](anexo/artigo-0110.md)
@@ -413,6 +421,24 @@
 ##### Subsecção XI — Da luz de nevoeiro da frente e da retaguarda, da luz de marcha atrás e do sinal de perigo
 
 [Artigo 167.º — Requisitos técnicos](anexo/artigo-0167.md)
+
+##### Subsecção XII — Luz de circulação diurna
+
+> Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16
+
+[Artigo 167.º-A — Número](anexo/artigo-0167-a.md)
+
+[Artigo 167.º-B — Disposição](anexo/artigo-0167-b.md)
+
+[Artigo 167.º-C — Localização](anexo/artigo-0167-c.md)
+
+[Artigo 167.º-D — Visibilidade geométrica](anexo/artigo-0167-d.md)
+
+[Artigo 167.º-E — Orientação](anexo/artigo-0167-e.md)
+
+[Artigo 167.º-F — Ligações elétricas](anexo/artigo-0167-f.md)
+
+[Artigo 167.º-G — Avisador de acionamento](anexo/artigo-0167-g.md)
 
 ### Capítulo IV — Prescrições relativas aos motociclos de duas rodas
 
@@ -652,7 +678,7 @@
 
 [Artigo 267.º — Avisador de accionamento](anexo/artigo-0267.md)
 
-[Artigo 268.º — Outras prescrições](anexo/artigo-0268.md)
+[Artigo 268.º — Outros requisitos](anexo/artigo-0268.md)
 
 ##### Subsecção II — Das luzes de cruzamento (médios)
 
@@ -838,6 +864,24 @@
 
 [Artigo 349.º — Outras luzes](anexo/artigo-0349.md)
 
+##### Subsecção XIII — Luz de circulação diurna
+
+> Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16
+
+[Artigo 349.º-A — Número](anexo/artigo-0349-a.md)
+
+[Artigo 349.º-B — Disposição](anexo/artigo-0349-b.md)
+
+[Artigo 349.º-C — Localização](anexo/artigo-0349-c.md)
+
+[Artigo 349.º-D — Visibilidade geométrica](anexo/artigo-0349-d.md)
+
+[Artigo 349.º-E — Orientação](anexo/artigo-0349-e.md)
+
+[Artigo 349.º-F — Ligações elétricas](anexo/artigo-0349-f.md)
+
+[Artigo 349.º-G — Avisador de acionamento](anexo/artigo-0349-g.md)
+
 ### Capítulo VI — Prescrições relativas aos triciclos
 
 #### Secção I — Das prescrições gerais
@@ -864,7 +908,7 @@
 
 [Artigo 358.º — Avisador de accionamento](anexo/artigo-0358.md)
 
-[Artigo 359.º — Outras prescrições](anexo/artigo-0359.md)
+[Artigo 359.º — Outros requisitos](anexo/artigo-0359.md)
 
 ##### Subsecção II — Das luzes de cruzamento (médios)
 
@@ -883,6 +927,10 @@
 [Artigo 366.º — Ligação eléctrica](anexo/artigo-0366.md)
 
 [Artigo 367.º — Avisador de accionamento](anexo/artigo-0367.md)
+
+[Artigo 367.º-A — Outros requisitos](anexo/artigo-0367-a.md)
+
+[Artigo 367.º-B — Condições de ensaio](anexo/artigo-0367-b.md)
 
 ##### Subsecção III — Das luzes indicadoras de mudança de direcção
 

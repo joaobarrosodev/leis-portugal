@@ -14,7 +14,9 @@ e) Reflectores dos pedais, somente para os ciclomotores de três rodas equipados
 
 f) Luzes de travagem;
 
-g) Luzes indicadoras de mudança de direcção para os ciclomotores de três rodas com carroçaria fechada.
+g) Luzes indicadoras de mudança de direcção para os ciclomotores de três rodas com carroçaria fechada;
+
+h) Dispositivo de iluminação da chapa de matrícula da retaguarda.
 
 2 - Todos os ciclomotores de três rodas podem, além do referido, estar equipados com os seguintes dispositivos de iluminação e de sinalização luminosa:
 
@@ -32,10 +34,14 @@ f) Luz de nevoeiro da retaguarda;
 
 g) Luz de marcha atrás;
 
-h) Sinal de perigo.
+h) Sinal de perigo;
+
+i) Luz de circulação diurna.
 
 3 - A montagem de cada um dos dispositivos de iluminação e de sinalização luminosa mencionados nos números anteriores deve ser efectuada em conformidade com as disposições adequadas constantes da secção seguinte.
 
 4 - É proibida a montagem de qualquer outro dispositivo de iluminação e de sinalização luminosa para além dos mencionados nos números anteriores.
 
 5 - Os dispositivos de iluminação e de sinalização luminosa referidos nos números anteriores, homologados para os motociclos ou homologados para os veículos das categorias M(índice 1) e N(índice 1) do Regulamento de Homologação dos Dispositivos de Iluminação e Sinalização Luminosa dos Automóveis e seus Reboques, são também admitidos nos ciclomotores de três rodas e nos quadriciclos ligeiros.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16

@@ -48,6 +48,8 @@ Número da extensão: ...
 
 6.4 - Reflectores laterais não triangulares: sim/não (ver nota *).
 
+6.5. Luz de circulação diurna: sim/não (*)
+
 7 - Variantes: ...
 
 8 - Veículo apresentado à homologação em: ...
@@ -63,3 +65,5 @@ Número da extensão: ...
 (nota 1) Indicar para cada dispositivo, numa ficha separada, os tipos de dispositivos devidamente identificados que satisfazem as prescrições de montagem na acepção do capítulo V ao presente Regulamento.
 
 (nota *) Riscar o que não interessa.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16

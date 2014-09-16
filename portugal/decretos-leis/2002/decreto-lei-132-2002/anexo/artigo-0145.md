@@ -1,13 +1,17 @@
 ###### Artigo 145.º — Localização
 
-1 - Em largura, o centro de referência deve estar situado no plano longitudinal médio do veículo, se houver um único reflector, ou, se houver dois reflectores, devem ser simétricos em relação ao plano longitudinal médio do veículo.
+A localização dos refletores da retaguarda não triangulares deve obedecer ao disposto nas alíneas seguintes:
 
-2 - No caso de um veículo com dois reflectores da retaguarda:
+a) Em largura:
 
-a) As arestas das superfícies iluminantes mais afastadas do plano longitudinal médio do veículo não devem encontrar-se a mais de 400 mm da extremidade da largura total do veículo;
+i) Se houver um único retrorrefletor da retaguarda, este deve ser instalado no veículo de modo a que o seu centro de referência esteja situado no plano longitudinal médio do veículo;
 
-b) As arestas interiores dos reflectores devem encontrar-se a uma distância de, pelo menos, 500 mm, podendo ser reduzida a 400 mm, se a largura máxima do veículo for inferior a 1300 mm.
+ii) Se houver dois retrorrefletores da retaguarda, estes devem ser instalados no veículo de modo a que os respetivos centros de referência sejam simétricos em relação ao plano longitudinal médio;
 
-3 - Em altura, o reflector da retaguarda não triangular deve ser colocado a 250 mm, no mínimo, e a 900 mm, no máximo, acima do solo.
+iii) No caso de haver dois retrorrefletores, a distância lateral entre as arestas exteriores das superfícies de saída de luz e as extremidades da largura total do veículo não deve exceder 400 mm.
 
-4 - Em comprimento, o reflector da retaguarda não triangular deve ser colocado na retaguarda do veículo.
+b) Em altura, o refletor da retaguarda não triangular deve ser colocado a 250 mm, no mínimo, e a 900 mm, no máximo, acima do solo;
+
+c) Em comprimento, o refletor da retaguarda não triangular deve ser colocado na retaguarda do veículo.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16

@@ -28,10 +28,14 @@ b) Luz de nevoeiro da retaguarda;
 
 c) Luz de marcha atrás;
 
-d) Reflectores laterais não triangulares.
+d) Reflectores laterais não triangulares;
+
+e) Luz de circulação diurna.
 
 3 - A montagem de cada um dos dispositivos de iluminação e de sinalização luminosa mencionados nos números anteriores deve ser efectuada em conformidade com as disposições adequadas constantes da secção seguinte.
 
 4 - É proibida a montagem de qualquer outro dispositivo de iluminação e de sinalização luminosa para além dos mencionados nos n.os 1 e 2 do presente artigo.
 
 5 - Os dispositivos de iluminação e de sinalização luminosa referidos nos n.os 1 e 2, homologados para os veículos das categorias M(índice 1) e N(índice 1) em conformidade com o Regulamento de Homologação dos Dispositivos de Iluminação e Sinalização Luminosa dos Automóveis e seus Reboques, são também admitidos nos triciclos.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16

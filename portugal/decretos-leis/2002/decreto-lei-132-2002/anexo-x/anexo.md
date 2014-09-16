@@ -36,6 +36,8 @@ Número da extensão: ...
 
 5.7 - Luzes de travagem.
 
+5.8. Dispositivo de iluminação da chapa de matrícula da retaguarda.
+
 6 - Dispositivos de iluminação facultativos presentes no veículo apresentado às verificações (ver nota 1):
 
 6.1 - Luzes de estrada (máximos): sim/não (ver nota *).
@@ -44,7 +46,7 @@ Número da extensão: ...
 
 6.3 - Reflectores laterais não triangulares: sim/não (ver nota *).
 
-6.4 - Dispositivos de iluminação da chapa de matrícula da retaguarda: sim/não (ver nota *).
+6.4. Luz de circulação diurna: sim/não (*)
 
 7 - Variantes: ...
 
@@ -63,3 +65,5 @@ Número da extensão: ...
 (nota 2) Apenas para os ciclomotores de três rodas equipados com pedais.
 
 (nota *) Riscar o que não interessa.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16

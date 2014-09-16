@@ -37,3 +37,11 @@ Para efeitos do disposto no presente Regulamento, entende-se por:
 17) Dispositivo de iluminação da chapa de matrícula da retaguarda: o dispositivo que serve para assegurar a iluminação do espaço destinado à chapa de matrícula da retaguarda, podendo ser composto de vários elementos ópticos;
 
 18) Reflector: um dispositivo que serve para indicar a presença de um veículo por reflecção da luz proveniente de uma fonte luminosa não ligada a esse veículo, estando o observador colocado perto da referida fonte luminosa; para efeitos do disposto no presente capítulo, as chapas de matrícula retro-reflectoras não são consideradas como reflectores.
+
+19) «Luz de circulação diurna» uma luz orientada para a frente que serve para tornar o veículo mais facilmente visível quando em circulação durante o dia;
+
+20) «Sistema de paragem/arranque» um sistema automático de paragem e arranque do motor para reduzir a quantidade de marcha lenta sem carga, reduzindo assim o consumo de combustível e as emissões de CO(índice 2) e de poluentes;
+
+21) «Comutador principal de controlo do veículo» o dispositivo que ativa o sistema eletrónico a bordo do veículo, que passa de um estado desativado, como é o caso quando um veículo se encontra estacionado sem a presença do condutor, a um estado normal de funcionamento.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16

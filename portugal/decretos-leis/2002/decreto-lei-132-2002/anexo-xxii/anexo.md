@@ -48,6 +48,8 @@ Número da extensão: ...
 
 6.4 - Sinal de perigo: sim/não (ver nota *).
 
+6.5. Luz de circulação diurna: sim/não (*)
+
 7 - Variantes: ...
 
 8 - Veículo apresentado à homologação em: ...
@@ -67,3 +69,5 @@ Número da extensão: ...
 Nota justificativa da necessidade e urgência do projecto de decreto-lei que visa a transposição para o direito interno da Directiva n.º 2000/73/CE.
 
 A necessidade de aprovação imediata do diploma em causa advém do facto de a transposição para o direito nacional de directivas comunitárias constituir um acto jurídico e politicamente vinculado do Governo (ou da Assembleia da República, quando seja esse o caso), nos termos do direito europeu e da Constituição da República Portuguesa, e de Portugal estar, no caso concreto, em mora quanto a essa obrigação.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16

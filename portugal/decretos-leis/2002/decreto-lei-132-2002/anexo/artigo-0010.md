@@ -30,8 +30,16 @@ a) Em altura, por dois planos horizontais situados, respectivamente, 1 m e 2,20 
 
 b) Em largura, por dois planos verticais fazendo para a frente e a retaguarda um ângulo de 15º para o exterior em relação ao plano longitudinal médio do veículo; esses planos contêm, respectivamente, as linhas verticais de intersecção dos planos verticais paralelos ao plano longitudinal médio do veículo e que delimitam a largura total com os planos transversais que delimitam o comprimento total do veículo.
 
-8 - As ligações eléctricas devem ser efectuadas de forma que a luz de presença da frente ou, no caso de não existir luz de presença na frente, a luz de cruzamento (médio), a luz de presença da retaguarda e o dispositivo de iluminação da chapa de matrícula da retaguarda só possam ser ligadas e desligadas simultaneamente.
+8 - As ligações elétricas devem ser tais que a luz de presença da frente, a luz de cruzamento (médios), no caso de não existir luz de presença na frente, a luz de presença da retaguarda e o dispositivo de iluminação da chapa de matrícula da retaguarda só possam ser ligadas e desligadas simultaneamente.
 
-9 - As ligações eléctricas devem ser efectuadas de forma que a luz de estrada (máximos), a luz de cruzamento (médios) e a luz de nevoeiro só possam ser ligadas se as luzes indicadas no número anterior também estiverem ligadas, excepto se houver instruções especiais.
+9 - Os veículos devem estar equipados com:
 
-10 - A condição referida no número anterior não será imposta no caso da luz de estrada ou da luz de cruzamento, quando sejam utilizadas para sinais luminosos produzidos por iluminação intermitente com pequenos intervalos da luz de cruzamento ou por iluminação intermitente da luz de estrada, ou por iluminação alternada com pequenos intervalos da luz de cruzamento e da luz de estrada.
+a) Luzes de circulação diurna; ou
+
+b) Luzes de cruzamento (médios), que são automaticamente ligadas, quando o comutador principal de controlo for ativado.
+
+10 - As ligações elétricas devem ser tais que a luz de estrada (máximos), a luz de cruzamento (médios) e a luz de nevoeiro só possam ser ligadas se as luzes indicadas no n.º 8, também estiverem ligadas, exceto se houver instruções especiais.
+
+11 - A condição referida no número anterior não será imposta no caso da luz de estrada e da luz de cruzamento, quando forem utilizadas para sinais luminosos produzidos por iluminação intermitente com pequenos intervalos da luz de cruzamento ou por iluminação intermitente da luz de estrada, ou por iluminação alternada com pequenos intervalos da luz de cruzamento e da luz de estrada.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 139/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090), em vigor a partir de 2014-09-16
