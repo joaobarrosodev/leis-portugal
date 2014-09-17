@@ -51,3 +51,5 @@
 [Artigo 24.º — Norma revogatória](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
+
+[Assinatura](assinatura.md)
