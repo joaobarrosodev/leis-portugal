@@ -6,13 +6,13 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 100.ºA,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f79fbc1c-c835-4fec-bd12-d8dbb4b06a4b.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Instituto Monetário Europeu ([^2^](http://publications.europa.eu/resource/cellar/f79fbc1c-c835-4fec-bd12-d8dbb4b06a4b.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Instituto Monetário Europeu ([^2^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/f79fbc1c-c835-4fec-bd12-d8dbb4b06a4b.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 189.ºB do Tratado ([^4^](http://publications.europa.eu/resource/cellar/f79fbc1c-c835-4fec-bd12-d8dbb4b06a4b.0018.03/DOC_1#E0004)),
+Deliberando nos termos do artigo 189.ºB do Tratado ([^4^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#E0004)),
 
 (1) Considerando que o relatório Lamfalussy de 1990 dirigido aos governadores dos bancos centrais dos países do Grupo dos Dez demonstrou a importância dos riscos sistémicos inerentes aos sistemas de pagamentos que funcionam com base em vários tipos jurídicos de compensação *(netting)* de pagamentos, em particular os multilaterais; que a redução da incerteza jurídica associada à participação em sistemas com liquidação pelo valor bruto em tempo real é de uma importância fundamental, dado o crescente desenvolvimento desses sistemas;
 
