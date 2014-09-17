@@ -4,7 +4,7 @@
 
 a) O funcionamento dos OTF, incluindo especificamente a realização de transações simultâneas por conta própria, tendo em conta a experiência em matéria de supervisão adquirida pelas autoridades competentes, o número de OTF autorizados na União e a sua quota de mercado, nomeadamente, a análise da necessidade de eventuais ajustamentos à definição de OTF e da continuidade da adequação da gama de instrumentos financeiros abrangidos pela categoria do OTF;
 
-b) O funcionamento do regime relativo aos mercados de PME em crescimento, tendo em conta o número de MTF registados como mercados de PME em crescimento, o número de emitentes presentes nos mesmos e os montantes de negociação relevantes. Em especial, o relatório avalia se o limiar do artigo 33.º, n.º 3, alínea a), continua a ser o mínimo apropriado para prosseguir os objetivos relativos aos mercados de PME em crescimento, tal como declarado na presente diretiva;
+b) O funcionamento do regime relativo aos mercados de PME em crescimento, tendo em conta o número de MTF registados como mercados de PME em crescimento, o número de emitentes presentes nos mesmos e os montantes de negociação relevantes.
 
 c) O impacto dos requisitos em matéria de negociação algorítmica, incluindo negociação algorítmica de alta frequência;
 
@@ -26,7 +26,7 @@ a) Disponibilidade e atualidade das informações pós-negociação, num formato
 
 b) Disponibilidade e atualidade das informações pós-negociação, totais ou parciais, que sejam de alta qualidade, em formatos facilmente acessíveis e utilizáveis pelos participantes no mercado e em condições comerciais razoáveis.
 
-Caso a Comissão conclua que os CTP não prestaram informações que respeitem os critérios estabelecidos no segundo parágrafo, faz acompanhar o seu relatório de um pedido à ESMA no sentido do lançamento de um procedimento negociado tendo em vista a nomeação, através de um processo de adjudicação de contratos públicos conduzido pela ESMA, de uma entidade comercial que explore um sistema de prestação de informações consolidadas. A ESMA lança o processo após receção do pedido da Comissão, nas condições especificadas no referido pedido e em conformidade com o Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho [([^50])](http://publications.europa.eu/resource/cellar/056587cf-f1f8-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr50-L_2014173PT.01034901-E0050).
+Caso a Comissão conclua que os CTP não prestaram informações que respeitem os critérios estabelecidos no segundo parágrafo, faz acompanhar o seu relatório de um pedido à ESMA no sentido do lançamento de um procedimento negociado tendo em vista a nomeação, através de um processo de adjudicação de contratos públicos conduzido pela ESMA, de uma entidade comercial que explore um sistema de prestação de informações consolidadas. A ESMA lança o processo após receção do pedido da Comissão, nas condições especificadas no referido pedido e em conformidade com o Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^51^](http://publications.europa.eu/resource/cellar/a57fcbc2-47b8-45aa-926e-8da2455accf3.0015.02/DOC_1#E0051)).
 
 3. Caso seja iniciado o procedimento referido no n.º 2, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, que alterem os artigos 59.º a 65.º e o Anexo I, secção D, da presente diretiva e o artigo 2.º, n.º 1, ponto 19, do Regulamento (UE) n.º 600/2014, especificando medidas destinadas a:
 

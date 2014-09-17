@@ -8,7 +8,7 @@ a) Diferem a publicação da decisão relativa à imposição da sanção ou out
 
 b) Publicam a decisão relativa à imposição da sanção ou outra medida em regime de anonimato em termos consentâneos com o direito nacional, se tal publicação anónima garantir uma proteção efetiva dos dados pessoais em causa;
 
-c) Não publicar a decisão de impor uma sanção ou outra medida caso as opções apresentadas nas alíneas a) e b) sejam consideradas insuficientes para garantir: i) que a estabilidade dos mercados financeiros não seja posta em causa, ii) a proporcionalidade da publicação dessas decisões relativamente a medidas consideradas de natureza menor.
+c) Não publicar a decisão de impor uma sanção ou outra medida caso as opções apresentadas nas alíneas a) e b) sejam consideradas insuficientes para garantir:
 
 i) que a estabilidade dos mercados financeiros não seja posta em causa,
 

@@ -10,7 +10,7 @@ Uma empresa de investimento compreende os instrumentos financeiros que oferece o
 
 4. Devem ser prestadas atempadamente informações adequadas aos clientes ou clientes potenciais relativas à empresa de investimento e aos seus serviços, aos instrumentos financeiros e às estratégias de investimento propostas, aos locais de execução e a todos os custos e despesas relacionadas. Essas informações devem incluir os seguintes elementos:
 
-a) Quando for prestada consultoria para investimento, a empresa de investimento informa o cliente, com antecedência suficiente em relação à prestação da consultoria para investimento: i) se a consultoria é ou não prestada numa base independente, ii) se a consultoria tem por base uma análise do mercado mais ampla ou mais limitada de diferentes tipos de instrumentos financeiros e, em particular, se a gama de produtos se limita a instrumentos financeiros emitidos ou fornecidos por entidades com relações estreitas com a empresa de investimento ou com quaisquer outras relações jurídicas ou económicas, tais como relações contratuais, suscetíveis de colocar em risco a independência do serviço de consultoria prestado, iii) se a empresa de investimento apresenta ao cliente uma avaliação periódica da adequação dos instrumentos financeiros recomendados aos clientes;
+a) Quando for prestada consultoria para investimento, a empresa de investimento informa o cliente, com antecedência suficiente em relação à prestação da consultoria para investimento:
 
 i) se a consultoria é ou não prestada numa base independente,
 
@@ -30,7 +30,7 @@ As informações sobre todos os custos e encargos, incluindo os custos e encargo
 
 7. Caso uma empresa de investimento informe o cliente de que a consultoria para investimento é prestada numa base independente, essa empresa de investimento:
 
-a) Avalia uma gama suficiente de instrumentos financeiros disponíveis no mercado, que devem ser suficientemente diversificados quanto ao seu tipo e emitentes ou fornecedores de produtos para garantir que os objetivos de investimento do cliente possam ser adequadamente satisfeitos e não devem estar limitados aos instrumentos financeiros emitidos ou fornecidos: i) pela própria empresa de investimento ou por entidades com relações estreitas, ii) por outras entidades com as quais a empresa de investimento tem estreitas relações jurídicas ou económicas, como relações contratuais, suscetíveis de colocar em risco a independência do serviço de consultoria prestado;
+a) Avalia uma gama suficiente de instrumentos financeiros disponíveis no mercado, que devem ser suficientemente diversificados quanto ao seu tipo e emitentes ou fornecedores de produtos para garantir que os objetivos de investimento do cliente possam ser adequadamente satisfeitos e não devem estar limitados aos instrumentos financeiros emitidos ou fornecidos:
 
 i) pela própria empresa de investimento ou por entidades com relações estreitas,
 

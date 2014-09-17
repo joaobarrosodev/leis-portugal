@@ -6,7 +6,7 @@ a) Não estejam autorizadas a deter fundos ou valores mobiliários de clientes e
 
 b) Não estejam autorizadas a prestar qualquer serviço de investimento com exceção da receção e transmissão de ordens em valores mobiliários e unidades de participação em organismos de investimento coletivo e/ou a prestação de serviços de consultoria para investimento relacionados com esses instrumentos financeiros; e
 
-c) No decurso da prestação desse serviço, apenas estão autorizadas a transmitir ordens a: i) empresas de investimento autorizadas nos termos da presente diretiva, ii) instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE, iii) sucursais de empresas de investimento ou de instituições de crédito autorizadas num país terceiro e que estão sujeitas e observam regras prudenciais consideradas pelas autoridades competentes como sendo pelo menos tão rigorosas como as fixadas na presente diretiva, no Regulamento (UE) n.º 575/2013 ou na Diretiva 2013/36/UE, iv) organismos de investimento coletivo autorizados ao abrigo da lei de um Estado-Membro a comercializar unidades de participação junto do público e dos gestores desses organismos, ou v) sociedades de investimento de capital fixo, na aceção do artigo 17.º, n.º 7, da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho [([^42])](http://publications.europa.eu/resource/cellar/056587cf-f1f8-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr42-L_2014173PT.01034901-E0042), cujos títulos estejam cotados ou sejam negociados num mercado regulamentado num Estado-Membro; ou
+c) No decurso da prestação desse serviço, apenas estão autorizadas a transmitir ordens a:
 
 i) empresas de investimento autorizadas nos termos da presente diretiva,
 
@@ -16,7 +16,7 @@ iii) sucursais de empresas de investimento ou de instituições de crédito auto
 
 iv) organismos de investimento coletivo autorizados ao abrigo da lei de um Estado-Membro a comercializar unidades de participação junto do público e dos gestores desses organismos, ou
 
-v) sociedades de investimento de capital fixo, na aceção do artigo 17.º, n.º 7, da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho [([^42])](http://publications.europa.eu/resource/cellar/056587cf-f1f8-11e3-8cd4-01aa75ed71a1.0018.03/DOC_1#ntr42-L_2014173PT.01034901-E0042), cujos títulos estejam cotados ou sejam negociados num mercado regulamentado num Estado-Membro; ou
+v) sociedades de investimento de capital fixo, na aceção do artigo 17.º, n.º 7, da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho ([^43^](http://publications.europa.eu/resource/cellar/a57fcbc2-47b8-45aa-926e-8da2455accf3.0015.02/DOC_1#E0043)), cujos títulos estejam cotados ou sejam negociados num mercado regulamentado num Estado-Membro; ou
 
 d) Prestem serviços de investimento exclusivamente em mercadorias, licenças de emissão e/ou derivados destas últimas exclusivamente para efeitos de cobertura de riscos comerciais dos seus clientes, quando esses clientes forem exclusivamente empresas de eletricidade locais definidas no artigo 2.º, ponto 35, da Diretiva 2009/72/CE e/ou empresas de gás natural definidas no artigo 2.º, ponto 1, da Diretiva 2009/73/CE, e desde que esses clientes detenham conjuntamente 100 % do capital ou dos direitos de voto dessas pessoas, exerçam conjuntamente o controlo e estejam isentos ao abrigo do artigo 2.º, n.º 1, alínea j), da presente diretiva, caso prestem eles próprios esses serviços de investimento; ou
 
