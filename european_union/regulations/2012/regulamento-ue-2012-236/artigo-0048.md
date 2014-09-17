@@ -8,18 +8,4 @@ No entanto, o artigo 2.º, n.º 2, o artigo 3.º, n.º 7, o artigo 4.º, n.º 2,
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
 
-Feito em Estrasburgo, em 14 de março de 2012.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**M. SCHULZ**
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**N. WAMMEN**
-
 ---
