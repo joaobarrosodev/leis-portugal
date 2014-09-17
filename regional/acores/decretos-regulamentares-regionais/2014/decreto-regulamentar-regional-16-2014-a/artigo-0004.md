@@ -1,0 +1,47 @@
+###### Artigo 4.º — Tipologia de investimento
+
+Os projetos de investimento no âmbito do SI Q&I podem ter as seguintes tipologias de investimento:
+
+a) Investimentos de inovação produtiva com a finalidade de:
+
+i) Produção de novos bens e serviços ou melhorias significativas da produção atual através da transferência e aplicação de conhecimento;
+
+ii) Adoção de novos, ou significativamente melhorados, processos ou métodos de fabrico, de logística e distribuição, bem como métodos organizacionais ou de marketing;
+
+iii) Expansão de capacidades de produção em atividades com procuras internacionais dinâmicas;
+
+iv) Criação de empresas intensivas em tecnologia e conhecimento, ou que desenvolvam atividades em setores com fortes dinâmicas de crescimento, e que se proponham criar postos de trabalho qualificados;
+
+v) Criação de unidades ou linhas de produção com impacte relevante ao nível da produtividade, do produto, das exportações, do emprego, da segurança alimentar ou industrial ou da eficiência energética e ambiental;
+
+vi) Introdução de melhorias tecnológicas com impacte relevante ao nível da produtividade, do produto, das exportações, do emprego, da segurança alimentar ou industrial ou da eficiência energética e ambiental;
+
+b) Investimento em sistemas de qualidade, designadamente nas seguintes áreas de intervenção:
+
+i) Implementação e certificação, no âmbito do Sistema Português da Qualidade (SPQ), de sistemas de gestão da qualidade, certificação de produtos e serviços com obtenção de marcas;
+
+ii) Implementação e certificação, no âmbito do SPQ, de sistemas de gestão ambiental, obtenção do rótulo ecológico, sistema de ecogestão e auditoria;
+
+iii) Implementação e certificação, no âmbito do SPQ, de sistemas de gestão da investigação, desenvolvimento e inovação;
+
+iv) No campo da responsabilidade social e segurança, certificação de sistemas de gestão da responsabilidade social, de sistemas de gestão de recursos humanos, de sistemas de gestão alimentar e da segurança e saúde no trabalho, no âmbito do SPQ;
+
+v) Melhoria das capacidades de conceção e desenvolvimento de produtos, processos e serviços, com recurso a metodologias consistentes de planeamento da qualidade e ou criação ou reforço das capacidades laboratoriais;
+
+vi) Aquisição, calibração, verificação legal e estudos de homogeneidade e estabilidade de equipamentos de monitorização e medição;
+
+vii) Implementação e acreditação, no âmbito do SPQ, de laboratórios de acordo com os respetivos referenciais normativos;
+
+viii) Controlo da qualidade e melhoria de processos, produtos e serviços;
+
+ix) Projetos de autoavaliação e implementação de sistemas de gestão da qualidade total, com base em referenciais reconhecidos;
+
+x) Projetos de benchmarking;
+
+xi) Medição sistemática de satisfação de clientes e colaboradores;
+
+xii) Sistemas de qualificação e avaliação de fornecedores;
+
+xiii) Aumento da eficiência energética e diversificação das fontes de energia com base na utilização de recursos renováveis;
+
+xiv) Desenvolvimento e consolidação de sistemas de gestão já certificados no âmbito do SPQ.
