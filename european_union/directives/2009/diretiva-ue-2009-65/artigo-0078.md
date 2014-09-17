@@ -6,7 +6,7 @@
 
 3. As informações fundamentais destinadas aos investidores devem conter os seguintes elementos essenciais do OICVM em causa:
 
-a) A identificação do OICVM;
+a) A identificação do OICVM e da autoridade competente do OICVM;
 
 b) Uma breve descrição dos objectivos de investimento e da política de investimentos do OICVM;
 
@@ -20,11 +20,13 @@ Estes elementos essenciais devem ser compreensíveis para os investidores sem qu
 
 4. As informações fundamentais destinadas aos investidores devem indicar claramente onde e de que forma podem ser obtidas informações suplementares sobre o investimento proposto, nomeadamente onde e de que forma podem ser obtidos o prospecto e os relatórios anual e semestral, gratuitamente e em qualquer momento, bem como a língua em que essas informações se encontram ao dispor dos investidores.
 
+As informações fundamentais destinadas aos investidores incluem também a indicação de que os detalhes da política de remuneração atualizada, incluindo, sem caráter exaustivo, a descrição do modo como a remuneração e os benefícios são calculados, a identidade das pessoas responsáveis pela atribuição da remuneração e dos benefícios, incluindo a composição da comissão de remunerações, caso exista, estão disponíveis num sítio *web* — devidamente referenciado — e de que será facultada gratuitamente uma cópia em papel, mediante pedido.
+
 5. As informações fundamentais destinadas aos investidores devem ser redigidas de modo sucinto e em linguagem não técnica. Devem ter um formato comum, que permita compará-las, e ser apresentadas de modo a poderem ser entendidas por investidores não profissionais.
 
 6. As informações fundamentais destinadas aos consumidores devem ser usadas sem alteração ou aditamentos, com excepção da tradução, em todos os Estados-Membros em que o OICVM tenha notificado, nos termos do artigo 93.º, a comercialização das suas unidades de participação.
 
-7. A Comissão adopta, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas que especifiquem o seguinte:
+7. A Comissão adopta, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas que especifiquem o seguinte:
 
 a) O teor pormenorizado e exaustivo das informações fundamentais que devem ser prestadas aos investidores por força dos n.^os^ 2, 3 e 4;
 

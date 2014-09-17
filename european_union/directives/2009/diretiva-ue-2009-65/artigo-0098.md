@@ -18,7 +18,11 @@ b) Requerer informações a qualquer pessoa e, se necessário, convocar e ouvir 
 
 c) Efectuar inspecções no local;
 
-d) Exigir a consulta dos registos telefónicos e de transmissão de dados existentes;
+d) Exigir:
+
+i) na medida em que o direito nacional o permita, os registos existentes do tráfego de dados detidos por um operador de telecomunicações, se houver motivos razoáveis para suspeitar de uma infração e se esses registos puderem ser relevantes para uma investigação sobre infrações à presente diretiva,
+
+ii) os registos existentes de conversas telefónicas ou de comunicações eletrónicas ou outros registos de tráfego de dados detidos por OICVM, por sociedades gestoras, por sociedades de investimento, por depositários ou por outras entidades reguladas pela presente diretiva;
 
 e) Exigir a cessação de qualquer prática contrária às disposições aprovadas nos termos da presente directiva;
 

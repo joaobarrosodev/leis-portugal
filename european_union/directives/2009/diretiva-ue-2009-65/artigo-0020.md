@@ -2,7 +2,7 @@
 
 1. Sem prejuízo do artigo 5.º, as sociedades gestoras que apresentem pedido para gerir OICVM estabelecidos noutro Estado-Membro devem apresentar às autoridades competentes do Estado-Membro de origem do OICVM a documentação seguinte:
 
-a) O acordo escrito com o depositário referido nos artigos 23.º e 33.º;
+a) O acordo escrito com o depositário a que se refere o artigo 22.º, n.º 2.
 
 b) Informações sobre os acordos de delegação de competências relativos às funções de gestão e administração de investimentos referidas no anexo II.
 

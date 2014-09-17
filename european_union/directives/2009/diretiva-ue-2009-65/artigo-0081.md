@@ -4,4 +4,4 @@
 
 Além disso, deve ser disponibilizada no sítio *web* da sociedade de investimento ou da sociedade gestora uma versão actualizada das informações fundamentais destinadas aos investidores.
 
-2. A Comissão pode adoptar, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas que definam as condições específicas a respeitar na prestação das informações fundamentais destinadas aos investidores num suporte duradouro diferente do papel ou através de um sítio web que não constitua um suporte duradouro.
+2. A Comissão pode adoptar, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas que definam as condições específicas a respeitar na prestação das informações fundamentais destinadas aos investidores num suporte duradouro diferente do papel ou através de um sítio web que não constitua um suporte duradouro.

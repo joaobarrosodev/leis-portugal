@@ -4,9 +4,27 @@
 
 O prospecto deve incluir, independentemente dos instrumentos em que se efectuem investimentos, uma explicação clara e facilmente compreensível do perfil de risco do fundo.
 
+O prospeto inclui, em alternativa:
+
+a) Os detalhes da política de remuneração atualizada, incluindo, sem caráter exaustivo, uma descrição do modo como a remuneração e os benefícios são calculados, a identidade das pessoas responsáveis pela atribuição da remuneração e dos benefícios, incluindo a composição da comissão de remunerações, caso exista; ou
+
+b) Uma súmula da política de remuneração e a indicação de que os detalhes da política de remuneração atualizada, incluindo, sem caráter exaustivo, a descrição do modo como a remuneração e os benefícios são calculados, a identidade das pessoas responsáveis pela atribuição da remuneração e dos benefícios, incluindo a composição da comissão de remunerações, caso exista, estão disponíveis num sítio *web* – devidamente referenciado – e de que será facultada gratuitamente uma cópia em papel, mediante pedido.
+
 2. O prospecto deve incluir, pelo menos, as informações previstas no esquema A do anexo I, caso não constem do regulamento de gestão ou dos documentos constitutivos anexados ao prospecto nos termos do n.º 1 do artigo 71.º
 
 3. O relatório anual deve conter um balanço ou uma demonstração do activo e do passivo, uma conta discriminada das receitas e despesas do exercício, um relatório sobre as actividades do exercício e as outras informações previstas no esquema B do anexo I, bem como todas as informações significativas que permitam aos investidores formar, com conhecimento de causa, um juízo sobre a evolução da actividade e os resultados do OICVM.
+
+O relatório anual inclui igualmente:
+
+a) O montante total das remunerações do exercício, subdividido em remunerações fixas e variáveis, pagas pela sociedade gestora e pela sociedade de investimento ao seu pessoal, o número de beneficiários e, se aplicável, os montantes pagos diretamente pelo próprio OICVM, incluindo as comissões de desempenho;
+
+b) O montante agregado das remunerações, discriminado entre as categorias de empregados ou outros membros do pessoal a que se refere o artigo 14.º-A, n.º 3;
+
+c) Uma descrição do modo como a remuneração e os benefícios foram calculados;
+
+d) Os resultados das revisões a que se refere o artigo 14.º-B, n.º 1, alíneas c) e d), incluindo as irregularidades ocorridas;
+
+e) As alterações significativas da política de remuneração adotada.
 
 4. O relatório semestral deve conter, pelo menos, as informações previstas nas secções I a IV do esquema B do anexo I. Caso o OICVM tenha pago ou se proponha pagar adiantamentos sobre dividendos, os números devem indicar o resultado deduzido de impostos para o semestre respectivo e os adiantamentos sobre dividendos pagos ou propostos.
 

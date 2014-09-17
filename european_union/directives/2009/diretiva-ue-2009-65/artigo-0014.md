@@ -12,7 +12,7 @@ d) Procure evitar conflitos de interesses e, caso estes sejam inevitáveis, gara
 
 e) Cumpra todos os requisitos regulamentares aplicáveis ao exercício das suas actividades, por forma a promover os interesses dos seus investidores e a integridade do mercado.
 
-2. Sem prejuízo do disposto no artigo 116.º, a Comissão adopta, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas destinadas a assegurar que as sociedades gestoras cumpram as obrigações estabelecidas no n.º 1, nomeadamente:
+2. Sem prejuízo do disposto no artigo 116.º, a Comissão adopta, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas destinadas a assegurar que as sociedades gestoras cumpram as obrigações estabelecidas no n.º 1, nomeadamente:
 
 a) O estabelecimento de critérios adequados para agir de forma honesta e equitativa e com a devida competência profissional, zelo e diligência no interesse do OICVM;
 

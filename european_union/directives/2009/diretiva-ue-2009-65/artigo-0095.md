@@ -1,6 +1,6 @@
 ###### Artigo 95.º
 
-1. A Comissão pode adoptar, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas que especifiquem:
+1. A Comissão pode adoptar, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas que especifiquem:
 
 a) O âmbito das informações referidas no n.º 3 do artigo 91.º;
 

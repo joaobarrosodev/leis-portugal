@@ -6,4 +6,4 @@ a) Clarificação das definições, tendo em vista assegurar uma harmonização 
 
 b) Harmonização da terminologia e enquadramento das definições de acordo com os actos subsequentes relativos aos OICVM e a questões conexas.
 
-As medidas referidas no primeiro parágrafo devem ser adoptadas através de actos delegados, nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B.
+As medidas referidas no primeiro parágrafo devem ser adoptadas através de actos delegados, [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**.

@@ -10,4 +10,4 @@ O auditor do OICVM de alimentação deve, nomeadamente, referir no seu relatóri
 
 3. Caso cumpram os requisitos estabelecidos no presente capítulo, nem o auditor do OICVM principal nem o auditor do OICVM de alimentação podem ser considerados em violação de quaisquer regras que restrinjam a divulgação de informações ou relativas à protecção de dados impostas por contrato ou disposição legal, regulamentar ou administrativa. O referido cumprimento não acarreta para esses auditores ou para qualquer pessoa que aja por conta dos mesmos qualquer tipo de responsabilidade.
 
-4. A Comissão pode adoptar, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas que especifiquem o conteúdo do acordo referido no primeiro parágrafo do n.º 1.
+4. A Comissão pode adoptar, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas que especifiquem o conteúdo do acordo referido no primeiro parágrafo do n.º 1.

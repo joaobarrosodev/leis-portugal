@@ -30,7 +30,7 @@ A fusão ou cisão de um OICVM principal só produzirá efeitos se o OICVM princ
 
 Salvo autorização das autoridades competentes do Estado-Membro de origem do OICVM de alimentação nos termos da alínea a) do primeiro parágrafo, os OICVM principais autorizam os OICVM de alimentação a readquirir ou reembolsar todas as unidades de participação do OICVM principal antes de a fusão ou cisão do OICVM principal produzir efeitos.
 
-6. A Comissão pode adoptar, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas destinadas a especificar:
+6. A Comissão pode adoptar, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas destinadas a especificar:
 
 a) O conteúdo do acordo ou das normas de conduta interna referidas no n.º 1;
 

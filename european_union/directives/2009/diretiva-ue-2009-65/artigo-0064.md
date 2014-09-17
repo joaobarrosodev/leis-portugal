@@ -16,7 +16,7 @@ As informações referidas são comunicadas pelo menos 30 dias antes da data ref
 
 3. Cabe aos Estados-Membros assegurar que o OICVM de alimentação não invista em unidades de participação do OICVM principal para além do limite aplicável nos termos do n.º 1 do artigo 55.º antes do termo do período de 30 dias referido no segundo parágrafo do n.º 1.
 
-4. A Comissão pode adoptar, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas que especifiquem:
+4. A Comissão pode adoptar, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas que especifiquem:
 
 a) O formato e as formas de comunicação das informações referidas no n.º 1; ou
 

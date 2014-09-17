@@ -10,7 +10,7 @@ Os Estados-Membros devem exigir que o OICVM de alimentação ou, se for caso dis
 
 2. O depositário do OICVM principal informa de imediato as autoridades competentes do OICVM principal, o OICVM de alimentação ou, se for caso disso, a sociedade gestora e o depositário do OICVM de alimentação de quaisquer irregularidades detectadas no respeitante ao OICVM principal que se considere terem repercussões negativas no OICVM de alimentação.
 
-3. A Comissão pode adoptar, através de actos delegados nos termos dos n.^os^ 2, 3 e 4 do artigo 112.º e nas condições previstas nos artigos 112.º-A e 112.º-B, medidas que especifiquem:
+3. A Comissão pode adoptar, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas que especifiquem:
 
 a) Os elementos que devem ser incluídos no acordo referido no n.º 1; e
 
