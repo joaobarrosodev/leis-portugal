@@ -6,12 +6,14 @@ a) O crédito à habitação esteja garantido por hipoteca que incida sobre imó
 
 b) O agregado familiar do mutuário se encontre em situação económica muito difícil nos termos do artigo seguinte;
 
-c) O valor patrimonial tributário do imóvel não exceda:
+c) O valor patrimonial do imóvel à data de apresentação do requerimento de acesso, não exceda:
 
-i) (euro) 90 000 nos casos em que o imóvel hipotecado tenha coeficiente de localização até 1,4;
+i) (euro) 100 000 nos casos em que o imóvel hipotecado tenha coeficiente de localização até 1,4;
 
-ii) (euro) 105 000 nos casos em que o imóvel hipotecado tenha coeficiente de localização entre 1,5 e 2,4;
+ii) (euro) 115 000 nos casos em que o imóvel hipotecado tenha coeficiente de localização entre 1,5 e 2,4;
 
-iii) (euro) 120 000 nos casos em que o imóvel hipotecado tenha coeficiente de localização entre 2,5 e 3,5;
+iii) (euro) 130 000 nos casos em que o imóvel hipotecado tenha coeficiente de localização entre 2,5 e 3,5;
 
-d) O crédito à habitação não esteja garantido por outras garantias reais ou pessoais, salvo se, neste último caso, os garantes se encontrem também em situação económica muito difícil, nos termos do artigo seguinte.
+d) (Revogada).
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 58/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/58-2014-56348178), em vigor a partir de 2014-09-24

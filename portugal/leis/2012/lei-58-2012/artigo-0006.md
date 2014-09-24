@@ -19,3 +19,9 @@ f) Declaração escrita do mutuário, garantindo o cumprimento de todos os requi
 3 - O mutuário tem o dever de informar de imediato a instituição de crédito caso deixe de se verificar qualquer dos requisitos previstos nos artigos 4.º e 5.º
 
 4 - Os deveres de demonstração e informação previstos para o mutuário no presente artigo são aplicáveis, com as devidas adaptações, ao garante em situação económica muito difícil.
+
+5 - As instituições de crédito podem dispensar no todo ou em parte a entrega dos documentos previstos nos n.os 1 e 2 do presente artigo.
+
+6 - Para efeitos da presente lei, a emissão das certidões referidas neste artigo está isenta de taxas e emolumentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 58/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/58-2014-56348178), em vigor a partir de 2014-09-24

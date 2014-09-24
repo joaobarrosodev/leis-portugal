@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Efeitos das medidas substitutivas
 
-1 - A aplicação das medidas substitutivas previstas no n.º 1 do artigo 21.º produz os seguintes efeitos:
+1 - A aplicação das medidas substitutivas previstas no artigo 21.º produz os seguintes efeitos:
 
 a) No caso da dação em cumprimento, a dívida extingue-se totalmente quando:
 
@@ -21,3 +21,5 @@ d) Extinção de processos judiciais relativos à cobrança de montantes devidos
 2 - Quando a transmissão do imóvel, efetuada nos termos das alíneas a) e b) do número anterior, não determine a extinção total da dívida, mantém-se apenas a dívida relativamente ao capital remanescente, aplicando-se-lhe os termos e condições contratuais equivalentes aos que se encontravam em vigor para o crédito objeto desta medida.
 
 3 - A dívida remanescente referida no número anterior não pode beneficiar de novas garantias reais ou pessoais.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 58/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/58-2014-56348178), em vigor a partir de 2014-09-24

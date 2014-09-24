@@ -30,4 +30,8 @@ k) «Plano de reestruturação» o plano de reestruturação de dívidas do mutu
 
 l) «Rendimento anual bruto do agregado familiar» todo o rendimento auferido durante um ano pelo agregado familiar, incluindo o proveniente de prestações sociais, sem dedução de qualquer encargo;
 
-m) «Taxa de esforço» a relação entre a prestação mensal do empréstimo correspondente à amortização do capital e dos juros em dívida, a que fica sujeito o agregado familiar, e um duodécimo do seu rendimento anual bruto.
+m) «Taxa de esforço» a relação entre a prestação mensal do empréstimo correspondente à amortização do capital e dos juros em dívida, a que fica sujeito o agregado familiar, e um duodécimo do seu rendimento anual bruto;
+
+n) «Famílias numerosas» os agregados familiares constituídos por cinco ou mais pessoas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 58/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/58-2014-56348178), em vigor a partir de 2014-09-24

@@ -6,4 +6,6 @@
 
 3 - No prazo de 15 dias após o recebimento do requerimento referido no n.º 1 ou após a entrega dos documentos prevista no número seguinte, se for posterior, a instituição de crédito deve comunicar ao mutuário, por escrito e de forma fundamentada, o resultado da verificação dos requisitos de aplicabilidade previstos nos artigos 4.º e 5.º e, consequentemente, o deferimento ou o indeferimento do pedido de acesso ao regime estabelecido na presente lei.
 
-4 - O mutuário deve prestar a informação e disponibilizar os documentos solicitados pela instituição de crédito para os efeitos previstos no presente artigo no prazo máximo de 10 dias após a entrega do requerimento ou da solicitação da instituição de crédito.
+4 - O mutuário deve prestar a informação e disponibilizar os documentos solicitados pela instituição de crédito para os efeitos previstos no presente artigo no prazo máximo de 20 dias após a entrega do requerimento ou da solicitação da instituição de crédito.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 58/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/58-2014-56348178), em vigor a partir de 2014-09-24

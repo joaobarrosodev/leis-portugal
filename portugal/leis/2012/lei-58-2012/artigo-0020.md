@@ -24,4 +24,6 @@ c) Encontrar-se em condições aptas ao fim a que se destina e em bom estado de 
 
 4 - À data de concretização da medida substitutiva não devem existir desconformidades entre os documentos de registo predial, os documentos de registo na Autoridade Tributária e Aduaneira e os documentos de licenciamento da respetiva utilização.
 
-5 - Se a medida substitutiva adotada não for imediatamente possível de concretizar, exclusivamente devido a incumprimento do disposto nos n.os 3 e 4, e o mutuário não fizer cessar a causa de incumprimento no prazo de 45 dias, o processo das medidas substitutivas extingue-se sem lugar à aplicação de qualquer outra.
+5 - Se a medida substitutiva adotada não for imediatamente possível de concretizar, exclusivamente devido a incumprimento do disposto nos n.os 3 e 4, e o mutuário não fizer cessar a causa de incumprimento no prazo de 60 dias, o processo das medidas substitutivas extingue-se sem lugar à aplicação de qualquer outra.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 58/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/58-2014-56348178), em vigor a partir de 2014-09-24

@@ -10,6 +10,8 @@ i) 45 % para agregados familiares que integrem dependentes;
 
 ii) 50 % para agregados familiares que não integrem dependentes;
 
+iii) 40 % para agregados familiares considerados famílias numerosas;
+
 c) O valor total do património financeiro de todos os elementos do agregado familiar seja inferior a metade do rendimento anual bruto do agregado familiar;
 
 d) O património imobiliário do agregado familiar seja constituído unicamente:
@@ -18,7 +20,7 @@ i) Pelo imóvel que seja a habitação própria e permanente do agregado familia
 
 ii) Por garagem e imóveis não edificáveis, até ao valor total de (euro) 20 000;
 
-e) O rendimento anual bruto do agregado familiar não exceda 12 vezes o valor máximo calculado em função da composição do agregado familiar e correspondente à soma global das seguintes parcelas:
+e) O rendimento anual bruto do agregado familiar não exceda 14 vezes o valor máximo calculado em função da composição do agregado familiar e correspondente à soma global das seguintes parcelas:
 
 i) Pelo mutuário: 100 % do valor do salário mínimo nacional ou 120 % no caso de o agregado familiar ser composto apenas pelo requerente;
 
@@ -26,14 +28,14 @@ ii) Por cada um dos outros membros do agregado familiar que seja maior: 70 % do 
 
 iii) Por cada membro do agregado familiar que seja menor: 50 % do valor do salário mínimo nacional.
 
-2 - Para efeitos da alínea a) do número anterior, considera-se que um membro do agregado familiar se encontra desempregado quando:
-
-a) Tendo sido trabalhador por conta de outrem, se encontre involuntariamente desempregado e se encontre inscrito como tal no centro de emprego há três ou mais meses; ou
-
-b) Tendo sido trabalhador por conta própria, e se encontre inscrito como tal no centro de emprego nas condições referidas na alínea anterior, prove ter desenvolvido atividade e ter cessado a mesma há três ou mais meses.
+2 - Para efeitos da alínea a) do número anterior, considera-se que um membro do agregado familiar se encontra desempregado quando, tendo sido trabalhador por conta de outrem ou por conta própria, se encontre inscrito como tal no centro de emprego.
 
 3 - Para efeitos da alínea a) do n.º 1, releva a redução de rendimento:
 
 a) Proveniente de atividade profissional prestada a entidade em que nenhum dos membros do agregado familiar detenha uma participação qualificada, tal como é definida no artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras;
 
-b) Ocorrida nos 12 meses anteriores ao início do incumprimento.
+b) Ocorrida nos 12 meses anteriores à apresentação do requerimento de acesso.
+
+4 - Para efeitos da alínea b) do n.º 1, a taxa de esforço do agregado familiar do mutuário é calculada tendo em conta os encargos decorrentes de todos os contratos de crédito garantidos por hipoteca sobre a habitação própria e permanente do mutuário, independentemente da sua finalidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 58/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/58-2014-56348178), em vigor a partir de 2014-09-24
