@@ -6,7 +6,7 @@ Para efeitos do presente artigo, entende-se por:
 
 a) «Acontecimento climático adverso», condições climáticas que podem ser equiparadas a catástrofes naturais, tais como a geada, o granizo, o gelo, a chuva ou a seca;
 
-b) «Doenças dos animais», doenças mencionadas na lista de doenças dos animais estabelecida pela Organização Mundial da Saúde Animal e/ou no Anexo da Decisão 90/424/CEE do Conselho de 26 de Junho de 1990, relativa a determinadas despesas no domínio veterinário ([^31^](http://publications.europa.eu/resource/cellar/49cb7ca0-7609-4836-a928-4fa841037521.0014.02/DOC_1#E0031));
+b) «Doenças dos animais», doenças mencionadas na lista de doenças dos animais estabelecida pela Organização Mundial da Saúde Animal e/ou no Anexo da Decisão 90/424/CEE do Conselho de 26 de Junho de 1990, relativa a determinadas despesas no domínio veterinário ([^15^](http://publications.europa.eu/resource/cellar/de008388-fa53-435b-8e60-6a5d2a78805c.0014.02/DOC_2#E0015));
 
 c) «Perdas económicas»: quaisquer despesas suplementares efectuadas por um agricultor em consequência de medidas excepcionais por ele aprovadas com o objectivo de reduzir a oferta no mercado em causa ou qualquer perda substancial de produção.
 

@@ -4,14 +4,14 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Estado-Membro | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 e anos seguintes |
 | Bélgica | 81 752 | 81 752 | 81 752 | 81 752 | 81 752 | 81 752 | 81 752 | 81 752 |
-| Bulgária [(^1^)](http://publications.europa.eu/resource/cellar/49cb7ca0-7609-4836-a928-4fa841037521.0014.02/DOC_1#E0052) | 154 | 176 | 220 | 264 | 308 | 352 | 396 | 440 |
+| Bulgária [(^1^)](http://publications.europa.eu/resource/cellar/de008388-fa53-435b-8e60-6a5d2a78805c.0014.02/DOC_2#E0036) | 154 | 176 | 220 | 264 | 308 | 352 | 396 | 440 |
 | República Checa | 44 245 | 44 245 | 44 245 | 44 245 | 44 245 | 44 245 | 44 245 | 44 245 |
 | Dinamarca | 34 478 | 34 478 | 34 478 | 34 478 | 34 478 | 34 478 | 34 478 | 34 478 |
 | Alemanha | 278 254 | 278 254 | 278 254 | 278 254 | 278 254 | 278 254 | 278 254 | 278 254 |
 | Grécia | 29 384 | 29 384 | 29 384 | 29 384 | 29 384 | 29 384 | 29 384 | 29 384 |
-| Espanha | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 106 326**◄** | 96 203 | 96 203 | 96 203 | 96 203 | 96 203 | 96 203 | 96 203 |
+| Espanha | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 106 326 **◄** | 96 203 | 96 203 | 96 203 | 96 203 | 96 203 | 96 203 | 96 203 |
 | França | 272 259 | 272 259 | 272 259 | 272 259 | 272 259 | 272 259 | 272 259 | 272 259 |
-| Irlanda | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 20 188**◄** | 18 441 | 18 441 | 18 441 | 18 441 | 18 441 | 18 441 | 18 441 |
+| Irlanda | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 20 188 **◄** | 18 441 | 18 441 | 18 441 | 18 441 | 18 441 | 18 441 | 18 441 |
 | Itália | 135 994 | 135 994 | 135 994 | 135 994 | 135 994 | 135 994 | 135 994 | 135 994 |
 | Letónia | 6 616 | 6 616 | 6 616 | 6 616 | 6 616 | 6 616 | 6 616 | 6 616 |
 | Lituânia | 10 260 | 10 260 | 10 260 | 10 260 | 10 260 | 10 260 | 10 260 | 10 260 |
@@ -19,11 +19,11 @@
 | Países Baixos | 73 504 | 73 504 | 73 504 | 73 504 | 73 504 | 73 504 | 73 504 | 73 504 |
 | Áustria | 32 955 | 32 955 | 32 955 | 32 955 | 32 955 | 32 955 | 32 955 | 32 955 |
 | Polónia | 159 392 | 159 392 | 159 392 | 159 392 | 159 392 | 159 392 | 159 392 | 159 392 |
-| Portugal | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 7 063**◄** | 6 452 | 6 452 | 6 452 | 6 452 | 6 452 | 6 452 | 6 452 |
-| Roménia [(^1^)](http://publications.europa.eu/resource/cellar/49cb7ca0-7609-4836-a928-4fa841037521.0014.02/DOC_1#E0052) | 3 536 | 4 041 | 5 051 | 6 062 | 7 072 | 8 082 | 9 093 | 10 103 |
+| Portugal | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 7 063 **◄** | 6 452 | 6 452 | 6 452 | 6 452 | 6 452 | 6 452 | 6 452 |
+| Roménia [(^1^)](http://publications.europa.eu/resource/cellar/de008388-fa53-435b-8e60-6a5d2a78805c.0014.02/DOC_2#E0036) | 3 536 | 4 041 | 5 051 | 6 062 | 7 072 | 8 082 | 9 093 | 10 103 |
 | Eslovénia | 3 740 | 3 740 | 3 740 | 3 740 | 3 740 | 3 740 | 3 740 | 3 740 |
 | Eslováquia | 19 289 | 19 289 | 19 289 | 19 289 | 19 289 | 19 289 | 19 289 | 19 289 |
-| Finlândia | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 14 801**◄** | 13 520 | 13 520 | 13 520 | 13 520 | 13 520 | 13 520 | 13 520 |
+| Finlândia | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 14 801 **◄** | 13 520 | 13 520 | 13 520 | 13 520 | 13 520 | 13 520 | 13 520 |
 | Suécia | 34 082 | 34 082 | 34 082 | 34 082 | 34 082 | 34 082 | 34 082 | 34 082 |
-| Reino Unido | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 115 361**◄** | 105 376 | 105 376 | 105 376 | 105 376 | 105 376 | 105 376 | 105 376 |
-| (^*^) Limites máximos calculados tendo em conta o calendário de aumentos previsto no artigo 121.º. |  |  |  |  |  |  |  |  |
+| Reino Unido | [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) 115 361 **◄** | 105 376 | 105 376 | 105 376 | 105 376 | 105 376 | 105 376 | 105 376 |
+| (^*1^)Limites máximos calculados tendo em conta o calendário de aumentos previsto no artigo 121.º. |  |  |  |  |  |  |  |  |
