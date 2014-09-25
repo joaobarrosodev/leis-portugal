@@ -4,13 +4,13 @@
 
 a) Regimes de qualidade criados ao abrigo dos seguintes regulamentos e disposições:
 
-i) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/d527cc58-d1ce-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0018));
+i) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/8a4d2a18-f65e-4e4a-9d5e-02b40fd5b5fa.0015.02/DOC_1#E0018));
 
-ii) Regulamento (CE) n.º 834/2007 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/d527cc58-d1ce-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0019));
+ii) Regulamento (CE) n.º 834/2007 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/8a4d2a18-f65e-4e4a-9d5e-02b40fd5b5fa.0015.02/DOC_1#E0019));
 
-iii) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/d527cc58-d1ce-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0020));
+iii) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/8a4d2a18-f65e-4e4a-9d5e-02b40fd5b5fa.0015.02/DOC_1#E0020));
 
-iv) Regulamento (CE) n.º 1601/91 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/d527cc58-d1ce-11e3-8cd4-01aa75ed71a1.0016.02/DOC_1#E0021));
+iv) Regulamento (CE) n.º 1601/91 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/8a4d2a18-f65e-4e4a-9d5e-02b40fd5b5fa.0015.02/DOC_1#E0021));
 
 v) Parte II, Título II, Capítulo I, Secção 2, do Regulamento (UE) n.º 1308/2013, no que diz respeito aos produtos vitivinícolas;
 
