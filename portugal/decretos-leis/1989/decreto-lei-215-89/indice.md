@@ -206,7 +206,7 @@
 
 [Artigo 58.º — Propriedade intelectual](anexo/artigo-0058.md)
 
-[Artigo 59.º — Baldios e comunidades locais](anexo/artigo-0059.md)
+[Artigo 59.º — Baldios](anexo/artigo-0059.md)
 
 ### Capítulo IX — Benefícios fiscais à reestruturação empresarial
 

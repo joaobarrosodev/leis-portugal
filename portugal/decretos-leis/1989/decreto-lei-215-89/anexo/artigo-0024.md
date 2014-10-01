@@ -14,9 +14,9 @@ b) As entidades não residentes detidas, directa ou indirectamente, em mais de 2
 
 5 - A prova da qualidade de não residente em território português é feita nos termos previstos nos artigos 15.º, 16.º e 18.º do Decreto-Lei n.º 193/2005, de 7 de Novembro.
 
-6 - Os titulares de rendimentos respeitantes a unidades de participação nos fundos de investimento referidos no n.º 1, quando englobem os rendimentos que lhes sejam distribuídos, têm direito a deduzir 50 % dos rendimentos relativos a dividendos, nos termos e condições previstos no artigo 40.º-A do Código do IRS e no n.º 8 do artigo 46.º do Código do IRC.
+6 - Os titulares de rendimentos respeitantes a unidades de participação nos fundos de investimento referidos no n.º 1, quando englobem os rendimentos que lhes sejam distribuídos, têm direito a deduzir 50 % dos rendimentos relativos a dividendos, nos termos e condições previstos no artigo 40.º-A do Código do IRS.
 
-7 - O saldo positivo entre as mais-valias e as menos-valias resultantes da alienação de unidades de participação em fundos de capital de risco é tributado à taxa de 10 %, quando os titulares sejam entidades não residentes a que não seja aplicável a isenção prevista no artigo 27.º deste Estatuto ou sujeitos passivos de IRS residentes em território português que obtenham os rendimentos fora do âmbito de uma actividade comercial, industrial ou agrícola e não optem pelo respectivo englobamento.
+7 - O saldo positivo entre as mais-valias e as menos-valias resultantes da alienação de unidades de participação nos fundos referidos no n.º 1 é tributado à taxa de 10 %, quando os titulares sejam entidades não residentes a que não seja aplicável a isenção prevista no artigo 27.º ou sujeitos passivos de IRS residentes em território português que obtenham os rendimentos fora do âmbito de uma atividade comercial, industrial ou agrícola e não optem pelo respetivo englobamento.
 
 8 - As obrigações previstas no artigo 119.º e no n.º 1 do artigo 125.º do Código do IRS devem ser cumpridas pelas entidades gestoras ou registadoras.
 
@@ -25,6 +25,8 @@ b) As entidades não residentes detidas, directa ou indirectamente, em mais de 2
 10 - Caso os requisitos referidos no n.º 1 deixem de verificar-se, cessa a aplicação do regime previsto no presente artigo, passando a aplicar-se o regime previsto no artigo 22.º, devendo os rendimentos dos fundos de investimento referidos no n.º 1 que, à data, não tenham ainda sido pagos ou colocados à disposição dos respectivos titulares ser tributados, autonomamente, às taxas previstas no artigo 22.º, acrescendo os juros compensatórios correspondentes.
 
 11 - As entidades gestoras dos fundos de investimento referidos no n.º 1 são solidariamente responsáveis pelas dívidas de imposto dos fundos cuja gestão lhes caiba.
+
+> Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 

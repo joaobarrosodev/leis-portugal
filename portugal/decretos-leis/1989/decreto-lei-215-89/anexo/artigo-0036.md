@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Regime especial aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de Janeiro de 2007
 
-1 - Os rendimentos das entidades licenciadas a partir de 1 de janeiro de 2007 e até 30 de junho de 2014 para o exercício de atividades industriais, comerciais, de transportes marítimos e de outros serviços não excluídos do presente regime, que observem os respetivos condicionalismos previstos no n.º 1 do artigo 33.º do presente Estatuto, são tributados em IRC, até 31 de dezembro de 2020, nos seguintes termos:
+1 - Os rendimentos das entidades licenciadas a partir de 1 de janeiro de 2007 e até 31 de dezembro de 2014 para o exercício de atividades industriais, comerciais, de transportes marítimos e de outros serviços não excluídos do presente regime, que observem os respetivos condicionalismos previstos no n.º 1 do artigo 33.º, são tributados em IRC, até 31 de dezembro de 2020, nos seguintes termos:
 
 a) Nos anos de 2007 a 2009, à taxa de 3 %;
 
@@ -42,7 +42,7 @@ d) Contribuam para a melhoria das condições ambientais;
 
 e) Criem, pelo menos, 15 postos de trabalho, que devem ser mantidos durante um período mínimo de cinco anos.
 
-6 - As entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2007 e até 30 de junho de 2014 podem, designadamente, exercer as seguintes atividades económicas relacionadas com:
+6 - As entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2007 e até 31 de dezembro de 2014 podem, designadamente, exercer as seguintes atividades económicas relacionadas com:
 
 a) Agricultura e com a produção animal (NACE Rev. 1.1, secção A, códigos 01.4 e 02.02);
 
@@ -64,11 +64,13 @@ i) Outras actividades de serviços colectivos (NACE Rev. 1.1, secção O, códig
 
 7 - Da lista de actividades prevista no número anterior encontram-se excluídas as actividades de intermediação financeira, de seguros e das instituições auxiliares de intermediação financeira e de seguros (NACE Rev. 1.1, secção J, 65, 66 e 67) bem como as actividades do tipo «serviços intragrupo», designadamente centros de coordenação, de tesouraria e de distribuição (NACE Rev. 1.1, secção K, código 74).
 
-8 - Os rendimentos das sociedades gestoras de participações sociais licenciadas a partir de 1 de janeiro de 2007 e até 30 de junho de 2014 são tributados em IRC nos termos referidos no n.º 1, salvo os obtidos no território português, excetuadas as zonas francas, ou em outros Estados membros da União Europeia, que são tributados nos termos gerais.
+8 - Os rendimentos das sociedades gestoras de participações sociais licenciadas a partir de 1 de janeiro de 2007 e até 31 de dezembro de 2014 são tributados em IRC nos termos referidos no n.º 1, salvo os obtidos no território português, excetuadas as zonas francas, ou em outros Estados membros da União Europeia, que são tributados nos termos gerais.
 
 9 - Às restantes situações não referidas nos números anteriores são aplicáveis, nos termos da legislação respectiva e relativamente às actividades industriais, comerciais, de transportes marítimos e de outros serviços não excluídos do presente regime, os demais benefícios fiscais e condicionalismos actualmente vigentes na Zona Franca da Madeira.
 
 10 - As entidades que estejam licenciadas ao abrigo dos regimes previstos nos artigos 33.º e 34.º do presente Estatuto podem beneficiar do novo regime, a partir de 1 de Janeiro de 2012.
+
+> Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
 > Alterado pelo/a Artigo 206.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

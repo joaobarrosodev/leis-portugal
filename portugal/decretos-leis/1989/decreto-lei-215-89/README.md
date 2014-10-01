@@ -80,3 +80,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-25 | Lei n.º 51/2013 |
 | 2013-12-10 | Lei n.º 83/2013 |
 | 2014-01-01 | Lei n.º 83-C/2013 |
+| 2014-10-01 | Lei n.º 75-A/2014 |
