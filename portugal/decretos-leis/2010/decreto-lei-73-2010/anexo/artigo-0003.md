@@ -18,7 +18,7 @@ e) Jungholz e Mittelberg (Kleines Walsertal).
 
 a) Ilhas Canárias;
 
-b) Departamentos franceses ultramarinos;
+b) Territórios da República Francesa referidos no artigo 349.º e no n.º 1 artigo 355.º do Tratado sobre o Funcionamento da União Europeia;
 
 c) Ilhas Åland;
 
@@ -39,3 +39,5 @@ j) Campione d'Italia;
 l) Águas italianas do lago Lugano.
 
 4 - À entrada e à saída de produtos sujeitos a impostos especiais de consumo provenientes ou destinados a um dos territórios referidos no número anterior são aplicáveis, respectivamente, as formalidades estabelecidas pelas disposições aduaneiras comunitárias para a entrada e a saída de produtos no território aduaneiro da Comunidade.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01, produz efeitos a partir de 2014-01-01
