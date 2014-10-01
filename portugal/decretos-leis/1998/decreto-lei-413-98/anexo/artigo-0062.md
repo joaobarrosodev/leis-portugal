@@ -1,6 +1,6 @@
 ###### Artigo 62.º — Conclusão do procedimento de inspecção
 
-1 - Para conclusão do procedimento é elaborado um relatório final com vista à identificação e sistematização dos factos detectados e sua qualificação jurídico-tributária.
+1 - Para conclusão do procedimento de comprovação e verificação é elaborado um relatório final com vista à identificação e sistematização dos factos detetados e sua qualificação jurídico-tributária.
 
 2 - O relatório referido no número anterior deve ser notificado ao contribuinte por carta registada nos 10 dias posteriores ao termo do prazo referido no n.º 4 do artigo 60.º, considerando-se concluído o procedimento na data da notificação.
 
@@ -37,5 +37,7 @@ n) Outros elementos relevantes.
 5 - Poderão ser elaborados outros tipos de relatórios em caso de procedimentos de inspecção com objectivos específicos, os quais, no entanto, incluirão sempre a identidade das entidades inspeccionadas, os fins dos actos, as conclusões obtidas e a sua fundamentação.
 
 6 - O relatório de inspecção será assinado pelo funcionário ou funcionários intervenientes no procedimento e conterá o parecer do chefe de equipa que intervenha ou coordene, bem como o sancionamento superior das suas conclusões.
+
+> Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 50/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/50-2005-245332)

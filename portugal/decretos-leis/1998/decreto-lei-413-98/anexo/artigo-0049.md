@@ -2,12 +2,14 @@
 
 1 - O procedimento externo de inspecção deve ser notificado ao sujeito passivo ou obrigado tributário com uma antecedência mínima de cinco dias relativamente ao seu início.
 
-2 - A notificação prevista no número anterior efectua-se por carta-aviso elaborada de acordo com o modelo aprovado pelo director-geral dos Impostos, contendo os seguintes elementos:
+2 - A notificação prevista no número anterior efetua-se por carta-aviso elaborada de acordo com o modelo aprovado pelo diretor-geral da Autoridade Tributária e Aduaneira, contendo os seguintes elementos:
 
 a) Identificação do sujeito passivo ou obrigado tributário objecto da inspecção;
 
 b) Âmbito e extensão da inspecção a realizar.
 
 3 - A carta-aviso conterá um anexo contendo os direitos, deveres e garantias dos sujeitos passivos e demais obrigados tributários no procedimento de inspecção.
+
+> Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 50/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/50-2005-245332)

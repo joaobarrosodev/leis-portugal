@@ -12,11 +12,23 @@ b) Quando, na acção de inspecção, se apure ocultação dolosa de factos ou r
 
 c) Nos casos em que a administração tributária tenha necessidade de recorrer aos instrumentos de assistência mútua e cooperação administrativa internacional;
 
-d) Outros motivos de natureza excepcional, mediante autorização fundamentada do director-geral dos Impostos.
+d) Outros motivos de natureza excecional, mediante autorização fundamentada do diretor-geral da Autoridade Tributária e Aduaneira.
 
-4 - A prorrogação da acção de inspecção é notificada à entidade inspeccionada com a indicação da data previsível do termo do procedimento.
+4 - A prorrogação do prazo do procedimento de inspeção deve ocorrer até ao seu termo, antes da emissão da nota de diligência, e é notificada à entidade inspecionada com a indicação da data previsível do termo do procedimento.
 
-5 - Independentemente do disposto nos números anteriores, o prazo para conclusão do procedimento de inspecção suspende-se quando, em processo especial de derrogação do segredo bancário, o contribuinte interponha recurso com efeito suspensivo da decisão da administração tributária que determine o acesso à informação bancária ou a administração tributária solicite judicialmente acesso a essa informação, mantendo-se a suspensão até ao trânsito em julgado da decisão em tribunal.
+5 - Independentemente do disposto nos números anteriores, o prazo para conclusão do procedimento de inspeção suspende-se quando:
+
+a) Em processo especial de derrogação do segredo bancário, o familiar do contribuinte ou terceiro interponha recurso com efeito suspensivo da decisão da administração tributária que determine o acesso à informação bancária, mantendo-se a suspensão até ao trânsito em julgado da decisão em tribunal;
+
+b) Em caso de oposição às diligências de inspeção pelo sujeito passivo com fundamento em segredo profissional ou qualquer outro dever de sigilo legalmente regulado, seja solicitada autorização judicial ao tribunal da comarca competente, mantendo-se a suspensão até ao trânsito em julgado da decisão;
+
+c) Seja instaurado processo de inquérito criminal sem que seja feita a liquidação dos impostos em dívida, mantendo-se a suspensão até ao arquivamento ou trânsito em julgado da sentença.
+
+6 - Caso se verifique alguma das situações referidas no número anterior, deve o sujeito passivo ser notificado do início da data de suspensão.
+
+7 - O decurso do prazo do procedimento de inspeção determina o fim dos atos externos de inspeção, não afetando, porém, o direito à liquidação dos tributos.
+
+> Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 50/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/50-2005-245332)
 

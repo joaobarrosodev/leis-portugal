@@ -30,4 +30,14 @@ l) Quaisquer outras acções de averiguação ou investigação de que a adminis
 
 4 - No caso previsto no número anterior as entidades gozam dos mesmos direitos e estão sujeitas aos mesmos deveres dos sujeitos passivos e demais obrigados tributários.
 
+5 - Para efeitos do presente diploma, consideram-se obrigações tributárias as relacionadas com os tributos, compreendendo os impostos, os direitos aduaneiros, os impostos especiais e outras espécies tributárias criadas por lei, designadamente taxas e demais contribuições financeiras a favor de entidades públicas, cuja inspeção esteja cometida à Autoridade Tributária e Aduaneira.
+
+6 - Não se compreende no procedimento de inspeção tributária a mera confirmação de dados constantes de declaração entregue:
+
+a) Que apenas apresente erros formais, de natureza aritmética ou exija a mera clarificação ou justificação de elementos declarados;
+
+b) Cujos dados não coincidam com os constantes de outras declarações do sujeito passivo ou de um terceiro em poder da administração tributária, não relacionados com o exercício de uma atividade económica.
+
+> Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 50/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/50-2005-245332)

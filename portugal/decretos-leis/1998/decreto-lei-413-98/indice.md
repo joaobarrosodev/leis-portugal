@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Regime Complementar do Procedimento de Inspecção Tributária](artigo-0001.md)
+[Artigo 1.º — Regime Complementar do Procedimento de Inspeção Tributária e Aduaneira](artigo-0001.md)
 
 [Artigo 2.º — Serviços regionais](artigo-0002.md)
 
@@ -12,7 +12,9 @@
 
 [Assinatura](assinatura.md)
 
-## Anexo — REGIME COMPLEMENTAR DO PROCEDIMENTO DE INSPECÇÃO TRIBUTÁRIA
+## Anexo — Regime Complementar do Procedimento de Inspeção Tributária e Aduaneira
+
+> Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
 ## Parte I — Procedimento de inspecção tributária
 
@@ -78,7 +80,7 @@
 
 ### Capítulo I — Planeamento
 
-[Artigo 23.º — Plano Nacional de Actividades da Inspecção Tributária](anexo/artigo-0023.md)
+[Artigo 23.º — Plano Nacional de Atividades da Inspeção Tributária e Aduaneira](anexo/artigo-0023.md)
 
 [Artigo 24.º — Relatório anual](anexo/artigo-0024.md)
 
