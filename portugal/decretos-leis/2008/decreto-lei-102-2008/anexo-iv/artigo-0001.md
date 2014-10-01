@@ -16,7 +16,7 @@ b) «Comunidade e território da Comunidade» o conjunto dos territórios nacion
 
 c) «País terceiro» um país não pertencente à Comunidade, incluindo os seguintes territórios de Estados membros da Comunidade: ilha de Helgoland e território de Busingen, da República Federal da Alemanha, Ceuta e Melilha, do Reino de Espanha, Livigno, Campione d'Italia e águas nacionais do lago de Lugano, da República Italiana;
 
-d) «Território terceiro» os seguintes territórios de Estados membros da Comunidade, os quais, salvo disposição especial, são tratados como países terceiros: ilhas Canárias, do Reino de Espanha, departamentos ultramarinos da República Francesa, Monte Atos, da República Helénica, ilhas Anglo-Normandas do Reino Unido da Grã-Bretanha e Irlanda do Norte e ilhas Aland, da República da Finlândia;
+d) 'Território terceiro' os seguintes territórios de Estados membros da Comunidade, os quais, salvo disposição especial, são tratados como países terceiros: ilhas Canárias, do Reino de Espanha, os territórios da República Francesa referidos no artigo 349.º e no n.º 1 artigo 355.º do Tratado sobre o Funcionamento da União Europeia, Monte Atos, da República Helénica, ilhas Anglo-Normandas do Reino Unido da Grã-Bretanha e Irlanda do Norte e ilhas Aland, da República da Finlândia;
 
 e) «Transporte intracomunitário de bens» o transporte de bens cujos lugares de partida e de chegada se situem no território de Estados membros diferentes;
 
@@ -43,6 +43,8 @@ d) «Transporte de ida e volta» dois transportes distintos, um para o trajecto 
 4 - As operações efectuadas a partir de, ou com destino a, Principado do Mónaco, Ilha de Man e zonas de soberania do Reino Unido de Akrotiri e Dhekelia consideram-se como efectuadas a partir de, ou com destino, respectivamente, à República Francesa, ao Reino Unido da Grã-Bretanha e da Irlanda do Norte e à República do Chipre.
 
 5 - É equiparado a um transporte intracomunitário de bens qualquer transporte de bens cujos lugares de partida e de chegada se situem no território nacional ou no interior de um outro Estado membro, sempre que esse transporte se encontre directamente ligado a um transporte intracomunitário dos mesmos bens.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01, produz efeitos a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01
 
