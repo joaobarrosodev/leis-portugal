@@ -34,8 +34,12 @@
 
 [Artigo 16.º — Acompanhamento das entidades apoiadas](artigo-0016.md)
 
+[Artigo 16.º-A — Disposições fiscais](artigo-0016-a.md)
+
 [Artigo 17.º — Extinção do Fundo de Reestruturação do Sector Solidário](artigo-0017.md)
 
 [Artigo 18.º — Regulamentação](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
