@@ -32,17 +32,17 @@
 
 [Artigo 11.º-A — Suspensão do contrato de estágio](artigo-0011-a.md)
 
-[Artigo 12.º — Estrutura do estágio](artigo-0012.md)
-
 [Artigo 11.º-B — Cessação do contrato de estágio](artigo-0011-b.md)
+
+[Artigo 12.º — Estrutura do estágio](artigo-0012.md)
 
 [Artigo 13.º — Duração do estágio](artigo-0013.md)
 
 [Artigo 14.º — Bolsa de estágio e outros apoios](artigo-0014.md)
 
-[Artigo 15.º — Acompanhamento do plano de estágio](artigo-0015.md)
-
 [Artigo 14.º-A — Efeitos do contrato de estágio](artigo-0014-a.md)
+
+[Artigo 15.º — Acompanhamento do plano de estágio](artigo-0015.md)
 
 [Artigo 16.º — Avaliação e classificação final dos estagiários](artigo-0016.md)
 

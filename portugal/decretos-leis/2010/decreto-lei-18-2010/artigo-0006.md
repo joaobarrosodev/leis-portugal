@@ -6,4 +6,8 @@
 
 3 - A portaria prevista no n.º 1 pode prever que a distribuição de um número não superior a 10 % do número máximo de estagiários fixado se efectue posteriormente, em função do acompanhamento previsto na alínea f) do n.º 1 do artigo 17.º
 
-4 - Para os efeitos do Decreto-Lei n.º 29/2001, de 3 de Fevereiro, é assegurada, em cada edição do Programa, uma quota de 5 % da totalidade dos estágios a ser preenchida por pessoas com deficiência, nos termos fixados pela portaria prevista no artigo 20.º
+4 - No caso da realização de programas específicos de estágio, o número máximo de estagiários a selecionar é fixado por portaria dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública e da respetiva tutela.
+
+5 - Para os efeitos do Decreto-Lei n.º 29/2001, de 3 de Fevereiro, é assegurada, em cada edição do Programa, uma quota de 5 % da totalidade dos estágios a ser preenchida por pessoas com deficiência, nos termos fixados pela portaria prevista no artigo 20.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2014 - Diário da República n.º 172/2014, Série I de 2014-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2014-56479730), em vigor a partir de 2014-10-01
