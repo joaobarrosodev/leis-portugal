@@ -1,5 +1,9 @@
-###### Artigo 30.º — Constituição de servidões
+###### Artigo 30.º — Ónus
 
-Podem constituir-se servidões sobre terrenos baldios, nos termos gerais de direito.
+1 - Os terrenos baldios não são suscetíveis de penhora, nem podem ser objeto de penhor, hipoteca ou outros ónus, sem prejuízo da constituição de servidões, nos termos gerais de direito, e do disposto no número seguinte.
+
+2 - Os terrenos baldios estão sujeitos às restrições de utilidade pública previstas na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820), em vigor a partir de 2014-10-02
 
 > Alterado pelo/a Artigo único do/a [Lei n.º 89/97 - Diário da República n.º 174/1997, Série I-A de 1997-07-30](https://diariodarepublica.pt/dr/detalhe/lei/89-1997-144794), em vigor a partir de 1997-08-04

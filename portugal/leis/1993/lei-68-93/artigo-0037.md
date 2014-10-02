@@ -4,8 +4,10 @@
 
 a) O termo do prazo convencionado para a sua duração;
 
-b) A comunicação pela assembleia de compartes ao Estado, na pessoa ou entidade que para o efeito o represente, de que deve considerar findo aquele regime a partir de prazo não inferior ao máximo, sem renovações, previsto no n.º 4 do artigo 10.º, contado da notificação.
+b) A comunicação pela assembleia de compartes ao Estado, na pessoa ou entidade que para o efeito o represente, de que deve considerar findo aquele regime.
 
 2 - Findo o regime de associação a que se refere o número anterior, poderá o mesmo ser substituído por delegação de poderes nos termos dos artigos 22.º e 23.º
 
-3 - Quando o regime de associação referido no n.º 1 não chegar ao termo dos prazos ali previstos, as partes regularão por acordo, ou, na falta dele, por recurso a juízo, as compensações que no caso couberem.
+3 - Quando o regime de associação referido no n.º 1 chegar ao termo, a entidade que administra o baldio tem direito a ser compensada pelos compartes das benfeitorias e investimentos realizados, nos termos a regulamentar por decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820), em vigor a partir de 2014-10-02

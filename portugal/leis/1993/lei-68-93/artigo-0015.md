@@ -6,25 +6,25 @@ a) Eleger a respectiva mesa;
 
 b) Eleger e destituir, em caso de responsabilidade apurada com todas as garantias de defesa, os membros do conselho directivo e os membros da comissão de fiscalização;
 
-c) Deliberar sobre as actualizações do recenseamento dos compartes;
+c) (Revogada).
 
 d) Regulamentar e disciplinar o exercício pelos compartes do uso e fruição do baldio, sob proposta do conselho directivo;
 
-e) Discutir e aprovar o plano de utilização dos recursos do baldio e respectivas actualizações, sob proposta do conselho directivo;
+e) Discutir, aprovar e modificar o plano de utilização do baldio e as respetivas atualizações, sob proposta do conselho diretivo;
 
 f) Deliberar sobre o recurso ao crédito e fixar o limite até ao qual o conselho directivo pode obtê-lo sem necessidade da sua autorização;
 
 g) Estabelecer os condicionamentos que tiver por necessários à comercialização, pelo conselho directivo, dos frutos e produtos do baldio;
 
-h) Discutir e votar, eventualmente com alterações, o relatório e as contas de cada exercício propostos pelo conselho directivo;
+h) Discutir, alterar e votar anualmente o plano de atividades, o relatório e as contas de cada exercício, sob proposta do conselho diretivo;
 
-i) Discutir e votar, com direito à sua modificação, a aplicação das receitas propostas pelo conselho directivo;
+i) Discutir, alterar e deliberar sobre a aplicação de receitas proposta pelo conselho diretivo, observado o disposto no artigo 11.º-A;
 
-j) Deliberar sobre a alienação ou a cessão de exploração de direitos sobre baldios, nos termos do disposto na presente lei;
+j) Deliberar sobre a alienação, o arrendamento ou a cessão de exploração de direitos sobre baldios, nos termos do disposto na presente lei;
 
 l) Deliberar sobre a delegação de poderes de administração prevista nos artigos 22.º e 23.º;
 
-m) Fiscalizar em última instância a actividade do conselho directivo e das entidades em que tiverem sido delegados poderes de administração, e endereçar a um e a outras directivas sobre matérias da sua competência, sem prejuízo da competência própria da comissão de fiscalização;
+m) Fiscalizar a atividade do conselho diretivo e, no âmbito da delegação a que se referem os artigos 22.º e 23.º, das entidades em que tiverem sido delegados poderes de administração, bem como emitir diretivas a ambos sobre matérias da sua competência, sem prejuízo da competência própria da comissão de fiscalização;
 
 n) Deliberar sobre a matéria dos recursos para si interpostos dos actos do conselho directivo;
 
@@ -36,6 +36,10 @@ q) Deliberar sobre todos os demais assuntos do interesse da comunidade relativos
 
 r) Exercer as demais competências decorrentes da lei, uso e costume ou contrato.
 
-2 - A eficácia das deliberações da assembleia de compartes relativas às alíneas j), l) e p) do número anterior depende da sua votação por maioria qualificada de dois terços dos membros presentes.
+s) Deliberar sobre a disponibilização de terrenos do baldio na bolsa de terras criada pela Lei n.º 62/2012, de 10 de dezembro.
 
-3 - Quando não exista conselho directivo, a assembleia de compartes assume a plenitude da representação e gestão do baldio, regulamentando a forma de suprimento das competências daquele.
+2 - A eficácia das deliberações da assembleia de compartes relativas às matérias previstas nas alíneas e), j), l), p) e s) do número anterior depende da sua aprovação por maioria qualificada de dois terços dos membros presentes.
+
+3 - Quando não exista conselho diretivo ou comissão de fiscalização, a assembleia de compartes assume a gestão e representação do baldio e exerce as demais competências que estejam atribuídas àqueles órgãos nos termos da presente lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820), em vigor a partir de 2014-10-02

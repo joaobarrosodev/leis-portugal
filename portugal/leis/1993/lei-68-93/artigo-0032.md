@@ -1,5 +1,7 @@
 ###### Artigo 32.º — Regra de jurisdição
 
-1 - É da competência dos tribunais comuns territorialmente competentes conhecer dos litígios que directa ou indirectamente tenham por objecto terrenos baldios, nomeadamente os referentes ao domínio, delimitação, utilização, ocupação ou apropriação, contratos de cessão, deliberações dos seus órgãos ou omissões do cumprimento do disposto na lei.
+1 - Cabe aos tribunais comuns territorialmente competentes conhecer dos litígios que, direta ou indiretamente, tenham por objeto terrenos baldios, designadamente os referentes ao domínio, à delimitação, à utilização, à ocupação ou apropriação e a contratos de arrendamento, de alienação e de cessão de exploração, bem como das deliberações, de ações ou de omissões dos seus órgãos contrárias à lei.
 
-2 - São isentos de preparos e custas judiciais os órgãos e membros das comunidades locais titulares de direitos sobre baldios, incluindo as entidades em que tiverem sido delegados os respectivos poderes de administração.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820), em vigor a partir de 2014-10-02
