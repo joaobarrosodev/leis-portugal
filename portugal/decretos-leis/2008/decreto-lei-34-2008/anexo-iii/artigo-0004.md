@@ -44,6 +44,8 @@ u) As sociedades civis ou comerciais, as cooperativas e os estabelecimentos indi
 
 v) O Instituto de Gestão Financeira da Segurança Social, nas ações em que tenha de intervir na qualidade de gestor do Fundo de Garantia de Alimentos Devidos a Menores.
 
+x) Os compartes, os órgãos dos baldios e o Ministério Público, nos litígios que, direta ou indiretamente, tenham por objeto terrenos baldios.
+
 2 - Ficam também isentos:
 
 a) Os processos que devam correr no Tribunal Constitucional, salvo as excepções previstas no artigo 84.º da lei do Tribunal Constitucional, bem como os incidentes nestes suscitados;
@@ -64,13 +66,17 @@ g) (Revogada.)
 
 4 - No caso previsto na alínea u) do n.º 1, a parte isenta é responsável pelo pagamento das custas, nos termos gerais, em todas as acções no âmbito das quais haja beneficiado da isenção, caso ocorra a desistência do pedido de insolvência ou quando este seja indeferido liminarmente ou por sentença.
 
-5 - Nos casos previstos nas alíneas b) e f) do n.º 1 e na alínea c) do n.º 2, a parte isenta é responsável pelo pagamento das custas, nos termos gerais, quando se conclua pela manifesta improcedência do pedido.
+5 - Nos casos previstos nas alíneas b), f) e x) do n.º 1 e na alínea b) do n.º 2, a parte isenta é responsável pelo pagamento das custas, nos termos gerais, quando se conclua pela manifesta improcedência do pedido.
 
-6 - Sem prejuízo do disposto no número anterior, nos casos previstos nas alíneas b), f), g), h), s) e t) do n.º 1 e na alínea b) do n.º 2, a parte isenta é responsável, a final, pelos encargos a que deu origem no processo, quando a respectiva pretensão for totalmente vencida.
+6 - Sem prejuízo do disposto no número anterior, nos casos previstos nas alíneas b), f), g), h), s), t) e x) do n.º 1 e na alínea b) do n.º 2, a parte isenta é responsável, a final, pelos encargos a que deu origem no processo, quando a respetiva pretensão for totalmente vencida.
 
 7 - Com excepção dos casos de insuficiência económica, nos termos da lei de acesso ao direito e aos tribunais, a isenção de custas não abrange os reembolsos à parte vencedora a título de custas de parte, que, naqueles casos, as suportará.
 
+> Nota: [Artigo 10.º, Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820) A alteração ao presente artigo, é aplicável aos processos iniciados a partir da 2 de outubro de 2014 e aos processos pendentes nessa data.
+
 > Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 31 de agosto de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820), em vigor a partir de 2014-10-02.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545), em vigor a partir de 2013-08-31, com efeitos a partir de 2013-01-01.
 
