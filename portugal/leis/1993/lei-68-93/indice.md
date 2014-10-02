@@ -24,7 +24,7 @@
 
 [Artigo 9.º — Cooperação com serviços públicos](artigo-0009.md)
 
-[Artigo 10.º — Cessão da exploração de baldios](artigo-0010.md)
+[Artigo 10.º — Arrendamento e cessão de exploração](artigo-0010.md)
 
 ### Capítulo III — Organização e funcionamento
 
@@ -68,7 +68,7 @@
 
 ### Capítulo IV — Extinção dos baldios
 
-[Artigo 26.º — Causas da sua extinção](artigo-0026.md)
+[Artigo 26.º — Causas de extinção dos baldios](artigo-0026.md)
 
 [Artigo 27.º — Utilização precária](artigo-0027.md)
 
@@ -76,7 +76,7 @@
 
 [Artigo 29.º — Expropriação](artigo-0029.md)
 
-[Artigo 30.º — Constituição de servidões](artigo-0030.md)
+[Artigo 30.º — Ónus](artigo-0030.md)
 
 [Artigo 31.º — Alienação por razões de interesse local](artigo-0031.md)
 
