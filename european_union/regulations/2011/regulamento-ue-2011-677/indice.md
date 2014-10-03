@@ -70,7 +70,7 @@
 
 [Artigo 22.º — Relações com países terceiros](artigo-0022.md)
 
-[Artigo 23.º — Financiamento do gestor da rede](artigo-0023.md)
+[Artigo 23.º — Financiamento e orçamento do gestor da rede](artigo-0023.md)
 
 [Artigo 24.º — Responsabilidade](artigo-0024.md)
 
@@ -204,20 +204,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 20.
+> ([^2^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 20.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0003)) JO L 108 de 24.4.2002, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0003)) JO L 108 de 24.4.2002, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0004)) JO L 80 de 26.3.2010, p. 10.
+> ([^4^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0004)) JO L 80 de 26.3.2010, p. 10.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0005)) JO L 14 de 22.1.1993, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0005)) JO L 14 de 22.1.1993, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0007)) JO L 295 de 12.11.2010, p. 35.
+> ([^6^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0007)) Regulamento (CE) n.º 550/2004 do Parlamento Europeu e do Conselho, de 10 de março de 2004, relativo à prestação de serviços de navegação aérea no céu único europeu (JO L 96 de 31.3.2004, p. 10)
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0008)) JO L 128 de 9.5.2013, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0008)) JO L 295 de 12.11.2010, p. 35.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0009)) JO L 342 de 24.12.2005, p. 20.
+> ([^8^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0009)) Regulamento de Execução (UE) n.º 409/2013 da Comissão, de 3 de maio de 2013, relativo à definição de projetos comuns, ao estabelecimento de um mecanismo de governação e à identificação de medidas de incentivo para apoiar a execução do Plano Diretor Europeu de Gestão do Tráfego Aéreo (JO L 123 de 4.5.2013, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#src.E0010)) JO L 185 de 15.7.2011, p. 1.».
+> ([^9^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0010)) Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2005, relativo ao estabelecimento de uma lista comunitária das transportadoras aéreas que são objeto de uma proibição de operação na Comunidade e à informação dos passageiros do transporte aéreo sobre a identidade da transportadora aérea operadora, e que revoga o artigo 9.º da Diretiva 2004/36/CE (JO L 344 de 27.12.2005, p. 15).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0011)) JO L 128 de 9.5.2013, p. 1.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0012)) JO L 342 de 24.12.2005, p. 20.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#src.E0013)) JO L 185 de 15.7.2011, p. 1.».

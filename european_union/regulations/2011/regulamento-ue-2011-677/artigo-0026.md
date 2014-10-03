@@ -8,7 +8,7 @@ O Regulamento (UE) n.º 691/2010 é alterado do seguinte modo:
 
 2. É aditado o seguinte artigo 5.º-A:
 
-1. O gestor de rede previsto pelo artigo 3.º do Regulamento (UE) 677/2011 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/3ff88b93-65dd-4e20-a417-4f3d541061e4.0018.03/DOC_1#E0010)) desempenhará as seguintes tarefas no que respeita ao sistema de desempenho:
+1. O gestor de rede previsto pelo artigo 3.º do Regulamento (UE) 677/2011 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/53608d62-0c9c-4446-8d7b-d45ef175f531.0015.02/DOC_1#E0013)) desempenhará as seguintes tarefas no que respeita ao sistema de desempenho:
 
 a) apoiar a Comissão fornecendo-lhe dados pertinentes para a preparação dos objectivos de desempenho para toda a União Europeia antes dos períodos de referência e para a realização do acompanhamento durante o período de referência; em particular, o gestor da rede chama a atenção da Comissão para toda e qualquer quebra significativa e persistente do desempenho operacional;
 

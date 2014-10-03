@@ -2,7 +2,7 @@
 
 1. Compete ao Conselho de Administração da Rede:
 
-a) aprovar o plano estratégico da rede antes da sua adopção, em conformidade com o artigo 5.º, n.º 3, do Regulamento (CE) n.º 549/2004;
+a) aprovar o projeto de plano estratégico da rede;
 
 b) aprovar os planos de operações da rede para três a cinco anos e os anuais;
 
@@ -28,7 +28,15 @@ l) aprovar o orçamento anual do gestor da rede, após o parecer favorável do C
 
 m) aprovar o seu regulamento interno, após o parecer favorável do Comité do Céu Único;
 
-n) resolver qualquer outro assunto que considere relevante.
+n) resolver qualquer outro assunto que considere relevante;
+
+o) aprovar o programa de trabalho a que se refere o artigo 4.º, n.º 1, alínea l), e acompanhar a sua execução;
+
+p) aprovar o plano de desempenho da rede, referido no artigo 4.º, n.º 1, alínea o);
+
+q) emitir parecer sobre eventuais funções adicionais que possam ser atribuídas ao gestor da rede, em aplicação do artigo 6.º, n.º 3 e n.º 4, alínea c), do Regulamento (CE) n.º 551/2004;
+
+r) aprovar os acordos de cooperação referidos no artigo 22.º.
 
 2. Os membros do Conselho de Administração da Rede com direito a voto são os seguintes:
 
@@ -64,6 +72,6 @@ b) a compatibilidade das actividades do Conselho de Administração da Rede com 
 
 c) a imparcialidade e equidade do Conselho de Administração da Rede,
 
-8. Os documentos referidos no n.º 1 são adoptados pelo Conselho de Administração da Rede por maioria simples dos seus membros com direito a voto.
+8. As decisões referidas no n.º 1, alíneas a), b), c), d), g), i), l), m), o), p), q) e r) devem ser adotadas pelo Conselho de Administração da Rede por maioria simples dos seus membros.
 
 9. Caso não seja possível chegar a acordo quanto a questões de grande importância para a rede, o Conselho de Administração da Rede remete o caso para a Comissão para que esta tome ulteriores medidas. A Comissão informa o Comité do Céu Único.
