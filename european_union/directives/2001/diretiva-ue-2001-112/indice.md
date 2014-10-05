@@ -30,13 +30,7 @@
 
 [I. DEFINIÇÕES](anexo-i/i-definicoes.md)
 
-### II. INGREDIENTES, TRATAMENTOS E SUBSTÂNCIAS AUTORIZADOS
-
-[1. Composição](anexo-i/1-composicao.md)
-
-[2. Ingredientes autorizados](anexo-i/2-ingredientes-autorizados.md)
-
-[3. Tratamentos e substâncias autorizados](anexo-i/3-tratamentos-e-substancias-autorizados.md)
+[II. INGREDIENTES, TRATAMENTOS E SUBSTÂNCIAS AUTORIZADOS](anexo-i/ii-ingredientes-tratamentos-e-substancias-autorizados.md)
 
 ## ANEXO II
 
@@ -66,40 +60,40 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0001)) JO C 231 de 9.8.1996, p. 14.
+> ([^1^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0001)) JO C 231 de 9.8.1996, p. 14.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0002)) JO C 279 de 1.10.1999, p. 92.
+> ([^2^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0002)) JO C 279 de 1.10.1999, p. 92.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0003)) JO C 56 de 24.2.1997, p. 20.
+> ([^3^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0003)) JO C 56 de 24.2.1997, p. 20.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0004)) JO L 33 de 8.2.1979, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^4^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0004)) JO L 33 de 8.2.1979, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0005)) JO L 311 de 1.12.1975, p. 40.
+> ([^5^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0005)) JO L 311 de 1.12.1975, p. 40.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0006)) JO L 109 de 6.5.2000, p. 29.
+> ([^6^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0006)) JO L 109 de 6.5.2000, p. 29.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0007)) JO L 276 de 6.10.1990, p. 40.
+> ([^7^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0007)) JO L 276 de 6.10.1990, p. 40.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0008)) JO L 184 de 7.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0008)) JO L 184 de 7.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0009)) JO L 31 de 1.2.2002, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0009)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0010)) JO L 354 de 31.12.2008, p. 16.
+> ([^10^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0010)) JO L 354 de 31.12.2008, p. 16.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0011)) JO L 40 de 11.2.1989, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 94/34/CE (JO L 237 de 10.9.1994, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0011)) JO L 40 de 11.2.1989, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 94/34/CE (JO L 237 de 10.9.1994, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0013)) JO L 330 de 5.12.1998, p. 32.
+> ([^12^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0013)) JO L 330 de 5.12.1998, p. 32.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0014)) JO L 404 de 30.12.2006, p. 9.
+> ([^13^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0014)) JO L 404 de 30.12.2006, p. 9.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0015)) JO L 404 de 30.12.2006, p. 26.
+> ([^14^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0015)) JO L 404 de 30.12.2006, p. 26.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0016)) JO L 354 de 31.12.2008, p. 7.
+> ([^15^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0016)) JO L 354 de 31.12.2008, p. 7.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0017)) JO L 338 de 13.11.2004, p. 4.
+> ([^16^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0017)) JO L 338 de 13.11.2004, p. 4.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0018)) JO L 354 de 31.12.2008, p. 34.
+> ([^17^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0018)) JO L 354 de 31.12.2008, p. 34.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0019)) JO L 10 de 12.1.2002, p. 53.
+> ([^18^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0019)) JO L 10 de 12.1.2002, p. 53.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/16771205-a283-4695-9b67-335111ec03eb.0018.03/DOC_1#src.E0020)) JO L 10 de 12.1.2002, p. 47.
+> ([^19^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0020)) JO L 10 de 12.1.2002, p. 47.

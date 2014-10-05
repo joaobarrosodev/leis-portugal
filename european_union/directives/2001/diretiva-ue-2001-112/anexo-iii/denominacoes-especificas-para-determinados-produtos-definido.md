@@ -12,6 +12,8 @@ c) «Succo e polpa» ou «sumo e polpa»: néctares de frutos obtidos exclusivam
 
 d) «Æblemost»: sumo de maçã sem adição de açúcares;
 
+e)
+
 — «sur … saft», completada pelo nome (em dinamarquês) do fruto utilizado: sumos sem adição de açúcares obtidos a partir de groselhas negras, cerejas, groselhas vermelhas, groselhas brancas, framboesas, morangos ou bagas de sabugueiro,
 
 — «sød … saft» ou «sødet … saft», completada pelo nome (em dinamarquês) do fruto utilizado: sumos obtidos a partir desse fruto, com adição de mais de 200 g de açúcares por litro;

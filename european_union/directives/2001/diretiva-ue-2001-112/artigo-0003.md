@@ -2,6 +2,8 @@
 
 A Directiva 2000/13/CE é aplicável aos produtos definidos no anexo I da presente directiva, nas condições seguintes:
 
+1.
+
 a) As denominações constantes do anexo I são reservadas aos produtos aí referidos e devem, sem prejuízo do disposto na alínea b), ser utilizadas no comércio para designar esses produtos;
 
 b) Em alternativa às denominações de produtos referidas na alínea a), o anexo III contém uma lista das denominações específicas que podem ser utilizadas na língua e nas condições nele definidas.
