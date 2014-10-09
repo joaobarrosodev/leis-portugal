@@ -90,6 +90,8 @@
 
 [Artigo 38.º](artigo-0038.md)
 
+[Artigo 38.º-A](artigo-0038-a.md)
+
 [Artigo 39.º](artigo-0039.md)
 
 ### Capítulo III — Isenção do ISP para utilização na produção de energia
@@ -137,6 +139,8 @@
 [Artigo 56.º](artigo-0056.md)
 
 [Artigo 57.º](artigo-0057.md)
+
+[Artigo 57.º-A](artigo-0057-a.md)
 
 [Artigo 58.º](artigo-0058.md)
 

@@ -1,3 +1,5 @@
 ###### Artigo 60.º
 
-Concluída a instrução do pedido, a Direcção-Geral de Agricultura e do Desenvolvimento Rural (DGADR) envia semanalmente à DGAIEC uma listagem em suporte informático, com proposta de decisão dos pedidos recebidos, para efeitos de reconhecimento do benefício fiscal.
+Concluída a instrução do pedido, a DGADR, a DGRM e o ICNF, I. P., nas áreas das respetivas competências, enviam semanalmente à AT uma listagem em suporte informático, com proposta de decisão dos pedidos recebidos, respetivamente, pelas direções regionais de agricultura e pescas, pela DGRM ou pelo ICNF, I. P., para efeitos de reconhecimento do benefício fiscal.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 206/2014 - Diário da República n.º 194/2014, Série I de 2014-10-08](https://diariodarepublica.pt/dr/detalhe/portaria/206-2014-58169531), em vigor a partir de 2014-10-09
