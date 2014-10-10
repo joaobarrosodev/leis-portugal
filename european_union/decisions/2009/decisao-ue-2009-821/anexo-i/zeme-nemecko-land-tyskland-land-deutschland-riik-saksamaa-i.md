@@ -9,8 +9,7 @@
 | Bremerhaven | DE BRV 1 | P |  | HC, NHC |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Cuxhaven | DE CUX 1 | P |  | HC-T(FR)(2)(3) |  |
-| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
-| Düsseldorf | DE DUS 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32014D0704) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Frankfurt/Main | DE FRA 4 | A |  | HC, NHC | U, E, O |
 | Hahn Airport | DE HNH 4 | A |  | HC(2), NHC(2) | O |

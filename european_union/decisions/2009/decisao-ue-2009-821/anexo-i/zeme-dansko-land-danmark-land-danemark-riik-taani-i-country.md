@@ -22,7 +22,7 @@
 | Centre 4 | HC(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | København | DK CPH 1 | P |  | HC(1), NHC-T(FR), NHC-NT |  |
-| Kolding | DK KOL 1 | P |  | NHC(11) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32014D0704) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Skagen | DK SKA 1 | P |  | HC-(FR)(1)(2)(3), NHC(6) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

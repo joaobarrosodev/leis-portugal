@@ -16,10 +16,10 @@
 | Almería | ES LEI 1 | P |  | HC, NHC | O |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Asturias (*) | ES AST 4 | A |  | HC(2) (*) |  |
-| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32014D0704) |  |  |  |  |  |
 | Barcelona | ES BCN 4 | A | Iberia | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |
 | Swissport | HC(2), NHC(2) | O |  |  |  |
-| WFS | HC(2) |  |  |  |  |
+| WFS | HC-T(CH)(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Barcelona | ES BCN 1 | P |  | HC, NHC |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
@@ -35,7 +35,8 @@
 | Gerona (*) | ES GRO 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Gijón | ES GIJ 1 | P |  | HC, NHC |  |
-| Gran Canaria | ES LPA 4 | A |  | HC(2), NHC-NT(2) | O |
+| [▼M16](http://publications.europa.eu/resource/celex/32014D0704) |  |  |  |  |  |
+| Gran Canaria | ES LPA 4 | A |  | HC(2), NHC-NT(2) (*) | O (*) |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Huelva | ES HUV 1 | P | Puerto Interior | HC-T(FR)(2), HC-T(CH)(2) |  |
 | Puerto Exterior (*) | NHC-NT (*) |  |  |  |  |
@@ -72,8 +73,8 @@
 | Tarragona | ES TAR 1 | P |  | HC, NHC |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
 | Tenerife Norte (*) | ES TFN 4 | A |  | HC(2) (*) |  |
-| [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
-| Tenerife Sur | ES TFS 4 | A | Productos | HC(2), NHC(2) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32014D0704) |  |  |  |  |  |
+| Tenerife Sur | ES TFS 4 | A | Productos | HC(2) (*), NHC(2) |  |
 | Animales |  | U (*), E (*), O |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
 | Valencia | ES VLC 4 | A |  | HC(2), NHC(2) | O(10) |
