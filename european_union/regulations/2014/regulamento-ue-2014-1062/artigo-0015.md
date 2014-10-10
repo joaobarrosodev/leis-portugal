@@ -1,0 +1,9 @@
+###### Artigo 15.º — Combinações substância/tipo de produto elegíveis para inclusão no programa de análise
+
+Se um produto biocida colocado no mercado abrangido pelo âmbito do Regulamento (UE) n.º 528/2012 for constituído por, contiver ou gerar uma substância ativa existente que não seja aprovada nem esteja incluída no programa de análise, no respeitante ao tipo de produto em causa, e não esteja incluída no anexo I do referido regulamento, essa substância será elegível para inclusão no programa de análise, para o tipo de produto em causa, por qualquer dos seguintes motivos:
+
+(a) A pessoa que coloca o produto no mercado seguiu diretrizes ou orientações escritas emitidas pela Comissão ou por uma autoridade competente designada em conformidade com o artigo 26.º da Diretiva 98/8/CE ou com o artigo 81.º do Regulamento (UE) n.º 528/2012, se essas diretrizes ou orientações proporcionarem motivos objetivamente justificados para considerar que o produto foi excluído do âmbito da Diretiva 98/8/CE ou do Regulamento (UE) n.º 528/2012, ou que o tipo de produto em causa é um dos tipos para os quais a substância ativa foi notificada, e se essas diretrizes ou orientações tiverem sido posteriormente revistas por meio de uma decisão adotada nos termos do artigo 3.º, n.º 3, do Regulamento (UE) n.º 528/2012 ou de novas orientações oficiais publicadas pela Comissão;
+
+(b) A substância beneficiou da derrogação para os géneros alimentícios e alimentos para animais prevista pelo artigo 6.º do Regulamento (CE) n.º 1451/2007;
+
+(c) No âmbito do Regulamento (UE) n.º 528/2012, o produto biocida pertence a um tipo de produtos diferente daquele a que pertencia no âmbito da Diretiva 98/8/CE, devido a uma alteração do âmbito de aplicação dos referidos tipos de produtos, e contém uma substância abrangida pelo programa de análise do tipo de produtos original, mas não do novo.
