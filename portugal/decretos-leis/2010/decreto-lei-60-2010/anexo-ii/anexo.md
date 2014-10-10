@@ -1,10 +1,10 @@
 ## Anexo II — Princípios fundamentais de imputação de custos e de cálculo das portagens
 
-(a que se referem os n.os 6 e 10 do artigo 2.º)
+(a que se referem os n.os 6 e 9 do artigo 2.º-A)
 
-O presente anexo estabelece os princípios fundamentais de cálculo dos montantes médios ponderados das portagens de acordo com o disposto no n.º 6 do artigo 2.º
+O presente anexo estabelece os princípios fundamentais de cálculo da taxa média ponderada de utilização da infraestrutura de acordo com o disposto no n.º 3 do artigo 2.º-A.
 
-A obrigação de relacionar as portagens com os custos não prejudica a faculdade de, ao abrigo do artigo 2.º, se optar pela não recuperação total dos custos por via das receitas provenientes das portagens ou de, ao abrigo do artigo 4.º, se fazer variar, com base no valor médio, o montante de portagens específicas.
+A obrigação de relacionar a taxa de utilização da infraestrutura com os custos não prejudica a faculdade de, ao abrigo do artigo 2.º-A, se optar pela não recuperação total dos custos por via das receitas provenientes das portagens ou de, ao abrigo do artigo 4.º, se fazer variar, com base no valor médio, o montante de portagens específicas.
 
 1 - Custos das infra-estruturas:
 
@@ -57,3 +57,5 @@ O cálculo das portagens baseia-se no número de quilómetros, real ou prevision
 O quadro seguinte estabelece um conjunto de coeficientes de equivalência indicativos. Sempre que forem fixados coeficientes de equivalência diferentes, estes devem ser calculados com base em critérios objectivamente justificáveis e tornados públicos:
 
 (ver documento original)
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 147/2014 - Diário da República n.º 195/2014, Série I de 2014-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2014-58228087), em vigor a partir de 2014-10-10

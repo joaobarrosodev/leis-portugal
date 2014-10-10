@@ -1,19 +1,31 @@
-###### Artigo 4.º — Modulação das taxas de portagem
+###### Artigo 4.º — Modulação da taxa de utilização da infraestrutura
 
-1 - Sem prejuízo do disposto no presente decreto-lei, as taxas das portagens podem variar, tendo em vista combater danos ambientais, para fazer face ao congestionamento, para minimizar os danos causados às infra-estruturas, para optimizar a utilização de uma dada infra-estrutura ou promover a segurança rodoviária desde que tal variação:
+1 - Sem prejuízo do disposto no artigo 2.º-A, a taxa de utilização da infraestrutura deve ser diferenciada em função das classes de emissão EURO dos veículos, definidas nos termos do anexo I ao presente decreto-lei, do qual faz parte integrante.
 
-a) Seja proporcional ao objectivo prosseguido;
+2 - A diferenciação em função das classes de emissão EURO, prevista no número anterior, é efetuada na condição de que a taxa máxima não exceda o dobro da taxa mínima aplicável a veículos equivalentes que obedeçam às normas de emissão mais rigorosas.
 
-b) Seja transparente e não discriminatória, designadamente no que respeita à nacionalidade do transportador, ao país ou local de estabelecimento do transportador ou de registo do veículo e à origem ou destino do transporte;
+3 - A obrigação de diferenciação da taxa de utilização da infraestrutura em função das classes de emissão EURO, nos termos previstos no n.º 1, pode ser derrogada, se:
 
-c) Não se destine a gerar receitas adicionais provenientes das portagens, devendo todo e qualquer acréscimo de receitas, de que resulte um montante médio ponderado não conforme com as regras do respectivo cálculo, ser compensado por alterações da estrutura da variação, a aplicar no prazo de dois anos a contar do final do ano fiscal em que as receitas adicionais sejam geradas;
+a) Esse requisito prejudicar gravemente a coerência dos sistemas de portagem no território nacional;
 
-d) Respeite os limiares máximos de flexibilidade estabelecidos no n.º 2.
+b) Não for tecnicamente viável introduzir essa diferenciação no sistema de portagens; ou
 
-2 - Nas condições estabelecidas no número anterior, as taxas de portagem podem variar em função da:
+c) Esse requisito levar ao desvio do tráfego dos veículos mais poluentes, com impactos negativos na segurança rodoviária e na saúde pública.
 
-a) Classe de emissão EURO, nos termos do anexo i do presente decreto-lei, do qual faz parte integrante, incluindo o nível de PM e NOx, desde que nenhuma portagem exceda em 100 % a portagem cobrada a veículos equivalentes que obedeçam às mais rigorosas normas de emissão; e ou
+4 - Na situação de diferenciação da taxa de utilização da infraestrutura nos termos previstos no n.º 1, se o utilizador, quando solicitado, não fizer prova documental da classe de emissão EURO do veículo, pode ser exigida a taxa de utilização de infraestrutura de valor mais elevado aplicável naquela infraestrutura.
 
-b) Hora do dia, o tipo de dia ou a estação do ano, desde que nenhuma portagem exceda em 100 % a portagem cobrada durante o período mais barato ou, sendo 0 a taxa aplicável ao citado período, a penalização pela utilização da hora do dia, do tipo de dia ou da estação do ano mais caros não seja superior a 50 % do valor da portagem que de outro modo seria aplicável ao mesmo veículo.
+5 - Sem prejuízo do disposto no n.º 1 e no artigo 2.º-A, as taxas de utilização da infraestrutura podem ainda ser diferenciadas a fim de reduzir o congestionamento, minimizar a deterioração da infraestrutura, otimizar a sua utilização ou promover a segurança rodoviária, desde que:
 
-3 - Caso seja estabelecida variação da taxa de portagem nos termos da alínea a) do número anterior e em caso de controlo, se o condutor não fizer prova documental do modelo do veículo e classe de emissão EURO, pode ser aplicada taxa de portagem de nível mais elevado.
+a) A diferenciação seja transparente, publicada e aplicável em condições idênticas a todos os utilizadores;
+
+b) A diferenciação seja aplicada consoante a hora do dia, o tipo de dia (dia da semana, dia útil, feriado) e a estação do ano;
+
+c) Nenhuma taxa de utilização da infraestrutura resultante daquela diferenciação exceda em mais de 175 % o nível máximo da taxa média ponderada de utilização da infraestrutura, entendida nos termos dos n.os 2 a 6 do artigo 2.º-A;
+
+d) Os períodos de ponta, durante os quais são cobradas as taxas mais elevadas de utilização da infraestrutura para efeitos de redução do congestionamento, não excedam as cinco horas diárias;
+
+e) A diferenciação seja concebida e aplicada de forma transparente e neutra do ponto de vista da receita em cada lanço afetado por congestionamento, praticando taxas de utilização reduzidas fora dos períodos de ponta e taxas de utilização agravadas durante os períodos de ponta.
+
+6 - A aplicação das diferenciações previstas no n.º 1 e no número anterior não pode destinar-se a gerar receitas adicionais provenientes das taxas de utilização da infraestrutura, devendo qualquer acréscimo involuntário de receitas ser compensado por alterações da estrutura de diferenciação, a aplicar no prazo de dois anos, a contar do final do ano em que as receitas adicionais tiverem sido geradas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 147/2014 - Diário da República n.º 195/2014, Série I de 2014-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2014-58228087), em vigor a partir de 2014-10-10
