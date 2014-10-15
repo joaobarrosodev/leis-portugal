@@ -18,7 +18,7 @@ c) Determinação do preço do CIEG em horas de vazio:
 
 (ver documento original)
 
-4 - Para os efeitos dos números anteriores, na determinação do preço do CIEG correspondente aos custos com a convergência tarifária deve considerar-se o nível de tensão ou tipo de fornecimento BTN, agregando-se neste os níveis de tensão ou tipos de fornecimento BTN(maior que) e BTN(menor que).
+4 - Para os efeitos dos números anteriores, na determinação do preço do CIEG correspondente aos custos com a convergência tarifária e com os sobrecustos com os CAE deve considerar-se o nível de tensão ou tipo de fornecimento BTN, agregando-se neste os níveis de tensão ou tipos de fornecimento BTN(maior que) e BTN(menor que).
 
 5 - Os fatores Kp(índice j)(elevado a CIEGi) e Kc(índice j)(elevado a CIEGi) para cada período horário previstos no n.º 3 são determinados por despacho do membro do Governo responsável pela área da energia, que vigora até ser alterado por despacho subsequente.
 
@@ -28,4 +28,4 @@ c) Determinação do preço do CIEG em horas de vazio:
 
 8 - Os custos de sustentabilidade são distribuídos, pelos clientes finais em cada nível de tensão ou tipo de fornecimento, de forma diretamente proporcional à energia elétrica entregue, expressa em kWh, no ponto de consumo de cada cliente final face à totalidade da energia elétrica entregue ao conjunto dos clientes finais correspondente a cada nível de tensão ou tipo de fornecimento.
 
-> Nota: [Despacho n.º 14451-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série II de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/despacho/14451-b-2014-59108599) Os fatores K são alterados nos termos previstos na seguinte tabela: (ver documento original)
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 212-A/2014 - Diário da República n.º 198/2014, 1º Suplemento, Série I de 2014-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/212-a-2014-58333667), em vigor a partir de 2014-10-15
