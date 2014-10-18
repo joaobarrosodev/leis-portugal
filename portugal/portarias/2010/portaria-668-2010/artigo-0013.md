@@ -10,13 +10,13 @@ i) Com indicação de uma casta;
 
 ii) Com indicação de sub-região;
 
-iii) Que usufruam dos designativos de qualidade «Escolha» ou «Grande escolha», «Superior», «Colheita seleccionada» e «Reserva»;
+iii) Que usufruam dos designativos de qualidade «Escolha» ou «Grande escolha», «Superior», «Colheita selecionada», e «Reserva»; «Garrafeira», «Reserva Especial» e «Grande Reserva»;
 
 c) Título alcoométrico volúmico adquirido mínimo para os vinhos com indicação de sub-região de 9 % vol. e nos vinhos com direito à utilização da casta Alvarinho de 11,5 % vol.;
 
 d) Acidez fixa, expressa em ácido tartárico, igual ou superior a 4,5 g/l;
 
-e) Sobrepressão em dióxido de carbono máxima de 1 bar ou concentração inferior ou igual a 3 g/l.
+e) Sobrepressão em dióxido de carbono máxima de 1 bar, a 20ºC, ou concentração inferior ou igual a 3 g/l.
 
 2 - O vinho com direito a DO «vinho verde» que utilize a menção «Vindima tardia» deve ainda apresentar as seguintes características:
 
@@ -26,10 +26,12 @@ b) Teor em açúcar residual mínimo de 45 g/l;
 
 c) Título alcoométrico volúmico natural mínimo de 15 % vol;
 
-d) Título alcoométrico volúmico adquirido máximo de 14 % vol.
+d) Título alcoométrico volúmico adquirido máximo de 14 % vol..
 
 3 - Do ponto de vista organoléptico, os vinhos objecto da presente portaria devem satisfazer os requisitos apropriados quanto à cor, limpidez, aroma e sabor, nos termos a definir pela entidade certificadora.
 
 4 - Os vinhos que após a certificação e engarrafamento apresentem depósito só podem ser comercializados se na rotulagem for utilizada a expressão «Sujeito a depósito» ou menção equivalente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 216/2014 - Diário da República n.º 201/2014, Série I de 2014-10-17](https://diariodarepublica.pt/dr/detalhe/portaria/216-2014-58388707), em vigor a partir de 2014-10-18
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 949/2010 - Diário da República n.º 185/2010, Série I de 2010-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/949-2010-342111), em vigor a partir de 2010-09-27, produz efeitos a partir de 2010-08-12

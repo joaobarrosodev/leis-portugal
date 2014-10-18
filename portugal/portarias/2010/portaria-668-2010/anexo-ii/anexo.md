@@ -41,3 +41,5 @@ Sub-região do Paiva
 Sub-região do Sousa
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 216/2014 - Diário da República n.º 201/2014, Série I de 2014-10-17](https://diariodarepublica.pt/dr/detalhe/portaria/216-2014-58388707), em vigor a partir de 2014-10-18

@@ -18,8 +18,10 @@ g) Monção e Melgaço, integrando os municípios de Melgaço e Monção;
 
 h) Paiva, integrando o município de Castelo de Paiva, e no município de Cinfães as freguesias de Souselo e Travanca;
 
-i) Sousa, integrando os municípios de Felgueiras, Lousada, Paços de Ferreira, Paredes, Penafiel e, no município de Vizela, as freguesias de Santa Eulália e Santo Adrião de Vizela.
+i) Sousa, integrando os municípios de Felgueiras, Lousada, Paços de Ferreira, Paredes, Penafiel e no município de Vizela, as freguesias de Santa Eulália e Santo Adrião de Vizela, e no município de Valongo a União das freguesias de campo e sobrado.
 
 2 - Os produtos com indicação de sub-região serão obtidos a partir de uvas produzidas e vinificadas exclusivamente na respectiva sub-região.
 
 3 - O uso da indicação da casta Alvarinho é exclusivo para os produtos da sub-região de Monção e Melgaço, devendo ser utilizada em conjugação com a indicação expressa da sub-região e no caso de a rotulagem indicar apenas a casta Alvarinho o produto deve ser 100 % proveniente desta casta.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 216/2014 - Diário da República n.º 201/2014, Série I de 2014-10-17](https://diariodarepublica.pt/dr/detalhe/portaria/216-2014-58388707), em vigor a partir de 2014-10-18

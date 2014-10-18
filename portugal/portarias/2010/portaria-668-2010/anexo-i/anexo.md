@@ -46,4 +46,6 @@ Sub-região de Sousa
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 216/2014 - Diário da República n.º 201/2014, Série I de 2014-10-17](https://diariodarepublica.pt/dr/detalhe/portaria/216-2014-58388707), em vigor a partir de 2014-10-18
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 949/2010 - Diário da República n.º 185/2010, Série I de 2010-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/949-2010-342111), em vigor a partir de 2010-09-27, produz efeitos a partir de 2010-08-12
