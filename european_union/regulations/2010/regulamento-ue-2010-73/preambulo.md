@@ -8,11 +8,9 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 552/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à interoperabilidade da rede europeia de gestão do tráfego aéreo («regulamento da interoperabilidade») [([^1])](http://publications.europa.eu/resource/cellar/96347910-5b69-40b6-9a64-1161c5efdf33.0018.02/DOC_1#ntr1-L_2010023PT.01000601-E0001), e, nomeadamente, o n.º 5 do seu artigo 3.º,
+Tendo em conta o Regulamento (CE) n.º 552/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à interoperabilidade da rede europeia de gestão do tráfego aéreo («regulamento da interoperabilidade») ([^1^](http://publications.europa.eu/resource/cellar/97b943f4-8e7a-4c6e-9350-982f0efa31ac.0015.02/DOC_1#E0001)), e, nomeadamente, o n.º 5 do seu artigo 3.º,
 
-Tendo em conta o Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu («regulamento-quadro») [([^2])](http://publications.europa.eu/resource/cellar/96347910-5b69-40b6-9a64-1161c5efdf33.0018.02/DOC_1#ntr2-L_2010023PT.01000601-E0002), e, nomeadamente, o n.º 1 do seu artigo 8.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu («regulamento-quadro») ([^2^](http://publications.europa.eu/resource/cellar/97b943f4-8e7a-4c6e-9350-982f0efa31ac.0015.02/DOC_1#E0002)), e, nomeadamente, o n.º 1 do seu artigo 8.º,
 
 (1) Importa dispor de dados aeronáuticos e de informação aeronáutica de qualidade adequada, de modo a garantir a segurança e apoiar novos conceitos de operação no âmbito da rede europeia de gestão do tráfego aéreo (a seguir designada «REGTA»).
 

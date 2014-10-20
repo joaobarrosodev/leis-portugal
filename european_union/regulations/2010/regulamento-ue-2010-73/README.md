@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-01-27 | Regulamento (UE) n. o 73/2010 da Comissão, de 26 de Janeiro de 2010 |
+| 2014-10-20 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1029/2014 |

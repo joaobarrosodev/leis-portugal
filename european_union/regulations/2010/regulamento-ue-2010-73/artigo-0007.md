@@ -12,4 +12,4 @@ a) Os requisitos relativos às alterações das AIP, dos suplementos às AIP e d
 
 b) Os ciclos de actualização aplicáveis à publicação de alterações e suplementos às AIP referidos na alínea a) do presente número nos domínios para os quais fornecem dados aeronáuticos ou informação aeronáutica.
 
-5. Sem prejuízo do disposto no Regulamento (CE) n.º 2096/2005, as partes referidas no n.º 2 do artigo 2.º, asseguram ainda que o pessoal encarregado das tarefas de fornecimento de dados aeronáuticos ou de informação aeronáutica possua a formação, as competências e a autorização adequada para exercer as funções que lhe são confiadas.
+5. Sem prejuízo do disposto no Regulamento de Execução (CE) n.º 1035/2011, as partes referidas no n.º 2 do artigo 2.º asseguram que o pessoal encarregado das tarefas de fornecimento de dados aeronáuticos ou de informação aeronáutica possua a formação, as competências e a autorização adequadas para exercer as funções que lhe são confiadas.

@@ -18,7 +18,7 @@ a) Prestadores de serviços de navegação aérea;
 
 b) Operadores dos aeródromos e heliportos para os quais tenham sido publicados procedimentos de regras de voo por instrumentos («IFR») ou de regras de voo à vista específicas («VFR») em boletins nacionais de informação aeronáutica;
 
-c) Entidades públicas ou privadas que, para efeitos do presente regulamento, prestam: i) serviços de originação e de fornecimento de dados de levantamentos, ii) serviços de concepção de procedimentos, iii) serviços de dados electrónicos sobre o terreno, iv) serviços de dados electrónicos sobre obstáculos.
+c) Entidades públicas ou privadas que, para efeitos do presente regulamento, prestam:
 
 i) serviços de originação e de fornecimento de dados de levantamentos,
 

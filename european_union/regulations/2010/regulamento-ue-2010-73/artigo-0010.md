@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Requisitos de gestão
 
-1. Sem prejuízo do disposto no Regulamento (CE) n.º 2096/2005, as partes referidas no n.º 2 do artigo 2.º, devem aplicar e manter um sistema de gestão da qualidade que abranja as suas actividades relacionadas com o fornecimento de dados aeronáuticos e de informação aeronáutica de acordo com os requisitos especificados no anexo VII, parte A.
+1. Sem prejuízo do disposto no Regulamento de Execução (CE) n.º 1035/2011, as partes referidas no n.º 2 do artigo 2.º devem aplicar e manter um sistema de gestão da qualidade que abranja as suas atividades relacionadas com o fornecimento de dados aeronáuticos e de informação aeronáutica, de acordo com os requisitos especificados no anexo VII, parte A.
 
 2. As partes referidas no n.º 2 do artigo 2.º devem assegurar que o sistema de gestão da qualidade a que se refere o n.º 1 do presente artigo defina procedimentos para atingir os objectivos de gestão da segurança indicados no anexo VII, partes B e C.
 

@@ -14,7 +14,7 @@
 
 a) Os dados sejam criados, alterados ou eliminados de acordo com as suas instruções;
 
-b) Sem prejuízo do disposto no anexo IV, parte C, as suas instruções para originação de dados incluam, no mínimo: i) uma descrição inequívoca dos dados a criar, alterar ou eliminar, ii) a confirmação da entidade a quem os dados devem ser fornecidos, iii) a data e a hora a que os dados devem ser fornecidos, iv) o formato do relatório sobre a originação dos dados a utilizar pelo originador dos dados.
+b) Sem prejuízo do disposto no anexo IV, parte C, as suas instruções para originação de dados incluam, no mínimo:
 
 i) uma descrição inequívoca dos dados a criar, alterar ou eliminar,
 
