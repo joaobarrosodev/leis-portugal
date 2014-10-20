@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem assegurar que, o mais tardar até 7 de Dezembro de 2017, as aeronaves de Estado que operam em conformidade com o artigo 2.º, n.º 2, são equipadas com *transponders* de radar de vigilância secundário que dispõem da capacidade definida no anexo II, parte A.
 
-2. Os Estados-Membros devem assegurar que, o mais tardar até 1 de Janeiro de 2019, as aeronaves de Estado do tipo transporte com massa máxima certificada à descolagem superior a 5 700 kg ou velocidade de cruzeiro verdadeira máxima superior a 250 nós, que operam em conformidade com o artigo 2.º, n.º 2, são equipadas com *transponders* de radar de vigilância secundário que, para além da capacidade definida no anexo II, parte A, dispõem da capacidade definida nas partes B e C desse anexo.
+2. Os Estados-Membros devem assegurar que, o mais tardar até 7 de junho de 2020, as aeronaves de Estado do tipo transporte com massa máxima certificada à descolagem superior a 5 700 kg ou velocidade de cruzeiro verdadeira máxima superior a 250 nós, que operam em conformidade com o artigo 2.º, n.º 2, são equipadas com *transponders* de radar de vigilância secundário que, para além da capacidade definida no anexo II, parte A, dispõem da capacidade definida nas partes B e C desse anexo.
 
 3. Os Estados-Membros devem comunicar à Comissão, o mais tardar até 1 de Julho de 2016, a lista das aeronaves de Estado que não podem ser equipadas com *transponders* de radar de vigilância secundário que cumprem os requisitos estabelecidos no anexo II, parte A, bem como os motivos que justificam a não instalação.
 

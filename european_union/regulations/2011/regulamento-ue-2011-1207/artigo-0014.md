@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Isenções aplicáveis a aeronaves
 
-1. As aeronaves de tipos específicos, cujo primeiro certificado de aeronavegabilidade tenha sido emitido antes de 8 de Janeiro de 2015, com massa máxima à descolagem superior a 5 700 kg ou velocidade de cruzeiro verdadeira máxima superior a 250 nós, que não disponham a bordo da aeronave num *bus* digital o conjunto completo de parâmetros especificados no anexo II, parte C, podem ficar isentas do cumprimento dos requisitos estabelecidos no artigo 5.º, n.º 5, alínea c).
+1. As aeronaves de tipos específicos, cujo primeiro certificado de aeronavegabilidade tenha sido emitido antes de 8 de junho de 2016, com massa máxima à descolagem superior a 5 700 kg ou velocidade de cruzeiro verdadeira máxima superior a 250 nós, que não disponham a bordo num *bus* digital do conjunto completo de parâmetros especificados no anexo II, parte C, podem ficar isentas do cumprimento dos requisitos estabelecidos no artigo 5.º, n.º 5, alínea c).
 
 2. As aeronaves de tipos específicos, cujo primeiro certificado de aeronavegabilidade tenha sido emitido antes de 1 de Janeiro de 1990, com massa máxima à descolagem superior a 5 700 kg ou velocidade de cruzeiro verdadeira máxima superior a 250 nós, podem ficar isentas do cumprimento dos requisitos estabelecidos no artigo 5.º, n.º 6.
 

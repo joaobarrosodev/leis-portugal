@@ -8,11 +8,9 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 552/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à interoperabilidade da rede europeia de gestão do tráfego aéreo («regulamento relativo à interoperabilidade») [([^1])](http://publications.europa.eu/resource/cellar/02abb980-eade-4af9-aa01-49d5edbf308b.0022.03/DOC_1#ntr1-L_2011305PT.01003501-E0001), nomeadamente o artigo 3.º, n.º 5,
+Tendo em conta o Regulamento (CE) n.º 552/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à interoperabilidade da rede europeia de gestão do tráfego aéreo («regulamento relativo à interoperabilidade») ([^1^](http://publications.europa.eu/resource/cellar/15f7a6d5-5768-40ef-ba91-674df364b46b.0015.02/DOC_1#E0001)), nomeadamente o artigo 3.º, n.º 5,
 
-Considerando o seguinte:
-
-(1) A Comissão conferiu mandato ao Eurocontrol, nos termos do artigo 8.º, n.º 1, do Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu («regulamento-quadro») [([^2])](http://publications.europa.eu/resource/cellar/02abb980-eade-4af9-aa01-49d5edbf308b.0022.03/DOC_1#ntr2-L_2011305PT.01003501-E0002), para estabelecer os requisitos para o desempenho e a interoperabilidade da vigilância no âmbito da rede europeia de gestão do tráfego aéreo (REGTA). O presente regulamento baseia-se no relatório desse mandato, de 9 de Julho de 2010.
+(1) A Comissão conferiu mandato ao Eurocontrol, nos termos do artigo 8.º, n.º 1, do Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu («regulamento-quadro») ([^2^](http://publications.europa.eu/resource/cellar/15f7a6d5-5768-40ef-ba91-674df364b46b.0015.02/DOC_1#E0002)), para estabelecer os requisitos para o desempenho e a interoperabilidade da vigilância no âmbito da rede europeia de gestão do tráfego aéreo (REGTA). O presente regulamento baseia-se no relatório desse mandato, de 9 de Julho de 2010.
 
 (2) A continuidade das operações depende da coerência dos requisitos mínimos de separação entre aeronaves no espaço aéreo do céu único europeu.
 

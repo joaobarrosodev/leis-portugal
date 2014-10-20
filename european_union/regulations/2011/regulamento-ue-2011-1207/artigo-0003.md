@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, são aplicáveis as definições constante
 
 São igualmente aplicáveis as seguintes definições:
 
-1) «Dados de vigilância», qualquer elemento de dados, com ou sem indicação da data e da hora, no quadro do sistema de vigilância, respeitante a: a) Posição 2D da aeronave; b) Posição vertical da aeronave; c) Atitude da aeronave; d) Identidade da aeronave; e) Endereço ICAO de 24 bits da aeronave; f) Intenção da aeronave; g) Velocidade da aeronave; h) Aceleração da aeronave;
+1) «Dados de vigilância», qualquer elemento de dados, com ou sem indicação da data e da hora, no quadro do sistema de vigilância, respeitante a:
 
 a) Posição 2D da aeronave;
 
