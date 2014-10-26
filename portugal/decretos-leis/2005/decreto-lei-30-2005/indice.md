@@ -14,6 +14,10 @@
 
 ## Anexo — Regulamento e tabela das taxas emolumentares devidas pelo registo de obras literárias e artísticas
 
+> Nota: [Artigo 4.º, Decreto-Lei n.º 143/2014 - Diário da República n.º 186/2014, Série I de 2014-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2014-57531377) Os montantes previstos no presente anexo mantiveram-se em vigor até à entrada em vigor da Portaria n.º 122/2017, ou seja, até ao dia 1 de junho de 2017, conforme resulta do artigo 4.º do Decreto-Lei n.º 143/2014
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 143/2014 - Diário da República n.º 186/2014, Série I de 2014-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2014-57531377), em vigor a partir de 2014-10-26
+
 [Artigo 1.º](anexo/artigo-0001.md)
 
 [Artigo 2.º](anexo/artigo-0002.md)
