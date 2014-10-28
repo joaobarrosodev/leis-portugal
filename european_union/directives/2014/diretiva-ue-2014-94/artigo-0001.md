@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente diretiva estabelece um quadro comum de medidas aplicáveis à criação de uma infraestrutura para combustíveis alternativos na União, a fim de minimizar a dependência em relação ao petróleo e de atenuar o impacto ambiental dos transportes. A presente diretiva estabelece requisitos mínimos para a implantação da infraestrutura de combustíveis alternativos, incluindo pontos de carregamento de veículos elétricos e pontos de abastecimento de gás natural (GNL e GNC) e de hidrogénio, a aplicar através dos quadros de ação nacionais dos Estados-Membros, bem como especificações técnicas comuns para esses pontos de carregamento e de abastecimento, e requisitos de informação dos utilizadores.

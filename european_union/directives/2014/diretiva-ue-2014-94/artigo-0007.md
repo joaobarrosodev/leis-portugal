@@ -1,0 +1,21 @@
+###### Artigo 7.º — Informações destinadas aos utilizadores
+
+1. Sem prejuízo da Diretiva 2009/30/CE, os Estados-Membros asseguram que sejam disponibilizadas informações pertinentes, coerentes e claras no que se refere aos veículos a motor que podem ser abastecidos regularmente com combustíveis específicos existentes no mercado ou carregados em pontos de carregamento. Essas informações são disponibilizadas nos manuais dos veículos a motor, nos pontos de abastecimento e de carregamento, nos veículos a motor e nos pontos de venda de veículos situados no território dos Estados-Membros. Esta obrigação aplica-se a todos os veículos a motor, e aos seus manuais, que sejam colocados no mercado após 18 de novembro de 2016.
+
+2. A prestação das informações referidas no n.º 1 baseia-se nas disposições em matéria de rotulagem respeitantes ao cumprimento das normas estabelecidas pelos organismos europeus de normalização que definem as especificações técnicas dos combustíveis. Caso essas normas se refiram a uma representação gráfica, nomeadamente um esquema de codificação por cores, a representação gráfica deve ser simples e de fácil compreensão, e deve ser colocada de forma claramente visível:
+
+a) Nas bombas e nas agulhetas correspondentes em todos os pontos de abastecimento, a partir da data em que os combustíveis são colocados no mercado;
+
+b) Nas tampas de enchimento de todos os reservatórios de combustível de veículos a motor recomendados e compatíveis com esse combustível e nos manuais dos veículos a motor, caso esses veículos a motor sejam colocados no mercado após 18 de novembro de 2016.
+
+3. Se apropriado, e em especial no que respeita ao gás natural e ao hidrogénio, quando os preços dos combustíveis são afixados nas estações de serviço, deve ser afixada, para fins de informação, uma comparação entre os preços unitários pertinentes. A apresentação dessa informação não deve confundir o utilizador nem induzi-lo em erro.
+
+A fim de reforçar a sensibilização dos consumidores e de garantir a transparência dos preços dos combustíveis de forma coerente em toda a União, a Comissão fica habilitada a adotar, por meio de atos de execução, uma metodologia comum para a comparação dos preços unitários dos combustíveis alternativos.
+
+4. Caso as normas dos organismos europeus de normalização que definem as especificações técnicas de um combustível não incluam disposições de rotulagem para o cumprimento das normas em causa, caso as disposições de rotulagem não se refiram a uma representação gráfica com esquemas de codificação a cores, ou caso as disposições de rotulagem não sejam adequadas para atingir os objetivos da presente diretiva, a Comissão pode incumbir os organismos europeus de normalização, tendo em vista a aplicação uniforme dos n.^os^ 1 e 2, de elaborar especificações de compatibilidade da rotulagem, ou pode adotar atos de execução que determinem a representação gráfica, com um esquema de codificação a cores, da compatibilidade dos combustíveis introduzidos no mercado da União que atinjam 1 % do volume total de vendas, segundo a avaliação da Comissão, em mais de um Estado-Membro.
+
+5. Se as disposições de rotulagem das normas respetivas dos organismos europeus de normalização forem atualizadas, se forem adotados atos de execução relativos à rotulagem ou se forem elaboradas novas normas dos organismos europeus de normalização aplicáveis aos combustíveis alternativos, consoante o necessário, os requisitos de rotulagem correspondentes passam a aplicar-se a todos os pontos de abastecimento e de carregamento dos veículos a motor matriculados no território dos Estados-Membros 24 meses após a respetiva atualização ou adoção.
+
+6. Os atos de execução referidos no presente artigo são adotados pelo procedimento de exame a que se refere o artigo 9.º, n.º 2.
+
+7. Os Estados-Membros asseguram que, quando disponíveis, os dados que indicam a localização geográfica dos pontos de abastecimento e de carregamento acessíveis ao público de combustíveis alternativos abrangidos pela presente diretiva sejam acessíveis de forma aberta e não discriminatória a todos os utilizadores. No que se refere aos pontos de carregamento, esses dados, quando disponíveis, podem incluir informações sobre a acessibilidade em tempo real, bem como informações históricas e em tempo real sobre o carregamento.
