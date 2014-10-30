@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-12-11 | Regulamento (CE) n.° 1451/2007 da Comissão, de 4 de Dezembro de 2007 |
 | 2010-04-30 | REGULAMENTO (UE) N. o 298/2010 |
 | 2013-09-01 | REGULAMENTO (UE) N. o 613/2013 |
+| 2014-10-30 | leis-portugal (ato por identificar) |
