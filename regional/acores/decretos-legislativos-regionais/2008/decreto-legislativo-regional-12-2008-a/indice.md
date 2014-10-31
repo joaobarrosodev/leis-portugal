@@ -34,6 +34,8 @@
 
 [Artigo 12.º — Designação dos gestores](artigo-0012.md)
 
+[Artigo 12.º-A — Audição pela Assembleia Legislativa da Região Autónoma dos Açores](artigo-0012-a.md)
+
 [Artigo 13.º — Duração do mandato](artigo-0013.md)
 
 [Artigo 14.º — Comissões de serviço e mobilidade](artigo-0014.md)
