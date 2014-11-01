@@ -1,31 +1,33 @@
 ###### Artigo 2.º — Missão e atribuições
 
-1 - A SG tem por missão assegurar o apoio técnico e administrativo aos gabinetes dos membros do Governo integrados no MSSS e aos demais órgãos e serviços nele integrados, nos domínios da gestão de recursos internos, do apoio técnico-jurídico e contencioso, da documentação e informação e da comunicação e relações públicas.
+1 - A SG tem por missão assegurar o apoio técnico e administrativo aos gabinetes dos membros do Governo integrados no MSESS e aos demais órgãos e serviços nele integrados, nos domínios da gestão dos recursos internos, do apoio técnico-jurídico e contencioso, da documentação e informação, da inovação e qualidade e da comunicação e relações públicas, bem como a prestação de serviços partilhados nos domínios dos recursos humanos, da formação profissional nas matérias transversais, da negociação e aquisição de bens e serviços, financeiro e patrimonial.
 
 2 - A SG prossegue as seguintes atribuições:
 
-a) Apoiar administrativa, técnica e juridicamente os gabinetes dos membros do Governo integrados no MSSS, bem como os órgãos, serviços, comissões e grupos de trabalho que não disponham de meios apropriados, bem como assegurar os serviços de apoio jurídico-contencioso do MSSS;
+a) Apoiar administrativa, técnica e juridicamente os gabinetes dos membros do Governo integrados no MSESS, bem como os órgãos, serviços, comissões e grupos de trabalho que não disponham de meios apropriados, e assegurar os serviços de apoio jurídico-contencioso do MSESS;
 
-b) Assegurar a elaboração do orçamento de funcionamento do MSSS, bem como acompanhar a respectiva execução, e a do orçamento de investimento;
+b) Assegurar as atividades do MSESS no âmbito da comunicação e relações públicas;
 
-c) Gerir os contratos de prestação de serviços de suporte não integrados em entidades públicas prestadoras de serviços partilhados, bem como centralizar o processo relativo às aquisições de bens e serviços para o MSSS, no quadro do funcionamento do sistema de compras públicas, assegurando as funções da unidade ministerial de compras;
+c) Assegurar a elaboração do orçamento de funcionamento do MSESS, bem como acompanhar a respetiva execução, e a do orçamento de investimento;
 
-d) Gerir o edifício sede do MSSS, bem como outras instalações que lhe estejam afectas, e coordenar as acções referentes à organização e preservação do património, designadamente no que se refere às necessidades de restauro e conservação, bem como à promoção da racionalização dos espaços ocupados pelos serviços e organismos do MSSS;
+d) Gerir os contratos de prestação de serviços de suporte, na ótica de serviços partilhados, sem prejuízo das competências e atribuições do Instituto de Informática, I. P.;
 
-e) Assegurar as actividades do MSSS no âmbito da comunicação, marketing, informação, protocolo e relações públicas;
+e) Promover a aplicação das medidas de política de organização e de recursos humanos definidas para a Administração Pública, coordenando e apoiando os serviços e organismos do MSESS na respetiva implementação, bem como emitir pareceres em matéria de organização, recursos humanos e criação ou alteração de mapas de pessoal;
 
-f) Preservar o arquivo histórico, procedendo à recolha, tratamento, conservação dos arquivos que deixaram de ser de uso corrente por parte dos organismos produtores, nomeadamente os arquivos dos gabinetes governamentais, bem como promover as boas práticas de gestão documental nos serviços e organismos do MSSS;
+f) Assegurar a prestação de serviços partilhados nos domínios dos recursos humanos, da formação profissional nas matérias transversais, da negociação e aquisição de bens e serviços, financeiro e patrimonial, aos serviços da administração direta e aos organismos da administração indireta, sem autonomia financeira, integrados no MSESS;
 
-g) Promover a aplicação das medidas de política de organização e de recursos humanos definidas para a Administração Pública, coordenando e apoiando os serviços e organismos do MSSS na respectiva implementação;
+g) Assegurar as funções de unidade ministerial de compras;
 
-h) Emitir pareceres em matéria de organização, recursos humanos e criação ou alteração de mapas de pessoal do MSSS;
+h) Promover boas práticas de gestão de documentos nos serviços e organismos do MSESS e proceder à recolha, tratamento e conservação dos arquivos que deixem de ser de uso corrente por parte dos organismos produtores;
 
-i) Praticar os actos de administração relativos ao pessoal em situação de mobilidade especial que lhe seja afecto e assegurar a articulação com a entidade gestora da mobilidade, nos termos legais;
+i) Estudar, programar e coordenar a aplicação de medidas tendentes a promover, de forma permanente e sistemática, a inovação, a modernização e a política de qualidade, no âmbito do MSESS, e assegurar a articulação com os organismos com competências interministeriais nestas áreas;
 
-j) Estudar, programar e coordenar a aplicação de medidas tendentes a promover, de forma permanente e sistemática, a inovação, a modernização e a política de qualidade, no âmbito do MSSS, e assegurar a articulação com os organismos com competências interministeriais nestas áreas;
+j) [Anterior alínea l)];
 
-l) Promover a aplicação das medidas de política de segurança e saúde no trabalho definidas para a Administração Pública;
+l) Assegurar o normal funcionamento do MSESS nos domínios que não sejam da competência específica de outros serviços;
 
-m) Promover a qualificação dos recursos humanos do MSSS;
+m) [Revogada];
 
-n) Assegurar o normal funcionamento do MSSS nas áreas que não sejam da competência específica de outros serviços.
+n) [Revogada].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 5/2014 - Diário da República n.º 210/2014, Série I de 2014-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/5-2014-58661942), em vigor a partir de 2014-11-01
