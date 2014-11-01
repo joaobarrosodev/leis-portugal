@@ -3,3 +3,5 @@
 (a que se refere o artigo 26.º)
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 163/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2014-58683383), em vigor a partir de 2014-11-01

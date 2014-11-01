@@ -10,9 +10,9 @@ c) Planear e gerir os recursos financeiros da ANPC;
 
 d) Garantir a implementação e o aperfeiçoamento do sistema de controlo interno;
 
-e) Administrar e assegurar a manutenção da rede informática e as bases de dados da ANPC, em articulação com a DGIE do Ministério da Administração Interna;
+e) Administrar e assegurar a manutenção da rede informática e as bases de dados da ANPC, em articulação com a Secretaria-Geral do Ministério da Administração Interna;
 
-f) Planear e gerir as redes e os equipamentos de telecomunicações, e outros recursos tecnológicos da ANPC, em articulação com a DGIE do Ministério da Administração Interna;
+f) Planear e gerir as redes e os equipamentos de telecomunicações, e outros recursos tecnológicos da ANPC, em articulação com a Secretaria-Geral do Ministério da Administração Interna;
 
 g) Efetuar a aquisição de bens e a contratação de serviços, sem prejuízo das competências próprias da Secretaria-Geral do Ministério da Administração Interna;
 
@@ -20,6 +20,10 @@ h) Assegurar a gestão:
 
 i) Documental e do arquivo da ANPC;
 
-ii) Das instalações e equipamentos da ANPC, sem prejuízo das competências próprias da DGIE do Ministério da Administração Interna;
+ii) Das instalações e equipamentos da ANPC, sem prejuízo das competências próprias da Secretaria-Geral do Ministério da Administração Interna;
 
 iii) Da frota automóvel da ANPC.
+
+iv) Do funcionamento do Sub-registo da ANPC, através do cumprimento das normas de segurança emanadas da OTAN e da Autoridade Nacional de Segurança, nomeadamente o registo, o controlo e a distribuição da correspondência OTAN, a inspeção periódica dos postos de controlo OTAN, seus dependentes, bem como promover e verificar a credenciação dos cidadãos de nacionalidade portuguesa que, na área do planeamento civil de emergência, devam ter acesso a informação classificada.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 163/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2014-58683383), em vigor a partir de 2014-11-01

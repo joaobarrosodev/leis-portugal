@@ -8,7 +8,7 @@ b) A Direção nacional de bombeiros;
 
 c) A Direção nacional de recursos de proteção civil;
 
-d) A Direção nacional de meios aéreos;
+d) (Revogada);
 
 e) A Direção nacional de auditoria e fiscalização.
 
@@ -19,3 +19,5 @@ a) O comando nacional de operações de socorro;
 b) Os agrupamentos distritais de operações de socorro;
 
 c) Os comandos distritais de operações de socorro.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 163/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2014-58683383), em vigor a partir de 2014-11-01

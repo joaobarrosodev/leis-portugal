@@ -2,7 +2,7 @@
 
 1 - À Direção Nacional de Planeamento de Emergência, abreviadamente designada por DNPE, compete:
 
-a) Contribuir para a definição da política nacional de planeamento civil de emergência e assegurar as atividades de planeamento civil de emergência;
+a) Elaborar diretrizes gerais para o planeamento de emergência de proteção civil para situações de acidente grave ou catástrofe;
 
 b) Promover a previsão e assegurar a monitorização e a avaliação dos riscos coletivos;
 
@@ -10,11 +10,11 @@ c) Avaliar as vulnerabilidades perante situações de risco;
 
 d) Desenvolver e manter o sistema nacional de alerta e aviso;
 
-e) Assegurar o desenvolvimento e coordenação do planeamento civil de emergência;
+e) Contribuir para a definição da política nacional de planeamento civil de emergência e assegurar o desenvolvimento e a coordenação das atividades de planeamento civil de emergência;
 
-f) Elaborar as orientações técnicas adequadas de prevenção e socorro;
+f) Organizar o sistema nacional de alerta e aviso;
 
-g) Regular, licenciar e fiscalizar no âmbito da segurança contra incêndios.
+g) Assegurar a regulamentação e a fiscalização no âmbito da segurança contra incêndios em edifícios.
 
 2 - Em matéria de planeamento civil de emergência, compete em especial à direção nacional de planeamento de emergência:
 
@@ -48,8 +48,10 @@ b) Cometer a realização de estudos aos serviços públicos competentes para o 
 
 c) Fixar as normas de identificação e de preparação dos representantes e técnicos nacionais designados para as agências civis de tempo de guerra da OTAN;
 
-d) Garantir o cumprimento das normas de segurança emanadas da OTAN e da Autoridade Nacional de Segurança, nomeadamente o registo, controlo e distribuição da correspondência OTAN, a inspeção periódica dos Postos de Controlo OTAN, seus dependentes, bem como promover e verificar a credenciação dos cidadãos de nacionalidade portuguesa que, na área do planeamento civil de emergência, devam ter acesso a informação classificada;
+d) [Revogada];
 
 e) Coordenar a aplicação em Portugal da doutrina OTAN promulgada no âmbito do Comité de Proteção Civil - Civil Protection Group (CPC) - e respetivos grupos de trabalho;
 
 f) Definir a delegação nacional e assegurar a presença nas reuniões plenárias do CEPC.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 163/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2014-58683383), em vigor a partir de 2014-11-01

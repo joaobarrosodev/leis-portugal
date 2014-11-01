@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo das competências que lhe forem conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao presidente:
 
-a) Promover e coordenar as atividades em matéria de planeamento civil de emergência, em estreita ligação com os serviços públicos competentes em cada sector;
+a) Promover e coordenar as atividades em matéria de planeamento civil de emergência, em estreita ligação com os serviços públicos competentes em cada sector, sem prejuízo da necessária coordenação com o Ministério da Defesa Nacional;
 
 b) Superintender o sistema integrado de operações de proteção e socorro;
 
@@ -17,6 +17,14 @@ f) Aprovar e homologar normas gerais vinculativas relativamente a uniformes, equ
 g) Propor legislação de normalização de sistemas, equipamentos e procedimentos de proteção e socorro;
 
 h) Desempenhar, no que respeita aos meios aéreos, as funções de administrador responsável, nos termos do Regulamento n.º 2042/2003, da Comissão, de 20 de novembro de 2003.
+
+i) Gerir de forma integrada o dispositivo permanente dos meios aéreos, por forma a garantir a disponibilidade dos meios aéreos necessários às entidades competentes para a prossecução das atribuições cometidas ao Ministério da Administração Interna;
+
+j) Assegurar o funcionamento do sistema de gestão da continuidade da aeronavegabilidade e do sistema de qualidade;
+
+k) Assegurar o controlo e o acompanhamento da execução dos contratos de locação de meios aéreos;
+
+l) Determinar os requisitos técnicos no âmbito da locação de meios aéreos necessários ao desempenho das suas competências.
 
 2 - Em caso de incumprimento das determinações da ANPC ou de infração das normas e requisitos técnicos aplicáveis às atividades sujeitas a licenciamento, autorização, certificação ou fiscalização da ANPC, pode o presidente da ANPC:
 
@@ -33,3 +41,5 @@ d) Aplicar as demais sanções previstas na lei.
 4 - O presidente aufere, como remuneração, o equivalente à remuneração mais elevada dos dirigentes dos organismos da administração central do Estado qualificados na lei como agentes de proteção civil.
 
 5 - O presidente é substituído, nas suas faltas e impedimentos, pelo diretor nacional que indique para o efeito.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 163/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2014-58683383), em vigor a partir de 2014-11-01

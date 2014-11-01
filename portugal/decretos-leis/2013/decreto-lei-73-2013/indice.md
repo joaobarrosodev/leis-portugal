@@ -64,10 +64,14 @@
 
 [Artigo 31.º — Forças especiais de bombeiros](artigo-0031.md)
 
+[Artigo 31.º-A — Continuidade da aeronavegabilidade](artigo-0031-a.md)
+
 [Artigo 32.º — Norma revogatória](artigo-0032.md)
 
 [Artigo 33.º — Produção de efeitos](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Mapa de cargos de direção](anexo/anexo.md)

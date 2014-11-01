@@ -4,17 +4,17 @@
 
 2 - A ANPC prossegue as seguintes atribuições no âmbito da previsão e gestão de risco e planeamento de emergência:
 
-a) Assegurar a atividade de planeamento civil de emergência para fazer face, em particular, a situações de acidente grave, catástrofe, crise ou guerra;
+a) Assegurar e apoiar a atividade de planeamento de emergência de proteção civil para fazer face, em particular, a situações de acidente grave ou catástrofe;
 
-b) Contribuir para a definição da política nacional de planeamento civil de emergência, designadamente através da elaboração de diretrizes gerais, promoção da elaboração de estudos e planos de emergência, e prestação de apoio técnico e emissão de parecer sobre a sua elaboração por entidades setoriais;
+b) Assegurar a atividade de planeamento civil de emergência para fazer face, em particular, a situações de crise ou guerra;
 
-c) Promover o levantamento, previsão, análise e avaliação dos riscos coletivos de origem natural ou tecnológica e o estudo, normalização e aplicação de técnicas adequadas de prevenção e socorro;
+c) Contribuir para a definição da política nacional de planeamento civil de emergência, em articulação com serviços públicos ou privados que desempenham missões relacionadas com esta atividade;
 
-d) Organizar um sistema nacional de alerta e aviso;
+d) Promover o levantamento, previsão, análise e avaliação dos riscos coletivos de origem natural ou tecnológica e o estudo, normalização e aplicação de técnicas adequadas de prevenção e socorro;
 
-e) Proceder à regulamentação, licenciamento e fiscalização no âmbito da segurança contra incêndios;
+e) Organizar um sistema nacional de alerta e aviso;
 
-f) Assegurar a articulação dos serviços públicos ou privados que devam desempenhar missões relacionadas com o planeamento civil de emergência, a fim de que, em situação de acidente grave, catástrofe, crise ou guerra, se garanta a continuidade da ação governativa, a proteção das populações e a salvaguarda do património nacional.
+f) Proceder à regulamentação e assegurar a implementação do regime jurídico da segurança contra incêndios em edifícios.
 
 3 - A ANPC prossegue as seguintes atribuições no âmbito da atividade de proteção e socorro:
 
@@ -44,10 +44,12 @@ a) Contribuir para a requalificação, reequipamento e reabilitação dos equipa
 
 b) Apoiar as atividades das Associações Humanitárias de Bombeiros, da Escola Nacional de Bombeiros e de outras entidades que desenvolvem a sua atividade no âmbito da proteção e socorro, nomeadamente através de transferências, no limite de dotações inscritas no seu orçamento;
 
-c) Garantir a administração e a manutenção da infraestrutura das redes de telecomunicações de emergência em exploração pela ANPC e pelos corpos de bombeiros, sem prejuízo das atribuições da Direção-Geral de Infraestruturas e Equipamentos (DGIE) do Ministério da Administração Interna;
+c) Garantir a administração e a manutenção da infraestrutura das redes de telecomunicações de emergência em exploração pela ANPC e pelos corpos de bombeiros, sem prejuízo das atribuições da Secretaria-Geral do Ministério da Administração Interna;
 
 d) Assegurar os meios necessários às operações de proteção e socorro;
 
-e) Garantir a operacionalidade das forças especiais de bombeiros.
+e) Dotar as forças especiais de bombeiros dos meios e recursos necessários à sua operacionalidade.
 
 6 - A ANPC tem ainda por missão promover a aplicação e fiscalizar o cumprimento das leis, regulamentos, normas e requisitos técnicos aplicáveis no âmbito das suas atribuições.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 163/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2014-58683383), em vigor a partir de 2014-11-01
