@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-05-14 | Directiva 92/24/CEE do Conselho, de 31 de Março de 1992 |
+| 2014-11-01 | leis-portugal (ato por identificar) |
