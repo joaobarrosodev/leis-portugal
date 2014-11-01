@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-06-26 | Directiva 78/549/CEE do Conselho, de 12 de Junho de 1978 |
+| 2014-11-01 | leis-portugal (ato por identificar) |
