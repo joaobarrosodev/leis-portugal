@@ -18,7 +18,7 @@ b) Os preços dos queijos, por tipo de queijo, excepto os referidos no n.º 1, a
 
 a) O preço do leite cru, com o teor real de matérias gordas e proteínas, pago aos produtores de leite no seu território pelas entregas efectuadas no mês anterior;
 
-b) O preço estimado no que respeita às entregas no mês em curso, caso esteja disponível.
+b) O preço estimado no que respeita às entregas no mês em curso[**►M5**](http://publications.europa.eu/resource/celex/32014R1097) —————**◄**.
 
 4. Para efeitos dos n.^os^ 1 e 2, entende-se por «preço à saída da fábrica» o preço a que o produto é comprado à empresa, excluindo impostos (IVA) e quaisquer outros custos (transporte, carregamento, manuseamento, armazenagem, paletes, seguros, etc.).
 
