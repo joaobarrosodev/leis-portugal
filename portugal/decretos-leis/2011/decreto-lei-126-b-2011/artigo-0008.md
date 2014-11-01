@@ -8,7 +8,7 @@ a) Promover o levantamento, previsão, análise e avaliação dos riscos colecti
 
 b) Organizar um sistema nacional de alerta e aviso;
 
-c) Proceder à regulamentação, licenciamento e fiscalização no âmbito da segurança contra incêndios;
+c) Assegurar a regulamentação e a fiscalização no âmbito da segurança contra incêndios em edifícios;
 
 d) Contribuir para a definição da política nacional de planeamento de emergência, elaborar directrizes gerais, promover a elaboração de estudos e planos de emergência e facultar apoio técnico e emitir parecer sobre a sua elaboração por entidades sectoriais;
 
@@ -34,4 +34,6 @@ c) Assegurar a realização de formação dos bombeiros portugueses e promover o
 
 d) Assegurar a prevenção sanitária, a higiene e a segurança do pessoal dos corpos de bombeiros, bem como a investigação de acidentes em acções de socorro.
 
-5 - A ANPC é dirigida por um presidente, coadjuvado por três directores nacionais, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+5 - A ANPC é dirigida por um presidente, coadjuvado por quatro diretores nacionais, cargos de direção superior de 1.º e 2.º graus, respetivamente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 163/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2014-58683383), em vigor a partir de 2014-11-01
