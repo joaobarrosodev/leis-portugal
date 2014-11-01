@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1974-08-12 | Directiva 74/408/CEE do Conselho, de 22 de Julho de 1974 |
+| 2014-11-01 | leis-portugal (ato por identificar) |
