@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-07-29 | Directiva 94/20/CE do Parlamento Europeu e do Conselho, de 30 de Maio de 1994 |
+| 2014-11-01 | leis-portugal (ato por identificar) |
