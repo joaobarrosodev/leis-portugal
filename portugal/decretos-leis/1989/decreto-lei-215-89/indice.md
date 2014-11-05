@@ -156,11 +156,15 @@
 
 [Artigo 40.º — Empreiteiros e arrematantes de obras e trabalhos das infra-estruturas comuns NATO](anexo/artigo-0040.md)
 
-### Capítulo VI — Benefícios fiscais ao investimento produtivo
+### Capítulo VI — Benefícios fiscais à capitalização das empresas
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 162/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2014-58683382), em vigor a partir de 2014-11-05
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 [Artigo 41.º — Benefícios fiscais ao investimento de natureza contratual](anexo/artigo-0041.md)
+
+[Artigo 41.º-A — Remuneração convencional do capital social](anexo/artigo-0041-a.md)
 
 [Artigo 42.º — Eliminação da dupla tributação económica dos lucros distribuídos por sociedades residentes nos países africanos de língua oficial portuguesa e na República Democrática de Timor-Leste.](anexo/artigo-0042.md)
 

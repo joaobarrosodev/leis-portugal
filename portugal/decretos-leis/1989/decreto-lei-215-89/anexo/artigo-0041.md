@@ -24,6 +24,8 @@ d) Isenção ou redução de imposto do selo, que for devido em todos os actos o
 
 8 - Os contratos relativos a projectos de investimento realizados em território português devem prever normas que salvaguardem as contrapartidas dos incentivos fiscais em caso de cessação de actividade da entidade beneficiária, designadamente por transferência da sede e direcção efectiva para fora do território português.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 162/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2014-58683382), em vigor a partir de 2014-11-05
+
 > Alterado pelo/a Artigo 210.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2013 - Diário da República n.º 114/2013, Série I de 2013-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2013-496766), em vigor a partir de 2013-06-18
