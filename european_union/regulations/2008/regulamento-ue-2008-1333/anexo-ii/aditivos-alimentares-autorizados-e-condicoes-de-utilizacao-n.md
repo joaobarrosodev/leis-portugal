@@ -186,17 +186,23 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | **01.7.2** | **Queijos curados** |  |  |  |  |
 | E 1105 | Lisozima | *quantum satis* |  |  |  |
-| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
-| E 120 | Cochonilha, ácido carmínico, carminas | 125 | (83) | Unicamente queijo de pasta vermelha marmoreada (ou jaspeada) |  |
+| [▼M49](http://publications.europa.eu/resource/celex/32014R1093) |  |  |  |  |  |
+| E 120 | Cochonilha, ácido carmínico, carminas | 125 | (83) | Unicamente queijo de pasta vermelha marmoreada e queijo com pesto vermelho |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 140 | Clorofilas e clorofilinas | *quantum satis* |  | Unicamente Sage derby |  |
-| E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente Sage derby |  |
+| [▼M49](http://publications.europa.eu/resource/celex/32014R1093) |  |  |  |  |  |
+| E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente Sage derby, queijo com pesto verde e vermelho, queijo com wasabi e queijo de pasta verde marmoreada com ervas aromáticas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 153 | Carvão vegetal | *quantum satis* |  | Unicamente Morbier |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente queijos curados de cor laranja, amarela e branco-creme |  |
-| E 160b | Anato, bixina, norbixina | 15 |  | Unicamente queijos curados de cor laranja, amarela e branco-creme |  |
+| [▼M49](http://publications.europa.eu/resource/celex/32014R1093) |  |  |  |  |  |
+| E 160b | Anato, bixina, norbixina | 15 |  | Unicamente queijos curados de cor laranja, amarela e branco-creme e queijo com pesto vermelho e verde |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 50 |  | Unicamente Red Leicester |  |
 | E 160b | Anato, bixina, norbixina | 35 |  | Unicamente Mimolette |  |
-| E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente queijos curados de cor laranja, amarela e branco-creme |  |
+| [▼M49](http://publications.europa.eu/resource/celex/32014R1093) |  |  |  |  |  |
+| E 160c | Extrato de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente queijos curados de cor laranja, amarela e branco-creme e queijo com pesto vermelho |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente queijo de pasta vermelha marmoreada (ou jaspeada) |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente queijos pré-embalados, em fatias e cortados; queijos em camadas e queijos com adição de géneros alimentícios |  |
@@ -500,8 +506,8 @@
 | E 903 | Cera de carnaúba | 200 |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, romãs, mangas, abacates e papaias e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às romãs, mangas, abacates e papaias: A partir de 25 de dezembro de 2012 |  |
 | E 904 | Goma laca | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, romãs, mangas, abacates e papaias e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às romãs, mangas, abacates e papaias: A partir de 25 de dezembro de 2012 |  |
 | E 905 | Cera microcristalina | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: melões, papaias, mangas, abacates e ananases Período de aplicação no que respeita a ananases: A partir de 25 de dezembro de 2012 |  |
+| [▼M45](http://publications.europa.eu/resource/celex/32014R0957) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 912 | Ésteres do ácido montânico | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, papaias, mangas, abacates e ananases |  |
 | E 914 | Cera de polietileno oxidada | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, papaias, mangas, abacates e ananases |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -518,8 +524,13 @@
 | E 331 | Citratos de sódio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 332 | Citratos de potássio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
+| [▼M46](http://publications.europa.eu/resource/celex/32014R0969) |  |  |  |  |  |
+| E 401 | Alginato de sódio | 2 400 | (82) | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir, para venda ao consumidor final |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
+| [▼M46](http://publications.europa.eu/resource/celex/32014R0969) |  |  |  |  |  |
+| (82): Só pode ser utilizado em combinação com E 302 como agentes de revestimento e com um teor máximo de 800 mg/kg de E 302 no produto final |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.1.3** | **Frutas e produtos hortícolas congelados** |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente produtos hortícolas de cor branca, incluindo cogumelos e leguminosas brancas |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente batata congelada e ultracongelada |  |
@@ -994,17 +1005,17 @@
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
 | [▼M32](http://publications.europa.eu/resource/celex/32013R0913) |  |  |  |  |  |
 | E 950 | Acessulfame K | 1 000 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 951 | Aspartame | 1 000 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M48](http://publications.europa.eu/resource/celex/32014R1092) |  |  |  |  |  |
+| E 951 | Aspartame | 1 000 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | [▼M32](http://publications.europa.eu/resource/celex/32013R0913) |  |  |  |  |  |
 | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 500 | (51) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 200 | (52) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | E 955 | Sucralose | 400 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M48](http://publications.europa.eu/resource/celex/32014R1092) |  |  |  |  |  |
+| E 961 | Neotame | 32 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
+| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
@@ -1654,6 +1665,8 @@
 | E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | Unicamente pão com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, pão parcialmente cozido pré-embalado, pãezinhos e pão pita pré-embalados, *pølsebrød, boller* e *dansk flutes* pré-embalados |  |
 | E 280-283 | Ácido propiónico – propionatos | 1 000 | (1) (6) | Unicamente pão pré-embalado |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente *soda bread* |  |
+| [▼M47](http://publications.europa.eu/resource/celex/32014R1084) |  |  |  |  |  |
+| E 450 | Difosfatos | 12 000 | (4) | Unicamente massas com levedura refrigeradas e pré-embaladas, utilizadas como base para pizzas, quiches, tartes e produtos semelhantes |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
 | E 450 (ix) | Di-hidrogenodifosfato de magnésio | 15 000 | (4)(81) | Unicamente massa de pizza (congelada ou refrigerada) e «tortilla» |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
