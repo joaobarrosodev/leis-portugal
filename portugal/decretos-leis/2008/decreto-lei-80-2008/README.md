@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-05-16 | Decreto-Lei n.º 80/2008 |
+| 2014-11-07 | Decreto-Lei n.º 168/2014 |

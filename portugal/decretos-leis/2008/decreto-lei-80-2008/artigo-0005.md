@@ -12,6 +12,8 @@ c) Uma unidade de gestão.
 
 3 - A Autoridade de Gestão responde perante a CCE.
 
-4 - A Autoridade de Gestão, que integra os elementos referidos nas alíneas a) e b) do n.º 1, tem a natureza de estrutura de missão, a criar por resolução do Conselho de Ministros, nos termos do artigo 28.º da Lei n.º 4/2004, de 15 de Janeiro, na redacção conferida pelo Decreto-Lei n.º 105/2007, de 3 de Abril, sendo nesta sede designados o gestor e o coordenador-adjunto.
+4 - A Autoridade de Gestão, que integra os elementos referidos nas alíneas a) e b) do n.º 1, e tem a natureza de estrutura de missão, a criar por resolução do Conselho de Ministros, nos termos do artigo 28.º da Lei n.º 4/2004, de 15 de Janeiro.
 
-5 - Os coordenadores regionais, que integram a estrutura de missão referida no número anterior, são, por inerência, os directores regionais com competências na área das pescas das Regiões Autónomas dos Açores e da Madeira.
+5 - O gestor é, por inerência, o director-geral das Pescas e Aquicultura, o coordenador-adjunto é designado, em comissão de serviço, por despacho do membro do Governo competente em matéria de pescas, e os coordenadores regionais são designados pelos órgãos de governo próprios das Regiões Autónomas da Madeira e Açores, respectivamente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 128/2009 - Diário da República n.º 103/2009, Série I de 2009-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2009-494218), em vigor a partir de 2008-05-29

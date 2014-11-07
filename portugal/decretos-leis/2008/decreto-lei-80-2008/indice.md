@@ -76,4 +76,8 @@
 
 [Artigo 27.º — Transição entre os programas operacionais MARE e MARIS e o PROMAR](artigo-0027.md)
 
+[Artigo 27.º-A — Extinção das estruturas de apoio técnico MARE e MARIS](artigo-0027-a.md)
+
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)

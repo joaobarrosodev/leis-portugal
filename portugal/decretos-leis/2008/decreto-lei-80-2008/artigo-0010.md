@@ -2,15 +2,21 @@
 
 1 - Às direcções regionais de agricultura e pescas cabe assegurar, nas respectivas circunscrições, as competências de:
 
-a) Recepção, apreciação, análise das condições de acesso e avaliação técnica e económica e financeira das candidaturas, verificação das despesas elegíveis, análise dos pedidos de pagamento dos apoios, acompanhamento e verificação da execução financeira e material dos projectos, garantindo que foram fornecidos os produtos e serviços financiados;
+a) Rececionar candidaturas;
 
-b) Assegurar a organização dos processos de candidaturas de operações ao financiamento pelo PROMAR.
+b) Assegurar que a instrução e a apreciação das candidaturas de projetos é efetuada de acordo com as disposições previstas nos respetivos regimes de apoio, procedendo, nesse contexto, à avaliação técnica e económica e financeira das candidaturas;
 
-2 - À Direcção-Geral das Pescas e Aquicultura cabe assegurar:
+c) Verificar os pedidos de pagamento dos apoios;
+
+d) Acompanhar e verificar a execução financeira e material dos projetos, garantindo que foram fornecidos os produtos e serviços financiados;
+
+e) Assegurar a organização dos processos de candidaturas de operações ao financiamento pelo PROMAR.
+
+2 - À Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos cabe o exercício das seguintes competências:
 
 a) O apoio técnico e logístico à integração do sistema de informação do PROMAR no Sistema Integrado de Informação das Pescas (SI2P) em articulação com a EAT;
 
-b) A avaliação estratégica, consubstanciada na apreciação do contributo do projecto de investimento para a competitividade e desenvolvimento sustentável do sector.
+b) A avaliação estratégica, no caso dos projectos localizados no continente, consubstanciada na apreciação do contributo do projecto de investimento para a competitividade e desenvolvimento sustentável do sector.
 
 3 - Ao Instituto de Financiamento da Agricultura e das Pescas, I. P., cabe assegurar:
 
@@ -20,4 +26,12 @@ b) A resolução, ou modificação dos contratos, procedendo à recuperação do
 
 4 - Aos grupos de acção costeira cabe assegurar as funções referidas no n.º 1 e na alínea b) do n.º 2, no que respeita ao Eixo Prioritário 4.
 
-5 - Aos órgãos da Administração Regional Autónoma, a designar pelo membro competente dos respectivos governos regionais, cabe assegurar, nos mesmos termos, as funções descritas no n.º 1, na alínea b) do n.º 2 e no n.º 3, quanto aos projectos localizados nas Regiões Autónomas.
+5 - Quanto aos projectos localizados nas regiões autónomas, as funções dos organismos intermédios são asseguradas da seguinte forma:
+
+a) Na Região Autónoma da Madeira, as competências descritas no n.º 1, relativas à verificação das condições gerais de acesso dos promotores, à avaliação económica e financeira das candidaturas, à análise dos pedidos de pagamento e acompanhamento e verificação da execução financeira e material dos projetos, bem como as competências referidas no n.º 3, são exercidas pelo IFAP, I. P., sendo as restantes competências descritas no n.º 1 e a competência prevista na alínea b) do n.º 2 exercidas pela Direção Regional das Pescas;
+
+b) Na Região Autónoma dos Açores, as competências referidas no n.º 3 são exercidas pelo IFAP, I. P., exceto se por despacho do membro do governo próprio daquela região autónoma com competência em matéria de pescas, for designado um organismo da administração regional autónoma para o efeito, sendo as funções referidas no n.º 1 e na alínea b) do n.º 2 exercidas pelo órgão da administração regional autónoma que venha a ser designado pelo referido órgão de governo próprio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 168/2014 - Diário da República n.º 215/2014, Série I de 2014-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2014-58763442), em vigor a partir de 2014-11-07
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 128/2009 - Diário da República n.º 103/2009, Série I de 2009-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2009-494218), em vigor a partir de 2008-05-29
