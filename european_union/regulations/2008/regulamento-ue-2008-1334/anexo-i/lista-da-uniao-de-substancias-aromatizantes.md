@@ -31,14 +31,14 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/3bcafd15-e1d1-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/ab65a188-ad7a-4201-b6e8-76a90416e89b.0015.02/DOC_1#E0022) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/3bcafd15-e1d1-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/ab65a188-ad7a-4201-b6e8-76a90416e89b.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
-| (^1^) JO L 124 de 20.5.2009, p. 21. (^2^) JO L 183 de 12.7.2002, p. 51. |  |
+| (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
 Coluna 8 (Notas): A nota «1» é atribuída às substâncias aromatizantes cuja avaliação tem de ser completada pela Autoridade. As notas «2» a «4» referem-se aos prazos fixados aos requerentes para cumprirem os pedidos da Autoridade, tal como expressos nos pareceres publicados. Se as informações necessárias não forem fornecidas no prazo fixado, a substância aromatizante em questão será retirada da lista da União. A Autoridade deve avaliar os dados apresentados no prazo de nove meses a contar da sua receção. As substâncias já avaliadas pelo CMPAA podem ser reconhecidas através da menção do número CMPAA na coluna 4.
 
@@ -2391,7 +2391,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 14.037 | 6,7-Di-hidro-5-metil-5H-ciclopentapirazina | 23747-48-0 | 781 | 2314 |  |  |  | AESA |
 | 14.038 | 2-Acetilpiridina | 1122-62-9 | 1309 | 2315 |  |  |  | AESA |
 | 14.039 | 3-Acetilpiridina | 350-03-8 | 1316 | 2316 |  |  |  | AESA |
-| 14.041 | Pirrole | 109-97-7 | 1314 | 2318 |  |  | 4 | CMPAA/AESA |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| 14.041 | Pirrole | 109-97-7 | 1314 | 2318 |  |  |  | CMPAA/EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.042 | 6-Metilquinolina | 91-62-3 | 1302 | 2339 |  |  | 4 | AESA |
 | 14.043 | 2-Isobutil-3-metoxipirazina | 24683-00-9 | 792 | 11338 |  |  |  | AESA |
 | 14.044 | 2-Isobutil-3-metilpirazina | 13925-06-9 | 773 |  |  |  |  | AESA |
@@ -2428,7 +2430,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 14.082 | 2-Acetil-3-metilpirazina | 23787-80-6 | 950 | 11296 |  |  |  | AESA |
 | 14.083 | 2-Acetil-5-etilpirazina | 43108-58-3 |  |  |  |  |  | AESA |
 | 14.084 | 2-Acetil-5-metilpirazina | 22047-27-4 |  | 11297 |  |  |  | AESA |
-| 14.085 | 2-Acetil-5-metilpirrole | 6982-72-5 |  |  |  |  | 2 | AESA |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| 14.085 | 2-Acetil-5-metilpirrole | 6982-72-5 |  |  |  |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.086 | 2-Acetil-6-etilpirazina | 34413-34-8 |  | 11295 |  |  |  | AESA |
 | 14.087 | 2-Acetil-6-metilpirazina | 22047-26-3 |  | 11298 |  |  |  | AESA |
 | 14.088 | 1-Acetilindole | 576-15-8 |  |  |  |  |  | AESA |
@@ -2503,7 +2507,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.007 | Espiro(2,4-ditia-1-metil-8-oxabiciclo[3.3.0]octano-3,3′-(1′-oxa-2′-metil)-ciclopentano) e espiro(2,4-ditia-6-metil-7-oxabiciclo[3.3.0]octano-3,3′(1′-oxa-2′-metil)-ciclopentano) | 38325-25-6 | 1296 | 2325 |  |  | 1 | CdE/CMPAA/AESA |
 | 15.008 | Dissulfureto de 2-tienilo | 6911-51-9 | 1053 | 2333 |  |  |  | AESA |
 | 15.009 | Tritioacetona | 828-26-2 | 543 | 2334 |  |  |  | CMPAA |
-| 15.010 | 2-Acetil-2-tiazolina | 29926-41-8 | 1759 | 2335 |  |  | 2 | AESA |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| 15.010 | 2-Acetil-2-tiazolina | 29926-41-8 | 1759 | 2335 |  |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.011 | 5-Acetil-2,4-dimetiltiazole | 38205-60-6 | 1055 | 2336 |  |  |  | AESA |
 | 15.012 | 4,5-Di-hidrotiofen-3(2H)-ona | 1003-04-9 | 498 | 2337 |  |  |  | CMPAA |
 | 15.013 | 2-Isobutiltiazole | 18640-74-9 | 1034 | 11618 |  |  |  | AESA |
@@ -2540,8 +2546,10 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.050 | 2,5-Dietil-4-metiltiazole | 41981-71-9 |  |  |  |  |  | AESA |
 | 15.051 | 2,5-Dietil-4-propiltiazole | 4276-68-0 |  |  |  |  |  | AESA |
 | 15.052 | 2,5-Dietiltiazole | 15729-76-7 |  |  |  |  |  | AESA |
-| 15.054 | Di-hidro-2,4,6-trietil-1,3,5(4H)-ditiazina | 54717-17-8 |  |  |  |  | 3 | AESA |
-| 15.055 | 2,4-Dimetil(4H)pirrolidino[1,2e]-1,3,5-ditiazina | 116505-60-3 | 1763 |  |  |  | 3 | AESA |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| 15.054 | Di-hidro-2,4,6-trietil-1,3,5(4H)-ditiazina | 54717-17-8 |  |  | Mistura de diastereómeros ((R/R), (R/S), (S/R) & (S/S)) |  |  | EFSA |
+| 15.055 | [2S-(2a,4a,8ab)] 2,4-Dimetil(4H)pirrolidino[1,2e]1,3,5-ditiazina | 116505-60-3 | 1763 |  |  |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.056 | 3,6-Dimetil-1,2,4,5-tetratiano | 67411-27-2 |  |  |  |  |  | AESA |
 | 15.057 | 4,6-Dimetil-2-(1-metiletil)di-hidro-1,3,5-ditiazina | 104691-40-9 |  |  | No mínimo 44 % de isopropil-4,6-dimetil- e 27 % de 4-isopropil-2,6-dimetil-; componentes secundários: pelo menos 24 % de 2,4,6-trimetildi-hidro-1,3,5-ditiazina; 6-metil-2,4-diisopropil-1,3,5-ditiazina; 4-metil-2,6-diisopropil-1,3,5-ditiazina; 2,4,6-triisopropil-di-hidro-1,3,5-ditiazina |  | 3 | AESA |
 | 15.058 | 4,5-Dimetil-2-etiltiazole | 873-64-3 |  |  |  |  |  | AESA |
@@ -2568,7 +2576,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.083 | 3-Metil-1,2,4-tritiolano | 51647-38-2 |  |  |  |  |  | AESA |
 | 15.084 | 5-Metil-2-pentiltiazole | 86290-21-3 |  |  |  |  |  | AESA |
 | 15.085 | 4-Metil-2-propioniltiazole | 13679-83-9 |  | 11622 |  |  |  | AESA |
-| 15.086 | 2-Metil-2-tiazolina | 2346-00-1 |  |  |  |  | 2 | AESA |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| 15.086 | 2-Metil-2-tiazolina | 2346-00-1 |  |  |  |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.087 | 2-Metil-3-mercaptotiofeno | 2527-76-6 |  |  |  |  |  | AESA |
 | 15.089 | 2-Metiltiazole | 3581-87-1 |  | 11626 |  |  |  | AESA |
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
@@ -2588,13 +2598,16 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.118 | 4-Butiltiazole | 53833-33-3 |  |  |  |  |  | AESA |
 | 15.119 | 2-Isobutil-3-tiazolina | 39800-92-5 |  |  |  |  | 2 | AESA |
 | 15.126 | 3-(Metiltio)-metiltiofeno | 61675-72-7 | 1765 |  |  |  |  | AESA |
-| 15.128 | 2-Propionil-2-tiazolina | 29926-42-9 | 1760 |  |  |  | 2 | AESA |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| 15.128 | 2-Propionil-2-tiazolina | 29926-42-9 | 1760 |  |  |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.130 | 5-Etil-4-metil-2-(2-metilpropil)-tiazolina | 83418-53-5 | 1761 |  |  |  | 2 | AESA |
 | 15.131 | 5-Etil-4-metil-2-(2-butil)-tiazolina | 83418-54-6 | 1762 |  |  |  | 2 | AESA |
 | [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 15.134 | 2,5-Di-hidroxi-1,4-ditiano | 40018-26-6 | 550 |  | Mistura de diastereómeros: 25-30 % de (2S,5S e 2R,5R) e 70-75 % de (2S,5R e 2R,5S) |  |  | EFSA |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| 15.135 | Etil-tialdina | 54717-14-5 |  |  | No mínimo 90 %; componentes secundários: menos de 5 % de 3,5-dietil-1,2,4-tritiolano, menos de 2 % de tialdina, menos de 3 % de outras impurezas |  |  | EFSA |
 | [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
-| 15.135 | Etil-tialdina | 54717-14-5 |  |  | No mínimo 90 %; componentes secundários: menos de 5 % de 3,5-dietil-1,2,4-tritiolano, menos de 2 % de tialdina, menos de 3 % de outras impurezas |  | 3 | AESA |
 | 16.001 | Isovalerato de amónio | 7563-33-9 | 1203 | 464 |  |  |  | AESA |
 | 16.002 | Sulfureto de diamónio | 12135-76-1 |  | 482 |  |  |  | AESA |
 | 16.006 | N-Nonanoíl-4-hidroxi-3-metoxibenzilamida | 2444-46-4 | 1599 | 590 |  |  |  | AESA |
