@@ -24,7 +24,7 @@
 
 [Artigo 11.º — Obrigações dos promotores](artigo-0011.md)
 
-[Artigo 12.º — Resolução por incumprimento](artigo-0012.md)
+[Artigo 12.º — Resolução e modificação do contrato](artigo-0012.md)
 
 [Artigo 13.º — Consequências da resolução](artigo-0013.md)
 

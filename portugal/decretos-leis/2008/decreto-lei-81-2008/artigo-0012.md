@@ -1,4 +1,4 @@
-###### Artigo 12.º — Resolução por incumprimento
+###### Artigo 12.º — Resolução e modificação do contrato
 
 1 - As entidades contratantes podem resolver o contrato celebrado com um promotor, quando ocorra alguma das seguintes situações:
 
@@ -10,4 +10,8 @@ b) Prestação de falsas informações ou informações inexactas ou incompletas
 
 3 - A posição contratual do promotor no contrato de concessão de apoios pode ser objecto de cessão, por motivos devidamente fundamentados, uma vez verificadas as condições de acesso do cessionário.
 
-4 - O exercício dos poderes referidos nos números anteriores pela entidade contratante deve ser antecedidos de parecer vinculativo do gestor da autoridade de gestão, sob proposta fundamentada da primeira.
+4 - O exercício dos poderes referidos nos números anteriores pela entidade contratante deve ser antecedido de parecer vinculativo do gestor da autoridade de gestão, exceto quando o mesmo prescinda da sua emissão.
+
+5 - O gestor da autoridade de gestão pode delegar nos coordenadores regionais ou nos organismos intermédios a competência para a emissão do parecer vinculativo referido no número anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 168/2014 - Diário da República n.º 215/2014, Série I de 2014-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2014-58763442), em vigor a partir de 2014-11-07

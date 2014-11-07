@@ -10,10 +10,12 @@
 
 5 - São indeferidas as candidaturas relativamente às quais venha a verificar-se qualquer das situações previstas nas alíneas g), h), ou i) do n.º 2 do artigo 4.º, posteriormente à data da respectiva apresentação.
 
-6 - As candidaturas objecto de selecção para apoio financeiro, que não tenham sido consideradas por insuficiência das dotações financeiras a que se refere o número anterior, são apresentadas nas duas unidades de gestão seguintes que apreciem candidaturas ao mesmo regime de apoio, determinando a não decisão de concessão de apoio financeiro com aquele fundamento a respectiva exclusão.
+6 - (Revogado).
 
 7 - Aos promotores das candidaturas aprovadas podem ser exigidas garantias para acautelar a boa execução dos investimentos propostos, nos termos fixados nos respectivos regulamentos dos regimes de apoio.
 
 8 - O disposto nos números anteriores não prejudica o regime especial dos projectos de potencial interesse nacional (PIN).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 168/2014 - Diário da República n.º 215/2014, Série I de 2014-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2014-58763442), em vigor a partir de 2014-11-07
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 128/2009 - Diário da República n.º 103/2009, Série I de 2009-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2009-494218), em vigor a partir de 2009-05-29
