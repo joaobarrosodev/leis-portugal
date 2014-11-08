@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-11-10 | Decreto-Lei n.º 281/2000 |
 | 2008-04-15 | Decreto-Lei n.º 69/2008 |
 | 2011-01-01 | Decreto-Lei n.º 142/2010 |
+| 2014-11-08 | Decreto-Lei n.º 170-B/2014 |

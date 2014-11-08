@@ -6,23 +6,25 @@ a) (Revogada.)
 
 b) Fuelóleo pesado:
 
-i) Qualquer combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, abrangido pelos códigos NC 2710 19 51 a 2710 19 69, ou;
+i) Um combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, abrangido pelos códigos NC 27101951 a 27101968, 27102031, 27102035, 27102039;
 
-ii) Qualquer combustível líquido derivado do petróleo que, dado o seu intervalo de destilação, fique abrangido na categoria de óleo pesado destinado a ser utilizado como combustível e do qual menos de 65% em volume (incluindo perdas) destile a 250ºC pelo método ASTM D86. Se as condições de destilação não puderem ser determinadas pelo método ASTM D86, o produto petrolífero será igualmente classificado como fuelóleo pesado;
+ii) Um combustível líquido derivado do petróleo, com exceção do gasóleo, tal como definido nas alíneas c) e d), que, dado o seu intervalo de destilação, fique abrangido na categoria de óleo pesado destinado a ser utilizado como combustível e do qual menos de 65 % em volume, incluindo perdas, destile a 250ºC pelo método ASTM D86; ou
+
+iii) Se as condições de destilação, previstas na subalínea anterior, não puderem ser determinadas pelo método ASTM D86, o produto petrolífero é igualmente classificado como fuelóleo pesado;
 
 c) Gasóleo:
 
-i) Qualquer combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, abrangido pelos códigos NC 2710 19 25, 2710 19 29, 2710 19 45 ou 2710 19 49; ou
+i) Um combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, abrangido pelos códigos NC 27101925, 27101929, 27101947, 27101948, 27102017 ou 27102019; ou
 
-ii) Qualquer combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, do qual menos de 65 % em volume (incluindo perdas) destile a 250ºC e pelo menos 85 % em volume (incluindo perdas) destile a 350ºC pelo método ASTM D86;
+ii) Um combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, do qual menos de 65 % em volume, incluindo perdas, destile a 250ºC e pelo menos 85 % em volume, incluindo perdas, destile a 350ºC pelo método ASTM D86;
 
 d) Combustível naval, qualquer combustível líquido derivado do petróleo destinado à utilização ou utilizado a bordo de um navio, incluindo os combustíveis definidos na norma ISO 8217, e qualquer combustível líquido derivado do petróleo utilizado a bordo de embarcações de navegação interior ou de recreio, definidas na Directiva n.º 97/68/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, e na Directiva n.º 94/25/CE, do Parlamento Europeu e do Conselho, de 16 de Junho;
 
-e) Óleo diesel naval, qualquer combustível naval cuja viscosidade ou densidade se situem nos intervalos definidos para as categorias DMB e DMC na tabela i da norma ISO 8217;
+e) Óleo diesel naval, qualquer combustível naval correspondente à definição da categoria DMB no quadro I da norma ISO 8217, com exceção da referência ao teor de enxofre;
 
-f) Gasóleo naval, qualquer combustível naval cuja viscosidade ou densidade se situem nos intervalos definidos para as categorias DMX e DMA na tabela i da norma ISO 8217;
+f) Gasóleo naval, qualquer combustível naval correspondente à definição das categorias DMX, DMA e DMZ no quadro I da norma ISO 8217, com exceção da referência ao teor de enxofre;
 
-g) [Anterior alínea e).];
+g) Óleo diesel naval, qualquer combustível naval cuja viscosidade ou densidade se situem nos intervalos definidos para as categorias DMB e DMC na tabela i da norma ISO 8217;
 
 h) MARPOL, a Convenção Internacional para a Prevenção da Poluição por Navios de 1973, alterada pelo protocolo de 1978;
 
@@ -44,7 +46,7 @@ ii) Com uma regularidade ou frequência claramente equiparáveis a um horário;
 
 n) Navio de guerra, qualquer navio pertencente às forças armadas, que ostente os sinais exteriores próprios de navios de guerra, sob o comando de um oficial devidamente designado cujo nome figure na correspondente lista de oficiais ou seu equivalente e cuja tripulação esteja submetida às regras da disciplina militar;
 
-o) Navio atracado, um navio amarrado com segurança ou atracado num porto comunitário em operações de carga ou descarga e em estada hotelling, inclusivamente quando não está a efectuar operações de carga;
+o) Navio num porto, um navio atracado ou fundeado, que está em segurança amarrado ou ancorado num porto comunitário em operações de carga ou descarga e em estada (hotelling), inclusivamente quando não está a efetuar operações de carga;
 
 p) (Revogada.)
 
@@ -52,7 +54,7 @@ q) Colocação no mercado, o fornecimento ou disponibilização a terceiros, a t
 
 r) Regiões ultraperiféricas em Portugal, as Regiões Autónomas dos Açores e da Madeira;
 
-s) Tecnologia de redução de emissões, um sistema de depuração de gases de exaustão, ou qualquer outro método tecnológico verificável e aplicável;
+s) Método de redução de emissões, qualquer acessório, equipamento, dispositivo ou aparelho destinado a ser instalado num navio, ou outros processos, combustíveis alternativos ou métodos de observância da regulamentação, utilizados como alternativa ao combustível naval com baixo teor de enxofre que cumpra os requisitos do presente diploma, que sejam verificáveis, quantificáveis e fiscalizáveis;
 
 t) Métodos ASTM - os métodos definidos pela American Society for Testing and Materials na edição de 1976 das definições e especificações normalizadas dos produtos petrolíferos e lubrificantes.
 
@@ -60,9 +62,11 @@ t) Métodos ASTM - os métodos definidos pela American Society for Testing and M
 
 3 - Ficam excluídos da definição constante da alínea c) do n.º 1:
 
-a) O combustível para motores diesel, tal como definido na alínea b) do artigo 2.º do Decreto-Lei n.º 235/2004, de 16 de Dezembro;
+a) O combustível para motores diesel, tal como definido na alínea g) do artigo 2.º do Decreto-Lei n.º 89/2008, de 30 de maio, alterado pelo Decreto-Lei n.º 142/2010, de 31 de dezembro;
 
 b) Os combustíveis usados em máquinas móveis não rodoviárias e em tractores agrícolas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170-B/2014 - Diário da República n.º 216/2014, 1º Suplemento, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-b-2014-58815311), em vigor a partir de 2014-11-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01
 
