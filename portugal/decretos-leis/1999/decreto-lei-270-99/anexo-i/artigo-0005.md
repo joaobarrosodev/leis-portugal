@@ -51,3 +51,5 @@ b) Aprovação de relatórios anteriores.
 12 - A aceitação da autorização concedida para a execução de trabalhos arqueológicos envolve a aceitação de todas as condições impostas pelo presente Regulamento, bem como das especialmente fixadas no despacho de autorização dos trabalhos.
 
 13 - Em simultâneo com a notificação do arqueólogo responsável as autarquias locais serão igualmente notificadas pelo IPA da concessão de autorização para realização de trabalhos arqueológicos na área da sua jurisdição.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 164/2014 - Diário da República n.º 213/2014, Série I de 2014-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2014-58728911), em vigor a partir de 2014-11-09

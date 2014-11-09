@@ -25,3 +25,5 @@ j) Medidas de protecção, conservação e restauro que tenham sido tomadas;
 k) Resultados da análise científica do espólio pela aplicação de métodos físico-químicos ou das ciências naturais que, porventura, tenham sido utilizados;
 
 l) Previsão do programa ulterior de trabalhos no caso de relatórios de progresso.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 164/2014 - Diário da República n.º 213/2014, Série I de 2014-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2014-58728911), em vigor a partir de 2014-11-09

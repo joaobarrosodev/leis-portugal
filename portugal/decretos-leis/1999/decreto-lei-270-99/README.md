@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-07-15 | Decreto-Lei n.º 270/99 |
 | 2000-11-11 | Decreto-Lei n.º 287/2000 |
+| 2014-11-09 | Decreto-Lei n.º 164/2014 |

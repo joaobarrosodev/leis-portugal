@@ -5,3 +5,5 @@
 2 - A extensão do IPA à qual for apresentado o pedido avaliará da existência ou não da situação de emergência e das condições em que os trabalhos irão decorrer e pronunciar-se-á sobre a aceitabilidade do pedido.
 
 3 - Com excepção do requerimento a que se refere o n.º 1 do presente artigo, toda a documentação que acompanha o pedido de autorização poderá ser apresentada posteriormente ao início da intervenção arqueológica num prazo acordado com a equipa técnica.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 164/2014 - Diário da República n.º 213/2014, Série I de 2014-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2014-58728911), em vigor a partir de 2014-11-09

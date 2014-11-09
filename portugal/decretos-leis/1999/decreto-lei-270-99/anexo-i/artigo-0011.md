@@ -18,4 +18,6 @@
 
 9 - A contratação de arqueólogos ou equipas de arqueólogos para a realização de trabalhos das categorias C ou D, referidas nas alíneas c) e d) do n.º 1 do artigo 3.º do presente Regulamento, implica por parte da entidade contratante a aceitação das regras de prioridade científica estabelecidas neste Regulamento.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 164/2014 - Diário da República n.º 213/2014, Série I de 2014-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2014-58728911), em vigor a partir de 2014-11-09
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 287/2000 - Diário da República n.º 260/2000, Série I-A de 2000-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2000-614354), em vigor a partir de 2000-11-11
