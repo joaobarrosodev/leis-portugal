@@ -1,0 +1,16 @@
+# Portaria n.º 230/2014
+
+Estabelece o regime de aplicação da ação 3.2, «Investimento na exploração agrícola» e da ação 3.3, «Investimento
+
+- Identificador: `pt:dre:58815352:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-107112930)
+- Registo no leis-portugal: `data/portugal/portarias/2014/portaria-230-2014.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2014-11-11 | Portaria n.º 230/2014 |
