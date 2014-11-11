@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-11-14 | REGULAMENTO (CE) N. o 1245/2007 |
 | 2011-11-24 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1109/2011 |
 | 2014-06-01 | Regulamento (UE) n. o 216/2014 |
+| 2014-11-11 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1114/2014 |

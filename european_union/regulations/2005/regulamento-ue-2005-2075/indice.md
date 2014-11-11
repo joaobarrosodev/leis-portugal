@@ -72,7 +72,7 @@
 
 [III. Resultados positivos ou duvidosos](anexo-i/iii-resultados-positivos-ou-duvidosos.md)
 
-[IV. Procedimento de limpeza e descontaminação após resultado positivo ou duvidoso.](anexo-i/iv-procedimento-de-limpeza-e-descontaminacao-apos-resultado.md)
+[IV. Procedimento de limpeza e descontaminação após resultado positivo ou duvidoso](anexo-i/iv-procedimento-de-limpeza-e-descontaminacao-apos-resultado.md)
 
 ### CAPÍTULO II
 
@@ -144,7 +144,9 @@
 
 [III. Resultados positivos ou duvidosos](anexo-i/iii-resultados-positivos-ou-duvidosos-2.md)
 
-[IV. Procedimento de limpeza e descontaminação após resultado positivo ou duvidoso.](anexo-i/iv-procedimento-de-limpeza-e-descontaminacao-apos-resultado-2.md)
+[IV. Procedimento de limpeza e descontaminação após resultado positivo ou duvidoso](anexo-i/iv-procedimento-de-limpeza-e-descontaminacao-apos-resultado-2.md)
+
+[E. Teste de digestão artificial para deteção in vitro de larvas de Trichinella spp em amostras de carne, PrioCHECK® Trichinella AAD Kit.](anexo-i/e-teste-de-digestao-artificial-para-detecao-in-vitro-de-larv.md)
 
 ### CAPÍTULO III
 
@@ -182,22 +184,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0001)) JO L 139 de 30.4.2004, p. 206 (rectificação: JO L 226 de 25.6.2004, p. 83).
+> ([^1^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0001)) JO L 139 de 30.4.2004, p. 206 (rectificação: JO L 226 de 25.6.2004, p. 83).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0002)) JO L 139 de 30.4.2004, p. 55 (rectificação: JO L 226 de 25.6.2004, p. 22).
+> ([^2^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0002)) JO L 139 de 30.4.2004, p. 55 (rectificação: JO L 226 de 25.6.2004, p. 22).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0003)) JO L 165 de 30.4.2004, p. 1 (rectificação: JO L 191 de 28.5.2004, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0003)) JO L 165 de 30.4.2004, p. 1 (rectificação: JO L 191 de 28.5.2004, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0004)) JO L 26 de 31.1.1977, p. 67.
+> ([^4^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0004)) JO L 26 de 31.1.1977, p. 67.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0005)) JO L 157 de 30.4.2004, p. 33 (rectificação: JO L 195 de 2.6.2004, p. 12).
+> ([^5^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0005)) JO L 157 de 30.4.2004, p. 33 (rectificação: JO L 195 de 2.6.2004, p. 12).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0006)) JO L 325 de 12.12.2003, p. 31.
+> ([^6^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0006)) JO L 325 de 12.12.2003, p. 31.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0007)) JO L 35 de 8.2.2005, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0007)) JO L 35 de 8.2.2005, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0008)) JO L 300 de 14.11.2009, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0008)) JO L 300 de 14.11.2009, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0009)) JO L 54 de 26.2.2011, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0009)) JO L 54 de 26.2.2011, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/f950a76b-fc81-11e3-831f-01aa75ed71a1.0014.02/DOC_1#src.E0010)) JO L 28 de 3.2.2000, p. 50.
+> ([^10^](http://publications.europa.eu/resource/cellar/546a65c6-973f-4834-be49-755b7f09e235.0015.02/DOC_2#src.E0010)) JO L 28 de 3.2.2000, p. 50.
