@@ -2,6 +2,8 @@
 
 1 - Para o desenvolvimento dos sistemas de gestão da segurança, o gestor da infra-estrutura e as empresas de transporte ferroviário devem prestar mútua colaboração, nomeadamente para estabelecimento dos procedimentos comuns de emergência.
 
-2 - Os procedimentos comuns de emergência estão sujeitos a aprovação do IMTT, nos termos de regulamento a emitir.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15

@@ -1,6 +1,6 @@
 ###### Artigo 49.º — Acordos quadro
 
-1 - Sem prejuízo do disposto nos artigos 81.º, 82.º e 86.º do Tratado da Comunidade Europeia, das regras nacionais em matéria de concorrência e das competências das autoridades nacionais de defesa da concorrência, pode ser celebrado um acordo quadro entre o gestor da infra-estrutura e um candidato, sujeito a aprovação prévia do INTF, ouvida a Autoridade da Concorrência.
+1 - Sem prejuízo do disposto nos artigos 101.º, 102.º e 106.º do Tratado sobre o Funcionamento da União Europeia, das regras nacionais em matéria de concorrência e das competências das autoridades nacionais de defesa da concorrência, pode ser celebrado um acordo quadro entre o gestor da infraestrutura e um candidato, sujeito a aprovação prévia da AMT, ouvida a Autoridade da Concorrência.
 
 2 - Esse acordo quadro, obrigatoriamente reduzido a escrito, especificará as características da capacidade da infra-estrutura solicitada pelo candidato e que lhe é fornecida para um período superior ao período de vigência de um horário de serviço.
 
@@ -27,5 +27,7 @@ a) O candidato pode solicitar informação detalhada sobre as características d
 b) O gestor da infra-estrutura pode reduzir a capacidade reservada que, durante um período mínimo de um mês, tenha sido menos utilizada do que quota-limiar prevista no artigo 45.º
 
 12 - No respeito pelo segredo comercial, qualquer parte interessada pode tomar conhecimento das linhas gerais dos acordos quadro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 20/2010 - Diário da República n.º 58/2010, Série I de 2010-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2010-611311), em vigor a partir de 2010-03-29

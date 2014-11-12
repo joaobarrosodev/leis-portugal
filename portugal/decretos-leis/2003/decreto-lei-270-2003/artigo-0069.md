@@ -4,6 +4,8 @@
 
 2 - No âmbito das respectivas competências, as modalidades de cooperação entre o INTF e a Autoridade da Concorrência serão definidas por protocolo.
 
-3 - Sem prejuízo do disposto na legislação nacional e comunitária da concorrência, compete ao INTF promover o respeito pela livre concorrência nos mercados dos serviços ferroviários abrangidos pelo presente diploma.
+3 - Sem prejuízo do disposto na legislação nacional e comunitária da concorrência, compete à AMT promover o respeito pela concorrência não falseada nos mercados dos serviços ferroviários abrangidos pelo presente diploma.
 
 4 - Em todas as matérias abrangidas pelo presente diploma relativamente às quais tenha competência, o INTF assegurará a conformidade das suas decisões com as regras nacionais e comunitárias de defesa da concorrência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12

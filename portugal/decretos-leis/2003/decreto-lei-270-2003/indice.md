@@ -186,7 +186,21 @@
 
 ### Capítulo VI — Segurança
 
-#### Secção I — Dos sistemas de gestão de segurança
+#### Secção I — Da Autoridade Nacional de Segurança Ferrovária
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
+
+[Artigo 63.º-A — Autoridade Nacional de Segurança Ferroviária](artigo-0063-a.md)
+
+[Artigo 63.º-B — Competências da Autoridade Nacional de Segurança Ferroviária](artigo-0063-b.md)
+
+[Artigo 63.º-C — Princípios aplicáveis à tomada de decisão](artigo-0063-c.md)
+
+#### Secção II — Dos sistemas de gestão de segurança
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
 
@@ -202,11 +216,13 @@
 
 [Artigo 66.º-C — Relatório de aplicação do sistema de gestão da segurança](artigo-0066-c.md)
 
-#### Secção II — Da certificação e autorização de segurança
+#### Secção III — Da certificação e autorização de segurança
 
-> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12
 
 ##### Subsecção I — Certificação de segurança
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537)
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
 
@@ -218,6 +234,8 @@
 
 ##### Subsecção II — Autorização de segurança
 
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537)
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
 
 [Artigo 66.º-G — Autorização de segurança](artigo-0066-g.md)
@@ -225,6 +243,8 @@
 [Artigo 66.º-H — Emissão, renovação, alteração, revisão, suspensão e revogação da autorização de segurança](artigo-0066-h.md)
 
 ##### Subsecção III — Da emissão de certificados e autorizações de segurança
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537)
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
 
@@ -234,6 +254,8 @@
 
 ##### Subsecção IV — Da formação do pessoal com funções relevantes para a segurança da exploração
 
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537)
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
 
 [Artigo 66.º-L — Formação do pessoal com funções relevantes para a segurança da exploração](artigo-0066-l.md)
@@ -241,6 +263,8 @@
 [Artigo 66.º-M — Acesso a estruturas de formação](artigo-0066-m.md)
 
 ##### Subsecção V — Das normas técnicas de segurança
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537)
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
 
@@ -250,17 +274,19 @@
 
 [Artigo 66.º-P — Obrigações de notificação e comunicação](artigo-0066-p.md)
 
-[Artigo 66.º-Q — Relatório anual de segurança](artigo-0066-q.md)
+[Artigo 66.º-Q — Retificação aos relatórios de segurança](artigo-0066-q.md)
 
 [Artigo 66.º-R — Manutenção de veículos](artigo-0066-r.md)
 
 [Artigo 66.º-S — Sistema de certificação da manutenção](artigo-0066-s.md)
 
-### Capítulo VII — Entidade reguladora
+### Capítulo VII — Regulação e regulamentação
 
-[Artigo 67.º — Exercício do poder regulamentar](artigo-0067.md)
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537)
 
-[Artigo 68.º — Fiscalização](artigo-0068.md)
+[Artigo 67.º — Exercício dos poderes de regulação e regulamentação](artigo-0067.md)
+
+[Artigo 68.º — Poderes de fiscalização](artigo-0068.md)
 
 [Artigo 69.º — Promoção e defesa da concorrência](artigo-0069.md)
 
