@@ -20,7 +20,7 @@
 
 [Artigo 9.º — Dever de sigilo](artigo-0009.md)
 
-[Artigo 10.º — Condução da investigação](artigo-0010.md)
+[Artigo 10.º — Estatuto do inquérito e condução da investigação](artigo-0010.md)
 
 [Artigo 11.º — Relatórios e comunicações](artigo-0011.md)
 

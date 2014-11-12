@@ -6,6 +6,10 @@
 
 3 - O relatório deve proteger o anonimato das pessoas envolvidas no acidente ou incidente.
 
-4 - Compete ao director do GISAF homologar o relatório, dá-lo a conhecer ao membro do Governo de que depende e, posteriormente, promover o seu envio para as autoridades e entidades envolvidas e para a Agência Ferroviária Europeia, bem como a todos os interessados que possam beneficiar das suas conclusões em matéria de segurança, sem prejuízo do disposto no artigo 9.º
+4 - Compete ao diretor do GISAF homologar o relatório, dá-lo a conhecer ao membro do Governo de que depende e enviá-lo para as entidades referidas no n.º 5 do artigo anterior e para a Agência Ferroviária Europeia, bem como a todos os interessados que possam beneficiar das suas conclusões em matéria de segurança, sem prejuízo do disposto no artigo 9.º
 
 5 - O GISAF deve publicar o relatório final, logo após o termo de todas as diligências necessárias à investigação, no prazo máximo de 12 meses a contar da data do acidente.
+
+6 - O GISAF publica, anualmente, até 30 de setembro, um relatório sobre os inquéritos efetuados no ano anterior, as recomendações formuladas em matéria de segurança e as medidas tomadas em conformidade com as recomendações formuladas anteriormente, do qual dá conhecimento à Agência Ferroviária Europeia.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12
