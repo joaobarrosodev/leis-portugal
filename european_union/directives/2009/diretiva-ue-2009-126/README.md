@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-10-31 | Directiva 2009/126/CE do Parlamento Europeu e do Conselho, de 21 de Outubro de 2009 |
+| 2014-11-12 | DIRETIVA 2014/99/UE DA COMISSÃO de 21 de outubro de 2014 |
