@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-02-03 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1235/2013 e mais 2 atos |
 | 2014-06-24 | Regulamento de Execução (UE) n. o 200/2014 e mais 2 atos |
 | 2014-08-19 | REGULAMENTO DE EXECUÇÃO (UE) N. o 676/2014 e mais 4 atos |
+| 2014-11-12 | REGULAMENTO DE EXECUÇÃO (UE) N. o 967/2014 |
