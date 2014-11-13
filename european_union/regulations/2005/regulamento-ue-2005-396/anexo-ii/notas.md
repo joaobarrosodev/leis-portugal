@@ -2,8 +2,6 @@
 
 > 2,4-DB-código 1000000 exceto 1040000: soma de 2,4-DB e respetivos conjugados, expressa em 2,4-DB
 
-> Acetamipride - código 1000000: Soma de acetamipride e N-desmetil-acetamipride (IM-2-1), expressa em acetamipride
-
 > Bentazona — código 1000000: Bentazona
 
 > Carbendazime — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
@@ -66,10 +64,6 @@ Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º
 
 > Lambda-cialotrina - código 1000000 exceto 1040000: lambda-cialotrina, incluindo outras misturas de isómeros constituintes (soma dos isómeros)
 
-> Hidrazida maleica — código 1020000: hidrazida maleica e seus conjugados, expressos em hidrazida maleica
-
-> MCPA e MCPB — código 1000000: MCPA, MCPB e MCPA-tioetilo, expresso em MCPA
-
 > Milbemectina — código 0500000: milbemectina
 
 > Miclobutanil — código 1000000: alfa-(3-hidroxibutil)-alfa-(4-clorofenil)-1H-1,2,4- triazole-1-propanonitrilo (RH9090), expresso em miclobutanil
@@ -85,9 +79,3 @@ Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º
 > Tiabendazol — código 1000000: soma do tiabendazol e do 5-hidroxitiabendazol
 
 > Tiofanato-metilo — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
-
-> Tolilfluanida — código 1000000: tolilfluanida analisada como dimetilaminossulfotoluidida e expressa em tolilfluanida
-
-> Trifloxistrobina - cod 1000000: Soma da trifloxistrobina e do seu metabolito ácido (E, E)-metoxi-imino- {2-[1-(3-trifluorometil-fenil)-etilidenoamino-oximetil]-fenil}-acético (CGA 321113)
-
-> Vinclozolina — código 1000000: vinclozolina, iprodiona, procimidona, soma dos compostos e de todos os metabolitos que contenham a fracção 3,5-dicloroanilina, expressa em 3,5-dicloroanilina

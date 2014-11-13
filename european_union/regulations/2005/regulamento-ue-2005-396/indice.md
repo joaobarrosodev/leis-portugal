@@ -128,14 +128,6 @@
 
 [Artigo 35.º — Medidas de emergência](artigo-0035.md)
 
-## CAPÍTULO VII
-
-### MEDIDAS DE APOIO RESPEITANTES A LMR HARMONIZADOS PARA OS PESTICIDAS
-
-[Artigo 36.º — Medidas de apoio respeitantes a LMR harmonizados para os pesticidas](artigo-0036.md)
-
-[Artigo 37.º — Contribuição comunitária para as medidas de apoio à aplicação de LMR harmonizados para os pesticidas](artigo-0037.md)
-
 ## CAPÍTULO VIII
 
 ### COORDENAÇÃO DOS PEDIDOS RELATIVOS A LMR
