@@ -90,4 +90,6 @@
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
