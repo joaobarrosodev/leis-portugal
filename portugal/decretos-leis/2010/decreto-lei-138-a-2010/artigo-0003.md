@@ -2,10 +2,12 @@
 
 1 - A tarifa social é calculada mediante a aplicação de um desconto na tarifa de acesso às redes em baixa tensão normal, nos termos a definir no regulamento tarifário aplicável ao sector eléctrico.
 
-2 - O valor do desconto referido no número anterior é determinado pela entidade reguladora dos serviços energéticos (ERSE).
+2 - O valor do desconto referido no número anterior é determinado através de despacho do membro do Governo responsável pela energia, ouvida a Entidade Reguladora dos Serviços Energéticos.
 
-3 - O valor do desconto é calculado anualmente tendo em conta o limite máximo da variação da tarifa social de venda a clientes finais dos comercializadores de último recurso fixado anualmente através de despacho do membro do Governo responsável pela área da energia, tendo em conta a evolução dos custos prevista para o sector eléctrico, sem prejuízo do disposto no artigo 10.º
+3 - [Revogado].
 
 4 - O despacho previsto no número anterior é publicado até 20 de Setembro de cada ano, para que possa produzir efeitos no cálculo das tarifas de energia eléctrica para o ano seguinte.
 
-5 - Na ausência do despacho referido no n.º 3, a ERSE procede à determinação do desconto sem subordinação ao limite fixado pelo membro do Governo responsável pela área da energia no ano anterior e considerando a evolução natural dos custos do sector eléctrico.
+5 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 172/2014 - Diário da República n.º 221/2014, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2014-58895505), em vigor a partir de 2014-11-15

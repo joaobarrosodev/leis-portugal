@@ -6,7 +6,9 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Clientes finais economicamente vulneráveis](artigo-0002.md)
+[Artigo 2.º — Clientes finais elegíveis](artigo-0002.md)
+
+[Artigo 2.º-A — Monitorização](artigo-0002-a.md)
 
 ### Capítulo II — Fixação e financiamento da tarifa social
 
@@ -24,6 +26,8 @@
 
 [Artigo 8.º — Divulgação de informação](artigo-0008.md)
 
+[Artigo 8.º-A — Regime sancionatório](artigo-0008-a.md)
+
 ### Capítulo IV — Disposições finais e transitórias
 
 [Artigo 9.º — Regulamentação](artigo-0009.md)
@@ -37,3 +41,5 @@
 [Artigo 13.º — Regime transitório](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)
