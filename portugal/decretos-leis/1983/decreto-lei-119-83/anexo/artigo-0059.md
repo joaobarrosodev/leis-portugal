@@ -2,6 +2,8 @@
 
 1 - A assembleia geral reunirá em sessões ordinárias e extraordinárias.
 
-2 - A assembleia geral reunirá obrigatoriamente 2 vezes em cada ano, uma até 31 de Março, para aprovação do relatório e contas de gerência, e outra até 15 de Novembro, para apreciação e votação do orçamento e do programa de acção.
+2 - [Revogado];
 
-3 - A assembleia geral extraordinária reunirá extraordinariamente quando convocada pelo presidente da mesa da assembleia geral, a pedido do órgão executivo ou do órgão de fiscalização ou a requerimento de, pelo menos, 10% do número de sócios no pleno gozo dos seus direitos, se outro número não tiver sido fixado nos estatutos.
+3 - [Revogado];
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 172-A/2014 - Diário da República n.º 221/2014, 1º Suplemento, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-2014-58900566), em vigor a partir de 2014-11-17

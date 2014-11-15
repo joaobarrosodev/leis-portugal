@@ -1,9 +1,11 @@
 ###### Artigo 91.º — (União de instituições)
 
-Podem constituir-se em uniões:
+As uniões são agrupamentos de instituições:
 
-a) As instituições que revistam forma idêntica;
+a) Que revistam forma idêntica;
 
-b) As instituições que actuem na mesma área geográfica, designadamente o distrito;
+b) Que atuem na mesma área geográfica;
 
-c) As instituições cujo regime específico de constituição o justifique.
+c) Cujo regime específico de constituição o justifique.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 172-A/2014 - Diário da República n.º 221/2014, 1º Suplemento, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-2014-58900566), em vigor a partir de 2014-11-15

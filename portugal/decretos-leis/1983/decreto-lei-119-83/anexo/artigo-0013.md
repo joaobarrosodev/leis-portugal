@@ -6,7 +6,7 @@ a) Garantir a efectivação dos direitos dos beneficiários;
 
 b) Elaborar anualmente e submeter ao parecer do órgão de fiscalização o relatório e contas de gerência, bem como o orçamento e programa de acção para o ano seguinte;
 
-c) Assegurar a organização e o funcionamento dos serviços, bem como a escrituração dos livros, nos termos da lei;
+c) Assegurar a organização e o funcionamento dos serviços e equipamentos, nomeadamente elaborando os regulamentos internos que se mostrem adequados e promovendo a organização e elaboração da contabilidade, nos termos da lei;
 
 d) Organizar o quadro do pessoal e contratar e gerir o pessoal da instituição;
 
@@ -14,6 +14,8 @@ e) Representar a instituição em juízo ou fora dele;
 
 f) Zelar pelo cumprimento da lei, dos estatutos e das deliberações dos órgãos da instituição.
 
-2 - As funções referidas na alínea e) do número anterior poderão ser atribuídas pelos estatutos a outro órgão ou dirigentes e poderão ser delegadas, nos termos dos mesmos estatutos, em determinado membro do órgão de administração.
+2 - As funções de representação podem ser atribuídas pelos estatutos a outro órgão ou a algum dos seus titulares.
 
-3 - Se os estatutos o permitirem, o órgão de administração poderá delegar em profissionais qualificados ao serviço da instituição, ou em mandatários, alguns dos seus poderes, nos termos previstos nos estatutos ou aprovados pela assembleia geral, bem como revogar os respectivos mandatos.
+3 - O órgão de administração pode delegar poderes de representação e administração para a prática de certos atos ou de certas categorias de atos em qualquer dos seus membros, em profissionais qualificados ao serviço da instituição, ou em mandatários.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 172-A/2014 - Diário da República n.º 221/2014, 1º Suplemento, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-2014-58900566), em vigor a partir de 2014-11-15

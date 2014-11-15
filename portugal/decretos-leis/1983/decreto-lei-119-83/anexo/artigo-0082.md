@@ -11,3 +11,5 @@ c) Ser comprovadamente insuficiente o património da fundação para a realizaç
 2 - Os novos fins a que forem afectados os patrimónios devem aproximar-se, tanto quanto possível, dos que tinham sido fixados inicialmente.
 
 3 - Não há lugar à mudança de fim se o acto de instituição prescrever a extinção da fundação.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 172-A/2014 - Diário da República n.º 221/2014, 1º Suplemento, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-2014-58900566), em vigor a partir de 2014-11-17

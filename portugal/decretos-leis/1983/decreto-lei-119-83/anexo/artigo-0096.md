@@ -5,3 +5,5 @@
 2 - Uma vez aprovada perante a ordem jurídica canónica a regularização do acordo nos termos do n.º 1, ter-se-á por extinta a santa casa da misericórdia ou misericórdia, sucedendo-lhe em todos os direitos e obrigações a irmandade da misericórdia em que se tenha integrado.
 
 3 - Quando não se verifique a integração prevista no n.º 1, serão entregues à irmandade as igrejas, capelas, edifícios ou instalações e outros bens deixados ou legados com fins exclusivamente religiosos, e serão partilhados entre a misericórdia e a irmandade os bens deixados ou legados com fins cumulativamente religiosos e de outra natureza, de acordo com o valor relativo dos correspondentes encargos.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 172-A/2014 - Diário da República n.º 221/2014, 1º Suplemento, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-2014-58900566), em vigor a partir de 2014-11-17

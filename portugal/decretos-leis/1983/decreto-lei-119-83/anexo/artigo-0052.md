@@ -1,15 +1,9 @@
-###### Artigo 52.º — (Fins e constituição)
+###### Artigo 52.º — Natureza e fins
 
-1 - As associações de solidariedade social são associações constituídas com qualquer dos objectivos previstos no artigo 1.º deste diploma.
+1 - As associações de solidariedade social são pessoas coletivas de tipo associativo constituídas com os objetivos previstos no artigo 1.º e que reúnem os demais requisitos estabelecidos no presente Estatuto para a qualificação como instituições particulares de solidariedade social.
 
-2 - As associações de solidariedade social adquirem personalidade jurídica no acto de constituição.
+2 - Os objetivos das associações de solidariedade social concretizam-se mediante a concessão de bens ou a promoção de serviços e a realização de iniciativas enquadráveis no âmbito material de atuação do artigo 1.º-A.
 
-3 - O acto de constituição deve constar de escritura pública e especificará:
+3 - [Revogado].
 
-a) As quotas, donativos ou serviços com que os associados concorrem para o património social;
-
-b) A denominação, fim e sede da pessoa colectiva;
-
-c) A forma do seu funcionamento;
-
-d) A duração, quando a associação se não constitua por tempo indeterminado.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 172-A/2014 - Diário da República n.º 221/2014, 1º Suplemento, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-2014-58900566), em vigor a partir de 2014-11-15

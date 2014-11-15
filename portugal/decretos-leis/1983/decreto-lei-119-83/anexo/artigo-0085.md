@@ -3,3 +3,5 @@
 1 - Quando se verificar alguma das causas de extinção previstas na lei geral, o ministro da tutela pode determinar que os bens da fundação em que tal suceda sejam integrados noutra instituição particular de solidariedade social ou, não sendo possível, num serviço ou estabelecimento oficial cujos fins sejam aproximados dos da fundação que se extingue.
 
 2 - Não se aplicam às fundações de solidariedade social as disposições do presente diploma respeitantes à fusão e cisão de instituições.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 172-A/2014 - Diário da República n.º 221/2014, 1º Suplemento, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-2014-58900566), em vigor a partir de 2014-11-17
