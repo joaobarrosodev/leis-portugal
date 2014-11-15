@@ -2,7 +2,7 @@
 
 1 - O agente de execução tem direito a uma compensação pelas deslocações efetuadas para a realização de diligências que envolvam deslocações ao local, paga pela caixa de compensações, sempre que se verifiquem, cumulativamente, as seguintes condições:
 
-a) O autor, requerente ou exequente não deva suportar as despesas pelas deslocações nos termos do disposto no n.º 4 do artigo 52.º;
+a) O autor, requerente ou exequente não deva suportar as despesas pelas deslocações nos termos do disposto no n.º 3 do artigo 52.º;
 
 b) O agente de execução tenha sido designado pela secretaria nos termos do artigo 720.º do Código de Processo Civil e a prática do ato envolva uma deslocação superior a 50 km e inferior a 400 km, calculadas as distâncias das viagens de ida e regresso pelo percurso mais curto entre o tribunal e a sede da junta da freguesia onde deva ser praticado o ato.
 
@@ -13,3 +13,5 @@ C = [(D x 2) - 50] x V
 onde D corresponde à distância mais curta entre o tribunal da comarca do agente de execução e a sede da junta da freguesia onde deva ser praticado o ato e V corresponde ao valor devido por quilómetro.
 
 3 - O valor devido por quilómetro é fixado pelo conselho geral da Câmara dos Solicitadores.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 45/2013 - Diário da República n.º 208/2013, Série I de 2013-10-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-2013-502846)
