@@ -1,0 +1,3 @@
+### 8.1.5. Propriedades perturbadoras do sistema endócrino
+
+Deve ter-se em conta se a substância ativa é potencialmente perturbadora do sistema endócrino de acordo com as orientações da União ou acordadas a nível internacional, o que poderá ser feito consultando a secção sobre a toxicologia para os mamíferos (ver secção 5). Além disso, devem ser tidas em consideração outras informações disponíveis sobre o perfil de toxicidade e o modo de ação. Se, em resultado desta avaliação, a substância ativa for identificada como potencialmente perturbadora do sistema endócrino, o tipo e as condições do estudo a efetuar devem ser discutidos com as autoridades nacionais competentes.

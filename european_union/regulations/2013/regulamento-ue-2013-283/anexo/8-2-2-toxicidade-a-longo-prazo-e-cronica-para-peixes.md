@@ -1,0 +1,3 @@
+### 8.2.2. Toxicidade a longo prazo e crónica para peixes
+
+Deve ser apresentado um estudo de toxicidade a longo prazo ou crónica em peixes para todas as substâncias ativas para as quais seja provável a exposição das águas superficiais e a substância seja considerada estável na água, ou seja, quando exista uma perda inferior a 90 % da substância original durante um período de 24 horas através de hidrólise (ver ponto 7.2.1.1). Nestas circunstâncias, deve ser apresentado um estudo sobre as primeiras fases da vida dos peixes. No entanto, se for apresentado um estudo sobre o ciclo de vida completo dos peixes, não é necessário apresentar um estudo sobre as primeiras fases.

@@ -7,13 +7,3 @@
 No que se refere a todos os outros procedimentos, é aplicável a partir de 1 de janeiro de 2014.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 1 de março de 2013.
-
-***Pela Comissão***
-
-***O Presidente***
-
-**José Manuel BARROSO**
-
----

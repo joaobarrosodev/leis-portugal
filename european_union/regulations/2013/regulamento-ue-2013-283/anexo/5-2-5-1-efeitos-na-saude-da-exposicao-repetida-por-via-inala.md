@@ -1,0 +1,5 @@
+### 5.2.5.1. Efeitos na saúde da exposição repetida por via inalatória
+
+São necessários dados sobre os efeitos na saúde da exposição repetida por via inalatória, designadamente com vista à avaliação do risco no contexto ocupacional. A exposição repetida pode influenciar a capacidade de eliminação (por exemplo, a resistência) do hospedeiro (o ser humano). Além disso, para uma avaliação do risco adequada, é necessário atender à toxicidade da exposição repetida a contaminantes, ao meio de cultura, a outros constituintes e ao microrganismo. Importa recordar que os coformulantes dos produtos fitofarmacêuticos podem influenciar a toxicidade e a infecciosidade do microrganismo.
+
+São necessários dados sobre a infecciosidade, a patogenicidade e a toxicidade a curto prazo (por via respiratória) do microrganismo, a menos que os dados já apresentados bastem para avaliar os efeitos na saúde humana. Esta eventualidade pode ocorrer caso se comprove que o material utilizado no ensaio não apresenta uma fração inalável e/ou se não preveja uma exposição repetida.

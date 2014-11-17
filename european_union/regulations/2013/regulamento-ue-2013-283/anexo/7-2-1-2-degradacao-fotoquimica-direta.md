@@ -1,0 +1,9 @@
+### 7.2.1.2. Degradação fotoquímica direta
+
+Relativamente aos compostos com um coeficiente de absorção molar decimal (ε) > 10 L x mol^–1^ × cm^–1^ a um comprimento de onda (λ) ≥ 295 nm, deve ser determinada e comunicada a fototransformação direta das substâncias ativas purificadas, exceto se o requerente demonstrar que não ocorrerá contaminação das águas subterrâneas.
+
+Devem ser também realizados estudos de degradação fotoquímica direta relativamente aos metabolitos e aos produtos de degradação e de reação que representem, em qualquer momento, mais de 10 % da quantidade de substância ativa adicionada no estudo de fotólise, exceto se o ensaio realizado com a substância ativa fornecer informações suficientes sobre a sua degradação.
+
+Não são necessárias informações adicionais sobre a fotólise se os produtos de degradação forem considerados como estáveis em condições fotolíticas.
+
+Deve ser determinada e comunicada a fototransformação direta em água tamponada purificada (por exemplo, água destilada) utilizando luz artificial em condições de esterilidade, se necessário com recurso a um agente de solubilização. Na primeira etapa teórica, deve ser estimada uma taxa máxima possível de fotólise com base no coeficiente de extinção molar da substância ativa. Se a fotólise for considerada como uma via potencialmente significativa de degradação, devem realizar-se experiências de fotólise para determinar o intervalo (fase 2). Devem determinar-se o rendimento quântico e a via/taxa de fotólise direta (fases 3 e 4) para substâncias ativas cuja fase 2 revele uma fotólise significativa. Devem comunicar-se a identidade dos produtos de degradação formados que, em qualquer momento do estudo, representem mais de 10 % da substância de ensaio aplicada, um balanço de massa que corresponda a pelo menos 90 % da radioatividade aplicada, bem como a semivida fotoquímica (TD50).

@@ -1,0 +1,3 @@
+### 2.9. Inflamabilidade e auto-inflamabilidade.
+
+Devem ser determinadas e comunicadas a inflamabilidade e a auto-inflamabilidade das substâncias ativas técnicas. Pode ser aceite uma estimativa teórica com base na estrutura, caso esta cumpra os critérios definidos no apêndice 6 do documento «Recomendações relativas ao transporte de mercadorias perigosas. Manual de ensaios e critérios», da ONU ([^9^](http://publications.europa.eu/resource/cellar/dc94d73e-2cff-4a52-bbe1-c816eb499760.0015.02/DOC_2#E0009)). Em casos devidamente justificados podem ser utilizados dados relativos à substância ativa purificada.

@@ -1,0 +1,23 @@
+### 4.1.2. Métodos de avaliação do risco
+
+Os métodos devem ser apresentados com uma descrição completa para a determinação dos resíduos sem marcação isotópica em todas as áreas do processo, tal como definido em pormenor nos seguintes pontos:
+
+a) no solo, na água, no sedimento, no ar e em quaisquer matrizes adicionais utilizadas para documentar estudos sobre o destino no ambiente;
+
+b) no solo, na água, e em quaisquer matrizes adicionais utilizadas para apoiar estudos de eficácia;
+
+c) em alimentos para animais, fluidos e tecidos corporais, no ar e em quaisquer matrizes adicionais utilizadas para documentar estudos toxicológicos;
+
+d) em fluidos corporais, no ar e em quaisquer matrizes adicionais utilizadas para documentar sobre a exposição dos operadores, trabalhadores, residentes e pessoas estranhas ao tratamento;
+
+e) no interior ou à superfície de vegetais, produtos vegetais, produtos alimentares transformados, géneros alimentícios de origem vegetal e animal, alimentos para animais e em quaisquer matrizes adicionais utilizadas para documentar estudos sobre resíduos;
+
+f) no solo, na água, no sedimento, em alimentos para animais e em quaisquer matrizes adicionais utilizadas para documentar estudos ecotoxicológicos;
+
+g) em água, soluções-tampão, solventes orgânicos e quaisquer matrizes adicionais utilizadas nos ensaios relativos às propriedades físicas e químicas.
+
+Deve ser determinada e comunicada a especificidade dos métodos. Se adequado, devem ser apresentados métodos de confirmação validados.
+
+A linearidade, a recuperação e a precisão (repetibilidade) dos métodos devem ser determinadas e comunicadas.
+
+Devem ser produzidos dados ao nível do LOQ e dos níveis prováveis de resíduos ou de dez vezes o LOQ. Se adequado, deve ser determinado e comunicado o LOQ para cada analito.

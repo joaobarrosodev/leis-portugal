@@ -1,0 +1,3 @@
+### 8.2.3. Propriedades perturbadoras do sistema endócrino
+
+Deve ter-se em conta se a substância ativa é potencialmente perturbadora do sistema endócrino em organismos aquáticos não visados de acordo com as orientações da União ou acordadas a nível internacional. Além disso, devem ser tidas em consideração outras informações disponíveis sobre o perfil de toxicidade e o modo de ação. Se, em resultado desta avaliação, a substância ativa for identificada como potencialmente perturbadora do sistema endócrino, o tipo e as condições dos estudos a efetuar devem ser discutidos com as autoridades nacionais competentes.
