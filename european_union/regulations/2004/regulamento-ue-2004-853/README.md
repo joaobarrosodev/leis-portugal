@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
 | 2013-09-06 | REGULAMENTO (UE) N. o 786/2013 |
 | 2014-06-01 | REGULAMENTO (UE) N. o 218/2014 e mais 1 ato |
+| 2014-11-17 | REGULAMENTO (UE) N. o 1137/2014 |

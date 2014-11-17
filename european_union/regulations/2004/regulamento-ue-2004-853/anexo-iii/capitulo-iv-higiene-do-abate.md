@@ -1,4 +1,4 @@
-#### CAPÍTULO IV: HIGIENE DO ABATE
+### CAPÍTULO IV: HIGIENE DO ABATE
 
 Os operadores das empresas do sector alimentar deverão assegurar que os matadouros onde são abatidos ungulados domésticos obedeçam às regras seguidamente enunciadas.
 
@@ -72,11 +72,11 @@ d) As vísceras ou partes de vísceras que permaneçam na carcaça, com excepç�
 
 18. Quando se destinarem a posterior transformação:
 
-a) Os estômagos deverão ser escaldados ou limpos;
+a) Os estômagos devem ser escaldados ou limpos; contudo, no caso dos estômagos de ruminantes jovens destinados à produção de coalho, só é necessário esvaziar os estômagos;
 
-b) Os intestinos deverão ser esvaziados e limpos;
+b) Os intestinos devem ser esvaziados e limpos;
 
-c) As cabeças e os pés deverão ser esfolados ou escaldados e depilados.
+c) As cabeças e os pés devem ser esfolados ou escaldados e depilados; contudo, quando a autoridade competente o autorize, os pés visivelmente limpos podem ser transportados para um estabelecimento aprovado que efetua a manipulação posterior dos pés para a transformação em géneros alimentícios e aí ser esfolados ou escaldados e depilados.
 
 19. Quando os estabelecimentos tiverem sido aprovados para o abate de diferentes espécies de animais ou para o manuseamento de carcaças de caça de criação e de caça selvagem, devem ser tomadas precauções para evitar a contaminação cruzada, separando, no tempo ou no espaço, as operações efectuadas nas diferentes espécies. Devem existir instalações separadas para a recepção e a armazenagem de carcaças não esfoladas de caça de criação abatida na exploração e para a caça selvagem.
 
