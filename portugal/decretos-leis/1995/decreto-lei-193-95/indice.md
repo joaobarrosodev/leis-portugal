@@ -6,7 +6,9 @@
 
 [Artigo 2.º — Produção cartográfica](artigo-0002.md)
 
-[Artigo 3.º — Cartografia oficial](artigo-0003.md)
+[Artigo 3.º — Cartografia oficial e homologada](artigo-0003.md)
+
+[Artigo 3.º-A — Sistemas de georreferência](artigo-0003-a.md)
 
 [Artigo 4.º — Conselho Coordenador de Cartografia](artigo-0004.md)
 
@@ -31,6 +33,8 @@
 [Artigo 14.º — Protecção da produção](artigo-0014.md)
 
 [Artigo 15.º — Homologação da produção](artigo-0015.md)
+
+[Artigo 15.º-A — Programas e planos territoriais](artigo-0015-a.md)
 
 [Artigo 16.º — Fiscalização](artigo-0016.md)
 

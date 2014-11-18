@@ -2,13 +2,13 @@
 
 1 - Sem prejuízo da eventual responsabilidade civil, disciplinar ou criminal, é punível como contra-ordenação:
 
-a) O incumprimento das normas técnicas a que se refere o n.º 1 do artigo 2.º;
+a) O incumprimento das normas e especificações técnicas a que se referem os n.os 4 a 6 do artigo 2.º;
 
 b) O exercício de actividades no domínio da produção cartográfica com desrespeito do disposto nos n.os 1 e 2 do artigo 8.º;
 
-c) A recusa, por qualquer meio, em facultar o acesso aos elementos previstos no n.º 1 do artigo 13.º;
+c) A recusa, por qualquer meio, em facultar o acesso aos elementos previstos no n.º 7 do artigo anterior;
 
-d) O incumprimento do disposto no n.º 2 do artigo 13.º sobre a constituição e manutenção de arquivos.
+d) O incumprimento do disposto nos n.os 5 e 6 do artigo anterior;
 
 e) O incumprimento da proibição referida no n.º 2 do artigo 14.º;
 
@@ -29,5 +29,7 @@ e) O incumprimento da proibição referida no n.º 2 do artigo 14.º;
 a) Em 60% para o Estado;
 
 b) Em 40% para a entidade que as aplicar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/2014 - Diário da República n.º 181/2014, Série I de 2014-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2014-56941586), em vigor a partir de 2014-11-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 202/2007 - Diário da República n.º 101/2007, Série I de 2007-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2007-638574), em vigor a partir de 2007-05-28
