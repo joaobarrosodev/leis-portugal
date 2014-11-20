@@ -44,6 +44,8 @@ KY Ilhas Caimão
 
 LC Santa Lúcia
 
+MK a antiga República jugoslava da Macedónia
+
 MS Monserrate
 
 MU Maurícia
