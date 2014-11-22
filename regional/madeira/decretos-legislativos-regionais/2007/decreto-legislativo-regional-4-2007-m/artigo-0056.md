@@ -21,3 +21,7 @@ h) Organização de espectáculos desportivos;
 i) Funcionamento das entidades desportivas operantes no sistema desportivo regional.
 
 2 - Para efeitos do número anterior, são objecto de financiamento público as actividades desportivas e respectivos agentes, individuais e colectivos, independentemente da natureza profissional ou não dessas actividades.
+
+3 - Os apoios previstos no presente artigo encontram-se exclusivamente afetos às finalidades para as quais foram atribuídos, sendo insuscetíveis de apreensão judicial ou oneração.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 14/2014/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2014-58986482), publicado em 2014-11-21.
