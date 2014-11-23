@@ -2,8 +2,10 @@
 
 Para os efeitos do presente diploma, designam-se por:
 
-a) «Factor» ou «cessionário», as entidades referidas no n.º 1 do artigo 4.º;
+a) «Factor» ou «cessionário», as entidades habilitadas a exercer a atividade de factoring nos termos do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro;
 
 b) «Aderente», o interveniente no contrato de factoring que ceda créditos ao factor;
 
 c) «Devedores», os terceiros devedores dos créditos cedidos pelo aderente ao factor.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
