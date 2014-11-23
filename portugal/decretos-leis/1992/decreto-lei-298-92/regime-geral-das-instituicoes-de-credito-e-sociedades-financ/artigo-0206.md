@@ -1,31 +1,51 @@
 ###### Artigo 206.º — Graduação da sanção
 
-1 - A determinação da medida da coima e das sanções acessórias far-se-á em função da gravidade objectiva e subjectiva da infracção, tendo em conta a natureza individual ou colectiva do agente considerado.
+1 - A determinação da medida da coima e das sanções acessórias faz-se em função da ilicitude concreta do facto, da culpa do agente e das exigências de prevenção, tendo ainda em conta a natureza individual ou coletiva do agente.
 
-2 - A gravidade da infracção cometida pelos entes colectivos será avaliada, designadamente, pelas seguintes circunstâncias:
+2 - Na determinação da ilicitude concreta do facto, da culpa do agente e das exigências de prevenção, atende-se, entre outras, às seguintes circunstâncias:
 
 a) Perigo ou dano causado ao sistema financeiro ou à economia nacional;
 
 b) Carácter ocasional ou reiterado da infracção;
 
-c) Actos de ocultação, na medida em que deficultem a descoberta da infracção ou a eficácia da sanção aplicável;
+c) [Revogada];
 
-d) Actos do arguido destinados a, por sua iniciativa, reparar os danos ou obviar aos perigos causados pela infracção.
+d) [Revogada];
 
-3 - Para os agentes individuais, além das circunstâncias correspondentes às enumeradas no número anterior, atender-se-á ainda, designadamente, às seguintes:
+e) Grau de participação do arguido no cometimento da infração;
 
-a) Nível de responsabilidades e esfera de acção no ente colectivo em causa;
+f) Intensidade do dolo ou da negligência;
 
-b) Benefício, ou intenção de o obter, do próprio, de cônjuge, de parente ou de afim até ao 3.º grau;
+g) Existência de um benefício, ou intenção de o obter, para si ou para outrem;
+
+h) Existência de prejuízos causados a terceiro pela infração e a sua importância quando esta seja determinável;
+
+i) Duração da infração;
+
+j) Se a contraordenação consistir na omissão da prática de um ato devido, o tempo decorrido desde a data em que o ato devia ter sido praticado.
+
+3 - Quanto às pessoas singulares, na determinação da ilicitude concreta do facto, da culpa do agente e das exigências de prevenção atende-se, ainda, às seguintes circunstâncias:
+
+a) Nível de responsabilidades, âmbito das funções e esfera de ação na pessoa coletiva em causa;
+
+b) [Revogada];
 
 c) Especial dever de não cometer a infracção.
 
-4 - Na determinação da sanção aplicável, além da gravidade da infracção, ter-se-á em conta:
+4 - Na determinação da sanção aplicável tem-se ainda em conta:
 
 a) A situação económica do arguido;
 
 b) A conduta anterior do arguido.
 
-5 - A atenuante da reparação do dano ou da redução do perigo, quando realizadas pelo ente colectivo, comunica-se a todos os agentes individuais, ainda que não tenham pessoalmente contribuído para elas.
+c) A existência de atos de ocultação tendentes a dificultar a descoberta da infração;
+
+d) A existência de atos do agente destinados a, por sua iniciativa, reparar os danos ou obviar aos perigos causados pela infração;
+
+e) O nível de colaboração do arguido.
+
+5 - [Revogado].
 
 6 - A coima deve, sempre que possível exceder o benefício económico que o arguido ou pessoa que fosse seu propósito beneficiar tenham retirado da prática da infracção.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

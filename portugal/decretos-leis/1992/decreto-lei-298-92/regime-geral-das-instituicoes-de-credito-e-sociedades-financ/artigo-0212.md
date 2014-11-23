@@ -1,16 +1,20 @@
 ###### Artigo 212.º — Sanções acessórias
 
-1 - Conjuntamente com as coimas previstas nos artigos 210.º e 211.º, poderão ser aplicadas ao infractor as seguintes sanções acessórias:
+1 - Conjuntamente com as coimas previstas nos artigos 210.º e 211.º, podem ser aplicadas aos responsáveis por qualquer infração as seguintes sanções acessórias:
 
-a) Apreensão e perda do objecto da infracção, incluindo o produto económico desta, com observância do disposto nos artigos 22.º a 26.º do Decreto-Lei n.º 433/82, de 27 de Outubro;
+a) Perda do benefício económico retirado da infração;
 
-b) Publicação pelo Banco de Portugal da punição definitiva;
+b) Perda do objeto da infração e de objetos pertencentes ao agente relacionados com a prática da infração;
 
-c) Quando o arguido seja pessoa singular, inibição do exercício de cargos sociais e de funções de administração, direção, gerência ou chefia em instituição de crédito, sociedade financeira, instituição de pagamento ou instituição de moeda eletrónica determinada ou em quaisquer instituições de crédito, sociedades financeiras, instituições de pagamento ou instituições de moeda eletrónica, por um período de seis meses a 3 anos, em casos previstos no artigo 210.º, ou de 1 a 10 anos, em casos previstos no artigo 211.º;
+c) Publicação da decisão definitiva ou transitada em julgado;
 
-d) Suspensão do exercício do direito de voto atribuído aos sócios das instituições de crédito, das sociedades financeiras e das sociedades gestoras de participações sociais sujeitas à supervisão do Banco de Portugal, por um período de 1 a 10 anos.
+d) Quando o arguido seja pessoa singular, a inibição do exercício de cargos sociais e de funções de administração, gerência, direção ou chefia em quaisquer entidades sujeitas à supervisão do Banco de Portugal, por um período de seis meses a três anos, nos casos do artigo 210.º, ou de um a 10 anos, nos casos do artigo 211.º;
 
-2 - As publicações a que se refere o número anterior são feitas a expensas do infractor e em locais idóneos para o cumprimento das finalidades de prevenção geral do sistema jurídico e da protecção dos mercados bancários, incluindo necessariamente no sítio da Internet do Banco de Portugal.
+e) Suspensão do exercício do direito de voto atribuído aos titulares de participações sociais em quaisquer entidades sujeitas à supervisão do Banco de Portugal, por um período de um a 10 anos.
+
+2 - A publicação a que se refere a alínea c) do número anterior é efetuada, na íntegra ou por extrato, a expensas do infrator, num local idóneo para o cumprimento das finalidades de proteção dos clientes e do sistema financeiro, designadamente num jornal nacional, regional ou local, consoante o que, no caso, se afigure mais adequado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 

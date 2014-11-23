@@ -10,6 +10,8 @@ c) Quando falte qualquer autorização legalmente exigida;
 
 d) Quando for manifesta a nulidade do facto;
 
-e) Quando se verifique que não está preenchida alguma das condições de que depende a autorização necessária para a constituição da instituição ou para o exercício da actividade, nomeadamente quando algum dos membros do órgão de administração ou de fiscalização não satisfaça os requisitos de idoneidade, experiência ou disponibilidade legalmente exigidos, bem como quando haja fundamento para oposição nos termos do artigo 33.º e no caso previsto no n.º 10 do artigo 105.º
+e) Quando se verifique que não está preenchida alguma das condições de que depende a autorização necessária para a constituição da instituição de crédito ou para o exercício da atividade.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

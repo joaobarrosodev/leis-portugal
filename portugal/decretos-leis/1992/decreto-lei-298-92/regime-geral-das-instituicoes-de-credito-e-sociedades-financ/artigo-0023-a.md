@@ -14,4 +14,6 @@ e) A revogação da autorização compete ao Ministro das Finanças, ou, existin
 
 f) A revogação será precedida de audição do Banco de Portugal, se não se verificar a delegação de competência a que se refere o número anterior, e, se for caso disso, do Governo Regional competente.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

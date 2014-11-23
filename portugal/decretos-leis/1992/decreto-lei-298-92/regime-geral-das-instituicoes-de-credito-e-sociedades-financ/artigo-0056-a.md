@@ -6,7 +6,7 @@
 
 a) Se a quota de mercado da sucursal, quanto aos depósitos, excede 2 % em Portugal;
 
-b) O impacte provável de uma suspensão ou encerramento das operações da instituição de crédito na liquidez do mercado e nos sistemas de pagamento, compensação e liquidação em Portugal; e
+b) O impacto provável de uma suspensão ou encerramento das operações da instituição de crédito na liquidez sistémica e nos sistemas de pagamento, compensação e liquidação em Portugal; e
 
 c) A dimensão e a importância da sucursal em termos de número de clientes no contexto do sistema bancário ou financeiro português.
 
@@ -22,7 +22,11 @@ c) A dimensão e a importância da sucursal em termos de número de clientes no 
 
 8 - A designação de uma sucursal como significativa não afecta os direitos e as responsabilidades de supervisão das autoridades competentes.
 
-9 - O disposto nos números anteriores é igualmente aplicável, com as necessárias adaptações, aos pedidos apresentados ao Banco de Portugal pelas autoridades competentes de um Estado membro de acolhimento para a qualificação de uma sucursal de uma instituição de crédito sujeita à supervisão do Banco de Portugal como significativa.
+9 - O disposto nos números anteriores é igualmente aplicável, com as necessárias adaptações, aos pedidos apresentados ao Banco de Portugal pelas autoridades competentes de um Estado-Membro de acolhimento para a qualificação de uma sucursal de uma instituição de crédito sujeita à supervisão do Banco de Portugal como significativa.
+
+10 - Se o Banco de Portugal entender que as medidas operacionais relativas à aplicação dos planos de recuperação de liquidez da instituição de crédito não são adequadas, pode remeter o assunto para a Autoridade Bancária Europeia e requerer a sua assistência nos termos do artigo 19.º do Regulamento (UE) n.º 1093/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 

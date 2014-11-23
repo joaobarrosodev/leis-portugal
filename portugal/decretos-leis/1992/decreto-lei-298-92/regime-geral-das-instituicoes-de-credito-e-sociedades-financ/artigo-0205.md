@@ -1,9 +1,11 @@
 ###### Artigo 205.º — Tentativa e negligência
 
-1 - A tentativa e a negligência serão sempre puníveis.
+1 - A tentativa e a negligência são sempre puníveis.
 
-2 - A sanção da tentativa será a do ilícito consumado, especialmente atenuada.
+2 - Em caso de infração negligente o limite máximo da coima prevista para a infração é reduzido a metade.
 
-3 - Em caso de negligência, os limites máximo e mínimo da coima serão reduzidos a metade.
+3 - Em caso de tentativa a coima aplicável é a prevista para o ilícito consumado, especialmente atenuada.
 
-4 - Quando a responsabilidade do agente individual for atenuada nos termos dos números anteriores, proceder-se-á a graduação correspondente da sanção aplicável ao ente colectivo.
+4 - [Revogado].
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

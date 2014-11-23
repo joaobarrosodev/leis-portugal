@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Fundos reembolsáveis recebidos do público e concessão de crédito
 
-1 - Para os efeitos do presente diploma, não são considerados como fundos reembolsáveis recebidos do público os fundos obtidos mediante emissão de obrigações, nos termos e limites do Código das Sociedades Comerciais, nem os fundos obtidos através da emissão de papel comercial, nos termos e limites da legislação aplicável.
+1 - Para os efeitos do presente Regime Geral, não são considerados como fundos reembolsáveis recebidos do público os fundos obtidos mediante emissão de obrigações, nos termos e limites do Código das Sociedades Comerciais ou da legislação aplicável, nem os fundos obtidos através da emissão de papel comercial, nos termos e limites da legislação aplicável.
 
 2 - Para efeitos dos artigos anteriores, não são considerados como concessão de crédito:
 
@@ -13,3 +13,5 @@ c) As dilações ou antecipações de pagamento acordadas entre as partes em con
 d) As operações de tesouraria, quando legalmente permitidas, entre sociedades que se encontrem numa relação de domínio ou de grupo;
 
 e) A emissão de senhas ou cartões para pagamento dos bens ou serviços fornecidos pela empresa emitente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

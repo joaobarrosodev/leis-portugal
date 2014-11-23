@@ -8,7 +8,7 @@ b) As comunicações e as certificações referidas no n.º 1 do artigo 37.º e 
 
 c) A comunicação referida no n.º 1 do artigo 37.º é acompanhada dos esclarecimentos necessários sobre o sistema de indemnização aos investidores autorizado do qual a empresa de investimento é membro nos termos da Directiva n.º 97/9/CE, do Parlamento Europeu e do Conselho, de 3 de Março;
 
-d) Nos artigos 39.º e 43.º, a referência às operações constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, é substituída pela referência aos serviços e actividades de investimento e aos serviços auxiliares constantes das secções A e B do anexo I à Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, sendo que os serviços auxiliares só podem ser prestados conjuntamente com um serviço e ou actividade de investimento;
+d) Nos artigos 39.º e 43.º, a referência às operações constantes da lista constante do anexo I à Diretiva n.º 2013/36/UE, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, é substituída pela referência aos serviços e atividades de investimento e aos serviços auxiliares constantes das secções A e B do anexo I à Diretiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de abril de 2004, sendo que os serviços auxiliares só podem ser prestados conjuntamente com um serviço e ou atividade de investimento;
 
 e) A autoridade de supervisão do Estado membro de acolhimento é informada das modificações que ocorram no sistema referido na alínea c);
 
@@ -27,6 +27,8 @@ h) Na sequência da comunicação a que se refere o n.º 2 do artigo 43.º, a id
 5 - Se, relativamente a empresas de investimento com sede em Portugal, o Banco de Portugal ou a Comissão do Mercado de Valores Mobiliários forem notificados de que estas infringem disposições legais ou regulamentares cuja verificação não cabe à autoridade de supervisão do Estado membro de acolhimento, o Banco de Portugal ou a Comissão do Mercado de Valores Mobiliários tomam as medidas necessárias e adequadas para pôr fim à irregularidade.
 
 6 - As medidas adotadas ao abrigo do número anterior são comunicadas pela Comissão do Mercado de Valores Mobiliários à autoridade de supervisão do Estado membro de acolhimento e à Autoridade Europeia dos Valores Mobiliários e dos Mercados.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 

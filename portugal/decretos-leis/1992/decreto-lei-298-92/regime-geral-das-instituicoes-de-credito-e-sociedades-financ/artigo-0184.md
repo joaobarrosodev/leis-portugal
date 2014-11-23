@@ -1,6 +1,6 @@
-###### Artigo 184.º — Sucursais de filiais de instituições de crédito em países comunitários
+###### Artigo 184.º — Sucursais de sociedades financeiras filiais de instituições de crédito em Estados-Membros da União Europeia
 
-1 - O disposto no artigo 36.º, no n.º 1 do artigo 37.º e nos artigos 38.º a 40.º aplica-se ao estabelecimento, em Estados membros da Comunidade Europeia, de sucursais de sociedades financeiras com sede em Portugal, quando estas sociedades financeiras, por sua vez, sejam filiais de uma ou várias instituições de crédito que estejam sujeitas à lei portuguesa, gozem de regime legal que lhes permita o exercício de uma ou mais actividades referidas nos n.os 2 a 12 da lista anexa à Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0646" title="Link para Directiva da Comunidade Europeia">89/646/CEE</a> do Conselho, de 15 de Dezembro de 1989, e preencham cumulativamente as seguintes condições:
+1 - O disposto no artigo 36.º, no n.º 1 do artigo 37.º e nos artigos 38.º a 40.º aplica-se ao estabelecimento, em Estados-Membros da União Europeia, de sucursais de sociedades financeiras com sede em Portugal, quando estas sociedades financeiras, por sua vez, sejam filiais de uma ou várias instituições de crédito que estejam sujeitas à lei portuguesa, gozem de regime legal que lhes permita o exercício de uma ou mais atividades enumeradas nos pontos 2 a 12 e 15 da lista constante do anexo I à Diretiva n.º 2013/36/UE, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, e preencham cumulativamente as seguintes condições:
 
 a) Se as empresas-mãe forem autorizadas como instituições de crédito em Portugal;
 
@@ -14,6 +14,8 @@ e) Se a filial for efectivamente incluída, em especial no que respeita às acti
 
 f) Se a filial estiver também sujeita a supervisão em base individual.
 
-2 - Da comunicação referida no n.º 1 do artigo 37.º deverá constar o montante dos fundos próprios da sociedade financeira e o rácio de solvabilidade consolidado da instituição de crédito que constitui a respectiva empresa-mãe.
+2 - Da comunicação referida no n.º 1 do artigo 37.º deve constar o montante, a composição e os requisitos dos fundos próprios da sociedade financeira.
 
 3 - Se uma sociedade financeira que beneficie do disposto no presente artigo deixar de preencher algumas das condições referidas, o Banco de Portugal informará do facto as autoridades de supervisão dos países onde a sociedade tenha estabelecido sucursais.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

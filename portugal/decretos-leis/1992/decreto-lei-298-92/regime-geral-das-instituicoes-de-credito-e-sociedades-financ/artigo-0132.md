@@ -1,14 +1,16 @@
 ###### Artigo 132.º — Regras especiais de competência
 
-1 - O Banco de Portugal exercerá a supervisão em base consolidada se uma companhia financeira tiver sede em Portugal e for empresa-mãe de instituições de crédito com sede em Portugal e noutro ou noutros Estados membros da comunidade Europeia.
+1 - O Banco de Portugal exerce a supervisão em base consolidada quando uma companhia financeira ou uma companhia financeira mista tenha sede em Portugal e seja empresa-mãe de instituições de crédito com sede em Portugal e noutros Estados-Membros da União Europeia.
 
-2 - As instituições de crédito com sede em Portugal que tenham como empresa-mãe uma companhia financeira com sede noutro Estado membro onde também se encontre sediada outra instituição de crédito sua filial ficam sujeitas à supervisão em base consolidada exercida pela autoridade de supervisão desse Estado membro.
+2 - As instituições de crédito com sede em Portugal que tenham como empresa-mãe uma companhia financeira ou uma companhia financeira mista com sede noutro Estado-Membro da União Europeia, onde também se encontre sediada outra instituição de crédito sua filial, ficam sujeitas à supervisão em base consolidada exercida pela autoridade de supervisão desse Estado-Membro.
 
-3 - As instituições de crédito com sede em Portugal cuja companhia financeira tenha sede num Estado membro, integrada num grupo em que as restantes instituições de crédito têm sede em diferentes Estados membros e têm como empresas mãe uma companhia financeira também com sede em diferentes Estados membros, ficam sujeitas à supervisão em base consolidada exercida pela autoridade de supervisão da instituição de crédito cujo total do balanço apresente o valor mais elevado.
+3 - As instituições de crédito com sede em Portugal cuja companhia financeira ou companhia financeira mista tenha sede num Estado-Membro da União Europeia, integrada num grupo em que as restantes instituições de crédito tenham sede em diferentes Estados-Membros e tenham como empresas-mãe uma companhia financeira ou uma companhia financeira mista também com sede em diferentes Estados-Membros, ficam sujeitas à supervisão em base consolidada exercida pela autoridade de supervisão da instituição de crédito cujo total do balanço apresente o valor mais elevado.
 
-4 - As instituições de crédito com sede em Portugal, cuja empresa mãe seja uma companhia financeira com sede noutro Estado membro, e que tenha outras instituições de crédito filiais em Estados membros diferentes do da sua sede, ficam sujeitas à supervisão em base consolidada exercida pela autoridade de supervisão que autorizou a instituição de crédito cujo total do balanço seja o mais elevado.
+4 - As instituições de crédito com sede em Portugal, cuja empresa-mãe seja uma companhia financeira ou uma companhia financeira mista com sede noutro Estado-Membro da União Europeia, e que tenha outras instituições de crédito filiais em Estados-Membros diferentes do da sua sede, ficam sujeitas à supervisão em base consolidada exercida pela autoridade de supervisão que autorizou a instituição de crédito cujo total do balanço seja o mais elevado.
 
-5 - Sem prejuízo da aplicação das disposições relativas à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro, nos casos em que a empresa mãe de uma instituição de crédito seja uma companhia financeira mista, o Banco de Portugal pode aplicar as disposições relativas à supervisão em base consolidada, na mesma medida em que tais disposições seriam aplicadas caso não existisse a referida supervisão complementar.
+5 - [Revogado].
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31
 

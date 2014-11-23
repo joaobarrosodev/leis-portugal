@@ -1,34 +1,56 @@
-###### Artigo 6.º — Espécies de sociedades financeiras
+###### Artigo 6.º — Tipos de sociedades financeiras
 
 1 - São sociedades financeiras:
 
-a) As sociedades financeiras de corretagem;
+a) As empresas de investimento referidas no artigo 4.º-A;
 
-b) As sociedades corretoras;
+b) As instituições financeiras referidas nas subalíneas ii) e iv) da alínea s) do artigo 2.º-A, nas quais se incluem:
 
-c) As sociedades mediadoras dos mercados monetário ou de câmbios;
+i) As sociedades financeiras de crédito;
 
-d) As sociedades gestoras de fundos de investimento;
+ii) As sociedades de investimento;
+
+iii) As sociedades de locação financeira;
+
+iv) As sociedades de factoring;
+
+v) As sociedades de garantia mútua;
+
+vi) As sociedades gestoras de fundos de investimento;
+
+vii) As sociedades de desenvolvimento regional;
+
+viii) As agências de câmbios;
+
+ix) As sociedades gestoras de fundos de titularização de créditos;
+
+x) As sociedades financeiras de microcrédito;
+
+c) [Revogada.]
+
+d) [Revogada.]
 
 e) [Revogada.]
 
-f) As sociedades gestoras de patrimónios;
+f) [Revogada.]
 
-g) As sociedades de desenvolvimento regional;
+g) [Revogada.]
 
 h) [Revogada.]
 
-i) As agências de câmbios;
+i) [Revogada.]
 
-j) As sociedades gestoras de fundos de titularização de créditos;
+j) [Revogada.]
 
-l) Outras empresas que sejam como tal qualificadas pela lei.
+l) Outras empresas que, correspondendo à definição de sociedade financeira, sejam como tal qualificadas pela lei.
 
-2 - É também sociedade financeira a FINANGESTE - Empresa Financeira de Gestão e Desenvolvimento, S. A.
+2 - É também sociedade financeira a FINANGESTE -Empresa Financeira de Gestão e Desenvolvimento, S. A.
 
 3 - Para efeitos deste diploma, não se consideram sociedades financeiras as empresas de seguros, as sociedades gestoras de fundos de pensões e as sociedades de investimento mobiliário e imobiliário.
 
 4 - Rege-se por legislação especial a atividade das casas de penhores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07
 

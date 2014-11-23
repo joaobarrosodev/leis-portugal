@@ -1,16 +1,16 @@
 ###### Artigo 14.º — Requisitos gerais
 
-1 - As instituições de crédito com sede em Portugal devem satisfazer os seguintes requisitos:
+1 - As instituições de crédito com sede em Portugal devem satisfazer as seguintes condições:
 
 a) Corresponder a um dos tipos previstos na lei portuguesa;
 
-b) Adoptar a forma de sociedade anónima;
+b) Adotar a forma de sociedade anónima;
 
-c) Ter por exclusivo objecto o exercício da actividade legalmente permitida nos termos do artigo 4.º;
+c) Ter por exclusivo objeto o exercício da atividade legalmente permitida nos termos do artigo 4.º;
 
-d) Ter capital social não inferior ao mínimo legal, representado obrigatoriamente por acções nominativas;
+d) Ter capital social não inferior ao mínimo legal, representado obrigatoriamente por ações nominativas;
 
-e) Ter a sede principal e efectiva da administração situada em Portugal;
+e) Ter a sede principal e efetiva da administração situada em Portugal;
 
 f) Apresentar dispositivos sólidos em matéria de governo da sociedade, incluindo uma estrutura organizativa clara, com linhas de responsabilidade bem definidas, transparentes e coerentes;
 
@@ -18,9 +18,15 @@ g) Organizar processos eficazes de identificação, gestão, controlo e comunica
 
 h) Dispor de mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos;
 
-i) Dispor de políticas e práticas de remuneração que promovam e sejam coerentes com uma gestão sã e prudente dos riscos.
+i) Dispor de políticas e práticas de remuneração que promovam e sejam coerentes com uma gestão sã e prudente dos riscos;
 
-2 - Na data da constituição, o capital social deve estar inteiramente subscrito e realizado em montante não inferior ao mínimo legal.
+j) Ter nos órgãos de administração e fiscalização membros cuja idoneidade, qualificação profissional, independência e disponibilidade deem, quer a título individual, quer ao nível dos órgãos no seu conjunto, garantias de gestão sã e prudente da instituição de crédito.
+
+2 - As condições previstas nas alíneas f) a i) do número anterior devem ser preenchidas de forma completa e proporcional aos riscos inerentes ao modelo de negócio e à natureza, nível e complexidade das atividades de cada instituição de crédito, devendo ser tomados em consideração os critérios técnicos previstos nos artigos 115.º-A a 115.º-F, 115.º-H e 115.º-K a 115.º-V.
+
+3 - Na data da constituição, o capital social deve estar inteiramente subscrito e realizado em montante não inferior ao mínimo legal.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328), em vigor a partir de 2011-07-21, produz efeitos a partir de 2011-01-01
 

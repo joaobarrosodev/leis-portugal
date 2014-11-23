@@ -4,19 +4,25 @@
 
 a) O pedido de autorização não estiver instruído com todas as informações e documentos necessários;
 
-b) A instrução do pedido enfermar de inexactidões ou falsidades;
+b) A instrução do pedido enfermar de inexatidões ou falsidades;
 
-c) A instituição a constituir não corresponder ao disposto no artigo 14.º;
+c) A instituição de crédito a constituir não respeitar os requisitos gerais de autorização previstos no artigo 14.º;
 
-d) O Banco de Portugal não considerar demonstrado que todos os accionistas reúnem condições que garantam uma gestão sã e prudente da instituição de crédito, nos termos do disposto nos n.os 1 e 2 do artigo 103.º;
+d) O Banco de Portugal não considerar demonstrado que todos os acionistas reúnem condições que garantam uma gestão sã e prudente da instituição de crédito, nos termos do disposto nos n.os 1 e 2 do artigo 103.º;
 
 e) A instituição de crédito não dispuser de meios técnicos e recursos financeiros suficientes para o tipo e volume das operações que pretenda realizar;
 
-f) A adequada supervisão da instituição a constituir seja inviabilizada por uma relação de proximidade entre a instituição e outras pessoas;
+f) A adequada supervisão da instituição de crédito a constituir seja inviabilizada por uma relação estreita entre esta e outras pessoas;
 
-g) A adequada supervisão da instituição a constituir seja inviabilizada pelas disposições legais ou regulamentares de um país terceiro a que esteja sujeita alguma das pessoas com as quais a instituição tenha uma relação de proximidade ou por dificuldades inerentes à aplicação de tais disposições.
+g) A adequada supervisão da instituição de crédito a constituir seja inviabilizada, ou gravemente prejudicada, pelas disposições legais ou regulamentares de um país terceiro a que esteja sujeita alguma das pessoas com as quais esta tenha uma relação estreita ou por dificuldades inerentes à aplicação de tais disposições;
 
-2 - Se o pedido estiver deficientemente instruído, o Banco de Portugal, antes de recusar a autorização, notificará os requerentes, dando-lhes prazo razoável para suprir a deficiência.
+h) Os membros do órgão de administração ou fiscalização que não cumpram os requisitos de idoneidade, qualificação profissional, independência ou disponibilidade nos termos dos artigos 30.º a 33.º
+
+2 - Se o pedido estiver deficientemente instruído, o Banco de Portugal, antes de recusar a autorização, notificará os requerentes, dando-lhes um prazo razoável para suprir a deficiência.
+
+3 - As necessidades económicas do mercado não podem constituir motivo de recusa de autorização.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 

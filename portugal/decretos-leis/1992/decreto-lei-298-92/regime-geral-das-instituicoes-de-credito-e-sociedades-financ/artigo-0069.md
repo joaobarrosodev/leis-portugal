@@ -1,22 +1,24 @@
 ###### Artigo 69.º — Registo dos membros dos órgãos de administração e fiscalização
 
-1 - O registo dos membros dos órgãos de administração e fiscalização, incluindo os que integrem o conselho geral e de supervisão e os administradores não executivos, deve ser solicitado, após a respectiva designação, mediante requerimento da instituição de crédito.
+1 - O registo dos membros dos órgãos de administração e fiscalização deve ser solicitado após a respetiva autorização pelo Banco de Portugal, mediante requerimento da instituição de crédito, que deve indicar a data do respetivo início de funções e que, nos casos de autorização prévia nos termos estabelecidos no n.º 3 do artigo 30.º-B, deve ser acompanhado de cópia da ata da qual conste a deliberação da designação dos interessados.
 
-2 - Poderá a instituição de crédito, ou qualquer interessado, solicitar o registo provisório antes da designação, devendo a conversão do registo em definitivo ser requerida no prazo de 30 dias a contar da designação, sob pena de caducidade.
+2 - (Revogado.)
 
-3 - A efectivação do registo, provisório ou definitivo, no Banco de Portugal é condição necessária para o exercício das funções referidas no n.º 1.
+3 - (Revogado.)
 
 4 - Em caso de recondução, será esta averbada no registo, a requerimento da instituição de crédito.
 
-5 - A falta de idoneidade, experiência ou disponibilidade dos membros do órgão de administração ou fiscalização é fundamento de recusa do registo.
+5 - (Revogado.)
 
-6 - A recusa do registo com fundamento em falta de idoneidade, experiência ou disponibilidade dos membros do órgão de administração ou fiscalização será comunicada aos interessados e à instituição de crédito.
+6 - (Revogado.)
 
-7 - A falta de registo não determina a invalidade dos actos praticados pela pessoa em causa no exercício das suas funções.
+7 - (Revogado.)
 
 8 - O disposto nos números anteriores aplica-se, com as necessárias adaptações, aos gerentes das sucursais e dos escritórios de representação referidos no artigo 45.º
 
-9 - Sempre que o objectivo da instituição de crédito compreender alguma actividade de intermediação em instrumentos financeiros, o Banco de Portugal, antes de decidir, solicita informações à Comissão do Mercado de Valores Mobiliários, devendo a Comissão, se for caso disso, prestar as referidas informações no prazo de 15 dias.
+9 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 126/2008 - Diário da República n.º 139/2008, Série I de 2008-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2008-456783), em vigor a partir de 2008-07-22
 

@@ -1,6 +1,6 @@
 ###### Artigo 135.º-B — Colégios de autoridades de supervisão
 
-1 - O Banco de Portugal, na qualidade de autoridade responsável pelo exercício da supervisão em base consolidada, deve estabelecer colégios de autoridades de supervisão para facilitar o exercício das funções referidas nos artigos 135.º-A e 137.º-A e, sob reserva dos requisitos previstos no artigo 82.º, deve, se for caso disso, assegurar a coordenação e a cooperação adequadas com as autoridades competentes relevantes de países terceiros.
+1 - O Banco de Portugal, na qualidade de autoridade responsável pelo exercício da supervisão em base consolidada, deve estabelecer colégios de autoridades de supervisão para facilitar o exercício das funções referidas nos artigos 135.º-A, 135.º-C e 137.º-A e, sob reserva de requisitos previstos no artigo 82.º, deve, se for caso disso, assegurar a coordenação e a cooperação adequadas com as autoridades competentes relevantes de países terceiros.
 
 2 - Os colégios de autoridades de supervisão devem servir como quadro de atuação para que o Banco de Portugal, as outras autoridades competentes e a Autoridade Bancária Europeia possam desempenhar as seguintes funções, em estreita cooperação:
 
@@ -8,11 +8,11 @@ a) Intercâmbio de informação entre si e com a Autoridade Bancária Europeia, 
 
 b) Acordo sobre a distribuição voluntária de funções e a delegação voluntária de responsabilidades, se for caso disso;
 
-c) Determinação de programas de exame em matéria de supervisão baseados na avaliação do risco do grupo destinados a analisar as disposições, estratégias, processos e mecanismos aplicados pelas instituições de crédito para dar cumprimento às disposições das directivas comunitárias aplicáveis, bem como a avaliar os riscos a que as instituições de crédito estejam ou possam vir a estar expostas;
+c) Determinação do plano de atividades em matéria de supervisão baseados na avaliação do risco do grupo destinados a analisar as disposições, estratégias, processos e mecanismos aplicados pelas instituições de crédito para dar cumprimento às disposições das diretivas da União Europeia aplicáveis, bem como a avaliar os riscos a que as instituições de crédito estejam ou possam vir a estar expostas;
 
 d) Aumento da eficiência da supervisão por meio da eliminação de duplicações desnecessárias de requisitos de supervisão, nomeadamente em relação aos pedidos de informação referidos nos artigos 137.º a 137.º-E;
 
-e) Aplicação de forma consistente, em todas as entidades de um grupo bancário, dos requisitos prudenciais impostos pelas directivas comunitárias aplicáveis, sem prejuízo das opções e faculdades previstas na legislação comunitária;
+e) Aplicação de forma consistente, em todas as entidades de um grupo bancário, dos requisitos prudenciais previstos, sem prejuízo das opções e faculdades legalmente exercidas;
 
 f) Aplicação da alínea c) do n.º 1 do artigo 135.º-A tendo em conta o trabalho de outros fóruns que possam ser estabelecidos nesta área.
 
@@ -22,7 +22,7 @@ f) Aplicação da alínea c) do n.º 1 do artigo 135.º-A tendo em conta o traba
 
 5 - Podem participar nos colégios de autoridades de supervisão:
 
-a) As autoridades competentes responsáveis pela supervisão das filiais de uma instituição de crédito mãe na União Europeia ou de uma companhia financeira mãe da União Europeia;
+a) As autoridades competentes responsáveis pela supervisão das filiais de uma instituição de crédito-mãe na União Europeia, de uma companhia financeira-mãe na União Europeia ou de uma companhia financeira mista-mãe na União Europeia;
 
 b) As autoridades competentes de um país de acolhimento onde estejam estabelecidas sucursais significativas;
 
@@ -38,9 +38,13 @@ a) Preside às reuniões dos colégios de supervisores e decide que autoridades 
 
 b) Deve manter todos os membros do colégio de supervisores plenamente informados, com antecedência, da organização das reuniões, das principais questões a debater e das actividades a realizar, bem como das acções empreendidas e das medidas adoptadas nessas reuniões.
 
-7 - Nas suas decisões, o Banco de Portugal deve ter em conta a relevância da actividade de supervisão a planear ou coordenar, em especial o impacte potencial na estabilidade do sistema financeiro dos Estados membros interessados a que se refere o n.º 3 do artigo 93.º e as obrigações a que se refere o artigo 40.º-A.
+7 - Nas suas decisões, o Banco de Portugal deve ter em conta a relevância, para as autoridades referidas no número anterior, da atividade de supervisão a planear ou coordenar, em especial o impacto potencial na estabilidade do sistema financeiro dos Estados-Membros interessados a que se refere o n.º 3 do artigo 93.º e as obrigações a que se refere o artigo 40.º-A.
 
-8 - O Banco de Portugal deve, sem prejuízo do dever de segredo imposto pelo artigo 80.º, informar a Autoridade Bancária Europeia das atividades dos colégios de autoridades de supervisão, inclusive em situações de emergência, e comunicar àquela Autoridade todas as informações de particular relevância para a convergência da supervisão.
+8 - O Banco de Portugal deve, sem prejuízo do dever de segredo, informar a Autoridade Bancária Europeia das atividades dos colégios de autoridades de supervisão, incluindo em situações de emergência, e comunicar à referida autoridade todas as informações de particular relevância para a convergência da supervisão.
+
+9 - Em caso de desacordo entre as autoridades competentes em relação ao funcionamento dos colégios de autoridades de supervisão, o Banco de Portugal pode remeter o assunto para a Autoridade Bancária Europeia e requerer a sua assistência, nos termos do artigo 19.º do Regulamento (UE) n.º 1093/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 

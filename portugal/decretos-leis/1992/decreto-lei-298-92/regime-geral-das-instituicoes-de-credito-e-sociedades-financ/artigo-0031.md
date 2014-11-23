@@ -1,12 +1,16 @@
 ###### Artigo 31.º — Qualificação profissional
 
-1 - Os membros do órgão de administração a quem caiba assegurar a gestão corrente da instituição de crédito e os revisores oficiais de contas que integrem o órgão de fiscalização devem possuir qualificação adequada, nomeadamente através de habilitação académica ou experiência profissional.
+1 - Os membros dos órgãos de administração e fiscalização devem demonstrar que possuem as competências e qualificações necessárias ao exercício das suas funções, adquiridas através de habilitação académica ou de formação especializada apropriadas ao cargo a exercer e através de experiência profissional com duração e níveis de responsabilidade que estejam em consonância com as características, a complexidade e a dimensão da instituição de crédito, bem como com os riscos associados à atividade por esta desenvolvida.
 
-2 - Presume-se existir qualificação adequada através de experiência profissional quando a pessoa em causa tenha previamente exercido, de forma competente, funções de responsabilidade no domínio financeiro.
+2 - A formação e a experiência prévias devem possuir relevância suficiente para permitir aos titulares daqueles cargos compreender o funcionamento e a atividade da instituição de crédito, avaliar os riscos a que a mesma se encontra exposta e analisar criticamente as decisões tomadas.
 
-3 - A duração da experiência anterior e a natureza e o grau de responsabilidade das funções previamente exercidas devem estar em consonância com as características e dimensão da instituição de crédito de que se trate.
+3 - O Banco de Portugal pode proceder a consultas relativas à verificação do preenchimento do requisito de qualificação profissional junto de autoridade competente, que, no exercício das suas atribuições, esteja em condições de emitir parecer fundamentado sobre a matéria.
 
-4 - A verificação do preenchimento do requisito de experiência adequada pode ser objecto de um processo de consulta prévia junto da autoridade competente.
+4 - Os membros do órgão de fiscalização e os membros do órgão de administração que não exerçam funções executivas devem possuir as competências e qualificações que lhes permitam efetuar uma avaliação crítica das decisões tomadas pelo órgão de administração e fiscalizar eficazmente a função deste.
+
+5 - Os órgãos de administração e fiscalização devem dispor, em termos coletivos, de conhecimentos, competências e experiência adequados.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 126/2008 - Diário da República n.º 139/2008, Série I de 2008-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2008-456783), em vigor a partir de 2008-07-22
 

@@ -2,17 +2,19 @@
 
 1 - O pedido de autorização será instruído com os seguintes elementos:
 
-a) Caracterização do tipo de instituição a constituir e projecto de contrato de sociedade;
+a) Caracterização do tipo de instituição de crédito a constituir e projeto de contrato de sociedade;
 
-b) Programa de actividades, implantação geográfica, estrutura orgânica e meios humanos, técnicos e materiais que serão utilizados, bem como contas previsionais para cada um dos primeiros três anos de actividade;
+b) Programa de atividades, com indicação do tipo de operações a realizar, implantação geográfica, estrutura orgânica e meios humanos, técnicos e materiais utilizados, bem como contas previsionais para cada um dos primeiros três anos de atividade;
 
-c) Identificação dos accionistas fundadores, com especificação do capital por cada um subscrito;
+c) Identificação dos acionistas fundadores, com especificação do capital por cada um subscrito;
 
-d) Exposição fundamentada sobre a adequação da estrutura accionista à estabilidade da instituição;
+d) Exposição fundamentada sobre a adequação da estrutura acionista à estabilidade da instituição de crédito;
 
-e) Declaração de compromisso de que no acto da constituição, e como condição dela, se mostrará depositado numa instituição de crédito o montante do capital social exigido por lei;
+e) Declaração de compromisso de que no ato da constituição, e como condição dela, se mostrará depositado numa instituição de crédito o montante do capital social exigido por lei;
 
-f) Dispositivos sólidos em matéria de governo da sociedade.
+f) Dispositivos sólidos em matéria de governo da sociedade;
+
+g) Identificação dos membros dos órgãos de administração e fiscalização com justificação dos proponentes quanto à adequação dos mesmos para assegurarem uma gestão sã e prudente da instituição de crédito.
 
 2 - Os dispositivos sólidos em matéria de governo da sociedade devem incluir:
 
@@ -22,21 +24,23 @@ b) Processos eficazes de identificação, gestão, controlo e comunicação dos 
 
 c) Mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos e políticas e práticas de remuneração que promovam e sejam coerentes com uma gestão sã e prudente dos riscos.
 
-3 - Os dispositivos, procedimentos, mecanismos, políticas e práticas previstos no número anterior devem ser completos e proporcionais à natureza, nível e complexidade das actividades de cada instituição de crédito.
+3 - Os dispositivos, processos, procedimentos, mecanismos, políticas e práticas previstos no número anterior devem ser completos e proporcionais aos riscos inerentes ao modelo de negócio e à natureza, nível e complexidade das atividades de cada instituição de crédito, devendo ser tomados em consideração os critérios técnicos previstos nos artigos 115.º-A a 115.º-F, 115.º-H e 115.º-K a 115.º-V.
 
-4 - Devem ainda ser apresentadas as seguintes informações relativas a accionistas fundadores que sejam pessoas colectivas detentoras de participações qualificadas na instituição a constituir:
+4 - Devem ainda ser apresentadas as seguintes informações relativas a acionistas fundadores que sejam pessoas coletivas detentoras de participações qualificadas na instituição de crédito a constituir:
 
 a) Contrato de sociedade ou estatutos e relação dos membros do órgão de administração;
 
 b) Balanço e contas dos últimos três anos;
 
-c) Relação dos sócios da pessoa colectiva participante que nesta sejam detentores de participações qualificadas;
+c) Relação dos sócios da pessoa coletiva participante que nesta sejam detentores de participações qualificadas;
 
-d) Relação das sociedades em cujo capital a pessoa colectiva participante detenha participações qualificadas, bem como exposição ilustrativa da estrutura do grupo a que pertença.
+d) Relação das sociedades em cujo capital a pessoa coletiva participante detenha participações qualificadas, bem como exposição ilustrativa da estrutura do grupo a que pertença.
 
 5 - A apresentação de elementos referidos no número anterior poderá ser dispensada quando o Banco de Portugal deles já tenha conhecimento.
 
 6 - O Banco de Portugal poderá solicitar aos requerentes informações complementares e levar a efeito as averiguações que considere necessárias.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328), em vigor a partir de 2011-07-21, produz efeitos a partir de 2011-01-01
 

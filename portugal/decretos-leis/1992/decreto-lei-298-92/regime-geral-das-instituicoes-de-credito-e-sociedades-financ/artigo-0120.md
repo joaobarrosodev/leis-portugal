@@ -1,6 +1,6 @@
 ###### Artigo 120.º — Deveres de informação
 
-1 - As instituições de crédito são obrigadas a apresentar ao Banco de Portugal as informações necessárias à verificação:
+1 - As instituições de crédito apresentam ao Banco de Portugal as informações necessárias à avaliação do cumprimento do disposto no presente Regime Geral e no Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, nomeadamente para a verificação:
 
 a) Do seu grau de liquidez e solvabilidade;
 
@@ -18,7 +18,7 @@ g) Da eficácia dos seus controlos internos;
 
 h) Dos seus processos de segurança e controlo no domínio informático;
 
-i) Do cumprimento permanente das condições previstas nos artigos 14.º, 15.º e 20.º, n.º 1, alínea f).
+i) Do cumprimento permanente das condições previstas nos artigos 14.º, 15.º e alíneas f) e g) do n.º 1 do artigo 20.º
 
 2 - O Banco de Portugal pode regulamentar, por aviso, o disposto no número anterior.
 
@@ -33,6 +33,10 @@ i) Do cumprimento permanente das condições previstas nos artigos 14.º, 15.º 
 7 - O Banco de Portugal pode exigir que as instituições de crédito lhe apresentem relatórios de trabalhos relacionados com matérias de supervisão prudencial, realizados por uma entidade devidamente habilitada e para o efeito aceite pelo mesmo Banco.
 
 8 - O Banco de Portugal pode ainda solicitar a qualquer pessoa as informações de que necessite para o exercício das suas funções e, se necessário, convocar essa pessoa e ouvi-la a fim de obter essas informações.
+
+9 - As instituições de crédito registam todas as suas operações e processos, designadamente os sujeitos ao disposto no presente Regime Geral e no Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, de forma a que o Banco de Portugal possa, em qualquer momento, verificar o respetivo cumprimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, 1º Suplemento, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), produz efeitos a partir de 2008-10-12
 

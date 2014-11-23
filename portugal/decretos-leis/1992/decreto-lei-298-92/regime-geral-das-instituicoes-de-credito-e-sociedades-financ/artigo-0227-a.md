@@ -1,27 +1,37 @@
 ###### Artigo 227.º-A — Processo sumaríssimo
 
-1 - Quando a natureza da infracção, a intensidade da culpa e as demais circunstâncias o justifiquem, pode o Banco de Portugal, antes da acusação e com base nos factos indiciados, notificar o arguido da possibilidade de aplicação de uma sanção reduzida, nos termos e condições constantes dos números seguintes.
+1 - Quando a natureza da infração, a intensidade da culpa e as demais circunstâncias o justifiquem, pode o Banco de Portugal, antes de imputar formalmente ao arguido a prática de qualquer contraordenação e com base nos factos indiciados, notificar o arguido da decisão de aplicação de uma sanção reduzida, nos termos e condições constantes dos números seguintes.
 
-2 - A sanção aplicável é uma admoestação, nos termos do regime geral dos ilícitos de mera ordenação social, ou uma coima cuja medida concreta não exceda o triplo do limite mínimo da moldura abstractamente prevista para a infracção, podendo em qualquer caso ser também aplicada a sanção acessória de publicação da decisão condenatória.
+2 - A sanção aplicável é uma admoestação, ou uma coima cuja medida concreta não exceda o quíntuplo do limite mínimo previsto para a infração ou, havendo várias infrações, uma coima única que não exceda 20 vezes o limite mínimo mais elevado das contraordenações em concurso, podendo, em qualquer caso, ser igualmente determinada a adoção de um determinado comportamento, bem como a aplicação da sanção acessória de publicação da decisão.
 
-3 - A notificação prevista no n.º 1 é feita mediante comunicação escrita da qual devem constar:
+3 - A decisão prevista no n.º 1 contém a identificação do arguido, a descrição sumária dos factos imputados, a menção das normas violadas e das normas sancionatórias e a admoestação ou a indicação da coima ou sanção acessória concretamente aplicadas ou, se for caso disso, do comportamento determinado e do prazo para a sua adoção, bem como a indicação dos elementos que contribuíram para a determinação da sanção.
 
-a) A descrição dos factos imputados;
+4 - A notificação da decisão deve informar do disposto no n.º 7 e ser acompanhada de modelo de declaração de aceitação da decisão e, no caso de a sanção aplicada ser uma coima, também de guia de pagamento.
 
-b) A especificação das normas violadas e dos ilícitos contra-ordenacionais praticados;
+5 - Recebida a notificação, o arguido dispõe de um prazo de 10 dias úteis para remeter ao Banco de Portugal:
 
-c) A sanção ou sanções a aplicar, com indicação dos elementos que contribuíram para a sua determinação;
+a) No caso de a sanção aplicada ser uma admoestação, declaração escrita de aceitação;
 
-d) A indicação, se for caso disso, do comportamento que o arguido deve adoptar em cumprimento do dever violado e do prazo de que dispõe para o efeito;
+b) No caso de a sanção aplicada ser uma coima, declaração escrita de aceitação ou comprovativo do pagamento da mesma.
 
-e) A informação sobre as consequências respectivas da aceitação e da recusa da sanção.
+6 - Se o arguido aceitar a decisão ou proceder ao pagamento da coima aplicada e, quando for o caso, adotar o comportamento determinado, a decisão do Banco de Portugal torna-se definitiva, como decisão condenatória, não podendo os mesmos factos voltar a ser apreciados como contraordenação.
 
-4 - Recebida a notificação prevista no n.º 1, o arguido dispõe do prazo de 15 dias para remeter ao Banco de Portugal declaração escrita de aceitação da sanção nos termos notificados ou requerimento de pagamento da coima aplicada.
+7 - A decisão proferida fica sem efeito e o processo de contraordenação continua sob a forma comum, cabendo ao Banco de Portugal realizar as demais diligências instrutórias que considerar adequadas e, se for o caso, imputar formalmente ao arguido a prática de qualquer contraordenação, sem que se encontre limitado pelo conteúdo daquela decisão, se o arguido:
 
-5 - Se o arguido aceitar a sanção ou proceder ao pagamento da coima aplicada, e se adoptar o comportamento que lhe tenha sido eventualmente notificado, a decisão do Banco de Portugal torna-se definitiva, como decisão condenatória e preclude a possibilidade de nova apreciação dos factos imputados como contra-ordenação.
+a) Recusar a decisão;
 
-6 - Se o arguido recusar a aplicação da sanção nos termos notificados ou não se pronunciar no prazo estabelecido, ou se, tendo sido aplicada uma coima, esta não tiver sido paga no prazo devido, ou ainda se requerer qualquer diligência complementar ou não adoptar o comportamento devido, a notificação feita nos termos do n.º 3 fica sem efeito e o processo de contra-ordenação continua sob a forma comum, cabendo ao Banco de Portugal realizar as demais diligências instrutórias e deduzir acusação, sem que esta seja limitada pelo conteúdo da referida notificação.
+b) Não se pronunciar sobre a mesma no prazo estabelecido, salvo se, tendo-lhe sido aplicada uma coima, esta tiver sido paga no prazo indicado;
+
+c) Não adotar o comportamento que lhe tenha sido determinado;
+
+d) Requerer qualquer diligência complementar.
+
+8 - As decisões proferidas em processo sumaríssimo são irrecorríveis.
+
+9 - No processo sumaríssimo não tem lugar o pagamento de custas.
 
 > Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) O presente artigo não se aplica aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20

@@ -12,9 +12,11 @@ a) Uma autoridade competente não tenha comunicado informações essenciais;
 
 b) Um pedido de cooperação, designadamente para troca de informações relevantes, tenha sido rejeitado ou não tenha sido atendido num prazo razoável.
 
-5 - O Banco de Portugal, na qualidade de autoridade responsável pela supervisão em base consolidada das instituições de crédito-mãe na União Europeia e das instituições de crédito controladas por companhias financeiras-mãe na União Europeia, fornece às autoridades competentes de outros Estados membros que exercem a supervisão de filiais dessas empresas-mãe todas as informações relevantes.
+5 - O Banco de Portugal, na qualidade de autoridade responsável pela supervisão em base consolidada das instituições de crédito-mãe na União Europeia e das instituições de crédito controladas por companhias financeiras-mãe ou por companhias financeiras mistas mãe com sede na União Europeia, fornece às autoridades competentes de outros Estados-Membros que exercem a supervisão de filiais dessas empresas-mãe todas as informações relevantes.
 
 6 - Para determinar o âmbito das informações relevantes referido no número anterior, toma-se em consideração a importância das filiais no sistema financeiro dos Estados membros respectivos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 

@@ -4,9 +4,9 @@
 
 2 - Para efeitos do disposto no número anterior, na apreciação das condições que garantam uma gestão sã e prudente da instituição de crédito, o Banco de Portugal tem em conta a adequação do proposto adquirente, a sua influência provável na instituição de crédito e a solidez financeira do projecto, em função do conjunto dos seguintes critérios:
 
-a) Idoneidade do proposto adquirente, tendo especialmente em consideração o disposto no artigo 30.º, se se tratar de uma pessoa singular;
+a) Idoneidade do proposto adquirente, tendo especialmente em consideração o disposto no artigo 30.º-D se se tratar de uma pessoa singular;
 
-b) Idoneidade e qualificação profissional dos membros do órgão de administração da instituição de crédito, a designar em resultado da aquisição projectada, nos termos do disposto nos artigos 30.º e 31.º;
+b) Idoneidade, qualificação profissional, independência e disponibilidade dos membros do órgão de administração da instituição de crédito, a designar em resultado da aquisição projetada, nos termos do disposto nos artigos 30.º a 33.º-A;
 
 c) Solidez financeira do proposto adquirente, designadamente em função do tipo de actividade exercida ou a exercer na instituição de crédito;
 
@@ -14,15 +14,15 @@ d) Capacidade da instituição de crédito para cumprir de forma continuada os r
 
 e) Existência de razões suficientes para suspeitar que, relacionada com a aquisição projectada, teve lugar, está em curso ou foi tentada uma operação susceptível de configurar a prática de actos de branqueamento de capitais ou de financiamento do terrorismo, na acepção do artigo 1.º da Directiva n.º 2005/60/CE, do Parlamento Europeu e do Conselho, de 26 de Outubro, ou que a aquisição projectada poderá aumentar o respectivo risco de ocorrência.
 
-3 - O Banco de Portugal pode solicitar ao proposto adquirente, a todo o tempo, elementos e informações complementares, bem como realizar as averiguações que considere necessárias.
+3 - O Banco de Portugal pode solicitar ao proposto adquirente, por escrito, elementos e informações complementares, bem como realizar as averiguações que considere necessárias, até ao 50.º dia útil do prazo previsto no número seguinte.
 
 4 - Sem prejuízo do disposto nos n.os 5 e 6, o Banco de Portugal informa o proposto adquirente da sua decisão no prazo de 60 dias úteis a contar da data em que tiverem sido comunicadas as informações previstas no n.º 5 do artigo 102.º
 
-5 - O pedido de elementos ou de informações complementares apresentado pelo Banco de Portugal, por escrito, até ao 50.ª dia útil do prazo previsto no número anterior suspende o prazo de apreciação, entre a data do pedido e a data de recepção da resposta do proposto adquirente.
+5 - O pedido de elementos ou de informações complementares efetuado pelo Banco de Portugal suspende o prazo de apreciação, entre a data do pedido e a data de receção da resposta do proposto adquirente.
 
 6 - A suspensão do prazo prevista no número anterior não pode exceder:
 
-a) 30 dias úteis, no caso de o proposto adquirente ter domicílio ou sede fora do território da União Europeia ou estar sujeito a regulamentação não comunitária, bem como no caso de o proposto adquirente não estar sujeito a supervisão nos termos do disposto na Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, na Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro, na Directiva n.º 92/49/CEE, do Conselho, de 18 de Junho, na Directiva n.º 2002/83/CE, do Parlamento Europeu e do Conselho, de 5 de Novembro, na Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, e na Directiva n.º 2005/68/CE, do Parlamento Europeu e do Conselho, de 9 de Dezembro;
+a) 30 dias úteis, no caso de o proposto adquirente ter domicílio ou sede num país terceiro ou aí estiver sujeito a regulamentação, bem como no caso de o proposto adquirente não estar sujeito a supervisão nos termos do disposto na Diretiva n.º 2013/36/UE, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, ou das Diretivas n.os 2009/65/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, 2009/138/CE, do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, e 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de abril de 2004;
 
 b) 20 dias úteis, nos restantes casos.
 
@@ -39,6 +39,8 @@ b) Pode divulgar ao público as razões que fundamentam a oposição, por sua in
 10 - Quando não deduza oposição, o Banco de Portugal poderá fixar prazo razoável para a realização da operação projectada, entendendo-se, nos casos em que nada disser, que aquele é de um ano.
 
 11 - Na decisão do Banco de Portugal devem ser indicadas as eventuais observações ou reservas expressas pela autoridade competente no âmbito do processo de cooperação previsto no artigo 103.º-A.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 

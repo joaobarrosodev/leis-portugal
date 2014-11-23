@@ -1,20 +1,22 @@
-###### Artigo 30.º — Idoneidade dos membros dos órgãos de administração e fiscalização
+###### Artigo 30.º — Disposições gerais
 
-1 - Dos órgãos de administração e fiscalização de uma instituição de crédito, incluindo os membros do conselho geral e de supervisão e os administradores não executivos, apenas podem fazer parte pessoas cuja idoneidade e disponibilidade dêem garantias de gestão sã e prudente, tendo em vista, de modo particular, a segurança dos fundos confiados à instituição.
+1 - A adequação, para o exercício das respetivas funções, dos membros dos órgãos de administração e fiscalização das instituições de crédito está sujeita a avaliação para o exercício do cargo e no decurso de todo o seu mandato.
 
-2 - Na apreciação da idoneidade deve ter-se em conta o modo como a pessoa gere habitualmente os negócios ou exerce a profissão, em especial nos aspectos que revelem incapacidade para decidir de forma ponderada e criteriosa, ou tendência para não cumprir pontualmente as suas obrigações ou para ter comportamentos incompatíveis com a preservação da confiança do mercado.
+2 - A adequação dos membros dos órgãos de administração e fiscalização consiste na capacidade de assegurarem, em permanência, garantias de gestão sã e prudente das instituições de crédito, tendo em vista, de modo particular, a salvaguarda do sistema financeiro e dos interesses dos respetivos clientes, depositantes, investidores e demais credores.
 
-3 - Entre outras circunstâncias atendíveis, cuja relevância o Banco de Portugal apreciará à luz das finalidades preventivas do presente artigo e dos critérios enunciados no número anterior, considera-se indiciador de falta de idoneidade:
+3 - Para efeitos do disposto no número anterior, os membros dos órgãos de administração e fiscalização devem cumprir os requisitos de idoneidade, qualificação profissional, independência e disponibilidade a que se referem os artigos seguintes.
 
-a) A declaração de insolvência do membro do órgão social ou a declaração de insolvência de empresa por ele dominada ou de que tenha sido administrador, director ou gerente, num e noutro caso por sentença nacional ou estrangeira;
+4 - No caso de órgãos colegiais, a avaliação individual de cada membro deve ser acompanhada de uma apreciação coletiva do órgão, tendo em vista verificar se o próprio órgão, considerando a sua composição, reúne qualificação profissional e disponibilidade suficientes para cumprir as respetivas funções legais e estatutárias em todas as áreas relevantes de atuação.
 
-b) A condenação, em Portugal ou no estrangeiro, por furto, abuso de confiança, roubo, burla, extorsão, infidelidade, abuso de cartão de garantia ou de crédito, emissão de cheques sem provisão, usura, insolvência dolosa, insolvência negligente, frustração de créditos, favorecimento de credores, apropriação ilegítima de bens do sector público ou cooperativo, administração danosa em unidade económica do sector público ou cooperativo, falsificação, falsidade, suborno, corrupção, branqueamento de capitais, recepção não autorizada de depósitos ou outros fundos não reembolsáveis, prática ilícita de actos ou operações de seguros, de resseguros ou de gestão de fundos de pensões, abuso de informação, manipulação do mercado de valores mobiliários ou pelos crimes previstos no Código das Sociedades Comerciais;
+5 - A avaliação dos membros dos órgãos de administração e fiscalização obedece ao princípio da proporcionalidade, considerando, entre outros fatores, a natureza, a dimensão e a complexidade da atividade da instituição de crédito e as exigências e responsabilidades associadas às funções concretas a desempenhar.
 
-c) A condenação, em Portugal ou no estrangeiro, pela prática de infracções às regras legais ou regulamentares que regem a actividade das instituições de crédito, sociedades financeiras ou instituições financeiras, das sociedades gestoras de fundos de pensões e do mercado de valores mobiliários, bem como a actividade seguradora ou resseguradora e a actividade de mediação de seguros ou resseguros.
+6 - A política interna de seleção e avaliação dos membros dos órgãos de administração e fiscalização deve promover a diversidade de qualificações e competências necessárias para o exercício da função, fixando objetivos para a representação de homens e mulheres e concebendo uma política destinada a aumentar o número de pessoas do género sub-representado com vista a atingir os referidos objetivos.
 
-4 - O Banco de Portugal, para efeitos do presente artigo, troca informações com o Instituto de Seguros de Portugal e com a Comissão do Mercado de Valores Mobiliários, bem como com as autoridades de supervisão referidas no artigo 18.º
+7 - O Banco de Portugal recolhe e analisa a informação relativa às práticas de diversidade e comunica-a à Autoridade Bancária Europeia.
 
-5 - Para efeitos do presente artigo, considera-se verificada a idoneidade dos membros dos órgãos de administração e de fiscalização que se encontrem registados junto da Comissão do Mercado de Valores Mobiliários ou do Instituto de Seguros de Portugal, quando esse registo esteja sujeito a exigências de controlo da idoneidade, a menos que factos supervenientes à data do referido registo conduzam o Banco de Portugal a pronunciar-se em sentido contrário.
+8 - O Banco de Portugal regulamenta o regime previsto no presente capítulo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 126/2008 - Diário da República n.º 139/2008, Série I de 2008-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2008-456783), em vigor a partir de 2008-07-22
 

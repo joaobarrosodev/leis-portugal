@@ -20,17 +20,21 @@
 
 ## Título I — Disposições gerais
 
-[Artigo 1.º — Objecto do diploma](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0001.md)
+[Artigo 1.º — Objeto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0001.md)
 
 [Artigo 2.º — Instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0002.md)
 
-[Artigo 3.º — Espécies de instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0003.md)
+[Artigo 2.º-A — Definições](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0002-a.md)
 
-[Artigo 4.º — Atividade das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004.md)
+[Artigo 3.º — Tipos de instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0003.md)
+
+[Artigo 4.º — Actividade das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004.md)
+
+[Artigo 4.º-A — Tipos de empresas de investimento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004-a.md)
 
 [Artigo 5.º — Sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0005.md)
 
-[Artigo 6.º — Espécies de sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0006.md)
+[Artigo 6.º — Tipos de sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0006.md)
 
 [Artigo 7.º — Actividade das sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0007.md)
 
@@ -58,7 +62,7 @@
 
 [Artigo 14.º — Requisitos gerais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0014.md)
 
-[Artigo 14.º-A — Isenções](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0014-a.md)
+[Artigo 14.º-A — Dispensas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0014-a.md)
 
 [Artigo 15.º — Composição do órgão de administração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0015.md)
 
@@ -98,15 +102,31 @@
 
 [Artigo 29.º-B — Intervenção do Instituto de Seguros de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-b.md)
 
-### Capítulo III — Administração e fiscalização
+### Capítulo III — Adequação dos membros dos órgãos de administração e fiscalização e dos titulares de funções essenciais nas instituições de crédito
 
-[Artigo 30.º — Idoneidade dos membros dos órgãos de administração e fiscalização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0030.md)
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 30.º — Disposições gerais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0030.md)
+
+[Artigo 30.º-A — Avaliação pelas instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0030-a.md)
+
+[Artigo 30.º-B — Avaliação pelo Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0030-b.md)
+
+[Artigo 30.º-C — Recusa e revogação da autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0030-c.md)
+
+[Artigo 30.º-D — Idoneidade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0030-d.md)
 
 [Artigo 31.º — Qualificação profissional](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0031.md)
 
-[Artigo 32.º — Falta de requisitos dos órgãos de administração ou fiscalização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0032.md)
+[Artigo 31.º-A — Independência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0031-a.md)
+
+[Artigo 32.º — Falta de adequação superveniente](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0032.md)
+
+[Artigo 32.º-A — Suspensão provisória de funções](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0032-a.md)
 
 [Artigo 33.º — Acumulação de cargos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0033.md)
+
+[Artigo 33.º-A — Titulares de funções essenciais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0033-a.md)
 
 ### Capítulo IV — Alterações estatutárias e dissolução
 
@@ -124,13 +144,13 @@
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 
-[Artigo 36.º — Requisitos do estabelecimento em país da Comunidade Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0036.md)
+[Artigo 36.º — Requisitos do estabelecimento em país da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0036.md)
 
 [Artigo 37.º — Apreciação pelo Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0037.md)
 
 [Artigo 38.º — Recusa de comunicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0038.md)
 
-[Artigo 39.º — Âmbito da actividade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0039.md)
+[Artigo 39.º — Âmbito da atividade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0039.md)
 
 [Artigo 40.º — Alteração dos elementos comunicados](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0040.md)
 
@@ -144,7 +164,7 @@
 
 ### Capítulo II — Prestação de serviços
 
-[Artigo 43.º — Prestação de serviços em países comunitários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0043.md)
+[Artigo 43.º — Liberdade de prestação de serviços na União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0043.md)
 
 ### Capítulo III — Aquisição de participações qualificadas
 
@@ -166,7 +186,9 @@
 
 ### Capítulo II — Sucursais
 
-#### Secção I — Regime geral
+#### Secção I — Liberdade de estabelecimento em Portugal
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 [Artigo 48.º — Âmbito de aplicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0048.md)
 
@@ -188,7 +210,9 @@
 
 [Artigo 56.º-A — Sucursal significativa](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0056-a.md)
 
-#### Secção II — Regime especial
+#### Secção II — Países terceiros
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 [Artigo 57.º — Disposições aplicáveis](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0057.md)
 
@@ -198,7 +222,7 @@
 
 ### Capítulo III — Prestação de serviços
 
-[Artigo 60.º — Liberdade de prestação de serviços](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0060.md)
+[Artigo 60.º — Liberdade de prestação de serviços em Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0060.md)
 
 [Artigo 61.º — Requisitos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0061.md)
 
@@ -264,11 +288,13 @@
 
 [Artigo 78.º — Dever de segredo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0078.md)
 
-[Artigo 79.º — Excepções ao dever de segredo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0079.md)
+[Artigo 79.º — Exceções ao dever de segredo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0079.md)
 
-[Artigo 80.º — Dever de segredo das autoridades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0080.md)
+[Artigo 80.º — Dever de segredo do Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0080.md)
 
 [Artigo 81.º — Cooperação com outras entidades](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0081.md)
+
+[Artigo 81.º-A — Base de dados de contas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0081-a.md)
 
 [Artigo 82.º — Cooperação com países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0082.md)
 
@@ -360,6 +386,64 @@
 
 [Artigo 115.º — Regras de contabilidade e publicações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115.md)
 
+### Capítulo II-A — Governo
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 115.º-A — Sistemas de governo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-a.md)
+
+[Artigo 115.º-B — Comité de nomeações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-b.md)
+
+[Artigo 115.º-C — Política de remuneração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-c.md)
+
+[Artigo 115.º-D — Remunerações em instituições de crédito que beneficiem de intervenção excecional do Estado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-d.md)
+
+[Artigo 115.º-E — Componente variável da remuneração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-e.md)
+
+[Artigo 115.º-F — Rácio entre componentes fixa e variável da remuneração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-f.md)
+
+[Artigo 115.º-G — Comunicação e divulgação da política de remuneração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-g.md)
+
+[Artigo 115.º-H — Comité de remunerações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-h.md)
+
+[Artigo 115.º-I — Dever de divulgação no sítio na Internet](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-i.md)
+
+### Capítulo II-B — Capital interno
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 115.º-J — Processo de autoavaliação da adequação do capital interno](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-j.md)
+
+### Capítulo II-C — Riscos
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 115.º-K — Tratamento dos riscos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-k.md)
+
+[Artigo 115.º-L — Comité de riscos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-l.md)
+
+[Artigo 115.º-M — Função de gestão de riscos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-m.md)
+
+[Artigo 115.º-N — Risco de crédito e risco de contraparte](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-n.md)
+
+[Artigo 115.º-O — Risco residual](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-o.md)
+
+[Artigo 115.º-P — Risco de concentração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-p.md)
+
+[Artigo 115.º-Q — Risco de titularização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-q.md)
+
+[Artigo 115.º-R — Risco de mercado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-r.md)
+
+[Artigo 115.º-S — Risco de taxa de juro resultante de atividades não incluídas na carteira de negociação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-s.md)
+
+[Artigo 115.º-T — Risco operacional](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-t.md)
+
+[Artigo 115.º-U — Risco de liquidez](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-u.md)
+
+[Artigo 115.º-V — Risco de alavancagem excessiva](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-v.md)
+
+[Artigo 115.º-W — Análise comparativa dos métodos internos de cálculo dos requisitos de fundos próprios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-w.md)
+
 ### Capítulo III — Supervisão
 
 #### Secção I — Supervisão em geral
@@ -380,6 +464,22 @@
 
 [Artigo 116.º-G — Participação de irregularidades](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-g.md)
 
+[Artigo 116.º-H — Participação de infrações ao Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-h.md)
+
+[Artigo 116.º-I — Plano de atividades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-i.md)
+
+[Artigo 116.º-J — Testes de esforço](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-j.md)
+
+[Artigo 116.º-K — Revisão contínua da autorização para utilização de métodos internos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-k.md)
+
+[Artigo 116.º-L — Aplicação de medidas de supervisão a instituições de crédito com perfis de risco semelhantes](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-l.md)
+
+[Artigo 116.º-M — Requisitos específicos de liquidez](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-m.md)
+
+[Artigo 116.º-N — Requisitos específicos de publicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-n.md)
+
+[Artigo 116.º-O — Coerência das revisões, avaliações e medidas de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-o.md)
+
 [Artigo 117.º — Sociedades gestoras de participações sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117.md)
 
 [Artigo 117.º-A — Instituições de pagamento e instituições de moeda eletrónica](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-a.md)
@@ -396,13 +496,15 @@
 
 [Artigo 121.º — Revisores oficiais de contas e auditores externos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0121.md)
 
-[Artigo 122.º — Instituições de crédito autorizadas em outros países comunitários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0122.md)
+[Artigo 121.º-A — Sucursais de países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0121-a.md)
 
-[Artigo 122.º-A — Cooperação com autoridades de supervisão de outros Estados Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0122-a.md)
+[Artigo 122.º — Instituições de crédito autorizadas em outros Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0122.md)
 
-[Artigo 123.º — Deveres das instituições autorizadas em outros países comunitários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0123.md)
+[Artigo 122.º-A — Cooperação com autoridades de supervisão de outros Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0122-a.md)
 
-[Artigo 124.º — Inspecção pelas autoridades do país de origem](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0124.md)
+[Artigo 123.º — Deveres das instituições autorizadas em outros Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0123.md)
+
+[Artigo 124.º — Inspeção de sucursais de instituições de crédito autorizadas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0124.md)
 
 [Artigo 125.º — Escritórios de representação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0125.md)
 
@@ -414,9 +516,13 @@
 
 [Artigo 129.º — Recursos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0129.md)
 
+[Artigo 129.º-A — Nível de aplicação do processo de autoavaliação da adequação do capital interno](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0129-a.md)
+
+[Artigo 129.º-B — Aplicação em matéria de tratamento de riscos e processo e medidas de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0129-b.md)
+
 #### Secção II — Supervisão em base consolidada
 
-[Artigo 130.º — Competência e definições](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0130.md)
+[Artigo 130.º — Competência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0130.md)
 
 [Artigo 131.º — Âmbito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0131.md)
 
@@ -430,6 +536,8 @@
 
 [Artigo 133.º — Outras regras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0133.md)
 
+[Artigo 133.º-A — Regime de supervisão das companhias financeiras mistas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0133-a.md)
+
 [Artigo 134.º — Prestação de informações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0134.md)
 
 [Artigo 135.º — Colaboração de autoridades de supervisão de outros países comunitários com o Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0135.md)
@@ -442,7 +550,7 @@
 
 [Artigo 136.º — Colaboração do Instituto de Seguros de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0136.md)
 
-[Artigo 137.º — Colaboração com outras autoridades de supervisão de países comunitários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137.md)
+[Artigo 137.º — Colaboração com outras autoridades de supervisão de Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137.md)
 
 [Artigo 137.º-A — Cooperação em situação de emergência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-a.md)
 
@@ -456,7 +564,95 @@
 
 [Artigo 138.º — Colaboração com autoridades de supervisão de países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138.md)
 
-## Título VIII — Intervenção corretiva, administração provisória e resolução
+## Título VII-A — Reservas de Fundos Próprios
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 138.º-A — Autoridade competente](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-a.md)
+
+[Artigo 138.º-B — Definições e disposições gerais relativas às reservas de fundos próprios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-b.md)
+
+[Artigo 138.º-C — Âmbito de aplicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-c.md)
+
+#### Secção II — Reserva de conservação
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 138.º-D — Reserva de conservação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-d.md)
+
+#### Secção III — Reserva contracíclica específica das instituições
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 138.º-E — Reserva contracíclica](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-e.md)
+
+[Artigo 138.º-F — Referencial de reserva](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-f.md)
+
+[Artigo 138.º-G — Determinação da percentagem de reserva contracíclica](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-g.md)
+
+[Artigo 138.º-H — Prazo para aplicação da reserva contracíclica](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-h.md)
+
+[Artigo 138.º-I — Divulgações relativas à reserva contracíclica](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-i.md)
+
+[Artigo 138.º-J — Reconhecimento da percentagem de reserva contracíclica](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-j.md)
+
+[Artigo 138.º-K — Decisão sobre percentagens de reserva contracíclica de países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-k.md)
+
+[Artigo 138.º-L — Cálculo da percentagem da reserva contracíclica específica da instituição de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-l.md)
+
+[Artigo 138.º-M — Data de aplicação da percentagem de reserva contracíclica específica da instituição de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-m.md)
+
+#### Secção IV — Reservas para instituições de importância sistémica
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 138.º-N — Identificação das G-SII](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-n.md)
+
+[Artigo 138.º-O — Subcategorias de G-SII](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-o.md)
+
+[Artigo 138.º-P — Reserva de G-SII](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-p.md)
+
+[Artigo 138.º-Q — Identificação de O-SII](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-q.md)
+
+[Artigo 138.º-R — Reserva de O-SII](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-r.md)
+
+[Artigo 138.º-S — Concurso de requisitos de reservas de G-SII e O-SII](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-s.md)
+
+[Artigo 138.º-T — Notificação, revisão e divulgação relativas a G-SII e a O-SII](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-t.md)
+
+#### Secção V — Reserva para risco sistémico
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 138.º-U — Reserva para risco sistémico](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-u.md)
+
+[Artigo 138.º-V — Procedimento de mera notificação e de obtenção de parecer relativo à reserva para risco sistémico](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-v.md)
+
+[Artigo 138.º-W — Procedimento de autorização relativo à reserva para risco sistémico](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-w.md)
+
+[Artigo 138.º-X — Concurso de requisitos de reservas de G-SII e O-SII e de reserva para risco sistémico](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-x.md)
+
+[Artigo 138.º-Y — Divulgação da reserva de risco sistémico](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-y.md)
+
+[Artigo 138.º-Z — Reconhecimento da percentagem de uma reserva para risco sistémico](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-z.md)
+
+#### Secção VI — Medidas de conservação de fundos próprios
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
+[Artigo 138.º-AA — Restrições às distribuições](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-aa.md)
+
+[Artigo 138.º-AB — Cálculo do montante máximo distribuível](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ab.md)
+
+[Artigo 138.º-AC — Comunicação ao Banco de Portugal de distribuição com restrições](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ac.md)
+
+[Artigo 138.º-AD — Plano de conservação de fundos próprios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138-ad.md)
+
+## Título VIII — Intervenção correctiva, administração provisória e resolução
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
@@ -530,7 +726,7 @@
 
 [Artigo 149.º — Aplicação de sanções](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0149.md)
 
-[Artigo 150.º — Levantamento e substituição das penhoras efectuadas pelas repartições de finanças](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0150.md)
+[Artigo 150.º — Levantamento e substituição das penhoras efetuadas no âmbito de processos de execução fiscal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0150.md)
 
 [Artigo 151.º — Filiais referidas no artigo 18.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0151.md)
 
@@ -550,7 +746,7 @@
 
 [Artigo 153.º-D — Instituições participantes do Fundo de Resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-d.md)
 
-[Artigo 153.º-E — Comissão directiva do Fundo de Resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-e.md)
+[Artigo 153.º-E — Comissão diretiva do Fundo de Resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-e.md)
 
 [Artigo 153.º-F — Recursos financeiros do Fundo de Resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-f.md)
 
@@ -634,6 +830,8 @@
 
 [Artigo 174.º — Requisitos gerais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0174.md)
 
+[Artigo 174.º-A — Regime das sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0174-a.md)
+
 [Artigo 175.º — Autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0175.md)
 
 [Artigo 176.º — Recusa de autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0176.md)
@@ -654,7 +852,7 @@
 
 ### Capítulo II — Actividade no estrangeiro de sociedades financeiras com sede em Portugal
 
-[Artigo 184.º — Sucursais de filiais de instituições de crédito em países comunitários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0184.md)
+[Artigo 184.º — Sucursais de sociedades financeiras filiais de instituições de crédito em Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0184.md)
 
 [Artigo 185.º — Sucursais de outras sociedades no estrangeiro](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0185.md)
 
@@ -664,7 +862,7 @@
 
 ### Capítulo III — Actividade em Portugal de instituições financeiras com sede no estrangeiro
 
-[Artigo 188.º — Sucursais de filiais de instituições de crédito de países comunitários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0188.md)
+[Artigo 188.º — Sucursais de filiais de instituições de crédito de Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0188.md)
 
 [Artigo 189.º — Outras sucursais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0189.md)
 
@@ -682,9 +880,11 @@
 
 [Artigo 195.º — Regras de conduta](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0195.md)
 
-[Artigo 196.º — Normas prudenciais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0196.md)
+[Artigo 196.º — Supervisão prudencial](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0196.md)
 
 [Artigo 197.º — Supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0197.md)
+
+[Artigo 197.º-A — Reservas de fundos próprios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0197-a.md)
 
 [Artigo 198.º — Intervenção correctiva e administração provisória](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0198.md)
 
@@ -726,7 +926,7 @@
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
 
-[Artigo 199.º-E — Actividade, em Portugal, de empresas de investimento com sede em outros Estados membros da Comunidade Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-e.md)
+[Artigo 199.º-E — Atividade, em Portugal, de empresas de investimento com sede em outros Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-e.md)
 
 [Artigo 199.º-F — Irregularidades quando esteja em causa a prestação de serviços e actividades de investimento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-f.md)
 
@@ -756,17 +956,19 @@
 
 [Artigo 200.º — Actividade ilícita de recepção de depósitos e outros fundos reembolsáveis](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0200.md)
 
+[Artigo 200.º-A — Desobediência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0200-a.md)
+
 ### Capítulo II — Ilícitos de mera ordenação social
 
 #### Secção I — Disposições gerais
 
 [Artigo 201.º — Aplicação no espaço](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0201.md)
 
-[Artigo 202.º — Responsáveis](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0202.md)
+[Artigo 202.º — Responsabilidade pelas contraordenações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0202.md)
 
 [Artigo 203.º — Responsabilidade dos entes colectivos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0203.md)
 
-[Artigo 204.º — Responsabilidade dos agentes individuais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0204.md)
+[Artigo 204.º — Responsabilidade das pessoas singulares](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0204.md)
 
 [Artigo 205.º — Tentativa e negligência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0205.md)
 
@@ -794,15 +996,21 @@
 
 [Artigo 214.º — Suspensão do processo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0214.md)
 
+[Artigo 214.º-A — Segredo de justiça](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0214-a.md)
+
 [Artigo 215.º — Recolha de elementos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0215.md)
 
 [Artigo 216.º — Suspensão preventiva](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0216.md)
 
-[Artigo 217.º — Notificações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0217.md)
+[Artigo 216.º-A — Medidas cautelares](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0216-a.md)
 
-[Artigo 218.º — Dever de comparência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0218.md)
+[Artigo 217.º — Forma das comunicações e notificações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0217.md)
 
-[Artigo 219.º — Acusação e defesa](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0219.md)
+[Artigo 218.º — Deveres de testemunhas e peritos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0218.md)
+
+[Artigo 219.º — Arquivamento dos autos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0219.md)
+
+[Artigo 219.º-A — Imputação das infrações e defesa](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0219-a.md)
 
 [Artigo 220.º — Decisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0220.md)
 
@@ -824,13 +1032,17 @@
 
 [Artigo 227.º-B — Divulgação da decisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0227-b.md)
 
+[Artigo 227.º-C — Comunicação de sanções](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0227-c.md)
+
 #### Secção IV — Recurso
 
 [Artigo 228.º — Impugnação judicial](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0228.md)
 
+[Artigo 228.º-A — Efeito do recurso](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0228-a.md)
+
 [Artigo 229.º — Tribunal competente](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0229.md)
 
-[Artigo 230.º — Decisão judicial por despacho](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0230.md)
+[Artigo 230.º — Decisão judicial](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0230.md)
 
 [Artigo 231.º — Intervenção do Banco de Portugal na fase contenciosa](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0231.md)
 

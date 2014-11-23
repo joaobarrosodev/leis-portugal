@@ -1,4 +1,4 @@
-###### Artigo 199.º-E — Actividade, em Portugal, de empresas de investimento com sede em outros Estados membros da Comunidade Europeia
+###### Artigo 199.º-E — Atividade, em Portugal, de empresas de investimento com sede em outros Estados-Membros da União Europeia
 
 1 - O estabelecimento de sucursais e a prestação de serviços, em Portugal, por empresas de investimento com sede em outros Estados membros da União Europeia rege-se, com as necessárias adaptações, pelo disposto nos artigos 44.º e 46.º a 49.º, no n.º 2 do artigo 50.º, nos artigos 52.º, 54.º a 56.º-A e 60.º e nos n.os 1 e 2 do artigo 61.º, com as seguintes modificações:
 
@@ -8,7 +8,7 @@ b) Não são aplicáveis as alíneas d), e) e f) do n.º 1 do artigo 49.º;
 
 c) [Revogada.]
 
-d) Nos artigos 52.º e 60.º, a referência às operações constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, é substituída pela referência aos serviços e actividades de investimento e aos serviços auxiliares constantes das secções A e B do anexo I à Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, sendo que os serviços auxiliares só podem ser prestados conjuntamente com um serviço e ou actividade de investimento;
+d) Nos artigos 52.º e 60.º, a referência às operações constantes da lista constante do anexo I à Diretiva n.º 2013/36/UE, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, é substituída pela referência aos serviços e atividades de investimento e aos serviços auxiliares constantes das secções A e B do anexo I à Diretiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de abril de 2004, sendo que os serviços auxiliares só podem ser prestados conjuntamente com um serviço e ou atividade de investimento;
 
 e) [Revogada.]
 
@@ -18,11 +18,13 @@ g) [Revogada.]
 
 h) As comunicações previstas no n.º 1 do artigo 49.º e no n.º 1 do artigo 61.º devem incluir indicação sobre a intenção da empresa de investimento recorrer a agentes vinculados em Portugal;
 
-i) Se do conteúdo da comunicações referida no n.º 1 do artigo 61.º resultar que a empresa de investimento tenciona recorrer a agentes vinculados em território português, a Comissão do Mercado de Valores Mobiliários solicita à autoridade de supervisão do Estado membro de origem a indicação da identidade dos mesmos.
+i) O disposto no artigo 56.º-A é aplicável apenas às empresas de investimento que se encontrem autorizadas a prestar os serviços de investimento de negociação por conta própria e colocação com tomada firme de um ou mais instrumentos financeiros, na aceção, respetivamente, das alíneas c) e f) do ponto 1.º do artigo 199.º-A.
 
 2 - O recurso a um agente vinculado estabelecido em Portugal é equiparado, para todos os efeitos, ao estabelecimento de uma sucursal da empresa de investimento em território português.
 
-3 - Para efeitos do presente artigo, entende-se como autoridade de supervisão do Estado membro de origem aquela que, no Estado membro da Comunidade Europeia em causa, tenha sido designada como ponto de contacto nos termos do artigo 56.º da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril.
+3 - Para efeitos do presente artigo, entende-se como autoridade de supervisão do Estado-Membro de origem aquela que, no Estado-Membro da União Europeia em causa, tenha sido designada como ponto de contacto nos termos do artigo 56.º da Diretiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de abril de 2004.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31
 

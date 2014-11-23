@@ -1,6 +1,6 @@
 ###### Artigo 211.º — Infracções especialmente graves
 
-São puníveis com coima de (euro) 10 000 a (euro) 5 000 000 ou de (euro) 4000 a (euro) 2 000 000, consoante seja aplicada a ente colectivo ou a pessoa singular, as infracções adiante referidas:
+1 - São puníveis com coima de (euro) 10 000 a (euro) 5 000 000 ou de (euro) 4 000 a (euro) 5 000 000, consoante seja aplicada a ente coletivo ou a pessoa singular, as infrações adiante referidas:
 
 a) A prática não autorizada, por quaisquer indivíduos ou entidades, de operações reservadas às instituições de crédito ou às sociedades financeiras;
 
@@ -16,11 +16,11 @@ f) O desacatamento da inibição do exercício de direitos de voto;
 
 g) A falsificação da contabilidade e a inexistência de contabilidade organizada, bem como a inobservância de outras regras contabilísticas aplicáveis, determinadas por lei ou pelo Banco de Portugal, quando essa inobservância prejudique gravemente o conhecimento da situação patrimonial e financeira da entidade em causa;
 
-h) A inobservância de relações e limites prudenciais constantes do n.º 2 do artigo 96.º, sem prejuízo do n.º 3 do mesmo artigo, bem como dos artigos 97.º, 98.º, 100.º, 101.º, 109.º, 112.º e 113.º, ou de outros determinados em norma geral pelo Ministro das Finanças ou pelo Banco de Portugal nos termos do artigo 99.º, quando dela resulte ou possa resultar grave prejuízo para o equilíbrio financeiro da entidade em causa;
+h) A inobservância de relações e limites prudenciais constantes do n.º 2 do artigo 96.º, sem prejuízo do n.º 3 do mesmo artigo, bem como dos artigos 97.º, 101.º, 109.º, 112.º e 113.º, ou de outros determinados em normal geral pelo membro do Governo responsável pela área das finanças ou pelo Banco de Portugal nos termos do artigo 99.º, quando dela resulte ou possa resultar grave prejuízo para o equilíbrio financeiro da entidade em causa;
 
 i) As infracções às normas sobre conflitos de interesse dos artigos 85.º e 86.º;
 
-j) A violação das normas sobre crédito concedido a detentores de participações qualificadas constantes dos n.os 1, 2 e 3 do artigo 109.º;
+j) A violação das normas sobre crédito concedido a detentores de participações qualificadas constantes dos n.os 1 a 3 do artigo 109.º;
 
 l) Os actos dolosos de gestão ruinosa, em detrimento de depositantes, investidores e demais credores, praticados pelos membros dos órgãos sociais;
 
@@ -32,13 +32,13 @@ o) A desobediência ilegítima a determinações do Banco de Portugal ditadas es
 
 p) A recusa ou obstrução ao exercício da actividade de inspecção do Banco de Portugal;
 
-q) A omissão de comunicação ao Banco de Portugal de factos previstos no n.º 3 do artigo 30.º posteriores ao registo da designação de membros de órgãos de administração ou fiscalização de instituições de crédito ou de sociedades financeiras, bem como a omissão das medidas de cessação de funções a que se referem o n.º 5 do artigo 69.º e o n.º 4 do artigo 70.º;
+q) A omissão de comunicação devida ao Banco de Portugal, nos termos do n.º 1 do artigo 32.º, bem como a omissão das medidas a que se referem os n.os 3 e 6 do artigo 30.º-C e o n.º 5 do artigo 32.º;
 
 r) A prestação ao Banco de Portugal de informações falsas, ou de informações incompletas susceptíveis de induzir a conclusões erróneas de efeito idêntico ou semelhante ao que teriam informações falsas sobre o mesmo objecto;
 
 s) O incumprimento das obrigações de contribuição para o Fundo de Garantia de Depósitos ou para o Fundo de Resolução;
 
-t) A violação das normas sobre concessão de crédito e sobre registo de operações constantes do artigo 118.º-A.
+t) A violação da norma sobre concessão de crédito constante do n.º 1 do artigo 118.º- A;
 
 u) O incumprimento das medidas determinadas pelo Banco de Portugal para efeitos da remoção dos constrangimentos à potencial aplicação de medidas de intervenção correctiva ou de resolução, nos termos do disposto no artigo 116.º-E;
 
@@ -52,7 +52,41 @@ aa) A prática ou omissão de acto susceptível de impedir ou dificultar o exerc
 
 bb) O incumprimento dos deveres de informação e de colaboração a que estão obrigados os membros dos órgãos de administração e de fiscalização suspensos nos termos do disposto no n.º 14 do artigo 145.º ou no n.º 4 do artigo 145.º-D.
 
+cc) A omissão das comunicações devidas às autoridades competentes em matéria de aquisição, alienação e detenção de participações qualificadas previstas nos artigos 102.º, 107.º e 108.º;
+
+dd) A aquisição de participação qualificada apesar da oposição da autoridade competente, em violação do artigo 103.º;
+
+ee) A omissão das informações e comunicações devidas às autoridades competentes previstas no n.º 2 do artigo 108.º do presente Regime Geral e nos artigos 99.º e 101.º, no n.º 1 do artigo 394.º, nos n.os 1 e 2 do artigo 415.º e no n.º 1 do artigo 430.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, nos prazos estabelecidos, bem como a sua prestação de forma incompleta ou inexata;
+
+ff) A inobservância dos rácios de adequação de fundos próprios previstos nos artigos 92.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+
+gg) O incumprimento do plano de conservação de fundos próprios previsto no artigo 138.º-AD ou das medidas impostas pelo Banco de Portugal nos termos do mesmo;
+
+hh) O incumprimento das medidas nacionais adotadas em execução do artigo 458.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+
+ii) A omissão da implementação de sistemas de governo, em violação do artigo 14.º;
+
+jj) A inobservância reiterada do dever de dispor de ativos líquidos adequados, em violação do artigo 412.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+
+kk) A inobservância dos limites aos grandes riscos fixados no artigo 395.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+
+ll) A exposição ao risco de crédito de uma posição de titularização, com inobservância das condições estabelecidas no artigo 405.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+
+mm) A omissão da divulgação de informações ou a divulgação de informações incompletas ou inexatas, em violação dos n.os 1 a 3 do artigo 431.º ou do n.º 1 do artigo 451.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+
+nn) O pagamento a detentores de instrumentos incluídos nos fundos próprios da instituição de crédito, sempre que esses pagamentos sejam proibidos, em violação dos artigos 138.º-AA a 138.º-AC do presente Regime Geral ou dos artigos 28.º, 51.º ou 63.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+
+oo) A permissão de que uma ou mais pessoas que incumpram o disposto nos artigos 30.º, 31.º e 33.º se tornem ou continuem a ser membros dos órgãos de administração ou de fiscalização.
+
+2 - No caso de uma pessoa coletiva, o limite máximo da coima abstratamente aplicável é elevado ao montante correspondente a 10 % do total do volume de negócios anual líquido do exercício económico anterior à data da decisão condenatória, incluindo o rendimento bruto constituído por juros e receitas equiparadas, o rendimento proveniente de ações e de outros títulos de rendimento variável ou fixo e comissões recebidas nos termos do artigo 316.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, sempre que este montante seja determinável e superior àquele limite.
+
+3 - Para as pessoas coletivas que estejam sujeitas a um enquadramento contabilístico diferente do que se encontra estabelecido no artigo 316.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, o cálculo do volume de negócios anual líquido, referido no número anterior, baseia-se nos dados que melhor reflitam o disposto no referido artigo.
+
+4 - Caso a pessoa coletiva seja uma filial, o rendimento bruto considerado é o rendimento bruto resultante das contas consolidadas da empresa-mãe no exercício económico anterior.
+
 > Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) As alterações produzidas pela Lei n.º 28/2009 ao presente artigo não se aplicam aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114-A/2014 - Diário da República n.º 147/2014, 1º Suplemento, Série I de 2014-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-a-2014-55068738), em vigor a partir de 2014-08-02
 

@@ -43,3 +43,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-09-07 | Decreto-Lei n.º 63-A/2013 |
 | 2014-08-02 | Decreto-Lei n.º 114-A/2014 |
 | 2014-08-05 | Decreto-Lei n.º 114-B/2014 |
+| 2014-11-23 | Decreto-Lei n.º 157/2014 |

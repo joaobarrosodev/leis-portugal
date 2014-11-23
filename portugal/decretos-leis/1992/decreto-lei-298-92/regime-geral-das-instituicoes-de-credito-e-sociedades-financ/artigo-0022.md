@@ -8,19 +8,33 @@ b) Se deixar de se verificar algum dos requisitos estabelecidos no artigo 14.º;
 
 c) Se a atividade da instituição de crédito não corresponder ao objeto estatutário autorizado;
 
-d) Se a instituição cessar atividade ou a reduzir para nível insignificante por período superior a 12 meses;
+d) Se, por período superior a seis meses, a instituição de crédito cessar atividade ou a reduzir para nível insignificante;
 
-e) Se se verificarem irregularidades graves na administração, organização contabilística ou fiscalização interna da instituição;
+e) Se se verificarem irregularidades graves na administração, organização contabilística ou fiscalização interna da instituição de crédito;
 
-f) Se a instituição não puder honrar os seus compromissos, em especial quanto à segurança dos fundos que lhe tiverem sido confiados;
+f) Se a instituição de crédito não puder honrar os seus compromissos, em especial quanto à segurança dos fundos que lhe tiverem sido confiados;
 
-g) Se a instituição não cumprir as obrigações decorrentes da sua participação no Fundo de Garantia de Depósitos, no Fundo de Resolução ou no Sistema de Indemnização aos Investidores;
+g) Se a instituição de crédito não cumprir as obrigações decorrentes da sua participação no Fundo de Garantia de Depósitos, no Fundo de Resolução ou no Sistema de Indemnização aos Investidores;
 
-h) Se a instituição violar as leis e os regulamentos que disciplinam a sua atividade ou não observar as determinações do Banco de Portugal, por modo a pôr em risco os interesses dos depositantes e demais credores ou as condições normais de funcionamento do mercado monetário, financeiro ou cambial.
+h) Se a instituição de crédito violar as leis e os regulamentos que disciplinam a sua atividade ou não observar as determinações do Banco de Portugal, por modo a pôr em risco os interesses dos depositantes e demais credores ou as condições normais de funcionamento do mercado monetário, financeiro ou cambial;
 
-2 - A revogação da autorização concedida a uma instituição que tenha sucursais em outros Estados membros da Comunidade Europeia será precedida de consulta às autoridades de supervisão desses Estados, podendo, porém, em casos de extrema urgência, substituir-se a consulta por simples informação, acompanhada de justificação do recurso a este procedimento simplificado.
+i) Se a instituição de crédito renunciar expressamente à autorização, exceto em caso de dissolução voluntária nos termos do disposto no artigo 35.º-A;
 
-3 - A revogação da autorização implica dissolução e liquidação da instituição de crédito, salvo se, no caso indicado na alínea d) do n.º 1, o Banco de Portugal o dispensar.
+j) Se os membros dos órgãos de administração ou fiscalização não derem, numa perspetiva do órgão no seu conjunto, garantias de uma gestão sã e prudente da instituição de crédito;
+
+k) Se a instituição de crédito violar, de forma grave ou reiterada, as disposições legais ou regulamentares destinadas a prevenir o branqueamento de capitais e o financiamento do terrorismo;
+
+l) Se a instituição de crédito deixar de cumprir os requisitos prudenciais relativos aos requisitos de fundos próprios, as regras relativas aos grandes riscos ou as regras de liquidez;
+
+m) Se a instituição de crédito cometer uma das infrações a que se refere o artigo 211.º
+
+2 - A revogação da autorização com base no fundamento a que se refere a alínea j) do número anterior fundamenta-se na verificação de que os membros dos órgãos de administração ou fiscalização, em consequência do incumprimento das medidas previstas no artigo 32.º, deixaram no seu conjunto de dar garantias de gestão sã e prudente da instituição de crédito.
+
+3 - A revogação da autorização concedida a uma instituição de crédito que tenha sucursais em outros Estados-Membros da União Europeia é precedida de consulta às autoridades de supervisão desses Estados-Membros, podendo, porém, em casos de extrema urgência, substituir-se a consulta por simples informação, acompanhada de justificação do recurso a este procedimento simplificado.
+
+4 - A revogação da autorização implica dissolução e liquidação da instituição de crédito, salvo se, no caso indicado nas alíneas d) e i) do n.º 1, o Banco de Portugal o dispensar.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 

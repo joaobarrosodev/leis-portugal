@@ -1,6 +1,6 @@
-###### Artigo 188.º — Sucursais de filiais de instituições de crédito de países comunitários
+###### Artigo 188.º — Sucursais de filiais de instituições de crédito de Estados-Membros da União Europeia
 
-1 - Rege-se pelo disposto nos artigos 44.º e 46.º a 56.º o estabelecimento, em Portugal, de sucursais de instituições financeiras sujeitas à lei de outros Estados membros da Comunidade Europeia quando estas instituições tenham a natureza de filial de instituição de crédito ou de filial comum de várias instituições de crédito, gozem de regime que lhes permita exercer uma ou mais das actividades referidas nos n.os 2 a 12 da lista anexa à Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0646" title="Link para Directiva da Comunidade Europeia">89/646/CEE</a> do Conselho, de 15 de Dezembro de 1989, e preencham cumulativamente as seguintes condições:
+1 - Rege-se pelo disposto nos artigos 44.º e 46.º a 56.º o estabelecimento, em Portugal, de sucursais de instituições financeiras sujeitas à lei de outros Estados-Membros da União Europeia quando estas instituições tenham a natureza de filial de instituição de crédito ou de filial comum de várias instituições de crédito, gozem de regime que lhes permita exercer uma ou mais das atividades enumeradas nos pontos 2 a 12 e 15 da lista constante do anexo I à Diretiva n.º 2013/36/UE, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, e preencham cumulativamente as seguintes condições:
 
 a) Se as empresas-mãe forem autorizadas como instituições de crédito no Estado membro a cuja lei a filial se encontrar sujeita;
 
@@ -19,3 +19,5 @@ f) Se a filial estiver também sujeita a supervisão em base individual pelas au
 3 - Se uma instituição financeira deixar de preencher alguma das condições previstas no n.º 1 do presente artigo, as sucursais que tenha estabelecido em território português ficam sujeitas ao regime dos artigos 189.º e 190.º
 
 4 - O disposto nos n.os 1, 3 e 4 do artigo 122.º e nos artigos 123.º e 124.º é aplicável, com as necessárias adaptações, às filiais referidas no presente artigo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

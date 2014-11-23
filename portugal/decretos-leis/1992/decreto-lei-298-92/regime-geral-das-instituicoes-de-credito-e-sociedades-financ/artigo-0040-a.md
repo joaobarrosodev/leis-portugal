@@ -1,15 +1,27 @@
 ###### Artigo 40.º-A — Supervisão de sucursais significativas
 
-1 - Quando uma sucursal de uma instituição de crédito com sede em Portugal seja considerada como significativa, o Banco de Portugal deve comunicar às autoridades competentes do Estado membro de acolhimento onde esteja estabelecida essa sucursal as seguintes informações essenciais para o exercício das funções de supervisão:
+1 - Quando uma sucursal de uma instituição de crédito com sede em Portugal seja considerada como significativa, o Banco de Portugal deve comunicar às autoridades competentes do Estado-Membro de acolhimento onde esteja estabelecida essa sucursal as seguintes informações essenciais para o exercício das funções de supervisão:
 
 a) Qualquer evolução negativa na situação da instituição de crédito ou outras entidades do grupo susceptível de afectar significativamente a instituição de crédito;
 
-b) Sanções importantes e providências extraordinárias adoptadas pelo Banco de Portugal, incluindo a imposição de requisitos adicionais de fundos próprios, nos termos do artigo 116.º-C, e de limites à utilização do método de medição avançada (AMA) para o cálculo dos requisitos de fundos próprios.
+b) Sanções importantes e providências extraordinárias adotadas pelo Banco de Portugal, incluindo a imposição de requisitos adicionais de fundos próprios, nos termos do artigo 116.º-C, e de limites à utilização do método de medição avançada para o cálculo dos requisitos de fundos próprios, ao abrigo do n.º 2 do artigo 312.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+
+c) Os resultados das avaliações de risco da instituição de crédito;
+
+d) As decisões conjuntas que tenham sido tomadas ao abrigo de requisitos prudenciais específicos;
+
+e) Quaisquer decisões tomadas no âmbito do exercício de poderes de supervisão ao abrigo do artigo 116.º-C, da alínea a) do n.º 1 do artigo 116.º-D e do artigo 116.º-M;
+
+f) Eventual imposição de requisitos específicos de liquidez.
 
 2 - O Banco de Portugal exerce as competências referidas na alínea c) do n.º 1 do artigo 135.º-A, em cooperação com as autoridades competentes do Estado membro de acolhimento.
 
 3 - É aplicável, com as devidas adaptações, o disposto no n.º 1 do artigo 137.º-A.
 
-4 - Sem prejuízo do disposto no artigo 135.º-B, o Banco de Portugal, na qualidade de autoridade responsável pelo exercício da supervisão de uma instituição de crédito com sucursais significativas noutros Estados membros, deve estabelecer e presidir a um colégio de autoridades de supervisão destinado a facilitar a cooperação ao abrigo dos n.os 1 a 3 do presente artigo, sendo aplicável, com as devidas adaptações, o disposto nos n.os 4, 6 e 7 do artigo 135.º-B.
+4 - Nos casos em que o artigo 135.º-B não é aplicável, o Banco de Portugal, na qualidade de autoridade responsável pelo exercício da supervisão de uma instituição de crédito com sucursais significativas noutros Estados-Membros, deve estabelecer e presidir a um colégio de autoridades de supervisão destinado a facilitar a cooperação ao abrigo dos n.os 1 a 3 e do artigo 122.º-A, sendo aplicável, com as devidas adaptações, o disposto nos n.os 4, 6 e 7 do artigo 135.º-B.
+
+5 - O Banco de Portugal consulta as autoridades competentes dos Estados-Membros de acolhimento sobre as medidas operacionais necessárias à aplicação imediata dos planos de recuperação de liquidez tomadas pela instituição de crédito, caso tal seja relevante para os riscos de liquidez na moeda do Estado-Membro de acolhimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31

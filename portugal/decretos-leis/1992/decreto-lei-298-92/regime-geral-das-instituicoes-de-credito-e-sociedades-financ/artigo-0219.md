@@ -1,17 +1,15 @@
-###### Artigo 219.º — Acusação e defesa
+###### Artigo 219.º — Arquivamento dos autos
 
-1 - Concluída a instrução, serão arquivados os autos se não houver matéria de infracção ou será deduzida acusação.
+1 - Logo que tiver sido recolhida prova bastante de não se ter verificado a infração, de o agente não a ter praticado a qualquer título ou de ser legalmente inadmissível o procedimento, são os autos arquivados.
 
-2 - Na acusação serão indicados o infractor, os factos que lhe são imputados e as respectivas circunstâncias de tempo e lugar, bem como a lei que os proíbe e pune.
+2 - Os autos são igualmente arquivados se não tiver sido possível obter indícios suficientes da verificação da contraordenação ou de quem foram os seus agentes.
 
-3 - A acusação será notificada ao arguido ou ao seu defensor, quando este existir, designando-se-lhe prazo razoável para apresentar a defesa por escrito e oferecer meios de prova.
+3 - O processo só pode ser reaberto se surgirem novos elementos de prova que invalidem os fundamentos invocados na decisão de arquivamento.
 
-4 - O prazo da defesa será fixado entre 10 e 30 dias úteis, tendo em atenção o lugar da residência, sede ou estabelecimento permanente do arguido e a complexidade do processo.
+4 - A decisão de arquivamento é comunicada ao agente quando posterior à notificação da peça processual que lhe imputar formalmente a prática de uma contraordenação ou, se anterior, quando o mesmo já tenha tido alguma intervenção no processo.
 
-5 - O arguido não poderá arrolar mais de cinco testemunhas por cada infracção.
+5 - [Revogado].
 
-6 - A notificação da acusação será feita nos termos previstos no artigo 217.º ou, quando o arguido não seja encontrado ou se recuse a recebê-la:
+6 - [Revogado].
 
-a) Por anúncio publicado num jornal da última localidade conhecida onde o arguido tenha tido residência, sede ou estabelecimento permanente ou, na falta daquele, num dos jornais mais lidos naquela localidade;
-
-b) Por anúncio publicado num dos jornais diários de Lisboa, nos casos em que o arguido não tenha residência, sede ou estabelecimento permanente no território nacional.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

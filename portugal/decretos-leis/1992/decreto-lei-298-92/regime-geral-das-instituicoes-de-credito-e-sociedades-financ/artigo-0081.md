@@ -2,25 +2,39 @@
 
 1 - O disposto nos artigos anteriores não obsta, igualmente, a que o Banco de Portugal troque informações com a Comissão do Mercado de Valores Mobiliários, o Instituto de Seguros de Portugal, a Caixa Central do Crédito Agrícola Mútuo, com autoridades, organismos e pessoas que exerçam funções equivalentes às destas entidades em outro Estado membro da Comunidade Europeia e ainda com as seguintes entidades igualmente pertencentes a um Estado membro da Comunidade Europeia:
 
-a) Organismos encarregados da gestão dos sistemas de garantia de depósitos ou de protecção dos investidores, quanto às informações necessárias ao cumprimento das suas funções;
+a) Organismos encarregados da gestão dos sistemas de garantia de depósitos ou de proteção dos investidores, quanto às informações necessárias ao cumprimento das suas funções;
 
 b) Entidades intervenientes em processos de liquidação de instituições de crédito, de sociedades financeiras, de instituições financeiras e autoridades com competência de supervisão sobre aquelas entidades;
 
 c) Pessoas encarregadas do controlo legal das contas e auditores externos de instituições de crédito, de sociedades financeiras, de empresas de seguros, de instituições financeiras, e autoridades com competência de supervisão sobre aquelas pessoas;
 
-d) Autoridades de supervisão dos Estados membros da Comunidade Europeia, quanto às informações previstas nas directivas comunitárias aplicáveis às instituições de crédito e instituições financeiras;
+d) Autoridades de supervisão dos Estados membros da Comunidade Europeia, quanto às informações previstas nas diretivas comunitárias aplicáveis às instituições de crédito e instituições financeiras;
 
-e) (Revogada.)
+e) [Revogada];
 
-f) Bancos centrais do Sistema Europeu de Bancos Centrais e outros organismos com uma função similar na sua qualidade de autoridades monetárias, caso as informações sejam relevantes para o exercício das respectivas tarefas legais, nomeadamente a aplicação da política monetária e a correspondente provisão de liquidez, a fiscalização dos sistemas de pagamento, compensação e liquidação e a salvaguarda da estabilidade do sistema financeiro;
+f) Bancos centrais do Sistema Europeu de Bancos Centrais e outros organismos com uma função similar na sua qualidade de autoridades monetárias, caso as informações sejam relevantes para o exercício das respetivas tarefas legais, nomeadamente a aplicação da política monetária e a correspondente provisão de liquidez, a fiscalização dos sistemas de pagamento, compensação e liquidação e a salvaguarda da estabilidade do sistema financeiro;
 
-g) Outras autoridades com competências para a supervisão dos sistemas de pagamentos.
+g) Outras autoridades com competências para a supervisão dos sistemas de pagamentos;
 
-2 - O Banco de Portugal pode igualmente trocar informações com:
+h) Organismos responsáveis pela manutenção da estabilidade do sistema financeiro na vertente macroprudencial;
+
+i) Organismos responsáveis por reestruturações destinadas a preservar a estabilidade do sistema financeiro;
+
+j) Sistemas de proteção institucional a que se refere o n.º 7 do artigo 113.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, e as autoridades responsáveis pela sua supervisão;
+
+k) Entidades responsáveis pela aplicação, pelo acompanhamento e pelo financiamento de medidas de resolução e de recapitalização;
+
+l) Câmaras de compensação ou qualquer outro organismo semelhante reconhecido pela lei nacional para garantir serviços de compensação ou de liquidação de contratos num dos respetivos mercados nacionais.
+
+2 - O Banco de Portugal pode igualmente trocar informações com as seguintes entidades caso tais informações sejam relevantes para o exercício das respetivas atribuições:
 
 a) A Autoridade Bancária Europeia, quanto às informações previstas nas diretivas europeias relevantes e no Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
 
-b) O Comité Europeu do Risco Sistémico, caso tais informações sejam relevantes para o exercício das suas atribuições legais, nos termos do disposto no Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+b) O Comité Europeu do Risco Sistémico, nos termos do disposto no Regulamento (UE) n.º 1092/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
+
+c) A Autoridade Europeia dos Valores Mobiliários e dos Mercados, nos termos das diretivas europeias relevantes e do Regulamento (UE) n.º 1095/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
+
+d) A Autoridade Europeia dos Seguros e Pensões Complementares de Reforma, criada pelo Regulamento (UE) n.º 1094/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
 
 3 - O Banco de Portugal pode trocar informações, no âmbito de acordos de cooperação que haja celebrado, com autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados.
 
@@ -28,19 +42,23 @@ b) O Comité Europeu do Risco Sistémico, caso tais informações sejam relevant
 
 5 - Ficam sujeitas a dever de segredo todas as autoridades, organismos e pessoas que participem nas trocas de informações referidas nos números anteriores.
 
-6 - As informações recebidas pelo Banco de Portugal nos termos do presente artigo só podem ser utilizadas:
+6 - As informações recebidas pelo Banco de Portugal nos termos das disposições relativas a troca de informações só podem ser utilizadas:
 
-a) Para exame das condições de acesso à actividade das instituições de crédito e das sociedades financeiras;
+a) Para exame das condições de acesso à atividade das instituições de crédito e das sociedades financeiras;
 
-b) Para supervisão, em base individual ou consolidada, da actividade das instituições de crédito, nomeadamente quanto a liquidez, solvabilidade, grandes riscos e demais requisitos de adequação de fundos próprios, organização administrativa e contabilística e controlo interno;
+b) Para supervisão, em base individual ou consolidada, da atividade das instituições de crédito, nomeadamente quanto a liquidez, solvabilidade, grandes riscos e demais requisitos de adequação de fundos próprios, organização administrativa e contabilística e controlo interno;
 
 c) Para aplicação de sanções;
 
-d) No âmbito de recursos interpostos de decisões do Ministro das Finanças ou do Banco de Portugal, tomadas nos termos das disposições aplicáveis às entidades sujeitas à supervisão deste;
+d) No âmbito de ações judiciais que tenham por objeto decisões tomadas pelo membro do Governo responsável pela área das finanças ou pelo Banco de Portugal no exercício das suas funções de supervisão e regulação;
 
-e) Para efeitos da política monetária e do funcionamento ou supervisão dos sistemas de pagamento.
+e) Para efeitos da política monetária e do funcionamento ou supervisão dos sistemas de pagamento;
 
-7 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado membro da Comunidade Europeia ou de países não membros com o consentimento expresso dessas entidades.
+f) Para assegurar o funcionamento correto dos sistemas de compensação em caso de incumprimento, ainda que potencial, por parte dos intervenientes nesse mercado.
+
+7 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado-Membro da União Europeia ou de países não membros com o consentimento expresso dessas entidades e, se for o caso, exclusivamente para os efeitos autorizados.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 

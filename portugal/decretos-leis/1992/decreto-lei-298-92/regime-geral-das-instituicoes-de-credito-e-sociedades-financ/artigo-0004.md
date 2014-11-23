@@ -1,8 +1,8 @@
-###### Artigo 4.º — Atividade das instituições de crédito
+###### Artigo 4.º — Actividade das instituições de crédito
 
-1 - Os bancos podem efetuar as operações seguintes:
+1 - Os bancos podem efectuar as operações seguintes:
 
-a) Receção de depósitos ou outros fundos reembolsáveis;
+a) Recepção de depósitos ou outros fundos reembolsáveis;
 
 b) Operações de crédito, incluindo concessão de garantias e outros compromissos, locação financeira e factoring;
 
@@ -10,11 +10,11 @@ c) Serviços de pagamento, tal como definidos no artigo 4.º do regime jurídico
 
 d) Emissão e gestão de outros meios de pagamento, não abrangidos pela alínea anterior, tais como cheques em suporte de papel, cheques de viagem em suporte de papel e cartas de crédito;
 
-e) Transações, por conta própria ou da clientela, sobre instrumentos do mercado monetário e cambial, instrumentos financeiros a prazo, opções e operações sobre divisas, taxas de juro, mercadorias e valores mobiliários;
+e) Transacções, por conta própria ou da clientela, sobre instrumentos do mercado monetário e cambial, instrumentos financeiros a prazo, opções e operações sobre divisas, taxas de juro, mercadorias e valores mobiliários;
 
-f) Participações em emissões e colocações de valores mobiliários e prestação de serviços correlativos;
+f) Participação em emissões e colocações de valores mobiliários e prestação de serviços correlativos;
 
-g) Atuação nos mercados interbancários;
+g) Actuação nos mercados interbancários;
 
 h) Consultoria, guarda, administração e gestão de carteiras de valores mobiliários;
 
@@ -34,13 +34,13 @@ o) Aluguer de cofres e guarda de valores;
 
 p) Locação de bens móveis, nos termos permitidos às sociedades de locação financeira;
 
-q) Prestação dos serviços e exercício das atividades de investimento a que se refere o artigo 199.º-A, não abrangidos pelas alíneas anteriores;
+q) Prestação dos serviços e exercício das actividades de investimento a que se refere o artigo 199.º-A, não abrangidos pelas alíneas anteriores;
 
 r) Emissão de moeda eletrónica;
 
 s) Outras operações análogas e que a lei lhes não proíba.
 
-2 - As restantes instituições de crédito só podem efetuar as operações permitidas pelas normas legais e regulamentares que regem a sua atividade.
+2 - As restantes instituições de crédito só podem efectuar as operações permitidas pelas normas legais e regulamentares que regem a sua actividade.
 
 > Nota: [Artigo 6.º, Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546) A aquisição da qualidade de membro de um mercado regulamentado continua a ser regulada por lei especial.
 

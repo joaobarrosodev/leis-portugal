@@ -1,19 +1,29 @@
 ###### Artigo 222.º — Requisitos da decisão que aplique sanção
 
-1 - A decisão que aplique sanção conterá:
+1 - A decisão que aplique coima contém:
 
-a) Identificação do arguido e dos eventuais comparticipantes;
+a) A identificação dos arguidos;
 
-b) Descrição do facto imputado e das provas obtidas, bem como das normas violadas e punitivas;
+b) A descrição dos factos imputados;
 
-c) Sanção ou sanções aplicadas, com indicação dos elementos que contribuíram para a sua determinação;
+c) A indicação dos elementos de prova que fundaram a decisão;
 
-d) Indicação dos termos em que a condenação pode ser impugnada judicialmente e tornar-se exequível;
+d) A indicação das normas jurídicas violadas e sancionatórias;
 
-e) Indicação de que, em caso de impugnação judicial, o juiz pode decidir mediante audiência ou, quando o arguido, o Ministério Público ou o Banco de Portugal não se oponham, mediante simples despacho;
+e) A indicação da sanção ou sanções aplicadas, com indicação dos elementos que contribuíram para a sua determinação;
 
-f) Indicação de que não vigora o princípio da proibição da reformatio in pejus;
+f) A condenação em custas e a indicação da pessoa ou pessoas obrigadas ao seu pagamento;
 
-g) Condenação em custas e indicação da pessoa ou pessoas obrigadas ao seu pagamento.
+g) [Revogada].
 
-2 - A notificação conterá, além dos termos da decisão e do montante das custas, a advertência de que a coima deverá ser paga no prazo de 15 dias úteis após o trânsito em julgado, sob pena de se proceder à sua cobrança coerciva.
+2 - A notificação da decisão contém:
+
+a) A advertência de que a coima e, quando for o caso, as custas, devem ser pagas no prazo de 10 dias úteis após a decisão se tornar definitiva ou transitar em julgado, sob pena de se proceder à sua cobrança coerciva;
+
+b) A indicação dos termos em que a condenação pode ser impugnada judicialmente e tornar-se exequível;
+
+c) A indicação de que, em caso de impugnação judicial, o tribunal pode decidir mediante audiência ou, caso o arguido, o Ministério Público e o Banco de Portugal não se oponham, mediante simples despacho;
+
+d) A indicação de que não vigora o princípio da proibição da reformatio in pejus.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

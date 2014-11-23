@@ -4,7 +4,7 @@
 
 a) Uma parcela até (euro) 10 000 de todos os depósitos abrangidos, no prazo máximo de sete dias;
 
-b) O remanescente até ao limite fixado no n.º 1 do artigo anterior, no prazo máximo de 20 dias úteis.
+b) O remanescente até ao limite fixado no n.º 1 do artigo 166.º, no prazo máximo de 20 dias úteis.
 
 2 - O prazo referido no número anterior é contado da data em que os depósitos se tenham tornado indisponíveis, podendo o Fundo, em circunstâncias absolutamente excepcionais e relativamente a casos individuais, solicitar ao Banco de Portugal uma prorrogação daquele prazo, por período não superior a 10 dias úteis.
 
@@ -31,6 +31,8 @@ c) (Revogada.)
 10 - Sem prejuízo de a utilização dos recursos financeiros enumerados no n.º 1 do artigo 162.º estar condicionada à verificação de uma situação de insuficiência dos recursos definidos no artigo 159.º, o Fundo poderá, antecipadamente, proceder aos estudos e planear e preparar os mecanismos de modo que o financiamento nas condições definidas no artigo 162.º permita o cumprimento dos prazos estabelecidos no n.º 1 do artigo 167.º
 
 11 - O Fundo ficará subrogado nos direitos dos depositantes na medida dos reembolsos que tiver efectuado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 

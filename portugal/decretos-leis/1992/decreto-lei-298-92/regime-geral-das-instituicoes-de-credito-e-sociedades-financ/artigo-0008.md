@@ -10,23 +10,25 @@ a) Estado, incluindo fundos e institutos públicos dotados de personalidade jur�
 
 b) Regiões autónomas e autarquias locais;
 
-c) Banco Europeu de Investimento e outros organismos internacionais de que Portugal faça parte e cujo regime jurídico preveja a faculdade de receberem do público, em território nacional, fundos reembolsáveis;
+c) Banco Europeu de Investimento e outros organismos internacionais públicos de que Portugal faça parte e cujo regime jurídico preveja a faculdade de receberem do público, em território nacional, fundos reembolsáveis;
 
 d) Empresas de seguros, no respeitante a operações de capitalização.
 
 4 - O disposto no n.º 2 não obsta ao exercício, a título profissional:
 
-a) Da recepção e transmissão de ordens e da consultoria para investimento em valores mobiliários, por consultores para investimento;
+a) Da receção e transmissão de ordens e da consultoria para investimento em valores mobiliários, por consultores para investimento;
 
-b) Da recepção e transmissão de ordens e da consultoria para investimento em instrumentos financeiros, por sociedades de consultoria para investimento;
+b) Da receção e transmissão de ordens e da consultoria para investimento em instrumentos financeiros, por sociedades de consultoria para investimento;
 
 c) Da gestão de sistemas de negociação multilateral, por sociedades gestoras de sistema de negociação multilateral, bem como por sociedades gestoras de mercado regulamentado;
 
 d) Da prestação de serviços de pagamento, por instituições de pagamento e instituições de moeda eletrónica, de acordo com as normas legais e regulamentares que regem a respetiva atividade;
 
-e) Da prestação de serviços incluídos no objecto legal das agências de câmbio, por instituições de pagamento, de acordo com as normas legais e regulamentares que regem a respectiva actividade;
+e) Da prestação de serviços incluídos no objeto legal das agências de câmbio, por instituições de pagamento, de acordo com as normas legais e regulamentares que regem a respetiva atividade;
 
 f) Da emissão de moeda eletrónica, por instituições de moeda eletrónica, de acordo com as normas legais e regulamentares que regem a respetiva atividade.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
