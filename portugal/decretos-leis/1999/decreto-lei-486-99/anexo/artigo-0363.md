@@ -6,7 +6,9 @@ a) As entidades gestoras de mercados regulamentados, de sistemas de negociação
 
 b) As instituições de investimento colectivo;
 
-c) As entidades gestoras de fundos de garantia e de sistemas de indemnização dos investidores.
+c) Controlo da idoneidade dos titulares dos órgãos de gestão, das pessoas que dirigem efetivamente a atividade e dos titulares de participações qualificadas, de acordo com os critérios definidos no artigo 30.º-D do Regime Geral das Instituições de Crédito e das Sociedades Financeiras, com as devidas adaptações;
+
+d) Controlo dos demais requisitos relativos aos dos titulares de órgãos de gestão e às das pessoas que dirigem efetivamente a atividade, designadamente a qualificação profissional e a disponibilidade, que sejam exigidos de acordo com a respetiva legislação complementar.
 
 2 - A supervisão prudencial é orientada pelos seguintes princípios:
 
@@ -19,6 +21,8 @@ c) Controlo da idoneidade dos titulares dos órgãos de gestão, das pessoas que
 3 - Para efeitos do disposto no número anterior, as entidades referidas no n.º 1 são obrigadas a prestar à CMVM as informações que esta considere necessárias à verificação, nomeadamente, do seu grau de liquidez e de solvabilidade, dos riscos em que incorrem, incluindo o nível de exposição a diferentes tipos de instrumentos financeiros, das práticas de gestão e controlo dos riscos a que estão ou possam vir a estar sujeitas e das metodologias adoptadas na avaliação dos seus activos, em particular daqueles que não sejam transaccionados em mercados de elevada liquidez e transparência.
 
 4 - A CMVM, através de regulamento, concretiza o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 
