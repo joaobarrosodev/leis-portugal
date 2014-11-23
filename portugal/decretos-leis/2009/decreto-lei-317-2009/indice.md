@@ -148,9 +148,9 @@
 
 [Artigo 33.º-F — Contabilidade e revisão legal de contas](anexo-i/artigo-0033-f.md)
 
-[Artigo 33.º-H — Apreciação do projeto de aquisição ou de aumento de participação qualificada](anexo-i/artigo-0033-h.md)
-
 [Artigo 33.º-G — Comunicação das participações qualificadas, seu aumento e diminuição](anexo-i/artigo-0033-g.md)
+
+[Artigo 33.º-H — Apreciação do projeto de aquisição ou de aumento de participação qualificada](anexo-i/artigo-0033-h.md)
 
 [Artigo 33.º-I — Comunicação pelas instituições de moeda eletrónica](anexo-i/artigo-0033-i.md)
 
