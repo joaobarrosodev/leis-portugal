@@ -18,4 +18,6 @@ b) Em base consolidada ou, se for caso disso, em base subconsolidada, semestralm
 
 5 - As instituições são obrigadas a informar o Banco de Portugal, de forma imediata, de qualquer situação em que as suas contrapartes em vendas com acordo de recompra e compras com acordo de revenda ou em operações de concessão ou de obtenção de empréstimos de valores mobiliários ou de mercadorias faltem ao cumprimento das suas obrigações.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45/2010 - Diário da República n.º 88/2010, Série I de 2010-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2010-613914), em vigor a partir de 2010-05-07

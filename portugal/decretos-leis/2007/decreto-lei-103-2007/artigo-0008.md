@@ -22,4 +22,6 @@ c) A actividade da carteira de negociação não exceder 6% da sua actividade gl
 
 5 - Se uma instituição exceder um limite fixado nas alíneas a) e b) do n.º 2 por um período superior a 15 dias de calendário, ou qualquer dos limites estabelecidos na alínea c) do n.º 2, deve passar a cumprir os requisitos estabelecidos na alínea a) do n.º 1 relativamente à actividade da sua carteira de negociação e notificar o Banco de Portugal.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328), em vigor a partir de 2011-07-21

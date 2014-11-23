@@ -48,6 +48,8 @@ x) «Posição de titularização» a posição de titularização definida no D
 
 z) «Posição de retitularização» a posição de retitularização definida no Decreto-Lei n.º 104/2007, de 3 de Abril.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328), em vigor a partir de 2011-07-21
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45/2010 - Diário da República n.º 88/2010, Série I de 2010-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2010-613914), em vigor a partir de 2010-05-07

@@ -7,3 +7,5 @@ a) Os ajustamentos de valor, para ter em conta a qualidade do crédito da contra
 b) Sob autorização prévia do Banco de Portugal, se o risco de posição de contraparte for tido em conta de forma adequada na avaliação das posições incluídas na carteira de negociação, o montante das perdas previsíveis relativamente ao risco de contraparte é nulo.
 
 2 - Para efeitos da alínea a) do número anterior, os ajustamentos em causa só devem ser incluídos nos fundos próprios nos termos do número anterior.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

@@ -9,3 +9,5 @@ a) A soma dos requisitos de fundos próprios previstos nas alíneas a) a c) do n
 b) O montante estabelecido no artigo 11.º
 
 3 - As empresas de investimento referidas no número anterior continuam sujeitas a todas as outras disposições relativas a risco operacional previstas no aviso do Banco de Portugal que regulamenta o Decreto-Lei n.º 104/2007, de 3 de Abril.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

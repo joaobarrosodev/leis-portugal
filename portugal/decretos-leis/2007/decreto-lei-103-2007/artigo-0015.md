@@ -21,3 +21,5 @@ c) Os riscos decorrentes das operações, acordos e contratos referidos no aviso
 7 - A soma dos riscos em relação a clientes ou a grupos de clientes ligados entre si, a que se refere o n.º 1, não deve exceder os limites definidos no aviso do Banco de Portugal.
 
 8 - Os activos representativos de créditos e de outros riscos sobre empresas de investimento reconhecidas de países terceiros e sobre câmaras de compensação e bolsas de instrumentos financeiros reconhecidas ficam sujeitos ao tratamento a definir em aviso do Banco de Portugal.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

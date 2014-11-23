@@ -23,3 +23,5 @@ a) «Companhia financeira» uma instituição financeira cujas filiais sejam exc
 b) «Companhia mista» uma empresa-mãe que não seja uma companhia financeira ou uma empresa de investimento ou uma companhia financeira mista na acepção do Decreto-Lei n.º 145/2006, de 31 de Julho, sendo, pelo menos uma das suas filiais, uma empresa de investimento;
 
 c) «Autoridades competentes» as autoridades nacionais habilitadas, por força de disposições legais ou regulamentares, a supervisionar as empresas de investimento.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
