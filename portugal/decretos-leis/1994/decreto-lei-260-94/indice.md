@@ -11,3 +11,5 @@
 [Artigo 4.º — Recursos](artigo-0004.md)
 
 [Artigo 5.º — Norma revogatória](artigo-0005.md)
+
+[Assinatura](assinatura.md)
