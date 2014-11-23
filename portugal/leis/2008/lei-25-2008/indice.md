@@ -136,13 +136,21 @@
 
 [Artigo 54.º — Coimas](artigo-0054.md)
 
+[Artigo 54.º-A — Agravamento dos limites das coimas](artigo-0054-a.md)
+
 [Artigo 55.º — Sanções acessórias](artigo-0055.md)
+
+[Artigo 55.º-A — Graduação da sanção](artigo-0055-a.md)
+
+[Artigo 55.º-B — Divulgação da decisão](artigo-0055-b.md)
 
 #### Secção III — Disposições processuais
 
 [Artigo 56.º — Competência das autoridades administrativas](artigo-0056.md)
 
 [Artigo 57.º — Competência judicial](artigo-0057.md)
+
+[Artigo 57.º-A — Comunicação de sanções](artigo-0057-a.md)
 
 ### Capítulo VI — Infracções disciplinares
 
