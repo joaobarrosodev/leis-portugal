@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei transpõe a Directiva n.º <a href="eurlex.asp?ano=2010&id=310L0076" title="Link para Directiva da Comunidade Europeia">2010/76/UE</a>, do Parlamento Europeu e do Conselho, de 24 de Novembro, que altera as Directivas n.os <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a> e <a href="eurlex.asp?ano=2006&id=306L0049" title="Link para Directiva da Comunidade Europeia">2006/49/CE</a>, ambas do Parlamento Europeu e do Conselho, de 14 de Junho, no que diz respeito aos requisitos de fundos próprios para a carteira de negociação e para retitularizações, bem como à análise das políticas de remuneração pelas autoridades de supervisão.
