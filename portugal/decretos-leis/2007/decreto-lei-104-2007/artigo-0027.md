@@ -16,4 +16,6 @@
 
 8 - As decisões a que se referem os n.os 3 e 5 devem ser reconhecidas como vinculativas e aplicadas pelas autoridades competentes dos Estados membros em causa.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07

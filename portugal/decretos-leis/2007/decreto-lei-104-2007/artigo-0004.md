@@ -13,3 +13,5 @@ d) Detenção pela empresa-mãe da maioria dos direitos de voto ou do direito de
 2 - O disposto no número anterior é também aplicável às instituições de crédito que sejam filiais de uma companhia financeira, quando ambas estejam estabelecidas em Portugal e desde que a companhia financeira se encontre abrangida pelas normas previstas no n.º 1 do artigo 5.º
 
 3 - As condições em que o n.º 1 do artigo 3.º é aplicável à Caixa Central de Crédito Agrícola Mútuo e às Caixas de Crédito Agrícola Mútuo integradas no Sistema Integrado do Crédito Agrícola Mútuo (SICAM) são estabelecidas por aviso do Banco de Portugal.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

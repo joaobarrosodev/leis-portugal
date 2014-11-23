@@ -15,3 +15,5 @@
 7 - Sem prejuízo do disposto nos números anteriores e do artigo 20.º, as instituições de crédito autorizadas a utilizar o método IRB não devem voltar a utilizar o método padrão, salvo por motivos devidamente fundamentados e mediante autorização do Banco de Portugal.
 
 8 - Sem prejuízo do disposto nos n.os 1 a 6 e do artigo 20.º, as instituições de crédito autorizadas, nos termos do n.º 5 do artigo 17.º, a utilizar estimativas próprias de LGD e de CF não devem voltar a utilizar os valores de LGD e os CF referidos no n.º 4 do artigo 17.º, salvo por motivos devidamente fundamentados e mediante autorização do Banco de Portugal.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

@@ -14,6 +14,8 @@
 
 > Nota: [Declaração de Rectificação n.º 53-B/2007 - Diário da República n.º 106/2007, 2º Suplemento, Série I de 2007-06-01](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/53-b-2007-653309) A retificação ao nº 5 do presente artigo produz efeitos a partir do dia 1 de janeiro de 2008.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 45/2010 - Diário da República n.º 88/2010, Série I de 2010-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2010-613914), em vigor a partir de 2010-05-07
 
 > Retificado pelo/a [Declaração de Rectificação n.º 53-B/2007 - Diário da República n.º 106/2007, 2º Suplemento, Série I de 2007-06-01](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/53-b-2007-653309)

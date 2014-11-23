@@ -15,3 +15,5 @@ e) Relativamente às posições em risco sobre acções de entidades cujas obrig
 f) Relativamente às posições de risco sobre uma instituição que assumam a forma de reservas mínimas exigidas pelo BCE ou pelo banco central de um Estado membro, em termos a definir por aviso do Banco de Portugal.
 
 2 - Para efeitos da alínea c) do número anterior, as posições em risco sobre acções de uma instituição de crédito são consideradas materialmente relevantes se o seu valor agregado exceder, em média, durante o ano anterior, 10% dos fundos próprios da instituição de crédito ou 5% se o número daquelas posições for inferior a 10.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

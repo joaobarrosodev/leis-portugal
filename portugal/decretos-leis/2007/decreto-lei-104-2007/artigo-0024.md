@@ -14,4 +14,6 @@ a) Até 31 de Dezembro de 2010, os critérios e metodologias gerais utilizados n
 
 b) Sem prejuízo do disposto no artigo 80.º do RGICSF, uma descrição sumária do resultado do exercício de supervisão e das medidas impostas nos casos de não conformidade com o disposto no aviso referido no número anterior que sejam identificados, anualmente, a partir de Dezembro de 2011.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31

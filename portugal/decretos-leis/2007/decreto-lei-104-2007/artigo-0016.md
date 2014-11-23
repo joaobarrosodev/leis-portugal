@@ -61,3 +61,5 @@ c) A principal fonte de reembolso da obrigação ser o rendimento produzido pelo
 9 - A classe de risco referida na alínea g) do n.º 1 inclui o valor residual das operações de locação, a não ser que este esteja incluído nas posições em risco da locação.
 
 10 - A metodologia utilizada pelas instituições de crédito para afectar as posições às diferentes classes de risco deve ser adequada e consistente.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

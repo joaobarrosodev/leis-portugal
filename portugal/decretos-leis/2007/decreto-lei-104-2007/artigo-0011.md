@@ -20,4 +20,6 @@ d) A contraparte estar estabelecida em Portugal; e
 
 e) Não existirem impedimentos significativos, de direito ou de facto, actuais ou previstos, a uma transferência rápida de fundos próprios ou ao pronto reembolso de passivos pela contraparte à instituição de crédito.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 > Retificado pelo/a [Declaração de Rectificação n.º 53-B/2007 - Diário da República n.º 106/2007, 2º Suplemento, Série I de 2007-06-01](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/53-b-2007-653309), produz efeitos a partir de 2007-04-04

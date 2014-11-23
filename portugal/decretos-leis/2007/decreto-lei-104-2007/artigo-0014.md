@@ -17,3 +17,5 @@ e) Os sistemas de notação são devidamente documentados, incluindo os fundamen
 3 - As instituições de crédito que solicitem a autorização para a utilização do método IRB devem demonstrar que têm vindo a utilizar sistemas de notação que preenchem os requisitos estabelecidos em aviso do Banco de Portugal para efeitos de avaliação e gestão interna do risco, pelo menos, durante os três anos anteriores ao pedido de autorização.
 
 4 - As instituições de crédito que solicitem autorização para a utilização de estimativas próprias de LGD e ou CF devem demonstrar que as têm vindo a efectuar e a usar de uma forma que preencha os requisitos mínimos estabelecidos em aviso do Banco de Portugal pelo menos nos três anos anteriores ao pedido de autorização.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

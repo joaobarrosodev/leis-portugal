@@ -9,3 +9,5 @@
 4 - Sem prejuízo do disposto no artigo seguinte, a utilização do método AMA, baseado nos sistemas operacionais de avaliação de risco das instituições de crédito, depende de autorização do Banco de Portugal.
 
 5 - O Banco de Portugal regulamenta por aviso as disposições previstas nos números anteriores.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

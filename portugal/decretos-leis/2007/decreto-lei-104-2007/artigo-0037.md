@@ -11,3 +11,5 @@ b) Para efeitos da base de incidência dos limites aos grandes riscos, o termo �
 c) Sem prejuízo do disposto na alínea seguinte, sempre que, para efeitos da determinação da base de incidência dos limites aos grandes riscos, seja permitido o reconhecimento da protecção real ou da protecção pessoal de crédito, esse reconhecimento fica sujeito ao cumprimento de requisitos de elegibilidade e outros requisitos mínimos, previstos nos artigos 21.º a 23.º, para efeitos do cálculo dos montantes ponderados pelo risco de acordo com o método padrão;
 
 d) Quando uma instituição de crédito, autorizada a utilizar estimativas próprias de LGD e de CF para efeitos do método IRB, for autorizada pelo Banco de Portugal a reconhecer os efeitos das cauções financeiras no cálculo do valor exposto a risco, o reconhecimento da protecção de crédito fica sujeito aos requisitos previstos nos artigos 14.º a 20.º
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

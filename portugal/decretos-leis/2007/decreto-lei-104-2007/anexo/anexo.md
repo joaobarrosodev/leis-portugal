@@ -142,6 +142,8 @@ Os princípios estabelecidos na presente alínea devem ser aplicados pelas insti
 
 > Nota: [Artigo 8.º, Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328) As alterações introduzidas ao presente anexo, aplicam-se: a) Às remunerações devidas com base em contratos celebrados antes de 1 de Janeiro de 2011 e concedidas ou pagas após essa data; e b) Às remunerações concedidas, mas ainda não pagas, antes de 1 de Janeiro de 2011, relativamente a serviços prestados em 2010.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 88/2011 - Diário da República n.º 138/2011, Série I de 2011-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2011-669328), em vigor a partir de 2011-07-21, produz efeitos a partir de 2011-12-31
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31

@@ -21,3 +21,5 @@ b) Não são aplicáveis determinados requisitos em matéria de divulgação de 
 6 - Até 1 de Janeiro de 2008, quando as instituições de crédito exercerem a opção prevista no n.º 1, não são aplicáveis os artigos 28.º a 31.º do presente decreto-lei e o artigo 116.º-A do RGICSF.
 
 7 - Até 31 de Dezembro de 2011, as instituições podem considerar 180 dias para efeitos da noção de elementos vencidos, no que se refere às posições sobre entidades referidas na alínea c) do n.º 1 do artigo 10.º
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
