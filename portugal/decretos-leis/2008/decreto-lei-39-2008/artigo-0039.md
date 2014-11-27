@@ -8,7 +8,7 @@ b) Pelo Turismo de Portugal, I. P., verificado o cumprimento dos critérios espe
 
 2 - Os requisitos exigidos para a atribuição de classificação podem ser dispensados, oficiosamente ou a requerimento, quando a sua estrita observância for suscetível de:
 
-a) Afetar as características arquitetónicas ou estruturais dos edifícios que estejam classificados a nível nacional, regional ou local ou que possuam valor histórico, arquitetónico, artístico ou cultural;
+«a) Afetar as características arquitetónicas ou estruturais dos edifícios que estejam classificados de interesse nacional, de interesse público ou de interesse municipal ou que possuam valor histórico, arquitetónico, artístico ou cultural;»
 
 b) Prejudicar ou impedir a classificação de projetos inovadores e valorizantes da oferta turística.
 
@@ -23,5 +23,7 @@ b) Prejudicar ou impedir a classificação de projetos inovadores e valorizantes
 7 - Os requisitos exigidos para a atribuição da categoria são ainda dispensados, no caso dos empreendimentos turísticos referidos nas alíneas a) a c) do n.º 1 do artigo 4.º e alínea c) do n.º 3 do artigo 18.º, sempre que verificado o cumprimento dos critérios específicos para esse efeito previstos na portaria referida na alínea a) do n.º 2 do artigo 4.º
 
 8 - O cumprimento dos critérios específicos referidos no número anterior é verificado em sede de auditoria de classificação a que se refere o artigo 36.º
+
+> Rectificado pelo/a [Declaração de Retificação n.º 19/2014 - Diário da República n.º 58/2014, Série I de 2014-03-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2014-572121), em vigor a partir de 2014-01-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28

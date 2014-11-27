@@ -10,4 +10,6 @@ b) Fixar a capacidade máxima e atribuir a classificação dos empreendimentos d
 
 c) Fixar a capacidade máxima e atribuir a classificação dos parques de campismo e de caravanismo;
 
-d) Efectuar e manter o registo do alojamento local disponível ao público.
+d) (Revogada).
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 128/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2014-56384880), em vigor a partir de 2014-11-27

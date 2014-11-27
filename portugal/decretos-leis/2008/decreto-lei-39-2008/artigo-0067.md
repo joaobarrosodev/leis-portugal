@@ -2,9 +2,9 @@
 
 1 - Constituem contra-ordenações:
 
-a) A oferta de serviços de alojamento turístico sem título válido de abertura ou, no caso de estabelecimentos de alojamento local, sem a realização de mera comunicação prévia para registo ou com o registo cancelado;
+a) A oferta de serviços de alojamento turístico sem título válido de abertura;
 
-b) O não cumprimento pelo estabelecimento de alojamento local dos requisitos mínimos previstos no n.º 2 do artigo 3.º ou do disposto no n.º 7 do mesmo artigo;
+b) [Revogada];
 
 c) O não cumprimento dos requisitos gerais de instalação previstos no artigo 5.º;
 
@@ -18,7 +18,7 @@ g) O desrespeito pela área máxima prevista para instalações de carácter com
 
 h) A não apresentação ou a apresentação fora do prazo da declaração referida no artigo 29.º e a falta de apresentação do requerimento necessário para proceder à reconversão da classificação previsto no n.º 2 do artigo 75.º;
 
-i) A não afixação ou a afixação fora de prazo, no exterior, da placa identificativa do estabelecimento de alojamento local, ou da placa identificativa da classificação do empreendimento turístico, tal como previsto, respetivamente, no n.º 7 do artigo 3.º e nos n.os 7 e 8 do artigo 36.º;
+i) A não afixação ou a afixação fora de prazo, no exterior, da placa identificativa da classificação do empreendimento turístico, tal como previsto nos n.os 7 e 8 do artigo 36.º;
 
 j) A não comunicação da alteração dos elementos constantes do registo no prazo de 10 dias após a sua verificação, nos termos do n.º 2 do artigo 40.º;
 
@@ -65,5 +65,7 @@ dd) A falta de remessa a cada um dos proprietários de uma cópia do título con
 4 - As contraordenações previstas nas alíneas b), c), n), o), p), z), aa), bb) e cc) do n.º 1 são punidas com coima de (euro) 1 000 a (euro) 3 740,98, no caso de pessoa singular, e de (euro) 10 000 a (euro) 44 891, 82, no caso de pessoa coletiva.
 
 5 - A contraordenação prevista na alínea a) do n.º 1 é punida com coima de (euro) 2 500 a (euro) 3 740,98, no caso de pessoa singular, e de (euro) 25 000 a (euro) 44 891,82, no caso de pessoa coletiva.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 128/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2014-56384880), em vigor a partir de 2014-11-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28
