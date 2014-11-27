@@ -16,7 +16,7 @@ e) A não prestação das garantias exigidas no n.º 1 do artigo 6.º
 
 a) A infracção ao disposto no n.º 3 do artigo 33.º;
 
-b) A oferta e reserva de serviços em empreendimentos turísticos sem título válido de abertura, bem como a intermediação na venda dos produtos de agentes de animação turística não registados.
+b) A oferta e reserva de serviços em empreendimentos turísticos sem título válido de abertura, e em estabelecimentos de alojamento local não registados, bem como a intermediação na venda de produtos de agentes de animação turística não registados.
 
 3 - Constituem contra-ordenações, punidas com coima de (euro) 500 a (euro) 3000 e de (euro) 1000 a (euro) 10 000, conforme se trate, respectivamente, de pessoa singular ou colectiva, os seguintes comportamentos:
 
@@ -41,5 +41,7 @@ a) A infracção ao disposto nos n.os 3 e 4 do artigo 5.º;
 b) A violação ao disposto no n.º 4 do artigo 8.º
 
 6 - A infracção ao disposto no artigo 14.º constitui contra-ordenação punida nos termos previstos no Decreto-Lei n.º 156/2005, de 15 de Setembro, alterado pelo Decreto-Lei n.º 371/2007, de 6 de Novembro, pelo Decreto-Lei n.º 118/2009, de 19 de Maio, e pelo Decreto-Lei n.º 317/2009, de 30 de Outubro.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 128/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2014-56384880), em vigor a partir de 2014-11-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2012-174544), em vigor a partir de 2012-08-29
