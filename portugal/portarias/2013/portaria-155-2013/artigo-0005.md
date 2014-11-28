@@ -1,8 +1,8 @@
 ###### Artigo 5.º — Apoio financeiro
 
-1 - O apoio a atribuir pelo IPDJ, I. P., por cada estágio aprovado, tem o valor máximo de (euro) 1000, devendo a transferência dos apoios financeiros concedidos no âmbito deste programa ser feita da seguinte forma:
+1 - O apoio a atribuir pelo IPDJ, I.P., por cada estágio aprovado, tem o valor máximo de (euro) 2000, devendo a transferência dos apoios financeiros concedidos no âmbito deste programa ser feita da seguinte forma:
 
-a) 50 % do valor total, de uma única vez, após aprovação da candidatura;
+a) 50% do valor total, de uma única vez, após aprovação da candidatura ao estágio pelo IEFP, I.P. e do IDA pelo IPDJ, I.P.;
 
 b) Os restantes 50 %, após a aprovação do relatório final pelo IPDJ, I. P.
 
@@ -15,5 +15,7 @@ b) Os restantes 50 %, após a aprovação do relatório final pelo IPDJ, I. P.
 5 - O incumprimento do disposto nos números 2 e 3 implica a devolução das verbas indevidamente aplicadas pela entidade beneficiária ao IPDJ, I. P.
 
 6 - Caso a despesa justificada não atinja o valor do apoio atribuído, a entidade beneficiária deve devolver todas as quantias não justificadas ao IPDJ, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 249/2014 - Diário da República n.º 230/2014, Série I de 2014-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/249-2014-59077886), em vigor a partir de 2014-11-28
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2013 - Diário da República n.º 152/2013, Série I de 2013-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/254-2013-499181), em vigor a partir de 2013-08-09
