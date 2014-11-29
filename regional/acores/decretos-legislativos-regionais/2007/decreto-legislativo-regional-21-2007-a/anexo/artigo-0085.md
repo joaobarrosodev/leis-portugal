@@ -2,11 +2,13 @@
 
 1 - A carreira docente é remunerada de acordo com as escalas indiciárias constantes do anexo i do presente Estatuto, do qual faz parte integrante.
 
-2 - A retribuição mensal devida pelo exercício de funções docentes em regime de contrato de trabalho, com horário completo, nos termos do artigo 50.º do presente Estatuto, é igualmente determinada pelos índices constantes do anexo i do presente Estatuto, sendo aplicável aos docentes licenciados profissionalizados em exercício de funções com habilitação própria o índice 126 ou 151, consoante corresponda ou não ao 1.º ano de serviço.
+2 - (Revogado).
 
-3 - A retribuição horária devida pela prestação de funções em regime de contrato ou de aquisição de serviços como formador de cursos profissionais ministrados em escolas públicas é igualmente determinada pelos índices constantes no anexo i para os docentes contratados, considerando-se como profissionalizados os que sejam detentores de certificado de formador válido para a área a ministrar.
+3 - (Revogado).
 
 4 - O valor a que corresponde o índice 100 das escalas indiciárias e índices referidos nos números anteriores é o que estiver fixado para os docentes directamente dependentes da administração central.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2014/A - Diário da República n.º 231/2014, Série I de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2014-59118383), em vigor a partir de 2014-11-29, produz efeitos a partir de 2014-09-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2009/A - Diário da República n.º 139/2009, Série I de 2009-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2009-492723), em vigor a partir de 2009-07-22, produz efeitos a partir de 2009-04-21
 
