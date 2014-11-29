@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Produção de efeitos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Regulamento de candidatura à atribuição do selo de Escola Voluntária
 
 [Artigo 1.º — Objeto](anexo-i/artigo-0001.md)
