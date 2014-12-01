@@ -1,7 +1,9 @@
 ###### Artigo 13.º — Peritos
 
-1 - A ACSS, I. P., pode recorrer a peritos para as áreas de codificação e auditoria à codificação clínica, sistemas de classificação de doentes e formação de preços, e nomenclaturas, de entre especialistas com qualificações e experiência nas respectivas áreas.
+1 - A ACSS, I.P., pode recorrer a peritos nas áreas de codificação e auditoria à codificação clínica, sistemas de classificação de doentes e formação de preços e nomenclaturas, especificações técnicas de tecnologias de equipamentos e auditorias de cumprimento de requisitos de funcionamento e organização de instalações de prestação de cuidados de saúde e definição das redes nacionais de especialidades hospitalares e de referenciação, de entre especialistas com qualificações e experiência nas respetivas áreas.
 
 2 - Os peritos são designados por despacho do conselho directivo da ACSS.
 
 3 - A compensação pela prestação de serviços dos peritos que não sejam trabalhadores ou colaboradores da ACSS, I. P., é fixada por despacho dos membros do Governo responsáveis pelas áreas das finanças e da saúde.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 173/2014 - Diário da República n.º 224/2014, Série I de 2014-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2014-58940164), em vigor a partir de 2014-12-01

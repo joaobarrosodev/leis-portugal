@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Conselho consultivo](artigo-0007.md)
 
+[Artigo 7.º-A — Comissão Nacional de Cuidados Paliativos](artigo-0007-a.md)
+
 [Artigo 8.º — Organização interna](artigo-0008.md)
 
 [Artigo 9.º — Estatuto dos membros do conselho directivo](artigo-0009.md)
