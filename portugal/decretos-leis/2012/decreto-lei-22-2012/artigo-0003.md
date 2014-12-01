@@ -40,6 +40,10 @@ r) Emitir pareceres sobre planos directores de unidades de saúde, bem como sobr
 
 s) Emitir pareceres sobre a aquisição e expropriação de terrenos e edifícios para a instalação de serviços de saúde, bem como sobre projectos das instalações de prestadores de cuidados de saúde.
 
+t)  Coordenar a nível regional a gestão da Rede Nacional de Cuidados Paliativos, de acordo com as orientações definidas a nível nacional.
+
 3 - Para a prossecução das suas atribuições, as ARS, I. P., podem colaborar entre si e com outras entidades do sector público ou privado, com ou sem fins lucrativos, nos termos da legislação em vigor.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 173/2014 - Diário da República n.º 224/2014, Série I de 2014-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2014-58940164), em vigor a partir de 2014-12-01
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 127/2014 - Diário da República n.º 161/2014, Série I de 2014-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2014-56304801), em vigor a partir de 2014-09-01
