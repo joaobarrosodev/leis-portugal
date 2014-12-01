@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-07-27 | Regulamento (UE) n. ° 649/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012 |
+| 2014-12-01 | REGULAMENTO DELEGADO (UE) N. o 1078/2014 |

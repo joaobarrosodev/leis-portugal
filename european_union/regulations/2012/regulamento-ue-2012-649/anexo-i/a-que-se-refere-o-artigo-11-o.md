@@ -1,0 +1,115 @@
+#### (a que se refere o artigo 11.º)
+
+Esta lista inclui os produtos químicos passíveis de notificação PIC. Não inclui produtos químicos já sujeitos ao procedimento PIC, que constam da parte 3 do presente anexo.
+
+| Produto químico | N.º CAS | N.º Einecs | Código NC | Categoria [(^1^)](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0030) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0031) |
+| --- | --- | --- | --- | --- | --- |
+| 1,3-Dicloropropeno | 542-75-6 | 208-826-5 | 2903 29 00 | p | b |
+| 2-Naftilamina (naftalen-2-amina) e respetivos sais | 91-59-8, 553-00-4, 612-52-2 e outros | 202-080-4, 209-030-0, 210-313-6 e outros | 2921 45 00 | i | b |
+| 4-Aminobifenilo (bifenil-4-amina) e respetivos sais | 92-67-1, 2113-61-3 e outros | 202-177-1 e outros | 2921 49 80 | i | b |
+| 4-Nitrobifenilo | 92-92-3 | 202-204-7 | 2904 20 00 | i | b |
+| Acefato | 30560-19-1 | 250-241-2 | 2930 90 85 | p | b |
+| Alacloro | 15972-60-8 | 240-110-8 | 2924 29 95 | p | b |
+| Aldicarbe | 116-06-3 | 204-123-2 | 2930 90 85 | p | sr |
+| Amitraze | 33089-61-1 | 251-375-4 | 2925 29 00 | p | b |
+| Antraquinona | 84-65-1 | 201-549-0 | 2914 61 00 | p | b |
+| Fibras de amianto: Crisotilo | 12001-29-5 ou 132207-32-0 |  | 2524 90 00 | i | b |
+| Atrazina | 1912-24-9 | 217-617-8 | 2933 69 10 | p | b |
+| [▼M1](http://publications.europa.eu/resource/celex/32014R1078) ————— |  |  |  |  |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32014R1078R%2801%29) |  |  |  |  |  |
+| Azocicloestanho | 41083-11-8 | 255-209-1 | 2933 99 80 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
+| Benfuracarbe | 82560-54-1 | n.d. | 2932 99 00 | p | b |
+| Benzidina e respetivos sais | 92-87-5, 36341-27-2 e outros | 202-199-1, 252-984-8 e outros | 2921 59 90 | i | sr |
+| Derivados da benzidina | — | — |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32014R1078) |  |  |  |  |  |
+| Bitertanol | 55179-31-2 | 259-513-5 | 2933 99 80 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
+| Butralina | 33629-47-9 | 251-607-4 | 2921 49 00 | p | b |
+| Cadusafos | 95465-99-9 | n.d. | 2930 90 99 | p | b |
+| Carbaril | 63-25-2 | 200-555-0 | 2924 29 95 | p | b |
+| Carbofurão | 1563-66-2 | 216-353-0 | 2932 99 00 | p | b |
+| Carbossulfão | 55285-14-8 | 259-565-9 | 2932 99 00 | p | b |
+| [▼M1](http://publications.europa.eu/resource/celex/32014R1078) |  |  |  |  |  |
+| Clorato | 7775-09-9 10137-74-3 7783-92-8 e outros | 231-887-4 233-378-2 232-034-9 | 2829 11 00 2829 19 00 2843 29 00 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
+| Clorfenapir | 122453-73-0 |  | 2933 99 90 | p | sr |
+| Clortal-dimetilo | 1861-32-1 | 217-464-7 | 2917 39 95 | p | b |
+| Clozolinato | 84332-86-5 | 282-714-4 | 2934 99 90 | p | b |
+| [▼M1](http://publications.europa.eu/resource/celex/32014R1078) |  |  |  |  |  |
+| Cinidão-etilo | 142891-20-1 | n.d. | 2925 19 95 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
+| Cianamida | 420-04-2 | 206-992-3 | 2853 00 90 | p | sr |
+| [▼M1](http://publications.europa.eu/resource/celex/32014R1078) |  |  |  |  |  |
+| Ciclanilida | 113136-77-9 | 419-150-7 | 2924 29 98 | p | b |
+| Ci-hexaestanho | 13121-70-5 | 236-049-1 | 2931 90 90 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
+| Diazinão | 333-41-5 | 206-373-8 | 2933 59 10 | p | sr |
+| Diclobenil | 1194-65-6 | 214-787-5 | 2926 90 95 | p | b |
+| Diclorana | 99-30-9 | 202-746-4 | 2921 42 00 | p | b |
+| Diclorvos | 62-73-7 | 200-547-7 | 2919 90 00 | p | sr |
+| Dicofol | 115-32-2 | 204-082-0 | 2906 29 00 | p | b |
+| Dicofol com teor de p, p′-dicofol inferior a 78 % ou teor de DDT e compostos afins inferior a 1 g/kg | 115-32-3 | 204-082-0 | 2906 29 00 | p | b |
+| Dimetenamida | 87674-68-8 | n.d. | 2934 99 90 | p | b |
+| Diniconazole-M | 83657-18-5 | n.a. | 2933 99 80 | p | b |
+| Dinoterbe | 1420-07-1 | 215-813-8 | 2908 99 90 | p | b |
+| Endossulfão | 115-29-7 | 204-079-4 | 2920 90 85 | p | b |
+| Etalfluralina | 55283-68-6 | 259-564-3 | 2921 43 00 | p | b |
+| [▼M1](http://publications.europa.eu/resource/celex/32014R1078) |  |  |  |  |  |
+| Etoxissulfurão | 126801-58-9 | n.d. | 2933 59 95 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
+| Etoxiquina | 91-53-2 | 202-075-7 | 2933 49 90 | p | b |
+| Fenarimol | 60168-88-9 | 262-095-7 | 2933 59 95 | p | b |
+| Fenitrotião | 122-14-5 | 204-524-2 | 2920 19 00 | p | sr |
+| Fentião | 55-38-9 | 200-231-9 | 2930 90 85 | p | sr |
+| Acetato de fentina | 900-95-8 | 212-984-0 | 2931 00 95 | p | b |
+| Hidróxido de fentina | 76-87-9 | 200-990-6 | 2931 00 95 | p | b |
+| Flurprimidol | 56425-91-3 | n.d. | 2933 59 95 | p | b |
+| Guazatina | 108173-90-6 115044-19-4 | 236-855-3 | 3808 99 90 | p | b |
+| Ácido indolilacético | 87-51-4 | 201-748-2 | 2933 99 80 | p | b |
+| Metamidofos [(^3^)](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0032) | 10265-92-6 | 233-606-0 | 2930 50 00 | p | b |
+| Brometo de metilo | 74-83-9 | 200-813-2 | 2903 39 11 | p | b |
+| Paratião-metilo [(^(#)^)](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0033) | 298-00-0 | 206-050-1 | 2920 11 00 | p | b |
+| Monometildibromodifenilmetano; Denominação comercial: DBBT | 99688-47-8 | 401-210-1 | 2903 69 90 | i | b |
+| Monometildiclorodifenilmetano; Denominação comercial: Ugilec 121 ou Ugilec 21 | — | 400-140-6 | 2903 69 90 | i | b |
+| Monometiltetraclorodifenilmetano; Denominação comercial: Ugilec 141 | 76253-60-6 | 278-404-3 | 2903 69 90 | i | b |
+| Nicotina | 54-11-5 | 200-193-3 | 2939 99 00 | p | b |
+| Nitrofena | 1836-75-5 | 217-406-0 | 2909 30 90 | p | b |
+| Nonilfenóis C6H4(OH)C9H19 | 25154-52-3 (nonilfenol), | 246-672-0 | 2907 13 00 | i | sr |
+| 84852-15-3 (4-nonilfenol ramificado), | 284-325-5 |  |  |  |  |
+| 11066-49-2 (isononilfenol), | 234-284-4 |  |  |  |  |
+| 90481-04-2, (nonilfenol ramificado), | 291-844-0 |  |  |  |  |
+| 104-40-5 (p-nonilfenol) e outros | 203-199-4 e outros |  |  |  |  |
+| Etoxilatos de nonilfenol (C2H4O)nC15H24O | 9016-45-9, 26027-38-3, 68412-54-4, 37205-87-1, 127087-87-0 e outros |  | 3402 13 00 | i | sr |
+| p | b |  |  |  |  |
+| Éter octabromodifenílico | 32536-52-0 | 251-087-9 | 2909 30 38 | i | sr |
+| [▼M1](http://publications.europa.eu/resource/celex/32014R1078) |  |  |  |  |  |
+| Oxadiargil | 39807-15-3 | 254-637-6 | 2934 99 90 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
+| Oxidemetão-metilo | 301-12-2 | 206-110-7 | 2930 90 85 | p | b |
+| Paraquato | 4685-14-7 | 225-141-7 | 2933 39 99 | p | b |
+| 1910-42-5 | 217-615-7 |  |  |  |  |
+| 2074-50-2 | 218-196-3 |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32014R1078) |  |  |  |  |  |
+| Derivados de perfluorooctanossulfonatos (incluindo polímeros), não abrangidos pela entrada Ácido perfluorooctanossulfónico, Perfluorooctanossulfonatos, Perfluorooctanossulfonamidas, Perfluorooctanossulfonilos | 57589-85-2 68081-83-4 e outros | 260-837-4 268-357-7 | 2924 29 98 3824 90 97 | i | sr |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
+| Fosalona | 2310-17-0 | 218-996-2 | 2934 99 90 | p | b |
+| Procimidona | 32809-16-8 | 251-233-1 | 2925 19 95 | p | b |
+| Propacloro | 1918-16-7 | 217-638-2 | 2924 29 98 | p | b |
+| Propisocloro | 86763-47-5 | n.d. | 2924 29 98 | p | b |
+| Pirazofos | 13457-18-6 | 236-656-1 | 2933 59 95 | p | b |
+| Quintozeno | 82-68-8 | 201-435-0 | 2904 90 85 | p | b |
+| [▼M1](http://publications.europa.eu/resource/celex/32014R1078) |  |  |  |  |  |
+| Rotenona | 83-79-4 | 201-501-9 | 2932 99 00 | p | sr |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
+| Simazina | 122-34-9 | 204-535-2 | 2933 69 10 | p | b |
+| Tecnazeno | 117-18-0 | 204-178-2 | 2904 90 85 | p | b |
+| Tiobencarbe | 28249-77-6 | 248-924-5 | 2930 20 00 | p | b |
+| Tiodicarbe | 59669-26-0 | 261-848-7 | 2930 90 85 | p | b |
+| Tolilfluanida | 731-27-1 | 211-986-9 | 2930 90 85 | p | sr |
+| Triclorfão | 52-68-6 | 200-149-3 | 2931 00 95 | p | b |
+| Triciclazole | 41814-78-2 | 255-559-5 | 2934 99 90 | p | b |
+| Trifluralina | 1582-09-8 | 216-428-8 | 2921 43 00 | p | b |
+| Compostos triorganoestânicos, exceto compostos de tributilestanho | — | — | 2931 00 95 e outros | p | sr |
+| Vinclozolina | 50471-44-8 | 256-599-6 | 2934 99 90 | p | b |
+| (^1^)Categoria: p – pesticidas; i – produto químico industrial. (^2^)Limitações da utilização: sr – restrição severa, b – proibição (aplicável à categoria ou categorias em causa).N.º CAS = Número de registo do Chemical Abstracts Service. (^3^)Esta entrada não afeta a entrada do Anexo I, parte 3, relativa às formulações líquidas solúveis da substância com teor do ingrediente ativo superior a 600 g/l. (^#^) Produtos químicos sujeitos, ou parcialmente sujeitos, ao procedimento internacional PIC. |  |  |  |  |  |
