@@ -22,8 +22,10 @@ h) Assegurar e coordenar a elaboração do orçamento de funcionamento do MS e d
 
 i) Promover a aplicação das medidas de política de organização e de recursos humanos definidas para a Administração Pública, coordenando e apoiando os serviços e organismos do MS na respectiva implementação, bem como emitir pareceres em matéria de organização, recursos humanos e criação ou alteração de mapas de pessoal;
 
-j) Efectuar o controlo da gestão através da avaliação continuada dos indicadores de desempenho e da prática das instituições e serviços do sistema de saúde, bem como desenvolver e implementar modelos de gestão de risco económico-financeiro para o sistema de saúde.
+j) Efectuar o controlo da gestão através da avaliação continuada dos indicadores de desempenho e da prática das instituições e serviços do sistema de saúde, bem como desenvolver e implementar modelos de gestão de risco económico-financeiro para o sistema de saúde;
+
+k) Acompanhar a coordenação e a gestão da Rede Nacional de Cuidados Paliativos, em articulação com os demais organismos competentes.
 
 3 - A ACSS, I. P., é dirigida por um conselho directivo, constituído por um presidente, um vice-presidente e dois vogais.
 
-> Nota: [Artigo 17.º, Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019) a alteração ao presente artigo, produz efeitos com a entrada em vigor da Lei do Orçamento do Estado para 2023.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2014 - Diário da República n.º 224/2014, Série I de 2014-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2014-58940164), em vigor a partir de 2014-12-02

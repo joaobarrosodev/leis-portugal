@@ -18,6 +18,10 @@ f) (Revogada);
 
 g) Desenvolver, consolidar e participar na gestão da Rede Nacional de Cuidados Continuados Integrados, de acordo com as orientações definidas.
 
+h) Coordenar a nível regional a gestão da Rede Nacional de Cuidados Paliativos, de acordo com as orientações definidas a nível nacional.
+
 3 - As ARS, I. P., são dirigidas por um conselho directivo, constituído por um presidente, um vice-presidente e dois vogais, nas ARS do Norte, do Centro e de Lisboa e Vale do Tejo, e um presidente e dois vogais nas ARS do Alentejo e do Algarve.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2014 - Diário da República n.º 224/2014, Série I de 2014-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2014-58940164), em vigor a partir de 2014-12-02
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 127/2014 - Diário da República n.º 161/2014, Série I de 2014-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2014-56304801), em vigor a partir de 2014-09-01
