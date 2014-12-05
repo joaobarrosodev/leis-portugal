@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-11-15 | Diretiva 2014/95/UE do Parlamento Europeu e do Conselho, de 22 de outubro de 2014 |
+| 2014-12-05 | leis-portugal (ato por identificar) |
