@@ -1,0 +1,29 @@
+###### Artigo 796.º-D
+
+1. Sem prejuízo do disposto na alínea b) do segundo parágrafo do n.º 2 do artigo 793.º, a estância aduaneira de saída certifica-se que as mercadorias apresentadas correspondem às declaradas e fiscaliza a saída física das mercadorias do território aduaneiro da Comunidade. A eventual verificação das mercadorias é efectuada pela estância aduaneira de saída com base na mensagem «Aviso Antecipado de Exportação» recebida da estância de exportação.
+
+A fim de permitir a fiscalização aduaneira quando as mercadorias são descarregadas de um meio de transporte, entregues a outra pessoa e carregadas noutro meio de transporte que as irá transportar para fora do território aduaneiro da Comunidade após terem sido apresentadas à estância aduaneira de saída, são aplicáveis as disposições seguintes:
+
+a) O mais tardar no momento da entrega das mercadorias, o seu detentor deve fornecer ao seguinte detentor das mercadorias o número de referência único da remessa ou o número de referência do documento de transporte e o número de embalagens, bem como, no caso de serem utilizados contentores, o número de identificação do equipamento, e, caso tenha sido atribuído, o Número de Referência do Movimento da declaração de exportação. Estas informações podem ser fornecidas por via electrónica e/ou recorrendo a sistemas e processos de informação comerciais, portuários ou dos transportes, ou, se tal não for possível, por qualquer outra forma. O mais tardar aquando da entrega das mercadorias, a pessoa a quem as mesmas são entregues deve registar as informações que lhe foram fornecidas pelo detentor imediatamente anterior dessas mercadorias;
+
+b) Um transportador pode não proceder ao carregamento das mercadorias para transporte para fora do território aduaneiro da Comunidade se não lhe tiverem sido fornecidos as informações mencionadas na alínea a);
+
+c) O transportador deve notificar a saída das mercadorias à estância aduaneira de saída, fornecendo as informações referidas na alínea a), salvo se as autoridades aduaneiras já disporem delas através de sistemas ou processos de informação comerciais, portuários ou de transportes. Sempre que possível, esta notificação deve fazer parte do manifesto ou de outros requisitos de informação relativos ao transporte.
+
+Para efeitos do segundo parágrafo, entende-se por «transportador» a pessoa que retira as mercadorias, ou que assume a responsabilidade pelo seu transporte, do território aduaneiro da Comunidade. Todavia:
+
+— No caso de transporte combinado, em que o meio de transporte activo que sai do território aduaneiro da Comunidade serve unicamente para transportar um outro meio de transporte que, após a chegada do meio de transporte activo ao seu destino, circula pelos seus próprios meios como meio de transporte activo, entende-se por «transportador» a pessoa que vai operar o meio de transporte que, após a chegada do meio de transporte activo ao seu destino, se move por si próprio como meio de transporte activo;
+
+— no caso de tráfego marítimo ou aéreo em que vigore um acordo de partilha ou contratação de embarcações, entende-se por «transportador» a pessoa que assinou um contrato e que emitiu um conhecimento de embarque ou carta de porte aéreo para o transporte efectivo das mercadorias para fora do território aduaneiro da Comunidade.
+
+2. A estância aduaneira de saída transmite a mensagem «Resultados da Saída» à estância aduaneira de exportação, o mais tardar, no dia útil seguinte àquele em que as mercadorias deixarem o território aduaneiro da Comunidade. Em casos justificados por circunstâncias especiais, a estância aduaneira de saída pode transmitir a mensagem mais tarde.
+
+3. No caso de exportação fraccionada em que mercadorias cobertas por uma mensagem «Aviso Antecipado de Exportação» são expedidas para uma estância aduaneira de saída numa só remessa mas posteriormente deixam o território aduaneiro da Comunidade a partir desta estância em várias remessas, a estância controla a saída física das mercadorias e só envia a mensagem «Resultados da Saída» após todas as mercadorias terem deixado o território aduaneiro da Comunidade.
+
+Em circunstâncias excepcionais, em que mercadorias cobertas por uma mensagem «Aviso Antecipado de Exportação» são expedidas para uma estância aduaneira de saída numa só remessa mas posteriormente deixam o território aduaneiro da Comunidade em várias remessas e a partir de várias estâncias aduaneiras de saída, a estância aduaneira de saída na qual a remessa tiver sido primeiramente apresentada autentica, mediante pedido devidamente justificado, uma cópia do Documento de Acompanhamento da Exportação por cada quantidade das mercadorias em questão.
+
+Esta autenticação só é concedida pelas autoridades aduaneiras se os dados constantes do Documento de Acompanhamento da Exportação corresponderem aos dados constantes da mensagem «Aviso Antecipado de Exportação».
+
+A cópia do Documento de Acompanhamento da Exportação e as mercadorias são apresentadas em conjunto à estância aduaneira de saída em causa. Cada estância aduaneira de saída visa a cópia do Documento de Acompanhamento da Exportação com os elementos referidos no n.º 2 do artigo 793.º-A e devolve-a à estância aduaneira de saída na qual a remessa foi primeiramente apresentada. Esta estância só envia a mensagem «Resultados da Saída» após todas as mercadorias terem deixado o território aduaneiro da Comunidade.
+
+4. Sem prejuízo do disposto no artigo 792.º-A, quando as mercadorias declaradas para exportação já não se destinam a sair do território aduaneiro da Comunidade, a pessoa que retira as mercadorias da estância aduaneira de saída para as transportar para um local nesse território deve fornecer à estância aduaneira de saída as informações referidas na alínea a) do segundo parágrafo do n.º 1. Estas informações podem ser fornecidas por qualquer forma.

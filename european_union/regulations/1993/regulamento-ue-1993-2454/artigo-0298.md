@@ -1,65 +1,55 @@
-###### Artigo 298°
+###### Artigo 298.º
 
-1. A expedição das mercadorias referidas no artigo 297° de um Estado-membro para outro é efectuada com base no exemplar de controlo T5 previsto nos artigos 471° a 495°, sem prejuízo das modalidades do procedimento indicado nos nos 2 a 8.
+1. As autoridades aduaneiras podem aprovar a exportação ou a inutilização das mercadorias, nas condições que elas determinarem.
 
-2. O cedente-expedidor preenche o original e cinco cópias do exemplar de controlo T5. As cópias devem ser devidamente numeradas.
+2. Quando forem exportados produtos agrícolas, a casa n.º 44 do documento administrativo único ou a casa de qualquer outro documento utilizado devem conter, em maiúsculas, uma das seguintes menções:
 
-No exemplar de controlo T5 devem figurar:
+— ARTÍCULO 298, REGLAMENTO (CEE) n.º 2454/93, DESTINO ESPECIAL: MERCANCÍAS DESTINADAS A LA EXPORTACIÓN — NO SE APLICAN RESTITUCIONES AGRÍCOLAS
 
-- na casa A «Estância de partida», a estância aduaneira competente do território do Estado-membro de partida,
+— ART. 298 I FORORDNING (EØF) Nr. 2454/93 SÆRLIGT ANVENDELSESFORMÅL: VARER BESTEMT TIL UDFØRSEL — INGEN RESTITUTION
 
-- na casa n° 2, o nome ou a denominação e o endereço completos do cedente-expedidor,
+— ARTIKEL 298 DER VERORDNUNG (EWG) Nr. 2454/93 BESONDERE VERWENDUNG: ZUR AUSFUHR VORGESEHENE WAREN — ANWENDUNG DER LANDWIRTSCHAFTLICHEN AUSFUHRERSTATTUNGEN AUSGESCHLOSSEN
 
-- na casa n° 8, o nome ou a denominação e o endereço completos do cessionário-destinatário,
+— ΑΡΘΡΟ 298 ΤΟΥ ΚΑΝ. (CEE) αριθ. 2454/93 ΕΙΔΙΚΟΣ ΠΡΟΟΡΙΣΜΟΣ: ΕΜΠΟΡΕΓΜΑΤΑ ΠΡΟΟΡΙΖΟΜΕΝΑ ΓΙΑ ΕΞΑΓΩΓΗ — ΑΠΟΚΛΕΙΟΝΤΑΙ ΟΙ ΓΕΩΡΓΙΚΕΣ ΕΠΙΣΤΡΟΦΕΣ
 
-- na casa «Nota importante» (em baixo da casa n° 14 «Declarante/Representante» é inserido, entre os dois travessões, um travessão com o seguinte texto, a saber: «- no caso de mercadorias expedidas ao abrigo do regime "destinos especiais" para o cessionário-destinatário acima indicado»,
+— ARTICLE 298 REGULATION (EEC) No 2454/93 END-USE: GOODS DESTINED FOR EXPORTATION — AGRICULTURAL REFUNDS NOT APPLICABLE
 
-- nas casas nos 31 e 33, respectivamente, a designação das mercadorias no estado em que se encontram no momento da expedição, incluindo o número de unidades, bem como o respectivo código da Nomenclatura Combinada,
+— ARTICLE 298, RÈGLEMENT (CEE) n.º 2454/93 DESTINATION PARTICULIÈRE: MARCHANDISES PRÉVUES POUR L'EXPORTATION — APPLICATION DES RESTITUTIONS AGRICOLES EXCLUE
 
-- na casa n° 38, a massa líquida das mercadorias,
+— ARTICOLO 298 (CEE) n.º 2454/93 DESTINAZIONE PARTICOLARE: MERCI PREVISTE PER L'ESPORTAZIONE — APPLICAZIONE DELLE RESTITUZIONI AGRICOLE ESCLUSA
 
-- na casa n° 103, a quantidade líquida das mercadorias, por extenso,
+— ARTIKEL 298, VERORDENING (EEG) Nr. 2454/93 BIJZONDERE BESTEMMING: VOOR UITVOER BESTEMDE GOEDEREN — LANDBOUWRESTITUTIES NIET VAN TOEPASSING
 
-- na casa n° 104, após ter aposto uma cruz na casa «Outros (a especificar)», uma das seguintes menções em maiúsculas:
+— ARTIGO 298.º REG. (CEE) N.º 2454/93 DESTINO ESPECIAL: MERCADORIAS DESTINADAS À EXPORTAÇÃO — APLICAÇÃO DE RESTITUIÇÕES AGRÍCOLAS EXCLUÍDA
 
-- DESTINO ESPECIAL: MERCANCÍAS QUE DEBEN PONERSE A DISPOSICIÓN DEL CESIONARIO [REGLAMENTO (CEE) N° 2454/93, ARTÍCULO 298],
+— 298 ART., AS. 2454/93 TIETTY KÄYTTÖTARKOITUS: VIETÄVIKSI TARKOITETTUJA TAVAROITA — MAATALOUSTUKEA EI SOVELLETA
 
-- SAERLIGT ANVENDELSESFORMAAL: SKAL STILLES TIL RAADIGHED FOR ERHVERVEREN (FORORDNING (EOEF) Nr. 2454/93, ARTIKEL 298),
+— ARTIKEL 298 I FÖRORDNING (EEG) nr 2454/93 AVSEENDE ANVÄNDNING FÖR SÄRSKILDA ÄNDAMÅL: VAROR AVSEDDA FÖR EXPORT — JORDBRUKSBIDRAG EJ TILLÄMPLIGA
 
-- BESONDERE VERWENDUNG: WAREN SIND DEM UEBERNEHMER ZUR VERFUEGUNG ZU STELLEN (ARTIKEL 298 DER VERORDNUNG (EWG) Nr. 2454/93),
+— ČLÁNEK 298 NAŘÍZENÍ (EHS) č. 2454/93 KONEČNÉ POUŽITÍ: ZBOŽÍ URČENO K VÝVOZU — ZEMĚDĚLSKÉ NÁHRADY NELZE UPLATNIT
 
-- AAÉAEÉÊÏÓ ÐÑÏÏÑÉÓÌÏÓ: AAÌÐÏÑAAÕÌÁÔÁ ÐÏÕ ÐÑAAÐAAÉ ÍÁ ÔAAÈÏÕÍ ÓÔÇ AEÉÁÈAAÓÇ ÔÏÕ AAÊAEÏ×AAÁ [ÊÁÍÏÍÉÓÌÏÓ (AAÏÊ) áñéè. 2454/93, ÁÑÈÑÏ 298],
+— MÄÄRUSE (EMÜ) NR 2454/93 ARTIKKEL 298 «EESMÄRGIPÄRANE KASUTAMINE»: KAUBALE, MIS LÄHEB EKSPORDIKS, PÕLLUMAJANDUSTOETUSI EI RAKENDATA
 
-- END-USE: GOODS TO BE PLACED AT THE DISPOSAL OF THE TRANSFEREE (REGULATION (EEC) No 2454/93, ARTICLE 298),
+— REGULAS (EEK) NR. 2454/93, 298.PANTS: IZMANTOŠANAS MĒRĶIS: PRECES PAREDZĒTAS IZVEŠANAI — LAUKSAIMNIECĪBAS KOMPENSĀCIJU NEPIEMĒRO
 
-- DESTINATION PARTICULIÈRE: MARCHANDISES À METTRE À LA DISPOSITION DU CESSIONNAIRE [RÈGLEMENT (CEE) N° 2454/93, ARTICLE 298],
+— REGLAMENTAS (EEB) NR. 2454/93, 298 STRAIPSNIS, GALUTINIS VARTOJIMAS: EKSPORTUOJAMOS PREKĖS — ŽEMĖS ŪKIO GRĄŽINAMOSIOS IŠMOKOS NETAIKOMOS
 
-- DESTINAZIONE PARTICOLARE: MERCI DA METTERE A DISPOSIZIONE DEL CESSIONARIO [REGOLAMENTO (CEE) N. 2454/93, ARTICOLO 298],
+— MEGHATÁROZOTT CÉLRA TÖRTÉNŐ FELHASZNÁLÁS A 2454/93/EGK RENDELET 298.CIKKE SZERINT: KIVITELI RENDELTETÉSŰ ÁRUK — MEZŐGAZDASÁGI VISSZATÉRÍTÉS NEM ALKALMAZHATÓ
 
-- BIJZONDERE BESTEMMING: GOEDEREN TER BESCHIKKING TE STELLEN VAN DE CESSIONARIS (VERORDENING (EEG) Nr. 2454/93, ARTIKEL 298),
+— ARTIKOLU 298 REGOLAMENT (KEE) 2454/93 UŻU AĦĦARI: OĠĠETTI DESTINATI GħALL-ESPORTAZZJONI RIFUŻJONIJIET AGRIKOLI MHUX APPLIKABBLI
 
-- DESTINO ESPECIAL: MERCADORIAS A PÔR À DISPOSIÇÃO DO CESSIONÁRIO [REGULAMENTO (CEE) N° 2454/93, ARTIGO 298°],
+— ARTYKUŁ 298 ROZPORZĄDZENIA (EWG) NR 2454/93 PRZEZNACZENIE SZCZEGÓLNE: TOWARY PRZEZNACZONE DO WYWOZU — NIE STOSUJE SIĘ DOPŁAT ROLNYCH
 
-- na casa n° 106:
+— ČLEN 298 UREDBE (EGS) ŠT. 2454/93 POSEBEN NAMEN: BLAGO DEKLARIRANO ZA IZVOZ — UPORABA KMETIJSKIH IZVOZNIH NADOMESTIL IZKLJUČENA
 
-a) Nos casos em que as mercadorias tenham sido sujeitas a uma operação de complemento de fabrico ou a uma transformação após a sua introdução em livre prática, a designação dessas mercadorias no estado em que se encontravam no momento da sua introdução em livre prática, bem como o respectivo código da Nomenclatura Combinada;
+— ČLÁNOK 298 NARIADENIA (EHS) Č. 2454/93 KONEČNÉ POUŽITIE: TOVAR URČENÝ NA VÝVOZ — POľNOHOSPODÁRSKE NÁHRADY NEMOŽNO UPLATNIŤ
 
-b) O número de registo e a data da declaração de introdução em livre prática das mercadorias, assim como o nome e o endereço da estância aduaneira em causa,
+— ЧЛЕН 298 НА РЕГЛАМЕНТ (ЕИО) № 2454/93 СПЕЦИФИЧНО ПРЕДНАЗНАЧЕНИЕ: СТОКИ, НАСОЧЕНИ ЗА ИЗНАСЯНЕ — СЕЛСКОСТОПАНСКИ ВЪЗСТАНОВЯВАНИЯ СА НЕПРИЛОЖИМИ
 
-- na casa E, no verso («Reservada ao Estado-membro de partida»):
+— ARTICOLUL 298 REGULAMENTUL (CEE) Nr. 2454/93 DESTINAȚIE FINALĂ: MĂRFURI DESTINATE PENTRU EXPORT — NU SE APLICĂ RESTITUIRI RESTITUȚII AGRICOLE
 
-- a estância aduaneira competente do Estado-membro de destino,
+— ČLANAK 298. UREDBE (EEZ) BR. 2454/93, POSEBNA UPORABA: ROBA NAMIJENJENA IZVOZU – POLJOPRIVREDNE NAKNADE SE NE PRIMJENJUJU
 
-- a data da expedição da mercadoria.
+3. Caso as mercadorias sejam exportadas, serão consideradas como mercadorias não comunitárias desde a data de aceitação da declaração de exportação.
 
-3. O cedente-expedidor junta a primeira cópia à sua contabilidade, prevista no n° 2, alínea b), do artigo 293°, e, antes de ser efectuada a expedição da mercadoria, transmite a segunda e terceira cópias à estância aduaneira competente do Estado-membro de partida, nas condições por esta determinadas. Além disso, juntamente com a mercadoria, deverá enviar a quarta e quinta cópias e o original ao cessionário-destinatário. A estância aduaneira acima referida conservará a segunda cópia e transmitirá a terceira cópia à estância aduaneira competente do Estado-membro de destino.
-
-4. Logo que o cessionário-destinatário receba a mercadoria, registá-la-á na sua contabilidade, prevista na alínea b) do artigo 293°, à qual anexará o original e transmitirá de imediato a quarta cópia à estância aduaneira competente do Estado-membro de destino, nas condições por esta determinadas, indicando igualmente a data de chegada. No caso de se registarem excedentes, faltas, substituições ou outras irregularidades, o cessionário-destinatário avisará imediatamente do facto a referida estância aduaneira. Além disso, reenviará a quinta cópia ao cedente-expedidor.
-
-5. A partir da data indicada no n° 4, as obrigações decorrentes do presente capítulo são transferidas do cedente-expedidor para o cessionário-destinatário. Até esse momento, essas obrigações incumbem ao cedente-expedidor.
-
-6. As mercadorias expedidas de acordo com o procedimento estabelecido no presente artigo não são apresentadas nem na estância de partida nem na estância de destino.
-
-7. As disposições do presente artigo são igualmente aplicáveis às mercadorias que circulem entre dois pontos da Comunidade, com travessia dos territórios de países da Associação Europeia de Comércio Livre (AECL), e que num desses países sejam objecto de uma reexpedição.
-
-8. As autoridades aduaneiras dos Estados-membros de partida e de destino efectuarão controlos ocasionais, respectivamente, junto do cedente-expedidor e do cessionário-destinatário. Estes devem prestar a assistência necessária para o efeito bem como as informações solicitadas.
+4. No caso de inutilização das mercadorias, aplicar-se-á o n.º 5 do artigo 182.º do código.

@@ -1,4 +1,4 @@
-###### Artigo 327°
+###### Artigo 327.º
 
 1. O formulário no qual é emitido o documento T2M deve ser conforme ao modelo que figura no anexo 43.
 

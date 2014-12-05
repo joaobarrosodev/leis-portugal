@@ -1,113 +1,57 @@
-###### Artigo 444°
+###### Artigo 444.º
 
-1. Quando, nos termos do artigo 443°, o regime de trânsito comunitário for obrigatório para as mercadorias transportadas por via aérea de um aeroporto comunitário, o manifesto relativo a essas mercadorias, cujo teor corresponde ao modelo que consta do apêndice 3 do anexo 9 à Convenção sobre a aviação civil internacional, será válido como uma declaração de trânsito comunitário.
+1. Uma companhia aérea pode ser autorizada a utilizar o manifesto aéreo como declaração de trânsito, se o conteúdo do manifesto corresponder ao modelo que figura no apêndice 3 do anexo 9 da Convenção relativa à aviação civil internacional (procedimento simplificado - nível 1).
 
-2. Sempre que a operação de transporte diga respeito simultaneamente a mercadorias que devam circular ao abrigo do regime de trânsito comunitário externo e a mercadorias que devam circular ao abrigo do regime de trânsito comunitário interno, essas mercadorias devem ser mencionadas em manifestos separados.
+São indicados na autorização a forma do manifesto e os aeroportos de partida e de destino das operações de trânsito comunitário. A companhia aérea enviará uma cópia autenticada da autorização às autoridades aduaneiras de cada aeroporto em causa.
 
-3. O manifesto ou manifestos referidos nos nos 1 e 2 devem conter uma declaração datada e assinada pela companhia aérea que identifica estes documentos como válidos enquanto declaração de trânsito comunitário e que especifica o estatuto aduaneiro das mercadorias a que dizem respeito. Assim preenchidos e assinados, os manifestos serão válidos como uma declaração T1 ou uma declaração T2, consoante o caso.
+2. Quando o transporte disser simultaneamente respeito a mercadorias que devam ser sujeitas ao regime de trânsito comunitário externo e a mercadorias que devam ser sujeitas ao regime de trânsito comunitário interno previsto no n.º 1 do artigo 340.ºC, essas mercadorias devem ser objecto de manifestos separados.
 
-Do manifesto ou manifestos referidos nos nos 1 e 2 devem constar as seguintes indicações:
+3. O manifesto deve conter uma menção datada e assinada pela companhia aérea identificando-o:
 
-- o nome da companhia aérea que efectua o transporte das mercadorias,
+— pela sigla «T1», se as mercadorias estiverem sujeitas ao regime de trânsito comunitário externo,
 
-- o número do voo,
+— pela sigla «T2F», se as mercadorias estiverem sujeitas ao regime de trânsito comunitário interno, previsto no n.º 1 do artigo 340.ºC.
 
-- a data do voo,
+4. O manifesto deve igualmente conter as seguintes menções:
 
-- o nome do aeroporto de carga (aeroporto de partida) e de descarga (aeroporto de destino),
+a) Nome da companhia aérea que transporta as mercadorias;
 
-e, no que respeita a cada remessa do manifesto:
+b) Número do voo;
 
-- o número da carta de porte aéreo,
+c) A data do voo;
 
-- o número de volumes,
+d) Nome do aeroporto de carga (aeroporto de partida) e de descarga (aeroporto de destino),
 
-- uma descrição sucinta das mercadorias ou, se for caso disso, a menção «consolidated», eventualmente abreviada (equivalente a «grupagem»),
+Deve indicar igualmente relativamente a cada remessa que figura no manifesto:
 
-- a massa bruta.
+a) O número da carta de porte aéreo;
 
-4. A companhia aérea que efectuar o transporte de mercadorias acompanhadas dos manifestos referidos nos nos 1 a 3 é, no que respeita à operação de transporte em causa, o responsável principal.
+b) O número de volumes;
 
-5. Salvo nos casos em que a companhia aérea tenha o estatuto de expedidor autorizado na acepção do artigo 398°, os manifestos referidos nos nos 1 a 3 devem ser apresentados pelo menos em dois exemplares para aposição do visto às autoridades aduaneiras do aeroporto de partida que deles conservarão um exemplar.
+c) A designação das mercadorias de acordo com a sua designação comercial habitual contendo todos os elementos necessários à sua identificação;
 
-Para efeitos de controlo, as citadas autoridades podem exigir a apresentação de todas as cartas de porte aéreo relacionadas com as remessas mencionadas no manifesto.
+d) A massa bruta.
 
-6. A companhia aérea que efectuar o transporte das mercadorias informará as autoridades aduaneiras do aeroporto de destino do nome do aeroporto ou dos aeroportos de partida.
+Em caso de grupagem de mercadorias, a sua designação será substituída, se for caso disso, pela menção «Consolidação», eventualmente numa forma abreviada. Nesse caso, as cartas de porte aéreo relativas às remessas objecto do manifesto devem conter a designação das mercadorias de acordo com a sua designação comercial habitual compreendendo os elementos necessários à sua identificação.
 
-As autoridades aduaneiras do aeroporto de destino podem dispensar este requisito no que respeita a companhias aéreas em relação às quais, sobretudo devido à natureza das rotas aéreas ou das regiões servidas pelas companhias aéreas em causa, não exista qualquer dúvida quanto ao aeroporto ou aeroportos de partida.
+5. Devem ser apresentados, pelo menos, dois exemplares do manifesto às autoridades aduaneiras do aeroporto de partida que conservarão um exemplar.
 
-7. Um exemplar dos manifestos previstos nos nos 1 a 5 deve ser apresentado às autoridades aduaneiras do aeroporto de destino. As referidas autoridades conservarão um exemplar dos manifestos.
+6. Um exemplar do manifesto deve ser apresentado às autoridades aduaneiras do aeroporto de destino.
 
-8. Sem prejuízo do disposto no n° 7, as autoridades aduaneiras do aeroporto de destino podem, para efeitos de controlo, exigir a apresentação dos manifestos relativos a todas as mercadorias objecto de descarga no aeroporto.
+7. As autoridades aduaneiras de cada aeroporto de destino transmitem mensalmente às autoridades aduaneiras de cada aeroporto de partida, [**►C9**](http://publications.europa.eu/resource/celex/32000R2787R%2803%29) após terem-na autenticado,**◄** a lista emitida pelas companhias aéreas dos manifestos que lhes foram apresentados durante o mês anterior.
 
-As citadas autoridades podem, para efeitos de controlo, exigir igualmente a apresentação de todas as cartas de porte aéreo relativas às remessas mencionadas no manifesto.
+A designação de cada manifesto dessa lista deve ser feita através das seguintes indicações:
 
-9. As autoridades aduaneiras do aeroporto de destino enviarão mensalmente às autoridades aduaneiras de cada aeroporto de partida uma lista elaborada pelas companhias aéreas dos manifestos referidos nos nos 1 a 3 que lhes tenham sido apresentados durante o mês anterior. Essa lista deve ser visada pelas autoridades aduaneiras do aeroporto de destino.
+a) O número de referência do manifesto;
 
-A identificação de cada manifesto na referida lista deve ser elaborada a partir das seguintes indicações:
+b) A sigla que o identifica como declaração de trânsito, em conformidade com o n.º 3;
 
-- o número de referência do manifesto,
+c) Nome (eventualmente abreviado) da companhia aérea que transportou as mercadorias;
 
-- o nome (que pode ser abreviado) da companhia aérea que efectuou o transporte das mercadorias,
+d) Número do voo;
 
-- o número de voo,
+e) A data do voo.
 
-- a data do voo.
+A autorização pode igualmente prever que sejam as próprias companhias aéreas a efectuar a transmissão prevista no primeiro parágrafo.
 
-As autoridades aduaneiras, nas condições que determinarem e através de acordos bilaterais e multilaterais, podem autorizar as próprias companhias aéreas, nos termos do disposto no primeiro parágrafo do presente número, a enviar as informações para as autoridades aduaneiras de cada aeroporto de partida. As autoridades aduaneiras que concedam tais autorizações devem do facto informar os outros Estados-membros.
-
-Caso sejam detectadas irregularidades relacionadas com as informações que figuram nos manifestos da referida lista, a estância de destino informará a estância de partida, referindo, em especial, as cartas de porte aéreo que dizem respeito às mercadorias objecto de tais irregularidades.
-
-10. Em substituição do manifesto referido no n° 1, as autoridades aduaneiras dos Estados-membros, a pedido das companhias aéreas em causa e através de acordos bilaterais ou multilaterais, podem autorizar a utilização de procedimentos simplificados de trânsito comunitário, recorrendo a técnicas de intercâmbio de dados existentes entre as companhias aéreas em causa.
-
-11. a) No caso de companhias aéreas internacionais que estejam quer constituídas no território aduaneiro da Comunidade quer neste tenham estabelecido escritórios regionais e:
-
-- utilizem sistemas de intercâmbio de dados para transmissão de informações entre os aeroportos de partida e de destino na Comunidade,
-
-e
-
-- satisfaçam as condições da alínea b),
-
-o regime de trânsito comunitário descrito nos nos 1 a 9 será simplificado mediante pedido das referidas companhias.
-
-Logo que recebido um pedido, as autoridades aduaneiras do Estado-membro em que está estabelecida a companhia aérea notificarão esse pedido aos outros Estados-membros dos aeroportos de partida e de destino, situados nos respectivos territórios, que estejam ligados pelo sistema de intercâmbio de dados.
-
-Caso não seja apresentada qualquer objecção no prazo de sessenta dias a contar da data de notificação, as autoridades aduaneiras, sem prejuízo do disposto no n° 2, alínea a), do artigo 97° do código, autorizarão o procedimento simplificado referido na alínea c).
-
-Esta autorização será válida em todos os Estados-membros em causa e aplicar-se-á apenas às operações de trânsito entre os aeroportos nela referidos;
-
-b) O procedimento simplificado previsto na alínea c) só será concedido às companhias aéreas que:
-
-- efectuem um número significativo de voos intracomunitários,
-
-- efectuem frequentemente operações de expedição e de recepção de mercadorias,
-
-- possuam escritas manuais ou informáticas que permitam às autoridades aduaneiras verificar as respectivas operações à partida e no destino,
-
-- não tenham cometido infracções graves ou recidivas à legislação aduaneira ou fiscal,
-
-- mantenham todas as escritas à disposição das autoridades aduaneiras,
-
-- assumam inteira responsabilidade perante as autoridades aduaneiras, assegurando o cumprimento das suas obrigações e a colaboração necessária à regularização de todas as infracções e irregularidades;
-
-c) O procedimento simplificado consiste no seguinte:
-
-- a companhia aérea conservará nos seus registos comerciais provas do estatuto aduaneiro de todas as remessas,
-
-- o manifesto no aeroporto de partida, que é transmitido por meio de sistema de intercâmbio de dados, tornar-se-á o manifesto do aeroporto de destino,
-
-- a companhia aérea indicará o estatuto adequado T1, T2, TE (equivalente a T2 ES), TP (equivalente a T2 PT) e C (equivalente a T2L) à frente de cada adição referida no manifesto,
-
-- o regime de trânsito comunitário será considerado como apurado, quando o manifesto do sistema de intercâmbio de dados estiver à disposição das autoridades aduaneiras do aeroporto de destino e as mercadorias lhes tenham sido apresentadas,
-
-- uma edição do manifesto transmitido pelo sistema de intercâmbio de dados deve ser apresentada, mediante pedido, às autoridades aduaneiras dos aeroportos de partida e de destino,
-
-- as autoridades aduaneiras do aeroporto de partida procederão a controlos a posteriori no âmbito de auditorias de sistemas com base numa análise do risco estimado,
-
-- as autoridades aduaneiras do aeroporto de destino procederão a controlos no âmbito de auditorias de sistemas com base numa análise do risco estimado e, se necessário, enviarão, para verificação, informações pormenorizadas dos manifestos obtidos por sistema de intercâmbio de dados às autoridades aduaneiras do aeroporto de partida,
-
-- a companhia aérea é responsável pela identificação e pela comunicação às autoridades aduaneiras de todas as infracções e irregularidades detectadas no aeroporto de destino,
-
-- as autoridades aduaneiras do aeroporto de destino devem, num prazo razoável, notificar todas as infracções e irregularidades às autoridades aduaneiras do aeroporto de partida,
-
-- essas infracções ou irregularidades podem ser resolvidas ao abrigo de procedimentos que devem ser acordados entre as companhias aéreas e as autoridades aduaneiras de destino e de partida.
+Caso se verifiquem irregularidades no que respeita às indicações dos manifestos que figuram nessa lista, as autoridades aduaneiras do aeroporto de destino informarão do facto as autoridades aduaneiras do aeroporto de partida, bem como a autoridade que emitiu a autorização, fazendo designadamente referência às cartas de porte aéreo referentes às mercadorias que estão na origem dessas irregularidades.

@@ -1,11 +1,7 @@
-###### Artigo 362°
+###### Artigo 362.º
 
-1. A garantia global será constituída numa estância de garantia.
+1. A estância de destino visa um recibo a pedido da pessoa que apresenta as mercadorias e os documentos exigidos.
 
-2. A estância de garantia determinará o montante da fiança, aceitará o compromisso do fiador e dará um acordo prévio que permita ao responsável principal, dentro dos limites da fiança, efectuar qualquer operação de trânsito comunitário, independentemente da estância de partida.
+2. O recibo deve respeitar as indicações do modelo que figura no anexo 47.
 
-3. A quem tiver obtido um acordo prévio será passado, nas condições fixadas nos artigos 363° a 366°, um certificado de garantia, em um ou mais exemplares, emitido num formulário conforme ao modelo que consta do anexo 51.
-
-4. Em cada documento T1 deve ser feita referência ao certificado de garantia.
-
-5. A estância de garantia pode revogar o acordo prévio, quando deixarem de estar reunidas as condições fixadas no momento da sua emissão.
+3. O recibo deve ser previamente preenchido pelo interessado. Pode conter, fora da casa reservada à estância de destino, outras indicações relativas à remessa. O recibo não pode servir como prova de fim do regime na acepção do n.º 1 do artigo 366.º

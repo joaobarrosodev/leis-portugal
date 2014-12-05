@@ -1,4 +1,4 @@
-###### Artigo 852°
+###### Artigo 852.º
 
 1. O boletim INF 3 contém todas as informações relativas aos meios de identificação utilizados pelas autoridades aduaneiras para identificação das mercadorias exportadas.
 

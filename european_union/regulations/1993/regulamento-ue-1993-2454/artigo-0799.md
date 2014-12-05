@@ -1,5 +1,9 @@
-###### Artigo 799°
+###### Artigo 799.º
 
-1. Para efeitos do presente capítulo, entende-se por «operador» qualquer pessoa que efectue uma operação de armazenagem, de complemento de fabrico, de transformação, de venda ou de compra de mercadorias numa zona franca ou num entreposto franco.
+Para efeitos do presente capítulo, entende-se por:
 
-2. As definições previstas no artigo 503°, aplicam-se igualmente ao presente capítulo.
+a) «Controlo do tipo I»: controlos essencialmente baseados na existência de uma área delimitada;
+
+b) «Controlo do tipo II»: controlos essencialmente baseados nas formalidades efectuadas em conformidade com os requisitos do regime de entreposto aduaneiro;
+
+c) «Operador»: qualquer pessoa que efectue operações de armazenagem, de complemento de fabrico, de transformação, de venda ou compra de mercadorias numa zona franca ou num entreposto franco.

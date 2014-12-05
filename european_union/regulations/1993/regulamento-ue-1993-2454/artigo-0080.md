@@ -1,3 +1,7 @@
-###### Artigo 80°
+###### Artigo 80.º
 
-Aos produtos originários, na acepção da presente secção, é concedido, na importação na Comunidade, o benefício das preferências pautais referidas no artigo 66° mediante a apresentação de um certificado de origem, formulário A, emitido pelas autoridades aduaneiras da Áustria, Finlândia, Noruega, Suécia e Suíça, tendo por base um certificado de origem, formulário A, emitido pelas autoridades competentes do país beneficiário de exportação, contanto que as condições fixadas no artigo 75° tenham sido preenchidas e sob reserva de que a Áustria, a Finlândia, a Noruega, a Suécia ou a Suíça prestem assistência à Comunidade, autorizando as respectivas autoridades aduaneiras a verificarem a autenticidade e a exactidão dos certificados de origem, formulário A. O procedimento de controlo estabelecido no artigo 95° aplicar-se-á mutatis mutandis. O prazo referido no n° 3, primeiro parágrafo, do artigo 95° será aumentado para oito meses.
+1. A unidade de qualificação para a aplicação das disposições da presente secção é o produto específico considerado como unidade básica para a determinação da classificação através do Sistema Harmonizado.
+
+2. Quando uma remessa for composta por um certo número de produtos idênticos classificados na mesma posição do Sistema Harmonizado, todos os produtos considerados individualmente devem ser tido em conta na aplicação das disposições da presente secção.
+
+3. Sempre que, em aplicação da regra geral 5 para a interpretação do Sistema Harmonizado, as embalagens sejam incluídas no produto para efeitos de classificação, devem ser igualmente incluídas para efeitos de determinação da origem.

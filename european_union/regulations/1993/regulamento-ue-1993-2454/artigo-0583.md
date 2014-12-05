@@ -1,9 +1,49 @@
-###### Artigo 583°
+###### Artigo 583.º
 
-1. A declaração referida no artigo 582° deve ser efectuada de acordo com as disposições previstas para o destino aduaneiro em causa.
+Sempre que as mercadorias sujeitas ao regime são sujeitas a um dos regimes suspensivos ou introduzidas numa zona franca sujeita às modalidades de controlo do tipo I, nos termos do artigo 799.º, ou num entreposto franco, ou colocadas numa zona franca sujeita às modalidades de controlo do tipo II, nos termos do artigo 799.º, permitindo o apuramento da importação temporária, os documentos, para além dos livretes ATA e CPD, as escritas utilizadas para o destino aduaneiro em causa ou todos os documentos que os substituam devem conter uma das seguintes menções:
 
-2. A designação dos produtos compensadores ou das mercadorias no seu estado inalterado que consta na declaração referida no n° 1 deve corresponder às especificações que figuram na autorização.
+— Mercancías IT,
 
-3. Para efeitos da aplicação do n° 2 do artigo 62° do código, os documentos a juntar à declaração de apuramento são aqueles cuja emissão é necessária para a sujeição das mercadorias ao regime solicitado e previstos nos artigos 218° a 221°
+— MI-varer,
 
-b) Procedimentos simplificados
+— VV-Waren,
+
+— Εμπορεύματα ΠΕ,
+
+— ΤA goods,
+
+— Marchandises ΑΤ,
+
+— Merci ΑΤ,
+
+— TI-goederen,
+
+— Mercadorias IT,
+
+— VM-tavaroita,
+
+— TI-varor,
+
+— Zboží DP,
+
+— AI kaup,
+
+— PI preces,
+
+— LĮ prekės,
+
+— IB áruk,
+
+— Oġġetti TA,
+
+— Towary OCz,
+
+— ZU blago,
+
+— DP tovar,
+
+— Стоки от ВВ,
+
+— Mărfuri AT,
+
+— PU roba.

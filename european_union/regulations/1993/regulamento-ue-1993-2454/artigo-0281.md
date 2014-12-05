@@ -1,5 +1,9 @@
-###### Artigo 281°
+###### Artigo 281.º
 
-No caso de ser aplicável o disposto no artigo 789°, a declaração complementar ou de substituição pode ser entregue na estância aduaneira competente do local onde estiver estabelecido o exportador. Sempre que o subcontratado estiver estabelecido num Estado-membro diferente daquele onde está estabelecido o exportador, essa possibilidade só se aplica na condição de terem sido celebrados acordos entre as administrações dos Estados-membros respectivos.
+1. Se for aplicável o artigo 789.º, a declaração complementar pode ser apresentada na estância aduaneira competente do local onde o exportador estiver estabelecido.
 
-A declaração incompleta deve mencionar a estância aduaneira na qual a declaração complementar ou de substituição será entregue. A estância aduaneira onde a declaração incompleta for entregue enviará os exemplares 1 e 2 à estância aduaneira onde a declaração complementar ou de substituição for entregue.
+2. Se o subcontratado estiver estabelecido num Estado-Membro distinto daquele onde está estabelecido o exportador, o n.º 1 só é aplicável no caso de os dados exigidos serem trocados por via electrónica em conformidade com o disposto no artigo 4.º-D.
+
+3. A declaração incompleta de exportação específica a estância aduaneira em que deve ser apresentada a declaração complementar. A estância aduaneira que recebeu a declaração incompleta de exportação comunica os dados dessa declaração à estância aduaneira em que a declaração complementar deve ser apresentada em conformidade com o n.º 1.
+
+4. Nos casos referidos no n.º 2, a estância aduaneira que recebeu a declaração complementar comunica de imediato os dados dessa declaração à estância aduaneira onde a declaração incompleta de exportação tiver sido entregue.

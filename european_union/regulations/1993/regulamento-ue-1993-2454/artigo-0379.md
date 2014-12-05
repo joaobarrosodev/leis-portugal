@@ -1,5 +1,19 @@
-###### Artigo 379°
+###### Artigo 379.º
 
-1. Quando uma remessa não tiver sido apresentada na estância de destino e não puder ser determinado o local da infracção ou da irregularidade, a estância de partida notificará desse facto o responsável principal no mais curto prazo e, o mais tardar, antes do fim do décimo primeiro mês seguinte à data do registo da declaração de trânsito comunitário.
+1. O responsável principal utiliza a garantia global ou a dispensa de garantia dentro do limite de um montante de referência.
 
-2. A notificação referida no n° 1 deve, nomeadamente, indicar o prazo dentro do qual a prova da regularidade da operação de trânsito ou do local onde a infracção foi efectivamente cometida pode ser apresentada na estância de partida, a contento das autoridades aduaneiras. Este prazo é de três meses a contar da data da notificação referida no n° 1. No termo deste prazo, se a referida prova não for apresentada, o Estado-membro competente procederá à cobrança dos direitos e demais imposições em causa. Nos casos em que este Estado-membro não é aquele em que se situa a estância de partida, esta última informará desse facto, sem demora, o referido Estado-membro.
+2. O montante de referência corresponde ao montante da dívida aduaneira susceptível de se constituir em relação às mercadorias que o responsável principal sujeita ao regime de trânsito comunitário durante um período de, pelo menos, uma semana.
+
+A estância de garantia estabelece esse montante em colaboração com o interessado:
+
+a) Com base nos dados relativos às mercadorias transportadas no passado e numa estimativa do volume das operações de trânsito comunitário a efectuar, extraídos, designadamente, da documentação comercial e contabilística do interessado;
+
+b) Para estabelecer o montante de referência, são igualmente tidas em conta as taxas mais elevadas relativas às mercadorias no Estado-Membro da estância de garantia. Para efeitos do cálculo, consideram-se mercadorias não comunitárias as mercadorias comunitárias que devem ser ou que foram transportadas em aplicação da Convenção relativa a um regime de trânsito comum.
+
+Proceder-se-á, para cada operação de trânsito, ao cálculo do montante da dívida aduaneira susceptível de ser constituída. Sempre que os dados necessários não estiverem disponíveis, considera-se que o montante se eleva a 7 000 EUR, salvo se, com base em outras informações de que as autoridades aduaneiras tenham conhecimento, for estabelecido um montante diferente.
+
+3. A estância de garantia procede a um exame do montante de referência, designadamente em função de um pedido do responsável principal e, se for caso disso, reajusta esse montante.
+
+4. Compete ao responsável principal assegurar-se de que os montantes em causa, tendo em conta as operações em relação às quais o regime não terminou, não excedem o montante de referência.
+
+Os sistemas informáticos das autoridades aduaneiras tratam e podem controlar a utilização do montante de referência para cada operação de trânsito.

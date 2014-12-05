@@ -1,4 +1,4 @@
-###### Artigo 59°
+###### Artigo 59.º
 
 1. Os formulários dos certificados de origem devem ser preenchidos à máquina ou através de processo mecanográfico ou similar.
 

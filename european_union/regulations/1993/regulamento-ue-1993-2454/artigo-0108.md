@@ -1,27 +1,15 @@
-###### Artigo 108°
+###### Artigo 108.º
 
-1. Em caso de furto, extravio ou inutilização de um certificado de circulação de mercadorias EUR.1, o exportador pode requerer, às câmaras de comércio dos territórios ocupados ou às autoridades aduaneiras do Estado-membro de exportação que o emitiram, uma segunda via emitida com base nos documentos de exportação em posse dessas autoridades.
+1. Os produtos originários expedidos de um [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄** para figurarem numa exposição num outro país, vendidos e importados na Comunidade após a exposição, beneficiam na importação das preferências pautais referidas no artigo 98.º, desde que preencham as condições previstas na presente secção para serem considerados produtos originários do [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄** em questão e desde que seja apresentada às autoridades aduaneiras competentes da Comunidade prova suficiente de que:
 
-2. A segunda via assim emitida deve conter uma das seguintes menções:
+a) Um exportador expediu esses produtos directamente do [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄** para o país onde se realizou a exposição e os expôs nesse país;
 
-- DUPLICADO,
+b) O mesmo exportador vendeu ou cedeu os produtos a um destinatário na Comunidade;
 
-- DUPLIKAT,
+c) Os produtos foram expedidos para a Comunidade durante a exposição ou imediatamente a seguir, no mesmo estado em que se encontravam quando foram enviados para a exposição;
 
-- DUPLIKAT,
+d) A partir do momento da sua expedição para a exposição, os produtos não foram utilizados para fins diferentes do da demonstração nessa exposição.
 
-- ÁÍÔÉÃÑÁOEÏ,
+2. Às autoridades aduaneiras da Comunidade deve ser apresentado, nas condições normais, um certificado de circulação de mercadorias EUR.1 com indicação do nome e do endereço da exposição. Se necessário, pode ser pedida uma prova documental suplementar relativa à natureza dos produtos e às condições em que foram expostos.
 
-- DUPLICATE,
-
-- DUPLICATA,
-
-- DUPLICATO,
-
-- DUPLICAAT,
-
-- SEGUNDA VIA.
-
-3. A menção referida no n° 2 deve ser inscrita na casa «Observações» do certificado de circulação de mercadorias EUR.1.
-
-4. A segunda via, que deve conter a data de emissão do certificado de circulação de mercadorias EUR.1 original, produz efeitos a partir dessa data.
+3. O n.º 1 é aplicável às exposições, feiras ou manifestações públicas análogas de carácter comercial, industrial, agrícola ou artesanal, que não sejam organizadas para fins privados em lojas ou outros estabelecimentos comerciais para venda de produtos estrangeiros, durante as quais os produtos permaneçam sob controlo aduaneiro.

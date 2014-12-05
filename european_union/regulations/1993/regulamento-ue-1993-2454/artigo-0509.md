@@ -1,3 +1,15 @@
-###### Artigo 509°
+###### Artigo 509.º
 
-O pedido de autorização é feito, em conformidade com o disposto no artigo 497° e com o anexo 67/A, às autoridades aduaneiras designadas pelo Estado-membro em que se situam os locais destinados a serem aprovados como entrepostos aduaneiros ou, no caso de um entreposto do tipo E, junto das autoridades aduaneiras designadas pelo Estado-membro em que é mantida a contabilidade principal do depositário.
+1. As medidas de política comercial previstas na legislação comunitária só se aplicam às mercadorias não comunitárias sujeitas a um regime nos casos em que se apliquem à introdução de mercadorias no território aduaneiro da Comunidade.
+
+2. Sempre que os produtos compensadores obtidos ao abrigo do regime de aperfeiçoamento activo, com exclusão dos enumerados no anexo 75, forem introduzidos em livre prática, devem aplicar-se as medidas de política comercial aplicáveis à introdução em livre prática das mercadorias de importação.
+
+3. Sempre que os produtos transformados obtidos ao abrigo do regime de transformação sob controlo aduaneiro forem introduzidos em livre prática, as medidas de política comercial aplicáveis a esses produtos só se aplicam se as mercadorias de importação estiverem sujeitas a tais medidas.
+
+4. Sempre que a legislação comunitária preveja medidas de política comercial para a introdução em livre prática, tais medidas não se aplicam aos produtos compensadores introduzidos em livre prática após o aperfeiçoamento passivo:
+
+— que tenham conservado a origem comunitária, nos termos dos artigos 23.º e 24.º do Código,
+
+— que tenham sido objecto de uma reparação, incluindo o sistema de trocas comerciais padrão,
+
+— complementar às operações sucessivas de aperfeiçoamento, em conformidade com o artigo 123.º do Código.

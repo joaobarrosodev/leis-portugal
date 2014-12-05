@@ -1,21 +1,33 @@
-###### Artigo 521°
+###### Artigo 521.º
 
-1. O registo na contabilidade de existências de mercadorias sujeitas ao regime de entreposto aduaneiro num entreposto dos tipos A, C ou D, previsto no artigo 107° do código, deve efectuar-se no momento da sua colocação física no entreposto aduaneiro, com base nos elementos reconhecidos ou aceites pela estância de controlo ou pela estância de sujeição designada nos termos do n° 2 do artigo 513°
+1. O mais tardar a contar da data do termo do prazo de apuramento, independentemente do recurso ou não à globalização em conformidade com o n.º 2, segundo parágrafo, do artigo 118.º:
 
-2. Sempre que se tratar de uma sujeição ao regime num entreposto do tipo E, o registo referido no n° 1 deve realizar-se no momento da chegada das mercadorias às instalações de armazenagem do titular da autorização.
+— no caso do aperfeiçoamento activo (sistema suspensivo) ou da transformação sob controlo aduaneiro, a relação de apuramento é apresentada à estância de controlo no prazo de 30 dias,
 
-3. Sempre que o entreposto aduaneiro seja simultaneamente utilizado como armazém de depósito temporário, nos termos do n° 3 do artigo 505°, o registo referido no n° 1 deve realizar-se:
+— no caso do aperfeiçoamento activo (sistema de draubaque), o pedido de reembolso ou de dispensa do pagamento dos direitos de importação deve ser apresentado à estância de controlo no prazo de seis meses.
 
-- antes do termo do prazo fixado em aplicação do artigo 49° do código, caso o procedimento de domiciliação referido no artigo 272° se aplique à passagem do depósito temporário para o regime de entreposto aduaneiro,
+Quando circunstâncias especiais o justificarem [**►C8**](http://publications.europa.eu/resource/celex/32001R0993R%2805%29), as autoridades aduaneiras podem prorrogar esse prazo mesmo após o seu termo.**◄**
 
-- no momento em que é concedida a autorização de saída das mercadorias, após a entrega da declaração da sujeição das mercadorias ao regime de entreposto aduaneiro, nos outros casos.
+2. [**►C8**](http://publications.europa.eu/resource/celex/32001R0993R%2805%29) A relação ou o pedido devem conter as indicações seguintes, salvo se a estância de controlo determinar de outro modo:**◄**
 
-4. O registo na contabilidade de existências das indicações relativas ao apuramento do regime deve realizar-se:
+a) As referências da autorização;
 
-- o mais tardar, no momento da saída das mercadorias do local do entreposto aduaneiro, sempre que se aplique um dos procedimentos simplificados,
+b) A quantidade, por espécie, das mercadorias de importação em relação às quais são solicitados o apuramento, o reembolso ou a dispensa do pagamento, ou a quantidade das mercadorias de importação sujeitas ao regime no âmbito do tráfego triangular;
 
-- no momento em que é concedida a autorização de saída após a entrega da declaração das mercadorias para um destino aduaneiro, nos outros casos.
+c) O código NC das mercadorias de importação;
 
-Subsecção 2
+d) A taxa dos direitos de importação aplicável às mercadorias de importação e, se for caso disso, o seu valor aduaneiro;
 
-Manipulações usuais
+e) A referência às declarações a coberto das quais as mercadorias de importação foram sujeitas ao regime;
+
+f) A espécie e a quantidade de produtos compensadores ou transformados ou de mercadorias no seu estado inalterado e o destino aduaneiro que lhes foi atribuído, com referência às declarações correspondentes, a outros documentos aduaneiros ou a quaisquer outros documentos relativos ao apuramento e aos prazos de apuramento;
+
+g) O valor dos produtos compensadores ou transformados, se o apuramento é feito com base no método da chave-valor;
+
+h) A taxa de rendimento;
+
+i) O montante dos direitos de importação a pagar, reembolsar ou a dispensar do pagamento e, se for caso disso, o montante dos juros compensatórios a pagar. Quando esse montante se referir à aplicação do artigo 546.º, será mencionado à parte;
+
+i) No caso da transformação sob controlo aduaneiro, o código NC dos produtos transformados e os elementos necessários à determinação do valor aduaneiro.
+
+3. A estância de controlo pode proceder à elaboração da relação de apuramento.

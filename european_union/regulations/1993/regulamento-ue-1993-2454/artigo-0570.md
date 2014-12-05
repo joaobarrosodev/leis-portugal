@@ -1,5 +1,11 @@
-###### Artigo 570°
+###### Artigo 570.º
 
-1. Quando as circunstâncias o justifiquem, as autoridades aduaneiras permitem que as mercadorias equivalentes se encontrem numa fase de fabrico mais avançada do que as mercadorias de importação, desde que a parte essencial da operação de aperfeiçoamento a que as mercadorias equivalentes forem submetidas seja efectuada na empresa do titular da autorização ou na empresa em que a referida transformação for efectuada por sua conta.
+A isenção total dos direitos de importação é concedida ao material didáctico e científico, quando:
 
-2. O interessado deve sempre habilitar as autoridades aduaneiras a identificar os elementos referidos no n° 1 do artigo 569°, antes que possa beneficiar do sistema da compensação pelo equivalente.
+a) For propriedade de uma pessoa estabelecida fora do território aduaneiro da Comunidade;
+
+b) For importado por estabelecimentos científicos, de ensino ou de formação profissional, públicos ou privados, cujo objectivo é essencialmente não lucrativo, e utilizado sob sua responsabilidade apenas para fins do ensino, da formação profissional ou da investigação científica;
+
+c) For importado em quantidades razoáveis em função do seu destino; e
+
+d) Não for utilizado para fins meramente comerciais.

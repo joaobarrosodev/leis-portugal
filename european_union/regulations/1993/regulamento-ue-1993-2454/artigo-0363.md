@@ -1,5 +1,11 @@
-###### Artigo 363°
+###### Artigo 363.º
 
-1. No verso do certificado de garantia, o responsável principal designará, sob a sua responsabilidade, no momento da emissão do certificado ou em qualquer outro momento durante o prazo de validade do referido certificado, as pessoas que habilitou para assinarem, em seu nome, as declarações de trânsito comunitário. Cada designação incluirá a indicação do apelido e do nome próprio da pessoa habilitada, acompanhada do espécime da sua assinatura. Qualquer inscrição de uma pessoa habilitada deve ser validada pela assinatura do responsável principal. Deixa-se ao responsável principal a faculdade de trancar as casas que não deseje utilizar.
+1. A estância de destino informa a estância de partida da chegada das mercadorias no próprio dia em que estas lhe são apresentadas por meio da mensagem «aviso de chegada».
 
-2. O responsável principal pode, a qualquer momento, anular a inscrição do nome de uma pessoa habilitada indicada no verso do certificado.
+2. Quando a operação de trânsito termina numa estância diferente da prevista na declaração de trânsito, a nova estância de destino informa da chegada a estância de partida por meio da mensagem «aviso de chegada».
+
+A estância de partida informa da chegada a estância de destino inicialmente prevista por meio da mensagem «aviso de chegada».
+
+3. A mensagem «aviso de chegada» referida nos n.^os^ 1 e 2 não pode servir como prova de fim do regime na acepção do n.º 1 do artigo 366.º
+
+4. Salvo em circunstâncias devidamente justificadas, a estância de destino comunica a mensagem «resultados do controlo» à estância de partida o mais tardar no dia útil seguinte ao dia em que as mercadorias lhe foram apresentadas. No entanto, quando é aplicado o artigo 408.º, a estância de destino envia a mensagem «resultados do controlo» à estância de partida o mais tardar no sexto dia seguinte ao dia em que as mercadorias foram apresentadas.

@@ -1,7 +1,19 @@
-###### Artigo 502°
+###### Artigo 502.º
 
-1. Os pedidos e respectivos anexos são conservados pelas autoridades aduaneiras com uma cópia da autorização eventualmente emitida.
+1. Com exclusão dos casos em que se consideram satisfeitas as condições económicas nos termos dos capítulos 3, 4 ou 6, a autorização não será concedida sem o exame das condições económicas.
 
-2. No caso de concessão da autorização o prazo de conservação dos pedidos e respectivos anexos, bem como da autorização, é de pelo menos três anos a contar do fim do ano civil durante o qual tiver expirado o prazo de validade da autorização ou, no caso de uma autorização para gerir um entreposto aduaneiro ou para utilizar o regime do entreposto aduaneiro, a contar do fim do ano civil durante o qual a autorização tiver sido anulada ou revogada.
+2. Relativamente ao regime de aperfeiçoamento activo (capítulo 3), o exame deve estabelecer a inviabilidade económica de recorrer a fontes comunitárias, tendo designadamente em conta os critérios seguintes que são apresentados em pormenor na parte B do anexo 70:
 
-3. No caso de indeferimento do pedido, de anulação ou revogação da autorização, o pedido, a eventual autorização ou a decisão de indeferimento do pedido e respectivos anexos são conservados durante pelo menos três anos a contar do fim do ano civil durante o qual o pedido tiver sido indeferido ou a autorização tiver sido anulada ou revogada.
+a) Indisponibilidade de mercadorias produzidas na Comunidade que tenham a mesma qualidade e as mesmas características técnicas das mercadorias que se pretende importar para as operações de transformação previstas;
+
+b) Diferenças de preços entre as mercadorias produzidas na Comunidade e as que se pretende importar;
+
+c) Obrigações contratuais.
+
+3. Relativamente ao regime de transformação sob controlo aduaneiro (capítulo 4), o exame deve estabelecer se a utilização de fontes não comunitárias permite criar ou manter actividades de transformação na Comunidade.
+
+4. Relativamente ao regime de aperfeiçoamento passivo (capítulo 6), o exame deve estabelecer se:
+
+a) A realização de operações de transformação fora da Comunidade pode trazer desvantagens graves para os transformadores comunitários; ou
+
+b) A realização de operações de transformação na Comunidade é economicamente inviável ou não é possível por razões técnicas ou obrigações contratuais.

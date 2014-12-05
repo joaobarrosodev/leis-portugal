@@ -1,11 +1,15 @@
-###### Artigo 576°
+###### Artigo 576.º
 
-1. Os procedimentos simplificados previstos no artigo 76° do código são aplicáveis nas condições previstas nos artigos 275° e 276°
+1. A isenção total de direitos de importação é concedida às mercadorias destinadas a serem expostas ou utilizadas numa exposição aberta ao público que não for exclusivamente organizada com o objectivo de vender as mercadorias em causa ou às mercadorias obtidas aquando da exposição a partir de mercadorias sujeitas ao regime.
 
-2. As autoridades aduaneiras recusarão a autorização de benefício do procedimento de domiciliação previsto no artigo 276° às pessoas cujas «escritas aperfeiçoamento activo» referidas no n° 3 do artigo 556° não puderem ser elaboradas.
+A título excepcional, as autoridades aduaneiras podem autorizar o recurso ao regime para outras exposições;
 
-3. A declaração complementar referida no n° 2 do artigo 76° do código deve ser entregue nos prazos fixados e, o mais tardar, no momento da apresentação da relação de apuramento.
+2. A isenção total de direitos de importação é concedida às mercadorias que não possam ser importadas como amostras, quando o expedidor pretenda vender as mercadorias e o destinatário condicione a sua eventual compra a um exame prévio.
 
-Subsecção 2
+O prazo de apuramento é de dois meses.
 
-Apuramento do regime
+3. A isenção total de direitos de importação é concedida:
+
+a) Aos objectos de arte, de colecção ou antiguidades, tais como definidos no anexo I da Directiva 77/388/CEE, importados para serem expostos com vista a uma eventual venda;
+
+b) A mercadorias que não tenham sido fabricadas recentemente e que sejam importadas para serem vendidas em leilão.

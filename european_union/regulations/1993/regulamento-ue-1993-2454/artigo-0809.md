@@ -1,7 +1,3 @@
-###### Artigo 809°
+###### Artigo 809.º
 
-A aprovação da contabilidade de existências será concedida por escrito, datada e assinada.
-
-A concessão é comunicada ao requerente.
-
-Uma cópia da aprovação será conservada durante o período previsto no n° 3 do artigo 808°
+Sempre que os elementos de determinação da dívida aduaneira a tomar em consideração forem os aplicáveis antes de as mercadorias terem sido submetidas às manipulações usuais referidas no anexo 72, pode ser emitido um boletim de informações INF 8, em conformidade com o artigo 523.º

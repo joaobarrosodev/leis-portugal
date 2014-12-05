@@ -1,7 +1,19 @@
-###### Artigo 560°
+###### Artigo 560.º
 
-1. Sem prejuízo do n° 2, para os produtos agrícolas da mesma espécie que os referidos no artigo 1° do Regulamento (CEE) n° 565/80 do Conselho, quando estes produtos se destinam a ser reexportados sob a forma de produtos transformados ou de mercadorias na acepção das alíneas b) e c) do artigo 2° do referido regulamento, o prazo de reexportação não pode ser superior a seis meses.
+1. As pessoas singulares estabelecidas no território aduaneiro da Comunidade beneficiam da isenção total de direitos de importação, se utilizarem para fins privados um meio de transporte a título ocasional e de acordo com as instruções do titular da matrícula que se encontra no território aduaneiro no momento da utilização.
 
-2. Para os produtos referidos no artigo 1° do Regulamento (CEE) n° 804/68 do Conselho (20) destinados ao fabrico dos produtos referidos no dito artigo ou das mercadorias que constam do anexo do referido regulamento, o prazo de reexportação não pode ser superior a quatro meses.
+As referidas pessoas também beneficiam da isenção total de direitos de importação se utilizarem, para fins privados um meio de transporte alugado em virtude de um contrato escrito, a título ocasional:
 
-(20) JO n° L 148 de 28. 6. 1968, p. 13.
+a) Para regressar ao local da sua residência na Comunidade;
+
+b) Para deixar a Comunidade; ou
+
+c) Quando esse procedimento for, em geral, autorizado pelas autoridades aduaneiras em causa.
+
+2. Os meios de transporte devem ser reexportados ou devolvidos a uma empresa de aluguer estabelecida no território aduaneiro da Comunidade no prazo de:
+
+a) Cinco dias para o caso mencionado no n.º 1, alínea a);
+
+b) Oito dias para o caso mencionado no n.º 1, alínea c).
+
+Os meios de transporte devem ser reexportados no prazo de dois dias após a entrada em vigor do contrato, para o caso mencionado no n.º 1, alínea b).

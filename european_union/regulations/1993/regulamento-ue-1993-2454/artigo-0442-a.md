@@ -1,0 +1,5 @@
+###### Artigo 442.º-A
+
+1. Quando a dispensa de apresentação da declaração de trânsito comunitário à estância de partida se aplicar a mercadorias destinadas a serem expedidas ao abrigo de uma guia de remessa CIM ou de um boletim de entrega TR, de acordo com o disposto nos artigos 413.º a 442.º, as autoridades aduaneiras determinam as medidas necessárias para assegurar que os exemplares n.^os^ 1, 2 e 3 da guia de remessa CIM ou os exemplares n.^os^ 1, 2, 3A e 3B do boletim de entrega TR estejam munidos, consoante o caso, das siglas «T1», «T2» ou «T2F».
+
+2. Quando as mercadorias transportadas de acordo com o disposto nos artigos 413.º a 442.º se destinarem a um destinatário autorizado, as autoridades aduaneiras podem prever que, em derrogação do n.º 2 do artigo 406.º e do n.º 1, alínea b), do artigo 408.º, a sociedade dos caminhos-de-ferro ou a empresa transportadora entreguem os exemplares n.^os^ 2 e 3 da guia de remessa CIM ou os exemplares n.^os^ 1, 2 e 3A do boletim de entrega TR directamente à estância de destino.

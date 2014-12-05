@@ -1,47 +1,49 @@
-###### Artigo 75°
+###### Artigo 75.º
 
-1. São consideradas como transportadas directamente do país beneficiário de exportação para a Comunidade:
+1. São considerados inteiramente obtidos num país beneficiário os seguintes produtos:
 
-a) As mercadorias cujo transporte se efectua sem travessia do território de um outro país, excepto se se tratar de um outro país do mesmo grupo regional, caso se aplique o disposto no artigo 70°;
+a) os produtos minerais extraídos do respectivo solo ou dos respectivos mares ou oceanos;
 
-b) As mercadorias cujo transporte se efectua com travessia dos territórios de outros países distintos do país beneficiário de exportação ou, caso se aplique o disposto no artigo 70°, distintos dos territórios de outros países do mesmo grupo regional, com ou sem transbordo ou armazenagem temporária nestes países, contanto que o transporte através desses países se justifique por razões de ordem geográfica ou exclusivamente devido a exigências inerentes ao transporte, e as mercadorias:
+b) as plantas e os produtos vegetais aí cultivados ou colhidos;
 
-- tenham permanecido sob a vigilância das autoridades aduaneiras do país de trânsito ou de armazenagem,
+c) os animais vivos aí nascidos e criados;
 
-- não tenham sido nem comercializadas nem introduzidas no consumo nesse país,
+d) os produtos provenientes de animais vivos aí criados;
 
-e
+e) os produtos do abate de animais aí nascidos e criados;
 
-- não tenham sido sujeitas a operações distintas da descarga, carga ou de qualquer outra operação destinada a assegurar a sua conservação no seu estado inalterado;
+f) os produtos da caça ou da pesca aí praticadas;
 
-c) As mercadorias cujo transporte se efectua com travessia do território da Áustria, Finlândia, Noruega, Suécia ou Suíça e que são, seguidamente, reexportadas total ou parcialmente para a Comunidade, contanto que essas mercadorias:
+g) os produtos da aquicultura, em caso de peixes, crustáceos e moluscos aí nascidos e criados;
 
-- tenham permanecido sob a vigilância das autoridades aduaneiras do país de trânsito ou de armazenagem,
+h) os produtos da pesca marítima e outros produtos extraídos do mar, fora de quaisquer águas territoriais, pelos respectivos navios;
 
-- que aí não tenham sido introduzidas no consumo,
+i) os produtos fabricados a bordo dos respectivos navios-fábrica, exclusivamente a partir de produtos referidos na alínea h);
 
-e
+j) os artigos usados, aí recolhidos, que só possam servir para recuperação de matérias-primas;
 
-- não tenham sido sujeitas, se for caso disso, a operações distintas da descarga, carga ou de qualquer outra operação destinada a assegurar a sua conservação no seu estado inalterado;
+k) os resíduos e desperdícios resultantes de operações fabris aí efectuadas;
 
-d) As mercadorias cujo transporte se efectua por canalização (conduta) com travessia dos territórios de outros países distintos do país beneficiário de exportação.
+l) os produtos extraídos do solo ou subsolo marinho fora de quaisquer águas territoriais, desde que tenham direitos exclusivos de exploração desse solo ou subsolo;
 
-2. A prova de que as condições referidas nas alíneas b) e c) do n° 1 se encontram preenchidas é fornecida pela apresentação, às autoridades aduaneiras da Comunidade, de:
+m) as mercadorias aí fabricadas exclusivamente a partir de produtos referidos nas alíneas a) a l).
 
-a) Um documento de transporte único, emitido no país beneficiário de exportação, a coberto do qual foi efectuada a travessia do país de trânsito;
+2. As expressões «respectivos navios» e «respectivos navios-fábrica», referidas nas alíneas h) e i) do n.º 1, aplicam-se unicamente aos navios e navios-fábrica:
 
-ou
+a) que se encontrem registados no país beneficiário ou num Estado-Membro,
 
-b) Um certificado emitido pelas autoridades aduaneiras do país de trânsito, de que conste:
+b) que arvorem o pavilhão do país beneficiário ou de um Estado-Membro,
 
-- uma descrição exacta das mercadorias,
+c) que satisfaçam uma das seguintes condições:
 
-- a data da descarga e da carga das mercadorias ou do seu embarque ou desembarque, com indicação dos navios utilizados,
+i) serem propriedade, pelo menos em 50 %, de nacionais do país beneficiário ou de Estados-Membros ou
 
-e
+ii) serem propriedade de empresas:
 
-- a certificação das condições em que as mercadorias permaneceram no país de trânsito;
+— que tenham a sua sede social e o seu principal local de actividade no país beneficiário ou em Estados-Membros, e
 
-ou
+— que sejam propriedade, pelo menos em 50 %, quer do país beneficiário ou de Estados-Membros, quer de entidades públicas ou de nacionais do país beneficiário ou de Estados-Membros.
 
-c) Na falta destes, de quaisquer documentos comprovativos.
+3. Cada uma das condições estipuladas no n.º 2 pode ser cumprida nos Estados-Membros ou em diferentes países beneficiários, desde que todos os países beneficiários usufruam da acumulação regional, nos termos do artigo 86.º, n.^os^ 1 e 5. Neste caso, considera-se que os produtos são originários do país beneficiário cujo pavilhão é arvorado pelo navio ou navio-fábrica, em conformidade com o n.º 2, alínea b).
+
+O primeiro parágrafo só é aplicável se tiverem sido cumpridas as disposições do artigo 86.º, n.º 2, alíneas a), c) e d).

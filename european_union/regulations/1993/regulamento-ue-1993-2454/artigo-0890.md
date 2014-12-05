@@ -1,9 +1,13 @@
-###### Artigo 890°
+###### Artigo 890.º
 
-Se, em apoio do pedido de reembolso ou de dispensa do pagamento, for apresentado um certificado de origem, um certificado de circulação, um documento de trânsito comunitário interno ou qualquer outro documento apropriado, que certifique que as mercadorias importadas poderiam, no momento da aceitação da declaração para introdução em livre prática, beneficiar do tratamento comunitário ou de um tratamento pautal preferencial, a autoridade aduaneira decisória só deferirá esse pedido, desde que seja devidamente comprovado:
+A autoridade aduaneira decisória deferirá o pedido de reembolso ou de dispensa do pagamento se:
 
-- que o documento assim apresentado se refere especificamente às mercadorias em causa e que estão preenchidas todas as condições relativas à aceitação desse documento,
+a) O pedido for acompanhado de um certificado de origem, de um certificado de circulação, de um certificado de autenticidade, de um documento de trânsito comunitário interno ou de qualquer outro documento apropriado, que certifique que as mercadorias importadas teriam podido, à data da admissão da declaração de introdução em livre prática, beneficiar do tratamento comunitário, de um tratamento pautal preferencial ou de um tratamento pautal favorável devido à natureza das mercadorias;
 
-- que estão preenchidas todas as outras condições para a concessão do tratamento pautal preferencial.
+b) O documento apresentado se referir especificamente às mercadorias em causa;
 
-O reembolso ou a dispensa do pagamento serão efectuados mediante a apresentação das mercadorias. Quando as mercadorias não puderem ser apresentadas à estância aduaneira executória, esta só concederá o reembolso ou a dispensa do pagamento se dos elementos de controlo de que dispõe resultar que o certificado ou o documento apresentado a posteriori se aplica indubitavelmente às referidas mercadorias.
+c) Todos os requisitos relativos a esses documentos estiverem preenchidos;
+
+d) Estiverem preenchidas todas as condições para a concessão do tratamento comunitário, de um tratamento pautal preferencial ou de um tratamento pautal favorável em razão da natureza das mercadorias.
+
+O reembolso ou a dispensa do pagamento serão efectuados mediante a apresentação das mercadorias. Quando as mercadorias não puderem ser apresentadas à estância aduaneira executória, a autoridade aduaneira decisória só concederá o reembolso ou a dispensa do pagamento se dos elementos de controlo de que dispõe resultar que o certificado ou o documento apresentado *a posteriori* se aplica indubitavelmente às referidas mercadorias.

@@ -1,13 +1,11 @@
-###### Artigo 555°
+###### Artigo 555.º
 
-1. O pedido é efectuado em conformidade com o disposto no artigo 497° segundo o modelo previsto no anexo 67/B e apresentado pela pessoa à qual a autorização pode ser concedida nos termos dos artigos 86°, 116° e 117° do código.
+1. Para efeitos da presente subsecção, entende-se por:
 
-2. a) O pedido é apresentado às autoridades aduaneiras designadas pelo Estado-membro onde deve ser efectuada a operação de aperfeiçoamento;
+a) «Uso comercial»: a utilização de um meio de transporte para o transporte de pessoas a título oneroso ou para o transporte industrial ou comercial de mercadorias, a título oneroso ou não;
 
-b) Sempre que se preveja a realização de operações de aperfeiçoamento, pelo requerente ou por conta do mesmo, em diferentes Estados-membros, pode ser solicitada uma autorização única.
+b) «Uso privado»: a utilização de um meio de transporte excluindo qualquer uso comercial;
 
-Neste caso, o pedido, que deve incluir todos os elementos relativos ao desenrolar das operações bem como os locais exactos onde se prevê que as operações sejam efectuadas, é apresentado junto das autoridades aduaneiras do Estado-membro em que a primeira destas operações deve ser efectuada.
+c) «Tráfego interno»: o transporte de pessoas embarcadas ou de mercadorias carregadas no território aduaneiro da Comunidade para serem desembarcadas ou descarregadas nesse território.
 
-3. Quando as operações de aperfeiçoamento se efectuam no âmbito de um contrato de trabalho por encomenda celebrado entre duas pessoas estabelecidas na Comunidade, o pedido é apresentado pelo comitente ou em seu nome.
-
-4. Para a aplicação da alínea a), segunda frase, do artigo 117° do código, entende-se por «importações desprovidas de carácter comercial» as importações de mercadorias referidas no n° 6 do artigo 1°
+2. Os meios de transporte compreendem as peças sobressalentes, os acessórios e os equipamentos normais que os acompanham.

@@ -1,0 +1,3 @@
+###### Artigo 313.ºE
+
+Quando um navio registado num serviço de linha regular for forçado, por circunstâncias alheias ao seu controlo, a efectuar um transbordo de mercadorias no mar ou a atracar temporariamente num porto que não faça parte do serviço de linha regular, incluindo portos situados fora do território aduaneiro da Comunidade ou numa zona franca, sujeita às regras de controlo do tipo I, de um porto situado no território aduaneiro da Comunidade, a companhia marítima deve informar de imediato as autoridades aduaneiras dos portos de escala seguintes, incluindo os existentes na rota prevista do navio. As mercadorias carregadas ou descarregadas nesses portos não devem ser consideradas mercadorias comunitárias.

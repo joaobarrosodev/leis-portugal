@@ -1,3 +1,5 @@
-###### Artigo 332°
+###### Artigo 332.º
 
-Quando o tratamento referido no artigo 330° for efectuado a bordo de um outro navio de um Estado-membro, para onde tenham sido transbordados os produtos capturados, o capitão deste navio deve preencher as casas nos 6, 7 e 10 do original do documento T2M que lhe foi entregue na altura do transbordo e descrever o tratamento no seu diário de bordo.
+1. Sempre que os produtos e as mercadorias a que se refere o formulário T2M tiverem sido transportados para um país ou território que não pertence ao território aduaneiro da Comunidade, o formulário só é válido se a declaração da casa 13 tiver sido preenchida e visada pelas autoridades aduaneiras desse país ou território.
+
+2. Quando certos lotes de produtos ou mercadorias não forem encaminhados para o território aduaneiro da Comunidade, a designação, a natureza, a massa bruta e o destino atribuído aos lotes desses produtos ou mercadorias devem ser indicados na casa «Observações» do formulário T2M.

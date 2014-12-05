@@ -1,9 +1,7 @@
-###### Artigo 346°
+###### Artigo 346.º
 
-1. Caso as mercadorias devam circular ao abrigo do regime do trânsito comunitário externo, o responsável principal inscreverá a sigla «T1» na subcasa direita da casa n° 1 do formulário utilizado. Em caso de utilização de formulários complementares, o responsável principal inscreverá a sigla «T1 bis» na subcasa direita da casa n° 1 do formulário ou dos formulários complementares utilizados.
+1. A garantia isolada por fiança deve ser objecto de um termo de garantia conforme com o modelo que figura no anexo 49.
 
-Quando os Estados-membros não autorizarem a utilização dos formulários complementares em caso de recurso a um sistema informatizado de tratamento das declarações comportando a edição destas últimas, o formulário da declaração de trânsito comunitário deve ser completado por um ou por vários formulários cujos modelos constam dos anexos 31 e 32. Nesse caso, será inserida a sigla «T1 bis» na subcasa direita da casa n° 1 dos referidos formulários.
+O termo de garantia é conservado pela estância de garantia.
 
-2. A declaração T1 será assinada pelo responsável principal e apresentada na estância de partida em, pelo menos, três exemplares.
-
-3. Quando o regime do trânsito comunitário se seguir, no Estado-membro de partida, a um outro regime aduaneiro, a declaração T1 fará referência a esse regime ou aos documentos aduaneiros correspondentes.
+2. Quando as disposições legislativas, regulamentares e administrativas nacionais ou a prática corrente assim o exigirem, os Estados-Membros podem mandar subscrever o termo de garantia referido no n.º 1 sob uma outra forma, desde que tenha efeitos idênticos aos do acto previsto no modelo.

@@ -1,4 +1,4 @@
-###### Artigo 198°
+###### Artigo 198.º
 
 1. Quando de uma declaração aduaneira constarem vários artigos, os elementos relativos a cada artigo serão considerados como constituindo uma declaração separada.
 

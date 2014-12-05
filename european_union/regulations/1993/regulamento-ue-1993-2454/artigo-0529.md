@@ -1,3 +1,7 @@
-###### Artigo 529°
+###### Artigo 529.º
 
-Com exclusão dos artigos 522° e 524°, as secções 1 a 5 são aplicáveis às mercadorias com pré-financiamento sujeitas ao regime de entreposto aduaneiro, em conformidade com o n° 1, alínea b), do artigo 98° do código.
+1. A contabilidade de existências deve, em qualquer momento, apresentar a situação actual das existências de mercadorias sujeitas ao regime de entreposto aduaneiro. O depositário deve entregar à estância de controlo, nos prazos fixados pelas autoridades aduaneiras, uma relação dessas existências.
+
+2. Em caso de aplicação do n.º 2 do artigo 112.º do Código, o valor aduaneiro das mercadorias antes da manipulação usual deve constar da contabilidade de existências.
+
+3. A contabilidade de existências deve conter informações relativas ao levantamento temporário e à armazenagem comum das mercadorias, em conformidade com o n.º 2 do artigo 534.º

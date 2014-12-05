@@ -1,5 +1,5 @@
-###### Artigo 375°
+###### Artigo 375.º
 
-1. Com vista à concessão da dispensa de garantia para as operações de trânsito comunitário, o compromisso a subscrever pelo interessado, em conformidade com o n° 2, alínea e), do artigo 95° do código deve ser estabelecido a partir do modelo constante do anexo 50.
+1. O pedido é entregue às autoridades aduaneiras do Estado-Membro em que está estabelecido o requerente.
 
-2. Quando as disposições legislativas, regulamentares e administrativas nacionais ou os usos assim o exigirem, os Estados-membros podem mandar subscrever o compromisso do interessado sob uma forma diferente, desde que esse compromisso tenha efeitos idênticos aos do compromisso previsto no modelo.
+2. A autorização é emitida ou o pedido rejeitado no prazo máximo de três meses a contar da data de recepção do pedido pelas autoridades aduaneiras.

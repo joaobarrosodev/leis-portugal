@@ -1,21 +1,7 @@
-###### Artigo 72°
+###### Artigo 72.º
 
-1. O disposto nos artigos 70° e 71° só se aplica, quando:
+Consideram-se produtos originários de um país beneficiário:
 
-a) As normas que regem o comércio no contexto da acumulação regional, entre os países do grupo regional, forem idênticas às estabelecidas na presente secção;
+a) os produtos inteiramente obtidos nesse país, na acepção do artigo 75.º;
 
-b) Cada país do grupo regional se tiver comprometido a observar ou a assegurar a observância das disposições da presente secção e a prestar a cooperação administrativa necessária tanto à Comunidade como aos outros países do grupo regional, a fim de assegurar a correcta emissão de certificados de origem, formulário A, e o controlo destes e dos formulários APR.
-
-Este compromisso será transmitido à Comissão através do secretariado do grupo regional em causa.
-
-Os secretariados são os seguintes:
-
-- o Secretariado-Geral da ASEAN,
-
-- o Secretariado Permanente do Mercado Comum Centro-americano,
-
-- a Junta del Acuerdo de Cartagena,
-
-conforme o caso.
-
-2. A Comissão informará os Estados-membros, quando, no respeitante a cada grupo regional, estiverem preenchidas as condições previstas no n° 1.
+b) os produtos obtidos nesse país que incorporem matérias que aí não tenham sido inteiramente obtidas, desde que essas matérias tenham sido objecto de operações de complemento de fabrico ou de transformação suficientes na acepção do artigo 76.º

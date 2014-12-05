@@ -1,19 +1,13 @@
-###### Artigo 314°
+###### Artigo 314.º
 
-1. Nos casos referidos no n° 2, alíneas a) a d), do artigo 313°, o carácter comunitário das mercadorias deve ser estabelecido através de um dos documentos previstos nos artigos 314° a 318° ou segundo as modalidades previstas nos artigos 319° a 323°
+1. Quando as mercadorias não são consideradas comunitárias na aceção do artigo 313.º, o seu estatuto comunitário só pode ser comprovado em conformidade com o n.º 1 do artigo 314.º-C se preencherem as condições estabelecidas em qualquer das seguintes alíneas:
 
-2. Os documentos ou as modalidades previstas no n° 1 não podem ser utilizados para as mercadorias:
+a) Tiverem sido transportadas de um ponto para outro ponto situado no território aduaneiro da Comunidade e deixarem temporariamente esse território sem travessia do território de um país terceiro;
 
-a) Que se destinem a ser exportadas;
+b) Tiverem sido transportadas de um ponto situado no território aduaneiro da Comunidade, através do território de um país terceiro, para outro ponto situado no território aduaneiro da Comunidade, ao abrigo de um documento de transporte único emitido num Estado-Membro;
 
-b) Referidas no n° 1, primeiro travessão, do artigo 310°;
+c) Tiverem sido transportadas de um ponto situado no território aduaneiro da Comunidade, através do território de um país terceiro, no qual tenham sido transbordadas para um meio de transporte diferente daquele em que tinham sido inicialmente carregadas, para outro ponto situado no território aduaneiro da Comunidade, e tiver sido emitido um novo documento de transporte que cubra o transporte desde esse país terceiro, acompanhado de uma cópia do documento de transporte original, emitido para o transporte das mercadorias desde um ponto para outro ponto, situados no território aduaneiro da Comunidade.
 
-c) Que estejam providas de embalagens que não possuam carácter comunitário;
+2-A. Quando as mercadorias tiverem sido transportadas, como referido no n.º 1, alínea c), as autoridades aduaneiras competentes do ponto de reentrada das mercadorias no território aduaneiro da Comunidade devem efetuar controlos *a posteriori* a fim de verificar a exatidão das menções que figuram na cópia do documento original de transporte, em conformidade com os requisitos de cooperação administrativa entre Estados-Membros prevista no artigo 314.º-A.
 
-d) Que não sejam transportadas directamente de um para outro Estado-membro.
-
-Consideram-se como transportadas directamente de um para outro Estado-membro:
-
-- as mercadorias cujo transporte se efectue sem travessia do território de um país terceiro,
-
-- as mercadorias cujo transporte se efectue com travessia do território de um ou de vários países terceiros, contanto que a travessia desses países se efectue ao abrigo de um título de transporte único emitido num Estado-membro.
+3. Os documentos ou as regras previstas [**►M19**](http://publications.europa.eu/resource/celex/32000R2787) no n.º 1 do artigo 314.ºC**◄** não podem ser utilizados para mercadorias relativamente às quais tenham sido cumpridas as formalidades de exportação ou que estejam sujeitas ao regime de aperfeiçoamento activo, sistema de draubaque.

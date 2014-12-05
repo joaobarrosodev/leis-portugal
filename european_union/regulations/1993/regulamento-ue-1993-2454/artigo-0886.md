@@ -1,6 +1,6 @@
-###### Artigo 886°
+###### Artigo 886.º
 
-1. Quando estiver na posse de todos os elementos necessários, a autoridade aduaneira decisória decidirá por escrito do pedido de reembolso ou de dispensa do pagamento, nos termos do disposto nos nos 2 e 3 do artigo 6° do código.
+1. Quando estiver na posse de todos os elementos necessários, a autoridade aduaneira decisória decidirá por escrito do pedido de reembolso ou de dispensa do pagamento, nos termos do disposto nos n.^os^ 2 e 3 do artigo 6.º do código.
 
 2. Quando for favorável, a decisão deve conter todas as informações necessárias para a sua execução.
 

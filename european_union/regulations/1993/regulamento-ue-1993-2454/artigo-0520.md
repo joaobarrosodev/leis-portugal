@@ -1,29 +1,15 @@
-###### Artigo 520°
+###### Artigo 520.º
 
-1. A contabilidade de existências referida no artigo 105° do código deve conter todos os elementos necessários à correcta aplicação do regime e ao controlo da mesma.
+1. Sempre que, ao abrigo da mesma autorização mas a coberto de diversas declarações, mercadorias de importação ou de exportação temporária tiverem sido sujeitas:
 
-Dela devem constar, designadamente:
+— a um regime suspensivo, considera-se a atribuição de um novo destino aduaneiro às mercadorias ou aos produtos como apuramento do regime para as mercadorias de importação em causa,
 
-a) Os elementos que figuram nas casas nos 1, 31, 37 e 38 da declaração de sujeição ao regime;
+— a um regime de aperfeiçoamento activo (sistema de draubaque) ou de aperfeiçoamento passivo, considera-se que os produtos compensadores foram obtidos a partir das mercadorias de importação ou de exportação temporária em causa,
 
-b) A referência às declarações através das quais as mercadorias tenham recebido um destino aduaneiro que tenha apurado o regime de entreposto aduaneiro;
+sujeitas ao regime ao abrigo das declarações mais antigas.
 
-c) A data, a referência aos outros documentos aduaneiros e a quaisquer outros documentos relativos à sujeição e ao apuramento;
+[**►C8**](http://publications.europa.eu/resource/celex/32001R0993R%2805%29) A aplicação do disposto no primeiro parágrafo não pode dar origem a**◄**vantagens injustificadas em matéria de direitos de importação.
 
-d) As indicações necessárias para poder acompanhar as mercadorias, nomeadamente o local onde estas se encontram, incluindo as indicações relativas a eventuais transferências das mercadorias de um entreposto para outro sem pôr termo ao regime;
+O titular pode solicitar que o apuramento se efectue em relação a mercadorias de importação ou de exportação temporária específicas.
 
-e) As indicações relativas à armazenagem comum de mercadorias referida no artigo 524°;
-
-f) Todos os outros pormenores eventualmente necessários para poder identificar as mercadorias;
-
-g) As indicações relativas às manipulações usuais de que as mercadorias são objecto;
-
-h) As indicações relativas aos levantamentos temporários de mercadorias dos locais de entreposto aduaneiro.
-
-2. Para além dos elementos constantes do n° 1, a contabilidade de existências de um entreposto do tipo D deve conter as indicações referidas na lista mínima prevista no anexo 37.
-
-3. A contabilidade de existências deve, em qualquer momento, apresentar a situação actual das existências de mercadorias ainda sujeitas ao regime de entreposto aduaneiro. O depositário deve entregar à estância de controlo, nos prazos fixados pelas autoridades aduaneiras, uma relação sobre a situação dessas existências.
-
-4. No caso de aplicação do n° 2 do artigo 112° do código, o valor aduaneiro das mercadorias antes da respectiva manipulação deve constar da contabilidade de existências.
-
-5. No caso de aplicação dos procedimentos simplificados (de sujeição ou de apuramento), as disposições do presente artigo aplicam-se mutatis mutandis.
+2. Sempre que as mercadorias sujeitas a um regime se encontram no mesmo local juntamente com outras mercadorias, as autoridades aduaneiras podem, em caso de inutilização total ou de perda irremediável, aceitar a prova apresentada pelo titular da autorização da quantidade efectiva das mercadorias sujeitas ao regime inutilizadas ou perdidas. Caso o titular não possa apresentar essa prova, a quantidade das mercadorias inutilizadas ou perdidas é determinada com base na quantidade de mercadorias, da mesma natureza, sujeitas ao regime no momento em que ocorreram a inutilização ou perda.

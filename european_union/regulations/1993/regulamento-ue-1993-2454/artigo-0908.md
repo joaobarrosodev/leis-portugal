@@ -1,11 +1,9 @@
-###### Artigo 908°
+###### Artigo 908.º
 
-1. A notificação da decisão referida no artigo 907° deve ser feita ao Estado-membro em causa no mais curto prazo e, em qualquer caso, no prazo de 30 dias a contar da data do termo previsto no referido artigo 907°
+1. A decisão referida no artigo 907.º deve ser notificada ao Estado-Membro interessado no mais curto prazo e, em qualquer caso, no prazo de um mês a contar da data do termo do prazo previsto no referido artigo.
 
-Será enviada cópia dessa decisão aos outros Estados-membros.
+A Comissão informa os Estados-Membros das decisões aprovadas, a fim de ajudar as autoridades aduaneiras a decidir sobre os casos em que se apresentem elementos de facto e de direito comparáveis.
 
-2. Com base na decisão da Comissão notificada nas condições previstas no n° 1, a autoridade decisória decidirá do pedido que lhe foi apresentado.
+2. Com base na decisão da Comissão, notificada nas condições previstas no n.º 1, a autoridade decisória decide sobre o pedido que lhe foi apresentado.
 
-3. Sempre que a decisão referida no artigo 907° estabeleça que a situação especial analisada justifica a concessão do reembolso ou da dispensa do pagamento, a Comissão pode, nas condições por ela determinadas, habilitar um ou mais Estados-membros a reembolsar ou a dispensar do pagamento de direitos nos casos em que se verifiquem elementos de facto e de direito comparáveis.
-
-Nesse caso, a decisão referida no artigo 907° é igualmente notificada a todo o Estado-membro assim habilitado.
+3. Quando a decisão prevista no artigo 907.º estabelece que a situação especial examinada justifica a concessão do reembolso ou da dispensa do pagamento, a Comissão pode determinar as condições em que os Estados-Membros podem reembolsar ou dispensar do pagamento os direitos nos casos em que se apresentem elementos de facto e de direito comparáveis.

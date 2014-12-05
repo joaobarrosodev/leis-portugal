@@ -1,9 +1,3 @@
-###### Artigo 579°
+###### Artigo 579.º
 
-1. Quando, na sequência de um caso fortuito ou de força maior, a natureza e/ou as características técnicas das mercadorias de importação são alteradas de modo a tornar impossível a obtenção dos produtos compensadores para os quais foi emitida a autorização de aperfeiçoamento activo, sistema suspensivo, o titular da autorização deve informar a estância de controlo da situação criada.
-
-2. O n° 3 do artigo 571° é aplicável mutatis mutandis.
-
-3. Os nos 1 e 2 não prejudicam a aplicação do artigo 9° e do n° 2 do artigo 87° do código no caso de as alterações em causa poderem ter uma incidência sobre a manutenção da autorização ou sobre o seu conteúdo.
-
-4. O disposto no presente artigo aplica-se mutatis mutandis aos produtos compensadores.
+Sempre que os objectos de uso pessoal, as mercadorias importadas para fins desportivos ou os meios de transporte sejam objecto de uma declaração verbal ou de qualquer outro acto para a sujeição ao regime, as autoridades aduaneiras podem exigir uma declaração escrita, quando o montante dos direitos de importação for elevado ou quando exista um sério risco de incumprimento das obrigações que decorrem da sujeição ao regime.

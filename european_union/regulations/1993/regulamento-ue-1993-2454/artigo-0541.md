@@ -1,7 +1,7 @@
-###### Artigo 541°
+###### Artigo 541.º
 
-1. Para beneficiar dos procedimentos previstos na presente subseccção, o titular da autorização deve manter «escritas aperfeiçoamento activo» ou «escritas transformação sob controlo aduaneiro», conforme o caso, referidas respectivamente no n° 3 do artigo 556° e no n° 3 do artigo 651°, das quais devem igualmente constar a referência à autorização.
+1. A autorização estabelece se e em que condições as mercadorias equivalentes referidas no n.º 2, alínea e), do artigo 114.º do Código e que estejam classificadas no mesmo código NC de oito algarismos, apresentem a mesma qualidade comercial e tenha as mesmas características técnicas das mercadorias de importação, podem ser utilizadas para efectuar as operações de aperfeiçoamento.
 
-2. Para efeitos da elaboração da relação de apuramento prevista no artigo 595° ou no artigo 664°, a referência aos registos nas escritas referidas no n° 1 substitui a referência às declarações e aos documentos referida no n° 3 do artigo 595° ou no n° 3 do artigo 664°
+2. Pode ser permitido que as mercadorias equivalentes se encontrem num estádio de fabricação mais avançado que as mercadorias de importação, desde que, excepto em casos excepcionais, a parte essencial da operação de aperfeiçoamento das mercadorias equivalentes seja efectuada na empresa do titular ou no local onde a operação se realiza por sua conta.
 
-3. Os registos nas «escritas aperfeiçoamento activo» ou nas «escritas transformação sob controlo aduaneiro» devem permitir às autoridades aduaneiras verificar, em qualquer altura, a situação exacta de todas as mercadorias e produtos sujeitos a um dos regimes em causa.
+3. No que respeita às mercadorias do anexo 74 aplicam-se as disposições específicas aí descritas.

@@ -1,11 +1,5 @@
-###### Artigo 71°
+###### Artigo 71.º
 
-1. Os produtos aos quais tenha sido conferido o carácter de produto originário nos termos do artigo 70° serão originários do país do grupo regional em que se realizou a última operação de complemento de fabrico ou de transformação, contanto que:
+1. O incumprimento, por parte das autoridades competentes de um país beneficiário, do artigo 68.º, n.º 1, do artigo 69.º, n.º 2, dos artigos 91.º, 92.º e 93.º ou 97.º-G, ou o incumprimento sistemático do artigo 97.º-H, n.º 2, podem implicar, nos termos do artigo 21.º do Regulamento (UE) n.º 978/2012, a retirada temporária das preferências concedidas ao abrigo do sistema a esse país.
 
-- o valor acrescentado nesse país, tal como definido no n° 3 do presente artigo, for superior ao valor aduaneiro mais elevado dos produtos utilizados, originários de qualquer outro dos países do grupo regional,
-
-- a operação de complemento de fabrico ou de transformação realizada nesse país exceda as estabelecidas no n° 3 do artigo 68° e, no caso de produtos têxteis, as operações referidas no anexo 18.
-
-2. Em todos os outros casos, os produtos serão originários do país do grupo regional cujo valor aduaneiro dos produtos originários de outros países do grupo regional seja o mais elevado.
-
-3. Entende-se por «valor acrescentado» o preço à saída da fábrica, depois de deduzido o valor aduaneiro de cada um dos produtos incorporados, originários de um outro país do grupo regional.
+2. Para efeitos da presente secção, sempre que um país ou território tenha sido retirado da lista dos países beneficiários a que se refere o artigo 70.º, n.º 1, as obrigações estabelecidas nos artigos 68.º, no artigo 88.º, n.º 1, alínea b), no artigo 97.º-G e no artigo 97.º-I, n.º 1, alínea b), devem continuar a ser aplicáveis a esse país ou território por um período de três anos a contar da data da sua retirada dessa lista.

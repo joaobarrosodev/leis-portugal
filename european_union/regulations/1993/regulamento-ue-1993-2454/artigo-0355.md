@@ -1,9 +1,5 @@
-###### Artigo 355°
+###### Artigo 355.º
 
-1. No caso de ruptura dos selos durante o transporte por uma causa independente da vontade do transportador, este deve solicitar, no mais curto prazo, que tal facto seja lavrado em auto pelas autoridades aduaneiras do Estado-membro onde se encontre o meio de transporte. Se for possível, a autoridade aduaneira interveniente aporá novos selos.
+1. As mercadorias sujeitas ao regime de trânsito comunitário devem ser encaminhadas para a estância de destino por um trajecto economicamente justificado.
 
-2. Em caso de acidente que torne necessário o transbordo para outro meio de transporte, aplicar-se-á o disposto no artigo 354°
-
-3. Em caso de perigo iminente que torne necessária a descarga imediata, total ou parcial, o transportador pode tomar medidas por sua própria iniciativa. Fará referência ao facto no documento T1. Nesse caso é aplicável o n° 1.
-
-4. Quando, em consequência de acidentes ou de outros incidentes ocorridos durante o transporte, o transportador não tiver possibilidade de respeitar o prazo referido no artigo 348°, deve do facto avisar a autoridade aduaneira referida no n° 1 no mais curto prazo. Essa autoridade anotará o documento T1 em conformidade.
+2. Sem prejuízo do artigo 387.º, em relação às mercadorias que figuram na lista do anexo 44C ou sempre que as autoridades aduaneiras ou o responsável principal o considerem necessário, a estância de partida fixará um itinerário vinculativo, retomando, pelo menos, na casa n.º 44 da declaração de trânsito, os Estados-Membros cujo território é atravessado, tendo em conta os elementos comunicados pelo responsável principal.

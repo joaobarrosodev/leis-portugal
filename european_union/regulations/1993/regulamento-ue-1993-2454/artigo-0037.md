@@ -1,4 +1,4 @@
-###### Artigo 37°
+###### Artigo 37.º
 
 Consideram-se transformações completas as operações de complemento de fabrico ou transformações que têm como resultado a classificação dos produtos obtidos numa posição da Nomenclatura Combinada diferente da correspondente a cada um dos produtos utilizados.
 

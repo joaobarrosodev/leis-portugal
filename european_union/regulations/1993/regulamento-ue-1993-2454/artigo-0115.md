@@ -1,11 +1,3 @@
-###### Artigo 115°
+###### Artigo 115.º
 
-1. Na acepção da presente secção e sem prejuízo do disposto no artigo 105°, a prova do carácter de produto originário dos produtos contidos nas remessas compostas unicamente por produtos originários, cujo valor não exceda 2 820 ecus por remessa, será efectuada mediante a apresentação de um formulário EUR.2, cujo modelo consta do anexo 22.
-
-2. O formulário EUR.2 será preenchido e assinado pelo exportador ou, sob a sua responsabilidade, pelo seu representante habilitado.
-
-3. Deve ser preenchido um formulário EUR.2 em relação a cada remessa.
-
-4. As presentes disposições não obstam a que o exportador tenha que observar quaisquer outras formalidades exigidas pela regulamentação aduaneira ou postal.
-
-5. O exportador que tiver preenchido um formulário EUR.2 apresentará, a pedido das câmaras de comércio dos territórios ocupados, todos os documentos justificativos da utilização desse formulário.
+Quando os produtos originários forem colocados sob o controlo de uma estância aduaneira na Comunidade, a substituição da prova de origem inicial por um ou mais certificados de circulação de mercadorias EUR.1 é sempre possível para a expedição total ou parcial desses produtos para outra parte do território da Comunidade. Os certificados de circulação de mercadorias EUR.1 de substituição serão emitidos pela estância aduaneira sob cujo controlo se encontram os produtos.

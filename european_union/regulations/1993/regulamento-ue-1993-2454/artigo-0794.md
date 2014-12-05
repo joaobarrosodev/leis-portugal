@@ -1,4 +1,4 @@
-###### Artigo 794°
+###### Artigo 794.º
 
 1. As mercadorias que não estiverem sujeitas a uma medida de proibição ou de restrição e cujo valor por remessa e por declarante não ultrapasse 3 000 ecus, poderão ser declaradas na estância aduaneira de saída.
 

@@ -1,33 +1,23 @@
-###### Artigo 107°
+###### Artigo 107.º
 
-1. A título excepcional, o certificado de circulação de mercadorias EUR.1 pode também ser emitido após a exportação das mercadorias a que se refere, quando não o tiver sido por ocasião dessa exportação, na sequência de erros, omissões involuntárias ou circunstâncias especiais. Neste caso, o certificado deverá conter uma menção especial relativa às condições em que foi emitido.
+1. São considerados como transportados directamente do [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄** para a Comunidade ou da Comunidade para o [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄**:
 
-2. Para efeitos de aplicação do n° 1, o exportador deve, no pedido:
+a) Os produtos cujo transporte se efectue sem travessia do território de um outro país;
 
-- indicar o local e a data da exportação das mercadorias a que o certificado se refere,
+b) Os produtos que constituam uma só remessa, cujo transporte se efectue mediante a travessia do território de outros países que não o do [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄** ou da Comunidade, com transbordo ou armazenagem temporária nestes países, desde que permaneçam sob fiscalização das autoridades aduaneiras do país de trânsito ou de armazenagem e não sejam submetidos a outras operações para além das de descarga, carga ou quaisquer outras destinadas a assegurar a sua conservação em boas condições;
 
-- atestar que, por ocasião da exportação das mercadorias em causa, não foi emitido qualquer certificado de circulação de mercadorias EUR.1, especificando as razões desse facto.
+c) Os produtos cujo transporte se efectue ininterruptamente por canalização (conduta) mediante a travessia de territórios que não sejam o do [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄** ou da Comunidade.
 
-3. As câmaras de comércio dos territórios ocupados ou as autoridades aduaneiras do Estado-membro de exportação só podem emitir um certificado de circulação de mercadorias EUR.1 a posteriori após terem verificado se as indicações contidas no pedido do exportador estão conformes com as do correspondente processo de exportação.
+2. A prova de que as condições referidas na alínea b) do n.º 1 se encontram preenchidas será fornecida às autoridades aduaneiras competentes mediante a apresentação de:
 
-Os certificados emitidos a posteriori devem conter uma das seguintes menções:
+a) Um documento de transporte único que abranja o transporte, a partir do país de exportação, através do país de trânsito; ou
 
-- expedido a posteriori,
+b) Um certificado emitido pelas autoridades aduaneiras do país de trânsito no qual conste:
 
-- udstedt efterfoelgende,
+— uma descrição exacta dos produtos,
 
-- Nachtraeglich ausgestellt,
+— as datas de descarga e carga dos produtos, com indicação eventual dos navios ou de outros meios de transporte utilizados, e
 
-- AAêaeïèÝí aaê ôùí õóôÝñùí,
+— a certificação das condições em que os produtos permaneceram no país de trânsito; ou
 
-- Issued retrospectively,
-
-- Délivré a posteriori,
-
-- rilasciato a posteriori,
-
-- afgegeven a posteriori,
-
-- emitido a posteriori.
-
-4. A menção referida no n° 3 deve ser inscrita na casa «Observações» do certificado de circulação de mercadorias EUR.1.
+c) Na sua falta, quaisquer outros documentos comprovativos.

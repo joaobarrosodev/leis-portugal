@@ -1,7 +1,11 @@
-###### Artigo 558°
+###### Artigo 558.º
 
-1. O prazo de validade da autorização é fixado pelas autoridades aduaneiras em função das condições económicas e tendo em conta as necessidades específicas do requerente da autorização.
+1. A isenção total de direitos de importação é concedida aos meios de transporte rodoviário, ferroviário e aos afectos à navegação aérea, marítima e fluvial, desde que:
 
-Quando este prazo for superior a dois anos, as condições com base nas quais a autorização foi concedida serão reexaminadas periodicamente nos prazos fixados na autorização.
+a) Estejam matriculados fora do território aduaneiro da Comunidade em nome de uma pessoa estabelecida fora desse território. Todavia, se não estiverem matriculados, esta condição pode considerar-se satisfeita se forem propriedade de uma pessoa estabelecida fora do território aduaneiro da Comunidade;
 
-2. Em derrogação do n° 1, o prazo de validade da autorização que prevê o recurso ao regime para os produtos referidos no n° 2 do artigo 560° não pode ser superior a três meses.
+b) Sejam utilizados por uma pessoa estabelecida fora do território aduaneiro da Comunidade, sem prejuízo dos artigos 559.º, 560.º e 561.º; e
+
+c) Sejam utilizados exclusivamente para um transporte que se inicie ou termine fora do território aduaneiro no âmbito do uso comercial dos meios de transporte, com exclusão dos ferroviários. Todavia, podem ser utilizados no tráfego interno, desde que as disposições vigentes no domínio dos transportes, especialmente no que se refere às condições de acesso e sua execução, prevejam essa possibilidade.
+
+2. Se os meios de transporte referidos no n.º 1 voltarem a ser alugados por uma empresa de aluguer estabelecida no território aduaneiro a uma pessoa estabelecida fora desse território, devem ser reexportados no prazo de oito dias após a entrada em vigor do contrato.

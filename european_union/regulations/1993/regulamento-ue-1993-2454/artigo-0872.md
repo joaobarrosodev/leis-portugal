@@ -1,5 +1,5 @@
-###### Artigo 872°
+###### Artigo 872.º
 
-Nos 15 dias subsequentes à data de recepção do processo referido no primeiro parágrafo do artigo 871°, a Comissão transmitirá cópia do mesmo aos Estados-membros.
+A Comissão transmite aos Estados-Membros uma cópia do processo referido no n.º 3 do artigo 871.º n.^os^ 15 dias seguintes à data em que o recebeu.
 
-A análise desse processo será inscrita, logo que possível, na ordem de trabalhos de uma reunião do comité, prevista no artigo 247° do código.
+O exame do processo é inscrito logo que possível na ordem de trabalhos de uma reunião do grupo de peritos referido no artigo 873.º

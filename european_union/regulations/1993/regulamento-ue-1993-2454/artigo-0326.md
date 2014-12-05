@@ -1,11 +1,15 @@
-###### Artigo 326°
+###### Artigo 326.º
 
-Os produtos da pesca capturados e os produtos obtidos a bordo, referidos no artigo 325°, devem estar cobertos por um documento T2M a emitir de acordo com o disposto nos artigos 329° a 333°, quando:
+1. O formulário T2M deve ser apresentado relativamente aos produtos e mercadorias mencionados no n.º 2 do artigo 325.º que sejam transportados directamente com destino ao território aduaneiro da Comunidade:
 
-a) O navio que procedeu à sua captura e, eventualmente, ao seu tratamento a bordo os transportar directamente para um Estado-membro distinto daquele a que pertence o dito navio;
+a) Pelo navio de pesca comunitário que efectuou a captura e, se for caso disso, o tratamento dos referidos produtos;
 
-b) Um navio, de um Estado-membro, para o qual tenham sido transbordados os produtos da pesca capturados do navio referido na alínea a), efectuar o seu tratamento a bordo e transportar os produtos obtidos directamente para o território aduaneiro da Comunidade;
+b) Por um outro navio de pesca comunitário ou pelo navio-fábrica comunitário que efectuou o tratamento dos referidos produtos transbordados do navio previsto na alíneas a);
 
-c) Um outro navio, diferente dos referidos na alínea a) ou b), de um Estado-membro, para o qual tenham sido transbordados os produtos da pesca capturados ou os produtos obtidos, os transportar directamente para o território aduaneiro da Comunidade;
+c) Por qualquer outro navio para o qual tenham sido transbordados os referidos produtos e mercadorias dos navios previstos nas alíneas a) e b) sem que seja efectuada nenhuma alteração; ou
 
-d) Um dos navios referidos nas alíneas a), b) ou c) transportar os produtos da pesca capturados ou os produtos obtidos directamente para um país ou território situado fora da Comunidade, de onde serão encaminhados para o território aduaneiro da Comunidade.
+d) Por um meio de transporte coberto por um título de transporte único emitido no país ou no território que não pertence ao território aduaneiro da Comunidade em que os referidos produtos e mercadorias tenham sido desembarcados dos navios previstos nas alíneas a), b) e c).
+
+A partir do momento em que é apresentado, o documento T2M não pode voltar a ser utilizado para justificar o carácter comunitário dos produtos e mercadorias a que se refere.
+
+2. As autoridades aduaneiras responsáveis do porto onde os produtos e/ou as mercadorias são descarregados do barco referido na alínea a) do n.º 1, podem renunciar a aplicar o primeiro parágrafo quando não subsistam dúvidas sobre a origem dos ditos produtos e/ou mercadorias, ou quando seja aplicável a declaração referido no n.º 1 do artigo 8.º do Regulamento (CEE) n.º 2847/93 do Conselho ([^13^](http://publications.europa.eu/resource/cellar/73f9fe3e-92b6-498c-9f28-486f3a6e0a0a.0014.02/DOC_45#E0022)).

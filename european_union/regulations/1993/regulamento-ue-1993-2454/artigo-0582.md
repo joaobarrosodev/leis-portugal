@@ -1,7 +1,9 @@
-###### Artigo 582°
+###### Artigo 582.º
 
-1. Excepto no caso de aplicação do disposto no artigo 568°, a declaração de apuramento do regime do aperfeiçoamento activo, sistema suspensivo, deve ser entregue numa das estâncias de apuramento previstas na autorização.
+1. Sempre que as mercadorias sujeitas ao regime em conformidade com o artigo 576.º forem declaradas para introdução em livre prática, o montante da dívida é determinado com base nos elementos de cálculo aplicáveis a essas mercadorias no momento da aceitação da declaração de introdução em livre prática.
 
-2. No caso de aplicação do disposto no artigo 568°, a declaração referida no n° 1 deve ser entregue na estância aduaneira que emitiu a autorização.
+Sempre que as mercadorias sujeitas ao regime em conformidade com o artigo 576.º forem colocadas no mercado, serão consideradas apresentadas à alfândega quando forem declaradas para introdução em livre prática antes do termo do prazo de apuramento.
 
-3. Todavia, a estância de controlo pode permitir que a declaração referida no n° 1 seja entregue numa estância aduaneira distinta das referidas nos nos 1 e 2.
+2. Para fins de apuramento do regime em relação às mercadorias referidas no n.º 1 do artigo 576.º, o seu consumo, inutilização ou distribuição gratuita ao público no âmbito da exposição são considerados uma reexportação, desde que a sua quantidade corresponda à natureza da exposição, ao número de visitantes e à importância da participação do expositor na referida exposição.
+
+O disposto no primeiro parágrafo não se aplica às bebidas alcoólicas, ao tabaco e aos combustíveis.

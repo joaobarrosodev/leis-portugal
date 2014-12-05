@@ -1,6 +1,6 @@
-###### Artigo 441°
+###### Artigo 441.º
 
-1. O disposto no segundo parágrafo do n° 2 do artigo 341° e nos artigos 342° a 344° aplica-se às listas de carga eventualmente juntas à guia de remessa CIM ou ao boletim de entrega TR. O número dessas listas é indicado na casa reservada à designação dos documentos anexos, consoante o caso, da guia de remessa CIM ou do boletim de entrega TR.
+1. O disposto no n.º 5 do artigo 353.º e no ponto 23 do anexo 37D aplica-se às listas de carga eventualmente apensas à guia de remessa CIM ou ao boletim de entrega TR.
 
 Além disso, a lista de carga deve conter o número do vagão a que se refere a guia de remessa CIM ou, se for caso disso, o número do contentor que contém as mercadorias.
 
@@ -8,10 +8,6 @@ Além disso, a lista de carga deve conter o número do vagão a que se refere a 
 
 Na casa reservada à designação das mercadorias da guia de remessa CIM ou do boletim de entrega TR devem ser indicados, consoante o caso, os números de ordem das listas de carga relativas a cada uma das duas categorias de mercadorias.
 
-3. Nos casos referidos nos nos 1 e 2 e para efeitos dos procedimentos previstos pelos artigos 413° a 442°, as listas de carga juntas à guia de remessa CIM ou ao boletim de entrega TR fazem parte integrante destes e produzem os mesmos efeitos jurídicos.
+3. Nos casos referidos nos n.^os^ 1 e 2 e para efeitos dos procedimentos previstos pelos artigos 413.º a 442.º, as listas de carga juntas à guia de remessa CIM ou ao boletim de entrega TR fazem parte integrante destes e produzem os mesmos efeitos jurídicos.
 
 O original dessas listas de carga deve conter o visto da estação ferroviária expedidora.
-
-Subsecção 4
-
-Âmbito de aplicação dos procedimentos normais e dos procedimentos simplificados

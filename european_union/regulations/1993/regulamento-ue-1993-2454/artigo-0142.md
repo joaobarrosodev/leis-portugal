@@ -1,8 +1,8 @@
-###### Artigo 142°
+###### Artigo 142.º
 
 1. Na acepção do presente título, entende-se por:
 
-a) «Acordo»: o acordo relativo à aplicação do artigo VII do Acordo Geral sobre Pautas Aduaneiras e o Comércio, concluído no âmbito das negociações comerciais multilaterais de 1973 a 1979 e previsto no n° 1, primeiro travessão, do artigo 31° do código;
+a) «Acordo»: o acordo relativo à aplicação do artigo VII do Acordo Geral sobre Pautas Aduaneiras e o Comércio, concluído no âmbito das negociações comerciais multilaterais de 1973 a 1979 e previsto no n.º 1, primeiro travessão, do artigo 31.º do código;
 
 b) «Mercadorias produzidas»: as mercadorias cultivadas, fabricadas ou extraídas;
 
@@ -12,4 +12,4 @@ d) «Mercadorias similares»: as mercadorias produzidas no mesmo país que, sem 
 
 e) «Mercadorias da mesma natureza ou da mesma espécie»: mercadorias classificadas num grupo ou numa gama de mercadorias produzidas por um ramo de produção específico ou por um sector específico de um ramo de produção, e incluindo as mercadorias idênticas ou similares.
 
-2. As expressões «mercadorias idênticas» e «mercadorias similares» não se aplicam às mercadorias que incorporem ou contenham, consoante o caso, trabalhos de engenharia, de estudo, de arte ou de concepção, ou planos e esboços, relativamente aos quais não tenha sido feito qualquer ajustamento por aplicação do n° 1, alínea b), subalínea iv), do artigo 32° do código, pelo facto de estes trabalhos terem sido executados na Comunidade.
+2. As expressões «mercadorias idênticas» e «mercadorias similares» não se aplicam às mercadorias que incorporem ou contenham, consoante o caso, trabalhos de engenharia, de estudo, de arte ou de concepção, ou planos e esboços, relativamente aos quais não tenha sido feito qualquer ajustamento por aplicação do n.º 1, alínea b), subalínea iv), do artigo 32.º do código, pelo facto de estes trabalhos terem sido executados na Comunidade.

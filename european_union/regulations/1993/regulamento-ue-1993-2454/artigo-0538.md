@@ -1,11 +1,9 @@
-###### Artigo 538°
+###### Artigo 538.º
 
-1. A presente subsecção aplica-se às operações de aperfeiçoamento activo, sistema suspensivo ou de transformação sob controlo aduaneiro efectuadas nas instalações de entrepostos dos tipos A, C e D nos quais o procedimento de domiciliação é autorizado para a sujeição ao regime, a reexportação ou a introdução em livre prática.
+A autorização pode igualmente ser concedida para as mercadorias previstas no n.º 2, alínea c), quarto travessão, do artigo 114.º do Código, exceptuando:
 
-2. Na medida em que a presente subsecção não preveja disposições especiais, as disposições previstas no âmbito dos regimes de aperfeiçoamento activo e de transformação sob controlo aduaneiro são aplicáveis:
+a) Os combustíveis, fontes de energia que não as necessárias para ensaio dos produtos compensadores ou para detecção de defeitos a reparar nas mercadorias de importação;
 
-- às operações de aperfeiçoamento activo, sistema de draubaque,
+b) Os lubrificantes, salvo os necessários ao ensaio, afinação ou desmoldagem dos produtos compensadores;
 
-- às operações de aperfeiçoamento activo, sistemas suspensivo e de draubaque, e de transformação sob controlo aduaneiro efectuadas nos locais dos entrepostos dos tipos B e F e nas instalações utilizadas para a armazenagem de mercadorias sujeitas ao regime de entreposto aduaneiro, num entreposto do tipo E,
-
-- às operações a efectuar nos locais dos entrepostos dos tipos A, C e D que não preencham as condições previstas no n° 1
+c) Os materiais ou ferramentas.

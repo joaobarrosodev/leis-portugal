@@ -1,5 +1,5 @@
-###### Artigo 82°
+###### Artigo 82.º
 
-1. Em caso de furto, extravio ou inutilização de um certificado de origem, formulário A, o exportador pode requerer à autoridade governamental competente que o emitiu uma segunda via, emitida com base nos documentos de exportação na sua posse. A segunda via do formulário A assim emitida deve conter, na casa n° 4, a menção «duplicata» ou «duplicate», acompanhada da data de emissão e do número de série do certificado original.
+Os sortidos, tal como definidos na regra geral 3 para a interpretação do Sistema Harmonizado, são considerados originários quando todos os seus componentes são produtos originários.
 
-2. Para efeitos de aplicação do artigo 85°, a segunda via produz efeitos a partir da data do certificado original.
+Um sortido composto por produtos originários e não originários será ainda assim considerado originário no seu conjunto, desde que o valor dos produtos não originários não exceda 15 % do preço do sortido à saída da fábrica.

@@ -1,5 +1,5 @@
-###### Artigo 906°
+###### Artigo 906.º
 
-Nos 15 dias subsequentes à data da recepção do processo referido no n° 2 do artigo 905°, a Comissão enviará cópia do mesmo aos Estados-membros.
+A Comissão transmite aos Estados-Membros uma cópia do processo referido no n.º 3 do artigo 905.º n.^os^ 15 dias seguintes à data em que o recebeu.
 
-O exame do processo será inscrito, logo que possível, na ordem de trabalhos de uma reunião do comité previsto no artigo 247° do código.
+O exame desse processo é inscrito, logo que possível, na ordem de trabalhos de uma reunião do grupo de peritos previsto no artigo 907.º

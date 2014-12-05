@@ -1,4 +1,4 @@
-###### Artigo 242°
+###### Artigo 242.º
 
 1. Sempre que as autoridades aduaneiras decidam realizar uma extracção de amostras, informam desse facto o declarante ou o seu representante.
 

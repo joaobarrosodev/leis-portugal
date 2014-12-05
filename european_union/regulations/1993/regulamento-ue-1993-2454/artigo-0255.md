@@ -1,8 +1,8 @@
-###### Artigo 255°
+###### Artigo 255.º
 
 1. As declarações de introdução em livre prática que as autoridades aduaneiras podem aceitar, a pedido do declarante, sem que tenham sido juntos alguns dos documentos que devem ser apresentados com a declaração, devem ser acompanhadas, pelo menos, dos documentos a cuja apresentação está subordinada a introdução em livre prática.
 
-2. Em derrogação do disposto no n° 1, pode ser aceite uma declaração não acompanhada de um dos documentos a cuja apresentação está subordinada a introdução em livre prática das mercadorias desde que seja estabelecido a contento das autoridades aduaneiras, que:
+2. Em derrogação do disposto no n.º 1, pode ser aceite uma declaração não acompanhada de um dos documentos a cuja apresentação está subordinada a introdução em livre prática das mercadorias desde que seja estabelecido a contento das autoridades aduaneiras, que:
 
 a) O documento em causa existe e é válido;
 

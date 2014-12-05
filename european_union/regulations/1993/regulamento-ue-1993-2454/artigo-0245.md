@@ -1,4 +1,4 @@
-###### Artigo 245°
+###### Artigo 245.º
 
 1. As quantidades extraídas a título de amostra pelas autoridades aduaneiras não são dedutíveis da quantidade declarada.
 

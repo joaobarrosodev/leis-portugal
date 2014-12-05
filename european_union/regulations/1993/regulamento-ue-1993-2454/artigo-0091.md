@@ -1,7 +1,17 @@
-###### Artigo 91°
+###### Artigo 91.º
 
-1. Sempre que se aplique o disposto no artigo 70°, a prova do carácter de produto originário de produtos exportados de um país de um grupo regional para outro país do mesmo grupo, para serem utilizados em outras operações de complemento de fabrico ou de transformações complementares, ou para serem reexportados no seu estado inalterado, será apresentada através de um certificado de origem, formulário A, ou através de um formulário APR, emitido no primeiro país.
+1. As autoridades competentes do país beneficiário criam e mantêm sempre actualizado um registo electrónico dos exportadores registados localizados nesse país. O registo deve ser imediatamente actualizado quando um exportador é retirado do mesmo nos termos do n.º 2 do artigo 93.º
 
-2. As autoridades do país beneficiário, a quem foi requerida a emissão do certificado de origem, formulário A, para produtos em cujo fabrico são utilizados produtos originários de um outro país do mesmo grupo regional, terão em conta o certificado de origem, formulário A, emitido pelas autoridades competentes desse outro país ou o formulário APR emitido nesse país. O país de origem, determinado de acordo com o artigo 71°, será indicado na casa n° 12 do certificado de origem, formulário A, ou na casa n° 8 do formulário APR.
+2. O registo deve conter as seguintes informações:
 
-3. Os certificados de origem, formulário A, assim emitidos, devem conter, na casa n° 4, a menção «cumul régional CEE» ou «regional cumulation».
+a) nome do exportador registado e endereço completo da sua residência/sede, incluindo o identificador do país ou território (código de país ISO alfa 2);
+
+b) número do exportador registado;
+
+c) produtos com exportação prevista ao abrigo do sistema (lista indicativa dos capítulos ou posições do Sistema Harmonizado considerados apropriados pelo requerente);
+
+d) datas a partir da qual e até à qual o exportador está/esteve registado;
+
+e) razão para a retirada (pedido do exportador registado/decisão das autoridades competentes). O acesso a esta informação é limitado às autoridades competentes.
+
+3. As autoridades competentes dos países beneficiários notificam a Comissão do sistema de numeração nacional utilizado para designar os exportadores registados. O número começa com o código de país ISO alfa 2.

@@ -1,5 +1,3 @@
-###### Artigo 367°
+###### Artigo 367.º
 
-1. Os Estados-membros podem aceitar que a fiança garantia, por declaração, por um único termo e para um montante forfetário de 7 000 ecus, o pagamento dos direitos e demais imposições eventualmente devidos por ocasião de qualquer operação de trânsito comunitário efectuado sob sua responsabilidade, seja qual for o responsável principal. Esta disposição aplicar-se-á sem prejuízo do disposto no artigo 368°
-
-2. A garantia forfetária será constituída numa estância de garantia.
+As disposições relativas ao intercâmbio de mensagens entre as autoridades aduaneiras de dados relativos ao trânsito por meio das tecnologias da informação e de redes informáticas não são aplicáveis aos procedimentos simplificados próprios de certos modos de transporte e aos outros procedimentos simplificados baseados no n.º 2 do artigo 97.º do Código, referidos no n.º 1, alíneas f) e g), do artigo 372.º

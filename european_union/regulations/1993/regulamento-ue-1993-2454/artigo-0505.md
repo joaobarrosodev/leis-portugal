@@ -1,7 +1,9 @@
-###### Artigo 505°
+###### Artigo 505.º
 
-1. Com ressalva dos entrepostos dos tipos E e F, o entreposto aduaneiro é constituído por um local, ou qualquer outro espaço delimitado, aprovado pelas autoridades aduaneiras.
+A autorização é concedida pelas autoridades aduaneiras designadas para o efeito:
 
-2. Quando as autoridades aduaneiras decidirem gerir um entreposto do tipo F, designarão o local ou o espaço delimitado que constituirá o entreposto. Essa decisão será publicada na forma utilizada pelo Estado-membro para publicar os actos administrativos ou legislativos.
+a) No caso de pedidos apresentados em conformidade com o n.º 1 do artigo 497.º, de acordo com o modelo do anexo 67;
 
-3. Pode ser igualmente aprovado como entreposto dos tipos A, B, C ou D ou, respectivamente, gerido como entreposto do tipo F, qualquer local aprovado ou gerido pelas autoridades aduaneiras como «armazém de depósito temporário», nos termos do artigo 185°
+b) No caso de pedidos apresentados em conformidade com o n.º 3 do artigo 497.º, através da aceitação da declaração aduaneira;
+
+c) No caso de pedidos de renovação ou alteração, através de qualquer outro acto adequado.

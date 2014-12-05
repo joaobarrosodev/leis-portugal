@@ -1,39 +1,11 @@
-###### Artigo 77°
+###### Artigo 77.º
 
-1. Podem ser concedidas derrogações às presentes disposições em favor dos países beneficiários do SPG menos desenvolvidos quando o desenvolvimento das indústrias existentes ou a criação de novas indústrias o justificar. Constam dos regulamentos do Conselho e das decisões CECA, relativos à aplicação das preferências pautais generalizadas, os países beneficiários menos desenvolvidos.
+1. A determinação do cumprimento dos requisitos estabelecidos no n.º 1 do artigo 76.º deve ser realizada para todos os produtos.
 
-Para o efeito, o país em causa apresenta à Comissão das Comunidades Europeias um pedido acompanhado dos respectivos motivos justificativos nos termos do n° 3.
+Contudo, caso a regra aplicável se baseie na observância de um teor máximo de matérias não originárias, o valor das matérias não originárias pode ser calculado com base numa média, como dispõe o n.º 2, para ter em conta as flutuações dos custos e cotações cambiais.
 
-2. A análise dos pedidos tem em conta, em especial:
+2. No caso a que se refere o segundo parágrafo do n.º 1, devem ser calculados um preço médio à saída da fábrica do produto e um valor médio das matérias não originárias utilizadas, com base respectivamente no somatório dos preços à saída da fábrica facturados para todas as vendas dos produtos realizadas durante o exercício anterior e no somatório do valor de todas as matérias não originárias utilizadas no fabrico dos produtos durante o exercício anterior definido no país de exportação, ou, quando não estejam disponíveis números relativos a um exercício completo, durante um período mais curto mas não inferior a três meses.
 
-a) Os casos em que a aplicação das regras de origem existentes afectaria de modo significativo a capacidade de uma indústria existente no país em causa continuar as suas exportações para a Comunidade, com especial referência aos casos em que tal situação possa conduzir à cessação das respectivas actividades;
+3. Os exportadores que tenham optado por cálculos com base numa média devem aplicar sistematicamente esse método durante o ano seguinte ao exercício de referência, ou, se for caso disso, durante o ano seguinte ao período mais pequeno utilizado como referência. Podem deixar de aplicar esse método se, durante um determinado exercício, ou um período representativo mais curto mas não inferior a três meses, constatarem que as flutuações de custos ou de cotações cambiais que justificaram a utilização desse método deixaram de se verificar.
 
-b) Os casos específicos em que possa ser claramente comprovado que um investimento significativo em determinada indústria poderia ser desencorajado pelas regras de origem e em relação aos quais uma derrogação em favor da realização desse programa de investimento permitiria que essas regras fossem cumpridas por fases;
-
-c) A incidência económica e social da decisão a tomar, nomeadamente em matéria de emprego.
-
-3. De molde a facilitar a análise de pedidos de derrogação, o país requerente deve fornecer, em complemento do seu pedido, informações o mais completas possível que incluam, nomeadamente, os pontos a seguir enumerados:
-
-- designação do produto acabado,
-
-- natureza e quantidade de produtos que nesse país foram objecto de operações de complemento de fabrico ou de transformação,
-
-- processo de fabrico,
-
-- valor acrescentado,
-
-- número de pessoal ao serviço da empresa em causa,
-
-- volume de exportações previsto para a Comunidade,
-
-- motivos justificativos do prazo pedido,
-
-- outras observações.
-
-As mesmas regras aplicam-se às prorrogações eventuais.
-
-Subsecção 2
-
-Prova de origem
-
-a) Certificado de origem, formulário A
+4. As médias a que se refere o n.º 2 devem ser utilizadas como preço à saída da fábrica e como valor de matérias não originárias, respectivamente, para se determinar se é respeitado o teor máximo de matérias não originárias.

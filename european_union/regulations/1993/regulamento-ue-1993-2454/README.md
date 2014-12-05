@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-10-11 | Regulamento (CEE) nº 2454/93 da Comissão, de 2 de Julho de 1993 |
+| 2014-12-05 | REGULAMENTO (CE) N. o 3665/93 e mais 55 atos |

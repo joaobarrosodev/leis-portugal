@@ -1,31 +1,25 @@
-###### Artigo 793°
+###### Artigo 793.º
 
-1. O exemplar 3 do documento administrativo único, bem como as mercadorias para as quais foi concedida autorização de saída para exportação, devem ser apresentados à alfândega junto da estância aduaneira de saída.
+1. O exemplar n.º 3 do Documento Administrativo Único ou o documento de acompanhamento referido no n.º 2 do artigo 792.º, bem como as mercadorias às quais foi concedida a autorização de saída para exportação, são apresentados conjuntamente à estância aduaneira de saída.
 
-2. Entende-se por estância aduaneira de saída:
+2. A estância aduaneira de saída é a última estância aduaneira antes da saída das mercadorias do território aduaneiro da Comunidade.
 
-a) No que respeita às mercadorias exportadas por via férrea, por correio, por via aérea ou por via marítima, a estância aduaneira competente no local em que as mercadorias são tomadas a cargo no âmbito de um contrato de transporte com destino a um país terceiro pelas sociedades de caminhos-de-ferro, pelas autoridades postais ou pelas companhias aéreas ou marítimas;
+Em derrogação do parágrafo anterior, a estância aduaneira de saída será uma das seguintes:
 
-b) No que respeita às mercadorias exportadas por canalização (conduta) e à energia eléctrica, a estância designada pelo Estado-membro onde o exportador está estabelecido;
+a) No caso das mercadorias que saem por canalização (conduta) e da electricidade, a estância designada pelo Estado-Membro onde o exportador está estabelecido;
 
-c) No que respeita às mercadorias exportadas por outras vias, ou em circunstâncias não abrangidas pelas alíneas a) e b), a última estância aduaneira antes da saída das mercadorias do território aduaneiro da Comunidade.
+b) A estância aduaneira competente no local onde as mercadorias são tomadas a cargo, ao abrigo de um contrato de transporte único para o transporte para fora do território aduaneiro da Comunidade, pelas empresas de caminhos-de-ferro, as autoridades postais ou as companhias aéreas ou marítimas, desde que se respeitem as seguintes condições:
 
-3. A estância aduaneira de saída assegura-se de que as mercadorias apresentadas correspondem às mercadorias declaradas e controla e certifica a saída física das mesmas por um visto no verso do exemplar 3. O visto é constituído por um carimbo do qual constará o nome da estância aduaneira e a data. A estância aduaneira de saída entrega o exemplar 3 à pessoa que o apresentou para ser restituído ao declarante.
+i) As mercadorias saiam do território aduaneiro da Comunidade por via ferroviária, postal, aérea ou marítima;
 
-No caso de saída fraccionada, o visto é aposto relativamente à parte das mercadorias efectivamente exportadas. No caso de saída fraccionada por diversas estâncias aduaneiras, a estância de saída onde o original do exemplar 3 foi apresentado, autentica, a pedido devidamente justificado, uma cópia do exemplar 3 para cada quantidade de mercadorias em causa com vista à sua apresentação junto de uma outra estância aduaneira de saída em questão. O original do exemplar 3 é anotado em conformidade.
+ii) O declarante ou o seu representante solicitem que as formalidades referidas no n.º 2 do artigo 793.º-A ou no n.º 1 do artigo 796.º-E sejam cumpridas nessa estância.
 
-Sempre que a totalidade de uma operação se efectuar no território de um Estado-membro, este poderá decidir não visar o exemplar 3. Neste caso, o exemplar 3 não é restituído.
+3. Nos casos referidos na alínea b) do segundo parágrafo do n.º 2, quando as mercadorias tomadas a cargo a coberto de um contrato de transporte único chegam à estância aduaneira no ponto de saída efectivo do território aduaneiro da Comunidade, o transportador deve, a pedido, facultar a essa estância aduaneira um dos seguintes elementos:
 
-4. Quando a estância aduaneira de saída constatar uma diferença para menos, fará dela menção no exemplar da declaração e informará a estância aduaneira de exportação.
+a) O Número de Referência do Movimento da declaração de exportação, quando disponível; ou
 
-Quando a estância aduaneira de saída constatar um excedente não permitirá a sua saída enquanto não tiverem sido cumpridas as formalidades de exportação.
+b) Uma cópia do contrato de transporte único ou a declaração de exportação das mercadorias em causa; ou
 
-Quando a estância aduaneira de saída constatar uma diferença na natureza das mercadorias, não permitirá a sua saída enquanto não tiverem sido cumpridas as formalidades de exportação e informará a estância aduaneira de exportação.
+c) O número de referência único da remessa ou o número de referência do documento de transporte e o número de embalagens, bem como, no caso de serem utilizados contentores, o número de identificação do equipamento; ou
 
-5. Nos casos referidos na alínea a) do n° 2, a estância aduaneira de saída visa o exemplar 3 da declaração de exportação de acordo com o n° 3, depois de ter aposto, a vermelho, a menção «Export» e respectivo carimbo. No caso de carreiras regulares ou de transportes directos com destino a um país terceiro, em que os operadores se encontrem em condições de garantir a regularidade das operações por outros meios, não é requerida a aposição da menção «Export».
-
-6. Sempre que se trate de mercadorias exportadas no âmbito de um procedimento de trânsito com destino a um país terceiro ou a uma estância aduaneira de saída, a estância aduaneira de partida visa o exemplar 3 da declaração de exportação, de acordo com o n° 3, e entrega-o ao declarante depois de ter aposto, a vermelho, a menção «Export» em todos os exemplares do documento de trânsito ou em qualquer outro documento que o substitua. A estância aduaneira de saída controlará a saída física das mercadorias.
-
-O primeiro parágrafo não se aplica nos casos de dispensa de apresentação à estância aduaneira de partida previstos nos nos 4 e 7 do artigo 419° e nos nos 6 e 9 do artigo 434°
-
-7. A estância aduaneira de exportação poderá pedir ao exportador que lhe forneça a prova de saída das mercadorias do território aduaneiro.
+d) Informação relativa ao contrato de transporte único ou ao transporte das mercadorias para fora do território aduaneiro da Comunidade incluída no sistema informático da pessoa que toma a cargo as mercadorias ou em outro sistema informático comercial.

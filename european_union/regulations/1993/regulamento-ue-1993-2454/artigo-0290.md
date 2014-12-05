@@ -1,6 +1,6 @@
-###### Artigo 290°
+###### Artigo 290.º
 
-1. Sempre que as mercadorias comunitárias tenham sido exportadas ao abrigo de um livrete ATA em aplicação do artigo 797°, a introdução em livre prática dessas mercadorias pode efectuar-se ao abrigo do livrete ATA.
+1. Sempre que as mercadorias comunitárias tenham sido exportadas ao abrigo de um livrete ATA em aplicação do artigo 797.º, a introdução em livre prática dessas mercadorias pode efectuar-se ao abrigo do livrete ATA.
 
 2. Neste caso, a estância aduaneira onde as mercadorias são introduzidas em livre prática efectuará as seguintes formalidades:
 

@@ -1,4 +1,4 @@
-###### Artigo 57°
+###### Artigo 57.º
 
 1. Os certificados de origem, emitidos em conformidade com o disposto na presente subsecção, só podem ser constituídos por um único exemplar identificado pela menção «original», colocada ao lado do título do documento.
 

@@ -1,13 +1,11 @@
-###### Artigo 407°
+###### Artigo 407.º
 
-1. A autorização referida no artigo 406° só será concedida às pessoas:
+1. A autorização determina, designadamente:
 
-a) Que recebam frequentemente remessas ao abrigo do regime de trânsito comunitário;
+a) A ou as estâncias de destino competentes para as mercadorias que o destinatário autorizado receba;
 
-b) Cujas escritas permitam às autoridades aduaneiras controlar as operações;
+b) O prazo no qual o destinatário autorizado recebe da estância de destino através da mensagem «autorização de descarga» os dados pertinentes da mensagem «aviso antecipado de chegada» para efeitos da aplicação, *mutatis mutandis*, do n.º 3 do artigo 361.º;
 
-e
+c) As categorias ou movimentos de mercadorias excluídos.
 
-c) Que não tenham cometido infracções graves ou recidivas à legislação aduaneira ou fiscal.
-
-2. As autoridades aduaneiras podem revogar a autorização quando o destinatário autorizado deixar de preencher as condições previstas no n° 1 ou não respeitar as condições previstas na presente subsecção ou na autorização.
+2. As autoridades aduaneiras determinam na autorização se o destinatário autorizado pode dispor da mercadoria desde a sua chegada sem a intervenção da estância de destino.

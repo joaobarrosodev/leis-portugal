@@ -1,9 +1,13 @@
-###### Artigo 380°
+###### Artigo 380.º
 
-A prova da regularidade da operação de trânsito, na acepção do n° 1 do artigo 378°, é feita, nomeadamente, a contento das autoridades aduaneiras, mediante:
+1. O montante a cobrir pela garantia global é igual ao montante de referência previsto no artigo 379.º
 
-a) A apresentação de um documento certificado pelas autoridades aduaneiras que demonstre que as mercadorias em causa foram apresentadas na estância de destino ou, caso se aplique o artigo 406°, ao destinatário autorizado. Este documento deve conter a identificação das referidas mercadorias;
+2. O montante da garantia global pode ser reduzido:
 
-ou
+a) Para 50 % do montante de referência, quando o responsável principal comprovar que goza de uma situação financeira sólida e que possui experiência suficiente no âmbito da utilização do regime de trânsito comunitário;
 
-b) A apresentação de um documento aduaneiro de introdução no consumo emitido num país terceiro ou da sua cópia ou fotocópia; esta cópia ou fotocópia deve ser autenticada, quer pelo organismo que visou o documento original quer pelos serviços oficiais do país terceiro em causa quer pelos serviços oficiais de um dos Estados-membros. Este documento deve conter a identificação das mercadorias em causa.
+b) Para 30 % do montante de referência, quando o responsável principal comprovar que goza de uma situação financeira sólida e que possui uma experiência suficiente no âmbito da utilização do regime de trânsito comunitário e tem um nível de colaboração elevado com as autoridades aduaneiras.
+
+3. Pode ser concedida uma dispensa de garantia quando o responsável principal demonstrar que respeita as normas de fiabilidade descritas na alínea b) do n.º 2, detém o controlo sobre o transporte e goza de uma boa capacidade financeira, suficiente para respeitar os seus compromissos.
+
+4. Para efeitos de aplicação dos n.^os^ 2 e 3, os Estados-Membros terão em conta os critérios enunciados no anexo 46B.

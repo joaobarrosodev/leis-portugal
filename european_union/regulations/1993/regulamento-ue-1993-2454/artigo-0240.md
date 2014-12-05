@@ -1,4 +1,4 @@
-###### Artigo 240°
+###### Artigo 240.º
 
 1. Sempre que as autoridades aduaneiras decidam proceder à verificação das mercadorias, informam desse facto o declarante ou o seu representante.
 

@@ -1,27 +1,97 @@
-###### Artigo 549°
+###### Artigo 549.º
 
-Na acepção do presente capítulo entende-se por:
+1. Sempre que os produtos compensadores ou as mercadorias no seu estado inalterado forem sujeitos a um regime suspensivo ou introduzidos numa zona franca sujeita às modalidades de controlo do tipo I, nos termos do artigo 799.º, ou num entreposto franco, ou colocados numa zona franca sujeita às modalidades de controlo do tipo II, nos termos do artigo 799.º, permitindo assim o apuramento do regime de aperfeiçoamento activo, os documentos relativos ao referido destino aduaneiro, as escritas utilizadas ou qualquer outro documento que os substitua devem conter uma das seguintes menções:
 
-a) Produtos compensadores principais: os produtos compensadores para cuja obtenção foi autorizado o regime de aperfeiçoamento activo;
+— Mercancías PA/S,
 
-b) Produtos compensadores secundários: os produtos compensadores com excepção dos produtos compensadores principais e que resultam necessariamente da operação de aperfeiçoamento;
+— AF/S-varer,
 
-c) Perdas: a parte das mercadorias de importação que é inutilizada e desaparece no decurso da operação de aperfeiçoamento, nomeadamente através de evaporação, dessecação, escape sob a forma de gás, escoamento nas águas de lavagem;
+— AV/S-Waren,
 
-d) Método da chave quantitativa: a repartição das mercadorias de importação pelos diferentes produtos compensadores, em função da quantidade das referidas mercadorias;
+— Εμπορεύματα ET/A,
 
-e) Método da chave-valor: a repartição das mercadorias de importação pelos diferentes produtos compensadores, em função do valor destes;
+— IP/S goods,
 
-f) Operadores: as pessoas que efectuam a totalidade ou uma parte das operações de aperfeiçoamento;
+— Marchandises PA/S,
 
-g) Compensação pelo equivalente: a modalidade que permite, em conformidade com o disposto no n° 1, alínea a), do artigo 115° do código, que os produtos compensadores sejam obtidos a partir de mercadorias equivalentes que preencham as condições previstas no n° 1 do artigo 569°;
+— Merci PA/S,
 
-h) Exportação antecipada: a modalidade que permite, em conformidade com o disposto no n° 1, alínea b), do artigo 115° do código, que os produtos compensadores obtidos a partir de mercadorias equivalentes sejam exportados do território aduaneiro da Comunidade antes da sujeição ao regime com o sistema suspensivo das mercadorias de importação;
+— AV/S-goederen,
 
-i) Tráfego triangular: a modalidade segundo a qual a sujeição das mercadorias de importação ao regime na Comunidade é efectuada junto de uma estância aduaneira distinta daquela onde se realizou a exportação antecipada dos produtos compensadores;
+— Mercadorias AA/S,
 
-j) Prazo de reexportação: o prazo no qual deve ser dado aos produtos um dos destinos autorizados previstos em aplicação do artigo 89° do código;
+— SJ/S-tavaroita,
 
-k) Globalização mensal: a aplicação do n° 2, segundo parágrafo, do artigo 118° do código em relação aos prazos de reexportação com início no decurso de um determinado mês civil;
+— AF/S-varor,
 
-l) Globalização trimestral: a aplicação do n° 2, segundo parágrafo, do artigo 118° do código em relação aos prazos de reexportação com início no decurso de um determinado trimestre.
+— Zboží AZS/P,
+
+— ST/P kaup,
+
+— IP/ATL preces,
+
+— LP/S prekės,
+
+— AF/F áruk,
+
+— Oġġetti PI/S,
+
+— Towary UCz/Z,
+
+— AO/O blago,
+
+— AZS/PS tovar,
+
+— Стоки АУ/ОП,
+
+— Mărfuri PA/S,
+
+— UP/O roba.
+
+2. Sempre que as mercadorias de importação sujeitas ao regime forem objecto de medidas específicas de política comercial aplicáveis no momento da sua sujeição, quer no seu estado inalterado, quer sob a forma de produtos compensadores, a um regime suspensivo, ou no momento da sua introdução numa zona franca sujeita às modalidades de controlo do tipo I, nos termos do artigo 799.º, ou num entreposto franco, ou da sua colocação numa zona franca sujeita às modalidades de controlo do tipo II, nos termos do artigo 799.º, a menção referida no n.º 1 deve ser completada por uma das seguintes menções:
+
+— Política comercial,
+
+— Handelspolitik,
+
+— Handelspolitik,
+
+— Εμπορική πολιτική,
+
+— Commercial policy,
+
+— Politique commerciale,
+
+— Politica commerciale,
+
+— Handelspolitiek,
+
+— Política comercial,
+
+— Kauppapolitiikka,
+
+— Handelspolitik,
+
+— Obchodní politika,
+
+— Kaubanduspoliitika,
+
+— Tirdzniecības politika,
+
+— Prekybos politika,
+
+— Kereskedelempolitika,
+
+— Politika kummerċjali,
+
+— Polityka handlowa,
+
+— Trgovinska politika,
+
+— Obchodná politika,
+
+— Търговска политика,
+
+— Politică comercială,
+
+— Trgovinska politica.

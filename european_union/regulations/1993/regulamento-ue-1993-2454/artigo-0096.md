@@ -1,7 +1,13 @@
-###### Artigo 96°
+###### Artigo 96.º
 
-O disposto no n° 1, alínea c), do artigo 75° e no artigo 80° só se aplica na medida em que, no contexto das preferências pautais concedidas pela Áustria, Finlândia, Noruega, Suécia e Suíça a determinados produtos originários dos países em desenvolvimento, esses países aplicarem disposições semelhantes às acima referidas.
+1. Deve ser emitido um atestado de origem para cada remessa.
 
-Subsecção 4
+2. O atestado de origem é válido por 12 meses a contar da data em que é emitido pelo exportador.
 
-Disposição final
+3. Um único atestado de origem pode abranger várias remessas, desde que as mercadorias satisfaçam as seguintes condições:
+
+a) sejam produtos desmontados ou por montar, na acepção da alínea a) da regra geral 2 para a interpretação do Sistema Harmonizado,
+
+b) estejam classificadas nas Secções XVI e XVII ou nas posições n.^os^7308 ou 9406 do Sistema Harmonizado, e
+
+c) se destinem a importação em remessas escalonadas.

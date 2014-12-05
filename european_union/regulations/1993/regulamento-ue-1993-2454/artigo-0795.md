@@ -1,7 +1,19 @@
-###### Artigo 795°
+###### Artigo 795.º
 
-Quando uma mercadoria tiver deixado o território aduaneiro da Comunidade sem ter sido objecto de uma declaração de exportação, esta última deve ser entregue a posteriori pelo exportador na estância aduaneira competente para o local em que ele está estabelecido. É aplicável a esta situação o disposto no artigo 790°
+1. Se saírem do território aduaneiro da Comunidade mercadorias que não foram objecto de declaração de exportação, esta deve ser entregue *a posteriori* pelo exportador na estância aduaneira competente para o local em que ele está estabelecido.
 
-A aceitação dessa declaração está subordinada à apresentação pelo exportador, a pedido das autoridades aduaneiras da estância aduaneira respectiva, de documentos comprovativos da saída efectiva do território aduaneiro da Comunidade bem como da natureza e quantidade das mercadorias em questão. Essa estância aduaneira visará igualmente o exemplar 3 do documento administrativo único.
+Aplica-se o disposto no artigo 790.º
 
-A aceitação a posteriori dessa declaração não obsta à aplicação das sanções em vigor nem às consequências que daí possam resultar em matéria da política agrícola comum.
+A aceitação desta declaração pelas autoridades aduaneiras está subordinada à apresentação, pelo exportador, de um dos seguintes elementos:
+
+a) Referência à declaração sumária de saída;
+
+b) Prova suficiente da natureza e da quantidade das mercadorias em questão e das circunstâncias que presidiram à sua saída do território aduaneiro da Comunidade.
+
+A pedido do declarante, a referida estância procede também à certificação de saída referida no n.º 2 do artigo 793.º-A ou no n.º 1 do artigo 796.º-E.
+
+2. A aceitação *a posteriori* da declaração de exportação pelas autoridades aduaneiras não obsta à aplicação:
+
+a) Das sanções previstas na legislação nacional;
+
+b) Das consequências de medidas de política agrícola comum ou de política comercial.

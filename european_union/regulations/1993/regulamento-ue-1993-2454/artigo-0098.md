@@ -1,17 +1,11 @@
-###### Artigo 98°
+###### Artigo 98.º
 
-1. Para efeitos de aplicação das disposições respeitantes às preferências pautais concedidas pela Comunidade a produtos originários dos territórios ocupados, os seguintes produtos, desde que tenham sido transportados directamente na acepção do artigo 103°, serão considerados como:
+1. Para efeitos das disposições relativas a medidas pautais preferenciais tomadas unilateralmente pela Comunidade em favor de determinados países, grupos ou territórios (a seguir designados «países ou territórios beneficiários»), com exclusão dos referidos na secção 1 do presente capítulo e dos países e territórios ultramarinos associados à Comunidade, consideram-se produtos originários de um país ou de um território beneficiário:
 
-a) Produtos originários dos territórios ocupados:
+a) Os produtos inteiramente obtidos nesse [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄**, na acepção do artigo 99.º;
 
-i) Os produtos inteiramente obtidos nesses territórios;
+b) Os produtos obtidos nesse [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄**, em cujo fabrico sejam utilizados produtos distintos dos referidos na alínea a), desde que esses produtos tenham sido submetidos a operações de complemento de fabrico ou a transformações suficientes na acepção do artigo 100.º
 
-ii) Os produtos obtidos nesses territórios, em cujo fabrico são utilizados produtos distintos dos aí inteiramente obtidos, desde que esses produtos tenham sido sujeitos a operações de complemento de fabrico ou transformações suficientes na acepção do artigo 100° Esta condição não é, todavia, aplicável aos produtos que, na acepção da presente subsecção, são originários da Comunidade;
+2. Para efeitos do disposto na presente secção, os produtos originários da Comunidade na acepção do n.º 3, quando forem objecto, num [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄**, de operações de complemento de fabrico ou de transformação superiores às enumeradas no artigo 101.º, serão considerados como originários desse [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) país ou território beneficiário**◄**.
 
-b) Produtos originários da Comunidade:
-
-i) Produtos inteiramente obtidos na Comunidade;
-
-ii) Produtos obtidos na Comunidade, em cujo fabrico são utilizados produtos distintos dos aí inteiramente obtidos, desde que esses produtos tenham sido sujeitos a operações de complemento de fabrico ou transformações suficientes na acepção do artigo 100° Esta condição não é, todavia, aplicável aos produtos que, na acepção da presente subsecção, são originários dos territórios ocupados.
-
-2. A expressão «territórios ocupados» abrange a margem ocidental do rio Jordão e a faixa de Gaza, ambas ocupadas por Israel.
+3. O disposto no n.º 1 aplica-se *mutatis mutandis* para determinar a origem dos produtos obtidos na Comunidade.

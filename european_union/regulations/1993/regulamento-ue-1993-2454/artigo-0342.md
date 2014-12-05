@@ -1,21 +1,13 @@
-###### Artigo 342°
+###### Artigo 342.º
 
-As listas de carga contêm:
+1. A garantia prestada pelo responsável principal é válida em toda a Comunidade.
 
-a) O título: «Lista de carga»;
+2. Quando a garantia for prestada mediante fiança, o fiador deve estabelecer domicílio ou designar um mandatário em cada um dos Estados-Membros.
 
-b) Um rectângulo de 70 milímetros por 55 milímetros dividido numa parte superior de 70 milímetros por 15 milímetros, destinada a receber a sigla «T» seguida de uma das menções previstas no n° 1 do artigo 346°, e uma parte inferior de 70 milímetros por 40 milímetros, destinada a receber as indicações referidas no n° 3 artigo 345°;
+3. É necessário fornecer uma garantia para cobrir as operações de trânsito comunitário efectuadas pelas empresas de caminhos-de-ferro dos Estados-Membros segundo outro procedimento que não o procedimento simplificado previsto no n.º 1, alínea g), sub-alínea i), do artigo 372.º
 
-c) Pela ordem a seguir indicada, colunas encabeçadas pelos seguintes dizeres:
+4. Quando a garantia for prestada mediante fiança numa estância de garantia:
 
-- número de ordem,
+a) É atribuído um «número de referência da garantia» ao responsável principal para utilização da garantia e para identificar cada compromisso do fiador;
 
-- marcas, números, quantidade e natureza dos volumes; designação das mercadorias,
-
-- país de expedição/de exportação,
-
-- massa bruta (kg),
-
-- reservado à administração.
-
-Os interessados podem adaptar a largura dessas colunas conforme necessário. Todavia, a coluna intitulada «Reservado à administração» deve ter uma largura de, pelo menos, 30 milímetros. Os interessados podem ainda dispor livremente dos espaços, exceptuando os previstos nas alíneas a), b) e c).
+b) É atribuído um código de acesso associado ao «número de referência da garantia» e comunicado ao responsável principal.

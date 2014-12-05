@@ -1,3 +1,5 @@
-###### Artigo 330°
+###### Artigo 330.º
 
-Quando os produtos capturados forem sujeitos, a bordo do navio que procedeu à sua captura, a um tratamento de que resulte a classificação dos produtos obtidos no código NC 1504 ou 2301, o capitão do referido navio deve completar as casas nos 4 a 8 do original e da cópia do documento T2M em causa e descrever o tratamento no seu diário de bordo.
+O capitão do navio referido no n.º 1, alínea b), do artigo 326.º, deve preencher a casa 6 e preencher e assinar a declaração que figura na casa 11 do original do formulário T2M por ocasião de cada desembarque das mercadorias num porto do território aduaneiro da Comunidade ou num outro porto - para serem, em seguida, encaminhadas para o território aduaneiro da Comunidade - ou do respectivo transbordo para outro navio tendo em vista o mesmo destino.
+
+O tratamento a que forem sujeitos os produtos transbordados deve ser registado no diário de bordo.

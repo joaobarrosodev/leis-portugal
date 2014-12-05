@@ -1,5 +1,3 @@
-###### Artigo 514° — A declaração referida no artigo 513° deve ser feita nos termos das disposições previstas nos artigos 198° a 252°
+###### Artigo 514.º
 
-Subsecção 2
-
-Procedimentos simplificados
+A transferência de mercadorias que apresentem um risco acrescido de acordo com o anexo 44C é coberta por uma garantia que satisfaça condições equivalentes às previstas para o regime de trânsito.

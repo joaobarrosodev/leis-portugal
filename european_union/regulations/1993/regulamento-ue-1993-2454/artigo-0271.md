@@ -1,11 +1,5 @@
-###### Artigo 271°
+###### Artigo 271.º
 
-A autorização referida no n° 1 do artigo 269° fixa as modalidades práticas de funcionamento do procedimento, nomeadamente:
+A autorização referida no n.º 1 do artigo 269.º fixa as modalidades práticas de funcionamento do regime, nomeadamente a(s) estância(s) de sujeição ao regime.
 
-- a(s) estância(s) de sujeição,
-
-- a forma e o conteúdo das declarações simplificadas.
-
-Não deve ser fornecida uma declaração complementar.
-
-C. Procedimento de domiciliação
+Não é necessário apresentar uma declaração complementar.

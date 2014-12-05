@@ -1,17 +1,29 @@
-###### Artigo 220°
+###### Artigo 220.º
 
-1. Os documentos a juntar à declaração de sujeição a um regime aduaneiro económico, com excepção do regime do aperfeiçoamento passivo, são:
+1. Sem prejuízo de outras disposições específicas, os documentos a juntar à declaração de sujeição a um regime aduaneiro económico são:
 
-a) Os documentos previstos no artigo 218°, com excepção dos casos de sujeição ao regime de entreposto aduaneiro, com exclusão dos entrepostos do tipo D;
+a) No que se refere ao regime de entreposto aduaneiro:
 
-b) A autorização para o regime aduaneiro em causa ou cópia do pedido no caso de aplicação do segundo parágrafo do n° 1 do artigo 556°, excepto no caso de sujeição ao regime de entreposto aduaneiro ou da aplicação do n° 3 dos artigos 568°, 656° ou 695°
+— de tipo D, os documentos previstos no n.º 1, alíneas a) e b), do artigo 218.º,
 
-2. Os documentos a juntar à declaração de sujeição ao regime do aperfeiçoamento passivo são:
+— de outro tipo, com exclusão do tipo D, nenhum documento para além da declaração;
 
-a) Os documentos previstos no artigo 221°;
+b) No que se refere ao regime de aperfeiçoamento activo:
 
-b) A autorização para o regime ou cópia do pedido no caso de aplicação do segundo parágrafo, do n° 1 do artigo 751°, excepto no caso de aplicação do n° 2 do artigo 760°
+— sistema de draubaque, os documentos previstos no n.º 1 do artigo 218.º,
 
-3. O n° 2 do artigo 218° é aplicável às declarações de sujeição a qualquer regime aduaneiro económico.
+— sistema suspensivo, os documentos previstos no n.º 1, alíneas a) e b), do artigo 218.º,
 
-4. As autoridades aduaneiras podem permitir que, em vez de juntar à declaração os documentos acima referidos na alínea b) do n° 1 e na alínea b) do n° 2, estes sejam mantidos à sua disposição.
+c) No que se refere ao regime de transformação sob controlo aduaneiro, os documentos previstos no n.º 1, alíneas a) e b), do artigo 218.º e, se for caso disso, a autorização escrita para o regime aduaneiro em causa [**►M20**](http://publications.europa.eu/resource/celex/32001R0993) ou uma cópia do pedido de autorização, em aplicação do n.º 1 do artigo 508.º **◄**;
+
+d) No que se refere ao regime de importação temporária:
+
+— com isenção parcial dos direitos de importação, os documentos previstos no n.º 1 do artigo 218.º,
+
+— com isenção total dos direitos de importação, os documentos previstos no n.º 1, alíneas a) e b), do artigo 218.º,
+
+e) No que se refere ao regime de aperfeiçoamento passivo, os documentos previstos no n.º 1 do artigo 221.º e, se for caso disso, a autorização escrita para o regime aduaneiro em causa ou cópia do pedido de autorização no caso de aplicação do [**►M20**](http://publications.europa.eu/resource/celex/32001R0993) n.º 1 do artigo 508.º **◄**
+
+2. O n.º 2 do artigo 218.º é aplicável às declarações de sujeição a qualquer regime aduaneiro económico.
+
+3. As autoridades aduaneiras podem permitir que a autorização escrita para o regime em causa ou uma cópia do pedido de autorização, em vez de ser junta à declaração, seja mantida à sua disposição.

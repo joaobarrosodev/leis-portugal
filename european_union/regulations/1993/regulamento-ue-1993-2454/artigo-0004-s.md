@@ -1,0 +1,7 @@
+###### Artigo 4.º-S
+
+1. O presente regulamento não altera nem afecta o nível de protecção das pessoas no que respeita ao tratamento de dados pessoais ao abrigo das disposições de direito comunitário e de direito nacional, não alterando, em particular, as obrigações dos Estados-Membros em relação ao tratamento de dados pessoais ao abrigo da Directiva 95/46/CE, nem as obrigações das instituições e órgãos comunitários em relação ao tratamento de dados pessoais ao abrigo do Regulamento (CE) n.º 45/2001, quando no exercício das suas funções.
+
+2. Os dados de registo e identificação dos operadores económicos e outras pessoas, constituídos pelo conjunto de dados enumerados nos pontos 1, 2 e 3 do anexo 38-D, só podem ser publicados pela Comissão na internet com o consentimento escrito dessas pessoas, expresso livremente e com conhecimento de causa. Quando concedido, tal consentimento deve ser comunicado, de acordo com a legislação nacional do Estado-Membro, à autoridade ou às autoridades dos Estados-Membros designadas nos termos do n.º 2 do artigo 4.º-K ou às autoridades aduaneiras.
+
+3. Os direitos das pessoas no que respeita aos seus dados de registo enumerados no anexo 38-D e que sejam tratados nos sistemas nacionais são exercidos de acordo com o direito do Estado-Membro que armazenou os seus dados pessoais e, em particular, com as disposições que transpõem a Directiva 95/46/CE, quando aplicáveis.

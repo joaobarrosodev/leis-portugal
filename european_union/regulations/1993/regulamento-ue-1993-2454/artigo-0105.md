@@ -1,3 +1,11 @@
-###### Artigo 105°
+###### Artigo 105.º
 
-Na acepção da presente secção, a prova do carácter de produto originário dos produtos deve ser fornecida mediante um certificado de circulação de mercadorias EUR 1, cujo modelo figura no anexo 23.
+A fim de determinar se um produto é originário, não é necessário determinar a origem dos seguintes elementos eventualmente utilizados no fabrico do referido produto:
+
+a) Energia eléctrica e combustível;
+
+b) Instalações e equipamento;
+
+c) Máquinas e ferramentas;
+
+d) Mercadorias que não entram nem se destinam a entrar na composição final do produto.

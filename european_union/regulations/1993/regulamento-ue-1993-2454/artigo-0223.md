@@ -1,7 +1,3 @@
-###### Artigo 223°
+###### Artigo 223.º
 
-As modalidades de recurso aos processos informáticos que podem ser autorizados pelas autoridades aduaneiras são, designadamente, as seguintes:
-
-- a possibilidade de preverem que os dados necessários ao cumprimento das formalidades referidas sejam introduzidos no seu sistema informatizado de tratamento de declarações eventualmente sem que seja exigida uma declaração escrita pelas autoridades aduaneiras em causa,
-
-- a possibilidade de preverem que a declaração, na acepção do n° 1 do artigo 205°, seja constituída pela introdução dos dados no computador, se não existir uma edição de um documento com valor de declaração.
+No caso de, para o cumprimento de outras formalidades, ser exigida a emissão de um exemplar da declaração aduaneira em suporte de papel o mesmo será emitido e visado, a pedido do interessado, pela estância aduaneira em causa ou em conformidade com o n.º 2, segundo parágrafo, do artigo 199.º.

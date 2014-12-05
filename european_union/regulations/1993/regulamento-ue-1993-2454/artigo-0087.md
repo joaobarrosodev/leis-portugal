@@ -1,3 +1,3 @@
-###### Artigo 87°
+###### Artigo 87.º
 
-O certificado de origem, formulário A, é apresentado às autoridades aduaneiras do Estado-membro de importação junto com a declaração aduaneira. As citadas autoridades podem exigir que a declaração de introdução em livre prática seja acompanhada de uma declaração do importador nos termos da qual os produtos satisfazem as condições exigidas para aplicação das preferências pautais referidas no artigo 66°
+Quando a acumulação bilateral ou a acumulação com a Noruega, a Suíça ou a Turquia é utilizada em combinação com a acumulação regional, o produto obtido adquire a origem de um dos países do grupo regional em causa, determinada de acordo com o primeiro e segundo parágrafos do n.º 4 do artigo 86.º

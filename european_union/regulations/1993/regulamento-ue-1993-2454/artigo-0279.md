@@ -1,5 +1,3 @@
-###### Artigo 279°
+###### Artigo 279.º
 
-As formalidades a cumprir na estância aduaneira de exportação em conformidade com o artigo 792° podem ser simplificadas em conformidade com o disposto no presente capítulo.
-
-O disposto nos artigos 793° e 796° aplica-se ao presente capítulo.
+As formalidades de exportação previstas nos artigos 786.º a 796.º-E podem ser simplificadas em conformidade com o disposto no presente capítulo.

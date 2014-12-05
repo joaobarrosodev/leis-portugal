@@ -1,9 +1,13 @@
-###### Artigo 545°
+###### Artigo 545.º
 
-1. Quando o apuramento do regime de aperfeiçoamento activo relativo aos produtos compensadores ou às mercadorias no seu estado inalterado ou o apuramento do regime de transformação sob controlo aduaneiro relativo aos produtos transformados ou às mercadorias no seu estado inalterado se efectuar no momento da saída dos locais do entreposto aduaneiro pela reexportação desses produtos ou dessas mercadorias, esta processar-se-á de acordo com o procedimento de domiciliação referido no artigo 283°
+1. A utilização de mercadorias equivalentes no âmbito de operações de aperfeiçoamento em conformidade com o artigo 115.º do Código não está sujeita ao cumprimento de formalidades de sujeição ao regime.
 
-2. Quando o apuramento do regime de aperfeiçoamento activo relativo aos produtos compensadores ou às mercadorias no seu estado inalterado ou o apuramento do regime de transformação sob controlo aduaneiro relativo aos produtos transformados ou às mercadorias no seu estado inalterado se efectuar no momento da saída dos locais do entreposto aduaneiro pela introdução em livre prática desses produtos ou mercadorias, esta processar-se-á de acordo com o procedimento de domiciliação referido nos artigos 263° a 267°
+2. As mercadorias equivalentes e os produtos compensadores delas resultantes passam a ter o estatuto de mercadorias não comunitárias e as mercadorias de importação o estatuto de mercadorias comunitárias no momento da aceitação da declaração de apuramento do regime.
 
-3. Quando o apuramento do regime de aperfeiçoamento activo relativo aos produtos compensadores ou às mercadorias no seu estado inalterado ou o apuramento do regime de transformação sob controlo aduaneiro relativo aos produtos transformados ou às mercadorias no seu estado inalterado se efectuar no momento da saída dos locais do entreposto aduaneiro pela sujeição a um regime aduaneiro com excepção da introdução em livre prática ou da reexportação, esta sujeição processar-se-á de acordo com os procedimentos normais ou simplificados previstos para esse efeito.
+No entanto, se as mercadorias de importação forem comercializadas antes do apuramento do regime, o seu estatuto é alterado no momento dessa comercialização. A título excepcional, quando se previr que as mercadorias equivalentes não estarão presentes nesse momento, as autoridades aduaneiras podem permitir, a pedido do titular, que sejam apresentadas posteriormente, em data que determinarem e dentro de um prazo razoável.
 
-4. Não é necessário proceder a uma anotação da saída dos produtos compensadores ou das mercadorias no seu estado inalterado ou de produtos transformados ou de mercadorias no seu estado inalterado dos locais do entreposto aduaneiro na contabilidade de existências do entreposto aduaneiro.
+3. No caso de exportação antecipada:
+
+— os produtos compensadores passam a ter o estatuto de mercadorias não comunitárias no momento da aceitação da declaração de exportação e na condição de que as mercadorias a importar sejam sujeitas ao regime,
+
+— as mercadorias de importação passam a ter o estatuto de mercadorias comunitárias no momento da sua sujeição ao regime.

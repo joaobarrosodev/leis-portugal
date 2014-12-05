@@ -1,0 +1,3 @@
+### 1.1. Proibição temporária de recurso à garantia global de montante reduzido
+
+Por «circunstâncias específicas» na acepção do n.º 6 do artigo 94.º do Código, entende-se uma situação em que se estabelece, em relação a um número significativo de casos que implicam vários responsáveis principais e põem em perigo o bom funcionamento do regime, não obstante a aplicação eventual do artigo 384.º e do artigo 9.º do Código, que a garantia global de montante reduzido referida no n.º 4 do artigo 94.º do Código já não é suficiente para assegurar o pagamento no prazo previsto das dívidas constituídas na sequência da subtracção ao regime de trânsito comunitário de mercadorias que figuram na lista do anexo 44C.

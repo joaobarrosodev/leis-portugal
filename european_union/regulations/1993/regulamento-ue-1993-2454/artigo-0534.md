@@ -1,11 +1,11 @@
-###### Artigo 534°
+###### Artigo 534.º
 
-1. A declaração de exportação de mercadorias com pré-financiamento sujeitas ao regime de entreposto aduaneiro deve ser feita no formulário previsto no artigo 205°
+1. Quando as mercadorias comunitárias forem armazenadas nos locais de um entreposto aduaneiro ou nas instalações de armazenagem utilizados para as mercadorias sujeitas ao regime, podem ser estabelecidas modalidades específicas de identificação dessas mercadorias, designadamente para as diferenciar das mercadorias sujeitas ao regime de entreposto aduaneiro e armazenadas nos mesmos locais.
 
-2. Devem ser juntos à declaração todos os documentos referidos no artigo 221°, nomeadamente o certificado de exportação ou de pré-fixação referido no Regulamento (CEE) n° 3719/88 da Comissão.
+2. As autoridades aduaneiras podem permitir a armazenagem comum [**►C8**](http://publications.europa.eu/resource/celex/32001R0993R%2805%29) sempre que seja impossível identificar**◄**o estatuto das mercadorias a qualquer momento. Esta facilidade não se aplica às mercadorias com pré-financiamento.
 
-3. A data de saída das mercadorias do território aduaneiro da Comunidade é anotada no verso do documento referido no n° 1.
+As mercadorias armazenadas em comum devem ser classificadas no mesmo Código NC de oito algarismos, apresentar a mesma qualidade comercial e ter as mesmas características técnicas.
 
-Se, antes de deixarem o território aduaneiro da Comunidade, as mercadorias em relação às quais tenha sido aceite uma declaração de exportação atravessarem parte desse território, serão aplicados os procedimentos previstos nos artigos 6°, 6°A e 7° do Regulamento (CEE) n° 3665/87 da Comissão.
+3. Para serem declaradas para um destino aduaneiro, as mercadorias objecto de armazenagem comum, bem como, em circunstâncias especiais, as mercadorias que são identificáveis e que satisfaçam as condições do segundo parágrafo do n.º 2, podem ser consideradas mercadorias comunitárias ou mercadorias não comunitárias.
 
-4. Consideram-se como tendo deixado o território aduaneiro da Comunidade as mercadorias a que tenha sido atribuído um destino equiparável a uma exportação, em conformidade com os artigos 34° e 42° do Regulamento (CEE) n° 3665/87 da Comissão.
+Todavia, a aplicação do primeiro parágrafo não pode, em caso algum, ter por efeito a atribuição de um dado estatuto aduaneiro a uma quantidade de mercadorias superior à quantidade que efectivamente tem esse estatuto e que está armazenada no entreposto aduaneiro ou nas instalações de armazenagem no momento da saída das mercadorias declaradas para um destino aduaneiro.

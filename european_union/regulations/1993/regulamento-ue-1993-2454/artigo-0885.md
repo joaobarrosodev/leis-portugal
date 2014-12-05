@@ -1,4 +1,4 @@
-###### Artigo 885°
+###### Artigo 885.º
 
 1. Quando o pedido de reembolso ou de dispensa do pagamento tiver por objecto um caso relativamente ao qual é necessário obter informações complementares ou proceder a um controlo da mercadoria, nomeadamente a fim de garantir que estão cumpridas as condições previstas no código, bem como no presente título, para beneficiar do reembolso ou da dispensa do pagamento, a autoridade aduaneira decisória tomará todas as medidas necessárias para esse fim, dirigindo, se for caso disso, à estância aduaneira de controlo um pedido em que indique com precisão a natureza das informações a obter ou dos controlos a efectuar.
 

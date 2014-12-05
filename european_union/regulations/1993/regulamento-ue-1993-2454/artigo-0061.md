@@ -1,4 +1,4 @@
-###### Artigo 61°
+###### Artigo 61.º
 
 Cada certificado de origem deve conter um número de série, impresso ou não, destinado a individualizá-lo, o carimbo da autoridade emissora, bem como a assinatura da pessoa ou pessoas habilitadas a assiná-lo.
 

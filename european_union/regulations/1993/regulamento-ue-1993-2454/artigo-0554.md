@@ -1,7 +1,5 @@
-###### Artigo 554°
+###### Artigo 554.º
 
-Aquando do exame das condições económicas, não constituem um motivo enquanto tal para a concessão da autorização:
+O benefício do regime de importação temporária com isenção total dos direitos de importação, a seguir denominado «isenção total de direitos de importação» [**►C8**](http://publications.europa.eu/resource/celex/32001R0993R%2805%29) só é concedido por força dos artigos 555.º a 578.º **◄**
 
-a) O facto de o produtor comunitário de mercadorias comparáveis susceptíveis de serem utilizadas para efectuar as operações de aperfeiçoamento ser uma empresa concorrente da pessoa que solicita a concessão do benefício do regime de aperfeiçoamento activo;
-
-b) O facto de estas mercadorias serem produzidas na Comunidade por uma única empresa.
+A isenção total de direitos de importação [**►C8**](http://publications.europa.eu/resource/celex/32001R0993R%2805%29) não é concedida aos produtos consumíveis.**◄**

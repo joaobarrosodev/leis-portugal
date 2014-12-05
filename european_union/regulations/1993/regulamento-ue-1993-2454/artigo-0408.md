@@ -1,9 +1,13 @@
-###### Artigo 408°
+###### Artigo 408.º
 
-1. A autorização a emitir pelas autoridades aduaneiras determinará, nomeadamente:
+1. Em relação às mercadorias que cheguem às suas instalações ou aos locais especificados na autorização, o destinatário autorizado deve:
 
-a) A estância ou estâncias aduaneiras, na qualidade de estâncias de destino, para as remessas que o destinatário autorizado receba;
+a) Informar imediatamente a estância de destino competente da chegada das mercadorias por meio da mensagem «notificação de chegada», mencionando os incidentes ocorridos durante o transporte;
 
-b) O prazo em que e as regras segundo as quais o destinatário autorizado informará a estância de destino da chegada das mercadorias, tendo em vista permitir-lhe proceder eventualmente a um controlo quando da chegada das mercadorias.
+b) Aguardar a mensagem «autorização de descarga» antes de proceder à descarga;
 
-2. Sem prejuízo do disposto no artigo 410°, as autoridades aduaneiras determinarão na autorização se o destinatário autorizado pode dispor da mercadoria, imediatamente após a sua chegada, sem intervenção da estância de destino.
+c) Após ter recebido a mensagem «autorização de descarga», enviar à estância de destino, o mais tardar no terceiro dia seguinte ao dia de chegada das mercadorias, a mensagem «observações sobre a descarga» indicando todas as diferenças, de acordo com as condições fixadas na autorização;
+
+d) Manter à disposição da estância de destino ou enviar-lhe o exemplar do [**►M34**](http://publications.europa.eu/resource/celex/32009R0414) Documento de Acompanhamento de Trânsito Documento de Acompanhamento de Trânsito/Segurança**◄** que acompanhou as mercadorias, de acordo com as disposições constantes da autorização.
+
+2. A estância de destino introduz os dados que constituem a mensagem «resultados do controlo» no sistema informático.

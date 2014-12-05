@@ -1,11 +1,5 @@
-###### Artigo 76°
+###### Artigo 76.º
 
-As condições estabelecidas na presente subsecção relativas à aquisição do carácter de produto originário devem ser satisfeitas ininterruptamente no país beneficiário.
+1. Sem prejuízo dos artigos 78.º e 79.º, os produtos que não tenham sido inteiramente obtidos no país beneficiário em causa, na acepção do artigo 75.º, são considerados originários dele, desde que estejam preenchidas as condições enunciadas na lista do anexo 13A.
 
-Caso os produtos originários exportados do país beneficiário para outro país sejam devolvidos, esses produtos devem ser considerados como não originários, salvo se se puder comprovar, a contento das autoridades competentes, que:
-
-- as mercadorias devolvidas são as mesmas que foram exportadas
-
-e
-
-- não foram sujeitas a quaisquer operações para além das necessárias à sua conservação no seu estado inalterado e em boas condições enquanto permaneceram nesse país.
+2. Se um produto que adquiriu a qualidade de produto originário de um país, nos termos do n.º 1, for sujeito a um processo suplementar de transformação naquele país e utilizado como matéria para o fabrico de outro produto, as matérias não originárias que possam ser usadas no seu fabrico não serão tidas em consideração.

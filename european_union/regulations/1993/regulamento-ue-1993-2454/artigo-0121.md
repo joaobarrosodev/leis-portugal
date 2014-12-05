@@ -1,19 +1,5 @@
-###### Artigo 121°
+###### Artigo 121.º
 
-1. Consideram-se como inteiramente obtidos quer na república beneficiária respectiva quer na Comunidade os produtos referidos no n° 1, alíneas a) a k), do artigo 67°
+1. Os [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) países ou territórios beneficiários**◄** comunicarão à Comissão os nomes e os endereços das autoridades centrais situadas no seu território, habilitadas a emitirem certificados de circulação de mercadorias EUR.1, os espécimes do cunho dos carimbos por elas utilizados, bem como os nomes e os endereços das [**►C6**](http://publications.europa.eu/resource/celex/32000R1602R%2806%29) autoridades centrais**◄** responsáveis pelo controlo dos certificados de circulação de mercadorias EUR.1 e das declarações na factura. Os referidos carimbos são válidos a partir da data da sua recepção pela Comissão. A Comissão comunicará estas informações às autoridades aduaneiras dos Estados-Membros. Quando essas comunicações se efectuarem no âmbito da actualização de comunicações anteriores, a Comissão indicará a data de início do prazo de eficácia dos novos carimbos, em conformidade com as indicações fornecidas pelas autoridades centrais competentes dos [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) países ou territórios beneficiários**◄**. Estas informações têm carácter confidencial; todavia, aquando de operações de introdução em livre prática, as autoridades aduaneiras em causa permitirão que o importador ou o seu representante autorizado consulte os espécimes dos cunhos dos carimbos referidos no presente número.
 
-2. A expressão «respectivos navios», referida na alínea f) do n° 1 do artigo 67° só se aplica a navios:
-
-- que estejam matriculados ou registados num Estado-membro da Comunidade ou na república beneficiária respectiva,
-
-- que arvoram o pavilhão de um Estado-membro da Comunidade ou da república beneficiária respectiva,
-
-- que sejam, pelo menos em 50 %, propriedade de nacionais dos Estados-membros da Comunidade ou de uma república beneficiária ou de uma empresa com sede num destes Estados-membros ou na república beneficiária, cujo gerente ou gerentes, presidente do conselho de administração ou do conselho fiscal bem como a maioria dos membros destes conselhos sejam nacionais dos Estados-membros da Comunidade ou de uma república beneficiária e em que, além disso, no caso de sociedades em nome colectivo e de sociedades de responsabilidade limitada, pelo menos metade do capital seja detido por aqueles Estados-membros, por uma república beneficiária ou por organismos públicos ou nacionais dos ditos Estados-membros ou da república beneficiária,
-
-- cujo capitão e oficiais sejam nacionais dos Estados-membros da Comunidade ou da república beneficiária respectiva,
-
-e
-
-- cuja tripulação seja constituída, em pelo menos 75 %, por nacionais dos Estados-membros da Comunidade ou da república beneficiária respectiva.
-
-3. As expressões «Comunidade» e «república beneficiária» abrangem igualmente as respectivas águas territoriais. Os navios que operem no alto mar, incluindo os navios-fábrica, a bordo dos quais se procede às operações de complemento de fabrico ou de transformação das capturas efectuadas, consideram-se como fazendo parte do território do Estado-membro ou da república beneficiária a que pertencem, contanto que preencham as condições estabelecidas no n° 2.
+2. A Comissão comunicará aos [**►M21**](http://publications.europa.eu/resource/celex/32002R0444) países ou territórios beneficiários**◄** os espécimes do cunho dos carimbos utilizados pelas autoridades aduaneiras dos Estados-Membros para a emissão de certificados de circulação de mercadorias EUR.1.

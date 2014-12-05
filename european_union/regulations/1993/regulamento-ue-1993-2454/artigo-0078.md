@@ -1,27 +1,41 @@
-###### Artigo 78°
+###### Artigo 78.º
 
-1. Na acepção da presente secção, os produtos originários podem, na sua importação na Comunidade, beneficiar das preferências pautais referidas no artigo 66° mediante a apresentação de um certificado de origem, formulário A, cujo modelo consta do anexo 17, emitido quer pelas autoridades aduaneiras quer por quaisquer outras autoridades governamentais do país beneficiário, contanto que este último:
+1. Sem prejuízo do n.º 3, consideram-se insuficientes para conferir a qualidade de produto originário, independentemente de estarem ou não satisfeitas as condições do artigo 76.º, as seguintes operações de complemento de fabrico ou de transformação:
 
-- tenha comunicado à Comissão das Comunidades Europeias as informações exigidas nos termos do artigo 93°
+a) manipulações destinadas a assegurar a conservação dos produtos no seu estado inalterado durante o transporte e a armazenagem;
 
-e
+b) fraccionamento e reunião de volumes;
 
-- preste assistência à Comunidade, autorizando que as autoridades aduaneiras dos Estados-membros verifiquem a autenticidade do documento ou a exactidão das informações no tocante à verdadeira origem dos produtos em causa.
+c) lavagem, limpeza, extracção de pó, remoção de óxido, de óleo, de tinta ou de outros revestimentos;
 
-2. O certificado de origem, formulário A, só pode ser emitido se for susceptível de constituir a prova documental exigida para efeitos de aplicação das preferências pautais referidas no artigo 66°
+d) passagem a ferro ou prensagem de têxteis e artigos têxteis;
 
-3. Só pode ser emitido um certificado de origem, formulário A, mediante pedido por escrito do exportador ou do seu representante habilitado.
+e) operações simples de pintura e de polimento;
 
-4. O exportador ou o seu representante apresentará juntamente com o respectivo pedido qualquer documento justificativo que possa comprovar que os produtos a exportar reúnem as condições para a emissão de um certificado de origem, formulário A.
+f) operações de descasque e de branqueamento total ou parcial de arroz, bem como de polimento e lustragem de cereais e de arroz;
 
-5. O certificado é emitido pela autoridade governamental competente do país beneficiário, caso os produtos a exportar possam ser considerados originários desse país na acepção da subsecção 1.
+g) adição de corantes ou aromatizantes ou formação de açúcar em pedaços; moagem parcial ou total de açúcar cristal;
 
-6. Para efeitos da verificação de que se encontra satisfeita a condição prevista no n° 5, a autoridade governamental competente tem o direito de exigir qualquer prova documental ou de efectuar qualquer controlo que considere necessários.
+h) descasque e descaroçamento de fruta, nozes e produtos hortícolas;
 
-7. Compete às autoridades governamentais competentes do país beneficiário velar pelo correcto preenchimento dos certificados e dos pedidos.
+i) operações de afiação e operações simples de trituração e de corte;
 
-8. A casa n° 2 do certificado de origem, formulário A, não é de preenchimento obrigatório. Por conseguinte, a casa n° 12 deve ser devidamente preenchida com a indicação da menção «Comunidade Económica Europeia» ou a indicação de um Estado-membro. Todavia, no caso de aplicação do procedimento de trânsito previsto no n° 1, alínea c), do artigo 75° e no artigo 80°, deve ser mencionado como país de importação um dos países previstos neste último artigo, nos termos do n° 3, último parágrafo, do artigo 83°
+j) crivação, tamização, escolha, classificação, triagem, selecção (incluindo a composição de sortidos de artigos);
 
-9. A data de emissão do certificado de origem, formulário A, deve ser indicada na casa n° 11. A assinatura que deve constar dessa casa, reservada à autoridade que emite o certificado, deve ser manuscrita.
+k) simples acondicionamento em garrafas, latas, frascos, sacos, estojos, caixas, grades e quaisquer outras operações simples de acondicionamento;
 
-10. É emitido um certificado de origem, formulário A, pelas autoridades competentes do país beneficiário de exportação, quando os produtos a que se refere forem exportados. O certificado fica à disposição do exportador logo que a exportação seja efectivamente concretizada ou assegurada.
+l) aposição ou impressão nos produtos ou nas respectivas embalagens de marcas, rótulos, logótipos e outros sinais distintivos similares;
+
+m) simples mistura de produtos, mesmo de espécies diferentes; mistura de açúcar com qualquer matéria;
+
+n) simples adição de água ou diluição ou desidratação ou desnaturação de produtos;
+
+o) reunião simples de partes de artigos para constituir um artigo completo ou desmontagem de produtos em partes;
+
+p) realização conjunta de duas ou mais operações referidas nas alíneas a) a o);
+
+q) abate de animais.
+
+2. Para efeitos do n.º 1, as operações podem ser consideradas simples quando não exijam qualificações ou máquinas especiais, aparelhos ou ferramentas especialmente produzidas ou instaladas para a sua realização.
+
+3. Todas as operações efectuadas num país beneficiário sobre um determinado produto devem ser consideradas em conjunto, quando se trate de determinar se as operações de complemento de fabrico ou de transformação efectuadas no referido produto devem ser consideradas como insuficientes na acepção do n.º 1.

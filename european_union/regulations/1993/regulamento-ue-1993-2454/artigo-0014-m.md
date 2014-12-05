@@ -1,0 +1,7 @@
+###### Artigo 14.º-M
+
+1. A consulta entre as autoridades aduaneiras dos Estados-Membros é obrigatória se a análise de um ou mais dos critérios estabelecidos nos artigos 14.º-G a 14.º-K não puder ser efectuada pela autoridade aduaneira emissora, seja por falta de informações, [**►C13**](http://publications.europa.eu/resource/celex/32006R1875R%2808%29) seja por impossibilidade de os verificar.**◄** Nestes casos, as autoridades aduaneiras dos Estados-Membros devem realizar a consulta no prazo de 60 dias a contar da data da comunicação das informações pela autoridade aduaneira emissora, a fim de permitir a emissão do certificado AEO ou a rejeição do pedido nos prazos fixados no n.º 2 do artigo 14.º-O.
+
+Se a autoridade aduaneira consultada não responder no prazo de 60 dias, a autoridade consultante pode considerar, sob a responsabilidade da autoridade aduaneira consultada, que estão satisfeitos os critérios objecto da consulta. Este período pode ser prolongado se o requerente proceder a ajustamentos que lhe permitam satisfazer esses critérios e os comunicar à autoridade consultada e à autoridade consultante.
+
+2. Se, após a análise prevista no artigo 14.º-N, a autoridade aduaneira consultada concluir que o requerente não satisfaz um ou mais critérios, os resultados, devidamente documentados, são transferidos para a autoridade aduaneira emissora, que indefere o pedido. É aplicável o disposto nos n.^os^ 4, 5 e 6 do artigo 14.º-O.

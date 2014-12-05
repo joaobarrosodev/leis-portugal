@@ -1,0 +1,3 @@
+###### Artigo 906.º-A
+
+Em qualquer momento do procedimento previsto nos artigos 906.º e 907.º e sempre que a Comissão tencione tomar uma decisão desfavorável ao requerente do reembolso ou da dispensa do pagamento, deverá comunicar-lhe as suas objecções por escrito, bem como todos os documentos em que se fundamentam as referidas objecções. O requerente do reembolso ou da dispensa do pagamento deverá apresentar as suas observações por escrito no prazo de um mês a contar da data de envio das referidas objecções. Caso não tenha apresentado as suas observações no referido prazo, considera-se que renunciou à possibilidade de manifestar a sua posição.

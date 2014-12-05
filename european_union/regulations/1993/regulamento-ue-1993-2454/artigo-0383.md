@@ -1,5 +1,5 @@
-###### Artigo 383°
+###### Artigo 383.º
 
-Em relação às remessas que incluam simultaneamente mercadorias que devam circular ao abrigo do regime de trânsito comunitário externo e mercadorias que devam circular ao abrigo do regime de trânsito comunitário interno, devem ser emitidas listas de carga distintas, que podem ser juntas a um mesmo formulário de declaração de trânsito comunitário.
+1. Com base na autorização, as autoridades aduaneiras emitem ao responsável principal um ou mais certificados de garantia global ou de dispensa de garantia, a seguir designados «certificados», emitidos num formulário conforme com o modelo que figura no anexo 51 ou no anexo 51A, consoante o caso, e completado em conformidade com o anexo 51B, que lhe permitem justificar uma garantia global ou uma dispensa de garantia.
 
-Neste caso, a sigla «T» deve ser inscrita na subcasa direita da casa n° 1 deste último formulário; o espaço em branco a seguir à sigla «T» deve ser trancado; além disso, as casas n° 15 «País de expedição/de exportação», n° 32 «Adição n°», n° 33 «Código das mercadorias», n° 35 «Massa bruta (kg)», n° 38 «Massa líquida (kg)» e, se for caso disso, n° 44 «Menções especiais, documentos apresentados, certificados e autorizações» devem ser trancadas. Deve ser inscrita na casa n° 31 «Volume e designação das mercadorias» do formulário utilizado uma referência aos números de ordem das listas de carga relativas a cada uma das duas categorias de mercadorias.
+2. O prazo de validade do certificado não pode exceder dois anos. Todavia, a estância de garantia pode prorrogar esse prazo uma única vez por um período não superior a dois anos.

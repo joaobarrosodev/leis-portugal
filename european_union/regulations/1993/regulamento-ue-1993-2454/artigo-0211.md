@@ -1,4 +1,4 @@
-###### Artigo 211°
+###### Artigo 211.º
 
 A declaração deve ser feita numa das línguas oficiais da Comunidade aceite pelas autoridades aduaneiras do Estado-membro onde forem cumpridas essas formalidades.
 

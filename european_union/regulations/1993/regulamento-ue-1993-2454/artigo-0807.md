@@ -1,5 +1,3 @@
-###### Artigo 807°
+###### Artigo 807.º
 
-1. Antes de iniciarem as suas actividades numa zona franca ou num entreposto franco, os operadores devem obter a aprovação pela autoridade aduaneira da contabilidade de existências prevista no artigo 176° do código.
-
-2. A aprovação referida no n° 1 será concedida unicamente às pessoas que ofereçam todas as garantias necessárias para a aplicação das disposições relativas às zonas francas e aos entrepostos francos.
+Os regimes de aperfeiçoamento activo ou de transformação sobre controlo aduaneiro são apurados em relação aos produtos compensadores, aos produtos transformados ou às mercadorias no seu estado inalterado, colocados numa zona franca ou num entreposto franco, pelo registo na contabilidade de existências dessa zona ou desse entreposto. Os dados relativos a esse registo devem ser lançados nas escritas relativas ao aperfeiçoamento activo ou à transformação sob controlo aduaneiro, consoante o caso.

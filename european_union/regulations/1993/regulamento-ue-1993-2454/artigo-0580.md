@@ -1,13 +1,17 @@
-###### Artigo 580°
+###### Artigo 580.º
 
-1. As circunstâncias que justificam a introdução em livre prática das mercadorias no seu estado inalterado ou de produtos compensadores principais consideram-se satisfeitas se o interessado declarar não poder dar a estas mercadorias ou produtos um destino aduaneiro susceptível de não os sujeitar aos direitos de importação.
+1. As declarações de sujeição ao regime efectuadas através de livretes ATA ou CPD são aceites, quando os livretes forem emitidos num país participante e visados e garantidos por uma associação que faça parte de uma cadeia de garantia internacional.
 
-2. As autoridades aduaneiras podem autorizar a introdução em livre prática globalmente. A autorização só é concedida se as outras disposições comunitárias relativas à introdução em livre prática a tal não se opuserem.
+Sob reserva de outras disposições no âmbito de acordos bilaterais ou multilaterais, entende-se por «país participante» uma parte contratante da Convenção ATA ou da Convenção de Istambul, que tenha aceitado as Recomendações do Conselho de Cooperação Aduaneira, de 25 de Junho de 1992, relativas à aceitação do livrete ATA ou CPD para o regime de importação temporária;
 
-3. Quando tiver sido concedida a autorização prevista no n° 2, as mercadorias de importação podem ser introduzidas no mercado comunitário, quer sob a forma de produtos compensadores quer sob a forma de mercadorias no seu estado inalterado, sem que tenham sido cumpridas as formalidades de introdução em livre prática no momento da sua colocação no mercado.
+2. O n.º 1 só é aplicável se os livretes ATA ou CPD:
 
-Para efeitos de aplicação do n° 4, as mercadorias introduzidas deste modo no mercado não são consideradas como tendo adquirido um dos destinos aduaneiros referidos no artigo 89° do código.
+a) Se referirem a mercadorias e a utilizações ao abrigo dessas convenções ou acordos;
 
-4. As mercadorias de importação, quer sob a forma de produtos compensadores quer sob a forma de mercadorias no seu estado inalterado que são objecto de uma autorização global de introdução em livre prática, às quais não seja atribuído nenhum destino aduaneiro no termo do prazo de reexportação fixado, se for caso disso, em conformidade com o artigo 561°, são consideradas como introduzidas em livre prática e a declaração de introdução em livre prática é considerada como tendo sido apresentada e aceite e a autorização de saída como tendo sido concedida quando do termo deste prazo.
+b) Forem autenticados pelas autoridades aduaneiras no espaço previsto na página de cobertura; e
 
-5. As mercadorias introduzidas no mercado comunitário em conformidade com o n° 3 são consideradas mercadorias comunitárias a partir do momento dessa introdução.
+c) Forem válidos no território aduaneiro da Comunidade.
+
+Os livretes ATA e CPD são apresentados para a sujeição ao regime à estância de entrada no território aduaneiro da Comunidade, excepto se essa estância não estiver em condições de examinar se as condições para a sujeição ao regime foram satisfeitas.
+
+3. Os [**►M26**](http://publications.europa.eu/resource/celex/32005R0883) artigos 457.ºC, 457.ºD**◄** e 458.º a 461.º aplicam-se *mutatis mutandis* às mercadorias sujeitas ao regime e a coberto de um livrete ATA.

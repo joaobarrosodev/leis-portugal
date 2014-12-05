@@ -1,9 +1,9 @@
-###### Artigo 803°
+###### Artigo 803.º
 
-1. A autorização de construção de um imóvel numa zona franca deve ser solicitada por escrito.
+1. A realização de actividades por um operador fica subordinada à aprovação pelas autoridades aduaneiras da contabilidade de existências referida:
 
-2. O pedido previsto no n° 1 deve especificar em que âmbito de actividade será utilizado o edifício, bem como quaisquer outras informações que permitam às autoridades aduaneiras avaliar a possibilidade de concessão da autorização.
+— no artigo 176.º do Código, quando se tratar de uma zona franca sujeita às modalidades de controlo do tipo I ou de um entreposto franco,
 
-3. As autoridades aduaneiras concederão a autorização sempre que esta não prejudique a aplicação da regulamentação aduaneira.
+— no artigo 105.º do Código, quando se tratar de uma zona franca sujeita às modalidades de controlo do tipo II.
 
-4. Os nos 1, 2 e 3 aplicam-se, igualmente, em caso de transformação de um imóvel numa zona franca ou de um imóvel que constitua um entreposto franco.
+2. A aprovação é emitida por escrito. Só será concedida às pessoas que ofereçam todas as garantias necessárias no que respeita à aplicação das disposições relativas às zonas francas ou aos entrepostos francos.

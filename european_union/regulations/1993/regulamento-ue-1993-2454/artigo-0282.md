@@ -1,5 +1,7 @@
-###### Artigo 282°
+###### Artigo 282.º
 
-1. Mediante pedido escrito contendo todos os elementos necessários para a concessão da autorização, o declarante é autorizado a elaborar a declaração de exportação de uma forma simplificada, nos termos e condições enunciados nos artigos 261° e 262°, no momento da apresentação das mercadorias à alfândega.
+1. A autorização para utilizar o procedimento da declaração simplificada é concedida nas condições e segundo as modalidades previstas nos artigos 253.º, 253.º-A, 253.º-B, 253.º-C, n.º 2 do artigo 261.º e, com as necessárias adaptações, no artigo 262.º.
 
-2. Sem prejuízo do disposto no artigo 288°, a declaração simplificada é constituída pelo documento administrativo único incompleto contendo pelo menos as indicações necessárias para a identificação das mercadorias. Os nos 3 e 4 do artigo 280° aplicam-se mutatis mutandis.
+2. A declaração simplificada contém pelo menos os dados para uma declaração simplificada previstos no anexo 30A.
+
+Os artigos 255.º a 259.º aplicam-se *mutatis mutandis*.

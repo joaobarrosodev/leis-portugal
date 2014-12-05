@@ -1,13 +1,5 @@
-###### Artigo 548°
+###### Artigo 548.º
 
-Para aplicação do presente capítulo, os Estados-membros informarão a Comissão das medidas de carácter geral relativas:
+1. A lista dos produtos compensadores sujeitos aos direitos de importação que lhes são próprios, em conformidade com o primeiro travessão da alínea a), do artigo 122.º do código consta do anexo 75.
 
-- à determinação das autoridades aduaneiras em aplicação do artigo 509°,
-
-- ao artigo 104° do código,
-
-- ao n° 3 do artigo 106° do código,
-
-- ao n° 3 do artigo 513°
-
-A Comissão publicará essas informações no Jornal Oficial das Comunidades Europeias, série C.
+2. Se forem inutilizados outros produtos compensadores que não os enumerados na lista referida no n.º 1, esses produtos são considerados como tendo sido reexportados.

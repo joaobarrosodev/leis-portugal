@@ -1,3 +1,5 @@
-###### Artigo 398°
+###### Artigo 398.º
 
-As autoridades aduaneiras de cada Estado-membro podem dispensar qualquer pessoa, a seguir denominada «expedidor autorizado», que satisfaça as condições previstas no artigo 399° e que pretenda efectuar operações de trânsito comunitário, da apresentação na estância de partida das mercadorias e da declaração de trânsito comunitário de que essas mercadorias são objecto.
+Pode ser concedido o estatuto de expedidor autorizado a qualquer pessoa que pretenda efectuar operações de trânsito comunitário sem apresentar à estância aduaneira de partida ou em qualquer outro local autorizado as mercadorias objecto da declaração de trânsito.
+
+Esta simplificação só será concedida às pessoas que beneficiam de uma garantia global ou de uma dispensa de garantia.

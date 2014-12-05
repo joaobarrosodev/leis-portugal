@@ -1,9 +1,9 @@
-###### Artigo 564°
+###### Artigo 564.º
 
-1. Quando a globalização mensal é autorizada para os produtos agrícolas referidos no n° 1 do artigo 560°, os prazos de reexportação previstos no n° 2 do artigo 563° expiram, o mais tardar, no último dia do quinto mês civil seguinte ao mês a que se refere a globalização.
+A isenção total dos direitos de importação é concedida ao material de bem-estar do pessoal marítimo, quando esse material:
 
-2. Quando a globalização mensal é autorizada para os produtos agrícolas referidos no n° 2 do artigo 560°, os prazos referidos expiram, o mais tardar, no último dia do quarto mês seguinte ao mês a que se refere a globalização.
+a) For utilizado a bordo de um navio afecto ao tráfego marítimo internacional,
 
-3. Quando a globalização trimestral é autorizada para os produtos agrícolas referidos no n° 1 do artigo 560°, os prazos de reexportação previstos no n° 3 do artigo 563° expiram, o mais tardar, no último dia do trimestre seguinte àquele a que se refere a globalização.
+b) For dele desembarcado para ser utilizado temporariamente em terra pela tripulação,
 
-4. A globalização trimestral não pode ser autorizada para os produtos referidos no n° 2 do artigo 560°
+c) For utilizado pela tripulação desse navio em estabelecimentos de carácter cultural ou social geridos por organismos sem fins lucrativos ou nos locais de culto em que são celebradas missas para o pessoal marítimo.

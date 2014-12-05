@@ -1,7 +1,3 @@
-###### Artigo 66°
+###### Artigo 66.º
 
-Para a aplicação das disposições respeitantes às preferências pautais generalizadas concedidas pela Comunidade a determinados produtos originários de países em desenvolvimento, são considerados como produtos originários de um país beneficiário dessas preferências (a seguir denominado «país beneficiário»), desde que tenham sido transportados directamente, na acepção do artigo 75°, para a Comunidade:
-
-a) Os produtos inteiramente obtidos nesse país;
-
-b) Os produtos obtidos nesse país, em cujo fabrico são utilizados produtos distintos dos referidos na alínea a), desde que esses produtos tenham sido sujeitos a operações de complemento de fabrico ou a transformações suficientes na acepção do n° 1 do artigo 68°
+Esta secção estabelece as regras relativas à definição do conceito de «produtos originários», os respetivos procedimentos e métodos de cooperação administrativa, para efeitos da aplicação do sistema de preferências pautais generalizadas (SPG) concedido pela União Europeia aos países em desenvolvimento por meio do Regulamento (UE) n.º 978/2012 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/73f9fe3e-92b6-498c-9f28-486f3a6e0a0a.0014.02/DOC_45#E0011)) («o sistema»).

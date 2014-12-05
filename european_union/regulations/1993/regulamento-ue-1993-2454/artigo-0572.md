@@ -1,9 +1,13 @@
-###### Artigo 572°
+###### Artigo 572.º
 
-1. Quando, no âmbito do sistema suspensivo, é feito recurso à exportação antecipada, são aplicáveis os artigos 569°, 570° e os nos 2 e 3 do artigo 571° mutatis mutandis.
+1. A isenção total dos direitos de importação é concedido aos moldes, matrizes, *clichés*, projectos, instrumentos de medida, de controlo, de verificação e outros objectos similares, quando:
 
-2. No caso de recurso à exportação antecipada, a mudança de situação aduaneira referida no n° 3 do artigo 115° do código efectua-se:
+a) Forem propriedade de uma pessoa estabelecida fora do território aduaneiro da Comunidade; e
 
-- para os produtos compensadores exportados no momento da aceitação da declaração de exportação e desde que as mercadorias de importação sejam sujeitas ao regime,
+b) Forem utilizados por uma pessoa estabelecida no território aduaneiro da Comunidade, desde que, pelo menos, 75 % da produção resultante da sua utilização for exportada desse território.
 
-- para as mercadorias de importação e para as mercadorias equivalentes, no momento da autorização de saída das mercadorias de importação que foram objecto de uma declaração de sujeição ao regime.
+2. A isenção total dos direitos de importação é concedida às ferramentas e equipamentos especiais, quando:
+
+a) Forem propriedade de uma pessoa estabelecida fora do território aduaneiro da Comunidade; e
+
+b) Forem postos gratuitamente à disposição de uma pessoa estabelecida no território aduaneiro da Comunidade para serem utilizados no fabrico de mercadorias a exportar na sua totalidade.

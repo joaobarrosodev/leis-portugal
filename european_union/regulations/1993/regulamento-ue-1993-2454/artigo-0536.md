@@ -1,7 +1,7 @@
-###### Artigo 536°
+###### Artigo 536.º
 
-1. Quando as autoridades aduaneiras exigirem que mercadorias comunitárias, diferentes das referidas no n° 2, alínea b), e n° 3 do artigo 98° do código, armazenadas nas instalações de um entreposto aduaneiro, sejam registadas, em conformidade com o disposto no n° 3 do artigo 106° do código, na contabilidade de existências referida no artigo 105° do código a respectiva inscrição deve fazer ressaltar claramente o seu estatuto aduaneiro.
+Para efeitos do presente capítulo, entende-se por:
 
-2. Sem prejuízo do disposto no artigo 524°, a estância de controlo pode prever modalidades específicas para identificação dessas mercadorias, nomeadamente com o objectivo de as poder distinguir das mercadorias sujeitas ao regime de entreposto aduaneiro armazenadas no mesmo local.
+a) «Exportação antecipada»: o sistema segundo o qual os produtos compensadores obtidos a partir de mercadorias equivalentes são exportados antes da sujeição das mercadorias de importação ao regime, no âmbito do sistema suspensivo;
 
-3. As mercadorias referidas no n° 1 podem ser utilizadas durante operações de manipulação usuais, de aperfeiçoamento activo ou de transformação sob controlo aduaneiro.
+b) «Trabalho por encomenda»: todas as operações de aperfeiçoamento das mercadorias de importação directa ou indirectamente colocadas à disposição do titular, realizadas em conformidade com as prescrições e por conta de um comitente estabelecido num país terceiro, em geral contra pagamento apenas dos custos do aperfeiçoamento.

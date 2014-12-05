@@ -1,3 +1,5 @@
-###### Artigo 189°
+###### Artigo 189.º
 
-Quando as mercadorias provenientes de países terceiros são introduzidas no território aduaneiro da Comunidade, por via marítima ou aérea, e são transportadas, a coberto de um título de transporte único sem transbordo, pela mesma via para um outro porto ou aeroporto da Comunidade, só são apresentadas à alfândega, na acepção do artigo 40° do código, no porto ou no aeroporto em que são descarregadas ou transbordadas.
+As mercadorias introduzidas no território aduaneiro da Comunidade por via marítima ou aérea que permaneçam a bordo do mesmo meio de transporte, sem transbordo, apenas são apresentadas à alfândega em conformidade com o artigo 40.º do Código no porto ou aeroporto comunitário onde sejam descarregadas ou transbordadas.
+
+Contudo, não têm de ser apresentadas às autoridades aduaneiras as mercadorias introduzidas no território aduaneiro da Comunidade que, no decurso da viagem, sejam descarregadas e recarregadas no mesmo meio de transporte, a fim de permitir a descarga ou carga de outras mercadorias.

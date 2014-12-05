@@ -1,5 +1,11 @@
-###### Artigo 559°
+###### Artigo 559.º
 
-1. Aquando da concessão da autorização, as autoridades aduaneiras designadas fixam o prazo de reexportação dos produtos compensadores, em conformidade com o artigo 118° do código, tendo em conta, por um lado, o prazo necessário para a realização das operações de aperfeiçoamento, tal como consta da autorização para uma quantidade determinada, e as quantidades de mercadorias de importação autorizadas para o regime e, por outro lado, o prazo necessário para conferir aos produtos compensadores um destino aduaneiro.
+As pessoas estabelecidas no território aduaneiro da Comunidade beneficiam da isenção total de direitos de importação no que diz respeito:
 
-2. Quando as circunstâncias o justificarem, pode ser concedida uma prorrogação do prazo de reexportação, mesmo após o termo do prazo inicialmente concedido.
+a) Aos meios de transporte ferroviários colocados à disposição de uma dada pessoa na sequência de um acordo nos termos do qual cada rede pode usar os veículos de outras redes como seus próprios veículos;
+
+b) Aos reboques atrelados a um meio de transporte rodoviário matriculado no território aduaneiro da Comunidade;
+
+c) À utilização de meios de transporte numa situação de emergência, desde que essa utilização não exceda cinco dias; ou
+
+d) Aos meios de transporte utilizados por uma empresa de aluguer para a reexportação dentro de um prazo que não exceda cinco dias.

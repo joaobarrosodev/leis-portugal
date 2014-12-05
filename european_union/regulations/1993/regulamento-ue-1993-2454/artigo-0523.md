@@ -1,13 +1,19 @@
-###### Artigo 523°
+###### Artigo 523.º
 
-1. O interessado deve apresentar à estância de controlo, por escrito e caso a caso, o pedido de autorização para efectuar uma manipulação usual antes de proceder a essa manipulação.
+A fim de fazer chegar as informações úteis às outras estâncias aduaneiras responsáveis pela aplicação do regime, os boletins de informações seguintes, que figuram no anexo 71, podem ser emitidos a pedido do interessado ou por iniciativa das autoridades aduaneiras, salvo se as autoridades aduaneiras determinarem outros meios de intercâmbio de informações:
 
-2. Do pedido de autorização para efectuar uma manipulação usual devem constar todos os elementos necessários à aplicação das disposições que regem o regime de entreposto aduaneiro e, nomeadamente, do disposto nos nos 2 e 3 do artigo 522°
+a) No que diz respeito ao entreposto aduaneiro: comunicação dos elementos de cálculo da dívida aduaneira aplicáveis às mercadorias antes de terem sido efectuadas as manipulações usuais: boletim de informações INF 8;
 
-Se o pedido for deferido, a estância de controlo concederá a autorização mediante aposição da menção adequada e do seu carimbo nesse pedido. Nesse caso, o disposto no artigo 502° aplica-se mutatis mutandis.
+b) No que diz respeito ao aperfeiçoamento activo:
 
-3. Sem prejuízo do artigo 522°, a autorização para gerir um entreposto aduaneiro ou, no tocante a um entreposto do tipo E, a autorização para utilizar o regime pode indicar as manipulações usuais que estão previstas ao abrigo do regime. Nesse caso, a informação a prestar à estância de controlo, na forma por esta determinada, de que se irá efectuar uma manipulação substitui o pedido referido no n° 1.
+i) comunicação das informações relativas ao montante dos direitos, dos juros compensatórios, da garantia e às medidas de política comercial: boletim de informações INF 1,
 
-Subsecção 3
+ii) comunicação das informações relativas aos produtos compensadores destinados a receber um destino aduaneiro autorizado no âmbito do tráfego triangular: boletim de informações INF 9,
 
-Armazenagem comum de mercadorias com estatuto aduaneiro diferente
+iii) comunicação, com vista à isenção dos direitos relativos às mercadorias de importação, de informações referentes à exportação antecipada no âmbito do tráfego triangular: boletim de informações INF 5,
+
+iv) comunicação das informações que permitem o reembolso ou a dispensa do pagamento dos direitos no âmbito do sistema de draubaque: boletim de informações INF 7;
+
+c) No que diz respeito à importação temporária: comunicação dos elementos de cálculo da dívida aduaneira ou dos montantes dos direitos já cobrados referentes às mercadorias que são transportadas: boletim de informações INF 6;
+
+d) No que diz respeito ao aperfeiçoamento passivo: comunicação, com vista à isenção total ou parcial dos direitos sobre os produtos compensadores, de informações relativas às mercadorias exportadas temporariamente no âmbito do tráfego triangular: boletim de informações INF 2.

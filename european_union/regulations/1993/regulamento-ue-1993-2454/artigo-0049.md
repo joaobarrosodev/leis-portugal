@@ -1,4 +1,4 @@
-###### Artigo 49°
+###### Artigo 49.º
 
 Os certificados de origem são emitidos mediante pedido escrito do interessado.
 

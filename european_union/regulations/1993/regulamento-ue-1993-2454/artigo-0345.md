@@ -1,13 +1,13 @@
-###### Artigo 345°
+###### Artigo 345.º
 
-1. Quando o responsável principal fizer uso da faculdade de utilizar as listas de carga para uma remessa que compreenda diversas espécies de mercadorias, as casas n° 15 «País de expedição/de exportação», n° 33 «Código das mercadorias», n° 35 «Massa bruta (kg)», n° 38 «Massa líquida (kg)» e, se for caso disso, n° 44 «Menções especiais, documentos apresentados, certificados e autorizações» do formulário utilizado para efeitos do trânsito comunitário são trancadas, não podendo a casa n° 31 «Volumes e designação das mercadorias» desse formulário ser preenchida para indicação das marcas, números, quantidade e natureza dos volumes e designação das mercadorias. Esse formulário não pode ser completado por formulários complementares.
+1. A garantia isolada deve cobrir o montante total da dívida aduaneira passível de se constituir, calculado com base nas taxas mais elevadas aplicáveis a mercadorias da mesma espécie no Estado-Membro de partida. Para efeitos do cálculo, consideram-se mercadorias não comunitárias as mercadorias comunitárias transportadas em conformidade com a Convenção relativa a um regime de trânsito comum.
 
-2. A lista de carga é apresentada no mesmo número de exemplares que o formulário utilizado para efeitos do trânsito comunitário a que se refere.
+No entanto, as taxas a tomar em consideração para o cálculo da garantia isolada não podem ser inferiores a uma taxa mínima, sempre que tal taxa figurar na quinta coluna do anexo 44C.
 
-3. Quando do registo da declaração, a lista de carga recebe o mesmo número de registo do formulário utilizado para efeitos do trânsito comunitário a que ela se refere. Este número será aposto por meio de um carimbo que contenha o nome da estância de partida ou à mão. Neste último caso, deve ser acompanhado do carimbo oficial da estância de partida.
+2. A garantia isolada por depósito em numerário é prestada na estância de partida. O reembolso da garantia efectuar-se-á quando do apuramento do regime.
 
-É facultativa a assinatura de um funcionário da estância de partida.
+3. A garantia isolada prestada por fiança pode assentar na utilização de títulos de garantia isolada no montante de 7 000 euros, emitidos pelo fiador a pessoas que pretendam efectuar operações na qualidade de responsável principal.
 
-4. Quando forem juntas diversas listas de carga ao mesmo formulário, utilizado para efeitos do trânsito comunitário, essas listas devem ter um número de ordem atribuído pelo responsável principal. O número de listas de carga juntas é indicado na casa n° 4, «Listas de carga», do referido formulário.
+O fiador é responsável até ao limite de 7 000 euros por título.
 
-5. Uma declaração emitida num formulário do documento administrativo único, contendo na subcasa direita da casa n° 1 a sigla «T1» ou a sigla «T2» e completada por uma ou mais listas de carga, é válida, consoante o caso, como declaração de trânsito comunitário externo ou como declaração de trânsito comunitário interno, referidas, respectivamente, no n° 1 do artigo 341° ou no artigo 381°
+4. Quando a garantia isolada é prestada mediante fiança, o responsável principal não pode modificar o código de acesso associado ao «número de referência da garantia» excepto quando são aplicadas as disposições do anexo 47A, ponto 3.

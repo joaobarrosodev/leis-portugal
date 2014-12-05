@@ -1,11 +1,13 @@
-###### Artigo 569°
+###### Artigo 569.º
 
-1. Sem prejuízo do disposto no n° 2 seguinte e no n° 2 do artigo 570°, para se recorrer à compensação pelo equivalente, as mercadorias equivalentes devem classificar-se no mesmo código de oito algarismos da Nomenclatura Combinada, apresentar a mesma qualidade comercial e possuir as mesmas características técnicas que as mercadorias de importação.
+1. A isenção total dos direitos de importação é concedida ao material profissional, quando:
 
-2. Para as mercadorias referidas no anexo 78, são aplicáveis as disposições específicas que constam desse anexo.
+a) For propriedade de uma pessoa estabelecida fora do território aduaneiro da Comunidade;
 
-3. O recurso à compensação pelo equivalente só é possível quando o interessado o indique no seu pedido de autorização e quando na autorização são especificados os elementos referidos no n° 1 comuns às mercadorias equivalentes e às mercadorias de importação, bem como os meios para os controlar.
+b) For importado por uma pessoa estabelecida fora do território aduaneiro da Comunidade ou por um empregado do proprietário, que pode estar estabelecido no território aduaneiro da Comunidade; e
 
-4. Quando a autorização preveja o recurso à compensação pelo equivalente, as medidas específicas de controlo para assegurar o respeito das disposições relativas a essa modalidade devem ser indicadas na autorização.
+c) For utilizado pelo importador ou sob sua direcção, salvo no caso de co-produções audiovisuais.
 
-5. Quando a autorização não preveja o recurso à compensação pelo equivalente e o seu titular pretenda beneficiar desta modalidade, este deve apresentar um pedido de alteração à autorização inicialmente concedida. Este pedido é redigido nas condições previstas no artigo 497°
+1-A. A isenção total dos direitos de importação é concedida aos instrumentos de música portáteis importados temporariamente por um viajante, tal como definido no artigo 236.º, ponto A, com a intenção de os utilizarem como material profissional.
+
+2. A isenção total dos direitos de importação não é concedida ao material profissional destinado a ser utilizado para o fabrico industrial, o acondicionamento de mercadorias ou, salvo se se tratar de ferramentas manuais, para a exploração de recursos naturais, para a construção, a reparação ou a manutenção de edifícios, para a execução de obras de terraplenagem ou obras similares.

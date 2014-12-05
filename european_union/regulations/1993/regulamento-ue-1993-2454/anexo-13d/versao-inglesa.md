@@ -1,0 +1,3 @@
+#### Versão inglesa
+
+The exporter (Number of Registered Exporter – unless the value of the consigned originating products does not exceed EUR 6 000 [(125)](http://publications.europa.eu/resource/cellar/73f9fe3e-92b6-498c-9f28-486f3a6e0a0a.0014.02/DOC_45#E0155) ) of the products covered by this document declares that, except where otherwise clearly indicated, these products are of … preferential origin [(126)](http://publications.europa.eu/resource/cellar/73f9fe3e-92b6-498c-9f28-486f3a6e0a0a.0014.02/DOC_45#E0156) according to rules of origin of the Generalized System of Preferences of the European Union and that the origin criterion met is … [(127)](http://publications.europa.eu/resource/cellar/73f9fe3e-92b6-498c-9f28-486f3a6e0a0a.0014.02/DOC_45#E0157).

@@ -1,15 +1,11 @@
-###### Artigo 399°
+###### Artigo 399.º
 
-1. A autorização referida no artigo 70° só será concedida às pessoas:
+A autorização determina, designadamente:
 
-a) Que efectuem frequentemente expedições;
+a) A ou as estâncias de partida competentes para as operações de trânsito comunitário a efectuar;
 
-b) Cujas escritas permitam às autoridades aduaneiras controlar as operações;
+b) O prazo de que dispõem as autoridades aduaneiras após a entrega da declaração pelo expedidor autorizado tendo em vista permitir-lhes proceder a um eventual controlo antes da autorização de saída das mercadorias;
 
-c) Que tenham prestado uma garantia global, quando for exigida uma garantia pelas disposições relativas ao trânsito comunitário;
+c) As medidas de identificação a tomar. Para o efeito, as autoridades aduaneiras [**►C9**](http://publications.europa.eu/resource/celex/32000R2787R%2803%29) podem exigir que os meios**◄** de transporte ou os volumes sejam munidos de selos de um modelo especial, aceites pelas autoridades aduaneiras como correspondendo às características do anexo 46A e apostos pelo expedidor autorizado;
 
-e
-
-d) Que não tenham cometido infracções graves ou recidivas à legislação aduaneira ou fiscal.
-
-2. As autoridades aduaneiras podem revogar a autorização, quando o expedidor autorizado deixar de reunir as condições previstas no n° 1 ou não respeitar as condições previstas na presente subsecção ou na autorização.
+d) As categorias ou movimentos de mercadorias excluídos.

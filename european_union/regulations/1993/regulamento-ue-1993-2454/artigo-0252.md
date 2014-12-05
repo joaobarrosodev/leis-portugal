@@ -1,1 +1,3 @@
-###### Artigo 252° — Quando as autoridades aduaneiras procedem à venda das mercadorias, em conformidade com o artigo 75° do código, aplica-se o disposto no artigo 188°
+###### Artigo 252.º
+
+A venda, por parte das autoridades aduaneiras, das mercadorias comunitárias em conformidade com a alínea b) do artigo 75.º do código, efectuar-se-á de acordo com os procedimentos em vigor no Estados-membros.

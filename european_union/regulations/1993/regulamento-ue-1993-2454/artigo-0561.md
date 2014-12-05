@@ -1,13 +1,17 @@
-###### Artigo 561°
+###### Artigo 561.º
 
-1. No caso de exportação antecipada, as autoridades aduaneiras fixam o prazo referido no n° 3 do artigo 118° do código, tendo em conta o tempo necessário para o abastecimento e o transporte para a Comunidade das mercadorias de importação.
+1. A isenção total de direitos de importação é concedida aos meios de transporte a matricular no território aduaneiro da Comunidade numa série suspensiva com vista à sua reexportação:
 
-2. O prazo referido no n° 1 não pode exceder:
+a) Em nome de uma pessoa estabelecida fora desse território;
 
-- três meses para as mercadorias que se inserem num sistema regulador de preços,
+b) Em nome de uma pessoa singular estabelecida nesse território prestes a transferir a sua residência normal para fora desse território.
 
-- o prazo de validade do certificado de importação emitido em conformidade com o Regulamento (CEE) n° 2630/81 da Comissão (21) para açúcares em bruto correspondentes aos códigos NC 1701 11 ou 1701 12,
+No caso previsto na alínea b), os meios de transporte devem ser reexportados no prazo de três meses a contar da data da matrícula.
 
-(21) JO n° L 258 de 11. 9. 1981, p. 16.
+2. A isenção total de direitos de importação é concedida aos meios de transporte utilizados para uso comercial ou privado por uma pessoa singular estabelecida no território aduaneiro da Comunidade, empregada do proprietário do meio de transporte estabelecido fora desse território, ou por ele autorizada.
 
-- seis meses para todas as outras mercadorias. Todavia, este prazo pode ser prorrogado, mediante pedido devidamente justificado pelo titular, sem que o período total possa exceder 12 meses. Quando as circunstâncias o justifiquem, a prorrogação pode ser concedida mesmo após o termo do prazo inicialmente concedido.
+O uso privado deve estar previsto no contrato de trabalho.
+
+As autoridades aduaneiras podem restringir a importação temporária de meios de transporte ao abrigo do presente número no caso de uso sistemático.
+
+3. A isenção total de direitos de importação pode, em casos excepcionais, ser concedida aos meios de transporte de uso comercial utilizados por um prazo limitado por pessoas estabelecidas no território aduaneiro da Comunidade.

@@ -1,0 +1,3 @@
+#### Por exemplo:
+
+Um tecido de lã da posição 5112 fabricado a partir de fio de lã da posição 5107 e de fios sintéticos de fibras descontínuas da posição 5509 constitui um tecido misto. Por conseguinte, pode ser utilizado(a) o fio sintético que não satisfaz as regras de origem (que requerem a utilização de matérias químicas ou de pasta têxtil) ou o fio de lã que não satisfaz as regras de origem (que requerem a utilização de fibras naturais não cardadas, nem penteadas nem de outro modo preparadas para fiação), ou uma mistura de ambos, desde que o seu peso total não exceda 10 % do peso do tecido.

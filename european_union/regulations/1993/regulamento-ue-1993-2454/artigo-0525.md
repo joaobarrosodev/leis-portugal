@@ -1,15 +1,19 @@
-###### Artigo 525°
+###### Artigo 525.º
 
-1. O interessado deve apresentar à estância de controlo, por escrito e caso a caso, o pedido de autorização para levantamento temporário das mercadorias dos locais do entreposto aduaneiro antes de proceder a esse levantamento.
+1. Os entrepostos aduaneiros públicos são classificados do seguinte modo:
 
-2. O pedido de autorização de levantamento temporário deve conter todos os elementos necessários à aplicação das disposições que regem o regime de entreposto aduaneiro. Se o pedido for deferido, a estância de controlo concederá a autorização mediante aposição de uma menção adequada e do seu carimbo nesse pedido.
+a) Sob a responsabilidade do depositário: tipo A;
 
-Nesse caso, o disposto no artigo 502° aplica-se mutatis mutandis.
+b) Sob a responsabilidade do depositante: tipo B;
 
-3. Na autorização de gestão de um entreposto aduaneiro pode constar a possibilidade de efectuar levantamentos temporários. Nesse caso, a informação a prestar à estância de controlo, na forma por esta determinada, de que se irá efectuar um levantamento temporário substitui o pedido referido no n° 1.
+c) Cuja gestão seja assegurada pelas autoridades aduaneiras: [**►C8**](http://publications.europa.eu/resource/celex/32001R0993R%2805%29) tipo F.**◄**
 
-4. Caso se efectuem manipulações usuais durante o levantamento temporário, aplicam-se os artigos 522° e 523°
+2. Os entrepostos privados sob a responsabilidade do depositário que se identifica com o depositante, sem que seja necessariamente o proprietário das mercadorias são classificados do seguinte modo:
 
-Subsecção 5
+a) No caso em que a introdução em livre prática se efectue segundo o procedimento de domiciliação e possa basear-se na espécie, no valor aduaneiro e na quantidade das mercadorias no momento da sua sujeição ao regime: tipo D;
 
-Transferência de mercadorias de um para outro entreposto sem pôr termo ao regime
+b) No caso em que se aplique o regime, sem que as mercadorias sejam armazenadas num local aprovado como entreposto aduaneiro: tipo E;
+
+c) Caso não se aplique nenhuma das situações específicas referidas nas alíneas a) e b): tipo C.
+
+3. Uma autorização de entreposto de tipo E pode prever o recurso aos procedimentos aplicáveis ao tipo D.

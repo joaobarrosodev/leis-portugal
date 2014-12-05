@@ -1,13 +1,5 @@
-###### Artigo 334°
+###### Artigo 334.º
 
-1. O original do documento T2M emitido nos termos do disposto no artigo 329° e, se for caso disso, nos artigos 330° a 333°, deve ser apresentado na estância aduaneira onde forem objecto de uma declaração de sujeição a um regime aduaneiro os produtos obtidos, referidos no artigo 325°, e aos quais o documento se refere. As referidas autoridades têm a faculdade de exigir a sua tradução. Essas autoridades podem, além disso, com o fim de controlar a exactidão das menções inscritas no documento T2M, exigir a apresentação de todos os documentos adequados, nomeadamente dos documentos de bordo dos navios, mencionados nas alíneas a), b) e c) do artigo 326°
+Os formulários T2M, inicial ou «Extracto», devem ser apresentados na estância aduaneira de introdução no território aduaneiro da Comunidade dos produtos e mercadorias a que se referem. Não obstante, quando a introdução se efectua ao abrigo de um regime de trânsito que se tenha iniciado fora do referido território, os formulários devem ser apresentados à estância aduaneira de destino desse regime.
 
-2. Quando os produtos capturados ou os produtos obtidos, mencionados no artigo 325°, aos quais se refere o documento T2M, tiverem permanecido num país ou território fora da Comunidade, o referido documento só será válido quando acompanhado de um certificado das autoridades aduaneiras desse país ou território.
-
-Este certificado deve:
-
-a) Atestar que os produtos capturados ou os produtos obtidos, mencionados no referido documento, estiveram sob fiscalização aduaneira durante todo o período da sua permanência nesse país ou território e que foram sujeitos apenas às manipulações necessárias à sua conservação;
-
-b) Conter a data de chegada e de partida dos produtos capturados ou dos produtos obtidos e a designação precisa do meio de transporte utilizado na sua reexpedição para a Comunidade.
-
-Na falta desse certificado, as autoridades aduaneiras do Estado-membro em que forem introduzidos os produtos capturados ou os produtos obtidos podem aceitar qualquer outro documento reconhecido como tendo efeito equivalente.
+As autoridades aduaneiras da referida estância têm a faculdade de exigir a sua tradução. As autoridades podem, com o fim de controlar a exactidão das menções apostas no documento T2M, exigir a apresentação de todos os documentos adequados, e, eventualmente, dos documentos de bordo dos navios. A estância aduaneira preencherá a casa C do referido formulário T2M e de uma das suas cópias que será enviada à estância aduaneira prevista no artigo 328.º.

@@ -1,9 +1,15 @@
-###### Artigo 294°
+###### Artigo 294.º
 
-1. A mercadoria deve ter adquirido, na sua totalidade, o destino especial prescrito antes do termo do prazo de um ano a partir da data de aceitação da declaração de introdução em livre prática pelas autoridades aduaneiras.
+1. As autoridades aduaneiras podem emitir uma autorização com efeitos retroactivos.
 
-2. No caso de mercadorias que figuram no anexo 40, parte II, o prazo previsto no n° 1 é aumentado para cinco anos.
+Sem prejuízo dos n.^os^ 2 e 3, uma autorização com efeitos retroactivos produzirá efeitos na data em que for apresentado o pedido.
 
-3. Os prazos previstos nos números anteriores podem ser prorrogados pelas autoridades aduaneiras, se a mercadoria não tiver sido afectada ao destino especial devido a caso fortuito ou de força maior ou a requisitos inerentes ao processo técnico de complemento de fabrico ou de transformação da mercadoria.
+2. Se o pedido disser respeito à renovação de uma autorização para o mesmo tipo de operação e a mesma espécie de mercadorias, poderá ser concedida uma autorização com efeitos retroactivos a contar da data do termo do prazo de validade da autorização original.
 
-4. No caso de mercadorias que figuram no anexo 39, aplica-se o disposto nos nos 1 e 3, salvo disposições em contrário que figuram na alínea n) da nota complementar 4 do capítulo 27 da Nomenclatura Combinada.
+3. Em circunstâncias excepcionais, os efeitos retroactivos de uma autorização podem ser prorrogados por um prazo que não pode exceder um ano antes da data de apresentação do pedido, desde que exista uma necessidade económica comprovada e:
+
+a) O pedido não esteja relacionado com artifício ou negligência manifesta;
+
+b) A contabilidade do requerente confirme que se podem considerar como satisfeitas as condições do regime e, se for caso disso, a fim de evitar substituições, as mercadorias possam ser identificadas para o período em causa e essa contabilidade permita controlar o regime;
+
+c) Todas as formalidades necessárias para regularizar a situação das mercadorias possam ser efectuadas, incluindo, se for caso disso, a invalidação da declaração.

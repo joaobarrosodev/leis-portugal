@@ -1,5 +1,3 @@
-###### Artigo 875°
+###### Artigo 875.º
 
-Quando a decisão referida no artigo 873° estabelecer que a situação analisada permite não proceder ao registo de liquidação a posteriori dos direitos em causa, a Comissão pode, nas condições que determinar, habilitar um ou mais Estados-membros a não proceder ao registo de liquidação a posteriori dos direitos nos casos em que se apresentem elementos de facto e de direito semelhantes.
-
-Nesse caso a decisão referida no artigo 873° será de igual modo notificada a cada Estado-membro assim habilitado.
+Quando a decisão prevista no artigo 873.º estabelecer que a situação examinada permite que não se proceda ao registo de liquidação *a posteriori* dos direitos em causa, a Comissão pode determinar as condições em que os Estados-Membros podem não proceder a esse registo nos casos em que se apresentem elementos de facto de direito comparáveis.

@@ -1,11 +1,17 @@
-###### Artigo 360°
+###### Artigo 360.º
 
-Nos casos em que as operações de trânsito comunitário externo relativas a mercadorias introduzidas no território aduaneiro da Comunidade, de países terceiros e tendo sido ou devendo ser objecto de uma informação específica, designadamente em aplicação do disposto no Regulamento (CEE) n° 1468/81 do Conselho (11), apresentem riscos acrescidos de fraude, as administrações aduaneiras dos Estados-membros, de acordo com a Comissão, tomarão medidas específicas destinadas a proibir temporariamente o uso da garantia global.
+1. [**►M32**](http://publications.europa.eu/resource/celex/32008R1192) A transportadora é obrigada a anotar o [**►M34**](http://publications.europa.eu/resource/celex/32009R0414) Documento de Acompanhamento de Trânsito Documento de Acompanhamento de Trânsito/Segurança**◄** e a apresentá-lo, juntamente com a remessa, às autoridades aduaneiras do Estado-Membro em cujo território se encontra o meio de transporte nos seguintes casos:**◄**
 
-(11) JO n° L 144 de 2. 6. 1981, p. 1.
+a) Mudança de itinerário vinculativo, quando se aplicar o n.º 2 do artigo 355.º;
 
-A decisão de proibição do recurso à garantia global, tomada pela administração aduaneira de um Estado-membro, aplica-se a todas as administrações aduaneiras dos outros Estados-membros.
+b) Ruptura de selos durante o transporte por uma causa alheia à vontade do transportador;
 
-As administrações aduaneiras dos Estados-membros manter-se-ão mutuamente informadas das decisões tomadas em aplicação do presente artigo e informarão igualmente a Comissão.
+c) Transbordo das mercadorias para um outro meio de transporte; o transbordo deve realizar-se sob a vigilância das autoridades aduaneiras, embora estas autoridades possam autorizar que se realize sem a sua vigilância;
 
-No fim de um período de seis meses, a Comissão determinará se as medidas tomadas devem ou não ser prolongadas.
+d) Perigo iminente que exija a descarga imediata, no todo ou em parte, do meio de transporte;
+
+e) Por ocasião de um evento, incidente ou acidente que possa influenciar o cumprimento das obrigações do responsável principal ou do transportador.
+
+2. As autoridades aduaneiras visam o [**►M34**](http://publications.europa.eu/resource/celex/32009R0414) Documento de Acompanhamento de Trânsito Documento de Acompanhamento de Trânsito/Segurança**◄**, se considerarem que a operação de trânsito comunitário pode prosseguir normalmente e após terem tomado as medidas eventualmente necessárias.
+
+As informações pertinentes são introduzidas no sistema informático pelas autoridades aduaneiras da estância de passagem ou da estância de destino consoante o caso.

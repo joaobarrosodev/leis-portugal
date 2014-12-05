@@ -1,0 +1,3 @@
+#### Versão francesa
+
+L'exportateur des produits couverts par le présent document (autorisation douanière nº … ([^130^](http://publications.europa.eu/resource/cellar/73f9fe3e-92b6-498c-9f28-486f3a6e0a0a.0014.02/DOC_45#E0180))) déclare que, sauf indication claire du contraire, ces produits ont l'origine préférentielle … ([^131^](http://publications.europa.eu/resource/cellar/73f9fe3e-92b6-498c-9f28-486f3a6e0a0a.0014.02/DOC_45#E0181)) au sens des règles d'origine du Système des préférences tarifaires généralisées de la Communauté européenne et … ([^132^](http://publications.europa.eu/resource/cellar/73f9fe3e-92b6-498c-9f28-486f3a6e0a0a.0014.02/DOC_45#E0182)).

@@ -1,7 +1,9 @@
-###### Artigo 551°
+###### Artigo 551.º
 
-1. O sistema suspensivo só é concedido quando o requerente tem intenções concretas de reexportar produtos compensadores principais do território aduaneiro da Comunidade. Neste caso, este sistema pode ser concedido para a totalidade das mercadorias a aperfeiçoar.
+1. O regime de transformação sob controlo aduaneiro aplica-se às mercadorias cuja transformação conduza à obtenção de produtos aos quais se aplique um montante de direitos de importação inferior ao montante aplicável às mercadorias de importação;
 
-2. O sistema de draubaque só é concedido nos casos referidos no artigo 124° do código, quando existam possibilidades de exportar os produtos compensadores principais do território aduaneiro da Comunidade.
+O referido regime aplica-se também às mercadorias objecto de operações destinadas a garantir a sua conformidade com as normas técnicas impostas para a sua introdução em livre prática.
 
-3. Quando as condições de concessão de um e de outro dos sistemas estiverem preenchidas, o requerente pode solicitar uma autorização, quer com o sistema suspensivo, quer com o do draubaque.
+2. Os n.^os^ 1 e 2 do artigo 542.º aplicam-se *mutatis mutandis*.
+
+3. Para a determinação do valor aduaneiro dos produtos transformados declarados para a introdução em livre prática, o declarante pode optar por um dos métodos previstos no n.º 2, alíneas a), b) ou c), do artigo 30.º do Código ou pelo valor aduaneiro das mercadorias de importação acrescido dos custos de transformação. [**►M22**](http://publications.europa.eu/resource/celex/32003R0881) «Despesas de aperfeiçoamento» são todas as despesas efectuadas para obter os produtos transformados, incluindo os gastos gerais e o valor de utilização de quaisquer mercadorias comunitárias.**◄**

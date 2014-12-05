@@ -1,10 +1,10 @@
-###### Artigo 418°
+###### Artigo 418.º
 
 Em caso de alteração do contrato de transporte, com a finalidade de fazer terminar:
 
-- no território aduaneiro da Comunidade um transporte que deveria terminar fora desse território,
+— no território aduaneiro da Comunidade um transporte que deveria terminar fora desse território,
 
-- fora do território aduaneiro da Comunidade um transporte que deveria terminar nesse território,
+— fora do território aduaneiro da Comunidade um transporte que deveria terminar nesse território,
 
 as companhias de caminhos-de-ferro só poderão executar o contrato alterado com o acordo prévio da estância de partida.
 

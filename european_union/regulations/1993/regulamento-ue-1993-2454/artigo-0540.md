@@ -1,5 +1,5 @@
-###### Artigo 540°
+###### Artigo 540.º
 
-As operações de aperfeiçoamento ou de transformação efectuadas ao abrigo do regime de aperfeiçoamento activo ou de transformação sob controlo aduaneiro, conforme o caso, nos locais de um entreposto aduaneiro referido no n° 1 do artigo 538° só podem realizar-se após a concessão da autorização referida no artigo 556° ou no artigo 651°, conforme o caso.
+A autorização estabelece os meios e métodos de identificação das mercadorias de importação nos produtos compensadores e fixa as condições para o bom desenrolar das operações em que sejam utilizadas mercadorias equivalentes.
 
-Na autorização será especificado em que entreposto aduaneiro (com a indicação do tipo de entreposto) as operações serão efectuadas.
+Os referidos métodos de identificação e condições podem incluir o exame das escritas.

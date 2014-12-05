@@ -1,5 +1,9 @@
-###### Artigo 802°
+###### Artigo 802.º
 
-A área que delimita a zona franca ou os locais do entreposto franco deve ser concebida de molde a facilitar às autoridades aduaneiras a fiscalização fora da zona franca ou do entreposto franco e a excluir qualquer possibilidade de fazer sair irregularmente as mercadorias da zona franca ou do entreposto franco.
+As autoridades aduaneiras dos Estados-Membros comunicarão à Comissão as seguintes informações:
 
-A zona exterior contígua à área delimitada deve ser concebida de molde a permitir uma fiscalização adequada pelas autoridades aduaneiras. O acesso a essa zona fica subordinado ao consentimento das referidas autoridades.
+a) As zonas francas existentes e em actividade na Comunidade, de acordo com a classificação prevista no artigo 799.º;
+
+b) As autoridades aduaneiras designadas a quem deve ser apresentado o pedido referido no artigo 804.º
+
+A Comissão publicará as informações referidas nas alíneas a) e b) na série C do *Jornal Oficial das Comunidades Europeias*.

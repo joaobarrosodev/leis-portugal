@@ -1,9 +1,5 @@
-###### Artigo 506°
+###### Artigo 506.º
 
-Os entrepostos dos tipos A, C, D e E podem igualmente ser aprovados como entrepostos de abastecimento, nos termos do artigo 38° do Regulamento (CEE) n° 3665/87 da Comissão (16).
+O requerente é informado da decisão de concessão da autorização ou dos motivos de indeferimento do pedido no prazo de 30 dias ou, no caso do regime de entreposto aduaneiro no prazo de 60 dias a contar da data de apresentação do pedido ou da recepção, pelas autoridades aduaneiras, das informações em falta ou das informações complementares solicitadas.
 
-(16) JO n° L 351 de 14. 12. 1987, p. 1.
-
-Subsecção 3
-
-Medidas de política comercial
+Esses prazos não se aplicam à autorização única, salvo se for emitida em conformidade com o artigo 501.º

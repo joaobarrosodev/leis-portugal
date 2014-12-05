@@ -1,23 +1,15 @@
-###### Artigo 349°
+###### Artigo 349.º
 
-1. Em regra geral, a identificação das mercadorias será assegurada por meio de selagem.
+1. Só podem ser objecto de uma mesma declaração de trânsito as mercadorias carregadas ou que devam ser carregadas num meio de transporte único e que se destinem a ser transportadas de uma mesma estância de partida para uma mesma estância de destino.
 
-2. A selagem efectuar-se-á:
+Para efeitos de aplicação do presente artigo, considera-se que constituem um meio de transporte único, na condição de transportarem mercadorias que devem ser encaminhadas conjuntamente:
 
-a) Por capacidade, quando o meio de transporte tiver sido aprovado nos termos de outras disposições ou tiver sido reconhecido apto para esse fim pela estância de partida;
+a) Um veículo rodoviário acompanhado do(s) seu(s) reboque(s) ou semi-reboque(s);
 
-b) Por volume, nos restantes casos.
+b) Uma composição de carruagens ou de vagões de caminho-de-ferro;
 
-3. Consideram-se susceptíveis de serem reconhecidos aptos para selagem por capacidade os meios de transporte:
+c) As embarcações que constituam um conjunto único;
 
-a) Que possam ser selados de forma simples e eficaz;
+d) Os contentores carregados num meio de transporte único, na acepção do presente artigo.
 
-b) Que sejam construídos de forma a que nenhuma mercadoria deles possa ser retirada ou neles introduzida sem arrombamento que deixe vestígios visíveis ou sem ruptura dos selos;
-
-c) Que não contenham espaços dissimulados que permitam ocultar mercadorias;
-
-e
-
-d) Cujos espaços reservados à carga sejam de fácil acesso para a visita das autoridades aduaneiras.
-
-4. A estância de partida pode dispensar a selagem quando, tendo em conta outras medidas eventuais de identificação, a descrição das mercadorias no documento T1 ou nos documentos complementares permita a sua identificação.
+2. Pode ser utilizado um meio de transporte único para a carga de mercadorias em diversas estâncias de partida e para a descarga em diversas estâncias de destino.

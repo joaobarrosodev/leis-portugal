@@ -1,7 +1,3 @@
-###### Artigo 547°
+###### Artigo 547.º
 
-1. Na condição da regularidade das operações não ser afectada, as autoridades aduaneiras permitirão que mercadorias não comunitárias sujeitas ao regime de entreposto aduaneiro sejam armazenadas com mercadorias de importação ou produtos compensadores, sujeitos ao regime do aperfeiçoamento activo, nas mesmas instalações de armazenagem.
-
-2. A atribuição a uma mercadoria do estatuto de mercadoria sujeita ao regime de entreposto aduaneiro, de produto compensador ou de mercadoria no seu estado inalterado sujeita ao regime de aperfeiçoamento activo tem por consequência a aplicação a esta mercadoria de todas as disposições que regem este regime, incluindo, nomeadamente, as regras relativas à tributação e à cobrança dos juros compensatórios.
-
-3. O n° 2 do artigo 524° e os nos 1 e 2 do artigo 528° são aplicáveis mutatis mutandis.
+No caso de introdução em livre prática de produtos compensadores, as casas 15, 16, 34, 41 e 42 da declaração devem fazer referência às mercadorias de importação. Em alternativa, as informações pertinentes podem igualmente ser fornecidas no boletim INF 1 ou em qualquer outro documento anexo à declaração.

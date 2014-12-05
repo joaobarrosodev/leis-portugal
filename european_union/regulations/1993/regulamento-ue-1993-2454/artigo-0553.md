@@ -1,15 +1,13 @@
-###### Artigo 553°
+###### Artigo 553.º
 
-1. Se, em circunstâncias especiais, o requerente considera que as condições económicas estão preenchidas por outros motivos diferentes dos previstos no artigo 552°, indica esses motivos no pedido (código 8000).
+1. Consideram-se animais não comunitários e igualmente sujeitos ao regime os animais nascidos de animais sujeitos ao regime, excepto se o seu valor comercial for insignificante.
 
-2. Quando as autoridades aduaneiras consideram que as condições económicas estão preenchidas em casos diferentes dos previstos no artigo 552°, a autorização pode ser concedida por um período limitado que não pode exceder nove meses.
+2. As autoridades aduaneiras garantirão que, na sua totalidade, o prazo durante o qual as mercadorias permanecem sujeitas ao regime para uma mesma utilização e sob a responsabilidade de um mesmo titular não exceda 24 meses, mesmo quando o regime for apurado pela sujeição das mercadorias a um outro regime suspensivo seguido de uma nova sujeição ao regime de importação temporária.
 
-Os elementos do pedido de autorização relativos às condições económicas são comunicados no decurso do mês seguinte ao da emissão da autorização à Comissão, que deles informa os outros Estados-membros.
+Todavia, a pedido do titular, as autoridades aduaneiras podem prorrogar esse prazo pelo período durante o qual as mercadorias não são utilizadas, de acordo com as condições que determinarem.
 
-A pedido do titular da autorização, as autoridades aduaneiras podem prorrogar o prazo de validade da autorização, sempre que as disposições na matéria não forem adoptadas em tempo útil, em conformidade com o procedimento do comité.
+3. Para efeitos do n.º 3 do artigo 140.º do Código, entende-se por circunstâncias excepcionais, todos os acontecimentos que requeiram a utilização da mercadoria durante um período complementar, a fim de cumprir com o objectivo que justificou o recurso à importação temporária.
 
-3. Quando as autoridades aduaneiras considerarem que é oportuna uma consulta a nível comunitário para se assegurar de que estão preenchidas as condições económicas que permitem a emissão de uma autorização, o Estado-membro de que dependem apresenta o caso à Comissão, que desse facto informa os outros Estados-membros.
+4. As mercadorias sujeitas ao regime devem permanecer no seu estado inalterado.
 
-Se as autoridades aduaneiras considerarem que não é oportuno emitir a autorização antes de se realizar a consulta a nível comunitário, comunicam os elementos do pedido no mais curto prazo.
-
-No caso de as autoridades aduaneiras considerarem que a autorização pode ser emitida previamente à consulta, o n° 2 pode ser aplicado mutatis mutandis.
+São admissíveis as operações de reparação, de manutenção, incluindo a revisão, a afinação e as medidas aplicadas com vista a assegurar a sua conservação ou colocação em conformidade com os requisitos técnicos indispensáveis para permitir a sua utilização ao abrigo do regime.

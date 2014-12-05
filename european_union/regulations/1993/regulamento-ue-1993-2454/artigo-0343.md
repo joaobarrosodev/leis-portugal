@@ -1,9 +1,5 @@
-###### Artigo 343°
+###### Artigo 343.º
 
-1. Apenas o rosto do formulário pode ser utilizado como lista de carga.
+Cada Estado-Membro introduz no sistema informático a lista, bem como o número de identificação, as competências, os dias e o horário de abertura das estâncias competentes para as operações de trânsito comunitário. Devem igualmente ser introduzidas no sistema informático todas as alterações.
 
-2. Cada adição constante da lista de carga deve ser precedida de um número de ordem.
-
-3. Cada adição deve, se for caso disso, ser seguida das menções especiais previstas na regulamentação comunitária, designadamente em matéria de política agrícola comum, da indicação dos documentos apresentados, dos certificados e autorizações.
-
-4. Imediatamente por baixo da última inscrição, deve ser traçada uma linha horizontal e os espaços não utilizados devem ser trancados por forma a tornar impossível qualquer aditamento posterior.
+A Comissão comunica essas informações aos outros Estados-Membros por meio do sistema informático.

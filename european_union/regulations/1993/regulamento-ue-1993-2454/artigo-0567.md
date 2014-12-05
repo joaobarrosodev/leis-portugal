@@ -1,5 +1,9 @@
-###### Artigo 567°
+###### Artigo 567.º
 
-1. Para beneficiar do recurso às taxas fixas de rendimento referidas no n° 2, as mercadorias de importação devem ser de qualidade sã, leal e comercial e responder à qualidade tipo eventualmente fixada pela regulamentação comunitária.
+A isenção total dos direitos de importação é concedida aos animais propriedade de uma pessoa estabelecida fora do território aduaneiro da Comunidade.
 
-2. As taxas fixas de rendimento que figuram na coluna 5 do anexo 77 são aplicadas às operações de aperfeiçoamento activo, relativas às mercadorias de importação enumeradas na coluna 1 do referido anexo e que conduzem à obtenção dos produtos compensadores referidos nas colunas 3 e 4.
+É concedida às seguintes mercadorias destinadas a actividades tradicionais da zona fronteiriça, tal como definida nas disposições em vigor:
+
+a) Equipamento propriedade de uma pessoa estabelecida na zona fronteiriça adjacente a uma zona fronteiriça de importação temporária e utilizado por uma pessoa estabelecida nessa zona adjacente;
+
+b) Mercadorias utilizadas para a construção, reparação ou manutenção de infra-estruturas numa tal zona sob responsabilidade das autoridades públicas.

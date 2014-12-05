@@ -1,15 +1,13 @@
-###### Artigo 262°
+###### Artigo 262.º
 
-1. A autorização referida no artigo 260°:
+1. A autorização referida no artigo 260.º contém os seguintes elementos:
 
-- designa a(s) estância(s) aduaneira(s) competente(s) para a aceitação das declarações simplificadas,
+a) A(s) estância(s) aduaneira(s) competente(s) para a aceitação das declarações simplificadas;
 
-- determina a forma e o conteúdo das declarações simplificadas,
+b) As mercadorias a que se aplica; e
 
-- especifica as mercadorias às quais se aplica, bem como os elementos necessários à identificação das mercadorias que devem figurar na declaração simplificada,
+c) A referência à garantia a prestar pelo interessado para assegurar o pagamento de uma dívida aduaneira susceptível de se constituir.
 
-- especifica o montante da garantia a prestar pelo interessado, para assegurar o pagamento de uma dívida aduaneira susceptível de ser constituída.
-
-A autorização especifica igualmente a forma e o conteúdo das declarações complementares e fixa os prazos em que essas declarações devem ser entregues à autoridade aduaneira designada para o efeito.
+A autorização especifica igualmente a forma e o conteúdo das declarações complementares e fixa os prazos em que devem ser apresentadas à autoridade aduaneira designada para o efeito.
 
 2. As autoridades aduaneiras podem dispensar a apresentação da declaração complementar, sempre que a declaração simplificada for relativa a uma mercadoria cujo valor é inferior ao limiar estatístico previsto pelas disposições comunitárias em vigor e já contiver todos os elementos necessários para a introdução em livre prática.

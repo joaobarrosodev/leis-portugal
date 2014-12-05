@@ -1,6 +1,6 @@
-###### Artigo 185°
+###### Artigo 185.º
 
-1. Sempre que os locais referidos no n° 1 do artigo 51° do código tenham sido definitivamente autorizados a receber mercadorias em depósito temporário, são designados «armazéns de depósito temporário».
+1. Sempre que os locais referidos no n.º 1 do artigo 51.º do código tenham sido definitivamente autorizados a receber mercadorias em depósito temporário, são designados «armazéns de depósito temporário».
 
 2. A fim de assegurar a aplicação da regulamentação aduaneira e quando a gestão do armazém de depósito temporário não esteja a seu cargo, as autoridades aduaneiras podem exigir:
 

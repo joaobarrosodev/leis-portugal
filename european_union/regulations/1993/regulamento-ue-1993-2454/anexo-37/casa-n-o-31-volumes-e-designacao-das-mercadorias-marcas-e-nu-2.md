@@ -1,0 +1,5 @@
+### Casa n.º 31: Volumes e designação das mercadorias; Marcas e números — Número(s) do(s) contentor(es) — Quantidades e natureza
+
+Indicar as marcas, números, quantidade e natureza dos volumes ou, no caso de mercadorias não embaladas, a quantidade dessas mercadorias objecto da declaração, bem como as menções necessárias à sua identificação. Por designação das mercadorias entende-se a denominação comercial habitual destas últimas. Com excepção da sujeição de mercadorias não comunitárias ao regime de entreposto aduaneiro num entreposto do tipo A, B, C, E e F, essa denominação deve ser expressa em termos suficientemente precisos para permitir a sua identificação e classificação imediata e segura. Esta casa deve igualmente apresentar as indicações exigidas por regulamentações específicas eventuais (IVA, impostos especiais sobre o consumo, etc.). A natureza dos volumes é indicada segundo o código comunitário previsto para esse efeito no anexo 38.
+
+Em caso de utilização de contentores, as respectivas marcas de identificação devem também ser indicadas nesta casa.

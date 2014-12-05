@@ -1,3 +1,3 @@
-###### Artigo 565°
+###### Artigo 565.º
 
-Os prazos referidos nos artigos 563° e 564° são calculados a partir da data de aceitação da declaração de sujeição das mercadorias ao regime.
+A isenção total dos direitos de importação é concedida aos materiais destinados a combater os efeitos de catástrofes, quando forem utilizados no âmbito de medidas tomadas para combater os efeitos de catástrofes ou de situações similares que afectem o território aduaneiro da Comunidade e forem destinados a organismos estatais ou a organismos aprovados pelas autoridades competentes.

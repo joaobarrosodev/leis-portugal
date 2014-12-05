@@ -1,7 +1,11 @@
-###### Artigo 573°
+###### Artigo 573.º
 
-1. Os procedimentos previstos para a sujeição das mercadorias ao regime de aperfeiçoamento activo, sistema suspensivo, são aplicáveis às mercadorias de importação, incluindo no âmbito da compensação pelo equivalente com ou sem exportação antecipada.
+A isenção total dos direitos de importação é concedida às mercadorias de qualquer natureza, quando:
 
-2. Sem prejuízo do n° 2 do artigo 570°, as mercadorias equivalentes utilizadas no âmbito da compensação pelo equivalente com ou sem exportação antecipada não estão sujeitas aos procedimentos de sujeição ao regime.
+a) Forem submetidas a ensaios, experiências ou demonstrações;
 
-a) Procedimento normal
+b) Forem importadas no âmbito de um contrato de venda sob reserva de ensaios satisfatórios e sejam efectivamente submetidas a esses ensaios;
+
+c) Forem utilizadas para efectuar ensaios, experiências ou demonstrações sem fins lucrativos.
+
+O prazo de apuramento, para as mercadorias referidas na alínea b) é de seis meses.

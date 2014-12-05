@@ -1,13 +1,5 @@
-###### Artigo 264°
+###### Artigo 264.º
 
-1. A autorização referida no artigo 263° será concedida:
+1. A autorização para utilizar o procedimento de domiciliação é concedida ao requerente, desde que sejam preenchidos os critérios e condições referidos nos artigos 253.º, 253.º-A, 253.º-B e 253.º-C.
 
-- desde que a escrita da pessoa que a tenha solicitado permita às autoridades aduaneiras efectuar um controlo eficaz, nomeadamente um controlo a posteriori,
-
-- desde que possa ser garantido um controlo eficaz do cumprimento das proibições ou restrições à importação ou da observância de outras disposições relativas à introdução em livre prática.
-
-2. A autorização será, por princípio, recusada nos casos em que a pessoa que apresenta o pedido:
-
-- tenha cometido uma infracção grave ou infracções recidivas à regulamentação aduaneira,
-
-- só ocasionalmente efectue operações de introdução em livre prática.
+2. Quando o requerente é titular de um certificado AEO referido no n.º 1, alíneas a) ou c), do artigo 14.ºA, a autoridade aduaneira emissora concede a autorização, uma vez organizado o intercâmbio de informações necessário entre o requerente e a autoridade aduaneira emissora. Considerar-se-ão então cumpridos todos os critérios e condições referidos no n.º 1 do presente artigo.

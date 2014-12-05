@@ -1,4 +1,4 @@
-###### Artigo 900°
+###### Artigo 900.º
 
 1. É concedido o reembolso ou a dispensa do pagamento dos direitos de importação nos casos de:
 
@@ -30,20 +30,20 @@ m) Mercadorias que chegaram ao destinatário fora dos prazos imperativos de entr
 
 n) Mercadorias que, não tendo podido ser vendidas no território aduaneiro da Comunidade, foram entregues gratuitamente a obras de beneficência:
 
-- que exercem as suas actividades em países terceiros, desde que tenham uma representação na Comunidade,
+— que exercem as suas actividades em países terceiros, desde que tenham uma representação na Comunidade,
 
-ou
+— ou
 
-- que exercem as suas actividades no território aduaneiro da Comunidade, desde que possam beneficiar de uma franquia em caso de introdução em livre prática de mercadorias similares provenientes de países terceiros.
+— que exercem as suas actividades no território aduaneiro da Comunidade, desde que possam beneficiar de uma franquia em caso de introdução em livre prática de mercadorias similares provenientes de países terceiros.
 
-2. Sem prejuízo do disposto no n° 3, o reembolso ou a dispensa do pagamento dos direitos de importação relativos às mercadorias referidas nas alíneas c) e f) a n) do n° 1, estão subordinados, excepto no caso de as mercadorias serem inutilizadas por ordem da autoridade pública ou entregues gratuitamente a obras de beneficência que exerçam as suas actividades na Comunidade, à sua reexportação, sob controlo das autoridades aduaneiras, do território aduaneiro da Comunidade.
+o) A dívida aduaneira constituída com base em factos distintos dos referidos no artigo 201.º do código, em que o interessado possa apresentar um certificado de origem, um certificado de circulação, um documento de trânsito comunitário interno ou qualquer outro documento apropriado, que certifique que as mercadorias importadas teriam podido, se tivessem sido declaradas para introdução em livre prática, beneficiar do tratamento comunitário ou de um tratamento pautal preferencial, desde que se encontrem preenchidas as restantes condições previstas no artigo 890.º
 
-A pedido do interessado, a autoridade decisória autoriza que a reexportação das mercadorias seja substituída pela inutilização ou a sua sujeição, tendo em vista a sua reexportação, ao regime do trânsito comunitário externo, ao regime do entreposto aduaneiro, colocados em zona franca ou em entreposto franco.
+2. O reembolso ou a dispensa do pagamento dos direitos de importação nos casos referidos nas alíneas c) e f) a n) do n.º 1 estão sujeitos, excepto no caso de as mercadorias serem inutilizadas por ordem da autoridade pública ou entregues gratuitamente a obras de beneficência que exerçam as suas actividades na Comunidade, à sua reexportação, sob controlo das autoridades aduaneiras, do território aduaneiro da Comunidade.
 
-Para adquirirem um destes destinos aduaneiros as mercadorias são consideradas como não comunitárias.
+A pedido do interessado, a autoridade decisória autorizará a substituição da reexportação das mercadorias pela inutilização ou a sua sujeição ao regime do trânsito comunitário externo, ao regime do entreposto aduaneiro, em zona franca ou em entreposto franco.
 
-Nesse caso, as autoridades aduaneiras tomam todas as medidas necessárias para que possam ser reconhecidas posteriormente como não comunitárias as mercadorias colocadas em entreposto aduaneiro, zona franca ou entreposto franco.
+Para adquirirem um destes destinos aduaneiros, as mercadorias são consideradas como não comunitárias.
 
-3. Relativamente às mercadorias referidas nas alíneas h) e i) do n° 1, o reembolso ou a dispensa do pagamento dos direitos de importação ficam obrigatoriamente subordinados à sua reexportação para o endereço do primitivo fornecedor ou para qualquer outro endereço por este indicado.
+Nesse caso, as autoridades aduaneiras tomarão todas as medidas necessárias para que possam ser reconhecidas posteriormente como não comunitárias as mercadorias colocadas em entreposto aduaneiro, em zona franca ou em entreposto franco.
 
 4. Deve igualmente provar-se, a contento da estância aduaneira de controlo que, antes da sua reexportação, as mercadorias não foram utilizadas nem vendidas.

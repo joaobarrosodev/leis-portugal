@@ -1,3 +1,7 @@
-###### Artigo 805°
+###### Artigo 805.º
 
-Em relação às actividades referidas no n° 1 do artigo 176° do código, a notificação referida no n° 1 do artigo 172° do citado código é constituída pela apresentação do pedido de aprovação da contabilidade de existências, referido no artigo 808°
+A área que delimita as zonas francas deve ser concebida de molde a facilitar às autoridades aduaneiras a fiscalização fora da zona franca e a excluir qualquer possibilidade de retirar irregularmente as mercadorias dessa zona.
+
+O primeiro parágrafo aplica-se igualmente *mutatis mutandis* aos entrepostos francos.
+
+A zona contígua à área delimitada deve ser concebida de molde a permitir uma fiscalização adequada pelas autoridades aduaneiras. O acesso a essa zona fica subordinado à autorização das referidas autoridades.

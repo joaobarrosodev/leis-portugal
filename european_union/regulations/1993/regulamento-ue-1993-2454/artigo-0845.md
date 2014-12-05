@@ -1,4 +1,4 @@
-###### Artigo 845°
+###### Artigo 845.º
 
 As mercadorias de retorno beneficiam da isenção de direitos de importação mesmo quando constituírem apenas uma fracção das mercadorias anteriormente exportadas do território aduaneiro da Comunidade.
 

@@ -1,83 +1,37 @@
-###### Artigo 448°
+###### Artigo 448.º
 
-1. Nos casos em que, nos termos do artigo 446°, o regime de trânsito comunitário for obrigatório relativamente a mercadorias transportadas por via marítima de um porto comunitário, as autoridades aduaneiras dos Estados-membros podem, a pedido das companhias de navegação em causa e nas condições fixadas nos nos 2 a 10, simplificar os procedimentos de trânsito comunitário, autorizando a utilização do manifesto relativo a essas mercadorias a título de declaração ou documento de trânsito comunitário.
+1. Uma companhia marítima pode ser autorizada a utilizar como declaração de trânsito um manifesto único, se efectuar um número significativo de viagens regulares entre os Estados-Membros (procedimento simplificado - nível 2).
 
-2. Logo que recebido um pedido, as autoridades aduaneiras do Estado-membro em que a companhia de navegação está estabelecida notificá-lo-ão às autoridades aduaneiras dos outros Estados-membros dos portos de partida e de destino previstos, situados nos seus territórios.
+Em derrogação do n.º 1, alínea a), do artigo 373.º, as companhias marítimas podem não estar estabelecidas na Comunidade se aí tiverem um escritório regional.
 
-Caso não seja recebida qualquer objecção no prazo de 60 dias a contar da data da notificação, as autoridades aduaneiras concederão uma autorização à companhia de navegação em causa. Esta autorização é válida em todos os Estados-membros em causa a título do acordo bilateral ou multilateral referido no n° 2, alínea a), do artigo 97° do código.
+2. Logo que recebam o pedido de autorização, as autoridades aduaneiras notificá-lo-ão aos outros Estados-Membros em cujo território estão situados os portos de partida e de destino previstos.
 
-Nos casos em que essa autorização não seja concedida, aplicar-se-á o procedimento do regime de trânsito comunitário definido nos artigos 341° a 380°
+Se, no prazo de 60 dias a contar da data da notificação, não tiver sido recebida nenhuma objecção, as autoridades aduaneiras emitirão a autorização.
 
-O disposto no presente artigo não exclui a possibilidade da pessoa em causa, incluindo as companhias de navegação que reúnam as condições necessárias para receber essa autorização, recorrer, se for caso disso, ao procedimento de trânsito comunitário definido nos artigos 341° e 380°
+Essa autorização é válida em todos os Estados-Membros em causa e só se aplica às operações de trânsito comunitário efectuadas entre os portos nela previstos.
 
-3. A autorização referida no n° 1 será concedida unicamente às companhias de navegação:
+3. Para efeitos da simplificação a companhia marítima pode utilizar um único manifesto para o conjunto das mercadorias transportadas; nesse caso, indicará, em relação aos artigos em causa do manifesto:
 
-- cujas escritas permitam às autoridades aduaneiras controlar as operações,
+a) A sigla «T1», se as mercadorias estiverem sujeitas ao regime de trânsito comunitário externo;
 
-- que não tenham cometido infracções graves ou recidivas à legislação aduaneira e fiscal,
+b) A sigla «TF», se as mercadorias estiverem sujeitas ao regime de trânsito comunitário interno, em conformidade com o n.º 1 do artigo 340.ºC;
 
-- que utilizem manifestos:
+c) A sigla «TD», em relação às mercadorias já sujeitas a um regime de trânsito ou transportadas no âmbito do regime de aperfeiçoamento activo, do regime de entreposto aduaneiro ou do regime de importação temporária. A companhia marítima deve inscrever igualmente a sigla «TD» no respectivo conhecimento ou noutro documento comercial adequado, juntamente com uma referência ao procedimento em causa, o número de referência, a data e a identificação da estância de emissão do documento de trânsito ou de transferência;
 
-- de cujo modelo conste, pelo menos, o nome e endereço completos da companhia de navegação em causa, a identificação do navio, o local de carga, o local de descarga, uma referência ao conhecimento e, relativamente a cada remessa, a quantidade, natureza, marcas e números dos volumes, a designação das mercadorias, a massa bruta em quilogramas e, se for caso disso, os números dos contentores,
+d) A sigla «C» (equivalente a «T2L» ) para as mercadorias cujo estatuto comunitário pode ser justificado;
 
-- que possam ser facilmente controlados e analisados pelas autoridades aduaneiras,
+e) A sigla «X» para as mercadorias comunitárias a exportar que não sejam sujeitas a um regime de trânsito.
 
-- que possam ser apresentados, devidamente preenchidos e assinados, às autoridades aduaneiras antes da partida da embarcação a que se referem.
+O manifesto deve igualmente conter as menções previstas no n.º 4 do artigo 447.º
 
-4. A autorização referida no n° 1 deve estipular que, nos casos em que o transporte inclua simultaneamente mercadorias que devam circular ao abrigo do regime de trânsito comunitário externo e mercadorias que devam circular ao abrigo do regime de trânsito comunitário interno, as referidas mercadorias devem ser mencionadas em manifestos separados.
+4. Considera-se que o regime de trânsito comunitário terminou contra a apresentação do manifesto e das mercadorias às autoridades aduaneiras do porto de destino.
 
-5. O manifesto ou manifestos referidos nos nos 1 a 3 devem conter uma declaração, datada e assinada pela companhia de navegação, que os identifica como declaração de trânsito comunitário, precisando igualmente o estatuto aduaneiro das mercadorias a que se referem. Assim preenchidos e assinados, o manifesto ou manifestos serão válidos como uma declaração T1 ou T2, consoante o caso.
+As escritas mantidas pela companhia marítima em conformidade com o n.º 2, alínea b), do artigo 373.º devem incluir, pelo menos, as informações referidas no primeiro parágrafo do n.º 3;
 
-6. A companhia de navegação que transporte mercadorias acompanhadas dos manifestos referidos nos nos 1 a 4 é, relativamente à operação de transporte em causa, o responsável principal.
+Se necessário, as autoridades aduaneiras do porto de destino transmitirão às autoridades aduaneiras do porto de partida dados pormenorizados dos manifestos para serem conferidos.
 
-7. Salvo nos casos em que a companhia de navegação tiver o estatuto de expedidor autorizado, na acepção do disposto no artigo 398°, os manifestos referidos nos nos 1 a 4 devem ser apresentados pelo menos em dois exemplares, para aposição do visto, às autoridades aduaneiras do porto de partida, que destes conservarão um exemplar.
+5. Sem prejuízo dos artigos 365.º a 366.º, 450.ºA a 450.ºD, bem como do título VII do Código deve proceder-se às notificações seguintes:
 
-8. Os manifestos referidos nos nos 1 a 4 serão apresentados, para aposição do visto, às autoridades aduaneiras do porto de destino. As referidas autoridades conservarão um exemplar dos manifestos tendo em vista uma eventual colocação das mercadorias sob fiscalização aduaneira.
+a) A companhia marítima notifica às autoridades aduaneiras todas as infracções ou irregularidades;
 
-9. Sem prejuízo do disposto no n° 8, as autoridades aduaneiras do porto de destino podem exigir, para efeitos de controlo, a apresentação de manifestos e de conhecimentos relativos a quaisquer mercadorias descarregadas no referido porto.
-
-10. As autoridades aduaneiras do porto de destino enviarão mensalmente às autoridades aduaneiras do porto de partida uma lista, elaborada pelas companhias de navegação ou pelos respectivos representantes, dos manifestos referidos nos nos 1 a 4, que lhe tenham sido apresentados durante o mês anterior. Essa lista deve ser visada pelas autoridades aduaneiras do porto de destino.
-
-A identificação de cada manifesto nessa lista será efectuada com base nos seguintes elementos:
-
-- número de referência do manifesto,
-
-- nome (que pode ser abreviado) da companhia de navegação que efectuou o transporte das mercadorias,
-
-- data do transporte marítimo.
-
-Caso se verifiquem irregularidades no que diz respeito ao teor dos manifestos que constam da referida lista, a estância de destino informará do facto a estância de partida, fazendo referência, em especial, aos conhecimentos relativos às mercadorias objecto de tais irregularidades.
-
-11. a) No caso de companhias de navegação internacionais que estejam constituídas ou que tenham estabelecido escritórios regionais no território aduaneiro da Comunidade e que preencham as condições fixadas na alínea b), o regime de trânsito comunitário descrito nos nos 1 a 10 pode ser objecto de uma maior simplificação, se tal for solicitado.
-
-Logo que recebido o pedido, as autoridades aduaneiras do Estado-membro em que a companhia de navegação esteja estabelecida notificá-lo-ão às autoridades aduaneiras dos outros Estados-membros dos portos de partida e de destino previstos, situados nos seus territórios.
-
-Caso não sejam recebidas quaisquer objecções no prazo de 60 dias a contar da data de notificação, as autoridades aduaneiras, sem prejuízo do disposto no n° 2, alínea a), do artigo 97° do código, autorizarão a utilização do procedimento simplificado descrito na alínea c).
-
-Essa autorização é válida em todos os Estados-membros em causa e aplicar-se-á apenas às operações de trânsito entre os portos referidos na mesma;
-
-b) O procedimento simplificado referido na alínea c) será concedido unicamente às companhias de navegação que:
-
-- estejam autorizadas a utilizar manifestos em conformidade com o disposto no presente artigo,
-
-- efectuem um número significativo de viagens intracomunitárias periódicas em rotas conhecidas,
-
-- procedam frequentemente à expedição e recepção de mercadorias,
-
-- assumam inteira responsabilidade perante as autoridades aduaneiras, assegurando o cumprimento das suas obrigações e a colaboração necessária à regularização de todas as infracções e irregularidades;
-
-c) O procedimento simplificado consiste no seguinte:
-
-- a companhia de navegação conservará nos seus registos comerciais e nas cópias dos manifestos, provas do estatuto de todas as remessas,
-
-- a companhia de navegação pode utilizar um único manifesto para a totalidade das mercadorias transportadas; nesse caso, indicará o estatuto adequado T1, T2, TE (equivalente a T2 ES), TP (equivalente a T2 PT) e C (equivalente a T2L) à frente de cada adição do manifesto,
-
-- o regime de trânsito comunitário é considerado apurado mediante a apresentação dos manifestos e das mercadorias às autoridades aduaneiras do porto de destino,
-
-- as autoridades aduaneiras do porto de partida procederão a controlos a posteriori no âmbito de auditorias de sistemas com base numa análise do risco estimado,
-
-- as autoridades aduaneiras do porto de destino procederão a controlos no âmbito de auditorias de sistemas com base numa análise do risco estimado e, se necessário, enviarão para verificação informações pormenorizadas contidas nos manifestos às autoridades aduaneiras do porto de partida,
-
-- a companhia de navegação é responsável pela identificação e comunicação, às autoridades aduaneiras do porto de partida, de quaisquer infracções ou irregularidades detectadas no porto de destino,
-
-- as autoridades aduaneiras do porto de destino notificarão num prazo razoável as autoridades aduaneiras do porto de partida de quaisquer infracções ou irregularidades.
+b) As autoridades aduaneiras do porto de destino notificam, logo que possível, todas as infracções ou irregularidades às autoridades aduaneiras do porto de partida, bem como à autoridade que emitiu a autorização.

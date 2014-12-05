@@ -1,11 +1,7 @@
-###### Artigo 376°
+###### Artigo 376.º
 
-1. A dispensa de garantia não é aplicável, em conformidade com o n° 3 do artigo 95° do código, às mercadorias:
+1. O original da autorização, datado e assinado, e uma ou mais cópias são restituídos ao seu titular.
 
-a) Cujo valor global seja superior a 100 000 ecus por remessa;
+2. A autorização precisa as condições de utilização das simplificações e define as respectivas modalidades de funcionamento e de controlo. A autorização produz efeitos na data da sua emissão.
 
-ou
-
-b) Que, enquanto mercadorias com riscos acrescidos, figurem na lista do anexo 56.
-
-2. A dispensa de garantia não é aplicável nos casos em que, em conformidade com o disposto no artigo 360°, é proibido o uso da garantia global.
+3. Em relação às simplificações referidas no n.º 1, alíneas b), c), e f), do artigo 372.º, a autorização é apresentada sempre que a estância de partida o exigir.

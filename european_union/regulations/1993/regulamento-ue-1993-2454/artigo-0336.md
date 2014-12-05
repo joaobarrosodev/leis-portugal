@@ -1,3 +1,5 @@
-###### Artigo 336°
+###### Artigo 336.º
 
-O benefício do regime intracomunitário só será concedido às embalagens eventualmente apresentadas ao mesmo tempo que os produtos capturados ou os produtos obtidos, referidos no artigo 325°, aos quais se refere o documento T2M, mediante apresentação às autoridades aduaneiras de um documento que justifique o carácter comunitário das referidas embalagens.
+A caderneta de formulários T2M deve ser apresentada sempre que as autoridades aduaneiras o exigirem.
+
+Sempre que, antes de terem sido utilizados todos os formulários T2M, o navio ao qual se refere a caderneta prevista no artigo 327.º deixar de reunir as condições exigidas, sempre que todos os exemplares contidos na caderneta tiverem sido utilizados ou sempre que tiver terminado o seu prazo de eficácia, a caderneta deve ser restituída imediatamente à estância aduaneira que a emitiu.

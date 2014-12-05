@@ -1,0 +1,3 @@
+###### Artigo 872.º-A
+
+Em qualquer momento do procedimento previsto nos artigos 872.º e 873.º, sempre que a Comissão tencione tomar uma decisão desfavorável à pessoa interessada no caso apresentado, deverá comunicar a esta última as suas objecções por escrito, bem como todos os documentos em que se fundamentem as referidas objecções. A pessoa interessada no caso apresentado à Comissão deverá apresentar as suas observações por escrito no prazo de um mês a contar da data de envio das referidas objecções. Caso a pessoa interessada não tenha apresentado as suas observações no referido prazo, considera-se que renunciou à possibilidade de manifestar a sua posição.

@@ -1,5 +1,11 @@
-###### Artigo 543°
+###### Artigo 543.º
 
-1. A sujeição ao regime de aperfeiçoamento activo ou ao regime de transformação sob controlo aduaneiro de mercadorias que estejam nos locais de um entreposto aduaneiro efectuar-se-á por meio do procedimento de domiciliação referido no artigo 276°
+1. No caso da exportação antecipada, a autorização fixa o prazo em que as mercadorias não comunitárias devem ser declaradas para o regime, tendo em conta o tempo necessário para o aprovisionamento e o transporte para a Comunidade.
 
-2. O apuramento do regime de entreposto aduaneiro realizar-se-á através do registo na «escrita aperfeiçoamento activo» ou na «escrita transformação sob controlo aduaneiro», conforme o caso. As referências deste registo são anotadas na contabilidade de existências do entreposto aduaneiro.
+2. O prazo referido no n.º 1 não pode exceder:
+
+a) Três meses para as mercadorias abrangidas por uma organização comum de mercado;
+
+b) Seis meses para todas as outras mercadorias.
+
+Todavia, esse prazo de seis meses pode ser prorrogado a pedido do titular, devidamente justificado, sem que, no total, exceda 12 meses. Quando as circunstâncias o justificarem, pode ser concedida uma prorrogação mesmo após o termo do prazo inicialmente fixado.

@@ -1,15 +1,21 @@
-###### Artigo 454°
+###### Artigo 454.º
 
-1. O presente artigo aplica-se sem prejuízo das disposições específicas da Convenção TIR e da Convenção ATA relativas à responsabilidade das associações garantes na utilização da caderneta TIR ou do livrete ATA.
+1. As disposições da presente secção aplicam-se ao transporte de mercadorias efectuado ao abrigo de cadernetas TIR no território aduaneiro da Comunidade.
 
-2. Quando se verificar que, durante ou por ocasião de um transporte efectuado ao abrigo de uma caderneta TIR ou de uma operação de trânsito efectuada ao abrigo de um livrete ATA, foi cometida uma infracção ou uma irregularidade num determinado Estado-membro, a cobrança dos direitos e demais imposições eventualmente devidos será realizada por esse Estado-membro, nos termos das disposições comunitárias ou nacionais sem prejuízo da aplicação de sanções penais.
+2. As mensagens a que se refere a presente secção estarão em conformidade com a estrutura e os elementos definidos de comum acordo pelas autoridades aduaneiras.
 
-3. Quando não for possível determinar o território em que foi cometida a infracção ou a irregularidade, considerar-se-á que essa infracção ou irregularidade foi cometida no Estado-membro onde foi verificada, salvo se, no prazo previsto no n° 1 do artigo 455°, for apresentada prova, a contento das autoridades aduaneiras, da regularidade da operação ou do local onde a infracção ou a irregularidade foi efectivamente cometida.
+3. O titular da caderneta TIR apresentará os dados da caderneta TIR à estância aduaneira de partida ou de entrada, mediante processos informáticos, de acordo com a estrutura e os elementos correspondentes enunciados nos anexos 37A e 37C.
 
-Se, caso não seja apresentada tal prova, se considerar que a referida infracção ou irregularidade foi cometida no Estado-membro onde foi verificada, esse Estado-membro cobrará os direitos e outras imposições relativos às mercadorias em causa nos termos das disposições comunitárias ou nacionais.
+4. Aquando da autorização de saída das mercadorias para a operação TIR, a estância aduaneira de partida ou de entrada imprimirá um [**►M34**](http://publications.europa.eu/resource/celex/32009R0414) Documento de Acompanhamento de Trânsito Documento de Acompanhamento de Trânsito/Segurança**◄** que deverá ser conservado juntamente com a folha n.º 2 e transmitirá os dados electrónicos à estância aduaneira de destino ou de saída declarada através da mensagem «aviso antecipado de chegada».
 
-Se, posteriormente, vier a ser determinado o Estado-membro onde a referida infracção ou irregularidade foi efectivamente cometida, os direitos ou outras imposições - com excepção dos cobrados, nos termos do segundo parágrafo do presente número, a título de recursos próprios da Comunidade - a que estão sujeitas as mercadorias em causa nesse Estado-membro ser-lhe-ão restituídos pelo Estado-membro que tinha inicialmente procedido à sua cobrança. Neste caso, o eventual excedente será reembolsado à pessoa que pagou inicialmente as imposições.
+5. Os elementos da caderneta TIR serão utilizados para determinar eventuais consequências jurídicas decorrentes de uma discrepância entre os dados electrónicos da caderneta TIR e os elementos constantes da própria caderneta.
 
-Se o montante dos direitos e outras imposições, inicialmente cobrados e restituídos pelo Estado-membro que tinha procedido à sua cobrança, for inferior ao montante dos direitos e outras imposições devidos no Estado-membro onde a infracção ou irregularidade foi efectivamente cometida, este Estado-membro cobrará a diferença nos termos das disposições comunitárias ou nacionais.
+6. Só se pode estabelecer uma derrogação à obrigação de apresentar os dados da caderneta TIR mediante processos informáticos em casos excepcionais, quando:
 
-As administrações aduaneiras dos Estados-membros adoptarão as disposições necessárias para lutar contra quaisquer infracções ou irregularidades e para as punir eficazmente.
+a) O sistema de trânsito informatizado das autoridades aduaneiras não está a funcionar;
+
+b) A aplicação destinada a apresentar os dados da caderneta TIR mediante processos informáticos não está a funcionar;
+
+c) A rede entre a aplicação destinada a apresentar os dados da caderneta TIR mediante processos informáticos e as autoridades aduaneiras não está a funcionar.
+
+7. A derrogação prevista nas alíneas b) e c) do n.º 6 está sujeita à aprovação das autoridades aduaneiras.
