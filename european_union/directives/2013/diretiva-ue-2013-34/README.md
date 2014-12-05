@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-06-29 | Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013 |
+| 2014-12-05 | DIRETIVA 2014/95/UE |

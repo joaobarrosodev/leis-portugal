@@ -4,13 +4,13 @@
 
 a) As políticas contabilísticas adotadas;
 
-b) Se os ativos fixos forem mensurados por quantias revalorizadas, um quadro que indique: i) os movimentos ocorridos no excedente de revalorização durante o período, com uma explicação do tratamento fiscal dos elementos nele contidos, e ii) o montante escriturado no balanço que teria sido reconhecido se os ativos fixos não tivessem sido revalorizados;
+b) Se os ativos fixos forem mensurados por quantias revalorizadas, um quadro que indique:
 
 i) os movimentos ocorridos no excedente de revalorização durante o período, com uma explicação do tratamento fiscal dos elementos nele contidos, e
 
 ii) o montante escriturado no balanço que teria sido reconhecido se os ativos fixos não tivessem sido revalorizados;
 
-c) Se os instrumentos financeiros e/ou os ativos que não sejam instrumentos financeiros forem mensurados pelo justo valor: i) os principais pressupostos subjacentes aos modelos e técnicas de avaliação, se o justo valor tiver sido determinado nos termos do artigo 8.º, n.º 7, alínea b), ii) para cada categoria de instrumentos financeiros ou ativos que não sejam instrumentos financeiros, o justo valor, as alterações de valor inscritas diretamente na demonstração de resultados e as alterações inscritas em reservas de justo valor, iii) para cada categoria de instrumentos financeiros derivados, informações sobre o volume e a natureza dos instrumentos, nomeadamente as principais modalidades e condições que possam afetar o montante, o calendário e o grau de certeza dos fluxos de caixa futuros, e iv) um quadro que discrimine os movimentos ocorridos em reservas de justo valor durante o período;
+c) Se os instrumentos financeiros e/ou os ativos que não sejam instrumentos financeiros forem mensurados pelo justo valor:
 
 i) os principais pressupostos subjacentes aos modelos e técnicas de avaliação, se o justo valor tiver sido determinado nos termos do artigo 8.º, n.º 7, alínea b),
 

@@ -6,7 +6,7 @@ a) Presume-se a continuidade da atividade da empresa;
 
 b) As políticas contabilísticas e as bases de mensuração são aplicadas consistentemente de um período para outro;
 
-c) O reconhecimento e a mensuração respeitam um critério de prudência e em particular: i) só podem ser reconhecidos os lucros realizados à data do balanço, ii) São reconhecidas todas as responsabilidades ocorridas durante o período em causa ou durante um período anterior, mesmo que tais responsabilidades apenas se tornem patentes entre a data do balanço e a data em que este é elaborado, e iii) todos os ajustamentos de valor negativos são reconhecidos, quer o período apresente lucro ou prejuízo;
+c) O reconhecimento e a mensuração respeitam um critério de prudência e em particular:
 
 i) só podem ser reconhecidos os lucros realizados à data do balanço,
 

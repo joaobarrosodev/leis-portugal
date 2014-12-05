@@ -16,7 +16,7 @@ c) No que respeita à aquisição de ações próprias, as indicações prescrit
 
 d) A existência de sucursais da empresa; e
 
-e) Em relação à utilização de instrumentos financeiros pela empresa, e quando material para a avaliação do património, da posição financeira e dos resultados da empresa: i) os objetivos e as políticas da empresa em matéria de gestão dos riscos financeiros, incluindo a sua política de cobertura de cada um dos principais tipos de operações previstas para as quais seja utilizada a contabilidade de cobertura, e ii) a exposição da empresa a risco de preço, risco de crédito, risco de liquidez e risco de fluxos de caixa.
+e) Em relação à utilização de instrumentos financeiros pela empresa, e quando material para a avaliação do património, da posição financeira e dos resultados da empresa:
 
 i) os objetivos e as políticas da empresa em matéria de gestão dos riscos financeiros, incluindo a sua política de cobertura de cada um dos principais tipos de operações previstas para as quais seja utilizada a contabilidade de cobertura, e
 

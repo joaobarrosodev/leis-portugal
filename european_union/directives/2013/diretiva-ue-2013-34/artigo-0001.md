@@ -4,7 +4,7 @@
 
 a) No Anexo I:
 
-b) No Anexo II, sempre que todos os sócios diretos ou indiretos da empresa, que teriam de outra forma responsabilidade ilimitada, tenham de facto responsabilidade limitada por constituírem empresas: i) das formas enumeradas no Anexo I, ou ii) não regidas pelo direito de um Estado-Membro mas dotadas de uma forma jurídica comparável à das empresas enumeradas no Anexo I.
+b) No Anexo II, sempre que todos os sócios diretos ou indiretos da empresa, que teriam de outra forma responsabilidade ilimitada, tenham de facto responsabilidade limitada por constituírem empresas:
 
 i) das formas enumeradas no Anexo I, ou
 

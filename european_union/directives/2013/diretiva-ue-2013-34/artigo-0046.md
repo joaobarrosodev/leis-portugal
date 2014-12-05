@@ -6,7 +6,7 @@
 
 3. Os critérios identificados pela Comissão nos termos do n.º 2:
 
-a) Incluem o seguinte: i) empresas-alvo, ii) destinatários dos pagamentos, iii) pagamentos registados, iv) atribuição dos pagamentos registados, v) repartição dos pagamentos registados, vi) fatores de desencadeamento do relato em base consolidada, vii) meio de relato, viii) frequência do relato, e ix) medidas contra a evasão;
+a) Incluem o seguinte:
 
 i) empresas-alvo,
 

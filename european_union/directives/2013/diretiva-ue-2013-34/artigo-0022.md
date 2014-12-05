@@ -6,9 +6,9 @@ a) Tiver a maioria dos direitos de voto dos acionistas ou sócios de uma outra e
 
 b) Tiver o direito de nomear ou exonerar a maioria dos membros dos órgãos de administração, de direção ou de supervisão de uma outra empresa (a empresa filial) e for simultaneamente acionista ou sócia dessa empresa;
 
-c) Tiver o direito de exercer influência dominante sobre uma empresa (a empresa filial) da qual seja acionista ou sócia, por força de um contrato celebrado com essa empresa ou de uma cláusula dos estatutos desta, se o direito que rege essa empresa filial permitir que esta fique sujeita a tais contratos ou cláusulas estatutárias. Os Estados-Membros podem não exigir que a empresa-mãe seja acionista ou sócia da empresa filial. Os Estados-Membros cujo direito não preveja tais contratos ou cláusulas estatutárias não são obrigados a aplicar esta disposição; ou
+c) Tiver o direito de exercer influência dominante sobre uma empresa (a empresa filial) da qual seja acionista ou sócia, por força de um contrato celebrado com essa empresa ou de uma cláusula dos estatutos desta, se o direito que rege essa empresa filial permitir que esta fique sujeita a tais contratos ou cláusulas estatutárias.
 
-d) For acionista ou sócia de uma empresa, e: i) a maioria dos membros dos órgãos de administração, de direção ou de supervisão dessa empresa (a empresa filial), em funções durante o período em curso, durante o período anterior e até à elaboração das demonstrações financeiras consolidadas, tiverem sido exclusivamente nomeados em resultado do período dos seus direitos de voto, ou ii) controlar por si só, na sequência de um acordo concluído com outros acionistas ou sócios dessa empresa (a empresa filial), a maioria dos direitos de voto dos acionistas ou sócios dessa empresa. Os Estados-Membros podem introduzir disposições mais pormenorizadas relativamente à forma e ao conteúdo de tais acordos.
+d) For acionista ou sócia de uma empresa, e:
 
 i) a maioria dos membros dos órgãos de administração, de direção ou de supervisão dessa empresa (a empresa filial), em funções durante o período em curso, durante o período anterior e até à elaboração das demonstrações financeiras consolidadas, tiverem sido exclusivamente nomeados em resultado do período dos seus direitos de voto, ou
 
@@ -30,7 +30,7 @@ b) Essa empresa (a empresa-mãe) e outra empresa (a empresa filial) estiverem co
 
 a) Relativos às ações ou quotas detidas por conta de uma pessoa que não seja a empresa-mãe nem uma empresa filial dessa empresa-mãe; ou
 
-b) Relativos às ações ou quotas: i) detidas como garantia, desde que os direitos sejam exercidos de acordo com as instruções recebidas, ou ii) detidas no âmbito de uma operação corrente das atividades da empresa em matéria de empréstimos, desde que os direitos de voto sejam exercidos no interesse do prestador da garantia.
+b) Relativos às ações ou quotas:
 
 i) detidas como garantia, desde que os direitos sejam exercidos de acordo com as instruções recebidas, ou
 
@@ -42,7 +42,7 @@ ii) detidas no âmbito de uma operação corrente das atividades da empresa em m
 
 7. Sem prejuízo do presente artigo e dos artigos 21.º e 23.º, os Estados-Membros podem exigir de qualquer empresa regida pelo seu direito nacional que elabore demonstrações financeiras consolidadas e um relatório de gestão consolidado, desde que:
 
-a) Essa empresa e uma ou várias outras empresas com as quais a primeira não esteja relacionada conforme descrito nos n.^os^ 1 ou 2, estejam colocadas sob uma direção única em virtude de: i) um contrato celebrado com essa empresa, ou ii) cláusulas estatutárias dessas outras empresas; ou
+a) Essa empresa e uma ou várias outras empresas com as quais a primeira não esteja relacionada conforme descrito nos n.^os^ 1 ou 2, estejam colocadas sob uma direção única em virtude de:
 
 i) um contrato celebrado com essa empresa, ou
 
@@ -56,4 +56,4 @@ b) Os órgãos de administração, de direção ou de supervisão dessa empresa 
 
 a) As referências à empresa-mãe devem entender-se como sendo feitas a todas as empresas especificadas no n.º 7 do presente artigo; e
 
-b) Sem prejuízo do artigo 24.º, n.º 3, as rubricas "capital", "prémios de emissão", "excedentes de reavalorização", "reservas", "resultados transitados" e "resultado líquido do período", a incluir nas demonstrações financeiras consolidadas, correspondem aos montantes agregados atribuíveis a cada uma das empresas especificadas no n.º 7 do presente artigo.
+b) Sem prejuízo do artigo 24.º, n.º 3, as rubricas «capital», «prémios de emissão», «excedentes de reavalorização», «reservas», «resultados transitados» e «resultado líquido do período», a incluir nas demonstrações financeiras consolidadas, correspondem aos montantes agregados atribuíveis a cada uma das empresas especificadas no n.º 7 do presente artigo.

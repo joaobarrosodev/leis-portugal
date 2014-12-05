@@ -16,7 +16,7 @@ a) A empresa dispensada e, sem prejuízo do n.º 9, todas as suas empresas filia
 
 b) As demonstrações financeiras consolidadas a que se refere a alínea a) e o relatório de gestão consolidado do conjunto maior de empresas são elaborados pela empresa-mãe desse conjunto, segundo o direito do Estado-Membro pelo qual se rege essa empresa-mãe, nos termos da presente diretiva ou das normas internacionais de contabilidade adotadas nos termos do Regulamento (CE) n.º 1606/2002;
 
-c) Em relação à empresa dispensada são publicados os seguintes documentos, segundo os moldes prescritos pelo direito do Estado-Membro pelo qual essa empresa dispensada se rege, nos termos do artigo 30.º: i) as demonstrações financeiras consolidadas a que se refere a alínea a) e o relatório de gestão consolidado a que se refere a alínea b), ii) o relatório de auditoria, e iii) se for caso disso, o apêndice a que se refere o n.º 6. Esse Estado-Membro pode exigir que a publicação dos documentos a que se referem as subalíneas i), ii) e iii) seja efetuada na sua língua oficial e que a tradução seja certificada;
+c) Em relação à empresa dispensada são publicados os seguintes documentos, segundo os moldes prescritos pelo direito do Estado-Membro pelo qual essa empresa dispensada se rege, nos termos do artigo 30.º:
 
 i) as demonstrações financeiras consolidadas a que se refere a alínea a) e o relatório de gestão consolidado a que se refere a alínea b),
 
@@ -24,7 +24,7 @@ ii) o relatório de auditoria, e
 
 iii) se for caso disso, o apêndice a que se refere o n.º 6.
 
-d) As notas às demonstrações financeiras anuais da empresa dispensada divulgam o seguinte: i) a denominação ou firma e a sede estatuária da empresa-mãe que elabora as demonstrações financeiras consolidadas a que se refere a alínea a), e ii) a dispensa da obrigação de elaborar demonstrações financeiras consolidadas e um relatório de gestão consolidado.
+d) As notas às demonstrações financeiras anuais da empresa dispensada divulgam o seguinte:
 
 i) a denominação ou firma e a sede estatuária da empresa-mãe que elabora as demonstrações financeiras consolidadas a que se refere a alínea a), e
 
@@ -34,13 +34,13 @@ ii) a dispensa da obrigação de elaborar demonstrações financeiras consolidad
 
 a) Os acionistas ou sócios da empresa dispensada, titulares de ações ou de partes numa percentagem mínima do capital subscrito dessa empresa, não tenham solicitado a elaboração de demonstrações financeiras consolidadas pelo menos seis meses antes do fim do período;
 
-b) A percentagem mínima a que se refere a alínea a) não exceda os seguintes limites: i) 10 % do capital subscrito, no caso de sociedades anónimas e de sociedades em comandita por ações, e ii) 20 % do capital subscrito, no caso de empresas constituídas sob outra forma.
+b) A percentagem mínima a que se refere a alínea a) não exceda os seguintes limites:
 
 i) 10 % do capital subscrito, no caso de sociedades anónimas e de sociedades em comandita por ações, e
 
 ii) 20 % do capital subscrito, no caso de empresas constituídas sob outra forma.
 
-c) O Estado-Membro não sujeite a dispensa: i) à condição de a empresa-mãe, que elaborou as demonstrações financeiras consolidadas a que se refere o n.º 4, alínea a), se reger pelo direito nacional do Estado-Membro que concede a dispensa, ou ii) às condições relativas à elaboração e à revisão dessas demonstrações financeiras.
+c) O Estado-Membro não sujeite a dispensa:
 
 i) à condição de a empresa-mãe, que elaborou as demonstrações financeiras consolidadas a que se refere o n.º 4, alínea a), se reger pelo direito nacional do Estado-Membro que concede a dispensa, ou
 
@@ -58,7 +58,7 @@ b) a pedido de uma autoridade administrativa ou judicial para sua própria infor
 
 a) A empresa dispensada e, sem prejuízo do disposto no n.º 9, todas as suas empresas filiais são consolidadas nas demonstrações financeiras de um conjunto maior de empresas;
 
-b) As demonstrações financeiras consolidadas a que se refere a alínea a) e, se for caso disso, o relatório de gestão consolidado, são elaborados: i) nos termos da presente diretiva, ii) nos termos das normas internacionais de contabilidade adotadas por força do Regulamento (CE) n.º 1606/2002, iii) em moldes equivalentes às demonstrações financeiras consolidadas e relatórios de gestão consolidados elaborados nos termos da presente diretiva, ou iv) em moldes equivalentes às normas internacionais de contabilidade tal como determinado nos termos do Regulamento (CE) n.º 1596/2007 da Comissão, de 21 de dezembro de 2007, que estabelece um mecanismo de determinação da equivalência das normas contabilísticas aplicadas pelos emitentes de valores mobiliários de países terceiros, em aplicação das Diretivas 2003/71/CE e 2004/109/CE do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/aef88894-e08d-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntr17-L_2013182PT.01001901-E0017);
+b) As demonstrações financeiras consolidadas a que se refere a alínea a) e, se for caso disso, o relatório de gestão consolidado, são elaborados:
 
 i) nos termos da presente diretiva,
 
@@ -66,7 +66,7 @@ ii) nos termos das normas internacionais de contabilidade adotadas por força do
 
 iii) em moldes equivalentes às demonstrações financeiras consolidadas e relatórios de gestão consolidados elaborados nos termos da presente diretiva, ou
 
-iv) em moldes equivalentes às normas internacionais de contabilidade tal como determinado nos termos do Regulamento (CE) n.º 1596/2007 da Comissão, de 21 de dezembro de 2007, que estabelece um mecanismo de determinação da equivalência das normas contabilísticas aplicadas pelos emitentes de valores mobiliários de países terceiros, em aplicação das Diretivas 2003/71/CE e 2004/109/CE do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/aef88894-e08d-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntr17-L_2013182PT.01001901-E0017);
+iv) em moldes equivalentes às normas internacionais de contabilidade tal como determinado nos termos do Regulamento (CE) n.º 1596/2007 da Comissão, de 21 de dezembro de 2007, que estabelece um mecanismo de determinação da equivalência das normas contabilísticas aplicadas pelos emitentes de valores mobiliários de países terceiros, em aplicação das Diretivas 2003/71/CE e 2004/109/CE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/29a0d1c5-65d7-47e2-bcdf-aaa96735bd43.0015.02/DOC_1#E0017));
 
 c) As demonstrações financeiras consolidadas a que se refere a alínea a) foram auditadas por um ou mais revisores oficiais de contas ou sociedades de revisores oficiais de contas autorizados a auditar as demonstrações financeiras nos termos do direito nacional que rege a empresa que elaborou essas demonstrações.
 
@@ -78,7 +78,7 @@ a) Trata-se de um caso, extremamente raro, em que as informações necessárias 
 
 b) As ações ou quotas dessa empresa são detidas exclusivamente tendo em vista a sua cessão posterior; ou
 
-c) Existem restrições graves e duradouras que prejudicam substancialmente: i) o exercício pela empresa-mãe dos seus direitos sobre o património ou a gestão dessa empresa, ou ii) o exercício da gestão única dessa empresa se esta se encontrar numa das relações a que se refere o artigo 22.º, n.º 7.
+c) Existem restrições graves e duradouras que prejudicam substancialmente:
 
 i) o exercício pela empresa-mãe dos seus direitos sobre o património ou a gestão dessa empresa, ou
 
