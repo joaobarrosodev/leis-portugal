@@ -13,3 +13,5 @@ d) À protecção das instalações afectas ao serviço público;
 e) À definição dos direitos e deveres dos utentes, constantes de regulamento de exploração, aprovado pelo conselho de administração;
 
 f) À fiscalização dos títulos de transporte e à aplicação das respectivas sanções, nos termos da lei.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 175/2014 - Diário da República n.º 236/2014, Série I de 2014-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2014-61725766), em vigor a partir de 2014-12-06

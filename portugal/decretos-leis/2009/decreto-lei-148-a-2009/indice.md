@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — ESTATUTOS DO METROPOLITANO DE LISBOA, E. P. E.](anexo-i/anexo.md)
 
 ### Capítulo I — Natureza e objecto

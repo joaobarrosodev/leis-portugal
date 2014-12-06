@@ -17,3 +17,5 @@ d) As sanções e penalidades aplicáveis em caso de incumprimento ou de cumprim
 e) O prazo de duração do contrato.
 
 4 - Até à celebração dos contratos referidos nos números anteriores, aplicam-se as disposições gerais relativas à concessão de subvenções públicas, previstas no Decreto-Lei n.º 167/2008, de 20 de Agosto.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 175/2014 - Diário da República n.º 236/2014, Série I de 2014-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2014-61725766), em vigor a partir de 2014-12-06

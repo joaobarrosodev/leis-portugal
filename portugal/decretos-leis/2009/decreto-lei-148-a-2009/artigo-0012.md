@@ -19,3 +19,5 @@ c) Plano de instrumentação para controlo da obra.
 6 - Os pareceres referidos no n.º 1 e a autorização municipal a que se reporta o n.º 2 do presente artigo consideram-se favoráveis se não for comunicada a respectiva deliberação no prazo de 30 dias a contar da data da recepção do correspondente pedido.
 
 7 - O ML, E. P. E., deve emitir o parecer a que se reporta o n.º 3 no prazo de 30 dias, após o recebimento de todos os elementos e informações necessárias para a apreciação do projecto.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 175/2014 - Diário da República n.º 236/2014, Série I de 2014-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2014-61725766), em vigor a partir de 2014-12-06
