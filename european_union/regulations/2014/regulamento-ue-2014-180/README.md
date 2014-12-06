@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-03-04 | Regulamento de Execução (UE) n. ° 180/2014 da Comissão, de 20 de fevereiro de 2014 |
+| 2014-12-06 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1282/2014 |

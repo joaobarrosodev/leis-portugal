@@ -12,7 +12,7 @@ d) Síntese dos problemas importantes surgidos durante a gestão e aplicação d
 
 e) Exame do resultado das medidas no seu conjunto, que tenha em conta a sua interdependência;
 
-f) Relativamente ao regime específico de abastecimento: i) dados e uma análise relativos à evolução dos preços e à repercussão da vantagem assim concedida, bem como as medidas tomadas e as ações de controlo efetuadas para assegurar que essa repercussão se processou nos termos do artigo 6.º do presente regulamento, ii) tendo em conta as outras ajudas existentes, uma análise da proporcionalidade das ajudas, em relação aos custos adicionais de encaminhamento para as regiões ultraperiféricas e aos preços praticados na exportação para países terceiros, bem como, no caso de produtos destinados à transformação ou de fatores de produção agrícola, aos custos adicionais da insularidade e da ultraperifericidade;
+f) Relativamente ao regime específico de abastecimento:
 
 i) dados e uma análise relativos à evolução dos preços e à repercussão da vantagem assim concedida, bem como as medidas tomadas e as ações de controlo efetuadas para assegurar que essa repercussão se processou nos termos do artigo 6.º do presente regulamento,
 

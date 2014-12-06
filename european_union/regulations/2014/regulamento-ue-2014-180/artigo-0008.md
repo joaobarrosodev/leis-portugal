@@ -2,15 +2,15 @@
 
 1. Sob reserva do disposto no artigo 2.º, n.º 5, no artigo 3.º, n.º 6, no artigo 5.º, n.º 7, e nos artigos 11.º e 12.º, as autoridades competentes devem deferir o pedido de certificado de importação, de isenção ou de ajuda apresentado por operadores e relativo a cada remessa, se for acompanhado do original ou de cópia autenticada da fatura de compra e do original ou de cópia autenticada dos seguintes documentos:
 
-a) Relativamente ao certificado de importação ou ao certificado de isenção: i) conhecimento de embarque, carta de porte aéreo ou documento de transporte multimodal, ii) certificado de origem de produtos originários de países terceiros;
+a) Relativamente ao certificado de importação ou ao certificado de isenção:
 
 i) conhecimento de embarque, carta de porte aéreo ou documento de transporte multimodal,
 
 ii) certificado de origem de produtos originários de países terceiros;
 
-b) Relativamente ao certificado de ajuda, em alternativa: i) documento T2L ou documento T2LF, nas condições referidas no artigo 315.º, n.^os^ 1 e 2, do Regulamento (CEE) n.º 2454/93 da Comissão [([^8])](http://publications.europa.eu/resource/cellar/ec0417c2-a37c-11e3-9f91-01aa75ed71a1.0019.03/DOC_1#ntr8-L_2014063PT.01001301-E0008), ii) declaração do tipo CO, nos termos do artigo 786.º, n.º 2, alínea a), e do anexo 38, título II, casa 1, do mesmo regulamento.
+b) Relativamente ao certificado de ajuda, em alternativa:
 
-i) documento T2L ou documento T2LF, nas condições referidas no artigo 315.º, n.^os^ 1 e 2, do Regulamento (CEE) n.º 2454/93 da Comissão [([^8])](http://publications.europa.eu/resource/cellar/ec0417c2-a37c-11e3-9f91-01aa75ed71a1.0019.03/DOC_1#ntr8-L_2014063PT.01001301-E0008),
+i) documento T2L ou documento T2LF, nas condições referidas no artigo 315.º, n.^os^ 1 e 2, do Regulamento (CEE) n.º 2454/93 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/b0020e2b-ccf0-46cd-98ca-694c00f6d522.0015.02/DOC_1#E0008)),
 
 ii) declaração do tipo CO, nos termos do artigo 786.º, n.º 2, alínea a), e do anexo 38, título II, casa 1, do mesmo regulamento.
 

@@ -34,7 +34,7 @@ a) Alterações até 20 % do nível individual da ajuda ou alterações nas quan
 
 b) Ajustamentos até 20 % das autorização financeiras por medida individual, sem prejuízo dos limites financeiros previstos no artigo 30.º do Regulamento (UE) n.º 228/2013, desde que os ajustamentos sejam notificados até 30 de abril, o mais tardar, do ano seguinte ao ano civil a que diz respeito a autorização financeira alterada, relativamente a todas as medidas;
 
-c) Modificações na sequência de alterações a códigos e designações estabelecidos pelo Regulamento (CEE) n.º 2658/87 [([^12])](http://publications.europa.eu/resource/cellar/ec0417c2-a37c-11e3-9f91-01aa75ed71a1.0019.03/DOC_1#ntr12-L_2014063PT.01001301-E0012) do Conselho, utilizados para identificar os produtos que beneficiam de ajuda, desde que as alterações não impliquem uma alteração dos produtos em si.
+c) Modificações na sequência de alterações a códigos e designações estabelecidos pelo Regulamento (CEE) n.º 2658/87 ([^12^](http://publications.europa.eu/resource/cellar/b0020e2b-ccf0-46cd-98ca-694c00f6d522.0015.02/DOC_1#E0012)) do Conselho, utilizados para identificar os produtos que beneficiam de ajuda, desde que as alterações não impliquem uma alteração dos produtos em si.
 
 4. As alterações referidas no n.º 3 não são aplicáveis antes da data da sua receção pela Comissão. Devem ser devidamente explicadas e justificadas e só podem ser implementadas uma vez por ano, exceto nos seguintes casos:
 
