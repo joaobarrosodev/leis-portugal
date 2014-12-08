@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Ordens das autoridades](artigo-0004.md)
 
-[Artigo 5.º — Sinalização](artigo-0005.md)
+[Artigo 5.º — Fiscalização do trânsito](artigo-0005.md)
 
 [Artigo 6.º — Sinais](artigo-0006.md)
 
