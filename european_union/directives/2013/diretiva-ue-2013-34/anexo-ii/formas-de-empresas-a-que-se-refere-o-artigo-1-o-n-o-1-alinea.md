@@ -40,6 +40,10 @@
 
 — la société en nom collectif, la société en commandite simple;
 
+— Na Croácia:
+
+— javno trgovačko društvo, komanditno društvo, gospodarsko interesno udruženje;
+
 — Itália:
 
 — la società in nome collettivo, la società in accomandita semplice;

@@ -14,7 +14,7 @@ b) Se uma empresa, nos termos do direito nacional, divergir do código de govern
 
 c) Uma descrição dos principais elementos dos sistemas de controlo interno e de gestão de riscos da empresa relativamente ao processo de relato financeiro;
 
-d) As informações exigidas no artigo 10.º, n.º 1, alíneas c), d), f), h) e i), da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição ([^16^](http://publications.europa.eu/resource/cellar/29a0d1c5-65d7-47e2-bcdf-aaa96735bd43.0015.02/DOC_1#E0016)), se a empresa estiver sujeita a essa diretiva;
+d) As informações exigidas no artigo 10.º, n.º 1, alíneas c), d), f), h) e i), da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição ([^16^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#E0016)), se a empresa estiver sujeita a essa diretiva;
 
 e) A não ser que estas informações estejam já cabalmente previstas no direito nacional, uma descrição do funcionamento da assembleia de acionistas e dos seus principais poderes, bem como uma descrição dos direitos dos acionistas e do modo como podem ser exercidos; e
 

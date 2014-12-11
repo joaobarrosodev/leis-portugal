@@ -40,6 +40,10 @@
 
 — la société anonyme, la société en commandite par actions, la société à responsabilité limitée, la société par actions simplifiée;
 
+— Na Croácia:
+
+— dioničko društvo, društvo s ograničenom odgovornošću;
+
 — Itália:
 
 — la società per azioni, la società in accomandita per azioni, la società a responsabilità limitata;
