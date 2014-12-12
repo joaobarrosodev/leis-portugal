@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-04-11 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 4 de abril de 2012 |
 | 2012-12-24 | DIRETIVA 2012/45/UE |
 | 2013-05-15 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 6 de maio de 2013 |
+| 2014-12-12 | DIRETIVA 2014/103/UE |
