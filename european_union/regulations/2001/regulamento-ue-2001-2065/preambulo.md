@@ -1,27 +1,9 @@
-de 22 de Outubro de 2001
+> 2001R2065 — PT — 13.12.2014 — 004.001
 
-que estabelece as regras de execução do Regulamento (CE) n.º 104/2000 do Conselho no respeitante à informação do consumidor no sector dos produtos da pesca e da aquicultura
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-(Texto relevante para efeitos do EEE)
+[►B](http://publications.europa.eu/resource/celex/32001R2065) [REGULAMENTO (CE) N.º 2065/2001 DA COMISSÃO](http://publications.europa.eu/resource/celex/32001R2065) [de 22 de Outubro de 2001](http://publications.europa.eu/resource/celex/32001R2065) [que estabelece as regras de execução do Regulamento (CE) n.º 104/2000 do Conselho no respeitante à informação do consumidor no sector dos produtos da pesca e da aquicultura](http://publications.europa.eu/resource/celex/32001R2065) [(Texto relevante para efeitos do EEE)](http://publications.europa.eu/resource/celex/32001R2065) (JO L 278, 23.10.2001, p.6)
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta o Regulamento (CE) n.º 104/2000 do Conselho, de 17 de Dezembro de 1999, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura ([^1^](http://publications.europa.eu/resource/cellar/63cbbd9d-6b47-49ae-898d-39ec7494a0f6.0018.04/DOC_1#E0001)), alterado pelo Regulamento (CE) n.º 939/2001 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/63cbbd9d-6b47-49ae-898d-39ec7494a0f6.0018.04/DOC_1#E0002)), e, nomeadamente, o n.º 4 do seu artigo 4.º,
-
-(1) O artigo 4.º do Regulamento (CE) n.º 104/2000 sujeita a venda a retalho de determinados produtos da pesca ao respeito de um certo número de condições cujo objectivo é o de informar o consumidor. Convém precisar o âmbito de aplicação das obrigações a elas atinentes.
-
-(2) A lista das denominações comerciais permitidas no território dos Estados-Membros deve poder ser adaptada em função das necessidades do mercado.
-
-(3) É necessário precisar as regras de informação do consumidor, designadamente no respeitante à denominação comercial da espécie, ao método de produção e à zona de captura.
-
-(4) As pequenas quantidades de produtos só podem ser isentas do dever de marcação ou rotulagem se for respeitado um certo número de exigências que há que estatuir.
-
-(5) É conveniente precisar a extensão das informações que devem ser transmitidas ao longo de toda a cadeia de comercialização.
-
-(6) É necessário prever a aplicação, pelos Estados-Membros, de um sistema de rastreio dos produtos objecto do presente regulamento.
-
-(7) As medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão dos Produtos da Pesca,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento de Execução (UE) n.o 1420/2013 da Comissão de 17 de dezembro de 2013](http://publications.europa.eu/resource/celex/32013R1420) — L 353 — 48 — 28.12.2013
