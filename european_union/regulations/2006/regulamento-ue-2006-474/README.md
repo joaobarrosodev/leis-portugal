@@ -37,3 +37,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-12 | REGULAMENTO DE EXECUÇÃO (UE) N. o 659/2013 |
 | 2013-12-07 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1264/2013 |
 | 2014-04-12 | Regulamento de Execução (UE) n. o 368/2014 |
+| 2014-12-13 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1318/2014 |
