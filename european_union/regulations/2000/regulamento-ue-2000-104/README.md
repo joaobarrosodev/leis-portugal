@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-05-01 | leis-portugal (ato por identificar) |
 | 2006-10-16 | Regulamento (CE) n. o 1759/2006 e mais 1 ato |
 | 2013-01-01 | REGULAMENTO (UE) N. o 1220/2012 |
+| 2014-12-13 | leis-portugal (ato por identificar) |
