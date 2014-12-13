@@ -32,7 +32,7 @@ Os perfis nutricionais e as suas condições de utilização que têm por object
 
 a) Que se refiram à redução do teor de gorduras, ácidos gordos saturados, ácidos gordos trans, açúcares e sal/sódio sem referência a um perfil definido para o(s) nutriente(s) específico(s) relativamente ao(s) qual(is) é feita a alegação, desde que cumpram as condições estabelecidas no presente regulamento;
 
-b) Caso um nutriente específico exceda o perfil nutricional, desde que uma informação acerca desse nutriente apareça muito perto da alegação nutricional, do mesmo lado e com a mesma visibilidade. Esta informação deve ter a seguinte redacção: «Elevado teor de ([^15^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#E0015))».
+b) Caso um nutriente específico exceda o perfil nutricional, desde que uma informação acerca desse nutriente apareça muito perto da alegação nutricional, do mesmo lado e com a mesma visibilidade. Esta informação deve ter a seguinte redacção: «Elevado teor de ([^15^](http://publications.europa.eu/resource/cellar/b68885ee-3a4a-43ce-b69a-e89a119bb71a.0015.02/DOC_1#E0015))».
 
 3. As bebidas com um título alcoométrico superior a 1,2 % não devem ostentar alegações de saúde.
 

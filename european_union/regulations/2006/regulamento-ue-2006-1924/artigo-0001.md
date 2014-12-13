@@ -16,8 +16,8 @@ O presente regulamento é igualmente aplicável no que respeita aos alimentos de
 
 a) Directiva 89/398/CEE e directivas aprovadas relativas a alimentos para utilizações nutricionais específicas;
 
-b) Directiva 80/777/CEE do Conselho, de 15 de Julho de 1980, relativa à aproximação das legislações dos Estados-Membros respeitantes à exploração e à comercialização de águas minerais naturais ([^12^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#E0012));
+b) Directiva 80/777/CEE do Conselho, de 15 de Julho de 1980, relativa à aproximação das legislações dos Estados-Membros respeitantes à exploração e à comercialização de águas minerais naturais ([^12^](http://publications.europa.eu/resource/cellar/b68885ee-3a4a-43ce-b69a-e89a119bb71a.0015.02/DOC_1#E0012));
 
-c) Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano ([^13^](http://publications.europa.eu/resource/cellar/9196261b-ae18-4734-97f0-b88238b2cdd2.0018.03/DOC_1#E0013));
+c) Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano ([^13^](http://publications.europa.eu/resource/cellar/b68885ee-3a4a-43ce-b69a-e89a119bb71a.0015.02/DOC_1#E0013));
 
 d) Directiva 2002/46/CE.
