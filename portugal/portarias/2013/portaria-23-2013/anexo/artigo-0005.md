@@ -35,3 +35,7 @@ o) Gerir os projetos de investimento apresentados no âmbito de programas comuni
 p) Realizar os procedimentos necessários à gestão do sistema de notificação prévia de regulamentos técnicos e de normas, no âmbito da União Europeia e da Organização Mundial de Comércio;
 
 q) Realizar os procedimentos necessários ao cumprimento do Principio do Reconhecimento Mútuo enquanto ponto de contacto de produto (PCP) do MEE e coordenador da rede de PCP dos diversos Ministérios.
+
+r) Realizar os procedimentos necessários ao exercício das competências em matéria de licenciamento de cisternas e de equipamentos sob pressão, promover e participar na elaboração do enquadramento legislativo e regulamentar sobre estas matérias, bem como realizar vistorias de funcionamento em instalações de produção de vapor e os exames necessários a candidatos à profissão de fogueiro.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 258/2014](https://diariodarepublica.pt/dr/detalhe/portaria/258-2014-64297586), publicado em 2014-12-12.
