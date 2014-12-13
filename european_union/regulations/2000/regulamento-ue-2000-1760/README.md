@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | REGULAMENTO (CE) N.O 1791/2006 e mais 1 ato |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
 | 2014-07-17 | REGULAMENTO (UE) N. o 653/2014 |
+| 2014-12-13 | leis-portugal (ato por identificar) |

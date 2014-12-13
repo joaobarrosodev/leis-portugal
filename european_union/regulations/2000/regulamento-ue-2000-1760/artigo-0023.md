@@ -1,19 +1,9 @@
-###### Artigo 23.º
+###### Artigo 23.º — Procedimento de comité
 
-1. A Comissão é assistida:
+1. A Comissão é assistida para os atos de execução adotados nos termos do artigo 4.º, n.^os^ 3 e 5, do artigo 5.º e do artigo 13.º, n.º 6, pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo artigo 58.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/8f484329-012b-4d2d-9081-131f11cd6136.0014.02/DOC_1#E0018)).
 
-a) Na execução do artigo 10.º, pelo Comité do Fundo Europeu de Orientação e Garantia Agrícola, a que se refere o artigo 11.º do Regulamento (CE) n.º 1258/1999 do Conselho ([^17^](http://publications.europa.eu/resource/cellar/b9647902-45e3-4c88-940c-c11468811852.0014.02/DOC_1#E0017));
+Esse comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/8f484329-012b-4d2d-9081-131f11cd6136.0014.02/DOC_1#E0019)).
 
-b) Na execução do artigo 19.º, pelo Comité de Gestão de Carne de Bovino, criado no artigo 42.º do Regulamento (CE) n.º 1254/1999 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/b9647902-45e3-4c88-940c-c11468811852.0014.02/DOC_1#E0018));
+2. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 
-c) Na execução do artigo 22.º, pelo Comité Veterinário Permanente, criado pela Decisão 68/361/CEE do Conselho ([^19^](http://publications.europa.eu/resource/cellar/b9647902-45e3-4c88-940c-c11468811852.0014.02/DOC_1#E0019)).
-
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no artigo 8.º da mesma.
-
-O período previsto no n.º 3 do artigo 4.º da Decisão 1999/468/CE é de um mês.
-
-3. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no artigo 8.º da mesma.
-
-O período previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
-
-4. Os comités aprovarão os respectivos regulamentos internos.
+Caso o parecer do comité deva ser obtido por procedimento escrito, considera-se esse procedimento encerrado sem resultados se, no prazo fixado para dar o parecer, o presidente assim o decidir ou a maioria simples dos seus membros assim o requerer.
