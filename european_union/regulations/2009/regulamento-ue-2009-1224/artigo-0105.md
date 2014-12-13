@@ -28,7 +28,7 @@ b) Se os pareceres científicos, técnicos e económicos disponíveis e, nomeada
 
 c) Se a população estiver sujeita a um plano plurianual.
 
-3-A. Em derrogação dos n.^os^ 2 e 3, não se aplica qualquer fator de multiplicação às capturas sujeitas a uma obrigação de desembarque nos termos do artigo 15.º do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/484dddcc-dd88-11e3-8cd4-01aa75ed71a1.0015.02/DOC_4#E0026)), desde que o volume da sobrepesca relativamente aos desembarques permitidos não exceda 10 %.
+3-A. Em derrogação dos n.^os^ 2 e 3, não se aplica qualquer fator de multiplicação às capturas sujeitas a uma obrigação de desembarque nos termos do artigo 15.º do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/7a5d9a50-d2a2-4329-9a3c-c5384eff21d7.0015.02/DOC_1#E0027)), desde que o volume da sobrepesca relativamente aos desembarques permitidos não exceda 10 %.
 
 4. Em caso de superação da quota, atribuição ou parte de uma população ou grupo de populações à disposição de um Estado-Membro em anos anteriores, a Comissão pode, após consulta ao Estado-Membro em causa e nos termos do artigo 119.º, deduzir quotas de futuras quotas à disposição desse Estado-Membro para ter em conta o nível de sobrepesca.
 

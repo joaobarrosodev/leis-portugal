@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-12-22 | Regulamento (CE) n. o 1224/2009 do Conselho, de 20 de Novembro de 2009 |
 | 2014-01-01 | Regulamento (UE) n. o 1380/2013 e mais 2 atos |
+| 2014-12-13 | REGULAMENTO (UE) N. o 1379/2013 |

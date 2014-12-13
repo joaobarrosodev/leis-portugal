@@ -22,9 +22,7 @@ e) Quantidades de cada espécie expressas em quilogramas de peso líquido ou, qu
 
 f) Nome e endereço dos fornecedores;
 
-g) Informações ao consumidor previstas no artigo 8.º do Regulamento (CE) n.º 2065/2001 da Comissão: denominação comercial, nome científico, zona geográfica pertinente e método de produção;
-
-h) Informações que indiquem se os produtos da pesca foram ou não previamente congelados.
+g) As informações aos consumidores previstas no artigo 35.º do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/7a5d9a50-d2a2-4329-9a3c-c5384eff21d7.0015.02/DOC_1#E0025));
 
 6. Os Estados-Membros garantem que as informações enumeradas no n.º 5, alíneas g) e h) se encontrem à disposição do consumidor na fase de venda a retalho.
 
