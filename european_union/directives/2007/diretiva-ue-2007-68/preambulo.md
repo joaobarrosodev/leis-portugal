@@ -1,33 +1,9 @@
-de 27 de Novembro de 2007
+> 02007L0068 — PT — 13.12.2014 — 003.001
 
-que altera o anexo III A da Directiva 2000/13/CE do Parlamento Europeu e do Conselho no que respeita a determinados ingredientes alimentares
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-(Texto relevante para efeitos do EEE)
+[►B](http://publications.europa.eu/resource/celex/32007L0068) [DIRECTIVA 2007/68/CE DA COMISSÃO](http://publications.europa.eu/resource/celex/32007L0068) [de 27 de Novembro de 2007](http://publications.europa.eu/resource/celex/32007L0068) [que altera o anexo III A da Directiva 2000/13/CE do Parlamento Europeu e do Conselho no que respeita a determinados ingredientes alimentares](http://publications.europa.eu/resource/celex/32007L0068) [(Texto relevante para efeitos do EEE)](http://publications.europa.eu/resource/celex/32007L0068) (JO L 310, 28.11.2007, p.11)
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta a Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^1^](http://publications.europa.eu/resource/cellar/60b64b9e-b9c9-4ffb-bf00-bedc99c4d9db.0018.03/DOC_1#E0001)), nomeadamente o n.º 11, terceiro parágrafo, do artigo 6.º e o artigo 21.º,
-
-(1) O anexo III A da Directiva 2000/13/CE estabelece uma lista de ingredientes alimentares que devem ser indicados no rótulo dos géneros alimentícios, visto que podem potencialmente provocar reacções indesejáveis em indivíduos sensíveis.
-
-(2) A Directiva 2000/13/CE prevê a possibilidade de isentar da obrigação de rotulagem os ingredientes ou substâncias derivadas de ingredientes enumerados no anexo III A relativamente aos quais tenha sido cientificamente demonstrado que, em condições específicas, não são susceptíveis de provocar reacções indesejáveis.
-
-(3) A Directiva 2005/26/CE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/60b64b9e-b9c9-4ffb-bf00-bedc99c4d9db.0018.03/DOC_1#E0002)) estabelece a lista de ingredientes e substâncias alimentares provisoriamente isentos da obrigação de rotulagem até 25 de Novembro de 2007.
-
-(4) Foram apresentados à Autoridade Europeia para a Segurança dos Alimentos (AESA) vários pedidos de derrogação permanente da obrigação de rotulagem. Esses pedidos referem-se a substâncias para as quais foram concedidas derrogações provisórias ao abrigo da Directiva 2005/26/CE. Com base nos pareceres da AESA e noutras informações disponíveis, pode concluir-se que, em condições específicas, determinados ingredientes ou substâncias derivadas de ingredientes enumerados no anexo III A da Directiva 2000/13/CE não são susceptíveis de provocar reacções indesejáveis em indivíduos sensíveis.
-
-(5) Por conseguinte, esses ingredientes ou as substâncias derivadas desses ingredientes devem ser permanentemente excluídos do anexo III A da Directiva 2000/13/CE.
-
-(6) O anexo III A da Directiva 2000/13/CE deve ser alterado em conformidade.
-
-(7) Tendo em conta o prazo previsto no n.º 11, segundo parágrafo, do artigo 6.º da Directiva 2000/13/CE, a Directiva 2005/26/CE deve ser revogada em 26 de Novembro de 2007.
-
-(8) A fim de evitar uma perturbação do mercado, a presente directiva deve aplicar-se a partir de 26 de Novembro de 2007.
-
-(9) Esperava-se que a presente directiva fosse adoptada e publicada bastante antes de 26 de Novembro de 2007, a fim de dar tempo à indústria para se adaptar às novas normas. Visto que tal não foi possível, tornam-se necessárias medidas transitórias para facilitar a aplicação das novas normas. Com efeito, a alteração das normas em matéria de rotulagem afectará a indústria e, em especial, as pequenas e médias empresas, que precisam de um período de adaptação a fim de facilitar a transição para os novos requisitos de rotulagem.
-
-(10) As medidas previstas na presente directiva estão em conformidade com o parecer do Comité Permanente da Cadeia Alimentar e da Saúde Animal,
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Regulamento (UE) n.o 1169/2011 do Parlamento Europeu e do Conselho de 25 de Outubro de 2011](http://publications.europa.eu/resource/celex/32011R1169) — L 304 — 18 — 22.11.2011
