@@ -2,6 +2,6 @@
 
 Para efeitos do presente regulamento, entende-se por:
 
-1. «Autoridade», a Autoridade Europeia para a Segurança dos Alimentos, criada pelo Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^8^](http://publications.europa.eu/resource/cellar/49fa7a22-2a4d-4421-9b9c-9dcb992aca40.0018.02/DOC_1#E0008));
+1. «Autoridade», a Autoridade Europeia para a Segurança dos Alimentos, criada pelo Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^8^](http://publications.europa.eu/resource/cellar/5de89a55-9771-4b56-a243-87ff43e1729f.0014.02/DOC_1#E0008));
 
 2. «Outra substância», uma substância que não seja uma vitamina ou um mineral, que possua efeitos nutricionais ou fisiológicos.

@@ -138,7 +138,7 @@ hidróxido de sódio
 
 sais de sódio do ácido ortofosfórico
 
-levedura enriquecida em selénio ([^11^](http://publications.europa.eu/resource/cellar/49fa7a22-2a4d-4421-9b9c-9dcb992aca40.0018.02/DOC_1#E0011))
+levedura enriquecida em selénio ([^12^](http://publications.europa.eu/resource/cellar/5de89a55-9771-4b56-a243-87ff43e1729f.0014.02/DOC_1#E0012))
 
 selenato de sódio
 
