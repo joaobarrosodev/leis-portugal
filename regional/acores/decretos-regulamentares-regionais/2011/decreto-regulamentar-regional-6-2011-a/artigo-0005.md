@@ -1,21 +1,25 @@
-###### Artigo 5.º — Competências da APIA
+###### Artigo 5.º — Competências da SDEA, E.P.E.R
 
-1 - São competências da APIA, E. P. E., as seguintes:
+1 - São competências da SDEA, E.P.E.R., enquanto entidade gestora e coordenadora dos processos de reconhecimento e projetos PIR:
 
-a) Analisar as candidaturas de reconhecimento como PIR;
+a) Rececionar e analisar as candidaturas de reconhecimento como PIR;
 
-b) Monitorizar e acompanhar os projectos e zelar pelo cumprimento geral do cronograma, evitando eventuais incumprimentos;
+b) Solicitar pareceres considerados necessários na área de intervenção de cada projeto;
 
-c) Promover reuniões com as entidades participantes e com o requerente, quando tal se revele necessário, tendo em vista o esclarecimento e a concertação de posições;
+c) Monitorizar e acompanhar os projetos e zelar pelo cumprimento geral dos cronogramas, evitando eventuais incumprimentos, afetando a cada PIR um gestor de projeto;
 
-d) Diligenciar no sentido de eliminar eventuais bloqueios no processo e de garantir a adequada celeridade do mesmo;
+e) Identificar possíveis condicionantes e obstáculos ao prosseguimento do projeto e indicar, sempre que possível, as alternativas para a sua superação de forma a garantir a adequada celeridade do mesmo;
 
-e) Reportar aos órgãos competentes eventuais incumprimentos do processo de acompanhamento definido neste diploma;
+f) Reportar aos órgãos competentes eventuais incumprimentos do processo de acompanhamento definido neste diploma;
 
-f) Manter o requerente informado quanto ao andamento do processo;
+g) Manter o requerente informado quanto ao andamento do processo;
 
-g) Registar informação actualizada e sistematizada sobre os processos em curso;
+h) Registar informação actualizada e sistematizada sobre os processos em curso;
 
-h) Propor ao Governo Regional dos Açores alterações aos regulamentos vigentes que melhorem as condições proporcionadas ao desenvolvimento dos projectos.
+i) Propor ao Governo Regional dos Açores alterações aos regulamentos vigentes que melhorem as condições proporcionadas ao desenvolvimento dos projectos.
 
-2 - Cabe, ainda, à APIA, E. P. E., como entidade coordenadora da CAA-PIR, remeter a proposta de PIR para o departamento do Governo Regional com competência em matéria de investimento com vista à análise e decisão final em Conselho do Governo.
+2 - A SDEA, E.P.E.R., na qualidade de entidade coordenadora da CAA-PIR, remete às entidades que integram aquela comissão toda a documentação apresentada pelo promotor, para efeitos de instrução da proposta de decisão prevista no n.º 1 do artigo 3.º
+
+3 - Cabe, ainda, à SDEA, E.P.E.R. remeter a proposta de decisão sobre o pedido de reconhecimento PIR para o departamento do Governo Regional com competência em matéria de investimento para efeitos de posterior decisão final em Conselho do Governo Regional.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 23/2014/A - Diário da República n.º 241/2014, Série I de 2014-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2014-64797340), em vigor a partir de 2014-12-16.
