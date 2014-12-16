@@ -58,27 +58,45 @@ a) Maria Isabel Ferraz Festas, professora associada com agregação da Faculdade
 
 b) Maria Helena Lopes Damião da Silva, professora auxiliar da Faculdade de Psicologia e Ciências da Educação, da Universidade de Coimbra;
 
-c) Filipe Serra de Oliveira, professor auxiliar da Faculdade de Ciências e Tecnologia da Educação, da Universidade Nova de Lisboa.
+c) Filipe Serra de Oliveira, professor auxiliar da Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa.
 
-4 - Os elementos do grupo de trabalho referidos no número anterior continuarão a auferir a remuneração de origem, nos termos definidos nos números seguintes.
+> Retificado pelo/a [Declaração de Retificação n.º 669/2012](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/669-2012-1174053), publicado em 2012-05-23.
 
-5 - Aos membros do grupo de trabalho Maria Isabel Ferraz Festas e Maria Helena Lopes Damião da Silva deverá ser concedida redução de 50 % no seu horário, sendo a respetiva remuneração paga em partes iguais pelo serviço de origem e pela Direção-Geral de Educação do Ministério da Educação e Ciência.
+4 - (Revogado.)
 
-6 - A remuneração de Filipe Serra de Oliveira será paga pela Direção-Geral de Educação.
+5 - (Revogado.)
 
-7 - Ao coordenador do grupo de trabalho compete, em especial:
+> Alterado pelo/a [Despacho n.º 15214/2014](https://diariodarepublica.pt/dr/detalhe/despacho/15214-2014-65888601), publicado em 2014-12-16.
+
+6 - (Revogado.)
+
+> Alterado pelo/a [Despacho n.º 7000/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7000-2013-833600), publicado em 2013-05-30.
+
+7 - Ao coordenador do grupo de trabalho compete a supervisão pedagógica, em especial:
+
+> Alterado pelo/a [Despacho n.º 7000/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7000-2013-833600), publicado em 2013-05-30.
 
 a) Definir as prioridades dos trabalhos a realizar, tendo em consideração os objetivos estabelecidos e a calendarização dos mesmos;
 
-b) Elaborar o documento orientador para os subgrupos;
+b) Elaborar documentos orientadores para os subgrupos;
+
+> Alterado pelo/a [Despacho n.º 7000/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7000-2013-833600), publicado em 2013-05-30.
 
 c) Coordenar e supervisionar o desenvolvimento dos trabalhos dos subgrupos;
 
-d) Propor ao Ministro da Educação e Ciência os membros para cada subgrupo a constituir, em articulação com a Direção-Geral de Educação;
+d) Propor ao Ministro da Educação e Ciência os membros para cada subgrupo a constituir, em articulação com o coordenador geral e com a Direção-Geral da Educação;
+
+> Alterado pelo/a [Despacho n.º 7000/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7000-2013-833600), publicado em 2013-05-30.
 
 e) Praticar todos os atos não explicitamente referidos, mas necessários e inerentes ao cabal desempenho da missão definida e prossecução dos objetivos do grupo de trabalho.
 
-8 - A articulação entre o grupo de trabalho e o Ministro da Educação e Ciência caberá a Maria Isabel Ribeiro do Rosário Hormigo, adjunta do seu Gabinete.
+8 - A articulação entre o grupo de trabalho e o Ministro da Educação e Ciência e a coordenação geral do processo de elaboração das metas e dos programas cabem a Maria Isabel Ribeiro do Rosário Hormigo, adjunta do seu Gabinete.
+
+> Alterado pelo/a [Despacho n.º 7000/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7000-2013-833600), publicado em 2013-05-30.
+
+8-A - A organização, acompanhamento e coordenação de todo o processo de formação nacional de professores no âmbito das metas curriculares do ensino básico e secundário é assegurado por Célia Valente Folgado Esteves que, na Direção-Geral da Educação, articula com as entidades formadoras o apoio logístico necessário à implementação daquela formação.
+
+> Aditado pelo/a [Despacho n.º 7000/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7000-2013-833600), publicado em 2013-05-30.
 
 9 - Os membros do grupo e dos subgrupos de trabalho têm direito ao abono de ajudas de custo e de transporte, nos termos da lei.
 
@@ -90,11 +108,13 @@ a) Propor Metas Curriculares para os diferentes anos de escolaridade ou ciclos, 
 
 b) Consagrar a articulação entre as metas e os conteúdos dos respectivos programas curriculares, apresentando os eventuais ajustamentos aos programas que se mostrem necessários.
 
-12 - Os diversos subgrupos de trabalho serão constituídos por docentes dos ensinos básico e secundário, cuja remuneração continuará a ser assegurada pelo serviço de origem, devendo apresentar as suas propostas no prazo máximo de seis meses após a sua constituição.
+12 - Os diversos subgrupos de trabalho serão constituídos por professores do ensino superior e docentes dos ensinos básico e secundário, sendo as suas remunerações asseguradas pelo orçamento próprio da Direção Geral de Educação ou pelo serviço de origem, devendo apresentar as suas propostas no prazo máximo de seis meses após a sua constituição.
 
-13 - O mandato do grupo de trabalho termina em 31 de maio de 2013.
+13 - O mandato do grupo de trabalho termina em 31 de julho de 2015.
 
-14 - As Metas Curriculares de Português, de Matemática e de Tecnologias de Informação e Comunicação deverão estar concluídas até 31 de julho de 2012.
+> Alterado pelo/a [Despacho n.º 15214/2014](https://diariodarepublica.pt/dr/detalhe/despacho/15214-2014-65888601), publicado em 2014-12-16.
+
+14 - As Metas Curriculares de Português, de Matemática, de Tecnologias de Informação e Comunicação, de Educação Visual e de Educação Tecnológica para o ensino básico deverão estar concluídas até 31 de julho de 2012.
 
 15 - O coordenador do grupo de trabalho pode, sempre que o entenda, solicitar a colaboração de professores, técnicos e especialistas, cujo contributo seja considerado de relevância para a sua missão.
 
