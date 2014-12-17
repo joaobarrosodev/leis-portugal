@@ -86,4 +86,6 @@
 
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Especialidades do grau de mestre, requisitos mínimos de formação para ingresso e grupos de recrutamento](anexo/anexo.md)
