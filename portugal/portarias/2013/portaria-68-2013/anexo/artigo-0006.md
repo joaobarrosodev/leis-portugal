@@ -16,6 +16,8 @@ e) Manter afetos à respetiva atividade os ativos respeitantes ao investimento a
 
 3. Os sócios e gerentes, bem como trabalhadores de outras empresas do grupo contratados pelo beneficiário não são contabilizados para efeitos de aferição da criação líquida de postos de trabalho.
 
-4. A duração máxima do projeto, incluindo a realização do investimento e a criação dos postos de trabalho, é de 18 meses, contados a partir da data de início da sua realização.
+4 - A duração máxima do projeto, incluindo a realização do investimento e a criação dos postos de trabalho, é de 24 meses, contados a partir da data de início da sua realização, sem prejuízo de prazo mais curto ditado pelas regras de encerramento do QREN (Quadro de Referência Estratégico Nacional).
 
-5. Considera-se o início da realização do projeto com a realização da primeira despesa ou a primeira contratação do posto de trabalho previsto, a que primeiramente tiver lugar, e conclui-se com a formalização do pedido de pagamento final incluindo o pagamento relativo ao último dos postos de trabalho criados objeto de financiamento.
+5 - Considera-se o início da realização do projeto com a realização da primeira despesa ou a primeira contratação do posto de trabalho previsto, a que primeiramente tiver lugar, e conclui-se com a formalização do pedido de pagamento final incluindo o pedido relativo ao último dos postos de trabalho criados objeto de financiamento.
+
+> Alterado pelo/a [Portaria n.º 261/2014](https://diariodarepublica.pt/dr/detalhe/portaria/261-2014-65889974), publicado em 2014-12-16.
