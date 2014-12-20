@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-02-14 | Regulamento (UE) n. o 101/2012 |
 | 2012-12-15 | Regulamento (UE) n. o 1158/2012 |
 | 2013-08-10 | Regulamento (UE) n. o 750/2013 |
+| 2014-12-20 | REGULAMENTO (UE) N. o 1320/2014 |
