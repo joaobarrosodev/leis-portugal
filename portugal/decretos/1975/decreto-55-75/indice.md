@@ -108,6 +108,8 @@
 
 [Artigo 40.º — Apresentação de pedidos de registo por via não presencial](regulamento-do-registo-de-automoveis/artigo-0040.md)
 
+[Artigo 40.º-A — Distribuição](regulamento-do-registo-de-automoveis/artigo-0040-a.md)
+
 [Artigo 41.º — (Domínio de aplicação das disposições desta secção)](regulamento-do-registo-de-automoveis/artigo-0041.md)
 
 #### Secção II — Registos
