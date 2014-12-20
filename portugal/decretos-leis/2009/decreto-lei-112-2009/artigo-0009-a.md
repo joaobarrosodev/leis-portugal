@@ -6,4 +6,6 @@
 
 3 - Na situação prevista no número anterior, o transmitente deve ainda proceder ao cancelamento do sistema de pagamento associado ao dispositivo electrónico de matrícula.
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 177/2014 - Diário da República n.º 241/2014, Série I de 2014-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2014-64797339), em vigor a partir de 2014-12-20
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 46/2010 - Diário da República n.º 174/2010, Série I de 2010-09-07](https://diariodarepublica.pt/dr/detalhe/lei/46-2010-344242), em vigor a partir de 2010-09-08
