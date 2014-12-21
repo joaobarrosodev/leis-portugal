@@ -1,6 +1,6 @@
 ###### Artigo 6.º
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), instituído pelo Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho [([^9])](http://publications.europa.eu/resource/cellar/e540179f-10ce-4147-9ff9-6609baedd4e4.0018.03/DOC_1#ntr9-L_2009131PT.01004701-E0009).
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), instituído pelo Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/41912a64-9ab4-4b82-a253-709bbe492373.0015.02/DOC_1#E0009)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
 

@@ -12,15 +12,13 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/e540179f-10ce-4147-9ff9-6609baedd4e4.0018.03/DOC_1#ntr1-L_2009131PT.01004701-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/41912a64-9ab4-4b82-a253-709bbe492373.0015.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité das Regiões [([^2])](http://publications.europa.eu/resource/cellar/e540179f-10ce-4147-9ff9-6609baedd4e4.0018.03/DOC_1#ntr2-L_2009131PT.01004701-E0002),
+Tendo em conta o parecer do Comité das Regiões ([^2^](http://publications.europa.eu/resource/cellar/41912a64-9ab4-4b82-a253-709bbe492373.0015.02/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado, tendo em conta o projecto comum aprovado em 3 de Fevereiro de 2009 pelo Comité de Conciliação [([^3])](http://publications.europa.eu/resource/cellar/e540179f-10ce-4147-9ff9-6609baedd4e4.0018.03/DOC_1#ntr3-L_2009131PT.01004701-E0003),
+Deliberando nos termos do artigo 251.º do Tratado, tendo em conta o projecto comum aprovado em 3 de Fevereiro de 2009 pelo Comité de Conciliação ([^3^](http://publications.europa.eu/resource/cellar/41912a64-9ab4-4b82-a253-709bbe492373.0015.02/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) A Directiva 94/57/CE do Conselho, de 22 de Novembro de 1994, relativa à regras comuns para as organizações de vistoria e inspecção dos navios e para as actividades relevantes das administrações marítimas [([^4])](http://publications.europa.eu/resource/cellar/e540179f-10ce-4147-9ff9-6609baedd4e4.0018.03/DOC_1#ntr4-L_2009131PT.01004701-E0004), foi por diversas vezes alterada de modo substancial. Devendo ser introduzidas novas alterações, é conveniente, por uma questão de clareza, proceder à sua reformulação.
+(1) A Directiva 94/57/CE do Conselho, de 22 de Novembro de 1994, relativa à regras comuns para as organizações de vistoria e inspecção dos navios e para as actividades relevantes das administrações marítimas ([^4^](http://publications.europa.eu/resource/cellar/41912a64-9ab4-4b82-a253-709bbe492373.0015.02/DOC_1#E0004)), foi por diversas vezes alterada de modo substancial. Devendo ser introduzidas novas alterações, é conveniente, por uma questão de clareza, proceder à sua reformulação.
 
 (2) Face à natureza das disposições da Directiva 94/57/CE, afigura-se apropriado realizar a sua reformulação através de dois actos distintos, uma directiva e um regulamento.
 
@@ -54,7 +52,7 @@ Considerando o seguinte:
 
 (17) A ocorrência de divergências entre os regimes de responsabilidade financeira das organizações reconhecidas que actuam em nome dos Estados-Membros poderá impedir a correcta aplicação da presente directiva. A fim de contribuir para resolver este problema, é necessário estabelecer um certo grau de harmonização a nível comunitário da responsabilidade decorrente de qualquer acidente marítimo originado por uma organização reconhecida, de acordo com as decisões de um órgão jurisdicional, incluindo as resoluções de conflitos por meio de processos de arbitragem.
 
-(18) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^5])](http://publications.europa.eu/resource/cellar/e540179f-10ce-4147-9ff9-6609baedd4e4.0018.03/DOC_1#ntr5-L_2009131PT.01004701-E0005).
+(18) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/41912a64-9ab4-4b82-a253-709bbe492373.0015.02/DOC_1#E0005)).
 
 (19) Em especial, deverão ser atribuídas competências à Comissão para alterar a presente directiva, a fim de incorporar as futuras alterações às convenções internacionais e aos protocolos, códigos e resoluções conexos. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da presente directiva, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -64,7 +62,7 @@ Considerando o seguinte:
 
 (22) Enquanto autoridades portuárias, os Estados-Membros devem intensificar a segurança e a prevenção da poluição nas águas comunitárias através da inspecção prioritária a navios com certificados de organizações que não respeitem os critérios comuns, assegurando deste modo que os navios que arvoram bandeira de países terceiros não beneficiem de tratamento mais favorável.
 
-(23) Actualmente, no que respeita ao casco, às máquinas e às instalações eléctricas e de controlo, não existem normas internacionais uniformes a que os navios devam obedecer durante a fase de construção e durante a sua vida útil. Essas normas podem ser estabelecidas com base nas regras das organizações reconhecidas ou em normas equivalentes a definir pelas administrações nacionais, pelo procedimento previsto na Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços na sociedade de informação [([^6])](http://publications.europa.eu/resource/cellar/e540179f-10ce-4147-9ff9-6609baedd4e4.0018.03/DOC_1#ntr6-L_2009131PT.01004701-E0006).
+(23) Actualmente, no que respeita ao casco, às máquinas e às instalações eléctricas e de controlo, não existem normas internacionais uniformes a que os navios devam obedecer durante a fase de construção e durante a sua vida útil. Essas normas podem ser estabelecidas com base nas regras das organizações reconhecidas ou em normas equivalentes a definir pelas administrações nacionais, pelo procedimento previsto na Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços na sociedade de informação ([^6^](http://publications.europa.eu/resource/cellar/41912a64-9ab4-4b82-a253-709bbe492373.0015.02/DOC_1#E0006)).
 
 (24) Atendendo a que o objectivo da presente directiva, a saber, o estabelecimento de medidas a respeitar pelos Estados-Membros nas suas relações com as organizações encarregadas da inspecção, vistoria e certificação dos navios que operam na Comunidade, não pode ser suficientemente realizado pelos Estados-Membros e pode, pois, devido à dimensão da acção, ser mais bem alcançado a nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, a presente directiva não excede o necessário para atingir aquele objectivo.
 
@@ -72,8 +70,8 @@ Considerando o seguinte:
 
 (26) A presente directiva não deverá prejudicar as obrigações dos Estados-Membros no que se refere aos prazos de transposição para o direito nacional das directivas referidas na parte B do anexo I.
 
-(27) Nos termos do ponto 34 do Acordo Interinstitucional «Legislar melhor» [([^7])](http://publications.europa.eu/resource/cellar/e540179f-10ce-4147-9ff9-6609baedd4e4.0018.03/DOC_1#ntr7-L_2009131PT.01004701-E0007), os Estados-Membros são incentivados a elaborar, para si próprios e no interesse da Comunidade, os seus próprios quadros, que ilustrem, na medida do possível, a concordância entre a presente directiva e as medidas de transposição, e a publicá-los.
+(27) Nos termos do ponto 34 do Acordo Interinstitucional «Legislar melhor» ([^7^](http://publications.europa.eu/resource/cellar/41912a64-9ab4-4b82-a253-709bbe492373.0015.02/DOC_1#E0007)), os Estados-Membros são incentivados a elaborar, para si próprios e no interesse da Comunidade, os seus próprios quadros, que ilustrem, na medida do possível, a concordância entre a presente directiva e as medidas de transposição, e a publicá-los.
 
-(28) As medidas a respeitar pelas organizações de vistoria e inspecção dos navios estão estabelecidas no Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo às regras comuns para as organizações de vistoria e inspecção dos navios [([^8])](http://publications.europa.eu/resource/cellar/e540179f-10ce-4147-9ff9-6609baedd4e4.0018.03/DOC_1#ntr8-L_2009131PT.01004701-E0008),
+(28) As medidas a respeitar pelas organizações de vistoria e inspecção dos navios estão estabelecidas no Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo às regras comuns para as organizações de vistoria e inspecção dos navios ([^8^](http://publications.europa.eu/resource/cellar/41912a64-9ab4-4b82-a253-709bbe492373.0015.02/DOC_1#E0008)),
 
 APROVARAM A PRESENTE DIRECTIVA:
