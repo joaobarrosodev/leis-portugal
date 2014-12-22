@@ -10,7 +10,7 @@
 
 5 - O Ministro da Defesa Nacional é coadjuvado no exercício das suas funções pela Secretária de Estado Adjunta e da Defesa Nacional.
 
-6 - O Ministro da Administração Interna é coadjuvado no exercício das suas funções pelo Secretário de Estado Adjunto do Ministro da Administração Interna e pelo Secretário de Estado da Administração Interna.
+6 - A Ministra da Administração Interna é coadjuvada no exercício das suas funções pelo Secretário de Estado Adjunto da Ministra da Administração Interna e pelo Secretário de Estado da Administração Interna.
 
 7 - A Ministra da Justiça é coadjuvada no exercício das suas funções pelo Secretário de Estado da Justiça.
 
@@ -31,6 +31,8 @@
 15 - O Ministro da Solidariedade, Emprego e Segurança Social é coadjuvado no exercício das suas funções pelo Secretário de Estado da Solidariedade e da Segurança Social e pelo Secretário de Estado do Emprego.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 20/2014 - Diário da República n.º 28/2014, Série I de 2014-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2014-570735) As alterações ao presente diploma produzem efeitos, respetivamente, a partir de 2 de setembro de 2013 e de 30 de dezembro de 2013, relativamente a cada um dos membros do Governo a que respeitam, nomeados nessas datas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2014 - Diário da República n.º 243/2014, Série I de 2014-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2014-65908883), em vigor a partir de 2014-12-22, produz efeitos a partir de 2014-11-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2014 - Diário da República n.º 28/2014, Série I de 2014-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2014-570735), em vigor a partir de 2014-02-15
 
