@@ -42,7 +42,7 @@ Para o efeito, os Estados-Membros especificarão na medida do possível:
 
 — a fase do processo, incluindo a fase de cobrança, com menção do apuramento se este já tiver sido efectuado,
 
-— a menção da eventual comunicação do caso ao abrigo do Regulamento (CE) n.º 515/97 ([^14^](http://publications.europa.eu/resource/cellar/38476283-61c2-4870-9160-ff8d3855d12f.0018.03/DOC_1#E0014)),
+— a menção da eventual comunicação do caso ao abrigo do Regulamento (CE) n.º 515/97 ([^14^](http://publications.europa.eu/resource/cellar/191ffb1b-7431-40f4-afc4-ba1e53788046.0015.03/DOC_1#E0014)),
 
 — eventualmente, os Estados-Membros em causa,
 

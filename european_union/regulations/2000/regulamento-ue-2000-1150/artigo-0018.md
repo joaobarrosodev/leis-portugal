@@ -1,6 +1,6 @@
 ###### Artigo 18.º
 
-[**►M2**](http://publications.europa.eu/resource/celex/309R0105) 1. Os Estados-Membros procedem às verificações e inquéritos relativos ao apuramento e à colocação à disposição dos recursos próprios referidos na alínea a) do n.º 1 do artigo 2.º da Decisão 2007/436/CE, Euratom.**◄** A Comissão exercerá a sua competência nas condições previstas no presente artigo.
+[**►M2**](http://publications.europa.eu/resource/celex/32009R0105) 1. Os Estados-Membros procedem às verificações e inquéritos relativos ao apuramento e à colocação à disposição dos recursos próprios referidos na alínea a) do n.º 1 do artigo 2.º da Decisão 2007/436/CE, Euratom.**◄** A Comissão exercerá a sua competência nas condições previstas no presente artigo.
 
 2. No quadro do n.º 1, os Estados-Membros:
 

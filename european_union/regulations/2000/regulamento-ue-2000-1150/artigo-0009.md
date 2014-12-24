@@ -10,4 +10,4 @@ a) No dia útil em que os recursos próprios são creditados a favor da Comissã
 
 b) Sem prejuízo da alínea a), o mais tardar no segundo dia útil subsequente ao crédito da conta, um extracto de conta que evidencie o lançamento dos recursos próprios.
 
-2. Os montantes inscritos serão contabilizados em euros nos termos do Regulamento Financeiro ([^15^](http://publications.europa.eu/resource/cellar/38476283-61c2-4870-9160-ff8d3855d12f.0018.03/DOC_1#E0015)) aplicável ao orçamento geral das Comunidades Europeias e das suas normas de execução.
+2. Os montantes inscritos serão contabilizados em euros nos termos do Regulamento Financeiro ([^15^](http://publications.europa.eu/resource/cellar/191ffb1b-7431-40f4-afc4-ba1e53788046.0015.03/DOC_1#E0015)) aplicável ao orçamento geral das Comunidades Europeias e das suas normas de execução.
