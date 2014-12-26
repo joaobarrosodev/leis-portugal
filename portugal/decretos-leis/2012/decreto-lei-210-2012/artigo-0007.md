@@ -19,3 +19,5 @@ f) Outras condições específicas adequadas, a definir por resolução do Conse
 3 - A seleção dos interessados que integram as subsequentes fases do processo de alienação é realizada mediante resolução do Conselho de Ministros, ouvida a TAP quanto à adequação dos projetos estratégicos aos interesses da sociedade.
 
 4 - A competência referida no número anterior pode ser delegada no Ministro de Estado e das Finanças, com a faculdade de subdelegação no Secretário de Estado do Tesouro e das Finanças.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 181-A/2014 - Diário da República n.º 248/2014, 1º Suplemento, Série I de 2014-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-a-2014-65990726), em vigor a partir de 2014-12-26
