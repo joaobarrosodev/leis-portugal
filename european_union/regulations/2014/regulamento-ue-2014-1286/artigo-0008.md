@@ -14,7 +14,7 @@ a) No início do documento, o nome do PRIIP, a identidade e os contactos do cria
 
 b) Se aplicável, uma advertência relativa à compreensão, com o seguinte teor: «Está prestes a adquirir um produto que não é simples e cuja compreensão poderá ser difícil.»;
 
-c) Numa secção intitulada «Em que consiste este produto?», a natureza e as principais características do PRIIP, incluindo: i) o tipo de PRIIP, ii) os seus objetivos e os meios para os atingir, em especial indicando se os objetivos são atingidos por meio de exposição direta ou indireta aos ativos de investimento subjacentes, incluindo uma descrição dos instrumentos subjacentes ou valores de referência, e uma especificação dos mercados em que o PRIIP investe, bem como, se aplicável, os objetivos ambientais ou sociais específicos visados pelo produto, e ainda a forma como é determinado o retorno, iii) uma descrição do tipo de investidor não profissional ao qual se destina a comercialização do PRIIP, nomeadamente no que se refere à capacidade para suportar perdas de investimento e ao horizonte de investimento, iv) caso o PRIIP ofereça prestações de seguro, informações pormenorizadas sobre as mesmas, incluindo as circunstâncias em que serão desencadeadas, v) o prazo do PRIIP, se for conhecido;
+c) Numa secção intitulada «Em que consiste este produto?», a natureza e as principais características do PRIIP, incluindo:
 
 i) o tipo de PRIIP,
 
@@ -26,11 +26,11 @@ iv) caso o PRIIP ofereça prestações de seguro, informações pormenorizadas s
 
 v) o prazo do PRIIP, se for conhecido;
 
-d) Numa secção intitulada «Quais são os riscos e qual poderá ser o meu retorno?», uma breve descrição do perfil de risco e de remuneração, constituída pelos seguintes elementos: i) um indicador sumário de risco, complementado por uma explicação descritiva desse indicador e das suas principais limitações e uma explicação descritiva dos riscos que sejam substancialmente relevantes para o PRIIP e que não sejam devidamente considerados pelo indicador sumário de risco, ii) a perda máxima potencial de capital investido, incluindo informações sobre: — a possibilidade de o investidor não profissional perder todo o capital investido, ou — a possibilidade de o investidor não profissional correr o risco de assumir novos compromissos ou obrigações financeiras, incluindo as responsabilidades contingentes, além do capital investido no PRIIP, e — se aplicável, a eventual inclusão no PRIIP de uma proteção do capital contra o risco de mercado, e os detalhes da cobertura e das limitações dessa garantia, designadamente no que diz respeito ao momento em que a mesma se aplica, iii) os cenários de desempenho adequados e os pressupostos em que se baseiam, iv) se aplicável, informações sobre as condições de retorno para os investidores não profissionais ou os limites máximos de retorno incorporados, v) uma indicação de que a legislação fiscal do Estado-Membro de origem do investidor não profissional pode ter um impacto no retorno efetivo;
+d) Numa secção intitulada «Quais são os riscos e qual poderá ser o meu retorno?», uma breve descrição do perfil de risco e de remuneração, constituída pelos seguintes elementos:
 
 i) um indicador sumário de risco, complementado por uma explicação descritiva desse indicador e das suas principais limitações e uma explicação descritiva dos riscos que sejam substancialmente relevantes para o PRIIP e que não sejam devidamente considerados pelo indicador sumário de risco,
 
-ii) a perda máxima potencial de capital investido, incluindo informações sobre: — a possibilidade de o investidor não profissional perder todo o capital investido, ou — a possibilidade de o investidor não profissional correr o risco de assumir novos compromissos ou obrigações financeiras, incluindo as responsabilidades contingentes, além do capital investido no PRIIP, e — se aplicável, a eventual inclusão no PRIIP de uma proteção do capital contra o risco de mercado, e os detalhes da cobertura e das limitações dessa garantia, designadamente no que diz respeito ao momento em que a mesma se aplica,
+ii) a perda máxima potencial de capital investido, incluindo informações sobre:
 
 — a possibilidade de o investidor não profissional perder todo o capital investido, ou
 
@@ -46,9 +46,9 @@ v) uma indicação de que a legislação fiscal do Estado-Membro de origem do in
 
 e) Numa secção intitulada «O que sucede se [nome do criador do PRIIP] não puder pagar?», uma descrição sucinta da eventualidade de a perda conexa estar coberta por um regime de indemnização ou de garantia dos investidores e, em caso afirmativo, indicação do sistema, do nome do garante e dos riscos abrangidos e não abrangidos pelo regime;
 
-f) Numa secção intitulada «Quais são os custos?», os custos associados ao investimento no PRIIP, constituídos tanto por custos diretos como por custos indiretos a suportar pelo investidor não profissional, incluindo custos únicos e custos recorrentes, apresentados por meio de indicadores sumários desses custos e, para garantir a comparabilidade, os custos totais agregados, expressos em termos monetários e percentuais, para mostrar o efeito cumulado dos custos totais no investimento. O documento de informação fundamental inclui uma indicação clara de que os consultores, distribuidores ou outras pessoas que prestem consultoria sobre PRIIPs, ou que os vendam, darão informações detalhando os custos de distribuição que não estejam já incluídos nos custos acima especificados, para que o investidor não profissional possa compreender o efeito cumulativo que esses custos agregados têm no retorno do investimento;
+f) Numa secção intitulada «Quais são os custos?», os custos associados ao investimento no PRIIP, constituídos tanto por custos diretos como por custos indiretos a suportar pelo investidor não profissional, incluindo custos únicos e custos recorrentes, apresentados por meio de indicadores sumários desses custos e, para garantir a comparabilidade, os custos totais agregados, expressos em termos monetários e percentuais, para mostrar o efeito cumulado dos custos totais no investimento.
 
-g) Numa secção intitulada «Por quanto tempo devo manter o PRIIP? E posso fazer mobilizações antecipadas de capital?»: i) se aplicável, se existe um período de reflexão ou de anulação do PRIIP, ii) uma indicação do período de detenção mínima recomendado e, se aplicável, do período de detenção mínima exigido, iii) a possibilidade de efetuar um desinvestimento antes do vencimento e as condições em que o mesmo poderá ser efetuado, incluindo todas as taxas e sanções aplicáveis, tendo em conta o perfil de risco e de remuneração do PRIIP e a evolução do mercado visado, iv) informação sobre as potenciais consequências do resgate do produto de investimento antes do final do prazo ou do período de detenção recomendado, tais como a perda de uma proteção de capital ou taxas contingentes adicionais;
+g) Numa secção intitulada «Por quanto tempo devo manter o PRIIP? E posso fazer mobilizações antecipadas de capital?»:
 
 i) se aplicável, se existe um período de reflexão ou de anulação do PRIIP,
 
@@ -74,6 +74,6 @@ c) A metodologia de cálculo dos custos, incluindo a especificação dos indicad
 
 Ao elaborarem os projetos de normas técnicas de regulamentação, as ESA têm em conta os diversos tipos de PRIIPs, as diferenças entre eles e as capacidades dos investidores não profissionais, bem como as características dos PRIIPs que permitem que o investidor não profissional efetue uma escolha entre diferentes investimentos subjacentes ou outras opções previstas pelo produto, nomeadamente no caso de essa escolha poder ser efetuada em diferentes momentos, ou alterada posteriormente.
 
-As ESA apresentam esses projetos de normas técnicas de regulamentação à Comissão até 31 de março de 2015.
+As ESA apresentam esses projetos de normas técnicas de regulamentação à Comissão até [**►C1**](http://publications.europa.eu/resource/celex/32014R1286R%2801%29) 31 de março de 2016**◄**.
 
 O poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo é delegado na Comissão, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.

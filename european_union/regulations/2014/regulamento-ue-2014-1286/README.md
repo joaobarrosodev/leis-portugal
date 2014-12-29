@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-12-09 | Regulamento (UE) n.o 1286/2014 do Parlamento Europeu e do Conselho de 26 de novembro de 2014 |
+| 2014-12-29 | leis-portugal (ato por identificar) |

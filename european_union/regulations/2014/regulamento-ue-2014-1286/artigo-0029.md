@@ -16,7 +16,7 @@ a) Adiam a publicação da decisão de impor uma sanção ou uma medida até ao 
 
 b) Publicam a decisão de impor uma sanção ou uma medida em regime de anonimato, em termos que cumpram o direito nacional, se essa publicação anónima assegurar uma proteção efetiva dos dados pessoais em causa; ou
 
-c) Não publicam a decisão de impor uma sanção ou uma medida se as opções previstas nas alíneas a) e b) forem consideradas insuficientes para assegurar que: i) a estabilidade dos mercados financeiros não seja posta em causa, ii) a publicação dessas decisões seja proporcionada em relação a medidas consideradas de natureza menor.
+c) Não publicam a decisão de impor uma sanção ou uma medida se as opções previstas nas alíneas a) e b) forem consideradas insuficientes para assegurar que:
 
 i) a estabilidade dos mercados financeiros não seja posta em causa,
 

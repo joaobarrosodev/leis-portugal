@@ -12,21 +12,21 @@ c) Um aviso público que indique a pessoa responsável pela infração e a sua n
 
 d) Uma ordem que proíba o fornecimento de um documento de informação fundamental que não cumpra os requisitos dos artigos 6.º, 7.º, 8.º ou 10.º e que exija a publicação de uma nova versão de um documento de informação fundamental;
 
-e) Coimas correspondentes, pelos menos: i) no caso de uma entidade jurídica: — a um montante que pode ir até 5 000 000 EUR, ou, nos Estados-Membros cuja moeda não é o euro, ao valor correspondente na moeda nacional em 30 de dezembro de 2014, ou até 3 % do total do volume de negócios anual dessa entidade jurídica segundo as últimas demonstrações financeiras disponíveis aprovadas pelo órgão de gestão, ou — a um montante que pode ir até ao dobro dos lucros obtidos ou das perdas evitadas em resultado da infração, caso possam ser determinados, ii) no caso de uma pessoa singular: — a um montante que pode ir até 700 000 EUR, ou, nos Estados-Membros cuja moeda não é o euro, ao valor correspondente na moeda nacional em 30 de dezembro de 2014, ou — a um montante que pode ir até ao dobro dos lucros obtidos ou das perdas evitadas em resultado da infração, caso possam ser determinados.
+e) Coimas correspondentes, pelos menos:
 
-i) no caso de uma entidade jurídica: — a um montante que pode ir até 5 000 000 EUR, ou, nos Estados-Membros cuja moeda não é o euro, ao valor correspondente na moeda nacional em 30 de dezembro de 2014, ou até 3 % do total do volume de negócios anual dessa entidade jurídica segundo as últimas demonstrações financeiras disponíveis aprovadas pelo órgão de gestão, ou — a um montante que pode ir até ao dobro dos lucros obtidos ou das perdas evitadas em resultado da infração, caso possam ser determinados,
+i) no caso de uma entidade jurídica:
 
 — a um montante que pode ir até 5 000 000 EUR, ou, nos Estados-Membros cuja moeda não é o euro, ao valor correspondente na moeda nacional em 30 de dezembro de 2014, ou até 3 % do total do volume de negócios anual dessa entidade jurídica segundo as últimas demonstrações financeiras disponíveis aprovadas pelo órgão de gestão, ou
 
 — a um montante que pode ir até ao dobro dos lucros obtidos ou das perdas evitadas em resultado da infração, caso possam ser determinados,
 
-ii) no caso de uma pessoa singular: — a um montante que pode ir até 700 000 EUR, ou, nos Estados-Membros cuja moeda não é o euro, ao valor correspondente na moeda nacional em 30 de dezembro de 2014, ou — a um montante que pode ir até ao dobro dos lucros obtidos ou das perdas evitadas em resultado da infração, caso possam ser determinados.
+ii) no caso de uma pessoa singular:
 
 — a um montante que pode ir até 700 000 EUR, ou, nos Estados-Membros cuja moeda não é o euro, ao valor correspondente na moeda nacional em 30 de dezembro de 2014, ou
 
 — a um montante que pode ir até ao dobro dos lucros obtidos ou das perdas evitadas em resultado da infração, caso possam ser determinados.
 
-Caso a entidade jurídica referida no primeiro parágrafo, alínea e), subalínea i), seja uma empresa-mãe ou uma filial de uma empresa-mãe obrigada a elaborar demonstrações financeiras consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho [([^20])](http://publications.europa.eu/resource/cellar/cdc2a6c0-abba-11e4-b5b2-01aa75ed71a1.0019.03/DOC_1#ntr20-L_2014352PT.01000101-E0020), o volume de negócios total relevante é o total do volume de negócios anual ou o tipo de rendimento correspondente de acordo com o direito aplicável da União em matéria contabilística, em conformidade com as últimas demonstrações financeiras consolidadas disponíveis aprovadas pelo órgão de gestão da empresa-mãe.
+Caso a entidade jurídica referida no primeiro parágrafo, alínea e), subalínea i), seja uma empresa-mãe ou uma filial de uma empresa-mãe obrigada a elaborar demonstrações financeiras consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#E0020)), o volume de negócios total relevante é o total do volume de negócios anual ou o tipo de rendimento correspondente de acordo com o direito aplicável da União em matéria contabilística, em conformidade com as últimas demonstrações financeiras consolidadas disponíveis aprovadas pelo órgão de gestão da empresa-mãe.
 
 3. Os Estados-Membros podem prever sanções ou medidas adicionais e níveis de coimas mais elevados do que os previstos no presente regulamento.
 
