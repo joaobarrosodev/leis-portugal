@@ -1,3 +1,0 @@
-###### Artigo 7.º
-
-A circulação, entre Estados-Membros ou em proveniência de um território referido na secção 2 da parte B do anexo II, de animais das espécies referidas na parte C do anexo I, não está sujeita a qualquer requisito relativamente à raiva. Se necessário e em relação a outras doenças, a Comissão pode prever requisitos especiais, nomeadamente uma eventual limitação do número de animais. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 24.º. Pode estabelecer-se, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 24.º, um modelo de certificado destinado a acompanhar esses animais.

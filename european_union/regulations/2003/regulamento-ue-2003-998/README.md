@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-02-10 | REGULAMENTO (UE) N. o 52/2012 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
 | 2014-11-20 | REGULAMENTO (UE) N. o 1160/2014 |
+| 2014-12-29 | leis-portugal (ato por identificar) |

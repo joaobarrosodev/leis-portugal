@@ -1,3 +1,0 @@
-## PARTE A — Cães
-
-Gatos

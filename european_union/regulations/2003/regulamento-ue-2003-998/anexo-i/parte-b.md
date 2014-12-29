@@ -1,3 +1,0 @@
-### PARTE B
-
-Furões
