@@ -15,3 +15,7 @@ b) Dois vogais, propostos pela entidade formadora e titulares de carta de navega
 5 - A nomeação dos membros do júri é da competência exclusiva do IMP.
 
 6 - Ao IMP compete ainda a realização e distribuição das provas de exame.
+
+7 - Os presidentes de júri não vinculados à Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos têm direito a uma remuneração suportada pelo orçamento desta entidade, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças e do mar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 181/2014 - Diário da República n.º 248/2014, Série I de 2014-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2014-65983234), em vigor a partir de 2014-12-29, produz efeitos a partir de 2014-01-01
