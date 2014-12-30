@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-03-26 | Aviso do Banco de Portugal n.º 1/2013 |
+| 2014-12-30 | Aviso do Banco de Portugal n.º 8/2014 e mais 1 ato |
