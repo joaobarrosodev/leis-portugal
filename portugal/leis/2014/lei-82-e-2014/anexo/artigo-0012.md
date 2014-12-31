@@ -1,0 +1,33 @@
+###### Artigo 12.º — Delimitação negativa de incidência
+
+1 - O IRS não incide, salvo quanto às prestações previstas no regime jurídico dos acidentes em serviço e das doenças profissionais no âmbito da Administração Pública, estabelecido pelo Decreto-Lei n.º 503/99, de 20 de novembro, alterado pelas Leis n.os 59/2008, de 11 de setembro, 64-A/2008, de 31 de dezembro, e 11/2014, de 6 de março, sobre as indemnizações devidas em consequência de lesão corporal, doença ou morte, pagas ou atribuídas, nelas se incluindo as pensões e indemnizações auferidas em resultado do cumprimento do serviço militar, as atribuídas ao abrigo do artigo 127.º do Estatuto da Aposentação, aprovado pelo Decreto-Lei n.º 498/72, de 9 de dezembro, e as pensões de preço de sangue, bem como a transmissão ao cônjuge ou unido de facto sobrevivo de pensão de deficiente militar auferida ao abrigo do artigo 8.º do Decreto-Lei n.º 240/98, de 7 de agosto:
+
+a) Pelo Estado, regiões autónomas ou autarquias locais, bem como qualquer dos seus serviços, estabelecimentos ou organismos, ainda que personalizados, incluindo os institutos públicos e os fundos públicos; ou
+
+b) Ao abrigo de contrato de seguro, decisão judicial ou acordo homologado judicialmente;
+
+c) (Revogada.)
+
+d) (Revogada.)
+
+e) Pelas associações mutualistas.
+
+2 - Excluem-se deste imposto os prémios literários, artísticos ou científicos, quando não envolvam a cedência, temporária ou definitiva, dos respetivos direitos de autor, desde que atribuídos em concurso, mediante anúncio público em que se definam as respetivas condições de atribuição, não podendo a participação no mesmo sofrer restrições que não se conexionem com a natureza do prémio.
+
+3 - O IRS não incide sobre os rendimentos provenientes do exercício da atividade de profissionais de espetáculos ou desportistas quando esses rendimentos sejam tributados em IRC nos termos da alínea d) do n.º 3 do artigo 4.º do Código do IRC.
+
+4 - O IRS não incide sobre os montantes respeitantes a subsídios para manutenção, nem sobre os montantes necessários à cobertura de despesas extraordinárias relativas à saúde e educação, pagos ou atribuídos pelos centros regionais de segurança social e pela Santa Casa da Misericórdia de Lisboa ou pelas instituições particulares de solidariedade social em articulação com aqueles, no âmbito da prestação de ação social de acolhimento familiar e de apoio a idosos, pessoas com deficiências, crianças e jovens, não sendo os correspondentes encargos considerados como custos para efeitos da categoria B.
+
+5 - O IRS não incide sobre:
+
+a) As bolsas atribuídas aos praticantes de alto rendimento desportivo pelo Comité Olímpico de Portugal ou pelo Comité Paralímpico de Portugal, no âmbito do contrato-programa de preparação para os Jogos Olímpicos, Paralímpicos ou Surdolímpicos pela respetiva federação titular do estatuto de utilidade pública desportiva, nos termos do artigo 30.º do Decreto-Lei n.º 272/2009, de 1 de outubro;
+
+b) As bolsas de formação desportiva, como tal reconhecidas por despacho dos membros do Governo responsáveis pelas áreas das finanças e do desporto, atribuídas pela respetiva federação titular do estatuto de utilidade pública desportiva aos agentes desportivos não profissionais, nomeadamente praticantes, juízes e árbitros, até ao montante máximo anual correspondente a (euro) 2 375;
+
+c) Os prémios em reconhecimento do valor e mérito de êxitos desportivos, nos termos do Decreto-Lei n.º 272/2009, de 1 de outubro, e da Portaria n.º 103/2014, de 15 de maio.
+
+6 - O IRS não incide sobre os incrementos patrimoniais provenientes de transmissões gratuitas sujeitas ao imposto do selo, nem sobre os que se encontrem expressamente previstos em norma de delimitação negativa de incidência deste imposto.
+
+7 - O IRS não incide sobre as compensações e subsídios, referentes à atividade voluntária, postos à disposição dos bombeiros pela Autoridade Nacional de Proteção Civil e pagos pelas respetivas entidades detentoras de corpos de bombeiros, no âmbito do dispositivo especial de combate a incêndios florestais e nos termos do respetivo enquadramento legal.
+
+8 - O IRS não incide sobre o valor atribuído em resultado da liquidação, revogação ou extinção de estruturas fiduciárias a sujeitos passivos beneficiários das referidas estruturas distintos daqueles que as constituíram.

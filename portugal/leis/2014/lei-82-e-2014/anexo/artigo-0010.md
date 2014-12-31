@@ -1,0 +1,103 @@
+###### Artigo 10.º — Mais-valias
+
+1 - Constituem mais-valias os ganhos obtidos que, não sendo considerados rendimentos empresariais e profissionais, de capitais ou prediais, resultem de:
+
+a) Alienação onerosa de direitos reais sobre bens imóveis e afetação de quaisquer bens do património particular a atividade empresarial e profissional exercida em nome individual pelo seu proprietário;
+
+b) Alienação onerosa de partes sociais e de outros valores mobiliários, incluindo:
+
+1) A remição e amortização com redução de capital de partes sociais;
+
+2) A extinção ou entrega de partes sociais das sociedades fundidas, cindidas ou adquiridas no âmbito de operações de fusão, cisão ou permuta de partes sociais;
+
+3) O valor atribuído em resultado da partilha, bem como em resultado da liquidação, revogação ou extinção de estruturas fiduciárias aos sujeitos passivos que as constituíram, nos termos dos artigos 81.º e 82.º do Código do IRC;
+
+4) O reembolso de obrigações e outros títulos de dívida;
+
+5) O resgate de unidades de participação em fundos de investimento e a liquidação destes fundos;
+
+c) Alienação onerosa da propriedade intelectual ou industrial ou de experiência adquirida no setor comercial, industrial ou científico, quando o transmitente não seja o seu titular originário;
+
+d) Cessão onerosa de posições contratuais ou outros direitos inerentes a contratos relativos a bens imóveis;
+
+e) Operações relativas a instrumentos financeiros derivados, com exceção dos ganhos previstos na alínea q) do n.º 2 do artigo 5.º;
+
+f) Operações relativas a warrants autónomos, quer o warrant seja objeto de negócio de disposição anteriormente ao exercício ou quer seja exercido, neste último caso independentemente da forma de liquidação;
+
+g) Operações relativas a certificados que atribuam ao titular o direito a receber um valor de determinado ativo subjacente, com exceção das remunerações previstas na alínea r) do n.º 2 do artigo 5.º;
+
+h) Cessão onerosa de créditos, prestações acessórias e prestações suplementares.
+
+2 - (Revogado.)
+
+3 - Os ganhos consideram-se obtidos no momento da prática dos atos previstos no n.º 1, sem prejuízo do disposto nas alíneas seguintes:
+
+a) Nos casos de promessa de compra e venda ou de troca, presume-se que o ganho é obtido logo que verificada a tradição ou posse dos bens ou direitos objeto do contrato;
+
+b) Nos casos de afetação de quaisquer bens do património particular a atividade empresarial e profissional exercida pelo seu proprietário, o ganho só se considera obtido no momento da ulterior alienação onerosa dos bens em causa ou da ocorrência de outro facto que determine o apuramento de resultados em condições análogas;
+
+c) Nos contratos de permuta de bens presentes por bens futuros, a tributação apenas ocorre no momento da celebração do contrato que formaliza a aquisição do bem futuro, ou no momento da sua tradição, se anterior.
+
+4 - O ganho sujeito a IRS é constituído:
+
+a) Pela diferença entre o valor de realização e o valor de aquisição, líquidos da parte qualificada como rendimento de capitais, sendo caso disso, nos casos previstos nas alíneas a), b) e c) do n.º 1;
+
+b) Pela importância recebida pelo cedente, deduzida do preço por que eventualmente tenha obtido os direitos e bens objeto de cessão, no caso previsto na alínea d) do n.º 1;
+
+c) Pelos rendimentos líquidos, apurados em cada ano, provenientes das operações referidas nas alíneas e) e g) do n.º 1;
+
+d) Pelos rendimentos líquidos, apurados em cada ano, provenientes das operações referidas na alínea f) do n.º 1, os quais correspondem:
+
+1) No caso de warrant de compra, à diferença, na data do exercício, entre o preço de mercado do ativo subjacente e o preço de exercício corrigido nos termos da alínea seguinte;
+
+2) No caso de warrant de venda, à diferença, na data do exercício, entre o preço de exercício, corrigido nos termos da alínea seguinte, e o preço de mercado do ativo subjacente; ou
+
+3) No caso de transmissão do warrant, à diferença entre o valor de realização e o prémio na subscrição ou o valor de aquisição do warrant, consoante este tenha sido adquirido por subscrição ou por transmissão posterior àquela, respetivamente;
+
+e) Para efeitos do disposto nos n.os 1) e 2) da alínea anterior, o preço de exercício é corrigido do valor do prémio de subscrição ou do valor de aquisição do warrant, consoante este tenha sido adquirido por subscrição ou por transmissão posterior àquela, respetivamente, nos seguintes termos:
+
+1) No caso de warrant de compra, o valor antes referido é acrescido ao preço de exercício;
+
+2) No caso de warrant de venda, o mesmo valor é deduzido ao preço de exercício;
+
+f) Pela importância recebida pelo cedente deduzida do valor nominal na primeira transmissão, ou do valor de aquisição nos restantes casos, dos créditos, das prestações acessórias ou das prestações suplementares, no caso previsto na alínea h) do n.º 1;
+
+g) Para efeitos da parte final do n.º 3) da alínea b) do n.º 1, considera-se como valor de aquisição o montante dos ativos entregues pelo sujeito passivo aquando da constituição da estrutura fiduciária e como valor de realização o resultado da liquidação, revogação ou extinção da mesma, abatido dos valores imputados objeto de tributação nos termos do n.º 3 do artigo 20.º que não tenham sido distribuídos anteriormente.
+
+5 - São excluídos da tributação os ganhos provenientes da transmissão onerosa de imóveis destinados a habitação própria e permanente do sujeito passivo ou do seu agregado familiar, desde que verificadas, cumulativamente, as seguintes condições:
+
+a) O valor de realização, deduzido da amortização de eventual empréstimo contraído para a aquisição do imóvel, seja reinvestido na aquisição da propriedade de outro imóvel, de terreno para construção de imóvel e ou respetiva construção, ou na ampliação ou melhoramento de outro imóvel exclusivamente com o mesmo destino situado em território português ou no território de outro Estado membro da União Europeia ou do Espaço Económico Europeu, desde que, neste último caso, exista intercâmbio de informações em matéria fiscal;
+
+b) O reinvestimento previsto na alínea anterior seja efetuado entre os 24 meses anteriores e os 36 meses posteriores contados da data da realização;
+
+c) O sujeito passivo manifeste a intenção de proceder ao reinvestimento, ainda que parcial, mencionando o respetivo montante na declaração de rendimentos respeitante ao ano da alienação;
+
+d) (Revogada.)
+
+6 - Não haverá lugar ao benefício referido no número anterior quando:
+
+a) Tratando-se de reinvestimento na aquisição de outro imóvel, o adquirente o não afete à sua habitação ou do seu agregado familiar, até decorridos doze meses após o reinvestimento;
+
+b) Nos demais casos, o adquirente não requeira a inscrição na matriz do imóvel ou das alterações decorridos 48 meses desde a data da realização, devendo afetar o imóvel à sua habitação ou do seu agregado até ao fim do quinto ano seguinte ao da realização;
+
+c) (Revogada.)
+
+7 - No caso de reinvestimento parcial do valor de realização e verificadas as condições estabelecidas no número anterior, o benefício a que se refere o n.º 5 respeitará apenas à parte proporcional dos ganhos correspondente ao valor reinvestido.
+
+8 - No caso de se verificar uma permuta de partes sociais nas condições mencionadas no n.º 5 do artigo 73.º e n.º 2 do artigo 77.º do Código do IRC, a atribuição, em resultado dessa permuta, dos títulos representativos do capital social da sociedade adquirente aos sócios da sociedade adquirida não dá lugar a qualquer tributação destes últimos se os mesmos continuarem a valorizar, para efeitos fiscais, as novas partes sociais pelo valor das antigas, determinado de acordo com o estabelecido neste Código, sem prejuízo da tributação relativa às importâncias em dinheiro que lhes sejam eventualmente atribuídas.
+
+9 - Nos casos de fusão ou cisão de sociedades a que seja aplicável o artigo 74.º do Código do IRC, não há lugar à tributação dos sócios das sociedades fundidas ou cindidas, desde que verificadas as seguintes condições:
+
+a) Havendo lugar à atribuição àqueles sócios de partes de capital, sejam observadas, com as necessárias adaptações, as regras previstas nos n.os 1 e 3 do artigo 76.º do Código do IRC, consoante se trate de fusão ou cisão, respetivamente;
+
+b) Não havendo lugar à atribuição de partes de capital, seja dado cumprimento, com as necessárias adaptações, ao disposto nos n.os 4 e 5 do artigo 76.º do Código do IRC, consoante se trate, respetivamente, de fusão ou cisão.
+
+10 - O disposto nos n.os 8 e 9 não prejudica a tributação dos sócios relativamente às importâncias em dinheiro que lhes sejam eventualmente atribuídas.
+
+11 - Nos casos previstos nos n.os 8 e 9 são ainda aplicáveis:
+
+a) O disposto no n.º 10 do artigo 73.º do Código do IRC, com as necessárias adaptações;
+
+b) A exigência dos elementos de prova previstos nos n.os 5 e 6 do artigo 78.º do mesmo código.
+
+12 - Os sujeitos passivos devem declarar a alienação onerosa das ações, bem como a data das respetivas aquisições.

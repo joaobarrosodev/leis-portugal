@@ -1,0 +1,16 @@
+# Lei n.º 82-E/2014
+
+Procede a uma reforma da tributação das pessoas singulares, orientada para a família, para a simplificação e para
+
+- Identificador: `pt:dre:66022085:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-70048167)
+- Registo no leis-portugal: `data/portugal/leis/2014/lei-82-e-2014.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2014-12-31 | Lei n.º 82-E/2014 |
