@@ -6,7 +6,7 @@
 
 a) Não apresentar os documentos de acompanhamento, as declarações de introdução no consumo ou documento equivalente e os resumos mensais de vendas, nos termos e prazos legalmente fixados;
 
-b) Desviar os produtos tributáveis do fim pressuposto no regime fiscal que lhe é aplicável ou utilizá-los em equipamentos não autorizados;
+b) Desviar os produtos tributáveis do fim pressuposto no regime fiscal que lhe é aplicável ou utilizá-los em equipamentos não autorizados ou sem a prévia autorização por parte da Autoridade Tributária e Aduaneira;
 
 c) Não dispuser da contabilidade nos termos do Código dos Impostos Especiais sobre o Consumo ou nela não inscrever imediatamente as expedições, recepções e introduções no consumo de produtos tributáveis;
 
@@ -55,6 +55,8 @@ e) Obtiver benefício ou vantagem fiscal em veículos tributáveis por meio de f
 5 - O montante das coimas nos números anteriores é reduzido a metade no caso de os produtos objecto da infracção serem tributados à taxa zero.
 
 6 - O montante máximo da coima é agravado para o dobro nos casos previstos na alínea p) do n.º 2.
+
+> Alterado pelo/a Artigo 226.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

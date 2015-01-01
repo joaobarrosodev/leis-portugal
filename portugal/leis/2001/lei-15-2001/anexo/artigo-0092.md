@@ -4,14 +4,16 @@
 
 a) Importar ou exportar ou, por qualquer modo, introduzir ou retirar mercadorias do território nacional sem as apresentar às estâncias aduaneiras ou recintos directamente fiscalizados pela autoridade aduaneira para cumprimento das formalidades de despacho ou para pagamento da prestação tributária aduaneira legalmente devida;
 
-b) Ocultar ou subtrair quaisquer mercadorias à acção da administração aduaneira no interior das estâncias aduaneiras ou recintos directamente fiscalizados pela administração aduaneira;
+b) Ocultar ou subtrair quaisquer mercadorias à ação da administração aduaneira no interior das estâncias aduaneiras ou recintos diretamente fiscalizados pela administração aduaneira ou sujeitos ao seu controlo;
 
 c) Retirar do território nacional objectos de considerável interesse histórico ou artístico sem as autorizações impostas por lei;
 
 d) Obtiver, mediante falsas declarações ou qualquer outro meio fraudulento, o despacho aduaneiro de quaisquer mercadorias ou um benefício ou vantagem fiscal;
 
-é punido com pena de prisão até 3 anos ou com pena de multa até 360 dias, se o valor da prestação tributária em falta for superior a (euro) 15 000 ou, não havendo lugar a prestação tributária, a mercadoria objecto da infracção for de valor aduaneiro superior a (euro) 50 000, se pena mais grave lhe não couber por força de outra disposição legal.
+é punido com pena de prisão até três anos, ou com pena de multa até 360 dias, se o valor da prestação tributária em falta for superior a (euro) 15 000 ou, não havendo lugar a prestação tributária, a mercadoria objeto da infração for de valor aduaneiro superior a (euro) 50 000, se pena mais grave não lhe couber por força de outra disposição legal, ou ainda, quando inferiores a estes valores e com a intenção de os iludir, as condutas que lhe estão associadas sejam praticadas de forma organizada ou assumam dimensão internacional.
 
 2 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 226.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 86.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

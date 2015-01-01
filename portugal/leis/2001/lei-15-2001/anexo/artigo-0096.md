@@ -16,11 +16,13 @@ e) Introduzir no consumo, detiver ou consumir produtos tributáveis destinados a
 
 000.
 
-f) Obtiver, mediante falsas declarações ou qualquer outro meio fraudulento, um benefício ou vantagem fiscal, é punido com pena de prisão até 3 anos ou com pena de multa até 360 dias, se o valor da prestação tributária em falta for superior a (euro) 15 000 ou, não havendo lugar a prestação tributária, se os produtos objecto da infracção forem de valor líquido de imposto superior a (euro) 50 000.
+f) Obtiver, mediante falsas declarações ou qualquer outro meio fraudulento, um benefício ou vantagem fiscal, é punido com pena de prisão até três anos ou com pena de multa até 360 dias, se o valor da prestação tributária em falta for superior a (euro) 15 000 ou, não havendo lugar a prestação tributária, se os produtos objeto da infração forem de valor líquido de imposto superior a (euro) 50 000 ou ainda, quando inferiores a estes valores e com a intenção de os iludir, as condutas que lhe estão associadas sejam praticadas de forma organizada ou assumam dimensão internacional.
 
-2 - Na mesma pena incorre quem, com intenção de se subtrair ao pagamento da prestação tributária devida, introduzir no consumo veículo tributável com obtenção de benefício ou vantagem fiscal mediante falsas declarações, ou qualquer outro meio fraudulento, se o valor da prestação tributária em falta for superior a (euro) 15 000.
+2 - Na mesma pena incorre quem, com intenção de se subtrair ao pagamento da prestação tributária devida, introduzir no consumo veículo tributável com obtenção de benefício ou vantagem fiscal mediante falsas declarações, ou qualquer outro meio fraudulento, se o valor da prestação tributária em falta for superior a (euro) 15 000 ou ainda, quando inferior a este valor e com a intenção de o iludir, as condutas que lhe estão associadas sejam praticadas de forma organizada ou assumam dimensão internacional.
 
 3 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 226.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
