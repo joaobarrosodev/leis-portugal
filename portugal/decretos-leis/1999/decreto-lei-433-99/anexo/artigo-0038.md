@@ -16,13 +16,15 @@
 
 8 - As notificações referidas nos n.os 3 e 4 do presente artigo podem ser efectuadas, nos termos do número anterior, por telefax quando a administração tributária tenha conhecimento do número de telefax do notificando e possa posteriormente confirmar o conteúdo da mensagem e o momento em que foi enviada.
 
-9 - As notificações referidas no presente artigo podem ser efectuadas por transmissão electrónica de dados, que equivalem, consoante os casos, à remessa por via postal registada ou por via postal registada com aviso de recepção.
+9 - As notificações referidas no presente artigo, bem como as efetuadas nos processos de execução fiscal, podem ser efetuadas por transmissão eletrónica de dados, que equivalem, consoante os casos, à remessa por via postal registada ou por via postal registada com aviso de receção.
 
 10 - (Revogado).
 
 11 - Quando se refiram a actos praticados por meios electrónicos pelo dirigente máximo do serviço, as notificações efectuadas por transmissão electrónica de dados são autenticadas com assinatura electrónica avançada certificada nos termos previstos pelo Sistema de Certificação Electrónica do Estado - Infra-Estrutura de Chaves Públicas.
 
 12 - A administração fiscal disponibiliza no seu serviço na Internet os documentos electrónicos de notificação e citação a cada sujeito passivo.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

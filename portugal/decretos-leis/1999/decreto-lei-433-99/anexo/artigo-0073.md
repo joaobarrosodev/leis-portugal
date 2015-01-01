@@ -6,13 +6,15 @@
 
 3 - Não haverá instrução, caso a entidade referida no número anterior disponha de todos os elementos necessários para a decisão.
 
-4 - Quando o valor do processo não exceda o quíntuplo da alçada do tribunal tributário, o órgão periférico local decide de imediato após o fim da instrução, caso esta tenha tido lugar.
+4 - Quando o valor do processo não exceda o valor da alçada do tribunal tributário, o órgão periférico local decide de imediato após o fim da instrução, caso esta tenha tido lugar.
 
 5 - Caso não se verifiquem as circunstâncias referidas no número anterior, o órgão periférico local remeterá de imediato a reclamação para o órgão competente para a decisão.
 
 6 - (Revogado).
 
 7 - O disposto no presente artigo não é aplicável à reclamação graciosa que tenha por fundamento a classificação pautal, a origem ou o valor aduaneiro das mercadorias.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 217.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

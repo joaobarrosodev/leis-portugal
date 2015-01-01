@@ -8,4 +8,12 @@
 
 4 - O direito de nomear bens à penhora considera-se sempre devolvido ao exequente, mas o órgão da execução fiscal poderá admiti-la, nos termos da lei, nos bens indicados pelo executado, desde que daí não resulte prejuízo.
 
+5 - A administração tributária acede a informação relativa à existência de bens ou direitos do devedor, suscetíveis de penhora, incluindo todos os dados existentes nos registos que possui, bem como na contabilidade da empresa.
+
+6 - A administração tributária pode, em qualquer momento, notificar o devedor ou terceiros para a apresentação de elementos que se revelem necessários à cobrança da dívida, incluindo os elementos da contabilidade das empresas.
+
+7 - O envio dos elementos referidos no número anterior é feito por via eletrónica.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
+
 > Alterado pelo/a Artigo 84.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

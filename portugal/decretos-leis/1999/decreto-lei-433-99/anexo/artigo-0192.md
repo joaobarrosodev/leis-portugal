@@ -14,7 +14,9 @@
 
 7 - As citações editais serão feitas por éditos afixados no órgão da execução fiscal da área da última residência do citando.
 
-8 - Sendo as citações feitas nos termos e local do número anterior, constarão dos éditos, conforme o caso, a natureza dos bens penhorados, o prazo do pagamento e de oposição e a data e o local designados para a venda, sendo os mesmos afixados à porta da última residência ou sede do citando e publicados em dois números seguidos de um dos jornais mais lidos nesse local ou no da sede ou da localização dos bens.
+8 - Sendo as citações feitas nos termos e local do número anterior, constam dos éditos, conforme o caso, a natureza dos bens penhorados, o prazo do pagamento e de oposição e a data e o local designados para a venda, sendo os mesmos afixados à porta da última residência ou sede do citando e podem ser publicados em dois números seguidos de um dos jornais mais lidos nesse local ou no Portal das Finanças.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

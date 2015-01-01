@@ -8,4 +8,8 @@
 
 4 - Caso se apure que o pedido de pagamento em prestações não obedece aos pressupostos legais de que depende a sua autorização, o mesmo será indeferido de imediato, com notificação ao requerente dos fundamentos do mesmo indeferimento.
 
+5 - É dispensada a prestação de garantia quando, à data do pedido, o devedor tenha dívidas fiscais, legalmente não suspensas, de valor inferior a (euro) 2500 para pessoas singulares, ou (euro) 5000 para pessoas coletivas.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
+
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
