@@ -12,4 +12,6 @@
 
 [Artigo 5.º — Entidades gestoras e regulamento de gestão](artigo-0005.md)
 
+[Artigo 6.º — Relatório anual](artigo-0006.md)
+
 [Assinatura](assinatura.md)
