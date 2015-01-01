@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-10-30 | leis-portugal (ato por identificar) |
 | 2008-10-29 | REGULAMENTO (CE) N. o 1034/2008 |
 | 2012-05-10 | REGULAMENTO DE EXECUÇÃO (UE) N. o 375/2012 |
+| 2015-01-01 | leis-portugal (ato por identificar) |
