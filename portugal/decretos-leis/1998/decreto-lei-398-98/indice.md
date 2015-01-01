@@ -190,6 +190,10 @@
 
 [Artigo 64.º-A — Garantias especiais de confidencialidade](anexo/artigo-0064-a.md)
 
+[Artigo 64.º-B — Combate à fraude e à evasão fiscais](anexo/artigo-0064-b.md)
+
+[Artigo 64.º-C — Poderes de autoridade pública](anexo/artigo-0064-c.md)
+
 #### Secção II — Contribuintes e outros interessados
 
 [Artigo 65.º — Legitimidade](anexo/artigo-0065.md)
