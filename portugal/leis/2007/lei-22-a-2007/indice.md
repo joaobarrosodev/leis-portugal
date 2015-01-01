@@ -238,6 +238,8 @@
 
 [Artigo 17.º — Prazo para liquidação e pagamento](anexo-ii/artigo-0017.md)
 
+[Artigo 17.º-A — Efeitos fiscais da regularização da propriedade](anexo-ii/artigo-0017-a.md)
+
 [Artigo 18.º — Liquidação oficiosa](anexo-ii/artigo-0018.md)
 
 ### Capítulo III — Obrigações acessórias, fiscalização e regime contra-ordenacional
