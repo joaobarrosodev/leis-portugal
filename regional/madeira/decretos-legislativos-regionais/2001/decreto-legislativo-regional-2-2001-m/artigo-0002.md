@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Taxas
 
-1 - A taxa do imposto sobre o rendimento das pessoas coletivas, prevista no n.º 1 do artigo 87.º do Código do IRC, para vigorar na Região Autónoma da Madeira, é de 23%.
+1 - A taxa do imposto sobre o rendimento das pessoas coletivas, prevista no n.º 1 do artigo 87.º do Código do IRC para vigorar na Região Autónoma da Madeira, é de 21 %.
 
 2 - As taxas referidas no número anterior são aplicáveis aos sujeitos passivos do IRC que:
 
@@ -13,6 +13,14 @@ c) Tenham sede ou direcção efectiva fora do território nacional e possuam est
 3 - Incluem-se na noção de representação permanente, um local, ou estaleiro de construção, de instalação ou de montagem e as actividades de coordenação, fiscalização e supervisão em conexão com os mesmos, se a sua duração ou a duração da obra ou da actividade exceder seis meses.
 
 4 - Para efeitos da contagem do prazo referido no número anterior, no caso dos estaleiros de construção, de fiscalização ou de montagem, o prazo aplica-se a cada estaleiro, individualmente, a partir da data de início de actividade, incluindo os trabalhos preparatórios, não sendo relevantes as interrupções voluntárias ou a empreitada ter sido encomendada a diversas pessoas ou ainda, as subempreitadas.
+
+5 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade de natureza agrícola, comercial ou industrial que sejam qualificados como pequena ou média empresa nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, a taxa de IRC aplicável aos primeiros (euro) 15 000 de matéria coletável é de 17 %, aplicando-se a taxa prevista no n.º 1 ao excedente.
+
+6 - A aplicação da taxa prevista no número anterior, está sujeita às regras comunitárias para os auxílios de minimis definidas no Regulamento (CE) n.º 1998/2006, da Comissão, de 15 de dezembro.
+
+7 - O disposto nos números 5 e 6 aplica-se aos períodos de tributação que se iniciaram, ou aos factos tributários que ocorreram, em ou após 1 de janeiro de 2014.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 18/2014/M - Diário da República n.º 252/2014, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2014-66012654), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 31-A/2013/M - Diário da República n.º 253/2013, 2º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-a-2013-164412), em vigor a partir de 2014-01-01
 
