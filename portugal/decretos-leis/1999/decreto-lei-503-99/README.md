@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-11-20 | Decreto-Lei n.º 503/99 |
 | 2009-01-01 | Lei n.º 64-A/2008 e mais 1 ato |
 | 2014-03-07 | Lei n.º 11/2014 |
+| 2015-01-01 | Lei n.º 82-B/2014 |
