@@ -44,13 +44,15 @@ b) A outras entidades que, no território nacional, participem directamente na p
 
 11 - Ficam isentas do pagamento da taxa referida no n.º 1, associada à exploração da rede do 'Sistema Integrado de Redes de Emergência e Segurança' (SIRESP), as entidades em cada momento envolvidas no SIRESP, designadamente a respectiva entidade gestora, a operadora e seus utilizadores no âmbito da segurança e emergência.
 
-12 - Ficam isentas do pagamento da taxa referida no n.º 1, associada à exploração das redes e estações dos serviços móvel marítimo e de radiodeterminação que suportam o 'Sistema Nacional de Controlo de Tráfego Marítimo' (Vessel Traffic System - VTS), a Autoridade Nacional de Controlo de Tráfego Marítimo (ANCTM) e a entidade que, de acordo com o disposto nos respectivos Estatutos, apoiar a ANCTM na prossecução das suas atribuições.
+12 - Ficam isentos do pagamento da taxa referida no n.º 1, associada à exploração das redes e estações dos serviços fixo e móvel marítimo e de radiodeterminação que suportam o 'Sistema Nacional de Controlo do Tráfego Marítimo' (Vessel Traffic System - VTS), a Autoridade Nacional de Controlo de Tráfego Marítimo (ANCTM) e a entidade que, de acordo com o disposto nos respetivos estatutos apoiar a ANCTM na prossecução das suas atribuições.
 
 13 - Sempre que o procedimento de atribuição de frequências definido nos termos da lei pelo ICP-ANACOM seja o leilão:
 
 a) O respectivo regulamento pode estabelecer um valor mínimo de licitação, bem como o valor mínimo admissível dos intervalos entre licitações, quando aplicáveis, devendo ter em conta os objectivos de regulação fixados no artigo 5.º da Lei n.º 5/2004, de 10 de Fevereiro;
 
 b) O valor da contrapartida efetivamente paga pelos interessados pela atribuição das frequências constitui receita do ICP-ANACOM, nos termos dos respetivos Estatutos, podendo o Governo mediante portaria dos membros responsáveis pelas áreas das comunicações eletrónicas e das finanças determinar a sua transferência para os cofres do Estado.
+
+> Alterado pelo/a Artigo 188.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 20.º do/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15
 
