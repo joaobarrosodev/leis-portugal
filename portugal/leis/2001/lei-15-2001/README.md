@@ -35,3 +35,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-01-22 | Decreto-Lei n.º 6/2013 |
 | 2014-01-01 | Lei n.º 83-C/2013 |
 | 2014-10-01 | Lei n.º 75-A/2014 |
+| 2015-01-01 | Lei n.º 82-E/2014 e mais 1 ato |
