@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Comunicação dos elementos das faturas
 
-1 - As pessoas, singulares ou coletivas, que tenham sede, estabelecimento estável ou domicílio fiscal em território português e aqui pratiquem operações sujeitas a IVA, são obrigadas a comunicar à Autoridade Tributária a Aduaneira (AT), por transmissão eletrónica de dados, os elementos das faturas emitidas nos termos do Código do IVA, por uma das seguintes vias:
+1 - As pessoas, singulares ou coletivas, que tenham sede, estabelecimento estável ou domicílio fiscal em território português e aqui pratiquem operações sujeitas a IVA, são obrigadas a comunicar à Autoridade Tributária a Aduaneira (AT), por transmissão eletrónica de dados, os elementos das faturas emitidas nos termos do Código do IVA, bem como os elementos dos documentos de conferência de entrega de mercadorias ou da prestação de serviços, por uma das seguintes vias:
 
 a) Por transmissão eletrónica de dados em tempo real, integrada em programa de faturação eletrónica;
 
@@ -14,11 +14,11 @@ d) Por outra via eletrónica, nos termos a definir por portaria do Ministro das 
 
 3 - Os sujeitos passivos que sejam obrigados a produzir o ficheiro SAF-T (PT), criado pela Portaria n.º 321-A/2007, de 26 de março, alterada pela Portaria n.º 1192/2009, de 8 de outubro, devem optar por uma das modalidades constantes das alíneas a) e b) do n.º 1.
 
-4 - A AT disponibiliza no Portal das Finanças o modelo de dados para os efeitos previstos nos n.os 1 e 2, devendo dele constar os seguintes elementos relativamente a cada fatura:
+4 - A AT disponibiliza no Portal das Finanças o modelo de dados para os efeitos previstos nos n.os 1 e 2, devendo dele constar os seguintes elementos relativamente a cada fatura ou documento de conferência de entrega de mercadorias ou da prestação de serviços:
 
 a) Número de identificação fiscal do emitente;
 
-b) Número da fatura;
+b) Número da fatura ou do documento;
 
 c) Data de emissão;
 
@@ -38,6 +38,10 @@ j) Montante de IVA liquidado.
 
 k) A menção «IVA - regime de caixa», se aplicável.
 
+l) O número do certificado do programa que os emitiu;
+
+m) Identificação do documento de origem.
+
 5 - Até ao final do mês seguinte ao da sua emissão, a AT disponibiliza às pessoas singulares, no Portal das Finanças, os elementos indicados no número anterior relativamente às faturas que titulem prestações de serviços em que constem como adquirentes e que sejam emitidas por sujeitos passivos enquadrados para efeitos fiscais, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3, CAE - Rev. 3, aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, nos seguintes setores de atividade:
 
 a) Secção G, Classe 4520 - Manutenção e reparação de veículos automóveis;
@@ -53,6 +57,8 @@ d) Secção S, Classe 9602 - Atividades de salões de cabeleireiro e institutos 
 7 - As pessoas singulares devem indicar no Portal das Finanças, a partir da data referida no n.º 5, quais as faturas em que constem como adquirentes que titulam prestações de serviços enquadradas nos setores de atividade mencionados naquele número, sempre que o sujeito passivo emitente esteja também enquadrado, para efeitos fiscais, noutros setores de atividade, sob pena de aquelas faturas não serem elegíveis para o incentivo fiscal.
 
 8 - As pessoas singulares que sejam sujeitos passivos de IVA devem também indicar no Portal das Finanças, a partir da data referida no n.º 5, quais as faturas que titulam aquisições efetuadas fora do âmbito da sua atividade empresarial ou profissional, sob pena de todas as faturas em que constam como adquirentes não serem elegíveis para o incentivo fiscal.
+
+> Alterado pelo/a Artigo 232.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 71/2013 - Diário da República n.º 104/2013, Série I de 2013-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2013-513603), em vigor a partir de 2013-06-04, produz efeitos a partir de 2013-10-01
 

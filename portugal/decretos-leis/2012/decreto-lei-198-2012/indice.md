@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Comunicação dos elementos das faturas](artigo-0003.md)
 
+[Artigo 3.º-A — Comunicação dos inventários](artigo-0003-a.md)
+
 [Artigo 4.º — Aditamento ao Estatuto dos Benefícios Fiscais](artigo-0004.md)
 
 [Artigo 5.º — Conservação dos dados pessoais comunicados](artigo-0005.md)
