@@ -1,10 +1,8 @@
 ###### Artigo 11.º — Aditamento ao Decreto-Lei n.º 206/2006, de 27 de Outubro
 
-É aditado ao Decreto-Lei n.º 206/2006, de 27 de Outubro, o artigo 21.º-A, com a seguinte redacção:
+É aditado ao Decreto-Lei n.º 206/2006, de 27 de Outubro, o artigo 25.º-A, com a seguinte redacção:
 
-«Artigo 21.º-A
-
-Fundo para a Modernização da Justiça
+«Artigo 25.º-A
 
 1 - O Fundo para a Modernização da Justiça tem por missão financiar projectos tendentes a assegurar a modernização judiciária, nas suas diversas vertentes.
 
@@ -23,3 +21,5 @@ e) A investigação científica.
 3 - O Fundo para a Modernização da Justiça tem a natureza de património autónomo, sem personalidade jurídica, com autonomia financeira.
 
 4 - A administração e gestão do Fundo compete ao conselho directivo do IGFIJ, I. P.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 8-A/2011 - Diário da República n.º 60/2011, 1º Suplemento, Série I de 2011-03-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-a-2011-564627), em vigor a partir de 2011-01-30

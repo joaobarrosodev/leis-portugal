@@ -25,3 +25,5 @@
 [Artigo 11.º — Aditamento ao Decreto-Lei n.º 206/2006, de 27 de Outubro](artigo-0011.md)
 
 [Artigo 12.º — Aplicação no tempo](artigo-0012.md)
+
+[Assinatura](assinatura.md)

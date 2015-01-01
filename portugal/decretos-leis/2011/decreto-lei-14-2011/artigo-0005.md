@@ -10,12 +10,16 @@ c) Uma percentagem a definir por portaria dos membros do Governo responsáveis p
 
 d) 50 % dos montantes obtidos por força da acção do gabinete de recuperação de activos resultantes de actividades criminosas;
 
-e) O produto das aplicações financeiras dos capitais disponíveis no fundo;
+e) 50 % do produto da alienação dos bens perdidos a favor do Estado, nos termos do artigo 186.º do Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de fevereiro, e do n.º 1 do artigo 35.º e do artigo 36.º do Decreto-Lei n.º 15/93, de 22 de janeiro;
 
-f) O produto de doações, heranças, legados ou contribuições mecenáticas;
+f) O produto das aplicações financeiras dos capitais disponíveis no fundo;
 
-g) Quaisquer outras receitas que lhe sejam atribuídas por lei ou negócio jurídico.
+g) O produto de doações, heranças, legados ou contribuições mecenáticas;
+
+h) Quaisquer outras receitas que lhe sejam atribuídas por lei ou negócio jurídico.
 
 2 - As receitas previstas nas alíneas c) e d) do número anterior são transferidas pelas entidades responsáveis pela respectiva cobrança, para o Fundo, no final de cada trimestre do ano económico a que dizem respeito.
 
 3 - Os saldos que venham a ser apurados no fim de cada ano económico transitam para o ano seguinte.
+
+> Alterado pelo/a Artigo 171.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
