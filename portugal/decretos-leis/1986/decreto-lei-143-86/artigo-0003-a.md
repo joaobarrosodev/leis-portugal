@@ -6,9 +6,9 @@ a) Para cada missão diplomática ou consular de carreira, os veículos automóv
 
 b) Até três veículos automóveis, para os chefes de missão diplomática;
 
-c) Um veículo automóvel, para cada um dos demais funcionários constantes da lista do corpo diplomático, ou até dois veículos automóveis, no caso de funcionário casado ou com família a seu cargo;
+c) Um veículo automóvel, para cada um dos demais funcionários constantes da lista do corpo diplomático, ou até dois veículos automóveis, no caso de funcionário casado, a viver em união de facto ou com família a seu cargo;
 
-d) Um veículo automóvel, para os cônsules de carreira, ou até dois veículos automóveis, no caso de funcionário casado ou com família a seu cargo;
+d) Um veículo automóvel, para os cônsules de carreira, ou até dois veículos automóveis, no caso de funcionário casado, a viver em união de facto ou com família a seu cargo;
 
 e) Um veículo automóvel, para os funcionários administrativos e técnicos de carreira que não tenham em Portugal a sua residência permanente, o qual deverá ser adquirido ou importado no prazo máximo de seis meses após a data da sua chegada.
 
@@ -16,11 +16,13 @@ e) Um veículo automóvel, para os funcionários administrativos e técnicos de 
 
 (ver quadro no documento original)
 
-3 - Não obstante o disposto no número anterior, os proprietários dos veículos automóveis deverão pagar o IVA devido pela alienação de veículos sujeitos a imposto automóvel junto das entidades competentes para a cobrança deste imposto.
+3 - Caso a introdução no consumo dos veículos automóveis a que se refere o número anterior fique igualmente sujeita a imposto sobre veículos, os proprietários devem pagar o IVA junto das entidades competentes para a cobrança daquele imposto.
 
 4 - Nos casos de falecimento do proprietário do veículo, de furto e de acidente de que resulte a impossibilidade de recuperação da viatura, o Ministro das Finanças, sob proposta do Ministro dos Negócios Estrangeiros, poderá dispensar o pagamento do IVA previsto no n.º 2.
 
 5 - O disposto nos n.os 1 e 2 poderá ser condicionado à verificação de condições de reciprocidade entre Portugal e o país a que pertence a respectiva representação diplomática ou consular.
+
+> Alterado pelo/a Artigo 203.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 296/2001 - Diário da República n.º 270/2001, Série I-A de 2001-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2001-570099), em vigor a partir de 2001-11-26
 
