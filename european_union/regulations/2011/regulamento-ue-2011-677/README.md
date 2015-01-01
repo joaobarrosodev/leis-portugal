@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-07-15 | Regulamento (UE) n. ° 677/2011 da Comissão, de 7 de Julho de 2011 |
 | 2013-05-29 | REGULAMENTO DE EXECUÇÃO (UE) N. o 390/2013 |
 | 2014-10-03 | REGULAMENTO DE EXECUÇÃO (UE) N. o 970/2014 |
+| 2015-01-01 | leis-portugal (ato por identificar) |
