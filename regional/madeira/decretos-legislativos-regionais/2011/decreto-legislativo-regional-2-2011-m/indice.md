@@ -60,6 +60,8 @@
 
 [Artigo 24.º — Regulamentação](artigo-0024.md)
 
+[Artigo 24.º-A — Receita](artigo-0024-a.md)
+
 ### CAPÍTULO VI — Execução orçamental
 
 [Artigo 25.º — Execução](artigo-0025.md)
@@ -121,6 +123,8 @@
 [Artigo 49.º — Procedimentos concursais e mobilidade](artigo-0049.md)
 
 [Artigo 50.º — Redução remuneratória na administração pública regional](artigo-0050.md)
+
+[Artigo 50.º-A — Aumentos remuneratórios](artigo-0050-a.md)
 
 [Artigo 51.º — Reorganização de serviços na administração pública regional](artigo-0051.md)
 
