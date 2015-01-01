@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-07 | Regulamento (CE) n. o 1794/2006 da Comissão, de 6 de Dezembro de 2006 |
+| 2015-01-01 | leis-portugal (ato por identificar) |
