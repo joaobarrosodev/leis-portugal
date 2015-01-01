@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-08-04 | REGULAMENTO (UE) N. o 677/2011 |
 | 2011-11-07 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1034/2011 e mais 1 ato |
 | 2011-12-15 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1216/2011 |
+| 2015-01-01 | leis-portugal (ato por identificar) |
