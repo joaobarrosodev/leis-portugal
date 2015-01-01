@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 929/2013 e mais 1 ato |
 | 2014-04-04 | Regulamento de Execução (UE) n. o 320/2014 |
 | 2014-09-25 | REGULAMENTO DELEGADO (UE) N. o 994/2014 |
+| 2015-01-01 | leis-portugal (ato por identificar) |

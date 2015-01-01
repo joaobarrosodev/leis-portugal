@@ -1,5 +1,0 @@
-###### Artigo 93.º — Âmbito de aplicação
-
-1. Nos Estados-Membros que tenham concedido a ajuda à reestruturação prevista no artigo 3.º do Regulamento (CE) n.º 320/2006 para, pelo menos, 50 % da quota de açúcar fixada em 20 de Fevereiro de 2006 no Anexo III do Regulamento (CE) n.º 318/2006 do Conselho, de 20 de Fevereiro de 2006, que estabelece a organização comum de mercado no sector do açúcar ([^16^](http://publications.europa.eu/resource/cellar/de008388-fa53-435b-8e60-6a5d2a78805c.0014.02/DOC_2#E0016)), é concedida, nas condições da presente secção, uma ajuda comunitária aos produtores de beterraba açucareira e de cana-de-açúcar.
-
-2. A ajuda aos produtores de beterraba açucareira e de cana-de-açúcar é concedida por um período máximo de cinco anos consecutivos a contar da campanha de comercialização em que tenha sido atingido o limiar de 50 % referido no n.º 1, mas não após a campanha de comercialização de 2013/2014.

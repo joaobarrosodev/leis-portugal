@@ -1,5 +1,0 @@
-## ANEXO VIII-D
-
-Bulgária 789 365 000 EUR
-
-Roménia 1 753 000 000 EUR
