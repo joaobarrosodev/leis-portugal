@@ -232,6 +232,8 @@
 
 [Artigo 62.º-A — Mecenato científico](anexo/artigo-0062-a.md)
 
+[Artigo 62.º-B — Mecenato cultural](anexo/artigo-0062-b.md)
+
 [Artigo 63.º — Deduções à colecta do imposto sobre o rendimento das pessoas singulares](anexo/artigo-0063.md)
 
 [Artigo 64.º — Imposto sobre o valor acrescentado - Transmissões de bens e prestações de serviços a título gratuito](anexo/artigo-0064.md)
