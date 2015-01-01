@@ -1,3 +1,0 @@
-###### Artigo 11.º
-
-Sem prejuízo da legislação comunitária pertinente, em especial as normas comunitárias sobre os auxílios estatais e a Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^20^](http://publications.europa.eu/resource/cellar/d02b441b-9f8d-47bb-a917-0a5609a5cc90.0018.03/DOC_1#E0020)), os Estados-Membros podem promover a colocação no mercado de produtos e equipamentos que utilizem alternativas aos gases com elevado potencial de aquecimento global, que sejam eficazes e inovadores e que contribuam para uma maior redução do impacto climático.
