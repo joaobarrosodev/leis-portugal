@@ -10,9 +10,11 @@
 
 5 - Se o pedido de isenção for apresentado para além do prazo referido, a isenção inicia-se a partir do ano imediato, inclusive, ao da sua apresentação, cessando no ano em que findaria, caso o pedido tivesse sido apresentado em tempo.
 
-6 - O regime referido nos n.os 1 e 2 vigora para os imóveis adquiridos ou concluídos até 31 de dezembro de 2014.
+6 - O regime referido nos n.os 1 e 2 vigora para os imóveis adquiridos ou concluídos até 31 de dezembro de 2015.
 
 7 - O presente regime aplica-se igualmente aos parques empresariais da Região Autónoma da Madeira, criados e regulados pelo Decreto Legislativo Regional n.º 28/2001/M, de 28 de Agosto, com as alterações introduzidas pelo Decreto Legislativo Regional n.º 12/2002/M, de 17 de Julho.
+
+> Alterado pelo/a Artigo 217.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 206.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
