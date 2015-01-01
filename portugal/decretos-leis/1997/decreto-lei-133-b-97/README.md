@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-05-30 | Decreto-Lei n.º 133-B/97 |
 | 1999-08-30 | Decreto-Lei n.º 341/99 |
 | 2001-09-26 | Decreto-Lei n.º 250/2001 |
+| 2015-01-01 | Lei n.º 82-B/2014 |
