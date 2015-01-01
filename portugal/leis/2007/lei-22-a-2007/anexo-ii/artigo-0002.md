@@ -16,9 +16,13 @@ f) Categoria F: Embarcações de recreio de uso particular com potência motriz 
 
 g) Categoria G: Aeronaves de uso particular.
 
-2 - Presumem-se afectos ao transporte particular de mercadorias ou ao transporte por conta própria os veículos relativamente aos quais se não comprove a afectação ao transporte público de mercadorias ou ao transporte por conta de outrem.
+2 - O imposto único de circulação incide ainda sobre os veículos referidos no número anterior que, não sendo sujeitos a matrícula em Portugal, aqui permaneçam por um período superior a 183 dias, seguidos ou interpolados, em cada ano civil, com exceção dos veículos de mercadorias de peso bruto igual ou superior a 12 toneladas.
 
-3 - Nos casos de veículos das categorias F e G, entende-se por uso particular o uso de uma embarcação ou de uma aeronave pelo seu proprietário ou por uma pessoa singular ou colectiva que a utilize, mediante aluguer ou a outro título, para fins não comerciais, designadamente para fins que não sejam o transporte de pessoas, de mercadorias ou a prestação de serviços, a título oneroso ou no interesse das autoridades públicas.
+3 - Presumem-se afectos ao transporte particular de mercadorias ou ao transporte por conta própria os veículos relativamente aos quais se não comprove a afectação ao transporte público de mercadorias ou ao transporte por conta de outrem.
+
+4 - Nos casos de veículos das categorias F e G, entende-se por uso particular o uso de uma embarcação ou de uma aeronave pelo seu proprietário ou por uma pessoa singular ou colectiva que a utilize, mediante aluguer ou a outro título, para fins não comerciais, designadamente para fins que não sejam o transporte de pessoas, de mercadorias ou a prestação de serviços, a título oneroso ou no interesse das autoridades públicas.
+
+> Alterado pelo/a Artigo 214.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 107.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
