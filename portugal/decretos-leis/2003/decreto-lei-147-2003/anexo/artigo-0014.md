@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Infracções detectáveis no decurso da circulação de bens
 
-1 - A falta de emissão ou de imediata exibição do documento de transporte ou dos documentos referidos no artigo 1.º e no n.º 2 do artigo 7.º e ainda as situações previstas nos n.os 2 e 4 do artigo 6.º farão incorrer os infractores nas penalidades previstas no artigo 117.º do Regime Geral das Infracções Tributárias, aprovado pela Lei n.º 15/2001, de 5 de Junho, aplicáveis quer ao remetente dos bens quer ao transportador que não seja transportador público regular de passageiros ou mercadorias ou empresas concessionárias a prestar o mesmo serviço.
+1 - A falta de emissão ou de imediata exibição do documento de transporte ou dos documentos referidos no artigo 1.º e no n.º 2 do artigo 7.º ou as situações previstas nos n.os 2 a 4 do artigo 6.º fazem incorrer os infratores nas penalidades previstas no artigo 117.º do Regime Geral das Infrações Tributárias, aprovado pela Lei n.º 15/2001, de 5 de junho, aplicáveis, quer ao remetente dos bens, quer ao transportador que não seja transportador público regular de passageiros ou mercadorias ou empresas concessionárias a prestar o mesmo serviço.
 
 2 - As omissões ou inexatidões praticadas nos documentos de transporte referidos no artigo 1.º e no n.º 2 do artigo 7.º, que não sejam a falta de indicação do número de identificação fiscal do destinatário ou adquirente dos bens, ou de qualquer das menções elencadas nos n.os 4 e 8, ou ainda o não cumprimento do disposto no n.º 7, todos do artigo 4.º, fazem incorrer os sujeitos passivos a que se refere o n.º 1 do artigo 6.º nas penalidades previstas no artigo 117.º do Regime Geral das Infrações Tributárias, aprovado pela Lei n.º 15/2001, de 5 de junho.
 
@@ -17,6 +17,8 @@
 8 - É sempre competente para a aplicação de coimas por infracções ao presente diploma o chefe do serviço de finanças da área onde foram detectadas.
 
 9 - Sempre que aplicável, considera-se falta de exibição do documento de transporte a não apresentação imediata do código previsto no n.º 7 do artigo 5.º
+
+> Alterado pelo/a Artigo 202.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 187.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

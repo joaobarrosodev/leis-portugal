@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Circuito e validade dos documentos de transporte
 
-1 - Os documentos de transporte são processados pelos remetentes dos bens, sujeitos passivos referidos na alínea a) do n.º 1 do artigo 2.º do Código do IVA, ou, mediante acordo prévio, por terceiros em seu nome e por sua conta, antes do início da circulação nos termos do n.º 2 do artigo 2.º do presente diploma, podendo ainda ser processados por outros sujeitos passivos quando os bens em circulação sejam objeto de prestação de serviços por eles efetuada.
+1 - Os documentos de transporte são processados pelos remetentes dos bens ou, mediante acordo prévio, por terceiros em seu nome e por sua conta, antes do início da circulação nos termos do n.º 2 do artigo 2.º
 
 2 - Ainda que processados nos termos do número anterior, para efeitos do presente diploma consideram-se não exibidos os documentos de transporte emitidos por sujeito passivo que se encontre em qualquer das seguintes situações:
 
@@ -30,7 +30,9 @@ c) O terceiro, ao remetente dos bens.
 
 9 - Relativamente aos bens sujeitos a fácil deterioração, o documento exigido no número anterior deve ser exibido de imediato.
 
-10 - Se ultrapassado o prazo estabelecido na parte final do n.º 6 do presente artigo, considera-se exibido o documento exigido nos termos do n.º 8 se os bens em causa se encontrarem devidamente registados no inventário final referente ao último exercício económico.
+10 - Se for ultrapassado o prazo estabelecido no n.º 6, considera-se exibido o documento exigido nos termos do n.º 8 caso os bens em causa se encontrem devidamente registados no inventário final referente ao último exercício económico.
+
+> Alterado pelo/a Artigo 202.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 187.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

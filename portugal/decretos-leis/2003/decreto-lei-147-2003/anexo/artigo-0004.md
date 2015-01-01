@@ -32,7 +32,9 @@ b) No caso de saída de bens a incorporar em serviços prestados pelo remetente 
 
 10 - Em relação aos bens transportados por vendedores ambulantes e vendedores em feiras e mercados, destinados a venda a retalho, abrangidos pelo regime especial de isenção ou regime especial dos pequenos retalhistas a que se referem os artigos 53.º e 60.º do Código do IVA, respetivamente, o documento de transporte pode ser substituído pelas faturas de aquisição processadas nos termos e de harmonia com os artigos 36.º e 40.º do mesmo Código.
 
-11 - Os documentos referidos nas alíneas a) e b) do n.º 6 e as alterações referidas no n.º 8 são comunicados, por inserção no Portal das Finanças, até ao 5.º dia útil seguinte ao do transporte.
+11 - Os documentos referidos nas alíneas a) e b) do n.º 6 e as alterações referidas no n.º 8 são comunicados até ao 5.º dia útil seguinte ao do transporte, por inserção no Portal das Finanças, ou por outra forma de transmissão eletrónica de dados, a definir por portaria do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 202.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 187.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
