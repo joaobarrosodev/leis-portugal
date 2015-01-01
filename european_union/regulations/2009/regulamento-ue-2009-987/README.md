@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-06-28 | REGULAMENTO (UE) N. o 465/2012 |
 | 2013-01-08 | REGULAMENTO (UE) N. o 1224/2012 |
 | 2014-01-01 | REGULAMENTO (UE) N. o 1372/2013 |
+| 2015-01-01 | REGULAMENTO (UE) N. o 1368/2014 |
