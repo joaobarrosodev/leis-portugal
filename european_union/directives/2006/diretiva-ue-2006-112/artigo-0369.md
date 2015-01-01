@@ -1,6 +1,6 @@
 ###### Artigo 369.º
 
-1. O sujeito passivo não estabelecido deve conservar um registo das operações abrangidas pelo presente regime especial. Esse registo deve ser suficientemente pormenorizado para permitir que a administração fiscal do Estado-Membro de consumo verifique a exactidão da declaração de IVA.
+1. O sujeito passivo não estabelecido na Comunidade deve conservar um registo das operações abrangidas pelo presente regime especial. Esse registo deve ser suficientemente pormenorizado para permitir à administração fiscal do Estado-Membro de consumo verificar a exactidão da declaração de IVA.
 
 2. Se solicitado, o registo referido no n.º 1 deve ser disponibilizado electronicamente ao Estado-Membro de identificação e ao Estado-Membro de consumo.
 

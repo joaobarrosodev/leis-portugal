@@ -16,12 +16,4 @@ f) Colocação de pessoal à disposição;
 
 g) Locação de bens móveis corpóreos, com excepção de todos os meios de transporte;
 
-h) Acesso a uma rede de gás natural situada no território da Comunidade ou a qualquer rede a ela ligada, à rede de electricidade ou às redes de aquecimento ou de arrefecimento, bem como prestações de serviços de transporte ou distribuição através dessas redes, e prestação de outros serviços directamente relacionados;
-
-i) Serviços de telecomunicações;
-
-j) Serviços de radiodifusão e televisão;
-
-k) Serviços prestados por via electrónica, nomeadamente os referidos no anexo II.
-
-O facto de o prestador de serviços e o destinatário comunicarem por correio electrónico não significa por si só que o serviço seja prestado por via electrónica.
+h) Acesso a uma rede de gás natural situada no território da Comunidade ou a qualquer rede a ela ligada, à rede de electricidade ou às redes de aquecimento ou de arrefecimento, bem como prestações de serviços de transporte ou distribuição através dessas redes, e prestação de outros serviços directamente relacionados.

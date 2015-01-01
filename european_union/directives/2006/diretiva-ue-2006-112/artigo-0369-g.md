@@ -1,0 +1,5 @@
+###### Artigo 369.º-G
+
+A declaração de IVA deve mencionar o número de identificação a que se refere o artigo 369.º-D e, para cada Estado-Membro de consumo em que o IVA é devido, o valor total, líquido de IVA, das prestações de serviços de telecomunicações, de radiodifusão e televisão ou de serviços electrónicos efectuadas durante o período de tributação, bem como o montante total do IVA correspondente, discriminado por taxa. Devem ser igualmente indicadas na declaração as taxas de IVA aplicáveis e o montante total do IVA devido.
+
+Quando o sujeito passivo tenha um ou mais estabelecimentos estáveis, além do situado no Estado-Membro de identificação, a partir do qual os serviços são prestados, a declaração de IVA, além da informação referida no primeiro parágrafo, deve incluir o valor total das prestações dos serviços de telecomunicações, de radiodifusão e televisão ou dos serviços electrónicos abrangidas pelo presente regime especial, relativamente a cada Estado-Membro no qual disponha de um estabelecimento, bem como o número individual de identificação IVA ou o número de identificação fiscal desse estabelecimento, discriminado por Estado-Membro de consumo.

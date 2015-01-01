@@ -1,15 +1,15 @@
 ###### Artigo 361.º
 
-1. As informações fornecidas pelo sujeito passivo não estabelecido ao Estado-Membro de identificação no momento em que inicia a sua actividade tributável devem incluir os seguintes elementos de identificação:
+1. O sujeito passivo não estabelecido na Comunidade deve fornecer ao Estado-Membro de identificação, no momento em que inicia as suas actividades tributáveis, os seguintes elementos de identificação:
 
 a) Nome;
 
 b) Endereço postal;
 
-c) Endereços electrónicos, incluindo os sítios *Web*;
+c) Endereços electrónicos, incluindo os sítios *web*;
 
 d) Número de contribuinte nacional, se o tiver;
 
-e) Declaração comprovativa de que não está registado para efeitos do IVA na Comunidade.
+e) Declaração em como a pessoa não está registada para efeitos do IVA no território da Comunidade.
 
-2. O sujeito passivo não estabelecido deve comunicar ao Estado-Membro de identificação quaisquer alterações das informações apresentadas.
+2. O sujeito passivo não estabelecido na Comunidade deve comunicar ao Estado-Membro de identificação quaisquer alterações das informações apresentadas.

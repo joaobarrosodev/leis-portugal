@@ -1,6 +1,6 @@
 ###### Artigo 199.º-B
 
-1. Por imperativos de urgência e nos termos dos n.ºs 2 e 3, um Estado-Membro pode, em derrogação do disposto no artigo 193.º, designar o destinatário como devedor do IVA relativamente a determinadas entregas de bens e prestações de serviços, a título de medida especial no âmbito do mecanismo de reação rápida ("MRR") para combater os casos de fraude súbita e de grande escala suscetíveis de acarretar perdas financeiras consideráveis e irreparáveis.
+1. Por imperativos de urgência e nos termos dos n.ºs 2 e 3, um Estado-Membro pode, em derrogação do disposto no artigo 193.º, designar o destinatário como devedor do IVA relativamente a determinadas entregas de bens e prestações de serviços, a título de medida especial no âmbito do mecanismo de reação rápida «MRR» para combater os casos de fraude súbita e de grande escala suscetíveis de acarretar perdas financeiras consideráveis e irreparáveis.
 
 A medida especial no âmbito do MRR fica sujeita a medidas de controlo adequadas por parte do Estado-Membro no que se refere aos sujeitos passivos que efetuem entregas de bens ou prestações de serviços a que essa medida se aplique, não podendo a sua duração exceder nove meses.
 
@@ -12,4 +12,4 @@ O Estado-Membro que pretenda introduzir uma medida especial no âmbito do MRR co
 
 4. A Comissão adota um ato de execução que estabelece um formulário normalizado para a apresentação da notificação da medida especial no âmbito do MRR a que se refere o n.º 2 e das informações a que se refere o primeiro parágrafo desse número. Esse ato de execução é adotado pelo procedimento de exame a que se refere o n.º 5.
 
-5. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/4db87583-fe2b-11e3-831f-01aa75ed71a1.0014.02/DOC_1#E0011)), sendo competente para esse efeito o comité criado pelo artigo 58.º do Regulamento (UE) n.º 904/2010 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/4db87583-fe2b-11e3-831f-01aa75ed71a1.0014.02/DOC_1#E0012)).
+5. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/00fcac32-9996-4abd-ab6f-2c7a342d7576.0015.02/DOC_2#E0011)), sendo competente para esse efeito o comité criado pelo artigo 58.º do Regulamento (UE) n.º 904/2010 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/00fcac32-9996-4abd-ab6f-2c7a342d7576.0015.02/DOC_2#E0012)).
