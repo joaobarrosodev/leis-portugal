@@ -2,7 +2,7 @@
 
 1. A reserva nacional ou as reservas regionais são aprovisionadas por montantes resultantes:
 
-a) Dos direitos ao pagamento que não deem lugar a pagamentos durante dois anos consecutivos na sequência da aplicação: i) do artigo 9.º, ii) do artigo 10.º, n.º 1, ou iii) do artigo 11.º, n.º 4, do presente regulamento;
+a) Dos direitos ao pagamento que não deem lugar a pagamentos durante dois anos consecutivos na sequência da aplicação:
 
 i) do artigo 9.º,
 

@@ -25,3 +25,5 @@ Os Estados-Membros que decidirem aplicar o apoio associado voluntário ao abrigo
 a) O apoio associado voluntário nos termos do Título IV do presente regulamento concedido a um setor ao qual foi concedido apoio no ano civil de 2014 nos termos do artigo 52.º, do artigo 53.º, n.º 1, e do artigo 68.º, n.º 1, alíneas a) e b), e, no que respeita aos Estados-Membros que aplicaram o regime de pagamento único por superfície, nos termos do artigo 68.º, n.º 1, alínea c), e dos artigos 126.º, 127.º e 129.º do Regulamento (CE) n.º 73/2009; e
 
 b) O montante por unidade do apoio associado voluntário é inferior ao montante por unidade do apoio em 2014.
+
+Para efeitos dos métodos de cálculo estabelecidos no presente artigo, na condição de não se aplicar o pagamento redistributivo nos termos do artigo 41.º, os Estados-Membros devem ter plenamente em conta o apoio concedido para o ano civil de 2014 nos termos dos artigos 72.º-A e 125.º-A do Regulamento (CE) n.º 73/2009.

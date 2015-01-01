@@ -10,9 +10,9 @@ O primeiro parágrafo não é aplicável nos Estados-Membros que aplicarem o art
 
 Os Estados-Membros podem atribuir direitos ao pagamento aos agricultores que tiverem direito a receber pagamentos diretos nos termos do artigo 9.º do presente regulamento, que preencham a condição estabelecida no primeiro parágrafo, alínea a), e que:
 
-a) Não receberam pagamentos para 2013 relacionados com um pedido de ajuda referido no primeiro parágrafo do presente número e que, à data fixada pelo Estado-Membro em questão nos termos do artigo 11.º, n.º 2, do Regulamento (CE) n.º 1122/2009 da Comissão [([^22])](http://publications.europa.eu/resource/cellar/69850116-6c04-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntr22-L_2013347PT.01060801-E0022) para o exercício de 2013: i) nos Estados-Membros que aplicam o regime de pagamento único: — produziam frutos, produtos hortícolas, batatas de consumo, batatas de semente ou plantas ornamentais, numa área mínima expressa em hectares se o Estado-Membro em questão assim decidir adotar tal exigência, ou — cultivavam vinhas; ou ii) nos Estados-Membros que aplicam o regime de pagamento único por superfície, dispunham apenas de terras agrícolas que, à data de 30 de junho de 2003, não estavam mantidas em boas condições agrícolas, como previsto no artigo 124.º, n.º 1, do Regulamento (CE) n.º 73/2009;
+a) Não receberam pagamentos para 2013 relacionados com um pedido de ajuda referido no primeiro parágrafo do presente número e que, à data fixada pelo Estado-Membro em questão nos termos do artigo 11.º, n.º 2, do Regulamento (CE) n.º 1122/2009 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/53e914a8-4837-4ed5-aa6d-c94e5cd2f7db.0016.03/DOC_2#E0022)) para o exercício de 2013:
 
-i) nos Estados-Membros que aplicam o regime de pagamento único: — produziam frutos, produtos hortícolas, batatas de consumo, batatas de semente ou plantas ornamentais, numa área mínima expressa em hectares se o Estado-Membro em questão assim decidir adotar tal exigência, ou — cultivavam vinhas; ou
+i) nos Estados-Membros que aplicam o regime de pagamento único:
 
 — produziam frutos, produtos hortícolas, batatas de consumo, batatas de semente ou plantas ornamentais, numa área mínima expressa em hectares se o Estado-Membro em questão assim decidir adotar tal exigência, ou
 

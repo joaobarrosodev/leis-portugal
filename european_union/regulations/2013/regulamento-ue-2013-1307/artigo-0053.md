@@ -4,7 +4,7 @@
 
 2. Em derrogação do n.º 1, os Estados-Membros podem decidir utilizar até 13 % do limite máximo nacional anual fixado no Anexo II, desde que:
 
-a) Até 31 de dezembro de 2014: i) apliquem o regime de pagamento único por superfície estabelecido no Título V do Regulamento (CE) n.º 73/2009, ii) financiem medidas ao abrigo do artigo 111.º desse regulamento, ou iii) estejam abrangidos pela derrogação prevista no artigo 69.º, n.º 5, ou, no caso de Malta, no artigo 69.º, n.º 1, desse regulamento; e/ou
+a) Até 31 de dezembro de 2014:
 
 i) apliquem o regime de pagamento único por superfície estabelecido no Título V do Regulamento (CE) n.º 73/2009,
 
@@ -12,7 +12,7 @@ ii) financiem medidas ao abrigo do artigo 111.º desse regulamento, ou
 
 iii) estejam abrangidos pela derrogação prevista no artigo 69.º, n.º 5, ou, no caso de Malta, no artigo 69.º, n.º 1, desse regulamento; e/ou
 
-b) Tenham atribuído, no total, durante pelo menos um ano no período 2010-2014, mais de 5 % do seu montante disponível para concessão dos pagamentos diretos previstos no Título III, no Título IV, com exceção do seu Capítulo 1, Secção 6, e no Título V do Regulamento (CE) n.º 73/2009, para financiar: i) as medidas previstas no Título III, Capítulo 2, Secção 2, do Regulamento (CE) n.º 73/2009, ii) o apoio previsto no artigo 68.º, n.º 1, alínea a), subalíneas i) a iv), e alíneas b) e e), desse regulamento ou. iii) as medidas ao abrigo do Título IV, Capítulo 1, com exceção da sua Secção 6, desse regulamento.
+b) Tenham atribuído, no total, durante pelo menos um ano no período 2010-2014, mais de 5 % do seu montante disponível para concessão dos pagamentos diretos previstos no Título III, no Título IV, com exceção do seu Capítulo 1, Secção 6, e no Título V do Regulamento (CE) n.º 73/2009, para financiar:
 
 i) as medidas previstas no Título III, Capítulo 2, Secção 2, do Regulamento (CE) n.º 73/2009,
 

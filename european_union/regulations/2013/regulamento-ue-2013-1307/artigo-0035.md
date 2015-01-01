@@ -4,7 +4,7 @@
 
 a) Às regras relativas à elegibilidade e ao acesso dos agricultores ao regime de pagamento de base em caso de herança e herança antecipada, herança sob arrendamento, alteração do estatuto jurídico ou denominação, transferência de direitos ao pagamento e fusão ou cisão da exploração, bem como à aplicação da cláusula contratual referida no artigo 24.º, n.º 8;
 
-b) Às regras relativas ao cálculo do valor e do número, ou ao aumento ou redução do valor, dos direitos ao pagamento relativamente à atribuição de direitos ao pagamento em aplicação de uma disposição do presente título, incluindo regras: i) sobre a possibilidade de determinar um valor e um número provisórios, ou um aumento provisório, dos direitos ao pagamento atribuídos com base no pedido do agricultor, ii) sobre as condições de estabelecimento do valor e do número provisórios e definitivos dos direitos ao pagamento, iii) sobre os casos em que uma venda ou um contrato de arrendamento poderia afetar a atribuição de direitos ao pagamento;
+b) Às regras relativas ao cálculo do valor e do número, ou ao aumento ou redução do valor, dos direitos ao pagamento relativamente à atribuição de direitos ao pagamento em aplicação de uma disposição do presente título, incluindo regras:
 
 i) sobre a possibilidade de determinar um valor e um número provisórios, ou um aumento provisório, dos direitos ao pagamento atribuídos com base no pedido do agricultor,
 

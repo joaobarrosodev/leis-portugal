@@ -12,6 +12,8 @@ Para o efeito, os Estados-Membros têm em conta o apoio concedido para o ano civ
 
 Chipre pode diferenciar a ajuda tendo em conta os enquadramentos financeiros específicos por setor previstos no Anexo XVII-A do Regulamento (CE) n.º 73/2009, com dedução de qualquer ajuda concedida ao mesmo setor em aplicação do artigo 37.º do presente regulamento.
 
+A fim de diferenciar o regime de pagamento único por superfície e na condição de não se aplicar o pagamento redistributivo nos termos do artigo 41.º, os Estados-Membros devem ter plenamente em conta o apoio concedido para o ano civil de 2014 nos termos do artigo 125.º-A do Regulamento (CE) n.º 73/2009.
+
 4. A Comissão adota atos de execução que fixam, para cada Estado-Membro, o limite máximo nacional anual do regime de pagamento único por superfície, deduzindo do limite máximo nacional anual fixado no Anexo II os limites máximos fixados nos termos dos artigos 42.º, 47.º, 49.º, 51.º e 53.º. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 71.º, n.º 2.
 
 5. Salvo em caso de força maior ou em circunstâncias excecionais, os hectares referidos no n.º 2 estão à disposição do agricultor numa data a fixar pelo Estado-Membro, a qual não deve ser posterior à data fixada nesse Estado-Membro para a alteração do pedido de ajuda, como referido no artigo 72.º, n.º 1, do Regulamento (UE) n.º 1306/2013.
