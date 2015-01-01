@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo do disposto em legislação fiscal nacional para vigorar apenas nas regiões autónomas, a adaptação do sistema fiscal nacional às especificidades regionais observa o disposto na presente lei e respetiva legislação complementar.
 
-2 - As Assembleias Legislativas das regiões autónomas podem ainda, nos termos da lei, diminuir as taxas nacionais do IRS, do IRC e do IVA, até ao limite de 20 %, e dos impostos especiais de consumo, de acordo com a legislação em vigor.
+2 - As Assembleias Legislativas das regiões autónomas podem ainda, nos termos da lei e tendo em conta a situação financeira e orçamental da região autónoma, diminuir as taxas nacionais do IRS, do IRC e do IVA, até ao limite de 30 % e dos impostos especiais de consumo, de acordo com a legislação em vigor.
 
 3 - As Assembleias Legislativas podem também determinar a aplicação nas regiões autónomas das taxas reduzidas do IRC definida em legislação nacional, nos termos e condições que vierem a ser fixados em decreto legislativo regional.
 
@@ -11,3 +11,5 @@
 5 - As Assembleias Legislativas das regiões autónomas podem autorizar os Governos Regionais a conceder benefícios fiscais temporários e condicionados, relativos a impostos de âmbito nacional e regional, em regime contratual, aplicáveis a projetos de investimentos significativos, nos termos do artigo 40.º do Estatuto dos Benefícios Fiscais e legislação complementar em vigor, com as necessárias adaptações.
 
 6 - O regime jurídico do Centro Internacional de Negócios da Madeira e da Zona Franca de Santa Maria regula-se pelo disposto no Estatuto dos Benefícios Fiscais e respetiva legislação complementar.
+
+> Alterado pelo/a Artigo 184.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01

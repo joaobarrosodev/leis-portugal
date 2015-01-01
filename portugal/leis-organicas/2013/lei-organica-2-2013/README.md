@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-09-02 | Lei Orgânica n.º 2/2013 |
+| 2015-01-01 | Lei n.º 82-B/2014 |

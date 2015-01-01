@@ -197,3 +197,5 @@
 [Artigo 73.º — Norma revogatória](artigo-0073.md)
 
 [Artigo 74.º — Entrada em vigor](artigo-0074.md)
+
+[Assinatura](assinatura.md)
