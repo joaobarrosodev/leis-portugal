@@ -18,4 +18,6 @@
 
 > Nota: [Artigo 6.º, Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) O artigo 6.º da Lei n.º 35/2014, de 20 de junho substitui o presente artigo, revogando-o de forma tácita.
 
+> Reposto em Vigor pelo/a Artigo 260.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01.
+
 > Revogado pelo/a Artigo 6.º do/a [Lei n.º 35/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), em vigor a partir de 2014-08-01.
