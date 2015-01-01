@@ -138,7 +138,7 @@
 
 [Artigo 45.º — Bases de incidência convencionais](anexo/artigo-0045.md)
 
-[Artigo 46.º — Delimitação da base de incidência contributiva](anexo/artigo-0046.md)
+[Artigo 46 — Delimitação da base de incidência contributiva](anexo/artigo-0046.md)
 
 [Artigo 46.º-A — Uso pessoal de viatura automóvel](anexo/artigo-0046-a.md)
 

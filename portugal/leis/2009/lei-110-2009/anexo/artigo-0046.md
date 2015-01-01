@@ -1,4 +1,4 @@
-###### Artigo 46.º — Delimitação da base de incidência contributiva
+###### Artigo 46 — Delimitação da base de incidência contributiva
 
 1 - Para efeitos de delimitação da base de incidência contributiva consideram-se remunerações as prestações pecuniárias ou em espécie que nos termos do contrato de trabalho, das normas que o regem ou dos usos são devidas pelas entidades empregadoras aos trabalhadores como contrapartida do seu trabalho.
 
@@ -52,11 +52,15 @@ z) As importâncias auferidas pela utilização de automóvel próprio em servi�
 
 aa) As prestações relacionadas com o desempenho obtido pela empresa quando, quer no respectivo título atributivo quer pela sua atribuição regular e permanente, revistam carácter estável independentemente da variabilidade do seu montante.
 
-3 - As prestações a que se referem as alíneas l), q), u), v) e z) do número anterior estão sujeitas a incidência contributiva, nos mesmos termos previstos no Código do Imposto sobre o Rendimento das Pessoas Singulares.
+bb) O valor mensal atribuído pela entidade patronal ao trabalhador em 'vales de transportes públicos coletivos'.
+
+3 - As prestações a que se referem as alíneas l), q), u), v), z) e bb) do número anterior estão sujeitas a incidência contributiva, nos mesmos termos previstos no Código do Imposto sobre o Rendimento das Pessoas Singulares.
 
 4 - Para as prestações a que se referem as alíneas p), q), v) e z) do número anterior, o limite previsto no Código do Imposto sobre o Rendimento das Pessoas Singulares pode ser acrescido até 50 %, desde que o acréscimo resulte de aplicação, de forma geral por parte da entidade empregadora, de instrumento de regulação colectiva de trabalho.
 
 5 - Constituem base de incidência contributiva, além das prestações a que se referem os números anteriores, todas as que sejam atribuídas ao trabalhador, com carácter de regularidade, em dinheiro ou em espécie, directa ou indirectamente como contrapartida da prestação do trabalho.
+
+> Alterado pelo/a Artigo 175.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01.
 
 > Alterado pelo/a Artigo 171.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
