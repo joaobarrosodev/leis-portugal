@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 a) «Navio» qualquer navio abrangido pelas convenções internacionais;
 
-b) «Convenções internacionais» a Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1 de Novembro de 1974 (SOLAS 74), com excepção do Capítulo XI-2 do respectivo anexo, a Convenção Internacional das Linhas de Carga, de 5 de Abril de 1966, e a Convenção Internacional para a Prevenção da Poluição por Navios, de 2 de Novembro de 1973 (MARPOL), os respectivos protocolos e alterações e ainda os códigos conexos com carácter obrigatório aprovados em todos os Estados-Membros, na versão actualizada;
+b) «Convenções internacionais» a Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1 de novembro de 1974 (SOLAS 74), com exceção do capítulo XI-2 do seu anexo, a Convenção Internacional das Linhas de Carga, de 5 de abril de 1966, e a Convenção Internacional para a Prevenção da Poluição por Navios, de 2 de novembro de 1973 (MARPOL), os respetivos protocolos e alterações e ainda os códigos conexos de aplicação obrigatória em todos os Estados-Membros, com exceção dos parágrafos 16.1, 18.1 e 19 da parte 2 do Código de Aplicação dos Instrumentos da IMO e dos parágrafos 1.1, 1.3, 3.9.3.1, 3.9.3.2 e 3.9.3.3 da parte 2 do Código da IMO para as Organizações Reconhecidas, na sua versão atualizada;
 
 c) «Organização» uma entidade jurídica, as suas filiais e quaisquer outras entidades sob o seu controlo que, conjunta ou separadamente, desempenhem tarefas abrangidas pelo âmbito de aplicação do presente regulamento;
 
