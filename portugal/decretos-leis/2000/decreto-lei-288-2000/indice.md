@@ -36,6 +36,8 @@
 
 [Artigo 13.º — Quadro de pessoal](anexo/artigo-0013.md)
 
+[Artigo 13.º-A — Conteúdo funcional específico](anexo/artigo-0013-a.md)
+
 [Artigo 14.º — Afectação de pessoal](anexo/artigo-0014.md)
 
 [Artigo 15.º — Encarregado do parque de viaturas automóvel](anexo/artigo-0015.md)

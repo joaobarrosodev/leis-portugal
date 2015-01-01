@@ -1,3 +1,7 @@
 ###### Artigo 25.º — Norma revogatória
 
-São revogados os Decretos-Leis n.os 513-B/79 e 513-C/79, de 24 de Dezembro.
+1 - São revogados os Decretos-Leis n.os 513-B/79 e 513-C/79, de 24 de Dezembro.
+
+2 - São revogados os artigos 4.º e 5.º do Decreto-Lei n.º 381/89, de 28 de outubro, alterado pela Lei n.º 12-A/2008, de 27 de fevereiro, e pelo Decreto-Lei n.º 11/2012, de 20 de janeiro, na parte aplicável ao pessoal detentor da categoria e contemplado na lista de afetação prevista no artigo 13.º-A do presente decreto-lei.
+
+> Alterado pelo/a Artigo 177.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
