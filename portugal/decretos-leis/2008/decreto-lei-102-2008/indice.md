@@ -176,7 +176,23 @@
 
 [Artigo 59.º — Dispensa de obrigações](anexo-iv/artigo-0059.md)
 
-##### Subsecção II — Regime dos pequenos retalhistas
+##### Subsecção II — Regime forfetário dos produtores agrícolas
+
+> Aditado pelo/a Artigo 199.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
+
+[Artigo 59.º-A — Âmbito de aplicação](anexo-iv/artigo-0059-a.md)
+
+[Artigo 59.º-B — Compensação forfetária](anexo-iv/artigo-0059-b.md)
+
+[Artigo 59.º-C — Opção pelo regime](anexo-iv/artigo-0059-c.md)
+
+[Artigo 59.º-D — Obrigações de faturação, obrigações declarativas e período em que passa a ser devido o imposto](anexo-iv/artigo-0059-d.md)
+
+[Artigo 59.º-E — Regime subsidiário](anexo-iv/artigo-0059-e.md)
+
+##### Subsecção III — Regime dos pequenos retalhistas
+
+> Alterado pelo/a Artigo 199.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 [Artigo 60.º — Âmbito de aplicação](anexo-iv/artigo-0060.md)
 
@@ -196,7 +212,9 @@
 
 [Artigo 68.º — Prazo de conservação dos livros, registos e documentos de suporte](anexo-iv/artigo-0068.md)
 
-##### Subsecção III — Regime de tributação dos combustíveis líquidos aplicável aos revendedores
+##### Subsecção IV — Regime de tributação dos combustíveis líquidos aplicável aos revendedores
+
+> Alterado pelo/a Artigo 199.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 [Artigo 69.º — Âmbito de aplicação](anexo-iv/artigo-0069.md)
 
@@ -220,9 +238,9 @@
 
 [Artigo 78.º — Regularizações](anexo-iv/artigo-0078.md)
 
-[Artigo 78.º-A — Créditos de cobrança duvidosa ou incobráveis - Dedução a favor do sujeito passivo](anexo-iv/artigo-0078-a.md)
+[Artigo 78.º-A — Créditos de cobrança duvidosa ou incobráveis - Regularização a favor do sujeito passivo](anexo-iv/artigo-0078-a.md)
 
-[Artigo 78.º-B — Procedimento de dedução](anexo-iv/artigo-0078-b.md)
+[Artigo 78.º-B — Procedimento de regularização](anexo-iv/artigo-0078-b.md)
 
 [Artigo 78.º-C — Retificação a favor do Estado de dedução anteriormente efetuada](anexo-iv/artigo-0078-c.md)
 
@@ -291,6 +309,10 @@
 [Anexo D — Lista exemplificativa de prestações de serviços por via electrónica](anexo-d/anexo.md)
 
 [Anexo E — Lista dos bens e serviços do sector de desperdícios, resíduos e sucatas recicláveis a que se refere a alínea i) do n.º 1 do artigo 2.º](anexo-e/anexo.md)
+
+[Anexo F — Lista das atividades de produção agrícola](anexo-f/anexo.md)
+
+[Anexo G — Lista das prestações de serviços agrícolas](anexo-g/anexo.md)
 
 ## Anexo V — REGIME DO IVA NAS TRANSACÇÕES INTRACOMUNITÁRIAS
 
