@@ -234,35 +234,37 @@
 
 ## ANEXO V
 
-### DECLARAÇÃO DE VERIFICAÇÃO DO SUBSISTEMA
+### DECLARAÇÃO «CE» DE VERIFICAÇÃO DO SUBSISTEMA
 
-[1. Declaração CE de verificação do subsistema](anexo-v/1-declaracao-ce-de-verificacao-do-subsistema.md)
+[1. DECLARAÇÃO «CE» DE VERIFICAÇÃO DO SUBSISTEMA](anexo-v/1-declaracao-ce-de-verificacao-do-subsistema.md)
 
-[2. Declaração de verificação do subsistema em caso de aplicação das normas nacionais](anexo-v/2-declaracao-de-verificacao-do-subsistema-em-caso-de-aplicac.md)
+[2. DECLARAÇÃO «CE» DE VERIFICAÇÃO DO SUBSISTEMA, EM CASO DE MODIFICAÇÃO](anexo-v/2-declaracao-ce-de-verificacao-do-subsistema-em-caso-de-modi.md)
+
+[3. DECLARAÇÃO «CE» DE VERIFICAÇÃO DO SUBSISTEMA, EM CASO DE VERIFICAÇÕES ADICIONAIS](anexo-v/3-declaracao-ce-de-verificacao-do-subsistema-em-caso-de-veri.md)
 
 ## ANEXO VI
 
-### PROCEDIMENTO DE VERIFICAÇÃO DOS SUBSISTEMAS
+### PROCEDIMENTO DE VERIFICAÇÃO «CE» DOS SUBSISTEMAS
 
 [1. PRINCÍPIOS GERAIS](anexo-vi/1-principios-gerais.md)
 
-### 2. PROCEDIMENTO DE VERIFICAÇÃO CE
+### 2. CERTIFICADOS DE VERIFICAÇÃO EMITIDOS POR ORGANISMOS NOTIFICADOS
 
 [2.1. Introdução](anexo-vi/2-1-introducao.md)
 
-### 2.2. Partes do subsistema e fases
+### 2.2. Declaração de verificação intermédia (DVI)
 
-[2.2.1 Declaração de verificação intermédia (DVI)](anexo-vi/2-2-1-declaracao-de-verificacao-intermedia-dvi.md)
+[2.2.1. Princípios](anexo-vi/2-2-1-principios.md)
 
-[2.2.2 Partes do subsistema](anexo-vi/2-2-2-partes-do-subsistema.md)
+[2.2.2. Partes do subsistema](anexo-vi/2-2-2-partes-do-subsistema.md)
 
-[2.2.3 Fases do procedimento de verificação](anexo-vi/2-2-3-fases-do-procedimento-de-verificacao.md)
+[2.2.3. Fases do procedimento de verificação](anexo-vi/2-2-3-fases-do-procedimento-de-verificacao.md)
 
 [2.3. Certificado de verificação](anexo-vi/2-3-certificado-de-verificacao.md)
 
-[2.4. Processo técnico](anexo-vi/2-4-processo-tecnico.md)
+[2.4. Processo técnico que acompanha a declaração «CE» de verificação](anexo-vi/2-4-processo-tecnico-que-acompanha-a-declaracao-ce-de-verifi.md)
 
-[2.5. Monitorização](anexo-vi/2-5-monitorizacao.md)
+[2.5. Monitorização pelos organismos notificados](anexo-vi/2-5-monitorizacao-pelos-organismos-notificados.md)
 
 [2.6. Depósito](anexo-vi/2-6-deposito.md)
 
@@ -270,13 +272,17 @@
 
 [2.8. Línguas](anexo-vi/2-8-linguas.md)
 
-### 3. PROCEDIMENTO DE VERIFICAÇÃO EM CASO DE APLICAÇÃO DAS NORMAS NACIONAIS
+### 3. CERTIFICADOS DE VERIFICAÇÃO EMITIDOS POR ORGANISMOS DESIGNADOS
 
 [3.1. Introdução](anexo-vi/3-1-introducao.md)
 
 [3.2. Certificado de verificação](anexo-vi/3-2-certificado-de-verificacao.md)
 
 [3.3. Processo técnico](anexo-vi/3-3-processo-tecnico.md)
+
+[3.4. Línguas](anexo-vi/3-4-linguas.md)
+
+[4. VERIFICAÇÃO DE PARTES DO SUBSISTEMA, EM CONFORMIDADE COM O N.º 5 DO ARTIGO 18.º](anexo-vi/4-verificacao-de-partes-do-subsistema-em-conformidade-com-o.md)
 
 ## ANEXO VII
 
@@ -314,40 +320,38 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0001)) JO C 256 de 27.10.2007, p. 39.
+> ([^1^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0001)) JO C 256 de 27.10.2007, p. 39.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 11 de Dezembro de 2007 e decisão do Conselho de 14 de Maio de 2008.
+> ([^2^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 11 de Dezembro de 2007 e decisão do Conselho de 14 de Maio de 2008.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0003)) JO L 235 de 17.9.1996, p. 6. Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE da Comissão (JO L 141 de 2.6.2007, p. 63).
+> ([^3^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0003)) JO L 235 de 17.9.1996, p. 6. Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE da Comissão (JO L 141 de 2.6.2007, p. 63).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0004)) JO L 110 de 20.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE.
+> ([^4^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0004)) JO L 110 de 20.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0005)) Directiva 2004/50/CE do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que altera a Directiva 96/48/CE do Conselho relativa à interoperabilidade do sistema ferroviário transeuropeu de alta velocidade e a Directiva 2001/16/CE do Parlamento Europeu e do Conselho relativa à interoperabilidade do sistema ferroviário transeuropeu convencional (JO L 164 de 30.4.2004, p. 114). Rectificação no JO L 220 de 21.6.2004, p. 40.
+> ([^5^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0005)) Directiva 2004/50/CE do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que altera a Directiva 96/48/CE do Conselho relativa à interoperabilidade do sistema ferroviário transeuropeu de alta velocidade e a Directiva 2001/16/CE do Parlamento Europeu e do Conselho relativa à interoperabilidade do sistema ferroviário transeuropeu convencional (JO L 164 de 30.4.2004, p. 114). Rectificação no JO L 220 de 21.6.2004, p. 40.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0006)) JO L 75 de 15.3.2001, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0006)) JO L 75 de 15.3.2001, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0007)) JO L 75 de 15.3.2001, p. 26.
+> ([^7^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0007)) JO L 75 de 15.3.2001, p. 26.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0008)) JO L 75 de 15.3.2001, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2007/58/CE (JO L 315 de 3.12.2007, p. 44).
+> ([^8^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0008)) JO L 75 de 15.3.2001, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2007/58/CE (JO L 315 de 3.12.2007, p. 44).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0009)) JO L 228 de 9.9.1996, p. 1. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 do Conselho (JO L 363 de 20.12.2006, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0009)) JO L 228 de 9.9.1996, p. 1. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 do Conselho (JO L 363 de 20.12.2006, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0010)) JO L 237 de 24.8.1991, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2007/58/CE.
+> ([^10^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0010)) JO L 237 de 24.8.1991, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2007/58/CE.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0011)) Directiva 2004/17/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação de contratos nos sectores da água, da energia, dos transportes e dos serviços postais (JO L 134 de 30.4.2004, p. 1). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 213/2008 da Comissão (JO L 74 de 15.3.2008, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0011)) Directiva 2004/17/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação de contratos nos sectores da água, da energia, dos transportes e dos serviços postais (JO L 134 de 30.4.2004, p. 1). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 213/2008 da Comissão (JO L 74 de 15.3.2008, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0012)) Decisão 93/465/CEE do Conselho, de 22 de Julho de 1993, relativa aos módulos referentes às diversas fases dos procedimentos de avaliação da conformidade e às regras de aposição e de utilização da marcação «CE» de conformidade, destinados a ser utilizados nas directivas de harmonização técnica (JO L 220 de 30.8.1993, p. 23).
+> ([^12^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0012)) Decisão 93/465/CEE do Conselho, de 22 de Julho de 1993, relativa aos módulos referentes às diversas fases dos procedimentos de avaliação da conformidade e às regras de aposição e de utilização da marcação «CE» de conformidade, destinados a ser utilizados nas directivas de harmonização técnica (JO L 220 de 30.8.1993, p. 23).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0013)) JO L 164 de 30.4.2004, p. 44. Rectificação no JO L 220 de 21.6.2004, p. 16.
+> ([^13^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0013)) JO L 164 de 30.4.2004, p. 44. Rectificação no JO L 220 de 21.6.2004, p. 16.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0014)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^14^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0014)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0015)) JO C 321 de 31.12.2003, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0015)) JO C 321 de 31.12.2003, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0016)) JO L 204 de 21.7.1998, p. 37. Directiva com a última redacção que lhe foi dada pela Directiva 2006/96/CE do Conselho (JO L 363 de 20.12.2006, p. 81).
+> ([^16^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0016)) JO L 204 de 21.7.1998, p. 37. Directiva com a última redacção que lhe foi dada pela Directiva 2006/96/CE do Conselho (JO L 363 de 20.12.2006, p. 81).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0017)) JO L 164 de 30.4.2004, p. 1. Rectificação no JO L 220 de 21.6.2004, p. 3.
+> ([^17^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0017)) JO L 164 de 30.4.2004, p. 1. Rectificação no JO L 220 de 21.6.2004, p. 3.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0018)) JO L 225 de 12.8.1998, p. 27. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1792/2006 (JO L 362 de 20.12.2006, p. 1).
-
-> ([^19^](http://publications.europa.eu/resource/cellar/7f06e4f7-dd7f-11e3-8cd4-01aa75ed71a1.0014.02/DOC_1#src.E0019)) JO L 108 de 22.4.2009, p. 4.
+> ([^18^](http://publications.europa.eu/resource/cellar/03d20eb7-9b36-45c6-b750-164925d3f279.0015.02/DOC_1#src.E0018)) JO L 225 de 12.8.1998, p. 27. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1792/2006 (JO L 362 de 20.12.2006, p. 1).

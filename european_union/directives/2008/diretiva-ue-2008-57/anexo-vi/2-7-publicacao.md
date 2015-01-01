@@ -2,12 +2,12 @@
 
 Cada organismo notificado deve publicar periodicamente as informações relevantes relativas a:
 
-— pedidos de verificação CE e de procedimento DVI recebidos,
+a) requerimentos de verificação e de DVI recebidos;
 
-— pedidos de avaliação da conformidade e/ou da aptidão para utilização de componentes de interoperabilidade,
+b) requerimentos de avaliação da conformidade e da aptidão para utilização de componentes de interoperabilidade;
 
-— certificados CE de DVI emitidos ou recusados,
+c) DVI emitidas e recusadas;
 
-— certificados CE de conformidade e/ou de aptidão para utilização emitidos ou recusados,
+d) certificados de conformidade e certificados «CE» de aptidão para utilização emitidos e recusados;
 
-— certificados CE de verificação emitidos ou recusados.
+e) certificados de verificação emitidos e recusados.
