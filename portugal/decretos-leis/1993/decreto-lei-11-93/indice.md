@@ -88,6 +88,8 @@
 
 [Artigo 22.º-C — Procedimentos concursais no âmbito das carreiras da saúde](anexo/artigo-0022-c.md)
 
+[Artigo 22.º-D — Incentivos à mobilidade geográfica em zonas carenciadas](anexo/artigo-0022-d.md)
+
 ### Capítulo IV — Recursos financeiros
 
 [Artigo 23.º — Responsabilidade pelos encargos](anexo/artigo-0023.md)
