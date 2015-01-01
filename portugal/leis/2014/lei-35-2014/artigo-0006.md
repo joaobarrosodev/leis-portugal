@@ -13,3 +13,5 @@
 6 - O incumprimento pontual do dever de comunicação previsto no número anterior constitui o dirigente máximo da entidade pública pessoal e solidariamente responsável, juntamente com o beneficiário, pelo reembolso à CGA, I.P., das importâncias que esta venha a abonar indevidamente em consequência daquela omissão.
 
 7 - O regime fixado no presente artigo tem natureza imperativa, prevalecendo sobre quaisquer outras normas, gerais ou especiais, em contrário.
+
+> Revogado pelo/a Artigo 260.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
