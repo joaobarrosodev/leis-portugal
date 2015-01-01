@@ -7,3 +7,5 @@
 [Artigo 2.º — Cobrança](artigo-0002.md)
 
 [Artigo 3.º — Actividades do INFARMED](artigo-0003.md)
+
+[Assinatura](assinatura.md)
