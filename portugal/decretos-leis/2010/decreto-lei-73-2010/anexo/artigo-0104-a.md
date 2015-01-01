@@ -1,0 +1,23 @@
+###### Artigo 104.º-A — Tabacos de fumar, rapé, tabaco de mascar e tabaco aquecido
+
+1 - O imposto incidente sobre o tabaco de corte fino destinado a cigarros de enrolar e sobre os restantes tabacos de fumar, o rapé, o tabaco de mascar e o tabaco aquecido, tem dois elementos: um específico e outro ad valorem.
+
+2 - A unidade tributável do elemento específico é o grama.
+
+3 - O elemento ad valorem resulta da aplicação de uma percentagem única aos preços de venda ao público de todos os tipos de tabaco de corte fino destinado a cigarros de enrolar e restantes tabacos de fumar, de rapé, de tabaco de mascar e de tabaco aquecido.
+
+4 - As taxas dos elementos específico e ad valorem são as seguintes:
+
+a) Elemento específico - (euro) 0,075/g;
+
+b) Elemento ad valorem - 20 %.
+
+5 - O imposto relativo ao tabaco de corte fino destinado a cigarros de enrolar e restantes tabacos de fumar, ao rapé, ao tabaco de mascar e ao tabaco aquecido, resultante da aplicação do número anterior, não pode ser inferior a (euro) 0,135/g.
+
+6 - Para efeitos do disposto no número anterior, caso o peso dos módulos de venda ao público, expresso em gramas, constitua um número decimal, esse peso é arredondado:
+
+a) Por excesso, para o número inteiro imediatamente superior, quando o algarismo da primeira casa decimal for igual ou superior a cinco;
+
+b) Por defeito, para o número inteiro imediatamente inferior, nos restantes casos.
+
+> Aditado pelo/a Artigo 208.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01

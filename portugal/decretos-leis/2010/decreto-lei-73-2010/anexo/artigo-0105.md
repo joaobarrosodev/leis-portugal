@@ -6,7 +6,9 @@ a) Elemento específico - (euro) 16,30;
 
 b) Elemento ad valorem - 38 %.
 
-2 - Os cigarros ficam sujeitos, no mínimo, a 50 % do montante do imposto que resulte da aplicação do disposto no n.º 5 do artigo 103.º
+2 - Os cigarros ficam sujeitos, no mínimo, a 60 % do montante do imposto que resulta da aplicação do disposto no n.º 5 do artigo 103.º
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

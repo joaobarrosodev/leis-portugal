@@ -6,7 +6,7 @@ a) Os produtos petrolíferos e energéticos;
 
 b) Quaisquer outros produtos destinados a serem utilizados, colocados à venda ou a serem consumidos em uso como carburante;
 
-c) Os outros hidrocarbonetos, com excepção da turfa e do gás natural, destinados a serem utilizados, colocados à venda ou a serem consumidos em uso como combustível.
+c) Os outros hidrocarbonetos, com exceção da turfa, destinados a serem utilizados, colocados à venda ou a serem consumidos em uso como combustível;
 
 d) A electricidade abrangida pelo código NC 2716.
 
@@ -20,7 +20,7 @@ c) Os produtos abrangidos pelos códigos NC 2901 e 2902;
 
 d) Os produtos abrangidos pelos códigos NC 2905 11 00, que não sejam de origem sintética, quando destinados a serem utilizados como carburante ou combustível;
 
-e) Os produtos abrangidos pelo código NC 3403;
+e) Os produtos abrangidos pelos códigos NC 3403 11 e 3403 19;
 
 f) Os produtos abrangidos pelo código NC 3811;
 
@@ -35,6 +35,8 @@ h) Os produtos abrangidos pelos códigos NC 3824 90 91, 3824 90 97 e 2909 19 10,
 5 - Para efeitos do imposto sobre produtos petrolíferos e energéticos considera-se nível de tributação o montante total do ISP e de outras imposições cobradas, com exclusão do IVA, calculadas, directa ou indirectamente, com base na quantidade de produtos petrolíferos e energéticos à data da sua introdução no consumo.
 
 6 - Não estão sujeitos ao imposto os produtos petrolíferos e energéticos consumidos nas instalações de um estabelecimento de produção dos referidos produtos, excepto os usados para fins alheios a essa produção.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

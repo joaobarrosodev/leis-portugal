@@ -4,17 +4,19 @@
 
 2 - As taxas do imposto sobre a cerveja são as seguintes:
 
-a) Superior a 0,5 % vol. e inferior ou igual a 1,2 % vol. de álcool adquirido, (euro) 7,53/hl;
+a) Superior a 0,5 % vol. e inferior ou igual a 1,2 % vol. de álcool adquirido, (euro) 7,75/hl;
 
-b) Superior a 1,2 % vol. de álcool adquirido e inferior ou igual a 7º plato, (euro) 9,43/hl;
+b) Superior a 1,2 % vol. de álcool adquirido e inferior ou igual a 7º plato, (euro) 9,71/hl;
 
-c) Superior a 1,2 % vol. de álcool adquirido e superior a 7º plato e inferior ou igual a 11º plato, (euro) 15,06/hl;
+c) Superior a 1,2 % vol. de álcool adquirido e superior a 7º plato e inferior ou igual a 11º plato, (euro) 15,51/hl;
 
-d) Superior a 1,2 % vol. de álcool adquirido e superior a 11º plato e inferior ou igual a 13º plato, (euro) 18,86/hl;
+d) Superior a 1,2 % vol. de álcool adquirido e superior a 11º plato e inferior ou igual a 13º plato, (euro) 19,42/hl;
 
-e) Superior a 1,2 % vol. de álcool adquirido e superior a 13º plato e inferior ou igual a 15º plato, (euro) 22,61/hl;
+e) Superior a 1,2 % vol. de álcool adquirido e superior a 13º plato e inferior ou igual a 15º plato, (euro) 23,29/hl;
 
-f) Superior a 1,2 % vol. de álcool adquirido e superior a 15º plato, (euro) 26,45/hl.
+f) Superior a 1,2 % vol. de álcool adquirido e superior a 15º plato, (euro) 27,24/hl.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 195.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

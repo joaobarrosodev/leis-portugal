@@ -14,7 +14,7 @@ e) A ser expedidos ou exportados;
 
 f) A ser consumidos como abastecimentos, sem prejuízo dos limites e condições fixados no n.º 3 para as provisões de bordo.
 
-2 - As Forças Armadas e organismos referidos no número anterior estão autorizados a receber produtos sujeitos a impostos especiais de consumo provenientes de outros Estados membros, em regime de suspensão do imposto, a coberto do documento administrativo electrónico previsto no artigo 36.º, desde que os produtos sejam acompanhados pelo certificado de isenção previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=1996&id=396R0031" title="Link para Regulamento da Comunidade Europeia">31/96</a>, da Comissão, de 10 de Janeiro.
+2 - As Forças Armadas e organismos referidos no número anterior estão autorizados a receber produtos sujeitos a impostos especiais de consumo provenientes de outros Estados membros, em regime de suspensão do imposto, a coberto do documento administrativo eletrónico previsto no artigo 36.º, desde que os produtos sejam acompanhados pelo certificado de isenção previsto no anexo ii ao Regulamento de Execução (UE) n.º 282/2011, do Conselho, de 15 de março.
 
 3 - A isenção estabelecida na alínea f) do n.º 1 depende da verificação cumulativa das seguintes condições:
 
@@ -37,5 +37,7 @@ b) 1 l de bebidas espirituosas, 1 l de produtos intermédios ou 2 l de cerveja, 
 6 - A violação das condições fixadas nos n.os 3 e 4 determina a liquidação do imposto à entidade requisitante, sem prejuízo das sanções previstas na lei.
 
 7 - As pequenas remessas sem valor comercial e as mercadorias contidas na bagagem pessoal dos viajantes, procedentes de um Estado que não seja membro da União Europeia, estão isentas na importação nos termos previstos em legislação especial.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

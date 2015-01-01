@@ -2,7 +2,9 @@
 
 1 - A unidade tributável dos produtos intermédios é constituída pelo número de hectolitros de produto acabado.
 
-2 - A taxa do imposto aplicável aos produtos intermédios é de (euro) 68,68/hl.
+2 - A taxa do imposto aplicável aos produtos intermédios é de (euro) 70,74/hl.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 195.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

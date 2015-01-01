@@ -14,7 +14,7 @@
 
 6 - A taxa aplicável aos produtos petrolíferos e energéticos classificados pelas posições NC 2701, 2702, 2704 e 2713 é fixada entre (euro) 4,16 e (euro) 35/1000 kg.
 
-7 - Sem prejuízo das isenções previstas no presente diploma, os produtos petrolíferos e energéticos sujeitos a imposto que não constam dos números anteriores, quando utilizados em uso carburante ou em uso combustível, são tributados com as seguintes taxas:
+7 - Sem prejuízo das isenções previstas no presente diploma, os produtos petrolíferos e energéticos sujeitos a imposto que não constem dos números anteriores, são tributados com as seguintes taxas:
 
 a) Com a taxa aplicável à gasolina sem chumbo, os produtos petrolíferos e energéticos classificados pelos códigos NC 2707 10 10, 2707 20 10, 2707 30 10, 2707 50 10, 2710 11 21 a 2710 11 31, 2901 10 00 a 2901 24 90, ex 2901 29 00, 2902 11 00, ex 2902 19 80, 2902 20 00 a 2902 44 00, 3811 11 10 e 3811 11 90;
 
@@ -37,6 +37,8 @@ g) Com a taxa compreendida entre (euro) 100 e (euro) 400/1000 l, o gasóleo de a
 10 - Os produtos referidos nas alíneas a) e c) do n.º 1 do artigo 88.º usados como combustível, para os quais não esteja prevista qualquer taxa, estão sujeitos à taxa aplicável ao produto petrolífero e energético combustível substituído.
 
 11 - Os aditivos classificados pelo código NC 3811 90 00 estão sujeitos à taxa aplicável aos produtos petrolíferos e energéticos nos quais se destinam a ser incorporados.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
