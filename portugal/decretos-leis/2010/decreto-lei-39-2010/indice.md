@@ -132,6 +132,8 @@
 
 [Artigo 53.º — Conversão de veículos](artigo-0053.md)
 
+[Artigo 53.º-A — Conversão de veículos](artigo-0053-a.md)
+
 [Artigo 54.º — Regulamentos da ERSE](artigo-0054.md)
 
 [Artigo 55.º — Alteração ao Decreto Regulamentar n.º 22-A/98, de 1 de Outubro](artigo-0055.md)
