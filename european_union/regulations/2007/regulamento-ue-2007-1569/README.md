@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-12-22 | Regulamento (CE) n.° 1569/2007 da Comissão, de 21 de Dezembro de 2007 |
 | 2012-01-01 | REGULAMENTO DELEGADO (UE) N. o 310/2012 |
+| 2015-01-01 | REGULAMENTO DELEGADO (UE) 2015/1605 |
