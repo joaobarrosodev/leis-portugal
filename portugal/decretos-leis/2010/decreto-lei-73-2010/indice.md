@@ -38,6 +38,8 @@
 
 [Artigo 6.º — Isenções comuns](anexo/artigo-0006.md)
 
+[Artigo 6.º-A — Lojas francas](anexo/artigo-0006-a.md)
+
 [Artigo 7.º — Facto gerador](anexo/artigo-0007.md)
 
 [Artigo 8.º — Exigibilidade](anexo/artigo-0008.md)
@@ -256,7 +258,13 @@
 
 [Artigo 103.º — Cigarros](anexo/artigo-0103.md)
 
-[Artigo 104.º — Restantes produtos de tabaco manufacturado](anexo/artigo-0104.md)
+[Artigo 104.º — Charutos e cigarrilhas](anexo/artigo-0104.md)
+
+[Artigo 104.º-A — Tabacos de fumar, rapé, tabaco de mascar e tabaco aquecido](anexo/artigo-0104-a.md)
+
+[Artigo 104.º-B — Tabaco para cachimbo de água](anexo/artigo-0104-b.md)
+
+[Artigo 104.º-C — Líquido contendo nicotina](anexo/artigo-0104-c.md)
 
 [Artigo 105.º — Taxas na Região Autónoma dos Açores](anexo/artigo-0105.md)
 
@@ -279,3 +287,11 @@
 [Artigo 113.º — Depósito e inutilização](anexo/artigo-0113.md)
 
 [Artigo 114.º — Entrepostos fiscais](anexo/artigo-0114.md)
+
+[Artigo 115.º — Regras especiais aplicáveis às folhas de tabaco destinadas a venda ao público, ao rapé, ao tabaco de mascar, ao tabaco aquecido e ao líquido contendo nicotina](anexo/artigo-0115.md)
+
+### Capítulo IV — Disposições finais
+
+> Aditado pelo/a Artigo 209.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
+
+[Artigo 116.º — Procedimentos de aplicação](anexo/artigo-0116.md)
