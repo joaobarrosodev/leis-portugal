@@ -1,4 +1,4 @@
-###### Artigo 78.º-B — Procedimento de dedução
+###### Artigo 78.º-B — Procedimento de regularização
 
 1 - A dedução do imposto associado a créditos considerados de cobrança duvidosa, nos termos da alínea a) do n.º 2 do artigo anterior, é efetuada mediante pedido de autorização prévia a apresentar, por via eletrónica, no prazo de seis meses contados a partir da data em que os créditos sejam considerados de cobrança duvidosa, nos termos do referido número.
 
@@ -16,9 +16,11 @@
 
 8 - A dedução do imposto a favor do sujeito passivo deve ser efetuada na respetiva declaração periódica, até ao final do período seguinte àquele em que se verificar o deferimento do pedido de autorização prévia pela Autoridade Tributária e Aduaneira.
 
-9 - No caso previsto no n.º 4 do artigo anterior, é comunicado ao adquirente do bem ou serviço, que seja um sujeito passivo do imposto, a anulação total ou parcial do imposto, para efeitos de retificação da dedução inicialmente efetuada.
+9 - No caso previsto no n.º 4 do artigo anterior, é comunicado ao adquirente do bem ou serviço, que seja um sujeito passivo do imposto, a anulação total ou parcial do imposto, para efeitos de retificação da dedução inicialmente efetuada, devendo esta comunicação identificar as faturas, o montante do crédito e do imposto a ser regularizado, o processo ou acordo em causa, bem como o período em que a regularização é efetuada.
 
 10 - Os procedimentos para apresentação do pedido de autorização prévia e os modelos a utilizar são aprovados por portaria do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 194.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 181.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

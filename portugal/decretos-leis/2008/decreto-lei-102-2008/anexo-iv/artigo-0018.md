@@ -20,7 +20,7 @@ b) 5 %, 12 % e 22 %, relativamente às operações que, de acordo com a legisla�
 
 a) Quando as mercadorias que compõem a unidade de venda não sofram alterações da sua natureza nem percam a sua individualidade, a taxa aplicável ao valor global das mercadorias é a que lhes corresponder ou, se lhes couberem taxas diferentes, a mais elevada;
 
-b) Quando as mercadorias que compõem a unidade de venda sofram alterações da sua natureza e qualidade ou percam a sua individualidade, a taxa aplicável ao conjunto é a que, como tal, lhes corresponder.
+b) Quando as mercadorias que compõem a unidade de venda sofram alterações da sua natureza e qualidade ou percam a sua individualidade, a taxa aplicável ao conjunto é a que, como tal, lhe corresponder.
 
 5 - Nas prestações de serviços respeitantes a contratos de locação financeira, o imposto é aplicado com a mesma taxa que seria aplicável no caso de transmissão dos bens dados em locação financeira.
 
@@ -31,6 +31,8 @@ b) Quando as mercadorias que compõem a unidade de venda sofram alterações da 
 8 - Quando não isentas, ao abrigo do artigo 13.º ou de outros diplomas, às importações de mercadorias que sejam objecto de pequenas remessas enviadas a particulares ou que sejam contidas nas bagagens pessoais dos viajantes, sujeitas ao direito aduaneiro forfetário previsto nas disposições preliminares da Pauta Aduaneira Comum, aplica-se a taxa referida na alínea c) do n.º 1, independentemente da sua natureza.
 
 9 - A taxa aplicável é a que vigora no momento em que o imposto se torna exigível.
+
+> Alterado pelo/a Artigo 194.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 181.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

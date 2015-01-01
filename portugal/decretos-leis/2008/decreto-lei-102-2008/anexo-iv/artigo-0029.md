@@ -68,6 +68,10 @@ c) Podem não ser incluídas as prestações de serviços que sejam isentas do i
 
 20 - A obrigação referida na alínea b) do n.º 1 pode ser cumprida mediante a emissão de outros documentos pelas pessoas coletivas de direito público, organismos sem finalidade lucrativa e instituições particulares de solidariedade social, relativamente às transmissões de bens e prestações de serviços isentas ao abrigo do artigo 9.º
 
+21 - Os sujeitos passivos que pratiquem uma só operação tributável nas condições referidas na alínea a) do n.º 1 do artigo 2.º podem cumprir a obrigação referida na alínea b) do n.º 1 do presente artigo mediante emissão de fatura no Portal das Finanças.
+
+> Alterado pelo/a Artigo 194.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
+
 > Alterado pelo/a Artigo 181.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 51/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/lei/51-2013-498764), em vigor a partir de 2013-07-25
