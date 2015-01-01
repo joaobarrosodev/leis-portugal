@@ -24,8 +24,6 @@ b) o programa referido na alínea a) pode ser aprovado se cumprir os critérios 
 
 — Dinamarca
 
-— Áustria
-
 — Finlândia
 
 — Suécia.

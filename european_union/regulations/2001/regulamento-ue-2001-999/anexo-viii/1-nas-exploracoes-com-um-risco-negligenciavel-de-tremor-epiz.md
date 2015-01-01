@@ -22,17 +22,17 @@ e) não ter sido confirmado nenhum caso de tremor epizoótico,
 
 f) todos os ovinos e caprinos com mais de 18 meses abatidos para consumo humano sejam inspecionados por um veterinário oficial e todos aqueles que apresentem sinais de doença emaciante, sinais neurológicos ou sejam enviados para abate de emergência sejam testados num laboratório para deteção de tremor epizoótico clássico segundo os métodos laboratoriais e os protocolos enunciados no anexo X, capítulo C, parte 3, ponto 3.2.
 
-g) só podem ser introduzidos os embriões/oócitos de ovinos e caprinos a seguir especificados:
+g) só podem ser introduzidos os embriões/óvulos de ovinos e caprinos a seguir especificados:
 
-i) embriões/oócitos de animais dadores que permaneceram desde o seu nascimento no território de um Estado-Membro com um risco negligenciável de tremor epizoótico clássico, ou numa exploração com um risco controlado ou negligenciável de tremor epizoótico clássico, ou que preencham os seguintes requisitos:
+i) embriões/óvulos de animais dadores que permaneceram desde o seu nascimento no território de um Estado-Membro com um risco negligenciável de tremor epizoótico clássico, ou numa exploração com um risco negligenciável ou controlado de tremor epizoótico clássico, ou que preencham os seguintes requisitos:
 
-— encontram-se permanentemente identificados a fim de permitir determinar qual a exploração de nascimento;
+— encontram-se permanentemente identificados a fim de permitir determinar qual a exploração de nascimento,
 
-— são mantidos desde o nascimento em explorações nas quais, durante a sua permanência, não foi confirmado qualquer caso de tremor epizoótico clássico;
+— foram mantidos desde o nascimento em explorações nas quais, durante a sua permanência, não foi confirmado qualquer caso de tremor epizoótico clássico,
 
-— não apresentam qualquer sintoma clínico de tremor epizoótico clássico no momento da colheita dos embriões/oócitos;
+— não apresentam qualquer sintoma clínico de tremor epizoótico clássico no momento da colheita dos embriões/óvulos,
 
-ii) embriões/oócitos de ovinos com o genótipo de proteína de prião ARR/ARR.
+ii) embriões/óvulos de ovinos portadores de pelo menos um alelo ARR.
 
 h) só pode ser introduzido o sémen de ovinos e caprinos a seguir especificados:
 
@@ -66,17 +66,17 @@ e) não foi confirmado nenhum caso de tremor epizoótico clássico;
 
 f) todos os ovinos e caprinos com mais de 18 meses abatidos para consumo humano são inspecionados por um veterinário oficial e todos aqueles que apresentem sintomas de doença emaciante, sintomas neurológicos ou enviados para abate de emergência são testados num laboratório para deteção de tremor epizoótico clássico segundo os métodos laboratoriais e os protocolos enunciados no anexo X, capítulo C, parte 3, ponto 3.2.
 
-g) só podem ser introduzidos os embriões/oócitos de ovinos e caprinos a seguir especificados:
+g) só podem ser introduzidos os embriões/óvulos de ovinos e caprinos a seguir especificados:
 
-i) embriões/oócitos de animais dadores que permaneceram desde o seu nascimento no território de um Estado-Membro com um risco negligenciável de tremor epizoótico clássico, ou numa exploração com um risco controlado ou negligenciável de tremor epizoótico clássico, ou que preencham os seguintes requisitos:
+i) embriões/óvulos de animais dadores que permaneceram desde o seu nascimento no território de um Estado-Membro com um risco negligenciável de tremor epizoótico clássico, ou numa exploração com um risco negligenciável ou controlado de tremor epizoótico clássico, ou que preencham os seguintes requisitos:
 
-— encontram-se permanentemente identificados a fim de permitir determinar qual a exploração de nascimento;
+— encontram-se permanentemente identificados a fim de permitir determinar qual a exploração de nascimento,
 
-— foram mantidos desde o nascimento em explorações nas quais, durante a sua permanência, não foi confirmado qualquer caso de tremor epizoótico clássico;
+— foram mantidos desde o nascimento em explorações nas quais, durante a sua permanência, não foi confirmado qualquer caso de tremor epizoótico clássico,
 
-— não apresentam qualquer sintoma clínico de tremor epizoótico clássico no momento da colheita dos embriões/oócitos;
+— não apresentam qualquer sintoma clínico de tremor epizoótico clássico no momento da colheita dos embriões/óvulos,
 
-ii) embriões/oócitos de ovinos com o genótipo de proteína de prião ARR/ARR.
+ii) embriões/óvulos de ovinos portadores de pelo menos um alelo ARR.
 
 h) só pode ser introduzido o sémen de ovinos e caprinos a seguir especificados:
 

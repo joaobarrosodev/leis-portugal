@@ -30,4 +30,4 @@ c) ser recolhidos de animais que tenham permanecido sem interrupção, desde o n
 
 d) no caso de sémen de ovinos, ser recolhido de machos com o genótipo de proteína de prião ARR/ARR; ou
 
-e) no caso de embriões de ovinos, devem ser do genótipo de proteína de prião ARR/ARR.
+e) no caso de embriões de ovinos, ser portadores de pelo menos um alelo ARR.

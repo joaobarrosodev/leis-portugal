@@ -16,4 +16,4 @@ iv) a alimentação de animais das espécies ovina e caprina com farinhas de car
 
 i) no caso de sémen de ovinos, ser recolhido de machos com o genótipo de proteína de prião ARR/ARR;
 
-ii) no caso de embriões de ovinos, serem do genótipo de proteína de prião ARR/ARR.
+ii) no caso de embriões de ovinos, os embriões serem portadores de pelo menos um alelo ARR.

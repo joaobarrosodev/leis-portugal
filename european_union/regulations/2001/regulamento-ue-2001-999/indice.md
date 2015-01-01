@@ -106,7 +106,7 @@
 
 [1. Estrutura da análise dos riscos](anexo-ii/1-estrutura-da-analise-dos-riscos.md)
 
-[2. Avaliação da libertação (desafio externo)](anexo-ii/2-avaliacao-da-libertacao-desafio-externo.md)
+[2. Avaliação da entrada (desafio externo)](anexo-ii/2-avaliacao-da-entrada-desafio-externo.md)
 
 [3. Avaliação da exposição](anexo-ii/3-avaliacao-da-exposicao.md)
 
@@ -384,11 +384,11 @@
 
 ### CAPÍTULO B
 
-[Laboratório comunitário de referência](anexo-x/laboratorio-comunitario-de-referencia.md)
+[Laboratório de referência da UE](anexo-x/laboratorio-de-referencia-da-ue.md)
 
 ### CAPÍTULO C
 
-### Amostragem e métodos laboratoriais
+### Amostragem e análises laboratoriais
 
 [1. Amostragem](anexo-x/1-amostragem.md)
 
@@ -396,7 +396,7 @@
 
 ### 3. Métodos e protocolos
 
-### 3.1. Análises laboratoriais para detecção da presença de EEB nos bovinos
+### 3.1. Análises laboratoriais para deteção da presença de EEB nos bovinos
 
 [a) Casos suspeitos](anexo-x/a-casos-suspeitos.md)
 
@@ -404,17 +404,21 @@
 
 [c) Análises suplementares aos casos positivos de EET](anexo-x/c-analises-suplementares-aos-casos-positivos-de-eet.md)
 
-### 3.2. Análises laboratoriais para detecção da presença de EET nos ovinos e caprinos
+### 3.2. Análises laboratoriais para deteção da presença de EET nos ovinos e caprinos
 
 [a) Casos suspeitos](anexo-x/a-casos-suspeitos-2.md)
 
 [b) Vigilância das EET](anexo-x/b-vigilancia-das-eet.md)
 
-[c) Análises suplementares aos casos positivos de EET](anexo-x/c-analises-suplementares-aos-casos-positivos-de-eet-2.md)
+### c) Análises suplementares aos casos positivos de EET
 
-[d) Laboratórios aprovados para realização de mais exames através de métodos de tipagem molecular](anexo-x/d-laboratorios-aprovados-para-realizacao-de-mais-exames-atra.md)
+[i) Análise molecular primária com um método de Western blotting discriminatório](anexo-x/i-analise-molecular-primaria-com-um-metodo-de-western-blotti.md)
 
-[3.3. Análises laboratoriais para detecção da presença de EET em espécies que não as referidas nos pontos 3.1 e 3.2.](anexo-x/3-3-analises-laboratoriais-para-deteccao-da-presenca-de-eet.md)
+[ii) Análise molecular secundária com métodos adicionais de análise molecular](anexo-x/ii-analise-molecular-secundaria-com-metodos-adicionais-de-an.md)
+
+[iii) Bioensaio em ratos](anexo-x/iii-bioensaio-em-ratos.md)
+
+[3.3. Análises laboratoriais para deteção da presença de EET em espécies que não as referidas nos pontos 3.1 e 3.2.](anexo-x/3-3-analises-laboratoriais-para-detecao-da-presenca-de-eet-e.md)
 
 [4. Testes rápidos](anexo-x/4-testes-rapidos.md)
 
@@ -422,70 +426,68 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0001)) JO C 45 de 19.2.1999, p. 2 e
+> ([^1^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0001)) JO C 45 de 19.2.1999, p. 2 e
 
 > JO C 120 E de 24.4.2001, p. 89.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0002)) JO C 258 de 10.9.1999, p. 19.
+> ([^2^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0002)) JO C 258 de 10.9.1999, p. 19.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 17 de Maio de 2000 (JO C 59 de 23.2.2001, p. 93), posição comum do Conselho de 12 de Fevereiro de 2001 (JO C 88 de 19.3.2001, p. 1) e decisão do Parlamento Europeu de 3 de Maio de 2001.
+> ([^3^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 17 de Maio de 2000 (JO C 59 de 23.2.2001, p. 93), posição comum do Conselho de 12 de Fevereiro de 2001 (JO C 88 de 19.3.2001, p. 1) e decisão do Parlamento Europeu de 3 de Maio de 2001.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0004)) JO L 273 de 10.10.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 208/2006 da Comissão (JO L 36 de 8.2.2006, p. 25).
+> ([^4^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0004)) JO L 273 de 10.10.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 208/2006 da Comissão (JO L 36 de 8.2.2006, p. 25).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0005)) JO C 174 E de 14.7.2005, p. 178.
+> ([^5^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0005)) JO C 174 E de 14.7.2005, p. 178.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0007)) Directiva 89/662/CEE do Conselho, de 11 de Dezembro de 1989, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno (JO L 395 de 30.12.1989, p. 13). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho (JO L 62 de 15.3.1993, p. 49).
+> ([^7^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0007)) Directiva 89/662/CEE do Conselho, de 11 de Dezembro de 1989, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno (JO L 395 de 30.12.1989, p. 13). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho (JO L 62 de 15.3.1993, p. 49).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0008)) Directiva 90/425/CEE do Conselho, de 26 de Junho de 1990, relativa aos controlos veterinários e zootécnicos aplicáveis ao comércio intracomunitário de certos animais vivos e produtos, na perspectiva da realização do mercado interno (JO L 224 de 18.8.1990, p. 29). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho.
+> ([^8^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0008)) Directiva 90/425/CEE do Conselho, de 26 de Junho de 1990, relativa aos controlos veterinários e zootécnicos aplicáveis ao comércio intracomunitário de certos animais vivos e produtos, na perspectiva da realização do mercado interno (JO L 224 de 18.8.1990, p. 29). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0009)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de Julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0009)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de Julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0010)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO 121 de 29.7.1964, p. 1977/64). Directiva com a última redacção que lhe foi dada pela Directiva 2000/20/CE do Parlamento Europeu e do Conselho (JO L 163 de 4.7.2000, p. 35).
+> ([^10^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0010)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO 121 de 29.7.1964, p. 1977/64). Directiva com a última redacção que lhe foi dada pela Directiva 2000/20/CE do Parlamento Europeu e do Conselho (JO L 163 de 4.7.2000, p. 35).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0011)) Directiva 91/68/CEE do Conselho, de 28 de Janeiro de 1991, relativa às condições de polícia sanitária que regem as trocas comerciais intracomunitárias de ovinos e caprinos (JO L 46 de 19.12.1991, p. 19). Directiva com a última redacção que lhe foi dada pela Decisão 94/953/CE da Comissão (JO L 371 de 31.12.1994, p. 14).
+> ([^11^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0011)) Directiva 91/68/CEE do Conselho, de 28 de Janeiro de 1991, relativa às condições de polícia sanitária que regem as trocas comerciais intracomunitárias de ovinos e caprinos (JO L 46 de 19.12.1991, p. 19). Directiva com a última redacção que lhe foi dada pela Decisão 94/953/CE da Comissão (JO L 371 de 31.12.1994, p. 14).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0012)) Directiva 91/496/CEE do Conselho, de 15 de Julho de 1991, que fixa os princípios relativos à organização dos controlos veterinários dos animais provenientes de países terceiros introduzidos na Comunidade e que altera as Directivas 89/662/CEE, 90/425/CEE e 90/675/CEE (JO L 268 de 24.9.1991, p. 56). Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE do Conselho (JO L 162 de 1.7.1996, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0012)) Directiva 91/496/CEE do Conselho, de 15 de Julho de 1991, que fixa os princípios relativos à organização dos controlos veterinários dos animais provenientes de países terceiros introduzidos na Comunidade e que altera as Directivas 89/662/CEE, 90/425/CEE e 90/675/CEE (JO L 268 de 24.9.1991, p. 56). Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE do Conselho (JO L 162 de 1.7.1996, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0013)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.11.1998, p. 9).
+> ([^13^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0013)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.11.1998, p. 9).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0014)) Directiva 82/894/CEE do Conselho, de 21 de Dezembro de 1982, relativa à notificação de doenças dos animais na Comunidade (JO L 378 de 31.12.1982, p. 58). Directiva com a última redacção que lhe foi dada pela Decisão 2000/556/CE da Comissão (JO L 235 de 19.9.2000, p. 27).
+> ([^14^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0014)) Directiva 82/894/CEE do Conselho, de 21 de Dezembro de 1982, relativa à notificação de doenças dos animais na Comunidade (JO L 378 de 31.12.1982, p. 58). Directiva com a última redacção que lhe foi dada pela Decisão 2000/556/CE da Comissão (JO L 235 de 19.9.2000, p. 27).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0015)) OJ L 300, 14.11.2009, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0015)) OJ L 300, 14.11.2009, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0016)) JO L 54 de 26.2.2011, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0016)) JO L 54 de 26.2.2011, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0017)) JO L 31 de 1.2.2002, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0017)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0018)) JO L 229 de 1.9.2009, p. 1.
+> ([^18^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0018)) JO L 229 de 1.9.2009, p. 1.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0019)) JO L 328 de 24.11.2006, p. 14.
+> ([^19^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0019)) JO L 328 de 24.11.2006, p. 14.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0020)) http://vla.defra.gov.uk/science/docs/sci_tse_rl_handbookv4jan10.pdf
+> ([^20^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0020)) http://vla.defra.gov.uk/science/docs/sci_tse_rl_handbookv4jan10.pdf
 
-> ([^21^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0021)) JO L 349 de 24.12.2002, p. 105.
+> ([^21^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0021)) JO L 349 de 24.12.2002, p. 105.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0022)) http://vla.defra.gov.uk/science/docs/sci_tse_rl_2blot.pdf
+> ([^22^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0022)) http://vla.defra.gov.uk/science/docs/sci_tse_rl_2blot.pdf
 
-> ([^23^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0023)) JO L 5 de 9.1.2004, p. 8.
+> ([^23^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0023)) JO L 5 de 9.1.2004, p. 8.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0024)) A prevalência de delineamento é usada para determinar a dimensão de um inquérito com testes em termos de pontuação-objectivo. Se a prevalência real for superior à prevalência de delineamento seleccionada, a probabilidade de detectar a doença com o estudo é muito elevada.
+> ([^24^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0024)) A prevalência de delineamento é usada para determinar a dimensão de um inquérito com testes em termos de pontuação-objectivo. Se a prevalência real for superior à prevalência de delineamento seleccionada, a probabilidade de detectar a doença com o estudo é muito elevada.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0029)) JO L 139 de 30.4.2004, p. 55.
+> ([^25^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0029)) JO L 139 de 30.4.2004, p. 55.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0030)) JO L 139 de 30.4.2004, p. 206.
+> ([^26^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0030)) JO L 139 de 30.4.2004, p. 206.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0031)) JO L 99 de 20.4.1996, p. 14.
+> ([^27^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0031)) JO L 99 de 20.4.1996, p. 14.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0032)) JO L 204 de 11.8.2000, p. 1.
+> ([^28^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0032)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0035)) JO L 54 de 26.2.2009, p. 1.
+> ([^29^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0035)) JO L 54 de 26.2.2009, p. 1.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0036)) JO L 21 de 28.1.2004, p. 11.
+> ([^30^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0036)) JO L 21 de 28.1.2004, p. 11.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0037)) JO L 300 de 14.11.2009, p. 1.
+> ([^31^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0037)) JO L 300 de 14.11.2009, p. 1.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0038)) JO L 368 de 23.12.2006, p. 15.
-
-> ([^33^](http://publications.europa.eu/resource/cellar/2525bc4d-8ebb-4560-bdf0-15d763dfaff4.0018.03/DOC_1#src.E0039)) http://vla.defra.gov.uk/science/docs/sci_tse_rl_2blot.pdf
+> ([^32^](http://publications.europa.eu/resource/cellar/b3b8ff0c-9b7b-4b9b-82ef-ace3b1620e2f.0014.02/DOC_1#src.E0038)) JO L 368 de 23.12.2006, p. 15.

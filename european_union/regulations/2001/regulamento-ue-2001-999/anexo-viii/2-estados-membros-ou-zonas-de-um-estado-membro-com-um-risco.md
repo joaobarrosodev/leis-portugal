@@ -23,3 +23,7 @@ e) introdução de ovinos e caprinos e respetivos sémen e embriões proveniente
 f) introdução de ovinos e caprinos e respetivos sémen e embriões provenientes de países terceiros em conformidade com o capítulo E ou capítulo H do anexo IX.
 
 2.2. O estatuto de risco negligenciável de tremor epizoótico clássico do Estado-Membro ou da zona do Estado-Membro pode ser aprovado em conformidade com o procedimento referido no artigo 24.º, n.º 2.
+
+2.3. Os Estados-Membros ou zonas de um Estado-Membro com um risco negligenciável de tremor epizoótico clássico são os seguintes:
+
+— Áustria.
