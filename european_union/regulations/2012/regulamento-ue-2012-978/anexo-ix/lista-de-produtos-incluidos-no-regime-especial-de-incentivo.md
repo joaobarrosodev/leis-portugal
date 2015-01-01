@@ -47,7 +47,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0409 00 00 | Mel natural |  |  |  |
 | 0410 00 00 | Produtos comestíveis de origem animal, não especificados nem compreendidos em outras posições |  |  |  |
 | 05 | 0511 99 39 | Esponjas naturais de origem animal, outras que não em bruto |  |  |
-| S-1b | 03 | Chapter 3 [(^1^)](http://publications.europa.eu/resource/cellar/1757f2ec-06ff-4453-871a-02e19eb1c59b.0014.02/DOC_1#E0018) | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |
+| S-1b | 03 | Chapter 3 [(^1^)](http://publications.europa.eu/resource/cellar/d02ad8d5-697a-4ca7-b6cd-cc77063b282e.0014.02/DOC_6#E0019) | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |
 | S-2a | 06 | Capítulo 6 | Plantas vivas e produtos de floricultura; bolbos (bulbos), raízes e semelhantes; flores, cortadas para ramos ou para ornamentação |  |
 | S-2b | 07 | 0701 | Batatas, frescas ou refrigeradas |  |
 | 0703 10 | Cebolas e chalotas, frescas ou refrigeradas |  |  |  |
@@ -184,13 +184,14 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 1602 90 91 |  |  |  |  |
 | 1602 90 95 |  |  |  |  |
 | 1602 90 99 |  |  |  |  |
-| 1602 90 78 |  |  |  |  |
+| [▼C2](http://publications.europa.eu/resource/celex/32012R0978R%2802%29) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0978) |  |  |  |  |
 | 1603 00 10 | Extratos e sucos de carne, peixes ou crustáceos, moluscos ou outros invertebrados aquáticos, em embalagens imediatas de conteúdo líquido não superior a 1 kg |  |  |  |
 | 1604 | Preparações e conservas de peixes; caviar e seus sucedâneos preparados a partir de ovas de peixe |  |  |  |
 | 1605 | Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas |  |  |  |
 | S-4b | 17 | 1702 50 00 | Frutose quimicamente pura |  |
 | 1702 90 10 | Maltose quimicamente pura |  |  |  |
-| 1704 [(^2^)](http://publications.europa.eu/resource/cellar/1757f2ec-06ff-4453-871a-02e19eb1c59b.0014.02/DOC_1#E0019) | Produtos de confeitaria sem cacau (incluindo o chocolate branco) |  |  |  |
+| 1704 [(^2^)](http://publications.europa.eu/resource/cellar/d02ad8d5-697a-4ca7-b6cd-cc77063b282e.0014.02/DOC_6#E0020) | Produtos de confeitaria sem cacau (incluindo o chocolate branco) |  |  |  |
 | 18 | Capítulo 18 | Cacau e suas preparações |  |  |
 | 19 | Capítulo 19 | Preparações à base de cereais, farinhas, amidos, féculas ou leite; produtos de pastelaria |  |  |
 | 20 | Capítulo 20 | Preparações de produtos hortícolas, de frutas ou de outras partes de plantas |  |  |

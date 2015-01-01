@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-10-31 | Regulamento (UE) n. ° 978/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012 |
 | 2014-02-28 | REGULAMENTO DELEGADO (UE) N. o 154/2013 e mais 3 atos |
 | 2014-10-01 | REGULAMENTO DELEGADO (UE) N. o 1016/2014 |
+| 2015-01-01 | REGULAMENTO DELEGADO (UE) N. o 1015/2014 e mais 3 atos |

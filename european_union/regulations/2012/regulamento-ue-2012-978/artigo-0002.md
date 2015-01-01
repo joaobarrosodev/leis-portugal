@@ -14,7 +14,7 @@ e) «Países beneficiários do SPG+», os países beneficiários do regime espec
 
 f) «Países beneficiários TMA», os países beneficiários do regime especial a favor dos países menos avançados incluídos na lista do Anexo IV;
 
-g) «Direitos da Pauta Aduaneira Comum», os direitos especificados na segunda parte do Anexo I do Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^8^](http://publications.europa.eu/resource/cellar/1757f2ec-06ff-4453-871a-02e19eb1c59b.0014.02/DOC_1#E0008)), com exceção dos direitos estabelecidos no âmbito de contingentes pautais;
+g) «Direitos da Pauta Aduaneira Comum», os direitos especificados na segunda parte do Anexo I do Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^8^](http://publications.europa.eu/resource/cellar/d02ad8d5-697a-4ca7-b6cd-cc77063b282e.0014.02/DOC_6#E0008)), com exceção dos direitos estabelecidos no âmbito de contingentes pautais;
 
 h) «Secção», qualquer uma das secções da Pauta Aduaneira Comum, tal como previsto no Regulamento (CEE) n.º 2658/87 do Conselho;
 

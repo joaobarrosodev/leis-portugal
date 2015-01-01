@@ -17,7 +17,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | S-1a | 01 | 0101 29 90 | Animais vivos da espécie cavalar, exceto reprodutores de raça pura, excluindo os destinados a abate | S |
 | 0101 30 00 | Animais vivos da espécie asinina | S |  |  |
 | 0101 90 00 | Animais vivos da espécie muar | S |  |  |
-| 0104 20 10* | Animais vivos reprodutores de raça pura da espécie caprina | S |  |  |
+| 0104 20 10 * | Animais vivos reprodutores de raça pura da espécie caprina | S |  |  |
 | 0106 14 10 | Coelhos domésticos vivos | S |  |  |
 | 0106 39 10 | Pombos vivos | S |  |  |
 | 02 | 0205 00 | Carnes de animais das espécies cavalar, asinina e muar, frescas, refrigeradas ou congeladas | S |  |
@@ -29,8 +29,8 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0208 90 70 | Coxas de rã | NS |  |  |
 | 0210 99 10 | Carnes de cavalo, salgadas, em salmoura ou secas | S |  |  |
 | 0210 99 59 | Miudezas de animais da espécie bovina, salgadas ou em salmoura, secas ou fumadas, exceto pilares de diafragma e diafragmas | S |  |  |
-| ex021099 85 | Miudezas de animais das espécies ovina ou caprina, salgadas ou em salmoura, secas ou fumadas (defumadas) | S |  |  |
-| ex021099 85 | Miudezas, salgadas ou em salmoura, secas ou fumadas (defumadas), exceto de fígados de aves domésticas, excluindo animais das espécies suína doméstica, bovina, ovina ou caprina | S |  |  |
+| ex 0210 99 85 | Miudezas de animais das espécies ovina ou caprina, salgadas ou em salmoura, secas ou fumadas (defumadas) | S |  |  |
+| ex 0210 99 85 | Miudezas, salgadas ou em salmoura, secas ou fumadas (defumadas), exceto de fígados de aves domésticas, excluindo animais das espécies suína doméstica, bovina, ovina ou caprina | S |  |  |
 | 04 | 0403 10 51 | Iogurte aromatizado ou adicionado de frutas ou de cacau | S |  |
 | 0403 10 53 |  |  |  |  |
 | 0403 10 59 |  |  |  |  |
@@ -59,28 +59,28 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0704 | Couve, couve-flor, repolho ou couve frisada, couve-rábano e produtos comestíveis semelhantes do género Brassica, frescos ou refrigerados | S |  |  |
 | 0705 | Alface (*Lactuca sativa*) e chicórias (*Cichorium* spp.), frescas ou refrigeradas | S |  |  |
 | 0706 | Cenouras, nabos, beterrabas para salada, cercefi, aipos, rabanetes e outras raízes comestíveis semelhantes, frescos ou refrigerados | S |  |  |
-| ex070700 05 | Pepinos, frescos ou refrigerados, de 16 de maio a 31 de outubro | S |  |  |
+| ex 0707 00 05 | Pepinos, frescos ou refrigerados, de 16 de maio a 31 de outubro | S |  |  |
 | 0708 | Legumes de vagem, com ou sem vagem, frescos ou refrigerados | S |  |  |
 | 0709 20 00 | Espargos (aspargos), frescos ou refrigerados | S |  |  |
 | 0709 30 00 | Beringelas, frescas ou refrigeradas | S |  |  |
 | 0709 40 00 | Aipo, exceto aipo-rábano, fresco ou refrigerado | S |  |  |
-| 0709 51 00 ex07 09 59 | Cogumelos, frescos ou refrigerados, exceto os produtos da subposição 0709 59 50 | S |  |  |
+| 0709 51 00 ex 0709 59 | Cogumelos, frescos ou refrigerados, exceto os produtos da subposição 0709 59 50 | S |  |  |
 | 0709 60 10 | Pimentos doces ou pimentões, frescos ou refrigerados | S |  |  |
 | 0709 60 99 | Pimentos dos géneros *Capsicum* ou *Pimenta*, frescos ou refrigerados, exceto pimentos doces ou pimentões, excluindo os destinados ao fabrico de capsicina ou de tinturas de oleorresinas de Capsicum, e excluindo os destinados ao fabrico industrial de óleos essenciais ou de resinoides | S |  |  |
 | 0709 70 00 | Espinafres, espinafres-da-nova-zelândia e espinafres gigantes, frescos ou refrigerados | S |  |  |
-| ex070991 00 | Alcachofras, frescas ou refrigeradas, de 1 de julho a 31 de outubro |  |  |  |
-| 0709 92 10* | Azeitonas, frescas ou refrigeradas, não destinadas à produção de azeite |  |  |  |
+| ex 0709 91 00 | Alcachofras, frescas ou refrigeradas, de 1 de julho a 31 de outubro |  |  |  |
+| 0709 92 10 * | Azeitonas, frescas ou refrigeradas, não destinadas à produção de azeite |  |  |  |
 | 0709 93 10 | Aboborinhas, frescas ou refrigeradas |  |  |  |
 | 0709 93 90 0709 99 90 | Outros produtos hortícolas, frescos ou refrigerados |  |  |  |
 | 0709 99 10 | Saladas, frescas ou refrigeradas, exceto alfaces (*Lactuca sativa*) e chicórias (*Cichorium* spp.) | S |  |  |
 | 0709 99 20 | Acelgas e cardos, frescos ou refrigerados | S |  |  |
 | 0709 99 40 | Alcaparras, frescas ou refrigeradas | S |  |  |
 | 0709 99 50 | Funcho, fresco ou refrigerado | S |  |  |
-| ex07 10 | Produtos hortícolas, não cozidos ou cozidos em água ou vapor, congelados, exceto os produtos da subposição 0710 80 85 | S |  |  |
-| ex07 11 | Produtos hortícolas conservados transitoriamente (por exemplo, com gás sulfuroso ou água salgada, sulfurada ou adicionada de outras substâncias destinadas a assegurar transitoriamente a sua conservação), mas impróprios para a alimentação nesse estado, exceto os produtos da subposição 0711 20 90 | S |  |  |
-| ex07 12 | Produtos hortícolas secos, inteiros, cortados em pedaços ou fatias, ou ainda triturados ou em pó, mas sem qualquer outro preparo, exceto azeitonas e os produtos das subposições 0712 90 19 | S |  |  |
+| ex 07 10 | Produtos hortícolas, não cozidos ou cozidos em água ou vapor, congelados, exceto os produtos da subposição 0710 80 85 | S |  |  |
+| ex 07 11 | Produtos hortícolas conservados transitoriamente (por exemplo, com gás sulfuroso ou água salgada, sulfurada ou adicionada de outras substâncias destinadas a assegurar transitoriamente a sua conservação), mas impróprios para a alimentação nesse estado, exceto os produtos da subposição 0711 20 90 | S |  |  |
+| ex 07 12 | Produtos hortícolas secos, inteiros, cortados em pedaços ou fatias, ou ainda triturados ou em pó, mas sem qualquer outro preparo, exceto azeitonas e os produtos das subposições 0712 90 19 | S |  |  |
 | 0713 | Legumes de vagem, secos, em grão, mesmo pelados ou partidos | S |  |  |
-| 0714 20 10* | Batatas-doces, frescas, inteiras, destinadas à alimentação humana | NS |  |  |
+| 0714 20 10 * | Batatas-doces, frescas, inteiras, destinadas à alimentação humana | NS |  |  |
 | 0714 20 90 | Batatas-doces, frescas, refrigeradas, congeladas ou secas, mesmo cortadas em pedaços ou em *pellets*, exceto frescas e inteiras, destinadas à alimentação humana | S |  |  |
 | 0714 90 90 | Tupinambos e raízes ou tubérculos semelhantes, com elevado teor de inulina, frescos, refrigerados, congelados ou secos, mesmo cortados em pedaços ou em *pellets*; medula de sagueiro | NS |  |  |
 | 08 | 0802 11 90 | Amêndoas, frescas ou secas, mesmo sem casca, exceto amargas | S |  |
@@ -101,26 +101,26 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0804 20 90 |  |  |  |  |
 | 0804 30 00 | Ananases, frescos ou secos | S |  |  |
 | 0804 40 00 | Abacates, frescos ou secos | S |  |  |
-| ex08 05 20 | Tangerinas, mandarinas e satsumas, e clementinas, wilkings e outros citrinos híbridos semelhantes, frescos ou secos, de 1 de março a 31 de outubro | S |  |  |
+| ex 0805 20 | Tangerinas, mandarinas e satsumas, e clementinas, wilkings e outros citrinos híbridos semelhantes, frescos ou secos, de 1 de março a 31 de outubro | S |  |  |
 | 0805 40 00 | Toranjas e pomelos, frescos ou secos | NS |  |  |
 | 0805 50 90 | Limas (*Citrus aurantifolia, Citrus latifolia*), frescas ou secas | S |  |  |
 | 0805 90 00 | Outros citrinos, frescos ou secos | S |  |  |
-| ex080610 10 | Uvas de mesa, frescas, de 1 de janeiro a 20 de julho e de 21 de novembro a 31 de dezembro, exceto uvas da variedade Imperador (*Vitis vinifera* cv.), de 1 de dezembro a 31 de dezembro | S |  |  |
+| ex 0806 10 10 | Uvas de mesa, frescas, de 1 de janeiro a 20 de julho e de 21 de novembro a 31 de dezembro, exceto uvas da variedade Imperador (*Vitis vinifera* cv.), de 1 de dezembro a 31 de dezembro | S |  |  |
 | 0806 10 90 | Outras uvas, frescas | S |  |  |
-| ex08 06 20 | Uvas secas (passas), exceto os produtos da subposição ex080620 30 apresentados em embalagens imediatas de conteúdo líquido superior a 2 kg | S |  |  |
+| ex 0806 20 | Uvas secas (passas), exceto os produtos da subposição ex 0806 20 30 apresentados em embalagens imediatas de conteúdo líquido superior a 2 kg | S |  |  |
 | 0807 11 00 | Melões e melancias, frescos | S |  |  |
 | 0807 19 00 |  |  |  |  |
 | 0808 10 10 | Maçãs para sidra, frescas, a granel, de 16 de setembro a 15 de dezembro | S |  |  |
 | 0808 30 10 | Peras para perada, a granel, de 1 de agosto a 31 de dezembro | S |  |  |
-| ex080830 90 | Outras peras, frescas, de 1 de maio a 30 de junho | S |  |  |
+| ex 0808 30 90 | Outras peras, frescas, de 1 de maio a 30 de junho | S |  |  |
 | 0808 40 00 | Marmelos, frescos | S |  |  |
-| ex080910 00 | Damascos, frescos, de 1 de janeiro a 31 de maio e de 1 de agosto a 31 de dezembro | S |  |  |
+| ex 0809 10 00 | Damascos, frescos, de 1 de janeiro a 31 de maio e de 1 de agosto a 31 de dezembro | S |  |  |
 | 0809 21 00 | Ginjas (*Prunus cerasus*), frescas | S |  |  |
-| ex08 09 29 | Cerejas, frescas, de 1 de janeiro a 20 de maio e de 11 de agosto a 31 de dezembro, exceto ginjas (*Prunus cerasus*) | S |  |  |
-| ex08 09 30 | Pêssegos, incluindo as nectarinas, de 1 de janeiro a 10 de junho e de 1 de outubro a 31 de dezembro | S |  |  |
-| ex080940 05 | Ameixas, frescas, de 1 de janeiro a 10 de junho e de 1 de outubro a 31 de dezembro | S |  |  |
+| ex 0809 29 | Cerejas, frescas, de 1 de janeiro a 20 de maio e de 11 de agosto a 31 de dezembro, exceto ginjas (*Prunus cerasus*) | S |  |  |
+| ex 0809 30 | Pêssegos, incluindo as nectarinas, de 1 de janeiro a 10 de junho e de 1 de outubro a 31 de dezembro | S |  |  |
+| ex 0809 40 05 | Ameixas, frescas, de 1 de janeiro a 10 de junho e de 1 de outubro a 31 de dezembro | S |  |  |
 | 0809 40 90 | Abrunhos, frescos | S |  |  |
-| ex081010 00 | Morangos, frescos, de 1 de janeiro a 30 de abril e de 1 de agosto a 31 de dezembro | S |  |  |
+| ex 0810 10 00 | Morangos, frescos, de 1 de janeiro a 30 de abril e de 1 de agosto a 31 de dezembro | S |  |  |
 | 0810 20 | Framboesas, amoras, incluindo as silvestres, e amoras-framboesas, frescas | S |  |  |
 | 0810 30 00 | Groselhas, incluído o cassis, frescas | S |  |  |
 | 0810 40 30 | Mirtilos (frutos do *Vaccinium myrtillus*), frescos | S |  |  |
@@ -130,8 +130,8 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0810 60 00 | Duriangos (duriões), frescos | S |  |  |
 | 0810 70 00 | Dióspiros (caquis) | S |  |  |
 | 0810 90 75 | Outras frutas frescas |  |  |  |
-| ex08 11 | Frutas, não cozidas ou cozidas em água ou vapor, congeladas, mesmo adicionadas de açúcar ou de outros edulcorantes, exceto os produtos das subposições 0811 10 e 0811 20 | S |  |  |
-| ex08 12 | Frutas conservadas transitoriamente (por exemplo, com gás sulfuroso ou água salgada, sulfurada ou adicionada de outras substâncias destinadas a assegurar transitoriamente a sua conservação), mas impróprias para a alimentação nesse estado, exceto os produtos da subposição 0812 90 30 | S |  |  |
+| ex 08 11 | Frutas, não cozidas ou cozidas em água ou vapor, congeladas, mesmo adicionadas de açúcar ou de outros edulcorantes, exceto os produtos das subposições 0811 10 e 0811 20 | S |  |  |
+| ex 08 12 | Frutas conservadas transitoriamente (por exemplo, com gás sulfuroso ou água salgada, sulfurada ou adicionada de outras substâncias destinadas a assegurar transitoriamente a sua conservação), mas impróprias para a alimentação nesse estado, exceto os produtos da subposição 0812 90 30 | S |  |  |
 | 0812 90 30 | Papaias (mamões) | NS |  |  |
 | 0813 10 00 | Damascos, secos | S |  |  |
 | 0813 20 00 | Ameixas | S |  |  |
@@ -140,9 +140,9 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0813 40 30 | Peras, secas | S |  |  |
 | 0813 40 50 | Papaias (mamões), secas | NS |  |  |
 | 0813 40 95 | Outras frutas, secas, exceto as das posições 0801 a 0806 | NS |  |  |
-| 0813 50 12 | Misturas de frutas secas (exceto das frutas incluídas nas posições 0801 a 0806), de papaias (mamões), tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e pitaiaiás, mas sem ameixas | S |  |  |
-| 0813 50 15 | Outras misturas de frutas secas (exceto das frutas incluídas nas posições 0801 a 0806), sem ameixas | S |  |  |
-| 0813 50 19 | Misturas de frutas secas (exceto das frutas incluídas nas posições 0801 a 0806), com ameixas | S |  |  |
+| 0813 50 12 | Misturas de frutas secas (exceto das frutas incluídas nas posições 0801 a 0806 ), de papaias (mamões), tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e pitaiaiás, mas sem ameixas | S |  |  |
+| 0813 50 15 | Outras misturas de frutas secas (exceto das frutas incluídas nas posições 0801 a 0806 ), sem ameixas | S |  |  |
+| 0813 50 19 | Misturas de frutas secas (exceto das frutas incluídas nas posições 0801 a 0806 ), com ameixas | S |  |  |
 | 0813 50 31 | Misturas constituídas exclusivamente de nozes tropicais das posições 0801 e 0802 | S |  |  |
 | 0813 50 39 | Misturas constituídas exclusivamente de frutas de casca rija das posições 0801 e 0802, exceto de nozes tropicais | S |  |  |
 | 0813 50 91 | Outras misturas de frutas secas e de frutas de casca rija do capítulo 8, com ameixas ou figos | S |  |  |
@@ -192,7 +192,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 1513 | Óleo de coco (óleo de copra), de amêndoa de palmiste ou de babaçu, e respetivas frações, mesmo refinados, mas não quimicamente modificados | S |  |  |
 | 1514 | Óleos de nabo silvestre, de colza ou de mostarda, e respetivas frações, mesmo refinados, mas não quimicamente modificados | S |  |  |
 | 1515 | Outras gorduras e óleos vegetais (incluindo o óleo de jojoba) e respetivas frações, fixos, mesmo refinados, mas não quimicamente modificados | S |  |  |
-| ex15 16 | Gorduras e óleos animais ou vegetais, e respetivas frações, parcial ou totalmente hidrogenados, interesterificados, reesterificados ou elaidinizados, mesmo refinados, mas não preparados de outro modo, exceto os produtos da subposição 1516 20 10 | S |  |  |
+| ex 15 16 | Gorduras e óleos animais ou vegetais, e respetivas frações, parcial ou totalmente hidrogenados, interesterificados, reesterificados ou elaidinizados, mesmo refinados, mas não preparados de outro modo, exceto os produtos da subposição 1516 20 10 | S |  |  |
 | 1516 20 10 | Óleos de rícino hidrogenados, denominados «opalwax» | NS |  |  |
 | 1517 | Margarina; misturas ou preparações alimentícias de gorduras ou de óleos animais ou vegetais ou de frações das diferentes gorduras ou óleos do capítulo 15, exceto as gorduras e óleos alimentícios, e respetivas frações, da posição 1516 | S |  |  |
 | 1518 00 | Gorduras e óleos animais ou vegetais, e respetivas frações, cozidos, oxidados, desidratados, sulfurados, soprados, estandolizados ou modificados quimicamente por qualquer outro processo, com exclusão dos da posição 1516; misturas ou preparações não alimentícias de gorduras ou de óleos animais ou vegetais ou de frações de diferentes gorduras ou óleos do capítulo 15, não especificadas nem compreendidas em outras posições | S |  |  |
@@ -209,7 +209,8 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 1602 90 91 |  |  |  |  |
 | 1602 90 95 |  |  |  |  |
 | 1602 90 99 |  |  |  |  |
-| 1602 90 78 |  |  |  |  |
+| [▼C2](http://publications.europa.eu/resource/celex/32012R0978R%2802%29) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0978) |  |  |  |  |
 | 1603 00 10 | Extratos e sucos de carne, peixes ou crustáceos, moluscos ou outros invertebrados aquáticos, em embalagens imediatas de conteúdo líquido não superior a 1 kg | S |  |  |
 | 1604 | Preparações e conservas de peixes; caviar e seus sucedâneos preparados a partir de ovas de peixe | S |  |  |
 | 1605 | Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas | S |  |  |
@@ -243,7 +244,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 27 | Capítulo 27 | Combustíveis minerais, óleos minerais e produtos da sua destilação; matérias betuminosas; ceras minerais | NS |  |
 | S-6a | 28 | 2801 | Flúor, cloro, bromo e iodo | NS |
 | 2802 00 00 | Enxofre sublimado ou precipitado; enxofre coloidal | NS |  |  |
-| ex28 04 | Hidrogénio, gases raros e outros elementos não metálicos, exceto os produtos da subposição 2804 69 00 | NS |  |  |
+| ex 28 04 | Hidrogénio, gases raros e outros elementos não metálicos, exceto os produtos da subposição 2804 69 00 | NS |  |  |
 | 2805 19 | Metais alcalinos ou alcalino terrosos que não sódio e cálcio | NS |  |  |
 | 2805 30 | Metais de terras raras, escândio e ítrio, mesmo misturados ou ligados entre si | NS |  |  |
 | 2806 | Cloreto de hidrogénio (ácido clorídrico); ácido clorossulfúrico | NS |  |  |
@@ -266,16 +267,16 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 2822 00 00 | Óxidos e hidróxidos de cobalto; óxidos de cobalto comerciais | NS |  |  |
 | 2823 00 00 | Óxidos de titânio | S |  |  |
 | 2824 | Óxidos de chumbo; mínio (zarcão) e mínio-laranja (mine-orange) | NS |  |  |
-| ex28 25 | Hidrazina e hidroxilamina, e seus sais inorgânicos; outras bases inorgânicas; outros óxidos, hidróxidos e peróxidos de metais, exceto os produtos das subposições 2825 10 00 e 2825 80 00 | NS |  |  |
+| ex 28 25 | Hidrazina e hidroxilamina, e seus sais inorgânicos; outras bases inorgânicas; outros óxidos, hidróxidos e peróxidos de metais, exceto os produtos das subposições 2825 10 00 e 2825 80 00 | NS |  |  |
 | 2825 10 00 | Hidrazina e hidroxilamina, e seus sais inorgânicos | S |  |  |
 | 2825 80 00 | Óxidos de antimónio | S |  |  |
 | 2826 | Fluoretos; fluorossilicatos, fluoroaluminatos e outros sais complexos de flúor | NS |  |  |
-| ex28 27 | Cloretos, oxicloretos e hidroxicloretos, exceto os produtos das subposições 2827 10 00 e 2827 32 00; brometos e oxibrometos; iodetos e oxiiodetos | NS |  |  |
+| ex 28 27 | Cloretos, oxicloretos e hidroxicloretos, exceto os produtos das subposições 2827 10 00 e 2827 32 00; brometos e oxibrometos; iodetos e oxiiodetos | NS |  |  |
 | 2827 10 00 | Cloreto de amónio | S |  |  |
 | 2827 32 00 | Cloreto de alumínio | S |  |  |
 | 2828 | Hipocloritos; hipoclorito de cálcio comercial; cloritos; hipobromitos | NS |  |  |
 | 2829 | Cloratos e percloratos; bromatos e perbromatos; iodatos e periodatos | NS |  |  |
-| ex28 30 | Sulfuretos, exceto os produtos da subposição 2830 10 00; polissulfuretos, de constituição química definida ou não | NS |  |  |
+| ex 28 30 | Sulfuretos, exceto os produtos da subposição 2830 10 00; polissulfuretos, de constituição química definida ou não | NS |  |  |
 | 2830 10 00 | Sulfuretos de sódio | S |  |  |
 | 2831 | Ditionites e sulfoxilatos | NS |  |  |
 | 2832 | Sulfitos; tiossulfatos | NS |  |  |
@@ -284,77 +285,77 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 2834 21 00 | Nitratos | NS |  |  |
 | 2834 29 |  |  |  |  |
 | 2835 | Fosfinatos (hipofosfitos), fosfonatos (fosfitos) e fosfatos; polifosfatos, de constituição química definida ou não | S |  |  |
-| ex28 36 | Carbonatos, exceto os produtos das subposições 2836 20 00, 2836 40 00 e 2836 60 00; peroxocarbonatos (percarbonatos); carbonato de amónio comercial que contenha carbamato de amónio | NS |  |  |
+| ex 28 36 | Carbonatos, exceto os produtos das subposições 2836 20 00, 2836 40 00 e 2836 60 00; peroxocarbonatos (percarbonatos); carbonato de amónio comercial que contenha carbamato de amónio | NS |  |  |
 | 2836 20 00 | Carbonato dissódico | S |  |  |
 | 2836 40 00 | Carbonatos de potássio | S |  |  |
 | 2836 60 00 | Carbonato de bário | S |  |  |
 | 2837 | Cianetos, oxicianetos e cianetos complexos | NS |  |  |
 | 2839 | Silicatos; silicatos dos metais alcalinos comerciais | NS |  |  |
 | 2840 | Boratos; peroxoboratos (perboratos) | NS |  |  |
-| ex28 41 | Sais dos ácidos oxometálicos ou peroxometálicos, exceto os produtos da subposição 2841 61 00 | NS |  |  |
+| ex 28 41 | Sais dos ácidos oxometálicos ou peroxometálicos, exceto os produtos da subposição 2841 61 00 | NS |  |  |
 | 2841 61 00 | Permanganato de potássio | S |  |  |
 | 2842 | Outros sais dos ácidos ou peroxoácidos inorgânicos (incluindo os aluminossilicatos de constituição química definida ou não), exceto as azidas | NS |  |  |
 | 2843 | Metais preciosos no estado coloidal; compostos inorgânicos ou orgânicos de metais preciosos, de constituição química definida ou não; amálgamas de metais preciosos | NS |  |  |
-| ex284430 11 | Ceramais (*cermets*) que contenham urânio empobrecido em U-235 ou compostos deste produto, exceto em formas brutas | NS |  |  |
-| ex284430 51 | Ceramais (*cermets*) que contenham tório ou compostos deste produto, exceto em formas brutas | NS |  |  |
+| ex 2844 30 11 | Ceramais (*cermets*) que contenham urânio empobrecido em U-235 ou compostos deste produto, exceto em formas brutas | NS |  |  |
+| ex 2844 30 51 | Ceramais (*cermets*) que contenham tório ou compostos deste produto, exceto em formas brutas | NS |  |  |
 | 2845 90 90 | Isótopos não incluídos na posição 2844; seus compostos inorgânicos ou orgânicos, de constituição química definida ou não, exceto deutério e compostos de deutério, hidrogénio e seus compostos, enriquecidos em deutério ou misturas e soluções que contenham estes produtos | NS |  |  |
 | 2846 | Compostos, inorgânicos ou orgânicos, dos metais das terras raras, de ítrio ou de escândio ou das misturas destes metais | NS |  |  |
 | 2847 00 00 | Peróxido de hidrogénio (água oxigenada), mesmo solidificado com ureia | NS |  |  |
 | 2848 00 00 | Fosforetos, de constituição química definida ou não, exceto ferrofósforos | NS |  |  |
-| ex28 49 | Carbonetos de constituição química definida ou não, exceto os produtos das subposições 2849 20 00 e 2849 90 30 | NS |  |  |
+| ex 28 49 | Carbonetos de constituição química definida ou não, exceto os produtos das subposições 2849 20 00 e 2849 90 30 | NS |  |  |
 | 2849 20 00 | Carbonetos de silício, de constituição química definida ou não | S |  |  |
 | 2849 90 30 | Carbonetos de tungsténio, de constituição química definida ou não | S |  |  |
-| ex28 50 00 | Hidretos, nitretos, azidas e boretos, de constituição química definida ou não, exceto os compostos que constituam igualmente carbonetos da posição 2849 | NS |  |  |
-| ex285000 60 | Silicietos, de constituição química definida ou não | S |  |  |
+| ex 2850 00 | Hidretos, nitretos, azidas e boretos, de constituição química definida ou não, exceto os compostos que constituam igualmente carbonetos da posição 2849 | NS |  |  |
+| ex 2850 00 60 | Silicietos, de constituição química definida ou não | S |  |  |
 | 2852 00 00 | Compostos, inorgânicos ou orgânicos, de mercúrio, exceto as amálgamas | NS |  |  |
 | 2853 00 | Outros compostos inorgânicos (incluindo as águas destiladas, de condutibilidade ou de igual grau de pureza); ar líquido (incluindo o ar líquido cujos gases raros foram eliminados); ar comprimido; amálgamas, exceto de metais preciosos | NS |  |  |
 | 29 | 2903 | Derivados halogenados dos hidrocarbonetos | S |  |
-| ex29 04 | Derivados sulfonados nitrados ou nitrosados dos hidrocarbonetos, mesmo halogenados, exceto os produtos da subposição 2904 20 00 | NS |  |  |
+| ex 29 04 | Derivados sulfonados nitrados ou nitrosados dos hidrocarbonetos, mesmo halogenados, exceto os produtos da subposição 2904 20 00 | NS |  |  |
 | 2904 20 00 | Derivados apenas nitrados ou apenas nitrosados | S |  |  |
-| ex29 05 | Álcoois acíclicos e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos da subposição 2905 45 00, e excluindo os produtos das subposições 2905 43 00 e 2905 44 | S |  |  |
+| ex 29 05 | Álcoois acíclicos e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos da subposição 2905 45 00, e excluindo os produtos das subposições 2905 43 00 e 2905 44 | S |  |  |
 | 2905 45 00 | Glicerol | NS |  |  |
 | 2906 | Álcoois cíclicos e seus derivados halogenados, sulfonados, nitrados ou nitrosados | NS |  |  |
-| ex29 07 | Fenóis, exceto os produtos das subposições 2907 15 90 e ex290722 00; fenóis-álcoois | NS |  |  |
+| ex 29 07 | Fenóis, exceto os produtos das subposições 2907 15 90 e ex 2907 22 00; fenóis-álcoois | NS |  |  |
 | 2907 15 90 | Naftóis e seus sais, exceto 1-naftol | S |  |  |
-| ex290722 00 | Hidroquinona | S |  |  |
+| ex 2907 22 00 | Hidroquinona | S |  |  |
 | 2908 | Derivados halogenados, sulfonados, nitrados ou nitrosados dos fenóis ou dos fenóis-álcoois | NS |  |  |
 | 2909 | Éteres, éteres-álcoois, éteres-fenóis, éteres-álcoois-fenóis, peróxidos de álcoois, peróxidos de éteres, peróxidos de cetonas (de constituição química definida ou não), e seus derivados halogenados, sulfonados, nitrados ou nitrosados | S |  |  |
 | 2910 | Epóxidos, epoxiálcoois, epoxifenóis e epoxiéteres, com três átomos no ciclo, e seus derivados halogenados, sulfonados, nitrados ou nitrosados | NS |  |  |
 | 2911 00 00 | Acetais e hemiacetais, mesmo que contenham outras funções oxigenadas, e seus derivados halogenados, sulfonados, nitrados ou nitrosados | NS |  |  |
-| ex29 12 | Aldeídos, mesmo que contenham outras funções oxigenadas; polímeros cíclicos dos aldeídos; paraformaldeído, exceto o produto da subposição 2912 41 00 | NS |  |  |
+| ex 29 12 | Aldeídos, mesmo que contenham outras funções oxigenadas; polímeros cíclicos dos aldeídos; paraformaldeído, exceto o produto da subposição 2912 41 00 | NS |  |  |
 | 2912 41 00 | Vanilina (aldeído metilprotocatéquico) | S |  |  |
 | 2913 00 00 | Derivados halogenados, sulfonados, nitrados ou nitrosados dos produtos da posição 2912 | NS |  |  |
-| ex29 14 | Cetonas e quinonas, mesmo contendo outras funções oxigenadas, e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos das subposições 2914 11 00, ex29 14 29 e 2914 22 00 | NS |  |  |
+| ex 29 14 | Cetonas e quinonas, mesmo contendo outras funções oxigenadas, e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos das subposições 2914 11 00, ex 2914 29 e 2914 22 00 | NS |  |  |
 | 2914 11 00 | Acetona | S |  |  |
-| ex29 14 29 | Cânfora | S |  |  |
+| ex 2914 29 | Cânfora | S |  |  |
 | 2914 22 00 | Cicloexanona e metilcicloexanonas | S |  |  |
 | 2915 | Ácidos monocarboxílicos acíclicos saturados e seus anidridos, halogenetos, peróxidos e peroxiácidos; seus derivados halogenados, sulfonados, nitrados ou nitrosados | S |  |  |
-| ex29 16 | Ácidos monocarboxílicos acíclicos não saturados e ácidos monocarboxílicos cíclicos, seus anidridos, halogenetos, peróxidos e peroxiácidos e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos das subposições ex291611 00, 2916 12 e 2916 14 | NS |  |  |
-| ex291611 00 | Ácido acrílico | S |  |  |
+| ex 29 16 | Ácidos monocarboxílicos acíclicos não saturados e ácidos monocarboxílicos cíclicos, seus anidridos, halogenetos, peróxidos e peroxiácidos e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos das subposições ex 2916 11 00, 2916 12 e 2916 14 | NS |  |  |
+| ex 2916 11 00 | Ácido acrílico | S |  |  |
 | 2916 12 | Ésteres do ácido acrílico | S |  |  |
 | 2916 14 | Ésteres do ácido metacrílico | S |  |  |
-| ex29 17 | Ácidos policarboxílicos, seus anidridos, halogenetos, peróxidos e peroxiácidos e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos das subposições 2917 11 00, ex291712 00, 2917 14 00, 2917 32 00, 2917 35 00 e 2917 36 00 | NS |  |  |
+| ex 29 17 | Ácidos policarboxílicos, seus anidridos, halogenetos, peróxidos e peroxiácidos e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos das subposições 2917 11 00, ex 2917 12 00, 2917 14 00, 2917 32 00, 2917 35 00 e 2917 36 00 | NS |  |  |
 | 2917 11 00 | Ácido oxálico, seus sais e seus ésteres | S |  |  |
-| ex291712 00 | Ácido adípico e seus sais | S |  |  |
+| ex 2917 12 00 | Ácido adípico e seus sais | S |  |  |
 | 2917 14 00 | Anidrido maleico | S |  |  |
 | 2917 32 00 | Ortoftalatos de dioctilo | S |  |  |
 | 2917 35 00 | Anidrido ftálico | S |  |  |
 | 2917 36 00 | Ácido tereftálico e seus sais | S |  |  |
-| ex29 18 | Ácidos carboxílicos que contenham funções oxigenadas suplementares e seus anidridos, halogenetos, peróxidos e peroxiácidos; seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto produtos das subposições 2918 14 00, 2918 15 00, 2918 21 00, 2918 22 00 e ex291829 00 | NS |  |  |
+| ex 29 18 | Ácidos carboxílicos que contenham funções oxigenadas suplementares e seus anidridos, halogenetos, peróxidos e peroxiácidos; seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto produtos das subposições 2918 14 00, 2918 15 00, 2918 21 00, 2918 22 00 e ex 2918 29 00 | NS |  |  |
 | 2918 14 00 | Ácido cítrico | S |  |  |
 | 2918 15 00 | Sais e ésteres do ácido cítrico | S |  |  |
 | 2918 21 00 | Ácido salicílico e seus sais | S |  |  |
 | 2918 22 00 | Ácido O-acetilsalicílico, seus sais e seus ésteres | S |  |  |
-| ex291829 00 | Ácidos sulfossalicílicos, ácidos hidroxinaftóicos; seus sais e seus ésteres | S |  |  |
+| ex 2918 29 00 | Ácidos sulfossalicílicos, ácidos hidroxinaftóicos; seus sais e seus ésteres | S |  |  |
 | 2919 | Ésteres fosfóricos e seus sais, incluindo os lactofosfatos; seus derivados halogenados, sulfonados, nitrados ou nitrosados | NS |  |  |
 | 2920 | Ésteres de outros ácidos inorgânicos de não-metais (exceto os ésteres de halogenetos, de hidrogénio) e seus sais; seus derivados halogenados, sulfonados, nitrados ou nitrosados | NS |  |  |
 | 2921 | Compostos de função amina | S |  |  |
 | 2922 | Compostos aminados de funções oxigenadas | S |  |  |
 | 2923 | Sais e hidróxidos de amónio quaternários; lecitinas e outros fosfoaminolípidos, de constituição química definida ou não | NS |  |  |
-| ex29 24 | Compostos de função carboxiamida e compostos de função amida do ácido carbónico, exceto os produtos da subposição 2924 23 00 | S |  |  |
+| ex 29 24 | Compostos de função carboxiamida e compostos de função amida do ácido carbónico, exceto os produtos da subposição 2924 23 00 | S |  |  |
 | 2924 23 00 | Ácido 2-acetamidobenzóico (ácido N-acetilantranílico) e seus sais | NS |  |  |
 | 2925 | Compostos de função carboxiimida (incluindo a sacarina e seus sais) ou de função imina | NS |  |  |
-| ex29 26 | Compostos de função nitrilo, exceto os produtos da subposição 2926 10 00 | NS |  |  |
+| ex 29 26 | Compostos de função nitrilo, exceto os produtos da subposição 2926 10 00 | NS |  |  |
 | 2926 10 00 | Acrilonitrilo | S |  |  |
 | 2927 00 00 | Compostos diazoicos, azoicos ou azóxicos | S |  |  |
 | 2928 00 90 | Outros derivados orgânicos da hidrazina e da hidroxilamina | NS |  |  |
@@ -362,26 +363,26 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 2929 90 00 | Outros compostos de outras funções azotadas (nitrogenadas) | NS |  |  |
 | 2930 20 00 | Tiocarbamatos e ditiocarbamatos, e mono-, di- ou tetrassulfuretos de tiourama; ditiocarbonatos (xantatos, xantogenatos) | NS |  |  |
 | 2930 30 00 |  |  |  |  |
-| ex293090 99 |  |  |  |  |
+| ex 2930 90 99 |  |  |  |  |
 | 2930 40 90 | Metionina, captafol (ISO), metamidofos (ISO) e outros compostos organo-inorgânicos, exceto ditiocarbonatos (xantatos, xantogenatos) | S |  |  |
 | 2930 50 00 |  |  |  |  |
 | 2930 90 13 |  |  |  |  |
 | 2930 90 16 |  |  |  |  |
 | 2930 90 20 |  |  |  |  |
 | 2930 90 60 |  |  |  |  |
-| ex293090 99 |  |  |  |  |
+| ex 2930 90 99 |  |  |  |  |
 | 2931 00 | Outros compostos organo-inorgânicos | NS |  |  |
-| ex29 32 | Compostos heterocíclicos exclusivamente de heteroátomo(s) de oxigénio, exceto os produtos das subposições 2932 12 00, 2932 13 00 e ex293220 90 | NS |  |  |
+| ex 29 32 | Compostos heterocíclicos exclusivamente de heteroátomo(s) de oxigénio, exceto os produtos das subposições 2932 12 00, 2932 13 00 e ex 2932 20 90 | NS |  |  |
 | 2932 12 00 | 2-Furaldeído (furfural) | S |  |  |
 | 2932 13 00 | Álcool furfurílico e álcool tetraidrofurfurílico | S |  |  |
-| ex293220 90 | Cumarina, metilcumarinas e etilcumarinas | S |  |  |
-| ex29 33 | Compostos heterocíclicos, exclusivamente de heteroátomo(s) de azoto (nitrogénio), exceto os produtos da subposição 2933 61 00 | NS |  |  |
+| ex 2932 20 90 | Cumarina, metilcumarinas e etilcumarinas | S |  |  |
+| ex 29 33 | Compostos heterocíclicos, exclusivamente de heteroátomo(s) de azoto (nitrogénio), exceto os produtos da subposição 2933 61 00 | NS |  |  |
 | 2933 61 00 | Melamina | S |  |  |
 | 2934 | Ácidos nucleicos e seus sais, de constituição química definida ou não; outros compostos heterocíclicos | NS |  |  |
 | 2935 00 90 | Outras sulfonamidas | S |  |  |
 | 2938 | Heterósidos, naturais ou reproduzidos por síntese, seus sais, éteres, ésteres e outros derivados | NS |  |  |
-| ex294000 00 | Açúcares quimicamente puros, exceto sacarose, lactose, maltose, glicose e frutose (levulose), excluindo ramnose, rafinose, manose; éteres, acetais e ésteres de açúcares, e seus sais, exceto os produtos das posições 2937, 2938 ou 2939 | S |  |  |
-| ex294000 00 | Ramnose, rafinose, manose | NS |  |  |
+| ex 2940 00 00 | Açúcares quimicamente puros, exceto sacarose, lactose, maltose, glicose e frutose (levulose), excluindo ramnose, rafinose, manose; éteres, acetais e ésteres de açúcares, e seus sais, exceto os produtos das posições 2937, 2938 ou 2939 | S |  |  |
+| ex 2940 00 00 | Ramnose, rafinose, manose | NS |  |  |
 | 2941 20 30 | Diidroestreptomicina, seus sais, ésteres e hidratos | NS |  |  |
 | 2942 00 00 | Outros compostos orgânicos | NS |  |  |
 | 6b | 31 | 3102 21 | Sulfato de amónio | NS |
@@ -390,7 +391,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 3102 60 | Sais duplos e misturas de nitrato de cálcio e nitrato de amónio | NS |  |  |
 | 3103 10 | Superfosfatos | S |  |  |
 | 3105 | Adubos (fertilizantes) minerais ou químicos, que contenham dois ou três dos seguintes elementos fertilizantes: azoto (nitrogénio), fósforo e potássio; outros adubos (fertilizantes); produtos do capítulo 31 apresentados em tabletes ou formas semelhantes, ou ainda em embalagens com peso bruto não superior a 10 kg | S |  |  |
-| 32 | ex Capítulo 32 | Extratos tanantes e tintoriais; taninos e seus derivados; pigmentos e outras matérias corantes; tintas e vernizes; mástiques; tintas de escrever; exceto os produtos das posições 3204 e 3206, e excluindo os produtos das subposições 3201 90 20, ex320190 90 (extratos tanantes de eucalipto), ex320190 90 (extratos tanantes derivados de frutos de gambir e de mirobâlano) e ex320190 90 (e outros extratos tanantes de origem vegetal) | NS |  |
+| 32 | ex Capítulo 32 | Extratos tanantes e tintoriais; taninos e seus derivados; pigmentos e outras matérias corantes; tintas e vernizes; mástiques; tintas de escrever; exceto os produtos das posições 3204 e 3206, e excluindo os produtos das subposições 3201 90 20, ex 3201 90 90 (extratos tanantes de eucalipto), ex 3201 90 90 (extratos tanantes derivados de frutos de gambir e de mirobâlano) e ex 3201 90 90 (e outros extratos tanantes de origem vegetal) | NS |  |
 | 3201 20 00 | Extrato de mimosa | NS |  |  |
 | 3204 | Matérias corantes orgânicas sintéticas, mesmo de constituição química definida; preparações indicadas na nota 3 do capítulo 32, à base de matérias corantes orgânicas sintéticas; produtos orgânicos sintéticos dos tipos utilizados como agentes de avivamento fluorescentes ou como luminóforos, mesmo de constituição química definida | S |  |  |
 | 3206 | Outras matérias corantes; preparações indicadas na nota 3 do capítulo 32, exceto das posições 3203, 3204 ou 3205; produtos inorgânicos dos tipos utilizados como luminóforos, mesmo de constituição química definida | S |  |  |
@@ -411,7 +412,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 3823 12 00 | Ácido oleico | S |  |  |
 | 3823 70 00 | Álcoois gordos industriais | S |  |  |
 | 3825 | Produtos residuais das indústrias químicas ou das indústrias conexas, não especificados nem compreendidos em outras posições; lixos municipais; lamas de depuração; outros resíduos mencionados na nota 6 do capítulo 38 | S |  |  |
-| S-7a | 39 | ex Capítulo 39 | Plástico e suas obras, exceto os produtos das posições 3901, 3902, 3903 e 3904, subposições 3906 10 00, 3907 10 00, 3907 60 e 3907 99, posições 3908 e 3920 e subposições ex392190 10 e 3923 21 00 | NS |
+| S-7a | 39 | ex Capítulo 39 | Plástico e suas obras, exceto os produtos das posições 3901, 3902, 3903 e 3904, subposições 3906 10 00, 3907 10 00, 3907 60 e 3907 99, posições 3908 e 3920 e subposições ex 3921 90 10 e 3923 21 00 | NS |
 | 3901 | Polímeros de etileno, em formas primárias | S |  |  |
 | 3902 | Polímeros de propileno ou de outras olefinas, em formas primárias | S |  |  |
 | 3903 | Polímeros de estireno, em formas primárias | S |  |  |
@@ -423,16 +424,16 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 3907 99 | Outros poliésteres, exceto os não saturados | S |  |  |
 | 3908 | Poliamidas em formas primárias | S |  |  |
 | 3920 | Outras chapas, folhas, películas, tiras e lâminas, de plástico não alveolar, não reforçadas nem estratificadas, sem suporte nem associadas a outras matérias | S |  |  |
-| ex392190 10 | Outras chapas, folhas, películas, tiras e lâminas, de poliésteres, exceto os produtos alveolares e excluindo as folhas e chapas, onduladas | S |  |  |
+| ex 3921 90 10 | Outras chapas, folhas, películas, tiras e lâminas, de poliésteres, exceto os produtos alveolares e excluindo as folhas e chapas, onduladas | S |  |  |
 | 3923 21 00 | Sacos, bolsas e cartuchos de polímeros de etileno | S |  |  |
 | S-7b | 40 | ex Capítulo 40 | Borracha e suas obras, exceto os produtos da posição 4010 | NS |
 | 4010 | Correias transportadoras ou de transmissão, de borracha vulcanizada | S |  |  |
-| S-8a | 41 | ex41 04 | Couros e peles curtidos ou em crosta, de bovinos (incluindo os búfalos) ou de equídeos, depilados, mesmo divididos, mas não preparados de outro modo, exceto os produtos das subposições 4104 41 19 e 4104 49 19 | S |
-| ex410631 00 | Couros e peles, depilados, de suínos, curtidos ou em crosta, no estado húmido (incluindo *wet-blue*), mesmo divididos, mas não preparados de outro modo | NS |  |  |
+| S-8a | 41 | ex 41 04 | Couros e peles curtidos ou em crosta, de bovinos (incluindo os búfalos) ou de equídeos, depilados, mesmo divididos, mas não preparados de outro modo, exceto os produtos das subposições 4104 41 19 e 4104 49 19 | S |
+| ex 4106 31 00 | Couros e peles, depilados, de suínos, curtidos ou em crosta, no estado húmido (incluindo *wet-blue*), mesmo divididos, mas não preparados de outro modo | NS |  |  |
 | 4106 32 00 |  |  |  |  |
 | 4107 | Couros preparados após curtimento ou após secagem e couros e peles apergaminhados, de bovinos (incluindo os búfalos) ou de equídeos, depilados, mesmo divididos, exceto os da posição 4114 | S |  |  |
 | 4112 00 00 | Couros preparados após curtimento ou após secagem e couros e peles apergaminhados, de ovinos, depilados, mesmo divididos, exceto os da posição 4114 | S |  |  |
-| ex41 13 | Couros preparados após curtimento ou após secagem e couros e peles apergaminhados, de outros animais, depilados, mesmo divididos, exceto os couros da posição 4114, e excluindo os produtos da subposição 4113 10 00 | NS |  |  |
+| ex 41 13 | Couros preparados após curtimento ou após secagem e couros e peles apergaminhados, de outros animais, depilados, mesmo divididos, exceto os couros da posição 4114, e excluindo os produtos da subposição 4113 10 00 | NS |  |  |
 | 4113 10 00 | De caprinos | S |  |  |
 | 4114 | Couros e peles acamurçados (incluindo a camurça combinada); couros e peles envernizados ou revestidos; couros e peles metalizados | S |  |  |
 | 4115 10 00 | Couro reconstituído à base de couro ou de fibras de couro, em chapas, folhas ou tiras, mesmo enroladas | S |  |  |
@@ -509,7 +510,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 8519 81 11 a 8519 81 45 | Aparelhos de reprodução de som (incluindo os leitores de cassetes), que não incorporem dispositivo de gravação de som | S |  |  |
 | 8519 81 85 | Outros aparelhos de gravação e de reprodução de som, de fitas magnéticas, exceto de cassetes | S |  |  |
 | 8519 89 11 a 8519 89 19 | Outros aparelhos de reprodução de som, que não incorporem dispositivo de gravação de som | S |  |  |
-| ex85 21 | Aparelhos videofónicos de gravação ou de reprodução, mesmo incorporando um recetor de sinais videofónicos, exceto os produtos da subposição 8521 90 00 | S |  |  |
+| ex 85 21 | Aparelhos videofónicos de gravação ou de reprodução, mesmo incorporando um recetor de sinais videofónicos, exceto os produtos da subposição 8521 90 00 | S |  |  |
 | 8521 90 00 | Aparelhos videofónicos de gravação ou de reprodução (excluindo aparelhos de fita magnética); aparelhos videofónicos de gravação ou de reprodução, mesmo incorporando um recetor de sinais videofónicos (excluindo gravadores de fita magnética e câmaras de vídeo) | NS |  |  |
 | 8525 | Aparelhos emissores (transmissores) para radiodifusão ou televisão, mesmo incorporando um aparelho recetor ou um aparelho de gravação ou de reprodução de som; câmaras de televisão; aparelhos fotográficos digitais e câmaras de vídeo | S |  |  |
 | 8527 | Aparelhos recetores para radiodifusão, mesmo combinados, num mesmo invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio | S |  |  |
@@ -522,7 +523,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | S-17a | 86 | Capítulo 86 | Veículos e material para vias férreas ou semelhantes, e suas partes; material fixo de vias férreas, semelhantes ou suas partes; aparelhos mecânicos (incluídos os eletromecânicos) de sinalização para vias de comunicação | NS |
 | S-17b | 87 | ex Capítulo 87 | Veículos automóveis, tratores, ciclos e outros veículos terrestres, suas partes e acessórios, exceto os produtos das posições 8702, 8703, 8704, 8705, 8706 00, 8707, 8708, 8709, 8711, 8712 00 e 8714 | NS |
 | 8702 | Veículos automóveis para transporte de dez pessoas ou mais, incluindo o motorista | S |  |  |
-| 8703 | Automóveis de passageiros e outros veículos automóveis principalmente concebidos para transporte de pessoas (exceto os da posição 8702), incluindo os veículos de uso misto (*station wagons*) e os automóveis de corrida | S |  |  |
+| 8703 | Automóveis de passageiros e outros veículos automóveis principalmente concebidos para transporte de pessoas (exceto os da posição 8702 ), incluindo os veículos de uso misto (*station wagons*) e os automóveis de corrida | S |  |  |
 | 8704 | Veículos automóveis para o transporte de mercadorias | S |  |  |
 | 8705 | Veículos automóveis para usos especiais [por exemplo, auto-socorros, camiões-guindastes (caminhões-guindastes), veículos de combate a incêndio, camiões-betoneiras (caminhões-betoneiras), veículos para varrer, veículos para espalhar, veículos-oficinas, veículos radiológicos], exceto os concebidos principalmente para transporte de pessoas ou de mercadorias | S |  |  |
 | 8706 00 | Chassis com motor para os veículos automóveis das posições 8701 a 8705 | S |  |  |

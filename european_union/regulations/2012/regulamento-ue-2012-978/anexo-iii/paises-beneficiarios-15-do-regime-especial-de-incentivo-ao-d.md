@@ -1,4 +1,4 @@
-### Países beneficiários ([^15^](http://publications.europa.eu/resource/cellar/1757f2ec-06ff-4453-871a-02e19eb1c59b.0014.02/DOC_1#E0016))do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)
+### Países beneficiários ([^15^](http://publications.europa.eu/resource/cellar/d02ad8d5-697a-4ca7-b6cd-cc77063b282e.0014.02/DOC_6#E0017))do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)
 
 | Coluna A | : | Código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -12,7 +12,8 @@
 | BO | Bolívia |
 | CR | Costa Rica |
 | CV | Cabo Verde |
-| EC | Equador |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R1015) ————— |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32014R0001) |  |
 | GE | Geórgia |
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0182) |  |
 | GT | Guatemala |
@@ -22,6 +23,9 @@
 | PA | Panamá |
 | [▼M3](http://publications.europa.eu/resource/celex/32014R0001) |  |
 | PE | Peru |
+| [▼M7](http://publications.europa.eu/resource/celex/32014R1386) |  |
+| PH | Filipinas |
+| [▼M3](http://publications.europa.eu/resource/celex/32014R0001) |  |
 | PK | Paquistão |
 | PY | Paraguai |
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0182) |  |
