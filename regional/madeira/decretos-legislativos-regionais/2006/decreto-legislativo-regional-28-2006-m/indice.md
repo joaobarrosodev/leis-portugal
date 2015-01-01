@@ -130,6 +130,8 @@
 
 [Artigo 40.º — Despesas](anexo/artigo-0040.md)
 
+[Artigo 40.º-A — Afetação de verbas do FET-M para a construção de obra social](anexo/artigo-0040-a.md)
+
 [Artigo 41.º — Equilíbrio financeiro](anexo/artigo-0041.md)
 
 #### Secção II — Dos órgãos
