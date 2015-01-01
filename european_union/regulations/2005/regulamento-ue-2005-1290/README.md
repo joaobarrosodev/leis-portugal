@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-16 | REGULAMENTO (CE) N. o 13/2009 e mais 2 atos |
 | 2012-01-01 | REGULAMENTO (UE) N. o 121/2012 |
 | 2013-12-31 | leis-portugal (ato por identificar) |
+| 2015-01-01 | leis-portugal (ato por identificar) |
