@@ -56,6 +56,8 @@
 
 [Artigo 24.º — Reembolsos fora de prazo](artigo-0024.md)
 
+[Artigo 24.º-A — Reembolsos a pessoas coletivas](artigo-0024-a.md)
+
 ### Capítulo IV — Da gestão das contas bancárias e transferências de fundos
 
 [Artigo 25.º — Gestão de fundos](artigo-0025.md)
