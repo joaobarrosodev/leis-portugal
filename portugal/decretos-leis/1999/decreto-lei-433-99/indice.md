@@ -532,6 +532,12 @@
 
 [Artigo 177.º — Prazo de extinção da execução](anexo/artigo-0177.md)
 
+[Artigo 177.º-A — Situação tributária regularizada](anexo/artigo-0177-a.md)
+
+[Artigo 177.º-B — Efeitos de não regularização da situação tributária](anexo/artigo-0177-b.md)
+
+[Artigo 177.º-C — Comprovação de situação tributária](anexo/artigo-0177-c.md)
+
 ### Capítulo II — Do processo
 
 #### Secção I — Disposições gerais
@@ -760,7 +766,7 @@
 
 [Artigo 277.º — Prazo e apresentação da reclamação](anexo/artigo-0277.md)
 
-[Artigo 278.º — Subida da reclamação. Resposta da Fazenda Pública e efeito suspensivo](anexo/artigo-0278.md)
+[Artigo 278.º — Subida da reclamação - Resposta da Fazenda Pública](anexo/artigo-0278.md)
 
 ## Título V — Dos recursos dos actos jurisdicionais
 
