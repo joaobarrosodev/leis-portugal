@@ -1,0 +1,3 @@
+###### Artigo 27.º — Aplicação da cláusula dos ganhos excecionais
+
+Para efeitos do artigo 28.º e do artigo 40.º, n.º 5, do Regulamento (UE) n.º 1307/2013, o aumento do valor dos direitos ao pagamento referido nessas disposições deve ser determinado comparando o valor dos direitos ao pagamento do agricultor resultante da aplicação do artigo 25.º, n.º 4, e do artigo 26.º ou do artigo 40.º, n.º 3, do Regulamento (UE) n.º 1307/2013, respetivamente, após a venda ou arrendamento referidos no artigo 28.º ou no artigo 40.º, n.º 5, desse regulamento, respetivamente, com o valor dos direitos ao pagamento que o agricultor teria obtido se não tivesse realizado a venda ou o arrendamento.

@@ -1,0 +1,5 @@
+###### Artigo 26.º — Reversão para a reserva nacional ou regional devido a retenções da transferência de direitos ao pagamento
+
+Sempre que um Estado-Membro recorra à opção prevista no artigo 34.º, n.º 4, do Regulamento (UE) n.º 1307/2013, pode decidir, em conformidade com critérios objetivos e de forma que assegure a igualdade de tratamento dos agricultores e evite distorções do mercado e da concorrência, reverter para a reserva nacional ou regional até 30 % dos valores unitários anuais de cada direito ao pagamento transferido sem os correspondentes hectares elegíveis, na aceção do artigo 32.º, n.º 2, do Regulamento (UE) n.º 1307/2013, ou o montante equivalente expresso em número de direitos ao pagamento.
+
+Em derrogação do disposto no primeiro parágrafo, os Estados-Membros podem prever uma reversão até 50 % do valor unitário anual de cada direito ao pagamento ou o montante equivalente expresso em número de direitos ao pagamento, conforme referido no primeiro parágrafo, durante os três primeiros anos de aplicação do regime de pagamento de base.

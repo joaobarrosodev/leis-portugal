@@ -1,0 +1,3 @@
+###### Artigo 3.º — Reduções devidas à disciplina financeira
+
+As reduções devidas à disciplina financeira previstas no artigo 8.º do Regulamento (UE) n.º 1307/2013 devem ser aplicadas à soma dos pagamentos dos diferentes regimes de apoio direto enumerados no anexo I do Regulamento (UE) n.º 1307/2013 a que cada agricultor tem direito após a aplicação das retiradas e sanções administrativas relativas aos pagamentos diretos nos termos do título II, capítulo IV, do Regulamento Delegado (UE) n.º 640/2014 e antes da aplicação de sanções administrativas relacionadas com a condicionalidade nos termos do título IV, capítulo II, do referido regulamento delegado.

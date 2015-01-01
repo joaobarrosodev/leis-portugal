@@ -1,0 +1,5 @@
+###### Artigo 10.º — Casos em que as superfícies agrícolas são constituídas, principalmente, por superfícies agrícolas naturalmente mantidas num estado adequado para pastoreio ou cultivo
+
+1. Para efeitos do artigo 9.º, n.º 1, do Regulamento (UE) n.º 1307/2013, considera-se que uma pessoa singular ou coletiva, ou um grupo de pessoas singulares ou coletivas, possui superfícies agrícolas constituídas, principalmente, por superfícies naturalmente mantidas num estado adequado para pastoreio ou cultivo, se essas superfícies representarem mais do que 50 % da superfície agrícola total declarada em conformidade com o artigo 72.º, n.º 1, alínea a), do Regulamento (UE) n.º 1306/2013.
+
+2. O artigo 9.º, n.º 1, do Regulamento (UE) n.º 1307/2013 não se aplica a pessoas singulares ou coletivas nem a grupos de pessoas singulares ou coletivas que, em superfícies naturalmente mantidas num estado adequado para pastoreio ou cultivo, exerçam uma atividade agrícola na aceção do artigo 4.º, n.º 1, alínea c), subalínea i), do Regulamento (UE) n.º 1307/2013.

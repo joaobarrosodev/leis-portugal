@@ -1,0 +1,5 @@
+###### Artigo 19.º — Estabelecimento do valor dos direitos ao pagamento em casos de dificuldades excecionais
+
+1. Se um ou mais dos pagamentos diretos a que se refere o artigo 26.º, ou o artigo 40.º, n.º 3, do Regulamento (UE) n.º 1307/2013 relativos a 2014 ou ao ano anterior ao da aplicação do regime de pagamento de base, respetivamente, forem inferiores aos montantes correspondentes no ano anterior aos anos afetados por um caso de força maior ou circunstâncias excecionais, o valor unitário inicial deve ser determinado com base nos montantes recebidos pelo agricultor no ano anterior aos anos afetados por um caso de força maior ou circunstâncias excecionais.
+
+2. Os Estados-Membros podem decidir limitar a aplicação do n.º 1 aos casos em que os pagamentos diretos relativos a 2014 ou ao ano que precede a aplicação do regime de pagamento de base, respetivamente, são inferiores a uma certa percentagem dos montantes correspondentes no ano anterior aos anos afetados pelo caso de força maior ou circunstâncias excecionais. Esta percentagem não pode ser inferior a 85 %.

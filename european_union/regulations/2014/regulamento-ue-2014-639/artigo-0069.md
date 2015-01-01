@@ -1,0 +1,3 @@
+###### Artigo 69.º — Notificações relativas ao pagamento redistributivo
+
+Se o Estado-Membro decidir conceder o pagamento redistributivo previsto no título III, capítulo 2, do Regulamento (UE) n.º 1307/2013, a notificação referida no artigo 41.º, n.º 1, segundo parágrafo Regulamento (UE) n.º 1307/2013 deve detalhar a decisão tomada e compreender, nomeadamente, uma justificação do cálculo do pagamento redistributivo, o detalhe desse cálculo e, se for caso disso, informações sobre a aplicação a nível regional prevista no artigo 41.º, n.º 2, do referido regulamento e sobre uma eventual gradação no número de hectares nos termos do artigo 41.º, n.º 5, do mesmo regulamento.
