@@ -10,6 +10,10 @@
 
 5 - Nos casos em que a declaração modelo n.º 1 do IMI é entregue para efeitos de inscrição de prédio urbano ou fracção autónoma na matriz, os notários, conservadores e oficiais dos registos, bem como as entidades profissionais com competência para autenticar documentos particulares que titulem actos ou contratos sujeitos a registo predial que intervenham em actos ou contratos que exijam a sua apresentação podem obtê-la por via electrónica.
 
+6 - O titular do prédio, que seja um sujeito passivo abrangido pela obrigação prevista no n.º 9 do artigo 19.º da Lei Geral Tributária, apenas pode obter a caderneta predial, urbana e rústica de base não cadastral, referida no n.º 1, por via eletrónica no Portal das Finanças.
+
+> Alterado pelo/a Artigo 213.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
+
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 69.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

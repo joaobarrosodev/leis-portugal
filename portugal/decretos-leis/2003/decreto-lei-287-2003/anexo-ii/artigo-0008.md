@@ -6,8 +6,10 @@
 
 a) Nas aquisições de prédios urbanos ou de fracções autónomas destes exclusivamente destinados a habitação, que derivem de actos de dação em cumprimento;
 
-b) Nas aquisições de prédios ou de fracções autónomas destes não abrangidos no número anterior, que derivem de actos de dação em cumprimento, desde que tenha decorrido mais de um ano entre a primeira falta de pagamento e o recurso à dação em cumprimento e não existam relações especiais entre credor e devedor, nos termos do n.º 4 do artigo 58.º do CIRC.
+b) Nas aquisições de prédios ou de frações autónomas destes não abrangidos no número anterior, que derivem de atos de dação em cumprimento, desde que tenha decorrido mais de um ano entre a primeira falta de pagamento e o recurso à dação em cumprimento e não existam relações especiais entre credor e devedor, nos termos do n.º 4 do artigo 63.º do Código do IRC.
 
 3 - No caso de serem adquirentes sociedades directa ou indirectamente dominadas pelas instituições de crédito, só há lugar à isenção quando as aquisições resultem da cessão do crédito ou da fiança efectuadas pelas mesmas instituições àquelas sociedades comerciais e desde que estas sociedades sejam qualificadas como instituições de crédito ou como sociedades financeiras.
+
+> Alterado pelo/a Artigo 212.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 80.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
