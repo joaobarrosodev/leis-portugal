@@ -16,4 +16,8 @@
 
 8 - O estatuto remuneratório do pessoal dos serviços técnicos é fixado pela comissão de vencimentos.
 
-9 - O pessoal dos serviços técnicos tem regime de exclusividade, não podendo desempenhar quaisquer outras funções públicas ou privadas.
+9 - O conselho pode solicitar a colaboração de pessoal pertencente a quadros de pessoas coletivas de direito público, do setor empresarial do Estado, local e regional, e de empresas privadas, para o desempenho das suas atribuições.
+
+10 - O pessoal dos serviços técnicos tem regime de exclusividade, não podendo desempenhar quaisquer outras funções públicas ou privadas, sem prejuízo, mediante autorização da comissão executiva, do exercício de funções docentes no ensino superior e de atividade de investigação, bem como a realização de conferências, palestras, ações de formação de curta duração e outras atividades de idêntica natureza.
+
+> Alterado pelo/a Artigo 187.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01

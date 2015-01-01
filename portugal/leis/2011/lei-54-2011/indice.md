@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTOS DO CONSELHO DAS FINANÇAS PÚBLICAS](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais

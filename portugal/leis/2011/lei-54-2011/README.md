@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-10-19 | Lei n.º 54/2011 |
+| 2015-01-01 | Lei n.º 82-B/2014 |

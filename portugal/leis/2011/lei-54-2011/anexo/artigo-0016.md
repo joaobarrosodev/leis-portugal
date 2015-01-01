@@ -6,4 +6,6 @@
 
 3 - Durante o seu mandato, os membros do conselho superior não podem desempenhar outras funções públicas ou privadas em Portugal nem em quaisquer outras entidades cujas atribuições possam objectivamente ser geradoras de conflitos de interesse com as suas funções no conselho.
 
-4 - O disposto no número anterior não abrange o exercício gratuito de funções docentes no ensino superior e de actividade de investigação.
+4 - O disposto no número anterior não abrange o exercício de funções docentes no ensino superior e de atividade de investigação, salvaguardada a prioridade ao trabalho prestado a favor do conselho.
+
+> Alterado pelo/a Artigo 187.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
