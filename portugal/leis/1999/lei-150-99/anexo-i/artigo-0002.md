@@ -32,6 +32,10 @@ o) A Santa Casa da Misericórdia de Lisboa, relativamente aos contratos de jogo 
 
 p) As entidades que concedem os prémios do bingo, das rifas e do jogo do loto, bem como quaisquer prémios de sorteios ou de concursos.
 
+q) O trespassante, nos trespasses de estabelecimento comercial, industrial ou agrícola;
+
+r) O subconcedente e o trespassante, respetivamente, nas subconcessões e trespasses de concessões feitos pelo Estado, pelas regiões autónomas ou pelas autarquias locais, para exploração de empresas ou de serviços de qualquer natureza, tenha ou não principiado a exploração.
+
 2 - Nas transmissões gratuitas, são sujeitos passivos do imposto as pessoas singulares para quem se transmitam os bens, sem prejuízo das seguintes regras:
 
 a) Nas sucessões por morte, o imposto é devido pela herança, representada pelo cabeça-de-casal, e pelos legatários;
@@ -41,6 +45,8 @@ b) Nas demais transmissões gratuitas, incluindo as aquisições por usucapião,
 3 - Não obstante o disposto no n.º 1, nos actos ou contratos da verba 1.1 da tabela geral, são sujeitos passivos do imposto as pessoas singulares ou colectivas para quem se transmitam os bens.
 
 4 - Nas situações previstas na verba n.º 28 da Tabela Geral, são sujeitos passivos do imposto os referidos no artigo 8.º do CIMI.
+
+> Alterado pelo/a Artigo 206.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 205.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

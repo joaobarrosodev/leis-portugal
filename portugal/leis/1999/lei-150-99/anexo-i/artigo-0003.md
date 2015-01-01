@@ -46,7 +46,11 @@ t) Nos prémios do bingo, das rifas, do jogo do loto e dos jogos sociais do Esta
 
 u) Nas situações previstas na verba n.º 28 da Tabela Geral, o sujeito passivo referido no n.º 4 do artigo anterior.
 
+v) Nos trespasses de estabelecimento comercial, industrial ou agrícola e nas subconcessões e trespasses de concessões feitos pelo Estado, pelas regiões autónomas ou pelas autarquias locais, para exploração de empresas ou de serviços de qualquer natureza, tenha ou não principiado a exploração, os adquirentes dos referidos direitos.
+
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 206.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 205.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

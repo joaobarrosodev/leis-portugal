@@ -10,6 +10,10 @@
 
 5 - Havendo lugar a liquidação do imposto a que se refere verba n.º 28 da Tabela Geral, o imposto é pago nos prazos, termos e condições definidos no artigo 120.º do CIMI.
 
+6 - Havendo lugar a liquidação do imposto a que se refere a verba 2 da tabela geral, o imposto é pago no prazo previsto no n.º 2 do artigo 60.º
+
+> Alterado pelo/a Artigo 206.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30
 
 > Alterado pelo/a Artigo 97.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29

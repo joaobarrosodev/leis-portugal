@@ -1,9 +1,15 @@
 ###### Artigo 60.º — Contratos de arrendamento
 
-1 - As entidades referidas no artigo 2.º, bem como os locadores e sublocadores que, sendo pessoas singulares, não exerçam actividades de comércio, indústria ou prestação de serviços, comunicam à repartição de finanças da área da situação do prédio os contratos de arrendamento, do subarrendamento e respectivas promessas, bem como as suas alterações.
+1 - Os locadores e sublocadores comunicam à Autoridade Tributária e Aduaneira os contratos de arrendamento, subarrendamento e respetivas promessas, bem como as suas alterações e cessação.
 
-2 - A comunicação referida no número anterior é efectuada até ao fim do mês seguinte ao do início do arrendamento, subarrendamento, das alterações ou, no caso de promessa, da disponibilização do bem locado.
+2 - A comunicação referida no número anterior é efetuada até ao fim do mês seguinte ao do início do arrendamento, do subarrendamento, das alterações, da cessação ou, no caso de promessa, da disponibilização do bem locado, em declaração de modelo oficial, nos termos a regulamentar por portaria do membro do Governo responsável pela área das finanças.
 
-3 - No caso de o contrato de arrendamento ou subarrendamento apresentar a forma escrita, a comunicação referida no n.º 1 é acompanhada de um exemplar do contrato.
+3 - (Revogado.)
+
+4 - A comunicação a que se referem os números anteriores considera-se submetida no serviço de finanças da área da situação do prédio.»
+
+> Nota: [Artigo 206.º, Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527) As alterações introduzidas pela presente lei aos artigos 5.º, 8.º, 23.º, 41.º, 42.º, 44.º e 60.º do Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de setembro, apenas produzem efeitos a partir de 1 de abril de 2015.
+
+> Alterado pelo/a Artigo 206.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01

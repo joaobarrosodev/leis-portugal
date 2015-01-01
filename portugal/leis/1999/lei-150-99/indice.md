@@ -36,9 +36,9 @@
 
 [Artigo 7.º — Outras isenções](anexo-i/artigo-0007.md)
 
-[Artigo 8.º — Averbamento da isenção](anexo-i/artigo-0008.md)
-
 ### Capítulo III — Valor tributável
+
+[Artigo 8.º — Averbamento da isenção](anexo-i/artigo-0008.md)
 
 [Artigo 9.º — Valor tributável](anexo-i/artigo-0009.md)
 
