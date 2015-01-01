@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-05-03 | Portaria n.º 431/2006 |
 | 2009-01-01 | Portaria n.º 1405/2008 |
+| 2015-01-01 | Portaria n.º 267/2014 |
