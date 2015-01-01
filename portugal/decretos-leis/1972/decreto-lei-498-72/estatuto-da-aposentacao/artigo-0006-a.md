@@ -12,11 +12,13 @@ b) Para as entidades com pessoal relativamente ao qual a CGA, I. P., seja respon
 
 4 - As instituições de ensino superior e restantes entidades com autonomia administrativa e financeira podem, para efeitos do presente artigo, utilizar os saldos de gerência de anos anteriores, ficando, para esse efeito, dispensados do cumprimento do artigo 25.º da Lei n.º 91/2001, de 20 de Agosto, alterada pela Lei n.º 48/2004, de 24 de Agosto.
 
-5 - A aplicação do disposto no n.º 1 não pode conduzir ao pagamento de contribuições para a CGA, I. P., e da taxa contributiva para a segurança social por uma mesma entidade e no seu conjunto superiores a 23,75 % da remuneração sujeita a desconto.
+5 - À taxa contributiva prevista no n.º 1 para os estabelecimentos de ensino superior privado e cooperativo e não superior particular e cooperativo cujo pessoal se encontra inscrito no regime geral da segurança social para outras eventualidades não cobertas pela Caixa Geral de Aposentações, I. P., é deduzida à suportada por aquelas entidades, como empregadores no âmbito do regime geral.
 
-6 - O Governo deve mediante aprovação de decreto-lei garantir o cumprimento do disposto no número anterior.
+6 - (Revogado.)
 
 > Nota: [Artigo 80.º, Decreto-Lei n.º 72-A/2010 - Diário da República n.º 117/2010, 1º Suplemento, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2010-569757) Determinado que a alteração ao disposto no artigo 6º-A do Estatuto da Aposentação, introduzida pelo artigo 29º da Lei 3-B/2010 de 28 abril, produza efeitos a 01 de janeiro de 2010.
+
+> Alterado pelo/a Artigo 81.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 81.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
