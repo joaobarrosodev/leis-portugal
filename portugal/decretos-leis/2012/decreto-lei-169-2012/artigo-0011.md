@@ -8,6 +8,8 @@
 
 4 - Na decisão dos processos de contraordenação instaurados ao abrigo do disposto no Decreto-Lei n.º 209/2008, de 29 de outubro, alterado pelo Decreto-Lei n.º 24/2010, de 25 de março, com base na ausência de título válido para o exercício das atividades industriais nele previstas, é realizada, quando aplicável, a devida correspondência para os preceitos aplicáveis do SIR, aprovado em anexo ao presente diploma, em função da tipologia em causa.
 
-5 - Aos processos de regularização em curso na data de entrada em vigor do presente diploma é aplicável o regime anteriormente vigente.
+5 - (Revogado).
 
 6 - A requerimento do interessado, a entidade coordenadora pode autorizar a prorrogação, por igual período, do prazo de sete anos previsto para os estabelecimentos industriais cuja exploração esteja limitada temporalmente em razão da localização.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 165/2014 - Diário da República n.º 214/2014, Série I de 2014-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2014-58752835), em vigor a partir de 2015-01-02
