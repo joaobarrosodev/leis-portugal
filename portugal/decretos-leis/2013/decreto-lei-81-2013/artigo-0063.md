@@ -19,3 +19,5 @@
 9 - Se for emitida uma decisão desfavorável ao pedido de regularização da exploração pecuária em causa, a entidade coordenadora, mediante decisão fundamentada no parecer do grupo de trabalho, determina o encerramento da atividade num prazo a fixar, mas que não deve exceder um máximo de 18 meses, bem como estabelece as condições que devem ser asseguradas pelo titular até ao encerramento definitivo da atividade pecuária, devendo nesse período ser efetuado acompanhamento que verifique o cumprimento do estabelecido.
 
 10 - Se for verificado o não cumprimento das condições referidas nos números anteriores, a entidade coordenadora determina o encerramento da atividade pecuária, nos termos das medidas cautelares previstas no artigo 44.º
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 165/2014 - Diário da República n.º 214/2014, Série I de 2014-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2014-58752835), em vigor a partir de 2015-01-02

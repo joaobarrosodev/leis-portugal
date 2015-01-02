@@ -11,3 +11,5 @@
 5 - A regularização de uma atividade pecuária que tenha obtido o título provisório pode também ser determinada no âmbito da sua vigência, pela entidade coordenadora, por sua iniciativa ou por solicitação à entidade coordenadora de qualquer das entidades que participam no referido grupo de trabalho, ou se forem observadas reclamações ou infrações associadas ao exercício da atividade pecuária, aplicando-se os procedimentos que venham a ser decididos.
 
 6 - Os títulos provisórios já emitidos no curso da vigência do REAP podem ter a data limite de validade derrogada pelas DRAP, até ao limite de cinco anos após a data em que o presente decreto-lei entra em vigor.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 165/2014 - Diário da República n.º 214/2014, Série I de 2014-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2014-58752835), em vigor a partir de 2015-01-02

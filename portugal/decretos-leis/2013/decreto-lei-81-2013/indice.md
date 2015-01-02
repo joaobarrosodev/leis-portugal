@@ -174,6 +174,8 @@
 
 [Artigo 68.º — Entrada em vigor](artigo-0068.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Classificação das atividades pecuárias a que se refere o artigo 3.º](anexo-i/anexo.md)
 
 [Anexo II — Equivalências em cabeças normais (CN) a que se refere o artigo 4.º (1)](anexo-ii/anexo.md)

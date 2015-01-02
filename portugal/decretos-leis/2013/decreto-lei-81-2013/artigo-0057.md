@@ -13,3 +13,5 @@
 6 - Uma licença ou um título de exploração, comprovativo da reclassificação da atividade pecuária, é atribuído após decisão de instrução favorável do processo.
 
 7 - O período transitório não prejudica a obrigatoriedade de cumprimento do disposto no artigo 10.º da Portaria n.º 631/2009, de 9 de junho, bem como dos condicionalismos legais e regulamentares aplicáveis à atividade pe-cuária, designadamente em matéria de segurança, higiene e saúde no trabalho, ambiente, bem-estar animal e condições higiossanitárias, e aos recursos hídricos.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 165/2014 - Diário da República n.º 214/2014, Série I de 2014-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2014-58752835), em vigor a partir de 2015-01-02

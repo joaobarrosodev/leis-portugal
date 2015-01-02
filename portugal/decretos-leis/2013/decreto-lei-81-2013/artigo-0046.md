@@ -18,7 +18,7 @@ g) A ausência de comunicação da alteração do titular da atividade pecuária
 
 h) A ausência de comunicação da suspensão ou da cessação ou de reinício do exercício da atividade pecuária prevista nos n.os 1 e 4 do artigo 43.º;
 
-i) O incumprimento das condições particulares para o exercício da atividade pecuária previstas no artigo 47.º;
+i) O incumprimento das condições particulares para o exercício da atividade pecuária previstas no artigo 38.º;
 
 j) O incumprimento das obrigações de arquivo da atividade pecuária previstas no n.º 6 do artigo 38.º;
 
@@ -33,3 +33,5 @@ n) O incumprimento das normas constantes da portaria referida no n.º 7 do artig
 2 - No caso de as infrações serem praticadas por titular de atividade pecuária enquadrada na classe 1, os valores mínimos das coimas referidas no número anterior são agravadas para o dobro.
 
 3 - A negligência é punível, sendo os limites máximos e mínimos das coimas reduzidos a metade.
+
+> Retificado pelo/a [Declaração de Retificação n.º 31/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2013-498766), produz efeitos a partir de 2013-06-15

@@ -19,3 +19,5 @@ e) De cada uma das demais entidades públicas que devem ser chamadas a pronuncia
 4 - No prazo de 5 dias após a decisão prevista no artigo anterior, a entidade coordenadora designa o respetivo representante no grupo de trabalho e notifica as entidades referidas no n.º 1 para efeitos de nomeação do seu representante no grupo de trabalho, remetendo-lhes cópia da documentação apresentada pelo requerente.
 
 5 - As entidades notificadas nos termos do número anterior dispõem de 10 dias para indicar o seu representante à entidade coordenadora e, uma vez constituído o grupo de trabalho, este deve reunir no prazo de 40 dias para definir e calendarizar as ações a desenvolver com vista à apreciação do pedido de regularização das atividades pecuárias.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 165/2014 - Diário da República n.º 214/2014, Série I de 2014-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2014-58752835), em vigor a partir de 2015-01-02

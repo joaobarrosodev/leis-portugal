@@ -2,7 +2,7 @@
 
 1 - Fica sujeita a autorização prévia a alteração da atividade pecuária que em si mesma se encontre abrangida por um dos seguintes regimes jurídicos:
 
-a) Alteração ou ampliação da atividade pecuária existente que resulte na ultrapassagem dos limiares constantes do anexo II para a atividade pecuária da classe 1; ou
+a) Alteração ou ampliação da atividade pecuária existente que resulte na ultrapassagem dos limiares constantes do anexo I para a atividade pecuária da classe 1; ou
 
 b) Alteração ou ampliação da instalação pecuária existente que resulte na ultrapassagem dos limiares estabelecidos no regime jurídico de avaliação de impacte ambiental ou na verificação de outras condições previstas no referido regime jurídico, que determinem a necessidade de avaliação de impacte ambiental; ou
 
@@ -17,3 +17,5 @@ a) A alteração implicar um aumento de 30 % da capacidade ou 30 % da área das 
 b) A entidade coordenadora considerar, em decisão fundamentada, que da alteração resulta uma instalação pecuária substancialmente diferente daquela que foi inicialmente permitida, implicando maior grau de risco ou de perigosidade para a saúde pública e dos trabalhadores, segurança das pessoas e bens, higiene e segurança dos locais de trabalho, qualidade do ambiente ou para o correto ordenamento do território; ou ainda
 
 c) Da alteração da atividade pecuária da classe 3 que implique a sua classificação como atividade pecuária da classe 2.
+
+> Retificado pelo/a [Declaração de Retificação n.º 31/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2013-498766), produz efeitos a partir de 2013-06-15

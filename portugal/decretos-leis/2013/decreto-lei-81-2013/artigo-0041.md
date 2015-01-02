@@ -8,4 +8,6 @@
 
 4 - No prazo de 60 dias contados a partir da data da comunicação prevista no número anterior, o requerente apresenta à entidade coordenadora um relatório sobre as modificações ou ampliações entretanto introduzidas na atividade pecuária e que não corresponderam a uma alteração da atividade pecuária, nos termos previstos no NREAP.
 
-5 - É aplicável às vistorias de reexame o disposto nos artigos 23.º e 24.º, com as devidas adaptações.
+5- É aplicável às vistorias de reexame o disposto nos artigos 21.º e 22.º, com as devidas adaptações.
+
+> Retificado pelo/a [Declaração de Retificação n.º 31/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2013-498766), produz efeitos a partir de 2013-06-15
