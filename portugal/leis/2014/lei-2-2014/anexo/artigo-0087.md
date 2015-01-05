@@ -1,10 +1,10 @@
 ###### Artigo 87.º — Taxas
 
-1 - A taxa do IRC é de 23 %, exceto nos casos previstos nos números seguintes.
+1 - A taxa do IRC é de 21 %, exceto nos casos previstos nos números seguintes.
 
 2 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial ou industrial que sejam qualificados como pequena ou média empresa, nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, a taxa de IRC aplicável aos primeiros (euro) 15 000 de matéria coletável é de 17 %, aplicando-se a taxa prevista no número anterior ao excedente.
 
-3 - A aplicação da taxa prevista no número anterior está sujeita às regras comunitárias para os auxílios de minimis, definidas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1998" title="Link para Regulamento da Comunidade Europeia">1998/2006</a>, da Comissão, de 15 de dezembro.
+3 - A aplicação da taxa prevista no número anterior está sujeita às regras europeias aplicáveis em matéria de auxílios de minimis.
 
 4 - Tratando-se de rendimentos de entidades que não tenham sede nem direção efetiva em território português e aí não possuam estabelecimento estável ao qual os mesmos sejam imputáveis, a taxa do IRC é de 25 %, exceto relativamente aos seguintes rendimentos:
 
@@ -31,3 +31,5 @@ i) Rendimentos de capitais, tal como definidos no artigo 5.º do Código do IRS,
 6 - (Revogado.)
 
 7 - (Revogado.)
+
+> Retificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

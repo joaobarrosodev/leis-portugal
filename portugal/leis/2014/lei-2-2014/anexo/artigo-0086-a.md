@@ -6,7 +6,7 @@ a) Tenham obtido, no período de tributação imediatamente anterior, um montant
 
 b) O total do seu balanço relativo ao período de tributação imediatamente anterior não exceda (euro) 500 000;
 
-c) Não estejam legalmente obrigados à revisão legal de contas;
+c) Não estejam legalmente obrigados à revisão legal das contas;
 
 d) O respetivo capital social não seja detido em mais de 20 %, direta ou indiretamente, nos termos do n.º 6 do artigo 69.º, por entidades que não preencham alguma das condições previstas nas alíneas anteriores, exceto quando sejam sociedades de capital de risco ou investidores de capital de risco;
 
@@ -31,3 +31,5 @@ b) Na declaração de alterações a que se refere o artigo 118.º, a apresentar
 a) Deixe de se verificar algum dos requisitos referidos nas alíneas a) a e) do n.º 1 ou se verifique a causa de cessação prevista no número anterior;
 
 b) Seja comunicada a renúncia à aplicação do regime simplificado de determinação da matéria coletável, nos termos e prazos previstos na alínea b) do n.º 3.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

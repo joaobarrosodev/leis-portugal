@@ -13,3 +13,9 @@ c) Os benefícios fiscais às zonas francas previstos nos artigos 33.º e seguin
 d) Os previstos nos artigos 19.º e 32.º-A do Estatuto dos Benefícios Fiscais.
 
 e) O regime fiscal de apoio ao investimento (RFAI), previsto no Código Fiscal do Investimento.
+
+f) O regime de dedução por lucros retidos e reinvestidos (DLRR), previsto no Código Fiscal do Investimento;
+
+g) O regime de remuneração convencional do capital social previsto no artigo 41.º-A do Estatuto dos Benefícios Fiscais.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 162/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2014-58683382), em vigor a partir de 1992-11-05

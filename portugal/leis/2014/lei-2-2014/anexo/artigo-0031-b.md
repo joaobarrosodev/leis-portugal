@@ -6,11 +6,11 @@
 
 3 - Quando os factos que determinaram as desvalorizações excecionais dos ativos e o abate físico, o desmantelamento, o abandono ou a inutilização ocorram no mesmo período de tributação, o valor líquido fiscal dos ativos, corrigido de eventuais valores recuperáveis, pode ser aceite como gasto do período, desde que:
 
-a) Seja comprovado o abate físico, desmantelamento, abandono ou inutilização dos bens, através do respetivo auto, assinado por duas testemunhas, e identificados e comprovados os factos que originaram as desvalorizações excecionais;
+a) Seja comprovado o abate físico, desmantelamento, abandono ou inutilização dos ativos, através do respetivo auto, assinado por duas testemunhas, e identificados e comprovados os factos que originaram as desvalorizações excecionais;
 
 b) O auto seja acompanhado de relação discriminativa dos elementos em causa, contendo, relativamente a cada ativo, a descrição, o ano e o custo de aquisição, bem como o valor líquido contabilístico e o valor líquido fiscal;
 
-c) Seja comunicado ao serviço de finanças da área do local onde aqueles bens se encontrem, com a antecedência mínima de 15 dias, o local, a data e a hora do abate físico, o desmantelamento, o abandono ou a inutilização e o total do valor líquido fiscal dos mesmos.
+c) Seja comunicado ao serviço de finanças da área do local onde aqueles ativos se encontrem, com a antecedência mínima de 15 dias, o local, a data e a hora do abate físico, o desmantelamento, o abandono ou a inutilização e o total do valor líquido fiscal dos mesmos;
 
 4 - O disposto nas alíneas a) a c) do número anterior deve igualmente observar-se nas situações previstas no n.º 2, no período de tributação em que venha a efetuar-se o abate físico, o desmantelamento, o abandono ou a inutilização dos ativos.
 
@@ -19,3 +19,5 @@ c) Seja comunicado ao serviço de finanças da área do local onde aqueles bens 
 6 - A documentação a que se refere o n.º 3 deve integrar o processo de documentação fiscal, nos termos do artigo 130.º
 
 7 - As perdas por imparidade de ativos depreciáveis ou amortizáveis que não sejam aceites fiscalmente nos termos dos números anteriores são consideradas como gastos, em partes iguais, durante o período de vida útil restante desse ativo ou, sem prejuízo do disposto no artigo 46.º, até ao período anterior àquele em que se verificar o abate físico, o desmantelamento, o abandono, a inutilização ou a transmissão do mesmo.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

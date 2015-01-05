@@ -14,4 +14,6 @@ a) Aplica-se exclusivamente às entradas, no âmbito da constituição de socied
 
 b) É efetuada no apuramento do lucro tributável do período de tributação relativo ao período de tributação em que ocorram as mencionadas entradas e nos três períodos de tributação seguintes.
 
-3 - O benefício fiscal previsto no presente artigo limita-se aos (euro) 200 000 por entidade beneficiária, durante um período de três anos, não podendo ultrapassar os limites resultantes das regras comunitárias aplicáveis aos auxílios de minimis definidos pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1998" title="Link para Regulamento da Comunidade Europeia">1998/2006</a>, da Comissão, de 15 de dezembro de 2006.
+3 - O benefício fiscal previsto no presente artigo limita-se aos (euro) 200 000 por entidade beneficiária, durante um período de três anos, não podendo ultrapassar os limites resultantes das regras europeias aplicáveis aos auxílios de minimis.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

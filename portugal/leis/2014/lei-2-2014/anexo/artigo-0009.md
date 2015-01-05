@@ -15,3 +15,5 @@ d) Os fundos de capitalização e os rendimentos de capitais administrados pelas
 3 - Não são abrangidos pela isenção prevista no n.º 1 os rendimentos dos estabelecimentos fabris das Forças Armadas provenientes de atividades não relacionadas com a defesa e segurança nacionais.
 
 4 - O Estado, atuando através do Instituto de Gestão da Tesouraria e do Crédito Público, está isento de IRC no que respeita a rendimentos de capitais decorrentes de operações de swap e de operações cambiais a prazo, tal como são definidos para efeitos de IRS.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 162/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2014-58683382), em vigor a partir de 1992-11-05

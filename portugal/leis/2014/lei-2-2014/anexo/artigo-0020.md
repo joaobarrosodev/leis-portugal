@@ -12,9 +12,9 @@ d) Rendimentos da propriedade industrial ou outros análogos;
 
 e) Prestações de serviços de caráter científico ou técnico;
 
-f) Ganhos por aumento de justo valor em instrumentos financeiros;
+f) Ganhos por aumentos de justo valor em instrumentos financeiros;
 
-g) Ganhos por aumento de justo valor em ativos biológicos consumíveis que não sejam explorações silvícolas plurianuais;
+g) Ganhos por aumentos de justo valor em ativos biológicos consumíveis que não sejam explorações silvícolas plurianuais;
 
 h) Mais-valias realizadas;
 
@@ -27,3 +27,5 @@ j) Subsídios à exploração.
 3 - Não concorre para a formação do lucro tributável do associante, na associação à quota, o rendimento auferido da sua participação social correspondente ao valor da prestação por si devida ao associado.
 
 4 - É ainda considerada como rendimento a diferença positiva entre o montante entregue aos sócios em resultado da redução do capital social e o valor de aquisição das respetivas partes de capital.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

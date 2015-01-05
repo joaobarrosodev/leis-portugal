@@ -32,6 +32,8 @@
 
 [Artigo 15.º — Republicação](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 15.º)](anexo/anexo.md)
 
 ### Capítulo I — Incidência
@@ -247,6 +249,8 @@
 ##### Subsecção II — Regime especial de tributação dos grupos de sociedades
 
 [Artigo 69.º — Âmbito e condições de aplicação](anexo/artigo-0069.md)
+
+[Artigo 69.º-A — Sociedade dominante com sede ou direção efetiva noutro Estado membro da União Europeia ou do Espaço Económico Europeu](anexo/artigo-0069-a.md)
 
 [Artigo 70.º — Determinação do lucro tributável do grupo](anexo/artigo-0070.md)
 

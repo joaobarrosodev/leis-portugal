@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-11-05 | leis-portugal (ato por identificar) |
+| 2015-01-05 | Lei n.º 82-D/2014 e mais 1 ato |

@@ -24,7 +24,7 @@ c) Os réditos e os gastos de contratos de construção devem ser periodizados t
 
 9 - Os ajustamentos decorrentes da aplicação do justo valor não concorrem para a formação do lucro tributável, sendo imputados como rendimentos ou gastos no período de tributação em que os elementos ou direitos que lhes deram origem sejam alienados, exercidos, extintos ou liquidados, exceto quando:
 
-a) Respeitem a instrumentos financeiros reconhecidos pelo justo valor através de resultados, desde que, quando se trate de instrumentos do capital próprio, tenham um preço formado num mercado regulamentado e o sujeito passivo não detenha, direta ou indiretamente, uma participação no capital igual ou superior a 5 % do respetivo capital social; ou
+a) Respeitem a instrumentos financeiros reconhecidos pelo justo valor através de resultados, desde que, quando se trate de instrumentos de capital próprio, tenham um preço formado num mercado regulamentado e o sujeito passivo não detenha, direta ou indiretamente, uma participação no capital igual ou superior a 5% do respetivo capital social; ou
 
 b) Tal se encontre expressamente previsto neste Código.
 
@@ -33,3 +33,5 @@ b) Tal se encontre expressamente previsto neste Código.
 11 - Os pagamentos com base em ações, efetuados aos trabalhadores e membros dos órgãos estatutários, em razão da prestação de trabalho ou de exercício de cargo ou função, concorrem para a formação do lucro tributável do período de tributação em que os respetivos direitos ou opções sejam exercidos, pelas quantias liquidadas ou, se aplicável, pela diferença entre o valor dos instrumentos de capital próprio atribuídos e o respetivo preço de exercício pago.
 
 12 - Exceto quando estejam abrangidos pelo disposto no artigo 43.º, os gastos relativos a benefícios de cessação de emprego, benefícios de reforma e outros benefícios pós emprego ou a longo prazo dos empregados que não sejam considerados rendimentos de trabalho dependente, nos termos da primeira parte do n.º 3) da alínea b) do n.º 3 do artigo 2.º do Código do IRS, são imputáveis ao período de tributação em que as importâncias sejam pagas ou colocadas à disposição dos respetivos beneficiários.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

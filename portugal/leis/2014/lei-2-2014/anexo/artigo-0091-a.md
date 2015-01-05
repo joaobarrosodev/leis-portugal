@@ -10,7 +10,7 @@ b) Fração do IRC, calculado antes da dedução prevista no presente artigo, co
 
 3 - A dedução prevista no n.º 1 é apenas aplicável ao imposto sobre o rendimento pago no estrangeiro por entidades nas quais o sujeito passivo de IRC com sede ou direção efetiva em território português:
 
-a) Detenha diretamente ou indiretamente, nos termos do n.º 6 do artigo 69.º, uma participação não inferior a 5 % do capital social ou dos direitos de voto; e
+a) Detenha direta ou indiretamente, nos termos do n.º 6 do artigo 69.º; uma participação não inferior a 5 % do capital social ou dos direitos de voto; e
 
 b) Desde que essa participação tenha permanecido na sua titularidade, de modo ininterrupto, durante os 24 meses anteriores à distribuição, ou seja mantida durante o tempo necessário para completar aquele período.
 
@@ -21,3 +21,5 @@ b) Desde que essa participação tenha permanecido na sua titularidade, de modo 
 6 - As declarações e documentos referidos no número anterior devem integrar o processo de documentação fiscal a que se refere o artigo 130.º
 
 7 - A opção mencionada no n.º 1 é exercida na declaração periódica de rendimentos.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21
