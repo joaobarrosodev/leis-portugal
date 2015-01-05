@@ -16,6 +16,8 @@
 
 [Artigo 5.º — Incidência subjectiva](artigo-0005.md)
 
+[Artigo 5.º-A — Repercussão das componentes A e U](artigo-0005-a.md)
+
 [Artigo 6.º — Base tributável](artigo-0006.md)
 
 [Artigo 7.º — Componente A - utilização de águas do domínio público hídrico do Estado](artigo-0007.md)
@@ -89,3 +91,5 @@
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)

@@ -16,16 +16,28 @@ c) (euro) 0,16 por quilograma de fósforo total.
 
 5 - A componente E é reduzida:
 
-a) Até ao limite de 20 % no que respeita a descargas de efluentes no meio hídrico, mediante despacho do membro do Governo responsável pela área do ambiente sob proposta da ARH territorialmente competente, quando a qualidade da água captada o justifique;
+a) (Revogada.)
 
-b) Em 35 % no que respeita a instalações industriais abrangidas pelo regime de prevenção e controlo integrados de poluição (PCIP), que nos seus processos apliquem as melhores práticas e técnicas disponíveis de acordo com os documentos de referência sectoriais;
+b) Em 25 % no que respeita a instalações industriais abrangidas pelo regime de prevenção e controlo integrados de poluição (PCIP), que nos seus processos apliquem as melhores práticas e técnicas disponíveis de acordo com os documentos de referência sectoriais;
 
-c) Em 35 % no que respeita a descargas de efluentes no mar através de emissário submarino, desde que devidamente tratados;
+c) Em 25 % no que respeita a descargas de efluentes no mar através de emissário submarino, desde que devidamente tratados;
 
-d) Em 50 % no que respeita às descargas de efluentes realizadas por sistemas de saneamento de águas residuais urbanas.
+d) Em 40 % no que respeita às descargas de efluentes realizadas por sistemas de saneamento de águas residuais urbanas;
+
+e) Nos casos em que haja reutilização de águas residuais tratadas, de acordo com a seguinte fórmula: TRHE, r = TRHE x [1-0,8 x (volume de águas residuais tratadas para reutilização/volume de águas residuais à entrada do processo de tratamento)], em que TRHE, r corresponde ao valor reduzido da componente E da taxa de recursos hídricos, desde que existam instrumentos que assegurem a medição do volume de água reutilizado;
+
+f) Em 5 % no que respeita aos sujeitos passivos detentores de certificação Eco-Management and Audit Scheme (EMAS), família 14000 das normas aprovadas pela International Organization for Standardization (ISO 14000) ou esquema de certificação reconhecido como equivalente, desde que esta certificação inclua explicitamente os processos e instalações com impacto na gestão da água.
 
 6 - Estão isentas da componente E as seguintes descargas de efluentes:
 
 a) Descargas provenientes de habitações isoladas com soluções próprias de tratamento de águas residuais;
 
 b) Descargas provenientes de aglomerados urbanos com dimensão até 200 habitantes equivalente, desde que as respectivas águas residuais não contenham efluentes industriais não tratados.
+
+7 - O benefício a que se refere a alínea e) do número anterior vigora até 2020.
+
+8 - A componente E é agravada em 20 %, no que respeita a descargas de efluentes em zonas hídricas vulneráveis ou sensíveis, de acordo com a classificação constante do plano de gestão de região hidrográfica aplicável à massa de água em que se efetuam.
+
+9 - A metodologia a utilizar para o cálculo da componente E para o sector da piscicultura, aquacultura e culturas biogenéticas é definida por despacho do membro do Governo responsável pela área do ambiente.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2016-01-05, produz efeitos a partir de 2016-01-01

@@ -22,9 +22,11 @@ g) (euro) 1 para os demais casos.
 
 4 - O valor da componente de base a que se referem as alíneas c) a f) do número anterior corresponderá ao maior dos valores do intervalo nelas previsto, salvo quando as ARH, por meio de decisão a tomar até ao termo do mês de Novembro, fixem valores diferentes a aplicar ao ano subsequente.
 
-5 - As condutas, cabos, moirões e demais equipamentos que ocupem o domínio público hídrico de modo que apenas possa ser expresso em metro linear estão sujeitos à taxa de (euro) 1 por metro linear, sempre que a ocupação se dê à superfície, e à taxa de (euro) 0,10 por metro linear sempre que a ocupação seja feita no subsolo.
+5 - O valor da componente de base a que se referem as alíneas e) e f) do n.º 2 é reduzido em 10 %, no caso de apoios de praia, devidamente licenciados, que suportem custos decorrentes da vigilância a banhistas.
 
-6 - Estão isentas da componente O:
+6 - As condutas, cabos, moirões e demais equipamentos que ocupem o domínio público hídrico de modo que apenas possa ser expresso em metro linear estão sujeitos à taxa de (euro) 1 por metro linear, sempre que a ocupação se dê à superfície, e à taxa de (euro) 0,10 por metro linear sempre que a ocupação seja feita no subsolo.
+
+7 - Estão isentas da componente O:
 
 a) A ocupação de terrenos ou planos de água em que estejam implantadas infra-estruturas ou equipamentos de apoio a actividades piscatórias tradicionais, quando essa ocupação exista já à data da entrada em vigor do presente diploma e enquanto se mantenham aqueles fins;
 
@@ -38,6 +40,8 @@ e) A ocupação de terrenos por estradas, caminhos-de-ferro e outras vias de com
 
 f) A ocupação de terrenos feita pelos planos de água de aproveitamentos hidroeléctricos, hidroagrícolas ou para abastecimento para consumo humano ou industrial, sempre que a utilização de água contida nas respectivas albufeiras se destine a fins de utilidade pública ou de interesse geral.
 
-7 - Da aplicação da taxa às edificações destinadas a habitação e às áreas vedadas que lhe estejam anexas não pode resultar valor superior a (euro) 2500, quando essa ocupação exista já à data da entrada em vigor do presente diploma e enquanto se mantenham aqueles fins.
+8 - Da aplicação da taxa às edificações destinadas a habitação e às áreas vedadas que lhe estejam anexas não pode resultar valor superior a (euro) 2500, quando essa ocupação exista já à data da entrada em vigor do presente diploma e enquanto se mantenham aqueles fins.
 
-8 - Quando a ocupação for feita por período inferior a um ano, a componente O será devida na proporção do período máximo de ocupação previsto no título de utilização, com o limite mínimo de um mês.
+9 - Quando a ocupação for feita por período inferior a um ano, a componente O será devida na proporção do período máximo de ocupação previsto no título de utilização, com o limite mínimo de um mês.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05, produz efeitos a partir de 2016-01-01
