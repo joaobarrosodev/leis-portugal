@@ -4,7 +4,7 @@
 
 2 - Sem prejuízo das competências que lhe sejam conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao director dirigir e orientar a acção do FIA, nomeadamente:
 
-a) Elaborar o plano anual de actividades, o relatório de actividades e os documentos plurianuais de planeamento;
+a) Elaborar o plano anual de atividades, os documentos plurianuais de planeamento e um relatório anual de atividades de onde conste a descrição das receitas obtidas e respetiva aplicação, bem como a identificação e descrição das atividades promovidas e financiadas pelo Fundo no ano anterior e respetivos critérios de seleção, que deve ser publicado no sítio na Internet da APA, I. P., pela sua gestão até ao dia 31 de março do ano seguinte;
 
 b) Elaborar o orçamento anual e assegurar a respectiva execução;
 
@@ -29,3 +29,5 @@ l) Elaborar os regulamentos necessários ao funcionamento do FIA;
 m) Exercer as demais competências conferidas pelo presente decreto-lei.
 
 3 - O subdirector exerce as competências que lhe sejam delegadas ou subdelegadas pelo director, competindo-lhe ainda substituir o director nas suas faltas e impedimentos.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05

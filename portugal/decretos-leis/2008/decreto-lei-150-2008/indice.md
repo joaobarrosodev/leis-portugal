@@ -35,3 +35,5 @@
 [Artigo 16.º — Alteração ao Decreto Regulamentar n.º 52/2007, de 27 de Abril](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
