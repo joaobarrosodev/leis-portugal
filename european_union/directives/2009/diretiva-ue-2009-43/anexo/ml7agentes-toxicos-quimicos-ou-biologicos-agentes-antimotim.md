@@ -62,7 +62,7 @@ a. Benzilato de 3-quinuclidinilo (BZ) (CAS 6581-06-2);
 
 a. 2-Cloro-4-fluorofenoxiacetato de butilo (LNF);
 
-b. Ácido 2,4,5-triclorofenoxiacético (CAS 93-76-5) misturado com ácido 2,4-diclorofenoxiacético (CAS 94-75-7) (“agente laranja” (CAS 39277-47-9));
+b. Ácido 2,4,5-triclorofenoxiacético (CAS 93-76-5) misturado com ácido 2,4-diclorofenoxiacético (CAS 94-75-7) («agente laranja» (CAS 39277-47-9));
 
 c. Precursores binários e precursores chave de agentes Q a seguir indicados:
 
@@ -88,7 +88,7 @@ d. “Agentes antimotim”, substâncias químicas constituintes ativas e suas c
 
 6. N-Nonanoilmorfolina, (MPA) (CAS 5299-64-9);
 
-*Nota 1* *O ponto ML7.d. não abrange os “agentes antimotim” embalados individualmente e utilizados para fins de autodefesa.*
+*Nota 1* *O ponto ML7.d. não abrange os agentes “antimotim” embalados individualmente e utilizados para fins de autodefesa.*
 
 *Nota 2* *O ponto ML7.d. não abrange substâncias químicas constituintes ativas e suas combinações identificadas e embaladas para fins de produção de alimentos ou médicos.*
 
@@ -124,7 +124,7 @@ h. “Biopolímeros” especialmente concebidos ou modificados para a deteção 
 
 i. “Biocatalisadores” para a descontaminação ou degradação de agentes Q, e sistemas biológicos para os mesmos, a seguir indicados:
 
-1. “Biocatalisadores” especialmente concebidos para a descontaminação ou degradação de agentes Q abrangidos pelo ponto ML7.b., resultantes duma seleção laboratorial controlada ou da manipulação genética de sistemas biológicos;
+1. “Biocatalisadores” especialmente concebidos para a descontaminação ou degradação de agentes Q abrangidos pelo ponto ML7.b., e resultantes duma seleção laboratorial controlada ou da manipulação genética de sistemas biológicos;
 
 2. Sistemas biológicos que contenham a informação genética específica para a produção de “biocatalisadores” abrangidos pelo ponto ML7.i.1., a seguir indicados:
 
@@ -166,6 +166,6 @@ c. Culturas de células.
 
 *o.* *Iodoacetona (CAS 3019-04-3);*
 
-*p.* *Cloropicrina (CAS 76-06-2). Ver o ponto 1C450.a.7. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
+*p.* *Cloropicrina (CAS 76-06-2). Ver o ponto 1C450.a.7. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia;*
 
 *Nota 2* *As culturas de células e os sistemas biológicas referidos nos pontos ML7.h. e ML7.i.2. constituem matéria exclusiva desses pontos, que não abrangem as células nem os sistemas biológicos destinados a utilização civil, por exemplo no âmbito agrícola, farmacêutico, médico, veterinário, ambiental, da gestão de resíduos ou da indústria alimentar.*

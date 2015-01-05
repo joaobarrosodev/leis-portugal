@@ -1,25 +1,7 @@
 #### Nota técnica
 
-*O impulso eletromagnético não se refere às interferências não intencionais causadas por radiação eletromagnética proveniente de equipamento existente na proximidade (p. ex. máquinas, aparelhos elétricos ou eletrónicos) ou descargas atmosféricas*.
+*O termo «equipamento especializado para treino militar» inclui versões militares de simuladores de ataque, simuladores de voo operacional, simuladores de alvos radar, geradores de alvos radar, equipamento de treino de tiro, simuladores de guerra anti-submarina, simuladores de voo (incluindo centrífugas para treino de pilotos/astronautas), simuladores de radar, simuladores de voo por instrumentos, simuladores de navegação, simuladores de lançamento de mísseis, equipamento para servir de alvo, veículos autónomos programáveis (“drones”), simuladores de armamento, simuladores de “aeronaves” não pilotadas, unidades de treino móveis e equipamento de treino para operações militares terrestres.*
 
-f. «Bibliotecas» (bases de dados técnicos paramétricos) especialmente concebidas para uso militar com os equipamentos incluídos na Lista Militar Comum da União Europeia;
+*Nota 1* *O ponto ML14 inclui os sistemas de geração de imagem e os sistemas de ambiente interativo para simuladores quando especialmente concebidos ou modificados para uso militar.*
 
-g. Equipamento gerador ou propulsor a energia nuclear, incluindo os «reatores nucleares» especialmente concebidos para uso militar e seus componentes especialmente concebidos ou «modificados» para uso militar;
-
-h. Equipamento e material, revestido ou tratado para a supressão de assinaturas, especialmente concebido para uso militar, com exceção do abrangido por outros pontos da Lista Militar Comum da União Europeia;
-
-i. Simuladores especialmente concebidos para «reatores nucleares» militares;
-
-j. Oficinas móveis especialmente concebidas ou «modificadas» para reparação e manutenção de equipamento militar;
-
-k. Geradores de campanha especialmente concebidos ou «modificados» para uso militar;
-
-l. Contentores especialmente concebidos ou «modificados» para uso militar;
-
-m. Transbordadores que não estejam abrangidos por outros pontos da Lista Militar Comum da União Europeia, pontes e pontões, especialmente concebidos para uso militar;
-
-n. Modelos de ensaio especialmente concebidos para o «desenvolvimento» dos artigos abrangidos pelos pontos ML4, ML6, ML9 ou ML10;
-
-o. Equipamento de proteção contra laser (ou seja, de proteção ocular e proteção de sensores) especialmente concebido para uso militar;
-
-p. «Pilhas de combustível» especialmente concebidas para uso militar, com exceção das abrangidas por outros pontos da Lista Militar Comum da União Europeia;
+*Nota 2* *O ponto ML14 não abrange o equipamento especialmente concebido para treino na utilização de armas de caça ou de desporto.*

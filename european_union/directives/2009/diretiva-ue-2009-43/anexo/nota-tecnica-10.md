@@ -1,3 +1,3 @@
 #### Nota técnica
 
-*“Ferramenta ativa” é um dispositivo destinado a aplicar à peça a trabalhar força motriz, a energia necessária ao processo ou sensorização.*
+*O estado “supercondutor” de um material é individualmente caracterizado por uma “temperatura crítica”, um campo magnético crítico, que é função da temperatura, e uma densidade de corrente crítica que é função simultaneamente do campo magnético e da temperatura.*

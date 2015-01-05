@@ -2,21 +2,23 @@
 
 *Nota* *O ponto ML1. não abrange:*
 
-*a.* *Armas de fogo especialmente concebidas para munições inertes e inaptas para lançar um projétil:*
+*a.* *Armas de fogo especialmente concebidas para munições inertes e inaptas para lançar um projétil;*
 
 *b.* *Armas de fogo especialmente concebidas para lançar projéteis com cabo de ligação sem carga altamente explosiva ou ligação de comunicações, com alcance igual ou inferior a 500 m;*
 
 *c.* *Armas de percussão periférica e que não sejam de tipo totalmente automático.*
 
-a. Espingardas e armas combinadas, pistolas e revólveres, metralhadoras, pistolas-metralhadoras e armas de canos rotativos;
+a. Espingardas e armas combinadas, pistolas e revólveres, metralhadoras, espingardas automáticas e armas de canos múltiplos;
 
 *Nota* *O ponto ML1.a. não abrange os seguintes artigos:*
 
-a. *Espingardas e armas combinadas de fabrico anterior a 1938;*
+*a.* *Espingardas e armas combinadas de fabrico anterior a 1938;*
 
-b. *Réplicas de espingardas e armas combinadas cujos originais tenham sido fabricados antes de 1890;*
+*b.* *Réplicas de espingardas e armas combinadas cujos originais tenham sido fabricados antes de 1890;*
 
-c. *Pistolas e revólveres, armas de canos rotativos e metralhadoras de fabrico anterior a 1890 e respetivas réplicas.*
+*c.* *Pistolas e revólveres, armas de canos múltiplos e metralhadoras de fabrico anterior a 1890 e respetivas réplicas;*
+
+*d.* *Espingardas, revólveres e pistolas especialmente concebidos para disparar projéteis inertes por pressão de ar comprimido ou CO2.*
 
 b. Armas de canos de alma lisa, como se segue:
 
@@ -26,7 +28,9 @@ b. Armas de canos de alma lisa, como se segue:
 
 a. De tipo totalmente automático;
 
-b. De tipo semi-automático ou de tipo *pump*;
+b. De tipo semi-automático ou de tipo «pump»;
+
+*Nota* *O ponto ML1.b.2 não abrange as armas especialmente concebidas para disparar projéteis inertes por pressão de ar comprimido ou CO2.*
 
 *Nota* *O ponto ML1.b. não abrange os seguintes artigos:*
 

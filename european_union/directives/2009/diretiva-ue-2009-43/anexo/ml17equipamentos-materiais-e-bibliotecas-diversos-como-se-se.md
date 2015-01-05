@@ -1,4 +1,4 @@
-#### ML17Equipamentos, materiais e “bibliotecas” diversos, como se segue, e componentes especialmente concebidos para os mesmos:
+#### ML17Equipamentos, materiais e «bibliotecas» diversos, como se segue, e componentes especialmente concebidos para os mesmos:
 
 a. Aparelhos autónomos de mergulho e natação submarina, como se segue:
 
@@ -7,6 +7,8 @@ a. Aparelhos autónomos de mergulho e natação submarina, como se segue:
 2. Componentes especialmente concebidos para a adaptação de dispositivos de respiração em circuito aberto para uso militar;
 
 3. Artigos exclusivamente concebidos para uso militar com aparelhagem autónoma de mergulho e natação submarina;
+
+*N.B.* *Ver também o ponto 8A002.q. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
 
 b. Equipamento de construção especialmente concebido para uso militar;
 
