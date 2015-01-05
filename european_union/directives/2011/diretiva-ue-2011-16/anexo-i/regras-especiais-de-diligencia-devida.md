@@ -1,0 +1,23 @@
+### REGRAS ESPECIAIS DE DILIGÊNCIA DEVIDA
+
+São aplicáveis na execução dos procedimentos de diligência devida acima indicados as regras adicionais a seguir indicadas:
+
+A. Utilização de autocertificações e Documentos comprovativos. A Instituição financeira reportante não pode utilizar uma autocertificação ou Documento comprovativo se tiver conhecimento ou motivos para presumir que a autocertificação ou Documento comprovativo está incorreto ou não é fiável.
+
+B. Procedimentos alternativos para contas financeiras detidas por pessoas singulares beneficiárias de um contrato de seguro monetizável ou de um contrato de renda e para contratos de seguro de grupo com valor de resgate ou contratos de renda em grupo. A Instituição financeira reportante pode presumir que uma pessoa singular beneficiária (com exceção do tomador do seguro) de um Contrato de seguro monetizável ou de um Contrato de renda que recebe uma prestação por morte não é uma Pessoa sujeita a comunicação e pode considerar essa Conta financeira como não sendo uma Conta sujeita a comunicação salvo se tiver conhecimento, ou motivos para presumir, que o beneficiário é uma Pessoa sujeita a comunicação. A Instituição financeira reportante tem motivos para presumir que o beneficiário de um Contrato de seguro monetizável ou de um Contrato de renda é uma Pessoa sujeita a comunicação se as informações recolhidas pela Instituição financeira reportante e associadas ao beneficiário contiverem os indícios indicados na Secção III, ponto B. Se tiver efetivamente conhecimento, ou motivos para presumir, que o beneficiário é uma Pessoa sujeita a comunicação, a Instituição financeira reportante tem de seguir os procedimentos estabelecidos na Secção III, ponto B.
+
+i) O Contrato de seguro monetizável de grupo ou o Contrato de renda em grupo é emitido para um empregador e cobre 25 ou mais trabalhadores/titulares do certificado;
+
+ii) Os trabalhadores/titulares do certificado têm direito a receber qualquer valor contratual relacionado com as suas unidades de participação e a designar beneficiários para a prestação devida por morte do trabalhador; e
+
+iii) O montante agregado devido a um trabalhador/titular do certificado ou beneficiário não excede um montante expresso na moeda nacional de cada Estado-Membro correspondente a 1 000 000 USD.
+
+C. Agregação de Contas de pessoas singulares.
+
+1. Para determinar o saldo ou valor agregado das Contas financeiras detidas por uma pessoa singular, a Instituição financeira reportante é obrigada a agregar todas as Contas financeiras que sejam por ela mantidas, ou por uma Entidade relacionada, mas exclusivamente na medida em que os sistemas informáticos da Instituição financeira reportante estabeleçam uma ligação entre essas Contas financeiras por referência a um elemento de dados, como o número de cliente ou o NIF, permitindo assim agregar os saldos ou valores das contas. Atribui-se a cada titular de uma Conta financeira conjunta a totalidade do saldo ou do valor dessa conta para efeitos da aplicação dos requisitos de agregação indicados no presente número.
+
+2. Agregação de Contas de entidades. Para determinar o saldo ou valor agregado das Contas financeiras detidas por uma entidade, a Instituição financeira reportante é obrigada a tomar em consideração todas as Contas financeiras que sejam por ela mantidas, ou por uma Entidade relacionada, mas exclusivamente na medida em que os sistemas informáticos da Instituição financeira reportante estabeleçam uma ligação entre essas Contas financeiras por referência a um elemento de dados, como o número de cliente ou o NIF, permitindo assim agregar os saldos ou valores das contas. Atribui-se a cada titular de uma Conta financeira conjunta a totalidade do saldo ou do valor dessa conta para efeitos da aplicação dos requisitos de agregação indicados no presente número.
+
+3. Regra especial de agregação aplicável aos gestores de conta. Para determinar o saldo ou valor agregado das Contas financeiras detidas por uma pessoa a fim de determinar se uma Conta financeira é uma Conta de elevado valor, a Instituição financeira reportante é ainda obrigada a agregar as Contas financeiras em relação às quais um gestor de conta tenha conhecimento, ou motivos para presumir, que são direta ou indiretamente detidas ou controladas pela mesma pessoa ou que foram abertas pela mesma pessoa (salvo na qualidade de fiduciário).
+
+4. Montantes lidos pelo seu contravalor noutras moedas. Todos os montantes expressos na moeda nacional de cada Estado-Membro devem ser lidos pelo seu contravalor noutras moedas, conforme determinado no direito nacional.

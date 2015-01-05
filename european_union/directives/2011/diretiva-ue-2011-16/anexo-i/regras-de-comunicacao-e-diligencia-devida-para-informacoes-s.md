@@ -1,0 +1,3 @@
+### REGRAS DE COMUNICAÇÃO E DILIGÊNCIA DEVIDA PARA INFORMAÇÕES SOBRE CONTAS FINANCEIRAS
+
+O presente anexo estabelece as regras em matéria de comunicação e diligência devida que têm de ser aplicadas pelas Instituições financeiras reportantes para que os Estados-Membros possam comunicar, mediante troca automática, as informações a que se refere o artigo 8.º, n.º 3-A, da presente diretiva. O presente anexo também estabelece as regras e os procedimentos administrativos de que os Estados-Membros devem dispor para assegurar a execução efetiva e o cumprimento dos procedimentos de comunicação e diligência devida adiante estabelecidos.

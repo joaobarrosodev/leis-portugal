@@ -1,0 +1,5 @@
+### 6. Endereço do estabelecimento principal da Entidade
+
+Relativamente a uma Entidade, um dos requisitos indicados no Anexo I, Secção VIII, ponto E, n.º 6, alínea c), é que a documentação oficial inclua o endereço do estabelecimento principal da Entidade no Estado-Membro ou noutra jurisdição em que declare ser residente ou no Estado-Membro ou noutra jurisdição em que a Entidade tenha sido constituída ou organizada. O endereço do estabelecimento principal da Entidade corresponde geralmente ao local em que está situada a sede de direção efetiva. O endereço de uma Instituição financeira na qual a Entidade mantém uma conta, uma caixa postal, ou um endereço utilizado exclusivamente para envio de correspondência não constitui o endereço do estabelecimento principal da Entidade a não ser que esse endereço seja o único endereço utilizado pela Entidade e figure como endereço registado da Entidade nos documentos constitutivos desta. Além disso, um endereço que seja fornecido como endereço de posta restante para toda a correspondência não constitui o endereço do estabelecimento principal da Entidade.
+
+---

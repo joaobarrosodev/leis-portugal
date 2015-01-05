@@ -1,0 +1,16 @@
+# Directiva 2011/16/UE do Conselho, de 15 de Fevereiro de 2011
+
+Directiva 2011/16/UE do Conselho, de 15 de Fevereiro de 2011 , relativa à cooperação administrativa no domínio da
+
+- Identificador: `eu:celex:32011L0016:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02011L0016-20260101)
+- Registo no leis-portugal: `data/european_union/directives/2011/diretiva-ue-2011-16.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2015-01-05 | leis-portugal (ato por identificar) |

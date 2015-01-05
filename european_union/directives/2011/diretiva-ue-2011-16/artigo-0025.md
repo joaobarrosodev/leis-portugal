@@ -1,0 +1,9 @@
+###### Artigo 25.º — Protecção de dados
+
+1. As trocas de informações ao abrigo da presente directiva estão sujeitas às disposições de execução da Directiva 95/46/CE. Contudo, para efeitos da correcta aplicação da presente directiva, os Estados-Membros devem limitar o âmbito das obrigações e dos direitos previstos no artigo 10.º, no n.º 1 do artigo 11.º e nos artigos 12.º e 21.º da Directiva 95/46/CE na medida em que tal seja necessário para salvaguardar os interesses a que se refere a alínea e) do n.º 1 do artigo 13.º da referida directiva.
+
+2. As Instituições financeiras reportantes e as autoridades competentes de cada Estado-Membro são consideradas responsáveis pelo tratamento dos dados para efeitos da Diretiva 95/46/CE.
+
+3. Não obstante o n.º 1, cada Estado-Membro assegura que cada Instituição financeira reportante sob a sua jurisdição informa cada Pessoa singular sujeita a comunicação de que as informações que lhe dizem respeito a que se refere o artigo 8.º, n.º 3-A, serão recolhidas e transferidas de acordo com a presente diretiva e assegura que a Instituição financeira reportante fornece a essa pessoa singular todas as informações a que tem direito nos termos da respetiva legislação nacional de execução da Diretiva 95/46/CE com a antecedência suficiente para que a pessoa singular exerça os seus direitos em matéria de proteção de dados e, em todo o caso, antes de a Instituição financeira reportante em causa efetuar a comunicação das informações a que se refere o artigo 8.º, n.º 3-A, à autoridade competente do seu Estado-Membro de residência.
+
+4. As informações tratadas de acordo com a presente diretiva são conservadas apenas durante o tempo necessário à consecução dos objetivos da presente diretiva, e em todo o caso segundo as regras nacionais de cada responsável pelo tratamento dos dados relativos ao prazo de prescrição.
