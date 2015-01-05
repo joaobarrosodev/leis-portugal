@@ -47,3 +47,7 @@ e) Data em que os bens foram adquiridos ou em que os serviços foram realizados.
 5 - (Revogado.)
 
 6 - Quando o fornecedor dos bens ou prestador dos serviços esteja obrigado à emissão de fatura ou documento legalmente equiparado nos termos do Código do IVA, o documento comprovativo das aquisições de bens ou serviços previsto no n.º 4 deve obrigatoriamente assumir essa forma.
+
+7 - Os gastos respeitantes a ações preferenciais sem voto classificadas como passivo financeiro de acordo com a normalização contabilística em vigor, incluindo os gastos com a emissão destes títulos, são dedutíveis para efeitos da determinação do lucro tributável da entidade emitente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

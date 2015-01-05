@@ -16,7 +16,7 @@ c) Declaração anual de informação contabilística e fiscal, nos termos do ar
 
 5 - Quando as declarações não forem consideradas suficientemente claras, a Autoridade Tributária e Aduaneira notifica os sujeitos passivos para prestarem por escrito, no prazo que lhes for fixado, nunca inferior a cinco dias, os esclarecimentos indispensáveis.
 
-6 - A obrigação a que se refere a alínea b) do n.º 1 não abrange as entidades isentas ao abrigo do artigo 9.º, exceto quando estejam sujeitas a uma qualquer tributação autónoma.
+6 - A obrigação a que se refere a alínea b) do n.º 1 não abrange as entidades isentas ao abrigo do artigo 9.º, exceto quando estejam sujeitas a uma qualquer tributação autónoma ou quando obtenham rendimentos de capitais que não tenham sido objeto de retenção na fonte com caráter definitivo.
 
 7 - (Revogado.)
 
@@ -25,3 +25,5 @@ c) Declaração anual de informação contabilística e fiscal, nos termos do ar
 9 - A não tributação em IRC das entidades abrangidas pelo regime de transparência fiscal nos termos do artigo 6.º não as desobriga de apresentação ou envio das declarações referidas no n.º 1.
 
 10 - Relativamente às sociedades ou outras entidades em liquidação, as obrigações declarativas que ocorram posteriormente à dissolução são da responsabilidade dos respetivos liquidatários ou do administrador da falência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

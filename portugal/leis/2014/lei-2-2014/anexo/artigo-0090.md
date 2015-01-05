@@ -28,7 +28,7 @@ e) A relativa a retenções na fonte não suscetíveis de compensação ou reemb
 
 6 - Quando seja aplicável o regime especial de tributação dos grupos de sociedades, as deduções referidas no n.º 2 relativas a cada uma das sociedades são efetuadas no montante apurado relativamente ao grupo, nos termos do n.º 1.
 
-7 - Das deduções efetuadas nos termos das alíneas a), b) e c) do n.º 2 não pode resultar valor negativo.
+7 - (Revogado).
 
 8 - Relativamente aos sujeitos passivos abrangidos pelo regime simplificado de determinação da matéria coletável, ao montante apurado nos termos do n.º 1 apenas são de efetuar as deduções previstas nas alíneas a) e e) do n.º 2.
 
@@ -39,3 +39,5 @@ e) A relativa a retenções na fonte não suscetíveis de compensação ou reemb
 11 - Nos casos em que seja aplicável o disposto na alínea b) do n.º 2 do artigo 79.º, são efetuadas anualmente liquidações com base na matéria coletável determinada com caráter provisório, devendo, face à liquidação correspondente à matéria coletável respeitante a todo o período de liquidação, cobrar-se ou anular-se a diferença apurada.
 
 12 - A liquidação prevista no n.º 1 pode ser corrigida, se for caso disso, dentro do prazo a que se refere o artigo 101.º, cobrando-se ou anulando-se então as diferenças apuradas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

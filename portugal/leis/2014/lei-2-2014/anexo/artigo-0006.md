@@ -18,7 +18,7 @@ a) Sociedade de profissionais:
 
 1) A sociedade constituída para o exercício de uma atividade profissional especificamente prevista na lista de atividades a que se refere o artigo 151.º do Código do IRS, na qual todos os sócios pessoas singulares sejam profissionais dessa atividade; ou,
 
-2) A sociedade cujos rendimentos provenham, em mais de 75 %, do exercício conjunto ou isolado de atividades profissionais especificamente previstas na lista constante do artigo 151.º do Código do IRS, desde que, cumulativamente, em qualquer dia do período de tributação, o número de sócios não seja superior a cinco, nenhum deles seja pessoa coletiva de direito público, e pelo menos 75 % do capital social seja detido por profissionais que exercem as referidas atividades, total ou parcialmente, através da sociedade;
+2) A sociedade cujos rendimentos provenham, em mais de 75 %, do exercício conjunto ou isolado de atividades profissionais especificamente previstas na lista a que se refere o artigo 151.º do Código do IRS, desde que, cumulativamente, durante mais de 183 dias do período de tributação, o número de sócios não seja superior a cinco, nenhum deles seja pessoa coletiva de direito público e, pelo menos, 75 % do capital social seja detido por profissionais que exercem as referidas atividades, total ou parcialmente, através da sociedade;
 
 b) Sociedade de simples administração de bens - a sociedade que limita a sua atividade à administração de bens ou valores mantidos como reserva ou para fruição ou à compra de prédios para a habitação dos seus sócios, bem como aquela que conjuntamente exerça outras atividades e cujos rendimentos relativos a esses bens, valores ou prédios atinjam, na média dos últimos três anos, mais de 50 % da média, durante o mesmo período, da totalidade dos seus rendimentos;
 
@@ -27,3 +27,5 @@ c) Grupo familiar - o grupo constituído por pessoas unidas por vínculo conjuga
 5 - Para efeitos da alínea c) do n.º 1, não se consideram sociedades de simples administração de bens as que exerçam a atividade de gestão de participações sociais de outras sociedades e que detenham participações sociais que cumpram os requisitos previstos no n.º 1 do artigo 51.º
 
 > Nota: [Artigo 5.º, Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083) O disposto na subalínea 2) da alínea a) do n.º 4 do artigo 6.º, com a redação dada pela presente lei, aplica-se aos períodos de tributação que se iniciem em ou após 1 de janeiro de 2015.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

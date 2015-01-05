@@ -18,7 +18,7 @@
 
 9 - Para efeitos do número anterior, não são consideradas as alterações:
 
-a) Das quais resulte a passagem da titularidade do capital social ou dos direitos de voto de direta para indireta, ou de indireta para direta;
+a) Das quais resulte a passagem da titularidade do capital social ou dos direitos de voto de direta para indireta, de indireta para direta, bem como das quais resulte a transmissão daquela titularidade entre sociedades cuja maioria do capital social ou dos direitos de voto seja detida direta ou indiretamente, nos termos do n.º 6 do artigo 69.º, por uma mesma entidade;
 
 b) Decorrentes de operações efetuadas ao abrigo do regime especial previsto nos artigos 73.º e seguintes;
 
@@ -39,3 +39,5 @@ e) Quando o adquirente seja trabalhador ou membro dos órgãos sociais da socied
 14 - Sempre que estejam em causa prejuízos fiscais relativos ao período imediatamente anterior ao da ocorrência de alguma das alterações previstas no n.º 8 e esta ocorra antes do termo do prazo de entrega da respetiva declaração de rendimentos, o requerimento referido no n.º 12 pode ser apresentado no prazo de 30 dias contados do termo do prazo de entrega dessa declaração.
 
 15 - Para efeitos do n.º 1, devem ser deduzidos em 1.º lugar os prejuízos fiscais apurados há mais tempo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

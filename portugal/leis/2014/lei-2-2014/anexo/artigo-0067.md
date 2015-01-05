@@ -14,7 +14,7 @@ b) 30 % do resultado antes de depreciações, amortizações, gastos de financia
 
 5 - Nos casos em que exista um grupo de sociedades sujeito ao regime especial previsto no artigo 69.º, a sociedade dominante pode optar, para efeitos da determinação do lucro tributável do grupo, pela aplicação do disposto no presente artigo aos gastos de financiamento líquidos do grupo nos seguintes termos:
 
-a) O limite para a dedutibilidade ao lucro tributável do grupo corresponde ao valor previsto na alínea a) do n.º 1, independentemente do número de sociedades pertencentes ao grupo ou, quando superior, ao previsto na alínea b) do mesmo número, calculado com base no resultado antes de depreciações, amortizações, gastos de financiamento líquidos e impostos consolidado relativo à totalidade das sociedades que o compõem;
+a) O limite para a dedutibilidade ao lucro tributável do grupo corresponde ao valor previsto na alínea a) do n.º 1, independentemente do número de sociedades pertencentes ao grupo ou, quando superior, ao previsto na alínea b) do mesmo número, calculado com base na soma algébrica dos resultados antes de depreciações, amortizações, gastos de financiamento líquidos e impostos apurados nos termos deste artigo pelas sociedades que o compõem;
 
 b) Os gastos de financiamento líquidos de sociedades do grupo relativos aos períodos de tributação anteriores à aplicação do regime e ainda não deduzidos apenas podem ser considerados, nos termos do n.º 2, até ao limite previsto no n.º 1 correspondente à sociedade a que respeitem, calculado individualmente;
 
@@ -26,7 +26,7 @@ d) Os gastos de financiamento líquidos de sociedades do grupo, bem como a parte
 
 7 - A opção mencionada no n.º 5 deve ser comunicada à Autoridade Tributária e Aduaneira através do envio, por transmissão eletrónica de dados, da declaração prevista no artigo 118.º, até ao fim do 3.º mês do período de tributação em que se pretende iniciar a respetiva aplicação.
 
-8 - O previsto nos n.os 2 e 3 deixa de ser aplicável quando se verificar, à data do termo do período de tributação em que é efetuada a dedução ou acrescido o limite, que, em relação àquele a que respeitam os gastos de financiamento líquidos ou a parte do limite não utilizada, se verificou a alteração da titularidade de mais de 50 % do capital social ou da maioria dos direitos de voto do sujeito passivo, salvo no caso de ser aplicável o disposto no n.º 9 do artigo 52.º ou obtida autorização do membro do Governo responsável pela área das finanças em caso de reconhecido interesse económico, mediante requerimento a apresentar na Autoridade Tributária e Aduaneira, no prazo previsto no n.º 14 do artigo 52.º
+8 - O previsto nos n.os 2 e 3 deixa de ser aplicável quando se verificar, à data do termo do período de tributação em que é efetuada a dedução ou acrescido o limite, que, em relação àquele a que respeitam os gastos de financiamento líquidos ou a parte do limite não utilizada, se verificou a alteração da titularidade de mais de 50 % do capital social ou da maioria dos direitos de voto do sujeito passivo, salvo no caso de ser aplicável o disposto no n.º 9 do artigo 52.º ou de ser obtida autorização do membro do Governo responsável pela área das finanças em caso de reconhecido interesse económico, mediante requerimento a apresentar na Autoridade Tributária e Aduaneira, nos prazos previstos nos n.os 13 e 14 do artigo 52.º, consoante os casos.
 
 9 - O disposto no presente artigo aplica-se aos estabelecimentos estáveis de entidades não residentes, com as necessárias adaptações.
 
@@ -49,3 +49,7 @@ d) Rendimentos ou gastos relativos a partes de capital às quais seja aplicável
 e) Rendimentos ou gastos imputáveis a estabelecimento estável situado fora do território português relativamente ao qual seja exercida a opção prevista no n.º 1 do artigo 54.º-A;
 
 f) A contribuição extraordinária sobre o setor energético.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05
+
+> Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21
