@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-11-28 | Regulamento (CE) n.° 2042/2003 da Comissão, de 20 de Novembro de 2003 |
+| 2015-01-06 | leis-portugal (ato por identificar) |
