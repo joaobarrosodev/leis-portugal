@@ -96,42 +96,62 @@
 
 [Artigo 33.º — Destinatários](artigo-0033.md)
 
+## ANEXO I
+
+### LISTA DAS ADVERTÊNCIAS EM TEXTO
+
+[(referidas no artigo 10.º e no artigo 11.º, n.º 1)](anexo-i/referidas-no-artigo-10-o-e-no-artigo-11-o-n-o-1.md)
+
+## ANEXO II
+
+### Biblioteca de imagens (de advertências de saúde combinadas)
+
+### (referidas no artigo 10.º, n.º 1)
+
+### Série 1
+
+### Série 2
+
+### Série 3
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc1-L_2014127PT.01000101-E0001) [JO C 327 de 12.11.2013, p. 65](http://publications.europa.eu/resource/oj/JOC_2013_327_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0001)) JO C 327 de 12.11.2013, p. 65.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc2-L_2014127PT.01000101-E0002) [JO C 280 de 27.9.2013, p. 57](http://publications.europa.eu/resource/oj/JOC_2013_280_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0002)) JO C 280 de 27.9.2013, p. 57.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc3-L_2014127PT.01000101-E0003) Posição do Parlamento Europeu de 26 de fevereiro de 2014 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 14 de março de 2014.
+> ([^3^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0003)) Posição do Parlamento Europeu de 26 de fevereiro de 2014 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 14 de março de 2014.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc4-L_2014127PT.01000101-E0004) Diretiva 2001/37/CE do Parlamento Europeu e do Conselho, de 5 de junho de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros no que respeita ao fabrico, apresentação e venda de produtos do tabaco ([JO L 194 de 18.7.2001, p. 26](http://publications.europa.eu/resource/oj/JOL_2001_194_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0004)) Diretiva 2001/37/CE do Parlamento Europeu e do Conselho, de 5 de junho de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros no que respeita ao fabrico, apresentação e venda de produtos do tabaco (JO L 194 de 18.7.2001, p. 26).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc5-L_2014127PT.01000101-E0005) Recomendação 2003/54/CE do Conselho, de 2 de dezembro de 2002, relativa à prevenção do tabagismo e a iniciativas destinadas a reforçar a luta antitabaco ([JO L 22 de 25.1.2003, p. 31](http://publications.europa.eu/resource/oj/JOL_2003_022_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0005)) Recomendação 2003/54/CE do Conselho, de 2 de dezembro de 2002, relativa à prevenção do tabagismo e a iniciativas destinadas a reforçar a luta antitabaco (JO L 22 de 25.1.2003, p. 31).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc6-L_2014127PT.01000101-E0006) Diretiva 2005/29/CE do Parlamento Europeu e do Conselho, de 11 de maio de 2005, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno e que altera a Diretiva 84/450/CEE do Conselho, as Diretivas 97/7/CE, 98/27/CE e 2002/65/CE e o Regulamento (CE) n.º 2006/2004 («diretiva relativa às práticas comerciais desleais») ([JO L 149 de 11.6.2005, p. 22](http://publications.europa.eu/resource/oj/JOL_2005_149_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0006)) Diretiva 2005/29/CE do Parlamento Europeu e do Conselho, de 11 de maio de 2005, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno e que altera a Diretiva 84/450/CEE do Conselho, as Diretivas 97/7/CE, 98/27/CE e 2002/65/CE e o Regulamento (CE) n.º 2006/2004 («diretiva relativa às práticas comerciais desleais») (JO L 149 de 11.6.2005, p. 22).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc7-L_2014127PT.01000101-E0007) Diretiva 89/622/CEE do Conselho, de 13 de novembro de 1989, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros em matéria de rotulagem dos produtos do tabaco, assim como de proibição de colocação no mercado de determinados produtos do tabaco destinados a uso oral ([JO L 359 de 8.12.1989, p. 1](http://publications.europa.eu/resource/oj/JOL_1989_359_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0007)) Diretiva 89/622/CEE do Conselho, de 13 de novembro de 1989, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros em matéria de rotulagem dos produtos do tabaco, assim como de proibição de colocação no mercado de determinados produtos do tabaco destinados a uso oral (JO L 359 de 8.12.1989, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc8-L_2014127PT.01000101-E0008) Diretiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano ([JO L 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0008)) Diretiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano (JO L 311 de 28.11.2001, p. 67).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc9-L_2014127PT.01000101-E0009) Diretiva 93/42/CEE do Conselho, de 14 de junho de 1993, relativa aos dispositivos médicos ([JO L 169 de 12.7.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_169_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0009)) Diretiva 93/42/CEE do Conselho, de 14 de junho de 1993, relativa aos dispositivos médicos (JO L 169 de 12.7.1993, p. 1).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc10-L_2014127PT.01000101-E0010) Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade de informação ([JO L 204 de 21.7.1988, p. 37](http://publications.europa.eu/resource/oj/JOL_1988_204_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0010)) Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade de informação (JO L 204 de 21.7.1988, p. 37).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc11-L_2014127PT.01000101-E0011) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0011)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc12-L_2014127PT.01000101-E0012) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados ([JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0012)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc13-L_2014127PT.01000101-E0013) [JO C 369 de 17.12.2011, p. 14](http://publications.europa.eu/resource/oj/JOC_2011_369_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0013)) JO C 369 de 17.12.2011, p. 14.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc14-L_2014127PT.01000101-E0014) Diretiva 2011/64/UE do Conselho, de 21 de junho de 2011, relativa à estrutura e taxas dos impostos especiais sobre o consumo de tabacos manufaturados ([JO L 176 de 5.7.2011, p. 24](http://publications.europa.eu/resource/oj/JOL_2011_176_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0014)) Diretiva 2011/64/UE do Conselho, de 21 de junho de 2011, relativa à estrutura e taxas dos impostos especiais sobre o consumo de tabacos manufaturados (JO L 176 de 5.7.2011, p. 24).
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc15-L_2014127PT.01000101-E0015) Diretiva 2007/74/CE do Conselho, de 20 de dezembro de 2007, relativa à isenção do imposto sobre o valor acrescentado e dos impostos especiais de consumo cobrados sobre as mercadorias importadas por viajantes provenientes de países terceiros ([JO L 346 de 29.12.2007, p. 6](http://publications.europa.eu/resource/oj/JOL_2007_346_R_TOC)).
+> ([^15^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0015)) Diretiva 2007/74/CE do Conselho, de 20 de dezembro de 2007, relativa à isenção do imposto sobre o valor acrescentado e dos impostos especiais de consumo cobrados sobre as mercadorias importadas por viajantes provenientes de países terceiros (JO L 346 de 29.12.2007, p. 6).
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc16-L_2014127PT.01000101-E0016) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH), que cria a Agência Europeia das Substâncias Químicas, que altera a Diretiva 1999/45/CE e revoga o Regulamento (CEE) n.º 793/93 do Conselho e o Regulamento (CE) n.º 1488/94 da Comissão, bem como a Diretiva 76/769/CEE do Conselho e as Diretivas 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE da Comissão ([JO L 396 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_396_R_TOC)).
+> ([^16^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0016)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH), que cria a Agência Europeia das Substâncias Químicas, que altera a Diretiva 1999/45/CE e revoga o Regulamento (CEE) n.º 793/93 do Conselho e o Regulamento (CE) n.º 1488/94 da Comissão, bem como a Diretiva 76/769/CEE do Conselho e as Diretivas 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE da Comissão (JO L 396 de 30.12.2006, p. 1).
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc17-L_2014127PT.01000101-E0017) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 ([JO L 353 de 31.12.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_353_R_TOC)).
+> ([^17^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0017)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc18-L_2014127PT.01000101-E0018) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([JO L 124 de 20.5.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_124_R_TOC)).
+> ([^18^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0018)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc19-L_2014127PT.01000101-E0019) Diretiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Diretiva Serviços de Comunicação Social Audiovisual) ([JO L 95 de 15.4.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_095_R_TOC)).
+> ([^19^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#src.E0019)) Diretiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Diretiva Serviços de Comunicação Social Audiovisual) (JO L 95 de 15.4.2010, p. 1).

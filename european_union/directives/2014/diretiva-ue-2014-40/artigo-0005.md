@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Comunicação de ingredientes e emissões
 
-1. Os Estados-Membros exigem aos fabricantes e importadores de produtos do tabaco que apresentem às respetivas autoridades competentes as seguintes informações, por marca e por tipo:
+1.
+
+Os Estados-Membros exigem aos fabricantes e importadores de produtos do tabaco que apresentem às respetivas autoridades competentes as seguintes informações, por marca e por tipo:
 
 a) Uma lista de todos os ingredientes, e respetivas quantidades, utilizados no fabrico dos produtos do tabaco, por ordem decrescente do peso de cada ingrediente incluído nos produtos do tabaco;
 
@@ -14,7 +16,7 @@ Os fabricantes ou importadores informam também as autoridades competentes dos E
 
 Para os produtos do tabaco novos ou modificados, a informação exigida ao abrigo do presente artigo deve ser apresentada antes da comercialização desses produtos.
 
-2. A lista de ingredientes referida no n.º 1, alínea a), é acompanhada de uma declaração que exponha as razões da inclusão desses ingredientes nos produtos do tabaco em causa. Essa lista indica também o estatuto dos ingredientes, inclusive se estes foram registados ao abrigo do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho [([^16])](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr16-L_2014127PT.01000101-E0016), bem como a respetiva classificação ao abrigo do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr17-L_2014127PT.01000101-E0017).
+2. A lista de ingredientes referida no n.º 1, alínea a), é acompanhada de uma declaração que exponha as razões da inclusão desses ingredientes nos produtos do tabaco em causa. Essa lista indica também o estatuto dos ingredientes, inclusive se estes foram registados ao abrigo do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#E0016)), bem como a respetiva classificação ao abrigo do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#E0017)).
 
 3. A lista referida no n.º 1, alínea a), é igualmente acompanhada dos dados toxicológicos pertinentes sobre esses ingredientes, com ou sem combustão, conforme adequado, mencionando em especial os seus efeitos sobre a saúde dos consumidores, nomeadamente o risco de criação de dependência.
 

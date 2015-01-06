@@ -26,7 +26,9 @@ Se os Estados-Membros considerarem que as informações apresentadas estão inco
 
 Os Estados-Membros podem cobrar taxas proporcionadas aos fabricantes e importadores de produtos do tabaco por receberem, conservarem, tratarem e analisarem as informações que lhes são apresentadas.
 
-3. Os Estados-Membros asseguram que:
+3.
+
+Os Estados-Membros asseguram que:
 
 a) O líquido que contém nicotina só seja comercializado em recargas próprias que não excedam um volume de 10 ml, em cigarros eletrónicos descartáveis ou em cartuchos não reutilizáveis, e que os cartuchos ou os reservatórios não excedem um volume de 2 ml;
 
@@ -42,9 +44,11 @@ f) Os cigarros eletrónicos libertem as doses de nicotina em níveis consistente
 
 g) Os cigarros eletrónicos e recargas sejam seguros para crianças e invioláveis, sejam inquebráveis e à prova de derrame e tenham um mecanismo que assegure um enchimento sem derrame.
 
-4. Os Estados-Membros asseguram que:
+4.
 
-a) As embalagens individuais de cigarros eletrónicos e recargas contenham um folheto com informações sobre: i) instruções de uso e conservação do produto, incluindo a referência de que o produto não é recomendado para jovens e não fumadores, ii) contraindicações, iii) advertências para grupos de risco específicos, iv) possíveis efeitos adversos, v) potencial de criação de dependência e toxicidade, e vi) elementos de contacto do fabricante ou importador e da pessoa coletiva ou singular a contactar na União;
+Os Estados-Membros asseguram que:
+
+a) As embalagens individuais de cigarros eletrónicos e recargas contenham um folheto com informações sobre:
 
 i) instruções de uso e conservação do produto, incluindo a referência de que o produto não é recomendado para jovens e não fumadores,
 
@@ -58,17 +62,23 @@ v) potencial de criação de dependência e toxicidade, e
 
 vi) elementos de contacto do fabricante ou importador e da pessoa coletiva ou singular a contactar na União;
 
-b) As embalagens individuais e as embalagens exteriores dos cigarros eletrónicos e recargas: i) contenham a lista de todos os ingredientes do produto, por ordem decrescente de peso, a indicação do teor de nicotina do produto e da libertação por dose, o número do lote e uma recomendação no sentido de manter o produto fora do alcance das crianças, ii) sem prejuízo da subalínea i) da presente alínea, não incluam os elementos ou características referidos no artigo 13.º, à exceção do n.º 1, alíneas a) e c), desse artigo relativo à informação sobre o teor de nicotina e sobre os aromatizantes, e iii) ostentem uma das seguintes advertências de saúde: «Este produto contém nicotina, uma substância que cria forte dependência. Não é recomendado o seu uso por não fumadores.» ou «Este produto contém nicotina, uma substância que cria forte dependência.». Os Estados-Membros determinam qual destas duas advertências de saúde é usada;
+b) As embalagens individuais e as embalagens exteriores dos cigarros eletrónicos e recargas:
 
 i) contenham a lista de todos os ingredientes do produto, por ordem decrescente de peso, a indicação do teor de nicotina do produto e da libertação por dose, o número do lote e uma recomendação no sentido de manter o produto fora do alcance das crianças,
 
 ii) sem prejuízo da subalínea i) da presente alínea, não incluam os elementos ou características referidos no artigo 13.º, à exceção do n.º 1, alíneas a) e c), desse artigo relativo à informação sobre o teor de nicotina e sobre os aromatizantes, e
 
-iii) ostentem uma das seguintes advertências de saúde: «Este produto contém nicotina, uma substância que cria forte dependência. Não é recomendado o seu uso por não fumadores.» ou «Este produto contém nicotina, uma substância que cria forte dependência.».
+iii) ostentem uma das seguintes advertências de saúde:
+
+«Este produto contém nicotina, uma substância que cria forte dependência. Não é recomendado o seu uso por não fumadores.»
+
+«Este produto contém nicotina, uma substância que cria forte dependência.».
 
 c) As advertências de saúde cumpram os requisitos especificados no artigo 12.º, n.º 2.
 
-5. Os Estados-Membros asseguram que:
+5.
+
+Os Estados-Membros asseguram que:
 
 a) Seja proibida a comunicação comercial em serviços da sociedade da informação, na imprensa e outras publicações impressas, que vise ou tenha por efeito direto ou indireto a promoção de cigarros eletrónicos e recargas, com exceção das publicações destinadas exclusivamente aos profissionais do comércio de cigarros eletrónicos e recargas e das publicações que sejam impressas e publicadas em países terceiros, se essas publicações não se destinarem principalmente ao mercado da União;
 
@@ -78,11 +88,13 @@ c) Seja proibida qualquer forma de contributo público ou privado para programas
 
 d) Seja proibida qualquer forma de contributo público ou privado para qualquer evento, atividade ou indivíduo, que vise ou tenha por efeito direto ou indireto a promoção de cigarros eletrónicos e recargas, e que implique ou ocorra em vários Estados-Membros ou tenha qualquer outro efeito transfronteiriço;
 
-e) Seja proibida para os cigarros eletrónicos e recargas a comunicação comercial audiovisual a que a Diretiva 2010/13/UE do Parlamento Europeu e do Conselho [([^19])](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr19-L_2014127PT.01000101-E0019) se aplique.
+e) Seja proibida para os cigarros eletrónicos e recargas a comunicação comercial audiovisual a que a Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#E0019)) se aplique.
 
 6. O artigo 18.º da presente diretiva aplica-se às vendas à distância transfronteiriças de cigarros eletrónicos e recargas.
 
-7. Os Estados-Membros exigem que os fabricantes e importadores de cigarros eletrónicos e recargas apresentem anualmente às autoridades competentes:
+7.
+
+Os Estados-Membros exigem que os fabricantes e importadores de cigarros eletrónicos e recargas apresentem anualmente às autoridades competentes:
 
 i) Dados circunstanciados dos volumes de vendas, por marca e por tipo do produto;
 

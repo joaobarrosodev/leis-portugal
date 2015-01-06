@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-04-29 | Diretiva 2014/40/UE do Parlamento Europeu e do Conselho, de 3 de abril de 2014 |
+| 2015-01-06 | DIRETIVA DELEGADA 2014/109/UE |

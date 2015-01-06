@@ -20,15 +20,15 @@ Para efeitos da presente diretiva, entende-se por:
 
 9) «Produtos do tabaco para fumar», um produto do tabaco exceto os produtos do tabaco sem combustão;
 
-10) «Cigarro», um rolo de tabaco que pode ser consumido através de um processo de combustão e definido em mais pormenor no artigo 3.º, n.º 1, da Diretiva 2011/64/UE [([^14])](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr14-L_2014127PT.01000101-E0014);
+10) «Cigarro», um rolo de tabaco que pode ser consumido através de um processo de combustão e definido em mais pormenor no artigo 3.º, n.º 1, da Diretiva 2011/64/UE ([^14^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#E0014));
 
 11) «Charuto», um rolo de tabaco que pode ser consumido através de um processo de combustão e definido em mais pormenor no artigo 4.º, n.º 1, da Diretiva 2011/64/UE;
 
-12) «Cigarrilha», um tipo de charuto pequeno definido em mais pormenor no artigo 8.º, n.º 1, da Diretiva 2007/74/CE do Conselho [([^15])](http://publications.europa.eu/resource/cellar/797a78a6-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntr15-L_2014127PT.01000101-E0015);
+12) «Cigarrilha», um tipo de charuto pequeno definido em mais pormenor no artigo 8.º, n.º 1, da Diretiva 2007/74/CE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/025cab37-e4fd-43da-b4f8-7183ccf0f1b6.0015.02/DOC_1#E0015));
 
 13) «Tabaco para cachimbo de água», um produto do tabaco que pode ser consumido através de cachimbo de água (narguilé). Para efeitos da presente diretiva, considera-se que o tabaco para cachimbo de água é um produto do tabaco para fumar. Se um produto for utilizável tanto em cachimbos de água como tabaco de enrolar, considera-se que é tabaco de enrolar;
 
-14) «Novo produto do tabaco», um produto do tabaco que: a) Não pertence a nenhuma das seguintes categorias: cigarros, tabaco de enrolar, tabaco para cachimbo, tabaco para cachimbo de água, charutos, cigarrilhas, tabaco de mascar, rapé ou tabaco para uso oral; e b) É comercializado após 19 de maio de 2014;
+14) «Novo produto do tabaco», um produto do tabaco que:
 
 a) Não pertence a nenhuma das seguintes categorias: cigarros, tabaco de enrolar, tabaco para cachimbo, tabaco para cachimbo de água, charutos, cigarrilhas, tabaco de mascar, rapé ou tabaco para uso oral; e
 
@@ -72,7 +72,7 @@ b) É comercializado após 19 de maio de 2014;
 
 33) «Advertência de saúde combinada», uma advertência de saúde prevista na presente diretiva e que consiste numa combinação de uma advertência em texto e da fotografia ou ilustração correspondente, tal como previsto na presente diretiva;
 
-34) «Vendas à distância transfronteiriças», as vendas à distância a consumidores nas quais, no momento em que encomenda o produto a um estabelecimento retalhista, o consumidor se encontra num Estado-Membro que não o Estado-Membro ou o país terceiro em que está estabelecido o estabelecimento retalhista; considera-se que o estabelecimento retalhista está estabelecido num Estado-Membro: a) No caso de uma pessoa singular — se esta tiver o seu local de atividade comercial nesse Estado-Membro; b) Nos restantes casos — se o estabelecimento retalhista tiver a sua sede social, a sua administração central ou o seu local de atividade comercial, incluindo uma sucursal, agência ou qualquer outro estabelecimento, nesse Estado-Membro;
+34) «Vendas à distância transfronteiriças», as vendas à distância a consumidores nas quais, no momento em que encomenda o produto a um estabelecimento retalhista, o consumidor se encontra num Estado-Membro que não o Estado-Membro ou o país terceiro em que está estabelecido o estabelecimento retalhista; considera-se que o estabelecimento retalhista está estabelecido num Estado-Membro:
 
 a) No caso de uma pessoa singular — se esta tiver o seu local de atividade comercial nesse Estado-Membro;
 
