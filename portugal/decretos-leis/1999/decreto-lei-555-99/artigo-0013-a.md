@@ -14,9 +14,9 @@ a) Quando as entidades consultadas verificarem que existem omissões ou irregula
 
 b) Quando as entidades consultadas estejam, por força de compromissos assumidos no âmbito de tratados internacionais, ou de obrigação decorrente da legislação comunitária, sujeitas à obtenção de parecer prévio de entidade sediada fora do território nacional, devendo essa circunstância ser comunicada à CCDR e não podendo a suspensão ter uma duração superior a 20 dias.
 
-6 - Caso não existam posições divergentes entre as entidades consultadas, a CCDR toma a decisão final no prazo de cinco dias a contar do fim do prazo previsto no número anterior.
+6 - Caso não existam posições divergentes entre as entidades consultadas, a CCDR toma a decisão final no prazo de cinco dias a contar do fim do prazo previsto no n.º 3.
 
-7 - Caso existam pareceres negativos das entidades consultadas, a CCDR promove uma reunião, preferencialmente por videoconferência, a realizar no prazo de 10 dias a contar do último parecer recebido dentro do prazo fixado nos termos do n.º 4, com todas as entidades e com o requerente, tendo em vista obter uma solução concertada que permita ultrapassar as objeções formuladas, e toma decisão final vinculativa no prazo de 10 dias.
+7 - Caso existam pareceres negativos das entidades consultadas, a CCDR promove uma reunião, preferencialmente por videoconferência, a realizar no prazo de 10 dias a contar do último parecer recebido dentro do prazo fixado nos termos do n.º 3, com todas as entidades e com o requerente, tendo em vista obter uma solução concertada que permita ultrapassar as objeções formuladas, e toma decisão final vinculativa no prazo de 10 dias.
 
 8 - Na conferência decisória referida no número anterior as entidades consultadas são representadas por pessoas com poderes para as vincular.
 
@@ -33,6 +33,10 @@ b) Quando as entidades consultadas estejam, por força de compromissos assumidos
 14 - Caso a CCDR não cumpra o prazo previsto no número anterior, considera-se que as consultas tiveram um sentido favorável.
 
 > Nota: [Artigo 8.º, Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626) A alteração introduzida ao n.º 1 do presente artigo entra em vigor a 27 de junho de 2011.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-A/2014 - Diário da República n.º 217/2014, 1º Suplemento, Série I de 2014-11-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-a-2014-58815340), em vigor a partir de 2015-01-07.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

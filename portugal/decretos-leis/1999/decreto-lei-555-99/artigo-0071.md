@@ -6,7 +6,7 @@ a) Não for apresentada a comunicação prévia para a realização das respetiv
 
 b) Não for requerido o alvará a que se refere o n.º 3 do artigo 76.º no prazo de um ano a contar da comunicação prévia das respetivas obras de urbanização;
 
-c) Não forem iniciadas as obras de edificação previstas na operação de loteamento no prazo fixado para esse efeito, nos termos da alínea g) do n.º 1 do artigo 77.º
+c) Não forem concluídas as obras de edificação previstas na operação de loteamento no prazo fixado para esse efeito, nos termos da alínea g) do n.º 1 do artigo 77.º.
 
 2 - A licença ou comunicação prévia para a realização de operação de loteamento que não exija a realização de obras de urbanização, bem como a licença para a realização das operações urbanísticas previstas nas alíneas b) a e) do n.º 2 e no n.º 4 do artigo 4.º, caducam, no caso da licença, se no prazo de um ano a contar da notificação do ato de licenciamento não for requerida a emissão do respetivo alvará ou, no caso da comunicação prévia e sendo devida, não ocorra o pagamento das taxas no prazo previsto para o efeito, determinando, em qualquer dos casos, a imediata cessação da operação urbanística.
 
@@ -41,6 +41,10 @@ a) A caducidade não produz efeitos relativamente aos lotes para os quais já ha
 b) A caducidade não produz efeitos relativamente às parcelas cedidas para implantação de espaços verdes públicos e equipamentos de utilização coletiva e infraestruturas que sejam indispensáveis aos lotes referidos no número anterior e sejam identificadas pela Câmara Municipal na declaração prevista no n.º 5;
 
 c) Nas situações previstas na alínea c) do n.º 1, a caducidade não produz efeitos, ainda, quanto à divisão ou reparcelamento fundiário resultante da operação de loteamento, mantendo-se os lotes constituídos por esta operação, a respetiva área e localização e extinguindo-se as demais especificações relativas aos lotes, previstas na alínea e) do n.º 1 do artigo 77.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-A/2014 - Diário da República n.º 217/2014, 1º Suplemento, Série I de 2014-11-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-a-2014-58815340), em vigor a partir de 2015-01-07.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 
