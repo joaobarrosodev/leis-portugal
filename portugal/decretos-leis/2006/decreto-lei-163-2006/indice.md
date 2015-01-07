@@ -54,4 +54,6 @@
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Normas técnicas para melhoria da acessibilidade das pessoas com mobilidade condicionada](anexo/anexo.md)
