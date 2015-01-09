@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regime do Segredo de Estado
 
 [Artigo 1.º — Segredo de Estado](anexo/artigo-0001.md)
