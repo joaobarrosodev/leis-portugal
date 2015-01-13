@@ -14,7 +14,7 @@ d) Sífilis, nos termos do n.º 1.4 do presente anexo.
 
 1.1.1 - Para a hepatite B, hepatite C e HIV devem realizar-se sempre testes aos ácidos nucleicos. Em situações de urgência, estes testes podem ser realizados a posteriori.
 
-1.2 - As análises de anticorpos de HTLV I/II devem realizar-se no caso de dadores que vivam ou sejam provenientes de zonas com elevada incidência, ou com parceiros sexuais provenientes dessas zonas, ou no caso de os pais do dador serem provenientes dessas zonas.
+1.2 - As análises de anticorpos de HTLV I/II devem realizar-se no caso de dadores que vivam ou sejam provenientes de zonas com elevada prevalência, ou com parceiros sexuais provenientes dessas zonas, ou no caso de os pais do dador serem provenientes dessas zonas;
 
 1.3 - Quando a análise anti-HBc for positiva e a HBsAg for negativa, dever-se-ão prosseguir as investigações, mediante avaliação dos riscos, a fim de se determinar a elegibilidade para utilização clínica.
 
@@ -53,3 +53,5 @@ c) Se os tecidos e células de dadores vivos para fins alogénicos não puderem 
 2.7 - No caso de colheita de medula óssea e de células do sangue periférico, as amostras de sangue devem ser colhidas para análise nos 30 dias anteriores à dádiva;
 
 2.8 - No caso de dadores neonatais, as análises biológicas ao dador podem ser efectuadas na mãe do dador a fim de evitar procedimentos medicamente desnecessários para o bebé.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 1/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/lei/1-2015-66108232), em vigor a partir de 2015-01-13

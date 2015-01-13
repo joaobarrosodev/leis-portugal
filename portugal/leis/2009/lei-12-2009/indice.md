@@ -92,6 +92,8 @@
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Definições](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)

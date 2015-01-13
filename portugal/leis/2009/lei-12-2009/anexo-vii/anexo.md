@@ -16,7 +16,7 @@ c) Hepatite C (anti-HCV-Ab);
 
 2.3 - Caso não estejam disponíveis ou sejam positivos os resultados das análises indicadas no n.º 2.2 ou caso se saiba que o dador constitui fonte de risco de infecção, deve ser concebido um sistema de armazenamento separado;
 
-2.4 - Devem realizar-se análises de anticorpos HTLV I/II em dadores que vivam ou sejam provenientes de zonas com elevada incidência ou com parceiros sexuais provenientes dessas zonas ou no caso de os pais do dador serem provenientes dessas zonas;
+2.4 - Devem realizar-se análises de anticorpos HTLV I/II em dadores que vivam ou sejam provenientes de zonas com elevada prevalência ou com parceiros sexuais provenientes dessas zonas ou no caso de os pais do dador serem provenientes dessas zonas;
 
 2.5 - Em determinadas circunstâncias, podem ser necessárias análises adicionais, em função dos antecedentes do dador relativamente a viagens e eventual exposição a agentes infecciosos e das características do tecido ou células doadas, tais como RhD, malária, CMV, T. Cruzi;
 
@@ -28,7 +28,7 @@ c) Hepatite C (anti-HCV-Ab);
 
 3.2 - Os dadores devem ser negativos para o HIV-1 e 2, a HCV, HBV e sífilis numa amostra de soro ou plasma, analisada em conformidade com o n.º 1.1 do anexo ii, e os dadores de esperma devem ainda ter negatividade para a Chlamydia numa amostra de urina analisada pela técnica de amplificação de ácidos nucleicos (NAT);
 
-3.3 - Devem realizar-se análises de anticorpos de HTLV I/II em dadores que vivam ou sejam provenientes de zonas com elevada incidência ou com parceiros sexuais provenientes dessas zonas ou no caso de os pais do dador serem provenientes dessas zonas;
+3.3 - Devem realizar-se análises de anticorpos de HTLV I/II em dadores que vivam ou sejam provenientes de zonas com elevada prevalência ou com parceiros sexuais provenientes dessas zonas ou no caso de os pais do dador serem provenientes dessas zonas;
 
 3.4 - Em determinadas circunstâncias, podem ser necessárias análises adicionais, em função dos antecedentes do dador e das características do tecido ou células doadas, tais como RhD, malária, CMV, T. Cruzi;
 
@@ -40,10 +40,12 @@ c) Hepatite C (anti-HCV-Ab);
 
 4.1 - As análises devem ser efectuadas em conformidade com o disposto nos n.os 2.1 e 2.2 do anexo vi;
 
-4.2 - Devem obter-se amostras de sangue no momento da dádiva;
+4.2 - Para dádivas entre não parceiros, devem ser obtidas amostras de sangue no momento de cada dádiva. Para dádivas entre parceiros (não para utilização direta), devem ser obtidas amostras de sangue no prazo de três meses antes da primeira dádiva. Para outras dádivas entre parceiros pelo mesmo dador, devem obter-se novas amostras de sangue de acordo com a legislação nacional, mas num prazo não superior a 24 meses, a contar da obtenção da amostra anterior.
 
 4.3 - As dádivas de esperma não provenientes de parceiros devem ficar em quarentena, no mínimo, durante 180 dias. Após o decurso deste período, devem ser repetidas as análises com nova amostra de sangue.
 
 4.3.1 - Se, num dador, a amostra de dádiva de sangue for analisada também para determinação de HIV, HBV e HCV, pela técnica de amplificação de ácidos nucleicos (NAT), não é necessário testar uma nova amostra de sangue.
 
 4.3.2 - Não é necessário realizar novas análises quando o processamento incluir uma fase de inactivação que tenha sido validada para os vírus em causa.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 1/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/lei/1-2015-66108232), em vigor a partir de 2015-01-13

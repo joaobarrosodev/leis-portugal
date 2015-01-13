@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Colheita de tecidos e células de origem humana
 
-1 - Os bancos de células e tecidos e as unidades de colheita devem dispor de acordos escritos com o pessoal ou equipas clínicas responsáveis pela selecção de dadores, a menos que façam parte do pessoal desse organismo ou serviço, especificando os procedimentos a seguir de acordo com o anexo v da presente lei, da qual faz parte integrante, os tipos de tecidos e células, as amostras a colher para análise e os protocolos a respeitar.
+1 - Os bancos de células e tecidos e as unidades de colheita devem dispor de acordos escritos com o pessoal ou equipas clínicas responsáveis pela seleção de dadores e colheita de tecidos e células, a menos que façam parte do pessoal desse organismo ou serviço, especificando, designadamente, os procedimentos a seguir de acordo com o anexo v à presente lei, da qual faz parte integrante, os tipos de tecidos e células, as amostras a colher para análise e os protocolos a respeitar.
 
 2 - Os bancos de células e tecidos e as unidades de colheita devem dispor de procedimentos operativos normalizados (PON) para verificação dos seguintes elementos:
 
@@ -33,3 +33,5 @@ d) Avaliação das análises laboratoriais exigidas aos dadores, tal como previs
 12 - Os dados codificados devem ser introduzidos num registo nacional da responsabilidade da ASST ou do CNPMA, de acordo com a respectiva área de competência.
 
 13 - A documentação relativa ao dador deve ser conservada em conformidade com o estabelecido no n.º 1.4 do anexo viii da presente lei, da qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/lei/1-2015-66108232), em vigor a partir de 2015-01-13

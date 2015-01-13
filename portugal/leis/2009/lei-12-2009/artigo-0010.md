@@ -6,6 +6,8 @@
 
 3 - Os registos referidos nos números anteriores devem ser conservados por um período mínimo de 30 anos e destruídos logo que não sejam necessários para efeitos de rastreabilidade.
 
-4 - Os bancos de tecidos e células e os serviços responsáveis pela sua aplicação devem apresentar, de acordo com a sua respectiva área de competência, à ASST ou ao CNPMA um relatório anual das suas actividades, o qual faz parte integrante da avaliação necessária à manutenção da autorização de exercício de actividade.
+4 - Os bancos de tecidos e células e os serviços responsáveis pela sua aplicação devem apresentar, de acordo com a sua respetiva área de competência, ao IPST, I. P. e ao CNPMA um relatório anual das suas atividades identificadas no n.º 1, o qual faz parte integrante da avaliação necessária à manutenção da autorização do exercício da atividade, a efetuar pela autoridade competente, sendo o mesmo disponibilizado publicamente.
 
 5 - No âmbito das suas respectivas áreas de competência, a ASST e o CNPMA devem instituir e manter actualizado um registo público relativo às entidades autorizadas e respectivas actividades.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/lei/1-2015-66108232), em vigor a partir de 2015-01-13
