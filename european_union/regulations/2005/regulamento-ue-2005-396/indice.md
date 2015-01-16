@@ -166,7 +166,15 @@
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
 
-[ANEXO I](anexo-i/anexo.md)
+## ANEXO I
+
+### PARTE A
+
+[Produtos de origem vegetal ou animal, referidos no artigo 2.º, n.º 1, aos quais se aplicam LMR](anexo-i/produtos-de-origem-vegetal-ou-animal-referidos-no-artigo-2-o.md)
+
+### PARTE B
+
+[Outros produtos referidos no artigo 2.º, n.º 1](anexo-i/outros-produtos-referidos-no-artigo-2-o-n-o-1.md)
 
 ## ANEXO II
 

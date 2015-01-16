@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-10-26 | REGULAMENTO (UE) N. o 310/2011 e mais 16 atos |
 | 2014-02-02 | REGULAMENTO (UE) N. o 34/2013 e mais 9 atos |
 | 2014-11-13 | REGULAMENTO (UE) N. o 772/2013 e mais 17 atos |
+| 2015-01-16 | REGULAMENTO (UE) N. o 617/2014 e mais 3 atos |
