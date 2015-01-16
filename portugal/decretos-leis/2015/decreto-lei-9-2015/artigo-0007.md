@@ -2,6 +2,8 @@
 
 1 - O acesso aos serviços de transporte rodoviário regular de passageiros implica o cumprimento por parte dos passageiros do disposto no presente decreto-lei e na demais legislação aplicável.
 
+2 - É proibido aos passageiros:
+
 a) Viajar sem título de transporte válido;
 
 b) Entrar ou sair do veículo quando este esteja em movimento, fora das paragens, ou depois do sinal sonoro que anuncia o fecho das portas;
@@ -47,3 +49,5 @@ q) Entrar nos veículos quando a lotação estiver esgotada.
 a) Se encontram em visível estado de embriaguez ou sob a influência de substâncias psicotrópicas, de modo a que possam incomodar ou prejudicar os outros passageiros;
 
 b) Transportem armas que não estejam devidamente acondicionadas, ou objetos perigosos, salvo se forem agentes da autoridade.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 3-A/2015 - Diário da República n.º 11/2015, 1º Suplemento, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-a-2015-66248783), em vigor a partir de 2015-01-16

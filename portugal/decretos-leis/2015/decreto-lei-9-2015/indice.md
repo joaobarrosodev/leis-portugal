@@ -83,3 +83,5 @@
 [Artigo 34.º — Norma revogatória](artigo-0034.md)
 
 [Artigo 35.º — Entrada em vigor](artigo-0035.md)
+
+[Assinatura](assinatura.md)
