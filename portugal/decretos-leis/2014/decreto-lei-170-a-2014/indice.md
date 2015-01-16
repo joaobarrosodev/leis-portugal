@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Comercialização](artigo-0011.md)
 
+[Artigo 11.º-A — Contraordenação](artigo-0011-a.md)
+
 [Artigo 12.º — Fiscalização](artigo-0012.md)
 
 [Artigo 13.º — Regiões autónomas](artigo-0013.md)
@@ -32,9 +34,13 @@
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 2 do artigo 4.º)](anexo-i/anexo.md)
 
 [Anexos](anexos/anexo.md)
+
+[Anexo 1](anexo-1/anexo.md)
 
 [Anexo 2 — DISPOSIÇÕES DA MARCA DE HOMOLOGAÇÃO](anexo-2/anexo.md)
 
