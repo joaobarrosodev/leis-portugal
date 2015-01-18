@@ -18,7 +18,7 @@ f) Indicar o valor da renda;
 
 g) Formular o pedido e, no caso de pedido para pagamento de rendas, encargos ou despesas, discriminar o valor do capital, juros vencidos e outras quantias devidas;
 
-h) Juntar comprovativo do pagamento do imposto do selo;
+h) Juntar comprovativo do pagamento do imposto do selo ou comprovativo da liquidação do IRS ou do IRC relativo aos últimos quatro anos e do qual constem as rendas relativas ao locado, salvo se o contrato for mais recente;
 
 i) Indicar que pretende proceder ao pagamento da taxa devida ou, sendo o caso, indicar a modalidade de apoio judiciário concedido, bem como juntar documento comprovativo da respetiva concessão, sem prejuízo do disposto no n.º 7;
 
@@ -39,5 +39,7 @@ l) Assinar o requerimento.
 7 - Faltando, à data da apresentação do requerimento, menos de 30 dias para o termo do prazo de prescrição ou de caducidade, ou ocorrendo outra causa de urgência, deve o requerente apresentar documento comprovativo do pedido de apoio judiciário requerido mas ainda não concedido.
 
 8 - O procedimento considera-se iniciado na data do pagamento da taxa devida ou na data da junção do documento comprovativo do pedido ou da concessão de apoio judiciário, na modalidade de dispensa ou pagamento faseado da taxa de justiça e dos demais encargos com o processo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18
 
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12

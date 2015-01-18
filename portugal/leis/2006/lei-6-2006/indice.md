@@ -150,7 +150,7 @@
 
 [Artigo 35.º — Arrendatário com RABC inferior a cinco RMNA](artigo-0035.md)
 
-[Artigo 36.º — Arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade superior a 60 %](artigo-0036.md)
+[Artigo 36.º — Arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade igual ou superior a 60 %](artigo-0036.md)
 
 [Artigo 37.º — Valor da renda](artigo-0037.md)
 
@@ -190,7 +190,7 @@
 
 [Artigo 53.º — Denúncia pelo arrendatário](artigo-0053.md)
 
-[Artigo 54.º — Microentidade e associação privada sem fins lucrativos](artigo-0054.md)
+[Artigo 54.º — Invocação de circunstâncias pelo arrendatário](artigo-0054.md)
 
 [Artigo 55.º — Resposta do arrendatário](artigo-0055.md)
 

@@ -1,6 +1,6 @@
-###### Artigo 36.º — Arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade superior a 60 %
+###### Artigo 36.º — Arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade igual ou superior a 60 %
 
-1 - Caso o arrendatário invoque e comprove que tem idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade superior a 60 %, o contrato só fica submetido ao NRAU mediante acordo entre as partes, aplicando-se no que respeita ao valor da renda o disposto nos números seguintes.
+1 - Caso o arrendatário invoque e comprove que tem idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade igual ou superior a 60 %, o contrato só fica submetido ao NRAU mediante acordo entre as partes, aplicando-se, no que respeita ao valor da renda, o disposto nos números seguintes.
 
 2 - Se o arrendatário aceitar o valor da renda proposto pelo senhorio, a nova renda é devida no 1.º dia do 2.º mês seguinte ao da receção, pelo senhorio, da resposta.
 
@@ -29,5 +29,7 @@ a) O valor da renda pode ser atualizado por iniciativa do senhorio, aplicando-se
 b) O contrato só fica submetido ao NRAU mediante acordo entre as partes.
 
 10 - No caso previsto no número anterior, o arrendatário pode ter direito a uma resposta social, nomeadamente através de subsídio de renda, de habitação social ou de mercado social de arrendamento, nos termos e condições a definir em diploma próprio.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12

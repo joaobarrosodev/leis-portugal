@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-02-27 | Lei n.º 6/2006 |
 | 2006-06-28 | Declaração de Rectificação n.º 24/2006 |
 | 2012-11-10 | Lei n.º 31/2012 |
+| 2015-01-18 | Lei n.º 79/2014 |

@@ -10,7 +10,7 @@ c) Ascendente em 1.º grau que com ele convivesse há mais de um ano;
 
 d) Filho ou enteado com menos de 1 ano de idade ou que com ele convivesse há mais de um ano e seja menor de idade ou, tendo idade inferior a 26 anos, frequente o 11.º ou 12.º ano de escolaridade ou estabelecimento de ensino médio ou superior;
 
-e) Filho ou enteado, que com ele convivesse há mais de um ano, portador de deficiência com grau comprovado de incapacidade superior a 60 %.
+e) Filho ou enteado, que com ele convivesse há mais de um ano, com deficiência com grau comprovado de incapacidade igual ou superior a 60 %.
 
 2 - Nos casos do número anterior, a posição do arrendatário transmite-se, pela ordem das respectivas alíneas, às pessoas nele referidas, preferindo, em igualdade de condições, sucessivamente, o ascendente, filho ou enteado mais velho.
 
@@ -21,5 +21,7 @@ e) Filho ou enteado, que com ele convivesse há mais de um ano, portador de defi
 5 - Quando a posição do arrendatário se transmita para ascendente com idade inferior a 65 anos à data da morte do arrendatário, o contrato fica submetido ao NRAU, aplicando-se, na falta de acordo entre as partes, o disposto para os contratos com prazo certo, pelo período de 2 anos.
 
 6 - Salvo no caso previsto na alínea e) do n.º 1, quando a posição do arrendatário se transmita para filho ou enteado nos termos da alínea d) do mesmo número, o contrato fica submetido ao NRAU na data em que aquele adquirir a maioridade ou, caso frequente o 11.º ou o 12.º ano de escolaridade ou de cursos de ensino pós-secundário não superior ou de ensino superior, na data em que perfizer 26 anos, aplicando-se, na falta de acordo entre as partes, o disposto para os contratos com prazo certo, pelo período de 2 anos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12

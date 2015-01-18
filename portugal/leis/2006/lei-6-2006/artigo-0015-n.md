@@ -6,8 +6,10 @@
 
 a) Que, tratando-se de resolução por não pagamento de rendas, a falta do mesmo se deve a carência de meios do arrendatário, o que se presume relativamente ao beneficiário de subsídio de desemprego, de valor igual ou inferior à retribuição mínima mensal garantida, ou de rendimento social de inserção;
 
-b) Que o arrendatário é portador de deficiência com grau comprovado de incapacidade superior a 60 %.
+b) Que o arrendatário tem deficiência com grau comprovado de incapacidade igual ou superior a 60 %.
 
 3 - No caso de diferimento decidido com base na alínea a) do número anterior, cabe ao Fundo de Socorro Social do Instituto de Gestão Financeira da Segurança Social pagar ao senhorio as rendas correspondentes ao período de diferimento, ficando aquele sub-rogado nos direitos deste.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18
 
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
