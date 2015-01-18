@@ -1,6 +1,6 @@
-###### Artigo 25.º — Denúncia de contrato com arrendatário com idade igual ou superior a 65 anos, ou com deficiência com grau de incapacidade superior a 60 %
+###### Artigo 25.º — Denúncia do contrato com arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade igual ou superior a 60 %
 
-1 - A denúncia do contrato de duração indeterminada para demolição ou realização de obra de remodelação ou restauro profundos, nos termos da alínea b) do artigo 1101.º do Código Civil, quando o arrendatário tiver idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade superior a 60 %, obriga o senhorio, na falta de acordo entre as partes, a garantir o realojamento do arrendatário em condições análogas às que este já detinha, nos termos previstos nos n.os 3 a 5 do artigo 6.º, devendo o local a tal destinado encontrar-se em estado de conservação médio ou superior.
+1 - A denúncia do contrato de duração indeterminada para demolição ou realização de obra de remodelação ou restauro profundos, nos termos da alínea b) do artigo 1101.º do Código Civil, quando o arrendatário tiver idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade igual ou superior a 60 %, obriga o senhorio, na falta de acordo entre as partes, a garantir o realojamento do arrendatário em condições análogas às que este já detinha, nos termos previstos nos n.os 3 a 5 do artigo 6.º, devendo o local a tal destinado encontrar-se em estado de conservação médio ou superior.
 
 2 - Para efeitos do disposto no número anterior, na comunicação a que se refere o n.º 1 do artigo 8.º, o senhorio indica o local destinado ao realojamento e a respetiva renda propostos, bem como o prazo legalmente previsto para a resposta e a consequência prevista no n.º 7 para a falta de resposta.
 
@@ -29,6 +29,8 @@ c) Da data para a entrega da chave do local de realojamento temporário e para a
 11 - A morte do arrendatário realojado é causa de caducidade do contrato de arrendamento referido no número anterior, devendo o locado ser restituído no prazo de seis meses a contar do decesso.
 
 12 - A obrigação de realojamento prevista nos números anteriores existe somente quando o arrendatário tenha no locado a sua residência permanente ou quando a falta de residência permanente for devida a caso de força maior ou doença.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12
 

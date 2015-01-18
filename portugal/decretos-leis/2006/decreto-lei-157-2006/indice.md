@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Regra geral](artigo-0002.md)
 
-[Artigo 3.º — Obras coercivas](artigo-0003.md)
+[Artigo 3.º — Obras de conservação](artigo-0003.md)
 
 #### Secção II — Regime geral
 
@@ -66,7 +66,7 @@
 
 [Artigo 24.º — Denúncia para demolição](artigo-0024.md)
 
-[Artigo 25.º — Denúncia de contrato com arrendatário com idade igual ou superior a 65 anos, ou com deficiência com grau de incapacidade superior a 60 %](artigo-0025.md)
+[Artigo 25.º — Denúncia do contrato com arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade igual ou superior a 60 %](artigo-0025.md)
 
 [Artigo 26.º — Suspensão do contrato para remodelação ou restauro](artigo-0026.md)
 
