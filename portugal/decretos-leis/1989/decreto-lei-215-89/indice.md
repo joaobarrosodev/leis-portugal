@@ -98,6 +98,8 @@
 
 [Artigo 20.º — Conta poupança-reformados](anexo/artigo-0020.md)
 
+[Artigo 20.º-A — Incentivo à poupança de longo prazo](anexo/artigo-0020-a.md)
+
 [Artigo 21.º — Fundos de poupança-reforma e planos de poupança-reforma](anexo/artigo-0021.md)
 
 ### Capítulo III — Benefícios fiscais ao sistema financeiro e mercado de capitais
@@ -106,7 +108,9 @@
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-[Artigo 22.º — Fundos de investimento](anexo/artigo-0022.md)
+[Artigo 22.º — Organismos de Investimento Coletivo](anexo/artigo-0022.md)
+
+[Artigo 22.º-A — Rendimentos pagos por organismos de investimento coletivo aos seus participantes](anexo/artigo-0022-a.md)
 
 [Artigo 23.º — Fundos de capital de risco](anexo/artigo-0023.md)
 
@@ -154,6 +158,8 @@
 
 [Artigo 39.º — Acordos e relações de cooperação](anexo/artigo-0039.md)
 
+[Artigo 39.º-A — Trabalhadores deslocados no estrangeiro](anexo/artigo-0039-a.md)
+
 [Artigo 40.º — Empreiteiros e arrematantes de obras e trabalhos das infra-estruturas comuns NATO](anexo/artigo-0040.md)
 
 ### Capítulo VI — Benefícios fiscais à capitalização das empresas
@@ -175,6 +181,10 @@
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 [Artigo 44.º — Isenções](anexo/artigo-0044.md)
+
+[Artigo 44.º-A — Prédios urbanos destinados à produção de energia a partir de fontes renováveis](anexo/artigo-0044-a.md)
+
+[Artigo 44.º-B — Outros benefícios com caráter ambiental atribuídos a imóveis](anexo/artigo-0044-b.md)
 
 [Artigo 45.º — Prédios urbanos objecto de reabilitação](anexo/artigo-0045.md)
 
@@ -211,6 +221,14 @@
 [Artigo 58.º — Propriedade intelectual](anexo/artigo-0058.md)
 
 [Artigo 59.º — Baldios](anexo/artigo-0059.md)
+
+[Artigo 59.º-A — Medidas de apoio ao transporte rodoviário de passageiros e de mercadorias](anexo/artigo-0059-a.md)
+
+[Artigo 59.º-B — Despesas com sistemas de car-sharing e bike-sharing](anexo/artigo-0059-b.md)
+
+[Artigo 59.º-C — Despesas com frotas de velocípedes](anexo/artigo-0059-c.md)
+
+[Artigo 59.º-D — Incentivos fiscais à atividade silvícola](anexo/artigo-0059-d.md)
 
 ### Capítulo IX — Benefícios fiscais à reestruturação empresarial
 

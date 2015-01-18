@@ -22,9 +22,11 @@ b) As entidades não residentes detidas, directa ou indirectamente, em mais de 2
 
 9 - As entidades gestoras dos fundos de investimento referidos no n.º 1 são obrigadas a publicar o valor do rendimento distribuído, o valor do imposto retido aos titulares das unidades de participação, bem como a dedução que lhes corresponder, para efeitos do disposto no n.º 6.
 
-10 - Caso os requisitos referidos no n.º 1 deixem de verificar-se, cessa a aplicação do regime previsto no presente artigo, passando a aplicar-se o regime previsto no artigo 22.º, devendo os rendimentos dos fundos de investimento referidos no n.º 1 que, à data, não tenham ainda sido pagos ou colocados à disposição dos respectivos titulares ser tributados, autonomamente, às taxas previstas no artigo 22.º, acrescendo os juros compensatórios correspondentes.
+10 - Caso os requisitos referidos no n.º 1 deixem de verificar-se, cessa a aplicação do regime previsto no presente artigo, passando a aplicar-se o regime previsto no artigo 22.º, devendo os rendimentos dos fundos de investimento referidos no n.º 1 que, à data, não tenham ainda sido pagos ou colocados à disposição dos respetivos titulares, ser tributados nos termos previstos no artigo 22.º-A, acrescendo os juros compensatórios correspondentes.
 
 11 - As entidades gestoras dos fundos de investimento referidos no n.º 1 são solidariamente responsáveis pelas dívidas de imposto dos fundos cuja gestão lhes caiba.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2015 - Diário da República n.º 8/2015, Série I de 2015-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328), em vigor a partir de 2015-01-18, produz efeitos a partir de 2015-07-01
 
 > Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 

@@ -40,7 +40,7 @@ b) Imóveis arrendados passíveis de actualização faseada das rendas nos termo
 
 14 - As entidades gestoras dos fundos de investimento referidos no n.º 1 são obrigadas a publicar o valor do rendimento distribuído, o valor do imposto retido aos titulares das unidades de participação, bem como a dedução que lhes corresponder para efeitos do disposto no n.º 6.
 
-15 - Caso os requisitos referidos no n.º 1 deixem de verificar-se, cessa a aplicação do regime previsto no presente artigo, passando a aplicar-se o regime previsto no artigo 22.º do Estatuto dos Benefícios Fiscais, devendo os rendimentos dos fundos de investimento referidos no n.º 1 que, à data, não tenham ainda sido pagos ou colocados à disposição dos respectivos titulares ser tributados autonomamente, às taxas previstas no artigo 22.º, acrescendo os juros compensatórios correspondentes.
+15 - Caso os requisitos referidos no n.º 1 deixem de verificar-se, cessa a aplicação do regime previsto no presente artigo, passando a aplicar-se o regime previsto no artigo 22.º, devendo os rendimentos dos fundos de investimento referidos no n.º 1 que, à data, não tenham ainda sido pagos ou colocados à disposição dos respetivos titulares ser tributados às taxas previstas no artigo 22.º-A, acrescendo os juros compensatórios correspondentes.
 
 16 - As entidades gestoras dos fundos de investimento referidos no n.º 1 são solidariamente responsáveis pelas dívidas de imposto dos fundos cuja gestão lhes caiba.
 
@@ -71,6 +71,8 @@ c) 'Estado de conservação' o estado do edifício ou da habitação determinado
 24 - A delimitação das áreas de reabilitação urbana para efeitos do presente artigo é da competência da assembleia municipal, sob proposta da câmara municipal, obtido parecer do IHRU, I. P., no prazo de 30 dias, improrrogáveis.
 
 25 - Caso a delimitação opere sobre uma área classificada como área crítica de recuperação ou reconversão urbanística (ACRRU), não há lugar à emissão do parecer referido no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2015 - Diário da República n.º 8/2015, Série I de 2015-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328), em vigor a partir de 2015-01-18, produz efeitos a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
