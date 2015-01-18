@@ -49,3 +49,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-09-13 | Lei n.º 32/2012 |
 | 2012-11-12 | Declaração de Retificação n.º 59-A/2012 e mais 1 ato |
 | 2013-09-02 | Lei n.º 23/2013 |
+| 2015-01-18 | Lei n.º 79/2014 |
