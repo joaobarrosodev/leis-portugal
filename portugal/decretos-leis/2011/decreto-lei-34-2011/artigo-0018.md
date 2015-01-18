@@ -13,3 +13,5 @@
 6 - Quando a reinspecção não ocorra no prazo estabelecido para a sua realização, o SRMini emite de forma automática o certificado de exploração, com carácter provisório.
 
 7 - O certificado provisório é automaticamente convertido em definitivo se a inspecção não ocorrer nos 30 dias subsequentes ao termo do prazo previsto no n.º 1 do artigo anterior.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18

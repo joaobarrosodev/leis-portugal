@@ -37,3 +37,5 @@ f) Pilhas de combustível com base em hidrogénio proveniente de miniprodução 
 9 - A potência de ligação que, em cada ano civil, pode ser objecto de atribuição para miniprodução, no âmbito do regime bonificado, não pode ser superior à quota anual de 50 MW, a alocar de acordo com a programação estabelecida nos termos do n.º 2 do artigo 13.º
 
 10 - A quota de potência de ligação a alocar ao escalão i não pode ser superior a 25 % da quota anual referida no número anterior.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18

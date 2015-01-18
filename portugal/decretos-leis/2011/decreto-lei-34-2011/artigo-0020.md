@@ -13,3 +13,5 @@
 a) As normas ou especificações portuguesas relativas ao equipamento em causa, que estejam indicadas pelo Instituto Português da Qualidade, I. P. (IPQ, I. P.);
 
 b) As normas ou especificações em vigor no Estado de origem, desde que o IPQ, I. P., reconheça que garantem condições equivalentes às estabelecidas nos n.os 3 e 4.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18

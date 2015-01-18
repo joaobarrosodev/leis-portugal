@@ -29,3 +29,5 @@ b) Um organismo de certificação acreditado no âmbito do Sistema Português de
 3 - Quando estejam em causa competências das direcções regionais do ministério responsável pela área da energia (DRE), designadamente no caso de unidades de miniprodução associadas a instalações ligadas à RESP em média tensão e alta tensão, as competências previstas nos números anteriores são exercidas em conjunto com as referidas direcções regionais.
 
 4 - O director-geral de Energia e Geologia aprova, mediante despacho publicado no SRMini, guias técnico e de qualidade para as instalações de miniprodução que se justifiquem para o adequado funcionamento do sistema.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18

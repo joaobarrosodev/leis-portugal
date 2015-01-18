@@ -23,3 +23,5 @@ d) A energia consumida na instalação de utilização seja igual ou superior a 
 7 - O promotor deve proceder a uma averiguação das condições técnicas de ligação no local onde pretende instalar a miniprodução com vista a verificar a existência de condições na rede eléctrica de serviço público (RESP) adequadas à recepção da electricidade a injectar no local pretendido, procedendo, nomeadamente, a medições de tensão nesse local, salvaguardando os limites estabelecidos no Regulamento da Qualidade de Serviço.
 
 8 - Entende-se por «promotor», para efeitos de aplicação do presente decreto-lei, a entidade interessada em obter um registo para a produção de electricidade por intermédio de uma unidade de miniprodução.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18

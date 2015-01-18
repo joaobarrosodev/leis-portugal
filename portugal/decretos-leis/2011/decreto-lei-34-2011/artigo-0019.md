@@ -16,4 +16,6 @@
 
 8 - As matérias da medição, leitura e disponibilização de dados, nomeadamente nos casos de exercício da opção prevista no n.º 5 do artigo 10.º, assim como as demais matérias reguladas neste artigo, podem ser objeto de regulamentação por portaria do membro do Governo responsável pela área da energia, na medida em que tal seja necessário à correta aplicação do presente decreto-lei.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 25/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2013-258540), em vigor a partir de 2013-02-24

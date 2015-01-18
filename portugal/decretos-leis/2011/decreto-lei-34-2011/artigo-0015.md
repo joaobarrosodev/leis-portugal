@@ -25,3 +25,5 @@ i) A consulta do estado do pedido, a todo o momento, pelos requerentes inscritos
 j) A emissão de informação actualizada periodicamente das inscrições concluídas, registos e certificados de exploração atribuídos, tipo de tecnologia de miniprodução, potência, concelho de localização e regime remuneratório aplicável, para conhecimento e divulgação pública.
 
 3 - As DRE, o operador da rede de distribuição e os comercializadores de electricidade devem registar-se no SRMini e aderir ao sistema de comunicações electrónico.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18

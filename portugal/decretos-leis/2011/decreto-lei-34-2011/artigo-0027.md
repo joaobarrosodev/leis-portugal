@@ -33,3 +33,5 @@ c) Solicitar a inspecção da unidade de miniprodução sem que a sua instalaç�
 4 - A competência para determinar a instauração dos processos de contra-ordenação, para designar o instrutor e para aplicar as coimas pertence ao director-geral da DGEG, podendo ser delegada.
 
 5 - O produto resultante da aplicação das coimas reverte em 60 % para o Estado e em 40 % para a DGEG, inclusive quando cobradas em juízo.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18

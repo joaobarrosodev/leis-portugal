@@ -9,3 +9,5 @@
 4 - A alteração não substancial do registo da instalação de miniprodução está sujeita a averbamento, nos termos do artigo seguinte.
 
 5 - A alteração do registo da miniprodução nas situações previstas no n.º 3 do artigo 3.º é objecto da regulamentação nele prevista.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18

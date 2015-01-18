@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -36,6 +38,8 @@
 
 ### Capítulo III — Registo e ligação à rede
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 [Artigo 15.º — Sistema de Registo da Miniprodução](artigo-0015.md)
 
 [Artigo 16.º — Procedimento de registo e certificado de exploração](artigo-0016.md)
@@ -58,17 +62,23 @@
 
 ### Capítulo IV — Fiscalização e taxas
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 [Artigo 25.º — Fiscalização](artigo-0025.md)
 
 [Artigo 26.º — Taxas](artigo-0026.md)
 
 ### Capítulo V — Regime sancionatório
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 [Artigo 27.º — Contra-ordenações](artigo-0027.md)
 
 [Artigo 28.º — Sanções acessórias](artigo-0028.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
 
 [Artigo 29.º — Regiões Autónomas](artigo-0029.md)
 

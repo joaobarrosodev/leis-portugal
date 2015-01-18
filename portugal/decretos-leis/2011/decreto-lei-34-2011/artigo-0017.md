@@ -21,3 +21,5 @@ c) Se estão realizados os ensaios necessários à verificação do adequado fun
 7 - No caso previsto no número anterior, o SRMini emite uma ordem diariamente de pagamento da quantia de (euro) 50 a favor do requerente até que o certificado definitivo seja emitido ou que se realize a inspecção prevista no n.º 1.
 
 8 - O certificado provisório é automaticamente convertido em definitivo se a inspecção não ocorrer nos 30 dias subsequentes ao termo do prazo previsto no n.º 1.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18

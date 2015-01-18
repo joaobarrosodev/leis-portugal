@@ -12,4 +12,6 @@ d) «Potência instalada» - a potência, em quilowatt, dos equipamentos de prod
 
 e) «Potência de ligação» - a potência máxima, ou, no caso de instalações com inversor, a potência nominal de saída deste equipamento, em quilowatt, que o produtor pode injectar na rede eléctrica de serviço público.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 25/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2013-258540), em vigor a partir de 2013-02-24
