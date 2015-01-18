@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Siglas e definições](artigo-0002.md)
@@ -36,6 +38,8 @@
 
 ### Capítulo III — Registo e ligação à rede
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 [Artigo 13.º — Procedimento de registo no SRM](artigo-0013.md)
 
 [Artigo 13.º-A — Condomínios](artigo-0013-a.md)
@@ -46,17 +50,19 @@
 
 [Artigo 16.º — Dispensa de inspecção](artigo-0016.md)
 
+[Artigo 18.º — Controlo de certificação de equipamentos](artigo-0018.md)
+
 [Artigo 17.º — Contagem e disponibilização de dados](artigo-0017.md)
 
 [Artigo 19.º — Contrato de compra e venda de electricidade e ligação à rede](artigo-0019.md)
-
-[Artigo 18.º — Controlo de certificação de equipamentos](artigo-0018.md)
 
 [Artigo 20.º — Averbamento de alterações ao registo](artigo-0020.md)
 
 [Artigo 21.º — Reconhecimento de investimentos e custos](artigo-0021.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
 
 [Artigo 22.º — Monitorização e controlo](artigo-0022.md)
 

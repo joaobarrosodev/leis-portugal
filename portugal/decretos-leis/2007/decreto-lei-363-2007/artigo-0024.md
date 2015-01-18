@@ -34,4 +34,6 @@ c) Solicitar a inspecção sem que a instalação de microprodução esteja conc
 
 6 - O produto resultante da aplicação das coimas reverte em 60 % para o Estado e em 40 % para a DGEG.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118-A/2010 - Diário da República n.º 207/2010, 1º Suplemento, Série I de 2010-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164), em vigor a partir de 2010-12-09

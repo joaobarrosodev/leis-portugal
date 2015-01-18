@@ -28,4 +28,6 @@ e) «IPC(índice n-1)» é o índice de preços no consumidor, sem habitação, 
 
 8 - O exercício da opção referida no n.º 4 é definitivo, não podendo os produtores voltar a solicitar a aplicação do regime remuneratório previsto no n.º 2.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 153/2014 - Diário da República n.º 202/2014, Série I de 2014-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974), em vigor a partir de 2015-01-18
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 25/2013 - Diário da República n.º 35/2013, Série I de 2013-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2013-258540), em vigor a partir de 2013-02-24
