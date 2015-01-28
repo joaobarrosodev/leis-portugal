@@ -2,6 +2,8 @@
 
 1 - O acesso à praia de animais ou tractores para alagem das artes terá lugar apenas no local ou locais determinados pela autoridade marítima no início de cada safra, a fim de ser evitada a destruição do sistema dunar.
 
-2 - Durante a faina só são permitidos três veículos de tracção mecânica por cada xávega, dos quais dois se destinam à alagem das redes e ao apoio às embarcações e o terceiro é de reserva, podendo apenas ser usado no transporte de apetrechos e pescado.
+2 - Durante a faina só são permitidos quatro veículos de tração mecânica por cada xávega, dos quais dois se destinam à alagem das redes, um ao apoio à embarcação e transporte de apetrechos e pescado, sendo o outro de reserva.
 
 3 - Não é permitido o uso de quaisquer acessórios nos tractores que não sejam os guinchos para alagem das redes, os necessários às manobras de movimentação da embarcação e os atrelados para transporte de materiais de pesca e do pescado.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 17/2015 - Diário da República n.º 18/2015, Série I de 2015-01-27](https://diariodarepublica.pt/dr/detalhe/portaria/17-2015-66348203), em vigor a partir de 2015-01-28
