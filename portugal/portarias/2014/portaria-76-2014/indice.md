@@ -6,7 +6,11 @@
 
 [Artigo 2.º — Condições de autorização das unidades de colheita de órgãos de dador cadáver](artigo-0002.md)
 
+[Artigo 2.º-A — Condições de autorização das unidades de colheita de órgãos em dador em paragem cardiocirculatória](artigo-0002-a.md)
+
 [Artigo 3.º — Procedimento de autorização de atividades de colheita de órgãos de dador cadáver](artigo-0003.md)
+
+[Artigo 3.º-A — Procedimento de autorização de atividade de colheita de órgãos em dadores em paragem cardiocirculatória (PCC)](artigo-0003-a.md)
 
 [Artigo 4.º — Condições de autorização das unidades de transplantação de órgãos de dador cadáver](artigo-0004.md)
 
@@ -21,3 +25,5 @@
 [Artigo 9.º — Decisão](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)

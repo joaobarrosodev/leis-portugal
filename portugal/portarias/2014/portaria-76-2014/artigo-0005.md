@@ -21,3 +21,7 @@ h) Cópia de acordos e protocolos celebrados com terceiros com relevância para 
 i) Cópia do sistema de rastreabilidade e de biovigilância adotados;
 
 j) Dispor de um sistema de notificação de reações e incidentes adversos graves, incluindo o registo de qualquer evento potencialmente relacionado com a qualidade e segurança do órgão transplantado e de qualquer reação adversa grave observada no recetor.
+
+k) Cópia do parecer favorável do Instituto Português do Sangue e da Transplantação, I. P. (IPST, I. P.), a que se refere a alínea h) do artigo 4.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 16/2015 - Diário da República n.º 16/2015, Série I de 2015-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/16-2015-66321166), em vigor a partir de 2015-01-28
