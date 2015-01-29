@@ -206,6 +206,8 @@
 
 [Artigo 69.º — Proibição de conduzir veículos com motor](codigo-penal/artigo-0069.md)
 
+[Artigo 69.º-A — Declaração de indignidade sucessória](codigo-penal/artigo-0069-a.md)
+
 ### Capítulo IV — Escolha e medida da pena
 
 #### Secção I — Regras gerais

@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-03-23 | Lei n.º 19/2013 |
 | 2013-08-28 | Declaração de Retificação n.º 39/2013 e mais 1 ato |
 | 2014-08-31 | Lei n.º 59/2014 |
+| 2015-01-29 | Lei n.º 82/2014 |
