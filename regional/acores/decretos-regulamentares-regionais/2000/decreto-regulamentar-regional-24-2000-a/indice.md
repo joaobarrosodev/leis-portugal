@@ -24,6 +24,12 @@
 
 [Artigo 8.º — Conservação](artigo-0008.md)
 
+[Artigo 8.º-A — Licenciamento para efeitos de utilização por empresas marítimo-turísticas](artigo-0008-a.md)
+
+[Artigo 8.º-B — Formação](artigo-0008-b.md)
+
+[Artigo 8.º-C — Critérios de Apreciação](artigo-0008-c.md)
+
 [Artigo 9.º — Processamento dos apoios](artigo-0009.md)
 
 [Artigo 10.º — Critérios](artigo-0010.md)
@@ -50,6 +56,16 @@
 
 [Artigo 19.º — Actividades educacionais, desportivas, de turismo e lazer relacionadas com o património baleeiro](artigo-0019.md)
 
+#### Secção IV — Comparticipação na aquisição ou construção de imóveis para recolha de botes baleeiros
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2015/A - Diário da República n.º 19/2015, Série I de 2015-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2015-66357210), em vigor a partir de 2015-01-29
+
+[Artigo 19.º-A — Construção ou aquisição de imóveis](artigo-0019-a.md)
+
+[Artigo 19.º-B — Critérios de apreciação](artigo-0019-b.md)
+
+[Artigo 19.º-C — Apoios](artigo-0019-c.md)
+
 ### Capítulo III — Disposições finais
 
 [Artigo 20.º — Fiscalização](artigo-0020.md)
@@ -65,3 +81,5 @@
 [Artigo 25.º — Venda e alienação a terceiros](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+[Assinatura](assinatura.md)
