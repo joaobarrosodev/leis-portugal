@@ -18,7 +18,9 @@ Prazo:
 
 Taxa de remuneração:
 
-. Taxa de juro fixa para cada ano da aplicação: 1.º ano - 2,75%, 2.º ano - 3,75%, 3.º ano - 4,75%, 4.º e 5.º ano - 5%;
+. Taxa de juro fixa para cada ano da aplicação: 1.º ano - 1,25 %, 2.º ano - 1,75 %, 3.º ano - 2,25 %, 4.º ano - 2,75 %, 5.º ano - 3,25 %;
+
+> Alterado pelo/a [Despacho n.º 1036-C/2015](https://diariodarepublica.pt/dr/detalhe/despacho/1036-c-2015-66397925), publicado em 2015-01-30.
 
 . A taxa de juro no 4.º e no 5.º ano é acrescida de um prémio, em função do crescimento médio real do Produto Interno Bruto (PIB), conforme descrito no ponto seguinte.
 
