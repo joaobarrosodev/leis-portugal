@@ -1,5 +1,5 @@
 ###### Artigo 11.º — Aquisição de bens e serviços
 
-1 - A aquisição de bens e serviços e a contratação de empreitadas pela ULSNA, E. P. E., rege-se pelas normas de direito privado, sem prejuízo da aplicação do regime do direito comunitário relativo à contratação pública.
+(Revogado.)
 
-2 - O regulamento interno da ULSNA, E. P. E., deve garantir o disposto no número anterior, bem como, em qualquer caso, o cumprimento dos princípios gerais da livre concorrência, transparência e boa gestão, designadamente a fundamentação das decisões tomadas.
+> Revogado pelo/a [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), publicado em 2008-01-29, com efeitos a partir de 2008-07-29.
