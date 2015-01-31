@@ -8,4 +8,6 @@
 
 4 - Os processos de recrutamento devem assentar na adequação dos profissionais às funções a desenvolver e assegurar os princípios da igualdade de oportunidades, da imparcialidade, da boa fé e da não discriminação, bem como da publicidade, podendo este ser excepcionado, nos casos de manifesta urgência devidamente fundamentada.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31.
+
 > Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 176/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2009-493009), em vigor a partir de 2009-08-09.
