@@ -1,6 +1,8 @@
 ###### Artigo 18.º — Entrada em vigor
 
-O presente decreto-lei entra em vigor no 1.º dia útil do mês seguinte ao da sua publicação.
+(Revogado.)
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.
 
 Visto e aprovado em Conselho de Ministros de 17 de Fevereiro de 2011. - José Sócrates Carvalho Pinto de Sousa - Emanuel Augusto dos Santos - Ana Maria Teodoro Jorge.
 

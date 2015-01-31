@@ -1,5 +1,5 @@
 ###### Artigo 13.º — Mobilidade
 
-1 - Os trabalhadores que exercem funções públicas dos serviços e organismos do Ministério da Saúde podem ser contratados pela ULS do Nordeste, E. P. E., nos termos dos instrumentos de mobilidade previstos na lei, aplicando-se o disposto no artigo anterior e competindo ao membro do Governo responsável pela área da saúde o reconhecimento do respectivo interesse público, ouvidos os dirigentes máximos dos serviços ou organismos de origem e dos hospitais, E. P. E.
+(Revogado.)
 
-2 - Aplica-se à ULS do Nordeste, E. P. E., o regime de comissão de serviço previsto no artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, alterado pelo [Decreto-Lei n.º 300/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2007-640899), de 23 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro.
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

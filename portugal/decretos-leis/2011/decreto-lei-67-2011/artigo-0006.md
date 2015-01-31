@@ -1,7 +1,5 @@
 ###### Artigo 6.º — Capital estatutário
 
-1 - O capital estatutário da ULS do Nordeste, E. P. E., é de (euro) 34 940 000, nos termos previstos nos respectivos estatutos.
+(Revogado.)
 
-2 - O capital da ULS do Nordeste, E. P. E., deve ser aumentado por entradas em espécie através dos bens imóveis pertencentes ao domínio privado do Estado e que integram actualmente os centros de saúde que correspondem ao ACES Nordeste, os quais são transferidos para o património da ULS do Nordeste, E. P. E.
-
-3 - Para efeitos do número anterior, deve ser realizada uma avaliação prévia pela Direcção-Geral do Tesouro e Finanças.
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

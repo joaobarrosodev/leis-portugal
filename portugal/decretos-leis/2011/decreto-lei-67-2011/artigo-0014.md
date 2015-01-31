@@ -1,3 +1,5 @@
 ###### Artigo 14.º — Regime de protecção social
 
-Sem prejuízo do disposto nos artigos anteriores, o regime de protecção social da ULS do Nordeste, E. P. E., é o regime geral da segurança social.
+(Revogado.)
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.
