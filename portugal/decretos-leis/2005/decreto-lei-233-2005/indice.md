@@ -4,7 +4,7 @@
 
 ### Capítulo I — Entidades públicas empresariais
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Sucessão](artigo-0002.md)
 
@@ -64,7 +64,9 @@
 
 [Anexo I — Espeficidades estatutárias](anexo-i/anexo.md)
 
-## Anexo II — ESTATUTOS
+## Anexo II — Estatutos dos Hospitais e Centros Hospitalares, E. P. E.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31
 
 ### Capítulo I — Princípios gerais
 
@@ -133,5 +135,89 @@
 [Artigo 24.º — Contabilidade](anexo-ii/artigo-0024.md)
 
 [Artigo 25.º — Documentos de prestação de contas](anexo-ii/artigo-0025.md)
+
+## Anexo III — Estatutos das Unidades Locais de Saúde, E. P. E.
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31
+
+### Capítulo I — Princípios gerais
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31
+
+[Artigo 1.º — Natureza e duração](anexo-iii/artigo-0001.md)
+
+[Artigo 3.º — Atribuições](anexo-iii/artigo-0003.md)
+
+[Artigo 4.º — Capital estatutário](anexo-iii/artigo-0004.md)
+
+[Artigo 2.º — Objeto](anexo-iii/artigo-0002.md)
+
+### Capítulo II — Órgãos
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31
+
+#### Secção I — Conselho de administração
+
+[Artigo 5.º — Órgãos](anexo-iii/artigo-0005.md)
+
+[Artigo 6.º — Composição e mandato](anexo-iii/artigo-0006.md)
+
+[Artigo 7.º — Competências do conselho de administração](anexo-iii/artigo-0007.md)
+
+[Artigo 8.º — Presidente do conselho de administração](anexo-iii/artigo-0008.md)
+
+[Artigo 9.º — Diretor clínico](anexo-iii/artigo-0009.md)
+
+[Artigo 10.º — Enfermeiro-diretor](anexo-iii/artigo-0010.md)
+
+[Artigo 11.º — Funcionamento do conselho de administração](anexo-iii/artigo-0011.md)
+
+[Artigo 12.º — Vinculação](anexo-iii/artigo-0012.md)
+
+[Artigo 13.º — Estatuto dos membros](anexo-iii/artigo-0013.md)
+
+[Artigo 14.º — Dissolução do conselho de administração](anexo-iii/artigo-0014.md)
+
+#### Secção II — Fiscal único
+
+[Artigo 15.º — Fiscal único](anexo-iii/artigo-0015.md)
+
+[Artigo 16.º — Competências](anexo-iii/artigo-0016.md)
+
+#### Secção III — Serviço de auditoria interna
+
+[Artigo 17.º — Serviço de auditoria interna](anexo-iii/artigo-0017.md)
+
+[Artigo 18.º — Sistema de controlo interno e de comunicação de irregularidades](anexo-iii/artigo-0018.md)
+
+#### Secção IV — Conselho consultivo
+
+[Artigo 19.º — Composição do conselho consultivo](anexo-iii/artigo-0019.md)
+
+[Artigo 20.º — Competências do conselho consultivo](anexo-iii/artigo-0020.md)
+
+[Artigo 21.º — Funcionamento do conselho consultivo](anexo-iii/artigo-0021.md)
+
+#### Secção V — Comissões de apoio técnico
+
+[Artigo 22.º — Comissões de apoio técnico](anexo-iii/artigo-0022.md)
+
+### Capítulo III — Estrutura organizacional
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31
+
+[Artigo 23.º — Unidades funcionais, serviços e departamentos](anexo-iii/artigo-0023.md)
+
+### Capítulo IV — Avaliação, controlo e prestação de contas
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31
+
+[Artigo 24.º — Instrumentos de gestão previsional](anexo-iii/artigo-0024.md)
+
+[Artigo 25.º — Reservas e fundos](anexo-iii/artigo-0025.md)
+
+[Artigo 26.º — Contabilidade](anexo-iii/artigo-0026.md)
+
+[Artigo 27.º — Documentos de prestação de contas](anexo-iii/artigo-0027.md)
 
 [Assinatura](anexo-iii/assinatura.md)
