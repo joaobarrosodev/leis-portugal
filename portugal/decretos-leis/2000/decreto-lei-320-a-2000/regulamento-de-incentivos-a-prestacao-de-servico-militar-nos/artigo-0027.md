@@ -7,3 +7,5 @@
 3 - Os candidatos que requeiram os apoios previstos no presente artigo podem beneficiar das condições referidas no n.º 2 por período idêntico àquele em que prestaram serviço.
 
 4 - Os militares que tenham prestado serviço militar efectivo em RC têm, nos termos do n.º 1 do presente artigo, acesso a programas de apoio a jovens empresários, nos sectores de agricultura, indústria e comércio.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 13/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2015-66325237), em vigor a partir de 2015-01-31

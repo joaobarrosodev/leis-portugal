@@ -11,3 +11,5 @@ c) Majoração de 20% relativamente ao subsídio não reembolsável previsto na 
 2 - O apoio previsto na alínea c) do número anterior não é cumulável com os apoios previstos nas alíneas a) e b) nem com outros apoios ao emprego previstos noutros diplomas, quando aplicáveis ao mesmo posto de trabalho.
 
 3 - O direito aos apoios à contratação previstos no presente artigo só é exercido por uma única vez em relação a cada militar contratado e caduca seis anos após a data do termo do contrato.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 13/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2015-66325237), em vigor a partir de 2015-01-31
