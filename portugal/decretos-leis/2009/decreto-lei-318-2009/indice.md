@@ -48,6 +48,8 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+## Anexo — ESTATUTOS DA UNIDADE LOCAL DE SAÚDE DE CASTELO BRANCO, E. P. E.
+
 ### Capítulo I — Princípios gerais
 
 [Artigo 1.º — Natureza, sede e duração](anexo/artigo-0001.md)

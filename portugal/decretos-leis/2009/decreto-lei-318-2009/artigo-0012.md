@@ -7,3 +7,5 @@
 3 - A ULS de Castelo Branco, E. P. E., não pode celebrar contratos de trabalho para além da dotação referida no número anterior.
 
 4 - Os processos de recrutamento devem assentar na adequação dos profissionais às funções a desenvolver, bem como assegurar os princípios da igualdade de oportunidades, da imparcialidade, da boa-fé e da não-discriminação e da publicidade, podendo este ser excepcionado nos casos de manifesta urgência, devidamente fundamentada.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31

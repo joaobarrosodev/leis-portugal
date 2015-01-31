@@ -20,6 +20,8 @@ h) Mação;
 
 i) Vila de Rei.
 
-2 - Os estatutos da ULS de Castelo Branco, E. P. E., referida no número anterior, constam do anexo ao presente decreto-lei, do qual fazem parte integrante.
+2 - (Revogado;)
 
 3 - Com dispensa de quaisquer formalidades legais, considera-se extinto, na data de entrada em vigor do presente decreto-lei, o Hospital Amato Lusitano - Castelo Branco.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31

@@ -19,3 +19,5 @@ g) Autorizar a participação da ULS de Castelo Branco, E. P. E., em sociedades 
 h) Autorizar, sem prejuízo do disposto na alínea anterior, para a prossecução dos pertinentes objectivos estratégicos, a participação da ULS de Castelo Branco, E. P. E., no capital social de outras sociedades, nos termos do artigo 37.º do Decreto-Lei n.º 558/99, de 17 de Dezembro;
 
 i) Autorizar os demais actos que, nos termos da legislação aplicável, careçam de aprovação tutelar.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31
