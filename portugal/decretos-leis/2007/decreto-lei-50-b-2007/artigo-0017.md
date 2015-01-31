@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Regime de protecção social
 
-1 - Sem prejuízo do disposto nos n.os 1 e 2 do artigo 12.º, no n.º 1 do artigo 14.º e no n.º 1 do artigo anterior, o regime de protecção social da ULSNA, E. P. E., é o regime geral da segurança social.
+1 - (Revogado.)
 
 2 - Relativamente aos funcionários e agentes que não optem pelo regime do contrato de trabalho ou que, nos termos do número anterior, mantenham o regime de protecção social da função pública, a ULSNA, E. P. E., contribui para o financiamento da Caixa Geral de Aposentações com a importância que se encontrar legalmente estabelecida para a contribuição das entidades empregadoras com autonomia administrativa e financeira.
 
