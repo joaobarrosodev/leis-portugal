@@ -18,8 +18,10 @@ f) Os mecanismos de salvaguardados clientes finais economicamente vulneráveis.
 
 a) Até 30 dias após a entrada em vigor do presente decreto-lei, prestar, em conjunto com as faturas, a todos os seus clientes finais de eletricidade com consumos em BTN, a informação prevista no número anterior, repetindo esta informação em conjunto com as faturas que emita subsequentemente;
 
-b) Nos três meses anteriores ao termo da aplicação das medidas previstas nos n.os 1 e 2 do artigo 4.º, alertar, nas faturas, os clientes do escalão de consumo abrangido para a aproximação da data de extinção das respetivas tarifas;
+b) Alertar, os clientes da potência contratada abrangida para o processo de extinção das respetivas tarifas, nos termos definidos em regulamentação da ERSE.
 
 c) Manter a informação prevista no número anterior disponível e atualizada no respetivo sítio na Internet até à extinção das tarifas transitórias, prevista no artigo 4.º
 
 3 - Os operadores das redes de distribuição em baixa tensão devem divulgar, através dos respetivos sítios na Internet, a informação prevista no n.º 1.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 15/2015 - Diário da República n.º 21/2015, Série I de 2015-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753), em vigor a partir de 2015-01-31, produz efeitos a partir de 2015-01-01
