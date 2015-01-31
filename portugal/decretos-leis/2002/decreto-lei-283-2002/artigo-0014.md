@@ -1,7 +1,5 @@
 ###### Artigo 14.º — Recursos humanos
 
-1 - Sem prejuízo do disposto nos artigos 16.º e seguintes, os trabalhadores do Hospital estão sujeitos às normas do regime jurídico do contrato individual de trabalho.
+(Revogado.)
 
-2 - O Hospital pode celebrar convenções colectivas de trabalho, nos termos da lei geral.
-
-3 - As habilitações e qualificações para admissão no Hospital correspondem às do Serviço Nacional de Saúde.
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

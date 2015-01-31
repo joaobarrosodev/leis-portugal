@@ -1,7 +1,5 @@
 ###### Artigo 6.º — Titularidade e função accionista
 
-1 - As acções pertencem apenas ao Estado e a empresas de capitais exclusivamente públicos.
+(Revogado.)
 
-2 - As acções são nominativas e revestem a forma escritural.
-
-3 - O exercício da função accionista do Estado é assegurado, conjuntamente, pelos Ministros das Finanças e da Saúde.
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

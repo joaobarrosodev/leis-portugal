@@ -1,3 +1,5 @@
 ###### Artigo 8.º — Património
 
-O Hospital deve manter em dia o inventário dos bens do domínio público cuja administração lhe incumba, bem como de outros bens que não sejam de sua propriedade mas cujo uso lhe esteja afecto.
+(Revogado.)
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

@@ -1,5 +1,5 @@
 ###### Artigo 12.º — Endividamento
 
-1 - O endividamento do Hospital não pode ser superior a 30% do seu capital social.
+(Revogado.)
 
-2 - O endividamento superior a 10% do capital social carece de autorização da assembleia geral.
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

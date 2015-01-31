@@ -1,5 +1,5 @@
 ###### Artigo 20.º — Participação na formação
 
-1 - Sempre que lhe seja reconhecida capacidade formativa, o Hospital participa na formação de profissionais de saúde em termos a definir em contrato-programa.
+(Revogado.)
 
-2 - Os estágios e cursos de profissionais de saúde realizados no Hospital ao abrigo do disposto no número anterior têm a mesma validade dos realizados nos estabelecimentos hospitalares do sector público administrativo.
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

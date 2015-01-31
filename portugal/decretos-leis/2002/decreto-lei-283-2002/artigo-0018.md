@@ -1,7 +1,5 @@
 ###### Artigo 18.º — Cessação de funções
 
-1 - Com a entrada em vigor do presente diploma, os mandatos e comissões dos membros do órgão de administração do Hospital agora transformado cessam automaticamente, mantendo-se os mesmos em gestão corrente até à eleição dos titulares dos órgãos sociais do Hospital.
+(Revogado.)
 
-2 - Cessam na mesma data as comissões de serviço do pessoal dirigente do Hospital agora transformado, bem como as do restante pessoal provido, independentemente do respectivo título, em cargos de direcção das carreiras respectivas inseridas em corpos especiais, mantendo-se em gestão corrente até à data da nomeação dos titulares da nova estrutura orgânica.
-
-3 - O disposto no número anterior aplica-se, com as necessárias adaptações, aos titulares dos restantes órgãos, independentemente da sua natureza.
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

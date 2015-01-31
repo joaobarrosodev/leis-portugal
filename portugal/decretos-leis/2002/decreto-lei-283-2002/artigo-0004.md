@@ -1,3 +1,5 @@
 ###### Artigo 4.º — Regime jurídico
 
-O Hospital rege-se pelo presente diploma, pelos seus Estatutos, pelo regime jurídico do sector empresarial do Estado e pela lei reguladora das sociedades anónimas, bem como pelas normas especiais cuja aplicação decorra do seu objecto social e do seu regulamento.
+(Revogado.)
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

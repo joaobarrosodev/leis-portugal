@@ -1,3 +1,5 @@
 ###### Artigo 10.º — Execução da política nacional de saúde
 
-Cabe às autoridades de saúde avaliar e acompanhar o cumprimento, pelo Hospital, das orientações relativas à execução da política nacional de saúde, podendo o Ministro da Saúde determinar, por despacho, especiais deveres de informação, periódica ou não.
+(Revogado.)
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.

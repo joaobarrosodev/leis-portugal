@@ -1,3 +1,5 @@
 ###### Artigo 21.º — Regulamento interno
 
-O primeiro regulamento interno do Hospital deve ser submetido à assembleia geral para aprovação no prazo de 90 dias a contar da data da eleição dos titulares do conselho de administração.
+(Revogado.)
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), publicado em 2015-01-26.
