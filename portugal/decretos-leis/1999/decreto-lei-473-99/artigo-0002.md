@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Conselho Nacional do Mercado de Valores Mobiliários
 
-1 - O Conselho Nacional do Mercado de Valores Mobiliários é um órgão consultivo do Ministro das Finanças, integrado no Conselho Superior de Finanças.
+1 - O Conselho Nacional do Mercado de Valores Mobiliários é um órgão consultivo do Ministro das Finanças.
 
 2 - O Conselho Nacional do Mercado de Valores Mobiliários é convocado pelo Ministro das Finanças e deve pronunciar-se sobre:
 
@@ -22,7 +22,7 @@ d) O director-geral do Tesouro;
 
 e) O presidente do conselho directivo do Instituto de Gestão do Crédito Público;
 
-f) Os presidentes dos conselhos de administração das entidades gestoras de bolsas e de outros mercados regulamentados, bem como das entidades gestoras de sistemas de liquidação e de sistemas centralizados de valores mobiliários;
+f) Os presidentes dos conselhos de administração das entidades gestoras de mercados regulamentados e de sistemas de negociação multilateral, bem como das entidades gestoras de sistemas de liquidação e de sistemas centralizados de valores mobiliários;
 
 g) Três representantes dos emitentes de valores mobiliários;
 
@@ -32,7 +32,7 @@ i) Um representante das empresas de seguros;
 
 j) Um representante das entidades gestoras de fundos de pensões;
 
-l) Um representante das associações de investidores não institucionais;
+l) Um representante das associações de defesa de investidores não qualificados registadas na CMVM;
 
 m) Até três individualidades de reconhecida competência e idoneidade designadas pelo Ministro das Finanças.
 
@@ -43,3 +43,7 @@ m) Até três individualidades de reconhecida competência e idoneidade designad
 6 - Nas faltas ou impedimentos, os vogais do Conselho são substituídos de acordo com o estatuto ou a lei orgânica da entidade representada ou por suplente indicado no acto de designação do representante efectivo.
 
 7 - O Gabinete do Ministro das Finanças assegura o expediente e o apoio técnico do Conselho.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2013-498765)

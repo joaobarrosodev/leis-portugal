@@ -12,7 +12,11 @@
 
 ## Anexo — ESTATUTO DA COMISSÃO DO MERCADO DE VALORES MOBILIÁRIOS
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
+
 ### Capítulo I — Natureza, regime e sede
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
 
 [Artigo 1.º — Natureza](anexo/artigo-0001.md)
 
@@ -22,19 +26,27 @@
 
 ### Capítulo II — Atribuições
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
+
 [Artigo 4.º — Atribuições](anexo/artigo-0004.md)
 
 [Artigo 5.º — Promoção do mercado](anexo/artigo-0005.md)
 
 ### Capítulo III — Órgãos
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
 
 [Artigo 6.º — Órgãos](anexo/artigo-0006.md)
 
 [Artigo 7.º — Representação da CMVM](anexo/artigo-0007.md)
 
 #### Secção II — Conselho directivo
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
 
 [Artigo 8.º — Composição, nomeação e duração do mandato](anexo/artigo-0008.md)
 
@@ -54,6 +66,8 @@
 
 #### Secção III — Comissão de fiscalização
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
+
 [Artigo 16.º — Composição e mandato](anexo/artigo-0016.md)
 
 [Artigo 17.º — Competência](anexo/artigo-0017.md)
@@ -63,6 +77,8 @@
 [Artigo 19.º — Estatuto](anexo/artigo-0019.md)
 
 #### Secção IV — Conselho consultivo
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
 
 [Artigo 20.º — Composição](anexo/artigo-0020.md)
 
@@ -78,6 +94,8 @@
 
 ### Capítulo IV — Regime financeiro
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
+
 [Artigo 25.º-A — Taxas](anexo/artigo-0025-a.md)
 
 [Artigo 26.º — Receitas](anexo/artigo-0026.md)
@@ -89,6 +107,8 @@
 [Artigo 29.º — Cobrança coerciva de taxas](anexo/artigo-0029.md)
 
 ### Capítulo V — Pessoal
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
 
 [Artigo 30.º — Regime geral](anexo/artigo-0030.md)
 

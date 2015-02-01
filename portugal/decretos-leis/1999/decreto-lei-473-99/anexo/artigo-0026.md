@@ -20,4 +20,6 @@ g) As comparticipações, os subsídios e os donativos.
 
 3 - É vedado à CMVM contrair empréstimos sob qualquer forma.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 5/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), em vigor a partir de 2015-02-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 183/2003 - Diário da República n.º 190/2003, Série I-A de 2003-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2003-655076), em vigor a partir de 2003-08-30
