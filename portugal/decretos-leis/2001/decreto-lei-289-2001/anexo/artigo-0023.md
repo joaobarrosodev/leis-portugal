@@ -38,4 +38,6 @@ c) No caso da alínea k), por despacho do Ministro das Finanças.
 
 5 - Os membros do conselho consultivo podem ser remunerados através de senhas de presença, de montante a definir por despacho do Ministro das Finanças, sob proposta do conselho directivo.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 1/2015 - Diário da República n.º 3/2015, Série I de 2015-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), em vigor a partir de 2015-02-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 20-AQ/2001 - Diário da República n.º 278/2001, 3º Suplemento, Série I-A de 2001-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-aq-2001-203231), produz efeitos a partir de 2001-11-21

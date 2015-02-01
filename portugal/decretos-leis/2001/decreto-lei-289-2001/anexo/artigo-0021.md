@@ -15,3 +15,5 @@
 7 - O exercício de quaisquer cargos ou funções pelos membros do conselho directivo rege-se pelo regime das incompatibilidades, consagrado na Lei n.º 12/96, de 18 de Abril.
 
 8 - Considera-se motivo justificado para efeitos do artigo 6.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, a infracção às obrigações previstas nos n.os 4, 5 e 7.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 1/2015 - Diário da República n.º 3/2015, Série I de 2015-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), em vigor a partir de 2015-02-01

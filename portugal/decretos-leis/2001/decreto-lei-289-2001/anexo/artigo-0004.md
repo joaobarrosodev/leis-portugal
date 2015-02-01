@@ -21,3 +21,5 @@ f) Gerir os fundos que lhe sejam confiados por lei.
 4 - O ISP tem legitimidade para requerer quaisquer providências cautelares sempre que necessário para o equilíbrio do sector segurador e para garantia eficaz dos interesses dos credores específicos de empresas de seguros e sociedades gestoras de fundos de pensões e, bem assim, para agir em juízo em defesa dos interesses dos participantes nos fundos de pensões.
 
 5 - O ISP pode passar certidões de factos relacionados com as suas atribuições, nos termos da legislação aplicável.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 1/2015 - Diário da República n.º 3/2015, Série I de 2015-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), em vigor a partir de 2015-02-01
