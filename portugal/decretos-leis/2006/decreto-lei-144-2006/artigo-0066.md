@@ -5,3 +5,5 @@
 2 - As taxas de supervisão obedecem ao princípio da proporcionalidade e são fixadas de acordo com critérios objectivos e transparentes.
 
 3 - As taxas referidas nos números anteriores são fixadas, liquidadas e cobradas nos termos de norma regulamentar do Instituto de Seguros de Portugal.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 1/2015 - Diário da República n.º 3/2015, Série I de 2015-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), em vigor a partir de 2015-02-01
