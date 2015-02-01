@@ -60,7 +60,7 @@
 
 #### Secção IV — Entidades administrativas independentes
 
-[Artigo 23.º — Instituto de Seguros de Portugal](artigo-0023.md)
+[Artigo 23.º — Autoridade de Supervisão de Seguros e Fundos de Pensões](artigo-0023.md)
 
 [Artigo 24.º — Comissão do Mercado de Valores Mobiliários](artigo-0024.md)
 
