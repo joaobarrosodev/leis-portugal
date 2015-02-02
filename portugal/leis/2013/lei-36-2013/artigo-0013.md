@@ -8,4 +8,22 @@
 
 4 - Os dados necessários para assegurar a rastreabilidade são conservados durante pelo menos 30 anos após a dádiva, independentemente do tipo de suporte e desde que salvaguardada a respetiva confidencialidade e destruídos logo que não sejam necessários para o efeito.
 
-5 - Em caso de intercâmbio de órgãos entre Estados membros, a transmissão dos dados necessários para assegurar a rastreabilidade e as informações sobre a caracterização dos mesmos e dos dadores, referidos no n.º 3, é feita de acordo com os procedimentos definidos nos termos do artigo 29.º da Diretiva n.º <a href="eurlex.asp?ano=2010&id=310L0053" title="Link para Directiva da Comunidade Europeia">2010/53/UE</a>, do Parlamento Europeu e do Conselho, de 7 de julho.
+5 - Em caso de intercâmbio de órgãos com outro Estado membro, a transmissão pela DGS à autoridade competente ou entidade delegada do Estado membro de destino, dos dados necessários para a rastreabilidade e das informações sobre a caracterização dos mesmos e dos dadores, referidos no n.º 3, assegura:
+
+a) Especificação do órgão;
+
+b) Número de identificação nacional do dador;
+
+c) Data da colheita;
+
+d) Nome e dados de contacto da unidade de colheita.
+
+6 - A DGS desenvolve os procedimentos necessários para permitir que a autoridade competente ou entidade delegada do Estado membro de origem seja informada do seguinte:
+
+a) Número de identificação nacional do recetor ou, se o órgão não tiver sido transplantado, do seu uso final;
+
+b) Data da transplantação, se aplicável;
+
+c) Nome e dados de contacto da unidade de transplantação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/lei/2-2015-66108233), em vigor a partir de 2015-02-02

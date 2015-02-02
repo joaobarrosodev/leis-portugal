@@ -18,17 +18,21 @@ a) O incumprimento das alíneas f) a i) do n.º 1 e o n.º 3 do artigo 9.º;
 
 b) A inobservância das alíneas a) e b) do n.º 4 do artigo 11.º;
 
-c) O incumprimento do n.º 2 do artigo 14.º;
+c) O incumprimento do n.º 2 e do n.º 5 do artigo 14.º;
 
 d) A inobservância do n.º 2 do artigo 15.º;
 
 e) A inobservância do n.º 7 do artigo 16.º;
 
-f) A inobservância dos n.os 2 e 6 do artigo 17.º;
+f) A inobservância dos n.os 1, 2 e 3 do artigo 18.º-A;
 
-g) As infrações que tenham servido para facilitar ou encobrir infrações leves;
+g) A inobservância dos artigos 19.º-A e 19.º-B;
 
-h) A reincidência na prática de infrações leves nos últimos seis meses.
+h) A inobservância dos n.os 2 e 6 do artigo 17.º;
+
+i) As infrações que tenham servido para facilitar ou encobrir infrações leves;
+
+j) A reincidência na prática de infrações leves nos últimos seis meses.
 
 4 - Constituem contraordenações muito graves:
 
@@ -54,10 +58,14 @@ j) A inobservância do disposto nos n.os 1 a 6 do artigo 16.º;
 
 k) A inobservância dos n.os 3, 4 e 5 do artigo 17.º;
 
-l) O incumprimento do n.º 1 do artigo 19.º;
+l) A inobservância do n.º 4 do artigo 18.º-A;
 
-m) As infrações que tenham servido para facilitar ou encobrir infrações graves ou muito graves;
+m) O incumprimento do n.º 1 do artigo 19.º;
 
-n) A reincidência na prática de infrações graves nos últimos cinco anos.
+n) As infrações que tenham servido para facilitar ou encobrir infrações graves ou muito graves;
+
+o) A reincidência na prática de infrações graves nos últimos cinco anos.
 
 5 - Nas contraordenações previstas nos números anteriores são puníveis a negligência e a tentativa, sendo os montantes das coimas referidos no artigo seguinte reduzidos a metade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/lei/2-2015-66108233), em vigor a partir de 2015-02-02

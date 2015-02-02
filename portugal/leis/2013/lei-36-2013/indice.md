@@ -48,9 +48,15 @@
 
 [Artigo 18.º — Proteção, confidencialidade e segurança de dados pessoais](artigo-0018.md)
 
+[Artigo 18.º-A — Regras processuais comuns](artigo-0018-a.md)
+
 ### Capítulo VI — Intercâmbio de órgãos e organizações europeias de intercâmbio de órgãos
 
 [Artigo 19.º — Intercâmbio de órgãos](artigo-0019.md)
+
+[Artigo 19.º-A — Informações sobre a caracterização de órgãos e dadores](artigo-0019-a.md)
+
+[Artigo 19.º-B — Interligação entre Estados membros](artigo-0019-b.md)
 
 [Artigo 20.º — Organizações europeias de intercâmbio de órgãos](artigo-0020.md)
 
@@ -64,6 +70,8 @@
 
 [Artigo 24.º — Destino do produto das coimas](artigo-0024.md)
 
+[Artigo 24.º-A — Taxas](artigo-0024-a.md)
+
 ### Capítulo VIII — Disposições transitórias e finais
 
 [Artigo 25.º — Norma transitória](artigo-0025.md)
@@ -72,6 +80,12 @@
 
 [Artigo 27.º — Regulamentação](artigo-0027.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 11.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 13.º)](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere a alínea a) do n.º 5 do artigo 14.º)](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se refere a alínea d) do n.º 5 do artigo 14.º)](anexo-iv/anexo.md)

@@ -24,19 +24,35 @@ g) «Dador» a pessoa que faz dádiva de um ou vários órgãos, quer a dádiva 
 
 h) «Eliminação» o destino final dado a um órgão quando este não é utilizado para transplantação;
 
-i) «Gabinetes coordenadores de colheita e transplantação» as estruturas autónomas dotadas de recursos humanos especializados na área da coordenação de colheita e transplantação, e de equipas pluridisciplinares para a realização da colheita de órgãos, tecidos e células nos dadores identificados, que integram a Rede Nacional de Coordenação da Colheita e Transplantação;
+i) 'Entidade delegada', a entidade em que forem delegadas competências nos termos do n.º 3 do artigo 5.º, ou a organização europeia de intercâmbio de órgãos em que forem delegadas competências nos termos do artigo 20.º;
 
-j) «Incidente adverso grave» uma ocorrência indesejável e inesperada associada a qualquer etapa do processo, desde a dádiva até à transplantação, suscetível de levar à transmissão de uma doença infeciosa, à morte ou a situações de perigo de vida, deficiência ou incapacidade do dador ou do doente ou de provocar ou prolongar a sua hospitalização ou morbilidade;
+j) 'Especificação do órgão', descrição anatómica de um órgão, incluindo:
 
-k) «Organização europeia de intercâmbio de órgãos» uma organização sem fins lucrativos, pública ou privada, dedicada ao intercâmbio nacional ou transfronteiriço de órgãos, cujos países integrantes são maioritariamente Estados membros;
+i) O tipo;
 
-l) «Órgão» uma parte diferenciada do corpo humano, constituída por vários tecidos, que mantém, de modo significativamente autónomo, a sua estrutura, vascularização e capacidade de desenvolver funções fisiológicas, incluindo as partes de órgãos que tenham como função ser utilizadas para servir o mesmo objetivo que o órgão inteiro no corpo humano, mantendo as condições de estrutura e vascularização;
+ii) Se aplicável, a sua posição no corpo;
 
-m) «Preservação» a utilização de agentes químicos, a alteração das condições ambientais ou outros meios destinados a evitar ou retardar a deterioração biológica ou física dos órgãos humanos, desde a colheita até à transplantação;
+iii) Indicação de utilização total ou parcial, mencionando o lobo ou segmento;
 
-n) «Procedimentos operacionais» as instruções escritas que descrevem as etapas de um processo específico, incluindo os materiais e métodos a utilizar e o resultado final esperado;
+k) 'Estado membro de origem', o Estado membro no qual é colhido o órgão destinado a transplantação;
 
-o) «Rastreabilidade» a capacidade de localizar e identificar o órgão em cada etapa do processo, desde a dádiva até à transplantação ou eliminação, incluindo a capacidade de:
+l) 'Estado membro de destino', o Estado membro ao qual é enviado o órgão destinado a transplantação;
+
+m) «Gabinetes coordenadores de colheita e transplantação» as estruturas autónomas dotadas de recursos humanos especializados na área da coordenação de colheita e transplantação, e de equipas pluridisciplinares para a realização da colheita de órgãos, tecidos e células nos dadores identificados, que integram a Rede Nacional de Coordenação da Colheita e Transplantação;
+
+n) «Incidente adverso grave» uma ocorrência indesejável e inesperada associada a qualquer etapa do processo, desde a dádiva até à transplantação, suscetível de levar à transmissão de uma doença infeciosa, à morte ou a situações de perigo de vida, deficiência ou incapacidade do dador ou do doente ou de provocar ou prolongar a sua hospitalização ou morbilidade;
+
+o) 'Número de identificação nacional de dador ou recetor', o código de identificação atribuído a um dador ou a um recetor em conformidade com o sistema de identificação estabelecido nos termos do n.º 2 do artigo 13.º;
+
+p) «Organização europeia de intercâmbio de órgãos» uma organização sem fins lucrativos, pública ou privada, dedicada ao intercâmbio nacional ou transfronteiriço de órgãos, cujos países integrantes são maioritariamente Estados membros;
+
+q) «Órgão» uma parte diferenciada do corpo humano, constituída por vários tecidos, que mantém, de modo significativamente autónomo, a sua estrutura, vascularização e capacidade de desenvolver funções fisiológicas, incluindo as partes de órgãos que tenham como função ser utilizadas para servir o mesmo objetivo que o órgão inteiro no corpo humano, mantendo as condições de estrutura e vascularização;
+
+r) «Preservação» a utilização de agentes químicos, a alteração das condições ambientais ou outros meios destinados a evitar ou retardar a deterioração biológica ou física dos órgãos humanos, desde a colheita até à transplantação;
+
+s) «Procedimentos operacionais» as instruções escritas que descrevem as etapas de um processo específico, incluindo os materiais e métodos a utilizar e o resultado final esperado;
+
+t) «Rastreabilidade» a capacidade de localizar e identificar o órgão em cada etapa do processo, desde a dádiva até à transplantação ou eliminação, incluindo a capacidade de:
 
 i) Identificar o dador e o organismo de colheita;
 
@@ -44,12 +60,14 @@ ii) Identificar o recetor e o centro de transplantação; e
 
 iii) Localizar e identificar todas as informações não pessoais relevantes, relacionadas com os produtos e materiais que entram em contacto com o órgão;
 
-p) «Reação adversa grave» uma resposta indesejável e inesperada, incluindo uma doença infeciosa, do dador vivo ou do recetor, que possa estar associada a qualquer etapa do processo, desde a dádiva até à transplantação, que cause a morte ou ponha a vida em perigo, conduza a uma deficiência, incapacidade, internamento, prolongamento da hospitalização ou morbilidade;
+u) «Reação adversa grave» uma resposta indesejável e inesperada, incluindo uma doença infeciosa, do dador vivo ou do recetor, que possa estar associada a qualquer etapa do processo, desde a dádiva até à transplantação, que cause a morte ou ponha a vida em perigo, conduza a uma deficiência, incapacidade, internamento, prolongamento da hospitalização ou morbilidade;
 
-q) «Recetor» a pessoa que recebe a transplantação de um órgão;
+v) «Recetor» a pessoa que recebe a transplantação de um órgão;
 
-r) «Transplantação» o processo destinado ao restabelecimento de certas funções do organismo humano, mediante a transferência de um órgão de um dador para um recetor;
+w) «Transplantação» o processo destinado ao restabelecimento de certas funções do organismo humano, mediante a transferência de um órgão de um dador para um recetor;
 
-s) «Unidade de colheita» as unidades em que é autorizada a atividade de colheita de órgãos de origem humana para fins de transplantação;
+x) «Unidade de colheita» as unidades em que é autorizada a atividade de colheita de órgãos de origem humana para fins de transplantação;
 
-t) «Unidade de transplantação» um estabelecimento de cuidados de saúde, uma equipa ou uma unidade de um hospital ou outro organismo que proceda à transplantação de órgãos e que esteja autorizado a fazê-lo.
+y) «Unidade de transplantação» um estabelecimento de cuidados de saúde, uma equipa ou uma unidade de um hospital ou outro organismo que proceda à transplantação de órgãos e que esteja autorizado a fazê-lo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/lei/2-2015-66108233), em vigor a partir de 2015-02-02

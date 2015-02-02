@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Transporte de órgãos
 
-1 - Os organismos, entidades ou empresas envolvidos no transporte de órgãos estabelecem procedimentos operacionais para garantir a integridade dos órgãos durante o transporte e um tempo de transporte adequado, de acordo com o sistema referido no artigo 9.º, estando sujeitos a licenciamento e inspeção, em termos a definir por portaria do membro do Governo responsável pela área da saúde.
+1 - Os organismos, entidades ou empresas envolvidos no transporte de órgãos estabelecem procedimentos operacionais para garantir a integridade dos órgãos durante o transporte e um tempo de transporte adequado, de acordo com o sistema referido no artigo 9.º
 
 2 - Os recipientes utilizados para o transporte de órgãos são rotulados com as seguintes informações:
 
@@ -17,3 +17,5 @@ d) As condições adequadas de transporte, de forma a manter a integridade do ó
 4 - O disposto na alínea b) do n.º 2 não é exigível em caso de transporte de órgãos dentro do mesmo estabelecimento.
 
 5 - As unidades de transplantação verificam, antes de procederem à transplantação, se as condições de preservação e transporte dos órgãos recebidos foram cumpridas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/lei/2-2015-66108233), em vigor a partir de 2015-02-02
