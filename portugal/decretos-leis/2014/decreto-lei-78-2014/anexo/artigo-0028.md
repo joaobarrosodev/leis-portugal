@@ -1,17 +1,13 @@
 ###### Artigo 28.º — Incompatibilidades e impedimentos dos trabalhadores e titulares de cargos de direção
 
-1 - Os trabalhadores da AMT exercem funções em regime de exclusividade, aplicando-se-lhes o disposto no n.º 1 do artigo 14.º, com as devidas adaptações.
+1 - Os trabalhadores e os titulares de cargos de direção da AMT exercem funções em regime de exclusividade, sendo-lhes aplicável o disposto no n.º 1 do artigo 14.º, com as devidas adaptações.
 
-2 - Os titulares de cargos de direção da AMT exercem funções em regime de exclusividade, aplicando-se-lhes o disposto nos n.os 1 e 2 do artigo 14.º, com as devidas adaptações, sem prejuízo do disposto no número seguinte.
+2 - Nas situações de cessação de funções relativas a cargos de direção ou equiparados, e durante um período de dois anos, os respetivos titulares não podem estabelecer qualquer vínculo ou relação contratual com as empresas, grupos de empresas ou outras entidades destinatárias da atividade da AMT, ficando, em caso de incumprimento, obrigados à devolução de todas as remunerações líquidas auferidas, até ao máximo de três anos, aplicado o coeficiente de atualização resultante das correspondentes taxas de variação média anual do índice de preços no consumidor apurado pelo Instituto Nacional de Estatística, I. P.
 
-3 - A compensação por cessação de funções, aplicável por força do disposto no número anterior, não se aplica nas seguintes situações:
-
-a) Caducidade do contrato de trabalho a termo;
-
-b) Cessação de comissão de serviço, quando o trabalhador regresse ao lugar de origem;
-
-c) Cessação de funções por iniciativa da AMT.
+3 - Ficam excluídas do disposto no número anterior as situações de cessação de funções de direção ou equiparadas por caducidade de contrato de trabalho a termo, cessação de comissão de serviço quando regressem ao lugar de origem, ou quando a cessação de funções de direção ou equiparadas ocorra por iniciativa da AMT.
 
 4 - A adoção do regime do contrato individual de trabalho não dispensa o cumprimento dos requisitos e as limitações decorrentes da prossecução do interesse público pelos trabalhadores, nomeadamente os respeitantes a acumulações e incompatibilidades legalmente estabelecidos para os trabalhadores em funções públicas.
 
 5 - O conselho de administração aprova por regulamento interno, seguindo as melhores práticas internacionais, o código de conduta aplicável aos respetivos trabalhadores e titulares de cargos de direção.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 18/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2015-66384004), em vigor a partir de 2015-02-03

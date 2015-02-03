@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTOS DA AUTORIDADE DA MOBILIDADE E DOS TRANSPORTES](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
