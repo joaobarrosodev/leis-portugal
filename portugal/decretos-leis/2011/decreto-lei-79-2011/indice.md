@@ -680,7 +680,7 @@
 
 [Artigo 9.º — Comércio de lagomorfos](anexo-xi/artigo-0009.md)
 
-[Artigo 10.º — Comércio de gatos, cães, furões e outros animais](anexo-xi/artigo-0010.md)
+[Artigo 10.º — Cães, gatos, furões e outros animais](anexo-xi/artigo-0010.md)
 
 [Artigo 11.º — Comércio de sémen, óvulos e embriões](anexo-xi/artigo-0011.md)
 
