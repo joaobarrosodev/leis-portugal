@@ -18,6 +18,8 @@ c) Serem troféus de caça obtidos por um viajante e importados posteriormente.
 
 Os serviços aduaneiros transmitirão o original nos termos do artigo 45.º do presente regulamento e devolverão a cópia carimbada ao titular.
 
+3-A. Em derrogação do n.º 3, a primeira introdução na União de troféus de caça de espécimes de espécies ou populações enumeradas no anexo B do Regulamento (CE) n.º 338/97 e no anexo XIII do presente regulamento está sujeita às condições previstas no artigo 4.º do Regulamento (CE) n.º 338/97.
+
 4. A reintrodução na Comunidade, por uma pessoa que tem a sua residência habitual na Comunidade, de objectos de uso pessoal ou doméstico, incluindo troféus de caça, de cuja composição façam parte espécies enumeradas nos anexos A ou B do Regulamento (CE) n.º 338/97, não requer a apresentação de uma licença de importação aos serviços aduaneiros se for apresentado qualquer dos seguintes documentos:
 
 a) A «cópia destinada ao titular» (formulário n.º 2), devidamente validada pelos serviços aduaneiros, de uma licença de importação ou de exportação da Comunidade utilizada anteriormente;
@@ -38,4 +40,6 @@ d) Conchas de *Strombus gigas*, até três por pessoa;
 
 e) *Hippocampus* spp., até quatro espécimes mortos por pessoa;
 
-f) Conchas de *Tridacnidae* spp., até três espécimes por pessoa que não excedam 3 kg no total, entendendo-se por espécime uma concha inteira ou duas metades complementares.
+f) Conchas de *Tridacnidae* spp., até três espécimes por pessoa que não excedam 3 kg no total, entendendo-se por espécime uma concha inteira ou duas metades complementares;
+
+g) Espécimes de madeira de agar (*Aquilaria* spp. e *Gyrinops* spp.) que não excedam 1 kg de aparas de madeira, 24 ml de óleo ou dois conjuntos de esférulas (ou contas de terços, ou dois colares ou pulseiras) por pessoa.

@@ -20,6 +20,8 @@ b) A cópia do documento de (re)exportação referida no n.º 3 do artigo 57.º 
 
 c) Prova de que os espécimes foram adquiridos na Comunidade.
 
-3-A. A reexportação, por uma pessoa que não tem residência habitual na União, de bens de uso pessoal ou doméstico adquiridos fora do Estado da sua residência habitual, incluindo troféus de caça pessoais, que sejam espécimes de espécies incluídas no anexo A do Regulamento (CE) n.º 338/97, requer a apresentação de um certificado de reexportação aos serviços aduaneiros.
+O disposto no parágrafo anterior não se aplica à reexportação de corno de rinoceronte ou marfim de elefante contido em objetos pessoais ou de uso doméstico; para estes espécimes, é necessário apresentar aos serviços aduaneiros um certificado de reexportação.
 
-4. Em derrogação ao disposto nos n.^os^ 2 e 3, a exportação ou reexportação dos artigos enumerados no n.º 5, alíneas a) a f), do artigo 57.º não exige a apresentação de qualquer documento de (re)exportação.
+3-A. A reexportação, por uma pessoa que não tem residência habitual na União, de objetos pessoais ou de uso doméstico adquiridos fora do Estado da sua residência habitual, incluindo troféus de caça pessoais, que sejam espécimes de espécies enumeradas no anexo A do Regulamento (CE) n.º 338/97 requer a apresentação de um certificado de reexportação aos serviços aduaneiros. O mesmo se aplica à reexportação, a título de objetos pessoais ou de uso doméstico, de corno de rinoceronte ou marfim de elefante proveniente de espécimes de populações enumeradas no anexo B do Regulamento (CE) n.º 338/97.
+
+4. Em derrogação ao disposto nos n.^os^ 2 e 3, a exportação ou a reexportação dos artigos enumerados no artigo 57.º, n.º 5, alíneas a) a g), não requer a apresentação de qualquer documento de (re)exportação.

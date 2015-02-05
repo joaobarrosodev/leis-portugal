@@ -1,5 +1,5 @@
-### g) Insecta
+### g) INSECTA
 
-Bartolozzi, L. 2005. Description of two new stag beetle species from South Africa (*Coleoptera*: *Lucanidae*). – African Entomology, 13(2): 347-352. [para *Colophon endroedyi*]
+BARTOLOZZI, L. (2005): Description of two new stag beetle species from South Africa (Coleoptera: Lucanidae) — African Entomology, 13(2): 347-352 [para *Colophon endroedyi*]
 
-Matsuka, H. 2001. Natural History of Birdwing Butterflies: 1-367. Matsuka Shuppan, Tokyo. ISBN 4-9900697-0-6. [para borboletas dos géneros *Ornithoptera*, *Trogonoptera* e *Troides*]
+MATSUKA, H. (2001): Natural History of Birdwing Butterflies. 367 pp. — Tokyo (Matsuka Shuppan), (ISBN 4-9900697-0-6) [para borboletas dos géneros *Ornithoptera, Trogonoptera* e *Troides*]

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-06-19 | Regulamento (CE) n. o 865/2006 da Comissão, de 4 de Maio de 2006 |
 | 2012-09-27 | REGULAMENTO (CE) N. o 100/2008 e mais 2 atos |
 | 2013-12-12 | M4 |
+| 2015-02-05 | M5 e mais 1 ato |

@@ -18,6 +18,8 @@ No que diz respeito aos espécimes vivos abrangidos pelo presente número, não 
 
 6. Os espécimes referidos nos artigos 64.º e 65.º serão marcados segundo o método para eles aprovado ou recomendado pela Conferência das Partes na Convenção e, em especial, as embalagens de caviar mencionadas no n.º 5, alínea a), do artigo 57.º, no n.º 1, alínea g) e no n.º 2 do artigo 64.º e no n.º 3 do artigo 65.º serão marcadas individualmente por meio de aposição de etiquetas não reutilizáveis em cada embalagem primária. Se essas etiquetas não selarem a embalagem primária, o caviar será embalado de forma a permitir detectar visualmente qualquer abertura da embalagem.
 
+O caviar de diferentes espécies de acipenseriformes não deve ser misturado num contentor primário, exceto no caso do caviar prensado (ou seja, caviar composto por óvulos não fecundados (ovas) de uma ou mais espécies de esturjão ou de peixe-espátula, remanescente após a transformação e a preparação de caviar de qualidade superior).
+
 7. Apenas serão autorizados a transformar, embalar ou reembalar caviar para fins de exportação, reexportação ou comércio intracomunitário os estabelecimentos de transformação e (re)embalagem licenciados pela autoridade administrativa de um Estado-Membro.
 
 Os estabelecimentos de transformação e (re)embalagem licenciados devem manter registos adequados das quantidades de caviar importadas, exportadas, reexportadas, produzidas *in situ* ou armazenadas, conforme o caso. Estes registos devem estar disponíveis para efeitos de inspecção pela autoridade administrativa do Estado-Membro em causa.

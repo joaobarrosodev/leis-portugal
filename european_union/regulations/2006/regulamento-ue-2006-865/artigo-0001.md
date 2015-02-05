@@ -4,7 +4,7 @@ Definições
 
 Para efeitos do presente regulamento são aplicáveis, para além das definições constantes do artigo 2.º do Regulamento (CE) n.º 338/97, as seguintes definições:
 
-1) «Data de aquisição»: data em que o espécime foi retirado do seu meio natural, nasceu em cativeiro ou foi propagado artificialmente, ou, caso essa data seja desconhecida ou não possa ser comprovada, qualquer data posterior, comprovada, na qual, pela primeira vez, o espécime foi propriedade de uma pessoa;
+1) «Data de aquisição»: data em que o espécime foi retirado do seu meio natural, nasceu em cativeiro ou foi propagado artificialmente, ou, caso essa data seja desconhecida, a primeira data comprovada na qual, pela primeira vez, o espécime foi propriedade de alguém;
 
 2) «Descendência de segunda geração (F2)» e «descendência de gerações seguintes (F3, F4 e seguintes)»: espécimes produzidos num ambiente controlado a partir de progenitores igualmente produzidos em ambiente controlado, não abrangendo os espécimes produzidos num ambiente controlado a partir de progenitores dos quais pelo menos um foi concebido ou recolhido no meio natural [descendência de primeira geração (F1)];
 
@@ -28,7 +28,7 @@ iii) ter sido importado, exportado ou reexportado por ou em nome do caçador, co
 
 5) «Pessoa com residência habitual na Comunidade»: uma pessoa que reside na Comunidade pelo menos 185 dias por ano civil, em razão de vínculos profissionais ou, caso se trate de uma pessoa sem vínculos profissionais, em razão de vínculos pessoais que demonstrem a existência de laços estreitos entre essa pessoa e o seu local de residência;
 
-6) «Exposição itinerante»: uma colecção de amostras, um circo ambulante, uma colecção de animais ou uma exposição de plantas para apresentação ao público com fins comerciais;
+6) «Exposição itinerante»: coleção de amostras, circo ambulante, coleção de animais, exposição de plantas, orquestra ou exposição de museu para apresentação ao público com fins comerciais;
 
 7) «Certificados para transacções específicas»: os certificados emitidos em conformidade com o artigo 48.º, válidos apenas para uma ou mais transacções especificadas;
 

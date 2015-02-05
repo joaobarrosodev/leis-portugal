@@ -142,6 +142,28 @@
 
 [Artigo 44.º-G — Substituição](artigo-0044-g.md)
 
+## CAPÍTULO VIII-B
+
+### CERTIFICADOS DE INSTRUMENTO MUSICAL
+
+[Artigo 44.º-H — Emissão](artigo-0044-h.md)
+
+[Artigo 44.º-I — Utilização](artigo-0044-i.md)
+
+[Artigo 44.º-J — Autoridade emissora](artigo-0044-j.md)
+
+[Artigo 44.º-K — Condições aplicáveis aos espécimes](artigo-0044-k.md)
+
+[Artigo 44.º-L — Pedidos](artigo-0044-l.md)
+
+[Artigo 44.º-M — Documentos a entregar pelo titular à estância aduaneira](artigo-0044-m.md)
+
+[Artigo 44.º-N — Venda de espécimes abrangidos](artigo-0044-n.md)
+
+[Artigo 44.º-O — Substituição](artigo-0044-o.md)
+
+[Artigo 44.º-P — Introdução na União de instrumentos musicais com certificados emitidos por países terceiros](artigo-0044-p.md)
+
 ## CAPÍTULO IX
 
 ### FORMALIDADES ADUANEIRAS
@@ -254,21 +276,23 @@
 
 #### FAUNA
 
-[a) Mammalia](anexo-viii/a-mammalia.md)
+[a) MAMMALIA](anexo-viii/a-mammalia.md)
 
-[b) Aves](anexo-viii/b-aves.md)
+[b) AVES](anexo-viii/b-aves.md)
 
-[c) Reptilia](anexo-viii/c-reptilia.md)
+[c) REPTILIA](anexo-viii/c-reptilia.md)
 
-[d) Amphibia](anexo-viii/d-amphibia.md)
+[d) AMPHIBIA](anexo-viii/d-amphibia.md)
 
-[e) Elasmobranchii, Actinopterygii e Sarcopterygii](anexo-viii/e-elasmobranchii-actinopterygii-e-sarcopterygii.md)
+[e) ELASMOBRANCHII, ACTINOPTERYGII E SARCOPTERYGII](anexo-viii/e-elasmobranchii-actinopterygii-e-sarcopterygii.md)
 
-[f) Arachnida](anexo-viii/f-arachnida.md)
+[f) ARACHNIDA](anexo-viii/f-arachnida.md)
 
-[g) Insecta](anexo-viii/g-insecta.md)
+[g) INSECTA](anexo-viii/g-insecta.md)
 
-[h) Hirudinoidea](anexo-viii/h-hirudinoidea.md)
+[h) HIRUDINOIDEA](anexo-viii/h-hirudinoidea.md)
+
+[i) ANTHOZOA AND HYDROZOA](anexo-viii/i-anthozoa-and-hydrozoa.md)
 
 [FLORA](anexo-viii/flora.md)
 
@@ -298,16 +322,22 @@
 
 [Quadro de correspondência](anexo-xii/quadro-de-correspondencia.md)
 
+## ANEXO XIII
+
+[ESPÉCIES E POPULAÇÕES A QUE SE REFERE O ARTIGO 57.º, N.º 3-A](anexo-xiii/especies-e-populacoes-a-que-se-refere-o-artigo-57-o-n-o-3-a.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0001)) JO L 61 de 3.3.1997, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0001)) JO L 61 de 3.3.1997, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0002)) JO L 384 de 31.12.1982, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2727/95 da Comissão (JO L 284 de 28.11.1995, p. 3).
+> ([^2^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0002)) JO L 384 de 31.12.1982, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2727/95 da Comissão (JO L 284 de 28.11.1995, p. 3).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0003)) JO L 250 de 19.9.2001, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0003)) JO L 250 de 19.9.2001, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0004)) JO L 242 de 7.9.2012, p. 13.
+> ([^4^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0004)) JO L 242 de 7.9.2012, p. 13.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0005)) JO L 344 de 7.12.1983, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0005)) JO L 344 de 7.12.1983, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#src.E0012)) Utilizar apenas em conjunto com outro código.
+> ([^6^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0006)) Regulamento de Execução (UE) 2015/57 da Comissão, de 15 de janeiro de 2015, que altera o Regulamento de Execução (UE) n.º 792/2012 no que respeita às regras para a conceção de licenças, certificados e outros documentos previstos no Regulamento (CE) n.º 338/97 relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio e no Regulamento (CE) n.º 865/2006 da Comissão que estabelece normas de execução do Regulamento (CE) n.º 338/97 do Conselho (JO L 10 de 16.1.2015, p. 19)
+
+> ([^7^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0013)) Utilizar apenas em conjunto com outro código.

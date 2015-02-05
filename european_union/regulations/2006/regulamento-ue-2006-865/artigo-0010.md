@@ -1,6 +1,6 @@
 ###### Artigo 10.º
 
-Validade das licenças de importação, exportação, certificados de reexportação, certificados de exposição itinerante, certificados de propriedade pessoal e certificados de colecção de amostras
+Validade das licenças de importação e de exportação, dos certificados de reexportação, dos certificados de exposição itinerante, dos certificados de propriedade pessoal, dos certificados de coleção de amostras e dos certificados de instrumento musical
 
 1. O prazo de validade das licenças de importação emitidas em conformidade com os artigos 20.º e 21.º não será superior a doze meses. Todavia, as licenças de importação não são válidas na ausência de um documento válido correspondente do país de exportação ou reexportação.
 
@@ -16,12 +16,12 @@ No que respeita ao caviar de espécies de esturjão (*Acipenseriformes* spp.), o
 
 2-A. Para efeitos do disposto no n.º 1, segundo parágrafo, e no n.º 2, segundo parágrafo, a quota anual será a acordada pela Conferência das Partes na Convenção.
 
-3. O prazo de validade dos certificados de exposição itinerante e dos certificados de propriedade pessoal emitidos, respectivamente, em conformidade com os artigos 30.º e 37.º não será superior a três anos.
+3. O prazo de validade dos certificados de exposição itinerante, dos certificados de propriedade pessoal e dos certificados de instrumento musical emitidos, respetivamente, em conformidade com os artigos 30.º, 37.º e 44.º-H não será superior a três anos.
 
 3-A. O prazo de validade dos certificados de colecção de amostras emitidos em conformidade com o artigo 44.º-A não será superior a seis meses. O termo do prazo de validade de um certificado de colecção de amostras não será posterior ao do livrete ATA que o acompanha.
 
 4. Após o termo do prazo de validade, as licenças e os certificados referidos nos n.^os^ 1, 2 e 3 e 3-A são considerados nulos.
 
-5. Os certificados de exposição itinerante e os certificados de propriedade pessoal caducarão se o espécime tiver sido vendido, perdido, destruído ou roubado, ou se a propriedade do espécime tiver sido transferida de qualquer outro modo, ou, no caso dos espécimes vivos, se o espécime tiver morrido, fugido ou sido solto na natureza.
+5. Os certificados de exposição itinerante, os certificados de propriedade pessoal ou os certificados de instrumento musical caducarão se o espécime tiver sido vendido, perdido, destruído ou roubado, ou se a propriedade do espécime tiver sido transferida de qualquer outro modo, ou, no caso dos espécimes vivos, se o espécime tiver morrido, fugido ou sido solto na natureza.
 
-6. O titular devolverá à autoridade administrativa emissora, sem demora injustificada, o original e todas as cópias das licenças de importação, das licenças de exportação, dos certificados de reexportação, dos certificados de exposição itinerante, dos certificados de propriedade pessoal ou dos certificados de colecção de amostras que tenham caducado, não tenham sido utilizados ou tenham deixado de ser válidos.
+6. O titular deve devolver à autoridade administrativa emissora, sem demora injustificada, o original e todas as cópias das licenças de importação, das licenças de exportação, dos certificados de reexportação, dos certificados de exposição itinerante, dos certificados de propriedade pessoal, dos certificados de coleção de amostras ou dos certificados de instrumento musical que tenham caducado, não tenham sido utilizados ou tenham deixado de ser válidos.

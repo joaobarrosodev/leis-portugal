@@ -8,7 +8,7 @@
 
 *Crossoptilon mantchuricum*
 
-*Lophophurus impejanus*
+*Lophophorus impejanus*
 
 *Lophura edwardsi*
 

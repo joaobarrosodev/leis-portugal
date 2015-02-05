@@ -18,7 +18,7 @@ N Reintrodução ou introdução no meio natural
 
 P Uso pessoal
 
-Q Circo ou exposição itinerante
+Q Exposição itinerante (coleção de amostras, circo, coleção de animais, exposição de plantas, orquestra ou exposição de museu para apresentação ao público com fins comerciais)
 
 S Fins científicos
 
@@ -40,8 +40,10 @@ C Animais criados em cativeiro nos termos do capítulo XIII do Regulamento (CE) 
 
 F Animais nascidos em cativeiro aos quais não se aplicam os critérios do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respectivas partes e derivados
 
-I Espécimes confiscados ou apreendidos ([^6^](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#E0012))
+I Espécimes confiscados ou apreendidos ([^7^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#E0013))
 
-O Pré-convenção [(6)](http://publications.europa.eu/resource/cellar/b8f1e1d1-9e86-47fb-8d8f-1542ed4395b7.0018.04/DOC_1#E0012)
+O Pré-convenção [(7)](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#E0013)
 
 U Proveniência desconhecida (justificar)
+
+X Espécimes capturados no meio marinho fora da jurisdição de qualquer Estado

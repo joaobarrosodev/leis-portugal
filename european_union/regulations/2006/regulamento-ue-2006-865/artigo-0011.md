@@ -8,7 +8,7 @@ a) Após a morte dos espécimes vivos em causa;
 
 b) Sempre que os animais vivos em causa tiverem fugido ou sido soltos na natureza;
 
-c) Sempre que os espécimes em causa tiverem sido destruídos;
+c) Sempre que os espécimes em causa tiverem sido perdidos, destruídos ou roubados;
 
 d) Sempre que qualquer dado introduzido nas casas 3, 6 ou 8 do certificado tiver deixado de reflectir a situação real.
 
@@ -18,7 +18,7 @@ a) Após a morte dos espécimes vivos em causa;
 
 b) Sempre que os animais vivos em causa tiverem fugido ou sido soltos na natureza;
 
-c) Sempre que os espécimes em causa tiverem sido destruídos;
+c) Sempre que os espécimes em causa tiverem sido perdidos, destruídos ou roubados;
 
 d) Sempre que qualquer dado introduzido nas casas 2 e 4 tiver deixado de reflectir a situação real;
 
