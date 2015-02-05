@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Formulários
 
-1. Os formulários em que são redigidas as licenças de importação ou de exportação, certificados de reexportação, certificados de propriedade pessoal e certificados de coleção de amostras, bem como os pedidos relativos aos referidos documentos, devem ser conformes com os modelos apresentados no anexo I, exceto no que se refere aos espaços reservados às autoridades nacionais.
+1. Os formulários em que são redigidas as licenças de importação ou de exportação, os certificados de reexportação, os certificados de propriedade pessoal, os certificados de coleção de amostras e os certificados de instrumento musical, bem como os pedidos relativos aos referidos documentos, devem ser conformes com os modelos apresentados no anexo I, exceto no que se refere aos espaços reservados às autoridades nacionais.
 
 2. Os formulários em que são redigidas as comunicações de importação devem ser conformes com o modelo apresentado no anexo II, exceto no que se refere aos espaços reservados às autoridades nacionais. Podem incluir um número de série.
 

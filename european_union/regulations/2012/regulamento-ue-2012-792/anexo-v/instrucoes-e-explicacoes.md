@@ -1,0 +1,41 @@
+### Instruções e explicações
+
+1. Indicar o nome e endereço completos do titular do certificado (e não de um agente).
+
+2. Preencher apenas se a licença de importação dos espécimes em causa prescrever o local em que devem ser mantidos, ou se for exigido que os espécimes retirados do seu meio natural num Estado-Membro sejam mantidos num endereço autorizado.
+
+4. A descrição deve ser tão precisa quanto possível e incluir o código de três letras previsto no anexo VII do Regulamento (CE) n.º 865/2006 que estabelece normas de execução do Regulamento (CE) n.º 338/97 do Conselho relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio.
+
+5/6. Indicar a quantidade e/ou a massa líquida segundo as unidades previstas no anexo VII do Regulamento (CE) n.º 865/2006.
+
+7. Indicar o número do anexo CITES (I, II ou III) em que está incluída a espécie à data de emissão do certificado.
+
+8. Indicar a letra do anexo do Regulamento (CE) n.º 338/97 (A, B ou C) em que está incluída a espécie à data de emissão do certificado.
+
+9. Utilizar um dos seguintes códigos para indicar a proveniência:
+
+W Espécimes retirados do seu meio natural
+
+R Espécimes de animais criados em ambiente controlado, retirados do seu meio natural quando ovos ou animais jovens, que de outro modo teriam uma probabilidade muito reduzida de atingir a idade adulta
+
+D Animais do anexo A criados em cativeiro para fins comerciais em operações incluídas no Registo do Secretariado da CITES, em conformidade com a Resolução Conf. 12.10 (Rev. CoP15), e plantas do anexo A reproduzidas artificialmente para fins comerciais nos termos do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
+
+A Plantas do anexo A reproduzidas artificialmente para fins não comerciais e plantas dos anexos B e C reproduzidas artificialmente em conformidade com o capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
+
+C Animais criados em cativeiro nos termos do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
+
+F Animais nascidos em cativeiro aos quais não se aplicam os critérios do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
+
+I Espécimes confiscados ou apreendidos ([^8^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#E0008))
+
+O Pré-Convenção [(8)](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#E0008)
+
+U Proveniência desconhecida (justificar)
+
+X Espécimes capturados no meio marinho fora da jurisdição de qualquer Estado
+
+10 a 12. O país de origem é o país onde os espécimes foram retirados do seu meio natural, ou onde nasceram e foram criados em cativeiro ou reproduzidos artificialmente.
+
+13 a 15. Caso se aplique, o Estado-Membro de importação é o Estado-Membro que emitiu a licença de importação para os espécimes em causa.
+
+16. O nome científico deve estar de acordo com as referências padrão da nomenclatura referidas no anexo VIII do Regulamento (CE) n.º 865/2006.

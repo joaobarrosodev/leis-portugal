@@ -12,10 +12,54 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+## ANEXO I
+
+[Instruções e explicações](anexo-i/instrucoes-e-explicacoes.md)
+
+[Instruções e explicações](anexo-i/instrucoes-e-explicacoes-2.md)
+
+[Instruções e explicações](anexo-i/instrucoes-e-explicacoes-3.md)
+
+[Instruções e explicações](anexo-i/instrucoes-e-explicacoes-4.md)
+
+## ANEXO II
+
+[Instruções e explicações](anexo-ii/instrucoes-e-explicacoes.md)
+
+[Instruções e explicações](anexo-ii/instrucoes-e-explicacoes-2.md)
+
+## ANEXO III
+
+[Instruções e explicações](anexo-iii/instrucoes-e-explicacoes.md)
+
+[Instruções e explicações](anexo-iii/instrucoes-e-explicacoes-2.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
+## ANEXO V
+
+[Instruções e explicações](anexo-v/instrucoes-e-explicacoes.md)
+
+[Instruções e explicações](anexo-v/instrucoes-e-explicacoes-2.md)
+
+[ANEXO VI](anexo-vi/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b40bf7b7-f82f-11e1-8e28-01aa75ed71a1.0018.04/DOC_1#ntc1-L_2012242PT.01001301-E0001) [JO L 61 de 3.3.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_061_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0001)) JO L 61 de 3.3.1997, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/b40bf7b7-f82f-11e1-8e28-01aa75ed71a1.0018.04/DOC_1#ntc2-L_2012242PT.01001301-E0002) [JO L 166 de 19.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_166_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0002)) JO L 166 de 19.6.2006, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/b40bf7b7-f82f-11e1-8e28-01aa75ed71a1.0018.04/DOC_1#ntc3-L_2012242PT.01001301-E0003) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0003)) JO L 55 de 28.2.2011, p. 13.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0004)) Utilizar apenas em conjunto com outro código.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0005)) Utilizar apenas em conjunto com outro código.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0006)) Utilizar apenas em conjunto com outro código.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0007)) Utilizar apenas em conjunto com outro código.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0008)) Utilizar apenas em conjunto com outro código.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0009)) Utilizar apenas em conjunto com outro código.
