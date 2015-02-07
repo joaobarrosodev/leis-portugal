@@ -1,7 +1,5 @@
-###### Artigo 18.º — Composição e duração do mandato
+###### Artigo 18.º — Modificação dos Estatutos
 
-1 - O conselho fiscal é composto por três membros, sendo um eleito pelo conselho de fundadores de entre os seus membros, outro uma sociedade de revisores oficiais de contas ou um revisor oficial de contas designado pelo conselho de fundadores e o terceiro designado pelo Ministro das Finanças, que presidirá.
+A alteração dos presentes Estatutos é efetuada por decreto-lei.
 
-2 - O mandato dos membros do conselho fiscal é de três anos civis completos.
-
-3 - O primeiro mandato dos membros do conselho fiscal inicia-se na data da criação da Fundação e termina em 31 de Dezembro de 2008.
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 16/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), em vigor a partir de 2015-02-07

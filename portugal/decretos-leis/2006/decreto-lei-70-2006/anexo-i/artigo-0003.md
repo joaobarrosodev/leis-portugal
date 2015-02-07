@@ -1,5 +1,5 @@
-###### Artigo 3.º — Fins e actividades
+###### Artigo 3.º — Objeto e beneficiários
 
-1 - A Fundação tem como fins a prossecução de actividades culturais, cabendo-lhe a instalação, a manutenção e a gestão do Museu da Região do Douro, criado pela Lei n.º 125/97, de 2 de Dezembro, e a concretização das atribuições estabelecidas nesta lei.
+A FMD, F.P., prossegue fins culturais, nomeadamente museológicos, de promoção, de valorização e preservação do património material e imaterial do Douro Vinhateiro, tendo por beneficiários os cidadãos em geral.
 
-2 - A Fundação desenvolve as actividades estabelecidas na Lei n.º 125/97, de 2 de Dezembro, e as necessárias à prossecução dos seus fins, bem como as que contribuam para a rentabilização do património de que é titular.
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 16/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), em vigor a partir de 2015-02-07

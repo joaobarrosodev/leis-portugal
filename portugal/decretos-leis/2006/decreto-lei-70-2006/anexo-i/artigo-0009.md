@@ -1,7 +1,13 @@
-###### Artigo 9.º — Eleição do presidente e dos vice-presidentes
+###### Artigo 9.º — Composição e remuneração do conselho diretivo
 
-1 - O presidente e os vice-presidentes do conselho de administração são eleitos pelo próprio conselho de entre os seus membros, por voto secreto e por maioria absoluta dos seus membros, em reunião expressamente convocada para o efeito, a realizar até ao dia 15 do mês de Dezembro do último ano de cada mandato, com efeitos a partir do dia 1 de Janeiro do ano seguinte.
+1 - O conselho diretivo da FMD, F.P., é composto pelo presidente e por dois vogais.
 
-2 - No caso de, em primeira votação, não se formar a maioria absoluta prevista no número anterior, a votação é repetida, considerando-se eleitos como presidente e vice-presidentes os administradores que tiverem maior número de votos.
+2 - O presidente do conselho diretivo é designado pelo membro do Governo responsável pela área da cultura, ouvido o conselho consultivo.
 
-3 - Verificando-se a cessação antecipada de funções por parte do presidente, proceder-se-á a nova eleição nos termos da primeira parte do n.º 1 do presente artigo, não contando para a antiguidade do novo presidente o mandato que se encontre em curso se deste tiverem decorrido mais de 18 meses.
+3 - Os vogais são designados pelo membro do Governo responsável pela área da cultura, sendo um dos vogais proposto pelos municípios membros do conselho consultivo e o outro proposto pelas demais pessoas e entidades de natureza privada que integram o mesmo órgão.
+
+4 - O mandato dos membros do conselho diretivo é de cinco anos, renovável nos termos legais.
+
+5 - O presidente e os vogais não são remunerados, nem auferem senhas de presença, sem prejuízo do direito ao pagamento de despesas com as deslocações, decorrentes das funções exercidas, nos termos previstos no regime jurídico do abono de ajudas de custo e transporte relativos às deslocações em serviço público da generalidade dos trabalhadores em funções públicas.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 16/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), em vigor a partir de 2015-02-07

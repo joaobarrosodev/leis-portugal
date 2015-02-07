@@ -1,17 +1,17 @@
-###### Artigo 16.º — Competência
+###### Artigo 16.º — Competência do conselho consultivo
 
-Compete ao conselho de fundadores:
+Sem prejuízo das competências conferidas por lei, compete ao conselho consultivo pronunciar-se sobre:
 
-a) Dar parecer, até 15 de Dezembro de cada ano, sobre o plano de actividades da Fundação para o ano seguinte, o qual deve ser apresentado pelo conselho de administração até 15 de Novembro;
+a) As políticas gerais de funcionamento e exercício da atividade da FMD, F.P.;
 
-b) Eleger, trienalmente, o conselho de administração e prover à substituição de qualquer dos membros desse conselho em caso de renúncia ou impedimento definitivo de exercício de funções;
+b) As políticas e orientação de investimento da FMD, F.P.;
 
-c) Eleger, trienalmente, um dos membros do conselho fiscal;
+c) O orçamento e o plano anual de atividades da FMD, F.P.;
 
-d) Designar, trienalmente, uma sociedade de revisores oficiais de contas ou um revisor oficial de contas para integrar o conselho fiscal, nos termos do artigo 18.º destes Estatutos;
+d) O balanço anual e as contas de cada exercício, obtido o parecer do fiscal único, bem como sobre os relatórios de atividades apresentados pelo conselho diretivo;
 
-e) Eleger, trienalmente, uma comissão para a fixação de remunerações, nos termos do artigo 24.º;
+e) A alienação ou oneração de bens que integrem o património privativo da FMD, F.P., observados os requisitos legais;
 
-f) Dar parecer sobre qualquer matéria que lhe for apresentada para o efeito pelo conselho de administração;
+f) As questões, iniciativas, projetos e ou matérias que lhe forem colocadas pelo conselho diretivo.
 
-g) Exercer todas as demais competências que lhe são conferidas pelos presentes Estatutos.
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 16/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), em vigor a partir de 2015-02-07

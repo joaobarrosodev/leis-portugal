@@ -1,9 +1,9 @@
-###### Artigo 12.º — Funcionamento
+###### Artigo 12.º — Funcionamento do conselho diretivo
 
-1 - O conselho de administração reúne ordinariamente uma vez por mês e, extraordinariamente, sempre que for convocado pelo seu presidente, por iniciativa própria ou a solicitação de dois administradores.
+1 - O quórum do conselho diretivo é de dois membros, sendo as suas deliberações tomadas por maioria.
 
-2 - O quórum do conselho de administração é de três administradores, sendo as suas deliberações tomadas por maioria absoluta de votos expressos.
+2 - O presidente tem voto de qualidade.
 
-3 - O presidente tem voto de qualidade.
+3 - De todas as reuniões é lavrada ata em livro próprio, assinada pelos membros presentes.
 
-4 - De todas as reuniões é lavrada acta em livro próprio, assinada pelos membros presentes.
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 16/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), em vigor a partir de 2015-02-07

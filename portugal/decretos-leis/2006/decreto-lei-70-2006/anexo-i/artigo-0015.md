@@ -1,23 +1,21 @@
-###### Artigo 15.º — Composição, designação e duração do mandato
+###### Artigo 15.º — Composição do conselho consultivo
 
-1 - O conselho de fundadores é composto:
+1 - O conselho consultivo é o órgão de consulta, apoio e participação na definição das linhas gerais da FMD, F.P.
 
-a) Por todos os fundadores referidos no anexo II, bem como pelo Estado Português;
+2 - O conselho consultivo é composto por todos os fundadores referidos no anexo II ao decreto-lei que a instituiu, bem como pelo Estado Português e pelo presidente do conselho diretivo e pelas entidades e pessoas a quem foi conferida a qualidade de fundadores pelo conselho de fundadores nos termos da alínea b) do n.º 1 do artigo 15.º dos anteriores Estatutos;
 
-b) Por todos aqueles aos quais o conselho de fundadores, por deliberação devidamente fundamentada e tomada por maioria absoluta dos seus membros, atribua tal qualidade, tendo em atenção os relevantes serviços prestados à Fundação ou os particulares méritos que neles concorram.
+3 - Integram ainda o conselho consultivo as pessoas e entidades às quais venha a ser reconhecido o estatuto de membro deste órgão, na sequência de aprovação pelo conselho consultivo sob proposta do conselho diretivo;
 
-2 - O conselho de fundadores é presidido por um dos seus membros, eleito por deliberação maioritária deste órgão, pelo período de três anos, podendo ser reeleito uma vez.
+4 - O conselho consultivo elege, no início do seu mandato e de entre os seus membros, o presidente, que preside e tem voto de qualidade em caso de empate nas votações, e um vice-presidente.
 
-3 - A eleição do presidente do conselho de fundadores realiza-se no ano em que terminar o respectivo mandato e na reunião anual prevista no n.º 1 do artigo 17.º
+5 - Sempre que qualquer membro seja uma pessoa coletiva, esta designa, com mandato por um período de cinco anos, renovável, uma pessoa singular para a representar.
 
-4 - Sempre que qualquer dos fundadores referidos nas alíneas a) e b) do n.º 1 seja uma pessoa colectiva, esta designa, com mandato por um período de cinco anos, renovável, uma pessoa singular para fazer parte do conselho de fundadores.
+6 - Os representantes de cada um dos municípios têm um mandato correspondente ao mandato autárquico, mantendo-se em funções enquanto não forem substituídos.
 
-5 - Os representantes de cada um dos municípios no conselho de fundadores tem um mandato correspondente ao mandato autárquico, mantendo-se em funções enquanto não forem substituídos.
+7 - No caso de renúncia ou impedimento definitivo da pessoa singular designada nos termos dos n.os 5 e 6, a pessoa coletiva que a designou deve indicar o novo representante que passa a integrar o conselho consultivo.
 
-6 - No caso de renúncia ou impedimento definitivo da pessoa singular designada nos termos do n.º 4, a pessoa colectiva que a havia designado deve indicar, em carta enviada ao presidente do conselho de fundadores, novo representante que passará a integrar este órgão.
+8 - Os vogais do conselho diretivo têm assento no conselho consultivo, sem direito de voto.
 
-7 - Deixam de integrar o conselho de fundadores os membros que:
+9 - O exercício de funções de membro do conselho consultivo não é remunerado.
 
-a) Solicitem a respectiva renúncia ao conselho de fundadores, com efeitos a partir da data da recepção, por este órgão, de comunicação, dirigida ao presidente deste conselho, a dar conta de tal pretensão; e
-
-b) Violem, de forma grave e reiterada, os presentes Estatutos ou as deliberações dos órgãos da Fundação e, bem assim, aqueles que promovam o descrédito ou pratiquem actos em detrimento da Fundação, nos termos de deliberação tomada pelo conselho de fundadores.
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 16/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), em vigor a partir de 2015-02-07

@@ -1,11 +1,11 @@
-###### Artigo 14.º — Vinculação
+###### Artigo 14.º — Fiscal único
 
-A Fundação vincula-se:
+1 - O fiscal único é designado e tem as competências previstas na Lei-Quadro dos Institutos Públicos, aprovada pela Lei n.º 3/2004, de 15 de janeiro, aplicável nos termos da Lei-Quadro das Fundações, aprovada pela Lei n.º 24/2012, de 9 de julho, competindo-lhe ainda:
 
-a) Pela assinatura conjunta de dois administradores, um dos quais será obrigatoriamente o seu presidente ou um dos vice-presidentes, em caso de substituição, nos termos do n.º 2 do artigo 11.º;
+a) Elaborar o parecer sobre o inventário, realizado e apresentado pelo conselho diretivo;
 
-b) Pela assinatura do director no exercício de poderes que nele houver sido delegados por deliberação do conselho de administração;
+b) Elaborar o parecer sobre se a aplicação dos rendimentos se realiza em harmonia com os fins estatutários.
 
-c) Pela assinatura de dois procuradores, nos termos dos respectivos mandatos;
+2 - O fiscal único é remunerado nos termos definidos para os institutos públicos de regime comum pela Lei-Quadro dos Institutos Públicos, aprovada pela Lei n.º 3/2004, de 15 de janeiro.
 
-d) Pela assinatura de um procurador, tratando-se de mandato para a prática de acto certo e determinado.
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 16/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), em vigor a partir de 2015-02-07

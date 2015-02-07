@@ -1,15 +1,23 @@
-###### Artigo 10.º — Competência do conselho de administração
+###### Artigo 10.º — Competência do conselho diretivo
 
-Compete ao conselho de administração praticar todos os actos necessários à prossecução dos fins da Fundação, dispondo dos mais amplos poderes de representação e gestão e incumbindo-lhe, nomeadamente:
+1 - Sem prejuízo das competências conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao conselho diretivo, no âmbito da orientação e da gestão da FMD, F.P.:
 
-a) Programar a actividade da Fundação;
+a) Definir a organização interna;
 
-b) Aprovar o plano de actividade e o respectivo orçamento;
+b) Proceder ao inventário anual do património a submeter ao fiscal único;
 
-c) Organizar e dirigir os serviços e actividades da Fundação;
+c) Definir as políticas gerais de funcionamento e exercício da atividade da FMD, F.P.;
 
-d) Emitir os regulamentos internos de funcionamento da Fundação;
+d) Definir as políticas e orientação de investimento da FMD, F.P.;
 
-e) Administrar o património da Fundação, nos termos da lei;
+e) Elaborar o orçamento e o plano anual de atividades da FMD, F.P.;
 
-f) Constituir mandatários.
+f) Elaborar o balanço anual e as contas de cada exercício, obtido o parecer do fiscal único, bem como elaborar os relatórios de atividades.
+
+2 - O conselho diretivo apresenta ao membro do Governo responsável pela área da cultura, para aprovação, os documentos previstos nas alíneas e) e f) do número anterior após o parecer do conselho consultivo.
+
+3 - A FMD, F.P., é representada, designadamente, em juízo ou na prática de atos jurídicos, pelo presidente do conselho diretivo ou por mandatários especialmente designados.
+
+4 - O conselho diretivo pode delegar competências em qualquer dos seus membros.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 16/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), em vigor a partir de 2015-02-07

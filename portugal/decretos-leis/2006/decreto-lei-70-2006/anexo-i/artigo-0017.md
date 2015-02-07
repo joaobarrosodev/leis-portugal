@@ -1,11 +1,11 @@
 ###### Artigo 17.º — Funcionamento
 
-1 - O conselho de fundadores tem uma reunião anual entre 1 e 15 de Dezembro, para o exercício da competência referida na alínea a) do artigo anterior, para proceder, quando for caso disso, à designação e às eleições previstas nas alíneas b), c), d) e e) do mesmo artigo e para tratar de qualquer outro assunto da sua competência que constar da ordem de trabalhos.
+1 - O conselho consultivo reúne, ordinariamente, em março e novembro, para dar parecer sobre o balanço anual e as contas de cada exercício, obtido o parecer do fiscal único, e sobre o plano de atividades e o orçamento da fundação, e, extraordinariamente, sempre que seja convocado pelo seu presidente, ou, pelo menos, por quatro dos seus membros.
 
-2 - O conselho de fundadores pode ainda reunir sempre que o seu presidente o convoque, por iniciativa própria ou por solicitação do presidente do conselho de administração.
+2 - O exercício de funções de membro do conselho consultivo não é remunerado, sem prejuízo do reembolso das importâncias respeitantes a despesas de deslocação feitas ao serviço da FMD, F.P.
 
-3 - As reuniões plenárias do conselho de fundadores são presididas pelo seu presidente e delas é lavrada acta.
+3 - As deliberações do conselho consultivo são tomadas por maioria simples dos membros presentes.
 
-4 - O quórum deliberativo do conselho de fundadores é constituído por metade e mais um dos seus membros.
+4 - O conselho consultivo emite a sua pronúncia em reunião convocada para o efeito ou mediante a emissão de pareceres individuais de cada uma das entidades que o compõem, no prazo de 20 dias a contar da solicitação para esse efeito formulada pelo seu presidente.
 
-5 - Se o conselho de fundadores não puder reunir por falta de quórum, é convocada uma nova reunião, a realizar dentro de 15 dias, qualquer que seja o número de fundadores então presentes.
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 16/2015 - Diário da República n.º 22/2015, Série I de 2015-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), em vigor a partir de 2015-02-07
