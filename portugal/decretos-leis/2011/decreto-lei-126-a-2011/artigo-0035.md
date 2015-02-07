@@ -13,3 +13,5 @@ c) Exercer as competências de fiscalização, certificação e credenciação q
 d) Executar as medidas respeitantes à aplicação dos sistemas de incentivos do Estado à comunicação social, bem como assegurar a fiscalização do respectivo cumprimento.
 
 3 - O GMCS é dirigido por um director, cargo de direcção superior de 1.º grau.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 24/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2015-66443112), em vigor a partir de 2015-02-07
