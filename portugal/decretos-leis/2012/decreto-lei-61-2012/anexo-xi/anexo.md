@@ -4,35 +4,35 @@
 
 Introdução
 
-Antes de determinar se as deficiências detectadas numa inspecção justificam a detenção do navio implicado, o inspector aplica os critérios referidos nos pontos 1 e 2 infra.
+Antes de determinar se as deficiências detetadas numa inspeção justificam a detenção do navio implicado, o inspetor aplica os critérios referidos nos pontos 1 e 2 infra.
 
 No ponto 3 infra apresentam-se exemplos de deficiências que por si só podem justificar a detenção do navio implicado (em conformidade com o n.º 5 do artigo 25.º do presente decreto-lei).
 
 Quando o motivo para a detenção resultar de avaria acidental sofrida pelo navio, quando em viagem para um porto ou fundeadouro, não deve ser dada ordem de detenção na condição de:
 
-a) Terem sido respeitadas as prescrições constantes da regra I/11(c) da SOLAS 74 relativas à notificação da administração do Estado de bandeira, do inspector designado ou da organização reconhecida responsável pela emissão do certificado pertinente;
+a) Terem sido respeitadas as prescrições constantes da regra I/11(c) da SOLAS 74 relativas à notificação da administração do Estado de bandeira, do inspetor designado ou da organização reconhecida responsável pela emissão do certificado pertinente;
 
 b) Terem sido fornecidas à DGRM, pelo comandante, antes de o navio entrar num porto, as informações sobre as circunstâncias do acidente e a avaria sofrida e sobre a notificação obrigatória da administração do Estado de bandeira;
 
-c) Estarem a ser tomadas pelo navio medidas de rectificação que a DGRM considere adequadas; e
+c) Estarem a ser tomadas pelo navio medidas de retificação que a DGRM considere adequadas; e
 
-d) A DGRM se ter certificado, depois de lhe ter sido comunicada a conclusão dos trabalhos de rectificação, de haverem sido corrigidas as deficiências manifestamente perigosas para a segurança, a saúde ou o ambiente.
+d) A DGRM se ter certificado, depois de lhe ter sido comunicada a conclusão dos trabalhos de retificação, de haverem sido corrigidas as deficiências manifestamente perigosas para a segurança, a saúde ou o ambiente.
 
-1 - Critérios principais - ao decidir da necessidade ou não de deter um navio, o inspector deve aplicar os seguintes critérios:
+1 - Critérios principais - ao decidir da necessidade ou não de deter um navio, o inspetor deve aplicar os seguintes critérios:
 
 Tempo próprio para a detenção - os navios que não apresentem condições de segurança para se fazerem ao mar devem ser detidos aquando da primeira visita independentemente do tempo que devam permanecer no porto.
 
-Critério - o navio deve ser detido se as suas deficiências forem suficientemente graves para que se justifique uma nova ida do inspector a bordo para se certificar de que as deficiências foram corrigidas antes de o navio sair.
+Critério - o navio deve ser detido se as suas deficiências forem suficientemente graves para que se justifique uma nova ida do inspetor a bordo para se certificar de que as deficiências foram corrigidas antes de o navio sair.
 
-A necessidade de o inspector voltar a bordo caracteriza a gravidade das deficiências. No entanto, não é uma obrigação para todos os casos. Implica que a autoridade deve verificar de alguma maneira, de preferência mediante nova visita, se as deficiências foram corrigidas antes da partida.
+A necessidade de o inspetor voltar a bordo caracteriza a gravidade das deficiências. No entanto, não é uma obrigação para todos os casos. Implica que a autoridade deve verificar de alguma maneira, de preferência mediante nova visita, se as deficiências foram corrigidas antes da partida.
 
-2 - Aplicação dos critérios principais - para decidir se as deficiências detectadas num navio são suficientemente graves para justificarem a detenção, o inspector deve avaliar se:
+2 - Aplicação dos critérios principais - para decidir se as deficiências detetadas num navio são suficientemente graves para justificarem a detenção, o inspetor deve avaliar se:
 
 1) O navio possui a documentação relevante válida;
 
 2) O navio dispõe da tripulação exigida pelo documento relativo à lotação mínima de segurança;
 
-Durante a inspecção, o inspector deve ponderar se o navio e ou a tripulação têm meios para:
+Durante a inspeção, o inspetor deve ponderar se o navio e/ou a tripulação têm meios para:
 
 3) Navegar em condições de segurança durante a viagem em preparação;
 
@@ -44,7 +44,7 @@ Durante a inspecção, o inspector deve ponderar se o navio e ou a tripulação 
 
 7) Combater eficazmente os incêndios em qualquer parte do navio, se necessário durante toda a viagem;
 
-8) Abandonar o navio com rapidez e segurança e, se necessário, efectuar operações de salvamento, durante toda a viagem;
+8) Abandonar o navio com rapidez e segurança e, se necessário, efetuar operações de salvamento, durante toda a viagem;
 
 9) Prevenir a poluição do ambiente durante toda a viagem;
 
@@ -58,17 +58,17 @@ Durante a inspecção, o inspector deve ponderar se o navio e ou a tripulação 
 
 14) Prestar o máximo de informações, em caso de acidente.
 
-Se a resposta a qualquer destas questões for negativa, tendo em consideração todas as deficiências detectadas, deve colocar-se seriamente a hipótese da detenção. Uma combinação de deficiências de natureza menos grave pode igualmente justificar a detenção do navio.
+Se a resposta a qualquer destas questões for negativa, tendo em consideração todas as deficiências detetadas, deve colocar-se seriamente a hipótese da detenção. Uma combinação de deficiências de natureza menos grave pode igualmente justificar a detenção do navio.
 
-3 - A fim de auxiliar o inspector na execução das presentes orientações, segue-se uma lista de deficiências que podem ser consideradas suficientemente graves para justificar uma detenção do navio, agrupadas em função das convenções e ou códigos relevantes. A lista não pretende ser exaustiva.
+3 - A fim de auxiliar o inspetor na execução das presentes orientações, segue-se uma lista de deficiências que podem ser consideradas suficientemente graves para justificar uma detenção do navio, agrupadas em função das convenções e/ou códigos relevantes. A lista não pretende ser exaustiva.
 
 3.1 - Generalidades - a falta de certificados e documentos válidos exigidos pelos instrumentos relevantes. Contudo, os navios que arvoram a bandeira de Estados que não sejam partes numa dada convenção relevante ou que não tenham dado execução a outro instrumento relevante, não estão autorizados a possuir os certificados previstos pela convenção ou por outro instrumento relevante. Por conseguinte, a falta dos certificados exigidos não constitui, por si só, razão que justifique a detenção desses navios; contudo, a regra que impede qualquer tratamento mais favorável, exige o cumprimento cabal das regras antes da partida do navio.
 
 3.2 - Domínios abrangidos pela SOLAS 74:
 
-1) Avarias de funcionamento do equipamento de propulsão ou outros equipamentos essenciais, bem como das instalações eléctricas;
+1) Avarias de funcionamento do equipamento de propulsão ou outros equipamentos essenciais, bem como das instalações elétricas;
 
-2) Limpeza insuficiente da casa da máquina, quantidade excessiva de águas oleosas nas cavernas, contaminação por hidrocarbonetos dos isolamentos das tubagens incluindo os colectores de evacuação na casa da máquina, funcionamento deficiente dos dispositivos de esgoto das cavernas;
+2) Limpeza insuficiente da casa da máquina, quantidade excessiva de águas oleosas nas cavernas, contaminação por hidrocarbonetos dos isolamentos das tubagens incluindo os coletores de evacuação na casa da máquina, funcionamento deficiente dos dispositivos de esgoto das cavernas;
 
 3) Avarias de funcionamento do gerador de emergência, da iluminação, das baterias e dos interruptores;
 
@@ -76,9 +76,9 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 5) Falta, insuficiente capacidade ou grave deterioração dos equipamentos de salvação pessoais, das embarcações salva-vidas e dos dispositivos de lançamento à água;
 
-6) Falta, inadequação às normas ou grave deterioração do sistema de detecção de incêndios, do alarme de incêndio, do equipamento de combate a incêndio, das instalações fixas de extinção de incêndios, do sistema de ventilação, dos registos corta-fogos ou dos dispositivos de fecho rápido, que não permita a sua utilização para o fim a que se destinam;
+6) Falta, inadequação às normas ou grave deterioração do sistema de deteção de incêndios, do alarme de incêndio, do equipamento de combate a incêndio, das instalações fixas de extinção de incêndios, do sistema de ventilação, dos registos corta-fogos ou dos dispositivos de fecho rápido, que não permita a sua utilização para o fim a que se destinam;
 
-7) Falta, substancial deterioração ou avaria de funcionamento da protecção contra incêndios no convés de carga dos navios-tanque;
+7) Falta, substancial deterioração ou avaria de funcionamento da proteção contra incêndios no convés de carga dos navios-tanque;
 
 8) Falta, inadequação às normas ou grave deterioração dos faróis, balões ou sinais sonoros;
 
@@ -86,7 +86,7 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 10) Falta ou avaria de funcionamento do equipamento de navegação, tendo em atenção o disposto na regra V/16.2 da SOLAS 74;
 
-11) Falta de cartas de navegação corrigidas e ou de quaisquer outras publicações náuticas pertinentes necessárias para a viagem planeada, tendo em conta que pode ser usado um sistema electrónico de informação e apresentação de cartas náuticas (ECDIS) homologado, alimentado com dados oficiais, em substituição das cartas referidas;
+11) Falta de cartas de navegação corrigidas e ou de quaisquer outras publicações náuticas pertinentes necessárias para a viagem planeada, tendo em conta que pode ser usado um sistema eletrónico de informação e apresentação de cartas náuticas (ECDIS) homologado, alimentado com dados oficiais, em substituição das cartas referidas;
 
 12) Falta de exaustão não igniscível nas casas de bombagem da carga;
 
@@ -94,7 +94,7 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 14) Número, composição ou certificação da tripulação não concordantes com o documento relativo à lotação de segurança;
 
-15) Não realização do programa alargado de inspecções nos termos da regra 2 do capítulo xi-1 da SOLAS 74.
+15) Não realização do programa alargado de inspeções nos termos da regra 2 do capítulo XI-1 da SOLAS 74.
 
 3.3 - Domínios abrangidos pelo Código IBC:
 
@@ -102,7 +102,7 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 2) Falta ou deterioração dos dispositivos de segurança de alta pressão;
 
-3) Instalações eléctricas com más condições de segurança intrínsecas ou que não correspondam aos requisitos do código;
+3) Instalações elétricas com más condições de segurança intrínsecas ou que não correspondam aos requisitos do código;
 
 4) Fontes de ignição em locais de risco;
 
@@ -110,7 +110,7 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 6) Ultrapassagem da carga máxima admissível por tanque;
 
-7) Deficiente protecção térmica dos produtos sensíveis.
+7) Deficiente proteção térmica dos produtos sensíveis.
 
 3.4 - Domínios abrangidos pelo Código IGC:
 
@@ -126,19 +126,19 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 6) Falta ou avaria das válvulas de segurança;
 
-7) Instalações eléctricas com más condições de segurança intrínsecas ou que não correspondam aos requisitos do código;
+7) Instalações elétricas com más condições de segurança intrínsecas ou que não correspondam aos requisitos do código;
 
 8) Ventiladores da área de carga não operacionais;
 
 9) Alarmes de pressão dos tanques de carga não operacionais;
 
-10) Instalação de detecção de gases e ou de gases tóxicos deteriorada;
+10) Instalação de deteção de gases e ou de gases tóxicos deteriorada;
 
 11) Transporte de substâncias que devem ser inibidas sem um certificado de inibição válido.
 
 3.5 - Domínios abrangidos pela LC 66:
 
-1) Presença de áreas significativas com danos ou corrosão, pontos de ferrugem e consequente rigidez no convés e no casco afectando a navegabilidade ou a capacidade de receber carga nesses pontos, a menos que se efectuem as reparações temporárias para aceder a um porto onde se farão as reparações definitivas;
+1) Presença de áreas significativas com danos ou corrosão, pontos de ferrugem e consequente rigidez no convés e no casco afetando a navegabilidade ou a capacidade de receber carga nesses pontos, a menos que se efetuem as reparações temporárias para aceder a um porto onde se farão as reparações definitivas;
 
 2) Um caso comprovado de insuficiente estabilidade;
 
@@ -150,11 +150,11 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 6) Falta das marcas de calado ou impossibilidade de leitura das mesmas.
 
-3.6 - Áreas abrangidas pelo anexo i da MARPOL 73/78:
+3.6 - Áreas abrangidas pelo anexo I da MARPOL 73/78:
 
 1) Falta, séria deterioração ou falha no bom funcionamento do equipamento de filtragem hidrocarbonetos/água, do equipamento monitor de descarga de hidrocarbonetos ou do sistema de controlo e alarme de 15 ppm;
 
-2) Capacidade restante do tanque de resíduos e ou de lamas insuficiente para a viagem prevista;
+2) Capacidade restante do tanque de resíduos e/ou de lamas insuficiente para a viagem prevista;
 
 3) Inexistência do livro de registo de hidrocarbonetos;
 
@@ -162,7 +162,7 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 5) Falta do dossier dos relatórios das vistorias ou não conformidade desse dossier com a regra 13G(3)(b) da MARPOL 73/78.
 
-3.7 - Áreas abrangidas pelo anexo ii da MARPOL 73/78:
+3.7 - Áreas abrangidas pelo anexo II da MARPOL 73/78:
 
 1) Falta do manual P&D;
 
@@ -170,11 +170,11 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 3) Inexistência do livro de registo de carga;
 
-4) Transporte de substâncias semelhantes aos hidrocarbonetos que não satisfaça as regras ou efectuado sem um certificado devidamente alterado;
+4) Transporte de substâncias semelhantes aos hidrocarbonetos que não satisfaça as regras ou efetuado sem um certificado devidamente alterado;
 
 5) Encanamento para a descarga de resíduos oleosos instalados sem autorização.
 
-3.8 - Áreas abrangidas pelo anexo v da MARPOL 73/78:
+3.8 - Áreas abrangidas pelo anexo V da MARPOL 73/78:
 
 1) Inexistência de plano de gestão do lixo;
 
@@ -182,7 +182,7 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 3) O pessoal do navio não tem conhecimento das regras de eliminação/descarga do lixo previstos no plano de gestão do lixo.
 
-3.9 - Áreas abrangidas pela STCW 78/95 e pela Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0106" title="Link para Directiva da Comunidade Europeia">2008/106/CE</a>:
+3.9 - Áreas abrangidas pela STCW 78/95 e pela Diretiva 2008/106/CE:
 
 1) Marítimos que não dispõem de qualquer certificado, de um certificado adequado, de uma dispensa válida ou de prova documental de apresentação de um pedido de autenticação à administração do Estado de bandeira;
 
@@ -198,7 +198,7 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 7) Impossibilidade de garantir tripulantes suficientemente repousados e aptos para o serviço do primeiro quarto, no início de uma viagem e para os quartos seguintes.
 
-3.10 - Áreas abrangidas pelas Convenções da OIT:
+3.10 - Áreas abrangidas pela MLC 2006:
 
 1) Comida insuficiente para a viagem até ao próximo porto;
 
@@ -212,8 +212,14 @@ Se a resposta a qualquer destas questões for negativa, tendo em consideração 
 
 6) Excesso de lixo, bloqueamento com equipamento ou carga ou outras condições de falta de segurança nas áreas de passagem/alojamento;
 
-7) Provas claras de que o grau de cansaço do pessoal de quarto ou outro pessoal de serviço para o primeiro quarto e quartos seguintes compromete o seu desempenho.
+7) Provas claras de que o grau de cansaço do pessoal de quarto ou outro pessoal de serviço para o primeiro quarto e quartos seguintes compromete o seu desempenho;
+
+8) Condições a bordo claramente perigosas para a segurança, a saúde ou a proteção dos marítimos;
+
+9) Violação grave ou repetida das disposições da MLC 2006, inclusive dos direitos dos marítimos, relativas às condições de vida e de trabalho dos marítimos a bordo do navio, como estabelecido no certificado de trabalho marítimo e na declaração de conformidade do trabalho marítimo do navio.
 
 3.11 - Áreas que podem não justificar uma detenção mas que implicam, por exemplo, a suspensão das operações de carga.
 
 Qualquer falha no bom funcionamento (ou manutenção) do sistema de gases inertes, equipamento ou maquinaria relacionada com a carga é considerada justificação suficiente para suspender o carregamento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07

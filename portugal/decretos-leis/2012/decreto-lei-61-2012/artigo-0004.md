@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Convenções
 
-Para efeitos do presente decreto-lei, entende-se por «Convenções» as seguintes convenções, bem como os respectivos protocolos e alterações, e os códigos conexos com carácter vinculativo, na sua versão actualizada:
+1 - Para efeitos do disposto no presente decreto-lei, entende-se por «convenções», as seguintes convenções, bem como os respetivos protocolos e alterações, e os códigos conexos com caráter vinculativo, na sua versão atualizada:
 
 a) A Convenção Internacional das Linhas de Carga, de 1966 (LL66);
 
@@ -12,8 +12,10 @@ d) A Convenção Internacional para a Prevenção da Poluição por Navios, de 1
 
 e) A Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1974 (SOLAS 74);
 
-f) A Convenção sobre as Normas Mínimas a Observar nos Navios Mercantes, de 1976 (OIT n.º 147);
+f) (Revogada);
 
 g) A Convenção Internacional sobre Normas de Formação, de Certificação e de Serviço de Quartos para os Marítimos, de 1978 (STCW 78/95);
 
 h) A Convenção Internacional sobre a Responsabilidade Civil pelos Prejuízos Devidos à Poluição por Hidrocarbonetos, 1992 (CLC 92).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07

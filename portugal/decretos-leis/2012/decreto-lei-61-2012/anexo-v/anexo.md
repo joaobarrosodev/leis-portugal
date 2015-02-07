@@ -1,5 +1,7 @@
 ## Anexo V — Lista de certificados e documentos
 
+Lista de certificados e documentos
+
 (a que se refere o artigo 15.º)
 
 1 - Certificado internacional de arqueação (1969).
@@ -12,13 +14,13 @@
 
 - Certificado de segurança do equipamento para navio de carga;
 
-- Certificado de segurança radioeléctrica para navio de carga;
+- Certificado de segurança radioelétrica para navio de carga;
 
 - Certificado de isenção, incluindo, quando necessário, a lista das cargas;
 
 - Certificado de segurança para navio de carga.
 
-3 - Certificado internacional de protecção do navio (ISSC).
+3 - Certificado internacional de proteção do navio (ISSC).
 
 4 - Registo sinóptico contínuo.
 
@@ -52,15 +54,15 @@
 
 13 - Certificados ou quaisquer outros documentos exigidos nos termos das disposições da STCW 78/95.
 
-14 - Certificados médicos (em conformidade com a Convenção n.º 73 da OIT, relativa aos exames médicos dos marítimos).
+14 - Atestados médicos (ver MLC 2006).
 
-15 - Quadro da organização do trabalho a bordo (Convenção n.º 180 da OIT e STCW 78/95).
+15 - Quadro da organização do trabalho a bordo (ver MLC 2006 e STCW 78/95).
 
-16 - Registos das horas de trabalho e descanso dos marítimos (Convenção n.º 180 da OIT).
+16 - Registos das horas de trabalho e de descanso dos marítimos (ver MLC 2006).
 
 17 - Informações sobre a estabilidade.
 
-18 - Cópia do documento de conformidade e do certificado de gestão da segurança emitidos nos termos do código internacional de gestão para a segurança da exploração dos navios e para a prevenção da poluição (capítulo ix da SOLAS 74).
+18 - Cópia do documento de conformidade e do certificado de gestão da segurança emitidos nos termos do código internacional de gestão para a segurança da exploração dos navios e para a prevenção da poluição (capítulo IX da SOLAS 74).
 
 19 - Certificados relativos à robustez do casco e às instalações de máquinas emitidos pela organização reconhecida em questão (apenas se o navio mantiver a sua classificação por uma organização reconhecida).
 
@@ -70,7 +72,7 @@
 
 22 - Lista ou manifesto, ou plano de estiva detalhado, de mercadorias perigosas.
 
-23 - Diário de bordo onde são registados os testes e treinos, incluindo treinos de protecção, as inspecções e operações de manutenção dos meios e dispositivos de salvação, bem como meios e dispositivos de combate a incêndios.
+23 - Diário de bordo onde são registados os testes e treinos, incluindo treinos de proteção, as inspeções e operações de manutenção dos meios e dispositivos de salvação, bem como meios e dispositivos de combate a incêndios.
 
 24 - Certificado de segurança de navio para fim específico.
 
@@ -82,9 +84,9 @@
 
 28 - Plano de emergência em caso de poluição por hidrocarbonetos.
 
-29 - Registos dos relatórios de vistoria (para graneleiros e petroleiros)(Surveyreport files).
+29 - Registos dos relatórios de vistoria (para graneleiros e petroleiros) (Survey report files).
 
-30 - Relatórios das inspecções anteriores efectuadas pelo Estado do porto.
+30 - Relatórios das inspeções anteriores efetuadas pelo Estado do porto.
 
 31 - Para navios ro-ro de passageiros, informação sobre a razão A/A(índice max).
 
@@ -106,10 +108,20 @@
 
 40 - Certificado de seguro ou qualquer outra garantia financeira relativa à responsabilidade civil pelos prejuízos devidos à poluição por hidrocarbonetos (Convenção Internacional sobre a Responsabilidade Civil pelos Prejuízos devidos à Poluição por Hidrocarbonetos, 1992).
 
-41 - Certificado exigido nos termos da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0020" title="Link para Directiva da Comunidade Europeia">2009/20/CE</a>, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao seguro dos proprietários de navios em matéria de créditos marítimos.
+41 - Certificado exigido nos termos da Diretiva n.º 2009/20/CE, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa ao seguro dos proprietários de navios em matéria de créditos marítimos.
 
-42 - Certificado exigido ao abrigo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R0392" title="Link para Regulamento da Comunidade Europeia">392/2009</a>, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à responsabilidade das transportadoras de passageiros por mar em caso de acidente.
+42 - Certificado exigido ao abrigo do Regulamento (CE) n.º 392/2009, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo à responsabilidade das transportadoras de passageiros por mar em caso de acidente.
 
 43 - Certificado internacional de prevenção da poluição atmosférica.
 
 44 - Certificado internacional de prevenção da poluição por esgotos sanitários.
+
+45 - Certificado de trabalho marítimo.
+
+46 - Declaração de conformidade do trabalho marítimo, Partes I e II.
+
+47 - Certificado internacional de sistema antivegetativo.
+
+48 - Certificado de seguro ou qualquer outra garantia financeira de responsabilidade civil para o risco de poluição causada por combustível de bancas (Convenção Internacional sobre a Responsabilidade Civil por Danos resultantes da Poluição causada por Combustível de Bancas, 2001).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07

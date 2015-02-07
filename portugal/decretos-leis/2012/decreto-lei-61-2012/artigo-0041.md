@@ -6,7 +6,7 @@ a) O não cumprimento dos deveres que impendem sobre os comandantes conforme est
 
 b) A não transmissão pela autoridade portuária à DGRM das informações previstas no n.º 2 do artigo 18.º, no n.º 2 do artigo 33.º e no artigo 36.º;
 
-c) O não cumprimento ou o cumprimento defeituoso das normas previstas nas Convenções, que represente um perigo manifesto para a segurança, a saúde ou o ambiente e implique a detenção do navio, nos termos previstos no artigo 25.º;
+c) O incumprimento ou o cumprimento defeituoso das normas previstas nas convenções, que represente um perigo manifesto para a segurança, a saúde, o ambiente ou a proteção dos marítimos, ou que constituam violações graves ou repetidas das prescrições da MLC 2006, inclusive dos direitos dos marítimos, e implique a detenção do navio, nos termos previstos no artigo 25.º;
 
 d) A continuação das operações comerciais, depois de notificada a decisão de as interromper, tal como determinado no artigo 25.º;
 
@@ -27,3 +27,5 @@ a) 60 % para os cofres do Estado;
 b) 40 % para a DGRM.
 
 6 - Às contra-ordenações previstas no presente decreto-lei é subsidiariamente aplicável o regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de Outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de Outubro, 244/95, de 14 de Setembro, e 323/2001, de 17 de Dezembro, e pela Lei n.º 109/2001, de 24 de Dezembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07

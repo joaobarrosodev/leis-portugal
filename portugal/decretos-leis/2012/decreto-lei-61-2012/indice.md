@@ -50,7 +50,7 @@
 
 [Artigo 19.º — Orientações e procedimentos em matéria de segurança e protecção](artigo-0019.md)
 
-[Artigo 20.º — Relatório de inspecção para o comandante](artigo-0020.md)
+[Artigo 20.º — Relatório de inspeção](artigo-0020.md)
 
 ### Capítulo IV — Recusa de acesso
 
@@ -86,6 +86,8 @@
 
 [Artigo 34.º — Denúncias](artigo-0034.md)
 
+[Artigo 34.º-A — Procedimentos de tramitação em terra de queixas relativas à MLC 2006](artigo-0034-a.md)
+
 [Artigo 35.º — Base de dados das inspecções (THETIS)](artigo-0035.md)
 
 [Artigo 36.º — Intercâmbio de informações](artigo-0036.md)
@@ -104,6 +106,8 @@
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Elementos do regime comunitário de inspecção pelo Estado do porto](anexo-ii/anexo.md)
@@ -112,7 +116,9 @@
 
 [Anexo V — Lista de certificados e documentos](anexo-v/anexo.md)
 
-[Anexo VI — Exemplos de «motivos inequívocos»](anexo-vi/anexo.md)
+[Anexo IV — Comunicação](anexo-iv/anexo.md)
+
+[Anexo — Exemplos de «motivos inequívocos»](anexo-vi/anexo.md)
 
 [Anexo VII — Procedimentos para a inspecção dos navios](anexo-vii/anexo.md)
 

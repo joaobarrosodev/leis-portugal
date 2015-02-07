@@ -8,8 +8,10 @@ a) O navio possa seguir para o referido estaleiro sem riscos para a segurança e
 
 b) Sejam respeitadas as condições estabelecidas pela autoridade competente do Estado de bandeira do navio e pela autoridade competente do Estado onde se situa o estaleiro de reparação naval.
 
-3 - Caso a deficiência referida no n.º 5 do artigo 25.º não possa ser rapidamente corrigida no porto nacional em que o navio foi detido, a DGRM pode permitir que o navio prossiga para o estaleiro de reparação apropriado mais próximo do porto de detenção onde possa ser corrigida a deficiência, ou exigir que a deficiência seja corrigida dentro de um prazo máximo de 30 dias, de acordo com os critérios do Paris MOU, aplicando-se para esse efeito os procedimentos previstos neste artigo.
+3 - Caso a deficiência referida no n.º 6 do artigo 25.º não possa ser rapidamente corrigida no porto nacional em que o navio foi detido, a DGRM pode permitir que o navio prossiga para o estaleiro de reparação apropriado mais próximo do porto de detenção onde possa ser corrigida a deficiência, ou exigir que a deficiência seja corrigida dentro de um prazo máximo de 30 dias, de acordo com os critérios do Paris MOU, aplicando-se para esse efeito os procedimentos previstos neste artigo.
 
 4 - Sempre que a decisão de mandar um navio seguir para um estaleiro de reparação resulte do incumprimento da Resolução A. 744(18) da OMI, quer no respeitante aos documentos quer a deficiências estruturais do navio, a DGRM pode exigir que as medições de espessura necessárias sejam efectuadas no porto de detenção antes de o navio ser autorizado a sair.
 
 5 - Para efeitos do disposto nos n.os 1 e 3, a DGRM informa de imediato o capitão do porto das decisões tomadas e notifica a autoridade competente do Estado-membro em que se situar o estaleiro de reparação naval, as partes referidas no artigo 26.º e ainda as outras entidades com interesse nas condições em que se deve efectuar a viagem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07
