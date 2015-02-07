@@ -2,7 +2,9 @@
 
 1 - A SG tem por missão assegurar e coordenar o apoio jurídico, informativo, técnico e administrativo à PCM, bem como as funções de inspecção e auditoria, através da apreciação da legalidade e regularidade dos actos praticados pelos serviços e organismos da PCM, ou sob tutela dos membros do Governo integrados na PCM, bem como avaliar a sua gestão e os seus resultados, através do controlo de auditoria técnica, de desempenho e financeiro, com excepção dos serviços e organismos dependentes ou sob tutela e superintendência do membro do Governo responsável pela área da cultura.
 
-2 - A SG prossegue as seguintes atribuições:
+2 - Cabe ainda à SG prestar apoio aos Conselho de Ministros, Primeiro-Ministro, ministros e demais membros do Governo integrados na PCM, no apoio à conceção e avaliação das políticas públicas na área da comunicação social e da sociedade de informação.
+
+3 - A SG prossegue as seguintes atribuições:
 
 a) Prestar ao Conselho de Ministros, Primeiro-Ministro, ministros e aos demais membros do Governo integrados na PCM a assistência técnica, jurídica e administrativa que lhe seja solicitada, assegurando ainda todo o apoio informativo, técnico, administrativo e documental às entidades e serviços integrados na PCM cuja orgânica não contemple estruturas de prestação desse apoio;
 
@@ -24,18 +26,26 @@ i) Assegurar as actividades de comunicação e relações públicas da PCM e dos
 
 j) Promover a aplicação das medidas de política de gestão de recursos definidas para a Administração Pública, coordenando e apoiando os serviços e organismos da PCM na respectiva implementação;
 
-l) Emitir pareceres em matéria de organização, recursos humanos e criação ou alteração de mapas de pessoal no âmbito da PCM;
+k) Emitir pareceres em matéria de organização, recursos humanos e criação ou alteração de mapas de pessoal no âmbito da PCM;
 
-m) Praticar os actos de administração relativos ao pessoal em situação de mobilidade especial que lhe seja afecto e assegurar a articulação com a entidade gestora da mobilidade, nos termos legais;
+l) Praticar os actos de administração relativos ao pessoal em situação de mobilidade especial que lhe seja afecto e assegurar a articulação com a entidade gestora da mobilidade, nos termos legais;
 
-n) Estudar, programar e coordenar a aplicação de medidas tendentes a promover, de forma permanente e sistemática, a inovação, a modernização e a política de qualidade, no âmbito da PCM, e assegurar a articulação com os organismos com competências interministeriais nestas áreas;
+m) Estudar, programar e coordenar a aplicação de medidas tendentes a promover, de forma permanente e sistemática, a inovação, a modernização e a política de qualidade, no âmbito da PCM, e assegurar a articulação com os organismos com competências interministeriais nestas áreas;
 
-o) Assegurar a elaboração do orçamento de funcionamento e do orçamento de investimento da PCM, bem como acompanhar a respectiva execução;
+n) Assegurar a elaboração do orçamento de funcionamento e do orçamento de investimento da PCM, bem como acompanhar a respectiva execução;
 
-p) Assegurar o pagamento, por conta da rubrica adequada do respectivo orçamento, dos subsídios atribuídos a entidades públicas ou privadas por despacho do Primeiro-Ministro ou do membro do Governo em quem este delegar;
+o) Assegurar o pagamento, por conta da rubrica adequada do respectivo orçamento, dos subsídios atribuídos a entidades públicas ou privadas por despacho do Primeiro-Ministro ou do membro do Governo em quem este delegar;
 
-q) Gerir o DIGESTO - Sistema Integrado de Tratamento e da Informação Jurídica, assegurando o tratamento da informação jurídica e a difusão de informação legislativa e jurídica de base, e administrar a PCMLEX;
+p) Gerir o DIGESTO - Sistema Integrado de Tratamento e da Informação Jurídica, assegurando o tratamento da informação jurídica e a difusão de informação legislativa e jurídica de base, e administrar a PCMLEX;
 
-r) Promover a publicação dos diplomas do Governo, garantindo o registo, preparação, envio e controlo da publicação dos diplomas no Diário da República;
+q) Promover a publicação dos diplomas do Governo, garantindo o registo, preparação, envio e controlo da publicação dos diplomas no Diário da República;
 
-s) Realizar acções de inspecção e auditoria aos serviços e organismos integrados na PCM ou sujeitos à tutela e superintendência dos membros do Governo integrados na PCM, com excepção dos serviços e organismos dependentes ou sob tutela e superintendência do membro do Governo responsável pela área da cultura.
+r) Realizar acções de inspecção e auditoria aos serviços e organismos integrados na PCM ou sujeitos à tutela e superintendência dos membros do Governo integrados na PCM, com excepção dos serviços e organismos dependentes ou sob tutela e superintendência do membro do Governo responsável pela área da cultura.
+
+s) Proceder à elaboração de estudos e propostas legislativas e regulamentares, nas esferas nacional e internacional, na área da comunicação social e da sociedade de informação e prestar a necessária assessoria;
+
+t) Proceder à recolha de informação relevante com vista à definição e ou aperfeiçoamento das políticas públicas na área da comunicação social e da sociedade de informação;
+
+u) Assegurar a administração global das instalações do Palácio Foz.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 24/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2015-66443112), em vigor a partir de 2015-02-07
