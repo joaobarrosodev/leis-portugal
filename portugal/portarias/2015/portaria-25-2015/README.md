@@ -1,0 +1,16 @@
+# Portaria n.º 25/2015
+
+Estabelece o regime de aplicação da ação n.º 7.1, «Agricultura biológica», e da ação n.º 7.2, «Produção integrada»,
+
+- Identificador: `pt:dre:66442957:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-70748634)
+- Registo no leis-portugal: `data/portugal/portarias/2015/portaria-25-2015.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2015-02-09 | Portaria n.º 25/2015 |
