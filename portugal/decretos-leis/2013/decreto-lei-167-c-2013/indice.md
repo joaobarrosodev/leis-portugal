@@ -52,6 +52,8 @@
 
 [Artigo 20.º — Instituto de Informática, I. P.](artigo-0020.md)
 
+[Artigo 20.º-A — Caixa Geral de Aposentações, I. P.](artigo-0020-a.md)
+
 #### Secção III — Órgão consultivo
 
 [Artigo 21.º — Conselho Nacional para as Políticas de Solidariedade, Voluntariado, Família, Reabilitação e Segurança Social](artigo-0021.md)
@@ -89,6 +91,8 @@
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 29.º)](anexo-i/anexo.md)
 

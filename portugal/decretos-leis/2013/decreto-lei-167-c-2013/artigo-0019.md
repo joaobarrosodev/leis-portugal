@@ -15,3 +15,5 @@ d) Desenvolver um modelo de ensino profissional que aposte, designadamente, no r
 e) Desenvolver programas de reabilitação, formação e integração de crianças e jovens com deficiência, designadamente as crianças e jovens surdos e surdocegos, com vista à sua inclusão educativa, profissional e social.
 
 3 - A CPL, I. P., é dirigida por um conselho diretivo, constituído por um presidente, um vice-presidente e um vogal.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 28/2015 - Diário da República n.º 28/2015, Série I de 2015-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2015-66463205), em vigor a partir de 2015-02-11, produz efeitos a partir de 2015-01-01
