@@ -22,4 +22,6 @@ b) Os encargos com o transporte não urgente de doentes transferidos para a equi
 
 c) Os encargos com o transporte decorrente de tratamentos programados prescritos pelo hospital.
 
-9 - Os encargos com o transporte referidos nos n.os 2 e 3 do artigo 11.º são suportados pelo Instituto Nacional de Emergência Médica (INEM).
+9 - Os encargos com o transporte referidos nos n.os 2 e 3 do artigo 11.º são suportados pelos serviços e estabelecimentos do SNS com serviços de urgência, que receberam o doente.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 178-B/2012 - Diário da República n.º 107/2012, 1º Suplemento, Série I de 2012-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2012-276424), produz efeitos a partir de 2012-06-01

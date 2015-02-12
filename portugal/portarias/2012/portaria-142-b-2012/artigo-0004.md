@@ -8,7 +8,7 @@ b) Reabilitação em fase aguda decorrente das situações previstas no n.º 1 d
 
 c) Noutras situações clínicas devidamente justificadas pelo médico assistente, previamente avaliadas e autorizadas, caso a caso, pelas entidades do SNS responsáveis pelo pagamento dos encargos.
 
-2 - No caso de doenças oncológicas o SNS assegura, ainda parcialmente, nos termos do disposto nos números seguintes, os encargos com o transporte não urgente dos doentes para realização de atos clínicos inerentes à respetiva patologia, independentemente do número de deslocações mensais.
+2 - No caso de doenças oncológicas e transplantados, bem como dos doentes insuficientes renais crónicos que realizam diálise peritoneal ou hemodiálise domiciliária o SNS assegura, ainda parcialmente, nos termos do disposto nos números seguintes, os encargos com o transporte não urgente dos doentes para realização de atos clínicos inerentes à respetiva patologia, independentemente do número de deslocações mensais.
 
 3 - As situações de prestação de cuidados de saúde de forma prolongada e continuada nos termos referidos nos números anteriores deverá ser objeto de prescrição única.
 
@@ -29,3 +29,7 @@ i) (euro) 2 até 50 km, contados do início da deslocação do local de origem d
 ii) (euro) 0,10, por cada quilómetro adicional.
 
 6 - O pagamento referido nos números anteriores é efetuado diretamente à entidade requisitante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 28-A/2015 - Diário da República n.º 29/2015, 1º Suplemento, Série I de 2015-02-11](https://diariodarepublica.pt/dr/detalhe/portaria/28-a-2015-66480827), em vigor a partir de 2015-02-12
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 184/2014 - Diário da República n.º 177/2014, Série I de 2014-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/184-2014-56819091), produz efeitos a partir de 2014-09-15
