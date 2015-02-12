@@ -1,0 +1,16 @@
+# Portaria n.º 31/2015
+
+Estabelece o regime de aplicação da ação n.º 3.1, «Jovens agricultores», da Medida n.º 3, «Valorização da produção
+
+- Identificador: `pt:dre:66487460:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-105679675)
+- Registo no leis-portugal: `data/portugal/portarias/2015/portaria-31-2015.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2015-02-12 | Portaria n.º 31/2015 |

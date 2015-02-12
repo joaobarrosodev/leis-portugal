@@ -1,0 +1,19 @@
+###### Artigo 3.º — Definições
+
+Para efeitos da presente portaria, e para além das definições constantes do artigo 3.º do Decreto-Lei n.º 159/2014, de 27 de outubro, entende-se por:
+
+a) «Agricultor ativo», a pessoa singular ou coletiva, de natureza pública ou privada, que exerça atividade agrícola e que, caso receba um montante de pagamentos diretos superior a (euro) 5.000, não exerça as atividades previstas no n.º 2 do artigo 9.º do Regulamento (UE) n.º 1307/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013;
+
+b) «Atividade agrícola», a produção, a criação ou o cultivo de produtos agrícolas, incluindo a colheita, a ordenha, a criação de animais, e a detenção de animais para fins de produção;
+
+c) «Exploração agrícola», o conjunto de parcelas ou animais utilizados para o exercício de atividades agrícolas, submetidos a uma gestão única;
+
+d) «Jovem agricultor», o agricultor que, à data da apresentação da candidatura, tenha idade compreendida entre os 18 e os 40 anos, inclusive, e se instale pela primeira vez numa exploração agrícola;
+
+e) «Primeira instalação», a situação em que o jovem agricultor, na qualidade de responsável pela exploração, assume formalmente a titularidade e a gestão da exploração agrícola, e encontra-se inscrito na autoridade tributária com atividade agrícola e no organismo pagador enquanto beneficiário;
+
+f) «Produtos agrícolas», os produtos constantes do anexo I do Tratado de Funcionamento da União Europeia, com exceção dos produtos da pesca e da aquicultura abrangidos pelo Regulamento (UE) n.º 1379/2013, do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013;
+
+g) «Titular de uma exploração agrícola», o detentor, a qualquer título, do património fundiário necessário à produção de um ou vários produtos agrícolas, e gestor do aparelho produtivo;
+
+h) «Valor produção padrão», o valor de um produto agrícola, vegetal ou animal expresso em termos de padrão da produção bruta.
