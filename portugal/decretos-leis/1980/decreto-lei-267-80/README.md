@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-08-30 | Lei Orgânica n.º 5/2006 e mais 1 ato |
 | 2006-09-01 | Lei Orgânica n.º 5/2006 |
 | 2012-06-15 | Lei Orgânica n.º 2/2012 |
+| 2015-02-13 | Lei Orgânica n.º 3/2015 |
