@@ -4,7 +4,13 @@ Para efeitos da presente decisão, entende-se por:
 
 a) «Vegetais suscetíveis», os vegetais (com exceção dos frutos e sementes) de *Abies* Mill., *Cedrus* Trew, *Larix* Mill., *Picea* A. Dietr., *Pinus* L., *Pseudotsuga* Carr. e *Tsuga* Carr.;
 
-b) «Madeira suscetível», a madeira de coníferas (*Coniferales*), com exceção da madeira serrada e de toros de *Taxus* L. e *Thuja* L.;
+b) «Madeira suscetível», a madeira de coníferas (*Coniferales*) abrangida por um dos seguintes pontos:
+
+i) a madeira na aceção do artigo 2.º, n.º 2, da Diretiva 2000/29/CE;
+
+ii) a madeira que não manteve a sua superfície arredondada;
+
+iii) a madeira na forma de colmeias e caixas de nidificação de aves.
 
 c) «Casca suscetível», a casca de coníferas (*Coniferales*);
 

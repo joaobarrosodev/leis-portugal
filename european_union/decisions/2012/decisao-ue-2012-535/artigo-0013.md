@@ -4,11 +4,11 @@
 
 a) Tratamento de madeira e casca suscetíveis, tal como estabelecido na secção 1, ponto 2, alínea a), do referido anexo e na secção 2, ponto 2, alínea c), primeiro parágrafo, do mesmo anexo;
 
-b) Emissão dos passaportes fitossanitários referidos na Diretiva 92/105/CEE da Comissão [([^6])](http://publications.europa.eu/resource/cellar/2199d69e-6a9f-4cab-b70c-efebc662daf5.0014.03/DOC_1#ntr6-L_2012266PT.01004201-E0006) para a madeira e a casca suscetíveis tratadas pela instalação de tratamento em causa, em conformidade com a alínea a) do presente número, tal como estabelecido no anexo III, secção 1, ponto 2, alínea b), e secção 2, ponto 2, alínea b), segundo parágrafo;
+b) Emissão dos passaportes fitossanitários referidos na Diretiva 92/105/CEE da Comissão ([^6^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#E0006)) para a madeira e a casca suscetíveis tratadas pela instalação de tratamento em causa, em conformidade com a alínea a) do presente número, tal como estabelecido no anexo III, secção 1, ponto 2, alínea b), e secção 2, ponto 2, alínea b), segundo parágrafo;
 
 c) Tratamento dos materiais de embalagem de madeira, tal como definido no anexo referido, secção 1, ponto 3, alínea a), e secção 2, ponto 3; e
 
-d) Marcação dos materiais de embalagem de madeira tratados pelas instalações de tratamento em causa, em conformidade com a alínea c), nos termos do anexo III, secção 1, ponto 3, alínea b), e secção 2, ponto 3, em conformidade com o anexo II da norma internacional da FAO para as medidas fitossanitárias n.º 15.
+d) Marcação, nos termos do anexo II da Norma Internacional para Medidas Fitossanitárias n.º 15 da FAO, tal como estabelecido nos pontos 2, alínea b), e 3, alínea b), da secção 1 do anexo III, e no ponto 3 da secção 2 do mesmo anexo, de colmeias, caixas de nidificação de aves e materiais de embalagem de madeira tratados pelas instalações de tratamento em causa, em conformidade, respetivamente, com as alíneas a) e c).
 
 Essas instalações são referidas em seguida como «as instalações de tratamento autorizadas».
 

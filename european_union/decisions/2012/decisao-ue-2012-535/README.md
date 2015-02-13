@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-10-02 | eu:celex:32012D0535:por |
+| 2015-02-13 | DECISÃO DE EXECUÇÃO (UE) 2015/226 |

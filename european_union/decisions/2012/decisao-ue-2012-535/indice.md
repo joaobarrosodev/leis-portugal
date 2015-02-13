@@ -44,16 +44,38 @@
 
 [Artigo 21.º — Destinatários](artigo-0021.md)
 
+## ANEXO I
+
+[Medidas de erradicação previstas no artigo 6.º](anexo-i/medidas-de-erradicacao-previstas-no-artigo-6-o.md)
+
+## ANEXO II
+
+[Medidas de contenção previstas no artigo 7.º](anexo-ii/medidas-de-contencao-previstas-no-artigo-7-o.md)
+
+## ANEXO III
+
+### Condições aplicáveis à circulação de vegetais suscetíveis e à madeira e à casca suscetíveis na União, tal como previsto no artigo 10.º
+
+#### SECÇÃO 1
+
+[Condições de circulação de vegetais suscetíveis e da madeira e da casca suscetíveis de zonas demarcadas para zonas que não sejam demarcadas e de zonas infestadas para zonas tampão](anexo-iii/condicoes-de-circulacao-de-vegetais-suscetiveis-e-da-madeira.md)
+
+#### SECÇÃO 2
+
+[Condições para a circulação de vegetais suscetíveis e de madeira e casca suscetíveis dentro de zonas infestadas objeto de medidas de erradicação](anexo-iii/condicoes-para-a-circulacao-de-vegetais-suscetiveis-e-de-mad.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/2199d69e-6a9f-4cab-b70c-efebc662daf5.0014.03/DOC_1#ntc1-L_2012266PT.01004201-E0001) [JO L 169 de 10.7.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_169_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/2199d69e-6a9f-4cab-b70c-efebc662daf5.0014.03/DOC_1#ntc2-L_2012266PT.01004201-E0002) [JO L 52 de 23.2.2006, p. 34](http://publications.europa.eu/resource/oj/JOL_2006_052_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0002)) JO L 52 de 23.2.2006, p. 34.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/2199d69e-6a9f-4cab-b70c-efebc662daf5.0014.03/DOC_1#ntc3-L_2012266PT.01004201-E0003) [JO L 206 de 22.7.1992, p. 7](http://publications.europa.eu/resource/oj/JOL_1992_206_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0003)) JO L 206 de 22.7.1992, p. 7.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/2199d69e-6a9f-4cab-b70c-efebc662daf5.0014.03/DOC_1#ntc4-L_2012266PT.01004201-E0004) [JO L 20 de 26.1.2010, p. 7](http://publications.europa.eu/resource/oj/JOL_2010_020_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0004)) JO L 20 de 26.1.2010, p. 7.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/2199d69e-6a9f-4cab-b70c-efebc662daf5.0014.03/DOC_1#ntc5-L_2012266PT.01004201-E0005) Boletim EPPO 39 (3): 344-353.
+> ([^5^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0005)) Boletim EPPO 39 (3): 344-353.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/2199d69e-6a9f-4cab-b70c-efebc662daf5.0014.03/DOC_1#ntc6-L_2012266PT.01004201-E0006) [JO L 4 de 8.1.1993, p. 22](http://publications.europa.eu/resource/oj/JOL_1993_004_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0006)) JO L 4 de 8.1.1993, p. 22.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0007)) Secretariado da Convenção Fitossanitária Internacional (2009), norma internacional para as medidas fitossanitárias n.º 15: Regulamento de materiais de embalagem de madeira no comércio internacional.
