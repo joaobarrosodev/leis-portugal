@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-09-14 | Lei n.º 166/99 |
+| 2015-02-14 | Declaração de Retificação n.º 9/2015 e mais 1 ato |

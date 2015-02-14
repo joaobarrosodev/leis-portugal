@@ -14,6 +14,8 @@
 
 [Artigo 6.º](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — LEI TUTELAR EDUCATIVA
 
 ## Título I — Disposição introdutória
@@ -27,6 +29,12 @@
 [Artigo 2.º — Finalidades das medidas](anexo/artigo-0002.md)
 
 [Artigo 3.º — Aplicação da lei no tempo](anexo/artigo-0003.md)
+
+[Artigo 3.º-A — Momento da prática do facto](anexo/artigo-0003-a.md)
+
+[Artigo 3.º-B — Aplicação da lei no espaço](anexo/artigo-0003-b.md)
+
+[Artigo 3.º-C — Lugar da prática do facto](anexo/artigo-0003-c.md)
 
 [Artigo 4.º — Princípio da legalidade](anexo/artigo-0004.md)
 
@@ -88,15 +96,15 @@
 
 [Artigo 28.º — Competência](anexo/artigo-0028.md)
 
-[Artigo 29.º — Tribunal de comarca](anexo/artigo-0029.md)
+[Artigo 29.º — Secções da instância local](anexo/artigo-0029.md)
 
-[Artigo 30.º — Juízes sociais](anexo/artigo-0030.md)
+[Artigo 30.º — Constituição](anexo/artigo-0030.md)
 
 [Artigo 31.º — Competência territorial](anexo/artigo-0031.md)
 
 [Artigo 32.º — Momento da fixação da competência](anexo/artigo-0032.md)
 
-[Artigo 33.º — Diligências urgentes](anexo/artigo-0033.md)
+[Artigo 33.º — Atos urgentes](anexo/artigo-0033.md)
 
 [Artigo 34.º — Carácter individual do processo](anexo/artigo-0034.md)
 
@@ -129,6 +137,8 @@
 [Artigo 45.º — Direitos do menor](anexo/artigo-0045.md)
 
 [Artigo 46.º — Defensor](anexo/artigo-0046.md)
+
+[Artigo 46.º-A — Obrigatoriedade de assistência](anexo/artigo-0046-a.md)
 
 [Artigo 47.º — Audição do menor](anexo/artigo-0047.md)
 
@@ -246,6 +256,8 @@
 
 [Artigo 92.º — Natureza](anexo/artigo-0092.md)
 
+[Artigo 92.º-A — Saneamento do processo](anexo/artigo-0092-a.md)
+
 [Artigo 93.º — Despacho inicial](anexo/artigo-0093.md)
 
 #### Secção II — Audiência preliminar
@@ -304,6 +316,8 @@
 
 [Artigo 119.º — Tribunal misto](anexo/artigo-0119.md)
 
+[Artigo 119.º-A — Princípio da plenitude da assistência dos juízes](anexo/artigo-0119-a.md)
+
 [Artigo 120.º — Normas supletivas](anexo/artigo-0120.md)
 
 #### Secção IV — Recursos
@@ -322,7 +336,15 @@
 
 [Artigo 127.º — Recursos extraordinários](anexo/artigo-0127.md)
 
-### Capítulo VI — Direito subsidiário
+### Capítulo VI — Tempos dos atos
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14
+
+[Artigo 127.º-A — Prazo e seu excesso](anexo/artigo-0127-a.md)
+
+### Capítulo VII — Direito subsidiário
+
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14
 
 [Artigo 128.º — Direito subsidiário e casos omissos](anexo/artigo-0128.md)
 
@@ -398,6 +420,10 @@
 
 [Artigo 158.º — Cessação do internamento](anexo/artigo-0158.md)
 
+[Artigo 158.º-A — Período de supervisão intensiva](anexo/artigo-0158-a.md)
+
+[Artigo 158.º-B — Acompanhamento pós-internamento](anexo/artigo-0158-b.md)
+
 #### Secção II — Princípios da intervenção em centro educativo
 
 [Artigo 159.º — Socialização](anexo/artigo-0159.md)
@@ -430,7 +456,7 @@
 
 [Artigo 172.º — Deveres](anexo/artigo-0172.md)
 
-[Artigo 173.º — Direitos dos pais ou representante legal](anexo/artigo-0173.md)
+[Artigo 173.º — Direitos dos pais, representante legal ou pessoa que tenha a guarda de facto do menor](anexo/artigo-0173.md)
 
 [Artigo 174.º — Assistência e internamento hospitalar](anexo/artigo-0174.md)
 
@@ -549,3 +575,9 @@
 [Artigo 223.º — Reclamações e recursos](anexo/artigo-0223.md)
 
 [Artigo 224.º — Sigilo profissional](anexo/artigo-0224.md)
+
+## Título VII — Acompanhamento da execução e avaliação da Lei Tutelar Educativa
+
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14
+
+[Artigo 225.º — Avaliação e monitorização](anexo/artigo-0225.md)
