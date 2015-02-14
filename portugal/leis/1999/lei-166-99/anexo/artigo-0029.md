@@ -1,5 +1,9 @@
-###### Artigo 29.º — Tribunal de comarca
+###### Artigo 29.º — Secções da instância local
 
-1 - Fora das áreas abrangidas pela jurisdição dos tribunais de família e menores cabe ao tribunal de comarca conhecer das causas que àqueles estão atribuídas.
+1 - Fora das áreas abrangidas pela jurisdição das secções de família e menores, cabe às secções criminais da instância local conhecer dos processos tutelares educativos, por aplicação, com as devidas adaptações, do disposto no n.º 5 do artigo 124.º, da Lei n.º 62/2013, de 26 de agosto.
 
-2 - No caso previsto no número anterior o tribunal constitui-se em tribunal de família e menores.
+2 - Sem prejuízo do disposto no número anterior, em caso de não ocorrer desdobramento, cabe às secções de competência genérica da instância local conhecer dos processos tutelares educativos, conforme o disposto na alínea a) do n.º 1 do artigo 130.º, da Lei n.º 62/2013, de 26 de agosto.
+
+3 - Nos casos previstos nos números anteriores, o tribunal constitui-se em secção de família e menores.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

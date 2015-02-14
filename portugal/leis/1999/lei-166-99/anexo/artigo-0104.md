@@ -6,7 +6,7 @@
 
 a) Interroga o menor e pergunta-lhe se aceita a proposta;
 
-b) Ouve, sobre a proposta, os pais ou o representante legal do menor, o defensor e, se estiver presente, o ofendido.
+b) Ouve, sobre a proposta, os pais, representante legal ou pessoa que tenha a guarda de facto do menor, o defensor e, se estiver presente, o ofendido.
 
 3 - Não sendo obtido consenso, o juiz pode:
 
@@ -25,3 +25,5 @@ b) Determina o prosseguimento do processo, nos outros casos.
 6 - Sempre que possível, a decisão é ditada para a acta.
 
 7 - Em caso de complexidade, é designada data para leitura da decisão, dentro de cinco dias.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

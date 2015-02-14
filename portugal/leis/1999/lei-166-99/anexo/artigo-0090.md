@@ -1,6 +1,6 @@
 ###### Artigo 90.º — Requisitos do requerimento
 
-O requerimento para abertura da fase jurisdicional contém:
+1 - O requerimento para abertura da fase jurisdicional contém:
 
 a) A identificação do menor, seus pais, representante legal ou quem tenha a sua guarda de facto;
 
@@ -12,6 +12,10 @@ d) A indicação de condutas anteriores, contemporâneas ou posteriores aos fact
 
 e) A indicação da medida a aplicar ou das razões por que se torna desnecessária;
 
-f) Os meios de prova;
+f) Os meios de prova, limitando-se o rol de testemunhas a vinte;
 
 g) A data e a assinatura.
+
+2 - O limite do número de testemunhas previsto na alínea f) do número anterior pode ser ultrapassado desde que tal se afigure necessário para a descoberta da verdade material, designadamente quando tiver sido praticado facto qualificado como crime a que corresponda algum dos crimes referidos no n.º 2 do artigo 215.º do Código de Processo Penal ou se o processo se revelar de excecional complexidade, devido ao número de arguidos ou ofendidos ou ao carácter altamente organizado do crime, sem prejuízo do disposto no n.º 4 do artigo 340.º do Código de Processo Penal.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

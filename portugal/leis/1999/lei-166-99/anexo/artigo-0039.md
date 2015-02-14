@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Execução
 
-1 - A execução das medidas tutelares corre nos próprios autos, perante o juiz do tribunal de família e menores ou constituído como tal.
+1 - A execução das medidas tutelares corre nos próprios autos, perante o juiz da secção de família e menores ou constituída como tal.
 
 2 - Compete ao juiz:
 
@@ -19,3 +19,5 @@ f) Decidir sobre os recursos interpostos relativamente à execução das medidas
 g) Decidir sobre os pedidos e queixas apresentados sobre quaisquer circunstâncias da execução das medidas susceptíveis de pôr em causa os direitos dos menores;
 
 h) Realizar visitas aos centros educativos e contactar com os menores internados.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

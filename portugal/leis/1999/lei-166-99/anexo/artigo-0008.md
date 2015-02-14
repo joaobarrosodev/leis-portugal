@@ -6,6 +6,12 @@
 
 3 - No caso de aplicação de várias medidas ao mesmo menor em diferentes processos, cujo cumprimento simultâneo não seja possível nos termos do n.º 1, o tribunal determina o seu cumprimento sucessivo, nos termos da presente lei.
 
-4 - No caso de substituição de medidas tutelares o tribunal toma em conta o disposto nos artigos anteriores do presente capítulo.
+4 - Quando for aplicada mais do que uma medida de internamento ao mesmo menor, sem que se encontre integralmente cumprida uma delas, é efetuado, ouvido o Ministério Público, o menor e o seu defensor, o competente cúmulo jurídico de medidas, nos termos previstos na lei penal.
 
-5 - Se for caso de cumprimento sucessivo de medidas tutelares, o tempo total de duração não pode ultrapassar o dobro do tempo de duração da medida mais grave aplicada, cessando, em qualquer caso, o cumprimento na data em que o seu destinatário completar 21 anos.
+5 - No caso de substituição de medidas tutelares o tribunal toma em conta o disposto nos artigos anteriores do presente capítulo.
+
+6 - Se for caso de cumprimento sucessivo de medidas tutelares, o tempo total de duração não pode ultrapassar o dobro do tempo de duração da medida mais grave aplicada, cessando, em qualquer caso, o cumprimento na data em que seu destinatário completar 21 anos.
+
+7 - Sempre que forem aplicáveis medidas de internamento com diferentes regimes de execução, o tempo total de duração não pode ultrapassar o dobro do tempo de duração da medida mais grave aplicada, cessando, em qualquer caso, o cumprimento com o limite de idade previsto no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

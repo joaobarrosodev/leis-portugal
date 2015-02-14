@@ -4,7 +4,7 @@
 
 a) Apresentar desculpas ao ofendido;
 
-b) Compensar economicamente o ofendido, no todo ou em parte, pelo dano patrimonial;
+b) Compensar economicamente o ofendido, no todo ou em parte, pelo dano patrimonial, exclusivamente através de bens ou verbas que estejam na disponibilidade do menor;
 
 c) Exercer, em benefício do ofendido, actividade que se conexione com o dano, sempre que for possível e adequado.
 
@@ -21,3 +21,5 @@ b) Satisfação moral ao ofendido, mediante acto que simbolicamente traduza arre
 5 - A actividade exercida em benefício do ofendido tem o limite máximo de doze horas, distribuídas, no máximo, por quatro semanas.
 
 6 - A medida de reparação nas modalidades previstas nas alíneas b) e c) do n.º 1 exige o consentimento do ofendido.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

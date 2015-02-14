@@ -8,8 +8,10 @@
 
 4 - Compete aos serviços de reinserção social supervisionar, orientar, acompanhar e apoiar o menor durante a execução do projecto educativo pessoal.
 
-5 - A medida de acompanhamento educativo tem a duração mínima de três meses e a máxima de dois anos.
+5 - A medida de acompanhamento educativo tem a duração mínima de três meses e máxima de dois anos, contados desde a data do trânsito em julgado da decisão de homologação judicial prevista no n.º 3.
 
 6 - No caso de o tribunal impor ao menor a frequência de programas formativos é correspondentemente aplicável o disposto no n.º 3 do artigo 15.º
 
 7 - No caso de o tribunal impor ao menor a obrigação prevista na alínea e) do n.º 2 do artigo 14.º vale correspondentemente o disposto no n.º 4 do mesmo artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

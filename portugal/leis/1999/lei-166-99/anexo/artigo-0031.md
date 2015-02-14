@@ -2,8 +2,10 @@
 
 1 - É competente para a apreciação dos factos e para a aplicação de medida tutelar o tribunal da residência do menor no momento em que for instaurado o processo.
 
-2 - Sendo desconhecida a residência do menor é competente o tribunal da residência dos titulares do poder paternal.
+2 - Sendo desconhecida a residência do menor é competente o tribunal da residência dos titulares das responsabilidades parentais.
 
-3 - Se os titulares do poder paternal tiverem diferentes residências é competente o tribunal da residência daquele a cuja guarda o menor estiver confiado ou, no caso de guarda conjunta, com quem o menor residir.
+3 - Se os titulares das responsabilidades parentais tiverem diferentes residências é competente o tribunal da residência daquele a cuja guarda o menor estiver confiado ou, no caso da guarda conjunta, com quem o menor residir.
 
 4 - Nos casos não previstos nos números anteriores é competente o tribunal do local da prática do facto ou, não estando este determinado, o tribunal do local onde o menor for encontrado.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

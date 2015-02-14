@@ -1,6 +1,6 @@
 ###### Artigo 137.º — Modalidades e periodicidade da revisão das medidas tutelares
 
-1 - A revisão tem lugar oficiosamente, a requerimento do Ministério Público, do menor, dos pais, do representante legal, de quem tenha a sua guarda de facto ou do defensor ou mediante proposta dos serviços de reinserção social.
+1 - A revisão tem lugar oficiosamente, a requerimento do Ministério Público, do menor, dos pais, do representante legal, de quem tenha a sua guarda de facto ou do defensor ou mediante proposta da entidade encarregue de acompanhar e assegurar a execução da medida.
 
 2 - A revisão oficiosa pode ter lugar a todo o tempo, sendo obrigatória decorrido um ano após:
 
@@ -23,3 +23,5 @@ c) A aplicação de medida cuja execução não se tiver iniciado, logo que for 
 8 - No caso previsto no n.º 2 do artigo anterior, o juiz ouve o Ministério Público, o menor e os serviços de reinserção social.
 
 9 - A decisão de revisão é notificada ao menor, aos pais, ao representante legal ou a quem tenha a sua guarda de facto, ao defensor e às entidades encarregadas da execução.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

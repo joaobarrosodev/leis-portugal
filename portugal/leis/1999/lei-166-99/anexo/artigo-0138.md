@@ -20,6 +20,8 @@ b) Modificar as condições da execução da medida;
 
 c) Substituir a medida por outra mais adequada, igualmente não institucional, mesmo que tal represente para o menor uma maior limitação na sua autonomia de decisão e de condução da sua vida;
 
-d) Ordenar o internamento em regime semiaberto, por período de um a quatro fins-de-semana.
+d) Ordenar o internamento em regime semiaberto, nos casos em que o facto qualificado como crime praticado pelo menor admitisse a aplicação de medida de internamento em regime semiaberto ou fechado.
 
-3 - A substituição da medida, nos termos previstos na alínea c) do n.º 1 e na alínea c) do n.º 2, pode ser determinada por tempo igual ou inferior ao que falte para o cumprimento da medida substituída.
+3 - A substituição da medida, nos termos previstos na alínea c) do n.º 1 e nas alíneas c) e d) do n.º 2, pode ser determinada por tempo igual ou inferior ao que falte para o cumprimento da medida substituída.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

@@ -1,10 +1,10 @@
 ###### Artigo 94.º — Designação da audiência
 
-1 - A designação da audiência preliminar faz-se para a data mais próxima compatível com a notificação das pessoas que nela devem participar.
+1 - A designação da audiência prévia faz-se dentro dos 10 dias imediatos ao recebimento do requerimento para a abertura da fase jurisdicional, para a data mais próxima compatível com a notificação das pessoas que nela devem participar.
 
 2 - Se o menor se encontrar sujeito a medida cautelar, a data de audiência é designada com precedência sobre qualquer outro processo.
 
-3 - O despacho que designa dia para a audiência preliminar contém:
+3 - O despacho que designa dia para a audiência prévia contém:
 
 a) A indicação dos factos imputados ao menor e a sua qualificação criminal;
 
@@ -12,7 +12,7 @@ b) Os pressupostos de conduta e de personalidade que justificam a aplicação de
 
 c) A medida proposta;
 
-d) A indicação do lugar, dia e hora da audiência;
+d) A indicação do lugar, dia e hora da comparência, o número de sessões da audiência e a sua provável duração;
 
 e) A indicação de defensor, se não tiver sido constituído.
 
@@ -20,4 +20,6 @@ e) A indicação de defensor, se não tiver sido constituído.
 
 5 - O despacho é notificado ao Ministério Público.
 
-6 - O despacho, com o requerimento do Ministério Público quando tenha havido remissão, é ainda notificado ao menor, aos pais ou representante legal e ao defensor, com indicação de que podem ser apresentados meios de prova na audiência preliminar.
+6 - O despacho, com o requerimento do Ministério Público quando tenha havido remissão, é ainda notificado ao menor, aos pais, representante legal ou quem tenha a sua guarda de facto e ao defensor, com indicação de que podem ser apresentados meios de prova na audiência prévia.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

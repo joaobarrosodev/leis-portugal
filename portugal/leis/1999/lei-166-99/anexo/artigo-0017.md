@@ -10,4 +10,6 @@
 
 a) Ter o menor cometido facto qualificado como crime a que corresponda pena máxima, abstractamente aplicável, de prisão superior a cinco anos ou ter cometido dois ou mais factos contra as pessoas qualificados como crimes a que corresponda pena máxima, abstractamente aplicável, de prisão superior a três anos; e
 
-b) Ter o menor idade superior a 14 anos à data da aplicação da medida.
+b) Ter o menor idade igual ou superior a 14 anos à data da aplicação da medida.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

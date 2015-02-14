@@ -1,23 +1,33 @@
 ###### Artigo 84.º — Regime
 
-1 - Verificando-se a necessidade de medida tutelar o Ministério Público pode decidir-se pela suspensão do processo quando, sendo o facto qualificado como crime punível com pena de prisão de máximo não superior a cinco anos, o menor apresente um plano de conduta que evidencie estar disposto a evitar, no futuro, a prática de factos qualificados pela lei como crime.
+1 - Verificando-se a necessidade de medida tutelar e sendo o facto qualificado como crime punível com pena de prisão de máximo não superior a cinco anos, o Ministério Público pode decidir-se pela suspensão do processo, mediante a apresentação de um plano de conduta, quando o menor:
 
-2 - Sempre que possível, o plano de conduta é também subscrito pelos pais, representante legal ou quem tenha a guarda de facto do menor.
+a) Der a sua concordância ao plano proposto;
 
-3 - O menor, seus pais, representante legal ou quem tiver a sua guarda de facto podem obter a cooperação de serviços de mediação para a elaboração e execução do plano de conduta.
+b) Não tiver sido sujeito a medida tutelar anterior;
+
+c) Evidenciar que está disposto a evitar, no futuro, a prática de factos qualificados pela lei como crime.
+
+2 - Os pais, o representante legal ou quem tiver a guarda de facto do menor são ouvidos sobre o plano de conduta.
+
+3 - O Ministério Público pode solicitar aos serviços de reinserção social ou aos serviços de mediação a elaboração do plano de conduta.
 
 4 - O plano de conduta pode consistir, nomeadamente:
 
 a) Na apresentação de desculpas ao ofendido;
 
-b) No ressarcimento, efectivo ou simbólico, total ou parcial, do dano, com dispêndio de dinheiro de bolso ou com a prestação de uma actividade a favor do ofendido, observados os limites fixados no artigo 11.º;
+b) No ressarcimento, efetivo ou simbólico, total ou parcial, do dano, com dispêndio de dinheiro de bolso ou com a prestação de uma atividade a favor do ofendido, observados os limites fixados no artigo 11.º;
 
-c) Na consecução de certos objectivos de formação pessoal nas áreas escolar, profissional ou de ocupação de tempos livres;
+c) Na consecução de certos objetivos de formação pessoal nas áreas escolar, profissional ou de ocupação de tempos livres;
 
 d) Na execução de prestações económicas ou tarefas a favor da comunidade, observados os limites fixados no artigo 12.º;
 
 e) Na não frequência de determinados lugares ou no afastamento de certas redes de companhia.
 
-5 - Os pais, representante legal ou quem tiver a guarda de facto do menor são ouvidos sobre o plano de conduta, quando o não tenham subscrito.
+5 - Para os efeitos previstos na alínea a) do n.º 1 e no n.º 2, o Ministério Público procede à audição do menor e das pessoas aí referidas.
 
 6 - A suspensão do processo faz-se pelo prazo máximo de um ano e interrompe o prazo do inquérito.
+
+7 - É correspondentemente aplicável o disposto no n.º 3 do artigo 78.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

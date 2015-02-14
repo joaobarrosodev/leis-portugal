@@ -1,8 +1,8 @@
 ###### Artigo 101.º — Deveres de participação e de presença
 
-1 - É obrigatória a participação na audiência preliminar do Ministério Público e do defensor.
+1 - É obrigatória a participação na audiência prévia do Ministério Público e do defensor.
 
-2 - São convocados para a audiência preliminar:
+2 - São convocados para a audiência prévia:
 
 a) O menor;
 
@@ -13,3 +13,5 @@ c) O ofendido;
 d) Qualquer pessoa cuja participação seja necessária para assegurar as finalidades da audiência.
 
 3 - Oficiosamente ou a requerimento, o juiz pode dispensar a comparência do menor ou de quaisquer outras pessoas ou ouvi-los separadamente, se o interesse do menor o justificar.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

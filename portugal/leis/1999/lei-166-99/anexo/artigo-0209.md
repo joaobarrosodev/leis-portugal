@@ -4,4 +4,8 @@
 
 2 - A comissão pode solicitar informação sobre o funcionamento dos centros, nas suas várias vertentes, e efectuar visitas sempre que o julgue necessário.
 
-3 - A comissão tem livre acesso aos centros educativos e é apoiada pelo Ministério da Justiça nos termos que forem fixados por portaria.
+3 - A comissão tem livre acesso aos centros educativos, podendo contactar em privado com o menor internado.
+
+4 - A Comissão é apoiada pelo Ministério da Justiça nos termos que forem fixados por portaria.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14

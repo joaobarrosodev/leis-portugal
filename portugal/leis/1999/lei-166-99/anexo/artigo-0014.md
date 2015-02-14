@@ -24,6 +24,8 @@ c) Doença infecto-contagiosa ou sexualmente transmissível;
 
 d) Anomalia psíquica.
 
-4 - O juiz deve, em todos os casos, procurar a adesão do menor ao programa de tratamento, sendo necessário o consentimento do menor quando tiver idade superior a 14 anos.
+4 - O juiz deve, em todos os casos, procurar a adesão do menor ao programa de tratamento, sendo necessário o consentimento do menor quando tiver idade superior a 16 anos.
 
 5 - É correspondentemente aplicável o disposto no n.º 3 do artigo 13.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/2015 - Diário da República n.º 10/2015, Série I de 2015-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), em vigor a partir de 2015-02-14
