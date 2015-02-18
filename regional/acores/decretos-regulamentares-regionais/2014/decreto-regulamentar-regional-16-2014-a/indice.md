@@ -24,4 +24,6 @@
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Mérito do Projeto a que se refere o n.º 2 do artigo 8.º](anexo/anexo.md)
