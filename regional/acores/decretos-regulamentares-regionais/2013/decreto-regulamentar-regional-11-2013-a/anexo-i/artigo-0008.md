@@ -5,3 +5,5 @@
 2 - Ao CRADS compete a emissão de pareceres e recomendações relativos à formulação das linhas gerais de ação da política regional nos domínios ambiental e do desenvolvimento sustentável, nomeadamente em matéria de conservação da natureza e da biodiversidade, do ordenamento do território, da gestão dos recursos hídricos, de política de resíduos e de estratégia face às mudanças climáticas.
 
 3 - A composição e as normas de funcionamento do CRADS, são definidas em diploma próprio.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 4/2015/A - Diário da República n.º 36/2015, Série I de 2015-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2015-66558700), em vigor a partir de 2015-02-21

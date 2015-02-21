@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Vigência](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Orgânica da Secretaria Regional dos Recursos Naturais
 
 ### Capítulo I — Natureza, missão e atribuições

@@ -33,3 +33,5 @@ n) Exercer as demais funções que lhe sejam superiormente determinadas.
 2 - A DSPGM é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
 
 3 - A DSPGM compreende a Divisão de Recursos e Infraestruturas;
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 4/2015/A - Diário da República n.º 36/2015, Série I de 2015-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2015-66558700), em vigor a partir de 2015-02-21
