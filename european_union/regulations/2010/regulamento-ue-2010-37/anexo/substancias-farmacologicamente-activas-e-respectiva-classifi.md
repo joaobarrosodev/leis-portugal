@@ -330,17 +330,9 @@
 | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 100 μg/kg 200 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
 | Enxofre | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Epinefrina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M25](http://publications.europa.eu/resource/celex/32013R0116) |  |  |  |  |  |  |
-| Eprinomectina | Eprinomectina B1a | Bovinos | 50 μg/kg | Músculo | NENHUMA ENTRADA | Agentes antiparasitários/agentes ativos contra endo- e ectoparasitas |
-| 250 μg/kg | Tecido adiposo |  |  |  |  |  |
-| 1 500 μg/kg | Fígado |  |  |  |  |  |
-| 300 μg/kg | Rim |  |  |  |  |  |
-| 20 μg/kg | Leite |  |  |  |  |  |
-| Ovinos, caprinos | 50 μg/kg | Músculo | Os LMR estabelecidos para estas espécies animais são LMR provisórios. Expiram em 1 de julho de 2014. |  |  |  |
-| 250 μg/kg | Tecido adiposo |  |  |  |  |  |
-| 1 500 μg/kg | Fígado |  |  |  |  |  |
-| 300 μg/kg | Rim |  |  |  |  |  |
-| 20 μg/kg | Leite |  |  |  |  |  |
+| [▼M45](http://publications.europa.eu/resource/celex/32014R1390) |  |  |  |  |  |  |
+| Eprinomectina | Eprinomectina B1a | Bovinos | 50 μg/kg 250 μg/kg 1 500 μg/kg 300 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/agentes ativos contra endo- e ectoparasitas |
+| Ovinos, caprinos | 50 μg/kg 250 μg/kg 1 500 μg/kg 300 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | Os limites máximos de resíduos provisórios expiram em 30 de junho de 2016 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Espectinomicina | Espectinomicina | Ovinos | 300 μg/kg 500 μg/kg 2 000 μg/kg 5 000 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-infecciosos/antibióticos |
 | Todas as outras espécies destinadas à produção de alimentos | 300 μg/kg 500 μg/kg 1 000 μg/kg 5 000 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim Leite |  |  |  |  |
@@ -523,16 +515,9 @@
 | *Lachnanthes tinctoria* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por mil | NENHUMA ENTRADA |
 | Lactato de etilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Lanolina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M10](http://publications.europa.eu/resource/celex/32012R0086) |  |  |  |  |  |  |
-| Lasalocida | Lasalocida A | Aves de capoeira | 20 μg/kg | Músculo | NENHUMA ENTRADA | Agentes anti-infecciosos / antibióticos |
-| 100 μg/kg | Pele e tecido adiposo |  |  |  |  |  |
-| 100 μg/kg | Fígado |  |  |  |  |  |
-| 50 μg/kg | Rim |  |  |  |  |  |
-| 150 μg/kg | Ovos |  |  |  |  |  |
-| Bovinos | 10 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano |  |  |  |
-| 20 μg/kg | Tecido adiposo |  |  |  |  |  |
-| 100 μg/kg | Fígad |  |  |  |  |  |
-| 20 μg/kg | Rim |  |  |  |  |  |
+| [▼M43](http://publications.europa.eu/resource/celex/32014R1277) |  |  |  |  |  |  |
+| Lasalocida | Lasalocida A | Aves de capoeira | 60 μg/kg 300 μg/kg 150 μg/kg 300 μg/kg 150 μg/kg | Músculo Fígado Rim Pele e tecido adiposo em proporções naturais Ovos | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
+| Bovinos | 10 μg/kg 20 μg/kg 100 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Lauri folii aetheroleum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Lauri fructus* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -689,7 +674,7 @@
 | Pirossulfito de sódio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | 2-Pirrolidona | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Policresuleno | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
-| Polietilenoglicóis (massa molecular entre 200 e 10 000) | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| Polietilenoglicóis (massa molecular entre 200 e 10 000 ) | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Polifosfatos de cálcio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Polissorbato 80 | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Poloxaleno | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -859,8 +844,10 @@
 | Tripsina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Triptofano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Trissilicato de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Tulatromicina | (2R,3S,4R,5R,8R,10R,11R,12S, 13S,14R)-2-etil–3,4,10,13-tetra-hidroxi–3,5,8,10,12,14-hexametil-11-[[3,4,6-tridesoxi-3-(dimetilamino)-ß-D-xilo-hexopiranosil]oxi]-1-oxa-6-azaciclopentadecan-15-ona, expresso em equivalentes de tulatromicina | Bovinos | 100 μg/kg 3 000 μg/kg 3 000 μg/kg | Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano. | Agentes anti-infecciosos/antibióticos |
-| Suínos | 100 μg/kg 3 000 μg/kg 3 000 μg/kg | Pele e tecido adiposo Fígado Rim |  |  |  |  |
+| [▼M44](http://publications.europa.eu/resource/celex/32014R1359) |  |  |  |  |  |  |
+| Tulatromicina | (2R,3S,4R,5R,8R,10R,11R,12S, 13S,14R)-2-etil-3,4,10,13-tetrahidroxi-3,5,8,10,12,14-hexametil-11-[[3,4,6-trideoxi-3-(dimetilamino)-ß-D-xilo-hexopiranosil]oxi]-1-oxa-6-azaciclopenta-decan-15-ona expresso como equivalentes de tulatromicina | Bovinos | 300 μg/kg 200 μg/kg 4 500 μg/kg 3 000 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano Os LMR provisórios terminam em 1 de janeiro de 2015 | Agentes anti-infeciosos/antibióticos |
+| Suínos | 800 μg/kg 300 μg/kg 4 000 μg/kg 8 000 μg/kg | Músculo Pele e tecido adiposo em proporções normais Fígado Rim | Os LMR provisórios terminam em 1 de janeiro de 2015 |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Turnera diffusa* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
 | Ureia | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Urginea maritima* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por cem. Exclusivamente para uso oral. | NENHUMA ENTRADA |
