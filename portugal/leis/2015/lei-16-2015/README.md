@@ -1,0 +1,16 @@
+# Lei n.º 16/2015
+
+Transpõe parcialmente as Diretivas n.os 2011/61/UE e 2013/14/UE, procedendo à revisão do regime jurídico dos organismos
+
+- Identificador: `pt:dre:66581992:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2015-67040495)
+- Registo no leis-portugal: `data/portugal/leis/2015/lei-16-2015.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2015-02-24 | Lei n.º 16/2015 |
