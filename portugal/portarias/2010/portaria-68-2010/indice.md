@@ -16,17 +16,23 @@
 
 ### Capítulo I — Objecto e definições
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 57/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/57-2015-66619896), em vigor a partir de 2015-02-28.
+
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Definições](anexo/artigo-0002.md)
 
 ### Capítulo II — Condições de acesso ao regime de pagamento único
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 57/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/57-2015-66619896), em vigor a partir de 2015-02-28.
+
 [Artigo 3.º — Condição geral de acesso ao regime de pagamento único](anexo/artigo-0003.md)
 
 [Artigo 4.º — Activação de direitos ao pagamento por herança, cisão, fusão ou alteração de denominação ou estatuto legal](anexo/artigo-0004.md)
 
 ### Capítulo III — Elegibilidade das parcelas agrícolas e utilização dos direitos ao pagamento
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 57/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/57-2015-66619896), em vigor a partir de 2015-02-28.
 
 [Artigo 5.º — Condições específicas relativas às parcelas agrícolas](anexo/artigo-0005.md)
 
@@ -50,6 +56,8 @@
 
 ### Capítulo V — Atribuição de direitos não provenientes da reserva nacional
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 57/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/57-2015-66619896), em vigor a partir de 2015-02-28 00:00:00.
+
 [Artigo 13.º — Condições específicas da integração do sector da vinha](anexo/artigo-0013.md)
 
 ### Capítulo VI — Transferência de direitos ao pagamento
@@ -59,6 +67,8 @@
 [Artigo 15.º — Pedido de transferência de direitos](anexo/artigo-0015.md)
 
 ### Capítulo VII — Condições específicas dos regimes de apoio direto a integrar no RPU em 2012
+
+> Aditado pelo/a Artigo 6.º do/a [Portaria n.º 62/2012 - Diário da República n.º 57/2012, Série I de 2012-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/62-2012-553641), em vigor a partir de 2012-03-21.
 
 [Artigo 16.º — Condição de acesso](anexo/artigo-0016.md)
 

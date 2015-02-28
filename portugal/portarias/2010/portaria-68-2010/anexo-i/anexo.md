@@ -4,6 +4,8 @@ Abrantes, Águeda (Préstimo, Macinhata do Vouga, Macieira de Alcoba, Castanheir
 
 > Nota: [Artigo 3.º, Portaria n.º 155/2011 - Diário da República n.º 72/2011, Série I de 2011-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/155-2011-276840) A alteração ao presente anexo é aplicável a partir da campanha de 2011.
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 57/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/57-2015-66619896), em vigor a partir de 2015-02-28.
+
 > Alterado pelo/a Anexo I do/a [Portaria n.º 62/2012 - Diário da República n.º 57/2012, Série I de 2012-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/62-2012-553641), em vigor a partir de 2012-03-21.
 
 > Alterado pelo/a Anexo I do/a [Portaria n.º 155/2011 - Diário da República n.º 72/2011, Série I de 2011-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/155-2011-276840), em vigor a partir de 2011-04-13.

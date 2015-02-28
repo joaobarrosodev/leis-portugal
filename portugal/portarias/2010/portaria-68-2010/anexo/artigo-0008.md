@@ -13,3 +13,5 @@ c) Expropriação por utilidade pública ou outro acto ou contrato previsto no C
 d) Roubo da totalidade ou de parte do efectivo do agricultor;
 
 e) Morte da totalidade ou parte do efectivo na sequência de catástrofe natural ou acidente cuja responsabilidade não possa ser imputada ao agricultor.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 57/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/57-2015-66619896), em vigor a partir de 2015-02-28.
