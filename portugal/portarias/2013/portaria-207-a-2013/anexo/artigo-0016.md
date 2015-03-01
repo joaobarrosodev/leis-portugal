@@ -5,3 +5,5 @@
 2 - Não são permitidas operações de instalação e de reparação em instalações situadas abaixo do nível do solo, em veículos cuja instalação a GPL não esteja em conformidade com as prescrições técnicas fixadas no Regulamento ECE/ONU n.º 67 da Comissão Económica das Nações Unidas para a Europa.
 
 3 - As instalações devem dispor de um medidor de concentração de gás, dotado de sistema de alarme e devidamente calibrado.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

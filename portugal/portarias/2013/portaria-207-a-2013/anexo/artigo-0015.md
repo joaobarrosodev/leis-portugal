@@ -7,3 +7,5 @@
 3 - O seguro de responsabilidade civil a que se refere os números anteriores deve ser demonstrado anualmente junto da entidade competente, sob pena de revogação do reconhecimento como entidade instaladora ou reparadora.
 
 4 - Os seguros celebrados noutro Estado Membro são reconhecidos nos termos do artigo 13.º do Decreto-Lei n.º 92/2010, de 26 de julho.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

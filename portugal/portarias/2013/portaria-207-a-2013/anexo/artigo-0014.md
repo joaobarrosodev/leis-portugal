@@ -7,3 +7,5 @@
 3 - As entidades instaladoras ou reparadoras devem manter um registo atualizado de todas as adaptações ou reparações efetuadas ao sistema de alimentação de GPL ou GN em veículos, o qual pode ser solicitado a todo tempo pelo IMT, I.P. ou por qualquer entidade fiscalizadora.
 
 4 - Compete às entidades instaladoras ou reparadoras assegurar que os técnicos e mecânicos de auto/gás possuem a formação e título profissional legalmente exigível para o exercício das atividades de instalação e reparação dos veículos à utilização do GPL ou GN, nos termos da Lei n.º 13/2013, de 31 de janeiro.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

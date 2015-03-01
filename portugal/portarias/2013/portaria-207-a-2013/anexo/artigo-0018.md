@@ -5,3 +5,5 @@
 2 - Os estabelecimentos a que se refere o presente artigo devem manter um registo atualizado de todas as intervenções efetuadas ao sistema de alimentação de GPL ou GN em veículos, o qual pode ser solicitado a todo tempo pelas entidades fiscalizadoras previstas no artigo 12.º da Lei n.º 13/2013, de 31 de janeiro
 
 3 - Os comprovativos dos títulos profissionais que habilitam o pessoal ao serviço nos estabelecimentos de adaptação e reparação de veículos movidos a GPL e GN ao exercício das funções de mecânicos de auto/gás e técnicos de auto/gás devem estar guardados nessas instalações.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

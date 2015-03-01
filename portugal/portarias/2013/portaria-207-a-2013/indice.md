@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regulamento de Utilização, Identificação e Instalação de gás de petróleo liquefeito ou gás natural comprimido e liquefeito em veículos
 
 ### Capítulo I — Disposições gerais

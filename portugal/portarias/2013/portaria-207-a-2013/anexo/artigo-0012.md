@@ -13,3 +13,5 @@
 6 - Para efeitos de emissão dos certificados referidos no n.º 4 do artigo 7.º e no n.º 5 do artigo 8.º, os reservatórios devem ser objeto de uma inspeção detalhada para verificação das suas condições de segurança.
 
 7 - Todos os reservatórios devem ostentar em local visível, uma etiqueta amarela com a indicação, em cor preta, da data da próxima inspeção, colocada pelo organismo de controlo e inspeção que proceda à referida operação, nos termos da legislação aplicável.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

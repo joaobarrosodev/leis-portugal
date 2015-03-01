@@ -7,3 +7,5 @@
 3 - A violação do disposto nos números anteriores é punível nos termos do SIR.
 
 4 - Compete às entidades fabricantes assegurar que os técnicos e mecânicos de auto/gás possuem a formação e título profissional legalmente exigível para o exercício das atividades de fabrico de veículos movidos a GPL ou GN, nos termos da Lei n.º 13/2013, de 31 de janeiro.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
