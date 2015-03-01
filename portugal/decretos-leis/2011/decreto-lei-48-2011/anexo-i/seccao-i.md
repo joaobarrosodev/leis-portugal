@@ -201,3 +201,5 @@ Distribuidores grossistas enquadrados no Grupo 463 com excepção da CAE 46350 C
 47910 Comércio a retalho por correspondência ou via Internet.
 
 47990 Comércio a retalho por outros métodos, não efectuado em estabelecimentos, bancas, feiras ou unidades móveis de venda.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

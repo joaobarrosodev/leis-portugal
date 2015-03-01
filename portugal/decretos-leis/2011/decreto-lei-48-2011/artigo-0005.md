@@ -27,3 +27,5 @@ d) A estrita observância dos requisitos exigidos para as instalações e equipa
 e) O facto de o estabelecimento estar integrado em conjunto comercial que já cumpra esses requisitos e isso aproveite ao estabelecimento.
 
 7 - As decisões do presidente da câmara municipal, emitidas ao abrigo do disposto no presente artigo, devem ser divulgadas no «Balcão do empreendedor».
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

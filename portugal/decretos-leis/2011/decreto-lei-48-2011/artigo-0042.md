@@ -8,4 +8,6 @@
 
 4 - Antes da data de entrada em vigor do presente decreto-lei, as entidades com competência para o efeito podem aprovar os critérios referidos nos n.os 1 e 5 do artigo 11.º e nos artigos 31.º e 32.º, na parte em que alteram o n.º 1 do artigo 4.º e aditam o artigo 3.º-A à Lei n.º 97/88, de 17 de Agosto, desde que os mesmos apenas produzam efeitos a partir daquela data.
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/2012 - Diário da República n.º 133/2012, Série I de 2012-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2012-179788), em vigor a partir de 2012-07-12

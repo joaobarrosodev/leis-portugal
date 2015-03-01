@@ -46,7 +46,7 @@
 
 ##### Subsecção IV — Procedimentos, títulos e outros pedidos, comunicações, notificações e registos
 
-[Artigo 15.º — Procedimentos das comunicações prévias com prazo](artigo-0015.md)
+[Artigo 15.º — Procedimento do pedido de autorização](artigo-0015.md)
 
 [Artigo 16.º — Títulos](artigo-0016.md)
 

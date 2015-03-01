@@ -1,11 +1,7 @@
 ###### Artigo 29.º — Produto das coimas
 
-1 - O produto das coimas apreendido nos processos de contra-ordenação reverte:
+1 - [Revogado].
 
-a) 60 % para o Estado ou para as regiões autónomas, consoante o local de ocorrência da acção que consubstancia a infracção;
+2 - O produto das coimas apreendido nos processos de contraordenação reverte na totalidade para os municípios respetivos.
 
-b) 30 % para a autoridade administrativa que faz a instrução do processo;
-
-c) 10 % para a CACMEP.
-
-2 - O produto das coimas apreendido nos processos de contra-ordenação que sejam da responsabilidade das autoridades administrativas municipais reverte na totalidade para os municípios respectivos.
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

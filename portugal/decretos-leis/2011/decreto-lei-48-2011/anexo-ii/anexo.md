@@ -2,39 +2,7 @@
 
 Definições
 
-1 - Restauração e bebidas, comércio e prestação de serviços:
-
-a) «Actividade de comércio por grosso», a actividade de venda ou revenda em quantidade a outros comerciantes, retalhistas ou grossistas, a industriais, a utilizadores institucionais e profissionais ou a intermediários de bens novos ou usados, sem transformação, tal como foram adquiridos, ou após a realização de algumas operações associadas ao comércio por grosso, como sejam a escolha, a classificação em lotes, o acondicionamento e o engarrafamento;
-
-b) «Actividade de comércio a retalho», a actividade de revenda ao consumidor final, incluindo profissionais e institucionais, de bens novos ou usados, tal como são adquiridos, ou após a realização de algumas operações associadas ao comércio a retalho, como a escolha, a classificação e o acondicionamento, desenvolvida em estabelecimentos e fora dos estabelecimentos, em feiras, mercados municipais, de modo ambulante, à distância, ao domicílio e através de máquinas automáticas;
-
-c) «Estabelecimento», a instalação, de carácter fixo e permanente, onde é exercida, exclusiva ou principalmente, de modo habitual e profissional, uma ou mais actividades económicas;
-
-d) «Estabelecimentos de bebidas», os estabelecimentos destinados a prestar, mediante remuneração, serviços de bebidas e cafetaria no próprio estabelecimento ou fora dele;
-
-e) «Estabelecimento comercial», a instalação, de carácter fixo e permanente, onde é exercida, exclusiva ou principalmente, de modo habitual e profissional, uma ou mais actividades de comércio, por grosso ou a retalho, incluídas na secção G da Classificação Portuguesa das Actividades Económicas (CAE);
-
-f) «Estabelecimentos de restauração», os estabelecimentos destinados a prestar, mediante remuneração, serviços de alimentação e de bebidas no próprio estabelecimento ou fora dele, incluindo outros locais de prestação daqueles serviços através da actividade de catering e a oferta de serviços de banquetes ou outras, desde que habitualmente efectuados, entendendo-se como tal a execução de pelo menos 10 eventos anuais;
-
-g) «Grossista», a pessoa singular ou colectiva que exerce, de modo habitual e profissional, a actividade de comércio por grosso;
-
-h) «Prestação de serviços de restauração ou de bebidas com carácter não sedentário», a prestação, mediante remuneração, de serviços de alimentação ou de bebidas em unidades móveis ou amovíveis (tais como tendas de mercado e veículos para venda ambulante) ou em instalações fixas onde se realizem menos de 10 eventos anuais;
-
-i) «Retalhista», a pessoa singular ou colectiva que exerce, de modo habitual e profissional, a actividade de comércio a retalho;
-
-j) «Venda automática», o método de venda a retalho sem a presença física simultânea do fornecedor e do consumidor, que consiste na colocação de um bem à disposição do consumidor para que este o adquira mediante a utilização de qualquer tipo de mecanismo e pagamento antecipado do seu custo;
-
-l) «Venda à distância», o método de venda a retalho sem a presença física simultânea do fornecedor e do consumidor, em que a oferta ao consumidor e a celebração do contrato são efectuadas através de uma ou mais técnicas de comunicação à distância, nomeadamente Internet, telefone, correio;
-
-m) «Venda ao domicílio», o método de venda a retalho, em que o contrato é proposto, pelo vendedor ou seus representantes, e concluído no domicílio do consumidor ou:
-
-i) No seu local de trabalho;
-
-ii) Em reuniões em que a oferta de bens é promovida através de demonstração realizada perante um grupo de pessoas reunidas no domicílio de uma delas, a pedido do fornecedor ou seu representante, sem que tenha havido prévio pedido expresso por parte do consumidor;
-
-iii) Durante deslocações organizadas pelo fornecedor ou seu representante;
-
-iv) No local indicado pelo fornecedor, ao qual o consumidor se desloque, por sua conta e risco, na sequência de uma comunicação comercial feita pelo fornecedor ou pelos seus representantes.
+1 - (Revogado;)
 
 2 - Mobiliário urbano (as coisas instaladas, projectadas ou apoiadas no espaço público, destinadas a uso público, que prestam um serviço colectivo ou que complementam uma actividade, ainda que de modo sazonal ou precário):
 
@@ -73,3 +41,5 @@ q) «Tabuleta», o suporte não luminoso, afixado perpendicularmente às fachada
 r) «Toldo», o elemento de protecção contra agentes climatéricos, feito de lona ou material similar, rebatível, aplicável em qualquer tipo de vãos, como montras, janelas ou portas de estabelecimentos comerciais, no qual pode estar inserida uma mensagem publicitária;
 
 s) «Vitrina», o mostrador envidraçado ou transparente, embutido ou saliente, colocado na fachada dos estabelecimentos comerciais, onde se expõem objectos e produtos ou se afixam informações.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

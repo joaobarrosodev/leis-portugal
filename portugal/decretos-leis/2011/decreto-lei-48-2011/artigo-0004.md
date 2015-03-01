@@ -31,3 +31,5 @@ a) «Instalação», a acção desenvolvida tendo em vista a abertura de um esta
 b) «Modificação», a alteração do ramo de actividade de restauração ou de bebidas, de comércio de bens ou de prestação de serviços, a ampliação ou redução da área de venda ou de armazenagem, a mudança de nome ou de insígnia, ou a alteração da entidade titular da exploração;
 
 c) «Encerramento», a cessação do exercício de actividade de restauração ou de bebidas, de comércio de bens ou de prestação de serviços num estabelecimento ou o fecho de um armazém.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

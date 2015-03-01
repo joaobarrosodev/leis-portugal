@@ -17,3 +17,5 @@ c) O encerramento do estabelecimento comercial.
 5 - O cumprimento das obrigações previstas no artigo 4.º pelos titulares da exploração dos estabelecimentos referidos nos n.os 1 e 2 do artigo 2.º dispensa o fornecimento de mais informação para efeitos de cadastro comercial.
 
 6 - A obrigação prevista nos números anteriores pode ser dispensada se a informação necessária à inscrição dos factos mencionados no n.º 1 puder ser obtida por outra via, em termos a definir por portaria dos membros do Governo responsáveis pelas áreas da modernização administrativa e da economia.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

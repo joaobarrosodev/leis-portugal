@@ -13,3 +13,5 @@ c) Facilitar o controlo de actividades exercidas em estabelecimentos de comérci
 d) Servir de base ao controlo oficial em matéria de segurança alimentar nos sectores da restauração ou de bebidas e do comércio, nos termos do artigo 6.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril.
 
 3 - Sem prejuízo da divulgação periódica de informação estatística pela DGAE e da protecção dos dados pessoais nos termos do respectivo regime legal, a informação constante dos registos sectoriais de comércio e serviços é pública, devendo ser promovida a sua reutilização.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

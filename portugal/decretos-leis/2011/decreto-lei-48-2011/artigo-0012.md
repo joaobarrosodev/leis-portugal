@@ -20,26 +20,28 @@ ii) Quando a mensagem publicitária for afixada ou inscrita na fachada ou em mob
 
 3 - Sem prejuízo de outros elementos identificados em portaria dos membros do Governo responsáveis pelas áreas da modernização administrativa, das autarquias locais e da economia, a mera comunicação prévia referida nos números anteriores contém:
 
-a) Os dados referidos nas alíneas a) a c) do n.º 3 do artigo 4.º;
+a) A identificação do titular da exploração do estabelecimento, com menção do nome ou firma e do número de identificação fiscal;
 
-b) A indicação do fim pretendido com a ocupação do espaço público;
+b) O endereço da sede da pessoa coletiva ou do empresário em nome individual;
 
-c) A identificação das características e da localização do mobiliário urbano a colocar;
+c) O endereço do estabelecimento ou armazém e o respetivo nome ou insígnia;
 
-d) A declaração do titular da exploração de que respeita integralmente as obrigações legais e regulamentares sobre a ocupação do espaço público.
+d) A indicação do fim pretendido com a ocupação do espaço público;
 
-4 - Aplica-se o regime da comunicação prévia com prazo à declaração prevista no n.º 1 do artigo 10.º, no caso de as características e a localização do mobiliário urbano não respeitarem os limites referidos no n.º 1.
+e) A identificação das características e da localização do mobiliário urbano a colocar;
 
-5 - A comunicação prévia com prazo referida no número anterior consiste numa declaração que permite ao interessado proceder à ocupação do espaço público, quando o presidente da câmara municipal territorialmente competente emita despacho de deferimento ou quando este não se pronuncie após o decurso do prazo de 20 dias, contado a partir do momento do pagamento das taxas devidas.
+f) A declaração do titular da exploração de que respeita integralmente as obrigações legais e regulamentares sobre a ocupação do espaço público.
 
-6 - A comunicação prevista no número anterior é efectuada no «Balcão do empreendedor», sendo a sua apreciação da competência do presidente da câmara municipal, podendo ser delegada:
+4 - Sem prejuízo da observância dos critérios definidos no artigo anterior, no caso em que as características e a localização do mobiliário urbano não respeitarem os limites referidos no n.º 1, a ocupação do espaço público está sujeita a autorização, nos termos dos números seguintes.
 
-a) Nos vereadores, com faculdade de subdelegação; ou
+5 - Sem prejuízo de outros elementos identificados em portaria dos membros do Governo responsáveis pelas áreas da modernização administrativas, das autarquias locais e da economia, o pedido de autorização referido no número anterior deve ser apresentado no «Balcão do empreendedor», com a indicação dos elementos constantes das alíneas a) a e) do n.º 3, ser acompanhado do pagamento das taxas devidas, identificar o equipamento que não cumpre os limites referidos no n.º 1 e conter a respetiva fundamentação.
 
-b) Nos dirigentes dos serviços municipais.
+6 -[Revogado].
 
-7 - O titular da exploração do estabelecimento é obrigado a manter actualizados todos os dados comunicados, devendo proceder a essa actualização no prazo máximo de 60 dias após a ocorrência de qualquer modificação, salvo se esses dados já tiverem sido comunicados por força do disposto no n.º 4 do artigo 4.º
+7 - O titular da exploração do estabelecimento é obrigado a manter atualizados, através do «Balcão do empreendedor», todos os dados comunicados, devendo proceder a essa atualização no prazo máximo de 60 dias após a ocorrência de qualquer modificação.
 
-8 - Sem prejuízo da observância dos critérios definidos nos termos do artigo anterior, a mera comunicação prévia ou o deferimento da comunicação prévia com prazo, efectuadas nos termos do artigo 10.º, dispensam a prática de quaisquer outros actos permissivos relativamente à ocupação do espaço público, designadamente a necessidade de proceder a licenciamento ou à celebração de contrato de concessão.
+8 - Sem prejuízo da observância dos critérios definidos nos termos do artigo anterior, a mera comunicação prévia efetuada nos termos do artigo 10.º dispensa a prática de quaisquer outros atos permissivos relativamente à ocupação do espaço público, designadamente a necessidade de obter autorização ou celebrar um contrato de concessão.
 
-9 - O disposto no número anterior não impede o município de ordenar a remoção do mobiliário urbano que ocupar o espaço público quando, por razões de interesse público devidamente fundamentadas, tal se afigure necessário.
+9 - Sem prejuízo da obtenção da autorização exigida, o município pode ordenar a remoção do mobiliário urbano que ocupar o espaço público quando, por razões de interesse público devidamente fundamentadas, tal se afigure necessário.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
