@@ -15,3 +15,5 @@ b) Da declaração de registo de início de actividade, no caso de pessoa singul
 5 - A verificação da informação relativa ao exercício da actividade funerária pelas associações mutualistas é feita nos termos a definir em protocolo a estabelecer entre a DGAE e a Direcção-Geral da Segurança Social (DGSS).
 
 6 - Os protocolos referidos nos números anteriores são submetidos a prévia apreciação da Comissão Nacional de Protecção de Dados.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

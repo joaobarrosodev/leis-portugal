@@ -19,3 +19,5 @@ f) Aos deveres constantes no artigo 18.º
 3 - No caso de explorarem estabelecimentos em território nacional, os prestadores referidos no n.º 1 devem observar o disposto no artigo 6.º no que se refere a essas instalações e comunicar à DGAE a sua abertura ou encerramento ao público, no prazo de 30 dias, nos termos da alíneas a) e b) do n.º 3 do artigo 9.º, aplicando-se-lhes igualmente o artigo 7.º, quanto ao período de funcionamento.
 
 4 - Os estabelecimentos referidos no número anterior devem ser exclusivamente afectos à actividade funerária e às actividades conexas.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

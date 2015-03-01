@@ -11,3 +11,5 @@ c) Guardar sigilo relativamente a todas as condições dos serviços prestados, 
 d) Abster-se de usar serviços de terceiros que não sejam compatíveis com as características da actividade funerária;
 
 e) Abster-se de contactar, por si ou através de terceiros, a família do falecido, as entidades gestoras de lares ou de hospitais, bem como quaisquer funcionários das mesmas, com o intuito de obter a encomenda da organização do funeral, sem que os seus serviços tenham sido previamente solicitados para o efeito.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

@@ -11,3 +11,5 @@ c) O modelo de requerimento de registo referido é disponibilizado, electronicam
 d) A informação referida no n.º 2 do artigo 14.º é disponibilizada, trimestralmente, no sítio da Internet da DGAE.
 
 2 - De igual modo, até à entrada em funcionamento do sistema de informação previsto no n.º 1 do artigo 14.º, a DGAE comunica ao interessado o número de registo no prazo de 30 dias a contar da data de recepção do respectivo requerimento devidamente instruído.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

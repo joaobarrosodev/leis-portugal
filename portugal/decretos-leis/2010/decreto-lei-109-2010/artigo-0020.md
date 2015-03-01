@@ -9,3 +9,5 @@
 4 - Constitui contra-ordenação punível com coimas de (euro) 2500 a (euro) 3700 e de (euro) 5000 a (euro) 44 500, consoante se trate, respectivamente, de pessoas singulares ou de pessoas colectivas, a violação do disposto no n.º 1 do artigo 3.º, nas alíneas a), d) e e) do n.º 1 do artigo 4.º e no n.º 1 do artigo 5.º
 
 5 - A tentativa e a negligência são puníveis nos termos gerais.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

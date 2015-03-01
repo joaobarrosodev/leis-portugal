@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito objectivo](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Âmbito subjectivo](artigo-0003.md)
 
 ### Capítulo II — Acesso e exercício da actividade funerária
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
 
 [Artigo 4.º — Requisitos](artigo-0004.md)
 
@@ -23,6 +27,8 @@
 [Artigo 8.º — Livre prestação de serviços](artigo-0008.md)
 
 ### Capítulo III — Registo da actividade funerária
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
 
 [Artigo 9.º — Registo](artigo-0009.md)
 
@@ -40,6 +46,8 @@
 
 ### Capítulo IV — Direitos dos destinatários dos serviços
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
+
 [Artigo 16.º — Direito de escolha](artigo-0016.md)
 
 [Artigo 17.º — Funeral social](artigo-0017.md)
@@ -49,6 +57,8 @@
 [Artigo 18.º-A — Regime de incompatibilidades](artigo-0018-a.md)
 
 ### Capítulo V — Fiscalização e regime sancionatório
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
 
 [Artigo 19.º — Fiscalização](artigo-0019.md)
 

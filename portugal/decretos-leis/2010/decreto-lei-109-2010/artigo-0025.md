@@ -21,3 +21,5 @@ e) Psicologia do luto (25 horas).
 5 - Os responsáveis técnicos referidos no n.º 3 que não comprovem a frequência da formação referida nesse número ficam sujeitos ao disposto no n.º 1.
 
 > Nota: [Artigo 1.º, Decreto-Lei n.º 4/2014 - Diário da República n.º 9/2014, Série I de 2014-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2014-606156) O prazo previsto no n.º 1 do artigo 25.º é prorrogado por um ano.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

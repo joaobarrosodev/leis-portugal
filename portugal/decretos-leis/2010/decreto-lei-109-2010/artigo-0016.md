@@ -7,3 +7,5 @@
 3 - Para efeitos do disposto no presente decreto-lei, entende-se por pessoal da agência funerária ou das associações mutualistas todos os trabalhadores ou colaboradores de agências funerárias ou de associações mutualistas afectos à actividade funerária, independentemente do respectivo vínculo jurídico.
 
 4 - A escolha de agência funerária por estabelecimento hospitalar ou lares de idosos só é permitida, nos termos previstos nos Decretos-Leis n.os 248/83, de 9 de Junho, e 206/2001, de 27 de Julho, nos casos em que não exista qualquer familiar ou outra pessoa conhecida que assuma a responsabilidade pela contratação do funeral.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

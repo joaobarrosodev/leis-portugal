@@ -23,3 +23,5 @@ e) Designação e mudança de responsável técnico.
 4 - Após a entrega do formulário referido no número anterior, a DGAE atribui imediatamente, por via electrónica, um número de registo ao interessado.
 
 5 - A efectiva inscrição no registo, por parte da DGAE, não é condição para o legal exercício da actividade.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01

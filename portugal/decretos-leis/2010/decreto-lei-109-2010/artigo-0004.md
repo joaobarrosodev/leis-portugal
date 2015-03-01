@@ -23,3 +23,5 @@ c) Garantir as medidas de primeiros socorros apropriadas em caso de acidente com
 d) Garantir as medidas adequadas de prevenção dos riscos ambientais para a saúde pública decorrentes das actividades referidas nas alíneas a), b), c), i) e j) do n.º 2 do artigo 2.º
 
 3 - Para efeitos do disposto no presente decreto-lei, entende-se por estabelecimento toda a instalação física, de carácter fixo e permanente, onde seja exercida, de modo habitual e profissional, a actividade funerária.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
