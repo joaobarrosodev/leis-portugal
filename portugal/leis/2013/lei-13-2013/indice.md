@@ -16,6 +16,8 @@
 
 [Artigo 5.º — Identificação dos veículos que utilizam GPL ou GN](artigo-0005.md)
 
+[Artigo 5.º-A — Componentes da instalação de gás de petróleo liquefeito ou gás natural comprimido e liquefeito](artigo-0005-a.md)
+
 ### Capítulo III — Exercício da atividade
 
 [Artigo 6.º — Atividades de fabrico, adaptação e reparação de automóveis a GPL e GN](artigo-0006.md)
@@ -47,3 +49,5 @@
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
