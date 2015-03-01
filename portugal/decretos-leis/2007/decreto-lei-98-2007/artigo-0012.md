@@ -16,14 +16,16 @@ f) A entidade deixar de possuir contabilidade organizada;
 
 g) Envolver a expedição de mais de um exemplar por edição ao abrigo da mesma assinatura, salvo casos de extravio ou outras situações excepcionais devidamente comprovadas;
 
-h) O cartão de acesso for utilizado por entidade não titular, mesmo quando se trate de publicação cuja propriedade tenha sido adquirida a alienante seu titular;
+h) O título de acesso for utilizado por entidade que não seja titular do mesmo, mesmo quando se trate de publicação cuja propriedade tenha sido adquirida a entidade seu titular;
 
-i) A entidade, sem motivo fundamentado que o justifique, acumular dívidas superiores a três meses de expedição junto do operador postal.
+i) [Revogada].
 
 2 - É igualmente considerado abusivo o envio de publicações periódicas a título gratuito, designadamente ofertas, promoções ou permutas.
 
 3 - É também considerada abusiva a inserção de outras publicações não credenciadas.
 
-4 - O disposto no número anterior não se aplica a suplementos de publicações periódicas nem a encartes publicitários, sem prejuízo do disposto na alínea f) do artigo 2.º, na alínea e) do n.º 1 do artigo 4.º e nos n.os 2 a 5 do artigo 5.º
+4 - O disposto no número anterior não se aplica a suplementos de publicações periódicas, sem prejuízo do disposto na alínea f) do artigo 2.º, na alínea e) do n.º 1 do artigo 4.º e nos n.os 2 a 5 do artigo 5.º.
 
-5 - Para efeitos da alínea i) do n.º 1, deve o operador postal comunicar ao Instituto da Comunicação Social os casos em que se verifique a violação dessa norma.
+5 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2015-66443110), em vigor a partir de 2015-03-01

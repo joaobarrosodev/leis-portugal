@@ -10,6 +10,12 @@
 
 [Artigo 4.º — Condições específicas de acesso para as publicações de informação geral](artigo-0004.md)
 
+[Artigo 4.º-A — Majoração para o desenvolvimento digital](artigo-0004-a.md)
+
+[Artigo 4.º-B — Majoração em função do PIB e baixa densidade](artigo-0004-b.md)
+
+[Artigo 4.º-C — Majoração para captação de novos leitores](artigo-0004-c.md)
+
 [Artigo 5.º — Condições específicas de acesso para as publicações de informação especializada](artigo-0005.md)
 
 [Artigo 6.º — Portal da imprensa regional](artigo-0006.md)
@@ -20,7 +26,9 @@
 
 [Artigo 9.º — Instrução e decisão](artigo-0009.md)
 
-[Artigo 10.º — Cartão de acesso](artigo-0010.md)
+[Artigo 9.º-A — Publicitação](artigo-0009-a.md)
+
+[Artigo 10.º — Título de acesso](artigo-0010.md)
 
 [Artigo 11.º — Obrigações das entidades titulares](artigo-0011.md)
 
@@ -42,8 +50,12 @@
 
 [Artigo 20.º — Cobertura de encargos](artigo-0020.md)
 
+[Artigo 20-A — Regiões Autónomas](artigo-0020-a.md)
+
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
 [Artigo 22.º — Regime transitório](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)

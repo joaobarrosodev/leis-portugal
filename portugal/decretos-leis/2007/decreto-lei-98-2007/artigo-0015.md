@@ -16,12 +16,14 @@ f) A utilização do benefício instituído pelo presente decreto-lei quando a e
 
 g) A utilização do benefício instituído pelo presente decreto-lei quando envolver a expedição de mais de um exemplar por edição ao abrigo da mesma assinatura, salvo casos de extravio ou outras situações excepcionais devidamente comprovadas;
 
-h) A utilização do benefício instituído pelo presente decreto-lei quando o cartão de acesso for utilizado por entidade não titular, mesmo quando se trate de publicação cuja propriedade foi adquirida a alienante seu titular;
+h) A utilização do benefício instituído pelo presente decreto-lei quando o título de acesso for utilizado por entidade não titular, mesmo quando se trate de publicação cuja propriedade foi adquirida a alienante seu titular;
 
-i) A utilização do benefício instituído pelo presente decreto-lei quando a entidade, sem motivo fundamentado que o justifique, acumular dívidas superiores a três meses de expedição junto do operador postal;
+i) [Revogada];
 
 j) A utilização do benefício instituído pelo presente decreto-lei para efeitos de envio de publicações periódicas a título gratuito, designadamente ofertas, promoções ou permutas;
 
-l) A utilização do benefício instituído pelo presente decreto-lei quando ocorra inserção de outras publicações não credenciadas, salvo nos casos de suplementos de publicações periódicas e de encartes publicitários expressamente autorizados pelo presente decreto-lei.
+l) A utilização do benefício instituído pelo presente decreto-lei quando ocorra inserção de outras publicações não credenciadas, salvo nos casos de suplementos de publicações periódicas.
 
 2 - A negligência é punível, sendo os montantes mínimo e máximo das coimas previstas reduzidos para metade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2015-66443110), em vigor a partir de 2015-03-01

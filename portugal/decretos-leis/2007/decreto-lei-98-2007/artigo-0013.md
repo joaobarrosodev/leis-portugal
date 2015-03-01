@@ -2,12 +2,14 @@
 
 1 - Constitui contra-ordenação leve, punível com coima de (euro) 500 a (euro) 2000, para as pessoas singulares, e de (euro) 2500 a (euro) 20000, para as pessoas colectivas:
 
-a) A falta de informação ao Instituto da Comunicação Social de qualquer alteração relacionada com o cumprimento dos requisitos gerais e específicos que determinaram o respectivo enquadramento, dentro dos prazos fixados pelos n.os 1 e 3 do artigo 11.º;
+a) A falta de informação à CCDR competente de qualquer alteração relacionada com o cumprimento dos requisitos gerais e específicos que determinaram o respetivo enquadramento, dentro dos prazos fixados nos n.os 1 e 3 do artigo 11.º;
 
-b) A falta de comunicação ao Instituto da Comunicação Social da transmissão da propriedade da publicação ou a falta de devolução do cartão de acesso, dentro do prazo fixado pelo n.º 4 do artigo 11.º;
+b) A falta de comunicação à CCDR competente da transmissão da propriedade da publicação ou a falta de devolução do título de acesso, dentro do prazo fixado pelo n.º 4 do artigo 11.º;
 
 c) A falta de inserção na publicação abrangida pelo incentivo à leitura dos elementos a que se refere o n.º 2 do artigo 15.º da Lei de Imprensa e dos nomes e dos números das carteiras profissionais dos jornalistas que determinaram o seu enquadramento no regime de comparticipação;
 
 d) A falta de substituição, no prazo de 60 dias, de qualquer profissional que tenha determinado o enquadramento em determinado regime de comparticipação.
 
 2 - A negligência é punível, sendo os montantes mínimo e máximo das coimas previstas reduzidos para metade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2015-66443110), em vigor a partir de 2015-03-01
