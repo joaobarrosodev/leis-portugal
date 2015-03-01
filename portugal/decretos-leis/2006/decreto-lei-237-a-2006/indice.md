@@ -84,6 +84,8 @@
 
 [Artigo 24.º — Casos especiais em que pode ser concedida a naturalização](anexo/artigo-0024.md)
 
+[Artigo 24.º-A — Naturalização de estrangeiros que sejam descendentes de judeus sefarditas portugueses](anexo/artigo-0024-a.md)
+
 [Artigo 25.º — Prova da residência e do conhecimento da língua portuguesa](anexo/artigo-0025.md)
 
 [Artigo 26.º — Dispensa de documentos](anexo/artigo-0026.md)
