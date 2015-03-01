@@ -14,6 +14,22 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — Regime jurídico da instalação e do funcionamento dos estabelecimentos comerciais destinados à venda e exibição de produtos de conteúdo pornográfico ou obsceno](anexo/anexo.md)
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Requisitos dos estabelecimentos](anexo/artigo-0002.md)
+
+[Artigo 3.º — Instalação, modificação e encerramento dos estabelecimentos](anexo/artigo-0003.md)
+
+[Artigo 4.º — Venda de produtos](anexo/artigo-0004.md)
+
+[Artigo 5.º — Comércio fora dos estabelecimentos](anexo/artigo-0005.md)
+
+[Artigo 6.º — Organização e manutenção do registo](anexo/artigo-0006.md)
+
 [Artigo 7.º — Dados pessoais, segurança da informação e conservação de dados](anexo/artigo-0007.md)
 
 [Artigo 8.º — Regime sancionatório](anexo/artigo-0008.md)
