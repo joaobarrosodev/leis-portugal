@@ -17,3 +17,5 @@ e) Contribuição do estabelecimento ou conjunto comercial para a eficiência en
 3 - Os compromissos assumidos nas alíneas b), c) e e) do n.º 1 devem ser apresentados de forma quantificada e podem ser objecto de verificação anual pela entidade fiscalizadora, durante um período de cinco anos, contado da data de entrada em funcionamento do estabelecimento ou conjunto comercial.
 
 4 - A metodologia para a determinação da VP, a sua aplicação aos estabelecimentos de retalho alimentar e misto, não alimentar e conjuntos comerciais, bem como as restantes regras técnicas necessárias à execução dos parâmetros para a elaboração do relatório, são fixadas por portaria do membro do Governo responsável pela área do comércio.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

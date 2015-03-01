@@ -33,3 +33,5 @@ e) Alteração do titular de exploração dos conjuntos comerciais.
 4 - As modificações referidas no número anterior são comunicadas à entidade coordenadora referida no artigo 6.º, pelo titular do empreendimento, até 20 dias antes da sua realização.
 
 5 - A comunicação é efectuada electronicamente através de modelo disponibilizado no sistema de informação referido no artigo 7.º
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

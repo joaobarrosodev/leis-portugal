@@ -9,3 +9,5 @@
 4 - O disposto no presente decreto-lei não se aplica às modificações de conjuntos comerciais referidos no n.º 2 do artigo 3.º, relativamente aos quais, à data da entrada em vigor deste decreto-lei, já tenha sido emitida informação prévia favorável ou licença de construção, nos termos do regime jurídico da urbanização e da edificação.
 
 5 - As autorizações de instalação ou modificação cujos prazos de caducidade foram suspensos, caducam definitivamente se no prazo de 180 dias após a data da entrada em vigor do presente decreto-lei não se verificar a entrada em funcionamento do estabelecimento ou conjunto comercial a que as mesmas respeitam.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

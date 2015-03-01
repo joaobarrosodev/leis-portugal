@@ -7,3 +7,5 @@
 3 - A instrução técnica do processo e a elaboração do relatório final previsto no n.º 1 do artigo 9.º são efectuadas no prazo de 10 dias contado da data da recepção do pedido.
 
 4 - A COMAC decide na reunião seguinte à data da recepção do relatório referido no número anterior ou do fim do prazo para a respectiva emissão, decorrido o qual, sem que a decisão seja tomada, se considera que o pedido de alteração foi deferido.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

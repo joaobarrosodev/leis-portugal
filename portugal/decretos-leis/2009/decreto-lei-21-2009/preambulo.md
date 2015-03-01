@@ -31,3 +31,5 @@ Foram ouvidos, a título facultativo, a Confederação do Comércio e Serviços 
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 42/2008, de 27 de Agosto, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

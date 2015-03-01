@@ -1,8 +1,10 @@
 # Decreto-Lei n.º 21/2009
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
@@ -13,6 +15,8 @@
 [Artigo 4.º — Definições](artigo-0004.md)
 
 ### Capítulo II — Autorização de instalação e de modificação
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.
 
 [Artigo 5.º — Informação prévia de localização e declaração de impacte ambiental](artigo-0005.md)
 
@@ -42,6 +46,8 @@
 
 ### Capítulo III — Funcionamento
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.
+
 [Artigo 18.º — Comunicação de abertura](artigo-0018.md)
 
 [Artigo 19.º — Comunicação do encerramento](artigo-0019.md)
@@ -49,6 +55,8 @@
 [Artigo 20.º — Registo](artigo-0020.md)
 
 ### Capítulo IV — Pedidos de informação, fiscalização e sanções
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.
 
 [Artigo 21.º — Prestação de informações](artigo-0021.md)
 
@@ -61,6 +69,8 @@
 [Artigo 25.º — Taxas](artigo-0025.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.
 
 [Artigo 26.º — Processos pendentes](artigo-0026.md)
 

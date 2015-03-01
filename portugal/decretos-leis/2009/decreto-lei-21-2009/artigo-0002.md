@@ -17,3 +17,5 @@ a) Aos estabelecimentos de comércio a retalho pertencentes a micro empresas jur
 b) Aos estabelecimentos pertencentes a sociedades cujo capital seja subscrito maioritariamente por micro empresas;
 
 c) Aos estabelecimentos especializados de comércio a retalho de armas e munições, de combustíveis para veículos a motor e às farmácias.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

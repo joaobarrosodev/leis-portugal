@@ -15,3 +15,5 @@ e) Contribuição para a multiplicidade da oferta comercial, avaliada de acordo 
 f) Contribuição para a diversificação e qualificação dos serviços ao consumidor, avaliada de acordo com a alínea b) do n.º 1 do artigo 10.º
 
 2 - Nos casos em que a VP não atinja a pontuação global positiva referida no n.º 2 do artigo 10.º, a decisão da COMAC é desfavorável.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

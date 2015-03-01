@@ -7,3 +7,5 @@
 3 - Caso a instalação ou modificação dos estabelecimentos ou conjuntos comerciais ocorra em instalações anteriormente afectas ao uso comercial e desde que o pedido não implique alteração de parâmetros urbanísticos, a informação prévia de localização pode ser substituída pelo alvará de licença de construção ou documento comprovativo da admissão da comunicação prévia que admitam aquele fim ou utilização no referido lote ou prédio ou pelo alvará de autorização de utilização para fins comerciais.
 
 4 - No caso de estabelecimentos de comércio inseridos em conjuntos comerciais, a informação prévia de localização é substituída pelo alvará de autorização de utilização do conjunto comercial ou pela autorização de instalação do conjunto comercial, caso exista.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

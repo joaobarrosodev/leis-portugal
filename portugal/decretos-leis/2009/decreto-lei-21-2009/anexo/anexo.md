@@ -161,3 +161,5 @@ iii) Existência de reciclagem de resíduos e qual a percentagem.
 Ou, em sua substituição, a existência de Certificação Ambiental conforme Norma NP EN ISO 14001:2004.
 
 Todos os elementos que, à data da apresentação do pedido de instalação, não possam ser objecto de comprovação, são substituídos por declaração sob compromisso de honra.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

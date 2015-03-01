@@ -17,3 +17,5 @@ d) A emissão da decisão.
 4 - As funcionalidades do sistema de informação incluem a rejeição de operações de cuja execução resultariam vícios ou deficiências de instrução, designadamente recusando o recebimento dos pedidos que não estejam devidamente instruídos.
 
 5 - Os sistemas de informação produzem notificações automáticas para as entidades envolvidas sempre que novos elementos sejam adicionados ao processo.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.

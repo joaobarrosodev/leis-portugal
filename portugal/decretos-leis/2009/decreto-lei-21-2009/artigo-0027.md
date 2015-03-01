@@ -9,3 +9,5 @@ a) A definição de «grandes superfícies comerciais», estabelecida na alínea
 b) A definição de «estabelecimento de comércio por grosso», estabelecida na alínea a) do artigo 3.º da Lei n.º 12/2004, de 30 de Março.
 
 3 - Para efeitos de sujeição a procedimento de AIA, a remissão operada pela alínea b) do n.º 10 do anexo ii do Decreto-Lei n.º 69/2000, de 3 de Maio, com a redacção que lhe foi dada pelo Decreto-Lei n.º 197/2005, de 8 de Novembro, para a definição de estabelecimento de comércio ou conjunto comercial, considera-se efectuada para as alíneas f) e h) a l) do artigo 4.º do presente decreto-lei, sem prejuízo do disposto na alínea b) do número anterior.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01.
