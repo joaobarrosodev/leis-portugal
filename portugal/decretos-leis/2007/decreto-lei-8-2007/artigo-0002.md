@@ -10,7 +10,9 @@ c) O registo da prestação de contas, nos termos previstos na legislação do r
 
 d) A prestação de informação de natureza estatística ao Instituto Nacional de Estatística (INE), nos termos previstos na Lei do Sistema Estatístico Nacional e em outras normas, designadamente emanadas de instituições da União Europeia;
 
-e) A prestação de informação relativa a dados contabilísticos anuais para fins estatísticos ao Banco de Portugal, de acordo com o estabelecido na respectiva lei orgânica, incluindo a que decorre da participação do Banco de Portugal no Sistema Europeu de Bancos Centrais.
+e) A prestação de informação relativa a dados contabilísticos anuais para fins estatísticos ao Banco de Portugal, de acordo com o estabelecido na respectiva lei orgânica, incluindo a que decorre da participação do Banco de Portugal no Sistema Europeu de Bancos Centrais;
+
+f) A prestação de informação de natureza estatística à Direção-Geral das Atividades Económicas (DGAE), para os efeitos previstos no regime jurídico de acesso e exercício de atividades de comércio, serviços e restauração, aprovado em anexo ao Decreto-Lei n.º 10/2015, de 16 de janeiro.
 
 2 - Com a entrega da IES, devem ser igualmente apresentadas as seguintes declarações:
 
@@ -23,3 +25,5 @@ c) A declaração anual prevista nos n.os 1 e 2 do artigo 52.º do Código do Im
 3 - As obrigações legais previstas no n.º 1 do artigo 2.º são exclusivamente cumpridas através da entrega da IES.
 
 4 - As entidades obrigadas ao cumprimento das obrigações legais referidas nos números anteriores são determinadas pela legislação respectiva.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
