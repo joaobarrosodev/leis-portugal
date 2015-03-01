@@ -16,6 +16,10 @@ c) A referência multibanco para pagamento da 1.ª prestação dos honorários d
 
 d) O número que será atribuído ao processo no seguimento do pagamento da 1.ª prestação dos honorários do notário.
 
-3 - Independentemente da forma de apresentação do requerimento de inventário, o mesmo só se considera apresentado na data em que for efetuado o pagamento da 1.ª prestação dos honorários do notário, ou em que foi entregue o documento comprovativo do pedido de apoio judiciário.
+3 - Independentemente da forma de apresentação do requerimento de inventário, o mesmo só se considera apresentado na data em que for efetuado o pagamento da 1.ª prestação dos honorários do notário, ou em que foi entregue o documento comprovativo da concessão de apoio judiciário nas modalidades de dispensa de taxa de justiça e demais encargos com o processo ou de pagamento faseado de taxa de justiça e demais encargos com o processo.
 
-4 - Caso o pedido de apoio judiciário não seja decidido favoravelmente, o processo prossegue após o pagamento da 1.ª prestação de honorários.
+4 - Em caso de urgência, o requerente pode apresentar, em substituição do documento comprovativo da concessão de apoio judiciário previsto no número anterior, documento comprovativo do pedido de apoio judiciário ainda não decidido, ficando o processo, após dar entrada, a aguardar a decisão da concessão do apoio judiciário.
+
+5 - Nos casos previstos no número anterior, caso o pedido de apoio judiciário não seja decidido favoravelmente, o pagamento da 1.ª prestação de honorários deve ser efetuado no prazo de 10 dias a contar da data de notificação da decisão definitiva que indefira o pedido de apoio judiciário.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2015 - Diário da República n.º 37/2015, Série I de 2015-02-23](https://diariodarepublica.pt/dr/detalhe/portaria/46-2015-66567261), em vigor a partir de 2015-03-01

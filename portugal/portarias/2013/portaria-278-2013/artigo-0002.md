@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Sistema informático de tramitação do processo de inventário
 
-1 - O processo de inventário é tramitado preferencialmente eletronicamente, em sistema informático, cuja definição deve obedecer ao disposto na Lei n.º 23/2013, de 5 de março, e na presente portaria.
+1 - O processo de inventário é tramitado preferencialmente por via eletrónica, pelos notários, em sistema informático definido pela Ordem dos Notários, que deve obedecer ao disposto na Lei n.º 23/2013, de 5 de março e na presente portaria.
 
 2 - O sistema informático de tramitação do processo de inventário referido no número anterior deve garantir a integralidade, autenticidade e inviolabilidade dos processos, bem como as interações com o sistema informático de suporte à atividade dos tribunais necessárias à correta aplicação da Lei n.º 23/2013, de 5 de março, e da presente portaria.
 
@@ -15,3 +15,5 @@ b) Pelos advogados e solicitadores através da utilização do certificado digit
 5 - Para os efeitos da alínea b) do número anterior, a certificação eletrónica de advogados e solicitadores é efetuada através de certificados digitais, cuja utilização para fins profissionais é confirmada através de listas eletrónicas de certificados, disponibilizadas, respetivamente, pela Ordem dos Advogados e pela Câmara dos Solicitadores.
 
 6 - Compete à Ordem dos Notários a criação, gestão e manutenção do sistema informático de tramitação do processo de inventário, bem como do sítio da internet referido no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2015 - Diário da República n.º 37/2015, Série I de 2015-02-23](https://diariodarepublica.pt/dr/detalhe/portaria/46-2015-66567261), em vigor a partir de 2015-03-01
