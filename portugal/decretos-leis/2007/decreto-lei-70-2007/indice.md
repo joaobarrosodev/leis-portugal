@@ -8,11 +8,11 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
-[Artigo 4.º — Anúncio de venda](artigo-0004.md)
+[Artigo 4.º — Informação para a concorrência leal na venda com redução de preço](artigo-0004.md)
 
 [Artigo 5.º — Preço de referência](artigo-0005.md)
 
-[Artigo 6.º — Afixação de preços](artigo-0006.md)
+[Artigo 6.º — Afixação de preços em estabelecimentos comerciais](artigo-0006.md)
 
 [Artigo 7.º — Obrigações do comerciante](artigo-0007.md)
 
@@ -39,3 +39,5 @@
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
