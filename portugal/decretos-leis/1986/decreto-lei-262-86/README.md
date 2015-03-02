@@ -46,3 +46,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-04-06 | Decreto-Lei n.º 33/2011 |
 | 2011-06-30 | Decreto-Lei n.º 53/2011 |
 | 2013-01-01 | Lei n.º 66-B/2012 |
+| 2015-03-02 | Decreto-Lei n.º 26/2015 |

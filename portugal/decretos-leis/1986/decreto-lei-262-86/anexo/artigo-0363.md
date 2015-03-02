@@ -1,6 +1,6 @@
 ###### Artigo 363.º — (Deliberação de emissão)
 
-1 - Para as obrigações referidas no artigo 361.º, n.º 1, alíneas a) e b), a proposta de deliberação da assembleia geral dos accionistas definirá as seguintes condições:
+1 - Para as obrigações referidas nas alíneas a) e b) do n.º 1 do artigo 360.º, a proposta de deliberação da assembleia geral dos acionistas define as seguintes condições:
 
 a) O quantitativo global da emissão e os motivos que a justificam, o valor nominal das obrigações, o preço por que são emitidas e reembolsadas ou o modo de o determinar;
 
@@ -11,3 +11,5 @@ c) O plano de amortização do empréstimo;
 d) A identificação dos subscritores e o número de obrigações a subscrever por cada um, quando a sociedade não recorra a subscrição pública.
 
 2 - A deliberação poderá reservar aos accionistas ou obrigacionistas, total ou parcialmente, as obrigações a emitir.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 26/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), em vigor a partir de 2015-03-02

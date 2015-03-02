@@ -930,7 +930,9 @@
 
 [Artigo 340.º — (Registo de ónus ou encargos)](anexo/artigo-0340.md)
 
-#### Secção V — Acções preferenciais sem voto
+#### Secção V — Ações preferenciais sem direito de voto
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 26/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), em vigor a partir de 2015-03-02
 
 [Artigo 341.º — (Emissão e direitos dos accionistas)](anexo/artigo-0341.md)
 
@@ -939,6 +941,8 @@
 [Artigo 343.º — (Participação na assembleia geral)](anexo/artigo-0343.md)
 
 [Artigo 344.º — (Conversão de acções)](anexo/artigo-0344.md)
+
+[Artigo 344.º-A — Ações preferenciais de outros tipos](anexo/artigo-0344-a.md)
 
 #### Secção VI — Acções preferenciais remíveis
 
@@ -990,7 +994,7 @@
 
 [Artigo 364.º — (Pagamento do juro suplementar e do prémio de reembolso)](anexo/artigo-0364.md)
 
-[Artigo 365.º — (Obrigações convertíveis em acções)](anexo/artigo-0365.md)
+[Artigo 365.º — Obrigações convertíveis em ações ou noutros valores mobiliários](anexo/artigo-0365.md)
 
 [Artigo 366.º — (Deliberação de emissão)](anexo/artigo-0366.md)
 
@@ -1004,9 +1008,9 @@
 
 [Artigo 371.º — Emissão de acções para conversão de obrigações](anexo/artigo-0371.md)
 
-[Artigo 372.º — (Concordata com credores e dissolução da sociedade)](anexo/artigo-0372.md)
+[Artigo 372.º — Plano de recuperação ou de insolvência e dissolução da sociedade](anexo/artigo-0372.md)
 
-[Artigo 372.º-A — Obrigações com direito de subscrição de acções](anexo/artigo-0372-a.md)
+[Artigo 372.º-A — Obrigações com warrant](anexo/artigo-0372-a.md)
 
 [Artigo 372.º-B — Regime](anexo/artigo-0372-b.md)
 

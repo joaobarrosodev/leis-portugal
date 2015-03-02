@@ -12,7 +12,7 @@ a) Nomeação, remuneração e destituição do representante comum dos obrigaci
 
 b) Modificação das condições dos créditos dos obrigacionistas;
 
-c) Propostas de concordata e de acordo de credores;
+c) Propostas de planos de recuperação de empresas ou de insolvência;
 
 d) Reclamação de créditos dos obrigacionistas em acções executivas, salvo o caso de urgência;
 
@@ -28,8 +28,10 @@ f) Autorização do representante comum para a proposição de acções judiciai
 
 8 - As deliberações tomadas pela assembleia vinculam os obrigacionistas ausentes ou discordantes.
 
-9 - É vedado à assembleia deliberar o aumento de encargos dos obrigacionistas ou quaisquer medidas que impliquem o tratamento desigual destes.
+9 - É vedado à assembleia deliberar o aumento de encargos dos obrigacionistas, salvo se o mesmo for unanimemente aprovado pelos obrigacionistas titulares das obrigações em questão, ou a adoção de medidas que impliquem o tratamento desigual dos obrigacionistas.
 
 10 - O obrigacionista pode fazer-se representar na assembleia por mandatário constituído por simples carta dirigida ao presidente da assembleia.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 26/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), em vigor a partir de 2015-03-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

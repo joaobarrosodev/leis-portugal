@@ -2,12 +2,22 @@
 
 1 - Para cada emissão de obrigações haverá um representante comum dos respectivos titulares.
 
-2 - O representante comum deve ser uma sociedade de advogados, uma sociedade de revisores de contas ou uma pessoa singular dotada de capacidade jurídica plena, embora não seja obrigacionista.
+2 - O representante comum deve ser uma sociedade de advogados, uma sociedade de revisores oficiais de contas, um intermediário financeiro, uma entidade autorizada a prestar serviços de representação de investidores em algum Estado-Membro da União Europeia ou uma pessoa singular dotada de capacidade jurídica plena, ainda que não seja obrigacionista.
 
 3 - Podem ser nomeados um ou mais representantes comuns substitutos.
 
-4 - Aplicam-se ao representante comum dos obrigacionistas as incompatibilidades estabelecidas nas alíneas a) a g) e j) do n.º 1 do artigo 414.º-A.
+4 - O representante comum dos obrigacionistas deve ser independente, não podendo estar associado a qualquer grupo de interesses específicos na sociedade nem encontrar-se em alguma circunstância suscetível de afetar a sua isenção, nomeadamente:
+
+a) Deter, direta ou indiretamente, uma participação igual ou superior a 2 % do capital social na emitente;
+
+b) Encontrar-se em relação de domínio ou grupo com a emitente, independentemente da localização da sede ou da natureza societária do representante comum;
+
+c) Prestar serviços de assessoria jurídica ou financeira à sociedade no âmbito da emissão dos valores mobiliários ou a intermediários financeiros ou promotores envolvidos na mesma;
+
+d) Encontrar-se numa das situações previstas nas alíneas a) a g) e j) do n.º 1 do artigo 414.º-A.
 
 5 - A remuneração do representante comum constitui encargo da sociedade; discordando esta da remuneração fixada por deliberação dos obrigacionistas, cabe ao tribunal decidir, a requerimento da sociedade ou do representante comum.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 26/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), em vigor a partir de 2015-03-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
