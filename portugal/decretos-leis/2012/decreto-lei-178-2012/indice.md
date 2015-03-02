@@ -4,7 +4,9 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Legitimidade](artigo-0002.md)
+[Artigo 2.º — Âmbito de aplicação e legitimidade](artigo-0002.md)
+
+[Artigo 2.º-A — Diagnóstico da situação económica e financeira da empresa](artigo-0002-a.md)
 
 [Artigo 3.º — Apresentação do requerimento de utilização do SIREVE](artigo-0003.md)
 
@@ -28,7 +30,7 @@
 
 [Artigo 13.º — Efeitos do acordo](artigo-0013.md)
 
-[Artigo 14.º — Resolução e extinção do acordo](artigo-0014.md)
+[Artigo 14.º — Resolução do acordo](artigo-0014.md)
 
 [Artigo 15.º — Prazo de conclusão do procedimento](artigo-0015.md)
 
@@ -44,8 +46,14 @@
 
 [Artigo 21.º — Reporte de informação estatística](artigo-0021.md)
 
+[Artigo 21.º-A — Informações relativas a instrumentos e boas práticas de recuperação empresarial](artigo-0021-a.md)
+
+[Artigo 21.º-B — Confidencialidade](artigo-0021-b.md)
+
 [Artigo 22.º — Disposições transitórias](artigo-0022.md)
 
 [Artigo 23.º — Norma revogatória](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)

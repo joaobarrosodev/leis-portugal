@@ -4,9 +4,9 @@
 
 a) De recusa do requerimento quando:
 
-i) A empresa não esteja em situação economicamente difícil nem em situação de insolvência iminente ou atual;
+i) Não se encontrem verificados os requisitos do artigo 2.º;
 
-ii) A empresa seja economicamente inviável;
+ii) [Revogada];
 
 iii) A utilização do SIREVE não seja eficaz para a obtenção do acordo;
 
@@ -14,7 +14,7 @@ iv) O requerimento tenha sido instruído sem ser possível o seu aperfeiçoament
 
 v) Nas situações previstas no n.º 1 do artigo 18.º;
 
-b) De convite ao aperfeiçoamento do requerimento, verificando-se a falta de algum dos elementos previstos nos n.os 2 e 3 do artigo 3.º;
+b) De convite ao aperfeiçoamento do requerimento, verificando-se a falta de algum dos elementos previstos nos n.os 2 e 3 do artigo 3.º ou de fundamento adequado quanto às condições de viabilidade da empresa;
 
 c) De aceitação do requerimento, nos restantes casos.
 
@@ -26,4 +26,6 @@ c) De aceitação do requerimento, nos restantes casos.
 
 5 - Caso o requerimento de utilização do SIREVE seja aceite, o IAPMEI, I. P., promove, após proferir o respetivo despacho de aceitação, as diligências e os contactos necessários entre a empresa e os credores identificados pela empresa no requerimento, com vista à concretização de acordo que viabilize a recuperação da empresa, competindo-lhe orientar as reuniões que convocar.
 
-6 - As diligências referidas no número anterior incluem o envio da proposta de acordo e de plano de negócios apresentados pela empresa, podendo consubstanciar também, nomeadamente, a sugestão de propostas e de modelos negociais.
+6 - As diligências referidas no número anterior incluem o envio aos credores da proposta de acordo e de plano de negócios apresentados pela empresa, podendo consubstanciar também, nomeadamente, a sugestão de propostas e de modelos negociais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), em vigor a partir de 2015-03-02

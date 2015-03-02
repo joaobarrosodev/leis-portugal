@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Apresentação do requerimento de utilização do SIREVE
 
-1 - A empresa interessada em obter a sua recuperação através do SIREVE dirige, por meios eletrónicos, um requerimento nesse sentido ao Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P. (IAPMEI, I. P.).
+1 - A empresa interessada em obter a sua recuperação através do SIREVE dirige, por meios eletrónicos, um requerimento nesse sentido ao IAPMEI, I. P..
 
 2 - O requerimento previsto no número anterior deve ser preenchido de acordo com o modelo disponibilizado no sítio na Internet do IAPMEI, I. P., e conter, designadamente, os seguintes elementos:
 
@@ -8,14 +8,30 @@ a) Os fundamentos do recurso ao SIREVE;
 
 b) A identificação das partes a participar no SIREVE;
 
-c) A identificação do credor ou dos credores que representem, pelo menos, 50 % das dívidas da empresa constantes do balancete analítico, o qual deve reportar uma situação patrimonial com antiguidade não superior a três meses relativamente à data da apresentação do requerimento;
+c) A identificação do credor ou dos credores com os quais a empresa pretende negociar que representem, pelo menos, um terço do total das dívidas da empresa, conforme resulte dos documentos de prestação de contas a juntar com o requerimento;
 
 d) O conteúdo do acordo que se pretende obter;
 
 e) O plano de negócios.
 
-3 - O requerimento é acompanhado de cópia, em suporte digital, de todos os elementos e documentos a apresentar com a petição inicial em processo de insolvência, nos termos do artigo 24.º do CIRE, bem como do comprovativo do pagamento da taxa devida pela utilização do SIREVE.
+e) O plano de negócios, que explicite e fundamente os respetivos pressupostos;
 
-4 - O plano de negócios previsto na alínea e) do n.º 2 deve identificar as medidas e os meios necessários à reposição das condições de sustentabilidade económica da atividade da empresa, bem como a capacidade da empresa em assegurar o cumprimento do plano de reestruturação e o pagamento das dívidas aos credores evidenciada através dos documentos contabilísticos previsionais, nomeadamente balanço, demonstração de resultados e mapa de fluxos de caixa relativos a um período mínimo de cinco anos.
+f) Cópia da Informação Empresarial Simplificada (IES) referente aos três últimos exercícios económicos, ou aos últimos dois exercícios económicos no caso das entidades previstas no n.º 4 do artigo 2.º;
 
-5 - Para efeitos do disposto no número anterior, a empresa deve demonstrar que, de acordo com aquele plano, no final do período de cinco anos, consegue atingir uma situação económica e financeira equilibrada, com um rácio de autonomia financeira superior a 15 % ou 20 %, consoante se trate de pequena ou média empresa (PME) ou grande empresa, respetivamente, e um rácio de liquidez geral superior a 1,05.
+g) Lista completa e detalhada de créditos financeiros;
+
+h) Cópia do balancete analítico com antiguidade não superior a três meses à data de apresentação do requerimento, validado pelo respetivo Técnico Oficial de Contas ou, caso exista, Revisor Oficial de Contas;
+
+i) Relação de todas as ações declarativas e ou executivas instauradas contra a empresa e ou seus garantes, conforme definidos no n.º 7 do presente artigo.
+
+3 - O requerimento é acompanhado de cópia, em suporte digital, de todos os elementos e documentos referidos no número anterior, bem como do comprovativo do pagamento da taxa devida pela utilização do SIREVE.
+
+4 - O plano de negócios previsto na alínea e) do n.º 2 deve identificar as medidas e os meios necessários à reposição das condições de sustentabilidade económica da atividade da empresa, bem como a capacidade desta em assegurar o cumprimento do acordo de reestruturação e o pagamento das dívidas aos credores evidenciada através dos documentos contabilísticos previsionais, nomeadamente balanço, demonstração de resultados e mapa de fluxos de caixa relativos a um período mínimo de cinco anos.
+
+5 - Para efeitos do disposto na alínea f) do n.º 2, apenas é exigível a entrega de cópia da IES cujo prazo legal de submissão já tenha terminado, devendo ainda ser remetidas ao IAPMEI, I. P., cópias das IES cujo prazo legal de submissão termine durante o processo de SIREVE, após essa data.
+
+6 - O requerente pode ser dispensado de apresentar documentos que a Administração Pública já possua, nos termos e para os efeitos do artigo 28.º-A do Decreto-Lei n.º 135/99, de 22 de abril, alterado pelos Decretos-Leis n.os 29/2000, de 13 de março, 72-A/2010, de 18 de junho, e 73/2014, de 13 de maio.
+
+7 - Para efeitos do presente diploma, consideram-se garantes da empresa quaisquer pessoas singulares ou coletivas que tenham prestado garantias pessoais ou reais, destinadas a assegurar o cumprimento das obrigações da empresa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), em vigor a partir de 2015-03-02

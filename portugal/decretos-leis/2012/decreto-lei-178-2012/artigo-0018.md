@@ -8,7 +8,7 @@ b) A declaração de insolvência da empresa;
 
 c) A pendência do processo especial de revitalização;
 
-d) A conclusão, sem aprovação do plano de recuperação, do processo especial de revitalização nos dois anos anteriores à apresentação do requerimento de utilização do SIREVE, nos termos do artigo 17.º-G do CIRE.
+d) A conclusão, sem aprovação do plano de recuperação ou verificando-se o incumprimento dos termos do plano de recuperação, do processo especial de revitalização nos dois anos anteriores à apresentação do requerimento de utilização do SIREVE, nos termos do artigo 17.º-G do CIRE.
 
 2 - Sem prejuízo do disposto na alínea a) do número anterior, a pendência de processo judicial de insolvência não obsta à utilização do SIREVE.
 
@@ -21,3 +21,5 @@ d) A conclusão, sem aprovação do plano de recuperação, do processo especial
 6 - A utilização do SIREVE não impede o recurso ao processo especial de revitalização.
 
 7 - O recurso ao processo especial de revitalização durante a utilização do SIREVE determina a extinção deste procedimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), em vigor a partir de 2015-03-02

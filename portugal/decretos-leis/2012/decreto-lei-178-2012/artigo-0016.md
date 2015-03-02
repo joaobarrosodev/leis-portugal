@@ -6,6 +6,10 @@
 
 a) Concluir pela verificação de alguma das situações de recusa do requerimento previstas na alínea a) do n.º 1 do artigo 6.º;
 
-b) Os termos do acordo proposto sejam aceites por credores que representem menos de 50 % das dívidas apuradas da empresa.
+b) Os termos do acordo proposto não sejam aceites por credores que perfaçam uma das maiorias referidas no n.º 2 do artigo 12.º;
+
+c) A empresa solicite a extinção do procedimento através de requerimento nesse sentido dirigido ao IAPMEI, I. P..
 
 3 - O IAPMEI, I. P., comunica ao tribunal respetivo, preferencialmente por meios eletrónicos, a extinção do procedimento operada nos termos dos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), em vigor a partir de 2015-03-02
