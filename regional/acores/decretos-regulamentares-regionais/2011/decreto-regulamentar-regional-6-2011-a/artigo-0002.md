@@ -62,4 +62,8 @@ d) Criação de vinte ou mais postos de trabalho.
 
 4 - O reconhecimento do interesse estratégico para a Região a que se refere o número anterior é realizado através de despacho conjunto dos membros do Governo Regional com competências em matéria de investimento e da área do projeto.
 
+5 - No caso dos projetos localizados na ilha Terceira e cuja candidatura dê entrada até 31 de dezembro de 2019, o valor do investimento mencionado na alínea a) do n.º 1 é excecionalmente reduzido em 50 %.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 5/2015/A - Diário da República n.º 42/2015, Série I de 2015-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2015-66639522), em vigor a partir de 2015-03-03.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 23/2014/A - Diário da República n.º 241/2014, Série I de 2014-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2014-64797340), em vigor a partir de 2014-12-16.
