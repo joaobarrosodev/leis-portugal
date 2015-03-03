@@ -19,3 +19,5 @@ b) Quando o registo aceite se apresente a uma sessão de atribuição de potênc
 7 - A não observação do disposto no número anterior implica o arquivamento do registo, devendo o SERUP informar o respetivo titular.
 
 8 - O registo arquivado nos termos do número anterior só poderá ser retomado mediante a promoção de novo procedimento de registo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 60-E/2015 - Diário da República n.º 42/2015, 3º Suplemento, Série I de 2015-03-02](https://diariodarepublica.pt/dr/detalhe/portaria/60-e-2015-66646047), em vigor a partir de 2015-03-03
