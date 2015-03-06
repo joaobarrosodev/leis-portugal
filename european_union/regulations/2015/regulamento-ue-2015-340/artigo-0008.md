@@ -1,0 +1,17 @@
+###### Artigo 8.º — Substituição de licenças e adaptações de prerrogativas, cursos de formação e planos de competências do órgão de controlo
+
+1. Os Estados-Membros devem substituir, o mais tardar até 31 de dezembro de 2015, ou 31 de dezembro de 2016 caso invoquem a derrogação prevista no artigo 11.º, n.º 2, as licenças a que se refere o artigo 7.º, n.º 1, por licenças conformes com o modelo previsto no anexo II, apêndice 1, do presente regulamento.
+
+2. Os Estados-Membros devem substituir, o mais tardar até 31 de dezembro de 2015, ou 31 de dezembro de 2016 caso invoquem a derrogação prevista no artigo 11.º, n.º 2, os certificados das organizações de formação de controladores de tráfego aéreo a que se refere o artigo 7.º, n.º 3, por certificados conformes com o modelo previsto no anexo II, apêndice 2, do presente regulamento.
+
+3. Os Estados-Membros devem substituir, o mais tardar até 31 de dezembro de 2015, ou 31 de dezembro de 2016 caso invoquem a derrogação prevista no artigo 11.º, n.º 2, os certificados dos examinadores médicos aeronáuticos e os certificados dos centros de medicina aeronáutica a que se refere o artigo 7.º, n.º 3, por certificados conformes com o modelo previsto no anexo II, apêndices 3 e 4, do presente regulamento.
+
+4. As autoridades competentes devem converter, se for caso disso até 31 de dezembro de 2015, ou 31 de dezembro de 2016 caso os Estados-Membros invoquem a derrogação prevista no artigo 11.º, n.º 2, o mais tardar, as prerrogativas dos examinadores e avaliadores para a formação inicial nos termos do artigo 20.º do Regulamento (UE) n.º 805/2011 da Comissão e dos examinadores e avaliadores de competências para a formação operacional no órgão de controlo e a formação contínua, aprovados pela autoridade competente nos termos do artigo 24.º do Regulamento (UE) n.º 805/2011, nas prerrogativas de um averbamento de avaliador, em conformidade com o presente regulamento.
+
+5. As autoridades competentes podem converter, se for caso disso até 31 de dezembro de 2015, ou 31 de dezembro de 2016 caso os Estados-Membros invoquem a derrogação prevista no artigo 11.º, n.º 2, o mais tardar, as prerrogativas dos instrutores nacionais de simuladores e de dispositivos de treino artificial em prerrogativas de averbamento de instrutor de dispositivos de treino artificial, em conformidade com o presente regulamento.
+
+6. Os prestadores de serviços de navegação aérea devem adaptar os planos de competências do seu órgão de controlo, de modo a cumprir os requisitos do presente regulamento o mais tardar até 31 de dezembro de 2015, ou 31 de dezembro de 2016 caso os Estados-Membros invoquem a derrogação prevista no artigo 11.º, n.º 2.
+
+7. As organizações de formação de controladores de tráfego aéreo devem adaptar os seus planos de formação, de modo a cumprir os requisitos do presente regulamento o mais tardar até 31 de dezembro de 2015, ou 31 de dezembro de 2016 caso os Estados-Membros invoquem a derrogação prevista no artigo 11.º, n.º 2.
+
+8. Os certificados de conclusão dos cursos de formação iniciados antes da aplicação do presente regulamento, em conformidade com o Regulamento (UE) n.º 805/2011, devem ser aceites para efeitos da emissão das respetivas licenças, qualificações e averbamentos nos termos do presente regulamento, desde que a formação e a avaliação tenham sido concluídas o mais tardar até 30 de junho de 2016, ou 30 de junho de 2017 caso os Estados-Membros invoquem a derrogação prevista no artigo 11.º, n.º 2.
