@@ -23,3 +23,5 @@ ii) Na realização de exercícios para treino das normas anteriormente referida
 4 - A realização de exercícios de evacuação que envolvam simulacros, nomeadamente com utilização de substâncias fumígenas, deve ser levada a cabo mediante informação prévia dos ocupantes e com a colaboração dos bombeiros e de delegados da protecção civil.
 
 5 - Quando as características da população escolar inviabilizem a realização de exercícios de evacuação, devem ser adoptadas medidas de segurança compensatórias, designadamente nos domínios da vigilância do fogo e das instruções de segurança.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto Legislativo Regional n.º 6/2015/A - Diário da República n.º 45/2015, Série I de 2015-03-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-66674011), em vigor a partir de 2015-03-06

@@ -17,3 +17,5 @@ f) Prestação de primeiros socorros;
 g) Acolhimento, informação, orientação e apoio dos bombeiros;
 
 h) Coordenação das operações previstas nas normas de evacuação.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto Legislativo Regional n.º 6/2015/A - Diário da República n.º 45/2015, Série I de 2015-03-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-66674011), em vigor a partir de 2015-03-06

@@ -9,3 +9,5 @@ b) Procedimento a seguir em caso de evacuação da localidade, coordenação com
 c) Procedimentos a adoptar em caso de risco sismo-vulcânico iminente, de maremoto, de cheia de mar ou outra situação que exija actuação autónoma em emergência;
 
 d) Auxílio a pessoas com capacidades limitadas ou em dificuldade, de forma a assegurar que ninguém fique bloqueado nem regresse ao local do sinistro no decurso das operações de emergência.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto Legislativo Regional n.º 6/2015/A - Diário da República n.º 45/2015, Série I de 2015-03-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-66674011), em vigor a partir de 2015-03-06

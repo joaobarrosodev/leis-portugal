@@ -11,3 +11,5 @@
 5 - Cabe ao responsável pela segurança representar o estabelecimento perante os serviços de protecção civil.
 
 6 - Nos períodos de intervenção dos bombeiros, passam a ser estes a assumir as responsabilidades pela coordenação e comando das operações de socorro, devendo o responsável pela segurança, bem como a entidade referida no n.º 2, prestar toda a colaboração que lhes for solicitada.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto Legislativo Regional n.º 6/2015/A - Diário da República n.º 45/2015, Série I de 2015-03-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-66674011), em vigor a partir de 2015-03-06

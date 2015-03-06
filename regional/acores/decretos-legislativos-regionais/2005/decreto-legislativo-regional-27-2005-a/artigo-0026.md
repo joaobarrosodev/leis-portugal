@@ -9,3 +9,5 @@
 4 - A elaboração do plano de segurança e evacuação, a sua revisão, divulgação e a realização dos exercícios necessários à sua operacionalização são responsabilidade do conselho executivo da unidade orgânica do sistema educativo onde o estabelecimento se insira ou do director, ou entidade com funções similares, dos estabelecimentos não integrados na rede pública.
 
 5 - Nos estabelecimentos em funcionamento à data da entrada em vigor do presente diploma, é responsabilidade do conselho executivo da unidade orgânica do sistema educativo onde o estabelecimento se insira ou do director, ou entidade com funções similares, submeter o plano de segurança e evacuação à aprovação pela entidade com competência em matéria de protecção civil no prazo de 180 dias.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto Legislativo Regional n.º 6/2015/A - Diário da República n.º 45/2015, Série I de 2015-03-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-66674011), em vigor a partir de 2015-03-06

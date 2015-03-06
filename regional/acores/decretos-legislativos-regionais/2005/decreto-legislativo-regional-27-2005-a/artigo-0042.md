@@ -17,3 +17,5 @@
 8 - O serviço de segurança e evacuação deve ser constituído por pessoas com adequada aptidão física, conhecimentos técnicos, formação e treino em matéria de segurança comprovados por iniciativa do presidente do órgão executivo e de acordo com padrões estabelecidos pela entidade competente em matéria de protecção civil.
 
 9 - As funções nas equipas de segurança constituem serviço não lectivo de aceitação obrigatória pelo pessoal docente e não docente, cabendo ao presidente do conselho executivo a designação da sua composição.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto Legislativo Regional n.º 6/2015/A - Diário da República n.º 45/2015, Série I de 2015-03-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-66674011), em vigor a partir de 2015-03-06

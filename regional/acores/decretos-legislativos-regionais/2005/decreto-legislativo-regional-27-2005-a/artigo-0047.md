@@ -5,3 +5,5 @@
 2 - Devem igualmente dispor de uma cópia completa do documento referente ao respectivo estabelecimento os coordenadores de núcleo, os encarregados de estabelecimento e quem seja responsável pela segurança dos estabelecimentos integrados no sector particular, cooperativo e solidário.
 
 3 - O responsável pela segurança envia uma cópia do documento ao quartel de bombeiros e à esquadra da força de segurança pública que sirva a localidade onde se situe o estabelecimento.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto Legislativo Regional n.º 6/2015/A - Diário da República n.º 45/2015, Série I de 2015-03-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-66674011), em vigor a partir de 2015-03-06
