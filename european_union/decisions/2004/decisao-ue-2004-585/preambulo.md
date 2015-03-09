@@ -1,33 +1,9 @@
-de 19 de Julho de 2004
+> 2004D0585 — PT — 09.03.2015 — 002.001
 
-que institui conselhos consultivos regionais no âmbito da política comum das pescas
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-(2004/585/CE)
+[►B](http://publications.europa.eu/resource/celex/32004D0585) [DECISÃO DO CONSELHO](http://publications.europa.eu/resource/celex/32004D0585) [de 19 de Julho de 2004](http://publications.europa.eu/resource/celex/32004D0585) [que institui conselhos consultivos regionais no âmbito da política comum das pescas](http://publications.europa.eu/resource/celex/32004D0585) [(2004/585/CE)](http://publications.europa.eu/resource/celex/32004D0585) (JO L 256, 3.8.2004, p.17)
 
-O CONSELHO DA UNIÃO EUROPEIA,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 37.º,
-
-Tendo em conta a proposta da Comissão,
-
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/42c766af-8fea-4a9f-b825-485ea35e9a19.0018.03/DOC_1#E0001)),
-
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/42c766af-8fea-4a9f-b825-485ea35e9a19.0018.03/DOC_1#E0002)),
-
-(1) O Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da política comum das pescas ([^3^](http://publications.europa.eu/resource/cellar/42c766af-8fea-4a9f-b825-485ea35e9a19.0018.03/DOC_1#E0003)) prevê, designadamente nos artigos 31.º e 32.º, novas formas de participação das partes interessadas na política comum das pescas, através da instituição de conselhos consultivos regionais.
-
-(2) Uma abordagem coerente da criação de conselhos consultivos regionais exige que estes correspondam a unidades de gestão baseadas em critérios biológicos e que o seu número seja limitado, de modo a poderem oferecer pareceres relevantes e ainda por motivos de ordem prática.
-
-(3) Dado que os conselhos consultivos regionais são organizações dirigidas pelas partes interessadas, a sua estrutura deve ser adaptada às características específicas das pescarias e das regiões a que respeitam. Para a instituição dos conselhos consultivos regionais é, no entanto, necessário um quadro geral.
-
-(4) Por razões de eficácia, é necessário limitar a dimensão dos conselhos consultivos regionais, garantindo que neles estejam presentes todos os grupos de interesses envolvidos na política comum das pescas e reconhecendo a primazia dos interesses de pesca, dados os efeitos que têm sobre estes as decisões e políticas de gestão.
-
-(5) A fim de assegurar a coerência das questões de interesse comum para mais do que um conselho consultivo regional, é essencial estabelecer ligações entre os diferentes conselhos consultivos regionais.
-
-(6) Atendendo às funções do Comité Consultivo da Pesca e da Aquicultura, renovado pela Decisão 1999/478/CE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/42c766af-8fea-4a9f-b825-485ea35e9a19.0018.03/DOC_1#E0004)) e composto por representantes de um vasto leque de organizações e interesses europeus, o trabalho dos conselhos consultivos regionais deverá ser coordenado com o do citado comité, aos quais deverão igualmente enviar os seus relatórios.
-
-(7) Para garantir a instituição efectiva dos conselhos consultivos regionais, é indispensável prever um financiamento público para as despesas a que devem fazer face na fase de arranque e para as despesas de interpretação e de tradução.
-
-(8) Sem prejuízo das competências da autoridade orçamental definidas no Tratado, é inserido na presente decisão, para toda a duração das disposições de financiamento, um montante de referência financeira, na acepção do ponto 34 do Acordo Interinstitucional de 6 de Maio de 1999 entre o Parlamento Europeu, o Conselho e a Comissão sobre a disciplina orçamental e a melhoria do processo orçamental ([^5^](http://publications.europa.eu/resource/cellar/42c766af-8fea-4a9f-b825-485ea35e9a19.0018.03/DOC_1#E0005)),
-
-DECIDE:
+- [Regulamento (UE) n.o 1380/2013 do Parlamento Europeu e do Conselho de 11 de dezembro de 2013](http://publications.europa.eu/resource/celex/32013R1380) — L 354 — 22 — 28.12.2013
