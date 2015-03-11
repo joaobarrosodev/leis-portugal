@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Emissão da declaração da qual consta o valor do RABC](artigo-0003.md)
 
-[Artigo 4.º — Microentidade](artigo-0004.md)
+[Artigo 4.º — Microempresa](artigo-0004.md)
 
 [Artigo 5.º — Regime transitório](artigo-0005.md)
 
