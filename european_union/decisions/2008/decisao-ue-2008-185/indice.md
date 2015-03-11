@@ -22,9 +22,13 @@
 
 [Artigo 10.º](artigo-0010.md)
 
-[ANEXO I](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II](anexo-ii/anexo.md)
+[Estados-Membros ou suas regiões indemnes da doença de Aujeszky em que é proibida a vacinação](anexo-i/estados-membros-ou-suas-regioes-indemnes-da-doenca-de-aujesz.md)
+
+## ANEXO II
+
+[Estados-Membros ou suas regiões em que são aplicados programas nacionais de controlo aprovados para a erradicação da doença de Aujeszky](anexo-ii/estados-membros-ou-suas-regioes-em-que-sao-aplicados-program.md)
 
 ## ANEXO III
 
@@ -40,8 +44,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/31ce100f-6e0d-4535-9b77-01d747f4b42b.0018.03/DOC_1#src.E0001)) JO 121 de 29.7.1964, p. 1977/64. Directiva com a última redacção que lhe foi dada pela Decisão 2007/729/CE da Comissão (JO L 294 de 13.11.2007, p. 26).
+> ([^1^](http://publications.europa.eu/resource/cellar/7ded307e-47d5-4bbf-aea3-af8914c9032c.0015.02/DOC_1#src.E0001)) JO 121 de 29.7.1964, p. 1977/64. Directiva com a última redacção que lhe foi dada pela Decisão 2007/729/CE da Comissão (JO L 294 de 13.11.2007, p. 26).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/31ce100f-6e0d-4535-9b77-01d747f4b42b.0018.03/DOC_1#src.E0002)) JO L 215 de 9.8.2001, p. 48. Decisão com a última redacção que lhe foi dada pela Decisão 2007/729/CE.
+> ([^2^](http://publications.europa.eu/resource/cellar/7ded307e-47d5-4bbf-aea3-af8914c9032c.0015.02/DOC_1#src.E0002)) JO L 215 de 9.8.2001, p. 48. Decisão com a última redacção que lhe foi dada pela Decisão 2007/729/CE.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/31ce100f-6e0d-4535-9b77-01d747f4b42b.0018.03/DOC_1#src.E0003)) Ver anexo V.
+> ([^3^](http://publications.europa.eu/resource/cellar/7ded307e-47d5-4bbf-aea3-af8914c9032c.0015.02/DOC_1#src.E0003)) Ver anexo V.
