@@ -48,6 +48,10 @@
 
 [Artigo 15.º — (Organização das listas)](artigo-0015.md)
 
+[Artigo 15.º-A — Composição das listas](artigo-0015-a.md)
+
+[Artigo 15.º-B — Notificação do mandatário](artigo-0015-b.md)
+
 [Artigo 16.º — (Critério de eleição)](artigo-0016.md)
 
 [Artigo 17.º — (Distribuição dos lugares dentro das listas)](artigo-0017.md)
@@ -384,7 +388,21 @@
 
 [Artigo 159.º — (Não cumprimento de outras obrigações impostas por lei)](artigo-0159.md)
 
-## Título VII — Disposições finais e transitórias
+## Título VII — Violação do princípio da paridade
+
+> Aditado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2015 - Diário da República n.º 52/2015, Série I de 2015-03-16](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2015-66761447), em vigor a partir de 2015-03-17
+
+[Artigo 159.º-A — Efeitos da não correção das listas não paritárias](artigo-0159-a.md)
+
+[Artigo 159.º-B — Deveres de divulgação](artigo-0159-b.md)
+
+[Artigo 159.º-C — Divulgação na Internet pela Comissão Nacional de Eleições](artigo-0159-c.md)
+
+[Artigo 159.º-D — Redução da subvenção para as campanhas eleitorais](artigo-0159-d.md)
+
+## Título VIII — Disposições finais e transitórias
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2015 - Diário da República n.º 52/2015, Série I de 2015-03-16](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2015-66761447), em vigor a partir de 2015-03-17
 
 > Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15
 
