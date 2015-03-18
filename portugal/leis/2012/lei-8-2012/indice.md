@@ -12,6 +12,10 @@
 
 [Artigo 4.º — Aumento temporário dos fundos disponíveis](artigo-0004.md)
 
+[Artigo 4.º-A — Reafetação de fundos disponíveis](artigo-0004-a.md)
+
+[Artigo 4.º-B — Reserva](artigo-0004-b.md)
+
 [Artigo 5.º — Assunção de compromissos](artigo-0005.md)
 
 [Artigo 6.º — Compromissos plurianuais](artigo-0006.md)
