@@ -12,11 +12,13 @@
 
 6 - Caso a vistoria inicial não seja convocada no prazo de 40 dias após a receção do pedido de licenciamento, ou não haja decisão relativa ao projeto no prazo referido no n.º 1, o requerente pode recorrer aos tribunais administrativos a fim de obter a condenação da entidade licenciadora à prática de ato devido.
 
-7 - Os projectistas, empreiteiros e responsáveis pela execução dos projectos devem comprovar a existência de seguro de responsabilidade civil que cubra os riscos da respectiva actividade, em montante a definir pela entidade licenciadora.
+7 - (Revogado.)
 
 8 - No caso de não execução da obra no prazo fixado nos termos do n.º 2, a decisão de aprovação do projeto caduca, sem prejuízo de eventual prorrogação do referido prazo pela entidade licenciadora, na sequência de pedido fundamentado apresentado antes do respetivo termo pelo interessado.
 
 9 - A declaração da caducidade prevista no número anterior deve ser precedida de audiência do interessado, nos termos dos artigos 100.º e seguintes do CPA.
+
+> Alterado pelo/a Artigo 63.º do/a [Lei n.º 15/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/15-2015-66528824), em vigor a partir de 2015-03-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 217/2012 - Diário da República n.º 195/2012, Série I de 2012-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2012-175787), em vigor a partir de 2012-11-08
 
