@@ -20,6 +20,8 @@ O espaço aéreo a que se refere [**►C1**](http://publications.europa.eu/resou
 
 — Warszawa FIR,
 
+— Zagreb FIR,
+
 — Finland UIR a sul de 61°30′,
 
 — Hellas UIR,

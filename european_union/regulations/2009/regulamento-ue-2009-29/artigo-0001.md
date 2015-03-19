@@ -10,8 +10,6 @@ b) Aos componentes de bordo das interfaces homem-máquina e procedimentos associ
 
 c) Aos sistemas de comunicação ar-terra, aos seus componentes e procedimentos associados.
 
-3. O presente regulamento aplica-se a todos os voos operados em regime de tráfego aéreo geral em conformidade com as regras de voo por instrumentos no espaço aéreo acima do nível de voo FL 285 definido no Anexo I, parte A.
-
-Além disso, o presente regulamento aplica-se, a partir de 5 de Fevereiro de 2015, a todos os voos que operem como tráfego aéreo geral de acordo com regras de instrumentos de voo no espaço aéreo acima do nível de voo FL 285 definido no Anexo I, parte B.
+3. O presente regulamento aplica-se a todos os voos operados em regime de tráfego aéreo geral em conformidade com as regras de voo por instrumentos no espaço aéreo acima do nível de voo FL 285 definido no anexo I, partes A e B.
 
 4. O presente regulamento aplica-se aos prestadores de serviços de tráfego aéreo a seguir designados («prestadores ATS») que fornecem serviços ao tráfego aéreo geral no espaço aéreo referido no n.º 3, de acordo com as datas de aplicação pertinentes.
