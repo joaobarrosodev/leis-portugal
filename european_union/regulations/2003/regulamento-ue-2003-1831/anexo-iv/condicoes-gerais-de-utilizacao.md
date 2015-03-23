@@ -8,4 +8,6 @@
 
 4. No caso das pré-misturas que contenham aditivos de silagem, os termos «aditivos de silagem» deverão ser claramente acrescentados no rótulo, a seguir a «PRÉ-MISTURA».
 
+5. Os aditivos tecnológicos ou outros produtos ou substâncias contidos em aditivos que consistam em preparações só podem alterar as características físico-químicas da substância ativa da preparação e devem ser utilizados de acordo com as respetivas condições de autorização, caso existam tais disposições.
+
 ---
