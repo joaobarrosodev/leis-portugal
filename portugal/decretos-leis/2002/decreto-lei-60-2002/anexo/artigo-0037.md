@@ -13,3 +13,5 @@
 6 - A CMVM, por sua iniciativa ou a solicitação da sociedade gestora, pode, quando ocorram circunstâncias excepcionais susceptíveis de perturbarem a normal actividade do fundo de investimento ou de porem em risco os legítimos interesses dos investidores, determinar a suspensão da subscrição ou do resgate das unidades de participação do fundo de investimento, a qual produz efeitos imediatos relativamente a todos os pedidos de resgate que, no momento da notificação da suspensão, não tenham sido satisfeitos.
 
 7 - A suspensão do resgate, nos termos do presente artigo, não determina a suspensão simultânea da subscrição, mas a subscrição de unidades de participação só pode efectuar-se mediante declaração escrita do participante de que tomou prévio conhecimento da suspensão do resgate.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26

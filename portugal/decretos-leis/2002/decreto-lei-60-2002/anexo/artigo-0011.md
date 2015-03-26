@@ -13,3 +13,5 @@ d) Conceder crédito, incluindo prestação de garantias, por conta própria;
 e) Adquirir, por conta própria, imóveis que não sejam indispensáveis à sua instalação e funcionamento ou à prossecução do seu objecto social;
 
 f) Efectuar, por conta própria, vendas a descoberto sobre valores mobiliários.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26

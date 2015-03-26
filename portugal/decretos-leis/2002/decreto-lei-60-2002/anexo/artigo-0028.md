@@ -25,3 +25,5 @@ f) Entidades de cujos órgãos de administração ou de direcção ou de cujo co
 6 - O arrendamento ou outras formas de exploração onerosa de imóveis do fundo de investimento que tenham como contraparte as entidades referidas no n.º 3 apenas se pode verificar dentro das condições e limites estabelecidos em regulamento da CMVM.
 
 7 - A sociedade gestora deve conhecer as relações previstas no n.º 3.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26

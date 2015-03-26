@@ -7,3 +7,5 @@
 3 - O valor patrimonial das unidades de participação é divulgado no dia seguinte ao do seu apuramento através de publicação nos termos previstos no presente diploma, bem como nos locais e através dos meios previstos para a comercialização das unidades de participação do fundo de investimento.
 
 4 - A CMVM pode definir, por regulamento, os termos e condições em que as sociedades gestoras podem publicitar, sob qualquer forma, medidas ou índices de rendibilidade e risco dos fundos de investimento e as regras a que obedecerá o cálculo dessas medidas ou índices.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26

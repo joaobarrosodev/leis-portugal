@@ -15,3 +15,5 @@ d) O preço de subscrição deve ser definido pela sociedade gestora, com base e
 3 - A redução do capital apenas se pode verificar em caso de reembolso das unidades de participação dos participantes que se tenham manifestado contra a prorrogação da duração do fundo de investimento e em casos excepcionais, devidamente justificados pela sociedade gestora, devendo ser respeitadas, com as devidas adaptações, as condições previstas nas alíneas b), c) e d) do número anterior.
 
 4 - A CMVM pode definir, por regulamento, os termos de divulgação da informação contida no parecer do auditor, nos relatórios de avaliação considerados para efeitos dos aumentos e reduções do capital do fundo de investimento e noutros elementos de informação.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26

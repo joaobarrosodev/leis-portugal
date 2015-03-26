@@ -18,9 +18,15 @@
 
 ## Anexo
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
+
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
+
 #### Secção I — Dos fundos de investimento imobiliário
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 [Artigo 1.º — Âmbito](anexo/artigo-0001.md)
 
@@ -33,6 +39,8 @@
 [Artigo 5.º — Domicílio](anexo/artigo-0005.md)
 
 #### Secção II — Da sociedade gestora
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 [Artigo 6.º — Administração dos fundos](anexo/artigo-0006.md)
 
@@ -48,11 +56,15 @@
 
 #### Secção III — Do depositário
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
+
 [Artigo 12.º — Requisitos](anexo/artigo-0012.md)
 
 [Artigo 13.º — Funções](anexo/artigo-0013.md)
 
 #### Secção IV — Relações entre a sociedade gestora e o depositário
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 [Artigo 14.º — Separação e independência](anexo/artigo-0014.md)
 
@@ -62,17 +74,25 @@
 
 #### Secção V — Das entidades colocadoras e da subcontratação
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
+
 [Artigo 17.º — Entidades comercializadoras](anexo/artigo-0017.md)
 
 [Artigo 18.º — Subcontratação](anexo/artigo-0018.md)
 
 #### Secção VI — Da divulgação de informações
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
+
 [Artigo 19.º — Meios de divulgação](anexo/artigo-0019.md)
 
 ### Capítulo II — Acesso e exercício da actividade
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
+
 #### Secção I — Acesso à actividade
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 [Artigo 20.º — Autorização dos fundos](anexo/artigo-0020.md)
 
@@ -81,6 +101,8 @@
 [Artigo 21.º-A — Eficácia das alterações aos contratos](anexo/artigo-0021-a.md)
 
 #### Secção II — Do exercício da actividade em geral
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 [Artigo 22.º — Regulamento de gestão](anexo/artigo-0022.md)
 
@@ -104,11 +126,15 @@
 
 #### Secção III — Regime financeiro
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
+
 [Artigo 31.º — Contas dos fundos](anexo/artigo-0031.md)
 
 [Artigo 32.º — Prestação de informações](anexo/artigo-0032.md)
 
 #### Secção IV — Das vicissitudes dos fundos
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 [Artigo 33.º — Fusão, cisão e transformação](anexo/artigo-0033.md)
 
@@ -117,6 +143,8 @@
 [Artigo 35.º — Liquidação compulsiva](anexo/artigo-0035.md)
 
 ### Capítulo III — Dos fundos de investimento imobiliário abertos
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 [Artigo 36.º — Subscrições e resgates](anexo/artigo-0036.md)
 
@@ -129,6 +157,8 @@
 [Artigo 40.º — Liquidação](anexo/artigo-0040.md)
 
 ### Capítulo IV — Dos fundos de investimento imobiliário fechados
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 [Artigo 41.º — Administração](anexo/artigo-0041.md)
 
@@ -147,6 +177,8 @@
 [Artigo 48.º — Fundos de investimento fechados de subscrição particular](anexo/artigo-0048.md)
 
 ### Capítulo V — Das entidades comercializadoras e da subcontratação
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 13/2005 - Diário da República n.º 5/2005, Série I-A de 2005-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2005-456834), em vigor a partir de 2005-01-12
 
@@ -174,9 +206,13 @@
 
 ### Capítulo VII — Sociedades de investimento imobiliário
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
 #### Secção I — Sociedades de investimento imobiliário
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
@@ -193,6 +229,8 @@
 [Artigo 58.º-F — Fundos próprios](anexo/artigo-0058-f.md)
 
 #### Secção II — Acesso e exercício da actividade
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 
@@ -215,6 +253,8 @@
 [Artigo 58.º-P — Liquidação e partilha](anexo/artigo-0058-p.md)
 
 ### Capítulo VIII — Supervisão e regulamentação
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 

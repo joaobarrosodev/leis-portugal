@@ -16,4 +16,6 @@ d) Vicissitudes a que estão sujeitos os fundos de investimento, em particular n
 
 4 - A dispensa a que se refere o número anterior deve ser devidamente fundamentada, designadamente no que respeita ao seu carácter instrumental e necessário para a protecção dos interesses dos participantes, e prever a sua duração, até ao limite máximo de três meses, renovável por igual período, podendo ser acompanhada de deveres de informação acessórios à CMVM e aos participantes e ser revogada a todo o tempo.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, 1º Suplemento, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), em vigor a partir de 2008-10-12

@@ -9,3 +9,5 @@
 4 - Durante o período de liquidação, mantêm-se as obrigações de prestação de informações referidas no artigo 32.º, devendo ser enviada mensalmente à CMVM uma memória explicativa da evolução do processo de liquidação do fundo.
 
 5 - O valor final de liquidação do fundo de investimento é divulgado pela sociedade gestora, nos locais e através dos meios previstos para a comercialização das unidades de participação do fundo de investimento, no decurso dos cinco dias subsequentes ao seu apuramento definitivo, devendo as contas de liquidação do fundo de investimento ser enviadas à CMVM dentro do mesmo prazo.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26

@@ -17,3 +17,5 @@ f) O valor, modo de cálculo e condições de cobrança das comissões referidas
 2 - Em casos excepcionais, devidamente fundamentados pela sociedade gestora, pode a CMVM permitir a prorrogação do prazo referido na alínea d) do número anterior.
 
 3 - Os participantes podem exigir o resgate das unidades de participação de um fundo de investimento aberto mediante solicitação dirigida ao depositário.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
