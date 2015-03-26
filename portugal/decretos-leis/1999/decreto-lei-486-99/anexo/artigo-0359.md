@@ -12,11 +12,11 @@ d) Investidores qualificados referidos nas alíneas a) a f) do n.º 1 do artigo 
 
 e) Fundos de garantia e sistemas de indemnização dos investidores e respectivas entidades gestoras;
 
-f) Auditores e sociedades de notação de risco, registados na CMVM;
+f) Auditores registados na CMVM;
 
 g) Sociedades de titularização de créditos;
 
-h) Sociedades de capital de risco;
+h) Sociedades de capital de risco, sociedades de empreendedorismo social e sociedades de investimento alternativo especializado;
 
 i) Entidades que se proponham a celebrar ou mediar contratos de seguro ligados a fundos de investimento ou a comercializar contratos de adesão individual a fundos de pensões abertos, no âmbito destas actividades;
 
@@ -27,6 +27,8 @@ k) Outras pessoas que exerçam, a título principal ou acessório, actividades r
 2 - As pessoas ou entidades que exerçam actividades de carácter transnacional ficam sujeitas à supervisão da CMVM sempre que essas actividades tenham alguma conexão relevante com mercados regulamentados, sistemas de negociação multilateral, operações ou instrumentos financeiros sujeitos à lei portuguesa.
 
 3 - As entidades sujeitas à supervisão da CMVM devem prestar-lhe toda a colaboração solicitada.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 

@@ -14,6 +14,10 @@ c) Estender a suspensão ou a exclusão a todos os mercados regulamentados e sis
 
 4 - (Revogado).
 
+5 - A CMVM pode ordenar à entidade gestora de mercado regulamentado ou de sistema de negociação multilateral que proceda à suspensão ou exclusão de instrumentos financeiros da negociação quando tal seja solicitado pelo Banco de Portugal nos casos previstos na lei.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

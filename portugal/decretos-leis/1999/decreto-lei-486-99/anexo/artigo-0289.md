@@ -6,7 +6,19 @@ a) Os serviços e actividades de investimento em instrumentos financeiros;
 
 b) Os serviços auxiliares dos serviços e actividades de investimento;
 
-c) A gestão de instituições de investimento colectivo e o exercício das funções de depositário dos valores mobiliários que integram o património dessas instituições.
+c) A gestão das seguintes instituições de investimento coletivo:
+
+i) Organismos de investimento coletivo em valores mobiliários;
+
+ii) Organismos de investimento alternativo em valores mobiliários e organismos de investimento em ativos não financeiros;
+
+iii) Organismos de investimento imobiliário;
+
+iv) Organismos de investimento em capital de risco, organismos de empreendedorismo social e organismos de investimento alternativo especializado; e
+
+v) Fundos de titularização de créditos;
+
+d) O exercício das funções de depositário dos instrumentos financeiros que integram o património das instituições de investimento coletivo referidas na alínea anterior.
 
 2 - Só os intermediários financeiros podem exercer, a título profissional, actividades de intermediação financeira.
 
@@ -33,6 +45,8 @@ i) Às pessoas que exercem, a título principal, algum dos serviços enumerados 
 4 - O disposto nos artigos 294.º-A a 294.º-D, n.os 3 a 10 do artigo 306.º, artigos 306.º-A a 306.º-D, 309.º-D, 314.º a 314.º-D, 317.º a 317.º-D e capítulos II e III não é aplicável à atividade de gestão do investimento de instituições de investimento coletivo.
 
 5 - Sem prejuízo do disposto no número anterior, o disposto nos n.os 2 a 4 do artigo 305.º-A, artigos 305.º-B, 305.º-C, n.º 3 do artigo 305.º-D, artigos 305.º-E, 307.º a 307.º-B, 308.º a 308.º-C, 309.º-G e 310.º a 316.º não é aplicável às sociedades de investimento mobiliário e às sociedades de investimento imobiliário heterogeridas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07, produz efeitos a partir de 2013-09-07
 
