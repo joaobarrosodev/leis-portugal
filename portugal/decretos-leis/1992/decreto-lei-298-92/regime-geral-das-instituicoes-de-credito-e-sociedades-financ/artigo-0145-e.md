@@ -1,13 +1,41 @@
-###### Artigo 145.º-E — Administração
+###### Artigo 145.º-E — Medidas de resolução
 
-1 - Os administradores designados pelo Banco de Portugal nos termos do disposto no n.º 2 do artigo anterior são remunerados pela instituição e, para além dos poderes e deveres conferidos pela lei e pelos estatutos aos membros do órgão de administração, têm, ainda, os seguintes:
+1 - O Banco de Portugal pode aplicar as seguintes medidas de resolução:
 
-a) Os poderes e deveres previstos no n.º 2 do artigo 145.º;
+a) Alienação parcial ou total da atividade;
 
-b) O poder de executar as decisões adoptadas pelo Banco de Portugal ao abrigo dos artigos 145.º-F a 145.º-I, sem necessidade de obter o prévio consentimento dos accionistas da instituição de crédito.
+b) Transferência parcial ou total da atividade para instituições de transição;
 
-2 - Os administradores nomeados exercem as suas funções pelo prazo que o Banco de Portugal determinar, no máximo de um ano, podendo este prazo ser prorrogado por iguais períodos.
+c) Segregação e transferência parcial ou total da atividade para veículos de gestão de ativos;
 
-3 - É aplicável, com as devidas adaptações, o disposto nos n.os 3, 4 e 6 a 10 do artigo 145.º
+d) Recapitalização interna.
+
+2 - O Banco de Portugal pode aplicar as medidas de resolução previstas no número anterior se estiverem preenchidos os seguintes requisitos:
+
+a) Tenha sido declarado pelo Banco de Portugal, no exercício das suas funções de autoridade de supervisão ou de resolução, que uma instituição de crédito está em risco ou em situação de insolvência;
+
+b) Não seja previsível que a situação de insolvência seja evitada num prazo razoável através do recurso a medidas executadas pela própria instituição de crédito, da aplicação de medidas de intervenção corretiva ou do exercício dos poderes previstos no artigo 145.º-I;
+
+c) As medidas de resolução sejam necessárias e proporcionais à prossecução de alguma das finalidades previstas no n.º 1 do artigo 145.º-C; e
+
+d) A entrada em liquidação da instituição de crédito, por força da revogação da autorização para o exercício da sua atividade, não permita atingir com maior eficácia as finalidades previstas no n.º 1 do artigo 145.º-C.
+
+3 - Para efeitos do disposto na alínea a) do número anterior, considera-se que uma instituição de crédito está em risco ou em situação de insolvência quando se verifique uma das seguintes circunstâncias:
+
+a) A instituição de crédito deixar de cumprir os requisitos para a manutenção da autorização para o exercício da sua atividade ou existirem fundadas razões para considerar que, a curto prazo, a instituição deixa de os cumprir, possibilitando a revogação da autorização, nomeadamente porque apresentou ou provavelmente apresentará prejuízos suscetíveis de absorver, totalmente, os seus fundos próprios ou uma parte significativa dos mesmos;
+
+b) Os ativos da instituição de crédito serem inferiores aos seus passivos ou existirem fundadas razões para considerar que o são a curto prazo;
+
+c) A instituição de crédito estar impossibilitada de cumprir as suas obrigações ou haver fundadas razões para considerar que a curto prazo o possa ficar;
+
+d) Seja necessária a concessão de apoio financeiro público extraordinário, exceto quando esse apoio, destinado a prevenir ou conter uma perturbação grave da economia e preservar a estabilidade financeira, consista na:
+
+i) Concessão pelo Estado de garantias pessoais ao cumprimento das obrigações assumidas em contratos de financiamento, incluindo em operações de crédito junto do Banco de Portugal e em novas emissões de obrigações;
+
+ii) Realização de operações de capitalização com recurso ao investimento público, desde que não se verifique, no momento em que o apoio financeiro público extraordinário é concedido, alguma das circunstâncias referidas nas alíneas a) a c) ou no n.º 2 do artigo 145.º-I.
+
+4 - A aplicação de medidas de resolução não depende da prévia aplicação de medidas de intervenção corretiva nem prejudica a sua aplicação em qualquer momento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

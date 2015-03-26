@@ -1,33 +1,35 @@
-###### Artigo 116.º-I — Plano de atividades de supervisão
+###### Artigo 116.º-I — Avaliação do plano de recuperação de grupo
 
-1 - O Banco de Portugal adota, pelo menos anualmente, um plano de atividades de supervisão para as instituições de crédito, o qual tem em consideração o processo de análise e avaliação previsto no artigo 116.º-A e inclui:
+1 - O Banco de Portugal, como autoridade de supervisão responsável pelo exercício da supervisão em base consolidada, em conjunto com as autoridades de supervisão responsáveis pela supervisão das filiais da empresa-mãe na União Europeia e com as autoridades de supervisão das sucursais significativas, na medida em que isso seja relevante para essas sucursais, após consulta das autoridades de supervisão referidas no artigo 135.º-B, deve analisar o plano de recuperação de grupo, tendo em vista verificar se foi cumprido o disposto no artigo anterior.
 
-a) A indicação da forma como tenciona desempenhar as suas tarefas e afetar os seus recursos;
+2 - A análise referida no número anterior é feita, com as devidas adaptações, de acordo com o procedimento e critérios previstos nos artigos 116.º-F e 116.º-G e tem em conta o impacto potencial das medidas de recuperação para a estabilidade financeira em todos os Estados membros da União Europeia onde o grupo exerce a sua atividade.
 
-b) A identificação das instituições de crédito que devem ser objeto de uma supervisão reforçada e as medidas tomadas para essa supervisão nos termos do n.º 3;
+3 - O Banco de Portugal, como autoridade de supervisão responsável pelo exercício da supervisão em base consolidada ou como autoridade de supervisão de alguma filial de uma empresa-mãe na União Europeia, deve procurar, no prazo de 120 dias a partir da data da entrega do plano de recuperação de grupo nos termos do disposto no artigo anterior, tomar uma decisão conjunta com as demais autoridades de supervisão relevantes, sobre:
 
-c) Um plano para as inspeções nas instalações das instituições de crédito, incluindo das respetivas sucursais e filiais estabelecidas noutros Estados-Membros da União Europeia.
+a) A análise e a avaliação do plano de recuperação de grupo;
 
-2 - O plano de atividades de supervisão deve abranger as instituições de crédito que:
+b) A necessidade de elaborar planos de recuperação individuais para as instituições de crédito que façam parte do grupo; e
 
-a) Apresentem resultados dos respetivos testes de esforço a que se referem as alíneas a) e g) do n.º 1 do artigo 116.º-B e o artigo 116.º-J, ou resultados do processo de análise e avaliação ao abrigo do artigo 116.º-A, que indiquem riscos significativos para a sua solidez financeira ou infrações às disposições constantes do presente regime e do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+c) A aplicação das medidas referidas nos n.os 4 a 6 do artigo 116.º-F e no artigo 116.º-G.
 
-b) Representem riscos sistémicos para o sistema financeiro;
+4 - O Banco de Portugal pode solicitar à Autoridade Bancária Europeia que auxilie as autoridades de supervisão no processo de decisão conjunta referido no número anterior.
 
-c) O Banco de Portugal considere necessário incluir.
+5 - O Banco de Portugal, como autoridade de supervisão responsável pela supervisão em base consolidada, na falta de uma decisão conjunta das autoridades de supervisão sobre as matérias referidas no n.º 3, toma uma decisão individual sobre essas questões, no prazo de 120 dias a contar da data de apresentação do plano, tendo em conta os pareceres e as reservas expressos pelas demais autoridades de supervisão e notifica a empresa-mãe na União Europeia e as restantes autoridades de supervisão da sua decisão.
 
-3 - Caso seja considerado adequado ao abrigo do artigo 116.º-A, são tomadas, em especial, as seguintes medidas:
+6 - O Banco de Portugal, como autoridade de supervisão responsável pela supervisão de filiais do grupo, na falta de uma decisão conjunta das autoridades de supervisão no prazo de 120 dias a contar da data de apresentação do plano de recuperação, toma uma decisão individual sobre:
 
-a) Aumento do número ou da frequência das inspeções in loco da instituição de crédito;
+a) A necessidade de elaborar planos de recuperação específicos para as instituições de crédito sujeitas à sua supervisão; e
 
-b) Presença permanente do Banco de Portugal na instituição de crédito;
+b) A aplicação das medidas a que se referem os n.os 4 a 6 do artigo 116.º-F e o artigo 116.º-G, ao nível das filiais.
 
-c) Reporte de informação adicional ou mais frequente por parte da instituição de crédito;
+7 - Se, antes do final dos prazos previstos no n.º 5 ou no número anterior, ou da adoção de uma decisão conjunta, qualquer das autoridades de supervisão envolvidas tiver submetido à Autoridade Bancária Europeia uma questão sobre alguma das matérias previstas nas alíneas a) a c) do n.º 2 do artigo 116.º-G, nos termos do disposto no artigo 19.º do Regulamento (UE) n.º 1093/2010, do Parlamento Europeu e do Conselho, de 24 de novembro, o Banco de Portugal, como autoridade de supervisão responsável pela supervisão em base consolidada ou de autoridade de supervisão de alguma das filiais da empresa-mãe na União Europeia, deve aguardar pela decisão a adotar pela Autoridade Bancária Europeia e decide de acordo com a mesma.
 
-d) Revisão adicional ou mais frequente dos planos operacionais, estratégicos ou de negócio da instituição de crédito;
+8 - Na falta de uma decisão da Autoridade Bancária Europeia no prazo de 30 dias, aplica-se a decisão do Banco de Portugal, nos casos previstos nos n.os 5 e 6.
 
-e) Inspeções temáticas para controlo de riscos específicos de ocorrência provável.
+9 - O Banco de Portugal pode tomar uma decisão conjunta com as demais autoridades de supervisão não discordantes relativamente à decisão conjunta nos termos do disposto no n.º 6.
 
-4 - A adoção de um plano de atividades de supervisão pelo Banco de Portugal não obsta a que as autoridades competentes dos Estados-Membros de acolhimento procedam, numa base casuística, a verificações e inspeções in loco das atividades realizadas pelas sucursais das instituições de crédito com sede em Portugal.
+10 - A decisão conjunta a que se referem o n.º 3 e o número anterior, e as decisões individuais tomadas pelas autoridades de supervisão na falta da decisão conjunta referida nos n.os 5 a 8, são reconhecidas como definitivas pelo Banco de Portugal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

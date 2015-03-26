@@ -4,21 +4,25 @@
 
 a) As instituições de crédito com sede em Portugal autorizadas a receber depósitos;
 
-b) As instituições de crédito com sede em países que não sejam membros da Comunidade Europeia, relativamente aos depósitos captados pelas suas sucursais em Portugal, salvo se esses depósitos estiverem cobertos por um sistema de garantia do país de origem em termos que o Banco de Portugal considere equivalentes aos proporcionados pelo Fundo e sem prejuízo de acordos bilaterais existentes sobre a matéria;
+b) As instituições de crédito com sede em países que não sejam membros da União Europeia, relativamente aos depósitos captados pelas suas sucursais em Portugal, salvo se esses depósitos estiverem cobertos por um sistema de garantia do país de origem em termos que o Banco de Portugal considere equivalentes aos proporcionados pelo Fundo, designadamente no que respeita ao âmbito de cobertura e ao limite da garantia, e sem prejuízo de acordos bilaterais existentes sobre a matéria;
 
-c) Até 31 de Dezembro de 1999, as instituições de crédito constantes do anexo III da Directiva n.º 94/19/CE, do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativamente aos depósitos captados pelas suas sucursais em Portugal.
+c) (Revogada.)
 
 2 - (Revogado.)
 
-3 - As instituições de crédito referidas no número anterior ficarão sujeitas às normas legais e regulamentares relativas ao Fundo.
+3 - (Revogado.)
 
-4 - O Banco de Portugal definirá, por aviso e com observância dos princípios estabelecidos nos artigos 160.º a 162.º, as condições segundo as quais as instituições de crédito referidas no n.º 2 poderão participar no Fundo e dele ser excluídas.
+4 - (Revogado.)
 
-5 - Se uma das instituições de crédito mencionadas no n.º 2 for excluída do Fundo, os depósitos efectuados nas suas sucursais anteriormente à data da exclusão continuarão por ele garantidos até à data dos seus próximos vencimentos.
+5 - (Revogado.)
 
 6 - O Fundo de Garantia de Depósitos coopera com outros organismos ou instituições que desempenhem funções análogas às suas no âmbito da garantia de depósitos, designadamente no que respeita à garantia de depósitos captados em Portugal por sucursais de instituições de crédito com sede noutros Estados membros ou captados noutros Estados membros por sucursais de instituições de crédito com sede em Portugal.
 
 7 - Rege-se por lei especial a garantia dos depósitos captados pelas caixas de crédito agrícola mútuo pertencentes ao Sistema Integrado do Crédito Agrícola Mútuo.
+
+8 - Caso uma instituição de crédito deixe de ser participante do Fundo deve, no prazo de 30 dias a contar do momento da cessação da participação, informar os respetivos depositantes de tal facto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 

@@ -1,23 +1,33 @@
-###### Artigo 116.º-E — Poderes adicionais
+###### Artigo 116.º-E — Obrigações simplificadas na elaboração dos planos de recuperação
 
-1 - Se, a partir da análise dos planos de recuperação ou de resolução, o Banco de Portugal detectar a existência de quaisquer constrangimentos de natureza legal ou operacional, ou resultantes do modelo de negócio adoptado pela instituição de crédito, à potencial aplicação de medidas de intervenção correctiva ou de resolução pode exigir a remoção desses constrangimentos, no prazo que fixar, com o objectivo de assegurar que as funções económicas essenciais com potencial impacto sistémico sejam preservadas, em caso de necessidade, através da respectiva cisão, no quadro da aplicação de medidas de resolução.
+1 - O Banco de Portugal pode estabelecer que determinadas instituições de crédito estejam sujeitas a obrigações simplificadas relativamente a certos aspetos do plano de recuperação, nomeadamente o respetivo conteúdo e a frequência da sua atualização.
 
-2 - Para efeitos do disposto no número anterior, o Banco de Portugal pode determinar, sem prejuízo da competência dos órgãos sociais da instituição de crédito, que a mesma adopte, entre outras, as seguintes providências:
+2 - Na determinação das obrigações simplificadas previstas no número anterior, o Banco de Portugal considera cumulativamente os seguintes critérios referentes à instituição de crédito, salvaguardando o princípio da proporcionalidade:
 
-a) Alteração da sua organização jurídico-societária ou do grupo em que se insere;
+a) Natureza jurídica;
 
-b) Alteração da sua estrutura operacional ou do grupo em que se insere;
+b) Estrutura acionista;
 
-c) Separação jurídica, ao nível do grupo em que se insere, entre as actividades financeiras e não financeiras;
+c) Prestação dos serviços e exercício das atividades de investimento a que se refere o artigo 199.º-A;
 
-d) Segregação entre as actividades previstas nas alíneas a) a c) do n.º 1 do artigo 4.º e as restantes actividades das instituições de crédito;
+d) Participação num sistema de proteção institucional ou noutros sistemas de solidariedade mutualizados;
 
-e) Restrição ou limitação das suas actividades, operações ou redes de balcões;
+e) Dimensão e importância sistémica, de acordo com o disposto nas alíneas a) e b) do n.º 2 do artigo 138.º-B;
 
-f) Redução do risco inerente às suas actividades, produtos e sistemas;
+f) Perfil de risco e modelo de negócio;
 
-g) Imposição de reportes adicionais.
+g) Âmbito, substituibilidade e complexidade das suas atividades, serviços ou operações desenvolvidos;
 
-3 - Se a instituição de crédito exercer uma actividade de intermediação financeira, o Banco de Portugal comunica à Comissão do Mercado de Valores Mobiliários as providências adoptadas, que possam ter impacto no desenvolvimento da actividade de intermediação financeira.
+h) Grau de interligação com outras instituições ou com o sistema financeiro em geral.
+
+3 - O Banco de Portugal pode dispensar, por aviso, as caixas de crédito agrícola mútuo associadas da Caixa Central de Crédito Agrícola Mútuo da apresentação de planos de recuperação nos termos do disposto no artigo anterior, devendo esta apresentar o plano de recuperação tendo por referência o Sistema Integrado do Crédito Agrícola Mútuo.
+
+4 - O Banco de Portugal pode especificar, por aviso, o modelo de análise dos critérios referidos no n.º 2 e os procedimentos de determinação de obrigações simplificadas.
+
+5 - O Banco de Portugal pode a qualquer momento revogar a decisão de aplicação de obrigações simplificadas relativas a certos aspetos do plano de recuperação nos termos do disposto nos n.os 1 e 3.
+
+6 - Sempre que o Banco de Portugal adote uma decisão nos termos do disposto nos n.os 1 ou 3, informa a Autoridade Bancária Europeia desse facto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

@@ -1,4 +1,4 @@
-###### Artigo 122.º-A — Cooperação com autoridades de supervisão de outros Estados-Membros da União Europeia
+###### Artigo 122.º-A — Cooperação com autoridades de supervisão de outros Estados Membros da União Europeia
 
 1 - No exercício das suas funções de supervisão de instituições de crédito que atuem, nomeadamente através de uma sucursal, em mais do que um Estado-Membro da União Europeia que não seja o da sua sede, o Banco de Portugal deve colaborar com as autoridades de supervisão competentes, podendo trocar informações relativas à estrutura de administração e à estrutura acionista de instituições de crédito, bem como todas as informações suscetíveis de facilitar a supervisão, nomeadamente em matéria de liquidez, solvabilidade, garantia de depósitos, limites aos grandes riscos, outros fatores que possam influenciar o risco sistémico que a instituição de crédito representa, organização administrativa e contabilística, e controlo interno, nomeadamente para a identificação de uma sucursal significativa.
 

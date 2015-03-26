@@ -2,9 +2,9 @@
 
 1 - São sociedades financeiras:
 
-a) As empresas de investimento referidas no artigo 4.º-A;
+a) As empresas de investimento referidas nas alíneas a) a d) e g) do n.º 1 do artigo 4.º-A;
 
-b) As instituições financeiras referidas nas subalíneas ii) e iv) da alínea s) do artigo 2.º-A, nas quais se incluem:
+b) As instituições financeiras referidas nas subalíneas ii) e iv) da alínea z) do artigo 2.º-A, nas quais se incluem:
 
 i) As sociedades financeiras de crédito;
 
@@ -44,11 +44,13 @@ j) [Revogada.]
 
 l) Outras empresas que, correspondendo à definição de sociedade financeira, sejam como tal qualificadas pela lei.
 
-2 - É também sociedade financeira a FINANGESTE -Empresa Financeira de Gestão e Desenvolvimento, S. A.
+2 - É também sociedade financeira a FINANGESTE - Empresa Financeira de Gestão e Desenvolvimento, S. A.
 
 3 - Para efeitos deste diploma, não se consideram sociedades financeiras as empresas de seguros, as sociedades gestoras de fundos de pensões e as sociedades de investimento mobiliário e imobiliário.
 
 4 - Rege-se por legislação especial a atividade das casas de penhores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

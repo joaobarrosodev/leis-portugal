@@ -1,13 +1,41 @@
-###### Artigo 145.º-N — Meios contenciosos e interesse público
+###### Artigo 145.º-N — Aplicação da medida de alienação parcial ou total da atividade
 
-1 - Sem prejuízo do disposto no artigo 12.º, as decisões do Banco de Portugal que adoptem medidas de resolução estão sujeitas aos meios processuais previstos na legislação do contencioso administrativo, com ressalva das especialidades previstas nos números seguintes, considerando os interesses públicos relevantes que determinam a sua adopção.
+1 - A alienação é efetuada em condições comerciais e tem em conta as circunstâncias do caso concreto, a avaliação a que se refere o artigo 145.º-H e os princípios, regras e orientações da União Europeia em matéria de auxílios de Estado.
 
-2 - Gozam de legitimidade activa em processo cautelar apenas os detentores de participações que atinjam, individualmente ou em conjunto, pelo menos 10 % do capital ou dos direitos de voto da instituição visada.
+2 - Caso a alienação da titularidade das ações ou títulos representativos do capital social da instituição de crédito objeto de resolução resulte na aquisição ou no aumento de participação qualificada pelo adquirente, o Banco de Portugal efetua a apreciação a que se refere o artigo 103.º de forma tempestiva e em conjunto com a decisão a que se refere o n.º 1 do artigo anterior de modo a não atrasar a alienação e não colocar em causa as finalidades previstas no n.º 1 do artigo 145.º-C.
 
-3 - A apreciação de matérias que careçam de demonstração por prova pericial, relativas à valorização dos activos e passivos que são objecto ou estejam envolvidos nas medidas de resolução adoptadas, é efectuada no processo principal.
+3 - Após a alienação prevista no n.º 1 do artigo anterior, o Banco de Portugal pode, a todo o tempo:
 
-4 - O Banco de Portugal pode, em execução de sentenças anulatórias de quaisquer actos praticados no âmbito do presente capítulo, invocar causa legítima de inexecução, nos termos conjugados do n.º 2 do artigo 175.º e do artigo 163.º do Código do Processo dos Tribunais Administrativos, iniciando-se, nesse caso, de imediato, o procedimento tendente à fixação da indemnização devida de acordo com os trâmites previstos nos artigos 178.º e 166.º daquele mesmo Código.
+a) Alienar outros direitos e obrigações e a titularidade de outras ações ou títulos representativos do capital social da instituição de crédito objeto de resolução;
 
-5 - Notificado nos termos e para os efeitos do n.º 1 do artigo 178.º do Código do Processo dos Tribunais Administrativos, o Banco de Portugal comunica ao interessado e ao tribunal os relatórios das avaliações de activos efectuadas por entidades independentes em seu poder que tenham sido requeridos com vista à adopção das medidas previstas no presente capítulo.
+b) Devolver à instituição de crédito objeto de resolução direitos e obrigações que haviam sido alienados a um adquirente, mediante autorização deste, ou devolver a titularidade de ações ou outros títulos representativos do capital social da instituição de crédito objeto de resolução aos respetivos titulares no momento da decisão prevista no n.º 1 do artigo anterior, não podendo a instituição de crédito objeto de resolução ou aqueles titulares opor-se a essa devolução e procedendo-se, se necessário, ao acerto da contrapartida fixada no momento da alienação.
+
+4 - Sem prejuízo do disposto no n.º 7, não podem ser alienados quaisquer direitos de crédito sobre a instituição de crédito objeto de resolução detidos por pessoas e entidades que, nos dois anos anteriores à data da aplicação da medida de resolução, tenham tido participação, direta ou indireta, igual ou superior a 2 % do capital social da instituição crédito ou tenham sido membros do órgão de administração da instituição de crédito, salvo se ficar demonstrado que não estiveram, por ação ou omissão, na origem das dificuldades financeiras da instituição de crédito e que não contribuíram, por ação ou omissão, para o agravamento de tal situação.
+
+5 - Sem prejuízo do disposto no n.º 4 do artigo 145.º-L, o produto da alienação reverte para:
+
+a) Os acionistas ou titulares de outros títulos representativos do capital social da instituição de crédito objeto de resolução, caso a alienação tenha sido efetuada através da alienação da titularidade das ações ou de títulos representativos do seu capital social;
+
+b) A instituição de crédito objeto de resolução, caso a alienação tenha sido realizada através da alienação de parte ou da totalidade de direitos e obrigações.
+
+6 - A decisão que determine a alienação prevista no n.º 1 do artigo anterior produz, por si só, o efeito de transmissão da titularidade dos direitos e obrigações transferidos da instituição de crédito objeto de resolução para o adquirente, sendo este considerado, para todos os efeitos legais e contratuais, como sucessor nos direitos e obrigações alienados.
+
+7 - A eventual alienação parcial dos direitos e obrigações não deve prejudicar a cessão integral das posições contratuais da instituição de crédito objeto de resolução, com transmissão das responsabilidades associadas aos elementos do ativo transferidos, nomeadamente no caso de contratos de garantia financeira, de operações de titularização ou de outros contratos que contenham cláusulas de compensação e de novação.
+
+8 - A decisão que determine a alienação prevista no n.º 1 do artigo anterior produz efeitos independentemente de qualquer disposição legal ou contratual em contrário, sendo título bastante para o cumprimento de qualquer formalidade legal relacionada com a alienação.
+
+9 - A decisão de alienação prevista no n.º 1 do artigo anterior não depende do consentimento dos acionistas ou titulares de outros títulos representativos do capital social da instituição de crédito objeto de resolução, das partes em contratos relacionados com os direitos e obrigações a alienar nem de quaisquer terceiros, não podendo constituir fundamento para o exercício de direitos de vencimento antecipado, resolução, denúncia, oposição à renovação ou alteração de condições estipulados nos contratos em causa.
+
+10 - O adquirente, sucedendo à instituição de crédito objeto de resolução, exerce os direitos relativos à participação e acesso aos sistemas de pagamentos, de compensação e liquidação, aos mercados de valores mobiliários, aos sistemas de indemnização dos investidores e aos sistemas de garantia de depósitos, bem como à participação e adesão a outros sistemas ou associações de natureza pública ou privada, necessários ao desenvolvimento da atividade transferida, não podendo o exercício desses direitos ser negado com fundamento na ausência ou insuficiência de notação de risco do adquirente por uma agência de notação de risco.
+
+11 - O exercício dos direitos previstos no número anterior inclui todos os serviços, funcionalidades e operações de que a instituição de crédito objeto de resolução dispunha no momento da aplicação da medida de resolução prevista no n.º 1 do artigo anterior.
+
+12 - Se o adquirente não reunir os critérios de participação ou de adesão em qualquer um dos sistemas referidos no n.º 10, os respetivos direitos são exercidos pelo adquirente durante um período fixado pelo Banco de Portugal, não superior a 24 meses, prorrogável mediante requerimento do adquirente ao Banco de Portugal.
+
+13 - Sem prejuízo do disposto na secção v do presente capítulo, os acionistas e credores da instituição de crédito objeto de resolução, e outros credores cujos direitos e obrigações não sejam alienados, não têm qualquer direito sobre os direitos e obrigações alienados.
+
+14 - Se da alienação prevista no n.º 1 do artigo anterior decorrer uma operação de concentração nos termos da legislação aplicável em matéria de concorrência, esta operação pode realizar-se antes de ter sido objeto de uma decisão de não oposição por parte da Autoridade da Concorrência, sem prejuízo das medidas que sejam posteriormente determinadas por esta Autoridade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

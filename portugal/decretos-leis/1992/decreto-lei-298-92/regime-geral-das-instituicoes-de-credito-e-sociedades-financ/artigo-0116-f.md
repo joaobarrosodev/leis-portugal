@@ -1,49 +1,25 @@
-###### Artigo 116.º-F — Dever de comunicação
+###### Artigo 116.º-F — Avaliação do plano de recuperação
 
-1 - Quando uma instituição de crédito se encontre, por qualquer razão, em situação de desequilíbrio financeiro, ou em risco de o ficar, o órgão de administração ou de fiscalização deve comunicar imediatamente o facto ao Banco de Portugal.
+1 - O Banco de Portugal avalia o plano de recuperação no prazo de 180 dias a contar da sua apresentação, tendo em vista aferir se foi cumprido o disposto no artigo 116.º-D, bem como se é expectável que:
 
-2 - Os órgãos de administração e de fiscalização da instituição de crédito devem igualmente comunicar ao Banco de Portugal a verificação de alguma das seguintes situações, ainda que considerem que tal possa não ter impacto no equilíbrio financeiro da instituição:
+a) A execução dos mecanismos propostos possa razoavelmente manter ou restabelecer a viabilidade e a situação financeira da instituição de crédito ou do grupo a que pertence, tendo em conta as medidas preparatórias ou adotadas por cada instituição;
 
-a) Risco de violação de normas e limites prudenciais, nomeadamente dos níveis mínimos de adequação de fundos próprios correspondentes ao rácio de solvabilidade e ao rácio Core Tier 1;
+b) O plano e as opções específicas aí contempladas possam ser executados de forma rápida e eficaz em situações de esforço financeiro, evitando ao máximo efeitos adversos significativos no sistema financeiro, incluindo cenários que levem outras instituições de crédito a executar planos de recuperação em simultâneo.
 
-b) Diminuição anormal dos saldos de depósitos;
+2 - O Banco de Portugal consulta as autoridades de supervisão dos Estados membros da União Europeia em que estejam estabelecidas sucursais significativas, na medida em que isso seja relevante para essas sucursais.
 
-c) Desvalorização materialmente relevante dos activos da instituição ou perdas materialmente relevantes em outros compromissos da instituição, ainda que sem reconhecimento imediato nas demonstrações financeiras;
+3 - Ao avaliar o plano de recuperação, o Banco de Portugal tem em conta, nomeadamente, a adequação da estrutura de capital e de financiamento da instituição de crédito relativamente ao grau de complexidade da sua estrutura organizativa e do seu perfil de risco e se o plano de recuperação contém medidas suscetíveis de afetar negativamente a resolubilidade da instituição de crédito.
 
-d) Risco de incapacidade de a instituição dispor de meios líquidos para cumprir as suas obrigações, à medida que as mesmas se vencem;
+4 - O Banco de Portugal pode determinar, a qualquer momento, a prestação de informações complementares que considere relevantes para a avaliação do plano de recuperação em causa.
 
-e) Dificuldades de financiamento para satisfação das respectivas necessidades de disponibilidades líquidas;
+5 - Se o Banco de Portugal considerar que existem deficiências significativas no plano de recuperação, designadamente a não inclusão ou incompletude de alguns dos elementos de informação previstos nos n.os 2 e 5 do artigo 116.º-D ou a inclusão de indicadores concretos a que se refere a alínea t) do n.º 2 do mesmo artigo que não mereçam a concordância do Banco de Portugal, ou constrangimentos significativos à execução do plano, notifica a instituição de crédito ou a empresa-mãe do grupo desse facto e determina, ouvida a instituição, que esta apresente, no prazo de 60 dias, prorrogável por 30 dias com a aprovação do Banco de Portugal, um plano revisto que demonstre de que forma essas deficiências ou constrangimentos são resolvidos.
 
-f) Dificuldades na disponibilização de fundos por parte dos accionistas para efeitos de realização de um aumento de capital social, quando este seja necessário ou conveniente para dar cumprimento a requisitos legais ou regulamentares;
+6 - Caso o Banco de Portugal considere, após análise das informações complementares prestadas pela instituição de crédito nos termos do disposto no n.º 4 e do plano revisto apresentado nos termos do número anterior, que se mantêm deficiências significativas no plano, pode determinar às instituições de crédito a introdução, num prazo razoável, de alterações específicas ao plano que considere necessárias para assegurar o adequado cumprimento do objetivo subjacente à elaboração do plano de recuperação nos termos do disposto no n.º 1 do artigo 116.º-D.
 
-g) Verificação de alterações legais ou regulamentares, em Portugal ou no estrangeiro, com impacto relevante na actividade da instituição;
+7 - As instituições de crédito devem dar cumprimento à determinação do Banco de Portugal prevista no número anterior através da apresentação de um plano de recuperação alterado, no prazo de 30 dias, que contemple as alterações específicas determinadas pelo mesmo.
 
-h) Ocorrência de eventos com potencial impacto negativo relevante nos resultados ou no capital próprio, nomeadamente os relacionados com:
+8 - O prazo previsto no n.º 1 suspende-se enquanto não forem prestadas as informações complementares, nos termos do disposto no n.º 4 e quando não seja dado cumprimento às determinações do Banco de Portugal previstas nos n.os 5 e 6.
 
-i) A incapacidade de uma contraparte cumprir os seus compromissos financeiros perante a instituição, incluindo possíveis restrições à transferência de pagamentos do exterior;
-
-ii) Movimentos desfavoráveis no preço de mercado de instrumentos financeiros valorizados ao justo valor, provocados, nomeadamente, por flutuações em taxas de juro, taxas de câmbio, cotações de acções, spreads de crédito ou preços de mercadorias;
-
-iii) Movimentos adversos nas taxas de juro de elementos da carteira bancária, por via de desfasamentos de maturidades ou de prazos de refixação das taxas de juro, da ausência de correlação perfeita entre as taxas recebidas e pagas nos diferentes instrumentos ou da existência de opções incorporadas em instrumentos financeiros do balanço ou elementos extrapatrimoniais;
-
-iv) Movimentos adversos nas taxas de câmbio de elementos da carteira bancária, provocados por alterações nas taxas de câmbio utilizadas na conversão para a moeda funcional ou pela alteração da posição competitiva da instituição devido a variações significativas das taxas de câmbio;
-
-v) Falhas na análise, processamento ou liquidação das operações, fraudes internas e externas ou inoperacionalidade das infra-estruturas;
-
-i) Movimentos adversos nas responsabilidades com pensões e outros benefícios pós-emprego, bem como no valor patrimonial dos fundos de pensões utilizados no financiamento dessas responsabilidades, quando associados a planos de benefício definido;
-
-j) Existência de contingências materialmente relevantes de natureza fiscal ou reputacional, ou resultantes da aplicação de medidas ou sanções por parte de autoridades administrativas ou judiciais, em Portugal ou no estrangeiro.
-
-3 - Os membros dos órgãos de administração e de fiscalização estão individualmente obrigados à comunicação referida nos números anteriores, devendo fazê-la por si próprios se o órgão a que pertencem a omitir ou a diferir.
-
-4 - Sem prejuízo de outros deveres de comunicação ou participação estabelecidos na lei, o órgão de fiscalização ou qualquer membro dos órgãos de administração ou de fiscalização, bem como os titulares de participações qualificadas devem ainda comunicar de imediato ao Banco de Portugal qualquer irregularidade grave de que tomem conhecimento relacionada com a administração, organização contabilística e fiscalização interna da instituição de crédito e que seja susceptível de a colocar em situação de desequilíbrio financeiro.
-
-5 - O dever de comunicação previsto nos números anteriores subsiste após a cessação das funções em causa ou da titularidade da participação qualificada, relativamente a factos verificados durante o exercício de tais funções ou a titularidade da respectiva participação.
-
-6 - Na sequência de comunicações efectuadas, o Banco de Portugal pode solicitar, a todo o tempo, quaisquer informações que considere necessárias, as quais devem ser prestadas no prazo fixado para o efeito.
-
-7 - O cumprimento dos deveres de comunicação constitui excepção ao dever de segredo previsto no artigo 79.º, caso envolva revelação dos factos ou elementos previstos no n.º 1 do referido artigo.
-
-8 - O Banco de Portugal pode definir, por instrução, critérios para a aplicação do disposto no n.º 2 do presente artigo.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

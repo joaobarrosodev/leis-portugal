@@ -1,23 +1,25 @@
-###### Artigo 145.º-C — Aplicação de medidas de resolução
+###### Artigo 145.º-C — Finalidades das medidas de resolução
 
-1 - Quando uma instituição de crédito não cumpra, ou esteja em risco sério de não cumprir, os requisitos para a manutenção da autorização para o exercício da sua actividade, o Banco de Portugal pode aplicar as seguintes medidas de resolução, se tal for indispensável para a prossecução de qualquer das finalidades previstas no artigo 145.º-A:
+1 - Na aplicação de medidas de resolução, o Banco de Portugal prossegue as seguintes finalidades:
 
-a) Alienação parcial ou total da actividade a outra instituição autorizada a desenvolver a actividade em causa;
+a) Assegurar a continuidade da prestação dos serviços financeiros essenciais para a economia;
 
-b) Transferência, parcial ou total, da actividade a um ou mais bancos de transição.
+b) Prevenir a ocorrência de consequências graves para a estabilidade financeira, nomeadamente prevenindo o contágio entre entidades, incluindo às infraestruturas de mercado, e mantendo a disciplina no mercado;
 
-2 - As medidas de resolução são aplicadas caso o Banco de Portugal considere não ser previsível que a instituição de crédito consiga, num prazo apropriado, executar as acções necessárias para regressar a condições adequadas de solidez e de cumprimento dos rácios prudenciais.
+c) Salvaguardar os interesses dos contribuintes e do erário público, minimizando o recurso a apoio financeiro público extraordinário;
 
-3 - Para efeitos do disposto no n.º 1, considera-se que uma instituição de crédito está em risco sério de não cumprir os requisitos para a manutenção da autorização para o exercício da sua actividade quando, entre outros factos atendíveis cuja relevância o Banco de Portugal apreciará à luz das finalidades enunciadas no artigo 145.º-A, se verifique alguma das seguintes situações:
+d) Proteger os depositantes cujos depósitos sejam garantidos pelo Fundo de Garantia de Depósitos e os investidores cujos créditos sejam cobertos pelo Sistema de Indemnização aos Investidores;
 
-a) A instituição de crédito tiver tido prejuízos ou haja fundadas razões para considerar que a curto prazo possa vir a ter prejuízos susceptíveis de consumir o respectivo capital social;
+e) Proteger os fundos e os ativos detidos pelas instituições de crédito em nome e por conta dos seus clientes e a prestação dos serviços de investimento relacionados.
 
-b) Os activos da instituição de crédito se tornem inferiores ou haja fundadas razões para considerar que a curto prazo se tornem inferiores às respectivas obrigações;
+2 - O Banco de Portugal determina as medidas de resolução que melhor permitam atingir as finalidades previstas no número anterior, cuja relevância deve ser apreciada à luz da natureza e circunstâncias do caso concreto.
 
-c) A instituição de crédito estiver impossibilitada de cumprir as suas obrigações, ou haja fundadas razões para considerar que a curto prazo o possa ficar.
+3 - (Revogado.)
 
-4 - A aplicação de medidas de resolução não depende da prévia aplicação de medidas de intervenção correctiva.
+4 - (Revogado.)
 
-5 - A aplicação de uma medida de resolução não prejudica a possibilidade de aplicação, a qualquer momento, de uma ou mais medidas de intervenção correctiva.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

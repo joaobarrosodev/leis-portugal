@@ -1,20 +1,40 @@
-###### Artigo 116.º-G — Participação de irregularidades
+###### Artigo 116.º-G — Desadequação do plano de recuperação
 
-1 - As instituições de crédito devem implementar meios específicos, independentes e autónomos adequados de receção, tratamento e arquivo das participações de irregularidades graves relacionadas com a sua administração, organização contabilística e fiscalização interna e de indícios sérios de infrações a deveres previstos no presente Regime Geral ou no Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013.
+1 - Se a instituição de crédito não apresentar um plano de recuperação revisto ou se o Banco de Portugal considerar que nele não se corrigem adequadamente as deficiências ou os potenciais constrangimentos à sua execução prejudicais para os objetivos referidos no n.º 1 do artigo anterior e que não é possível corrigi-los através de alterações específicas nos termos do disposto no n.º 6 do mesmo artigo, o Banco de Portugal exige à instituição que indique, num prazo razoável, as alterações que pode introduzir na sua atividade para corrigir aquelas deficiências e constrangimentos.
 
-2 - Os meios referidos no número anterior garantem a confidencialidade das participações recebidas e a proteção dos dados pessoais do denunciante e do suspeito da prática da infração, nos termos da Lei n.º 67/98, de 26 de outubro.
+2 - Se a instituição de crédito não indicar as alterações no prazo fixado ou se o Banco de Portugal entender que estas não são adequadas, o Banco de Portugal pode determinar-lhe, sem prejuízo da competência dos órgãos sociais da instituição, a execução das medidas que considere necessárias, tendo em consideração a gravidade das deficiências ou constrangimentos identificados e o impacto dessas medidas na sua atividade, nomeadamente:
 
-3 - As pessoas que, por virtude das funções que exerçam na instituição de crédito, nomeadamente nas áreas de auditoria interna, de gestão de riscos ou de controlo do cumprimento das obrigações legais e regulamentares (compliance), tomem conhecimento de qualquer irregularidade grave relacionada com a administração, organização contabilística e fiscalização interna da instituição de crédito ou de indícios de infração a deveres previstos no presente Regime Geral ou no Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, que seja suscetível de a colocar em situação de desequilíbrio financeiro, têm o dever de as participar ao órgão de fiscalização, nos termos e com as salvaguardas estabelecidas no presente artigo.
+a) A redução do perfil de risco, incluindo o risco de liquidez;
 
-4 - As participações recebidas nos termos dos números anteriores são analisadas, sendo preparado um relatório fundamentado, que deve conter as medidas adotadas ou a justificação para a não adoção de quaisquer medidas.
+b) Medidas tempestivas de reforço de fundos próprios;
 
-5 - As participações efetuadas ao abrigo do presente artigo, bem como os relatórios a que elas deem lugar, devem ser conservados em papel ou noutro suporte duradouro que permita a reprodução integral e inalterada da informação, pelo prazo de cinco anos, sendo-lhes aplicável o disposto no artigo 120.º
+c) A alteração da estratégia de financiamento de modo a reforçar a resiliência das linhas de negócio estratégicas e funções críticas;
 
-6 - As participações efetuadas ao abrigo dos números anteriores não podem, por si só, servir de fundamento à instauração pela instituição de crédito de qualquer procedimento disciplinar, civil ou criminal relativamente ao autor da participação, exceto se as mesmas forem deliberada e manifestamente infundadas.
+d) A revisão da estratégia empresarial, nomeadamente alterando a organização jurídico-societária, a estrutura de governo ou a estrutura operacional, ou as do grupo em que a instituição que se insere;
 
-7 - As instituições de crédito devem apresentar ao Banco de Portugal um relatório anual com a descrição dos meios referidos no n.º 1 e com indicação sumária das participações recebidas e do respectivo processamento.
+e) A separação jurídica, ao nível do grupo em que a instituição se insere, entre as atividades financeiras e as atividades não financeiras;
 
-8 - O Banco de Portugal aprova a regulamentação necessária para assegurar a implementação das normas previstas no presente artigo.
+f) Na medida em que for possível, a segregação das atividades previstas nas alíneas a) a c) do n.º 1 do artigo 4.º das restantes atividades da instituição;
+
+g) A restrição das atividades, operações ou redes de balcões;
+
+h) A redução do risco inerente às suas atividades, produtos e sistemas;
+
+i) A comunicação da informação adicional ao Banco de Portugal.
+
+3 - O disposto no número anterior não preclude a possibilidade de aplicação pelo Banco de Portugal de qualquer medida de intervenção corretiva prevista no artigo 141.º
+
+4 - Se a instituição de crédito exercer uma atividade de intermediação financeira ou emitir instrumentos financeiros admitidos à negociação em mercado regulamentado, o Banco de Portugal comunica à Comissão do Mercado de Valores Mobiliários as medidas determinadas que possam ter impacto no exercício dessas atividades.
+
+5 - (Revogado.)
+
+6 - (Revogado.)
+
+7 - (Revogado.)
+
+8 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

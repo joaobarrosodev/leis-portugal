@@ -1,41 +1,59 @@
 ###### Artigo 141.º — Medidas de intervenção correctiva
 
-1 - Quando uma instituição de crédito não cumpra, ou esteja em risco de não cumprir, normas legais ou regulamentares que disciplinem a sua actividade, o Banco de Portugal pode determinar, no prazo que fixar, a aplicação de uma ou mais das seguintes medidas, tendo em conta os princípios gerais enunciados no artigo 139.º:
+1 - Quando uma instituição de crédito não cumpra, ou esteja em risco de não cumprir, normas legais ou regulamentares que disciplinem a sua atividade, o Banco de Portugal pode determinar a aplicação das seguintes medidas, num prazo que considere adequado, tendo em conta os princípios gerais enunciados no artigo 139.º:
 
-a) As medidas correctivas previstas no artigo 116.º-C;
+a) Elaboração e apresentação, pelo órgão de administração da instituição de crédito, de um programa de ação que identifique e proponha soluções calendarizadas tendo em vista assegurar o cumprimento ou eliminar o risco de não cumprir normas legais ou regulamentares que disciplinem a sua atividade;
 
-b) Apresentação de um plano de reestruturação pela instituição em causa, nos termos do artigo 142.º;
+b) A execução, pelo órgão de administração, de mecanismos ou medidas estabelecidos no plano de recuperação ou a atualização, nos termos do disposto no n.º 7 do artigo 116.º-D, do referido plano quando as circunstâncias que motivaram a intervenção corretiva sejam distintas dos pressupostos previstos no plano de recuperação inicial e a execução de mecanismos ou medidas previstos no plano de recuperação atualizado, dentro de um prazo específico, tendo em vista assegurar o cumprimento ou eliminar o risco de não cumprir normas legais ou regulamentares que disciplinem a sua atividade.
 
-c) Suspensão ou substituição de um ou mais membros dos órgãos de administração ou de fiscalização da instituição, estando aqueles obrigados a fornecer todas as informações e a prestar a colaboração que lhes seja solicitada pelo Banco de Portugal;
+c) As medidas corretivas previstas no artigo 116.º-C;
 
-d) Designação de uma comissão de fiscalização ou de um fiscal único, nos termos do artigo 143.º;
+d) Apresentação de um plano de reestruturação pela instituição de crédito em causa, nos termos do disposto no artigo 142.º;
 
-e) Restrições à concessão de crédito e à aplicação de fundos em determinadas espécies de activos, em especial no que respeite a operações realizadas com filiais, com entidade que seja a empresa-mãe da instituição ou com filiais desta, bem como com entidades sediadas em jurisdições offshore;
+e) Designação de uma comissão de fiscalização ou de um fiscal único, nos termos do disposto no artigo 143.º;
 
-f) Restrições à recepção de depósitos, em função das respectivas modalidades e da remuneração;
+f) Restrições à concessão de crédito e à aplicação de fundos em determinadas espécies de ativos, em especial no que respeite a operações realizadas com filiais, com a sua empresa-mãe ou com filiais desta, bem como com entidades sediadas em ordenamentos jurídicos offshore;
 
-g) Imposição da constituição de provisões especiais;
+g) Restrições à receção de depósitos, em função das respetivas modalidades e da remuneração;
 
-h) Proibição ou limitação da distribuição de dividendos;
+h) Imposição da constituição de provisões especiais;
 
-i) Sujeição de certas operações ou de certos actos à aprovação prévia do Banco de Portugal.
+i) Proibição ou limitação da distribuição de dividendos;
 
-j) Imposição de reportes adicionais;
+j) Sujeição de certas operações ou de certos atos à aprovação prévia do Banco de Portugal;
 
-k) Apresentação de um plano de alteração das condições da dívida pela instituição em causa, para efeitos de negociação com os respectivos credores;
+k) Imposição de comunicação de informações adicionais;
 
-l) Realização de uma auditoria a toda e ou a parte da actividade da instituição, por entidade independente designada pelo Banco de Portugal, a expensas da instituição;
+l) Apresentação pela instituição de crédito de um plano para a negociação da reestruturação da dívida com os respetivos credores, de acordo com o plano de recuperação, se aplicável;
 
-m) Requerimento, a todo o tempo, da convocação da assembleia geral da instituição e a apresentação de propostas de deliberação.
+m) Realização de uma auditoria a toda ou a parte da atividade da instituição de crédito, por entidade independente designada pelo Banco de Portugal, a expensas da instituição;
 
-2 - Para efeitos da apreciação do risco previsto no número anterior, são consideradas, entre outras circunstâncias atendíveis cuja relevância o Banco de Portugal aprecia à luz dos princípios gerais enunciados no artigo 139.º, as seguintes situações:
+n) Requerimento, a todo o tempo, ao presidente da mesa da assembleia geral de convocação de uma assembleia geral com determinada ordem do dia e propostas de deliberação, ou, em caso de incumprimento dessa determinação, a convocação da assembleia geral pelo Banco de Portugal;
 
-a) Risco de incumprimento dos níveis mínimos de adequação dos fundos próprios correspondentes ao rácio de solvabilidade e ao rácio Core Tier 1;
+o) Alterações nas estruturas legais ou operacionais da instituição de crédito;
+
+p) Alterações nas estruturas funcionais da instituição de crédito, nomeadamente pela eliminação ou alteração de cargos de direção de topo ou pela cessação da afetação a esse cargo dos respetivos titulares;
+
+q) Alteração na estratégia de gestão da instituição de crédito;
+
+r) Realização de inspeções no local visando reunir a informação necessária para atualizar o plano de resolução e preparar a eventual resolução da instituição de crédito, bem como para avaliar os seus ativos, passivos e elementos extrapatrimoniais nos termos do disposto no artigo 145.º-I;
+
+s) Destituição e substituição de membros dos órgãos de administração e de fiscalização quando, por qualquer motivo, deixem de estar preenchidos os requisitos de idoneidade, qualificação profissional, independência ou disponibilidade, previstos no artigo 30.º;
+
+t) Realização de contactos, pela instituição de crédito em causa, com possíveis adquirentes dos seus direitos e obrigações, que constituam ativos, passivos, elementos extrapatrimoniais e ativos sob gestão da instituição, ou da titularidade das ações ou outros títulos representativos do seu capital social, com vista à preparação da eventual aplicação da medida de resolução prevista no artigo 145.º-M.
+
+2 - Para efeitos da apreciação do risco previsto no número anterior, releva o facto de a instituição de crédito incumprir ou existirem elementos objetivos que permitam concluir que a instituição deixa, no curto prazo, de cumprir as normas legais ou regulamentares que disciplinam a sua atividade, sendo consideradas, entre outras circunstâncias atendíveis cuja relevância o Banco de Portugal aprecia à luz dos princípios gerais enunciados no artigo 139.º, as seguintes situações:
+
+a) Risco de incumprimento dos níveis mínimos regulamentares de adequação de fundos próprios;
 
 b) Dificuldades na situação de liquidez que possam pôr em risco o regular cumprimento das obrigações da instituição de crédito;
 
-c) O órgão de administração da instituição de crédito ter deixado de oferecer garantias de gestão sã e prudente;
+c) O sistema de governo ou o órgão de administração da instituição de crédito terem deixado de oferecer garantias de gestão sã e prudente;
 
 d) A organização contabilística ou o sistema de controlo interno da instituição de crédito apresentarem insuficiências graves que não permitam avaliar devidamente a situação patrimonial da instituição.
+
+3 - Os titulares de cargos de direção de topo, ou de outros cargos, que tenham cessado funções nos termos do disposto na alínea p) do n.º 1 devem fornecer de imediato todas as informações, bem como prestar a colaboração que lhes seja exigida pelo Banco de Portugal ou pela instituição de crédito quando esta o considere necessário.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

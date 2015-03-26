@@ -396,7 +396,7 @@
 
 [Artigo 115.º-C — Política de remuneração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-c.md)
 
-[Artigo 115.º-D — Remunerações em instituições de crédito que beneficiem de intervenção excecional do Estado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-d.md)
+[Artigo 115.º-D — Remunerações em instituições de crédito que beneficiem de apoio financeiro público extraordinário](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-d.md)
 
 [Artigo 115.º-E — Componente variável da remuneração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0115-e.md)
 
@@ -456,29 +456,69 @@
 
 [Artigo 116.º-C — Medidas correctivas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-c.md)
 
-[Artigo 116.º-D — Planos de recuperação e resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-d.md)
+[Artigo 116.º-D — Planos de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-d.md)
 
-[Artigo 116.º-E — Poderes adicionais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-e.md)
+[Artigo 116.º-E — Obrigações simplificadas na elaboração dos planos de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-e.md)
 
-[Artigo 116.º-F — Dever de comunicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-f.md)
+[Artigo 116.º-F — Avaliação do plano de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-f.md)
 
-[Artigo 116.º-G — Participação de irregularidades](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-g.md)
+[Artigo 116.º-G — Desadequação do plano de recuperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-g.md)
 
-[Artigo 116.º-H — Participação de infrações ao Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-h.md)
+[Artigo 116.º-H — Plano de recuperação de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-h.md)
 
-[Artigo 116.º-I — Plano de atividades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-i.md)
+[Artigo 116.º-I — Avaliação do plano de recuperação de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-i.md)
 
-[Artigo 116.º-J — Testes de esforço](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-j.md)
+[Artigo 116.º-J — Plano de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-j.md)
 
-[Artigo 116.º-K — Revisão contínua da autorização para utilização de métodos internos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-k.md)
+[Artigo 116.º-K — Plano de resolução de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-k.md)
 
-[Artigo 116.º-L — Aplicação de medidas de supervisão a instituições de crédito com perfis de risco semelhantes](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-l.md)
+[Artigo 116.º-L — Âmbito do plano de resolução de grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-l.md)
 
-[Artigo 116.º-M — Requisitos específicos de liquidez](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-m.md)
+[Artigo 116.º-M — Deveres de comunicação de informação para elaboração dos planos de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-m.md)
 
-[Artigo 116.º-N — Requisitos específicos de publicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-n.md)
+[Artigo 116.º-N — Dispensa parcial do dever de comunicação de informação para elaboração dos planos de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-n.md)
 
-[Artigo 116.º-O — Coerência das revisões, avaliações e medidas de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-o.md)
+[Artigo 116.º-O — Avaliação da resolubilidade de instituições de crédito e grupos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-o.md)
+
+[Artigo 116.º-P — Poderes para eliminar ou mitigar constrangimentos à resolubilidade das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-p.md)
+
+[Artigo 116.º-Q — Poderes para eliminar ou mitigar constrangimentos à resolubilidade de grupos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-q.md)
+
+[Artigo 116.º-R — Âmbito do contrato de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-r.md)
+
+[Artigo 116.º-S — Objeto e conteúdo do contrato de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-s.md)
+
+[Artigo 116.º-T — Autorização da proposta de contrato de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-t.md)
+
+[Artigo 116.º-U — Aprovação da proposta de contrato pelos acionistas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-u.md)
+
+[Artigo 116.º-V — Condições para prestação de apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-v.md)
+
+[Artigo 116.º-W — Decisão de prestar e de aceitar apoio financeiro intragrupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-w.md)
+
+[Artigo 116.º-X — Oposição das autoridades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-x.md)
+
+[Artigo 116.º-Y — Divulgação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-y.md)
+
+[Artigo 116.º-Z — Dever de comunicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-z.md)
+
+[Artigo 116.º-AA — Participação de irregularidades](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-aa.md)
+
+[Artigo 116.º-AB — Participação de infrações ao Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-ab.md)
+
+[Artigo 116.º-AC — Plano de atividades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-ac.md)
+
+[Artigo 116.º-AD — Testes de esforço](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-ad.md)
+
+[Artigo 116.º-AE — Revisão contínua da autorização para utilização de métodos internos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-ae.md)
+
+[Artigo 116.º-AF — Aplicação de medidas de supervisão a instituições de crédito com perfis de risco semelhantes](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-af.md)
+
+[Artigo 116.º-AG — Requisitos específicos de liquidez](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-ag.md)
+
+[Artigo 116.º-AH — Requisitos específicos de publicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-ah.md)
+
+[Artigo 116.º-AI — Coerência das revisões, avaliações e medidas de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-ai.md)
 
 [Artigo 117.º — Sociedades gestoras de participações sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117.md)
 
@@ -500,7 +540,7 @@
 
 [Artigo 122.º — Instituições de crédito autorizadas em outros Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0122.md)
 
-[Artigo 122.º-A — Cooperação com autoridades de supervisão de outros Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0122-a.md)
+[Artigo 122.º-A — Cooperação com autoridades de supervisão de outros Estados Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0122-a.md)
 
 [Artigo 123.º — Deveres das instituições autorizadas em outros Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0123.md)
 
@@ -664,7 +704,9 @@
 
 [Artigo 140.º — Aplicação das medidas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0140.md)
 
-### Capítulo II — Intervenção correctiva
+### Capítulo II — Intervenção corretiva e administração provisória
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
@@ -676,47 +718,147 @@
 
 [Artigo 144.º — Regime de resolução ou liquidação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0144.md)
 
-### Capítulo III — Administração provisória
+[Artigo 145.º — Suspensão ou destituição dos membros dos órgãos de administração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145.md)
+
+[Artigo 145.º-A — Designação de administradores provisórios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-a.md)
+
+[Artigo 145.º-B — Coordenação das medidas de intervenção corretiva e designação de administradores provisórios em grupos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-b.md)
+
+### Capítulo III — Resolução
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
-[Artigo 145.º — Suspensão do órgão de administração e nomeação de administração provisória](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145.md)
+#### Secção I — Finalidades, princípios orientadores e requisitos
 
-### Capítulo IV — Resolução
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+[Artigo 145.º-C — Finalidades das medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-c.md)
+
+[Artigo 145.º-D — Princípios orientadores da aplicação de medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-d.md)
+
+[Artigo 145.º-E — Medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-e.md)
+
+[Artigo 145.º-F — Cessação de funções dos órgãos sociais e direção de topo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-f.md)
+
+[Artigo 145.º-G — Administradores designados pelo Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-g.md)
+
+[Artigo 145.º-H — Avaliação para efeitos de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-h.md)
+
+#### Secção II — Redução ou conversão de instrumentos de fundos próprios
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+[Artigo 145.º-I — Poderes de redução ou de conversão de instrumentos de fundos próprios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-i.md)
+
+[Artigo 145.º-J — Procedimento geral](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-j.md)
+
+[Artigo 145.º-K — Aplicação em base consolidada](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-k.md)
+
+#### Secção III — Medidas de resolução
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+[Artigo 145.º-L — Princípios gerais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-l.md)
+
+[Artigo 145.º-M — Alienação parcial ou total da atividade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-m.md)
+
+[Artigo 145.º-N — Aplicação da medida de alienação parcial ou total da atividade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-n.md)
+
+[Artigo 145.º-O — Transferência parcial ou total da atividade para instituições de transição](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-o.md)
+
+[Artigo 145.º-P — Constituição da instituição de transição](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-p.md)
+
+[Artigo 145.º-Q — Património e financiamento da instituição de transição](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-q.md)
+
+[Artigo 145.º-R — Cessação da atividade da instituição de transição](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-r.md)
+
+[Artigo 145.º-S — Segregação de ativos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-s.md)
+
+[Artigo 145.º-T — Património, financiamento e cessação da atividade do veículo de gestão de ativos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-t.md)
+
+[Artigo 145.º-U — Recapitalização interna (bail-in)](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-u.md)
+
+[Artigo 145.º-V — Aplicação da medida de recapitalização interna](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-v.md)
+
+[Artigo 145.º-W — Plano de reorganização do negócio](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-w.md)
+
+[Artigo 145.º-X — Disposições complementares para a medida de recapitalização interna](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-x.md)
+
+[Artigo 145.º-Y — Requisito mínimo de fundos próprios e créditos elegíveis para a recapitalização interna](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-y.md)
+
+[Artigo 145.º-Z — Requisito mínimo de fundos próprios e créditos elegíveis aplicável a grupos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-z.md)
+
+[Artigo 145.º-AA — Financiamento das medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-aa.md)
+
+#### Secção IV — Poderes de resolução
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+[Artigo 145.º-AB — Poderes de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ab.md)
+
+#### Secção V — Salvaguardas
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+[Artigo 145.º-AC — Obrigações cobertas e contratos de financiamento estruturado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ac.md)
+
+[Artigo 145.º-AD — Contratos de garantia financeira, convenções de compensação e convenções de compensação e de novação (netting agreements)](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ad.md)
+
+[Artigo 145.º-AE — Garantias reais das obrigações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ae.md)
+
+[Artigo 145.º-AF — Sistemas de pagamentos, compensação e liquidação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-af.md)
+
+#### Secção VI — Resolução de grupos transfronteiriços
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+[Artigo 145.º-AG — Colégios de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ag.md)
+
+[Artigo 145.º-AH — Colégios de resolução europeus](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ah.md)
+
+[Artigo 145.º-AI — Aplicação de medidas de resolução a uma filial do grupo ou revogação da sua autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ai.md)
+
+[Artigo 145.º-AJ — Aplicação de medidas de resolução a uma empresa-mãe do grupo ou revogação da sua autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-aj.md)
+
+[Artigo 145.º-AK — Apoio financeiro à resolução de um grupo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ak.md)
+
+#### Secção VII — Relações com países terceiros
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+[Artigo 145.º-AL — Reconhecimento e execução dos procedimentos de resolução de países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-al.md)
+
+[Artigo 145.º-AM — Resolução de sucursais estabelecidas em Portugal de instituições de crédito autorizadas num país terceiro](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-am.md)
+
+[Artigo 145.º-AN — Cooperação com as autoridades dos países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-an.md)
+
+[Artigo 145.º-AO — Troca de informações sujeitas a dever de segredo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ao.md)
+
+#### Secção VIII — Outras disposições
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+[Artigo 145.º-AP — Deveres gerais das instituições de crédito objeto de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ap.md)
+
+[Artigo 145.º-AQ — Regime de liquidação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-aq.md)
+
+[Artigo 145.º-AR — Meios contenciosos e interesse público](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-ar.md)
+
+[Artigo 145.º-AS — Avaliações e cálculo de indemnizações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-as.md)
+
+[Artigo 145.º-AT — Notificações, comunicações e divulgação das medidas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-at.md)
+
+[Artigo 145.º-AU — Regime fiscal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-au.md)
+
+### Capítulo IV — Disposições Comuns
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
-[Artigo 145.º-A — Finalidades das medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-a.md)
-
-[Artigo 145.º-B — Princípio orientador da aplicação de medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-b.md)
-
-[Artigo 145.º-C — Aplicação de medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-c.md)
-
-[Artigo 145.º-D — Suspensão dos órgãos de administração e fiscalização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-d.md)
-
-[Artigo 145.º-E — Administração](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-e.md)
-
-[Artigo 145.º-F — Alienação total ou parcial da actividade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-f.md)
-
-[Artigo 145.º-G — Transferência parcial ou total da actividade para bancos de transição](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-g.md)
-
-[Artigo 145.º-H — Património e financiamento do banco de transição](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-h.md)
-
-[Artigo 145.º-I — Alienação do património do banco de transição](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-i.md)
-
-[Artigo 145.º-J — Outras providências](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-j.md)
-
-[Artigo 145.º-L — Convenções de compensação e de novação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-l.md)
-
-[Artigo 145.º-M — Regime de liquidação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-m.md)
-
-[Artigo 145.º-N — Meios contenciosos e interesse público](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-n.md)
-
-[Artigo 145.º-O — Avaliações e cálculo de indemnizações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-o.md)
-
-### Capítulo V — Disposições comuns
-
-> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
+[Artigo 145.º-AV — Normas de aplicação imediata sobre obrigações contratuais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-av.md)
 
 [Artigo 146.º — Carácter urgente das medidas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0146.md)
 
@@ -730,7 +872,7 @@
 
 [Artigo 151.º — Filiais referidas no artigo 18.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0151.md)
 
-[Artigo 152.º — Empresas-mãe de instituições de crédito e empresas de investimento sujeitas a supervisão em base consolidada](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0152.md)
+[Artigo 152.º — Instituições financeiras e companhias financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0152.md)
 
 [Artigo 153.º — Sucursais de instituições não comunitárias](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153.md)
 
@@ -740,7 +882,7 @@
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
-[Artigo 153.º-B — Criação e natureza do Fundo de Resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-b.md)
+[Artigo 153.º-B — Natureza do Fundo de Resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-b.md)
 
 [Artigo 153.º-C — Instituições participantes do Fundo de Resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-c.md)
 
@@ -756,7 +898,7 @@
 
 [Artigo 153.º-I — Recursos financeiros complementares do Fundo de Resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-i.md)
 
-[Artigo 153.º-J — Contribuições adicionais do Estado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-j.md)
+[Artigo 153.º-J — Apoio financeiro excecional do Estado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-j.md)
 
 [Artigo 153.º-L — Outros mecanismos de financiamento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0153-l.md)
 
@@ -780,7 +922,7 @@
 
 ## Título IX — Fundo de garantias de depósitos
 
-[Artigo 154.º — Criação e natureza do Fundo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0154.md)
+[Artigo 154.º — Natureza do Fundo de Garantia de Depósitos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0154.md)
 
 [Artigo 155.º — Objecto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0155.md)
 
@@ -810,7 +952,9 @@
 
 [Artigo 167.º — Efectivação do reembolso](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0167.md)
 
-[Artigo 167.º-A — Intervenção no âmbito da execução de medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0167-a.md)
+[Artigo 167.º-A — Cooperação com outros sistemas de garantia de depósitos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0167-a.md)
+
+[Artigo 167.º-B — Intervenção no âmbito da execução de medidas de resolução](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0167-b.md)
 
 [Artigo 168.º — Serviços](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0168.md)
 
@@ -890,7 +1034,9 @@
 
 [Artigo 199.º — Remissão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199.md)
 
-## Título X-A — Serviços e Actividades de Investimento, Empresas de Investimento e Sociedades Gestoras de Investimento Mobiliário
+## Título X-A — Serviços e atividades de investimento, empresas de investimento e sociedades gestoras de fundos de investimento
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
@@ -948,7 +1094,7 @@
 
 [Artigo 199.º-J — Outras competências das autoridades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-j.md)
 
-[Artigo 199.º-L — Regime das sociedades gestoras de fundos de investimento mobiliário](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-l.md)
+[Artigo 199.º-L — Regime das sociedades gestoras de fundos de investimento mobiliário e das sociedades gestoras de fundos de investimento imobiliário](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-l.md)
 
 ## Título XI — Sanções
 
@@ -993,6 +1139,8 @@
 #### Secção III — Processo
 
 [Artigo 213.º — Competência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0213.md)
+
+[Artigo 213.º-A — Cooperação entre autoridades](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0213-a.md)
 
 [Artigo 214.º — Suspensão do processo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0214.md)
 

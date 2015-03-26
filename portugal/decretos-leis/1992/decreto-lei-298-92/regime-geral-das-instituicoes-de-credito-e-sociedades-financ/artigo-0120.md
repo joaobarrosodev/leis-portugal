@@ -36,6 +36,12 @@ i) Do cumprimento permanente das condições previstas nos artigos 14.º, 15.º 
 
 9 - As instituições de crédito registam todas as suas operações e processos, designadamente os sujeitos ao disposto no presente Regime Geral e no Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, de forma a que o Banco de Portugal possa, em qualquer momento, verificar o respetivo cumprimento.
 
+10 - O Banco de Portugal pode exigir que as instituições de crédito conservem registos pormenorizados relativos aos contratos financeiros em que intervenham como parte ou a qualquer outro título.
+
+11 - O Banco de Portugal pode estabelecer, por aviso, regras sobre a duração, o conteúdo e o modo de arquivo dos registos referidos no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, 1º Suplemento, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), produz efeitos a partir de 2008-10-12

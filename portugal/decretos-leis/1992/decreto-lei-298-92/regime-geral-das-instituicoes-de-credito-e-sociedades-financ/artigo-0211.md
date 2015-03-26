@@ -26,31 +26,35 @@ l) Os actos dolosos de gestão ruinosa, em detrimento de depositantes, investido
 
 m) A prática, pelos detentores de participações qualificadas, de actos que impeçam ou dificultem, de forma grave, uma gestão sã e prudente da entidade em causa;
 
-n) O incumprimento dos deveres de comunicação previstos no artigo 116.º-F, bem como do dever de informação previsto no n.º 6 do mesmo artigo;
+n) A desobediência ilegítima a determinações do Banco de Portugal ditadas especificamente, nos termos da lei, para o caso individual considerado, bem como a prática de actos sujeitos por lei a apreciação prévia do Banco de Portugal, quando este tenha manifestado a sua oposição;
 
-o) A desobediência ilegítima a determinações do Banco de Portugal ditadas especificamente, nos termos da lei, para o caso individual considerado, bem como a prática de actos sujeitos por lei a apreciação prévia do Banco de Portugal, quando este tenha manifestado a sua oposição;
+o) A recusa ou obstrução ao exercício da actividade de inspecção do Banco de Portugal;
 
-p) A recusa ou obstrução ao exercício da actividade de inspecção do Banco de Portugal;
+p) A omissão de comunicação devida ao Banco de Portugal, nos termos do n.º 1 do artigo 32.º, bem como a omissão das medidas a que se referem os n.os 3 e 6 do artigo 30.º-C e o n.º 5 do artigo 32.º;
 
-q) A omissão de comunicação devida ao Banco de Portugal, nos termos do n.º 1 do artigo 32.º, bem como a omissão das medidas a que se referem os n.os 3 e 6 do artigo 30.º-C e o n.º 5 do artigo 32.º;
+q) A prestação ao Banco de Portugal de informações falsas, ou de informações incompletas susceptíveis de induzir a conclusões erróneas de efeito idêntico ou semelhante ao que teriam informações falsas sobre o mesmo objecto;
 
-r) A prestação ao Banco de Portugal de informações falsas, ou de informações incompletas susceptíveis de induzir a conclusões erróneas de efeito idêntico ou semelhante ao que teriam informações falsas sobre o mesmo objecto;
+r) O incumprimento das obrigações de contribuição para o Fundo de Garantia de Depósitos ou para o Fundo de Resolução;
 
-s) O incumprimento das obrigações de contribuição para o Fundo de Garantia de Depósitos ou para o Fundo de Resolução;
+s) A violação da norma sobre concessão de crédito constante do n.º 1 do artigo 118.º- A;
 
-t) A violação da norma sobre concessão de crédito constante do n.º 1 do artigo 118.º- A;
+t) A violação das normas sobre elaboração, apresentação e revisão dos planos de recuperação e dos planos de recuperação de grupo, bem como a falta de introdução das alterações exigidas pelo Banco de Portugal a esses planos;
 
-u) O incumprimento das medidas determinadas pelo Banco de Portugal para efeitos da remoção dos constrangimentos à potencial aplicação de medidas de intervenção correctiva ou de resolução, nos termos do disposto no artigo 116.º-E;
+u) O incumprimento dos deveres informativos necessários à elaboração, revisão e atualização dos planos de resolução e dos planos de resolução de grupo constantes dos artigos 116.º-J e 116.º-K;
 
-v) O incumprimento dos deveres previstos na alínea b) do n.º 11 do artigo 145.º-F e no n.º 10 do artigo 145.º-H;
+v) O incumprimento do dever de notificação previsto no n.º 1 do artigo 116.º-X, bem como a prestação de apoio financeiro intragrupo em incumprimento do disposto no n.º 7 do mesmo artigo;
 
-x) O incumprimento das medidas de intervenção correctiva previstas nas alíneas b), d) e f) a l) do n.º 1 do artigo 141.º;
+w) O incumprimento dos deveres de comunicação previstos no artigo 116.º-Z, bem como do dever de informação previsto no n.º 6 do mesmo artigo;
+
+x) O incumprimento das medidas determinadas pelo Banco de Portugal para efeitos da remoção das deficiências ou dos constrangimentos à execução do plano de recuperação ou da eliminação dos constrangimentos à resolubilidade, nos termos do disposto no n.º 2 do artigo 116.º-G e nos n.os 3 e 4 do artigo 116.º-P;
+
+y) O incumprimento das medidas de intervenção corretiva previstas nas alíneas a) a d), f) a l) e n) a q) do n.º 1 do artigo 141.º;
 
 z) A prática ou omissão de actos susceptível de impedir ou dificultar a aplicação de medidas de intervenção correctiva ou de resolução;
 
-aa) A prática ou omissão de acto susceptível de impedir ou dificultar o exercício dos poderes e deveres que incumbem à comissão de fiscalização e ao fiscal único ou aos membros da administração provisória, nos termos previstos, respectivamente, nos artigos 143.º e 145.º;
+aa) A prática ou omissão de ato suscetível de impedir ou dificultar o exercício dos poderes e deveres que incumbem à comissão de fiscalização e ao fiscal único ou aos membros da administração provisória, nos termos previstos, respetivamente, nos artigos 143.º e 145.º-A;
 
-bb) O incumprimento dos deveres de informação e de colaboração a que estão obrigados os membros dos órgãos de administração e de fiscalização suspensos nos termos do disposto no n.º 14 do artigo 145.º ou no n.º 4 do artigo 145.º-D.
+bb) O incumprimento dos deveres de informação e de colaboração a que estão obrigados, nos termos do disposto no n.º 3 do artigo 141.º, no n.º 10 do artigo 143.º, no n.º 2 do artigo 145.º ou no n.º 4 do artigo 145.º-F, os membros dos órgãos de administração e de fiscalização, o fiscal único, os titulares de cargos de direção de topo, o revisor oficial de contas ou a sociedade de revisores oficiais de contas suspensos ou substituídos;
 
 cc) A omissão das comunicações devidas às autoridades competentes em matéria de aquisição, alienação e detenção de participações qualificadas previstas nos artigos 102.º, 107.º e 108.º;
 
@@ -85,6 +89,8 @@ oo) A permissão de que uma ou mais pessoas que incumpram o disposto nos artigos
 4 - Caso a pessoa coletiva seja uma filial, o rendimento bruto considerado é o rendimento bruto resultante das contas consolidadas da empresa-mãe no exercício económico anterior.
 
 > Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) As alterações produzidas pela Lei n.º 28/2009 ao presente artigo não se aplicam aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

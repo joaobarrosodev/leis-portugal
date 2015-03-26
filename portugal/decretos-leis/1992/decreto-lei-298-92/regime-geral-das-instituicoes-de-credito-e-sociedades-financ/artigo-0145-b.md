@@ -1,16 +1,38 @@
-###### Artigo 145.º-B — Princípio orientador da aplicação de medidas de resolução
+###### Artigo 145.º-B — Coordenação das medidas de intervenção corretiva e designação de administradores provisórios em grupos
 
-1 - Na aplicação de medidas de resolução, tendo em conta as finalidades das medidas de resolução estabelecidas no artigo anterior, procura assegurar-se que:
+1 - Quando se verifiquem os pressupostos de aplicação de medidas de intervenção corretiva, nos termos do disposto no artigo 141.º ou de designação de administradores provisórios, nos termos do disposto no artigo 145.º-A, relativamente a uma empresa-mãe na União Europeia, o Banco de Portugal, como autoridade responsável pelo exercício da supervisão em base consolidada, notifica a Autoridade Bancária Europeia e consulta as outras autoridades de supervisão no âmbito do colégio de autoridades de supervisão, nos termos do disposto no artigo 135.º-B.
 
-a) Os acionistas da instituição de crédito assumem prioritariamente os prejuízos da instituição em causa;
+2 - Na sequência da notificação e da consulta prevista no número anterior, o Banco de Portugal, como autoridade responsável pelo exercício da supervisão em base consolidada, decide se aplica uma das medidas previstas no artigo 141.º, tendo em conta o impacto dessas medidas nas entidades do grupo estabelecidas noutros Estados membros da União Europeia, ou se designa administradores provisórios para a empresa-mãe, nos termos do disposto no artigo 145.º-A, notificando a Autoridade Bancária Europeia e as outras autoridades de supervisão no âmbito do colégio de autoridades de supervisão, nos termos do disposto no artigo 135.º-B.
 
-b) Os credores da instituição de crédito assumem de seguida, e em condições equitativas, os restantes prejuízos da instituição em causa, de acordo com a hierarquia de prioridade das várias classes de credores;
+3 - Quando se verifiquem os pressupostos de aplicação de medidas de intervenção corretiva, nos termos do disposto no artigo 141.º, ou de designação de administradores provisórios, nos termos do disposto no artigo 145.º-A, relativamente a uma filial de empresa-mãe na União Europeia, o Banco de Portugal, como autoridade responsável pelo exercício da supervisão em base individual dessa filial, notifica a Autoridade Bancária Europeia e consulta a autoridade responsável pelo exercício da supervisão em base consolidada do respetivo grupo.
 
-c) Nenhum credor da instituição de crédito pode assumir um prejuízo maior do que aquele que assumiria caso essa instituição tivesse entrado em liquidação.
+4 - Na sequência da notificação e da consulta prevista no número anterior, o Banco de Portugal decide se aplica uma das medidas previstas no artigo 141.º ou se designa administradores provisórios para a empresa-mãe, nos termos do disposto no artigo 145.º-A, notificando a Autoridade Bancária Europeia, a autoridade responsável pelo exercício da supervisão em base consolidada do respetivo grupo e as demais autoridades de supervisão no âmbito do colégio de autoridades de supervisão, nos termos do disposto no artigo 135.º-B.
 
-2 - O disposto no número anterior não abrange os depósitos garantidos nos termos do disposto nos artigos 164.º e 166.º
+5 - Quando o Banco de Portugal seja a entidade consultada, nos termos do número anterior, comunica a sua avaliação à entidade consultante no prazo de três dias.
 
-3 - Caso se verifique, no encerramento da liquidação da instituição de crédito objeto da medida de resolução, que os credores dessa instituição cujos créditos não tenham sido transferidos para outra instituição de crédito ou para um banco de transição assumiram um prejuízo superior ao montante estimado, nos termos da avaliação prevista no n.º 6 do artigo 145.º-F e no n.º 4 do artigo 145.º-H, que assumiriam caso a instituição tivesse entrado em processo de liquidação em momento imediatamente anterior ao da aplicação da medida de resolução, têm os credores direito a receber essa diferença do Fundo de Resolução.
+6 - Quando mais do que uma autoridade de supervisão pretenda aplicar alguma medida semelhante às descritas no artigo 141.º ou nomear administradores provisórios para mais do que uma instituição do mesmo grupo, o Banco de Portugal, como autoridade responsável pelo exercício da supervisão em base consolidada ou de autoridade responsável pela supervisão de uma filial de uma empresa-mãe na União Europeia, decide, juntamente com as demais autoridades de supervisão relevantes, no prazo de cinco dias a contar da notificação prevista no n.º 4, se é conveniente coordenar a aplicação das medidas previstas naquele artigo ou nomear os mesmos administradores provisórios para todas as entidades em causa tendo em vista facilitar o restabelecimento da situação financeira do grupo.
+
+7 - A decisão conjunta tomada nos termos do disposto no número anterior deve ser fundamentada por escrito e notificada à empresa-mãe na União Europeia pelo Banco de Portugal, quando este seja a autoridade responsável pelo exercício da supervisão em base consolidada.
+
+8 - O Banco de Portugal pode solicitar à Autoridade Bancária Europeia que auxilie as autoridades de supervisão a chegarem a uma decisão conjunta nos termos do disposto no artigo 31.º do Regulamento (UE) n.º 1093/2010, do Parlamento Europeu e do Conselho, de 24 de novembro.
+
+9 - Na falta de uma decisão conjunta no prazo de cinco dias a contar da notificação prevista nos n.os 1 e 3, o Banco de Portugal, como autoridade responsável pelo exercício da supervisão em base consolidada ou de autoridade responsável pela supervisão de uma filial de uma empresa-mãe na União Europeia, pode tomar uma decisão individual quanto à aplicação de alguma das medidas previstas no artigo 141.º ou quanto à nomeação de administradores provisórios para a instituição sujeita à sua supervisão.
+
+10 - Quando o Banco de Portugal não concorde com a decisão que lhe seja notificada por uma autoridade de supervisão em situações análogas às descritas nos n.os 1 e 3, pode submeter a questão à Autoridade Bancária Europeia nos termos e para os efeitos do disposto no n.º 3 do artigo 19.º do Regulamento (UE) n.º 1093/2010, do Parlamento Europeu e do Conselho, de 24 de novembro, salvo se:
+
+a) Tenha já terminado o período de consulta referido no n.º 5;
+
+b) Tenha terminado o período de cinco dias previsto no n.º 6; ou
+
+c) Tenha sido adotada uma decisão conjunta pelas autoridades de supervisão.
+
+11 - A decisão do Banco de Portugal tomada nos termos do disposto no n.º 9 e no número anterior tem em conta os pareceres e reservas expressos pelas demais autoridades de supervisão durante o período de consulta referido no n.º 6, bem como o potencial impacto da sua decisão na estabilidade financeira dos Estados membros da União Europeia onde o grupo exerça atividades.
+
+12 - Quando uma autoridade de supervisão discorde de uma decisão que lhe tenha sido notificada pelo Banco de Portugal nos termos do disposto nos n.os 1 ou 3 ou de uma posição por este assumida no âmbito do n.º 6, e submeta a questão à Autoridade Bancária Europeia, o Banco de Portugal suspende a sua decisão pelo prazo de três dias a contar da data de comunicação àquela autoridade, salvo quando esta decida sobre a questão antes de decorrido aquele prazo.
+
+13 - O Banco de Portugal decide de acordo com a decisão da Autoridade Bancária Europeia tomada nos termos do disposto no n.º 10 e no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114-A/2014 - Diário da República n.º 147/2014, 1º Suplemento, Série I de 2014-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-a-2014-55068738), em vigor a partir de 2014-08-02
 

@@ -1,42 +1,78 @@
-###### Artigo 145.º-H — Património e financiamento do banco de transição
+###### Artigo 145.º-H — Avaliação para efeitos de resolução
 
-1 - O Banco de Portugal selecciona os activos, passivos, elementos extrapatrimoniais e activos sob gestão a transferir para o banco de transição no momento da sua constituição.
+1 - Antes da aplicação de uma medida de resolução ou do exercício dos poderes previstos no artigo 145.º-I, o Banco de Portugal designa uma entidade independente, a expensas da instituição de crédito objeto de resolução, para, em prazo a fixar por aquele, avaliar de forma justa, prudente e realista os ativos, passivos e elementos extrapatrimoniais da instituição em causa.
 
-2 - Não podem ser transferidas para o banco de transição quaisquer obrigações contraídas pela instituição de crédito originária perante:
+2 - A avaliação prevista no número anterior tem como finalidades:
 
-a) Os respetivos acionistas, cuja participação no momento da transferência seja igual ou superior a 2 % do capital social, as pessoas ou entidades que nos dois anos anteriores à transferência tenham tido participação igual ou superior a 2 % do capital social, os membros dos órgãos de administração ou de fiscalização, os revisores oficiais de contas ou sociedades de revisores oficiais de contas ou as pessoas com estatuto semelhante noutras empresas que se encontrem em relação de domínio ou de grupo com a instituição;
+a) Assegurar que todos os prejuízos da instituição em causa, incluindo os decorrentes da avaliação prevista no número anterior, estejam plenamente reconhecidos nas suas contas quando sejam aplicadas medidas de resolução ou sejam exercidos os poderes previstos no artigo 145.º-I;
 
-b) As pessoas ou entidades que tenham sido accionistas, exercido as funções ou prestado os serviços referidos na alínea anterior nos quatro anos anteriores à criação do banco de transição, e cuja acção ou omissão tenha estado na origem das dificuldades financeiras da instituição de crédito ou tenha contribuído para o agravamento de tal situação;
+b) Sustentar a fundamentação da decisão do Banco de Portugal quanto aos seguintes aspetos, consoante a medida aplicada:
 
-c) Os cônjuges, parentes ou afins em 1.º grau ou terceiros que actuem por conta das pessoas ou entidades referidos nas alíneas anteriores;
+i) Verificação das condições para aplicar medidas de resolução ou para exercer os poderes previstos no artigo 145.º-I;
 
-d) Os responsáveis por factos relacionados com a instituição de crédito, ou que deles tenham tirado benefício, directamente ou por interposta pessoa, e que estejam na origem das dificuldades financeiras ou tenham contribuído, por acção ou omissão no âmbito das suas responsabilidades, para o agravamento de tal situação, no entender do Banco de Portugal.
+ii) Determinação das medidas de resolução adequadas a aplicar à instituição de crédito;
 
-3 - Não podem ainda ser transmitidos para o banco de transição os instrumentos utilizados no cômputo dos fundos próprios da instituição de crédito cujas condições tenham sido aprovadas pelo Banco de Portugal.
+iii) Medida da redução do capital social ou da diluição da participação social dos acionistas ou titulares de títulos representativos do capital social, nos termos do disposto no n.º 2 do artigo 145.º-J, bem como quanto à medida da redução do valor nominal dos créditos resultantes da titularidade dos demais instrumentos de fundos próprios ou da conversão daqueles créditos em capital social;
 
-4 - Os ativos, passivos, elementos extrapatrimoniais e ativos sob gestão selecionados nos termos do n.º 1 devem ser objeto de uma avaliação, reportada ao momento da transferência, realizada por uma entidade independente designada pelo Banco de Portugal, em prazo a fixar por este, a expensas da instituição de crédito, devendo a mesma avaliação, para efeitos do disposto no n.º 3 do artigo 145.º-B, incluir também uma estimativa do nível de recuperação dos créditos de cada classe de credores, de acordo com a ordem de prioridade estabelecida na lei, num cenário de liquidação da instituição de crédito originária em momento imediatamente anterior ao da aplicação da medida de resolução.
+iv) Determinação dos direitos e obrigações, que constituam ativos, passivos, elementos extrapatrimoniais e ativos sob gestão, a transferir no âmbito da aplicação de medidas de resolução, bem como sobre o valor da eventual contrapartida a pagar à instituição de crédito objeto de resolução ou aos acionistas ou titulares de outros títulos representativos do capital social, nos termos do disposto no n.º 2 do artigo 145.º-Q e no n.º 4 do artigo 145.º-T;
 
-5 - Após a transferência prevista no n.º 1, o Banco de Portugal pode, a todo o tempo:
+v) Determinação das condições que sejam consideradas condições comerciais, para efeitos do n.º 1 do artigo 145.º-N;
 
-a) Transferir outros activos, passivos, elementos extrapatrimoniais e activos sob gestão da instituição de crédito originária para o banco de transição;
+vi) Medida da redução do valor nominal dos créditos elegíveis ou da conversão dos créditos elegíveis em capital social, nos termos do disposto nos n.os 1 e 2 do artigo 145.º-U.
 
-b) Transferir activos, passivos, elementos extrapatrimoniais e activos sob gestão do banco de transição para a instituição de crédito originária.
+3 - A avaliação prevista no n.º 1 deve ser realizada com recurso a metodologias comummente aceites e deve basear-se em pressupostos prudentes e transparentes, que sejam o mais realistas possível e fundamentados de forma adequada e detalhada, nomeadamente quanto às taxas de incumprimento e à gravidade das perdas, não devendo pressupor qualquer apoio financeiro público extraordinário, a concessão pelo Banco de Portugal de liquidez em caso de emergência ou de liquidez em condições não convencionais quanto à prestação de garantias, prazos e taxas de juro.
 
-6 - O Banco de Portugal determina a natureza e o montante do apoio financeiro a conceder pelo Fundo de Resolução, caso seja necessário, para a criação e o desenvolvimento da atividade do banco de transição, nomeadamente através da concessão de empréstimos ao banco de transição para qualquer finalidade, da disponibilização dos fundos considerados necessários para a realização de operações de aumento do capital do banco de transição ou da prestação de garantias.
+4 - A avaliação prevista no n.º 1 tem em conta que:
 
-7 - O Banco de Portugal pode convidar o Fundo de Garantia de Depósitos ou, no caso de medidas aplicáveis no âmbito do Sistema Integrado do Crédito Agrícola Mútuo, o Fundo de Garantia do Crédito Agrícola Mútuo a cooperar no processo de transferência de depósitos garantidos para um banco de transição, de acordo com o disposto no artigo 167.º-A ou no artigo 15.º-A do Decreto-Lei n.º 345/98, de 9 de Novembro, respectivamente.
+a) O Banco de Portugal e o Fundo de Resolução têm direito a recuperar quaisquer despesas razoáveis incorridas por força da aplicação das medidas de resolução, nos termos do disposto no n.º 4 do artigo 145.º-L;
 
-8 - O valor total dos passivos e elementos extrapatrimoniais a transferir para o banco de transição não deve exceder o valor total dos activos transferidos da instituição de crédito originária, acrescido, sendo caso disso, dos fundos provenientes do Fundo de Resolução, do Fundo de Garantia de Depósitos ou do Fundo de Garantia do Crédito Agrícola Mútuo.
+b) O Fundo de Resolução tem o direito de cobrar juros ou comissões em relação a empréstimos ou garantias concedidos à instituição de crédito objeto de resolução.
 
-9 - Após a transferência prevista no n.º 1, deve ser garantida a continuidade das operações relacionadas com os activos, passivos, elementos extrapatrimoniais e activos sob gestão transferidos, devendo o banco de transição ser considerado, para todos os efeitos legais e contratuais, como sucessor nos direitos e obrigações transferidos da instituição de crédito originária.
+5 - A avaliação prevista no n.º 1 é complementada com:
 
-10 - A instituição de crédito originária, bem como qualquer sociedade inserida no mesmo grupo e que lhe preste serviços no âmbito da actividade transferida, deve prestar todas as informações solicitadas pelo banco de transição, bem como garantir a este o acesso a sistemas de informação relacionados com a actividade transferida e, mediante remuneração acordada entre as partes, continuar a prestar os serviços que o banco de transição considere necessários para efeitos do regular desenvolvimento da actividade transferida.
+a) Um balanço atualizado e um relatório sobre a situação financeira da instituição de crédito;
 
-11 - A decisão de transferência prevista no n.º 1 produz efeitos independentemente de qualquer disposição legal ou contratual em contrário, sendo título bastante para o cumprimento de qualquer formalidade legal relacionada com a transferência.
+b) Uma análise e estimativa do valor contabilístico dos ativos, podendo esta ser complementada, caso seja necessário para fundamentar as decisões referidas nas subalíneas iv) e v) da alínea b) do n.º 2, por uma análise e estimativa do valor de mercado dos ativos e passivos da instituição de crédito;
 
-12 - A decisão de transferência prevista no n.º 1 não depende do prévio consentimento dos accionistas da instituição de crédito nem das partes em contratos relacionados com os activos, passivos, elementos extrapatrimoniais e activos sob gestão a transferir, não podendo constituir fundamento para o exercício de qualquer direito de vencimento antecipado estipulado nos contratos em causa.
+c) A lista dos passivos e elementos extrapatrimoniais da instituição de crédito, com a indicação dos créditos correspondentes e da respetiva graduação.
 
-13 - A eventual transferência parcial dos activos, passivos, elementos extrapatrimoniais e activos sob gestão para o banco de transição não deve prejudicar a cessão integral das posições contratuais da instituição de crédito originária, com transmissão das responsabilidades associadas aos elementos do activo transferidos, nomeadamente no caso de contratos de garantia financeira, de operações de titularização ou de outros contratos que contenham cláusulas de compensação ou de novação.
+6 - A avaliação prevista no n.º 1 gradua os acionistas e credores de acordo com a lei e os termos e condições dos respetivos instrumentos e contratos, e realiza uma estimativa das consequências previsíveis para os acionistas e para cada classe de credores se a instituição de crédito entrasse em liquidação, sem prejuízo da avaliação prevista no n.º 14.
+
+7 - A avaliação prevista no n.º 1 é considerada definitiva quando estiverem cumpridos todos os requisitos previstos nos números anteriores.
+
+8 - Caso, em razão da urgência das circunstâncias, não seja possível realizar a avaliação independente prevista no n.º 1 ou não seja possível incluir os elementos previstos nos n.os 5 e 6, o Banco de Portugal realiza uma avaliação provisória dos ativos, passivos e elementos extrapatrimoniais da instituição de crédito, tendo em conta os requisitos previstos nos n.os 1, 5 e 6, devendo essa avaliação incluir uma rubrica, devidamente justificada, para possíveis prejuízos adicionais, bem como, sempre que seja possível e caso seja aplicável, ser complementada com uma análise da sensibilidade que considere diferentes níveis de prejuízos adicionais, com atribuição de probabilidades aos diferentes cenários considerados.
+
+9 - Caso a avaliação prevista no n.º 1 não respeite todos os requisitos previstos no presente artigo deve ser considerada provisória até que uma entidade independente efetue uma avaliação definitiva que cumpra esses requisitos.
+
+10 - A avaliação definitiva prevista na parte final do número anterior é efetuada logo que possível com o propósito de assegurar que os prejuízos sejam plenamente reconhecidos nas contas da instituição em causa e fundamentar a decisão de repor o valor nominal dos créditos ou de aumentar o valor da contrapartida a pagar nos termos do disposto no número seguinte.
+
+11 - Caso o valor dos capitais próprios da instituição de crédito ou o valor da diferença, se positiva, entre ativos e passivos transferidos, apurado no âmbito da avaliação referida na parte final do n.º 9, seja superior à estimativa desse mesmo valor apurado na avaliação provisória da mesma instituição, o Banco de Portugal pode:
+
+a) Aumentar o valor nominal dos créditos que tenham sido reduzidos no âmbito do exercício dos poderes previstos no artigo 145.º-I e da aplicação da medida prevista no artigo 145.º-U;
+
+b) Determinar a contrapartida a pagar pela instituição de transição ou pelo veículo de gestão de ativos à instituição de crédito objeto de resolução ou aos acionistas ou outros titulares de títulos representativos do capital social, nos termos do disposto no n.º 2 do artigo 145.º-Q e no n.º 4 do artigo 145.º-T.
+
+12 - Sem prejuízo do disposto no n.º 1, o Banco de Portugal pode aplicar medidas de resolução ou exercer os poderes previstos no artigo 145.º-I com base na avaliação provisória realizada nos termos do disposto no n.º 8.
+
+13 - As avaliações realizadas nos termos do disposto nos números anteriores integram a decisão de aplicar uma medida de resolução ou de exercer os poderes previstos no artigo 145.º-I, pelo que não podem ser autonomamente impugnadas.
+
+14 - Para efeitos do disposto na alínea c) do n.º 1 do artigo 145.º-D, imediatamente após a produção de efeitos da medida de resolução, o Banco de Portugal designa uma entidade independente, a expensas da instituição de crédito objeto de resolução, para, em prazo razoável a fixar por aquele, avaliar se, caso não tivesse sido aplicada a medida de resolução e a instituição de crédito objeto de resolução entrasse em liquidação no momento em que aquela foi aplicada, os acionistas e os credores da instituição de crédito objeto de resolução, bem como o Fundo de Garantia de Depósitos e o Fundo de Garantia do Crédito de Agrícola Mútuo, nos casos em que o Banco de Portugal determine a sua intervenção nos termos do disposto no n.º 1 do artigo 167.º-B ou nos termos do disposto no artigo 15.º-B do Decreto-Lei n.º 345/98, de 9 de novembro, alterado pelos Decretos-Leis n.os 126/2008, de 21 de julho, 211-A/2008, de 3 de novembro, 162/2009, de 20 de julho, 119/2011, de 26 de dezembro, e 31-A/2012, de 10 de fevereiro, respetivamente, suportariam um prejuízo inferior ao que suportaram em consequência da aplicação da medida de resolução, determinando essa avaliação:
+
+a) Os prejuízos que os acionistas e os credores, bem como o Fundo de Garantia de Depósitos e o Fundo de Garantia do Crédito de Agrícola Mútuo, teriam suportado se a instituição de crédito objeto de resolução tivesse entrado em liquidação;
+
+b) Os prejuízos que os acionistas e os credores, bem como o Fundo de Garantia de Depósitos e o Fundo de Garantia do Crédito de Agrícola Mútuo, efetivamente suportaram em consequência da aplicação da medida de resolução à instituição de crédito objeto de resolução; e
+
+c) A diferença entre os prejuízos a que se refere a alínea a) e os prejuízos suportados a que se refere a alínea anterior.
+
+15 - A avaliação prevista no número anterior deve pressupor que a medida de resolução não teria sido aplicada nem produzido efeitos e que a instituição de crédito objeto de resolução entraria em liquidação no momento em que foi aplicada a medida de resolução, não devendo ter também em conta, quando for o caso, a concessão de apoio financeiro público extraordinário à instituição de crédito objeto de resolução.
+
+16 - Caso a avaliação prevista no n.º 14 determine que os acionistas, os credores, o Fundo de Garantia de Depósitos ou o Fundo de Garantia do Crédito de Agrícola Mútuo suportaram um prejuízo superior ao que suportariam caso não tivesse sido aplicada a medida de resolução e a instituição de crédito objeto de resolução entrasse em liquidação no momento em que aquela foi aplicada, têm os mesmos direito a receber essa diferença do Fundo de Resolução, nos termos do disposto na alínea f) do n.º 1 do artigo 145.º-AA.
+
+17 - A avaliação prevista no n.º 1 ou a avaliação definitiva prevista na parte final do n.º 9 pode ser realizada pela mesma entidade independente que proceda à avaliação prevista no n.º 14, separada ou conjuntamente.
+
+18 - A entidade que realiza as avaliações previstas no n.º 1, na parte final do n.º 9 e no n.º 14 deve ser independente da instituição em causa, do Banco de Portugal e de qualquer autoridade pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114-A/2014 - Diário da República n.º 147/2014, 1º Suplemento, Série I de 2014-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-a-2014-55068738), em vigor a partir de 2014-08-02
 

@@ -32,7 +32,11 @@ m) Se a instituição de crédito cometer uma das infrações a que se refere o 
 
 3 - A revogação da autorização concedida a uma instituição de crédito que tenha sucursais em outros Estados-Membros da União Europeia é precedida de consulta às autoridades de supervisão desses Estados-Membros, podendo, porém, em casos de extrema urgência, substituir-se a consulta por simples informação, acompanhada de justificação do recurso a este procedimento simplificado.
 
-4 - A revogação da autorização implica dissolução e liquidação da instituição de crédito, salvo se, no caso indicado nas alíneas d) e i) do n.º 1, o Banco de Portugal o dispensar.
+4 - A revogação da autorização concedida a uma instituição de crédito com sede em Portugal que seja filial de um grupo transfronteiriço ou a uma empresa-mãe de um grupo transfronteiriço é feita em cumprimento do disposto nos artigos 145.º-AI e 145.º-AJ respetivamente.
+
+5 - A revogação da autorização implica dissolução e liquidação da instituição de crédito, salvo se, no caso indicado nas alíneas d) e i) do n.º 1, o Banco de Portugal o dispensar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

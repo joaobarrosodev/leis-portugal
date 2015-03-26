@@ -4,13 +4,15 @@
 
 2 - [Revogado.]
 
-3 - A autorização concedida e os elementos relativos à obtenção de autorização são comunicados à Autoridade Bancária Europeia.
+3 - A autorização concedida e os elementos relativos à obtenção da autorização, bem como a indicação do sistema de garantia de depósitos no qual a instituição de crédito participa, são comunicados à Autoridade Bancária Europeia.
 
 4 - [Revogado.]
 
 5 - [Revogado.]
 
 6 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

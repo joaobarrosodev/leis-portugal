@@ -1,70 +1,90 @@
-###### Artigo 116.º-D — Planos de recuperação e resolução
+###### Artigo 116.º-D — Planos de recuperação
 
-1 - As instituições de crédito autorizadas a receber depósitos devem apresentar ao Banco de Portugal:
+1 - As instituições de crédito que não façam parte de um grupo sujeito a supervisão em base consolidada por parte de uma autoridade de supervisão de um Estado membro da União Europeia devem elaborar e apresentar ao Banco de Portugal um plano de recuperação que identifique as medidas suscetíveis de serem adotadas para corrigir tempestivamente uma situação em que uma instituição de crédito se encontre em desequilíbrio financeiro, ou em risco de o ficar, nomeadamente quando se verifique alguma das circunstâncias previstas no proémio do n.º 1 ou no n.º 2 do artigo 141.º
 
-a) Um plano de recuperação, com o objectivo de identificação das medidas susceptíveis de ser adoptadas para corrigir oportunamente uma situação em que uma instituição de crédito se encontre em desequilíbrio financeiro, ou em risco de o ficar, nomeadamente quando se verifique alguma das circunstâncias previstas no proémio do n.º 1 ou no n.º 2 do artigo 141.º; e
+2 - O plano de recuperação deve conter, pelo menos, os seguintes elementos informativos:
 
-b) Um plano de resolução, com o objectivo de prestação das informações necessárias para assegurar ao Banco de Portugal a possibilidade de proceder a uma resolução ordenada da instituição, através da aplicação de medidas de resolução.
+a) Síntese dos seus principais elementos, uma análise estratégica e uma síntese da capacidade de recuperação global da instituição de crédito;
 
-2 - O plano de recuperação previsto na alínea a) do número anterior deve incluir os seguintes elementos informativos:
+b) Síntese das alterações significativas ocorridas na instituição de crédito desde a apresentação do anterior plano de recuperação;
 
-a) Mecanismos para reforçar os fundos próprios da instituição de crédito;
+c) Um plano de comunicação e divulgação que descreva a forma como a instituição de crédito tenciona gerir eventuais reações negativas dos mercados financeiros;
 
-b) Medidas para assegurar que a instituição de crédito tem acesso adequado a meios de financiamento suficientes para desenvolver a sua actividade e para cumprir as suas obrigações, nomeadamente através da demonstração da viabilidade da sua estrutura de financiamento, a curto e a longo prazo;
+d) Um conjunto de medidas de reforço do capital e da liquidez necessárias para assegurar ou restabelecer a viabilidade e a situação financeira da instituição de crédito;
 
-c) Mecanismos preparatórios para facilitar a alienação, num prazo adequado, de activos ou de parte da actividade da instituição de crédito, com o objectivo de corrigir a sua situação de insuficiência financeira, incluindo a identificação de activos ou categorias de activos susceptíveis de alienação num curto período de tempo;
+e) Estimativa do calendário para a execução de cada aspeto significativo do plano;
 
-d) Outros elementos informativos que o Banco de Portugal determine por aviso.
+f) Descrição pormenorizada de qualquer constrangimento significativo à execução tempestiva e eficaz do plano, incluindo a consideração do impacto sobre o grupo, os clientes e as demais contrapartes;
 
-3 - O plano de resolução previsto na alínea b) do n.º 1 deve incluir os seguintes elementos informativos:
+g) Identificação das funções críticas da instituição de crédito;
 
-a) Descrição detalhada da organização jurídico-societária da instituição de crédito e do grupo em que esta se insere;
+h) Descrição pormenorizada dos processos para determinação do valor e da viabilidade comercial das linhas de negócio estratégicas, operações e ativos da instituição de crédito;
 
-b) Descrição da estrutura operacional da instituição de crédito e do grupo em que esta se insere;
+i) Descrição pormenorizada da forma como o planeamento da recuperação é integrado na estrutura de governo da instituição de crédito, bem como as políticas e procedimentos que regulamentam a preparação, aprovação e execução do plano de recuperação e a identificação das pessoas na organização responsáveis pela preparação e execução do plano;
 
-c) Identificação de todas as actividades desenvolvidas pela instituição de crédito e pelo grupo em que esta se insere, bem como das entidades que as exercem, incluindo a identificação das funções económicas essenciais com potencial impacto sistémico desenvolvidas e das respectivas infra-estruturas de apoio;
+j) Mecanismos e medidas para conservar ou restabelecer os fundos próprios da instituição de crédito;
 
-d) Identificação dos mecanismos implementados para assegurar o cumprimento do disposto no n.º 8 do artigo 167.º;
+k) Mecanismos e medidas para garantir que a instituição de crédito tem acesso adequado a fontes de financiamento de contingência de modo a assegurar que possam continuar a exercer as suas atividades e cumprir as suas obrigações à medida que as mesmas se vençam, nomeadamente potenciais fontes de liquidez, uma avaliação dos ativos disponíveis para serem prestados em garantia e uma avaliação da possibilidade de transferência de liquidez entre entidades do grupo e linhas de negócio;
 
-e) Outros elementos informativos que o Banco de Portugal determine por aviso.
+l) Mecanismos e medidas para reduzir o risco e a alavancagem da instituição de crédito;
 
-4 - O Banco de Portugal define, por aviso, o conteúdo dos planos previstos no n.º 1, bem como as demais regras complementares necessárias à execução do presente artigo.
+m) Mecanismos e medidas para a reestruturação de passivos;
 
-5 - Os planos previstos no n.º 1 devem ser aprovados pelo órgão de administração da instituição de crédito, não podendo o seu conteúdo ser revelado a qualquer pessoa singular ou colectiva, incluindo os accionistas da instituição de crédito, ainda que tratando-se de uma instituição cotada em mercado regulado, com excepção das pessoas envolvidas na respectiva elaboração e aprovação.
+n) Mecanismos e medidas para reestruturar linhas de negócio;
 
-6 - Os planos previstos no n.º 1 devem ser revistos pela instituição de crédito:
+o) Mecanismos e medidas necessárias para manter o acesso contínuo a infraestruturas dos mercados financeiros;
 
-a) Com uma periodicidade não inferior a um ano, a definir por aviso do Banco de Portugal;
+p) Mecanismos e medidas necessárias para manter o funcionamento continuado dos processos operacionais da instituição de crédito, incluindo as infraestruturas e os serviços de tecnologias de informação;
 
-b) Após a verificação de qualquer evento relacionado com a organização jurídico-societária, com a estrutura operacional, com o modelo de negócio ou com a situação financeira da instituição que possa ter um impacto relevante na eventual execução dos planos;
+q) Mecanismos preparatórios para facilitar a alienação de ativos ou linhas de negócio num prazo adequado ao restabelecimento da solidez financeira;
 
-c) Quando se verifique qualquer alteração nos pressupostos utilizados para a sua elaboração que possa ter um impacto relevante na eventual execução dos planos;
+r) Outras medidas ou estratégias de gestão para restabelecer a solidez financeira da instituição de crédito, bem como os potenciais efeitos financeiros resultantes dessas medidas ou estratégias;
 
-d) Sempre que o Banco de Portugal, com fundamento nas alíneas b) ou c), o solicite.
+s) Medidas preparatórias que a instituição de crédito adotou, ou prevê adotar, para facilitar a execução do plano de recuperação, nomeadamente as necessárias para permitir o reforço atempado dos fundos próprios da instituição de crédito;
 
-7 - O Banco de Portugal pode exigir a introdução, no prazo que fixar, das alterações aos planos que considere necessárias para assegurar o adequado cumprimento dos objectivos dos planos de recuperação e de resolução, nos termos previstos nas alíneas a) e b) do n.º 1, bem como solicitar a prestação de informações complementares.
+t) Um quadro de indicadores relativos à situação financeira da instituição de crédito, de natureza qualitativa e quantitativa, que sejam suscetíveis de verificação periódica, que assinale os aspetos sobre os quais as medidas referidas no plano de recuperação poderão incidir;
 
-8 - Se os planos não forem apresentados pela instituição de crédito ou se esta não introduzir as alterações ou prestar as informações previstas no número anterior nos prazos definidos, o Banco de Portugal pode determinar a aplicação das medidas correctivas previstas no artigo anterior que se mostrem adequadas a prevenir os riscos associados a essa omissão.
+u) Um conjunto de opções de recuperação, metodologias e procedimentos adequados para assegurar a execução tempestiva das medidas de recuperação.
 
-9 - O conteúdo dos planos previstos no n.º 1 não vincula o Banco de Portugal e não confere à instituição de crédito, ou a terceiros, qualquer direito à execução das medidas neles previstas.
+3 - O plano de recuperação deve ter em conta diversos cenários macroeconómicos adversos e de esforço financeiro grave, adequados às condições específicas da instituição de crédito, designadamente eventos sistémicos e situações de esforço específicas de uma dada pessoa coletiva individualizada ou de grupos.
 
-10 - Sem prejuízo do disposto no n.º 1, a empresa-mãe de um grupo sujeito a supervisão em base consolidada deve apresentar ao Banco de Portugal um plano de recuperação e um plano de resolução, tendo por referência todas as entidades integradas no respectivo perímetro de supervisão em base consolidada.
+4 - O plano de recuperação não deve pressupor o acesso a apoio financeiro público extraordinário.
 
-11 - Aos planos previstos no número anterior é aplicável, com as devidas adaptações, o disposto nos n.os 2 a 9.
+5 - Sem prejuízo do disposto no número anterior, o plano de recuperação deve incluir, quando aplicável, uma análise sobre a forma e o momento em que a instituição de crédito pode solicitar, nas condições previstas no plano, o acesso às operações de crédito junto do Banco de Portugal, devendo ainda identificar os ativos que para esse efeito possam ser prestados em garantia.
 
-12 - O disposto no presente artigo não é aplicável às caixas de crédito agrícola mútuo associadas da Caixa Central de Crédito Agrícola Mútuo, devendo esta apresentar os planos previstos no n.º 1 tendo por referência o Sistema Integrado do Crédito Agrícola Mútuo.
+6 - O plano de recuperação deve ser aprovado pelo órgão de administração da instituição de crédito em causa antes de ser apresentado ao Banco de Portugal.
 
-13 - Sem prejuízo do disposto no n.º 1, o Banco de Portugal pode exigir a qualquer outra instituição sujeita à sua supervisão, em função da sua relevância para o sistema bancário ou financeiro nacional, a apresentação de planos de recuperação e de resolução, aplicando-se o disposto nos n.os 2 a 9.
+7 - O plano de recuperação deve ser revisto e, se necessário, atualizado pela instituição de crédito:
 
-14 - O Banco de Portugal pode dispensar uma instituição de crédito abrangida pelo n.º 1 da apresentação dos planos aí previstos, com base em qualquer dos seguintes critérios:
+a) Com uma periodicidade não superior a um ano;
 
-a) A quota de mercado da instituição de crédito, quanto aos depósitos, é inferior a 2 %;
+b) Após a verificação de qualquer evento relativo à organização jurídico-societária, à estrutura operacional, ao modelo de negócio ou à situação financeira da instituição de crédito, que possa ter um impacto relevante na execução do plano;
 
-b) A diminuta relevância da instituição de crédito no âmbito dos sistemas de pagamento, compensação e liquidação;
+c) Quando se verifique qualquer alteração nos pressupostos utilizados para a sua elaboração que possa ter um impacto relevante na execução do plano;
 
-c) A reduzida dimensão e importância da instituição de crédito, em termos de número de clientes, no contexto nacional ou regional do sistema bancário ou financeiro nacional.
+d) Sempre que o Banco de Portugal o solicite, com fundamento nas alíneas b) ou c).
 
-15 - Se a instituição obrigada à apresentação de planos de recuperação e de resolução exercer uma actividade de intermediação financeira, o Banco de Portugal comunica à Comissão do Mercado de Valores Mobiliários os respectivos planos de recuperação e de resolução.
+8 - O conteúdo do plano de recuperação não vincula o Banco de Portugal e não confere a terceiros nem à instituição de crédito qualquer direito à execução das medidas aí previstas, nem a impede de, ao abrigo de uma decisão do respetivo órgão de administração notificada ao Banco de Portugal em tempo útil:
+
+a) Tomar medidas em conformidade com o seu plano de recuperação independentemente do não cumprimento dos indicadores relevantes;
+
+b) Abster-se de tomar as medidas previstas no plano de recuperação se tal se revelar desadequado face às circunstâncias concretas.
+
+9 - Se a instituição de crédito obrigada a apresentar ao Banco de Portugal um plano de recuperação nos termos do disposto no n.º 1 exercer uma atividade de intermediação financeira ou emitir instrumentos financeiros admitidos à negociação em mercado regulamentado, o Banco de Portugal comunica à Comissão do Mercado de Valores Mobiliários o respetivo plano de recuperação.
+
+10 - Sem prejuízo do disposto no n.º 1, o Banco de Portugal pode exigir a apresentação de um plano de recuperação a qualquer outra instituição sujeita à sua supervisão, em função da sua relevância para o sistema financeiro nacional, nomeadamente o tipo previsto no artigo 117.º-B.
+
+11 - O Banco de Portugal pode estabelecer, por aviso, elementos adicionais para os planos de recuperação, bem como os procedimentos relativos à apresentação, manutenção e revisão desses planos.
+
+12 - (Revogado.)
+
+13 - (Revogado.)
+
+14 - (Revogado.)
+
+15 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 

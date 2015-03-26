@@ -34,9 +34,11 @@ d) Constar de documento escrito, ser devidamente fundamentadas e ser transmitida
 
 10 - As decisões a que se referem os n.os 1, 4 e 5 são vinculativas e devem ser aplicadas de igual modo pelas autoridades competentes dos Estados membros em causa.
 
-11 - As decisões a que se referem os n.os 1, 4 e 5 são atualizadas anualmente ou, em circunstâncias excecionais, sempre que a autoridade competente responsável pela supervisão das filiais de uma instituição de crédito-mãe da União Europeia, de uma companhia financeira-mãe da União Europeia ou de uma companhia financeira mista-mãe da União Europeia apresente por escrito um pedido devidamente fundamentado à autoridade responsável pela supervisão numa base consolidada no sentido de atualizar a decisão sobre a aplicação das medidas corretivas previstas no n.º 3 do artigo 116.º-C ou a decisão sobre requisitos específicos de liquidez nos termos do artigo 116.º-M.
+11 - As decisões a que se referem os n.os 1, 4 e 5 são atualizadas anualmente ou, em circunstâncias excecionais, sempre que a autoridade competente responsável pela supervisão das filiais de uma instituição de crédito-mãe da União Europeia, de uma companhia financeira-mãe da União Europeia ou de uma companhia financeira mista-mãe da União Europeia apresente por escrito um pedido devidamente fundamentado à autoridade responsável pela supervisão em base consolidada no sentido de atualizar a decisão sobre a aplicação das medidas corretivas previstas no n.º 3 do artigo 116.º-C ou a decisão sobre requisitos específicos de liquidez nos termos do disposto no artigo 116.º-AG.
 
 12 - No caso referido na segunda parte do artigo anterior, a actualização pode ser efectuada apenas entre a autoridade responsável pela supervisão numa base consolidada e a autoridade competente requerente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

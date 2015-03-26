@@ -18,7 +18,9 @@ c) [Revogada].
 
 3 - A dispensa não prejudica a aplicação da obrigação estabelecida no artigo 115.º-J ao organismo central e depende da sujeição do conjunto constituído por este e pelas instituições nele filiadas a tais requisitos e obrigações numa base consolidada.
 
-4 - Em caso de dispensa, os capítulos I e II do título III, o capítulo II-C do título VII, os n.os 9 e 10 do artigo 116.º-K e o título VII-A aplicam-se ao conjunto constituído pelo organismo central e pelas instituições nele filiadas.
+4 - Em caso de dispensa, os capítulos I e II do título III, o capítulo II-C do título VII, os n.os 9 e 10 do artigo 116.º-AE e o título VII-A aplicam-se ao conjunto constituído pelo organismo central e pelas instituições nele filiadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

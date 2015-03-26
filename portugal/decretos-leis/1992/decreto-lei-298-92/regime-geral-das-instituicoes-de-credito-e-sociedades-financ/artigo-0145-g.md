@@ -1,32 +1,34 @@
-###### Artigo 145.º-G — Transferência parcial ou total da actividade para bancos de transição
+###### Artigo 145.º-G — Administradores designados pelo Banco de Portugal
 
-1 - O Banco de Portugal pode determinar a transferência, parcial ou total, de activos, passivos, elementos extrapatrimoniais e activos sob gestão de uma instituição de crédito para um ou mais bancos de transição para o efeito constituídos, com o objectivo de permitir a sua posterior alienação a outra instituição autorizada a desenvolver a actividade em causa.
+1 - Na designação de administradores, nos termos do disposto no n.º 2 do artigo anterior, o Banco de Portugal tem em conta critérios de idoneidade, qualificação, disponibilidade e independência no exercício de funções no sector financeiro, sendo correspondentemente aplicáveis os artigos 30.º a 33.º
 
-2 - O Banco de Portugal pode ainda determinar a transferência, parcial ou total, dos activos, passivos, elementos extrapatrimoniais e activos sob gestão de duas ou mais instituições de crédito incluídas no mesmo grupo para um ou mais bancos de transição, com a mesma finalidade prevista no número anterior.
+2 - Os administradores dispõem de todas as competências conferidas por lei e pelo contrato de sociedade à assembleia geral e aos órgãos de administração, apenas podendo exercê-las sob a orientação do Banco de Portugal.
 
-3 - O banco de transição é uma instituição de crédito com a natureza jurídica de banco, cujo capital social é totalmente detido pelo Fundo de Resolução.
+3 - Os administradores devem tomar todas as medidas necessárias à prossecução das finalidades previstas no n.º 1 do artigo 145.º-C e à adequada execução das medidas de resolução adotadas de acordo com as decisões do Banco de Portugal, nomeadamente deliberar a modificação da estrutura de participações da instituição de crédito objeto de resolução, incluindo o aumento do seu capital social ou a alienação da titularidade de ações ou outros títulos representativos do seu capital social a pessoas ou instituições com uma situação financeira e patrimonial sólida e uma estrutura organizativa clara e adequada ao desenvolvimento da sua atividade.
 
-4 - O capital social do banco de transição é realizado pelo Fundo de Resolução com recurso aos seus fundos.
+4 - O dever previsto no número anterior prevalece, em caso de conflito, sobre todos os outros deveres previstos na lei ou no contrato de sociedade.
 
-5 - O banco de transição é constituído por deliberação do Banco de Portugal, que aprova os respectivos estatutos, não se aplicando o disposto no capítulo ii do título ii.
+5 - O Banco de Portugal pode sujeitar à sua aprovação prévia certos atos a praticar pelos administradores, bem como limitar as suas competências.
 
-6 - Após a deliberação prevista no número anterior, o banco de transição fica autorizado a exercer as actividades previstas no n.º 1 do artigo 4.º
+6 - Os administradores devem apresentar relatórios ao Banco de Portugal sobre a situação económica e financeira da instituição de crédito e sobre os atos realizados no exercício das suas funções, com a periodicidade definida pelo Banco de Portugal, bem como no início e no termo do seu mandato.
 
-7 - O banco de transição deve ter capital social não inferior ao mínimo previsto por portaria do membro do Governo responsável pela área das finanças, ouvido o Banco de Portugal, e cumprir as normas aplicáveis aos bancos.
+7 - Os administradores exercem as suas funções pelo prazo que o Banco de Portugal determinar, no máximo de um ano, prorrogável, a título excecional, por igual período.
 
-8 - O banco de transição pode iniciar a sua actividade sem prévio cumprimento dos requisitos legais relacionados com o registo comercial e demais procedimentos formais previstos por lei, sem prejuízo do posterior cumprimento dos mesmos no mais breve prazo possível.
+8 - O Banco de Portugal pode, a qualquer momento, substituir algum dos administradores ou pôr termo às suas funções, se considerar existir motivo atendível.
 
-9 - O Banco de Portugal desenvolve por aviso as regras aplicáveis aos bancos de transição.
+9 - Da cessação de funções dos membros do órgão de administração prevista no número anterior não emerge o direito a indemnização estipulado no contrato com os mesmos celebrados ou nos termos gerais do direito.
 
-10 - O Código das Sociedades Comerciais é aplicável aos bancos de transição, com as adaptações necessárias aos objectivos e à natureza destas instituições.
+10 - O Banco de Portugal publica, no seu sítio na Internet, a nomeação ou a prorrogação das funções dos administradores.
 
-11 - Compete ao Banco de Portugal, sob proposta da comissão directiva do Fundo de Resolução, nomear os membros dos órgãos de administração e de fiscalização do banco de transição, que devem obedecer a todas as orientações e recomendações transmitidas pelo Banco de Portugal, nomeadamente relativas a decisões de gestão do banco de transição.
+11 - A remuneração dos administradores é fixada pelo Banco de Portugal e suportada pela instituição de crédito objeto de resolução.
 
-12 - O banco de transição tem uma duração limitada a dois anos, prorrogável por períodos de um ano com base em fundadas razões de interesse público, nomeadamente se permanecerem riscos para a estabilidade financeira ou estiverem pendentes negociações com vista à alienação dos respectivos activos, passivos, elementos extrapatrimoniais e activos sob a sua gestão, não podendo exceder a duração máxima de cinco anos.
+12 - (Revogado.)
 
-13 - O banco de transição deve obedecer, no desenvolvimento da sua actividade, a critérios de gestão que assegurem a manutenção de baixos níveis de risco.
+13 - (Revogado.)
 
-14 - A transferência, parcial ou total, de activos, passivos, elementos extrapatrimoniais e activos sob gestão de uma instituição de crédito para um ou mais bancos de transição para o efeito constituídos é comunicada à Autoridade da Concorrência, bem como a eventual prorrogação do prazo previsto no n.º 12, mas atendendo à sua transitoriedade não consubstancia uma operação de concentração de empresas para efeitos da legislação aplicável em matéria de concorrência.
+14 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114-B/2014 - Diário da República n.º 148/2014, 1º Suplemento, Série I de 2014-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-b-2014-55069677), em vigor a partir de 2014-08-05
 

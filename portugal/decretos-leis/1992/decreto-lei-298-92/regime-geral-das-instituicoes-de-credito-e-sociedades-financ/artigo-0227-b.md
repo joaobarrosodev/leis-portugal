@@ -10,7 +10,7 @@ a) A sanção seja imposta a uma pessoa singular e, na sequência de uma avalia�
 
 b) A divulgação ponha em causa a estabilidade dos mercados financeiros ou comprometa uma investigação criminal em curso;
 
-c) A divulgação possa, tanto quanto seja possível determinar, causar danos desproporcionados face à gravidade da infração às instituições de crédito ou pessoas singulares em causa.
+c) A publicação possa, tanto quanto seja possível determinar, causar danos desproporcionais face à gravidade da infração aos entes coletivos ou pessoas singulares em causa.
 
 4 - Caso se preveja que as circunstâncias previstas no número anterior podem cessar num prazo razoável, a publicação da identidade da pessoa singular ou coletiva condenada pode ser adiada durante esse período.
 
@@ -19,6 +19,8 @@ c) A divulgação possa, tanto quanto seja possível determinar, causar danos de
 6 - Independentemente do trânsito em julgado, as decisões judiciais relativas ao crime de atividade ilícita de receção de depósitos e outros fundos reembolsáveis são divulgadas pelo Banco de Portugal nos termos dos números anteriores.
 
 > Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) O presente artigo não se aplica aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

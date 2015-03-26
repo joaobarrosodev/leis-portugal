@@ -8,7 +8,7 @@
 
 4 - Para efeitos do disposto no número anterior, considera-se um único cargo os cargos executivos ou não executivos em órgão de administração ou fiscalização de instituições de crédito ou outras entidades que estejam incluídas no mesmo perímetro de supervisão em base consolidada ou nas quais a instituição de crédito detenha uma participação qualificada.
 
-5 - O disposto no n.º 3 não se aplica aos membros dos órgãos de administração e fiscalização de instituições de crédito que beneficiem da intervenção excecional do Estado e que tenham sido por este designados.
+5 - O disposto no n.º 3 não se aplica aos membros dos órgãos de administração e fiscalização de instituições de crédito que beneficiem de apoio financeiro público extraordinário e que tenham sido designados especificamente no contexto desse apoio.
 
 6 - Estão excluídos do limite previsto no n.º 3 os cargos desempenhados em entidades que tenham por objeto principal o exercício de atividades de natureza não comercial, salvo se, pela sua natureza e complexidade, ou pela dimensão da entidade respetiva, se mostrar que existem riscos graves de conflitos de interesses ou falta de disponibilidade para o exercício do cargo na instituição de crédito.
 
@@ -21,6 +21,8 @@
 10 - No caso de funções a exercer em entidade sujeita à supervisão do Banco de Portugal, o poder de oposição exerce-se no âmbito do pedido de autorização do membro para o exercício do cargo.
 
 11 - Para efeitos do número anterior nos demais casos, as instituições de crédito devem comunicar ao Banco de Portugal a pretensão dos interessados com a antecedência mínima de 30 dias sobre a data prevista para o início das novas funções, entendendo-se, na falta de decisão dentro desse prazo, que o Banco de Portugal não se opõe à acumulação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2014-11-23
 

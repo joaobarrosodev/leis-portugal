@@ -6,4 +6,8 @@
 
 3 - O regime dos privilégios creditórios previsto nos números anteriores é igualmente aplicável aos créditos titulados pelo Fundo e pelo Fundo de Resolução decorrentes do apoio financeiro prestado para a aplicação de medidas de resolução.
 
+4 - Os créditos por depósitos de pessoas singulares e de micro, pequenas e médias empresas no montante que exceda o limite previsto no artigo 166.º, bem como a totalidade dos créditos por depósitos dessas pessoas e empresas constituídos através de sucursais estabelecidas fora da União Europeia de instituições participantes, relativamente aos quais não se verifique nenhuma das situações previstas no n.º 1 do artigo 165.º, gozam de privilégio geral sobre os bens móveis da instituição de crédito e de privilégio especial sobre os imóveis próprios da instituição com preferência sobre todos os demais privilégios, embora subordinados aos privilégios creditórios previstos nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

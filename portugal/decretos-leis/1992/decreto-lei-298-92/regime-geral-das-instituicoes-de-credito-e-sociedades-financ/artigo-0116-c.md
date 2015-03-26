@@ -34,7 +34,7 @@ b) Cujos riscos não estejam cobertos pelas exigências de fundos próprios esta
 
 c) Cuja aplicação de outras medidas não se afigure suficiente, por si só, para melhorar satisfatoriamente, em prazo adequado, as disposições, estratégias, processos e mecanismos aplicados pelas instituições de crédito;
 
-d) Cuja análise e avaliação a que se referem o n.º 5 do artigo 116.º-B e os n.os 6 e 7 do artigo 116.º-K possam revelar que o incumprimento dos requisitos para a aplicação dos métodos referidos naquelas disposições é suscetível de conduzir a requisitos de fundos próprios inadequados;
+d) Cuja análise e avaliação nos termos do disposto no n.º 5 do artigo 116.º-B e nos n.os 6 e 7 do artigo 116.º-AE revelem que o incumprimento dos requisitos para a aplicação dos métodos referidos naquelas disposições pode conduzir a requisitos de fundos próprios desadequados;
 
 e) Relativamente às quais seja provável que os riscos estejam subestimados apesar do cumprimento dos requisitos aplicáveis estabelecidos pelo presente Regime Geral e pelo Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
@@ -46,9 +46,11 @@ a) Os aspetos quantitativos e qualitativos do processo de autoavaliação das in
 
 b) Os dispositivos, procedimentos e mecanismos definidos nas alíneas f) a j) do n.º 1 e no n.º 2 do artigo 14.º;
 
-c) O resultado da análise e avaliação efetuadas nos termos dos artigos 116.º-A e 116.º-K;
+c) O resultado da análise e avaliação efetuadas nos termos do disposto nos artigos 116.º-A e 116.º-AE;
 
 d) A avaliação do risco sistémico.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

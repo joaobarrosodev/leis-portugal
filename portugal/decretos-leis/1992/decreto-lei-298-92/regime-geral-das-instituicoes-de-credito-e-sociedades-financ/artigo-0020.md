@@ -18,9 +18,13 @@ g) A adequada supervisão da instituição de crédito a constituir seja inviabi
 
 h) Os membros do órgão de administração ou fiscalização que não cumpram os requisitos de idoneidade, qualificação profissional, independência ou disponibilidade nos termos dos artigos 30.º a 33.º
 
+i) A sociedade não demonstrar ter capacidade para cumprir os deveres estabelecidos no presente Regime Geral e em regime específico que lhe seja aplicável.
+
 2 - Se o pedido estiver deficientemente instruído, o Banco de Portugal, antes de recusar a autorização, notificará os requerentes, dando-lhes um prazo razoável para suprir a deficiência.
 
 3 - As necessidades económicas do mercado não podem constituir motivo de recusa de autorização.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

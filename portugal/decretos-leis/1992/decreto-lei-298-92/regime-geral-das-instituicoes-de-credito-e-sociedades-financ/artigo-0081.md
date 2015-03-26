@@ -8,7 +8,7 @@ b) Entidades intervenientes em processos de liquidação de instituições de cr
 
 c) Pessoas encarregadas do controlo legal das contas e auditores externos de instituições de crédito, de sociedades financeiras, de empresas de seguros, de instituições financeiras, e autoridades com competência de supervisão sobre aquelas pessoas;
 
-d) Autoridades de supervisão dos Estados membros da Comunidade Europeia, quanto às informações previstas nas diretivas comunitárias aplicáveis às instituições de crédito e instituições financeiras;
+d) Autoridades de supervisão e de resolução dos Estados membros da União Europeia, quanto às informações necessárias ao exercício, respetivamente, das funções de supervisão e resolução de instituições de crédito e instituições financeiras;
 
 e) [Revogada];
 
@@ -34,9 +34,11 @@ b) O Comité Europeu do Risco Sistémico, nos termos do disposto no Regulamento 
 
 c) A Autoridade Europeia dos Valores Mobiliários e dos Mercados, nos termos das diretivas europeias relevantes e do Regulamento (UE) n.º 1095/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
 
-d) A Autoridade Europeia dos Seguros e Pensões Complementares de Reforma, criada pelo Regulamento (UE) n.º 1094/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+d) A Autoridade Europeia dos Seguros e Pensões Complementares de Reforma, criada pelo Regulamento (UE) n.º 1094/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
 
-3 - O Banco de Portugal pode trocar informações, no âmbito de acordos de cooperação que haja celebrado, com autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados.
+e) O membro do Governo responsável pela área das finanças, quando a troca dessas informações esteja relacionada com a aplicação de medidas de resolução, bem como quando respeite a uma decisão ou matéria que exija, nos termos da lei, a notificação ou consulta daquele membro do Governo ou possa implicar a utilização de fundos públicos.
+
+3 - O Banco de Portugal pode trocar informações, no âmbito de acordos de cooperação que haja celebrado, com autoridades de supervisão de Estados que não sejam membros da União Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados.
 
 4 - O Banco de Portugal pode ainda trocar informações com autoridades, organismos e pessoas que exerçam funções equivalentes às das autoridades mencionadas no proémio do n.º 1 e nas alíneas a) a c), f) e g) do mesmo número em países não membros da Comunidade Europeia, devendo observar-se o disposto no número anterior.
 
@@ -57,6 +59,8 @@ e) Para efeitos da política monetária e do funcionamento ou supervisão dos si
 f) Para assegurar o funcionamento correto dos sistemas de compensação em caso de incumprimento, ainda que potencial, por parte dos intervenientes nesse mercado.
 
 7 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado-Membro da União Europeia ou de países não membros com o consentimento expresso dessas entidades e, se for o caso, exclusivamente para os efeitos autorizados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
