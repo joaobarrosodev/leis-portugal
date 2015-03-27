@@ -66,6 +66,8 @@
 
 [Artigo 24.º — Isenção de caução nos contratos de empreitada e subempreitada de obras públicas](artigo-0024.md)
 
+[Artigo 24.º-A — Redução do valor da caução nos contratos públicos](artigo-0024-a.md)
+
 [Artigo 25.º — Alteração do Decreto Legislativo Regional n.º 20/2012/A, de 18 de abril](artigo-0025.md)
 
 [Artigo 26.º — Pagamento no âmbito do Serviço Regional de Saúde](artigo-0026.md)
@@ -111,3 +113,27 @@
 [Artigo 43.º — Execução orçamental](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA I](preambulo-2.md)
+
+[MAPA II](preambulo-3.md)
+
+[MAPA III](preambulo-4.md)
+
+[MAPA IV](preambulo-5.md)
+
+[MAPA V](preambulo-6.md)
+
+[MAPA VI](preambulo-7.md)
+
+[MAPA VII](preambulo-8.md)
+
+[MAPA VIII](preambulo-9.md)
+
+[MAPA IX](preambulo-10.md)
+
+[MAPA X](preambulo-11.md)
+
+[MAPA XI](preambulo-12.md)
