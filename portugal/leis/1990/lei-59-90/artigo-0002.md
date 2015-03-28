@@ -4,4 +4,8 @@
 
 2 - São incluídos nas despesas com o seu funcionamento e suportados pelos respectivos órgãos os encargos com o pessoal ao seu serviço, ainda que pertencente aos quadros da Assembleia da República.
 
-3 - Os presidentes ou os titulares dos referidos órgãos podem autorizar despesas dentro dos limites estabelecidos para os ministros.
+3 - (Revogado.)
+
+4 - O controlo das operações de execução orçamental dos órgãos independentes que funcionam junto da Assembleia da República com mera autonomia administrativa é assegurado pela Assembleia da República.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 24/2015 - Diário da República n.º 61/2015, Série I de 2015-03-27](https://diariodarepublica.pt/dr/detalhe/lei/24-2015-66863790), em vigor a partir de 2015-03-28
