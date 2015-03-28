@@ -8,9 +8,11 @@ b) Dos planos de qualidade do ar referidos no n.º 3 do artigo 24.º e no artigo
 
 2 - A informação a disponibilizar às entidades referidas no número anterior relativa à qualidade do ar ambiente, no que se refere a arsénio, cádmio, níquel e benzo(a)pireno, deve conter as concentrações no ar ambiente e as taxas de deposição de arsénio, cádmio, níquel, mercúrio, benzo(a)pireno e outros hidrocarbonetos aromáticos policíclicos, bem como a excedência anual dos valores alvo, as razões da sua ocorrência, a área atingida e os seus efeitos na saúde e no ambiente.
 
-3 - A APA elabora um relatório anual de avaliação da qualidade do ar ambiente no território nacional relativo a todos os poluentes abrangidos pelo presente decreto-lei até ao final do ano seguinte a que respeita a avaliação.
+3 - Devem ser disponibilizados às entidades indicadas no n.º 1, os resultados das investigações sobre a viabilidade e o conteúdo dos planos de ação específicos a curto prazo, bem como as informações disponíveis sobre a aplicação desses planos.
 
-4 - Para efeitos do disposto no número anterior, o relatório contém:
+4 - A APA elabora um relatório anual de avaliação da qualidade do ar ambiente no território nacional relativo a todos os poluentes abrangidos pelo presente decreto-lei até ao final do ano seguinte a que respeita a avaliação.
+
+5 - Para efeitos do disposto no número anterior, o relatório contém:
 
 a) Um resumo dos níveis de poluentes que excedem os valores limite, os valores alvo, os objectivos de longo prazo, os níveis críticos e os limiares de informação e de alerta respeitantes aos períodos de referência relevantes;
 
@@ -18,6 +20,8 @@ b) Uma avaliação dos efeitos da excedência desses valores, sempre que possív
 
 c) Informações e avaliações suplementares relativas à protecção das florestas e informações sobre outros poluentes cuja monitorização esteja prevista no presente decreto-lei, designadamente substâncias precursoras do ozono, quando necessário.
 
-5 - Sempre que sejam tomadas decisões de prorrogação de prazos de cumprimento ou de isenções da obrigação de aplicar valores limite nos termos do artigo 30.º, a APA disponibiliza essa informação através dos meios adequados, designadamente no seu sítio na Internet.
+6 - Sempre que sejam tomadas decisões de prorrogação de prazos de cumprimento ou de isenções da obrigação de aplicar valores limite nos termos do artigo 30.º, a APA disponibiliza essa informação através dos meios adequados, designadamente no seu sítio na Internet.
 
-6 - A divulgação das informações e dos relatórios a que se refere o presente artigo é gratuita e deve ser efectuada pelos meios adequados, nomeadamente através de um meio de comunicação social de fácil acesso, incluindo os sítios da APA e das CCDR na Internet, ou qualquer outro meio de telecomunicação.
+7 - A divulgação das informações e dos relatórios a que se refere o presente artigo é gratuita e deve ser efectuada pelos meios adequados, nomeadamente através de um meio de comunicação social de fácil acesso, incluindo os sítios da APA e das CCDR na Internet, ou qualquer outro meio de telecomunicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 43/2015 - Diário da República n.º 61/2015, Série I de 2015-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2015-66863795), em vigor a partir de 2015-03-28

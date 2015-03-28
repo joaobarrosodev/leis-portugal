@@ -44,7 +44,7 @@
 
 [Artigo 17.º — Orientações de gestão da qualidade do ar ambiente](artigo-0017.md)
 
-[Artigo 18.º](artigo-0018.md)
+[Artigo 18.º — Valores limite, limiares de alerta, valor alvo e níveis críticos para o dióxido de enxofre, dióxido de azoto, óxidos de azoto, partículas em suspensão (PM(índice 10) e PM(índice 2,5)), chumbo e benzeno.](artigo-0018.md)
 
 [Artigo 19.º — Limite de concentração de exposição e objectivo nacional de redução de exposição PM(índice 2,5)](artigo-0019.md)
 
@@ -105,6 +105,8 @@
 [Artigo 44.º — Disposições transitórias](artigo-0044.md)
 
 [Artigo 45.º — Norma revogatória](artigo-0045.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
 

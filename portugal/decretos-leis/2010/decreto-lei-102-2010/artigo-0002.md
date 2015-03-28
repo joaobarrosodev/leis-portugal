@@ -24,7 +24,7 @@ j) «Indicador de exposição média (IEM)» um nível médio de PM(índice 2,5)
 
 l) «Limiar de alerta» um nível acima do qual uma exposição de curta duração apresenta riscos para a saúde humana da população em geral e a partir do qual devem ser adoptadas medidas imediatas, segundo as condições constantes no presente decreto-lei;
 
-m) «Limiar de informação» um nível acima do qual uma exposição de SO(índice 2), NO(índice x) ou ozono de curta duração apresenta riscos para a saúde humana de grupos particularmente sensíveis da população, a partir do qual é necessária a divulgação imediata de informações adequadas;
+m) «Limiar de informação» um nível acima do qual uma exposição de curta duração apresenta riscos para a saúde humana de grupos particularmente sensíveis da população e a partir do qual é necessária a divulgação imediata de informações adequadas;
 
 n) «Limiar inferior de avaliação (LIA)» um nível abaixo do qual a qualidade do ar ambiente pode ser avaliada apenas através de técnicas de modelação ou de estimativa objectiva;
 
@@ -65,3 +65,5 @@ gg) «Valor alvo» um nível fixado com o intuito de evitar, prevenir ou reduzir
 hh) «Valor limite» um nível fixado com base em conhecimentos científicos com o intuito de evitar, prevenir ou reduzir os efeitos nocivos na saúde humana e ou no ambiente, a atingir num prazo determinado e que, quando atingido, não deve ser excedido;
 
 ii) «Zona» a área geográfica de características homogéneas, em termos de qualidade do ar, ocupação de solo e densidade populacional delimitada para fins de avaliação e gestão da qualidade do ar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 43/2015 - Diário da República n.º 61/2015, Série I de 2015-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2015-66863795), em vigor a partir de 2015-03-28
