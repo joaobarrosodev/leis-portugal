@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-03-31 | Regulamento (CE) n.° 595/2004 da Comissão, de 30 de Março de 2004 |
+| 2015-03-30 | REGULAMENTO (CE) N. o 1468/2006 e mais 7 atos |

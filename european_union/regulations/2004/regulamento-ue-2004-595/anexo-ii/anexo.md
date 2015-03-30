@@ -1,57 +1,31 @@
-## ANEXO II — Taxas de juro de referência referidas no n.o 2 do artigo 15.o
+## ANEXO II
 
-- Para os Estados-Membros na zona euro
+Taxas de juro de referência referidas no n.º 2 do artigo 15.º
 
-EURO interbank borrowing offered rate (EURIBOR)
+— Para os Estados-Membros na zona euro
 
-- Para a Dinamarca
+— Para a Dinamarca
 
-Copenhagen interbank borrowing offered rate (CIBOR)
+— Para a Suécia
 
-- Para a Suécia
+— Para o Reino Unido
 
-Stockholm interbank borrowing offered rate (STIBOR)
+— Para Chipre
 
-- Para o Reino Unido
+— Para a República Checa
 
-London interbank borrowing offered rate (LIBOR)
+— Para a Estónia
 
-- Para Chipre
+— Para a Hungria
 
-Nicosia interbank borrowing offered rate (NIBOR)
+— Para a Lituânia
 
-- Para a República Checa
+— Para a Letónia
 
-Prague interbank borrowing offered rate (PRIBOR)
+— Para Malta
 
-- Para a Estónia
+— Para a Polónia
 
-Tallinn interbank borrowing offered rate (TALIBOR)
+— Para a Eslovénia
 
-- Para a Hungria
-
-Budapest interbank borrowing offered rate (BUBOR)
-
-- Para a Lituânia
-
-Vilnius interbank borrowing offered rate (VILIBOR)
-
-- Para a Letónia
-
-Riga interbank borrowing offered rate (RIGIBOR)
-
-- Para Malta
-
-Malta interbank borrowing offered rate (MIBOR)
-
-- Para a Polónia
-
-Warsaw interbank borrowing offered rate (WIBOR)
-
-- Para a Eslovénia
-
-Slovenian interbank borrowing offered rate (SITIBOR)
-
-- Para a Eslováquia
-
-Bratislava interbank borrowing offered rate (BRIBOR)
+— Para a Eslováquia
