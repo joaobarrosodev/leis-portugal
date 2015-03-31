@@ -12,7 +12,7 @@
 
 ### Capítulo II — Liquidação de instituições de crédito e sociedades financeiras com sede em Portugal
 
-#### Secção Secção I — Disposições gerais
+#### Secção I — Disposições gerais
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
@@ -20,7 +20,7 @@
 
 [Artigo 5.º — Dissolução e entrada em liquidação](artigo-0005.md)
 
-#### Secção Secção II — Dissolução voluntária e liquidação extra-judicial
+#### Secção II — Dissolução voluntária e liquidação extra-judicial
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
@@ -28,7 +28,7 @@
 
 [Artigo 7.º — Liquidação extrajudicial](artigo-0007.md)
 
-#### Secção Secção III — Procedimento pré-judicial de liquidação
+#### Secção III — Procedimento pré-judicial de liquidação
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 
@@ -40,7 +40,7 @@
 
 [Artigo 7.º-D — Funções dos administradores pré-judiciais e reclamação dos seus actos](artigo-0007-d.md)
 
-#### Secção Secção IV — Liquidação judicial
+#### Secção IV — Liquidação judicial
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
 

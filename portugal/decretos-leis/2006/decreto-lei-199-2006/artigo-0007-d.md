@@ -10,4 +10,6 @@
 
 5 - Dos actos dos administradores pré-judiciais susceptíveis de causar prejuízo aos credores ou aos accionistas da instituição, cabe reclamação para o Banco de Portugal, no prazo de 10 dias após o conhecimento do acto, pelos credores interessados ou por detentores de participações qualificadas que atinjam, individualmente ou em conjunto, pelo menos 10 % do capital ou dos direitos de voto, sendo proferida decisão no prazo de 20 dias.
 
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336)
+
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

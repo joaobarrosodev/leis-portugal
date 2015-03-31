@@ -5,3 +5,5 @@
 2 - No mesmo despacho, o juiz nomeia o liquidatário ou a comissão liquidatária e toma as decisões previstas nas alíneas b), c) e f) a n) do artigo 36.º do Código da Insolvência e da Recuperação de Empresas.
 
 3 - São aplicáveis, com as necessárias adaptações, as demais disposições do Código da Insolvência e da Recuperação de Empresas que se mostrem compatíveis com as especialidades constantes do presente decreto-lei, com excepção dos títulos IX e X.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336)
