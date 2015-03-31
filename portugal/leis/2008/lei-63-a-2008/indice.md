@@ -22,7 +22,9 @@
 
 [Artigo 8.º — Desinvestimento público](artigo-0008.md)
 
-### Capítulo II — Redução da insuficiência de fundos próprios
+### Capítulo II — Operações de capitalização com recurso ao investimento público
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
 
@@ -52,17 +54,15 @@
 
 [Artigo 8.º-G — Efeitos da conversão](artigo-0008-g.md)
 
-[Artigo 8.º-H — Redução do valor nominal](artigo-0008-h.md)
+[Artigo 8.º-H — Avaliação](artigo-0008-h.md)
 
 [Artigo 8.º-I — Consequências das medidas de repartição de encargos](artigo-0008-i.md)
 
 [Artigo 8.º-J — Exceções](artigo-0008-j.md)
 
-### Capítulo III — Reestruturação e acesso ao investimento público
+#### Secção IV — Reestruturação e acesso ao investimento público
 
-> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
-
-> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 [Artigo 8.º-K — Plano de reestruturação](artigo-0008-k.md)
 
@@ -74,13 +74,9 @@
 
 [Artigo 12.º — Plano de recapitalização com recurso a capitais públicos](artigo-0012.md)
 
-### Capítulo IV — Reforço de fundos próprios
+#### Secção V — Reforço de fundos próprios
 
-> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
-
-> Alterado pelo/a Artigo 3.º do/a [Lei n.º 48/2013 - Diário da República n.º 135/2013, Série I de 2013-07-16](https://diariodarepublica.pt/dr/detalhe/lei/48-2013-497797), em vigor a partir de 2013-07-17
-
-> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 [Artigo 13.º — Decisão](artigo-0013.md)
 
@@ -92,23 +88,21 @@
 
 [Artigo 15.º-A — Política remuneratória](artigo-0015-a.md)
 
-### Capítulo v — Regimes excecionais
+#### Secção VI — Regimes excecionais
 
-> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
-> Aditado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
+##### Subsecção I — Condições excecionais de acesso
 
-#### Secção I — Condições excecionais de acesso
-
-> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 [Artigo 15.º-B — Investimento público excecional](artigo-0015-b.md)
 
 [Artigo 15.º-C — Investimento público em instituições de menor dimensão](artigo-0015-c.md)
 
-#### Secção II — Processo de acesso ao investimento público
+##### Subsecção II — Processo de acesso ao investimento público
 
-> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 [Artigo 15.º-D — Pedido de acesso ao investimento público](artigo-0015-d.md)
 
@@ -116,21 +110,35 @@
 
 [Artigo 15.º-F — Regime jurídico](artigo-0015-f.md)
 
-### Capítulo VI — Iniciativa pública de recapitalização
+#### Secção VII — Incumprimento materialmente relevante
 
-> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
-
-[Artigo 16.º — Âmbito da intervenção](artigo-0016.md)
-
-### Capítulo VII — Incumprimento materialmente relevante e operações de capitalização obrigatória
-
-> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+> Aditado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 [Artigo 16.º-A — Reforço dos poderes do Estado na instituição de crédito](artigo-0016-a.md)
 
-### Capítulo VIII — Disposições finais
+### Capítulo III — Operação de capitalização obrigatória com recurso ao investimento público
 
-> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
+
+[Artigo 16.º-B — Condições de aplicação](artigo-0016-b.md)
+
+[Artigo 16.º-C — Medidas de repartição de encargos](artigo-0016-c.md)
+
+[Artigo 16.º-D — Decisão](artigo-0016-d.md)
+
+### Capítulo IV — Disposições finais
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 48/2013 - Diário da República n.º 135/2013, Série I de 2013-07-16](https://diariodarepublica.pt/dr/detalhe/lei/48-2013-497797), em vigor a partir de 2013-07-17
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
 
 [Artigo 17.º — Financiamento](artigo-0017.md)
 
@@ -155,5 +163,45 @@
 [Artigo 25.º-B — Regime sancionatório](artigo-0025-b.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+### Capítulo v — Regimes excecionais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 4/2012 - Diário da República n.º 8/2012, Série I de 2012-01-11](https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151), em vigor a partir de 2012-01-12
+
+#### Secção I — Condições excecionais de acesso
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+#### Secção II — Processo de acesso ao investimento público
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+### Capítulo VI — Iniciativa pública de recapitalização
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+[Artigo 16.º — Âmbito da intervenção](artigo-0016.md)
+
+### Capítulo VII — Incumprimento materialmente relevante e operações de capitalização obrigatória
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
+
+### Capítulo VIII — Disposições finais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
 
 [Assinatura](assinatura.md)

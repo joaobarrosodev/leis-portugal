@@ -4,7 +4,11 @@
 
 2 - O recurso ao investimento público é realizado de acordo, nomeadamente, com princípios de adequação, necessidade e proporcionalidade de remuneração e garantia dos capitais investidos e de minimização dos riscos de distorção da concorrência.
 
-3 - As modalidades previstas no n.º 1 têm natureza subsidiária e temporária, sendo aplicáveis a operações de capitalização de instituições de crédito a realizar até 31 de dezembro de 2014.
+3 - As operações previstas no n.º 1 têm natureza excecional, subsidiária e temporária.
+
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
 

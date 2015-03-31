@@ -32,6 +32,8 @@ e) A adoção de práticas comerciais agressivas.
 
 8 - O prazo estabelecido no número anterior interrompe-se sempre que o Banco de Portugal solicite à instituição elementos de informação adicionais que considere necessários à instrução do processo.
 
-9 - No caso de ter sido apresentado o plano previsto na alínea b) do n.º 1 do artigo 141.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, a instituição visada fica dispensada do dever de apresentação do plano de reforço de capitais previsto no presente artigo, mas deve complementar aquele plano, no prazo de 10 dias a contar da notificação prevista no n.º 2 do artigo anterior, com os elementos estabelecidos no n.º 2 que não o integrem, aplicando-se, com as necessárias adaptações, o disposto no presente artigo, bem como o regime da presente lei.
+9 - No caso de ter sido apresentado o plano previsto na alínea d) do n.º 1 do artigo 141.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, a instituição visada fica dispensada do dever de apresentação do plano de reforço de capitais previsto no presente artigo, mas deve complementar aquele plano, no prazo de 10 dias a contar da notificação prevista no n.º 2 do artigo anterior, com os elementos estabelecidos no n.º 2 que não o integrem, aplicando-se, com as necessárias adaptações, o disposto no presente artigo, bem como o regime da presente lei.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 1/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006), em vigor a partir de 2014-01-17
