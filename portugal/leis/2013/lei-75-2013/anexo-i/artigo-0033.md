@@ -38,7 +38,7 @@ q) Assegurar a integração da perspetiva de género em todos os domínios de a�
 
 r) Colaborar no apoio a programas e projetos de interesse municipal, em parceria com entidades da administração central;
 
-s) Deliberar sobre a constituição e participação nas associações previstas no título v;
+s) Deliberar sobre a constituição e participação nas associações previstas no capítulo iv do título iii;
 
 t) Assegurar, incluindo a possibilidade de constituição de parcerias, o levantamento, classificação, administração, manutenção, recuperação e divulgação do património natural, cultural, paisagístico e urbanístico do município, incluindo a construção de monumentos de interesse municipal;
 
@@ -113,3 +113,5 @@ bbb) Assegurar o apoio adequado ao exercício de competências por parte do Esta
 ccc) Apresentar propostas à assembleia municipal sobre matérias da competência desta.
 
 2 - A alienação de bens e valores artísticos do património do município é objeto de legislação especial.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-C/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-c-2013-263234)

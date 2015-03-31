@@ -42,7 +42,7 @@ s) Executar projetos de formação dos recursos humanos dos municípios;
 
 t) Executar projetos de apoio à gestão municipal;
 
-u) Exercer as competências delegadas nos termos dos contratos previstos no artigo 127.º;
+u) Exercer as competências delegadas nos termos dos contratos  previstos no artigo 120.º;
 
 v) Assegurar o cumprimento das deliberações do conselho intermunicipal;
 
@@ -53,3 +53,5 @@ x) Exercer as demais competências legais.
 2 - As competências previstas nas alíneas b), c), d), k), p) e q) do número anterior são exercidas por delegação do conselho intermunicipal.
 
 3 - O secretariado executivo intermunicipal pode delegar as suas competências no primeiro-secretário, com faculdade de subdelegação nos secretários intermunicipais.
+
+> Retificado pelo/a [Declaração de Retificação n.º 50-A/2013 - Diário da República n.º 218/2013, 1º Suplemento, Série I de 2013-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/50-a-2013-498500)

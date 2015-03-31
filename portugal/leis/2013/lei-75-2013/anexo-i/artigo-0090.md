@@ -6,7 +6,7 @@ a) Eleger o seu presidente e vice-presidentes, na sua primeira reunião;
 
 b) Definir e aprovar as opções políticas e estratégicas da comunidade intermunicipal;
 
-c) Submeter à assembleia municipal a proposta do plano de ação da comunidade intermunicipal e o orçamento e as suas alterações e revisões;
+c) Submeter à assembleia intermunicipal a proposta do plano de ação da comunidade intermunicipal e o orçamento e as suas alterações e revisões;
 
 d) Aprovar os planos, os programas e os projetos de investimento e desenvolvimento de interesse intermunicipal, cujos regimes jurídicos são definidos em diploma próprio, incluindo:
 
@@ -55,3 +55,5 @@ t) Aprovar a constituição da entidade gestora da requalificação nas autarqui
 2 - Compete ao conselho comparecer nas assembleias municipais para efeitos da alínea a) do n.º 5 do artigo 25.º, com faculdade de delegação no secretariado executivo intermunicipal.
 
 3 - Compete ainda ao conselho intermunicipal deliberar sobre a demissão do secretariado executivo intermunicipal.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-C/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-c-2013-263234)

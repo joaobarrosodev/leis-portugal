@@ -22,7 +22,7 @@ i) Autorizar a celebração de protocolos com instituições públicas, particul
 
 j) Autorizar a freguesia a estabelecer formas de cooperação com entidades públicas ou privadas;
 
-k) Autorizar a freguesia a constituir as associações previstas no título v;
+k) Autorizar a freguesia a constituir as associações previstas no capítulo iv do título iii;
 
 l) Autorizar a concessão de apoio financeiro ou de qualquer outra natureza às instituições dedicadas ao desenvolvimento de atividades culturais, recreativas e desportivas legalmente constituídas pelos trabalhadores da freguesia;
 
@@ -63,3 +63,5 @@ j) Pronunciar-se e deliberar sobre todos os assuntos que visem a prossecução d
 k) Pronunciar-se e deliberar sobre todos os assuntos com interesse para a freguesia, por sua iniciativa ou após solicitação da junta de freguesia.
 
 3 - Não podem ser alteradas na assembleia de freguesia as propostas apresentadas pela junta de freguesia referidas nas alíneas a), f) e m) do n.º 1, nem os documentos referidos na alínea b) do mesmo número, sem prejuízo de esta poder vir a acolher em nova proposta as recomendações ou sugestões feitas pela assembleia de freguesia.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-C/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-c-2013-263234)

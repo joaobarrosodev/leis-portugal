@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Regime especial](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — (a que se refere o n.º 2 do artigo 1.º)
 
 ## Título I — Disposições gerais
@@ -192,6 +194,12 @@
 
 #### Secção I — Órgãos
 
+[Artigo 66.º — Identificação](anexo-i/artigo-0066.md)
+
+[Artigo 67.º — Atribuições das áreas metropolitanas](anexo-i/artigo-0067.md)
+
+[Artigo 68.º — Órgãos](anexo-i/artigo-0068.md)
+
 ##### Subsecção I — Conselho metropolitano
 
 [Artigo 69.º — Natureza e constituição](anexo-i/artigo-0069.md)
@@ -223,6 +231,12 @@
 ### Capítulo III — Comunidade intermunicipal
 
 #### Secção I — Órgãos
+
+[Artigo 80.º — Instituição e estatutos](anexo-i/artigo-0080.md)
+
+[Artigo 81.º — Atribuições das comunidades intermunicipais](anexo-i/artigo-0081.md)
+
+[Artigo 82.º — Órgãos](anexo-i/artigo-0082.md)
 
 ##### Subsecção I — Assembleia intermunicipal
 

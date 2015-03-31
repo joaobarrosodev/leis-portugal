@@ -94,7 +94,7 @@ ss) Conhecer e tomar posição sobre os relatórios definitivos de ações tutel
 
 tt) Dar cumprimento ao Estatuto do Direito de Oposição;
 
-uu) Deliberar sobre a constituição e participação nas associações previstas no título v;
+uu) Deliberar sobre a constituição e participação nas associações previstas no capítulo iv do título iii;
 
 vv) Remeter ao Tribunal de Contas as contas da freguesia;
 
@@ -113,3 +113,5 @@ b) Arrumador de automóveis;
 c) Atividades ruidosas de caráter temporário que respeitem a festas populares, romarias, feiras, arraiais e bailes.
 
 4 - A alienação de bens e valores artísticos do património da freguesia é objeto de legislação especial.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-C/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-c-2013-263234)

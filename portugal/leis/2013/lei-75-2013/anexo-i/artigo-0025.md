@@ -42,7 +42,7 @@ s) Deliberar sobre a criação do conselho local de educação;
 
 t) Autorizar a geminação do município com outros municípios ou entidades equiparadas de outros países;
 
-u) Autorizar o município a constituir as associações previstas no título v;
+u) Autorizar o município a constituir as associações previstas no capítulo iv do título iii;
 
 v) Autorizar os conselhos de administração dos serviços municipalizados a deliberar sobre a concessão de apoio financeiro ou de qualquer outra natureza a instituições legalmente constituídas ou participadas pelos seus trabalhadores, tendo por objeto o desenvolvimento de atividades culturais, recreativas e desportivas, ou a concessão de benefícios sociais aos mesmos e respetivos familiares;
 
@@ -87,3 +87,5 @@ n) Estabelecer, após parecer da Comissão de Heráldica da Associação dos Arq
 a) Convocar o secretariado executivo metropolitano ou a comunidade intermunicipal, conforme o caso, e nos termos da presente lei, com o limite de duas vezes por ano, para responder perante os seus membros pelas atividades desenvolvidas no âmbito da área metropolitana ou comunidade intermunicipal do respetivo município;
 
 b) Aprovar moções de censura à comissão executiva metropolitana ou ao secretariado executivo intermunicipal, no máximo de uma por mandato.
+
+> Retificado pelo/a [Declaração de Retificação n.º 50-A/2013 - Diário da República n.º 218/2013, 1º Suplemento, Série I de 2013-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/50-a-2013-498500)

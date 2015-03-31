@@ -2,4 +2,6 @@
 
 1 - Na concretização da delegação de competências, e no respeito pelos princípios da igualdade e da não discriminação referidos nas alíneas a) e b) do artigo 121.º, os municípios consideram, designadamente, critérios relacionados com a caraterização geográfica, demográfica, económica e social de todas as freguesias abrangidas pela respetiva circunscrição territorial.
 
-2 - É aplicável, com as devidas adaptações, o disposto no n.º 4 do artigo 115.º
+2 - É aplicável, com as devidas adaptações, o disposto nos n.os 3 e 4 do artigo 115.º.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-C/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-c-2013-263234)
