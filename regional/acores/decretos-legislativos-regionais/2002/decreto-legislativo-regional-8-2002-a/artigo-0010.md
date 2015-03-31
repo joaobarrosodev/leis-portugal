@@ -1,10 +1,12 @@
 ###### Artigo 10.º — Beneficiários
 
-1 - Beneficiam de remuneração complementar os trabalhadores que exercem funções públicas na administração pública regional e local da Região Autónoma dos Açores, cuja remuneração base seja igual ou inferior a (euro) 1.304,00.
+1 - Beneficiam de remuneração complementar os trabalhadores que exercem funções públicas na administração pública regional e local da Região Autónoma dos Açores, cuja remuneração base seja igual ou inferior a (euro) 1.304,99.
 
 2 - Beneficiam, ainda, de remuneração complementar os trabalhadores que exercem funções públicas na administração pública regional da Região Autónoma dos Açores, cujas remunerações totais ilíquidas mensais sejam superiores a (euro) 1.500,00 e até (euro) 2.080,00, inclusive.
 
 > Nota: [Artigo 3.º, Decreto Legislativo Regional n.º 22/2014/A - Diário da República n.º 230/2014, Série I de 2014-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2014-59077887) O n.º 2 do artigo 10.º produz efeitos a partir de 1 de outubro de 2014.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2015/A - Diário da República n.º 62/2015, Série I de 2015-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2015-66880175), em vigor a partir de 2015-03-31, produz efeitos a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 22/2014/A - Diário da República n.º 230/2014, Série I de 2014-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2014-59077887), em vigor a partir de 2014-11-28, produz efeitos a partir de 2002-01-01
 
