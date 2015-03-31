@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Criação e regime jurídico](artigo-0001.md)
+[Artigo 1.º — Regime jurídico](artigo-0001.md)
 
 [Artigo 2.º — Objecto](artigo-0002.md)
 
@@ -34,7 +34,9 @@
 
 [Artigo 15.º — Regras de assistência](artigo-0015.md)
 
-[Artigo 15.º-A — Intervenção no âmbito da execução de medidas de resolução](artigo-0015-a.md)
+[Artigo 15.º-A — Cooperação com outros sistemas de garantia de depósitos](artigo-0015-a.md)
+
+[Artigo 15.º-B — Intervenção no âmbito da execução de medidas de resolução](artigo-0015-b.md)
 
 [Artigo 16.º — Prestação de informações](artigo-0016.md)
 
