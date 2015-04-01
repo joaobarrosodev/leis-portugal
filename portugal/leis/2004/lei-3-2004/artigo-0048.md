@@ -12,7 +12,7 @@ d) (Revogada.)
 
 e) (Revogada.)
 
-f) As entidades administrativas independentes.
+f) (Revogada).
 
 2 - Cada uma destas categorias de institutos públicos pode ser regulada por uma lei específica.
 
@@ -43,6 +43,8 @@ k) Os institutos públicos cujas leis orgânicas prevejam, expressamente, atribu
 4 - (Revogado.)
 
 5 - Excepcionam-se do disposto no n.º 1 do artigo 19.º o Estádio Universitário de Lisboa, I. P., e o Centro Científico e Cultural de Macau, I. P., cujo órgão de direcção é um presidente, cargo de direcção superior de 1.º grau.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 40/2015 - Diário da República n.º 52/2015, Série I de 2015-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2015-66761450), em vigor a partir de 2015-04-01
 
 > Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 102/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2013-498755), em vigor a partir de 2013-07-30
 
