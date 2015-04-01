@@ -317,8 +317,9 @@
 | Dipropionato de beclometasona | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização por inalação | NENHUMA ENTRADA |
 | Doramectina | Doramectina | Todos os mamíferos destinados à produção de alimentos | 40 μg/kg 150 μg/kg 100 μg/kg 60 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de leite para consumo humano. | Agentes antiparasitários/Agentes activos contra endo- e ectoparasitas |
 | Doxapram | NÃO SE APLICA | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Doxiciclina | Doxiciclina | Bovinos | 100 μg/kg 300 μg/kg 600 μg/kg | Músculo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano. | Agentes anti-infecciosos/antibióticos |
-| Suínos, aves de capoeira | 100 μg/kg 300 μg/kg 300 μg/kg 600 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano. |  |  |  |
+| [▼M48](http://publications.europa.eu/resource/celex/32015R0151) |  |  |  |  |  |  |
+| Doxiciclina | Doxiciclina | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 300 μg/kg 300 μg/kg 600 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. No tocante aos suínos e aves de capoeira, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-infeciosos/antibióticos |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Echinacea* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições. Exclusivamente para uso tópico. Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por dez. | NENHUMA ENTRADA |
 | *Echinacea purpurea* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Emamectina | Emamectina B1a | Peixes de barbatana | 100 μg/kg | Músculo e pele em proporções naturais | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra endo- e ectoparasitas |
@@ -417,8 +418,15 @@
 | Ftalato de dimetilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Fumarato de ferro | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Furosemida | NÃO SE APLICA | Bovinos, equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente por via endovenosa | NENHUMA ENTRADA |
-| Gamitromicina | Gamitromicina | Bovinos | 20 μg/kg 200 μg/kg 100 μg/kg | Tecido adiposo Fígado Rim | Não usar em animais destinados à produção de leite para consumo humano. | Agentes anti-infecciosos/antibióticos |
-| Gel de aloé vera e extracto integral de folha de aloé vera | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
+| [▼M47](http://publications.europa.eu/resource/celex/32015R0150) |  |  |  |  |  |  |
+| Gamitromicina | Gamitromicina | Suínos | 100 μg/kg | Músculo | NENHUMA ENTRADA | Agentes anti-infeciosos/antibióticos |
+| 100 μg/kg | Pele e tecido adiposo em proporções naturais |  |  |  |  |  |
+| 100 μg/kg | Fígado |  |  |  |  |  |
+| 300 μg/kg | Rim |  |  |  |  |  |
+| Bovinos | 20 μg/kg | Tecido adiposo | Não utilizar em animais produtores de leite para consumo humano |  |  |  |
+| 200 μg/kg | Fígado |  |  |  |  |  |
+| 100 μg/kg | Rim |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Gentamicina | Soma de gentamicina C1, gentamicina C1a, gentamicina C2 e gentamicina C2a | Bovinos, suínos | 50 μg/kg 50 μg/kg 200 μg/kg 750 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/antibióticos |
 | Bovinos | 100 μg/kg | Leite |  |  |  |  |
 | *Gentianae radix*, extractos padronizados e respectivas preparações | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -569,12 +577,9 @@
 | Bovinos | 50 μg/kg | Leite |  |  |  |  |
 | 2-Metil-2-fenoxi-propanoato de sódio | NÃO SE APLICA | Bovinos, suínos, caprinos, equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | 1-Metil-2-pirrolidona | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M12](http://publications.europa.eu/resource/celex/32012R0122) |  |  |  |  |  |  |
-| Metilprednisolona | Metilprednisolona | Bovinos | 10 μg/kg | Músculo |  | Corticóides/Glucocorticóides |
-| 10 μg/kg | Tecido adiposo |  |  |  |  |  |
-| 10 μg/kg | Fígado |  |  |  |  |  |
-| 10 μg/kg | Rim |  |  |  |  |  |
-| 2 μg/kg | Leite |  |  |  |  |  |
+| [▼M46](http://publications.europa.eu/resource/celex/32015R0149) |  |  |  |  |  |  |
+| Metilprednisolona | Metilprednisolona | Equídeos | 10 μg/kg 10 μg/kg 10 μg/kg 10 μg/kg 2 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Corticoides/Glucocorticoides |
+| Bovinos | 10 μg/kg 10 μg/kg 10 μg/kg 10 μg/kg 2 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Metionato de cobre | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Metionina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -844,9 +849,19 @@
 | Tripsina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Triptofano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Trissilicato de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M44](http://publications.europa.eu/resource/celex/32014R1359) |  |  |  |  |  |  |
-| Tulatromicina | (2R,3S,4R,5R,8R,10R,11R,12S, 13S,14R)-2-etil-3,4,10,13-tetrahidroxi-3,5,8,10,12,14-hexametil-11-[[3,4,6-trideoxi-3-(dimetilamino)-ß-D-xilo-hexopiranosil]oxi]-1-oxa-6-azaciclopenta-decan-15-ona expresso como equivalentes de tulatromicina | Bovinos | 300 μg/kg 200 μg/kg 4 500 μg/kg 3 000 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano Os LMR provisórios terminam em 1 de janeiro de 2015 | Agentes anti-infeciosos/antibióticos |
-| Suínos | 800 μg/kg 300 μg/kg 4 000 μg/kg 8 000 μg/kg | Músculo Pele e tecido adiposo em proporções normais Fígado Rim | Os LMR provisórios terminam em 1 de janeiro de 2015 |  |  |  |
+| [▼M49](http://publications.europa.eu/resource/celex/32015R0152) |  |  |  |  |  |  |
+| Tulatromicina | (2R,3S,4R,5R,8R,10R,11R,12S, 13S,14R)-2-etil-3,4,10,13-tetra-hidroxi-3,5,8,10,12,14-hexametil-11-[[3,4,6-tridesoxi-3-(dimetilamino)-ß-D-xilo-hexopiranosil]oxi]-1-oxa-6-azaciclopenta-decan-15-ona expresso em equivalentes de tulatromicina | Ovinos, caprinos | 450 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano | Agentes anti-infeciosos/antibióticos |
+| 250 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 5 400 μg/kg | Fígado |  |  |  |  |  |
+| 1 800 μg/kg | Rim |  |  |  |  |  |
+| Bovinos | 300 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano. Os LMR provisórios expiram em 1 de janeiro de 2015 |  |  |  |
+| 200 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 4 500 μg/kg | Fígado |  |  |  |  |  |
+| 3 000 μg/kg | Rim |  |  |  |  |  |
+| Suínos | 800 μg/kg | Músculo | Os LMR provisórios expiram em 1 de janeiro de 2015 |  |  |  |
+| 300 μg/kg | Pele e tecido adiposo em proporções naturais |  |  |  |  |  |
+| 4 000 μg/kg | Fígado |  |  |  |  |  |
+| 8 000 μg/kg | Rim |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Turnera diffusa* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
 | Ureia | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
