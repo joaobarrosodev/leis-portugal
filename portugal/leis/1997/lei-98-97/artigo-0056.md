@@ -1,6 +1,6 @@
 ###### Artigo 56.º — Recurso a empresas de auditoria e consultores técnicos
 
-1 - Sempre que necessário, o Tribunal de Contas pode recorrer a empresas de auditoria ou a consultores técnicos para a realização de tarefas indispensáveis ao exercício das suas funções, quando estas não possam ser desempenhadas pelos serviços de apoio do Tribunal ou requisitadas a qualquer das entidades referidas no artigo 2.º
+1 - Sempre que necessário, o Tribunal de Contas pode recorrer a empresas de auditoria ou a consultores técnicos para a realização de tarefas indispensáveis ao exercício das suas funções, quando estas não possam ser desempenhadas pelos serviços de apoio do Tribunal.
 
 2 - As empresas de auditoria referidas no número anterior, devidamente credenciadas, gozam das mesmas prerrogativas dos funcionários da Direcção-Geral no desempenho das suas missões.
 
@@ -9,3 +9,5 @@
 4 - O disposto no número anterior é aplicável aos casos em que o Tribunal de Contas necessite de celebrar contratos de prestação de serviços para coadjuvação nas auditorias a realizar pelos seus serviços de apoio.
 
 5 - Sendo várias as entidades fiscalizadas, o Tribunal fixará em relação a cada uma delas a quota-parte do pagamento do preço dos serviços contratados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2015 - Diário da República n.º 47/2015, Série I de 2015-03-09](https://diariodarepublica.pt/dr/detalhe/lei/20-2015-66689602), em vigor a partir de 2015-04-01

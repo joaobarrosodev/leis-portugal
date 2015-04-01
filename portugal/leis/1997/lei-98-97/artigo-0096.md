@@ -10,4 +10,6 @@ c) Quanto às decisões sobre emolumentos, aqueles sobre quem recai o respectivo
 
 2 - Não são recorríveis os despachos interlocutórios dos processos da competência das 1.ª e 2.ª Secções nem as deliberações que aprovem relatórios de verificação de contas ou de auditoria, salvo, quanto a estes, no que diz respeito à fixação de emolumentos e demais encargos.
 
-3 - Nos processos da 3.ª Secção só cabe recurso das decisões finais proferidas em 1.ª instância.
+3 - Nos processos da 3.ª Secção cabe recurso, com subida imediata, da sentença e das decisões interlocutórias que tenham como efeito a não realização do julgamento quanto a todo ou parte do pedido ou quanto a algum dos demandados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2015 - Diário da República n.º 47/2015, Série I de 2015-03-09](https://diariodarepublica.pt/dr/detalhe/lei/20-2015-66689602), em vigor a partir de 2015-04-01

@@ -240,6 +240,12 @@
 
 [Artigo 93.º — Audiência de discussão e julgamento](artigo-0093.md)
 
+[Artigo 93.º-A — Poderes do juiz e disciplina da audiência](artigo-0093-a.md)
+
+[Artigo 93.º-B — Publicidade e continuidade da audiência](artigo-0093-b.md)
+
+[Artigo 93.º-C — Ordem de atos a praticar na audiência](artigo-0093-c.md)
+
 [Artigo 94.º — Sentença](artigo-0094.md)
 
 [Artigo 95.º — Pagamento em prestações](artigo-0095.md)

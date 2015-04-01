@@ -10,6 +10,8 @@
 
 5 - Sempre que da violação de normas financeiras, incluindo no domínio da contratação pública, resultar para a entidade pública obrigação de indemnizar, o Tribunal pode condenar os responsáveis na reposição das quantias correspondentes.
 
-6 - A reposição inclui os juros de mora sobre os respectivos montantes, aos quais se aplica o regime das dívidas fiscais, contados desde a data da infracção, ou, não sendo possível determiná-la, desde o último dia da respectiva gerência.
+6 - A reposição inclui os juros de mora sobre os respetivos montantes, nos termos previstos no Código Civil, contados desde a data da infração, ou, não sendo possível determiná-la, desde o último dia da respetiva gerência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2015 - Diário da República n.º 47/2015, Série I de 2015-03-09](https://diariodarepublica.pt/dr/detalhe/lei/20-2015-66689602), em vigor a partir de 2015-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03

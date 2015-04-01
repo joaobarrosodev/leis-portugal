@@ -8,7 +8,7 @@ b) A Assembleia da República;
 
 c) Os tribunais;
 
-d) As assembleias legislativas regionais;
+d) As assembleias legislativas das Regiões Autónomas;
 
 e) Outros órgãos constitucionais;
 
@@ -40,10 +40,14 @@ b) Os estabelecimentos com funções de tesouraria;
 
 c) Os cofres de qualquer natureza de todos os organismos e serviços públicos, seja qual for a origem e o destino das suas receitas.
 
+d) As entidades obrigadas à elaboração de contas consolidadas, sem prejuízo da prestação de contas separadas pelas entidades previstas no artigo 2.º que integram os respetivos perímetros de consolidação.
+
 3 - O plenário geral da 2.ª Secção poderá fixar o montante anual de receita ou de despesa abaixo do qual as entidades referidas nos números anteriores ficam dispensadas de remeter as contas ao Tribunal.
 
 4 - O plenário da 2.ª Secção poderá anualmente deliberar a dispensa de remessa de contas por parte de algumas das entidades referidas nos n.os 1 e 2 com fundamento na fiabilidade dos sistemas de decisão e de controlo interno constatado em anteriores auditorias ou de acordo com os critérios de selecção das acções e entidades a incluir no respectivo programa anual.
 
 5 - As contas dispensadas de remessa ao Tribunal nos termos dos n.os 3 e 4 podem ser objecto de verificação e as respectivas entidades sujeitas a auditorias, mediante deliberação do plenário da 2.ª Secção, durante o período de cinco anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2015 - Diário da República n.º 47/2015, Série I de 2015-03-09](https://diariodarepublica.pt/dr/detalhe/lei/20-2015-66689602), em vigor a partir de 2015-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03

@@ -6,7 +6,7 @@ a) Ordenar a verificação externa de contas ou a realização de auditorias que
 
 b) Ordenar as auditorias solicitadas pela Assembleia da República ou pelo Governo e aprovar os respectivos relatórios;
 
-c) Aprovar o regulamento do seu funcionamento;
+c) Propor ao plenário geral as normas do seu funcionamento para aprovação e inclusão no Regulamento do Tribunal;
 
 d) Aprovar os manuais de auditoria e dos procedimentos de verificação a adoptar pelos respectivos serviços de apoio;
 
@@ -41,5 +41,7 @@ c) Apresentar proposta fundamentada à subsecção no sentido de ser solicitada 
 d) Coordenar a elaboração do projecto de relatório de verificação externa de contas e das auditorias a apresentar à aprovação da subsecção.
 
 e) Aplicar as multas referidas no n.º 1 do artigo 66.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2015 - Diário da República n.º 47/2015, Série I de 2015-03-09](https://diariodarepublica.pt/dr/detalhe/lei/20-2015-66689602), em vigor a partir de 2015-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03
