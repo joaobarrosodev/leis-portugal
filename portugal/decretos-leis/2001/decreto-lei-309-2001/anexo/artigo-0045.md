@@ -1,3 +1,5 @@
 ###### Artigo 45.º — Serviços
 
-O ICP - ANACOM dispõe dos serviços de apoio administrativo e técnico, aprovados pelo conselho de administração em função da aprovação do plano de actividades e orçamento.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

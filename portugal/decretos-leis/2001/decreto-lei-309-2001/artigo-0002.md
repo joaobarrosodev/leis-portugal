@@ -1,11 +1,5 @@
 ###### Artigo 2.º — Equiparação ao Estado
 
-No exercício das suas atribuições, o ICP - ANACOM assume os direitos e obrigações atribuídos ao Estado nas disposições legais e regulamentares aplicáveis, designadamente quanto:
+(Revogado.)
 
-a) À cobrança coerciva de taxas, rendimentos do serviço e outros créditos;
-
-b) À protecção das suas instalações e do seu pessoal;
-
-c) À utilidade pública dos serviços de comunicações, sua fiscalização, definição de infracções respectivas e aplicação das competentes penalidades;
-
-d) À fiscalização radioeléctrica e às intimações, aplicação de sanções e demais actos daquela resultantes.
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

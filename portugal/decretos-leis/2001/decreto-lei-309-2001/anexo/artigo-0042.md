@@ -1,3 +1,5 @@
 ###### Artigo 42.º — Património
 
-O património do ICP - ANACOM é constituído pela universalidade dos bens, direitos e garantias que adquira ou contraia no desempenho das suas atribuições e por aqueles que lhe sejam atribuídos por lei.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

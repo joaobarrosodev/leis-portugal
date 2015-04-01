@@ -1,5 +1,5 @@
 ###### Artigo 54.º — Fiscalização do Tribunal de Contas
 
-1 - O ICP - ANACOM está sujeito à jurisdição do Tribunal de Contas, nos termos da legislação competente.
+(Revogado.)
 
-2 - Os actos e contratos do ICP - ANACOM não estão sujeitos a visto do Tribunal de Contas, sendo, no entanto, obrigatória a apresentação das contas anuais para efeitos de julgamento.
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

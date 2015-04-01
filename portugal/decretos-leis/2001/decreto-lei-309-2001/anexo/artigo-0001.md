@@ -1,5 +1,5 @@
 ###### Artigo 1.º — Natureza jurídica e finalidade
 
-1 - O ICP - Autoridade Nacional de Comunicações, abreviadamente designado por ICP - ANACOM, é uma pessoa colectiva de direito público, dotada de autonomia administrativa e financeira e de património próprio.
+(Revogado.)
 
-2 - O ICP - ANACOM tem por objecto a regulação, supervisão e representação do sector das comunicações, nos termos dos presentes Estatutos e da lei.
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

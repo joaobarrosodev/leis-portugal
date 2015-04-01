@@ -1,3 +1,5 @@
 ###### Artigo 35.º — Função
 
-O conselho consultivo é o órgão de consulta, apoio e participação na definição das linhas gerais de actuação do ICP - ANACOM.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

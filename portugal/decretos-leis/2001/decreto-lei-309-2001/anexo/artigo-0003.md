@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Regime jurídico
 
-O ICP - ANACOM rege-se pelo disposto nos presentes Estatutos, pelas disposições legais que lhe sejam especificamente aplicáveis e, subsidiariamente, pelo regime jurídico das entidades públicas empresariais, ressalvadas as especificidades previstas nos presentes Estatutos, bem como as regras incompatíveis com a natureza não empresarial daquele.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

@@ -1,3 +1,5 @@
 ###### Artigo 15.º — Cooperação com outras entidades
 
-O ICP - ANACOM pode estabelecer relações de cooperação ou associação, no âmbito das suas atribuições, com outras entidades públicas ou privadas, nacionais ou estrangeiras, nomeadamente no quadro da União Europeia, desde que isso não implique delegação ou partilha das suas competências reguladoras.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

@@ -1,5 +1,5 @@
 ###### Artigo 14.º — Sigilo
 
-1 - Os titulares dos órgãos do ICP - ANACOM, respectivos mandatários, pessoas ou entidades qualificadas devidamente credenciadas, bem como os seus trabalhadores eventuais ou permanentes, estão especialmente obrigados a guardar sigilo de factos cujo conhecimento lhes advenha exclusivamente pelo exercício das suas funções.
+(Revogado.)
 
-2 - A violação do dever de segredo profissional previsto no número anterior é, para além da inerente responsabilidade disciplinar e civil, punível nos termos do Código Penal.
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

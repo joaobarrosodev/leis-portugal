@@ -1,3 +1,5 @@
 ###### Artigo 47.º — Incompatibilidades
 
-O pessoal do ICP - ANACOM não pode prestar trabalho ou outros serviços, remunerados ou não, a empresas sujeitas à sua supervisão ou outras cuja actividade colida com as atribuições e competências do ICP - ANACOM.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

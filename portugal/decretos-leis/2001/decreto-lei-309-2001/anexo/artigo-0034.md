@@ -1,3 +1,5 @@
 ###### Artigo 34.º — Funcionamento
 
-O conselho fiscal reúne ordinariamente uma vez por mês e extraordinariamente sempre que convocado pelo seu presidente, por sua iniciativa, ou a solicitação de qualquer dos restantes membros, ou a pedido do presidente do conselho de administração.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

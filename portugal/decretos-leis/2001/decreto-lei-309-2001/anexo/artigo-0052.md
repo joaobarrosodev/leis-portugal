@@ -1,3 +1,5 @@
 ###### Artigo 52.º — Responsabilidade jurídica
 
-Os titulares dos órgãos do ICP - ANACOM e os seus trabalhadores e agentes respondem civil, criminal, disciplinar e financeiramente pelos actos e omissões que pratiquem no exercício das suas funções, nos termos da Constituição e demais legislação aplicável.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

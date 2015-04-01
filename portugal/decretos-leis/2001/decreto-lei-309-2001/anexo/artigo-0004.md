@@ -1,3 +1,5 @@
 ###### Artigo 4.º — Independência
 
-O ICP - ANACOM é independente no exercício das suas funções, no quadro da lei, sem prejuízo dos princípios orientadores de política de comunicações fixados pelo Governo, nos termos constitucionais e legais, e dos actos sujeitos a tutela ministerial, nos termos previstos na lei e nos presentes Estatutos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

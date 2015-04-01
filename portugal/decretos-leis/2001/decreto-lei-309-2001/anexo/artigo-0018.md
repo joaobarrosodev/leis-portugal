@@ -1,5 +1,5 @@
 ###### Artigo 18.º — Arbitragem
 
-1 - O ICP - ANACOM deve fomentar a arbitragem voluntária para a resolução de conflitos de natureza comercial ou contratual entre as entidades concessionárias e licenciadas de produção, transporte e de distribuição e entre elas e os consumidores.
+(Revogado.)
 
-2 - Para cumprimento do disposto no número anterior, o ICP - ANACOM pode cooperar na criação de centros de arbitragem institucionalizada e estabelecer acordos com centros de arbitragem institucionalizada já existentes.
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

@@ -1,3 +1,5 @@
 ###### Artigo 31.º — Função
 
-O conselho fiscal é o órgão responsável pelo controlo da legalidade e economicidade da gestão financeira e patrimonial do ICP - ANACOM e de consulta do conselho de administração nesse domínio.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

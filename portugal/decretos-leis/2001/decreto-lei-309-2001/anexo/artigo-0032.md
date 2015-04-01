@@ -1,5 +1,5 @@
 ###### Artigo 32.º — Composição e estatuto
 
-1 - O conselho fiscal é constituído por um presidente e dois vogais, sendo um dos vogais revisor oficial de contas, designados por despacho conjunto do Ministro das Finanças e do ministro da tutela, por um período de três anos, renovável.
+(Revogado.)
 
-2 - A remuneração dos membros do conselho fiscal é estabelecida nos termos do n.º 1 do artigo 22.º
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

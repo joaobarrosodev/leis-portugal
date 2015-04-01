@@ -1,5 +1,5 @@
 ###### Artigo 2.º — Sede e delegações
 
-1 - O ICP - ANACOM tem sede em Lisboa.
+(Revogado.)
 
-2 - O ICP - ANACOM pode ter delegações, agências ou qualquer outra forma de representação no território nacional.
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

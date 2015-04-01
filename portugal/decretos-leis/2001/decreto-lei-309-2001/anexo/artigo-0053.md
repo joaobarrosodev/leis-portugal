@@ -1,7 +1,5 @@
 ###### Artigo 53.º — Controlo judicial
 
-1 - A actividade dos órgãos e agentes do ICP - ANACOM de natureza administrativa fica sujeita à jurisdição administrativa, nos termos da respectiva legislação.
+(Revogado.)
 
-2 - As sanções por infracções contra-ordenacionais são impugnáveis, nos termos gerais, junto dos tribunais judiciais.
-
-3 - Das decisões proferidas no âmbito da resolução de litígios cabe recurso para os tribunais judiciais ou arbitrais, nos termos previstos na lei.
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

@@ -1,3 +1,5 @@
 ###### Artigo 44.º — Despesas
 
-Constituem despesas do ICP - ANACOM as que, realizadas no âmbito do exercício das atribuições e competências que lhe estão cometidas, respeitem a encargos decorrentes da sua actividade e a aquisição de bens de imobilizado.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

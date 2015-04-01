@@ -1,5 +1,5 @@
 ###### Artigo 7.º — Competência consultiva
 
-1 - O ICP - ANACOM pronunciar-se-á sobre todos os assuntos da sua esfera de atribuições que lhe sejam submetidos pela Assembleia da República ou pelo Governo e pode, por sua iniciativa, sugerir ou propor medidas de natureza política ou legislativa nas matérias atinentes às suas atribuições.
+(Revogado.)
 
-2 - O ICP - ANACOM responderá no prazo máximo de 60 dias às consultas que lhe sejam feitas pelas concessionárias ou entidades licenciadas sobre assuntos da sua competência.
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.

@@ -1,3 +1,5 @@
 ###### Artigo 25.º — Independência dos membros
 
-Sem prejuízo do disposto no artigo 4.º e nos artigos precedentes, os membros do conselho de administração são independentes no exercício das suas funções, não estando sujeitos a instruções ou orientações específicas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), publicado em 2015-03-16.
