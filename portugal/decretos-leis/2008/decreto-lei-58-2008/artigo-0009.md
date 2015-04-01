@@ -14,6 +14,8 @@
 
 7 - Os cães de assistência acompanhantes de pessoas com deficiência são transportados nas carruagens, gratuitamente e não açaimados, nos termos do Decreto-Lei n.º 74/2007, de 27 de Março.
 
-8 - É proibido o transporte de animais perigosos e potencialmente perigosos, nos termos previstos no Decreto-Lei n.º 312/2003, de 17 de Dezembro, na redacção que lhe foi dada pela Lei n.º 49/2007, de 31 de Agosto.
+8 - É proibido o transporte de animais perigosos e potencialmente perigosos, nos termos previstos no Decreto-Lei n.º 315/2009, de 29 de outubro, alterado pela Lei n.º 46/2013, de 4 de julho.
 
 9 - Sem prejuízo do disposto no presente decreto-lei, as condições gerais do transporte definem a quantidade de bagagens de mão e objectos portáteis admitidos gratuitamente nas carruagens, bem como as condições de transporte de velocípedes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2015 - Diário da República n.º 46/2015, Série I de 2015-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2015-66674047), em vigor a partir de 2015-04-01

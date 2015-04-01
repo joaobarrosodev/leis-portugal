@@ -6,6 +6,8 @@
 
 3 - As condições gerais do transporte são definidas pelo operador, sem prejuízo do disposto no presente decreto-lei e demais disposições aplicáveis ao transporte ferroviário, bem como no regime das cláusulas contratuais gerais, aprovado pelo Decreto-Lei n.º 446/85, de 25 de Outubro, na redacção actual.
 
-4 - As condições gerais de transporte estão sujeitas a prévia aprovação do Instituto da Mobilidade e dos Transportes Terrestres, adiante designado por IMTT, I. P.
+4 - As condições gerais de transporte estão sujeitas a prévia aprovação do Instituto da Mobilidade e dos Transportes, adiante designado por IMT, I.P, ouvida a Autoridade Metropolitana de Transportes (AMT) competente, no caso dos serviços urbanos e suburbanos de passageiros.
 
 5 - As disposições do contrato de transporte não podem limitar ou excluir direitos previstos no presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2015 - Diário da República n.º 46/2015, Série I de 2015-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2015-66674047), em vigor a partir de 2015-04-01

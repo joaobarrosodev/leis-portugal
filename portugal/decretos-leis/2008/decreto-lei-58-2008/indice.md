@@ -12,7 +12,7 @@
 
 [Artigo 3.º — Contrato de transporte](artigo-0003.md)
 
-[Artigo 4.º — Obrigações do operador](artigo-0004.md)
+[Artigo 4.º — Obrigações do operador, do gestor da infraestrutura ou do gestor de estação](artigo-0004.md)
 
 [Artigo 5.º — Transporte de passageiros com mobilidade condicionada](artigo-0005.md)
 
@@ -38,6 +38,8 @@
 
 [Artigo 16.º — Reembolso do título de transporte](artigo-0016.md)
 
+[Artigo 16.º-A — Indemnização do preço do bilhete](artigo-0016-a.md)
+
 [Artigo 17.º — Documentação do atraso ou supressão de serviços](artigo-0017.md)
 
 ### Capítulo III — Preços de transporte
@@ -56,7 +58,7 @@
 
 [Artigo 23.º — Indicações dos títulos de transporte](artigo-0023.md)
 
-[Artigo 24.º — Redução de preços](artigo-0024.md)
+[Artigo 24.º — Bonificação de preços](artigo-0024.md)
 
 ### Capítulo V — Responsabilidade civil
 
@@ -101,3 +103,5 @@
 [Artigo 41.º — Norma revogatória](artigo-0041.md)
 
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
+
+[Assinatura](assinatura.md)
