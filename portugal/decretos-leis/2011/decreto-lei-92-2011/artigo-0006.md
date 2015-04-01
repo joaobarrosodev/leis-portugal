@@ -35,3 +35,5 @@ g) As informações a prestar pelas entidades competentes sobre a emissão de t�
 4 - As entidades públicas e privadas devem prestar a sua colaboração à CRAP, facultando-lhe todas as informações que por esta, no exercício das suas competências, lhes forem solicitadas.
 
 5 - Os serviços e os organismos dos ministérios com atribuições nas áreas da formação profissional e da educação que tenham competências de promoção da qualificação são considerados, para efeitos de verificação do requisito referido na alínea b) do n.º 2, como entidades certificadoras das modalidades de qualificação e dos cursos por si regulados.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01

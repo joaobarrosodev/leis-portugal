@@ -4,7 +4,11 @@
 
 ### Capítulo I — Sistema de Regulação de Acesso a Profissões
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01
+
 #### Secção I — Simplificação e eliminação de barreiras no acesso a profissões
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01
 
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
@@ -15,6 +19,8 @@
 [Artigo 4.º — Requisitos específicos e adicionais necessários ao acesso das profissões](artigo-0004.md)
 
 #### Secção II — Comissão de Regulação do Acesso a Profissões
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01
 
 [Artigo 5.º — Criação](artigo-0005.md)
 
@@ -28,6 +34,8 @@
 
 #### Secção III — Certificação de competências profissionais
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01
+
 [Artigo 10.º — Acesso à certificação](artigo-0010.md)
 
 [Artigo 11.º — Modalidades de formação](artigo-0011.md)
@@ -38,9 +46,13 @@
 
 ### Capítulo II — Regime sancionatório
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01
+
 [Artigo 14.º — Regime da responsabilidade contra-ordenacional](artigo-0014.md)
 
 ### Capítulo III — Disposições complementares, transitórias e finais
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01
 
 [Artigo 15.º — Reconhecimento de qualificações](artigo-0015.md)
 

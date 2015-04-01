@@ -19,3 +19,5 @@ d) A remuneração dos membros do júri é assegurada pela entidade pública ref
 5 - Os titulares de certificado de aptidão profissional podem proceder à sua substituição por um certificado de qualificações que identifica as unidades de competência certificadas no âmbito do referencial de competências profissionais existente no CNQ, ou obter um diploma de qualificação desde que também tenham a correspondente habilitação escolar.
 
 6 - O certificado e o diploma a que se refere o número anterior podem ser obtidos junto das entidades com competências de certificação profissional, que são identificadas no sitio da Internet da ANQ, I. P.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01

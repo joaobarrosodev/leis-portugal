@@ -11,3 +11,5 @@ b) Reconhecimento, validação e certificação de competências profissionais, 
 3 - A certificação profissional é comprovada mediante a emissão de um diploma ou de um certificado de qualificações.
 
 4 - A posse de um certificado ou de um diploma de qualificações dá acesso à profissão para que se exigem essas qualificações, sem prejuízo do cumprimento de eventuais requisitos específicos adicionais.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01

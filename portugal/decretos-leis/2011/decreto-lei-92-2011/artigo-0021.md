@@ -93,3 +93,5 @@ u) Portaria n.º 699/2005, de 23 de Agosto;
 v) Portaria n.º 1271/2005, de 6 de Dezembro;
 
 x) Portaria n.º 146/2006, de 20 de Fevereiro.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01

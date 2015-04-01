@@ -15,3 +15,5 @@ a) Assegurar a necessária compatibilização e articulação entre o SNQ e os s
 b) Combater, ao nível da produção de perfis profissionais e referenciais de formação, a dispersão institucional de competências, a morosidade da tramitação e processo de decisão e a sua excessiva ligação a dimensões de regulação do mercado de trabalho;
 
 c) Evitar a sujeição a processos morosos e complexos de certificação da aptidão profissional a profissões cujo acesso é condicionado a requisitos de qualificações profissionais específicas e requisitos específicos adicionais.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01

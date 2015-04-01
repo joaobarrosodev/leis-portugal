@@ -7,3 +7,5 @@
 3 - O processamento das contra-ordenações previstas no n.º 1 segue o regime processual aplicável às contra-ordenações laborais e de segurança social, aprovado pela Lei n.º 107/2009, de 14 de Setembro.
 
 4 - Compete à Autoridade para as Condições de Trabalho fiscalizar o cumprimento das normas em matéria de exercício ilícito de profissão e aplicar as sanções a que se referem os números anteriores.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01

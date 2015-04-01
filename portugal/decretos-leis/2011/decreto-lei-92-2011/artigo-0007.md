@@ -25,3 +25,5 @@ f) Quatro representantes das confederações sindicais com assento na Comissão 
 6 - A CRAP pode igualmente convidar a participar nas suas actividades representantes de outras entidades ou personalidades de reconhecido mérito.
 
 7 - Aos representantes referidos nos números anteriores, ainda que na qualidade de convidados ou com estatuto de observador, não é devido o pagamento de qualquer remuneração ou senha de presença, assistindo-lhes, contudo, o direito a serem reembolsados das despesas efectuadas relativamente a deslocações, alojamento e alimentação, de acordo com o regime legal de atribuição de ajudas de custo e subsídio de transporte aos trabalhadores em funções públicas, previsto no Decreto-Lei n.º 106/98, de 24 de Abril, alterado pelo Decreto-Lei n.º 137/2010, de 28 de Dezembro.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01
