@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-12-21 | REGULAMENTO (CE) N. o 1170/2009 |
 | 2011-12-05 | REGULAMENTO (UE) N. o 1161/2011 |
 | 2014-02-28 | REGULAMENTO (UE) N. o 119/2014 |
+| 2015-04-02 | REGULAMENTO (UE) 2015/414 DA COMISSÃO de 12 de março de 2015 |

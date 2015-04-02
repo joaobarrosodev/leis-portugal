@@ -236,7 +236,7 @@ sais de potássio do ácido ortofosfórico
 
 L-selenometionina
 
-levedura enriquecida em selénio ([^14^](http://publications.europa.eu/resource/cellar/d5b4ebed-00ba-44e6-bbdc-91d49edcc8bf.0018.02/DOC_1#E0014))
+levedura enriquecida em selénio ([^14^](http://publications.europa.eu/resource/cellar/c2ba3928-a443-4505-916d-d873328fe6d5.0015.02/DOC_1#E0014))
 
 ácido selenioso
 
@@ -248,7 +248,7 @@ selenito de sódio
 
 cloreto de crómio (III)
 
-levedura enriquecida em crómio ([^15^](http://publications.europa.eu/resource/cellar/d5b4ebed-00ba-44e6-bbdc-91d49edcc8bf.0018.02/DOC_1#E0015))
+levedura enriquecida em crómio ([^15^](http://publications.europa.eu/resource/cellar/c2ba3928-a443-4505-916d-d873328fe6d5.0015.02/DOC_1#E0015))
 
 lactato de crómio (III) tri-hidratado
 
@@ -280,6 +280,6 @@ borato de sódio
 
 dióxido de silício
 
-ácido silícico ([^16^](http://publications.europa.eu/resource/cellar/d5b4ebed-00ba-44e6-bbdc-91d49edcc8bf.0018.02/DOC_1#E0016))
+ácido silícico ([^16^](http://publications.europa.eu/resource/cellar/c2ba3928-a443-4505-916d-d873328fe6d5.0015.02/DOC_1#E0016))
 
 ---
