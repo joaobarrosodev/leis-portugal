@@ -24,7 +24,7 @@ f) Parque de merendas;
 
 g) Restaurante.
 
-4 - As novas construções não devem exceder o limite máximo de dois pisos, à excepção do estabelecimento hoteleiro que pode dispor de três pisos desde que a respectiva construção se revele adaptada às características morfológicas do terreno e, no mínimo, sejam afastadas do NPA em 250 m.
+4 - As novas construções não devem exceder o limite máximo de dois pisos, salvo quando se tratar de estabelecimento hoteleiro, que pode dispor de três pisos, desde que a respetiva construção se revele adaptada às características morfológicas do terreno e tenha uma distância do NPA de, no mínimo, 150 m.
 
 5 - A capacidade de alojamentos dos empreendimentos turísticos não pode ultrapassar, no seu conjunto, as 300 camas, não podendo aquela capacidade ser preenchida por um único empreendimento.
 
@@ -36,9 +36,9 @@ g) Restaurante.
 
 9 - O centro náutico deve, preferencialmente, ser localizado junto à zona de instalação do pontão flutuante ou embarcadouro e afastado da zona de recreio balnear.
 
-10 - A piscina flutuante admitida nesta área deve localizar-se na zona de recreio balnear.
+10 - A piscina flutuante admitida nesta área deve localizar-se na zona de recreio balnear e o respetivo projeto deve prever soluções técnicas que se adaptem às variações do plano de água.
 
-11 - O titular de licença do centro náutico deve assegurar as seguintes infra-estruturas e serviços:
+11 - O titular da licença do centro náutico deve assegurar as infraestruturas e os serviços a seguir indicados, ficando as atividades ou utilizações que se desenvolvam no plano de água sujeitas a projeto que preveja soluções técnicas que se adaptem às variações do plano de água:
 
 a) Acesso pedonal regularizado;
 
@@ -53,3 +53,5 @@ d) Recolha de lixo e limpeza.
 13 - O espaço remanescente deve ser objecto de um plano de valorização ambiental e paisagística e, ainda, de um plano de monitorização a curto, médio e longo prazos.
 
 14 - Os equipamentos devem ser instalados de modo que a respectiva cota permita a ligação à ETAR da Malcata.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 17/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/17-2015-66921992), publicado em 2015-04-06.
