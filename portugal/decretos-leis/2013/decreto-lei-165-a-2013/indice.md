@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Natureza jurídica](artigo-0003.md)
 
+[Artigo 3.º-A — Regime jurídico aplicável](artigo-0003-a.md)
+
 [Artigo 4.º — Finalidade](artigo-0004.md)
 
 [Artigo 5.º — Entidades participantes](artigo-0005.md)
@@ -32,7 +34,7 @@
 
 [Artigo 15.º — Regulamento interno](artigo-0015.md)
 
-[Artigo 16.º — Acompanhamento das entidades apoiadas](artigo-0016.md)
+[Artigo 16.º — Acompanhamento das candidaturas e entidades apoiadas](artigo-0016.md)
 
 [Artigo 16.º-A — Disposições fiscais](artigo-0016-a.md)
 
