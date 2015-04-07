@@ -13,3 +13,5 @@ b) Os residentes na circunscrição em que se localize algum bem do domínio pú
 4 - Não podem reclamar nem recorrer aqueles que, sem reserva, tenham aceitado, expressa ou tacitamente, um acto administrativo depois de praticado.
 
 > Nota: [Acórdão n.º 118/97 - Diário da República n.º 96/1997, Série I-A de 1997-04-24](https://diariodarepublica.pt/dr/detalhe/acordao/118-1997-476958) Declara a inconstitucionalidade, com força obrigatória geral, da norma do nº 1 do art. 53º do Código, na parte em que nega às associações sindicais legitimidade para iniciar o procedimento administrativo e para nele intervir, seja em defesa de interesses colectivos, seja em defesa colectiva de interesses individuais dos trabalhadores que representam.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07

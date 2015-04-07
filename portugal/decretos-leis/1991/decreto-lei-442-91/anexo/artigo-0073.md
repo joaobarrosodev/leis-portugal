@@ -11,3 +11,5 @@ c) 30 dias, se os interessados residirem ou se encontrarem em Macau ou em país 
 2 - A dilação da alínea a) do número anterior é igualmente aplicável se o procedimento correr em serviço localizado numa região autónoma e os interessados residirem ou se encontrarem noutra ilha da mesma região autónoma na outra região autónoma ou no continente.
 
 3 - As dilações das alíneas b) e c) do n.º 1 são aplicáveis aos procedimentos que corram em serviços localizados nas regiões autónomas.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07

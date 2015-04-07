@@ -132,4 +132,4 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 32/91, de 20 de Julho, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
-> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/92 - Diário da República n.º 51/1992, 3º Suplemento, Série I-A de 1992-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-1992-302359), em vigor a partir de 1992-02-29
+> Nota: [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) Encontra-se em vigor o n.º 2 do artigo n.º149 º (o chamado privilégio de execução prévia), estando suspensa a aplicação do nº 1 do artigo 176.º até ser aprovada a regulamentação prevista no nº 2 do artigo 8.º.

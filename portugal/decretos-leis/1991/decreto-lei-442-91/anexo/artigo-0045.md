@@ -7,3 +7,5 @@
 3 - Compete ao superior hierárquico ou ao presidente do órgão colegial conhecer da existência do impedimento e declará-lo, ouvindo, se considerar necessário, o titular do órgão ou agente.
 
 4 - Tratando-se do impedimento do presidente do órgão colegial, a decisão do incidente compete ao próprio órgão, sem intervenção do presidente.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07

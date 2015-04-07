@@ -14,15 +14,23 @@
 
 ## ANEXO — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 ## Parte I — Princípios gerais
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 ### Capítulo I — Disposições preliminares
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 1.º — Definição](anexo/artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](anexo/artigo-0002.md)
 
 ### Capítulo II — Princípios gerais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 3.º — Princípio da legalidade](anexo/artigo-0003.md)
 
@@ -48,13 +56,21 @@
 
 ## Parte II — Dos sujeitos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 ### Capítulo I — Dos órgãos administrativos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 #### Secção I — Generalidades
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 13.º — Órgãos da Administração Pública](anexo/artigo-0013.md)
 
 #### Secção II — Dos órgãos colegiais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 14.º — Presidente e secretário](anexo/artigo-0014.md)
 
@@ -88,6 +104,8 @@
 
 #### Secção III — Da competência
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 29.º — Irrenunciabilidade e inalienabilidade](anexo/artigo-0029.md)
 
 [Artigo 30.º — Fixação da competência](anexo/artigo-0030.md)
@@ -101,6 +119,8 @@
 [Artigo 34.º — Apresentação de requerimento a órgão incompetente](anexo/artigo-0034.md)
 
 #### Secção IV — Da delegação de poderes e da substituição
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 35.º — Da delegação de poderes](anexo/artigo-0035.md)
 
@@ -118,11 +138,15 @@
 
 #### Secção V — Dos conflitos de jurisdição, de atribuições e de competência
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 42.º — Competência para a resolução dos conflitos](anexo/artigo-0042.md)
 
 [Artigo 43.º — Resolução administrativa dos conflitos](anexo/artigo-0043.md)
 
 #### Secção VI — Das garantias de imparcialidade
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 44.º — Casos de impedimento](anexo/artigo-0044.md)
 
@@ -142,13 +166,19 @@
 
 ### Capítulo II — Dos interessados
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 52.º — Intervenção no procedimento administrativo](anexo/artigo-0052.md)
 
 [Artigo 53.º — Legitimidade](anexo/artigo-0053.md)
 
 ## Parte III — Do procedimento administrativo
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 ### Capítulo I — Princípios gerais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 54.º — Iniciativa](anexo/artigo-0054.md)
 
@@ -166,6 +196,8 @@
 
 ### Capítulo II — Do direito à informação
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 61.º — Direito dos interessados à informação](anexo/artigo-0061.md)
 
 [Artigo 62.º — Consulta do processo e passagem de certidões](anexo/artigo-0062.md)
@@ -178,7 +210,11 @@
 
 ### Capítulo III — Das notificações e dos prazos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 #### Secção I — Das notificações
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 66.º — Dever de notificar](anexo/artigo-0066.md)
 
@@ -192,6 +228,8 @@
 
 #### Secção II — Dos prazos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 71.º — Prazo geral](anexo/artigo-0071.md)
 
 [Artigo 72.º — Contagem dos prazos](anexo/artigo-0072.md)
@@ -200,7 +238,11 @@
 
 ### Capítulo IV — Da marcha do procedimento
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 #### Secção I — Do início
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 74.º — Requerimento inicial](anexo/artigo-0074.md)
 
@@ -224,13 +266,19 @@
 
 #### Secção II — Das medidas provisórias
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 84.º — Admissibilidade de medidas provisórias](anexo/artigo-0084.md)
 
 [Artigo 85.º — Caducidade das medidas provisórias](anexo/artigo-0085.md)
 
 #### Secção III — Da instrução
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 86.º — Direcção da instrução](anexo/artigo-0086.md)
 
@@ -250,6 +298,8 @@
 
 ##### Subsecção II — Dos exames e outras diligências
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 94.º — Realização de diligências](anexo/artigo-0094.md)
 
 [Artigo 95.º — Notificação aos interessados](anexo/artigo-0095.md)
@@ -260,11 +310,15 @@
 
 ##### Subsecção III — Dos pareceres
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 98.º — Espécies de pareceres](anexo/artigo-0098.md)
 
 [Artigo 99.º — Forma e prazo dos pareceres](anexo/artigo-0099.md)
 
 ##### Subsecção IV — Da audiência dos interessados
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 100.º — Audiência dos interessados](anexo/artigo-0100.md)
 
@@ -279,6 +333,8 @@
 [Artigo 105.º — Relatório do instrutor](anexo/artigo-0105.md)
 
 #### Secção IV — Da decisão e outras causas de extinção
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 106.º — Causas de extinção](anexo/artigo-0106.md)
 
@@ -298,7 +354,11 @@
 
 ## Parte IV — Da actividade administrativa
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 ### Capítulo I — Do regulamento
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 114.º — Âmbito de aplicação](anexo/artigo-0114.md)
 
@@ -314,7 +374,11 @@
 
 ### Capítulo II — Do acto administrativo
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 #### Secção I — Da validade do acto administrativo
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 120.º — Conceito de acto administrativo](anexo/artigo-0120.md)
 
@@ -332,6 +396,8 @@
 
 #### Secção II — Da eficácia do acto administrativo
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 127.º — Regra geral](anexo/artigo-0127.md)
 
 [Artigo 128.º — Eficácia retroactiva](anexo/artigo-0128.md)
@@ -346,6 +412,8 @@
 
 #### Secção III — Da invalidade do acto administrativo
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 133.º — Actos nulos](anexo/artigo-0133.md)
 
 [Artigo 134.º — Regime da nulidade](anexo/artigo-0134.md)
@@ -357,6 +425,8 @@
 [Artigo 137.º — Ratificação, reforma e conversão](anexo/artigo-0137.md)
 
 #### Secção IV — Da revogação do acto administrativo
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 138.º — Iniciativa da revogação](anexo/artigo-0138.md)
 
@@ -382,6 +452,8 @@
 
 #### Secção V — Da execução do acto administrativo
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 149.º — Executoriedade](anexo/artigo-0149.md)
 
 [Artigo 150.º — Actos não executórios](anexo/artigo-0150.md)
@@ -402,7 +474,11 @@
 
 #### Secção VI — Da reclamação e dos recursos administrativos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 ##### Subsecção I — Generalidades
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 158.º — Princípio geral](anexo/artigo-0158.md)
 
@@ -411,6 +487,8 @@
 [Artigo 160.º — Legitimidade](anexo/artigo-0160.md)
 
 ##### Subsecção II — Da reclamação
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 161.º — Princípio geral](anexo/artigo-0161.md)
 
@@ -423,6 +501,8 @@
 [Artigo 165.º — Prazo para decisão](anexo/artigo-0165.md)
 
 ##### Subsecção III — Do recurso hierárquico
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 [Artigo 166.º — Objecto](anexo/artigo-0166.md)
 
@@ -446,11 +526,15 @@
 
 ##### Subsecção IV — Do recurso hierárquico impróprio e do recurso tutelar
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
 [Artigo 176.º — Recurso hierárquico impróprio](anexo/artigo-0176.md)
 
 [Artigo 177.º — Recurso tutelar](anexo/artigo-0177.md)
 
 ### Capítulo III — Do contrato administrativo
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
 
 > Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
