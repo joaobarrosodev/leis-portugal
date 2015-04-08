@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-04-05 | Regulamento (UE) n. ° 290/2012 da Comissão, de 30 de março de 2012 |
+| 2015-04-08 | REGULAMENTO (UE) 2015/445 DA COMISSÃO de 17 de março de 2015 |
