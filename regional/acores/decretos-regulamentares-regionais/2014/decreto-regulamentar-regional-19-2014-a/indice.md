@@ -36,8 +36,12 @@
 
 [Artigo 13.º — Natureza e montante do incentivo](artigo-0013.md)
 
+[Artigo 13.º-A — Regime transitório](artigo-0013-a.md)
+
 ### Capítulo V — Disposições Finais
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Estrutura do Plano de Ação - Projetos de promoção turística](anexo/anexo.md)

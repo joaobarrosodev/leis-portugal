@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Natureza e montante do incentivo
 
-1 - O incentivo a conceder às despesas elegíveis para os projetos de investimento a que se refere o artigo 5.º e o n.º 1 do artigo 9.º reveste a forma de incentivo não reembolsável, correspondente à aplicação de uma percentagem de 30% para as ilhas de São Miguel e Terceira, 35% para as ilhas do Faial e Pico e de 40% para as ilhas de Santa Maria, Graciosa, São Jorge, Flores e Corvo, acrescido de incentivo reembolsável, sem juros, correspondente à aplicação de uma percentagem de 25%.
+1 - O incentivo a conceder às despesas elegíveis para os projetos de investimento a que se refere o artigo 5.º e o n.º 1 do artigo 9.º reveste a forma de incentivo não reembolsável, correspondente à aplicação de uma percentagem de 30 % para as ilhas de S. Miguel e Terceira, 35 % para as ilhas do Faial e Pico, e de 40 % para as ilhas de Santa Maria, Graciosa, São Jorge, Flores e Corvo, acrescido de incentivo reembolsável, sem juros, correspondente à aplicação de uma taxa de 25 %, sem prejuízo do disposto no artigo seguinte.
 
 2 - O prazo do financiamento do incentivo reembolsável é de dez anos, dos quais os quatro primeiros são de carência de capital, contados a partir da data do primeiro pagamento do incentivo, sendo de doze anos, dos quais os quatro primeiros são de carência de capital, para projetos com despesas elegíveis superiores a (euro) 2.000.000,00 (dois milhões de euros).
 
@@ -42,8 +42,10 @@ a) 2,5% de incentivo não reembolsável, se o projeto incluir investimentos em e
 
 b) 5% de incentivo não reembolsável, no caso dos projetos que obtenham a classificação de projetos de interesse regional (PIR), de acordo com os critérios definidos em regulamentação específica.
 
-8 - O incentivo a conceder às despesas elegíveis para os projetos a que se refere o n.º 2 do artigo 9.º reveste a forma de incentivo não reembolsável e corresponde à aplicação de uma percentagem de 50% para as ilhas de São Miguel e Terceira, de 55% para as ilhas do Faial e Pico e de 60% para as ilhas de Santa Maria, Graciosa, São Jorge, Flores e Corvo.
+8 - O incentivo a conceder às despesas elegíveis para os projetos a que se refere o n.º 2 do artigo 9.º reveste a forma de incentivo não reembolsável e corresponde à aplicação de uma percentagem de 50 % para a ilha de São Miguel e Terceira, de 55 % para as ilhas do Faial e Pico e de 60 % para as ilhas de Santa Maria, Graciosa, São Jorge, Flores e Corvo, sem prejuízo do disposto no artigo seguinte.
 
 9 - O valor máximo do apoio a conceder é de (euro) 5.000.000,00 (cinco milhões de euros), sob a forma de subsídio não reembolsável, e de (euro) 5.000.000,00 (cinco milhões de euros) sob a forma de subsídio reembolsável, por projeto.
 
 10 - As majorações das taxas de comparticipação de incentivo não reembolsável nos concelhos a que se refere o n.º 3 do artigo 8.º do Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, podem ser objeto de regulamentação em decreto regulamentar próprio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 6/2015/A - Diário da República n.º 68/2015, Série I de 2015-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2015-66936947), em vigor a partir de 2015-04-09

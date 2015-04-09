@@ -1,0 +1,7 @@
+###### Artigo 13.º-A — Regime transitório
+
+1 - Para efeitos do disposto no n.º 1 do artigo anterior, são excecionalmente fixadas em 40 % as percentagens respeitantes à componente não reembolsável de incentivo relativas aos projetos que sejam realizados na Ilha Terceira, que criem postos de trabalho e cuja candidatura dê entrada até 31 de dezembro de 2019.
+
+2 - Para efeitos do disposto no n.º 8 do artigo anterior, são excecionalmente fixadas em 60 % as percentagens relativas aos projetos que sejam realizados na Ilha Terceira e cuja candidatura dê entrada até 31 de dezembro de 2019.
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 6/2015/A - Diário da República n.º 68/2015, Série I de 2015-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2015-66936947), em vigor a partir de 2015-04-09
