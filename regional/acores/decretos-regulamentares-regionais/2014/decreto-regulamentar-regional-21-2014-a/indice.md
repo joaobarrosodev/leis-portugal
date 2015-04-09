@@ -26,6 +26,8 @@
 
 [Artigo 10.º — Natureza e montante do incentivo](artigo-0010.md)
 
+[Artigo 10.º-A — Norma transitória](artigo-0010-a.md)
+
 ### Capítulo III — Ações coletivas de empreendedorismo
 
 [Artigo 11.º — Âmbito](artigo-0011.md)
