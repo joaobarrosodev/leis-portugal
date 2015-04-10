@@ -60,11 +60,19 @@
 
 [Artigo 24.º — Duração do mandato](artigo-0024.md)
 
+[Artigo 24.º-A — Autonomia de gestão](artigo-0024-a.md)
+
+[Artigo 24.º-B — Controlo financeiro](artigo-0024-b.md)
+
+[Artigo 24.º-C — Transparência financeira](artigo-0024-c.md)
+
+[Artigo 24.º-D — Práticas de bom governo](artigo-0024-d.md)
+
 ### Capítulo V — Regime de trabalho
 
 [Artigo 25.º — Regime de trabalho](artigo-0025.md)
 
-[Artigo 26.º — Requisição e destacamento](artigo-0026.md)
+[Artigo 26.º — Mobilidade](artigo-0026.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
