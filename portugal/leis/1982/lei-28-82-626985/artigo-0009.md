@@ -10,9 +10,11 @@ c) Proceder às anotações referentes a partidos políticos, coligações ou fr
 
 d) Julgar as acções de impugnação de eleições e de deliberações de órgãos de partidos políticos, que, nos termos da lei, sejam recorríveis;
 
-e) Apreciar a regularidade e a legalidade das contas dos partidos políticos, nos termos da lei, e aplicar as correspondentes sanções.
+e) Apreciar a regularidade e a legalidade das contas dos partidos políticos, nelas incluindo as dos grupos parlamentares, de Deputado único representante de um partido e de Deputados não inscritos em grupo parlamentar ou de deputados independentes na Assembleia da República e nas Assembleias Legislativas das regiões autónomas, e das campanhas eleitorais, nos termos da lei, e aplicar as correspondentes sanções;
 
 f) Ordenar a extinção de partidos e de coligações de partidos, nos termos da lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2015 - Diário da República n.º 70/2015, Série I de 2015-04-10](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2015-66953311), em vigor a partir de 2015-04-11
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 13-A/98 - Diário da República n.º 48/1998, 1º Suplemento, Série I-A de 1998-02-26](https://diariodarepublica.pt/dr/detalhe/lei/13-a-1998-226440), em vigor a partir de 1998-02-27
 

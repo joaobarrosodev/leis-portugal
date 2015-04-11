@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-09-06 | Lei n.º 88/95 |
 | 1998-02-27 | Lei n.º 13-A/98 |
 | 2011-12-01 | Lei Orgânica n.º 1/2011 |
+| 2015-04-11 | Lei Orgânica n.º 5/2015 |
