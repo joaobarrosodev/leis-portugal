@@ -6,7 +6,7 @@
 
 3 - Nos casos de coligação eleitoral, a subvenção devida a cada um dos partidos nela integrados é igual à subvenção que, nos termos do número anterior, corresponder à respectiva coligação eleitoral, distribuída proporcionalmente em função dos deputados eleitos por cada partido, salvo disposição expressa em sentido distinto constante de acordo da coligação.
 
-4 - A cada grupo parlamentar, ao deputado único representante de um partido e ao deputado não inscrito em grupo parlamentar da Assembleia da República é atribuída, anualmente, uma subvenção para encargos de assessoria aos deputados e outras despesas de funcionamento correspondente a quatro vezes o IAS anual, mais metade do valor do mesmo, por deputado, a ser paga mensalmente, nos termos do n.º 6.
+4 - A cada grupo parlamentar, ao Deputado único representante de um partido e ao Deputado não inscrito em grupo parlamentar da Assembleia da República é atribuída, anualmente, uma subvenção para encargos de assessoria aos Deputados, para a atividade política e partidária em que participem e para outras despesas de funcionamento, correspondente a quatro vezes o IAS anual, mais metade do valor do mesmo, por Deputado, a ser paga mensalmente, nos termos do n.º 6.
 
 5 - Os grupos parlamentares originários de partidos que tenham concorrido em coligação ao acto eleitoral são considerados como um só grupo parlamentar para efeitos do número anterior.
 
@@ -14,7 +14,9 @@
 
 7 - A subvenção prevista nos números anteriores é também concedida aos partidos que, tendo concorrido à eleição para a Assembleia da República e não tendo conseguido representação parlamentar, obtenham um número de votos superior a 50000, desde que a requeiram ao Presidente da Assembleia da República.
 
-8 - A fiscalização relativa às subvenções públicas auferidas por grupos parlamentares ou deputado único representante de um partido e aos deputados não inscritos em grupo parlamentar ou aos deputados independentes na Assembleia da República e nas assembleias legislativas das regiões autónomas, ou por seu intermédio, para a actividade política e partidária em que participem, cabe exclusivamente ao Tribunal Constitucional, nos termos do artigo 23.º
+> Nota: [Acórdão do Tribunal Constitucional n.º 801/2014 - Diário da República n.º 247/2014, Série I de 2014-12-23](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/801-2014-65983204) Declarada a inconstitucionalidade, com força obrigatória geral, das normas constantes do n.º 8 do artigo 5.º da Lei n.º 19/2003, de 20 de junho, na redação que lhe foi dada pelo artigo 1.º da Lei n.º 55/2010, de 24 de dezembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 5/2015 - Diário da República n.º 70/2015, Série I de 2015-04-10](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2015-66953311), em vigor a partir de 2015-04-11
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 55/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), em vigor a partir de 2011-01-01
 

@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-01 | Lei n.º 55/2010 e mais 1 ato |
 | 2011-01-01 | Lei n.º 55/2010 |
 | 2013-03-08 | Lei n.º 1/2013 |
+| 2015-04-11 | Lei Orgânica n.º 5/2015 |

@@ -52,8 +52,10 @@ c) O património imobiliário dos partidos, sem prejuízo do disposto na alínea
 
 8 - São igualmente anexas às contas nacionais dos partidos, para efeitos da apreciação e fiscalização a que se referem os artigos 23.º e seguintes, as contas dos grupos parlamentares e do deputado único representante de partido da Assembleia da República.
 
-9 - As contas das estruturas regionais referidas no n.º 4 devem incluir, para efeitos da apreciação e fiscalização a que se referem o n.º 8 do artigo 5.º e os artigos 23.º e seguintes, as relativas às subvenções auferidas directamente, ou por intermédio dos grupos parlamentares e do deputado único representante de um partido, das assembleias legislativas das regiões autónomas.
+9 - As contas das estruturas regionais referidas no n.º 4 devem incluir, em anexo, para efeitos de apreciação e fiscalização da totalidade das suas receitas e despesas a que se referem os artigos 23.º e seguintes, as relativas às subvenções auferidas diretamente, ou por intermédio dos grupos parlamentares e do deputado único representante de um partido, das Assembleias Legislativas das regiões autónomas.
 
-10 - Para efeitos da necessária apreciação e fiscalização, os deputados não inscritos em grupo parlamentar da Assembleia da República e os deputados independentes das assembleias legislativas das regiões autónomas apresentam, ao Tribunal Constitucional, as contas relativas às subvenções auferidas, nos termos do n.º 8 do artigo 5.º e dos artigos 23.º e seguintes, com as devidas adaptações.
+10 - Para efeitos da necessária apreciação e fiscalização, a que se referem os artigos 23.º e seguintes, com as necessárias adaptações, os Deputados não inscritos em grupo parlamentar da Assembleia da República e os deputados independentes das Assembleias Legislativas das regiões autónomas apresentam, ao Tribunal Constitucional, as contas relativas às subvenções auferidas, nos termos da presente lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 5/2015 - Diário da República n.º 70/2015, Série I de 2015-04-10](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2015-66953311), em vigor a partir de 2015-04-11
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 55/2010 - Diário da República n.º 248/2010, Série I de 2010-12-24](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), em vigor a partir de 2011-01-01
