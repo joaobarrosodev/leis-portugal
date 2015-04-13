@@ -150,6 +150,16 @@
 
 [Artigo 34.º — Tipo de ativos que se podem relacionar com o funcionamento de entidades com objeto específico e significado de mínimo e insignificante em relação aos instrumentos que podem ser considerados instrumentos de fundos próprios adicionais de nível 1 e de fundos próprios de nível 2 emitidos por entidades com objeto específico para efeitos do artigo 83.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0034.md)
 
+## CAPÍTULO V-A
+
+### FUNDOS PRÓPRIOS COM BASE EM DESPESAS GERAIS FIXAS
+
+[Artigo 34.º-B — Cálculo do capital elegível de, pelo menos, um quarto das despesas gerais fixas do ano anterior para efeitos do artigo 97.º, n.º 1, do Regulamento (UE) n.º 575/2013](artigo-0034-b.md)
+
+[Artigo 34.º-C — Condições para o ajustamento pela autoridade competente do requisito de manter um capital elegível de, pelo menos, um quarto das despesas gerais fixas do ano anterior, em conformidade com o artigo 97.º, n.º 2, do Regulamento (UE) n.º 575/2013](artigo-0034-c.md)
+
+[Artigo 34.º-D — Cálculo das despesas gerais fixas previstas no caso de uma empresa que não tenha completado um ano de exercício de atividade, de acordo com o artigo 97.º, n.º 3, do Regulamento (UE) n.º 575/2013](artigo-0034-d.md)
+
 ## CAPÍTULO VI
 
 ### ESPECIFICAÇÃO DAS DISPOSIÇÕES TRANSITÓRIAS DO REGULAMENTO (UE) N.º 575/2013 EM RELAÇÃO AOS FUNDOS PRÓPRIOS
@@ -162,28 +172,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0001)) JO L 176 de 27.6.2013, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0001)) JO L 176 de 27.6.2013, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0002)) Diretiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa ao acesso à atividade das instituições de crédito e ao seu exercício (JO L 177 de 30.6.2006, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0002)) Diretiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa ao acesso à atividade das instituições de crédito e ao seu exercício (JO L 177 de 30.6.2006, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0003)) Diretiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito (JO L 177 de 30.6.2006, p. 201).
+> ([^3^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0003)) Diretiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito (JO L 177 de 30.6.2006, p. 201).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão (JO L 331 de 15.12.2010, p. 12).
+> ([^4^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão (JO L 331 de 15.12.2010, p. 12).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0005)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0005)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0006)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+> ([^6^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0006)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade (JO L 243 de 11.9.2002, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade (JO L 243 de 11.9.2002, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0008)) Diretiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro (JO L 35 de 11.2.2003, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0008)) Diretiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro (JO L 35 de 11.2.2003, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0009)) Diretiva 86/635/CEE do Conselho, de 8 de dezembro de 1986, relativa às contas anuais e às contas consolidadas dos bancos e outras instituições financeiras (JO L 372 de 31.12.1986, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0009)) Diretiva 86/635/CEE do Conselho, de 8 de dezembro de 1986, relativa às contas anuais e às contas consolidadas dos bancos e outras instituições financeiras (JO L 372 de 31.12.1986, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0010)) Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial (JO L 267 de 10.10.2009, p. 7).
+> ([^10^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0010)) Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial (JO L 267 de 10.10.2009, p. 7).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0011)) Diretiva 2007/64/CE do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, relativa aos serviços de pagamento no mercado interno (JO L 319 de 5.12.2007, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0011)) Diretiva 2007/64/CE do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, relativa aos serviços de pagamento no mercado interno (JO L 319 de 5.12.2007, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0012)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos (JO L 174 de 1.7.2011, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0012)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos (JO L 174 de 1.7.2011, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#src.E0013)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^13^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0013)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+
+> ([^14^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#src.E0014)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho, e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).

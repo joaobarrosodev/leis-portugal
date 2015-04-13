@@ -1,0 +1,3 @@
+###### Artigo 34.º-D — Cálculo das despesas gerais fixas previstas no caso de uma empresa que não tenha completado um ano de exercício de atividade, de acordo com o artigo 97.º, n.º 3, do Regulamento (UE) n.º 575/2013
+
+Sempre que uma empresa não tenha completado um ano de exercício de atividade a contar da data de início da atividade comercial, esta deve utilizar, para o cálculo dos elementos referidos no artigo 34.º-B, n.º 2, alíneas a) a h), as despesas gerais fixas previstas, incluídas no seu orçamento para os primeiros doze meses de atividade comercial, tal como apresentadas no seu pedido de autorização.

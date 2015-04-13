@@ -8,7 +8,7 @@ a) Financiamento da compra por um investidor, aquando da emissão ou posteriorme
 
 (2) o âmbito do balanço consolidado ou dos cálculos alargados agregados, quando equivalentes a contas consolidadas como referido no artigo 49.º, n.º 3, alínea a), subalínea iv), do Regulamento (UE) n.º 575/2013, elaborados pelo sistema de proteção institucional ou pela rede de instituições afiliadas a um organismo central que não estão organizadas como um grupo ao qual a instituição pertence;
 
-(3) o âmbito da supervisão complementar da instituição de acordo com a Diretiva 2002/87/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c97826dd-042d-4b6d-9fc7-dd058e7a798d.0001.02/DOC_1#E0008)) relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro;
+(3) o âmbito da supervisão complementar da instituição de acordo com a Diretiva 2002/87/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#E0008)) relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro;
 
 b) Financiamento da compra por um investidor, aquando da emissão ou posteriormente, de instrumentos de fundos próprios de uma instituição por quaisquer entidades externas protegidas por uma garantia ou pela utilização de um derivado de crédito ou de alguma outra forma, de tal modo que o risco de crédito é transferido para a instituição ou para quaisquer entidades sobre as quais a instituição tenha um controlo direto ou indireto ou quaisquer entidades incluídas em qualquer dos seguintes casos:
 
