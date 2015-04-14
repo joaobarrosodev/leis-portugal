@@ -298,7 +298,7 @@
 
 ### Capítulo XI — Disposições finais e transitórias
 
-[Artigo 114.º — Dispensa de sistemas de segurança](artigo-0114.md)
+[Artigo 114.º — Dispensa parcial de sistemas de segurança e de requisitos mínimos](artigo-0114.md)
 
 [Artigo 115.º — Sinalização de sistemas de videovigilância](artigo-0115.md)
 
@@ -321,6 +321,8 @@
 [Artigo 124.º — Norma revogatória](artigo-0124.md)
 
 [Artigo 125.º — Entrada em vigor](artigo-0125.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Requisitos mínimos dos sistemas de videovigilância](anexo-i/anexo.md)
 
