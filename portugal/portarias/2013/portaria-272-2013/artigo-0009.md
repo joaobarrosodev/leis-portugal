@@ -4,11 +4,11 @@
 
 a) Certidão de teor da descrição e de todas as inscrições em vigor, emitida pela Conservatória do Registo Comercial;
 
-b) Certidão ou cópia autenticada dos documentos que titulem a posse, o arrendamento, a locação ou usufruto do imóvel onde se situem as instalações técnicas;
+b) Cópia da certidão dos documentos que titulem a posse, o arrendamento, a locação ou usufruto do imóvel onde se situem as instalações técnicas;
 
-c) Certidão ou cópia autenticada da licença ou autorização para atividade industrial ou comercial;
+c) (Revogada);
 
-d) Certidão do registo predial ou cópia autenticada, quando as instalações não sejam propriedade da entidade;
+d) Cópia da certidão do registo predial quando as instalações não sejam propriedade da entidade;
 
 e) Certidão comprovativa da inexistência de dívidas ao Estado e à segurança social, ou de que o seu pagamento se encontra assegurado, e do cumprimento das obrigações fiscais relativas ao ano em que o pedido é apresentado;
 
@@ -31,3 +31,5 @@ d) Documento comprovativo da qualificação profissional emitido pela Ordem dos 
 e) Cópia do contrato de trabalho.
 
 3 - No caso de renovação do registo, o técnico responsável deve fazer prova da frequência de ação de formação de atualização científica e técnica, de duração não inferior a 50 horas, frequentada nos últimos três anos, em entidade formadora certificada pela Direção-Geral do Emprego e das Relações de Trabalho.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 105/2015 - Diário da República n.º 71/2015, Série I de 2015-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/105-2015-66970719), em vigor a partir de 2015-04-14
