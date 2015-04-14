@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Representantes das associações agrícolas
 
-1 - Os representantes a que se refere a alínea e) do artigo 2.º são indicados pelas associações agrícolas com sede na respectiva ilha, preferencialmente de entre os seus associados que nela exerçam actividade.
+1 - Os representantes a que se refere a alínea g) do n.º 1 do artigo 2.º são indicados pelas associações agrícolas com sede na respetiva ilha, preferencialmente, de entre os seus associados que nela exerçam atividade, devendo abranger o máximo número possível dos respetivos subsetores de atividade.
 
 2 - Se não existirem associações agrícolas com sede na ilha, os representantes são indicados pelas associações cuja área de actuação estatutariamente abranja a ilha, preferencialmente de entre os seus associados que nela exerçam actividade.
 
@@ -11,3 +11,5 @@
 5 - As entidades referidas nos n.os 1 e 2 do presente artigo devem indicar os seus representantes no prazo de 30 dias a contar da data da solicitação.
 
 6 - As entidades referidas nos n.os 1 e 2 do presente artigo podem, a todo o tempo, promover a substituição dos membros que tiverem indicado.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 11/2015/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2015-66970765), publicado em 2015-04-14.

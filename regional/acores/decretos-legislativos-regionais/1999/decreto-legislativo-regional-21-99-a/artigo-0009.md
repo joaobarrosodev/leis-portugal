@@ -5,3 +5,7 @@
 2 - O presidente é substituído, durante o período de suspensão do seu cargo e nas suas faltas e impedimentos, pelo vice-presidente.
 
 3 - Na ausência do presidente e do vice-presidente o conselho elege, por voto secreto, um dos seus elementos para presidir à reunião.
+
+4 - A mesa do conselho de ilha funciona como comissão permanente do respetivo órgão.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 11/2015/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2015-66970765), publicado em 2015-04-14.

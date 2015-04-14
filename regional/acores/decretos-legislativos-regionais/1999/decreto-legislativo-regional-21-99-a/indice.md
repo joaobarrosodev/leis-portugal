@@ -16,6 +16,10 @@
 
 [Artigo 7.º — Representantes das associações agrícolas](artigo-0007.md)
 
+[Artigo 7.º-A](artigo-0007-a.md)
+
+[Artigo 7.º-B — Representante da Universidade dos Açores](artigo-0007-b.md)
+
 [Artigo 8.º — Reunião de instalação](artigo-0008.md)
 
 [Artigo 9.º — Mesa do conselho de ilha](artigo-0009.md)
