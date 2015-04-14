@@ -1,0 +1,16 @@
+# Lei n.º 26/2015
+
+Regula as entidades de gestão coletiva do direito de autor e dos direitos conexos, inclusive quanto ao estabelecimento
+
+- Identificador: `pt:dre:66970759:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2015-108047892)
+- Registo no leis-portugal: `data/portugal/leis/2015/lei-26-2015.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2015-04-14 | Lei n.º 26/2015 |
