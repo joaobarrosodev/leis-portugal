@@ -1,0 +1,7 @@
+## Declaração da Comissão em relação com os processos anti-dumping e os processos relativos aos direitos de compensação nos termos dos Regulamentos (CE) n.º 1225/2009 e (CE) n.º 597/2009
+
+A Comissão reconhece a importância de os Estados-Membros receberem as informações previstas nos Regulamentos (CE) n.º 1225/2009 e (CE) n.º 597/2009 ("regulamentos de base"), de modo que lhes permita contribuir para a tomada de decisões com pleno conhecimento de causa, e agirá em conformidade para atingir esse objetivo.
+
+Para evitar dúvidas, a Comissão entende que a referência a consultas no artigo 8.º, n.º 5, do Regulamento n.º 182/2011 obriga a Comissão a solicitar as opiniões dos Estados-Membros antes de adotar medidas provisórias anti-dumping ou direitos de compensação, exceto em casos de extrema urgência.
+
+A Comissão assegurará que todos os aspetos dos processos anti-dumping e de direitos de compensação previstos nos Regulamentos (CE) n.º 1225/2009 e (CE) n.º 597/2009, incluindo a possibilidade de os Estados-Membros proporem alterações, sejam efetivamente geridos de modo a garantir que sejam cumpridos os prazos estabelecidos nos regulamentos de base, bem como as obrigações neles criadas para com as partes interessadas, e que quaisquer medidas finalmente impostas sejam coerentes com os factos estabelecidos pelo inquérito e os regulamentos de base, tal como interpretados pelo Tribunal de Justiça da União Europeia e em consonância com as obrigações internacionais da União.
