@@ -1,9 +1,11 @@
-###### Artigo 8.º — Eleição dos membros
+###### Artigo 8.º — Eleição
 
-1 - Os 63 membros são eleitos por círculos eleitorais correspondentes a áreas consulares e, quando isso não for possível, por grupos de áreas consulares, países ou grupos de países, nos termos a regulamentar pelo Governo.
+1 - Os membros do Conselho são eleitos por círculos eleitorais correspondentes a áreas de jurisdição dos postos consulares e, quando isso não for possível, por grupos de áreas consulares, países ou grupos de países, de acordo com o anexo à presente lei, da qual faz parte integrante.
 
 2 - Os membros são eleitos para mandatos de quatro anos, por sufrágio universal, directo e secreto dos eleitores constantes dos cadernos eleitorais, através de listas plurinominais.
 
 3 - Cada eleitor dispõe de um voto singular de lista.
 
-4 - Os membros só podem ser eleitos até três mandatos consecutivos.
+4 - 4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2015 - Diário da República n.º 74/2015, Série I de 2015-04-16](https://diariodarepublica.pt/dr/detalhe/lei/29-2015-66997032), em vigor a partir de 2015-04-17

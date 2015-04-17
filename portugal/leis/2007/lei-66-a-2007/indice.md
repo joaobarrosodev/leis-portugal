@@ -22,11 +22,11 @@
 
 [Artigo 7.º — Capacidade eleitoral passiva](artigo-0007.md)
 
-[Artigo 8.º — Eleição dos membros](artigo-0008.md)
+[Artigo 8.º — Eleição](artigo-0008.md)
 
 [Artigo 9.º — Sede dos círculos eleitorais](artigo-0009.md)
 
-[Artigo 10.º — Número de membros por círculo eleitoral e critério de eleição](artigo-0010.md)
+[Artigo 10.º — Critério de eleição](artigo-0010.md)
 
 [Artigo 11.º — Listas de candidatura](artigo-0011.md)
 
@@ -80,7 +80,7 @@
 
 [Artigo 33.º — Competências do plenário](artigo-0033.md)
 
-[Artigo 34.º — Comissões](artigo-0034.md)
+[Artigo 34.º — Comissões temáticas](artigo-0034.md)
 
 [Artigo 35.º — Comissões de carácter permanente](artigo-0035.md)
 
@@ -92,6 +92,12 @@
 
 [Artigo 39.º — Deliberações do Conselho Permanente](artigo-0039.md)
 
+[Artigo 39.º-A — Secções regionais](artigo-0039-a.md)
+
+[Artigo 39.º-B — Secções e subsecções locais](artigo-0039-b.md)
+
+[Artigo 39.º-C — Competências dos conselhos regionais, das secções e das subsecções locais](artigo-0039-c.md)
+
 ### Capítulo VII — Conselho da Juventude das Comunidades Portuguesas
 
 [Artigo 40.º — Composição](artigo-0040.md)
@@ -100,7 +106,7 @@
 
 ### Capítulo VIII — Financiamento
 
-[Artigo 42.º — Financiamento](artigo-0042.md)
+[Artigo 42.º — Custos](artigo-0042.md)
 
 ### Capítulo IX — Cooperação com o Conselho
 
@@ -110,6 +116,12 @@
 
 [Artigo 44.º — Interpretação e integração](artigo-0044.md)
 
+[Artigo 44.º-A — Divulgação](artigo-0044-a.md)
+
 [Artigo 45.º — Norma revogatória](artigo-0045.md)
 
 [Artigo 46.º — Entrada em vigor](artigo-0046.md)
+
+[Anexo I — Mapa dos círculos eleitorais](anexo-i/anexo.md)
+
+[Assinatura](anexo-i/assinatura.md)

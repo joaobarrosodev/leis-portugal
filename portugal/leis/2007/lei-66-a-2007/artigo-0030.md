@@ -6,4 +6,6 @@ a) O exercício de cargos de representação em organismos oficiais portugueses 
 
 b) O exercício de actividade profissional nas representações consulares e diplomáticas de Portugal;
 
-c) O exercício, em regime de destacamento ou requisição, de qualquer actividade profissional que se encontre sob jurisdição do Estado Português.
+c) O exercício de atividade profissional, independentemente da natureza do vínculo ou contrato ao abrigo do qual exerce funções, em qualquer pessoa coletiva pública, inclusive do setor empresarial do Estado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2015 - Diário da República n.º 74/2015, Série I de 2015-04-16](https://diariodarepublica.pt/dr/detalhe/lei/29-2015-66997032), em vigor a partir de 2015-04-17

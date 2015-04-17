@@ -17,3 +17,5 @@ e) Quatro membros oriundos da Europa.
 3 - As reuniões ordinárias do Conselho da Juventude das Comunidades Portuguesas realizam-se de dois em dois anos, em simultâneo com o plenário do Conselho.
 
 4 - O Conselho da Juventude das Comunidades Portuguesas pode ainda reunir extraordinariamente até duas vezes por ano, quando tal se justifique.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 29/2015 - Diário da República n.º 74/2015, Série I de 2015-04-16](https://diariodarepublica.pt/dr/detalhe/lei/29-2015-66997032), em vigor a partir de 2015-04-17
