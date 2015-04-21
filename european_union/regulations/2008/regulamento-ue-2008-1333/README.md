@@ -35,3 +35,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-07-11 | REGULAMENTO (UE) N. o 685/2014 |
 | 2014-09-15 | REGULAMENTO (UE) N. o 923/2014 |
 | 2014-11-06 | REGULAMENTO (UE) N. o 957/2014 e mais 4 atos |
+| 2015-04-21 | REGULAMENTO (UE) 2015/537 DA COMISSÃO de 31 de março de 2015 e mais 1 ato |

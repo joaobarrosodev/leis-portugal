@@ -2216,6 +2216,9 @@
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente semiconservas de peixe e produtos da pesca, incluindo moluscos, crustáceos, surimi e pastas de peixe e de crustáceos; crustáceos e moluscos cozidos |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 6 000 |  | Unicamente *Crangon crangon* e *Crangon vulgaris*, cozidos |  |
 | E 210-213 | Ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente crustáceos e moluscos cozidos |  |
+| [▼M51](http://publications.europa.eu/resource/celex/32015R0538) |  |  |  |  |  |
+| E 210-213 | Ácido benzoico – benzoatos | 1 500 | (1) (2) | Unicamente camarões cozidos conservados em salmoura |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) (10) | Unicamente crustáceos e cefalópodes cozidos |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 135 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, até 80 unidades |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 180 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, entre 80 e 120 unidades |  |
@@ -3043,7 +3046,9 @@
 | Os produtos pertencentes a esta categoria também podem conter os aditivos autorizados nas categorias de géneros alimentícios correspondentes |  |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 50 |  |  |  |
+| [▼M50](http://publications.europa.eu/resource/celex/32015R0537) |  |  |  |  |  |
+| Grupo III | Corantes com um teor máximo em combinação | 50 | (88) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
@@ -3087,6 +3092,8 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M50](http://publications.europa.eu/resource/celex/32015R0537) |  |  |  |  |  |
+| (88): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico e carminas: 3 mg/kg, apenas em produtos líquidos tratados termicamente. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **13.3** | **Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele)** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
