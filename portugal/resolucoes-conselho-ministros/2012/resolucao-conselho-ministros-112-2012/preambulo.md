@@ -40,15 +40,21 @@ a) Promover o desenvolvimento da infraestrutura de banda larga, de forma a permi
 
 b) Promover o desenvolvimento da infraestrutura de banda larga, de forma a permitir que 50 % dos agregados familiares possam ter acesso à Internet de banda larga de velocidade igual ou superior a 100 Mbps, até 2020;
 
-c) Criar as condições que permitam o aumento em 50 %, face aos valores de 2011, do número de empresas que utilizam o comércio eletrónico em Portugal, até 2016;
+c) Criar as condições que permitam o aumento em 55 %, face aos valores de 2011, do número de empresas que utilizam o comércio eletrónico em Portugal, até 2020;
 
-d) Promover a utilização dos serviços públicos online, para que sejam utilizados por 50 % da população, até 2016;
+d) Promover junto da população portuguesa uma maior utilização dos serviços públicos online, convergindo, até 2020, com a média europeia;
 
-e) Criar as condições que permitam o aumento em 20 % das exportações em Tecnologias de Informação e Comunicação (TIC), em valores acumulados, até 2016, tendo como referência o ano de 2011;
+e) Criar as condições que permitam o aumento em 25 % das exportações em Tecnologias de Informação e Comunicação (TIC), em valores acumulados, até 2020, tendo como referência o ano de 2011;
 
-f) Promover a utilização das novas tecnologias, para que seja possível diminuir para 30 % o número de pessoas que nunca utilizou a Internet, até 2016.
+f) Promover a utilização das novas tecnologias, para que seja possível diminuir para 23 % o número de pessoas que nunca utilizou a Internet, até 2020;
 
-3 - Aprovar o lançamento das medidas iniciais a implementar até 2016, enquadradas no âmbito das seis seguintes áreas de intervenção:
+g) Promover a Inovação em TIC e reforçar o potencial em I&D contando com o aumento do financiamento público direto à I&D em TIC em 10 % até 2020, tendo como referência os dados de 2012.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2015-66997036), publicado em 2015-04-16.
+
+3 - Sem prejuízo das medidas já em execução, aprovar o lançamento das medidas iniciais a implementar até 2020, enquadradas no âmbito das seis áreas de intervenção definidas:
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2015-66997036), publicado em 2015-04-16.
 
 a) Acesso à banda larga e ao mercado digital;
 
@@ -62,13 +68,17 @@ e) Resposta aos desafios societais;
 
 f) Empreendedorismo e internacionalização do setor das TIC.
 
-4 - Criar a Comissão Interministerial para a Agenda Portugal Digital, que assegura a coordenação global da Agenda Portugal Digital e a sua monitorização, coordenada pelo membro do Governo responsável pela área da inovação e que integra os membros do Governo responsáveis pelas áreas do orçamento, dos assuntos fiscais, da administração interna, da justiça, da modernização administrativa, da juventude, do comércio e serviços, do turismo, dos transportes, das comunicações, do emprego, da saúde, da educação, do ensino superior, da ciência, da solidariedade social e da cultura.
+4 - Criar a Comissão Interministerial para a Agenda Portugal Digital que assegure a sua monitorização, coordenada pelo membro do Governo responsável pela área da inovação e que integra os membros do Governo responsáveis pelas áreas da cultura, do orçamento, dos assuntos fiscais, da administração interna, da justiça, da juventude, da igualdade de género, da modernização administrativa, do comércio e serviços, do turismo, dos transportes, das comunicações, do ordenamento do território, da saúde, da educação, do ensino superior, da ciência, do emprego e da segurança social.
 
-5 - Criar a Comissão Técnica para a Agenda Portugal Digital, doravante designada por Comissão Técnica, composta por representantes dos seguintes serviços e organismos:
+5 - Criar a Comissão de Acompanhamento para a Agenda Portugal Digital, doravante designada por Comissão de Acompanhamento composta por representantes dos seguintes serviços e organismos:
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2015-66997036), publicado em 2015-04-16.
 
 a) Um representante do IAPMEI - Agência para a Competitividade e Inovação, I. P. (IAPMEI, I. P.), que preside;
 
-b) Um representante da Direção-Geral das Artes;
+b) Um representante da Inspeção-Geral das Atividades Culturais;
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2015-66997036), publicado em 2015-04-16.
 
 c) Um representante da Agência para a Modernização Administrativa, I. P.;
 
@@ -90,7 +100,9 @@ k) Um representante do Instituto da Mobilidade e dos Transportes, I. P.;
 
 l) Um representante do Instituto do Emprego e da Formação Profissional, I. P.;
 
-m) Um representante do ICP - Autoridade Nacional de Comunicações;
+m) Um representante da ANACOM - Autoridade Nacional de Comunicações;
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2015-66997036), publicado em 2015-04-16.
 
 n) Um representante da SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.;
 
@@ -102,21 +114,31 @@ q) Um representante do Instituto de Informática, I. P.;
 
 r) Um representante do comité técnico do Grupo de Projeto para as Tecnologias de Informação e Comunicação;
 
-s) Um representante da coordenação do plano de ação para a justiça na sociedade da informação;
+s) Um representante do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.;
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2015-66997036), publicado em 2015-04-16.
 
 t) Delegado nacional ao Grupo de Alto Nível da Agenda Digital para a Europa;
 
-u) Até cinco representantes da sociedade civil com relevância na área das TIC, nomeadamente, do setor privado, da comunidade técnica e académica e da sociedade civil, em função dos temas que se encontrem em discussão.
+u) Um representante da Direção-Geral das Atividades Económicas;
 
-6 - Determinar que a Comissão Técnica aprova um regulamento interno, que define o modelo adequado de funcionamento e organização, prevendo, designadamente, que pode a mesma funcionar em subcomissões, em função das matérias que se encontrem em discussão.
+v) Um representante da Agência para o Comércio Externo de Portugal, E. P. E.;
 
-7 - Determinar que compete à Comissão Técnica definir o plano anual de implementação das medidas da Agenda Portugal Digital, fixar os recursos necessários e a sua calendarização, articulando com os organismos da Administração Pública relevantes para o efeito, assessorar a Comissão Interministerial para a Agenda Portugal Digital no seu trabalho de monitorização e avaliação da implementação da Agenda Portugal Digital e promover a articulação com as entidades do setor privado mais relevantes para as áreas da Agenda Portugal Digital.
+w) Um representante da Direção-Geral do Território;
 
-8 - Determinar que, no prazo máximo de 10 dias a contar da data da publicação da presente resolução, as entidades que integram a Comissão Técnica indicam os seus representantes ao IAPMEI, I. P.
+x) Até cinco representantes da sociedade civil com relevância na área das TIC, nomeadamente, do setor privado, da comunidade técnica e académica e da sociedade civil, em função dos temas que se encontrem em discussão.
 
-9 - Estabelecer que os representantes da sociedade civil referidos na alínea u) do n.º 5 integram a Comissão Técnica mediante convite do presidente da Comissão Técnica.
+6 - Determinar que a Comissão de Acompanhamento aprova um regulamento interno, que define o modelo adequado de funcionamento e organização, prevendo, designadamente, que a mesma pode funcionar em subcomissões, em função das matérias que se encontrem em discussão.
 
-10 - Determinar que a participação na Comissão Técnica não confere direito a qualquer remuneração.
+7 - Determinar que compete à Comissão de Acompanhamento definir o plano anual de implementação das medidas da Agenda Portugal Digital, fixar os recursos necessários e a sua calendarização, articulando com os organismos da Administração Pública relevantes para o efeito, assessorar a Comissão Interministerial para a Agenda Portugal Digital no seu trabalho de monitorização e avaliação da implementação da Agenda Portugal Digital e promover a articulação com as entidades do setor privado mais relevantes para as áreas da Agenda Portugal Digital.
+
+8 - Determinar que, no prazo máximo de 10 dias a contar da data da publicação da presente resolução, as entidades que integram a Comissão de Acompanhamento indicam os seus representantes ao IAPMEI, I. P..
+
+9 - Estabelecer que os representantes da sociedade civil referidos na alínea w) do n.º 5 integram a Comissão de Acompanhamento a convite do presidente da Comissão de Acompanhamento.
+
+10 - Determinar que a participação na Comissão de Acompanhamento não confere direito a qualquer remuneração.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2015-66997036), publicado em 2015-04-16.
 
 11 - Determinar que a Comissão Interministerial para a Agenda Portugal Digital elabora anualmente um relatório anual de progresso, monitorização e avaliação da implementação da Agenda Portugal Digital, o qual é disponibilizado publicamente no Portal do Governo.
 
