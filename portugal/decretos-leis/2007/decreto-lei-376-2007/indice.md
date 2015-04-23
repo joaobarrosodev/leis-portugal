@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Membros dos AECT](artigo-0004.md)
 
+[Artigo 4.º-A — Constituição dos agrupamentos europeus de cooperação territorial](artigo-0004-a.md)
+
 [Artigo 5.º — Participação em AECT](artigo-0005.md)
 
 [Artigo 6.º — Direito aplicável](artigo-0006.md)
@@ -27,3 +29,9 @@
 [Artigo 12.º — Controlo](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — Convénio e estatutos](anexo-i/anexo.md)
+
+[Anexo II — Constituição de um agrupamento europeu de cooperação territorial](anexo-ii/anexo.md)

@@ -10,6 +10,14 @@ c) As comunidades intermunicipais;
 
 d) As áreas metropolitanas;
 
-e) Os organismos de direito público, na acepção do segundo parágrafo do ponto 9 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços.
+e) As empresas públicas na aceção do n.º 2 do artigo 4.º da Diretiva n.º 2014/25/UE, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos celebrados pelas entidades que operam nos setores da água, da energia, dos transportes e dos serviços postais;
+
+f) Os organismos de direito público na aceção do ponto 4 do n.º 1 do artigo 2.º da Diretiva n.º 2014/24/UE, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos;
+
+g) As empresas encarregadas das operações de serviços de interesse económico geral de acordo com a legislação da União Europeia e a legislação nacional aplicáveis;
+
+h) Autoridades ou organismos nacionais, regionais ou locais ou empresas públicas equivalentes às referidas na alínea e), de países terceiros sob reserva das condições estabelecidas no artigo 3.º-A do Regulamento (CE) n.º 1082/2006, do Parlamento Europeu e do Conselho, de 5 de julho de 2006, alterado pelo Regulamento (UE) n.º 1302/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013.
 
 2 - Podem ser igualmente membros de um AECT as associações constituídas por entidades pertencentes a uma ou mais das categorias referidas no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2015 - Diário da República n.º 78/2015, Série I de 2015-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2015-67051305), em vigor a partir de 2015-04-23
