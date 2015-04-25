@@ -57,3 +57,33 @@
 [Artigo 27.º — Revogação](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — Cursos de formação profissional (a que se refere o n.º 1 do artigo 6.º)](anexo-i/anexo.md)
+
+[Anexo II — Cursos de formação de atualização](anexo-ii/anexo.md)
+
+[Anexo III — Módulo de formação base (BAS) (a que se refere o n.º 3 do artigo 9.º)](anexo-iii/anexo.md)
+
+[Anexo IV — Módulo de formação específica de operador de central de alarmes (ALM) (a que se refere o n.º 2 do artigo 10.º)](anexo-iv/anexo.md)
+
+[Anexo V — Módulo de formação específica de vigilante (VIG) (a que se refere o n.º 2 do artigo 11.º)](anexo-v/anexo.md)
+
+[Anexo VI — Módulo de formação específica de segurança-porteiro (SPR)](anexo-vi/anexo.md)
+
+[Anexo VII — Módulo de formação específica de vigilante de proteção e acompanhamento pessoal (VPAP) (a que se refere o n.º 2 do artigo 13.º)](anexo-vii/anexo.md)
+
+[Anexo VIII — Módulo de formação específica de assistente de recinto desportivo (ARD)](anexo-viii/anexo.md)
+
+[Anexo IX — Módulo de formação específica de assistente de recinto de espetáculos (ARE) (a que se refere o n.º 2 do artigo 15.º)](anexo-ix/anexo.md)
+
+[Anexo X — Módulo de formação específica de assistente de portos e aeroportos - segurança aeroportuária (APA-A) (a que se refere a alínea b do n.º 2 do artigo 16.º)](anexo-x/anexo.md)
+
+[Anexo XI — Módulo de formação específica de assistente de portos e aeroportos - proteção portuária (APA-P) (a que se refere o n.º 2 do artigo 17.º)](anexo-xi/anexo.md)
+
+[Anexo XII — Módulo de formação específica de vigilante de transporte de valores (VTV)](anexo-xii/anexo.md)
+
+[Anexo XIII — Módulo de formação específica de fiscal de exploração de transportes públicos (FETP)](anexo-xiii/anexo.md)
+
+[Anexo XIV — Modelo de certificado de formação profissional (a que se refere o n.º 5 do artigo 20.º)](anexo-xiv/anexo.md)
