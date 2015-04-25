@@ -12,15 +12,15 @@ c) Tipologias T4 e T5 - (euro)55,00;
 
 d) Tipologias T6 e superiores - (euro)65,00.
 
-1.2 - Edifícios de comércio e serviços e frações constituídas ou que se prevejam vir a constituir em edifícios de comércio e serviços, de acordo com a respetiva área interior útil de pavimento, a saber:
+1.2 - Edifícios de comércio e serviços e frações constituídas ou que se prevejam vir a constituir em edifícios de comércio e serviços, de acordo com a respetiva área interior útil de pavimento, descontando a área de espaços complementares, a saber:
 
-a) Área interior útil de pavimento igual ou inferior a 250 m2 - (euro)150,00;
+a) Área interior útil de pavimento, descontando a área de espaços complementares, igual ou inferior a 250 m2 - (euro) 150,00;
 
-b) Área interior útil de pavimento superior a 250 m2 e igual ou inferior a 500 m2 - (euro)350,00;
+b) Área interior útil de pavimento, descontando a área de espaços complementares, superior a 250 m2 e igual ou inferior a 500 m2 - (euro) 350,00;
 
-c) Área interior útil de pavimento superior a 500 m2 e igual ou inferior a 5000 m2 - (euro)750,00;
+c) Área interior útil de pavimento, descontando a área de espaços complementares, superior a 500 m2 e igual ou inferior a 5000 m2 - (euro) 750,00;
 
-d) Área interior útil de pavimento superior a 5000 m2 - (euro)950,00.
+d) Área interior útil de pavimento, descontando a área de espaços complementares, superior a 5000 m2 - (euro) 950,00.
 
 1.3 - Inscrição do registo dos técnicos do SCE na base de dados da entidade gestora e respetiva emissão ou reemissão da carteira de qualificação do SCE - (euro)25.00.
 
@@ -42,4 +42,16 @@ a) O certificado SCE evidencie a implementação efetiva do PRE;
 
 b) A data de emissão do novo certificado SCE não seja posterior a um ano após a data de registo do certificado SCE anterior.
 
+3.3 - Emissão de novo pré-certificado ou certificado SCE, nos 30 dias seguintes à data de emissão do certificado original, quando este último contenha irregularidades detetadas e a sua correção seja aprovada pela entidade gestora do SCE.
+
 4 - Os certificados SCE emitidos resultantes de um pré-certificado encontram-se sujeitos ao pagamento de 50% do valor da taxa prevista nos números 1.1 e 1.2 do presente anexo.
+
+5 - Os pré-certificados e os certificados SCE de edifícios de habitação destinados a habitação social e propriedade de entidades da administração pública ou de instituições particulares de solidariedade social que sejam emitidos no âmbito de uma grande intervenção, conforme disposto no n.º 1 do artigo 3.º do Decreto-Lei n.º 118/2013, de 20 de agosto, estão sujeitos ao pagamento de 50 % do valor da taxa prevista no n.º 1.1 do presente anexo.
+
+6 - Para efeitos do número anterior, deve ser efetuada uma validação prévia dos edifícios, mediante a disponibilização à entidade gestora do SCE de uma listagem de todos os edifícios destinados a habitação social propriedade de entidades da administração pública ou de instituições particulares de solidariedade social, homologada pelos membros do Governo responsáveis pelas áreas das finanças, da energia e do ordenamento do território.
+
+7 - A redução da taxa prevista no anterior n.º 5 aplica-se aos certificados emitidos durante um período de sete anos, contados a partir da entrada em vigor do Decreto-Lei n.º 53/2014, de 8 de abril.
+
+8 - A Direção-Geral de Energia e Geologia, na qualidade de entidade fiscalizadora do SCE, procede à avaliação do impacte no SCE da aplicação do desconto referido no n.º 5 através de relatório anual dirigido ao membro do Governo responsável pela área da energia, no qual sugere o ajustamento dos valores previstos no n.º 1.1 do presente anexo, quando a manutenção do desconto mencionado assim o exija, de forma a garantir a sustentabilidade do SCE.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 115/2015 - Diário da República n.º 80/2015, Série I de 2015-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/115-2015-67072252), em vigor a partir de 2015-04-25

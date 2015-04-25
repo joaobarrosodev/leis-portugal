@@ -79,3 +79,5 @@ h) Sanção acessória, ao abrigo do n.º 6 da Lei n.º 58/2013, de 20 de agosto
 3.5 - As anotações ao registo referidas no presente artigo visam organizar e manter atualizada a informação necessária ao exercício das competências da entidade gestora e da entidade fiscalizadora do SCE, nos termos e para os efeitos dos artigos 10.º, 11.º, 12.º, 19.º e 21.º do Decreto-Lei n.º 118/2013, de 20 de agosto.
 
 3.6 - A entidade gestora do SCE deve assegurar o direito de informação e de acesso aos dados pelos respetivos titulares nos termos da legislação aplicável, proceder ao saneamento de eventuais incorreções, e assegurar que a consulta ou a comunicação da informação em causa respeita as condições previstas na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 115/2015 - Diário da República n.º 80/2015, Série I de 2015-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/115-2015-67072252), em vigor a partir de 2015-04-25

@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Competências da entidade gestora do Sistema de Certificação Energética nos Edifícios](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)

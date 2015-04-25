@@ -49,3 +49,5 @@ b) No caso de certificados SCE do tipo Pequenos Edifícios de Comércio e Servi�
 c) No caso de certificados SCE do tipo Pequenos Edifícios de Comércio e Serviços, na categoria PEScC, um PQ-II;
 
 d) No caso de certificados SCE do tipo Grandes Edifícios de Comércio e Serviços que seja emitido na sequência de uma avaliação aos consumos energéticos, um PQ-II.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 115/2015 - Diário da República n.º 80/2015, Série I de 2015-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/115-2015-67072252), em vigor a partir de 2015-04-25

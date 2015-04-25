@@ -42,11 +42,13 @@
 
 4.5 - Promover a definição de procedimentos para certificação de ferramentas de cálculo ou software no âmbito do Regulamento de Desempenho Energético dos Edifícios de Habitação (REH) e do Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços (RECS), com base em normas e padrões disponíveis ou definidos para o efeito, e em colaboração com empresas e/ou entidades do sistema científico e tecnológico nacional;
 
-4.6 - Utilizar a plataforma informática do SCE como mecanismo de garantia de disponibilização de informação e visualização desta por parte dos técnicos do SCE, podendo estabelecer restrições no respetivo acesso sempre que registada a não receção das notificações enviadas, nos termos e para os efeitos do subponto 1.4. do ponto 1 do Anexo II da presente Portaria.
+4.6 - Promover a desmaterialização processual, utilizando para esse efeito a plataforma informática do SCE como canal preferencial de comunicação com os técnicos do SCE;
+
+4.7 - Estabelecer restrições no acesso à plataforma informática por parte dos técnicos do SCE, sempre que, para os efeitos do exposto no subponto 1.4. do ponto 1 do Anexo II da presente Portaria, não sejam prestados os devidos esclarecimentos à entidade gestora do SCE, decorrentes das solicitações por esta requerida.
 
 5 - Para efeitos do disposto na alínea f) do n.º 2 do referido artigo 11.º do Decreto-Lei n.º 118/2013, de 20 de agosto, compete à entidade gestora:
 
-5.1 - Submeter a aprovação, e consequente publicação por Despacho do Diretor-Geral de Energia e Geologia a publicação de Notas Técnicas, e Perguntas e Respostas, com vista à divulgação dos esclarecimentos eventualmente tidos por necessários sobre a aplicação e/ou interpretação do SCE, bem como para a orientação metodológica da atuação dos respetivos técnicos;
+5.1 - Proceder à publicação de Notas Técnicas, e Perguntas e Respostas, após consulta à Direção-Geral de Energia e Geologia, com vista à divulgação dos esclarecimentos eventualmente tidos por necessários sobre a aplicação e/ou interpretação do SCE, bem como para a orientação metodológica da atuação dos respetivos técnicos;
 
 5.2 - Promover a discussão prévia dos elementos referidos nas alíneas anteriores com grupos de acompanhamento específicos e com os técnicos, bem como a realização de estudos de suporte à decisão dessas matérias.
 
@@ -67,3 +69,5 @@
 7.4 - Efetuar o tratamento de dados estatísticos, provenientes do SCE, visando a criação de referenciais de utilização de energia;
 
 7.5 - Promover o SCE e incentivar a utilização dos seus resultados na promoção da eficiência energética dos edifícios.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 115/2015 - Diário da República n.º 80/2015, Série I de 2015-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/115-2015-67072252), em vigor a partir de 2015-04-25
