@@ -74,6 +74,10 @@
 
 [Artigo 26.º — (Colaboradores técnicos)](anexo/artigo-0026.md)
 
+[Artigo 26.º-A — Obras órfãs](anexo/artigo-0026-a.md)
+
+[Artigo 26.º-B — Termo do estatuto de obra órfã](anexo/artigo-0026-b.md)
+
 ### Capítulo III — Do autor e do nome literário ou artístico
 
 > Republicado pelo/a Artigo 93.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

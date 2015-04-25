@@ -42,11 +42,15 @@ s) A utilização de obra relacionada com a demonstração ou reparação de equ
 
 t) A utilização de uma obra artística sob a forma de um edifício, de um desenho ou planta de um edifício para efeitos da sua reconstrução ou reparação.
 
+u) A reprodução e a colocação à disposição do público de obras órfãs, para fins de digitalização, indexação, catalogação, preservação ou restauro e ainda os atos funcionalmente conexos com as referidas faculdades, por parte de bibliotecas, estabelecimentos de ensino, museus, arquivos, instituições responsáveis pelo património cinematográfico ou sonoro e organismos de radiodifusão de serviço público, no âmbito dos seus objetivos de interesse público, nomeadamente o direito de acesso à informação, à educação e à cultura, incluindo a fruição de bens intelectuais.
+
 3 - É também lícita a distribuição dos exemplares licitamente reproduzidos, na medida justificada pelo objectivo do acto de reprodução.
 
 4 - Os modos de exercício das utilizações previstas nos números anteriores não devem atingir a exploração normal da obra, nem causar prejuízo injustificado aos interesses legítimos do autor.
 
 5 - É nula toda e qualquer cláusula contratual que vise eliminar ou impedir o exercício normal pelos beneficiários das utilizações enunciadas nos n.os 1, 2 e 3 deste artigo, sem prejuízo da possibilidade de as partes acordarem livremente nas respectivas formas de exercício, designadamente no respeitante aos montantes das remunerações equitativas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2015 - Diário da República n.º 80/2015, Série I de 2015-04-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2015-67072250), em vigor a partir de 2015-04-25
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2004 - Diário da República n.º 199/2004, Série I-A de 2004-08-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605), em vigor a partir de 2004-09-23, produz efeitos a partir de 2002-12-22
 
