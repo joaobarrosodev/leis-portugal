@@ -4,4 +4,8 @@
 
 2 - Se o fim for o indicado no n.º 2 do artigo 373.º, o agente é punido com pena de prisão até três anos ou com pena de multa até 360 dias.
 
+3 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 30/2015 - Diário da República n.º 78/2015, Série I de 2015-04-22](https://diariodarepublica.pt/dr/detalhe/lei/30-2015-67051302), em vigor a partir de 2015-04-27
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 32/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/32-2010-344253), em vigor a partir de 2011-03-01
