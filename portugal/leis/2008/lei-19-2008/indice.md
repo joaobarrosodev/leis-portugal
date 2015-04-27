@@ -15,3 +15,5 @@
 [Artigo 6.º — Relatório sobre os crimes de corrupção](artigo-0006.md)
 
 [Artigo 7.º — Aditamento à Lei n.º 4/83, de 2 de Abril](artigo-0007.md)
+
+[Assinatura](assinatura.md)
