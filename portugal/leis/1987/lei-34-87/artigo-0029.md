@@ -10,6 +10,8 @@ c) Deputado ao Parlamento Europeu;
 
 d) Deputado a assembleia regional;
 
-e) Deputado à Assembleia Legislativa de Macau;
+e) (Revogada);
 
 f) Membro de órgão representativo de autarquia local.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 30/2015 - Diário da República n.º 78/2015, Série I de 2015-04-22](https://diariodarepublica.pt/dr/detalhe/lei/30-2015-67051302), em vigor a partir de 2015-04-27
