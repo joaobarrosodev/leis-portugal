@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-09-14 | Decreto Regulamentar n.º 25/2009 |
 | 2012-01-01 | Lei n.º 64-B/2011 |
 | 2014-01-21 | Lei n.º 2/2014 |
+| 2015-04-27 | Decreto Regulamentar n.º 4/2015 |

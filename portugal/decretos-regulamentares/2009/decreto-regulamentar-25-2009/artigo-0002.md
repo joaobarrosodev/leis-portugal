@@ -14,10 +14,20 @@ a) Dos gastos acessórios suportados até à sua entrada em funcionamento ou uti
 
 b) Das benfeitorias necessárias ou úteis realizadas, de acordo com a normalização contabilística aplicável.3 - O custo de produção de um elemento do activo obtém-se adicionando ao custo de aquisição das matérias-primas e de consumo e da mão-de-obra directa, os outros custos directamente imputáveis ao produto considerado, assim como a parte dos custos indirectos respeitantes ao período de construção ou produção que, de acordo com o sistema de custeio utilizado, lhe seja atribuível.
 
+c) Valor de mercado, à data do reconhecimento inicial, para os bens objeto de avaliação para este efeito, quando não seja conhecido o custo de aquisição ou de produção, podendo esse valor ser objeto de correção, para efeitos fiscais, quando se considere excedido.
+
 4 - No custo de aquisição ou de produção inclui-se o imposto sobre o valor acrescentado (IVA) que, nos termos legais, não for dedutível, designadamente em consequência de exclusão do direito à dedução, não sendo, porém, esses custos influenciados por eventuais regularizações ou liquidações efectuadas em períodos de tributação posteriores ao da entrada em funcionamento ou utilização.
 
-5 - São, ainda, incluídos no custo de aquisição ou de produção, de acordo com a normalização contabilística especificamente aplicável, os custos de empréstimos obtidos que sejam directamente atribuíveis à aquisição ou produção de elementos referidos no n.º 1 do artigo anterior, na medida em que respeitem ao período anterior à sua entrada em funcionamento ou utilização, desde que este seja superior a um ano.
+5 - Para efeitos da determinação do valor depreciável ou amortizável, previsto nos números anteriores:
 
-6 - Sem prejuízo do referido no número anterior, não se consideram no custo de aquisição ou de produção as diferenças de câmbio relacionadas com os activos resultantes quer de pagamentos efectivos, quer de actualizações à data do balanço.
+a) Não são consideradas as despesas de desmantelamento; e
+
+b) Deduz-se o valor residual.
+
+6 - São, ainda, incluídos no custo de aquisição ou de produção, de acordo com a normalização contabilística especificamente aplicável, os custos de empréstimos obtidos que sejam directamente atribuíveis à aquisição ou produção de elementos referidos no n.º 1 do artigo anterior, na medida em que respeitem ao período anterior à sua entrada em funcionamento ou utilização, desde que este seja superior a um ano.
+
+7 - Sem prejuízo do referido no número anterior, não se consideram no custo de aquisição ou de produção as diferenças de câmbio relacionadas com os activos resultantes quer de pagamentos efectivos, quer de actualizações à data do balanço.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2015 - Diário da República n.º 78/2015, Série I de 2015-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2015-67051304), em vigor a partir de 2015-04-27
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 2/2014 - Diário da República n.º 11/2014, Série I de 2014-01-16](https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007), em vigor a partir de 2014-01-21, produz efeitos a partir de 2014-01-01

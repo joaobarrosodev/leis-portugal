@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Métodos de cálculo das depreciações e amortizações
 
-1 - O cálculo das depreciações e amortizações faz-se, em regra, pelo método das quotas constantes.
+1 - O cálculo das depreciações e amortizações faz-se, em regra, pelo método da linha reta.
 
 2 - Pode, no entanto, optar-se pelo cálculo das depreciações pelo método das quotas decrescentes, relativamente aos activos fixos tangíveis novos, adquiridos a terceiros ou construídos ou produzidos pela própria empresa, e que não sejam:
 
@@ -10,4 +10,6 @@ b) Viaturas ligeiras de passageiros ou mistas, excepto quando afectas à explora
 
 c) Mobiliário e equipamentos sociais.
 
-3 - Quando a natureza do deperecimento ou a actividade económica do sujeito passivo o justifique podem, ainda, ser aplicados métodos de depreciação e amortização diferentes dos indicados nos números anteriores, mantendo-se os períodos máximos e mínimos de vida útil, desde que, mediante requerimento, seja obtido o reconhecimento prévio da Direcção-Geral dos Impostos, salvo quando daí não resulte uma quota anual de depreciação ou amortização superior à prevista nos artigos seguintes.
+3 - A adoção pelo sujeito passivo de métodos de depreciação e amortização diferentes dos referidos nos números anteriores, de que resulte a aplicação de quotas de depreciação ou amortização superiores às previstas no presente decreto regulamentar, depende de autorização da Autoridade Tributária e Aduaneira, a qual deve ser solicitada até ao termo do período de tributação no qual o sujeito passivo pretenda iniciar a aplicação de tais métodos, através de requerimento em que se indiquem as razões que os justificam.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2015 - Diário da República n.º 78/2015, Série I de 2015-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2015-67051304), em vigor a partir de 2015-04-27

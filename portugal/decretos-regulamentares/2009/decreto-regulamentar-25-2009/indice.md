@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Métodos de cálculo das depreciações e amortizações](artigo-0004.md)
 
-[Artigo 5.º — Método das quotas constantes](artigo-0005.md)
+[Artigo 5.º — Método da linha reta](artigo-0005.md)
 
 [Artigo 6.º — Método das quotas decrescentes](artigo-0006.md)
 
