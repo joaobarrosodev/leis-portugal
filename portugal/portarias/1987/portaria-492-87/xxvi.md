@@ -1,0 +1,3 @@
+###### XXVI — Incumprimento
+
+O incumprimento não justificado, por qualquer dos outorgantes, das obrigações assumidas no âmbito do presente protocolo pode determinar a sua exclusão por deliberação do CA do IEFP, sujeita a homologação do Ministro do Trabalho e Segurança Social.
