@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-11-29 | Decreto Regulamentar n.º 62/91 |
+| 2015-04-28 | Lei n.º 31/2015 e mais 1 ato |
