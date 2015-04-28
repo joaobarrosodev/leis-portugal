@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Espectáculos tauromáquicos
 
-Consideram-se espectáculos tauromáquicos todos os que tenham por finalidade a lide de reses bravas, os quais só se poderão realizar em recintos licenciados para o efeito pela Direcção-Geral dos Espectáculos e do Direito de Autor (DGEDA).
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 89/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2014-25676884), publicado em 2014-06-11.
