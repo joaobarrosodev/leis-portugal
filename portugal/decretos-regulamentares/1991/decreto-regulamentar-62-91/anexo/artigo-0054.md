@@ -1,3 +1,5 @@
 ###### Artigo 54.º — Inscrição - condições gerais
 
-A inscrição a que se refere o artigo 48.º é reservada a indivíduos habilitados com a escolaridade obrigatória que possuam condições físicas para o exercíco da actividade e preencham os demais requisitos para tanto exigidos neste Regulamento.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 31/2015](https://diariodarepublica.pt/dr/detalhe/lei/31-2015-67059137), publicado em 2015-04-23.

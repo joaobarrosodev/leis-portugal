@@ -1,5 +1,5 @@
 ###### Artigo 59.º — Acesso a novilheiro
 
-1 - O acesso à categoria de novilheiro é reservado aos novilheiros praticantes com, pelo menos, dois anos na categoria e que tenham actuado em, pelo menos, oito espectáculos.
+(Revogado.)
 
-2 - Só pode ser atribuída a categoria de «matador de touros» aos novilheiros que tenham obtido alternativa em corrida de touros «de morte», que terá de ser comprovada por documento passado pelo organismo competente do país onde a tomaram.
+> Revogado pelo/a [Lei n.º 31/2015](https://diariodarepublica.pt/dr/detalhe/lei/31-2015-67059137), publicado em 2015-04-23.

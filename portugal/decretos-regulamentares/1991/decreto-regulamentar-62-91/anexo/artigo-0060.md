@@ -1,5 +1,5 @@
 ###### Artigo 60.º — Datas e locais das provas
 
-1 - As datas e as praças em que se realizam as provas de aptidão e de alternativa referidas neste Regulamento devem ser indicadas à DGEDA pelos respectivos candidatos.
+(Revogado.)
 
-2 - Os candidatos às categorias de cavaleiro e cavaleiro praticante são considerados como tendo estas categorias durante a prestação das provas respectivas, para efeito da composição dos elencos.
+> Revogado pelo/a [Lei n.º 31/2015](https://diariodarepublica.pt/dr/detalhe/lei/31-2015-67059137), publicado em 2015-04-23.

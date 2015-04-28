@@ -1,5 +1,5 @@
 ###### Artigo 56.º — Provas de aptidão
 
-1 - As provas de aptidão referidas nas alíneas a), b) e c) do artigo anterior são prestadas em festivais taurinos, novilhadas ou novilhadas populares.
+(Revogado.)
 
-2 - A prestação das provas referidas no número anterior deve ser requerida à DGEDA, devendo o requerente comprovar encontrar-se nas condições exigidas.
+> Revogado pelo/a [Lei n.º 31/2015](https://diariodarepublica.pt/dr/detalhe/lei/31-2015-67059137), publicado em 2015-04-23.

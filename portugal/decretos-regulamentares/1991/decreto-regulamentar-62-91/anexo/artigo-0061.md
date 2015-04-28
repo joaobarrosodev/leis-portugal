@@ -1,3 +1,5 @@
 ###### Artigo 61.º — Júris
 
-Os júris das provas de aptidão são designados pelo director-geral dos Espectáculos e do Direito de Autor, sob proposta da Comissão de Tauromaquia.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 31/2015](https://diariodarepublica.pt/dr/detalhe/lei/31-2015-67059137), publicado em 2015-04-23.
