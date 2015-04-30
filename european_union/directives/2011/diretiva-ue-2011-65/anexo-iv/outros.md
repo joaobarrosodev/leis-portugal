@@ -115,3 +115,7 @@ b) 21 de julho de 2023, no respeitante aos dispositivos médicos de diagnóstico
 c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitorização e controlo
 
 40. Chumbo em materiais cerâmicos dielétricos de condensadores com tensão nominal inferior a 125 V CA ou 250 V CC para instrumentos industriais de monitorização e controlo.
+
+41. Chumbo como estabilizador térmico no poli(cloreto de vinilo) (PVC) utilizado como material de base em sensores eletroquímicos amperométricos, potenciométricos e condutimétricos, que são usados em dispositivos médicos para diagnóstico *in vitro* para a análise de amostras de sangue e de outros fluidos e gases corporais.
+
+42. Mercúrio em conectores elétricos rotativos utilizados em sistemas de imagiologia de ultrassom intravascular capazes de funcionar a alta frequência (> 50 MHz).
