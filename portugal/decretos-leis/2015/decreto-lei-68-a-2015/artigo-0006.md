@@ -1,0 +1,5 @@
+###### Artigo 6.º — Economias de energia
+
+1 - As economias de energia são aferidas anualmente, através do sistema de acompanhamento e monitorização previsto no PNAEE.
+
+2 - Para fins de comparação das economias de energia e de conversão para uma unidade passível de comparação, devem ser aplicáveis os fatores de conversão constantes do anexo III ao presente decreto-lei, do qual faz parte integrante.
