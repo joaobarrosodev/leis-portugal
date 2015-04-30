@@ -34,6 +34,8 @@ a) Imediatamente, no caso da alínea a) e b);
 
 b) No prazo de oito dias, nos restantes casos.
 
-4 - As sanções contra-ordenacionais e penais são comunicadas pelo destinatário da sanção, no prazo de três dias a contar do conhecimento da decisão, mesmo que não definitiva ou transitada em julgado, salvo se entretanto a entidade gestora já tiver procedido a essa comunicação.
+4 - Os factos referidos na alínea b) do n.º 2, designadamente as sanções contraordenacionais e penais, são comunicadas pelo destinatário da sanção, no prazo de três dias a contar do conhecimento da decisão, mesmo que não definitiva ou transitada em julgado, salvo se entretanto a entidade gestora já tiver procedido a essa comunicação.
+
+> Alterado pelo/a Artigo 15.º do/a [Regulamento da CMVM n.º 1/2015 - Diário da República n.º 63/2015, Série II de 2015-03-31](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2015-66888326), em vigor a partir de 2015-04-30.
 
 > Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 6/2008 - Diário da República n.º 8/2009, Série II de 2009-01-13](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2008-3412892), em vigor a partir de 2009-01-14.
