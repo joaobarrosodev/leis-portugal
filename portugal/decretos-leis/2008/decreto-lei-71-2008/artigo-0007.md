@@ -10,6 +10,8 @@ b) Intensidade carbónica, medida pelo quociente entre o valor das emissões de 
 
 3 - As metas referidas no número anterior estão sujeitas aos seguintes valores:
 
-a) No mínimo, uma melhoria de 6 % dos indicadores referidos na alínea a) do número anterior em seis anos, quando se trate de instalações com consumo intensivo de energia igual ou superior a 1000 tep/ano, ou melhoria de 4 % em oito anos para as restantes instalações; e
+a) No mínimo, uma melhoria de 6 % dos indicadores referidos na alínea a) do número anterior em oito anos, quando se trate de instalações com consumo intensivo de energia igual ou superior a 1000 tep/ano, ou melhoria de 4 % em oito anos para as restantes instalações; e
 
 b) No mínimo, a manutenção dos valores históricos de intensidade carbónica.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-01
