@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-12-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1191/2011 |
 | 2014-04-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1333/2013 |
 | 2014-11-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1097/2014 |
+| 2015-05-01 | leis-portugal (ato por identificar) |
