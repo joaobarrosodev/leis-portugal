@@ -16,16 +16,18 @@ a) Aos PES, independentemente de serem ou não dotados de sistemas de climatiza�
 
 b) Aos edifícios que não se encontrem em funcionamento e cujos sistemas técnicos estejam desativados à data da avaliação para efeitos de emissão do certificado SCE.
 
-7 - A avaliação energética periódica aos GES após a primeira avaliação referida no n.º 4, deve ser realizada de seis em seis anos, sendo a correção e tempestividade da avaliação comprovada pela:
+7 - A avaliação energética periódica aos GES após a primeira avaliação referida no n.º 4, deve ser realizada de oito em oito anos, sendo a correção e tempestividade da avaliação comprovada pela:
 
 a) Emissão do respetivo certificado no âmbito do SCE;
 
-b) Elaboração de um relatório de avaliação energética, acompanhado dos elementos comprovativos que suportem a análise, bem como de toda a informação que justifique as opções tomadas, devendo essa informação permanecer disponível, preferencialmente em formato eletrónico, por um período mínimo de seis anos.
+b) Elaboração de um relatório de avaliação energética, acompanhado dos elementos comprovativos que suportem a análise, bem como de toda a informação que justifique as opções tomadas, devendo essa informação permanecer disponível, preferencialmente em formato eletrónico, por um período mínimo de oito anos.
 
 8 - Na situação descrita na alínea b) do n.º 3 do artigo 3.º em que o edifício não seja qualificado como GES, após emissão de certificado SCE nos termos dos n.os 1 ou 4 do mesmo artigo, a avaliação energética referida no n.º 5 deve ser realizada de 10 em 10 anos.
 
 9 - Os requisitos associados à avaliação energética são estabelecidos em portaria dos membros do Governo responsáveis pelas áreas da energia e da segurança social.
 
 10 - A avaliação referida no n.ºs 4 e 5 obedece às metodologias estabelecidas por despacho do Diretor-Geral de Energia e Geologia.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-01
 
 > Rectificado pelo/a [Declaração de Retificação n.º 41/2013 - Diário da República n.º 201/2013, Série I de 2013-10-17](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/41-2013-503016), em vigor a partir de 2013-12-01
