@@ -16,10 +16,18 @@ e) Elaborar, difundir e apoiar a criação de instrumentos de planeamento, de pr
 
 f) Garantir a produção de informação adequada, designadamente estatística, no quadro do sistema estatístico nacional, nas áreas de intervenção do MF;
 
-g) Coordenar a atividade do MF no âmbito das relações bilaterais, europeias e multilaterais;
+g) Coordenar a atividade do MF no âmbito das relações internacionais e com a União Europeia, nomeadamente assegurando o relacionamento institucional com países estratégicos para Portugal e com as instituições financeiras europeias e internacionais;
 
 h) Assegurar o desenvolvimento dos sistemas de avaliação dos serviços no âmbito do MF, coordenar e controlar a sua aplicação e exercer as demais competências que lhe sejam atribuídas na lei sobre esta matéria;
 
 i) Proceder ao levantamento de diplomas que incidam sobre matérias da competência do MF que careçam de regulamentação;
 
-j) Coordenar a transposição de diretivas comunitárias que incidam sobre matérias enquadradas nas áreas de atuação do MF.
+j) Coordenar a preparação de projetos de diplomas legislativos que adequem o direito nacional a instrumentos normativos da União Europeia, em matérias enquadradas nas áreas de atuação do MF, e submetê-los ao membro do Governo competente;
+
+k) Coordenar e assegurar o trabalho técnico necessário para dar cumprimento às obrigações que decorrem dos procedimentos de governação económica a nível da União Europeia, em articulação com os ministérios, serviços e organismos envolvidos, em particular no que respeita ao Portugal 2020 - Programa Nacional de Reformas, ao Programa de Estabilidade, à Estratégia Europa 2020, à interação para a preparação e monitorização das recomendações específicas, por país, para Portugal e restantes procedimentos e mecanismos integrados no chamado Semestre Europeu;
+
+l) Assegurar e coordenar o processo de avaliação e quantificação do impacto macroeconómico das reformas estruturais decididas pelo Governo, envolvendo, se necessário, recursos externos devidamente habilitados e podendo contratar a prestação dos serviços necessários para o efeito, com respeito pelas normas de contratação aplicáveis.
+
+3 - No contexto do acompanhamento da supervisão pós programa de ajustamento macroeconómico a efetuar pela Comissão Europeia, pelo Banco Central Europeu e pelo Fundo Monetário Internacional, compete ainda ao GPEARI servir como entidade técnica de ligação entre o Governo e os representantes destas instituições, centralizando a comunicação e a partilha de informação dos vários ministérios, serviços e organismos envolvidos e promovendo a cooperação e a comunicação entre estes, no âmbito de medidas transversais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2015 - Diário da República n.º 73/2015, Série I de 2015-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2015-66990215), em vigor a partir de 2015-05-01

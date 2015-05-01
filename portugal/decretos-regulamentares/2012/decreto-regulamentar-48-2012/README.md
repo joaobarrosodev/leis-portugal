@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-08-22 | Decreto Regulamentar n.º 48/2012 |
+| 2015-05-01 | Decreto Regulamentar n.º 3/2015 |
