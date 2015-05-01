@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Direito à igualdade no acesso a emprego e no trabalho
 
-1 - O trabalhador ou candidato a emprego tem direito a igualdade de oportunidades e de tratamento no que se refere ao acesso ao emprego, à formação e promoção ou carreira profissionais e às condições de trabalho, não podendo ser privilegiado, beneficiado, prejudicado, privado de qualquer direito ou isento de qualquer dever em razão, nomeadamente, de ascendência, idade, sexo, orientação sexual, estado civil, situação familiar, situação económica, instrução, origem ou condição social, património genético, capacidade de trabalho reduzida, deficiência, doença crónica, nacionalidade, origem étnica ou raça, território de origem, língua, religião, convicções políticas ou ideológicas e filiação sindical, devendo o Estado promover a igualdade de acesso a tais direitos.
+1 - O trabalhador ou candidato a emprego tem direito a igualdade de oportunidades e de tratamento no que se refere ao acesso ao emprego, à formação e promoção ou carreira profissionais e às condições de trabalho, não podendo ser privilegiado, beneficiado, prejudicado, privado de qualquer direito ou isento de qualquer dever em razão, nomeadamente, de ascendência, idade, sexo, orientação sexual, identidade de género, estado civil, situação familiar, situação económica, instrução, origem ou condição social, património genético, capacidade de trabalho reduzida, deficiência, doença crónica, nacionalidade, origem étnica ou raça, território de origem, língua, religião, convicções políticas ou ideológicas e filiação sindical, devendo o Estado promover a igualdade de acesso a tais direitos.
 
 2 - O direito referido no número anterior respeita, designadamente:
 
@@ -21,3 +21,5 @@ b) De disposições relativas à especial protecção de património genético, 
 4 - O empregador deve afixar na empresa, em local apropriado, a informação relativa aos direitos e deveres do trabalhador em matéria de igualdade e não discriminação.
 
 5 - Constitui contra-ordenação muito grave a violação do disposto no n.º 1 e constitui contra-ordenação leve a violação do disposto no n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2015 - Diário da República n.º 72/2015, Série I de 2015-04-14](https://diariodarepublica.pt/dr/detalhe/lei/28-2015-66970761), em vigor a partir de 2015-05-01
