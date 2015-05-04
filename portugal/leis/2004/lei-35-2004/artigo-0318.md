@@ -12,4 +12,6 @@ a) Pelos tribunais judiciais, no que respeita ao requerimento do processo especi
 
 b) Pelo Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento (IAPMEI), no que respeita ao requerimento do procedimento de conciliação, à sua recusa ou extinção do procedimento.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 59/2015 - Diário da República n.º 77/2015, Série I de 2015-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2015-67040492), em vigor a partir de 2015-05-04
+
 > Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
