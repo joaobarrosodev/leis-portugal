@@ -24,11 +24,11 @@
 
 [Artigo 9.º — Regime de concessão](artigo-0009.md)
 
-[Artigo 10.º — Concurso público](artigo-0010.md)
+[Artigo 10.º — Procedimento concursal](artigo-0010.md)
 
-[Artigo 11.º — Abertura de concurso](artigo-0011.md)
+[Artigo 11.º — Tramitação do procedimento](artigo-0011.md)
 
-[Artigo 12.º — Adjudicação das concessões](artigo-0012.md)
+[Artigo 12.º — Publicação do contrato de concessão](artigo-0012.md)
 
 [Artigo 13.º — Prorrogação do prazo](artigo-0013.md)
 
