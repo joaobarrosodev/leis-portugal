@@ -1,8 +1,10 @@
 ###### Artigo 13.º-A — Monitorização do esforço de pesca
 
-1 - As embarcações licenciadas para ganchorra que operam na zona sul devem ter instalado, a partir de 1 de novembro de 2014, um sistema de seguimento em tempo real cuja informação se destina exclusivamente a ser utilizada para fins científicos.
+1 - As embarcações licenciadas para o exercício da pesca com ganchorra que operam nas Zonas Ocidental Norte, Ocidental Sul e Sul devem ter instalado, a partir de 1 de janeiro de 2016, um sistema de seguimento em tempo real cuja informação se destina exclusivamente a ser utilizada para fins científicos.
 
-2 - As embarcações licenciadas para ganchorra na zona norte e na zona ocidental sul devem igualmente ter instalado a partir de 1 de abril de 2015, o sistema de seguimento em tempo real a que se refere o número anterior.
+2 - [Revogado].
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 122-A/2015 - Diário da República n.º 85/2015, 1º Suplemento, Série I de 2015-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2015-67142142), em vigor a partir de 2015-05-05, produz efeitos a partir de 2015-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 349/2013 - Diário da República n.º 232/2013, Série I de 2013-11-29](https://diariodarepublica.pt/dr/detalhe/portaria/349-2013-484165), em vigor a partir de 2013-11-30
 
