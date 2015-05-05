@@ -1,0 +1,3 @@
+###### Artigo 34.º — Suporte da transmissão de informações
+
+A transmissão de informações entre os serviços de identificação criminal e as autoridades centrais dos restantes Estados membros da União Europeia é efetuada por via eletrónica, através do sistema de informação de suporte ao funcionamento do registo criminal ou através do sistema de informação disponibilizado para o efeito pelas instituições europeias competentes, sem prejuízo da possibilidade de ser efetuada por qualquer meio suscetível de deixar registo escrito nas situações de ausência de meios técnicos aptos à transmissão eletrónica.
