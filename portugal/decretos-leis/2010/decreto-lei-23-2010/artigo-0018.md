@@ -8,12 +8,18 @@ b) Estabelecer contratos de venda total ou parcial e aquisição de energia elé
 
 c) Observar as condições técnicas e de segurança de ligação às redes de transporte e distribuição da RESP, em conformidade com os regulamentos aplicáveis;
 
-d) Cumprir as regras estabelecidas para o fornecimento de energia reactiva no Regulamento da Rede de Transporte e no Regulamento da Rede de Distribuição e do Regulamento de Relações Comerciais, sem prejuízo do direito previsto na alínea f) do n.º 1 do artigo anterior;
+d) Cumprir as regras estabelecidas para a injeção de energia reativa no Regulamento da Rede de Transporte e no Regulamento da Rede de Distribuição e do Regulamento de Relações Comerciais, sem prejuízo do direito previsto na alínea f) do n.º 1 do artigo anterior;
 
-e) Adquirir e instalar o equipamento de telecontagem para a produção de energia eléctrica.
+e) Adquirir e instalar o equipamento de telecontagem para a produção de energia eléctrica;
+
+f) Requerer a atribuição de licença de produção para a realização de alterações ou renovações substanciais à cogeração;
+
+g) Comunicar previamente à DGEG a realização de quaisquer alterações ao centro eletroprodutor que não se reconduzam às alterações previstas na alínea anterior.
 
 2 - Caso a potência de ligação seja superior a 10 MW e o fornecimento da energia eléctrica não seja efectuado em mercados organizados ou através de contratação bilateral, comunicar ao gestor da RESP envolvida, e ou à concessionária da RNT na sua função de gestor global do Sistema Eléctrico Nacional (SEN), com uma antecedência mínima de 36 horas em relação ao início de um determinado dia, o regime de produção da energia eléctrica que prevê injectar na RESP nesse dia.
 
 3 - A participação do cogerador nos diversos mercados requer a obtenção do estatuto de agente de mercado nos termos previstos no Regulamento de Relações Comerciais, ou a sua representação por agente de mercado que assuma, em seu nome, os correspondentes deveres e direitos perante o mercado.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05
 
 > Alterado pelo/a [Lei n.º 19/2010 - Diário da República n.º 163/2010, Série I de 2010-08-23](https://diariodarepublica.pt/dr/detalhe/lei/19-2010-343464), em vigor a partir de 2010-08-28

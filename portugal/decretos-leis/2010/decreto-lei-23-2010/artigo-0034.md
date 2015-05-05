@@ -5,3 +5,5 @@
 2 - As instalações de cogeração que se encontrem nas condições previstas no n.º 3 do artigo anterior e se enquadrem no disposto no artigo 3.º e em relação às quais não tenham ainda sido atingidos 120 meses após a entrada em exploração da instalação podem aceder ao regime remuneratório previsto no presente decreto-lei, devendo, para tal, informar a DGEG e o CUR dessa pretensão por meios electrónicos.
 
 3 - As regras aplicáveis à transição previstas nos números anteriores são as estabelecidas em portaria do membro do Governo que tutela a área da energia, devendo a transição ser acompanhada de certificação pelo EEGO da poupança de energia primária nos termos a definir no manual referido no n.º 5 do artigo 24.º
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05

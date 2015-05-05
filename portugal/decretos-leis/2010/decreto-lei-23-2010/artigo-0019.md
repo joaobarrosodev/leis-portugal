@@ -4,4 +4,6 @@
 
 2 - A comunicação a que se refere o número anterior é acompanhada de cópia do contrato que titula a transmissão ou cedência, da data em que esta produz efeitos e da identificação completa do transmissário ou cessionário.
 
-3 - Para as instalações de cogeração com potência superior a 100 MW, a transmissão de licença de produção segue o regime previsto para a produção em regime ordinário constante do Decreto-Lei n.º 172/2006, de 23 de Agosto, alterado pelos Decretos-Leis n.os 237-B/2006, de 18 de Dezembro, 199/2007, de 18 de Maio, 226-A/2007, de 31 de Maio, 264/2007, de 24 de Julho, e 23/2009, de 20 de Janeiro.
+3 - Para as instalações de cogeração com potência elétrica superior a 20 MW, a transmissão de licença de produção segue o regime previsto para a produção em regime ordinário constante do Decreto-Lei n.º 172/2006, de 23 de agosto.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05

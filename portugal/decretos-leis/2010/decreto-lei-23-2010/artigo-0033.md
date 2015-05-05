@@ -17,3 +17,5 @@
 8 - As instalações referidas nos n.os 6 e 7, para as quais ainda não tenham sido ultrapassados os prazos definidos no n.º 2, podem continuar a beneficiar do regime de venda de electricidade previsto na legislação em vigor à data de publicação do presente decreto-lei até que sejam atingidos aqueles prazos, ficando a partir desta data abrangidas pelo disposto nos n.os 6 ou 7, consoante os casos.
 
 9 - A passagem ao regime remuneratório previsto no presente decreto-lei é acompanhada de certificação pelo EEGO da poupança de energia primária nos termos a definir no manual referido no n.º 5 do artigo 24.º
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05

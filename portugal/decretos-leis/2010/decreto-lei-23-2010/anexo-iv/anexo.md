@@ -1,16 +1,14 @@
-## Anexo IV
+## Anexo IV — Elementos do projeto da instalação e outros elementos a juntar ao pedido de licença de produção em cogeração
 
-Elementos do projecto da instalação e outros elementos a juntar ao pedido de licença de produção em cogeração
-
-1 - O projecto deve compreender:
+1 - O projeto deve compreender:
 
 a) Memória descritiva:
 
-Memória descritiva e justificativa indicando a natureza, a importância, a função e as características das instalações e do equipamento, as condições gerais do seu estabelecimento e da sua exploração, os sistemas de ligação à terra, as disposições principais adoptadas para a produção de electricidade, sua transformação, transporte e utilização ou a origem e o destino da energia a transportar e as protecções contra sobreintensidades e sobretensões e os seus cálculos, quando se justifique;
+Memória descritiva e justificativa indicando a natureza, a importância, a função e as características das instalações e do equipamento, as condições gerais do seu estabelecimento e da sua exploração, os sistemas de ligação à terra, as disposições principais adotadas para a produção de eletricidade, sua transformação, transporte e utilização ou a origem e o destino da energia a transportar e as proteções contra sobreintensidades e sobretensões e os seus cálculos, quando se justifique;
 
-Descrição, tipos e características dos geradores de energia eléctrica, transformadores e aparelhagem de corte e protecção, bem como das caldeiras, das turbinas e de outros equipamentos;
+Descrição, tipos e características dos geradores de energia elétrica, transformadores e aparelhagem de corte e proteção, bem como das caldeiras, das turbinas e de outros equipamentos;
 
-Identificação das coordenadas rectangulares planas do sistema Hayford-Gauss referidas ao ponto central Melriça (Datum 73) de todos os geradores;
+Identificação das coordenadas retangulares planas do sistema de referência PT-TM06/ETRS89 todos os geradores;
 
 b) Desenhos:
 
@@ -27,3 +25,5 @@ Todas as peças escritas e desenhadas que constituírem o projecto devem ter dim
 a) Comprovativo de se achar constituído no requerente o direito de utilização dos terrenos necessários à implantação da instalação e dos seus acessórios;
 
 b) Descrição sobre a localização precisa da instalação, indicando-se se ela está integrada em área protegida (Reserva Ecológica Nacional, Reserva Agrícola Nacional, reserva ou parque natural, Rede Natura, etc.), acompanhada de implantação sobre extracto das cartas de ordenamento e condicionantes do PDM.
+
+> Alterado pelo/a Anexo IV do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05

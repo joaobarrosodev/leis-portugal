@@ -17,3 +17,5 @@ a) Pedidos de emissão de garantia ou certificado de origem, bem como a sua reno
 b) Auditorias realizadas a instalações de cogeração, pela EEGO ou por auditores por indicados por esta e reconhecidos pela DGEG.
 
 4 - O orçamento, relatório e contas, na parte relativa à actividade da EEGO, são comunicados à DGEG, para se pronunciar no prazo de 30 dias.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05

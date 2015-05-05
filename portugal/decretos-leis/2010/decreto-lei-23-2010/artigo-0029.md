@@ -1,11 +1,15 @@
 ###### Artigo 29.º — Fiscalização técnica
 
-1 - A fiscalização técnica relativa ao exercício da actividade de cogeração, prevista no presente decreto-lei, cabe à DGEG relativamente a instalações com potência instalada igual ou superior a 10 MW e às DRE nos restantes casos.
+1 - Compete à DGEG a fiscalização técnica relativa ao exercício da atividade de cogeração prevista no presente decreto-lei.
 
-2 - No âmbito das suas competências de fiscalização, a DGEG e as DRE podem realizar auditorias e inspecções.
+2 - No âmbito das suas competências de fiscalização, a DGEG pode realizar auditorias e inspeções.
 
-3 - Para efeitos do disposto no presente artigo, o cogerador fica obrigado, em relação às entidades referidas no número anterior:
+3 - Para efeitos do disposto no presente artigo, o cogerador está obrigado:
 
 a) A permitir e facilitar o livre acesso do pessoal técnico às instalações e suas dependências, bem como aos aparelhos e instrumentos de medição;
 
 b) A prestar ao pessoal técnico todas as informações e auxílio de que careçam para o desempenho das suas funções de fiscalização.
+
+4 - O disposto no presente artigo é aplicável às unidades utilizadoras da eletricidade ou da energia térmica proveniente de uma cogeração e a ela diretamente ligadas, sempre que esta seja objeto de auditoria ou inspeção.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05

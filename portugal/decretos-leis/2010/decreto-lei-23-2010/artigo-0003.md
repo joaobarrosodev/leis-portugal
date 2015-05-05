@@ -23,3 +23,5 @@ c) Instalações de cogeração de pequena dimensão de que resulte uma poupanç
 6 - Os valores de referência harmonizados em matéria de eficiência para a produção separada de electricidade e de calor, para efeitos de determinação da eficiência da cogeração, nos termos do anexo iii, são fixados por despacho do director-geral de Energia e Geologia, publicado no sítio da Internet da Direcção-Geral de Energia e Geologia (DGEG).
 
 7 - Os valores de referência da eficiência para a produção separada referidos no número anterior correspondem à eficiência da produção separada de calor e de electricidade que o processo de cogeração se destina a substituir.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05

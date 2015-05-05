@@ -1,9 +1,11 @@
 ###### Artigo 11.º — Encargos de ligação às redes
 
-1 - A ligação da instalação de cogeração à RESP é feita a expensas da entidade proprietária dessa instalação quando para seu uso exclusivo.
+1 - Os encargos e condições comerciais de ligação às redes de instalações de cogeração são estabelecidos no Regulamento de Relações Comerciais aprovado pela ERSE.
 
-2 - Quando um ramal é originariamente de uso partilhado por mais de um produtor os encargos com a construção dos troços de linha comuns são repartidos na proporção da respectiva potência de ligação.
+2 - O cogerador é responsável pelos custos de ligação.
 
-3 - Sempre que um ramal passar a ser utilizado por um novo produtor dentro do período da sua amortização, os produtores que tiverem suportado os encargos com a sua construção são ressarcidos na parte ainda não amortizada, nos termos previstos no número anterior.
+3 - (Revogado).
 
-4 - O gestor da RESP pode propor o sobredimensionamento do ramal de ligação, com o objectivo de obter solução globalmente mais económica para o conjunto das utilizações possíveis do ramal, comparticipando nos respectivos encargos de constituição, nos termos estabelecidos nos números anteriores.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05

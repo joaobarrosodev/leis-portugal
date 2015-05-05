@@ -1,17 +1,15 @@
 ###### Artigo 9.º — Competência para o licenciamento
 
-1 - A atribuição da licença de produção em cogeração é competência:
+1 - A atribuição dos títulos de controlo prévio, incluindo a pronúncia sobre as comunicações prévias com prazo, para a produção em cogeração é competência:
 
-a) Do membro do Governo responsável pela área da energia, no caso de instalações com potência instalada superior a 5 MW;
+a) Do membro do Governo responsável pela área da energia, no caso de instalações com potência elétrica instalada superior a 10 MW;
 
-b) Do director-geral de Energia e Geologia, no caso de instalações com potência instalada inferior ou igual a 5 MW.
+b) Do diretor-geral de energia e geologia, no caso de instalações com potência elétrica instalada inferior ou igual a 10 MW.
 
-2 - A atribuição da licença de exploração é competência:
+2 - É ainda competência do diretor-geral de energia e geologia a atribuição de potências de injeção na RESP e da licença de exploração ou certificado de exploração, bem como os demais atos de autorização previstos no presente decreto-lei.
 
-a) Da DGEG, no caso de instalações de cogeração com potência instalada igual ou superior a 10 MW;
+3 - Cabe à DGEG conduzir a instrução e a coordenação dos procedimentos de licenciamento ou autorização previstos no presente decreto-lei.
 
-b) Das direcções regionais do ministério responsável pela área da energia (DRE), nos restantes casos.
+4 - (Revogado).
 
-3 - Cabe à DGEG a instrução e a coordenação do procedimento de atribuição da licença de produção.
-
-4 - A instrução do procedimento de atribuição da licença de exploração cabe à entidade competente para a sua decisão.
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05
