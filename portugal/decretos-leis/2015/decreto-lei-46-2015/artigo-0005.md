@@ -4,4 +4,6 @@
 
 2 - Como contrapartida pela cedência referida no número anterior, o Município de Santa Maria da Feira assume a responsabilidade integral pelos investimentos necessários para que o Complexo Europarque continue a ser utilizado no âmbito dos fins de interesse público a que se destina, como polo de desenvolvimento da região, e suporta todas as despesas e encargos de conservação e de manutenção do Complexo Europarque pelo período da cedência, nos termos legais.
 
-3 - Compete à diretora-geral do Tesouro e Finanças, com a faculdade de delegação, outorgar, em representação do Estado, o auto de cedência de utilização do Complexo Europarque a favor da Câmara Municipal de Santa Maria da Feira, no respeito pelo disposto nos artigos 53.º a 58.º do Decreto-Lei n.º 280/2007, de 7 de agosto.
+3 - Compete à diretora-geral do Tesouro e Finanças, com a faculdade de delegação, outorgar, em representação do Estado, o auto de cedência de utilização do Complexo Europarque a favor da Câmara Municipal de Santa Maria da Feira, no respeito pelo disposto nos artigos 56.º a 58.º do Decreto-Lei n.º 280/2007, de 7 de agosto.
+
+> Alterado pelo/a [Declaração de Retificação n.º 19/2015](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2015-67144140), publicado em 2015-05-06.
