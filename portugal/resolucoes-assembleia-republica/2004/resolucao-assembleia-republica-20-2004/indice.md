@@ -72,19 +72,33 @@
 
 [Artigo 24.º — Competências](artigo-0027.md)
 
-#### Secção VI — Centro de Formação Parlamentar e Interparlamentar
+#### Secção VI — Gabinete de Controlo Orçamental Externo
+
+> Aditado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
+
+[Artigo 24.º-A — Gabinete de Controlo Orçamental Externo (GCOE)](artigo-0030.md)
+
+#### Secção VII — Centro de Formação Parlamentar e Interparlamentar
+
+> Alterado pelo/a Artigo 3.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
 
 [Artigo 25.º — Competências](artigo-0025-2.md)
 
-#### Secção VII — Museu
+#### Secção VIII — Museu
+
+> Alterado pelo/a Artigo 3.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
 
 [Artigo 26.º — Competências](artigo-0026-2.md)
 
-#### Secção VIII — Gabinete Médico e de Enfermagem
+#### Secção IX — Gabinete Médico e de Enfermagem
+
+> Alterado pelo/a Artigo 3.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
 
 [Artigo 27.º — Competências e funcionamento](artigo-0023.md)
 
-#### Secção IX — Serviço de Segurança
+#### Secção X — Serviço de Segurança
+
+> Alterado pelo/a Artigo 3.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
 
 [Artigo 28.º — Orgânica e funcionamento](artigo-0032.md)
 

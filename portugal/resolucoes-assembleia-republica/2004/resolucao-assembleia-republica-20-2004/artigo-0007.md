@@ -12,8 +12,12 @@ d) O Gabinete de Relações Internacionais e Protocolo (GARIP);
 
 e) O Centro de Informática (CINF);
 
-f) O Centro de Formação Parlamentar e Interparlamentar (CFPI);
+f) O Gabinete de Controlo Orçamental Externo (GCOE);
 
-g) O Museu;
+g) O Centro de Formação Parlamentar e Interparlamentar (CFPI);
 
-h) O Gabinete Médico e de Enfermagem (GME).
+h) O Museu;
+
+i) O Gabinete Médico e de Enfermagem (GME).
+
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
