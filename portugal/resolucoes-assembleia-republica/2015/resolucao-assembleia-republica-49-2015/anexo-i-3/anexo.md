@@ -1,0 +1,5 @@
+## Anexo I — Guião para a gestão da avaliação extraordinária
+
+A avaliação extraordinária deverá ter em conta o seguinte:
+
+(ver documento original)

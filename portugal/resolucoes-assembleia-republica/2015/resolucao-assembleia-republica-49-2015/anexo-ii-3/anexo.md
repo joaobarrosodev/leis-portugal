@@ -1,0 +1,3 @@
+## Anexo II — Caraterização das competências para aplicação da tabela de avaliação
+
+(ver documento original)
