@@ -28,11 +28,11 @@ Pólo de captação de Tremez
 
 (ver documento original)
 
-Pólo de captação de Romeira
+Polo de captação de Romeira
 
 (ver documento original)
 
-Pólo de captação de Gançaria
+Polo de captação de Gançaria
 
 (ver documento original)
 
@@ -40,7 +40,7 @@ Pólo de captação de Abrã
 
 (ver documento original)
 
-Pólo de captação de Amiais de Baixo
+Polo de captação de Amiais de Baixo
 
 (ver documento original)
 
@@ -67,3 +67,5 @@ Pólo de captação de Pombalinho
 Pólo de captação de Alcanhões
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 126/2015 - Diário da República n.º 89/2015, Série I de 2015-05-08](https://diariodarepublica.pt/dr/detalhe/portaria/126-2015-67175408), em vigor a partir de 2015-05-09

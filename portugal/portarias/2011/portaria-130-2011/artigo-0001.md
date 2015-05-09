@@ -14,13 +14,13 @@ e) PS10 e PS13 do pólo de captação de Abitureiras;
 
 f) FR1 e AC2 do pólo de captação de Tremez;
 
-g) AC1 do pólo de captação de Romeira;
+g) AC1 e SC1 do polo de captação de Romeira;
 
-h) PS23 e PS25 do pólo de captação de Gançaria;
+h) PS23 e RA5 do polo de captação de Gançaria;
 
 i) JK10A do pólo de captação de Abrã;
 
-j) AC2 e AC1 do pólo de captação de Amiais de Baixo;
+j) AC1 e RA4 do polo de captação de Amiais de Baixo;
 
 l) PS26, AC1 e AC2 do pólo de captação de Arneiro das Milhariças;
 
@@ -37,3 +37,5 @@ q) PS22 e RA3 do pólo de captação de Alcanhões;
 localizadas no concelho de Santarém, nos termos dos artigos seguintes.
 
 2 - As coordenadas das captações referidas no número anterior constam do anexo i à presente portaria, que dela faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 126/2015 - Diário da República n.º 89/2015, Série I de 2015-05-08](https://diariodarepublica.pt/dr/detalhe/portaria/126-2015-67175408), em vigor a partir de 2015-05-09
