@@ -4,7 +4,11 @@
 
 ### Capítulo I — Identificação criminal
 
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
+
 #### Secção I — Objecto e princípios gerais
+
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
@@ -13,6 +17,8 @@
 [Artigo 3.º — Entidade responsável pelas bases de dados](artigo-0003.md)
 
 #### Secção II — Registo criminal
+
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
 
 [Artigo 4.º — Ficheiro central](artigo-0004.md)
 
@@ -44,6 +50,8 @@
 
 #### Secção III — Registo de contumazes
 
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
+
 [Artigo 18.º — Natureza e fins](artigo-0018.md)
 
 [Artigo 19.º — Acesso](artigo-0019.md)
@@ -52,6 +60,8 @@
 
 ### Capítulo II — Disposições penais
 
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
+
 [Artigo 21.º — Violação de normas relativas a ficheiros](artigo-0021.md)
 
 [Artigo 22.º — Falsificação de impressos de modelos oficiais](artigo-0022.md)
@@ -59,6 +69,8 @@
 [Artigo 23.º — Venda não autorizada de impressos exclusivos](artigo-0023.md)
 
 ### Capítulo III — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
 
 [Artigo 24.º — Tempo de conservação dos registos](artigo-0024.md)
 

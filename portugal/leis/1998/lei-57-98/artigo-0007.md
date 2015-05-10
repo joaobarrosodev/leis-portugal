@@ -20,6 +20,8 @@ h) As entidades oficiais de Estados membros da União Europeia, nas mesmas condi
 
 i) Entidades autorizadas pelo Ministro da Justiça para a prossecução de fins de investigação científica ou estatísticos.
 
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 114/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/lei/114-2009-490401), em vigor a partir de 2009-12-23
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 113/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/lei/113-2009-490258), em vigor a partir de 2009-09-22

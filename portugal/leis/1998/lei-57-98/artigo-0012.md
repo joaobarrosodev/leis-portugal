@@ -16,4 +16,6 @@ e) Tratando-se de pessoa singular, a condenações de delinquentes primários em
 
 3 - O director-geral da Administração da Justiça pode limitar o conteúdo ou recusar a emissão de certificados requeridos para fins não previstos na lei se o requerente não justificar a necessidade de acesso à informação sobre identificação criminal.
 
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 114/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/lei/114-2009-490401), em vigor a partir de 2009-12-23

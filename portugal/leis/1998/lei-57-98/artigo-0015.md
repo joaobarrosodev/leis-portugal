@@ -24,4 +24,6 @@ h) As decisões consideradas sem efeito por disposição legal.
 
 4 - São igualmente canceladas as decisões e os factos respeitantes a pessoa singular, após o seu falecimento, e os respeitantes a pessoa colectiva ou entidade equiparada, após a sua extinção, excepto quando esta tenha resultado de fusão ou cisão, caso em que as decisões e os factos passam a integrar o registo criminal das pessoas colectivas ou equiparadas que tiverem resultado da cisão ou em que a fusão se tiver efectivado.
 
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 114/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/lei/114-2009-490401), em vigor a partir de 2009-12-23

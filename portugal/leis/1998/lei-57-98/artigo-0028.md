@@ -11,3 +11,5 @@ c) Decreto-Lei n.º 39/83, de 25 de Janeiro, alterado pelos Decretos-Leis n.os 6
 d) Decreto-Lei n.º 305/88, de 2 de Setembro;
 
 e) Artigos 13.º a 33.º e, na parte referente à identificação criminal, os artigos 34.º a 45.º da Lei n.º 12/91, de 21 de Maio.
+
+> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10
