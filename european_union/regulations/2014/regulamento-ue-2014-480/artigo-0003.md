@@ -1,4 +1,8 @@
-###### Artigo 3.º — Nível de correção financeira
+###### Artigo 3.º
+
+Nível de correção financeira
+
+[Artigo 22.º, n.º 7, quarto parágrafo, do Regulamento (CEE) n.º 1303/2013]
 
 1. O nível da correção financeira é fixado do seguinte modo:
 

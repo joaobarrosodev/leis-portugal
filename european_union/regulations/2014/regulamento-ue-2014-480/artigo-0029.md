@@ -1,4 +1,8 @@
-###### Artigo 29.º — Auditoria às contas
+###### Artigo 29.º
+
+Auditoria às contas
+
+[Artigo 127.º, n.º 7, do Regulamento (UE) n.º 1303/2013]
 
 1. As auditorias às contas referidas no artigo 137.º, n.º 1, do Regulamento (UE) n.º 1303/2013, serão efetuadas pela autoridade de auditoria relativamente a cada exercício contabilístico.
 

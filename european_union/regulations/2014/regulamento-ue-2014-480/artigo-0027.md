@@ -1,4 +1,8 @@
-###### Artigo 27.º — Auditoria das operações
+###### Artigo 27.º
+
+Auditoria das operações
+
+[Artigo 127.º, n.º 7, do Regulamento (UE) n.º 1303/2013]
 
 1. As auditorias das operações devem ser efetuadas para cada exercício contabilístico sobre uma amostra de operações selecionadas por um método estabelecido ou aprovado pela autoridade de auditoria, em conformidade com o artigo 28.º do presente regulamento.
 

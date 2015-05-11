@@ -1,4 +1,8 @@
-###### Artigo 17.º — Determinação dos custos
+###### Artigo 17.º
+
+Determinação dos custos
+
+[Artigo 61.º, n.º 3, sétimo parágrafo, do Regulamento (UE) n.º 1303/2013]
 
 Para efeitos do cálculo da receita líquida atualizada, devem ser tidos em conta os seguintes custos que ocorrem durante o período de referência previsto no artigo 15.º, n.º 2:
 

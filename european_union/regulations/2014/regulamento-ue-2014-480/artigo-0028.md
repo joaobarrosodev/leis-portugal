@@ -1,4 +1,8 @@
-###### Artigo 28.º — Metodologia aplicável à seleção da amostra das operações
+###### Artigo 28.º
+
+Metodologia aplicável à seleção da amostra das operações
+
+[Artigo 127.º, n.º 7, do Regulamento (UE) n.º 1303/2013]
 
 1. A autoridade de auditoria deve estabelecer o método para a seleção da amostra (método de amostragem), em conformidade com os requisitos estabelecidos no presente artigo, tendo em conta as normas de auditoria internacionalmente aceites INTOSAI, IFAC ou IIA.
 

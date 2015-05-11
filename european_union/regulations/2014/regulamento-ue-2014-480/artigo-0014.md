@@ -1,4 +1,8 @@
-###### Artigo 14.º — Reembolso dos custos e das taxas de gestão capitalizados para os instrumentos à base de capital próprio e de microcréditos
+###### Artigo 14.º
+
+Reembolso dos custos e das taxas de gestão capitalizados para os instrumentos à base de capital próprio e de microcréditos
+
+[Artigo 42.º, n.º 6, do Regulamento (UE) n.º 1303/2013]
 
 1. Os custos e as taxas de gestão capitalizados a reembolsar como despesa elegível em conformidade com o artigo 42.º, n.º 2, do Regulamento (UE) n.º 1303/2013, devem ser calculados no final do período de elegibilidade como o total dos valores atualizados dos custos e das taxas de gestão a pagar após o período de elegibilidade, para o período referido no artigo 42.º, n.º 2, do mesmo regulamento, e em conformidade com as disposições pertinentes dos acordos de financiamento.
 

@@ -1,4 +1,8 @@
-###### Artigo 15.º — Método de cálculo da receita líquida atualizada
+###### Artigo 15.º
+
+Método de cálculo da receita líquida atualizada
+
+[Artigo 61.º, n.º 3, sétimo parágrafo, do Regulamento (UE) n.º 1303/2013]
 
 1. Para efeitos da aplicação do método referido no artigo 61.º, n.º 3, alínea b), do Regulamento (UE) n.º 1303/2013, o valor da receita líquida atualizada da operação é calculado deduzindo os custos atualizados das receitas atualizadas e, se for caso disso, pela adição do valor residual do investimento.
 

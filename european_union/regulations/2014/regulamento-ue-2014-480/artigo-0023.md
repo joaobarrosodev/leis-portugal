@@ -1,4 +1,8 @@
-###### Artigo 23.º — Avaliação de qualidade de um grande projeto
+###### Artigo 23.º
+
+Avaliação de qualidade de um grande projeto
+
+[Artigo 101.º, quarto parágrafo, do Regulamento (CEE) n.º 1303/2013]
 
 1. Os peritos independentes devem efetuar a sua avaliação com base na informação referida no artigo 101.º, primeiro parágrafo, alíneas a) a i), do Regulamento (UE) n.º 1303/2013. Os peritos independentes podem solicitar elementos adicionais relativos a estas informações que considerem necessárias para a avaliação de qualidade.
 

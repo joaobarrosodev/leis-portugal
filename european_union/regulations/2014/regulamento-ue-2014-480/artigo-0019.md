@@ -1,4 +1,8 @@
-###### Artigo 19.º — Atualização dos fluxos de caixa
+###### Artigo 19.º
+
+Atualização dos fluxos de caixa
+
+[Artigo 61.º, n.º 3, sétimo parágrafo, do Regulamento (UE) n.º 1303/2013]
 
 1. Só os fluxos de caixa a pagar ou a receber pela operação serão tomadas em consideração no cálculo dos custos e receitas. Os fluxos de caixa devem ser estabelecidos para cada ano em que são pagos ou recebidos pela operação, durante o período de referência a que se refere o artigo 15.º, n.º 2.
 

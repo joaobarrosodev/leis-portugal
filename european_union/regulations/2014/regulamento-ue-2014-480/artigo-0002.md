@@ -1,4 +1,8 @@
-###### Artigo 2.º — Determinação do nível da correção financeira
+###### Artigo 2.º
+
+Determinação do nível da correção financeira
+
+[Artigo 22.º, n.º 7, quarto parágrafo, do Regulamento (CEE) n.º 1303/2013]
 
 1. O nível de correção financeira a aplicar pela Comissão nos termos do artigo 22.º, n.º 7, do Regulamento (UE) n.º 1303/2013 deve corresponder a uma taxa fixa calculada com base no rácio entre a média das taxas de realização final em todos os indicadores de resultados e das principais etapas de execução no âmbito de um quadro de desempenho, e a taxa de realização do indicador financeiro no âmbito desse quadro de desempenho («coeficiente realização/absorção»).
 

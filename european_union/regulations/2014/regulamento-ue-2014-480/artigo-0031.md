@@ -1,4 +1,8 @@
-###### Artigo 31.º — Critérios de aplicação de correções financeiras de taxa fixa ou extrapoladas e critérios de determinação do nível de correção financeira
+###### Artigo 31.º
+
+Critérios de aplicação de correções financeiras de taxa fixa ou extrapoladas e critérios de determinação do nível de correção financeira
+
+[Artigo 144.º, n.º 6, do Regulamento (UE) n.º 1303/2013]
 
 1. Devem ser aplicadas correções financeiras à totalidade ou a parte de um programa operacional, nos casos em que a Comissão identifique uma ou mais falhas graves no bom funcionamento do sistema de gestão e controlo.
 

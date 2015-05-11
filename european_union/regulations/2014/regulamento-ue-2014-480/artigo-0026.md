@@ -1,4 +1,8 @@
-###### Artigo 26.º — Regras detalhadas relativas à utilização dos dados recolhidos durante as auditorias realizadas pelos funcionários ou representantes autorizados da Comissão
+###### Artigo 26.º
+
+Regras detalhadas relativas à utilização dos dados recolhidos durante as auditorias realizadas pelos funcionários ou representantes autorizados da Comissão
+
+[Artigo 127.º, n.º 8, do Regulamento (UE) n.º 1303/2013]
 
 1. A Comissão deve tomar todas as medidas necessárias para prevenir qualquer divulgação ou disponibilização não autorizada dos dados recolhidos pela Comissão no decurso das auditorias por ela realizadas.
 

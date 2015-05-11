@@ -1,4 +1,8 @@
-###### Artigo 24.º — Dados a registar e armazenar em formato eletrónico
+###### Artigo 24.º
+
+Dados a registar e armazenar em formato eletrónico
+
+[Artigo 125.º, n.º 8, do Regulamento (UE) n.º 1303/2013]
 
 1. As informações sobre os dados a registar e armazenar em formato eletrónico sobre cada operação, no sistema de controlo instituído em conformidade com o artigo 125.º, n.º 2, alínea d), do Regulamento (UE) n.º 1303/2013, constam do anexo III do presente regulamento.
 

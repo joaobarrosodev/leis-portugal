@@ -1,4 +1,8 @@
-###### Artigo 25.º — Requisitos mínimos para o registo das auditorias
+###### Artigo 25.º
+
+Requisitos mínimos para o registo das auditorias
+
+[Artigo 125.º, n.º 9, do Regulamento (UE) n.º 1303/2013]
 
 1. Os requisitos mínimos para o registo das auditorias relativamente aos registos contabilísticos a manter e aos documentos comprovativos a conservar são os seguintes:
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-05-13 | Regulamento Delegado (UE) n. °480/2014 da Comissão, de 3 de março de 2014 |
+| 2015-05-11 | REGULAMENTO DELEGADO (UE) 2015/616 |

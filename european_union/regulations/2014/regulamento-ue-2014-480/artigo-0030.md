@@ -1,4 +1,8 @@
-###### Artigo 30.º — Critérios de determinação das falhas graves no bom funcionamento dos sistemas de gestão e controlo
+###### Artigo 30.º
+
+Critérios de determinação das falhas graves no bom funcionamento dos sistemas de gestão e controlo
+
+[Artigo 144.º, n.º 6, do Regulamento (UE) n.º 1303/2013]
 
 1. A Comissão deve basear a sua avaliação do bom funcionamento dos sistemas de gestão e controlo nos resultados de todas as auditorias aos sistemas disponíveis, incluindo os testes dos controlos e às operações.
 

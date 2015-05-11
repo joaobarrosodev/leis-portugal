@@ -1,4 +1,8 @@
-###### Artigo 12.º — Critérios para a determinação dos custos e das taxas de gestão com base no desempenho
+###### Artigo 12.º
+
+Critérios para a determinação dos custos e das taxas de gestão com base no desempenho
+
+[Artigo 42.º, n.º 6, do Regulamento (UE) n.º 1303/2013]
 
 1. A autoridade de gestão deve calcular os custos e as taxas de gestão que podem ser declarados como despesas elegíveis, em conformidade com o artigo 42.º, n.º 1, alínea d), do Regulamento (UE) n.º 1303/2013, com base nos seguintes critérios de desempenho, tal como referido no artigo 42.º, n.º 5, do mesmo regulamento:
 

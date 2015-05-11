@@ -1,4 +1,8 @@
-###### Artigo 7.º — Critérios para a seleção dos organismos de execução dos instrumentos financeiros
+###### Artigo 7.º
+
+Critérios para a seleção dos organismos de execução dos instrumentos financeiros
+
+[Artigo 38.º, n.º 4, terceiro parágrafo, do Regulamento (UE) n.º 1303/2013]
 
 1. Ao selecionar um organismo para execução de um instrumento financeiro, em conformidade com o artigo 38.º, n.º 4, alínea a), e o artigo 38.º, n.º 4, alínea b), subalínea ii) e subalínea iii), do Regulamento (UE) n.º 1303/2013, a autoridade de gestão deve certificar-se de que este organismo preenche os seguintes requisitos mínimos:
 

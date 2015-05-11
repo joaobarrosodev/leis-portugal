@@ -1,4 +1,8 @@
-###### Artigo 22.º — Exigências para peritos independentes que efetuam a avaliação de qualidade
+###### Artigo 22.º
+
+Exigências para peritos independentes que efetuam a avaliação de qualidade
+
+[Artigo 101.º, quarto parágrafo, do Regulamento (CEE) n.º 1303/2013]
 
 1. A análise de qualidade dos grandes projetos, a que se refere o terceiro parágrafo do artigo 101.º do Regulamento (UE) n.º 1303/2013, deve ser realizada por peritos independentes com as seguintes características:
 

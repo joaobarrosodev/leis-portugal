@@ -1,4 +1,8 @@
-###### Artigo 16.º — Determinação das receitas
+###### Artigo 16.º
+
+Determinação das receitas
+
+[Artigo 61.º, n.º 3, sétimo parágrafo, do Regulamento (UE) n.º 1303/2013]
 
 Para efeitos do cálculo da receita líquida atualizada, as receitas são determinadas com base nos seguintes elementos:
 
