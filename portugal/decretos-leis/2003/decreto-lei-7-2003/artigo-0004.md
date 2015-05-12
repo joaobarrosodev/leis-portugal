@@ -8,7 +8,7 @@ b) Acompanhamento do processo de elaboração e de actualização da carta educa
 
 c) Participação na negociação e execução dos contratos de autonomia, previstos nos artigos 47.º e seguintes do Decreto-Lei n.º 115-A/98, de 4 de Maio;
 
-d) Apreciação dos projectos educativos a desenvolver no município;
+d) Apreciação dos projetos educativos a desenvolver no município e da respetiva articulação com o Plano Estratégico Educativo Municipal;
 
 e) Adequação das diferentes modalidades de acção social escolar às necessidades locais, em particular no que se refere aos apoios sócio-educativos, à rede de transportes escolares e à alimentação;
 
@@ -16,8 +16,12 @@ f) Medidas de desenvolvimento educativo, no âmbito do apoio a crianças e joven
 
 g) Programas e acções de prevenção e segurança dos espaços escolares e seus acessos;
 
-h) Intervenções de qualificação e requalificação do parque escolar.
+h) Intervenções de qualificação e requalificação do parque escolar;
+
+i) Participação no processo de elaboração e de atualização do Plano Estratégico Educativo Municipal.
 
 2 - Compete, ainda, ao conselho municipal de educação analisar o funcionamento dos estabelecimentos de educação pré-escolar e de ensino, em particular no que respeita às características e adequação das instalações, ao desempenho do pessoal docente e não docente e à assiduidade e sucesso escolar das crianças e alunos, reflectir sobre as causas das situações analisadas e propor as acções adequadas à promoção da eficiência e eficácia do sistema educativo.
 
 3 - Para o exercício das competências do conselho municipal de educação devem os seus membros disponibilizar a informação de que disponham relativa aos assuntos a tratar, cabendo, ainda, ao representante do Ministério da Educação apresentar, em cada reunião, um relatório sintético sobre o funcionamento do sistema educativo, designadamente sobre os aspectos referidos no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2015-67185040), em vigor a partir de 2015-05-12
