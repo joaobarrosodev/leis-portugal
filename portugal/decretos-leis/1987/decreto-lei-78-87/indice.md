@@ -832,6 +832,8 @@
 
 [Artigo 328.º — (Continuidade da audiência)](codigo-de-processo-penal/artigo-0328.md)
 
+[Artigo 328.º-A — Princípio da plenitude da assistência dos juízes](codigo-de-processo-penal/artigo-0328-a.md)
+
 ### Capítulo II — Dos actos Introdutórios
 
 [Artigo 329.º — (Chamada e abertura da audiência)](codigo-de-processo-penal/artigo-0329.md)

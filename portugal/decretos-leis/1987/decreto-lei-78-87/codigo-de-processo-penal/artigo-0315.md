@@ -6,7 +6,9 @@
 
 3 - Juntamente com o rol de testemunhas, o arguido indica os peritos e consultores técnicos que devem ser notificados para a audiência.
 
-4 - Ao rol de testemunhas é aplicável o disposto no artigo 283.º, n.º 3, alínea d), e n.º 7.
+4 - Ao rol de testemunhas é aplicável o disposto na alínea d) do n.º 3 e nos n.os 7 e 8 do artigo 283.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27/2015 - Diário da República n.º 72/2015, Série I de 2015-04-14](https://diariodarepublica.pt/dr/detalhe/lei/27-2015-66970760), em vigor a partir de 2015-05-14
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 

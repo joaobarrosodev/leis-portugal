@@ -26,7 +26,11 @@ g) A data e assinatura.
 
 6 - As comunicações a que se refere o número anterior efectuam-se mediante contacto pessoal ou por via postal registada, excepto se o arguido e o assistente tiverem indicado a sua residência ou domicílio profissional à autoridade policial ou judiciária que elaborar o auto de notícia ou que os ouvir no inquérito ou na instrução, caso em que são notificados mediante via postal simples, nos termos do artigo 113.º, n.º 1, alínea c).
 
-7 - O limite do número de testemunhas previsto na alínea d) do n.º 3 pode ser ultrapassado desde que tal se afigure necessário para a descoberta da verdade material, designadamente quando tiver sido praticado algum dos crimes referidos no n.º 2 do artigo 215.º ou se o processo se revelar de excepcional complexidade, devido ao número de arguidos ou ofendidos ou ao carácter altamente organizado do crime.
+7 - O limite do número de testemunhas previsto na alínea d) do n.º 3 apenas pode ser ultrapassado desde que tal se afigure necessário para a descoberta da verdade material, designadamente quando tiver sido praticado algum dos crimes referidos no n.º 2 do artigo 215.º ou se o processo se revelar de excecional complexidade, devido ao número de arguidos ou ofendidos ou ao caráter altamente organizado do crime, enunciando-se no respetivo requerimento os factos sobre os quais as testemunhas irão depor e o motivo pelo qual têm conhecimento direto dos mesmos.
+
+8 - O requerimento referido no número anterior é indeferido caso se verifiquem as circunstâncias previstas nas alíneas b), c) e d) do n.º 4 do artigo 340.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27/2015 - Diário da República n.º 72/2015, Série I de 2015-04-14](https://diariodarepublica.pt/dr/detalhe/lei/27-2015-66970760), em vigor a partir de 2015-05-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320-C/2000 - Diário da República n.º 288/2000, 2º Suplemento, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-c-2000-393231), em vigor a partir de 2001-01-01
 
