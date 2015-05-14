@@ -25,3 +25,5 @@
 [Artigo 11.º — Segurança da informação](artigo-0011.md)
 
 [Artigo 12.º — Sigilo profissional](artigo-0012.md)
+
+[Assinatura](assinatura.md)
