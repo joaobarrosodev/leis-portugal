@@ -10,6 +10,8 @@ c) À existência de inibição ou proibição de condução aplicada por organi
 
 d) À existência de decisões em medida de segurança que impliquem cassação dos títulos de condução.
 
+e) À aplicação, alteração ou extinção da proibição de conduzir veículos a motor em sede de suspensão provisória do processo penal.
+
 2 - São dados de identificação do condutor:
 
 a) Os tipos dos títulos de condução de que é titular;
@@ -22,7 +24,7 @@ d) A residência;
 
 e) O nome.
 
-3 - Relativamente a cada infracção punida com inibição ou proibição de condução em território nacional, são recolhidos os seguintes dados:
+3 - Relativamente a cada infração punida com inibição ou proibição de condução em território nacional, bem como em relação à aplicação da proibição de conduzir veículos a motor em sede de suspensão provisória do processo penal, são recolhidos os seguintes dados:
 
 a) Número do auto;
 
@@ -32,7 +34,7 @@ c) Data da infracção;
 
 d) Código da infracção;
 
-e) Data da decisão condenatória;
+e) Data da decisão condenatória ou do despacho que determinou a suspensão provisória do processo penal;
 
 f) Número de processo;
 
@@ -91,6 +93,8 @@ b) Entidade responsável;
 c) Fundamento;
 
 d) Período durante o qual não pode ser concedido novo título de condução.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 27/2015 - Diário da República n.º 72/2015, Série I de 2015-04-14](https://diariodarepublica.pt/dr/detalhe/lei/27-2015-66970760), em vigor a partir de 2015-05-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 130/2009 - Diário da República n.º 105/2009, Série I de 2009-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2009-494197), em vigor a partir de 2009-06-06
 
