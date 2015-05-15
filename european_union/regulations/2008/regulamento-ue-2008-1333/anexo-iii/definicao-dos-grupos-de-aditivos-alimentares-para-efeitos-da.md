@@ -187,12 +187,11 @@ E 451 Trifosfatos
 
 E 452 Polifosfatos
 
-Número E Designação
-
-E 400 Ácido algínico
-
-E 401 Alginato de sódio
-
-E 402 Alginato de potássio
-
-E 403 Alginato de amónio
+| Número E | Designação |
+| --- | --- |
+| E 400 | Ácido algínico |
+| E 401 | Alginato de sódio |
+| E 402 | Alginato de potássio |
+| E 403 | Alginato de amónio |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |
+| E 404 | Alginato de cálcio |

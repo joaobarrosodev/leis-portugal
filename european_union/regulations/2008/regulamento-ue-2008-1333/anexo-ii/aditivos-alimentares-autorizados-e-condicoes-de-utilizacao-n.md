@@ -208,7 +208,9 @@
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente queijos pré-embalados, em fatias e cortados; queijos em camadas e queijos com adição de géneros alimentícios |  |
 | E 200-203 | Ácido sórbico – sorbatos | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
 | E 234 | Nisina | 12,5 | (29) |  |  |
-| E 235 | Natamicina | 1 | (8) | Unicamente no tratamento da superfície de queijos de pasta dura, semidura e semimole |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 235 | Natamicina | 1 mg/dm^2^ de superfície (ausente a 5 mm de profundidade) |  | Unicamente no tratamento externo de queijos de pasta dura, semidura e semimole não cortados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 239 | Hexametilenotetramina | 25 mg/kg quantidade residual, expressa em formaldeído |  | Unicamente queijo Provolone |  |
 | E 251-252 | Nitratos | 150 | (30) | Unicamente queijo de pasta dura, semidura e semimole |  |
 | E 280-283 | Ácido propiónico – propionatos | *quantum satis* |  | Unicamente tratamento da superfície |  |
@@ -223,7 +225,8 @@
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
-| (8): mg/dm^2^ de superfície, ausente a 5 mm de profundidade |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (29): Esta substância pode encontrar-se naturalmente presente em alguns queijos como resultado dos processos de fermentação |  |  |  |  |  |
 | (30): No leite para queijo ou teor equivalente no caso de ser adicionado após a remoção do soro lácteo e a adição de água |  |  |  |  |  |
 | [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
@@ -245,8 +248,8 @@
 | E 160b | Anato, bixina, norbixina | 20 |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (62): A quantidade total de E 104 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| (67): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas e de E 180 litol-rubina BK: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (67): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas e de E 180 litol-rubina BK: 10 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.4** | **Queijos de soro de leite** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
@@ -293,8 +296,8 @@
 | (29): Esta substância pode encontrar-se naturalmente presente em alguns queijos como resultado dos processos de fermentação |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (33): Teores máximos individualmente ou para a combinação de E 100, E 102, E 120, E 122, E160e e E 161b |  |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.6** | **Produtos à base de queijo, excepto produtos abrangidos pela categoria 16** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -310,7 +313,9 @@
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente produtos não curados; produtos curados pré-embalados, em fatias; produtos curados em camadas e produtos curados com adição de géneros alimentícios |  |
 | E 200-203 | Ácido sórbico – sorbatos | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
 | E 234 | Nisina | 12,5 | (29) | Unicamente produtos curados e fundidos |  |
-| E 235 | Natamicina | 1 mg/dm^2^ de superfície (ausente a 5 mm de profundidade) |  | Unicamente no tratamento da superfície de produtos de pasta dura, semidura e semimole |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 235 | Natamicina | 1 mg/dm^2^ de superfície (ausente a 5 mm de profundidade) |  | Unicamente no tratamento externo de produtos à base de queijo de pasta dura, semidura e semimole não cortados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 251-252 | Nitratos | 150 | (30) | Unicamente produtos de pasta dura, semidura e semimole |  |
 | E 280-283 | Ácido propiónico – propionatos | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) | Unicamente produtos não curados |  |
@@ -360,8 +365,10 @@
 | E 100 | Curcumina | *quantum satis* |  | Unicamente gorduras |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente gorduras |  |
 | E 160b | Anato, bixina, norbixina | 10 |  | Unicamente gorduras |  |
-| E 270 | Ácido láctico | *quantum satis* |  | Unicamente para cozinhar e/ou fritar ou que se destinem à preparação de molhos |  |
-| E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente para cozinhar e/ou fritar ou que se destinem à preparação de molhos |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 270 | Ácido láctico | quantum satis |  | Unicamente para cozinhar e/ou fritar ou que se destinem à preparação de molhos, exceto óleos virgens e azeites |  |
+| E 300 | Ácido ascórbico | quantum satis |  | Unicamente para cozinhar e/ou fritar ou que se destinem à preparação de molhos, exceto óleos virgens e azeites |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 304 | Ésteres de ácidos gordos do ácido ascórbico | *quantum satis* |  | Excepto óleos virgens e azeites |  |
 | E 306 | Extracto rico em tocoferóis | *quantum satis* |  | Excepto óleos virgens e azeites |  |
 | E 307 | Alfa-tocoferol | *quantum satis* |  | Excepto óleos virgens e azeites |  |
@@ -378,7 +385,9 @@
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 30 | (41) (46) | Unicamente óleos vegetais (excepto óleos virgens e azeites) e gorduras em que o teor de ácidos gordos polinsaturados é superior a 15 % m/m dos ácidos gordos totais, para a utilização em produtos alimentares não sujeitos a tratamento térmico |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 50 | (41) (46) | Unicamente óleo de peixe e óleo de algas; banhas, gorduras de bovinos, de aves de capoeira, de ovinos e de suínos; gorduras e óleos utilizados no fabrico, por profissionais, de géneros alimentícios submetidos a tratamento térmico; óleos e gorduras para fritura, com excepção do azeite e do óleo de bagaço de azeitona |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | 10 000 |  | Excepto óleos virgens e azeites |  |
-| E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente para cozinhar e/ou fritar ou que se destinem à preparação de molhos |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | quantum satis |  | Unicamente para cozinhar e/ou fritar ou que se destinem à preparação de molhos, exceto óleos virgens e azeites |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  | Unicamente óleos e gorduras para fritura |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
@@ -658,7 +667,9 @@
 | E 142 | Verde S | 10 |  | Unicamente puré de ervilhas transformado e ervilhas (em conserva) |  |
 | E 127 | Eritrosina | 200 |  | Unicamente cerejas de cocktail e cerejas cristalizadas |  |
 | E 127 | Eritrosina | 150 |  | Unicamente cerejas Bigarreaux em calda e em cocktail |  |
-| E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente produtos hortícolas de cor branca, incluindo leguminosas |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre — sulfitos | 50 | (3) | Unicamente produtos hortícolas de cor branca, incluindo leguminosas e cogumelos transformados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 250 | (3) | Unicamente rodelas de limão em frasco |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente cerejas de polpa branca em frasco; milho doce embalado em vácuo |  |
 | E 260 | Ácido acético | *quantum satis* |  |  |  |
@@ -961,8 +972,8 @@
 | (32): Teores máximos individualmente ou em combinação com E 400 - 404, E 406, E 407, E 410, E 412, E 415 e E 418 |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.5.3** | **Outras pastas de barrar semelhantes de frutas e produtos hortícolas** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* |  |  | Excepto *crème de pruneaux* |  |
@@ -1217,8 +1228,9 @@
 | E 961 | Neotame | 65 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 20 |  | Unicamente produtos de confeitaria à base de amido, com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 961 | Neotame | 3 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar, como intensificador de sabor |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 2 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 600 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
@@ -1437,11 +1449,16 @@
 | E 907 | Poli-1-deceno hidrogenado | 2 000 |  | Unicamente como agente de revestimento |  |
 | E 950 | Acessulfame K | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 951 | Aspartame | 2 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 250 | (51) | Unicamente natas aromatizadas em *spray*, com baixo valor energético ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 300 | (52) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 955 | Sucralose | 1 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 150 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| E 961 | Neotame | 2 |  | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 961 | Neotame | 3 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar, como intensificador de sabor |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 20 |  | Unicamente produtos de confeitaria à base de amido, com valor energético reduzido ou sem adição de açúcar |  |
@@ -1591,8 +1608,17 @@
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
 | **06.4.4** | ***Gnocchi* de batata** |  |  |  |  |
-| Grupo I | Aditivos |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| Grupo I | Aditivos |  |  | Exceto *gnocchi* de batata frescos refrigerados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 270 | Ácido láctico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
+| E 304 | Ésteres de ácidos gordos do ácido ascórbico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
+| E 330 | Ácido cítrico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
+| E 334 | Ácido tartárico (L(+)-) | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
+| E 471 | Mono e diglicéridos de ácidos gordos | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.4.5** | **Recheios para massas alimentícias (raviole e produtos semelhantes)** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) |  |  |
@@ -1725,7 +1751,9 @@
 | E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 25 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente produtos com uma actividade da água superior a 0,65 |  |
-| E 220-228 | Dióxido de enxofre – sulfitos | 50 |  | Unicamente bolachas e biscoitos secos |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre — sulfitos | 50 | (3) | Unicamente bolachas e biscoitos secos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente padaria e pastelaria fina pré-embalada (incluindo produtos de confeitaria à base de farinha) com uma atividade da água superior a 0,65**◄** |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | Unicamente misturas para bolos |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) |  |  |
@@ -1782,6 +1810,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (6): O ácido propiónico e os seus sais podem estar presentes em determinados produtos fermentados como resultado dos processos de fermentação em condições de boas práticas de fabrico |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
@@ -1826,11 +1857,13 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente *breakfast sausages; burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente salsicha fresca, *longaniza fresca, butifarra fresca* |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 249-250 | Nitritos | 150 | (7) | Unicamente *lomo de cerdo adobado, pincho moruno, careta de cerdo adobada, costilla de cerdo adobada, Kasseler, Bräte, Surfleisch, toorvorst, šašlõkk, ahjupraad, kiełbasa surowa biała, kiełbasa surowa metka* e *tatar wołowy (danie tatarskie)* |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
-| E 249-250 | Nitritos | 150 | (7) (7') | Unicamente *lomo de cerdo adobado, pincho moruno, careta de cerdo adobada, costilla de cerdo adobada, Kasseler, Bräte,* *Surfleisch, toorvorst, šašlõkk, ahjupraad, kiełbasa surowa biała, kiełbasa surowa metka* e*tatar wołowy (danie tatarskie)* |  |
 | E 260 | Ácido acético | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 261 | Acetatos de potássio | quantum satis |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
-| E 261 | Acetato de potássio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | E 262 | Acetatos de sódio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 263 | Acetato de cálcio | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
@@ -1870,11 +1903,11 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
-| [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
-| (7): Teor máximo que pode ser adicionado durante o fabrico |  |  |  |  |  |
-| (7): O teor máximo é expresso em nitrito de sódio |  |  |  |  |  |
-| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
-| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (7): Quantidade máxima que pode ser adicionada durante o fabrico, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3** | **Produtos à base de carne** |  |  |  |  |
 | **08.3.1** | **Produtos à base de carne não submetidos a tratamento térmico** |  |  |  |  |
@@ -1905,8 +1938,8 @@
 | E 235 | Natamicina | 1 | (8) | Unicamente tratamento da superfície de enchidos curados e secos |  |
 | E 249-250 | Nitritos | 150 | (7) |  |  |
 | E 251-252 | Nitratos | 150 | (7) |  |  |
-| E 315 | Ácido eritórbico | 500 |  | Unicamente produtos à base de carne curados e produtos à base de carne em conserva |  |
-| E 316 | Eritorbato de sódio | 500 |  | Unicamente produtos à base de carne curados e produtos à base de carne em conserva |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | Unicamente carne desidratada |  |
 | E 315 | Ácido eritórbico | 500 | (9) | Unicamente produtos curados e produtos em conserva |  |
 | E 316 | Eritorbato de sódio | 500 | (9) | Unicamente produtos curados e produtos em conserva |  |
@@ -1922,14 +1955,16 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
-| (7): Teor máximo que pode ser adicionado durante o fabrico |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (7): Quantidade máxima que pode ser adicionada durante o fabrico, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (8): mg/dm^2^ de superfície, ausente a 5 mm de profundidade |  |  |  |  |  |
 | (9): Os aditivos E 315 e E 316 são autorizados estremes ou em combinação; teor máximo expresso em ácido eritórbico |  |  |  |  |  |
 | (13): Teor máximo expresso em relação à matéria gorda |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3.2** | **Produtos à base carne submetidos a tratamento térmico** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1961,6 +1996,9 @@
 | E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 315 | Ácido eritórbico | 500 | (9) | Unicamente produtos à base de carne curados e produtos à base de carne em conserva |  |
 | E 316 | Eritorbato de sódio | 500 | (9) | Unicamente produtos à base de carne curados e produtos à base de carne em conserva |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | Unicamente carne desidratada |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Excepto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 250 |  | Unicamente *libamáj, libamáj egészben, libamáj tömbben* |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
@@ -1977,17 +2015,21 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
-| (7): Teor máximo que pode ser adicionado durante o fabrico |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (7): Quantidade máxima que pode ser adicionada durante o fabrico, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | (8): mg/dm^2^ de superfície (ausente a 5 mm de profundidade) |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (9): Os aditivos E 315 e E 316 são autorizados estremes ou em combinação; teor máximo expresso em ácido eritórbico |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (13): Teor máximo expresso em relação à matéria gorda |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (41): Expresso em relação à matéria gorda |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | (58): O valor Fo igual a 3 é equivalente a 3 minutos de tratamento térmico a 121 °C (redução da carga bacteriana de mil milhões de esporos em cada 1 000 latas para um esporo em 1 000 latas) |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (66): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3.3** | **Invólucros, revestimentos e elementos decorativos para carne** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2019,8 +2061,8 @@
 | E 200-203 | Ácido sórbico – sorbatos | *quantum satis* |  | Unicamente invólucros à base de colagénio com uma actividade da água superior a 0,6 |  |
 | E 200-203; 214-219 | Ácido sórbico – sorbatos; *p*-hidroxibenzoatos | 1 000 | (1) (2) | Unicamente revestimentos gelatinosos de produtos à base de carne (cozinhados, curados ou secos) |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 4 000 | (1) (4) | Unicamente agentes de revestimento para carne |  |
-| [▼M34](http://publications.europa.eu/resource/celex/32013R1069) |  |  |  |  |  |
-| E 339 | Fosfatos de sódio | 12 600 | (4) (80) | unicamente em invólucros naturais para enchidos |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 339 | Fosfatos de sódio | 12 600 | (4) (89) | Unicamente em invólucros naturais para enchidos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -2029,10 +2071,9 @@
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | (62): A quantidade total de E 104 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| (78): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
-| [▼M34](http://publications.europa.eu/resource/celex/32013R1069) |  |  |  |  |  |
-| (80): A transferência para o produto final não deve exceder 250 mg/kg |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (78): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 10 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| (89): A transferência para o produto final não deve exceder 250 mg/kg |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3.4** | **Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos** |  |  |  |  |
 | **08.3.4.1** | **Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes)** |  |  |  |  |
@@ -2051,8 +2092,10 @@
 | E 251-252 | Nitratos | 250 | (7) (40) (59) | **Unicamente *bacon, filet de bacon* e produtos semelhantes**: curados por imersão durante 4 a 5 dias a 5-7 °C, com um período de maturação normalmente de 24 a 40 horas a 22 °C, eventualmente fumados durante 24 horas a 20-25 °C e armazenados durante 3 a 6 semanas a 12-14 °C. |  |
 | E 249-250 | Nitritos | 50 | (39) | **Unicamente *rohschinken,*** *nassgepökelt* e produtos semelhantes: tempo de cura de aproximadamente 2 dias/kg, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
 | E 251-252 | Nitratos | 250 | (39) | **Unicamente *rohschinken, nassgepökelt* e produtos semelhantes**: tempo de cura de aproximadamente 2 dias/kg, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
-| (7): Teor máximo adicionado |  |  |  |  |  |
-| (39): Teor residual máximo, nível de resíduos no final do processo de produção |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (7): Quantidade máxima adicionada, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
+| (39): Quantidade residual máxima, teor de resíduos no final do processo de fabrico, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (40): Sem nitritos adicionados |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
@@ -2063,12 +2106,16 @@
 | E 249-250 | Nitritos | 100 | (39) | **Unicamente *dry cured ham* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias. |  |
 | E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *dry cured ham* e produtos semelhantes**: cura a seco seguida de maturação durante, pelo menos, 4 dias. |  |
 | E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *jamón curado, paleta curada, lomo embuchado, cecina* e produtos semelhantes**: cura a seco seguida de um período de estabilização de, pelo menos, 10 dias e de um período de maturação superior a 45 dias. |  |
-| E 249-250 | Nitritos | 100 | (39) | **Unicamente presunto, presunto da pá, paio do lombo e produtos semelhantes**: cura a seco durante 10 a 15 dias, seguida de um período de estabilização de 30 a 45 dias e de um período de maturação de, pelo menos, 2 meses. |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 249-250 | Nitritos | 100 | (39) | **Unicamente presunto, presunto da pá e paio do lombo e produtos semelhantes**: cura a seco durante 10 a 15 dias, seguida de um período de estabilização de 30 a 45 dias e de um período de maturação de, pelo menos, 2 meses; ***jamón curado, paleta curada, lomo embuchado*** **e** ***cecina*** **e produtos semelhantes**: cura a seco seguida de um período de estabilização de, pelo menos, 10 dias e de um período de maturação superior a 45 dias |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente presunto, presunto da pá, paio do lombo e produtos semelhantes**: cura a seco durante 10 a 15 dias, seguida de um período de estabilização de 30 a 45 dias e de um período de maturação de, pelo menos, 2 meses. |  |
 | E 251-252 | Nitratos | 250 | (39) (40) (59) | **Unicamente *jambon sec, jambon sel sec* e outros produtos curados e secos semelhantes**: cura a seco durante 3 dias + 1 dia/kg seguida de um período de uma semana pós-salga e de um período de maturação de 45 dias a 18 meses. |  |
 | E 249-250 | Nitritos | 50 | (39) | **Unicamente *rohschinken, trockengepökelt* e produtos semelhantes**: período de cura de aproximadamente 10 a 14 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
 | E 251-252 | Nitratos | 250 | (39) (59) | **Unicamente *rohschinken, trockengepökelt* e produtos semelhantes**: período de cura de aproximadamente 10 a 14 dias, em função da forma e do peso das peças de carne, seguido de estabilização/maturação. |  |
-| (39): Teor residual máximo, nível de resíduos no final do processo de produção |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (39): Quantidade residual máxima, teor de resíduos no final do processo de fabrico, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (40): Sem nitritos adicionados |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez. |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
@@ -2082,8 +2129,10 @@
 | E 251-252 | Nitratos | 250 | (40) (7) (59) | **Unicamente *salchichón y chorizo tradicionales de larga curación* e produtos semelhantes**: período de maturação de, pelo menos, 30 dias. |  |
 | E 249-250 | Nitritos | 180 | (7) | **Unicamente *vysočina, selský salám, turistický trvanlivý salám, poličan, herkules, lovecký salám, dunjaská klobása, paprikás* e produtos semelhantes**: produto seco cozido a 70 °C e submetido seguidamente a um processo de secagem e fumagem durante 8 a 12 dias. Produto fermentado submetido a um processo de fermentação em três fases durante 14 a 30 dias, seguido de fumagem. |  |
 | E 251-252 | Nitratos | 250 | (40) (7) (59) | **Unicamente *saucissons secs* e produtos semelhantes**: salsichão cru fermentado seco sem adição de nitritos. O produto é fermentado a temperaturas da ordem de 18-22 °C ou inferiores (10-12 °C) e tem depois um período mínimo de maturação de 3 semanas. O produto tem um rácio água/proteínas inferior a 1,7. |  |
-| (7): Teor máximo adicionado |  |  |  |  |  |
-| (39): Teor residual máximo, nível de resíduos no final do processo de produção |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (7): Quantidade máxima adicionada, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
+| (39): Quantidade residual máxima, teor de resíduos no final do processo de fabrico, expressa em NaNO2 ou NaNO3 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (40): Sem nitritos adicionados |  |  |  |  |  |
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
 | **09** | **Peixe e produtos da pesca** |  |  |  |  |
@@ -2105,9 +2154,11 @@
 | (9): Os aditivos E 315 e E 316 são autorizados estremes ou em combinação; teor máximo expresso em ácido eritórbico |  |  |  |  |  |
 | **09.1.2** | **Moluscos e crustáceos não transformados** |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente crustáceos, moluscos e cefalópodes não transformados, congelados e ultracongelados; para fins que não a edulcoração |  |
-| E 220-228 | Dióxido de enxofre – sulfitos | 150 | (3) (10) | Unicamente crustáceos, moluscos e cefalópodes frescos, congelados e ultracongelados; crustáceos das famílias Penaeidae, Solenoceridae e Aristaeidae, até 80 unidades |  |
-| E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) (10) | Unicamente crustáceos das famílias Penaeidae, Solenoceridae e Aristaeidae, entre 80 e 120 unidades |  |
-| E 220-228 | Dióxido de enxofre – sulfitos | 300 | (3) (10) | Unicamente crustáceos das famílias Penaeidae, Solenoceridae e Aristaeidae, acima de 120 unidades |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre — sulfitos | 150 | (3) (10) | Unicamente crustáceos, moluscos e cefalópodes frescos, congelados e ultracongelados; crustáceos das famílias Penaeidae, Solenoceridae e Aristaeidae, até 80 unidades por kg |  |
+| E 220-228 | Dióxido de enxofre — sulfitos | 200 | (3) (10) | Unicamente crustáceos das famílias Penaeidae, Solenoceridae e Aristaeidae, entre 80 e 120 unidades por kg |  |
+| E 220-228 | Dióxido de enxofre — sulfitos | 300 | (3) (10) | Unicamente crustáceos das famílias Penaeidae, Solenoceridae e Aristaeidae, acima de 120 unidades por kg |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  |  |  |
 | E 302 | Ascorbato de cálcio | *quantum satis* |  |  |  |
@@ -2117,12 +2168,16 @@
 | E 333 | Citratos de cálcio | *quantum satis* |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente crustáceos e moluscos congelados e ultracongelados |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 75 |  | Unicamente crustáceos congelados e ultracongelados |  |
-| E 586 | 4-Hexilresorcinol | 2 | (42) | Unicamente carne de crustáceos fresca, congelada e ultracongelada |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 586 | 4-Hexilresorcinol | 2 | (90) | Unicamente crustáceos frescos, congelados ou ultracongelados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (10): Teores máximos nas partes comestíveis |  |  |  |  |  |
-| (42): Como resíduo |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (90): Como resíduo na carne |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09.2** | **Peixe e produtos da pesca transformados, incluindo moluscos e crustáceos** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
@@ -2206,24 +2261,32 @@
 | E 160b | Anato, bixina, norbixina | 10 |  | Unicamente peixe fumado |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente peixe fumado |  |
 | E 160e | Beta-apo-8′-carotenal (C 30) | 100 | (37) | Unicamente peixe fumado |  |
-| E 171 | Dióxido de titânio | *quantum satis* |  |  |  |
-| E 172 | Óxidos e hidróxidos de ferro | *quantum satis* |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 171 | Dióxido de titânio | quantum satis |  | Unicamente peixe fumado |  |
+| E 172 | Óxidos e hidróxidos de ferro | quantum satis |  | Unicamente peixe fumado |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 163 | Antocianinas | *quantum satis* | (37) | Unicamente peixe fumado |  |
 | E 160d | Licopeno | 10 |  | Unicamente sucedâneos de salmão |  |
 | E 160d | Licopeno | 30 |  | Unicamente pastas de peixe e de crustáceos, crustáceos pré-cozidos, surimi, peixe fumado |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | *Aspic* |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 200 | (1) (2) | Unicamente peixe salgado seco |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente semiconservas de peixe e produtos da pesca, incluindo moluscos, crustáceos, surimi e pastas de peixe e de crustáceos; crustáceos e moluscos cozidos |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 6 000 |  | Unicamente *Crangon crangon* e *Crangon vulgaris*, cozidos |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico — sorbatos; Ácido benzoico — benzoatos | 6 000 | (1) (2) | Unicamente *Crangon crangon* e *Crangon vulgaris*, cozidos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente crustáceos e moluscos cozidos |  |
 | [▼M51](http://publications.europa.eu/resource/celex/32015R0538) |  |  |  |  |  |
 | E 210-213 | Ácido benzoico – benzoatos | 1 500 | (1) (2) | Unicamente camarões cozidos conservados em salmoura |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) (10) | Unicamente crustáceos e cefalópodes cozidos |  |
-| E 220-228 | Dióxido de enxofre – sulfitos | 135 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, até 80 unidades |  |
-| E 220-228 | Dióxido de enxofre – sulfitos | 180 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, entre 80 e 120 unidades |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre — sulfitos | 135 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, até 80 unidades por kg |  |
+| E 220-228 | Dióxido de enxofre — sulfitos | 180 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, entre 80 e 120 unidades por kg |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente peixe seco salgado, da família Gadidae |  |
-| E 220-228 | Dióxido de enxofre – sulfitos | 270 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, acima de 120 unidades |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 220-228 | Dióxido de enxofre — sulfitos | 270 | (3) (10) | Unicamente crustáceos cozidos das famílias Penaeidae, Solenoceridae e Aristaeidae, acima de 120 unidades por kg |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 251-252 | Nitratos | 500 |  | Unicamente conservas de arenque e espadilha em vinagre |  |
 | E 315 | Ácido eritórbico | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
 | E 316 | Eritorbato de sódio | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
@@ -2303,8 +2366,8 @@
 | (54): Expresso em ácido bórico |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| (68): Teor máximo para o alumínio proveniente de lacas de alumínio de E 123 amarante: 10 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (68): Teor máximo para o alumínio proveniente de lacas de alumínio de E 123 amarante: 10 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
 | (86): Teor máximo para o alumínio proveniente de lacas de alumínio de E 120 cochonilha, ácido carmínico, carminas: 3 mg/kg. Em derrogação a esta regra, o teor máximo para os produtos pasteurizados, unicamente, é de 50 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2322,7 +2385,8 @@
 | Os corantes alimentares enumerados no ponto 1 da parte B podem ser usados para efeitos de coloração decorativa das cascas de ovos (77) Período de aplicação: a partir de 1 de agosto de 2014 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| E 1505 | Citrato trietílico | *quantum satis* |  | Unicamente clara de ovo desidratada |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente ovoprodutos desidratados concentrados, congelados e ultracongelados |  |
 | E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 5 000 | (1) (2) | Unicamente ovos líquidos (claras, gemas ou ovos inteiros) |  |
 | E 234 | Nisina | 6,25 |  | Unicamente ovos líquidos pasteurizados (claras, gemas ou ovos inteiros) |  |
@@ -2337,8 +2401,9 @@
 | E 553b | Talco | 5 400 |  | Unicamente na superfície de ovos cozidos, coloridos e não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
 | E 903 | Cera de carnaúba | 3 600 |  | Unicamente na superfície de ovos cozidos, coloridos e não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
 | E 904 | Goma laca | *quantum satis* |  | Unicamente na superfície de ovos cozidos não descascados Período de aplicação: A partir de 13 de agosto de 2012 |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 1505 | Citrato trietílico | quantum satis |  | Unicamente clara de ovo desidratada |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 1505 | Citrato trietílico | *quantum satis* |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -2519,6 +2584,8 @@
 | E 577 | Gluconato de potássio | *quantum satis* |  |  |  |
 | E 578 | Gluconato de cálcio | *quantum satis* |  |  |  |
 | E 640 | Glicina e seu sal de sódio | *quantum satis* |  |  |  |
+| [▼M54](http://publications.europa.eu/resource/celex/32015R0649) |  |  |  |  |  |
+| E 641 | L-leucina | 50 000 |  |  |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | *quantum satis* |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3506,17 +3573,15 @@
 | **14.2.7** | **Produtos aromatizados à base de vinho, tal como definidos no Regulamento (CEE) nº 1601/91** |  |  |  |  |
 | **14.2.7.1** | **Vinho aromatizado** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* |  |  | Excepto *americano, bitter vino* |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Excepto *americano, bitter vino* |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  |  |  |
 | E 100 | Curcumina | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | E 101 | Riboflavinas | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | E 102 | Tartarazina | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 50 | (26) (27) | Unicamente *americano, bitter vino* |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 104 | Amarelo de quinoleína | 50 | (61) | Exceto *americano*, *bitter vino* |  |
-| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) | Exceto *americano*, *bitter vino* |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (27) | Unicamente *bitter vino* |  |
 | [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
@@ -3526,14 +3591,15 @@
 | E 123 | Amarante | 100 | (26) (27) | Unicamente *americano, bitter vino* |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (26) (27) | Unicamente *americano, bitter vino* |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) | Exceto *americano*, *bitter vino* |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 100 | (27) | Unicamente *bitter vino* |  |
 | E 123 | Amarante | 30 |  | Unicamente vinhos aperitivos |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) ————— |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 163 | Antocianinas | quantum satis |  | Unicamente *americano* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160d | Licopeno | 10 |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
 | [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
@@ -3557,31 +3623,27 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.7.2** | **Bebidas aromatizadas à base de vinho** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto *bitter soda, sangría, clarea, zurra* |  |
-| Grupo III | Corantes com um teor máximo em combinação | 200 |  | Excepto *bitter soda, sangría, clarea, zurra* |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 100 | Curcumina | 100 | (28) | Unicamente *bitter soda* |  |
 | E 101 | Riboflavinas | 100 | (28) | Unicamente *bitter soda* |  |
 | E 102 | Tartarazina | 100 | (28) | Unicamente *bitter soda* |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 104 | Amarelo de quinoleína | 50 | (28) | Unicamente *bitter soda* |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 104 | Amarelo de quinoleína | 50 | (61) | Excepto *bitter soda, sangría, clarea, zurra* |  |
-| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) | Excepto *bitter soda, sangría, clarea, zurra* |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (28) | Unicamente *bitter soda* |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 50 | (61) | Unicamente *bitter soda* |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) | Unicamente *bitter soda* |  |
 | [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 | (28) (87) | Unicamente *bitter soda* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 122 | Azorubina, carmosina | 100 | (28) | Unicamente *bitter soda* |  |
 | E 123 | Amarante | 100 | (28) | Unicamente *bitter soda* |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (28) | Unicamente *bitter soda* |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) | Excepto *bitter soda, sangría, clarea, zurra* |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) | Unicamente *bitter soda* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 129 | Vermelho allura AG | 100 | (28) | Unicamente *bitter soda* |  |
-| E 150a-d | Caramelos | *quantum satis* |  | Unicamente *bitter soda* |  |
-| E 160d | Licopeno | 10 |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 150a-d | Caramelos | quantum satis |  | Exceto *sangria, clarea, zurra* |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
 | [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
@@ -3914,8 +3976,8 @@
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: Até 31 de janeiro de 2014 |  |
 | E 551-553 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: A partir de 1 de fevereiro de 2014 |  |
-| [▼M15](http://publications.europa.eu/resource/celex/32012R1057) |  |  |  |  |  |
-| E 900 | Dimetilpolissiloxano | 10 |  | Unicamente suplementos alimentares sob a forma de comprimidos efervescentes Período de aplicação: A partir de 3 de dezembro de 2012 |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 900 | Dimetilpolissiloxano | 10 | (91) | Unicamente suplementos alimentares sob a forma de comprimidos efervescentes |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  |  |  |
 | E 902 | Cera de candelilha | *quantum satis* |  |  |  |
@@ -3965,8 +4027,8 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (69): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 150 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
-| [▼M15](http://publications.europa.eu/resource/celex/32012R1057) |  |  |  |  |  |
-| (79): O teor máximo aplica-se ao suplemento alimentar dissolvido pronto para consumo quando diluído com 200 ml de água. |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| (91): O teor máximo aplica-se ao suplemento alimentar dissolvido pronto para consumo quando diluído com 200 ml de água |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **17.2** | **Suplementos alimentares que se apresentam em forma líquida** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
