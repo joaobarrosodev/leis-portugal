@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-11-04 | REGULAMENTO (UE) N. o 985/2013 |
 | 2014-04-03 | Regulamento (UE) n. o 246/2014 |
 | 2014-11-07 | REGULAMENTO (UE) N. o 1098/2014 |
+| 2015-05-15 | REGULAMENTO (UE) 2015/648 DA COMISSÃO de 24 de abril de 2015 |

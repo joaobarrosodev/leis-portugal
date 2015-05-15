@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/ab65a188-ad7a-4201-b6e8-76a90416e89b.0015.02/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/6ba52b72-3d43-4dd6-9dc4-04816a6a6f61.0015.02/DOC_1#E0022) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/ab65a188-ad7a-4201-b6e8-76a90416e89b.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/6ba52b72-3d43-4dd6-9dc4-04816a6a6f61.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -2647,7 +2647,7 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 16.090 | 3-(3,4-Dimetoxifenil)-N-[2-(3,4-dimetoxifenil)-etil]-acrilamida | 69444-90-2 | 1777 |  |  |  | 3 | AESA |
 | 16.091 | Isobutil-deca-(2E,4E)-dienamida | 18836-52-7 | 1598 |  |  |  | 4 | AESA |
 | 16.092 | (1R,2S,5R)-N,N-Dimetilmentilsuccinamida | 544714-08-1 | 1602 |  |  |  |  | AESA |
-| 16.094 | N-Etil-(2E,6Z)-nonadienamida | 608514-56-3 | 1596 |  |  |  | 4 | AESA |
+| [▼M6](http://publications.europa.eu/resource/celex/32015R0648) ————— |  |  |  |  |  |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 16.095 | N-[(2E)-3,7-Dimetil-2,6-octadien-1-il]-ciclopropanocarboxamida | 744251-93-2 | 1779 |  |  |  |  | EFSA |
 | [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
