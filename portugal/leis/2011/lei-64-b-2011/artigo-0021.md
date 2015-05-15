@@ -17,3 +17,5 @@
 8 - O disposto no presente artigo aplica-se igualmente ao pessoal na reserva ou equiparado, quer esteja em efectividade de funções quer esteja fora de efectividade.
 
 9 - O regime fixado no presente artigo tem natureza imperativa e excepcional, prevalecendo sobre quaisquer outras normas, especiais ou excepcionais, em contrário e sobre instrumentos de regulamentação colectiva de trabalho e contratos de trabalho, não podendo ser afastado ou modificado pelos mesmos.
+
+> Declarada Inconstitucionalidade pelo/a [Acórdão do Tribunal Constitucional n.º 353/2012 - Diário da República n.º 140/2012, Série I de 2012-07-20](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/353-2012-179500), em vigor a partir de 2012-05-15

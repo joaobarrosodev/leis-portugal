@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-12-30 | Lei n.º 64-B/2011 |
 | 2012-05-15 | Acórdão do Tribunal Constitucional n.º 353/2012 e mais 1 ato |
+| 2015-05-15 | Lei n.º 20/2012 |
