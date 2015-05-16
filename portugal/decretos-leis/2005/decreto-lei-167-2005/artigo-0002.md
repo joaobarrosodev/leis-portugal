@@ -2,7 +2,7 @@
 
 1 - A aquisição da qualidade de beneficiário depende de prévia inscrição na ADM.
 
-2 - A inscrição na ADM é obrigatória para as pessoas referidas no n.º 1 do artigo 4.º e facultativa para as pessoas referidas no n.º 2 do artigo 4.º, podendo estas últimas optar pelo regime de protecção social que lhes seja mais favorável.
+2 - A inscrição na ADM é obrigatória para as pessoas referidas no n.º 1 do artigo 4.º e facultativa para as pessoas referidas nas alíneas c) e d) do artigo 3.º e no n.º 2 do artigo 4.º, podendo estas últimas optar pelo regime de proteção social que lhes seja mais favorável.
 
 3 - A inscrição faz-se mediante a entrega de boletim próprio junto dos serviços competentes do respectivo ramo das Forças Armadas, que assegura a confirmação dos dados dele constantes e a sua transmissão à ADM.
 
@@ -19,3 +19,5 @@ c) Quando ocorra separação do serviço.
 6 - Os ramos das Forças Armadas comunicam à ADM qualquer facto de que tenham conhecimento que determine a suspensão ou cessação da qualidade de beneficiário.
 
 7 - A perda da qualidade de beneficiário pode ser verificada oficiosamente pela ADM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 81/2015 - Diário da República n.º 94/2015, Série I de 2015-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2015-67212152), em vigor a partir de 2015-05-16

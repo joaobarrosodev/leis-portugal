@@ -18,6 +18,8 @@
 
 [Artigo 5.º-A — Beneficiários extraordinários](artigo-0005-a.md)
 
+[Artigo 5.º-B — Beneficiários associados](artigo-0005-b.md)
+
 [Artigo 6.º — Direitos dos beneficiários](artigo-0006.md)
 
 [Artigo 7.º — Deveres dos beneficiários](artigo-0007.md)
