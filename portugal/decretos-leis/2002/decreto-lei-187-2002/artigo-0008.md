@@ -6,9 +6,9 @@ a) Partes representativas do capital social de sociedades comerciais, nomeadamen
 
 b) Obrigações emitidas por sociedades comerciais, designadamente pelas integradas no conceito de PME;
 
-c) Créditos concedidos a entidades especializadas de capital de risco, em que se incluem, nomeadamente, as sociedades de capital de risco, as sociedades de investimento, as sociedades de desenvolvimento regional e os fundos de capital de risco;
+Créditos concedidos a entidades especializadas de capital de risco, em que se incluem, nomeadamente, as sociedades de capital de risco, as sociedades de investimento em capital de risco, as sociedades gestoras de fundos de capital de risco, as sociedades de desenvolvimento regional e os fundos de capital de risco;
 
-d) Unidades de participação de fundos de investimento de capital de risco;
+d) Unidades de participação de fundos de capital de risco;
 
 e) Títulos de dívida pública;
 
@@ -24,8 +24,10 @@ c) Possuam um valor mínimo de capitais próprios consolidados idêntico ao que 
 
 d) Possuam contabilidade organizada nos termos da lei e as demonstrações financeiras que lhes sejam exigidas se apresentem certificadas e auditadas por revisor oficial de contas ou por este e por auditor externo.
 
-3 - São abrangidos pelo conceito de liquidez mencionado na alínea f) do número anterior valores mobiliários cujo prazo de vencimento não exceda 12 meses, depósitos em instituições de créditos e certificados de depósitos.
+3 - São abrangidos pelo conceito de liquidez mencionado na alínea f) do n.º 1 valores mobiliários cujo prazo de vencimento não exceda 12 meses, depósitos em instituições de créditos e certificados de depósitos.
 
 4 - Podem ainda integrar a carteira dos FSCR, na partilha dos riscos inerentes a operações de capital de risco, garantias por estes prestadas, sob qualquer forma ou modalidade, e contratos de opções.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2015-67185042), em vigor a partir de 2015-05-16
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 13/2007 - Diário da República n.º 14/2007, Série I de 2007-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2007-522640), em vigor a partir de 2007-01-24
