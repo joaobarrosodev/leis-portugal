@@ -4,6 +4,10 @@
 
 2 - O acesso à informação através do sistema integrado de informação criminal é regulado por níveis de acesso, no âmbito de cada órgão de polícia criminal.
 
-3 - As autoridades judiciárias competentes podem, a todo o momento e relativamente aos processos de que sejam titulares, aceder à informação constante do sistema integrado de informação criminal.
+3 - As autoridades judiciárias competentes podem, a todo o momento, no âmbito da direção da investigação criminal e da respetiva coordenação, bem como da prática de atos jurisdicionais nas fases do inquérito e da instrução, nos termos da lei de processo penal e dos respetivos estatutos, aceder à informação constante do sistema integrado de informação criminal.
 
-4 - A partilha e o acesso à informação previstos nos números anteriores são regulados por lei.
+4 - O Ministério Público pode ainda, no âmbito da realização de ações de prevenção criminal como tal tipificadas na lei, nos termos da lei aplicável e do respetivo estatuto, aceder, através da plataforma, à informação constante do sistema integrado de informação criminal.
+
+5 - A partilha e o acesso à informação previstos nos números anteriores são regulados por lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 38/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/lei/38-2015-67185039), em vigor a partir de 2015-05-16
