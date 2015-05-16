@@ -30,8 +30,10 @@ n) Fornecer às autoridades competentes todas as informações obrigatórias ou 
 
 o) Elaborar os relatórios e contas da actividade do FINOVA;
 
-p) Remeter à Inspecção-Geral de Finanças os relatórios e contas da actividade do Fundo até 16 de Fevereiro de cada ano, acompanhadas do relatório do revisor oficial de contas;
+p) Remeter à Inspeção-Geral de Finanças os relatórios e contas da atividade do Fundo até 31 de maio de cada ano, acompanhadas do relatório do revisor oficial de contas;
 
-q) Submeter ao conselho geral até 15 de Março de cada ano os relatórios e contas da actividade do Fundo acompanhados do parecer da Inspecção-Geral de Finanças e do relatório do revisor oficial de contas;
+q) Submeter ao conselho geral até 30 de junho de cada ano os relatórios e contas da atividade do Fundo acompanhados do parecer da Inspeção-Geral de Finanças e do relatório do revisor oficial de contas;
 
 r) Apresentar aos membros do Governo responsáveis pelas áreas das finanças, da economia, do ambiente, do ordenamento do território e do desenvolvimento regional os relatórios e contas aprovados em conselho geral, no prazo máximo de 30 dias a contar da data da sua aprovação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 74/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2015-67185042), em vigor a partir de 2015-05-16
