@@ -20,6 +20,8 @@
 
 [Artigo 5.º-A — Beneficiários extraordinários](artigo-0005-a.md)
 
+[Artigo 5.º-B — Beneficiários associados](artigo-0005-b.md)
+
 #### Secção II — Cartão de beneficiário
 
 [Artigo 6.º — Cartão de beneficiário](artigo-0006.md)
