@@ -39,3 +39,5 @@
 [Artigo 15.º — Planeamento e execução](artigo-0015.md)
 
 [Artigo 16.º — Produção de efeitos](artigo-0016.md)
+
+[Assinatura](assinatura.md)

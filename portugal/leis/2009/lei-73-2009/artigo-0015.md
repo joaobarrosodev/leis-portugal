@@ -12,4 +12,6 @@ d) O plano de acções a levar a cabo para o desenvolvimento de um sistema-pilot
 
 2 - O secretário-geral do Sistema de Segurança Interna apresenta ao Conselho Coordenador dos Órgãos de Polícia Criminal a lista integral dos sistemas de informação existentes e acessíveis em cada órgão de polícia criminal à data da entrada em vigor da presente lei, bem como, periodicamente, informação actualizada sobre novas aplicações que possam vir a ser acedidas através da plataforma.
 
-3 - Os mecanismos institucionais apropriados de atribuição de perfis, as regras de registo do uso e de auditoria de acessos, os formulários previstos no n.º 3 do artigo 12.º, os procedimentos suplementares específicos previstos no n.º 2 do artigo 13.º, bem como todos os procedimentos de segurança são submetidos ao prévio parecer da CNPD.
+3 - Os mecanismos institucionais apropriados de atribuição de perfis, as regras de registo do uso e de auditoria de acessos, os formulários previstos no n.º 3 do artigo 12.º, os procedimentos suplementares específicos previstos no n.º 2 do artigo 13.º, bem como todos os procedimentos de segurança e os acessos previstos no n.º 3 do artigo 2.º são submetidos ao prévio parecer da CNPD.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 38/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/lei/38-2015-67185039), em vigor a partir de 2015-05-16

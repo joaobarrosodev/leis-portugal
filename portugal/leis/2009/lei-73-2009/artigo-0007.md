@@ -4,4 +4,8 @@
 
 2 - Os registos contêm obrigatoriamente o historial das consultas, a data e a hora da transmissão dos dados, os dados utilizados para proceder a uma consulta, a referência aos dados transmitidos e os nomes da autoridade competente e do utilizador.
 
-3 - Compete à CNPD proceder à fiscalização da forma como são efectuadas consultas e dado cumprimento às disposições legais sobre o tratamento de dados.
+3 - O acesso à plataforma nas fases do inquérito e da instrução é feito através da introdução do número único identificador de processo crime (NUIPC).
+
+4 - Compete à CNPD proceder à fiscalização da forma como são efectuadas consultas e dado cumprimento às disposições legais sobre o tratamento de dados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 38/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/lei/38-2015-67185039), em vigor a partir de 2015-05-16
