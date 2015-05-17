@@ -746,7 +746,9 @@
 | Sarafloxacina | Sarafloxacina | Galinhas | 10 μg/kg 100 μg/kg | Pele e tecido adiposo Fígado | Não utilizar em animais produtores de ovos para consumo humano | Agentes anti-infecciosos/antibióticos |
 | Salmonídeos | 30 μg/kg | Músculo e pele em proporções naturais |  |  |  |  |
 | Sebacato de dietilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Selenato de bário | NÃO SE APLICA | Bovinos, ovinos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M51](http://publications.europa.eu/resource/celex/32015R0446) |  |  |  |  |  |  |
+| Selenato de bário | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Não deve ser administrado por injeção | Trato digestivo e metabolismo/sais minerais |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Selenato de potássio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Selenato de sódio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Selenicereus grandiflorus* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por cem | NENHUMA ENTRADA |
@@ -849,16 +851,16 @@
 | Tripsina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Triptofano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Trissilicato de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M49](http://publications.europa.eu/resource/celex/32015R0152) |  |  |  |  |  |  |
+| [▼M50](http://publications.europa.eu/resource/celex/32015R0394) |  |  |  |  |  |  |
 | Tulatromicina | (2R,3S,4R,5R,8R,10R,11R,12S, 13S,14R)-2-etil-3,4,10,13-tetra-hidroxi-3,5,8,10,12,14-hexametil-11-[[3,4,6-tridesoxi-3-(dimetilamino)-ß-D-xilo-hexopiranosil]oxi]-1-oxa-6-azaciclopenta-decan-15-ona expresso em equivalentes de tulatromicina | Ovinos, caprinos | 450 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano | Agentes anti-infeciosos/antibióticos |
 | 250 μg/kg | Tecido adiposo |  |  |  |  |  |
 | 5 400 μg/kg | Fígado |  |  |  |  |  |
 | 1 800 μg/kg | Rim |  |  |  |  |  |
-| Bovinos | 300 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano. Os LMR provisórios expiram em 1 de janeiro de 2015 |  |  |  |
+| Bovinos | 300 μg/kg | Músculo |  |  |  |  |
 | 200 μg/kg | Tecido adiposo |  |  |  |  |  |
 | 4 500 μg/kg | Fígado |  |  |  |  |  |
 | 3 000 μg/kg | Rim |  |  |  |  |  |
-| Suínos | 800 μg/kg | Músculo | Os LMR provisórios expiram em 1 de janeiro de 2015 |  |  |  |
+| Suínos | 800 μg/kg | Músculo |  |  |  |  |
 | 300 μg/kg | Pele e tecido adiposo em proporções naturais |  |  |  |  |  |
 | 4 000 μg/kg | Fígado |  |  |  |  |  |
 | 8 000 μg/kg | Rim |  |  |  |  |  |

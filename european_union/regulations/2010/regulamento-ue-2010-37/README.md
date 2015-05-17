@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-11-12 | REGULAMENTO DE EXECUÇÃO (UE) N. o 967/2014 |
 | 2015-02-22 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1277/2014 e mais 2 atos |
 | 2015-04-01 | REGULAMENTO DE EXECUÇÃO (UE) 2015/149 e mais 3 atos |
+| 2015-05-17 | REGULAMENTO DE EXECUÇÃO (UE) 2015/394 e mais 1 ato |
