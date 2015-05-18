@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Conselho consultivo](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Descrição de limites](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
