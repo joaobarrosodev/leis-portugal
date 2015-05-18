@@ -1,0 +1,16 @@
+# Portaria n.º 134/2015
+
+Estabelece o regime de aplicação da operação 8.1.3, «Prevenção da floresta contra agentes bióticos e abióticos» e
+
+- Identificador: `pt:dre:67232588:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-74892314)
+- Registo no leis-portugal: `data/portugal/portarias/2015/portaria-134-2015.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2015-05-18 | Portaria n.º 134/2015 |
