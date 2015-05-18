@@ -1,3 +1,5 @@
 ###### Artigo 13.º — Caça
 
-A prática de actividades venatórias na Reserva Natural encontra-se regulamentada pela [Portaria n.º 881/93](https://diariodarepublica.pt/dr/detalhe/portaria/881-1993-659971), de 15 de Setembro.
+(Revogado.)
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 50/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/50-2008-246552), publicado em 2008-03-19.
