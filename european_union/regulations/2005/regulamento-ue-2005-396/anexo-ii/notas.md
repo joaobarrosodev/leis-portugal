@@ -2,8 +2,6 @@
 
 > 2,4-DB-código 1000000 exceto 1040000: soma de 2,4-DB e respetivos conjugados, expressa em 2,4-DB
 
-> Bentazona — código 1000000: Bentazona
-
 > Carbendazime — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
 
 Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º 26, 50 e 62, em que: Parlar n.º 26 = 2-endo, 3-exo, 5-endo, 6-exo, 8,8,10,10-octaclorobornano Parlar n.º 50 = 2-endo, 3-exo, 5-endo, 6-exo, 8,8,9,10,10-nonaclorobornano Parlar n.º 62 = 2,2,5,5,8,9,9,10,10,-nonaclorobornano
@@ -13,20 +11,6 @@ Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º
 > **Captana (R)**: A definição de resíduo para efeitos de controlo do cumprimento para os seguintes códigos é «a soma de captana e folpete»: 0130000; 0152000; 0153010; 0153030; 0154030; 0154040; 0231010; 0260010; 0260020;
 
 > Clordano — código 1000000: soma dos isómeros cis e trans e do oxiclordano, expressa em clordano
-
-> Clortalonil — código 1011000: Definição de resíduo para efeitos de controlo do cumprimento apenas como clortalonil
-
-> Clortalonil — código 1012000: Definição de resíduo para efeitos de controlo do cumprimento como SDS-3701
-
-> Clortalonil — código 1013000: Definição de resíduo para efeitos de controlo do cumprimento como SDS-3701
-
-> Clortalonil — código 1014000: Definição de resíduo para efeitos de controlo do cumprimento como SDS-3701
-
-> Clortalonil — código 1015000: Definição de resíduo para efeitos de controlo do cumprimento apenas como clortalonil
-
-> Clortalonil — código 1016000: Definição de resíduo para efeitos de controlo do cumprimento apenas como clortalonil
-
-> Clortalonil — código 1017000: Definição de resíduo para efeitos de controlo do cumprimento apenas como clortalonil
 
 > Clorprofame — código 0211000: clorprofame
 
@@ -71,10 +55,6 @@ Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º
 > Espiroxamina — código 1000000: ácido carboxílico da espiroxamina, expresso em espiroxamina
 
 > Fenemedifame — código 1000000: fenemedifame (N-(3-hidroxifenil)carbamato de metilo) (MHPC), expresso em fenemedifame
-
-> Procimidona - código 1000000:: vinclozolina, iprodiona, procimidona, soma dos compostos e de todos os metabolitos que contenham a fracção 3,5-dicloroanilina, expressa em 3,5-dicloroanilina
-
-> Propizamida — código 1000000: soma da propizamida e de todos os metabolitos que contenham a fracção ácido 3,5-diclorobenzóico, expressa em propizamida
 
 > Tiabendazol — código 1000000: soma do tiabendazol e do 5-hidroxitiabendazol
 
