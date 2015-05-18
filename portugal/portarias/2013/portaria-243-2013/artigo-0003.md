@@ -4,16 +4,18 @@
 
 a) A concessão e extinção da licença de produção dos centros eletroprodutores com capacidade máxima instalada superior a 10 MVA;
 
-b) A escolha e promoção dos procedimentos concursais ou outros similares para a atribuição de ponto de receção, bem como aprovação dos respetivos regulamentos e peças procedimentais;
+b) A escolha e promoção dos procedimentos concursais ou outros similares para a atribuição de reserva de capacidade de injeção na RESP, bem como aprovação dos respetivos regulamentos e peças procedimentais;
 
-c) Representar o Estado na assinatura do contrato de atribuição de capacidade de injeção de potência na RESP, nos termos da presente portaria e da portaria referida no n.º 2 do artigo 1.º;
+c) Representar o Estado na assinatura do contrato de atribuição de reserva de capacidade de injeção de potência na RESP, nos termos da presente portaria e da portaria referida no n.º 2 do artigo 1.º;
 
 d) Decidir as propostas de redução das tarifas aplicáveis, nos casos e condições previstas na presente portaria.
 
-2 - A concessão e extinção da licença de produção dos centros eletroprodutores com capacidade máxima instalada igual ou inferior a 10 MVA, bem como a atribuição de ponto de receção, de autorização para exploração em regime experimental, de autorização para alteração e a atribuição da licença de exploração de todos os centros eletroprodutores são da competência do diretor-geral da Direção-Geral de Energia e Geologia (DGEG).
+2 - A concessão e extinção da licença de produção dos centros eletroprodutores com capacidade máxima instalada igual ou inferior a 10 MVA, bem como a atribuição de autorização para exploração em regime experimental, de autorização para alteração, a atribuição da licença de exploração e a aceitação da comunicação prévia com prazo de todos os centros eletroprodutores são da competência do diretor-geral da Direção-Geral de Energia e Geologia (DGEG).
 
 3 - Cabe ainda ao diretor-geral da DGEG:
 
 a) Exercer as competências de entidade coordenadora do licenciamento, cabendo-lhe a instrução e condução dos procedimentos de atribuição, alteração, transmissão e extinção de pontos de receção, de licenças e autorizações previstas nos números anteriores;
 
 b) Representar o Estado na assinatura do contrato de atribuição de capacidade de injeção de potência na RESP, nos casos em que esta representação não caiba ao membro do Governo responsável pela área da energia, nos termos da presente portaria.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 133/2015 - Diário da República n.º 94/2015, Série I de 2015-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/133-2015-67212154), em vigor a partir de 2015-05-18

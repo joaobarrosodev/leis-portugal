@@ -14,17 +14,17 @@
 
 ### Capítulo II — Do ponto de receção na RESP
 
-[Artigo 5.º — Procedimento de atribuição de ponto de receção](artigo-0005.md)
+[Artigo 5.º — Procedimento de atribuição de reserva de capacidade de injeção na RESP](artigo-0005.md)
 
 [Artigo 6.º — Contrato de atribuição de capacidade de injeção de potência na RESP](artigo-0006.md)
 
-[Artigo 7.º — Pedido de atribuição do ponto de receção](artigo-0007.md)
+[Artigo 7.º — Pedido de informação sobre a existência de capacidade de injeção na RESP](artigo-0007.md)
 
 [Artigo 8.º — Verificação liminar](artigo-0008.md)
 
-[Artigo 9.º — Consulta ao operador da RESP](artigo-0009.md)
+[Artigo 9.º — Pronúncia do operador da RESP](artigo-0009.md)
 
-[Artigo 10.º — Decisão do pedido de atribuição de ponto de receção](artigo-0010.md)
+[Artigo 10.º — Reserva de ponto de receção](artigo-0010.md)
 
 ### Capítulo III — Licença de produção
 
@@ -62,6 +62,10 @@
 
 [Artigo 25.º — Alteração](artigo-0025.md)
 
+[Artigo 25.º-A — Desconto à tarifa](artigo-0025-a.md)
+
+[Artigo 25.º-B — Determinação do desconto à tarifa](artigo-0025-b.md)
+
 [Artigo 26.º — Mudança de tecnologia](artigo-0026.md)
 
 [Artigo 27.º — Reforço da potência instalada](artigo-0027.md)
@@ -84,6 +88,18 @@
 
 [Artigo 35.º — Centros eletroprodutores instalados ou a instalar](artigo-0035.md)
 
+[Artigo 35.º-A — Mudança de tecnologia dos centros eletroprodutores instalados ou a instalar](artigo-0035-a.md)
+
+[Artigo 35.º-B — Mudança de fonte primária de energia renovável utilizada pelos centros eletroprodutores instalados ou a instalar](artigo-0035-b.md)
+
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — (Artigos 7.º, 12.º e 21.º)
+
+[A — Elementos instrutórios do pedido de atribuição de ponto de receção para efeitos do disposto no artigo 7.º da presente portaria](anexo-i/a.md)
+
+[B — Elementos instrutórios do pedido de atribuição da licença de produção para efeitos do disposto no artigo 12.º da presente portaria](anexo-i/b.md)
+
+[C — Elementos instrutórios do pedido de atribuição da licença de exploração para efeitos do disposto no artigo 21.º da presente portaria](anexo-i/c.md)

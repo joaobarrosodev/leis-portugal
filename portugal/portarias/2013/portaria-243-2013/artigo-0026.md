@@ -11,3 +11,5 @@ a) A mudança não seja suscetível de implicar alterações significativas do m
 b) Otimização dos investimentos associados à exploração do centro eletroprodutor e sua eficiência;
 
 c) Minimização dos impactos ambientais ou sobre o território.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 133/2015 - Diário da República n.º 94/2015, Série I de 2015-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/133-2015-67212154), em vigor a partir de 2015-05-18
