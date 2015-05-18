@@ -8,9 +8,11 @@ b) Representantes designados pelas instituições científicas e especialistas d
 
 c) Representantes designados pelos serviços da administração central, câmaras municipais, juntas de freguesia e organizações não governamentais de ambiente.
 
-2 - A composição dos conselhos estratégicos é fixada no diploma de criação ou reclassificação da respetiva área protegida, não podendo ultrapassar um máximo de 15 elementos.
+d) Representantes designados pelas entidades associativas e empresariais dos setores de atividade socioeconómica considerados relevantes no contexto da área protegida.
 
-3 - No caso das áreas protegidas criadas ou reclassificadas até 1 de maio de 2007, os representantes das entidades referidas nas alíneas b) e c) do n.º 1 são os previstos para o conselho consultivo no respetivo diploma de criação ou reclassificação.
+2 - Os membros referidos na alínea d) do número anterior não podem ser em número superior a metade do total de elementos que compõem o conselho estratégico.
+
+3 - A designação dos membros de cada conselho estratégico efetua-se mediante despacho do membro do Governo responsável pela área da conservação da natureza e biodiversidade.
 
 4 - Compete aos conselhos estratégicos:
 
@@ -24,4 +26,8 @@ d) Apreciar os relatórios científicos e culturais sobre o estado da área prot
 
 e) Apreciar e dar parecer sobre qualquer assunto com interesse para a área protegida.
 
-5 - Nas reuniões do conselho consultivo podem acompanhar o representante do ICNF, I. P., sem direito a voto, mais duas pessoas, cuja presença seja considerada necessária para esclarecimento dos assuntos em apreciação.
+5 - Nas reuniões dos conselhos estratégicos podem acompanhar o representante do ICNF, I. P., sem direito a voto, mais duas pessoas, cuja presença seja considerada necessária para esclarecimento dos assuntos em apreciação.
+
+6 - Os membros dos conselhos estratégicos não têm, pelo exercício destas funções, direito a receber qualquer remuneração ou abono.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2015 - Diário da República n.º 92/2015, Série I de 2015-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2015-67198365), em vigor a partir de 2015-05-18
