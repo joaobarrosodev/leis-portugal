@@ -40,6 +40,6 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
-[ANEXO I — Limites da Reserva Natural](anexo-i/anexo.md)
+[ANEXO I — Limites da Reserva Natural do Paul do Boquilobo](anexo-i/anexo.md)
 
-## ANEXO II — [(ver documento original)](https://files.diariodarepublica.pt/1s/1997/11/269b00/63076311.pdf)
+## ANEXO II — [(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2005/03/058b00/25702572.pdf)
