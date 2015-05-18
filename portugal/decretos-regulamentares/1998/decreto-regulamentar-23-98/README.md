@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-10-14 | Decreto Regulamentar n.º 23/98 |
+| 2015-05-18 | Decreto-Lei n.º 78/2015 e mais 1 ato |
