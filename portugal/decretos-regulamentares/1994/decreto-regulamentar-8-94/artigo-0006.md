@@ -33,3 +33,5 @@ o) O Instituto Português de Investigação Marítima.
 2 - Os representantes das entidades referidas no número anterior são nomeados por despacho do Ministro do Ambiente e Recursos Naturais, sob proposta dos membros do Governo competentes.
 
 3 - O conselho consultivo reúne, ordinariamente, duas vezes por ano e, extraordinariamente, sempre que convocado pelo presidente, por sua iniciativa ou a solitação de, pelo menos, dois terços dos seus membros.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78/2015 - Diário da República n.º 92/2015, Série I de 2015-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2015-67198365), em vigor a partir de 2015-05-18
