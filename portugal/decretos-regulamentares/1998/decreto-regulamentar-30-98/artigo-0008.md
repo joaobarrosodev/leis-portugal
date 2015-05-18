@@ -33,3 +33,5 @@ o) Instituições representativas dos interesses sócio-económicos com interven
 2 - O conselho consultivo poderá ouvir outras entidades representativas com intervenção na área da Reserva Natural, nomeadamente a Direcção Regional de Agricultura do Ribatejo e Oeste, participando nas reuniões com estatuto de observador, nos termos do regulamento interno.
 
 3 - O conselho consultivo reúne ordinariamente duas vezes por ano e extraordinariamente sempre que convocado pelo presidente, por sua iniciativa ou por solicitação de, pelo menos, um terço dos seus membros.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78/2015 - Diário da República n.º 92/2015, Série I de 2015-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2015-67198365), em vigor a partir de 2015-05-18
