@@ -42,4 +42,4 @@
 
 [ANEXO I — Limites da Reserva Natural](anexo-i/anexo.md)
 
-## ANEXO II — [(ver documento original)](https://files.diariodarepublica.pt/1s/1997/11/266b00/62466249.pdf)
+[ANEXO II — (ver planta no documento original)](anexo-ii/anexo.md)
