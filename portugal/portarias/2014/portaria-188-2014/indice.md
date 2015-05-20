@@ -16,7 +16,7 @@
 
 ### Capítulo II — Intervenção
 
-[Artigo 6.º — Modalidades de intervenção](artigo-0006.md)
+[Artigo 6.º — Intervenção Social](artigo-0006.md)
 
 ### Capítulo III — Funcionamento e Organização
 
@@ -51,3 +51,5 @@
 [Artigo 17.º — Adequação progressiva](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)
