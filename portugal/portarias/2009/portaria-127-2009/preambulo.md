@@ -11,5 +11,3 @@ Com a criação dos GIP, o Governo cumpre, igualmente, um compromisso que assumi
 Assim:
 
 Ao abrigo do disposto no Decreto-Lei n.º 132/99, de 21 de Abril, manda o Governo, pelo Secretário de Estado do Emprego e da Formação Profissional, o seguinte:
-
-> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 298/2010 - Diário da República n.º 106/2010, Série I de 2010-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/298-2010-332681), em vigor a partir de 2010-06-02

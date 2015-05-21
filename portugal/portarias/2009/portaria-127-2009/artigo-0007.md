@@ -17,3 +17,5 @@ e) A habilitação e a experiência profissional dos animadores;
 f) A progressiva integração do GIP na entidade promotora e a potencial autonomia técnica e financeira;
 
 g) A avaliação do cumprimento dos objectivos contratualmente definidos, no caso de candidatura a nova autorização de funcionamento por parte de entidade promotora a quem tenha sido autorizada um GIP.
+
+> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 140/2015 - Diário da República n.º 97/2015, Série I de 2015-05-20](https://diariodarepublica.pt/dr/detalhe/portaria/140-2015-67250220), em vigor a partir de 2015-05-21

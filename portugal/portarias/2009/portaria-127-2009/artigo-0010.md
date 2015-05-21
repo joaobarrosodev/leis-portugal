@@ -13,3 +13,5 @@ d) Divulgação de ofertas de emprego e formação profissional;
 e) Promoção de informações e contactos entre os animadores, aos níveis adequados, para aperfeiçoamento da respectiva actividade.
 
 2 - A Agência Nacional para a Qualificação, I. P., concede apoios técnicos ao GIP, compreendendo, nomeadamente, a divulgação de ofertas de qualificação para jovens e adultos e dos perfis profissionais constantes do Catálogo Nacional de Qualificações.
+
+> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 140/2015 - Diário da República n.º 97/2015, Série I de 2015-05-20](https://diariodarepublica.pt/dr/detalhe/portaria/140-2015-67250220), em vigor a partir de 2015-05-21

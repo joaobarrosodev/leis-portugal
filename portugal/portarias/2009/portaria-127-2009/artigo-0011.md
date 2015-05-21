@@ -13,3 +13,5 @@ a) 24 vezes o IAS, no primeiro ano de funcionamento;
 b) 20 vezes o IAS, no segundo ano de funcionamento.
 
 5 - Se o GIP funcionar a tempo parcial, os limites do subsídio não reembolsável referidos no número anterior são reduzidos para metade.
+
+> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 140/2015 - Diário da República n.º 97/2015, Série I de 2015-05-20](https://diariodarepublica.pt/dr/detalhe/portaria/140-2015-67250220), em vigor a partir de 2015-05-21
