@@ -13,3 +13,7 @@ d) A necessidade de adaptar as metas estabelecidas para as espécies produtoras 
 e) A integração do sector florestal no esforço nacional de equilíbrio económico-financeiro, com o enquadramento dado pelo Programa de Assistência Económica e Financeira a Portugal;
 
 f) A reestruturação dos serviços públicos responsáveis pelo ordenamento e gestão florestal, com a criação do Instituto da Conservação da Natureza e das Florestas, I.P. (ICNF, I.P.), no âmbito do Plano de Redução e Melhoria da Administração Central (PREMAC).
+
+g) O aprofundamento dos objetivos específicos e operacionais e dos seus indicadores, resultante da Estratégia Nacional para as Florestas, aprovada pela Resolução do Conselho de Ministros n.º 6-B/2015, de 4 de fevereiro, que constitui a primeira atualização da Estratégia aprovada pela Resolução do Conselho de Ministros n.º 114/2006, de 15 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 141/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/portaria/141-2015-67250269), em vigor a partir de 2015-05-22, produz efeitos a partir de 2015-02-07
