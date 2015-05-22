@@ -22,11 +22,11 @@ f) «Cabeça natural» as unidades animais presentes na exploração, num determ
 
 g) «Capacidade» o limite de animais, de uma ou mais espécies, expresso em cabeças naturais ou o equivalente em cabeças normais, que a exploração, o núcleo de produção, o centro de agrupamento ou o entreposto está autorizado a deter, num dado momento, em função das condições expressas no processo de autorização da atividade;
 
-h) «Centro de agrupamento» os locais tais como centros de recolha, feiras e mercados, exposições, concursos pecuários, onde são agrupados animais provenientes de diferentes explorações com vista ao comércio, exposição ou outras atividades não produtivas;
+h) «Centro de Agrupamento» os locais tais como centros de recolha, feiras e mercados com exceção dos mercados locais de produtores, exposições, concursos pecuários, onde são agrupados animais provenientes de diferentes explorações com vista ao comércio, exposição ou outras atividades não produtivas;
 
 i) «Controlo prévio» o processo tendente à obtenção de autorização para o exercício da atividade pecuária e que integra, nomeadamente, as condições de bem-estar, higiene e sanidade animal, o plano de gestão de efluentes pecuários e dos subprodutos da exploração, quando exigível, bem como os requisitos ambientais a que está por lei obrigado;
 
-j) «Detenção Caseira» a detenção, por pessoas singulares ou coletivas, de um número reduzido de animais de espécies pecuárias não cinegéticas, sendo, no âmbito do presente decreto-lei, isenta de licenciamento NREAP, e sujeita a registo prévio no Sistema Nacional de Identificação e Registo Animal (SNIRA) através do sistema de informação de gestão do NREAP (SI REAP), antes do início de atividade, considerando-se que a posse desses animais tem o objetivo de lazer ou abastecimento do seu detentor, com os limites estabelecidos no anexo II ao presente decreto-lei, que dele faz parte integrante;
+j) «Detenção Caseira» a detenção, por pessoas singulares ou coletivas, de um número reduzido de animais de espécies pecuárias não cinegéticas, sendo, no âmbito do presente decreto-lei, isenta de licenciamento NREAP, e sujeita a registo prévio no Sistema Nacional de Identificação e Registo Animal (SNIRA) através do sistema de informação de gestão do NREAP (SI REAP), antes do início de atividade, considerando-se que a posse desses animais tem o objetivo de lazer ou abastecimento do seu detentor com exceção das aves e leporídeos que poderão ser comercializados nos mercados locais de produtores, com os limites estabelecidos no anexo ii ao presente decreto-lei, que dele faz parte integrante;
 
 k) «Efetivo pecuário» o número de animais mantidos numa exploração num dado momento ou período de tempo e que deve ser expresso em cabeças naturais, por espécie;
 
@@ -73,3 +73,5 @@ ee) «Sistema de gestão de segurança e saúde do trabalho» o sistema que poss
 ff) «Titular» a pessoa singular ou coletiva habilitada ao exercício de uma atividade pecuária, ou atividade complementar às atividades pecuárias, por um título bastante;
 
 gg) «Título de exploração» o documento que habilita ao exercício de atividade pecuária uma exploração, entreposto, centro de agrupamento ou uma unidade autónoma de gestão de efluentes pecuários, sujeita ao regime de declaração prévia ou de registo, previstos no NREAP.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 85/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2015-67250270), em vigor a partir de 2015-05-22
