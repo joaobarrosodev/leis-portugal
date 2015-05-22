@@ -1,0 +1,7 @@
+###### Artigo 22.º-A — Pagamento de um montante suplementar do pré-financiamento inicial a programas operacionais apoiados pela IEJ
+
+1. Para além do montante de pré-financiamento inicial pago nos termos do artigo 134.º, n.º 1, alínea b), do Regulamento (UE) n.º 1303/2013, deve ser pago, em 2015, um montante suplementar do pré-financiamento inicial a partir da dotação específica da IEJ a todos os programas operacionais apoiados pela IEJ, independentemente das modalidades de programação previstas no artigo 18.º do presente regulamento, a fim de aumentar para 30 % a taxa de pré-financiamento inicial a partir da dotação específica da IEJ («montante suplementar do pré-financiamento inicial»).
+
+2. Para efeitos do cálculo do montante suplementar do pré-financiamento inicial, devem ser deduzidos os montantes pagos a partir da dotação específica da IEJ aos programas operacionais, nos termos do artigo 134.º, n.º 1, alínea b), do Regulamento (UE) n.º 1303/2013.
+
+3. Se, até 23 de maio de 2016, um Estado-Membro não tiver apresentado pedidos de pagamentos intermédio nos quais a contribuição da União a título da IEJ corresponda pelo menos a 50 % do montante suplementar do pré-financiamento inicial, esse Estado-Membro deve reembolsar à Comissão o montante suplementar total do pré-financiamento inicial pago em aplicação do n.º 1. Este reembolso não afeta a contribuição para o programa operacional em questão a título da dotação específica da IEJ.

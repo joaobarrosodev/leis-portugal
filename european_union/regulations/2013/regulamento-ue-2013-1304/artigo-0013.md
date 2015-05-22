@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Elegibilidade das despesas
 
-1. O FSE apoia a despesas elegíveis que, conforme referido no o artigo 120.º, n.º 2, alínea b), do Regulamento (UE) n.º 1303/2013, podem incluir recursos financeiros para os quais contribuem coletivamente empregadores e trabalhadores.
+1. O FSE apoia despesas elegíveis que, conforme referido no artigo 120.º, n.º 2, alínea b), do Regulamento (UE) n.º 1303/2013, podem incluir recursos financeiros para os quais contribuem coletivamente empregadores e trabalhadores.
 
 2. O FSE pode prestar apoio a despesas efetuadas com operações realizadas fora da zona abrangida pelo do programa, mas no âmbito da União, desde que estejam preenchidas cumulativamente as seguintes condições:
 
