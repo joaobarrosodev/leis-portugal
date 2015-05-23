@@ -34,7 +34,7 @@ Além disso, as zonas também podem ser elegíveis para pagamentos ao abrigo do 
 
 O cumprimento destas condições é assegurado ao nível UAL 2 ou ao nível de uma unidade local claramente delineada que abranja uma única zona geográfica contígua inequívoca com uma identidade económica e administrativa definível. Ao delimitar as zonas abrangidas pelo presente número, os Estados-Membros procedem a um ajustamento preciso, tal como descrito no artigo 32.º, n.º 3. As zonas consideradas elegíveis nos termos do presente número são tidas em conta para calcular o limite de 10 % referido no segundo parágrafo.
 
-Em derrogação, o primeiro parágrafo não se aplica aos Estados-Membros cujo território é considerado, na totalidade, como zona afetada por desvantagens específicas, nos termos dos Regulamentos (CE) n.º 1698/2005 e (CE) n.º 1257/1999.
+Em derrogação, o segundo parágrafo não se aplica aos Estados-Membros cujo território é considerado, na totalidade, como zona afetada por desvantagens específicas, nos termos dos Regulamentos (CE) n.º 1698/2005 e (CE) n.º 1257/1999.
 
 5. Os Estados-Membros juntam aos seus programas de desenvolvimento rural:
 

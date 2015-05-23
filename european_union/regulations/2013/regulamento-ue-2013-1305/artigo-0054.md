@@ -14,7 +14,7 @@ c) Informar o público em geral e os potenciais beneficiários sobre a política
 
 d) Fomentar a inovação na agricultura, na produção alimentar, nas florestas e nas zonas rurais.
 
-3. O apoio do FEADER previsto no artigo 51.º, n.º 3, é concedido para:
+3. O apoio do FEADER previsto no artigo 51.º, n.º 2, é concedido para:
 
 a) As estruturas necessárias ao funcionamento da rede;
 
@@ -24,7 +24,7 @@ i) atividades relativas à recolha de exemplos de projetos que abrangem todas as
 
 ii) atividades relativas à facilitação dos intercâmbios temáticos e analíticos entre as partes interessadas no desenvolvimento rural, bem como a partilha e divulgação dos resultados,
 
-iii) atividades relativas à prestação de formação e fornecimento de ligação em rede destinadas aos grupos de ação local e, em especial, assistência técnica à cooperação interterritorial e transnacional, facilitação da cooperação entre os grupos de ação local e procura de parceiros para a medida referida no artigo 36.º,
+iii) atividades relativas à prestação de formação e fornecimento de ligação em rede destinadas aos grupos de ação local e, em especial, assistência técnica à cooperação interterritorial e transnacional, facilitação da cooperação entre os grupos de ação local e procura de [**►C1**](http://publications.europa.eu/resource/celex/32013R1305R%2801%29) parceiros para a medida referida no artigo 35.º,**◄**
 
 iv) atividades relativas ao fornecimento de ligação em rede para os conselheiros e serviços de apoio à inovação;
 

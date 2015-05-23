@@ -4,9 +4,9 @@
 
 2. A contribuição do FEADER é calculada com base no montante das despesas públicas elegíveis.
 
-3. Os programas de desenvolvimento rural estabelecem uma taxa única de contribuição do FEADER aplicável a todas as medidas. Se for caso disso, é estabelecida uma outra taxa de contribuição do FEADER para as regiões menos desenvolvidas, para as regiões ultraperiféricas e para as ilhas menores do mar Egeu na aceção do Regulamento (CEE) n.º 2019/93, bem como para as regiões em transição. A taxa máxima de contribuição do FEADER é de:
+[**►C1**](http://publications.europa.eu/resource/celex/32013R1305R%2801%29) 3. Os programas de desenvolvimento rural estabelecem uma taxa única de contribuição do FEADER aplicável a todas as medidas. Se for caso disso, é estabelecida uma outra taxa de contribuição do FEADER para as regiões menos desenvolvidas, para as regiões ultraperiféricas e para as ilhas menores do mar Egeu na aceção do Regulamento (UE) n.º 229/2013, bem como para as regiões em transição.**◄** A taxa máxima de contribuição do FEADER é de:
 
-a) 85 % das despesas públicas elegíveis nas regiões menos desenvolvidas, nas regiões ultraperiféricas e nas ilhas menores do mar Egeu na aceção do Regulamento (CEE) n.º 2019/93;
+a) 85 % das despesas públicas elegíveis nas regiões menos desenvolvidas, nas regiões ultraperiféricas, e nas ilhas menores do mar Egeu na aceção do Regulamento (UE) n.º 229/2013;
 
 b) 75 % das despesas públicas elegíveis em todas as regiões cujo PIB per capita no período de 2007-2013 tenha sido inferior a 75 % da média da UE-25 no período de referência, mas seja superior a 75 % da média do PIB da UE-27;
 
@@ -18,7 +18,7 @@ A taxa mínima de contribuição do FEADER é de 20 %.
 
 4. Em derrogação do n.º 3, a contribuição máxima do FEADER é:
 
-a) De 80 % para as medidas referidas nos artigos 14.º, 27.º e 35.º, para o desenvolvimento local LEADER referido no artigo 32.º do Regulamento (UE) n.º 1303/2013 e para as operações a título do artigo 19.º, n.º 1, alínea a), subalínea i). Essa taxa pode aumentar para um máximo de 90 % no que diz respeito aos programas das regiões menos desenvolvidas, das regiões ultraperiféricas, das ilhas menores do mar Egeu, na aceção do Regulamento (CEE) n.º 2019/93, e das regiões em transição a que se refere o n.º 3, alíneas b) e c);
+a) De 80 % para as medidas referidas nos artigos 14.º, 27.º e 35.º, para o desenvolvimento local LEADER referido no artigo 32.º do Regulamento (UE) n.º 1303/2013 e para as operações a título do artigo 19.º, n.º 1, alínea a), subalínea i). [**►C1**](http://publications.europa.eu/resource/celex/32013R1305R%2801%29) Essa taxa pode aumentar para um máximo de 90 % no que diz respeito aos programas das regiões menos desenvolvidas, das regiões ultraperiféricas, das ilhas menores do mar Egeu na aceção do Regulamento (UE) n.º 229/2013, e das regiões em transição a que se refere o n.º 3, alíneas b) e c);**◄**
 
 b) De 75 % para as operações que contribuem para os objetivos da atenuação e adaptação às alterações ambientais e climáticas nos termos do artigo 17.º, artigo 21, n.º 1, alíneas a) e b), artigos 28.º, 29.º, 30.º, 31.º e 34.º;
 
@@ -26,7 +26,7 @@ c) De 100 % para os instrumentos financeiros a nível da União referidos no art
 
 d) A taxa de contribuição aplicável à medida em causa aumentada em 10 pontos percentuais adicionais para as contribuições para os instrumentos financeiros referidos no artigo 38.º, n.º 1, alínea b), do Regulamento (UE) n.º 1303/2013;
 
-e) De 100 % para as operações financiadas pelos fundos transferidos para o FEADER em aplicação do artigo 7.º, n.º 2, e do artigo 14.º, n.º 1, do Regulamento (UE) n.º 1306/2013;
+e) De 100 % para as operações financiadas pelos fundos transferidos para o FEADER em aplicação do artigo 136.º-A, n.º 1, do Regulamento (CE) n.º 73/2009 e do artigo 7.º, n.º 2, e do artigo 14.º, n.º 1, do Regulamento (UE) n.º 1307/2013;
 
 f) 100 % para um montante de 100 milhões EUR, a preços de 2011, atribuído à Irlanda, para um montante de 500 milhões EUR, a preços de 2011, atribuído a Portugal, e para um montante de 7 milhões EUR, a preços de 2011, atribuído a Chipre, na condição de que esses Estados-Membros estejam a receber assistência financeira na aceção dos artigos 136.º e 143.º do TFUE em 1 de janeiro de 2014 ou, após essa data, até 2016, ano em que a aplicação desta disposição deve ser reavaliada;
 

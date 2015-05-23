@@ -8,7 +8,7 @@
 
 4. A repartição anual por Estado-Membro dos montantes referidos no n.º 1, após dedução do montante referido no n.º 2, consta do Anexo I.
 
-5. Os fundos transferidos por um Estado-Membro ao abrigo do artigo 14.º, n.º 2, do Regulamento (UE) n.º 1306/2013 são deduzidos dos montantes atribuídos a esse Estado-Membro nos termos do n.º 4.
+5. Os fundos transferidos por um Estado-Membro ao abrigo do artigo 14.º, n.º 2, do Regulamento (UE) n.º 1307/2013 são deduzidos dos montantes atribuídos a esse Estado-Membro nos termos do n.º 4.
 
 6. Os fundos transferidos para o FEADER em aplicação do artigo 136.º-A, n.º 1, do Regulamento (CE) n.º 73/2009 e do artigo 7.º, n.º 2, do Regulamento (UE) n.º 1307/2013, e os fundos transferidos para o FEADER em aplicação dos artigos 10.º-B, 136.º e 136.º-B do Regulamento (CE) n.º 73/2009, relativamente aos anos civis de 2013 e 2014, são igualmente incluídos na repartição anual a que se refere o n.º 4 do presente artigo.
 

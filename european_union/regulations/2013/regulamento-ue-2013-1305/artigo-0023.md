@@ -4,4 +4,4 @@
 
 2. Para efeitos do presente artigo, por "sistemas agroflorestais" entende-se os sistemas de utilização das terras que combinam as espécies arbóreas e a agricultura nas mesmas terras. Os Estados-Membros definem os números mínimo e máximo de árvores tendo em conta as condições edafoclimáticas e ambientais locais, as espécies florestais e a necessidade de garantir uma utilização sustentável das terras para fins agrícolas.
 
-3. O apoio é limitado à taxa máxima de apoio fixada no Anexo I.
+3. O apoio é limitado à taxa máxima de apoio fixada no Anexo II.

@@ -40,7 +40,7 @@ Artigo 38.º Fundos mutualistas para doenças dos animais e das plantas e para i
 
 Artigo 39.º Instrumento de estabilização dos rendimentos
 
-Medidas de particular interesse para restaurar, preservar e melhorar os ecossistemas dependentes da agricultura e das florestas
+Medidas de particular interesse para restaurar, preservar e melhorar os ecossistemas relacionados com a agricultura e as florestas
 
 e
 

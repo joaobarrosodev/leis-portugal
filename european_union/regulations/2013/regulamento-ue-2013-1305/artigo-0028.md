@@ -12,7 +12,7 @@
 
 6. Os pagamentos são concedidos anualmente e compensam os beneficiários, total ou parcialmente, pelos custos adicionais e a perda de rendimentos resultantes dos compromissos assumidos. Se necessário, podem também abranger os custos de transação até ao máximo de 20 % do prémio pago pelos compromissos ligados ao agroambiente e ao clima. Caso os compromissos sejam assumidos por agrupamentos de agricultores ou por agrupamentos de agricultores e outros gestores de terras, o nível máximo eleva-se a 30 %.
 
-Ao calcular os pagamentos referidos no primeiro parágrafo, os Estados-Membros deduzem o montante necessário para excluir o duplo financiamento das práticas referidas no artigo 43.º do Regulamento (UE) n.º 1306/2013.
+Ao calcular os pagamentos referidos no primeiro parágrafo, os Estados-Membros deduzem o montante necessário para excluir o duplo financiamento das práticas referidas no artigo 43.º do Regulamento (UE) n.º 1307/2013.
 
 Em casos devidamente justificados de operações relacionadas com a conservação ambiental, pode ser concedido apoio de montante fixo ou sob a forma de um pagamento único por unidade nos casos de compromissos de renúncia à utilização comercial das superfícies, calculado com base nos custos adicionais suportados e na perda de rendimentos.
 
@@ -32,4 +32,4 @@ b) Às condições aplicáveis aos compromissos respeitantes à criação de ra�
 
 c) À definição das operações elegíveis ao abrigo do n.º 9.
 
-11. A fim de assegurar que fique excluída a possibilidade de duplo financiamento, referido no n.º 6, segundo parágrafo, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º que estabeleçam os métodos de cálculo a utilizar, inclusive no caso de medidas equivalentes nos termos do artigo 43.º do Regulamento (UE) n.º 1306/2013.
+11. A fim de assegurar que fique excluída a possibilidade de duplo financiamento, referido no n.º 6, segundo parágrafo, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º que estabeleçam os métodos de cálculo a utilizar, inclusive no caso de medidas equivalentes nos termos do artigo 43.º do Regulamento (UE) n.º 1307/2013.

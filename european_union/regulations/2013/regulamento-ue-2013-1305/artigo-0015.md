@@ -30,7 +30,7 @@ f) Se pertinente, as normas de segurança no trabalho ou as que se relacionam co
 
 g) Aconselhamento específico aos agricultores que se instalam pela primeira vez.
 
-O aconselhamento pode abranger também outros elementos, nomeadamente as informações relacionadas com as medidas de atenuação e adaptação às alterações climáticas, a biodiversidade e a proteção dos recursos hídricos estabelecidas no Anexo I do Regulamento (UE) n.º 1307/2013, ou ainda questões ligadas ao desempenho económico e ambiental da exploração agrícola, incluindo os aspetos respeitantes à competitividade. Pode ainda ser extensivo ao desenvolvimento de cadeias de abastecimento curtas, à agricultura biológica e aos aspetos sanitários da criação de animais.
+[**►C1**](http://publications.europa.eu/resource/celex/32013R1305R%2801%29) O aconselhamento pode abranger também outras questões, nomeadamente informações relacionadas com as medidas de atenuação e adaptação às alterações climáticas, com a biodiversidade e com a proteção dos recursos hídricos, tal como estabelecido no Anexo I do Regulamento (UE) n.º 1306/2013, ou ainda questões ligadas ao desempenho económico e ambiental da exploração agrícola, incluindo os aspetos respeitantes à competitividade.**◄** Pode ainda ser extensivo ao desenvolvimento de cadeias de abastecimento curtas, à agricultura biológica e aos aspetos sanitários da criação de animais.
 
 5. O aconselhamento aos detentores de zonas florestais abrange, no mínimo, as obrigações pertinentes previstas nas Diretivas 92/43/CEE e 2009/147/CE e na Diretiva-Quadro da Água, podendo incidir igualmente em questões associadas ao desempenho económico e ambiental das explorações florestais.
 
@@ -38,4 +38,4 @@ O aconselhamento pode abranger também outros elementos, nomeadamente as informa
 
 7. Sempre que adequado e devidamente justificado, o aconselhamento pode ser parcialmente prestado em grupo, tendo em conta a situação de cada utilizador dos serviços de aconselhamento.
 
-8. O apoio previsto no n.º 1, alíneas a) e c), é limitado aos montantes máximos estabelecidos no Anexo I. O apoio previsto no n.º 1, alínea b), é degressivo ao longo de um período máximo de cinco anos a contar da sua criação.
+8. O apoio previsto no n.º 1, alíneas a) e c), é limitado aos montantes máximos estabelecidos no Anexo II. O apoio previsto no n.º 1, alínea b), é degressivo ao longo de um período máximo de cinco anos a contar da sua criação.

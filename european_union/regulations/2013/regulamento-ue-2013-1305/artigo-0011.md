@@ -2,7 +2,7 @@
 
 Os pedidos apresentados pelos Estados-Membros para alteração de programas são aprovados de acordo com os seguintes procedimentos:
 
-a) A Comissão toma uma decisão, por meio de atos de execução, sobre pedidos de alteração de programas respeitantes a:
+a) A Comissão toma uma decisão, por meio de atos de execução, sobre pedidos de alteração de programas respeitantes a uma ou várias das seguintes alíneas:
 
 i) uma alteração da estratégia do programa através de uma alteração superior a 50 % do objetivo quantificado ligado a um domínio;
 

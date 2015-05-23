@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | REGULAMENTO (UE) N. o 1310/2013 |
 | 2014-09-25 | REGULAMENTO DELEGADO (UE) N. o 994/2014 |
 | 2014-12-24 | REGULAMENTO DELEGADO (UE) N. o 1378/2014 |
+| 2015-05-23 | REGULAMENTO DELEGADO (UE) 2015/791 e mais 1 ato |

@@ -2,7 +2,7 @@
 
 1. Os pagamentos aos agricultores de zonas de montanha ou outras zonas sujeitas a condicionantes naturais ou outras condicionantes específicas são concedidos anualmente, por hectare de superfície agrícola, para os compensar pela totalidade ou parte dos custos adicionais e pela perda de rendimentos resultantes das limitações à produção agrícola na zona em causa.
 
-Os custos adicionais e a perda de rendimentos são calculados em relação a zonas que não são afetadas por condicionantes naturais ou outras condicionantes específicas, tendo em conta pagamentos efetuados nos termos do Título III, Capítulo 3, do Regulamento (UE) n.º 1307/2013.
+Os custos adicionais e a perda de rendimentos são calculados em relação a zonas que não são afetadas por condicionantes naturais ou outras condicionantes específicas, tendo em conta os pagamentos efetuados nos termos do Título III, Capítulo 4, do Regulamento (UE) n.º 1307/2013.
 
 Ao calcular os custos adicionais e a perda de rendimentos, os Estados-Membros podem, quando devidamente justificado, diferenciar o nível de pagamento para ter em conta:
 
