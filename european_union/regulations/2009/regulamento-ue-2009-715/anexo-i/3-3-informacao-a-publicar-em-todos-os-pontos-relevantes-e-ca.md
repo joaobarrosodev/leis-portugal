@@ -26,7 +26,7 @@ k) Capacidade total disponibilizada mediante a aplicação dos procedimentos de 
 
 l) As alíneas h) e k) são aplicáveis a partir de 1 de outubro de 2013.
 
-2. Em todos os pontos relevantes, as informações referidas no ponto 3.3.1, alíneas a), b) e d), devem ser publicadas com uma antecedência de, pelo menos, 18 meses.
+2. Em todos os pontos relevantes, as informações referidas no ponto 3.3.1, alíneas a), b) e d), devem ser publicadas com uma antecedência de, pelo menos, 24 meses.
 
 3. Em todos os pontos relevantes, os operadores de redes de transporte devem publicar permanentemente informações históricas sobre os requisitos do ponto 3.3.1, alíneas a) a g), em relação aos últimos cinco anos.
 
