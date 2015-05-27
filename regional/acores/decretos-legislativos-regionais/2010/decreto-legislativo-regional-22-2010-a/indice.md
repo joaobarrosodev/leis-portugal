@@ -142,4 +142,6 @@
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Pessoas singulares](anexo-i/anexo.md)
