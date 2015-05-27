@@ -8,7 +8,7 @@ i) o crânio, excluindo a mandíbula e incluindo o cérebro e os olhos, e a espi
 
 ii) a coluna vertebral, excluindo as vértebras do rabo, as apófises espinhosas e transversas das vértebras cervicais, torácicas e lombares, a crista mediana e as asas do sacro, mas incluindo os gânglios das raízes dorsais, dos animais com idade superior a 30 meses; e.
 
-iii) as amígdalas, os intestinos, desde o duodeno até ao recto, e o mesentério dos animais de qualquer idade;
+iii) as amígdalas, os últimos quatro metros do intestino delgado, o ceco e o mesentério dos animais de qualquer idade;
 
 b) No que se refere às espécies ovina e caprina:
 

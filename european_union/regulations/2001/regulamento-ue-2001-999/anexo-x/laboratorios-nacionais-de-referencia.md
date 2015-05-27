@@ -28,7 +28,7 @@ d) cooperar com o laboratório de referência da UE, o que inclui a participaç�
 
 Bélgica: CERVA-CODA-VARCentre d'Étude et de Recherches Vétérinaires et Agrochimiques, Centrum voor Onderzoek in Diergeneeskunde en Agrochemie, Veterinary and Agrochemical Research CentreGroeselenberg 99B-1180 Bruxelles
 
-Bulgária: Национален диагностичен научноизследователски ветеринарномедицински институт «Проф. Д-р Георги Павлов»Национална референтна лаборатория «Tрансмисивни спонгиформни енцефалопатии»бул. «Пенчо Славейков» 15София 1606(National Diagnostic Veterinary Research Institute «Prof. Dr. Georgi Pavlov», National Reference Laboratory for Transmissible Spongiform Encephalopathies, 15 Pencho Slaveykov Blvd., 1606 Sofia)
+Bulgária: Национален диагностичен научноизследователски ветеринарномедицински институт «Проф. Д-р Георги Павлов»Национална референтна лаборатория «Трансмисивни спонгиформни енцефалопатии»бул. «Пенчо Славейков» 15София 1606(National Diagnostic Veterinary Research Institute «Prof. Dr. Georgi Pavlov», National Reference Laboratory for Transmissible Spongiform Encephalopathies, 15 Pencho Slaveykov Blvd., 1606 Sofia)
 
 Croácia: Hrvatski veterinarski institutSavska Cesta 14310000 Zagreb
 
