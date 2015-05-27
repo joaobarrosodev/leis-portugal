@@ -88,6 +88,8 @@
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tabela de conversão em cabeças normais](anexo-i/anexo.md)
 
 [Anexo II — Área geográfica de aplicação do «Pagamento Natura»](anexo-ii/anexo.md)
