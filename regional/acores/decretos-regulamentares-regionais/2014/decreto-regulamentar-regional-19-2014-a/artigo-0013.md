@@ -48,4 +48,8 @@ b) 5% de incentivo não reembolsável, no caso dos projetos que obtenham a class
 
 10 - As majorações das taxas de comparticipação de incentivo não reembolsável nos concelhos a que se refere o n.º 3 do artigo 8.º do Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, podem ser objeto de regulamentação em decreto regulamentar próprio.
 
+11 - No caso de projetos com um investimento total superior a (euro) 15.000.000,00 (quinze milhões de euros) e inferior a (euro) 50.000.000,00 (cinquenta milhões de euros) pode ser atribuído um apoio financeiro, sob a forma de incentivo não reembolsável, de 45 % dos custos elegíveis, desde que sejam criados pelo menos cem postos de trabalho, os quais se devem manter afetos ao projeto de investimento por um período mínimo de cinco anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 11/2015/A - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2015-67332419), em vigor a partir de 2015-05-29
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 6/2015/A - Diário da República n.º 68/2015, Série I de 2015-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2015-66936947), em vigor a partir de 2015-04-09

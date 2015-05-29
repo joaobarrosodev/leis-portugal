@@ -47,3 +47,7 @@ r) Despesas com a criação e desenvolvimento de insígnias, marcas, coleções 
 s) O salário bruto antes de impostos e as contribuições obrigatórias para a segurança social, durante um período de tempo de dois anos, dos novos postos de trabalho criados com a realização do projeto de investimento, tendo por limite máximo mensal o valor correspondente a quatro vezes o salário mínimo regional, caso o posto de trabalho seja preenchido por um doutorado, a três vezes o salário mínimo regional, por trabalhador, caso o posto de trabalho seja preenchido por um licenciado, e uma vez e meia o salário mínimo regional, por trabalhador, caso o posto de trabalho seja preenchido por um não licenciado.
 
 2 - As despesas a que se referem as alíneas h), j) e k) do número anterior são apenas consideradas elegíveis para as PME.
+
+3 - As despesas a que se refere a alínea s) do n.º 1 não são consideradas elegíveis no caso dos projetos referidos no n.º 11 do artigo 13.º.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 11/2015/A - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2015-67332419), em vigor a partir de 2015-05-29
