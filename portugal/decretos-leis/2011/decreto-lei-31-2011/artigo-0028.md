@@ -1,7 +1,13 @@
 ###### Artigo 28.º — Receita dos concessionários
 
-1 - Constituem receita dos concessionários das salas de jogo do bingo fora dos casinos, as verbas correspondentes a 35 % da receita bruta da venda de cartões.
+1 - Nas salas de jogo do bingo instaladas fora dos casinos, constitui receita dos concessionários:
 
-2 - No caso das salas de bingo instaladas nos casinos, a parte da receita bruta da venda dos cartões não destinada a prémios constitui receita das respectivas empresas concessionárias, nos termos da legislação própria.
+a) No bingo tradicional, as verbas correspondentes a 35% da receita bruta resultante da venda de cartões de bingo;
 
-3 - Sem prejuízo do disposto no artigo anterior, os concessionários podem aumentar a percentagem da receita bruta a afectar a prémios, por redução do montante da receita que lhes é destinada nos termos do presente artigo.
+b) No bingo eletrónico, as verbas correspondentes a 32% da receita bruta resultante da venda de cartões de bingo eletrónico em todos os terminais de jogo.
+
+2 - Nas salas de jogo do bingo instaladas nos casinos, constitui receita dos concessionários a parte da receita bruta resultante da venda de cartões de bingo tradicional e de bingo eletrónico não destinada a prémios.
+
+3 - Sem prejuízo do disposto no artigo anterior, os concessionários podem aumentar a percentagem da receita bruta a afetar a prémios do jogo do bingo, em qualquer das suas modalidades, por redução do montante da receita que lhes é destinada nos termos do presente artigo, devendo, nesse caso, informar o Serviço de Regulação e Inspeção de jogos com, pelo menos, oito dias de antecedência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29

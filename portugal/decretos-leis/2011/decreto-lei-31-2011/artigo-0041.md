@@ -6,9 +6,9 @@ a) Tomar parte no jogo, directamente ou por interposta pessoa;
 
 b) Usar de meios fraudulentos na prática do jogo;
 
-c) Fazer empréstimos nas salas de jogo do bingo ou nos seus anexos;
+c) Fazer empréstimos aos jogadores;
 
-d) Vender cartões por preço superior ao seu valor facial;
+d) Vender cartões de bingo tradicional por preço superior ao seu valor facial ou cartões de bingo eletrónico por preço superior ao anunciado;
 
 e) Retenção em seu poder de cartões de jogo do bingo, cheques ou dinheiro cuja proveniência não possa ser justificada pelo desenrolar normal do jogo;
 
@@ -18,10 +18,12 @@ g) A violação do disposto no artigo 20.º;
 
 h) Solicitação de gratificações ou manifestação, por qualquer forma, do propósito de as obter;
 
-i) Permissão de acesso às salas em violação do disposto nos n.os 2 e 3 do artigo 15.º;
+i) Permitir o acesso às salas de jogo do bingo em violação do disposto nos n.os 1 e 3 do artigo 15.º;
 
-j) Ter participação, directa ou indirecta, nas receitas do jogo;
+j) Ter participação, direta ou indireta, nos prémios de jogo;
 
 l) A violação do dever de sigilo, previsto no artigo 23.º
 
 2 - A negligência e a tentativa são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29

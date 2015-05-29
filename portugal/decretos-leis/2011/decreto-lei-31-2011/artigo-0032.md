@@ -4,4 +4,6 @@
 
 2 - Quando a proibição for meramente preventiva ou cautelar, não pode exceder um ano e deve fundar-se em indícios suficientes de inconveniência da presença dos frequentadores nas salas de jogo do bingo.
 
-3 - As decisões tomadas pelo Serviço de Inspecção de Jogos do Turismo de Portugal, I. P., por força do disposto nos números anteriores, podem ser objecto de recurso para a Comissão de Jogos do Turismo de Portugal, I. P.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29

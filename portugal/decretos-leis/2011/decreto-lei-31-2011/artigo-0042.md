@@ -12,8 +12,12 @@ c) A falta de colaboração devida aos inspectores do Serviço de Inspecção de
 
 d) A entrada nas salas de jogo do bingo depois de determinada pelo Serviço de Inspecção de Jogos do Turismo de Portugal, I. P., a sua proibição.
 
-3 - Constitui contra-ordenação punível com coima de (euro) 30 a (euro) 200 a entrada nas salas de indivíduos menores de 18 anos ou de indivíduos que não estejam na posse dos documentos de identificação a que aludem os n.os 3 e 4 do artigo 15.º
+3 - Constitui contraordenação punível com coima de (euro) 30 a (euro) 200 a entrada nas salas de menores de
+
+18 anos ou de pessoas que não estejam na posse dos documentos de identificação a que aludem os n.os 1 e 4 do artigo 15.º
 
 4 - A reincidência em infracções da mesma natureza, em prazo não superior a um ano, constitui circunstância agravante.
 
 5 - A negligência e a tentativa são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29

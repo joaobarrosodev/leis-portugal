@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Âmbito](artigo-0001.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Jogo do bingo](artigo-0002.md)
 
@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Locais de exploração do jogo do bingo](artigo-0006.md)
 
-[Artigo 7.º — Concessão da exploração das salas de jogo do bingo](artigo-0007.md)
+[Artigo 7.º — Regime da concessão da exploração das salas de jogo do bingo](artigo-0007.md)
 
 [Artigo 8.º — Concurso público](artigo-0008.md)
 
@@ -28,13 +28,15 @@
 
 [Artigo 10.º — Requisitos de instalação](artigo-0010.md)
 
+[Artigo 10.º-A — Sistema técnico e de comunicações](artigo-0010-a.md)
+
 [Artigo 11.º — Início da exploração](artigo-0011.md)
 
 [Artigo 12.º — Outras actividades e programas de animação](artigo-0012.md)
 
 [Artigo 13.º — Publicidade](artigo-0013.md)
 
-[Artigo 14.º — Período de funcionamento](artigo-0014.md)
+[Artigo 14.º — Período e horário de funcionamento](artigo-0014.md)
 
 [Artigo 15.º — Condições de acesso às salas](artigo-0015.md)
 
@@ -64,7 +66,9 @@
 
 [Artigo 26.º — Inventário](artigo-0026.md)
 
-### Capítulo VI — Receitas
+### Capítulo VI — Regime fiscal e de afetação de receitas
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29
 
 [Artigo 27.º — Prémios](artigo-0027.md)
 
@@ -86,7 +90,7 @@
 
 [Artigo 35.º — Contabilidade especial do jogo do bingo](artigo-0035.md)
 
-[Artigo 36.º — Competências específicas do Serviço de Inspecção de Jogos do Turismo de Portugal, I. P.](artigo-0036.md)
+[Artigo 36.º — Poderes específicos do Serviço de Regulação e Inspeção de Jogos](artigo-0036.md)
 
 ### Capítulo VIII — Regime sancionatório
 
@@ -121,3 +125,5 @@
 [Artigo 50.º — Norma revogatória](artigo-0050.md)
 
 [Artigo 51.º — Entrada em vigor](artigo-0051.md)
+
+[Assinatura](assinatura.md)

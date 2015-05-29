@@ -1,7 +1,11 @@
 ###### Artigo 9.º — Caução
 
-1 - No âmbito dos concursos de concessão de exploração de salas de jogo do bingo, os adjudicatários prestam caução de valor correspondente a (euro) 250 por cada lugar previsto na lotação da sala de jogo de bingo objecto desse concurso público de concessão, de montante nunca inferior a (euro) 50 000.
+1 - A caução a prestar para garantia da outorga do contrato de concessão, do cumprimento de todas as obrigações legais e contratuais, incluindo o pagamento dos prémios e das sanções pecuniárias por que o concessionário seja responsável, bem como pela obrigação de entrega de todo o material e o equipamento de jogo em boas condições de funcionamento e de utilização no termo do prazo da concessão, é de valor correspondente a (euro) 250,00 por cada lugar previsto na lotação da sala de jogo de bingo objeto do concurso, de montante nunca inferior a (euro) 50 000,00.
 
-2 - A caução destina-se a garantir a outorga do contrato de concessão, bem como o bom cumprimento de todas as obrigações legais e contratuais, incluindo o pagamento dos prémios e das sanções pecuniárias por que o concessionário seja responsável, bem como pela obrigação de entrega de todo o material e o equipamento de jogo em boas condições de funcionamento e de utilização, no termo do prazo da concessão.
+2 - A caução prevista no número anterior deve obedecer aos modelos definidos pelo Serviço de Regulação e Inspeção de Jogos e ser prestada à ordem do Instituto do Turismo de Portugal, I.P. (Turismo de Portugal, I.P.), por depósito bancário ou por garantia bancária autónoma idónea e mobilizável em termos equivalentes àquele.
 
-3 - A caução prestada nos termos do presente artigo deve ser prestada a favor do Turismo de Portugal, I. P., por depósito em dinheiro ou em títulos emitidos ou garantidos pelo Estado, ou mediante garantia bancária ou seguro-caução.
+3 - Se a caução for utilizada ou, por qualquer motivo, se mostrar insuficiente, deve ser reforçada pelo concessionário no prazo de 30 dias, a contar da data da notificação para o efeito, efetuada pelo Serviço de Regulação e Inspeção de Jogos.
+
+4 - A falta de reforço da caução no prazo estabelecido confere ao Serviço de Regulação e Inspeção de Jogos o direito de aplicar penalidades, podendo o concedente resolver o contrato de concessão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29

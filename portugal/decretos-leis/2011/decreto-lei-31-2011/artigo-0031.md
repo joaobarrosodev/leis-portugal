@@ -2,20 +2,22 @@
 
 1 - As funções de inspecção e fiscalização do exercício da actividade de exploração do jogo do bingo por parte do Serviço de Inspecção de Jogos do Turismo de Portugal, I. P., compreendem, designadamente:
 
-a) A verificação do cumprimento das obrigações assumidas pelos concessionários de salas de jogo do bingo e das que incumbem aos seus representantes;
+a) A verificação do cumprimento das obrigações legais e contratuais por parte dos concessionários da exploração de salas de jogo do bingo, bem como das que incumbem aos seus representantes e trabalhadores;
 
-b) O funcionamento das salas de jogo;
+b) A verificação do bom estado de funcionamento do material e equipamento de jogo e da respetiva inventariação;
 
-c) O material e equipamento de jogo;
+c) A verificação do cumprimento das regras do jogo do bingo;
 
-d) A prática do jogo;
+d) A análise e auditoria à contabilidade especial do jogo e à escrita comercial dos concessionários;
 
-e) A observância do disposto no artigo 13.º no tocante à realização de publicidade;
+e) [Revogada];
 
-f) A contabilidade especial do jogo e a escrita comercial dos concessionários;
+f) [Revogada];
 
 g) A verificação do cumprimento das regras de liquidação, movimentação e distribuição das gratificações por parte da respectiva comissão de distribuição, bem como das obrigações tributárias relativas às mesmas;
 
 h) A verificação do cumprimento das obrigações tributárias em geral.
 
 2 - As competências atribuídas ao Serviço de Inspecção de Jogos do Turismo de Portugal, I. P., pelo número anterior, no que respeita à escrita comercial dos concessionários, às suas obrigações tributárias e ao cumprimento do que a lei impõe aos respectivos trabalhadores, não prejudicam as competências de outras entidades nesses domínios.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29

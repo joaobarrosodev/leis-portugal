@@ -2,14 +2,16 @@
 
 1 - Aos trabalhadores que prestam serviço nas salas de jogo do bingo é proibido:
 
-a) Tomar parte no jogo, directamente ou por interposta pessoa;
+a) Tomar parte em qualquer modalidade do jogo do bingo, diretamente ou por interposta pessoa;
 
-b) Fazer empréstimos nas salas de jogo do bingo ou nos seus anexos;
+b) Fazer empréstimos aos jogadores;
 
 c) Ter em seu poder cartões do jogo do bingo ou dinheiro cuja proveniência ou utilização não possam ser justificadas pelo normal funcionamento do jogo;
 
-d) Ter participação directa ou indirecta nas receitas do jogo;
+d) Ter participação direta ou indireta nos prémios do jogo;
 
 e) Solicitar gratificações ou manifestar, por qualquer modo, o propósito de as obter.
 
-2 - Para efeitos do disposto na alínea d) do número anterior, não se considera participação nas receitas do jogo a atribuição de retribuição variável em função das receitas brutas do jogo apuradas na respectiva sala, por decisão do concessionário e por conta das verbas que lhe estão legalmente afectas nos termos do disposto no artigo 28.º
+2 -(Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29

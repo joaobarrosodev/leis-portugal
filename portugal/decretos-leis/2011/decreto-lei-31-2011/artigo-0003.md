@@ -1,3 +1,7 @@
 ###### Artigo 3.º — Exploração e prática do jogo do bingo
 
-As normas relativas à exploração e à prática do jogo do bingo são de interesse e ordem públicos, cabendo à Comissão de Jogos do Instituto Turismo de Portugal, I. P. (Turismo de Portugal, I. P.), e ao director do Serviço de Inspecção de Jogos do Turismo de Portugal, I. P., no âmbito das respectivas atribuições, previstas no Decreto-Lei n.º 141/2007, de 27 de Abril, e na Portaria n.º 539/2007, de 30 de Abril, que aprovaram a orgânica e os estatutos do mesmo Instituto, respectivamente, emitir instruções relativas à exploração e prática do jogo do bingo, e ao exercício de actividades e programas de animação previstos no presente decreto-lei, no respeito daquelas normas.
+1 - As normas relativas à exploração e à prática do jogo do bingo são de interesse e ordem públicos, cabendo à entidade de controlo, inspeção e regulação emitir os regulamentos, as instruções e as orientações que se afigurem necessários ao seu cumprimento.
+
+2 - As funções de entidade de controlo, inspeção e regulação são exercidas pela comissão de jogos do Instituto do Turismo de Portugal, I.P. (comissão de jogos) e pelo Serviço de Regulação e Inspeção de Jogos do Instituto do Turismo de Portugal, I.P. (Serviço de Regulação e Inspeção de Jogos), nos termos previstos na lei orgânica deste instituto, aprovada pelo Decreto-Lei n.º 129/2012, de 22 de junho, alterado pelo Decreto-Lei n.º 66/2015.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29

@@ -1,15 +1,21 @@
 ###### Artigo 29.º — Receita do sector público
 
-1 - Quando os concessionários das salas de bingo não sejam clubes desportivos a parte da receita bruta não reservada a prémios nem a receita dos concessionários é consignada nos seguintes termos:
+1 - A parte da receita bruta resultante da venda dos cartões de bingo tradicional e de bingo eletrónico não reservada a prémios nem a receita dos concessionários é consignada nos seguintes termos:
 
-a) 10 % para o Instituto Português da Juventude, I. P.;
+a) No caso de os concessionários não serem clubes desportivos:
 
-b) 45 % para as entidades regionais de turismo em cuja área de jurisdição sejam geradas as receitas;
+i) 10% para o Instituto Português do Desporto e Juventude, I.P.;
 
-c) 45 % para o Turismo de Portugal, I. P.
+ii) 45 % para as entidades regionais de turismo em cuja área de jurisdição sejam geradas as receitas;
 
-2 - Quando os concessionários sejam clubes desportivos a parte da receita bruta não reservada a prémios nem a receita dos concessionários é consignada nos seguintes termos:
+iii) 45% para o Turismo de Portugal, I.P.;
 
-a) 75 % para o Instituto do Desporto de Portugal, I. P.;
+b) No caso de os concessionários serem clubes desportivos:
 
-b) 25 % para o Turismo de Portugal, I. P.
+i) 75% para o Instituto Português do Desporto e Juventude, I.P.;
+
+ii) 25% para o Turismo de Portugal, I.P..
+
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2015-67098358), em vigor a partir de 2015-05-29
