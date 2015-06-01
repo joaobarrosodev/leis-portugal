@@ -46,4 +46,6 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Valores limite de exposição profissional](anexo-i/anexo.md)

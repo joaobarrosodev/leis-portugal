@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Vigilância da saúde
 
-1 - Sem prejuízo do disposto no artigo 16.º do Decreto-Lei n.º 26/94, de 1 de Fevereiro, na redacção dada pela Lei n.º 7/95, de 29 de Março, e pelo Decreto-Lei n.º 109/2000, de 30 de Junho, o empregador deve assegurar a vigilância da saúde dos trabalhadores em relação aos quais o resultado da avaliação revele a existência de riscos, através de exames de saúde de admissão, periódicos e ocasionais, devendo em qualquer caso os primeiros ser realizados antes da exposição aos riscos.
+1 - Sem prejuízo do disposto em matéria de exames de saúde no regime jurídico da promoção da segurança e saúde no trabalho, o empregador deve assegurar a vigilância da saúde dos trabalhadores em relação aos quais o resultado da avaliação revele a existência de riscos, através de exames de saúde de admissão, periódicos e ocasionais, devendo em qualquer caso os primeiros ser realizados antes da exposição aos riscos.
 
 2 - A vigilância da saúde dos trabalhadores deve permitir a aplicação de medidas de saúde individuais, dos princípios e práticas da medicina do trabalho de acordo com os conhecimentos mais recentes, e incluir os seguintes procedimentos:
 
@@ -21,3 +21,5 @@ d) Rastreio de efeitos precoces e reversíveis.
 6 - Devem ser prestados aos trabalhadores informações e conselhos sobre a vigilância de saúde a que devem ser submetidos depois de terminar a exposição ao risco.
 
 7 - O empregador deve assegurar que o médico do trabalho participe ao Centro Nacional de Protecção contra os Riscos Profissionais todos os casos de cancro identificados como resultantes da exposição a um agente cancerígeno ou mutagénico durante o trabalho.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01
