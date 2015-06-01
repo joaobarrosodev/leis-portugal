@@ -2,46 +2,28 @@
 
 1 - São susceptíveis de implicar riscos para o património genético os agentes químicos, físicos e biológicos ou outros factores que possam causar efeitos genéticos hereditários, efeitos prejudiciais não hereditários na progenitura ou atentar contra as funções e capacidades reprodutoras masculinas ou femininas, designadamente os seguintes:
 
-a) As substâncias perigosas que, nos termos do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas, alterado pelo Regulamento (CE) n.º 790/2009, da Comissão, de 10 de agosto, e pelo Regulamento (UE) n.º 286/2011, da Comissão, de 10 de março, sejam classificadas numa ou mais das seguintes classes de perigo:
+a) Substâncias e misturas que preencham os critérios de classificação ao abrigo do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, numa ou em várias das seguintes classes e categorias de perigo com uma ou várias das seguintes advertências de perigo:
 
-i) Carcinogenicidade, categorias 1A, 1B ou 2;
+i) Carcinogenicidade, categorias 1A, 1B ou 2 (H350, H350i, H351);
 
-ii) Toxicidade reprodutiva, categorias 1A, 1B, 2 ou com efeitos sobre a lactação ou através dela;
+ii) Toxicidade reprodutiva, categorias 1A, 1B, ou 2 ou a categoria suplementar para efeitos sobre a lactação ou através dela (H360, H360D, H360FD, H360Fd, H360Df, H361, H361d, H361fd, H362);
 
-iii) Mutagenicidade em células germinativas, categorias 1A ou 1B;
+iii) Mutagenicidade em células germinativas, categorias 1A, 1B ou 2 (H340, H341);
 
-b) Até 31 de maio de 2015, as misturas perigosas que, nos termos do Decreto-Lei n.º 82/2003, de 23 de abril, alterado pelos Decretos-Leis n.os 63/2008, de 2 de abril, e 155/2013, de 5 de novembro, sejam classificadas como nocivas (Xn) e qualificadas por uma ou mais das seguintes advertências de risco:
+iv) Toxicidade para órgãos-alvo específicos após exposição única, categoria 1 ou 2 (H370, H371).
 
-i) 'R 40 - possibilidade de efeitos cancerígenos';
+b) [Revogada];
 
-ii) 'R 45 - pode causar cancro';
+c) [Revogada];
 
-iii) 'R 46 - pode causar alterações genéticas hereditárias';
-
-iv) 'R 49 - pode causar cancro por inalação';
-
-v) 'R 60 - pode comprometer a fertilidade';
-
-vi) 'R 61 - risco durante a gravidez com efeitos adversos na descendência';
-
-vii) 'R 62 - possíveis riscos de comprometer a fertilidade';
-
-viii) 'R 63 - possíveis riscos durante a gravidez de efeitos adversos na descendência';
-
-ix) 'R 64 - efeitos tóxicos na reprodução';
-
-c) A partir de 1 de junho de 2015, as misturas perigosas que, nos termos do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas, sejam classificadas numa ou mais das seguintes classes de perigo:
-
-i) Carcinogenicidade, categorias 1A, 1B ou 2;
-
-ii) Toxicidade reprodutiva, categorias 1A, 1B, 2 ou com efeitos sobre a lactação ou através dela;
-
-d) Mutagenicidade em células germinativas, categorias 1A ou 1B;
+d) [Revogada];
 
 e) As radiações ionizantes e as temperaturas elevadas;
 
 f) As bactérias da brucela, da sífilis, o bacilo da tuberculose e os vírus da rubéola (rubivírus), do herpes simplex tipos 1 e 2, da papeira, da síndrome de imunodeficiência humana (sida) e o toxoplasma.
 
 2 - Nas actividades em que os trabalhadores possam estar expostos a agentes susceptíveis de implicar riscos para o património genético, a presente lei, na parte em que seja mais favorável para a segurança e a saúde dos trabalhadores, prevalece sobre a aplicabilidade das medidas de prevenção e protecção previstas em legislação específica.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27

@@ -32,4 +32,6 @@ e) Actividades que envolvam trabalhadores de diversas empresas.
 
 8 - Constitui contra-ordenação leve a violação do disposto nos n.os 3, 4, 5 e 6.
 
+> Retificado pelo/a [Declaração de Retificação n.º 20/2014 - Diário da República n.º 61/2014, Série I de 2014-03-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2014-571613), em vigor a partir de 2014-02-27
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27

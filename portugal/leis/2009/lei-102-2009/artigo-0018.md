@@ -32,14 +32,16 @@ m) Os relatórios dos acidentes de trabalho referidos na alínea anterior.
 
 4 - A não aceitação do parecer previsto no n.º 1 quanto às matérias referidas nas alíneas e), f), g) e h) do mesmo número deve ser fundamentada por escrito.
 
-5 - As consultas, respetivas respostas e propostas previstas nos n.os 1 e 4 devem constar de registo em livro próprio organizado pela empresa, nomeadamente em suporte informático.
+5 - Decorrido o prazo referido no n.º 3 sem que o parecer tenha sido entregue ao empregador, considera-se satisfeita a exigência de consulta.
 
-6 - As consultas, respectivas respostas e propostas previstas nos n.os 1 e 4 devem constar de registo em livro próprio organizado pela empresa.
+6 - As consultas, respetivas respostas e propostas previstas nos n.os 1 e 4 devem constar de registo em livro próprio organizado pela empresa, nomeadamente em suporte informático.
 
 7 - Sem prejuízo do disposto nos números anteriores, o trabalhador e os seus representantes para a segurança e a saúde podem, a todo o tempo, apresentar propostas de modo a minimizar qualquer risco profissional.
 
 8 - Constitui contra-ordenação muito grave a violação do disposto no n.º 1.
 
 9 - Constitui contra-ordenação leve a violação do disposto nos n.os 2, 4 e 6.
+
+> Retificado pelo/a [Declaração de Retificação n.º 20/2014 - Diário da República n.º 61/2014, Série I de 2014-03-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2014-571613), em vigor a partir de 2014-02-27
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052), em vigor a partir de 2014-02-27
