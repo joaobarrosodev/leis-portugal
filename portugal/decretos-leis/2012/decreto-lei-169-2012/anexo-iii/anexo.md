@@ -9,3 +9,5 @@
 4 - A entidade coordenadora dos anexos mineiros e de pedreiras onde sejam exercidas atividades industriais exclusivamente para a beneficiação do material extraído é a entidade com atribuições e competências da respetiva atividade extrativa.
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

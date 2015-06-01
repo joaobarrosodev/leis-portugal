@@ -1,7 +1,17 @@
-###### Artigo 20.º — Objeto e âmbito do procedimento de autorização prévia individualizada
+###### Artigo 20.º — Objeto do procedimento
 
-1 - O procedimento previsto na presente subsecção destina-se a obter uma decisão integrada da entidade coordenadora, que confere ao requerente o direito a executar o projeto de instalação de estabelecimento industrial de tipo 1 em conformidade com as condições estabelecidas na decisão de instalação e, uma vez verificada tal conformidade através de vistoria, o direito a explorar o estabelecimento nas condições definidas no respetivo título de exploração.
+1 - O procedimento para a instalação e exploração de um estabelecimento industrial de tipo 1 envolve:
 
-2 - O procedimento previsto na presente subsecção aplica-se quando não estejam preenchidas as condições necessárias à adoção progressiva e incremental do procedimento de autorização prévia padronizada ou nos casos em que o requerente não opte por esse procedimento, nos termos do n.º 3 do artigo 26.º
+a) A obtenção das licenças, autorizações, aprovações, registos, pareceres ou outros atos permissivos ou não permissivos de que dependa a instalação ou exploração de estabelecimento industrial de tipo 1;
 
-3 - Por opção do requerente, o procedimento de avaliação de impacte ambiental relativo ao projeto de execução, bem como os procedimentos de notificação e de aprovação do relatório de segurança e de emissão de título ou informação prévia de utilização de recursos hídricos, quando aplicáveis, podem ser iniciados junto da entidade coordenadora e decorrer em simultâneo com o procedimento de autorização prévia individualizada.
+b) A emissão de um título digital de instalação, que titule o direito do requerente a executar o projeto de instalação de estabelecimento industrial de tipo 1;
+
+c) A realização de uma vistoria; e
+
+d) A emissão de um título digital de exploração, que titula o direito a explorar o estabelecimento industrial de tipo 1 nas condições definidas no respetivo título digital de exploração.
+
+2 - (Revogado).
+
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

@@ -37,3 +37,5 @@ a) Ser conduzida por uma ou mais entidades acreditadas para as áreas técnicas 
 b) Observar o disposto nos n.os 7 e 8.
 
 11 - A entidade responsável pela gestão do sistema de segurança alimentar comunica o resultado da vistoria à entidade coordenadora.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

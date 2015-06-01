@@ -1,15 +1,17 @@
-###### Artigo 47.º — Autorização prévia
+###### Artigo 47.º — Título digital de instalação de Zonas Empresariais Responsáveis
 
-1 - O pedido de autorização prévia de ZER é indeferido caso a DGAE verifique ter ocorrido, no âmbito da pronúncia das entidades públicas a que se refere o artigo 44.º, pelo menos uma das seguintes situações:
+1 - O título digital de instalação de ZER não é emitido caso se verifique ter ocorrido, no âmbito da pronúncia das entidades públicas a que se refere o artigo 44.º pelo menos uma das seguintes situações:
 
-a) Existência de declaração de impacte ambiental desfavorável;
+a) DIA desfavorável ou decisão de não conformidade ambiental do projeto de execução com a DIA inscrita no TUA;
 
-b) Decisão desfavorável da CCDR em razão da localização;
+b) (Revogada).
 
-c) Indeferimento de pedido de título de utilização de recursos hídricos;
+c) Indeferimento de pedido de título de utilização de recursos hídricos, inscrito no TUA;
 
 d) Parecer desfavorável do IMT, I. P., por incompatibilidade do projeto com a Rede Nacional de Plataformas Logísticas ou com as redes de transportes rodo e ferroviárias;
 
 e) Existência de parecer ou decisão negativa de natureza vinculativa por parte de quaisquer outras entidades de consulta obrigatória.
 
-2 - A decisão da DGAE sobre o pedido de autorização prévia pode ser proferida antes da decisão final no procedimento de título de utilização de recursos hídricos, que é apenas condição de atribuição do título de exploração da ZER.
+2 - O título digital de instalação de ZER pode ser emitido antes da decisão final no âmbito do procedimento de emissão do título de utilização de recursos hídricos, que é apenas condição de atribuição do título digital de exploração da ZER.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

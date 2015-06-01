@@ -12,4 +12,6 @@ d) Encerramento do estabelecimento e instalações.
 
 2 - As sanções previstas nas alíneas b), c) e d) do número anterior têm a duração máxima de dois anos, contados a partir da decisão condenatória definitiva.
 
-3 - As sanções acessórias previstas nas alíneas a), b) e c) do n.º 1, quando aplicadas a estabelecimentos industriais integrados no regime de autorização prévia, são publicitadas pela autoridade que aplicou a coima, a expensas do infrator.
+3 - As sanções acessórias previstas nas alíneas a), b) e c) do n.º 1, quando aplicadas a estabelecimentos industriais de tipo 1 são publicitadas pela autoridade que aplicou a coima, a expensas do infrator.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

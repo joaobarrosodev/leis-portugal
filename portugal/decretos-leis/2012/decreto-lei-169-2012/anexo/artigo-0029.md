@@ -37,3 +37,5 @@ b) Decisão desfavorável da CCDR em razão da localização.
 12 - Quando a instalação, ampliação ou alteração do estabelecimento industrial envolva a realização de uma operação urbanística sujeita a controlo prévio, o início da exploração depende da emissão de título de autorização de utilização emitido pela câmara municipal territorialmente competente ou de certidão comprovativa do respetivo deferimento tácito.
 
 13 - O requerente deve comunicar à entidade coordenadora a data do início da exploração já autorizada, com uma antecedência não inferior a cinco dias, dando esta conhecimento de tal facto a todas as entidades consultadas, bem como às entidades cuja consulta tenha sido dispensada ao abrigo do n.º 1 do artigo 28.º
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

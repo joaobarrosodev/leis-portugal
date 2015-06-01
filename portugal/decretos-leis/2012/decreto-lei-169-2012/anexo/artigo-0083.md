@@ -8,6 +8,8 @@
 
 4 - A entidade coordenadora profere a decisão sobre a reclamação no prazo máximo de 40 dias contados a partir da data em que a reclamação lhe é apresentada ou, no caso de haver lugar a consultas, nos 20 dias subsequentes à pronúncia ou ao termo do respetivo prazo.
 
-5 - A entidade coordenadora dá conhecimento da decisão à reclamante, ao industrial, às entidades consultadas e, no caso de reclamação relativa a estabelecimento situado em ZER, aos serviços regionais territorialmente competentes dos Ministérios da Economia e do Emprego e da Agricultura, do Mar, do Ambiente e do Ordenamento do Território.
+5 - A entidade coordenadora dá conhecimento da decisão ao reclamante, ao industrial, às entidades consultadas e no caso de reclamação relativa a estabelecimento industrial situado em ZER, ao IAPMEI, I. P.
 
-6 - A entidade coordenadora verifica, através de vistoria, o cumprimento das condições impostas na decisão sobre a reclamação, sendo aplicável, com as devidas adaptações, o disposto nos n.os 4 e 5 do artigo 36.º
+6 - A entidade coordenadora verifica, através de vistoria, o cumprimento das condições impostas na decisão sobre a reclamação, sendo aplicável, com as devidas adaptações, o disposto nos n.os 4 e 5 do artigo 36.º.»
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

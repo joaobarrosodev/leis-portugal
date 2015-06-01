@@ -44,13 +44,21 @@
 
 ### Capítulo II — Instrumentos técnicos de suporte ao SIR
 
-[Artigo 6.º — Plataforma eletrónica](anexo/artigo-0006.md)
+[Artigo 6.º — Balcão do empreendedor](anexo/artigo-0006.md)
 
-[Artigo 7.º — Cadastro eletrónico](anexo/artigo-0007.md)
+[Artigo 6.º-A — Títulos digitais](anexo/artigo-0006-a.md)
+
+[Artigo 7.º — Sistema de informação dos estabelecimentos industriais](anexo/artigo-0007.md)
+
+[Artigo 7.º-A — Entidade responsável](anexo/artigo-0007-a.md)
+
+[Artigo 7.º-B — Dados recolhidos](anexo/artigo-0007-b.md)
+
+[Artigo 7.º-C — Modo de recolha](anexo/artigo-0007-c.md)
 
 [Artigo 8.º — Condições técnicas padronizadas](anexo/artigo-0008.md)
 
-[Artigo 9.º — Informação de apoio](anexo/artigo-0009.md)
+[Artigo 9.º — Apoio à aplicação do Sistema da Indústria Responsável](anexo/artigo-0009.md)
 
 [Artigo 10.º — Entidades acreditadas](anexo/artigo-0010.md)
 
@@ -64,7 +72,9 @@
 
 [Artigo 12.º — Regimes procedimentais para instalação e exploração de estabelecimento industrial](anexo/artigo-0012.md)
 
-##### Subsecção II — Entidades públicas intervenientes
+##### Subsecção II — Entidades intervenientes
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
 
 [Artigo 13.º — Entidade coordenadora](anexo/artigo-0013.md)
 
@@ -72,35 +82,47 @@
 
 ##### Subsecção III — Pronúncia das entidades públicas
 
-[Artigo 15.º — Âmbito e prazos de pronúncia](anexo/artigo-0015.md)
+[Artigo 15.º — Âmbito da pronúncia](anexo/artigo-0015.md)
 
-[Artigo 16.º — Regime dos atos tácitos](anexo/artigo-0016.md)
+[Artigo 16.º — Prazos e efeitos do incumprimento dos prazos](anexo/artigo-0016.md)
 
 ##### Subsecção IV — Articulação com regimes conexos
 
 [Artigo 17.º — Articulação com o Regime Jurídico da Urbanização e Edificação](anexo/artigo-0017.md)
 
-[Artigo 18.º — Localização](anexo/artigo-0018.md)
+[Artigo 18.º — Equilíbrio urbano e ambiental](anexo/artigo-0018.md)
 
 [Artigo 19.º — Projeto de instalação, fornecimento e produção de energia](anexo/artigo-0019.md)
 
-#### Secção II — Regime de autorização prévia
+[Artigo 19.º-A — Articulação com regimes ambientais](anexo/artigo-0019-a.md)
+
+[Artigo 19.º-B — Venda ao público em estabelecimentos industriais](anexo/artigo-0019-b.md)
+
+#### Secção II — Procedimento de instalação e exploração com realização de vistoria prévia
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
 
 ##### Subsecção I — Procedimento de autorização prévia individualizada
 
-[Artigo 20.º — Objeto e âmbito do procedimento de autorização prévia individualizada](anexo/artigo-0020.md)
+[Artigo 20.º — Objeto do procedimento](anexo/artigo-0020.md)
 
-[Artigo 21.º — Pedido de autorização de instalação](anexo/artigo-0021.md)
+[Artigo 21.º — Pedido de título digital de instalação](anexo/artigo-0021.md)
 
 [Artigo 22.º — Conferência de entidades intervenientes](anexo/artigo-0022.md)
 
-[Artigo 23.º — Emissão de parecer, aprovação ou autorização](anexo/artigo-0023.md)
+[Artigo 23.º — Pronúncia das entidades públicas no procedimento para a emissão de título digital de instalação](anexo/artigo-0023.md)
 
-[Artigo 24.º — Decisão de autorização de instalação](anexo/artigo-0024.md)
+[Artigo 24.º — Título digital de instalação](anexo/artigo-0024.md)
 
-[Artigo 25.º — Título de exploração](anexo/artigo-0025.md)
+[Artigo 25.º — Pedido de título digital de exploração](anexo/artigo-0025.md)
+
+[Artigo 25.º-A — Vistoria prévia ao início da exploração](anexo/artigo-0025-a.md)
+
+[Artigo 25.º-B — Título digital de exploração](anexo/artigo-0025-b.md)
 
 ##### Subsecção II — Procedimento de autorização prévia padronizada
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
 
 [Artigo 26.º — Objeto e âmbito do procedimento de autorização prévia padronizada](anexo/artigo-0026.md)
 
@@ -112,13 +134,15 @@
 
 #### Secção III — Regime de comunicação prévia com prazo
 
-[Artigo 30.º — Procedimento de comunicação prévia com prazo](anexo/artigo-0030.md)
+[Artigo 30.º — Objeto e início do procedimento](anexo/artigo-0030.md)
 
-[Artigo 31.º — Consulta de entidades públicas](anexo/artigo-0031.md)
+[Artigo 31.º — Pronúncia das entidades públicas no procedimento de instalação e exploração sem realização de vistoria](anexo/artigo-0031.md)
 
-[Artigo 32.º — Título de instalação e exploração](anexo/artigo-0032.md)
+[Artigo 32.º — Título digital de instalação e exploração](anexo/artigo-0032.md)
 
-#### Secção IV — Regime de mera comunicação prévia
+#### Secção IV — Procedimento de mera comunicação prévia
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
 
 [Artigo 33.º — Procedimento de mera comunicação prévia](anexo/artigo-0033.md)
 
@@ -126,7 +150,9 @@
 
 #### Secção V — Controlo, reexame, suspensão e cessação da exploração industrial
 
-##### Subsecção I — Vistorias
+##### Subsecção I — Vistorias de conformidade e reexame
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
 
 [Artigo 35.º — Vistoria prévia ao início da exploração](anexo/artigo-0035.md)
 
@@ -134,13 +160,17 @@
 
 [Artigo 37.º — Vistorias de reexame](anexo/artigo-0037.md)
 
-##### Subsecção II — Suspensão e caducidade
+##### Subsecção II — Suspensão, reinício e cessação da atividade industrial
 
-[Artigo 38.º — Suspensão ou caducidade do título de exploração](anexo/artigo-0038.md)
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
+
+[Artigo 38.º — Suspensão, reinício, cessação da atividade e alteração de titularidade ou denominação](anexo/artigo-0038.md)
 
 ### Capítulo IV — Regime das alterações aos estabelecimentos industriais
 
-[Artigo 39.º — Modalidades do regime das alterações](anexo/artigo-0039.md)
+[Artigo 39.º — Alterações sujeitas a procedimento](anexo/artigo-0039.md)
+
+[Artigo 39.º-A — Apreciação prévia](anexo/artigo-0039-a.md)
 
 [Artigo 40.º — Procedimento de autorização prévia de alteração de estabelecimento](anexo/artigo-0040.md)
 
@@ -152,7 +182,7 @@
 
 #### Secção I — Regime procedimental e articulação com regimes conexos
 
-[Artigo 43.º — Autorização prévia](anexo/artigo-0043.md)
+[Artigo 43.º — Procedimento de instalação e exploração](anexo/artigo-0043.md)
 
 [Artigo 44.º — Entidades consultadas](anexo/artigo-0044.md)
 
@@ -162,15 +192,15 @@
 
 [Artigo 46.º — Iniciativa procedimental e elementos instrutórios](anexo/artigo-0046.md)
 
-[Artigo 47.º — Autorização prévia](anexo/artigo-0047.md)
+[Artigo 47.º — Título digital de instalação de Zonas Empresariais Responsáveis](anexo/artigo-0047.md)
 
-[Artigo 48.º — Caducidade da autorização prévia](anexo/artigo-0048.md)
+[Artigo 48.º — Caducidade do título digital de instalação](anexo/artigo-0048.md)
 
 #### Secção III — Exploração da ZER
 
-[Artigo 49.º — Requisitos específicos do pedido de título de exploração](anexo/artigo-0049.md)
+[Artigo 49.º — Requisitos específicos do pedido de título digital de exploração](anexo/artigo-0049.md)
 
-[Artigo 50.º — Requisitos específicos do título de exploração de ZER](anexo/artigo-0050.md)
+[Artigo 50.º — Requisitos específicos do título digital de exploração de Zonas Empresariais Responsáveis](anexo/artigo-0050.md)
 
 [Artigo 51.º — Comunicações à entidade coordenadora](anexo/artigo-0051.md)
 
@@ -178,7 +208,7 @@
 
 [Artigo 52.º — Procedimentos de controlo e reexame](anexo/artigo-0052.md)
 
-[Artigo 53.º — Suspensão e cessação do título de exploração](anexo/artigo-0053.md)
+[Artigo 53.º — Suspensão e cessação da atividade, alteração da titularidade ou denominação e caducidade do título digital de exploração](anexo/artigo-0053.md)
 
 #### Secção V — Alterações à ZER
 
@@ -254,13 +284,15 @@
 
 [Artigo 79.º — Taxas e despesas de controlo](anexo/artigo-0079.md)
 
-[Artigo 80.º — Forma de pagamento e repartição das taxas](anexo/artigo-0080.md)
+[Artigo 80.º — Taxa única](anexo/artigo-0080.md)
 
 [Artigo 81.º — Taxas em procedimentos municipais](anexo/artigo-0081.md)
 
 [Artigo 82.º — Cobrança coerciva das taxas](anexo/artigo-0082.md)
 
 ### Capítulo IX — Meios de tutela
+
+[Artigo 83.º-A — Reação contenciosa](anexo/artigo-0083-a.md)
 
 [Artigo 83.º — Reclamação de terceiros](anexo/artigo-0083.md)
 

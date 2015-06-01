@@ -23,3 +23,5 @@ b) Despacho de indeferimento liminar, com a consequente extinção do procedimen
 a) Disponibiliza-os às entidades consultadas se verificar o integral suprimento das omissões ou irregularidades e emite a certidão prevista no n.º 6; ou
 
 b) Profere despacho de indeferimento liminar se subsistir a não conformidade com os condicionamentos legais e regulamentares.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

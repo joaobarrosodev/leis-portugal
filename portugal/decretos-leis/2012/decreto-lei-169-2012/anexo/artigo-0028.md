@@ -17,3 +17,5 @@ ii) Relatório de avaliação da conformidade com a legislação aplicável nas 
 4 - Exercida a faculdade prevista no número anterior, a entidade coordenadora analisa o pedido formulado pela entidade consultada, proferindo, quando o considere pertinente, despacho de aperfeiçoamento nos termos previstos na alínea a) do n.º 5 do artigo anterior, ou indeferindo, fundamentadamente, aquele pedido.
 
 5 - O prazo para pronúncia suspende-se na data em que é recebida pela entidade coordenadora a solicitação mencionada no n.º 3, retomando o seu curso após a receção pela entidade consultada dos elementos adicionais solicitados ou da notificação do respetivo indeferimento.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

@@ -10,4 +10,6 @@ c) Implementar e manter permanentemente em funcionamento um sistema de gestão d
 
 d) Manter devidamente compilados e arquivados os registos referentes à sua atividade, destinados a demonstrar a observância dos requisitos aplicáveis, por um período mínimo de cinco anos;
 
-e) Celebrar contrato de seguro de responsabilidade civil extracontratual nos termos previstos no n.º 3 do artigo 4.º
+e) Celebrar contrato de seguro de responsabilidade civil extracontratual nos termos previstos no n.º 2 do artigo 4.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

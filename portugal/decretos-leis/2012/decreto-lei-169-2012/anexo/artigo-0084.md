@@ -7,3 +7,5 @@
 3 - Na falta de disposição especial, o prazo para a comunicação de decisões da entidade coordenadora ao requerente é de cinco dias.
 
 4 - Os prazos previstos no SIR contam-se nos termos do disposto do artigo 72.º do Código do Procedimento Administrativo.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

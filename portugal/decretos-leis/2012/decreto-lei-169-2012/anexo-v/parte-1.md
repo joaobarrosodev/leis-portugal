@@ -45,3 +45,5 @@ Tf = Tb x Fd x Fs
 5 - Sempre que o requerente apresente o pedido no acesso mediado do Balcão do Empreendedor, o fator de serviço (FS) determinado de acordo com o quadro ii é acrescido de 1.
 
 6 - Sem prejuízo do disposto no n.º 4 do artigo 59.º, nos estabelecimentos de tipo 3 aos quais corresponda como entidade coordenadora uma entidade gestora de Zonas Empresariais Responsáveis (ZER) é cobrada apenas a taxa base.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

@@ -26,6 +26,8 @@ h) Adotar as medidas necessárias para evitar riscos em matéria de segurança e
 
 3 - Sempre que seja detetada alguma anomalia no funcionamento do estabelecimento, o industrial deve tomar as medidas adequadas para corrigir a situação e, se necessário, proceder à suspensão da exploração, devendo imediatamente comunicar esse facto à entidade coordenadora.
 
-4 - O industrial deve disponibilizar à entidade coordenadora e às entidades com competências de fiscalização e de controlo oficial, após solicitação, um processo organizado e atualizado sobre os procedimentos do SIR e os elementos relativos a todas as alterações introduzidas no estabelecimento industrial.
+4 - (Revogado);
 
-5 - Sem prejuízo do disposto no número anterior, o processo de licenciamento do estabelecimento industrial está disponível para consulta pelo industrial na respetiva área reservada da empresa no «Balcão do empreendedor», podendo a entidade coordenadora, bem como as entidades com competências de controlo oficial e de fiscalização, aceder a esta informação através deste sistema.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

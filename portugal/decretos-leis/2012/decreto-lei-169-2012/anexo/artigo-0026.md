@@ -23,3 +23,5 @@ a) A existência de licença ou autorização padronizada no domínio das ativid
 b) Uma declaração de responsabilidade do requerente de cumprimento integral das obrigações e condições constantes das licenças ou autorizações padronizadas objeto do pedido.
 
 4 - Por opção do requerente, e se for caso disso, o procedimento de avaliação de impacte ambiental relativo a projeto de execução, os procedimentos de notificação e de aprovação do relatório de segurança, bem como ainda, no caso de não existir licença ou autorização padronizada, o procedimento de emissão de título ou informação prévia de utilização de recursos hídricos, podem ser iniciados junto da entidade coordenadora e decorrer em simultâneo com o procedimento de autorização prévia padronizada a que se refere a presente subsecção.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
