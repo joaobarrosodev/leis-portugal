@@ -38,11 +38,15 @@ i) O INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.;
 
 j) O Instituto de Avaliação Educativa, I.P.;
 
-k) Os institutos públicos cujas leis orgânicas prevejam, expressamente, atribuições relacionadas com a gestão, em qualquer das suas vertentes, de programas de aplicação, de medidas programáticas, de sistemas de apoio e de ajudas ou de financiamento, suportados por fundos europeus.
+k) O Instituto de Gestão Financeira da Educação, I.P.;
+
+l) Os institutos públicos cujas leis orgânicas prevejam, expressamente, atribuições relacionadas com a gestão, em qualquer das suas vertentes, de programas de aplicação, de medidas programáticas, de sistemas de apoio e de ajudas ou de financiamento, suportados por fundos europeus.
 
 4 - (Revogado.)
 
 5 - Excepcionam-se do disposto no n.º 1 do artigo 19.º o Estádio Universitário de Lisboa, I. P., e o Centro Científico e Cultural de Macau, I. P., cujo órgão de direcção é um presidente, cargo de direcção superior de 1.º grau.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 96/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), em vigor a partir de 2015-06-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 40/2015 - Diário da República n.º 52/2015, Série I de 2015-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2015-66761450), em vigor a partir de 2015-04-01
 
