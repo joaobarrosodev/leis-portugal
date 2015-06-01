@@ -1,4 +1,4 @@
-### 10. Faixa costeira da eslovénia [(27)](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0030)
+### 10. Faixa costeira da eslovénia [(27)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0030)
 
 | Zona geográfica | Estado-Membro | Espécies | Volume ou características especiais |
 | --- | --- | --- | --- |

@@ -60,11 +60,13 @@ a) Às espécies cuja pesca seja proibida e que sejam identificadas como tais nu
 
 b) Às espécies em relação às quais as provas científicas existentes demonstram elevadas taxas de sobrevivência, atendendo às características das artes de pesca, das práticas de pesca e do ecossistema;
 
-c) Às capturas abrangidas pelas isenções de minimis.
+c) Às capturas abrangidas pelas isenções de minimis;
+
+d) Ao peixe com danos causados por predadores.
 
 5. Os pormenores da aplicação da obrigação de desembarcar referida no n.º 1 devem ser descritos nos planos plurianuais referidos nos artigos 9.º e 10.º e, se for caso disso, especificados nos termos do artigo 18.º, incluindo:
 
-a) Disposições específicas relativas às pescarias ou às espécies abrangidas pela obrigação de desembarcar referida no n.º 1;
+a) Disposições específicas relativas às pescarias ou às espécies abrangidas pela obrigação de desembarcar referida no n.º 1, tais como as medidas técnicas referidas no artigo 7.º, n.º 2, destinadas a aumentar a seletividade das artes de pesca ou a reduzir ou, tanto quanto possível, a eliminar as capturas indesejadas;
 
 b) A especificação das isenções da obrigação de desembarcar no caso das espécies referidas no n.º 4, alínea b);
 
@@ -97,3 +99,21 @@ e) Se for caso disso, fixação de tamanhos mínimos de referência de conserva�
 12. No caso das espécies não sujeitas à obrigação de desembarcar referida no n.º 1, as capturas de espécies de tamanho inferior ao tamanho mínimo de referência de conservação não podem ser mantidas a bordo, devendo ser imediatamente devolvidas ao mar.
 
 13. Para efeitos do controlo do cumprimento da obrigação de desembarcar, os Estados-Membros devem dispor de uma documentação detalhada e precisa sobre todas as viagens de pesca, e da capacidade e dos meios adequados, nomeadamente através de observadores, sistemas de televisão em circuito fechado (CCTV) e outros meios. Ao fazê-lo, os Estados-Membros devem respeitar os princípios da eficácia e da proporcionalidade.
+
+14. Até 31 de maio de 2016 e, em seguida, até 31 de maio de cada ano seguinte até 2020, inclusive, a Comissão apresenta ao Parlamento Europeu e ao Conselho relatórios anuais sobre a aplicação da obrigação de desembarcar, com base nas informações que lhe forem transmitidas pelos Estados-Membros, pelos Conselhos Consultivos e por outras fontes relevantes.
+
+Esses relatórios devem incluir:
+
+— as medidas tomadas pelos Estados-Membros e pelas organizações de produtores para dar cumprimento à obrigação de desembarcar,
+
+— as medidas tomadas pelos Estados-Membros para controlar o cumprimento da obrigação de desembarcar,
+
+— informações sobre o impacto socioeconómico da obrigação de desembarcar,
+
+— informações sobre os efeitos da obrigação de desembarcar na segurança a bordo dos navios de pesca,
+
+— informações sobre o uso e o escoamento das capturas de espécies sujeitas à obrigação de desembarcar, de tamanho inferior ao tamanho mínimo de referência de conservação,
+
+— informações sobre as estruturas portuárias e sobre o equipamento dos navios relacionados com a obrigação de desembarcar,
+
+— para cada pescaria, informações sobre as dificuldades encontradas na aplicação da obrigação de desembarcar e recomendações para as resolver.

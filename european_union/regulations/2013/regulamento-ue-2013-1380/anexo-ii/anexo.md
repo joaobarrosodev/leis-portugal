@@ -31,7 +31,7 @@
 | Regiões ultraperiféricas da União | GT | kW |
 | --- | --- | --- |
 | Espanha |  |  |
-| Ilhas Canárias: C [(^1^)](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0033) < 12 m. Águas da União | 2 617 | 20 863 |
+| Ilhas Canárias: C [(^1^)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0033) < 12 m. Águas da União | 2 617 | 20 863 |
 | Ilhas Canárias: C > 12 m. Águas da União | 3 059 | 10 364 |
 | Ilhas Canárias: C > 12 m. Águas internacionais e águas de países terceiros | 28 823 | 45 593 |
 | França |  |  |
@@ -45,9 +45,9 @@
 | Guadalupe: espécies demersais e pelágicas. C < 12 m | 6 188 | 162 590 |
 | Guadalupe: espécies pelágicas. C > 12 m | 500 | 1 750 |
 | [▼M1](http://publications.europa.eu/resource/celex/32013R1385) |  |  |
-| Maiote. Cercadores | 13 916 [(^2^)](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0034) | 24 000 [(^2^)](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0034) |
-| Maiote. Palangreiros mecânicos com < 23 m | 2 500 [(^2^)](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0034) | 8 500 [(^2^)](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0034) |
-| Maiote. Espécies demersais e pelágicas. Navios com < 10 m | p.m. [(^3^)](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0035) | p.m. [(^3^)](http://publications.europa.eu/resource/cellar/9fd86cad-d087-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0035) |
+| Maiote. Cercadores | 13 916 [(^2^)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0034) | 24 000 [(^2^)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0034) |
+| Maiote. Palangreiros mecânicos com < 23 m | 2 500 [(^2^)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0034) | 8 500 [(^2^)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0034) |
+| Maiote. Espécies demersais e pelágicas. Navios com < 10 m | p.m. [(^3^)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0035) | p.m. [(^3^)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0035) |
 | [▼B](http://publications.europa.eu/resource/celex/32013R1380) |  |  |
 | Portugal |  |  |
 | Madeira: espécies demersais. C < 12 m | 604 | 3 969 |
