@@ -16,4 +16,6 @@ d) Administrar os bens do domínio público integrados na sua área de jurisdiç
 
 e) Coordenar as intervenções de outras entidades públicas ou privadas com impacto na via navegável.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 83/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2015-67250267), em vigor a partir de 2015-06-01, produz efeitos a partir de 2015-01-01
+
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 44/2014 - Diário da República n.º 56/2014, Série I de 2014-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2014-571959), em vigor a partir de 2014-03-21
