@@ -2,7 +2,7 @@
 
 1. Sem prejuízo do disposto no Regulamento (CE) n.º 178/2002, deve ser possível rastrear todos os lotes dos produtos da pesca e da aquicultura em todas as fases da produção, transformação e distribuição, desde a captura ou recolha até à venda a retalho.
 
-2. Os produtos da pesca e da aquicultura colocados no mercado, ou susceptíveis de o ser, na Comunidade devem estar adequadamente rotulados para assegurar a rastreabilidade de cada lote.
+2. Os produtos da pesca e da aquicultura colocados no mercado, ou susceptíveis de o ser, na [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) União**◄** devem estar adequadamente rotulados para assegurar a rastreabilidade de cada lote.
 
 3. Os lotes dos produtos da pesca e da aquicultura só podem ser fundidos ou divididos depois da primeira venda se for possível detectar o seu percurso até à fase da captura ou recolha.
 
@@ -20,13 +20,15 @@ d) Data das capturas ou data de produção;
 
 e) Quantidades de cada espécie expressas em quilogramas de peso líquido ou, quando apropriado, número de indivíduos;
 
+e-A) Caso as quantidades referidas na alínea e) incluam peixe de tamanho inferior ao tamanho mínimo de referência de conservação, indicação em separado das quantidades de cada espécie expressas em quilogramas de peso líquido, ou do número de indivíduos;
+
 f) Nome e endereço dos fornecedores;
 
-g) As informações aos consumidores previstas no artigo 35.º do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/7a5d9a50-d2a2-4329-9a3c-c5384eff21d7.0015.02/DOC_1#E0025));
+g) As informações aos consumidores previstas no artigo 35.º do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/ade9c455-581b-425b-8484-7f4152c7c4ad.0015.02/DOC_5#E0026));
 
-6. Os Estados-Membros garantem que as informações enumeradas no n.º 5, alíneas g) e h) se encontrem à disposição do consumidor na fase de venda a retalho.
+[**►C1**](http://publications.europa.eu/resource/celex/32009R1224R%2803%29) 6. Os Estados-Membros garantem que as informações enumeradas no n.º 5, alínea g)**◄** se encontrem à disposição do consumidor na fase de venda a retalho.
 
-7. As informações enumeradas no n.º 5, alíneas a) a f), não se aplicam aos produtos da pesca ou da aquicultura importados na Comunidade e acompanhados de certificados de captura apresentados de acordo com o Regulamento (CE) n.º 1005/2008.
+7. As informações enumeradas no n.º 5, alíneas a) a f), não se aplicam aos produtos da pesca ou da aquicultura importados na [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) União**◄** e acompanhados de certificados de captura apresentados de acordo com o Regulamento (CE) n.º 1005/2008.
 
 8. Os Estados-Membros podem isentar das exigências previstas no presente artigo as pequenas quantidades de produtos vendidas directamente a partir dos navios de pesca aos consumidores, desde que essas quantidades não excedam o valor de 50 EUR por dia. Qualquer alteração deste valor-limite é adoptada de acordo com as regras de execução nos termos do artigo 119.º
 

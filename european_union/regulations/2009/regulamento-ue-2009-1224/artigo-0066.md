@@ -18,4 +18,6 @@ e) Quantidades de cada espécie armazenada, expressas em quilogramas do peso do 
 
 f) Nome e endereço das instalações onde os produtos são armazenados;
 
-g) Se for caso disso, referência ao documento de transporte indicado no artigo 68.º
+g) Se for caso disso, referência ao documento de transporte indicado no artigo 68.º;
+
+h) Se for caso disso, as quantidades expressas em quilogramas de peso líquido, ou o número de indivíduos, de tamanho inferior ao tamanho mínimo de referência de conservação.

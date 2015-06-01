@@ -42,7 +42,7 @@ h) Apoia os Estados-Membros, a pedido destes, no cumprimento das suas obrigaçõ
 
 i) Promove e coordena o desenvolvimento de metodologias uniformes de gestão do risco nos domínios da sua competência;
 
-j) Coordena e promove a cooperação entre Estados-Membros e normas comuns para o desenvolvimento dos planos de amostragem definidos no Regulamento (CE) n.º 1224/2009 do Conselho, de 20 de Novembro de 2009, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da Política Comum das Pescas ([^28^](http://publications.europa.eu/resource/cellar/7a5d9a50-d2a2-4329-9a3c-c5384eff21d7.0015.02/DOC_1#E0028)).
+j) Coordena e promove a cooperação entre Estados-Membros e normas comuns para o desenvolvimento dos planos de amostragem definidos no Regulamento (CE) n.º 1224/2009 do Conselho, de 20 de Novembro de 2009, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da Política Comum das Pescas ([^28^](http://publications.europa.eu/resource/cellar/ade9c455-581b-425b-8484-7f4152c7c4ad.0015.02/DOC_5#E0029)).
 
 4. O artigo 8.º passa a ter a seguinte redacção:
 

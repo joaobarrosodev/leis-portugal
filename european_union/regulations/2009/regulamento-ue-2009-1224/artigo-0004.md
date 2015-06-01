@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, são aplicáveis as definições do Regula
 
 1. «*Actividade de pesca*», a procura de peixe, a largagem, calagem, arrasto ou alagem de uma arte de pesca, a colocação das capturas a bordo, o transbordo, a manutenção a bordo, a transformação a bordo, a transferência, o enjaulamento, a engorda e o desembarque de peixes ou de outros produtos da pesca;
 
-2. «*Regras da Política Comum das Pescas*», a legislação comunitária relativa à conservação, gestão e exploração dos recursos aquáticos vivos, à aquicultura e à transformação, transporte e comercialização de produtos da pesca e da aquicultura;
+2. «*Regras da Política Comum das Pescas*», a legislação [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** relativa à conservação, gestão e exploração dos recursos aquáticos vivos, à aquicultura e à transformação, transporte e comercialização de produtos da pesca e da aquicultura;
 
 3. «*Controlo*», a monitorização e a vigilância;
 
@@ -14,13 +14,13 @@ Para efeitos do presente regulamento, são aplicáveis as definições do Regula
 
 6. «*Agente*», uma pessoa autorizada por uma autoridade nacional, pela Comissão ou pela Agência Comunitária de Controlo das Pescas para realizar uma inspecção;
 
-7. «*Inspectores comunitários*», os agentes de um Estado-Membro, da Comissão ou de um organismo por ela designado, referidos na lista prevista no artigo 79.º;
+7. «*Inspectores [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄***», os agentes de um Estado-Membro, da Comissão ou de um organismo por ela designado, referidos na lista prevista no artigo 79.º;
 
 8. «*Observador de controlo*», uma pessoa autorizada por uma autoridade nacional a observar a execução das regras da Política Comum das Pescas;
 
-9. «*Licença de pesca*», um documento oficial que confere ao seu titular o direito, como determinado pelas regras nacionais, de utilizar uma certa capacidade de pesca para a exploração comercial de recursos aquáticos vivos. A licença inclui requisitos mínimos no que respeita à identificação, características técnicas e armamento de um navio de pesca comunitário;
+9. «*Licença de pesca*», um documento oficial que confere ao seu titular o direito, como determinado pelas regras nacionais, de utilizar uma certa capacidade de pesca para a exploração comercial de recursos aquáticos vivos. A licença inclui requisitos mínimos no que respeita à identificação, características técnicas e armamento de um navio de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄**;
 
-10. «*Autorização de pesca*», uma autorização de pesca emitida a um navio de pesca comunitário, para além da respectiva licença de pesca, que lhe confere o direito de exercer actividades de pesca específicas durante um período especificado, numa determinada zona ou para uma determinada pescaria, sob determinadas condições;
+10. «*Autorização de pesca*», uma autorização de pesca emitida a um navio de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄**, para além da respectiva licença de pesca, que lhe confere o direito de exercer actividades de pesca específicas durante um período especificado, numa determinada zona ou para uma determinada pescaria, sob determinadas condições;
 
 11. «*Sistema de identificação automática*», um sistema de identificação e monitorização de navios autónomo e contínuo, que permite aos navios trocar dados relativos ao navio, incluindo a identificação, posição, rumo e velocidade, por via electrónica, com outros navios que se encontrem próximos e com as autoridades em terra;
 
@@ -36,7 +36,7 @@ Para efeitos do presente regulamento, são aplicáveis as definições do Regula
 
 17. «*Risco*», a probabilidade de ocorrência de um determinado evento que constitua uma violação das regras da Política Comum das Pescas;
 
-18. «*Gestão do risco*», a identificação sistemática dos riscos e a aplicação de todas as medidas necessárias para limitar a concretização dos mesmos. A gestão do risco inclui actividades como a recolha de dados e de informações, a análise e avaliação dos riscos, a preparação e tomada de medidas e a monitorização e revisão regulares do processo e dos seus resultados, com base em fontes e estratégias internacionais, comunitárias e nacionais;
+18. «*Gestão do risco*», a identificação sistemática dos riscos e a aplicação de todas as medidas necessárias para limitar a concretização dos mesmos. A gestão do risco inclui actividades como a recolha de dados e de informações, a análise e avaliação dos riscos, a preparação e tomada de medidas e a monitorização e revisão regulares do processo e dos seus resultados, com base em fontes e estratégias internacionais, [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** e nacionais;
 
 19. «*Operador*», uma pessoa singular ou colectiva que explora ou detém uma empresa que exerce qualquer das actividades relacionadas com qualquer fase das cadeias de produção, transformação, comercialização, distribuição e venda a retalho de produtos da pesca ou da aquicultura;
 
@@ -48,7 +48,7 @@ Para efeitos do presente regulamento, são aplicáveis as definições do Regula
 
 23. «*Venda a retalho*», a manipulação e/ou transformação de produtos à base de recursos aquáticos vivos e a respectiva armazenagem no ponto de venda ou de entrega ao consumidor final, incluindo a distribuição;
 
-24. «*Planos plurianuais*», os planos de recuperação referidos no artigo 5.º do Regulamento (CE) n.º 2371/2002, os planos de gestão referidos no artigo 6.º do Regulamento (CE) n.º 2371/2002, bem como outras disposições comunitárias adoptadas com base no artigo 37.º do Tratado CE e que prevêem medidas específicas de gestão para determinadas populações de peixes ao longo de vários anos;
+24. «*Planos plurianuais*», os planos de recuperação referidos no artigo 5.º do Regulamento (CE) n.º 2371/2002, os planos de gestão referidos no artigo 6.º do Regulamento (CE) n.º 2371/2002, bem como outras disposições [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** adoptadas com base no artigo 37.º do Tratado CE e que prevêem medidas específicas de gestão para determinadas populações de peixes ao longo de vários anos;
 
 25. «*Estado costeiro*», o Estado sob cuja soberania ou jurisdição se encontram as águas em que tem lugar determinada actividade, ou nos portos do qual tem lugar determinada actividade;
 

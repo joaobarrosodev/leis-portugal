@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Preenchimento e apresentação da declaração de transbordo
 
-1. Sem prejuízo das disposições específicas contidas nos planos plurianuais, os capitães dos navios de pesca comunitários de comprimento de fora a fora igual ou superior a 10 metros envolvidos numa operação de transbordo preenchem uma declaração de transbordo, indicando especificamente todas as quantidades de cada espécie transbordadas ou recebidas superiores a 50 kg de equivalente peso vivo.
+1. Sem prejuízo das disposições específicas contidas nos planos plurianuais, os capitães dos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 10 metros envolvidos numa operação de transbordo preenchem uma declaração de transbordo, indicando especificamente todas as quantidades de cada espécie transbordadas ou recebidas superiores a 50 kg de equivalente peso vivo.
 
 2. A declaração de transbordo referida no n.º 1 deve conter, pelo menos, as seguintes informações:
 
@@ -8,7 +8,7 @@ a) Número de identificação externa e nome dos navios de pesca transbordador e
 
 b) Código alfa-3 da FAO de cada espécie e zona geográfica pertinente em que as capturas foram efectuadas;
 
-c) Quantidades estimadas da cada espécie expressas em quilogramas de peso do produto, repartidas por tipo de apresentação do produto ou, quando apropriado, número de indivíduos;
+c) As quantidades de cada espécie expressas em quilogramas de peso do produto, repartidas por tipo de apresentação do produto ou, se apropriado, o número de indivíduos, incluindo, em rubrica separada, as quantidades ou o número de indivíduos de tamanho inferior ao tamanho mínimo de referência de conservação aplicável;
 
 d) Porto de destino do navio receptor;
 

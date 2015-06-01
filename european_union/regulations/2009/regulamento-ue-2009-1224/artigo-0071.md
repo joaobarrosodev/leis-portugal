@@ -1,6 +1,6 @@
 ###### Artigo 71.º — Avistamentos no mar e detecção pelos Estados-Membros
 
-1. Os Estados-Membros exercem a vigilância nas águas comunitárias sob a sua soberania ou jurisdição com base:
+1. Os Estados-Membros exercem a vigilância nas águas [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** sob a sua soberania ou jurisdição com base:
 
 a) Em avistamentos de navios de pesca por navios de inspecção ou aeronaves de vigilância;
 

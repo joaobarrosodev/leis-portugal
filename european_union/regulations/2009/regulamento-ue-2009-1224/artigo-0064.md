@@ -16,7 +16,9 @@ f) Quantidades de cada espécie expressas em quilogramas de peso do produto, rep
 
 g) Para todos os produtos sujeitos a normas de comercialização, se for caso disso, tamanho ou peso, classe, apresentação e grau de frescura;
 
-h) Se for caso disso, destino dos produtos retirados do mercado (reporte, utilização para alimentação animal, para produção de farinha para alimentação animal, para isco ou para fins não alimentares);
+h) Se for caso disso, o destino dos produtos da pesca retirados do mercado para armazenamento, nos termos do artigo 30.º do Regulamento (UE) n.º 1379/2013;
+
+h-A) Se for caso disso, as quantidades expressas em quilogramas de peso líquido, ou o número de indivíduos, de tamanho inferior ao tamanho mínimo de referência de conservação, e o seu destino;
 
 i) Local e data de venda;
 

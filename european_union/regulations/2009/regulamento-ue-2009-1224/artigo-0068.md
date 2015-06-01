@@ -1,6 +1,6 @@
 ###### Artigo 68.º — Preenchimento e apresentação do documento de transporte
 
-1. Os produtos da pesca desembarcados na Comunidade, sem transformação ou após transformação a bordo, e para os quais não tenha sido apresentada qualquer nota de venda ou declaração de tomada a cargo nos termos dos artigos 62.º, 63.º, 66.º e 67.º, e que sejam transportados para um local que não o do desembarque, são acompanhados de um documento emitido pelo transportador até ter sido efectuada a primeira venda. No prazo de 48 horas após o carregamento, o transportador apresenta um documento de transporte às autoridades competentes do Estado-Membro, ou a outros organismos por estas autorizados, em cujo território o desembarque se tenha realizado.
+1. Os produtos da pesca desembarcados na [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) União**◄**, sem transformação ou após transformação a bordo, e para os quais não tenha sido apresentada qualquer nota de venda ou declaração de tomada a cargo nos termos dos artigos 62.º, 63.º, 66.º e 67.º, e que sejam transportados para um local que não o do desembarque, são acompanhados de um documento emitido pelo transportador até ter sido efectuada a primeira venda. No prazo de 48 horas após o carregamento, o transportador apresenta um documento de transporte às autoridades competentes do Estado-Membro, ou a outros organismos por estas autorizados, em cujo território o desembarque se tenha realizado.
 
 2. O transportador fica isento da obrigação de dispor do documento de transporte que acompanha os produtos da pesca se, antes do início do transporte, tiver sido enviado um documento de transporte, por via electrónica, às autoridades competentes do Estado-Membro de pavilhão, as quais, no caso de os produtos serem transportados para um Estado-Membro diferente do de desembarque, logo que o recebam, transmitem o documento de transporte às autoridades competentes do Estado-Membro em cujo território se declare que será feita a primeira comercialização.
 
@@ -20,7 +20,9 @@ d) Quantidades de cada espécie transportada, expressas em quilogramas do peso d
 
 e) Nome(s) e endereço(s) do(s) destinatário(s);
 
-f) Local e data de carga.
+f) Local e data de carga;
+
+g) Se for caso disso, as quantidades expressas em quilogramas de peso líquido, ou o número de indivíduos, de tamanho inferior ao tamanho mínimo de referência de conservação.
 
 6. As autoridades competentes dos Estados-Membros podem conceder derrogações da obrigação prevista no n.º 1 se os produtos da pesca forem transportados dentro da zona portuária ou para um local situado a 20 km ou menos do local de desembarque.
 

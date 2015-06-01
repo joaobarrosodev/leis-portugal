@@ -4,31 +4,27 @@
 
 2. Em caso de superação da quota, atribuição ou parte de uma população ou grupo de populações à disposição de um Estado-Membro em determinado ano, a Comissão procede, no ano ou anos seguintes, a deduções da quota, atribuição ou parte anual do Estado-Membro que pescou em excesso, mediante a aplicação de um factor de multiplicação de acordo com o seguinte quadro:
 
-Importância da sobrepesca em relação aos desembarques autorizados Factor de multiplicação
+Importância da sobrepesca em relação aos desembarques autorizados Fator de multiplicação
 
-Até 5 %, inclusive Sobrepesca * 1,0
+Até 10 % Sobrepesca × 1,0
 
-De 5 % a 10 %, inclusive Sobrepesca * 1,1
+Mais de 10 % a 20 % Sobrepesca × 1,2
 
-De 10 % a 20 %, inclusive Sobrepesca * 1,2
+Mais de 20 % a 40 % Sobrepesca × 1,4
 
-De 20 % a 40 %, inclusive Sobrepesca * 1,4
+Mais de 40 % a 50 % Sobrepesca × 1,8
 
-De 40 % a 50 %, inclusive Sobrepesca * 1,8
-
-Mais de 50 % Sobrepesca * 2,0
+Mais de 50 % Sobrepesca × 2,0
 
 Todavia, em todos os casos de sobrepesca em relação aos desembarques autorizados igual ou inferior a 100 toneladas é aplicada uma dedução igual à sobrepesca × 1,00.
 
-3. Para além do factor multiplicador referido no n.º 2, será aplicável um factor multiplicador de 1,5:
+3. Para além dos fatores de multiplicação referidos no n.º 2, e na condição de a importância da sobrepesca em relação aos desembarques autorizados exceder 10 %, aplica-se um fator de multiplicação de 1,5:
 
-a) Se um Estado-Membro tiver superado repetidamente a sua quota, atribuição ou parte de uma população ou grupo de populações nos dois anos anteriores e se essa superação tiver sido objecto das deduções referidas no n.º 2; ou
+a) Se um Estado-Membro tiver excedido repetidamente a sua quota, atribuição ou parte de uma população ou grupo de populações nos dois anos anteriores, e se essa sobrepesca tiver sido objeto das deduções referidas no n.º 2;
 
-b) Se os pareceres científicos, técnicos e económicos disponíveis e, nomeadamente, os relatórios elaborados pelo Comité Científico, Técnico e Económico das Pescas (CCTEP) tiverem determinado que a sobrepesca efectuada constitui uma grave ameaça para a conservação da população em causa; ou
+b) Se os pareceres científicos, técnicos e económicos disponíveis e, nomeadamente, os relatórios elaborados pelo CCTEP tiverem determinado que a sobrepesca em causa constitui uma ameaça grave para a conservação da população em causa;
 
-c) Se a população estiver sujeita a um plano plurianual.
-
-3-A. Em derrogação dos n.^os^ 2 e 3, não se aplica qualquer fator de multiplicação às capturas sujeitas a uma obrigação de desembarque nos termos do artigo 15.º do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/7a5d9a50-d2a2-4329-9a3c-c5384eff21d7.0015.02/DOC_1#E0027)), desde que o volume da sobrepesca relativamente aos desembarques permitidos não exceda 10 %.
+c) Se a unidade populacional estiver sujeita a um plano plurianual.
 
 4. Em caso de superação da quota, atribuição ou parte de uma população ou grupo de populações à disposição de um Estado-Membro em anos anteriores, a Comissão pode, após consulta ao Estado-Membro em causa e nos termos do artigo 119.º, deduzir quotas de futuras quotas à disposição desse Estado-Membro para ter em conta o nível de sobrepesca.
 

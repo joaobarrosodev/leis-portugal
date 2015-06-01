@@ -2,7 +2,7 @@
 
 1. Ao adoptar um plano plurianual, o Conselho pode fixar um limiar, em peso vivo, para as espécies sujeitas a um plano plurianual, acima do qual os navios de pesca são obrigados a desembarcar as suas capturas num porto designado ou local perto do litoral.
 
-2. Se a quantidade de peixe a desembarcar for superior ao limiar referido no n.º 1, o capitão do navio de pesca comunitário garante que o desembarque apenas seja efectuado num porto designado ou local perto do litoral, na Comunidade.
+2. Se a quantidade de peixe a desembarcar for superior ao limiar referido no n.º 1, o capitão do navio de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** garante que o desembarque apenas seja efectuado num porto designado ou local perto do litoral, na [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) União**◄**.
 
 3. Se o plano plurianual for aplicado no âmbito de uma organização regional de gestão das pescas, os desembarques ou transbordos podem efectuar-se nos portos de uma parte contratante ou de uma parte não contratante cooperante nessa organização, nos termos estabelecidos por essa mesma organização regional de gestão das pescas.
 

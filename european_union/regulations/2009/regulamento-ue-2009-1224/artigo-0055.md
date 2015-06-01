@@ -1,6 +1,6 @@
 ###### Artigo 55.º — Pesca recreativa
 
-1. Os Estados-Membros garantem que a pesca recreativa seja praticada no seu território e nas águas comunitárias de forma compatível com os objectivos e regras da Política Comum das Pescas.
+1. Os Estados-Membros garantem que a pesca recreativa seja praticada no seu território e nas águas [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de forma compatível com os objectivos e regras da Política Comum das Pescas.
 
 2. É proibida a comercialização de capturas provenientes da pesca recreativa.
 

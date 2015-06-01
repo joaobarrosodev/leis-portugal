@@ -8,7 +8,7 @@ a) A suspensão das actividades de pesca dos navios que arvoram pavilhão dos Es
 
 b) O encerramento de pescarias;
 
-c) A proibição de os operadores comunitários aceitarem desembarques, enjaulamento para engorda, criação ou transbordos de peixe e produtos da pesca capturados pelos navios que arvorem pavilhão dos Estados-Membros em causa;
+c) A proibição de os operadores [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** aceitarem desembarques, enjaulamento para engorda, criação ou transbordos de peixe e produtos da pesca capturados pelos navios que arvorem pavilhão dos Estados-Membros em causa;
 
 d) A proibição de colocar no mercado ou utilizar para outros fins comerciais peixe e produtos da pesca capturados pelos navios que arvorem pavilhão dos Estados-Membros em causa;
 

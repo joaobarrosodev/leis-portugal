@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Licença de pesca
 
-1. Os navios de pesca comunitários só podem ser utilizados para a exploração comercial de recursos aquáticos vivos se tiverem uma licença de pesca válida.
+1. Os navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** só podem ser utilizados para a exploração comercial de recursos aquáticos vivos se tiverem uma licença de pesca válida.
 
 2. O Estado-Membro de pavilhão assegura a exactidão das informações constantes da licença de pesca e a sua conformidade com as informações contidas no ficheiro da frota de pesca comunitária a que se refere o artigo 15.º do Regulamento (CE) n.º 2371/2002.
 
