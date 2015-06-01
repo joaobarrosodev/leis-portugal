@@ -1,5 +1,5 @@
 ## ANEXO III — (a que se refere o n.º 1 do artigo 12.º)
 
-1.ª fase de transferência
+(Revogado.)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/04/099a00/19321943.pdf)
+> Alterado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

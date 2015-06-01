@@ -1,7 +1,5 @@
 ###### Artigo 1.º — Natureza, denominação, sede e duração
 
-1 - A Rede Ferroviária Nacional - REFER, E. P., abreviadamente designada por REFER, E. P., é uma empresa pública com personalidade jurídica, dotada de autonomia administrativa e financeira e de património próprio.
+(Revogado.)
 
-2 - A REFER, E. P., tem sede na Estação de Santa Apolónia, em Lisboa, e poderá estabelecer qualquer tipo de representação ou instalações onde e quando for necessário ou conveniente à prossecução dos seus fins.
-
-3 - A duração da REFER, E. P., é por tempo indeterminado.
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

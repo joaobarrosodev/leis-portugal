@@ -1,3 +1,5 @@
 ###### Artigo 24.º — Resultados
 
-Sem prejuízo da tributação incidente sobre a REFER, E. P., o remanescente dos resultados apurados em cada exercício será prioritariamente reafectado aos investimentos na modernização e melhoramentos da infra-estrutura.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

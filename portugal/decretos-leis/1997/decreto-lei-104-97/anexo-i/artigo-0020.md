@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Financiamentos
 
-A REFER, E. P., pode contrair financiamentos, internos ou externos, a curto, médio ou longo prazo, em moeda nacional ou estrangeira, bem como emitir obrigações e papel comercial.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

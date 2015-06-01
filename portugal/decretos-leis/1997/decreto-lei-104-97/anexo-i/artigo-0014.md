@@ -1,5 +1,5 @@
 ###### Artigo 14.º — Princípios de gestão
 
-1 - Na gestão patrimonial e financeira, a REFER, E. P., deve aplicar as regras legais, o disposto neste estatuto e os princípios da boa gestão empresarial.
+(Revogado.)
 
-2 - A gestão da REFER, E. P., deve realizar-se por forma a assegurar a sua viabilidade económica e o seu equilíbrio financeiro, com respeito pelos condicionalismos previstos na lei ou decorrentes da imposição de obrigações de serviço público.
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

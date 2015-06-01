@@ -1,3 +1,5 @@
 ###### Artigo 29.º — Agrupamento de empresas públicas
 
-A REFER, E. P., pode agrupar-se com outras empresas públicas ou estabelecer outras formas de cooperação, mediante autorização do Governo.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

@@ -1,5 +1,5 @@
 ###### Artigo 17.º — Modificações do capital estatutário
 
-1 - O capital estatutário pode ser aumentado por força de entradas patrimoniais ou mediante incorporação de reservas.
+(Revogado.)
 
-2 - O capital estatutário só pode ser aumentado ou reduzido por decisão do Ministro das Finanças e do ministro da tutela.
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

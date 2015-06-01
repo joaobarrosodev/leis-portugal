@@ -1,7 +1,5 @@
 ###### Artigo 4.º — Definições
 
-Para efeitos do presente diploma, entende-se por:
+(Revogado.)
 
-a) Infra-estrutura ferroviária: o conjunto dos elementos referidos no anexo II ao presente diploma;
-
-b) Gestão da infra-estrutura: gestão da capacidade, conservação e manutenção da infra-estrutura, bem como gestão dos respectivos sistemas de regulação e segurança.
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

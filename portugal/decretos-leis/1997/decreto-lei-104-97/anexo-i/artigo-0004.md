@@ -1,3 +1,5 @@
 ###### Artigo 4.º — Órgãos da empresa
 
-A REFER, E. P., tem como órgão de gestão o conselho de administração e como órgão de fiscalização a comissão de fiscalização.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

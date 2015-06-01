@@ -1,3 +1,5 @@
 ###### Artigo 18.º — Autonomia financeira
 
-É da exclusiva competência da REFER, E. P., a cobrança de receitas provenientes da sua actividade ou que lhe forem facultadas nos termos do estatuto ou da lei, bem como a realização de todas as despesas inerentes à prossecução do seu objecto.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

@@ -1,3 +1,5 @@
 ###### Artigo 10.º — Composição da comissão de fiscalização
 
-A comissão de fiscalização é composta por três ou cinco membros, designados, por períodos de três anos, por despacho conjunto do Ministro das Finanças e do ministro da tutela, mediante proposta das entidades referidas na lei.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

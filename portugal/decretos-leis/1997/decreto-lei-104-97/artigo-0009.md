@@ -1,5 +1,5 @@
 ###### Artigo 9.º — Financiamentos
 
-1 - A REFER, E. P., poderá contrair os financiamentos, internos ou externos, necessários à prossecução das suas atribuições e competências, nos termos previstos no estatuto.
+(Revogado.)
 
-2 - As obrigações contraídas pela REFER, E. P., nomeadamente as que resultam da emissão ou contracção de empréstimos, sindicados ou não, ou de outros financiamentos internos ou externos constantes dos planos anual e plurianual de actividades, podem beneficiar de garantia do Estado, a prestar nos termos legais.
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

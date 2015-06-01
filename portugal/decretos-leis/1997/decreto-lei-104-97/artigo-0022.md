@@ -1,5 +1,5 @@
 ###### Artigo 22.º — Regime transitório de administração
 
-1 - Com o objectivo de promover e coordenar as tarefas imediatas de transição decorrentes das alterações estabelecidas pelo presente diploma, será nomeada uma comissão para a integração dos gabinetes, com mandato limitado a 90 dias, constituída por três elementos designados por despacho do Ministro do Equipamento, do Planeamento e da Administração do Território.
+(Revogado.)
 
-2 - A comissão referida no número anterior exercerá as competências previstas no artigo 6.º dos estatutos da REFER, E. P., que lhe forem delegadas no despacho de nomeação.
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

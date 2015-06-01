@@ -1,3 +1,5 @@
 ###### Artigo 30.º — Fusão, cisão e liquidação
 
-A fusão, cisão ou liquidação da REFER, E. P., são actos da competência do Governo, a que se aplica o regime previsto no Decreto-Lei n.º 260/76, de 8 de Abril.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.

@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Relações contratuais da CP
 
-O disposto no presente diploma não constitui alteração de circunstâncias ou variação relevante da situação patrimonial ou financeira da CP - Caminhos de Ferro Portugueses, E. P., para efeitos de quaisquer contratos de que esta seja parte.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.
