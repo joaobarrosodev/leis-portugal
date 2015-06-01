@@ -4,6 +4,8 @@
 
 2 - O presente diploma não se aplica:
 
-a) À colocação no mercado de substâncias e preparados perigosos, de produtos e de equipamentos, regulada por disposições legais, salvo referência expressa em contrário;
+a) À sinalização para a colocação no mercado de substâncias e misturas perigosas, de produtos e ou equipamentos, regulada por disposições legais, salvo referência expressa em contrário;
 
 b) À sinalização utilizada para a regulamentação do tráfego.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), publicado em 2015-05-28.
