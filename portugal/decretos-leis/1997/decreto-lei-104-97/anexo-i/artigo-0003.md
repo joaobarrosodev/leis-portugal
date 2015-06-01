@@ -1,11 +1,7 @@
 ###### Artigo 3.º — Prossecução do objecto
 
-1 - A REFER, E. P., pode praticar todos os actos de gestão necessários ou convenientes à prossecução do seu objecto.
+(Revogado.)
 
-2 - A REFER, E. P., conserva os direitos e assume as responsabilidades atribuídas ao Estado relativamente ao domínio público ferroviário nas disposições legais e regulamentares aplicáveis, e exerce ainda os direitos seguintes:
+> Alterado pelo/a Artigo 81.º do/a [Decreto-Lei n.º 270/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832), publicado em 2003-10-28.
 
-a) De cobrança de taxas que lhe sejam devidas, nos termos da lei, sendo os créditos correspondentes equiparados aos créditos do Estado para todos os efeitos legais e constituindo título executivo as respectivas facturas, certidões de dívida ou documentos equivalentes;
-
-b) De fixação e cobrança de preços pela exploração ou utilização de bens do património que lhe fica afecto;
-
-c) De fiscalização dos serviços e aplicação das consequentes sanções.
+> Revogado pelo/a [Decreto-Lei n.º 91/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2015-67348943), publicado em 2015-05-29.
