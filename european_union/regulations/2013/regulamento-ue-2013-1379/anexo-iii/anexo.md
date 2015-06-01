@@ -1,6 +1,6 @@
 ## ANEXO III
 
-| Informações obrigatórias sobre a categoria de arte de pesca | Descrição pormenorizada das artes e códigos correspondentes, em conformidade com o Regulamento (CE) n.º 26/2004 [(^1^)](http://publications.europa.eu/resource/cellar/62eb680a-1e44-4cfb-8440-92f2410b3eb1.0019.02/DOC_1#E0027) da Comissão e com o Regulamento de Execução (UE) n.º 404/2011 [(^2^)](http://publications.europa.eu/resource/cellar/62eb680a-1e44-4cfb-8440-92f2410b3eb1.0019.02/DOC_1#E0028) |  |
+| Informações obrigatórias sobre a categoria de arte de pesca | Descrição pormenorizada das artes e códigos correspondentes, em conformidade com o Regulamento (CE) n.º 26/2004 [(^1^)](http://publications.europa.eu/resource/cellar/c412a368-c929-4ef0-9f53-e6be18de6c4d.0015.02/DOC_2#E0021) da Comissão e com o Regulamento de Execução (UE) n.º 404/2011 [(^2^)](http://publications.europa.eu/resource/cellar/c412a368-c929-4ef0-9f53-e6be18de6c4d.0015.02/DOC_2#E0022) |  |
 | --- | --- | --- |
 | Redes envolventes-arrastantes | Xávegas | SB |
 | Redes de cerco dinamarquesas | SDN |  |
