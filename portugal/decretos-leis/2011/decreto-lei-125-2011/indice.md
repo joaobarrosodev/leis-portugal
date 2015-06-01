@@ -58,6 +58,8 @@
 
 [Artigo 21.º-A — Instituto de Avaliação Educativa, I.P.](artigo-0021-a.md)
 
+[Artigo 21.º-B — Instituto de Gestão Financeira da Educação, I.P.](artigo-0021-b.md)
+
 #### Secção III — Órgãos consultivos
 
 [Artigo 22.º — Conselho Nacional de Educação](artigo-0022.md)

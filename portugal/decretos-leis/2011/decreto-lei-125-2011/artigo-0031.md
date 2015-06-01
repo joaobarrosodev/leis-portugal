@@ -20,7 +20,7 @@ d) A Direcção-Geral da Administração Escolar;
 
 e) A Direcção-Geral de Estatísticas da Educação e Ciência;
 
-f) A Direcção-Geral de Planeamento e Gestão Financeira.
+f) [Revogada];
 
 g) A Direção-Geral dos Estabelecimentos Escolares.
 
@@ -44,7 +44,7 @@ iii) No domínio da cooperação internacional no âmbito do ensino superior e d
 
 iv) No domínio das relações internacionais e da coordenação das acções de cooperação bilateral e multilateral nas áreas de ciência e tecnologia, integradas na Fundação para a Ciência e a Tecnologia, I. P.;
 
-f) O Gabinete de Gestão Financeira, sendo as suas atribuições integradas na Direcção-Geral de Planeamento e Gestão Financeira;
+f) A Direção-Geral de Planeamento e Gestão Financeira, sendo as suas atribuições integradas no Instituto de Gestão Financeira da Educação, I.P.;
 
 g) O Gabinete de Estatística e Planeamento da Educação, sendo as suas atribuições:
 
@@ -85,6 +85,8 @@ r) O Gabinete de Avaliação Educacional, sendo as suas atribuições integradas
 6 - O Museu Nacional da Ciência e da Técnica Doutor Mário Silva é integrado na Universidade de Coimbra.
 
 7 - São ainda objeto de reestruturação os demais serviços e organismos referidos nos artigos 4.º e 5.º
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 96/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), em vigor a partir de 2015-06-01
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 102/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2013-498755), em vigor a partir de 2013-07-30
 

@@ -23,3 +23,5 @@ h) Contribuir para a definição das políticas e estratégias em matéria de si
 i) Monitorizar e orientar o desempenho dos serviços e organismos do MEC.
 
 3 - A DGPGF é dirigida por um director-geral, coadjuvado por dois subdirectores-gerais, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 96/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), em vigor a partir de 2015-06-01

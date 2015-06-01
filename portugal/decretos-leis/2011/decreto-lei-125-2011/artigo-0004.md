@@ -14,11 +14,13 @@ e) A Direcção-Geral da Administração Escolar;
 
 f) A Direcção-Geral de Estatísticas da Educação e Ciência;
 
-g) A Direcção-Geral de Planeamento e Gestão Financeira;
+g) Revogada;
 
-h) Revogado.
+h) Revogada.
 
 i) A Direção-Geral dos Estabelecimentos Escolares.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 96/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), em vigor a partir de 2015-06-01
 
 > Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 102/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2013-498755), em vigor a partir de 2013-07-30
 
