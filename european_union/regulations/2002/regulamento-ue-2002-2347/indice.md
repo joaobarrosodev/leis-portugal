@@ -36,22 +36,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0001)) JO C 151 E de 25.6.2002, p. 184.
+> ([^1^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0001)) JO C 151 E de 25.6.2002, p. 184.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0002)) JO L 389 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1181/98 (JO L 164 de 9.6.1998, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0002)) JO L 389 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1181/98 (JO L 164 de 9.6.1998, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0003)) JO L 261 de 20.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2846/98 (JO L 358 de 31.12.1998, p. 5).
+> ([^3^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0003)) JO L 261 de 20.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2846/98 (JO L 358 de 31.12.1998, p. 5).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0004)) JO L 171 de 6.7.1994, p. 7.
+> ([^4^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0004)) JO L 171 de 6.7.1994, p. 7.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0005)) JO L 308 de 21.12.1995, p. 15.
+> ([^5^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0005)) JO L 308 de 21.12.1995, p. 15.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0006)) JO L 202 de 30.7.1997, p. 18. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2445/1999 (JO L 298 de 19.11.1999, p. 5).
+> ([^6^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0006)) JO L 202 de 30.7.1997, p. 18. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2445/1999 (JO L 298 de 19.11.1999, p. 5).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^7^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0009)) JO L 274 de 25.9.1986, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 3259/94 (JO L 339 de 29.12.1994, p. 11).
+> ([^9^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0009)) JO L 274 de 25.9.1986, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 3259/94 (JO L 339 de 29.12.1994, p. 11).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/99091c8b-db78-49af-a306-bd815038c304.0018.03/DOC_1#src.E0010)) JO L 167 de 2.7.1999, p. 5.
+> ([^10^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0010)) Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo à política comum das pescas, que altera os Regulamentos (CE) n.º 1954/2003 e (CE) n.º 1224/2009 do Conselho e revoga os Regulamentos (CE) n.º 2371/2002 e (CE) n.º 639/2004 do Conselho e a Decisão 2004/585/CE do Conselho (JO L 354 de 28.12.2013, p. 22).
+
+> ([^11^](http://publications.europa.eu/resource/cellar/c82c0292-2b31-45d0-90f1-0e72d28d046f.0015.02/DOC_1#src.E0011)) JO L 167 de 2.7.1999, p. 5.
