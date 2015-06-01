@@ -24,7 +24,7 @@ Para efeitos da presente directiva, entende-se por:
 
 11. «Recolha selectiva», a recolha efectuada mantendo o fluxo de resíduos separado por tipo e natureza por forma a facilitar o tratamento específico;
 
-12. «Prevenção», as medidas tomadas antes de uma substância, material ou produto se ter transformado em resíduo, destinadas a reduzir: a) A quantidade de resíduos, designadamente através da reutilização de produtos ou do prolongamento do tempo de vida dos produtos; b) Os impactos adversos no ambiente e na saúde humana resultantes dos resíduos gerados; ou c) O teor de substâncias nocivas presentes nos materiais e nos produtos;
+12. «Prevenção», as medidas tomadas antes de uma substância, material ou produto se ter transformado em resíduo, destinadas a reduzir:
 
 a) A quantidade de resíduos, designadamente através da reutilização de produtos ou do prolongamento do tempo de vida dos produtos;
 
