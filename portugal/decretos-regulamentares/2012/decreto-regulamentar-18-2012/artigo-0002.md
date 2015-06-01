@@ -18,13 +18,13 @@ f) Promover a aplicação no MEC de medidas no âmbito dos regimes de emprego e 
 
 g) Elaborar estudos, informações e orientações, no que concerne aos regimes das carreiras especiais da área de actuação do MEC, sem prejuízo das competências próprias conferidas às instituições de ensino superior ou a órgãos, serviços e organismos do MEC;
 
-h) Assegurar a gestão centralizada do processamento das remunerações e abonos devidos aos trabalhadores dos gabinetes dos membros do Governo e da SG, bem como dos restantes órgãos, serviços e estruturas do MEC, cujo apoio seja prestado directamente pela SG, e ainda aos trabalhadores colocados no Sistema de Mobilidade Especial;
+h) Assegurar a gestão centralizada do processamento das remunerações e abonos devidos aos trabalhadores dos gabinetes dos membros do Governo;
 
 i) Proceder à elaboração, ao acompanhamento e à gestão dos orçamentos dos gabinetes dos membros do Governo, da SG e dos órgãos e estruturas do MEC, cujo apoio seja prestado directamente pela SG;
 
 j) Assegurar a gestão das infra-estruturas tecnológicas dos gabinetes dos membros do Governo, da SG e dos órgãos e estruturas do MEC, cujo apoio seja prestado directamente pela SG;
 
-l) Assegurar as funções de Unidade Ministerial de Compras e de Unidade de Gestão Patrimonial e empreender as acções necessárias à preservação, conservação e valorização do património edificado afecto aos gabinetes dos membros do Governo, à SG e aos órgãos e estruturas do MEC, cujo apoio seja prestado directamente pela SG;
+l) Assegurar as funções de unidade ministerial de compras, com exceção das unidades orgânicas dos ensinos básico e secundário da rede pública do MEC, e de unidade de gestão patrimonial e empreender as ações necessárias à preservação, conservação e valorização do património edificado afeto aos gabinetes dos membros do Governo, à SG e aos órgãos e estruturas do MEC, cujo apoio seja prestado diretamente pela SG;
 
 m) Preservar e valorizar, de acordo com as orientações da política do património cultural, o património histórico da educação e da ciência, nas componentes arquivística, bibliográfica e museológica, sem prejuízo das competências conferidas a outros órgãos, serviços e organismos do MEC;
 
@@ -35,3 +35,5 @@ o) Assegurar as actividades de informação, de comunicação e de relações p�
 p) Coordenar a actividade de âmbito internacional, nos domínios de actuação do MEC, garantindo a coerência das intervenções dos respectivos órgãos, serviços e organismos e a sua articulação com o Ministério dos Negócios Estrangeiros;
 
 q) Proceder ao registo das associações de pais e de encarregados de educação e assegurar os procedimentos respeitantes ao reconhecimento das associações de estudantes dos ensinos básico, secundário e superior.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 96/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), em vigor a partir de 2015-06-01
