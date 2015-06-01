@@ -62,6 +62,8 @@
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Valor limite de exposição profissional obrigatório](anexo-i/anexo.md)
 
 [Anexo II — Valor limite biológico obrigatório](anexo-ii/anexo.md)

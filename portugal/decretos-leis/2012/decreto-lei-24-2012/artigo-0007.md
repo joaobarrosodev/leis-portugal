@@ -6,7 +6,7 @@
 
 a) As suas propriedades perigosas;
 
-b) As informações relativas à segurança e à saúde constantes das fichas de dados de segurança de acordo com a legislação aplicável sobre classificação, embalagem e rotulagem das substâncias e misturas perigosas e outras informações suplementares necessárias à avaliação de risco fornecidas pelo fabricante, designadamente a avaliação específica dos riscos para os utilizadores;
+b) As informações sobre segurança e saúde constantes das fichas de dados de segurança, nos termos do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH) e outras informações suplementares necessárias à avaliação de risco fornecidas pelo fabricante, designadamente a avaliação específica dos riscos para os utilizadores;
 
 c) A natureza, o grau e a duração da exposição;
 
@@ -39,3 +39,5 @@ c) O resultado da vigilância da saúde justificar a necessidade de nova avalia�
 7 - O exercício de actividades que envolva agentes químicos perigosos só pode ser iniciado após avaliação de riscos e execução das medidas preventivas adequadas.
 
 8 - Constitui contra-ordenação muito grave a violação do disposto no n.º 2 e contra-ordenação grave a violação do disposto nos n.os 3 a 6.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01

@@ -8,9 +8,9 @@ b) «Agente químico», qualquer elemento ou composto químico, isolado ou em mi
 
 c) «Agente químico perigoso»:
 
-i) qualquer agente químico classificado como substância ou mistura perigosa de acordo com os critérios estabelecidos na legislação aplicável sobre classificação, embalagem e rotulagem de substâncias e misturas perigosas, esteja ou não a substância ou mistura classificada nessa legislação, salvo tratando-se de substâncias ou misturas que só preencham os critérios de classificação como perigosas para o ambiente;
+i) Qualquer agente químico que preencha os critérios para ser classificado como perigoso na aceção das classes de perigo físico e/ou para a saúde estabelecidas no Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, quer o agente químico esteja ou não classificado ao abrigo desse Regulamento;
 
-ii) qualquer agente químico que, embora não preencha os critérios de classificação como perigoso nos termos da subalínea anterior, possa implicar riscos para a segurança e saúde dos trabalhadores devido às suas propriedades físico-químicas ou toxicológicas e à forma como é utilizado ou se apresenta no local de trabalho, incluindo qualquer agente químico sujeito a um valor limite de exposição profissional estabelecido no presente diploma;
+ii) Qualquer agente químico que, embora não preencha os critérios para ser classificado como perigoso nos termos da subalínea anterior, possa, devido às suas propriedades físico-químicas, químicas ou toxicológicas e à forma como é utilizado ou está presente no local de trabalho, apresentar riscos para a segurança e a saúde dos trabalhadores, incluindo qualquer agente químico que esteja sujeito a um valor limite de exposição profissional estabelecido no presente diploma;
 
 d) «Chumbo», chumbo metálico e respectivos compostos iónicos;
 
@@ -29,3 +29,5 @@ j) «Valor limite de exposição profissional indicativo», o valor da concentra
 l) «Valor limite de exposição profissional obrigatório», o limite da concentração média ponderada de um agente químico presente no ar do local de trabalho, na zona de respiração de um trabalhador, em relação a um período de referência determinado, sem prejuízo de especificação em contrário, que não deve ser ultrapassado em condições normais de funcionamento;
 
 m) «Vigilância da saúde», a avaliação do estado de saúde do trabalhador relacionada com a exposição a agentes químicos específicos no local de trabalho.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01

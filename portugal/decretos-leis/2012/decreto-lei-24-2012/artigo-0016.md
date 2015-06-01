@@ -8,7 +8,7 @@ a) Os dados obtidos pela avaliação de riscos e outras informações sempre que
 
 b) Os elementos disponíveis sobre os agentes químicos perigosos presentes no local de trabalho, nomeadamente a sua identificação, os riscos para a segurança e a saúde e os valores limite de exposição profissional e legislação específica aplicável;
 
-c) As fichas de dados de segurança disponibilizadas pelo fornecedor, de acordo com a legislação aplicável sobre classificação, embalagem e rotulagem das substâncias e misturas perigosas;
+c) As fichas de dados de segurança disponibilizadas pelo fornecedor, nos termos dos requisitos que lhes são aplicáveis por força do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH);
 
 d) As precauções e medidas adequadas para os trabalhadores se protegerem no local de trabalho, incluindo as medidas de emergência respeitantes a agentes químicos perigosos;
 
@@ -23,3 +23,5 @@ g) A aplicação das disposições do presente diploma.
 4 - A consulta abrange o previsto na alínea g) do n.º 2 e a formação incide sobre a alínea d) do mesmo número.
 
 5 - Constitui contra-ordenação grave a violação do disposto no presente artigo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01
