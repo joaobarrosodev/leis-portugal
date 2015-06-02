@@ -10,6 +10,10 @@ c) Direção de Serviços Financeiros e de Contabilidade;
 
 d) Direção de Serviços de Assuntos Jurídicos e Documentação;
 
-e) Direção de Serviços de Auditoria e Inspeção.
+e) Direção de Serviços de Auditoria e Inspeção;
+
+f) Direção de Serviços de Política Legislativa para os Media.
 
 2 - As unidades referidas no número anterior são dirigidas por diretores de serviços, cargos de direção intermédia de 1.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 159/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/159-2015-67356987), em vigor a partir de 2015-06-02
