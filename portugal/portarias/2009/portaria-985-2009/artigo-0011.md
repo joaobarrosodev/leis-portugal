@@ -23,3 +23,5 @@ d) O sistema de prestação de contas;
 e) O montante máximo anual a receber pela entidade.
 
 5 - O Instituto do Emprego e Formação Profissional, I. P., só apoia financeiramente as acções de apoio técnico efectuadas após a aprovação do apoio financeiro.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 157/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/portaria/157-2015-67332418), em vigor a partir de 2015-06-02
