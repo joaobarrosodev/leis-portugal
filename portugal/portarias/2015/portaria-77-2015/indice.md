@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor e produção de efeitos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 1.º)](anexo/anexo.md)
 
 ### Capítulo I — Disposições Gerais
