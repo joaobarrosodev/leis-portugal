@@ -10,7 +10,7 @@ O primeiro parágrafo não é aplicável nos Estados-Membros que aplicarem o art
 
 Os Estados-Membros podem atribuir direitos ao pagamento aos agricultores que tiverem direito a receber pagamentos diretos nos termos do artigo 9.º do presente regulamento, que preencham a condição estabelecida no primeiro parágrafo, alínea a), e que:
 
-a) Não receberam pagamentos para 2013 relacionados com um pedido de ajuda referido no primeiro parágrafo do presente número e que, à data fixada pelo Estado-Membro em questão nos termos do artigo 11.º, n.º 2, do Regulamento (CE) n.º 1122/2009 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/53e914a8-4837-4ed5-aa6d-c94e5cd2f7db.0016.03/DOC_2#E0022)) para o exercício de 2013:
+a) Não receberam pagamentos para 2013 relacionados com um pedido de ajuda referido no primeiro parágrafo do presente número e que, à data fixada pelo Estado-Membro em questão nos termos do artigo 11.º, n.º 2, do Regulamento (CE) n.º 1122/2009 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#E0022)) para o exercício de 2013:
 
 i) nos Estados-Membros que aplicam o regime de pagamento único:
 
@@ -34,13 +34,13 @@ c) Nunca dispuseram de direitos ao pagamento a título de propriedade ou de arre
 
 Ao recorrerem a esta opção, os Estados-Membros atribuem um número reduzido de direitos ao pagamento aos agricultores. Esse número é calculado aplicando uma redução proporcional ao número adicional de hectares elegíveis declarados por cada agricultor em 2015 comparado com o número de hectares elegível na aceção do artigo 34.º, n.º 2, do Regulamento (CE) n.º 73/2009 que esse agricultor tenha indicado no seu pedido de ajuda em 2011 ou, no caso da Croácia em 2013, sem prejuízo dos hectares desminados em relação aos quais são atribuídos direitos ao pagamento nos termos do artigo 20.º, n.º 4, do presente regulamento.
 
-6. Os Estados-Membros podem decidir aplicar, para efeitos de estabelecimento do número de direitos a pagamento a atribuir ao um agricultor, um coeficiente de redução para os hectares elegíveis referidos no n.º 2 que consistirem em prados permanentes localizados em zonas com condições climáticas difíceis, em especial devido à sua altitude e a outros condicionalismos naturais, como a reduzida qualidade do solo, o declive e o abastecimento de água.
+6. Os Estados-Membros podem decidir aplicar, para efeitos do estabelecimento do número de direitos ao pagamento a atribuir a um agricultor, um coeficiente de redução para os hectares elegíveis referidos no n.º 2 que consistam em prados permanentes localizados em zonas com condições climáticas difíceis, em especial devido à sua altitude e a outros condicionalismos naturais, como a reduzida qualidade do solo, o declive e o abastecimento de água.
 
 7. Os Estados-Membros podem decidir que o número de direitos ao pagamento a atribuir a um agricultor é igual ao número de hectares elegíveis referido no n.º 2 do presente artigo que não eram hectares de vinha na data fixada pelo Estado-Membro nos termos do artigo 11.º, n.º 2, do Regulamento (CE) n.º 1122/2009 para o exercício de 2013 ou hectares de terra arável cobertos por estufas permanentes.
 
 8. Em caso de venda ou arrendamento da sua exploração ou de parte desta, as pessoas singulares ou coletivas que estejam em conformidade com o n.º 1 do presente artigo podem, por contrato assinado antes da data final para a apresentação de pedidos em 2015 a fixar nos termos do artigo 78.º, primeiro parágrafo, alínea b), do Regulamento (UE) n.º 1306/2013, transferir o direito de receber direitos ao pagamento nos termos do n.º 1 do presente artigo a um ou mais agricultores, desde que estes últimos satisfaçam as condições estabelecidas no artigo 9.º do presente artigo.
 
-9. Um Estado-Membro pode decidir fixar uma dimensão mínima da exploração, expressa em hectares elegíveis, para a qual o agricultor pode requerer a atribuição de direitos ao pagamento. Essa dimensão mínima não pode exceder os limiares fixados no artigo 10.º, n.º 1, alínea b), em conjugação com o n.º 2 do mesmo artigo.
+9. Um Estado-Membro pode decidir fixar uma dimensão mínima da exploração, expressa em hectares elegíveis, para a qual o agricultor pode requerer a atribuição de direitos ao pagamento. Essa dimensão mínima não pode exceder o limiar fixado no artigo 10.º, n.º 1, alínea b), em conjugação com o n.º 2 do mesmo artigo.
 
 10. Os Estados-Membros, sempre que pertinente, notificam à Comissão as decisões referidas no presente artigo, até 1 de agosto de 2014.
 

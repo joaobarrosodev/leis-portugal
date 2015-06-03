@@ -16,6 +16,6 @@ Os Estados-Membros que não aplicarem o artigo 30.º, n.º 2, devem efetuar essa
 
 6. Os Estados-Membros que aplicarem o n.º 1, primeiro parágrafo, notificam à Comissão a decisão a que se refere o primeiro parágrafo e as medidas tomadas em aplicação dos n.ºs 2 e 3, até 1 de agosto de 2014.
 
-Os Estados-Membros que aplicarem o n.º 1, segundo parágrafo, notificam à Comissão a decisão a que se refere o segundo parágrafo e as medidas tomadas em aplicação dos n.ºs 2 e 3, até 1 de agosto de 2014.
+Os Estados-Membros que aplicarem o n.º 1, segundo parágrafo, notificam a Comissão da decisão a que se refere o segundo parágrafo e das medidas tomadas em aplicação dos n.ºs 2 e 3, até 1 de agosto do ano em causa.
 
 Os Estados-Membros que aplicarem o n.º 1 notificam à Comissão as decisões a que se refere o n.º 5 até 1 de agosto do ano que precede o primeiro ano de aplicação dessa decisão.

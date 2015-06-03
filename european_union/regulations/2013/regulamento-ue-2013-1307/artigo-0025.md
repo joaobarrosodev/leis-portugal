@@ -2,7 +2,7 @@
 
 1. Em 2015, os Estados-Membros calculam o valor unitário dos direitos ao pagamento dividindo uma percentagem fixa do limite máximo nacional fixado no Anexo II para cada ano em questão pelo número de direitos a pagamento em 2015 a nível nacional ou regional, com exceção dos atribuídos a partir da reserva nacional ou das reservas regionais em 2015.
 
-A percentagem fixa a que se refere o primeiro parágrafo é calculada dividindo o limite máximo nacional ou regional do regime de pagamentos de base, a fixar nos termos, respetivamente, do artigo 22.º, n.º 1, ou do artigo 23.º, n.º 2, do presente regulamento para 2015, após a aplicação da redução linear prevista no artigo 23.º, n.º 1, ou, se for caso disso, no artigo 30.º, n.º 2, pelo limite máximo nacional para 2015 fixado no Anexo II. Os direitos ao pagamento são expressos por um número correspondendo a um número de hectares.
+A percentagem fixa a que se refere o primeiro parágrafo é calculada dividindo o limite máximo nacional ou regional do regime de pagamentos de base, a fixar nos termos, respetivamente, do artigo 22.º, n.º 1, ou do artigo 23.º, n.º 2, do presente regulamento, para 2015, após a aplicação da redução linear prevista no artigo 30.º, n.º 1, ou, se for caso disso, no artigo 30.º, n.º 2, pelo limite máximo nacional para 2015 fixado no Anexo II. Os direitos ao pagamento são expressos por um número correspondente a um número de hectares.
 
 2. Em derrogação do método de cálculo referido no n.º 1, os Estados-Membros podem decidir diferenciar o valor dos direitos ao pagamento em 2015, com exceção dos atribuídos a partir da reserva nacional ou das reservas regionais em 2015, para cada ano em questão com base no seu valor unitário inicial, calculado nos termos do artigo 26.º.
 

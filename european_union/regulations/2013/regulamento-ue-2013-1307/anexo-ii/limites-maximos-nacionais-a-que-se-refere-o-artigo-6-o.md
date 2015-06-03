@@ -1,4 +1,4 @@
-### Limites máximos nacionais referidos no artigo 6.º
+### Limites máximos nacionais a que se refere o artigo 6.º
 
 | *(milhares de EUR)* |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@
 | Grécia | 1 921 966 | 1 899 160 | 1 876 329 | 1 855 473 | 1 834 618 | 1 931 177 |
 | Espanha | 4 842 658 | 4 851 682 | 4 866 665 | 4 880 049 | 4 893 433 | 4 893 433 |
 | França | 7 302 140 | 7 270 670 | 7 239 017 | 7 214 279 | 7 189 541 | 7 437 200 |
-| Croácia [(^1^)](http://publications.europa.eu/resource/cellar/53e914a8-4837-4ed5-aa6d-c94e5cd2f7db.0016.03/DOC_2#E0023) | 183 035 | 202 065 | 240 125 | 278 185 | 316 245 | 304 479 |
+| Croácia [(^1^)](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#E0023) | 183 735 | 202 865 | 241 125 | 279 385 | 317 645 | 306 080 |
 | Itália | 3 902 039 | 3 850 805 | 3 799 540 | 3 751 937 | 3 704 337 | 3 704 337 |
 | Chipre | 50 784 | 50 225 | 49 666 | 49 155 | 48 643 | 48 643 |
 | Letónia | 181 044 | 205 764 | 230 431 | 255 292 | 280 154 | 302 754 |
@@ -31,4 +31,4 @@
 | Finlândia | 523 333 | 523 422 | 523 493 | 524 062 | 524 631 | 524 631 |
 | Suécia | 696 890 | 697 295 | 697 678 | 698 723 | 699 768 | 699 768 |
 | Reino Unido | 3 173 324 | 3 179 880 | 3 186 319 | 3 195 781 | 3 205 243 | 3 591 683 |
-| (^1^)No respeitante à Croácia, o limite máximo nacional será de 342 539 000 euros para o ano civil de 2021 e de 380 599 000 euros para o ano civil de 2022. |  |  |  |  |  |  |
+| (^1^)O limite máximo nacional da Croácia será de 344 340 000 EUR para o ano civil de 2021 e de 382 600 000 EUR para o ano civil de 2022. |  |  |  |  |  |  |

@@ -10,7 +10,7 @@ b) Não tenham mais de 40 anos de idade no ano da apresentação do pedido refer
 
 3. Os Estados-Membros podem definir critérios adicionais objetivos e não discriminatórios para os jovens agricultores que solicitem o pagamento para os jovens agricultores no que respeita à exigência de competências e/ou formação adequadas.
 
-4. Sem prejuízo da aplicação da disciplina financeira, da redução dos pagamentos nos termos do artigo 11.º, das reduções lineares nos termos do artigo 7.º do presente regulamento e da aplicação do artigo 63.º do Regulamento (UE) n.º 1306/2013, o pagamento para os jovens agricultores é concedido anualmente após ativação dos direitos ao pagamento pelo agricultor ou, nos Estados-Membros que aplicarem o artigo 36.º do presente regulamento, após declaração dos hectares elegíveis pelo agricultor.
+4. Sem prejuízo da aplicação da disciplina financeira, da redução dos pagamentos nos termos do artigo 11.º e das reduções lineares nos termos do artigo 7.º do presente regulamento, bem como da aplicação do artigo 63.º do Regulamento (UE) n.º 1306/2013, o pagamento para os jovens agricultores é concedido anualmente após ativação dos direitos ao pagamento pelo agricultor ou, nos Estados-Membros que aplicarem o artigo 36.º do presente regulamento, após declaração dos hectares elegíveis pelo agricultor.
 
 5. O pagamento para os jovens agricultores é concedido por agricultor, por um período máximo de cinco anos. Esse período é diminuído do número de anos decorridos entre a instalação a que se refere o n.º 2, alínea a), e a primeira apresentação do pedido de pagamento para os jovens agricultores.
 
