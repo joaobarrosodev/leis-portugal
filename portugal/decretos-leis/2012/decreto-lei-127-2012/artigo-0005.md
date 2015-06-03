@@ -24,6 +24,10 @@ a) Os saldos transitados do ano anterior cuja utilização tenha sido autorizada
 
 b) Os recebimentos em atraso existentes entre as entidades referidas no artigo 2.º da LCPA, desde que integrados em plano de liquidação de pagamentos em atraso da entidade devedora no respetivo mês de pagamento.
 
+c) A receita relativa a ativos financeiros e a outros passivos financeiros.
+
 4 - Para os fundos disponíveis previstos nas alíneas a), b) e d) do n.º 1 não releva o ano económico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2015 - Diário da República n.º 106/2015, Série I de 2015-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), em vigor a partir de 2015-06-03
 
 > Alterado pelo/a Artigo 172.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

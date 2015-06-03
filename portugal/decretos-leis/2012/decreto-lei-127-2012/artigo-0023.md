@@ -8,10 +8,12 @@
 
 4 - O disposto no número anterior é igualmente aplicável às entidades que beneficiem de programa de assistência económica, no âmbito do Programa de Apoio à Economia Local, ou do programa extraordinário de regularização de dívidas ao Serviço Nacional de Saúde, até ao início dos pagamentos previstos e desde que a sua adesão aos programas seja contratualizada até ao dia 30 de setembro de 2012.
 
-5 - A autorização a que se refere o n.º 1 do artigo 11.º, quando conferida mediante portaria de extensão de encargos, dispensa a emissão do parecer prévio vinculativo previsto no n.º 4 do artigo 26.º da Lei n.º 64-B/2011, de 30 de dezembro, alterada pela Lei n.º 20/2012, de 14 de maio.
+5 - A autorização a que se refere o n.º 1 do artigo 11.º, conferida mediante portaria de extensão de encargos, dispensa a emissão do parecer prévio vinculativo previsto na lei.
 
 6 - Para efeitos do disposto no artigo 16.º da LCPA, acrescem os pagamentos em atraso verificados entre 1 de janeiro e 21 de fevereiro de 2012.
 
 7 - Para as entidades que beneficiem do programa extraordinário de regularização de dívidas do SNS, o cumprimento do disposto no artigo 16.º da LCPA só é obrigatório após o termo de tal programa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2015 - Diário da República n.º 106/2015, Série I de 2015-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), em vigor a partir de 2015-06-03
 
 > Alterado pelo/a Artigo 172.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

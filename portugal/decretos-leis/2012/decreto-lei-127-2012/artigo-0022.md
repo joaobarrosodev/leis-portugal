@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Programas de assistência económica
 
-1 - A adesão a programa de assistência económica suspende, até à sua conclusão, a aplicação à entidade beneficiária do disposto no artigo 8.º da LCPA.
+1 - A adesão a programa de assistência económica suspende, até à conclusão da utilização do financiamento destinado a reduzir os pagamentos em atraso, a aplicação à entidade beneficiária do disposto no artigo 8.º da LCPA.
 
 2 - No decurso do programa de assistência económica, as entidades beneficiárias não podem aumentar o valor global dos pagamentos em atraso, sob pena de multa calculada nos termos dos números seguintes.
 
@@ -15,3 +15,5 @@ b) Em cada um dos meses subsequentes em que se mantenha o acréscimo, a taxa ref
 5 - As multas são aplicadas pelas entidades de acompanhamento sectorial.
 
 6 - As receitas das multas aplicadas nos termos do presente artigo constituem receita geral do Estado, devendo ser entregues nos cofres do Estado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2015 - Diário da República n.º 106/2015, Série I de 2015-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), em vigor a partir de 2015-06-03
