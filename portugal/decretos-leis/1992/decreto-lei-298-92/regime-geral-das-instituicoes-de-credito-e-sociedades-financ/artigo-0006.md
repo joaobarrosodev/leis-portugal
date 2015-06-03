@@ -44,11 +44,15 @@ j) [Revogada.]
 
 l) Outras empresas que, correspondendo à definição de sociedade financeira, sejam como tal qualificadas pela lei.
 
-2 - É também sociedade financeira a FINANGESTE - Empresa Financeira de Gestão e Desenvolvimento, S. A.
+2 - [Revogado.]
 
 3 - Para efeitos deste diploma, não se consideram sociedades financeiras as empresas de seguros, as sociedades gestoras de fundos de pensões e as sociedades de investimento mobiliário e imobiliário.
 
 4 - Rege-se por legislação especial a atividade das casas de penhores.
+
+> Nota: [Artigo 5.º, Decreto-Lei n.º 89/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2015-67348941) A revogação do n.º 2 do presente artigo produz efeitos na data do registo definitivo dos novos estatutos da Finangeste.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 89/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2015-67348941), em vigor a partir de 2015-06-03
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
