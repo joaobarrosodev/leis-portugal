@@ -16,20 +16,12 @@ c) Ser prestado com a assistência de um defensor.
 
 3 - Se o Estado membro de emissão for o Estado Português, o consentimento a que se refere a alínea b) do n.º 1 é prestado perante o tribunal da relação da área do seu domicílio ou, se não o tiver, da área onde se encontrar a pessoa em causa, observando-se as formalidades previstas no artigo 18.º da presente lei, com as necessárias adaptações.
 
-4 - Fora dos casos previstos nos números anteriores o Estado membro de emissão pode solicitar à autoridade judiciária de execução o consentimento para a entrega da pessoa procurada a outro Estado membro, ficando a decisão respectiva sujeita às seguintes regras:
+4 - Se o Estado membro de execução for o Estado português, ao consentimento a que se refere a alínea g) do n.º 2 do artigo anterior é aplicável o disposto no n.º 4 do mesmo artigo.
 
-a) O pedido é apresentado em conformidade com o disposto no artigo 4.º, acompanhado das informações referidas no n.º 1 do artigo 3.º e de uma tradução, nos termos do n.º 2 do artigo 3.º;
+5 - O pedido de consentimento referido no número anterior é apresentado em conformidade com o disposto no artigo 4.º, acompanhado das informações referidas no n.º 1 do artigo 3.º e de uma tradução, nos termos do n.º 2 do mesmo artigo.
 
-b) Será proferida decisão de entrega sempre que a infracção que motivou a emissão do mandado de detenção pertença ao elenco de infracções que podem justificar a emissão de um mandado de detenção europeu;
+6 - Sem prejuízo do disposto no n.º 1, uma pessoa que tenha sido entregue em execução de um mandado de detenção europeu não pode ser extraditada para um Estado terceiro sem o consentimento da autoridade judiciária de execução que proferiu a decisão de entrega.
 
-c) A decisão deve ser tomada no prazo máximo de 30 dias a contar da data da recepção do pedido;
+7 - O consentimento a que se refere o número anterior deve ser dado em conformidade com as convenções que vinculem esse Estado membro e de acordo com o direito desse Estado.
 
-d) A entrega é recusada com os fundamentos previstos no artigo 11.º e pode ser recusada com os fundamentos previstos no artigo 12.º;
-
-e) Verificando-se alguma das situações descritas no artigo 13.º o Estado membro de execução deve dar as garantias aí previstas.
-
-5 - Sem prejuízo do disposto no n.º 1, uma pessoa que tenha sido entregue em execução de um mandado de detenção europeu não pode ser extraditada para um Estado terceiro sem o consentimento da autoridade judiciária de execução que proferiu a decisão de entrega.
-
-6 - O consentimento a que se refere o número anterior deve ser dado em conformidade com as convenções que vinculem esse Estado membro e de acordo com o direito desse Estado.
-
-7 - É competente para solicitar o consentimento a que se referem os n.os 4 e 5 a Procuradoria-Geral da República.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 35/2015 - Diário da República n.º 85/2015, Série I de 2015-05-04](https://diariodarepublica.pt/dr/detalhe/lei/35-2015-67123262), em vigor a partir de 2015-06-03

@@ -16,8 +16,16 @@ d) A descrição das circunstâncias em que a infracção foi praticada, incluin
 
 4 - A decisão sobre o pedido de trânsito é comunicada pelo mesmo procedimento.
 
-5 - O disposto neste artigo não se aplica em caso de trânsito por via aérea sem que esteja prevista uma aterragem em território nacional.
+5 - Os pedidos de trânsito a que se referem os n.os 2 e 3 são transmitidos pela autoridade central ao Ministério Público no tribunal da relação competente, o qual, colhidas as informações necessárias, decide no mais curto prazo, compatível com a efetivação do trânsito.
 
-6 - Em caso de aterragem imprevista o Estado membro de emissão deve comunicar os elementos previstos no n.º 1.
+6 - O tribunal da relação competente, para o efeito previsto no número anterior, é o do lugar onde se verificar ou tiver início o trânsito da pessoa procurada em território nacional.
 
-7 - O regime estabelecido no presente artigo é aplicável, com as necessárias adaptações, ao trânsito de pessoa extraditada de um país terceiro para um Estado membro.
+7 - O pedido de trânsito só pode ser recusado nos casos previstos no artigo 11.º
+
+8 - O disposto neste artigo não se aplica em caso de trânsito por via aérea sem que esteja prevista uma aterragem em território nacional.
+
+9 - Em caso de aterragem imprevista o Estado membro de emissão deve comunicar os elementos previstos no n.º 1.
+
+10 - O regime estabelecido no presente artigo é aplicável, com as necessárias adaptações, ao trânsito de pessoa extraditada de um país terceiro para um Estado membro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 35/2015 - Diário da República n.º 85/2015, Série I de 2015-05-04](https://diariodarepublica.pt/dr/detalhe/lei/35-2015-67123262), em vigor a partir de 2015-06-03

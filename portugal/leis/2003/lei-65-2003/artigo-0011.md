@@ -8,6 +8,8 @@ b) A pessoa procurada tiver sido definitivamente julgada pelos mesmos factos por
 
 c) A pessoa procurada for inimputável em razão da idade, nos termos da lei portuguesa, em relação aos factos que motivam a emissão do mandado de detenção europeu;
 
-d) A infracção for punível com pena de morte ou com outra pena de que resulte lesão irreversível da integridade física;
+d) (Revogada).
 
-e) A emissão do mandado de detenção for determinada por motivos políticos.
+e) (Revogada).
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 35/2015 - Diário da República n.º 85/2015, Série I de 2015-05-04](https://diariodarepublica.pt/dr/detalhe/lei/35-2015-67123262), em vigor a partir de 2015-06-03

@@ -18,7 +18,7 @@
 
 #### Secção II — Medidas provisórias, princípio da especialidade, entrega e extradição posterior
 
-[Artigo 6.º](artigo-0006.md)
+[Artigo 6.º — Transferência temporária e audição da pessoa procurada enquanto se aguarda a decisão sobre a execução do mandado](artigo-0006.md)
 
 [Artigo 7.º — Princípio da especialidade](artigo-0007.md)
 
@@ -37,6 +37,8 @@
 [Artigo 11.º — Causas de recusa de execução do mandado de detenção europeu](artigo-0011.md)
 
 [Artigo 12.º — Causas de recusa facultativa de execução do mandado de detenção europeu](artigo-0012.md)
+
+[Artigo 12.º-A — Decisões proferidas na sequência de um julgamento no qual o arguido não tenha estado presente](artigo-0012-a.md)
 
 [Artigo 13.º — Garantias a fornecer pelo Estado membro de emissão em casos especiais](artigo-0013.md)
 

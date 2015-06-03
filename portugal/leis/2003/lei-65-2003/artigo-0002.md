@@ -2,7 +2,7 @@
 
 1 - O mandado de detenção europeu pode ser emitido por factos puníveis, pela lei do Estado membro de emissão, com pena ou medida de segurança privativas da liberdade de duração máxima não inferior a 12 meses ou, quando tiver por finalidade o cumprimento de pena ou de medida de segurança, desde que a sanção aplicada tenha duração não inferior a 4 meses.
 
-2 - Será concedida a extradição com origem num mandado de detenção europeu, sem controlo da dupla incriminação do facto, sempre que os factos, de acordo com a legislação do Estado membro de emissão, constituam as seguintes infracções, puníveis no Estado membro de emissão com pena ou medida de segurança privativas de liberdade de duração máxima não inferior a 3 anos:
+2 - Será concedida a entrega da pessoa procurada com base num mandado de detenção europeu, sem controlo da dupla incriminação do facto, sempre que os factos, de acordo com a legislação do Estado membro de emissão, constituam as seguintes infrações, puníveis no Estado membro de emissão com pena ou medida de segurança privativas de liberdade de duração máxima não inferior a três anos:
 
 a) Participação numa organização criminosa;
 
@@ -69,3 +69,5 @@ hh) Desvio de avião ou navio;
 ii) Sabotagem.
 
 3 - No que respeita às infracções não previstas no número anterior só é admissível a entrega da pessoa reclamada se os factos que justificam a emissão do mandado de detenção europeu constituírem infracção punível pela lei portuguesa, independentemente dos seus elementos constitutivos ou da sua qualificação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 35/2015 - Diário da República n.º 85/2015, Série I de 2015-05-04](https://diariodarepublica.pt/dr/detalhe/lei/35-2015-67123262), em vigor a partir de 2015-06-03

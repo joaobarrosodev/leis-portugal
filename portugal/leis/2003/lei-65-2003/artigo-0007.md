@@ -12,30 +12,36 @@ c) O procedimento penal não der lugar à aplicação de uma medida restritiva d
 
 d) A pessoa entregue seja sujeita a pena ou medida não privativas da liberdade, nomeadamente uma sanção pecuniária ou uma medida alternativa, mesmo se esta pena ou medida forem susceptíveis de restringir a sua liberdade individual;
 
-e) A pessoa tenha consentido na sua entrega e renunciado também à regra da especialidade, nos termos do disposto nos n.os 5 e 6 do artigo 18.º;
+e) A pessoa, previamente à sua entrega, tenha nela consentido e renunciado ao benefício da regra da especialidade perante a autoridade judiciária de execução;
 
 f) A pessoa, após ter sido entregue, tenha renunciado expressamente ao benefício da regra da especialidade no que diz respeito a determinados factos praticados em data anterior à sua entrega;
 
-g) Exista consentimento da autoridade judiciária de execução que proferiu a decisão de entrega, nos termos do disposto no n.º 4.
+g) Exista consentimento da autoridade judiciária de execução que proferiu a decisão de entrega.
 
-3 - A renúncia prevista na alínea f) do número anterior deve:
+3 - Se o Estado membro de emissão for o Estado português, a renúncia prevista na alínea f) do número anterior deve:
 
-a) Ser feita perante as autoridades judiciárias competentes do Estado membro de emissão e registada em conformidade com o direito desse Estado;
+a) Ser feita perante o tribunal da relação da área onde a pessoa residir ou se encontrar;
 
-b) Ser redigida por forma a demonstrar que a pessoa expressou a sua renúncia voluntariamente e em plena consciência das suas consequências;
+b) Ser exarada em auto assinado pela pessoa e redigida por forma a demonstrar que essa pessoa foi informada dos factos e das suas consequências jurídicas e expressou a sua renúncia voluntariamente e com plena consciência das consequências dessa renúncia;
 
 c) Ser prestada com a assistência de um defensor.
 
-4 - Se o Estado membro de emissão for o Estado Português, o consentimento a que se refere a alínea g) do n.º 2:
+4 - Se o Estado membro de execução for o Estado português, o consentimento a que se refere a alínea g) do n.º 2:
 
-a) É prestado perante o tribunal da relação da área do seu domicílio ou, se não o tiver, da área onde se encontrar a pessoa em causa, observando-se as formalidades previstas no artigo 18.º, com as necessárias adaptações;
+a) É prestado pelo tribunal da relação que proferiu a decisão de entrega;
 
-b) É apresentado à autoridade judiciária de execução acompanhado das informações referidas no n.º 1 do artigo 3.º e de uma tradução, nos termos do n.º 2 do artigo 3.º;
+b) (Revogada.)
 
 c) Deve ser prestado sempre que esteja em causa infracção que permita a entrega, por aplicação do regime jurídico do mandado de detenção europeu;
 
-d) Deve ser recusado pelos motivos previstos no artigo 11.º, podendo ainda ser recusado apenas com os fundamentos previstos no artigo 12.º;
+d) Deve ser recusado pelos motivos previstos no artigo 11.º, podendo ainda ser recusado apenas com os fundamentos previstos nos artigos 12.º e 12.º-A;
 
-e) Deve ser prestado ou recusado no prazo de 30 dias a contar da data da recepção do pedido.
+e) Devem ser prestadas as garantias a que se refere o artigo 13.º, em relação às situações nele previstas;
 
-5 - É competente para solicitar o consentimento a que se refere a alínea g) do n.º 2 a Procuradoria-Geral da República.
+f) Deve ser prestado ou recusado no prazo de 30 dias a contar da data da recepção do pedido.
+
+5 - Se o Estado português for o Estado de emissão, é competente para solicitar o consentimento a que se refere a alínea g) do n.º 2 a autoridade judiciária com competência para o conhecimento da infração praticada em momento anterior à sua entrega e diferente daquela que motivou a emissão do mandado de detenção europeu.
+
+6 - O pedido de consentimento a que se refere a alínea g) do n.º 2 é apresentado pelo Estado membro de emissão ao Estado membro de execução acompanhado das informações referidas no n.º 1 do artigo 3.º e de uma tradução, nos termos do n.º 2 do artigo 3.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 35/2015 - Diário da República n.º 85/2015, Série I de 2015-05-04](https://diariodarepublica.pt/dr/detalhe/lei/35-2015-67123262), em vigor a partir de 2015-06-03
