@@ -1,26 +1,20 @@
 ###### Artigo 25.º — Classificação final de curso para efeitos de prosseguimento de estudos
 
-1 - Para os alunos abrangidos pelo disposto na alínea c) do nº 2 e nº 5 do artigo 29.º do Decreto -Lei n.º 139/2012, de 5 de julho, a classificação final de curso para efeitos de prosseguimento de estudos no ensino superior (CFCEPE) é o valor resultante do cálculo da expressão (7CFC+3M)/10 arredondado às unidades, em que:
+1 - Para os alunos abrangidos pelo disposto na alínea c) do n.º 2 do artigo 29.º do Decreto-Lei n.º 139/2012, de 5 de julho, na sua redação atual, a classificação final de curso para efeitos de prosseguimento de estudos no ensino superior (CFCEPE) é o valor resultante do cálculo da expressão (7CFC + 3M)/10, arredondado às unidades, em que:
 
 CFC é a classificação final de curso, calculada até às décimas, sem arredondamento, subsequentemente convertida para a escala de 0 a 200 pontos;
 
-M é a média aritmética simples, arredondada às unidades, das classificações, na escala de 0 a 200 pontos, dos exames a que se refere o n.º 2 do artigo 20.º da presente portaria.
+M é a média aritmética simples, arredondada às unidades, das classificações, na escala de 0 a 200 pontos, obtidas no exame a que se refere a alínea a) e no exame a que se refere a alínea b) do n.º 5 do artigo 29.º do Decreto-Lei n.º 139/2012, de 5 de julho, na sua redação atual, ou noutro exame escolhido de entre aqueles que são oferecidos para os cursos científico-humanísticos.
 
-2 - Só podem ser certificados para efeitos de prosseguimento de estudos no ensino superior os alunos em que o valor de CFCEPE e a média das classificações obtidas nos exames a que se refere o n.º 2 do artigo 20.º da presente portaria sejam iguais ou superiores a 95.
+2 - Excetuam-se do disposto no número anterior os alunos que tenham concluído curso de ensino artístico especializado, nos domínios das Artes Visuais e Audiovisuais, em ano letivo anterior a 2012/2013, caso em que apenas necessitam de realizar os exames finais nacionais nas disciplinas que elegeram como provas de ingresso.
 
-3 - Para os alunos abrangidos pelo disposto na alínea c) no n.º 2 e n.º 5 do artigo 29.º do Decreto -Lei n.º 139/2012, de 5 de julho, que, cumulativamente, se encontrem matriculados, concluam o 12.º ano de escolaridade e venham a requerer a avaliação sumativa externa no ano letivo de 2012-2013, a classificação final de curso para efeitos de prosseguimento de estudos no ensino superior (CFCEPE) é o valor resultante do cálculo da expressão (8CFC+2P)/10 arredondado às unidades, em que:
+3 - Só podem ser certificados para efeitos de prosseguimento de estudos no ensino superior os alunos em que o valor de CFCEPE seja igual ou superior a 95.
 
-CFC é a classificação final de curso, calculada até às décimas, sem arredondamento, subsequentemente convertida para a escala de 0 a 200 pontos;
+4 - [Revogado.]
 
-P é a classificação, na escala inteira de 0 a 200 pontos, obtida no exame a que se refere a alínea a) do n.º 2 do artigo 20.º da presente portaria.
+5 -  [Revogado.]
 
-4 - Só podem ser certificados para efeitos de prosseguimento de estudos no ensino superior os alunos em que o valor de CFCEPE e a classificação obtida no exame a que se refere a alínea a) do n.º 2 do artigo 20.º da presente portaria sejam iguais ou superiores a 95.
-
-5 - Para os alunos abrangidos pelo disposto na alínea c) do n.º 2 e n.º 5 do artigo 29.º do Decreto-Lei n.º 139/2012, de 5 de julho, alterado pelo Decreto-Lei n.º 91/2013, de 10 de julho, que, cumulativamente, se encontrem matriculados, concluam o 12.º ano de escolaridade e venham a requerer a avaliação sumativa externa no ano letivo 2013-2014, a CFCEPE é, segundo a opção do aluno:
-
-a) O valor resultante do cálculo da expressão (7CFC+3M)/10, aplicando-se o previsto nos n.os 1 e 2 do presente artigo;
-
-b) O valor resultante do cálculo da expressão (8CFC+2P)/10, aplicando-se o previsto nos n.os 3 e 4 do presente artigo.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 165-A/2015 - Diário da República n.º 107/2015, 1º Suplemento, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/portaria/165-a-2015-67401230), em vigor a partir de 2015-06-04
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 59-A/2014 - Diário da República n.º 47/2014, 1º Suplemento, Série I de 2014-03-07](https://diariodarepublica.pt/dr/detalhe/portaria/59-a-2014-302500), em vigor a partir de 2014-03-08
 
