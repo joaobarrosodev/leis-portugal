@@ -1,0 +1,15 @@
+###### Artigo 38.º — Decisão de abertura do processo secundário de insolvência
+
+1. O órgão jurisdicional ao qual é apresentado o pedido de abertura de um processo secundário de insolvência notifica imediatamente o administrador da insolvência, ou o devedor não desapossado, do processo principal de insolvência e dá-lhe oportunidade de ser ouvido sobre o pedido.
+
+2. Se o administrador da insolvência do processo principal de insolvência tiver dado uma garantia nos termos do artigo 36.º, o órgão jurisdicional referido no n.º 1 do presente artigo não abre, a pedido do administrador de insolvência, um processo secundário de insolvência se considerar que a garantia protege adequadamente os interesses coletivos dos credores locais.
+
+3. Se tiver sido ordenada uma suspensão temporária da ação executiva individual a fim de permitir a realização de negociações entre o devedor e os seus credores, o órgão jurisdicional pode, a pedido do administrador da insolvência ou do devedor não desapossado, suspender a abertura do processo secundário de insolvência por um período máximo de três meses, desde que tenham sido tomadas medidas adequadas para proteger os interesses dos credores locais.
+
+O órgão jurisdicional referido no n.º 1 pode ordenar medidas cautelares para proteger os interesses dos credores locais, exigindo que o administrador da insolvência ou o devedor não desapossado não transfira nem aliene bens localizados no Estado-Membro onde se situa o seu estabelecimento, salvo se tal ocorrer no decurso normal das atividades. O órgão jurisdicional pode igualmente ordenar medidas para proteger os interesses dos credores locais durante uma suspensão, a menos que tal seja incompatível com as regras nacionais de processo civil.
+
+O órgão jurisdicional levanta a suspensão da abertura do processo secundário de insolvência, oficiosamente ou a pedido de qualquer credor, se durante a suspensão tiver sido celebrado um acordo nas negociações a que se refere o primeiro parágrafo.
+
+A suspensão pode ser levantada pelo órgão jurisdicional, oficiosamente ou a pedido de qualquer credor, se a sua manutenção for prejudicial aos direitos do credor, em particular no caso de as negociações terem sido interrompidas ou de se ter tornado evidente que é pouco provável que elas se cheguem a bom termo, ou no caso de o administrador da insolvência ou o devedor não desapossado ter infringido a proibição de alienar ou transferir os seus bens para fora do território do Estado-Membros onde se situa o seu estabelecimento.
+
+4. A pedido do administrador da insolvência do processo principal de insolvência, o órgão jurisdicional referido no n.º 1 pode abrir um tipo de processo de insolvência enumerado no anexo A diferente do inicialmente requerido, desde que estejam preenchidas as condições para a abertura desse tipo de processo nos termos da lei nacional e desde que esse tipo de processo seja o mais adequado no que respeita aos interesses dos credores locais e à coerência entre o processo principal e os processos secundários de insolvência. É aplicável o segundo período do artigo 34.º.

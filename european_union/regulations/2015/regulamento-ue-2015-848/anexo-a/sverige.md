@@ -1,0 +1,7 @@
+#### SVERIGE
+
+— Konkurs,
+
+— Företagsrekonstruktion,
+
+— Skuldsanering,

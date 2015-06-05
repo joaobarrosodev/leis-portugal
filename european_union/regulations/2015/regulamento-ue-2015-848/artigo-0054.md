@@ -1,0 +1,9 @@
+###### Artigo 54.º — Obrigação de informação dos credores
+
+1. Logo que num Estado-Membro seja aberto um processo de insolvência, o órgão jurisdicional competente desse Estado, ou o administrador da insolvência por ele nomeado, informa sem demora os credores estrangeiros conhecidos.
+
+2. A informação referida no n.º 1, prestada mediante o envio de uma comunicação a cada credor estrangeiro conhecido, diz respeito aos prazos a observar, às sanções previstas relativamente a esses prazos, ao órgão ou autoridade habilitado a receber a reclamação dos créditos e a quaisquer outras medidas impostas. A comunicação indica igualmente se os credores cujo crédito seja garantido por um privilégio ou uma garantia real devem reclamar o seu crédito. A notificação inclui também uma cópia do formulário-tipo de reclamação de créditos referido no artigo 55.º ou indica o local onde está disponível esse formulário.
+
+3. As informações referidas nos n.^os^ 1 e 2 do presente artigo são transmitidas utilizando o formulário-tipo de notificação, a criar nos termos do artigo 88.º. O formulário é publicado no Portal Europeu da Justiça e é intitulado «Aviso sobre processos de insolvência» em todas as línguas oficiais das instituições da União. É enviado na língua oficial do Estado de abertura do processo ou, se houver várias línguas oficiais nesse Estado-Membro, na língua oficial ou numa das línguas oficiais do local onde o processo de insolvência foi aberto, ou noutra língua que este Estado tenha declarado poder aceitar, nos termos do artigo 55.º, n.º 5, se puder presumir-se que esta língua é mais facilmente compreensível pelos credores estrangeiros.
+
+4. Nos processos de insolvência relativos a pessoas singulares que não exerçam uma atividade comercial ou profissional, a utilização do formulário-tipo referido no presente artigo não é obrigatória, se os credores não estiverem obrigados a reclamar os seus créditos para que as suas dívidas sejam tidas em conta no processo.

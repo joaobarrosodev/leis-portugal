@@ -1,0 +1,5 @@
+#### MAGYARORSZÁG
+
+— Vagyonfelügyelő,
+
+— Felszámoló,

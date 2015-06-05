@@ -1,0 +1,5 @@
+#### SLOVENSKO
+
+— Predbežný správca,
+
+— Správca,

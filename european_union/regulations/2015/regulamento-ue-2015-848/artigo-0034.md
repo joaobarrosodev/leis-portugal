@@ -1,0 +1,3 @@
+###### Artigo 34.º — Abertura
+
+Se um processo principal de insolvência for aberto por um órgão jurisdicional de um Estado-Membro e reconhecido noutro Estado-Membro, um órgão jurisdicional desse outro Estado-Membro que for competente por força do artigo 3.º, n.º 2, pode abrir um processo de insolvência secundário de acordo com o disposto no presente capítulo. Se o processo principal de insolvência tiver exigido que o devedor seja insolvente, a insolvência do devedor não pode ser reexaminada no Estado-Membro em que pode ser aberto um processo secundário de insolvência. Os efeitos do processo secundário de insolvência limitam-se aos bens do devedor situados no território do Estado-Membro em que o processo tiver sido aberto.
