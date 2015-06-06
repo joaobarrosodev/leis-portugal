@@ -13,3 +13,5 @@ b) Número de alunos;
 c) Local de residência dos alunos.
 
 4 - A intenção de proceder, ou não, à renovação do contrato é comunicada no prazo de 60 dias contados a partir da recepção da proposta a que se refere o n.º 1.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 172-A/2015 - Diário da República n.º 109/2015, 1º Suplemento, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/portaria/172-a-2015-67429780), em vigor a partir de 2015-06-06
