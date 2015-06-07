@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 11.º)](anexo/anexo.md)
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
