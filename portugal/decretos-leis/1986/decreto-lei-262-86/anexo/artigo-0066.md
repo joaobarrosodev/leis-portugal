@@ -16,7 +16,7 @@ b) Os factos relevantes ocorridos após o termo do exercício;
 
 c) A evolução previsível da sociedade;
 
-d) O número e o valor nominal de quotas ou acções próprias adquiridas ou alienadas durante o exercício, os motivos desses actos e o respectivo preço, bem como o número e valor nominal de todas as quotas e acções próprias detidas no fim do exercício;
+d) O número e o valor nominal ou, na falta de valor nominal, o valor contabilístico das quotas ou ações próprias adquiridas ou alienadas durante o período, a fração do capital subscrito que representam, os motivos desses atos e o respetivo preço, bem como o número e valor nominal ou contabilístico de todas as quotas e ações próprias detidas no fim do período;
 
 e) As autorizações concedidas a negócios entre a sociedade e os seus administradores, nos termos do artigo 397.º;
 
@@ -25,6 +25,10 @@ f) Uma proposta de aplicação de resultados devidamente fundamentada.
 g) A existência de sucursais da sociedade.
 
 h) Os objectivos e as políticas da sociedade em matéria de gestão dos riscos financeiros, incluindo as políticas de cobertura de cada uma das principais categorias de transacções previstas para as quais seja utilizada a contabilização de cobertura, e a exposição por parte da sociedade aos riscos de preço, de crédito, de liquidez e de fluxos de caixa, quando materialmente relevantes para a avaliação dos elementos do activo e do passivo, da posição financeira e dos resultados, em relação com a utilização dos instrumentos financeiros.
+
+6 - Ficam dispensadas da obrigação de elaborar o relatório de gestão as microentidades, tal como definidas no n.º 1 do artigo 9.º do Decreto-Lei n.º 158/2009, de 13 de julho, alterado pela Lei n.º 20/2010, de 23 de agosto, pelo Decreto-Lei n.º 36-A/2011, de 9 de março, e pelas Leis n.os 66-B/2012, de 31 de dezembro, e 83-C/2013, de 31 de dezembro, desde que procedam à divulgação, quando aplicável, no final do balanço, das informações mencionadas na alínea d) do n.º 5 do presente artigo.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 98/2015 - Diário da República n.º 106/2015, Série I de 2015-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342), em vigor a partir de 2015-06-07, produz efeitos a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 35/2005 - Diário da República n.º 34/2005, Série I-A de 2005-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2005-605330), em vigor a partir de 2005-02-22, produz efeitos a partir de 2005-01-01
 
