@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Outras noções](artigo-0003.md)
 
-[Artigo 4.º — Exclusividade](artigo-0004.md)
+[Artigo 4.º — Forma e verdade da firma](artigo-0004.md)
 
 [Artigo 5.º — Recursos](artigo-0005.md)
 
