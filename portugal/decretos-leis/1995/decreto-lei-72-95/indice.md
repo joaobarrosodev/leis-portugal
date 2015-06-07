@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Regime jurídico](artigo-0002.md)
 
-[Artigo 3.º — Designação](artigo-0003.md)
+[Artigo 3.º — Forma e verdade da firma](artigo-0003.md)
 
 [Artigo 4.º — Exclusividade](artigo-0004.md)
 
