@@ -185,3 +185,5 @@ c) As notas de enquadramento às contas específicas das ESNL.
 7.1 - Sempre que as circunstâncias o justifiquem e, para o esclarecimento ou a orientação sobre o conteúdo dos restantes instrumentos que integram a normalização contabilística para as ESNL, são produzidas normas interpretativas (NI).
 
 7.2 - As NI são propostas pela CNC e publicadas através de aviso no Diário da República, depois de homologadas pelo membro do Governo responsável pela área das finanças, sendo de aplicação obrigatória a partir da data de eficácia indicada em cada uma delas.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 98/2015 - Diário da República n.º 106/2015, Série I de 2015-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342), em vigor a partir de 2015-06-07, produz efeitos a partir de 2016-01-01

@@ -17,3 +17,5 @@ b) Condições de resultado, nomeadamente, o poder de exigir a distribuição de
 a) Indicadores de poder, a faculdade de vetar os orçamentos de outra entidade, a possibilidade de vetar, derrogar ou modificar as decisões do órgão de gestão de outra entidade ou o facto de o mandato da outra entidade ser estabelecido e limitado por legislação;
 
 b) Indicadores de resultado, a detenção da titularidade dos activos líquidos de outra entidade com o direito de livre acesso a estes, a capacidade de conseguir que a outra entidade coopere na realização dos seus próprios objectivos e a assunção da responsabilidade subsidiária pelos passivos de outra entidade.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 98/2015 - Diário da República n.º 106/2015, Série I de 2015-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342), em vigor a partir de 2015-06-07, produz efeitos a partir de 2016-01-01
