@@ -1,4 +1,4 @@
-###### Artigo 3.º — Objecto
+###### Artigo 3.º — Objeto e forma
 
 1 - As sociedades de investimento podem efectuar apenas as seguintes operações ou prestar os seguintes serviços:
 
@@ -29,3 +29,7 @@ m) Outras operações cambiais necessárias ao exercício da sua actividade.
 2 - As actividades previstas nas alíneas e) e f) ficam sujeitas às disposições que regulam o respectivo exercício por sociedades gestoras de patrimónios, carecendo ainda de autorização expressa do cliente as aquisições de valores mobiliários emitidos ou detidos pela sociedade de investimentos.
 
 3 - Para os efeitos da alínea a) do n.º 1 do presente artigo, entendem-se por operações de crédito destinadas ao consumo os negócios de concessão de crédito concedidos a pessoas singulares para finalidades alheias à sua actividade profissional.
+
+4 - As sociedades de investimento adotam a forma de sociedade anónima.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 100/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2015-67356344), publicado em 2015-06-02.
