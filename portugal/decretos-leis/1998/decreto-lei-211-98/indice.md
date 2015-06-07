@@ -12,7 +12,7 @@
 
 [Artigo 4.º — Firma](artigo-0004.md)
 
-[Artigo 5.º — Representação do capital](artigo-0005.md)
+[Artigo 5.º — Forma e representação do capital](artigo-0005.md)
 
 [Artigo 6.º — Realização do capital](artigo-0006.md)
 
