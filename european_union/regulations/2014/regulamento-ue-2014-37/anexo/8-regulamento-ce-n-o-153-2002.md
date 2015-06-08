@@ -44,7 +44,7 @@ Se receber um pedido de um Estado-Membro, a Comissão toma uma decisão no prazo
 
 8) No artigo 7.º-E, o n.º 1, passa a ter a seguinte redação:
 
-"1. No caso de uma prática que justifique a aplicação pela União das medidas previstas no artigo 33.º do Acordo Provisório e, posteriormente, o artigo 69.º do Acordo de Estabilização e de Associação, a Comissão, após analisar o caso, por iniciativa própria ou a pedido de um Estado-Membro, decide se tal prática é compatível com o Acordo. Se necessário, adota medidas de salvaguarda pelo procedimento de exame referido no artigo 7.º-F-A, n.º 4, exceto no que se refere a auxílios a que seja aplicável o Regulamento (CE) n.º 597/2009 do Conselho ([^37^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0043)), caso em que as medidas são adotadas pelos procedimentos previstos nesse regulamento. As medidas só podem ser tomadas nas condições estabelecidas nos artigo 33.º, n.º 5, do Acordo Provisório e, ulteriormente, no artigo 6.º, n.º 5, do Acordo de Estabilização e Associação.
+"1. No caso de uma prática que justifique a aplicação pela União das medidas previstas no artigo 33.º do Acordo Provisório e, posteriormente, o artigo 69.º do Acordo de Estabilização e de Associação, a Comissão, após analisar o caso, por iniciativa própria ou a pedido de um Estado-Membro, decide se tal prática é compatível com o Acordo. Se necessário, adota medidas de salvaguarda pelo procedimento de exame referido no artigo 7.º-F-A, n.º 4, exceto no que se refere a auxílios a que seja aplicável o Regulamento (CE) n.º 597/2009 do Conselho ([^37^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0043)), caso em que as medidas são adotadas pelos procedimentos previstos nesse regulamento. As medidas só podem ser tomadas nas condições estabelecidas nos artigo 33.º, n.º 5, do Acordo Provisório e, ulteriormente, no artigo 6.º, n.º 5, do Acordo de Estabilização e Associação.
 
 9) O artigo 7.º-F é alterado do seguinte modo:
 
@@ -56,11 +56,11 @@ b) São suprimidos os n.ºs 4, 5 e 6.
 
 10) É inserido o seguinte artigo:
 
-1. Para efeitos do artigo 2.º, a Comissão é assistida pelo Comité criado pelo artigo 195.º do Regulamento (CE) n.º 1234/2007 do Conselho ([^38^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0044)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^39^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0045)).
+1. Para efeitos do artigo 2.º, a Comissão é assistida pelo Comité criado pelo artigo 195.º do Regulamento (CE) n.º 1234/2007 do Conselho ([^38^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0044)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^39^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0045)).
 
-2. Para efeitos do artigo 4.º, a Comissão é assistida pelo Comité criado pelo artigo 184.º do Regulamento (CE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^40^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0046)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+2. Para efeitos do artigo 4.º, a Comissão é assistida pelo Comité criado pelo artigo 184.º do Regulamento (CE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^40^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0046)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
-3. Para efeitos dos artigos 7.º-A, 7.º-B, 7.º-E e 7.º-F, a Comissão é assistida pelo Comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^41^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0047)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+3. Para efeitos dos artigos 7.º-A, 7.º-B, 7.º-E e 7.º-F, a Comissão é assistida pelo Comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^41^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0047)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
 4. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 

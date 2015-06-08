@@ -32,7 +32,7 @@ A Comissão informa os Estados-Membros assim que surgirem motivos para impor as 
 
 5) O artigo 10.º passa a ter a seguinte redação:
 
-1. A Comissão é assistida pelo Comité criado pelo Regulamento (CE) n.º 1225/2009 do Conselho ([^34^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0037)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0038)).
+1. A Comissão é assistida pelo Comité criado pelo Regulamento (CE) n.º 1225/2009 do Conselho ([^34^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0037)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0038)).
 
 2. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011."
 

@@ -28,9 +28,9 @@ Caso a União precise de tomar uma medida prevista no artigo 25.º do acordo pro
 
 5) É inserido o seguinte artigo:
 
-1. Para efeito dos artigos 2.º, 4.º e 11.º do presente regulamento, a Comissão é assistida pelo Comité do Código Aduaneiro criado pelo artigo 184.º do Regulamento (CEE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^61^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0069)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^62^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0070)).
+1. Para efeito dos artigos 2.º, 4.º e 11.º do presente regulamento, a Comissão é assistida pelo Comité do Código Aduaneiro criado pelo artigo 184.º do Regulamento (CEE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^54^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0069)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^55^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0070)).
 
-2. Para efeito dos artigos 5.º, 6.º, 7.º e 8.º do presente regulamento, a Comissão é assistida pelo Comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^63^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0071)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+2. Para efeito dos artigos 5.º, 6.º, 7.º e 8.º do presente regulamento, a Comissão é assistida pelo Comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^56^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0071)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
 3. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 

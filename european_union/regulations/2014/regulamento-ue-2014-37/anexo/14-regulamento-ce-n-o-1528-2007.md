@@ -72,11 +72,11 @@ b) São suprimidos os n.º 3 e 4.
 
 11) O artigo 21.º passa a ter a seguinte redação:
 
-1. Para efeitos dos artigos 5.º, 16.º, 17.º, 18.º e 20.º do presente regulamento, a Comissão é assistida pelo Comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^49^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0057)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^50^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0058)).
+1. Para efeitos dos artigos 5.º, 16.º, 17.º, 18.º e 20.º do presente regulamento, a Comissão é assistida pelo Comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^45^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0057)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^46^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0058)).
 
-2. Para efeitos dos artigos 4.º e 5.º, a Comissão é assistida pelo Comité do Código Aduaneiro criado pelo artigo 184.º-A do Regulamento (CEE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^51^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0059)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+2. Para efeitos dos artigos 4.º e 5.º, a Comissão é assistida pelo Comité do Código Aduaneiro criado pelo artigo 184.º-A do Regulamento (CEE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^47^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0059)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
-3. Para efeitos do artigo 6.º, 7.º e 9.º, a Comissão é assistida pelo comité criado pelo Regulamento (CE) n.º 1234/2007 do Conselho ([^52^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0060)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+3. Para efeitos do artigo 6.º, 7.º e 9.º, a Comissão é assistida pelo comité criado pelo Regulamento (CE) n.º 1234/2007 do Conselho ([^48^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0060)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
 4. Caso se faça referência ao presente número, aplica-se o artigo 4.º do Regulamento (UE) n.º 182/2011.
 
@@ -88,4 +88,4 @@ b) São suprimidos os n.º 3 e 4.
 
 13) É inserido o seguinte artigo:
 
-A Comissão inclui informações sobre a aplicação do presente regulamento no seu relatório anual sobre a aplicação e execução de medidas de defesa comercial que apresenta ao Parlamento Europeu e ao Conselho nos termos do artigo 22.º-A do Regulamento (CE) n.º 1225/2009 do Conselho ([^53^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0061)).
+A Comissão inclui informações sobre a aplicação do presente regulamento no seu relatório anual sobre a aplicação e execução de medidas de defesa comercial que apresenta ao Parlamento Europeu e ao Conselho nos termos do artigo 22.º-A do Regulamento (CE) n.º 1225/2009 do Conselho ([^49^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0061)).

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-01-21 | Regulamento (UE) n. ° 37/2014 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2014 |
 | 2015-04-16 | REGULAMENTO (UE) 2015/475 e mais 4 atos |
+| 2015-06-08 | REGULAMENTO (UE) 2015/752 e mais 1 ato |

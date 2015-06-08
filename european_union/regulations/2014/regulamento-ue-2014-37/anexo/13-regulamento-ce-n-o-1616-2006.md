@@ -32,9 +32,9 @@ Caso a União precise de tomar uma medida prevista no artigo 26.º do acordo pro
 
 7) É inserido o seguinte artigo:
 
-1. Para efeitos dos artigo 2.º, 4.º e 11.º, a Comissão é assistida pelo Comité do Código Aduaneiro criado pelo artigo 184.º do Regulamento (CEE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^46^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0054)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^47^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0055)).
+1. Para efeitos dos artigo 2.º, 4.º e 11.º, a Comissão é assistida pelo Comité do Código Aduaneiro criado pelo artigo 184.º do Regulamento (CEE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^42^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0054)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^43^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0055)).
 
-2. Para efeitos dos artigos 5.º, 6.º, 7.º e 8.º, a Comissão é assistida pelo comité criado pelo Regulamento (CE) n.º 260/2009do Conselho ([^48^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0056)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+2. Para efeitos dos artigos 5.º, 6.º, 7.º e 8.º, a Comissão é assistida pelo comité criado pelo Regulamento (CE) n.º 260/2009do Conselho ([^44^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0056)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
 3. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 

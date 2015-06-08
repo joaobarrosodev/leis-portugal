@@ -24,10 +24,10 @@ A Comissão informa os Estados-Membros caso decida submeter uma questão ao Comi
 
 5) São aditados os seguintes artigos:
 
-1. A Comissão é assistida pelo comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0032)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0033)).
+1. A Comissão é assistida pelo comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0032)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0033)).
 
 2. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 
 3. Caso se faça referência ao presente número, aplica-se o artigo 8.º do Regulamento (UE) n.º 182/2011, conjugado com o artigo 5.º do mesmo regulamento.
 
-A Comissão inclui informações sobre a aplicação do presente regulamento no seu relatório anual sobre a aplicação e execução de medidas de defesa comercial que apresenta ao Parlamento Europeu e ao Conselho nos termos do artigo 22.º-A do Regulamento (CE) n.º 1225/2009 do Conselho ([^31^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0034))
+A Comissão inclui informações sobre a aplicação do presente regulamento no seu relatório anual sobre a aplicação e execução de medidas de defesa comercial que apresenta ao Parlamento Europeu e ao Conselho nos termos do artigo 22.º-A do Regulamento (CE) n.º 1225/2009 do Conselho ([^31^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0034))

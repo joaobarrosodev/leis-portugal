@@ -44,11 +44,11 @@ b) Os n.ºs 5, 6 e 7 passam a ter a seguinte redação:
 
 6) É inserido o seguinte artigo:
 
-1. Para efeitos do artigo 3.º, n.º 3, e dos artigos 11.º e 12.º do presente regulamento, a Comissão é assistida pelo Comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^57^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0065)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^58^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0066)).
+1. Para efeitos do artigo 3.º, n.º 3, e dos artigos 11.º e 12.º do presente regulamento, a Comissão é assistida pelo Comité "Medidas de Salvaguarda" criado pelo artigo 4.º, n.º 1, do Regulamento (CE) n.º 260/2009 do Conselho ([^50^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0065)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^51^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0066)).
 
-2. Para efeitos do artigo 4.º do presente regulamento, a Comissão é assistida pelo comité criado pelo artigo 195.º do Regulamento (CE) n.º 1234/2007 do Conselho ([^59^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0067)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+2. Para efeitos do artigo 4.º do presente regulamento, a Comissão é assistida pelo comité criado pelo artigo 195.º do Regulamento (CE) n.º 1234/2007 do Conselho ([^52^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0067)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
-3. Para efeitos do artigo 10.º do presente regulamento, a Comissão é assistida pelo comité criado pelo artigo 184.º do Regulamento (CEE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^60^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0068)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+3. Para efeitos do artigo 10.º do presente regulamento, a Comissão é assistida pelo comité criado pelo artigo 184.º do Regulamento (CEE) n.º 450/2008 do Parlamento Europeu e do Conselho ([^53^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0068)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
 4. Caso se faça referência ao presente número, aplica-se o artigo 4.º do Regulamento (UE) n.º 182/2011.
 

@@ -114,7 +114,7 @@ b) No n.º 5, o primeiro parágrafo passa a ter a seguinte redação:
 
 13) O artigo 25.º passa a ter a seguinte redação:
 
-1. A Comissão é assistida pelo comité criado pelo Regulamento (CE) n.º 1225/2009 ([^64^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0072)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^65^](http://publications.europa.eu/resource/cellar/3c10772b-a11c-4bc6-90b6-067f2e1c1ad8.0016.02/DOC_1#E0073)).
+1. A Comissão é assistida pelo comité criado pelo Regulamento (CE) n.º 1225/2009 ([^57^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0072)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^58^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0073)).
 
 2. Caso se faça referência ao presente número, aplica-se o artigo 4.º do Regulamento (UE) n.º 182/2011.
 
