@@ -4,4 +4,6 @@
 
 2 - Para efeitos do disposto no número anterior, entende-se por «dias de actividade» o número de dias de calendário com vendas em lota.
 
-3 - Em 2010, o número máximo de dias de actividade por embarcação é fixado em 180.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 173-A/2015 - Diário da República n.º 110/2015, 2º Suplemento, Série I de 2015-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/173-a-2015-67444555), em vigor a partir de 2015-06-09, produz efeitos a partir de 2015-06-01

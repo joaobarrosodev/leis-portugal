@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Limitação de desembarque](artigo-0003.md)
 
+[Artigo 3.º-A — Reserva Nacional](artigo-0003-a.md)
+
 [Artigo 4.º — Proibição de pesca](artigo-0004.md)
 
 [Artigo 5.º — Limitação de actividade](artigo-0005.md)
