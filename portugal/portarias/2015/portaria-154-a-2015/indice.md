@@ -14,4 +14,10 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Montantes da cumulação de apoios](anexo/anexo.md)
+
+[Anexo II — Montantes de cumulação do apoio «Douro Vinhateiro» (a que se refere o n.º 3 do artigo 3.º)](anexo-ii/anexo.md)
+
+[Anexo III — Montantes da cumulação do apoio «Conservação dos soutos notáveis da Terra Fria» (a que se refere o n.º 4 do artigo 3.º)](anexo-iii/anexo.md)
