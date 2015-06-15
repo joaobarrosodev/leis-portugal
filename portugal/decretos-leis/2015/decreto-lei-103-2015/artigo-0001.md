@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+O presente diploma estabelece as regras a que deve obedecer a colocação no mercado de matérias fertilizantes, assegurando, simultaneamente, a execução na ordem jurídica interna das obrigações decorrentes do Regulamento (CE) n.º 2003/2003, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativo aos adubos.
