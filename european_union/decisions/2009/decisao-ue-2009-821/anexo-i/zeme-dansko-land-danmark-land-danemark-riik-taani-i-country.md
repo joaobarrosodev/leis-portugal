@@ -2,7 +2,8 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Aalborg 1 (Greenland Port) 1 | DK AAL 1a | P |  | HC-T(FR)(1)(2) |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Aalborg 2 (Greenland Port) | DK AAL 1b | P |  | HC(2), NHC(2) |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
 | Aarhus | DK AAR 1 | P |  | HC(1)(2), NHC(2) |  |

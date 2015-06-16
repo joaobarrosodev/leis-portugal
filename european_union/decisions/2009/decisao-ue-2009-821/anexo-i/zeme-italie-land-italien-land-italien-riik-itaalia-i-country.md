@@ -51,8 +51,8 @@
 | Setramar | NHC-NT(4) |  |  |  |  |
 | Docks Cereali (*) | NHC-NT (*) |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
-| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
-| Roma-Fiumicino | IT FCO 4 | A | Nuova Alitalia | HC(2), NHC-NT(2) | O(14) |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| Roma-Fiumicino | IT FCO 4 | A | Alitalia Società Aerea Italiana | HC(2) |  |
 | FLE | HC(2), NHC(2) |  |  |  |  |
 | Isola Veterinaria ADR |  | U, E, O |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |

@@ -9,12 +9,12 @@
 | IC 2 |  | U, E, O |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Rēzekne(13) | LV REZ 2 | F |  | HC(2), NHC-NT(2) |  |
-| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
-| Riga (*Airport*) | LV RIX 4 | A |  | HC-T(FR)(2) |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| Riga (Airport) | LV RIX 4 | A |  | HC(2), NHC(2) |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
 | Riga *(Riga port)* | LV RIX 1a | P |  | HC(2), NHC(2) |  |
-| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
-| Riga (BFT) | LV RIX 1b | P |  | HC-T(FR)(2), HC-NT(2) |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| Riga (BFT) | LV RIX 1b | P |  | HC(2) |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Terehova(13) | LV TER 3 | R |  | HC, NHC-NT | E, O |

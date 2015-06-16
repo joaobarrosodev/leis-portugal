@@ -14,8 +14,10 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Felixstowe | GB FXT 1 | P | TCEF | HC-T(1), NHC-T(FR), NHC-NT |  |
 | ATEF | HC-NT(1) |  |  |  |  |
-| Gatwick | GB LGW 4 | A | IC 1 |  | O |
-| IC 2 | HC-T(1)(2), HC-NT(1)(2), NHC(2) |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| Gatwick | GB LGW 4 | A | IC 1 |  | O(14) |
+| IC 2 | HC(1)(2), NHC(2) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Glasgow (*) | GB GLW 4 | A |  | HC-T(1)(2) (*), HC-NT(1)(2) (*), NHC-NT(2) (*) |  |
 | Grimsby–Immingham | GB GSY 1 | P | Centre 1 | HC-T(FR)(1) |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) ————— |  |  |  |  |  |
@@ -35,8 +37,7 @@
 | IC 2 | HC-T(1)(2), HC-NT(1)(2) |  |  |  |  |
 | IC 3 | NHC(2), |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) ————— |  |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
-| Manston | GB MSE 4 | A |  |  | U, E |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) ————— |  |  |  |  |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
 | East Midlands | GB EMA 4 | A |  | HC-NT(1)(2), NHC-NT(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

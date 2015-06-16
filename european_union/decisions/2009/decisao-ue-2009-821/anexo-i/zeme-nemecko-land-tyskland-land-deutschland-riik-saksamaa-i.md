@@ -4,8 +4,10 @@
 | --- | --- | --- | --- | --- | --- |
 | Berlin–Tegel | DE TXL 4 | A |  | HC(2), NHC | O |
 | [▼M9](http://publications.europa.eu/resource/celex/32012D0450) ————— |  |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
 | Bremen | DE BRE 1 | P |  | HC, NHC |  |
+| Holzhafen | NHC-NT |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Bremerhaven | DE BRV 1 | P |  | HC, NHC |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Cuxhaven | DE CUX 1 | P |  | HC-T(FR)(2)(3) |  |
@@ -14,9 +16,8 @@
 | Frankfurt/Main | DE FRA 4 | A |  | HC, NHC | U, E, O |
 | Hahn Airport | DE HNH 4 | A |  | HC(2), NHC(2) | O |
 | Hamburg Flughafen | DE HAM 4 | A |  | HC, NHC | O |
-| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
-| Hamburg Hafen | DE HAM 1 | P | Burchardkai | HC, NHC-NT, NHC-T(FR) |  |
-| Altenwerder Kirchtal | HC, NHC-NT, NHC-T(FR) |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| Hamburg Hafen | DE HAM 1 | P | Altenwerder Kirchtal | HC, NHC-T(FR), NHC-NT |  |
 | Reiherdamm | HC, NHC-T(FR), NHC-NT |  |  |  |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
 | Hannover-Langenhagen | DE HAJ 4 | A |  | HC-T(FR)(2), HC-NT(2), NHC(2) | O (10) |

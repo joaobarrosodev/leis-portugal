@@ -82,14 +82,14 @@
 | Valencia | ES VLC 1 | P |  | HC, NHC |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Vigo (*) | ES VGO 4 | A |  | HC(2) (*), NHC(2) (*) |  |
-| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
 | Vigo | ES VGO 1 | P | T.C. Guixar | HC, NHC-T(FR), NHC-NT |  |
 | Frioya | HC-T(FR)(2)(3) |  |  |  |  |
-| Frigalsa | HC-T(FR)(2)(3) |  |  |  |  |
+| Frigalsa (*) | HC-T(FR)(2)(3) (*) |  |  |  |  |
 | Pescanova | HC-T(FR)(2)(3) |  |  |  |  |
-| Puerto Vieira | HC-T(FR)(2)(3) |  |  |  |  |
-| Fandicosta | HC-T(FR)(2)(3) |  |  |  |  |
+| Fandicosta (*) | HC-T(FR)(2)(3) (*) |  |  |  |  |
 | Frig. Morrazo | HC-T(FR)(3) |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Vilagarcía-Ribeira-Caramiñal | ES RIB 1 | P | Vilagarcía | HC, NHC |  |
 | Ribeira | HC-T(FR)(3) |  |  |  |  |
 | Caramiñal | HC-T(FR)(3) |  |  |  |  |

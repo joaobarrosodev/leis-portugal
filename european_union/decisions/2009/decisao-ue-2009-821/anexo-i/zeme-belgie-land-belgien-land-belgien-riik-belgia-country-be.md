@@ -5,9 +5,8 @@
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Antwerpen Anvers | BE ANR 1 | P | GIP LO | HC(2), NHC |  |
 |  | Afrulog | HC(2), NHC |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
-| Brussel-Zaventem Brussel-Zaventem | BE BRU 4 | A | Flight Care | HC-T(2) |  |
-| Flight Care 2 | NHC(2) | U, E, O |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| Brussel-Zaventem Bruxelles-Zaventem | BE BRU 4 | A | Flight Care 2 | NHC(2) | U, E, O |
 | Avia Partner | HC(2) |  |  |  |  |
 | WFS | HC-T(2) |  |  |  |  |
 | Swiss Port | HC(2) |  |  |  |  |

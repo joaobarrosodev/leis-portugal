@@ -7,11 +7,13 @@
 | Schiphol Animal Centre |  | U(8), E |  |  |  |
 | KLM-2 |  | U, E, O(14) |  |  |  |
 | Freshport | HC(2), NHC(2) | O(14) |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Amsterdam | NL AMS 1 | P | Cornelis Vrolijk | HC-T(FR)(2)(3) |  |
-| Daalimpex Velsen | HC-T |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| Amesterdão | NL AMS 1 | P | Cornelis Vrolijk | HC-T(FR)(2)(3) |  |
+| Daalimpex, Velsen | HC-T |  |  |  |  |
 | PCA | HC(2), NHC(2) |  |  |  |  |
-| Kloosterboer IJmuiden | HC-T(FR) |  |  |  |  |
+| Kloosterboer Ijmuiden | HC-T(FR) |  |  |  |  |
+| Blankendaal Coldstores, Velsen | HC-T(FR)(2) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Eemshaven | NL EEM 1 | P |  | HC-T(2), NHC-T(FR)(2) |  |
 | Harlingen | NL HAR 1 | P | Daalimpex | HC-T |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
@@ -23,7 +25,6 @@
 | Frigocare Rotterdam B.V. | HC(2) |  |  |  |  |
 | Coldstore Wibaco B.V. | HC-T(FR)(2), HC-NT(2) |  |  |  |  |
 | Kloosterboer Delta Terminal | HC(2) |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
-| Vlissingen | NL VLI 1 | P | Kloosterboer Denemarkenweg | HC-T(2), NHC-T(FR)(2) |  |
-| Kloosterboer Finlandweg | HC(2) |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| Vlissingen | NL VLI 1 | P | Kloosterboer Finlandweg | HC(2), NHC-T(FR)(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
