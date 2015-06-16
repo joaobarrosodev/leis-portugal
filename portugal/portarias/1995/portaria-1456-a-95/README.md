@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-12-11 | Portaria n.º 1456-A/95 |
+| 2015-06-16 | leis-portugal (ato por identificar) |
