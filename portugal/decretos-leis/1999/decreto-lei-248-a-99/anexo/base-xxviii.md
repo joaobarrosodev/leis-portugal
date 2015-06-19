@@ -20,7 +20,7 @@ h) Áreas de Serviço e áreas de repouso.
 
 i) Auditoria de segurança.
 
-2 - Os estudos prévios são instruídos conjuntamente com os respectivos Estudos de Impacte Ambiental, elaborados em cumprimento da legislação nacional e comunitária em vigor, de forma a que o Concedente os possa submeter ao MAOT para parecer de avaliação, de acordo com a legislação em vigor.
+2 - Os estudos prévios são instruídos conjuntamente com os respetivos Estudos de Impacte Ambiental, elaborados em cumprimento da legislação nacional e comunitária em vigor, de forma a que o Concedente os possa submeter ao MAOTE para parecer de avaliação, de acordo com a legislação em vigor.
 
 3 - Os projectos base e os projectos de execução devem ser apresentados ao Concedente divididos nos seguintes fascículos independentes:
 
@@ -86,8 +86,10 @@ c) Peças desenhadas - formato DXF ou DWG.
 
 6 - Se a Concessionária pretender utilizar aplicações ou formatos alternativos aos indicados no número anterior, deve fornecer ao Concedente todas as explicações, meios físicos e software necessários para a sua utilização.
 
-7 - Os estudos e os projectos apresentados ao Concedente, nas diversas fases, devem ser instruídos com parecer de revisão emitido por entidades técnicas independentes previamente aceites pelo InIR, o qual os submete à aprovação do MOPTC.
+7 - Os estudos e os projetos apresentados ao Concedente, nas diversas fases, devem ser instruídos com parecer de revisão emitido por entidades técnicas independentes previamente aceites pelo IMT, o qual os submete à aprovação do ME.
 
 8 - A apresentação de projectos ao Concedente deve ser instruída com todas as autorizações necessárias por parte das autoridades competentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 109/2015 - Diário da República n.º 117/2015, Série I de 2015-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2015-67522987), em vigor a partir de 2015-06-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06

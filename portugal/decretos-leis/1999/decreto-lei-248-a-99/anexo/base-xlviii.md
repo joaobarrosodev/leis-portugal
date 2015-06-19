@@ -8,9 +8,11 @@
 
 a) Sejam aderentes a um serviço electrónico de cobrança.
 
-3 - Façam prova, perante a entidade gestora do respectivo sistema electrónico de cobrança e mediante apresentação de documento oficial emitido por essa entidade, do preenchimento dos requisitos exigidos neste número.
+b) Façam prova, perante a entidade gestora do respetivo sistema eletrónico de cobrança e mediante apresentação de documento oficial emitido pela entidade competente, do preenchimento dos requisitos exigidos neste número.
 
-4 - A relação entre as tarifas de portagem das classes 4 e 1, a definir pelo MOPTC, não pode ser superior a 2,5.
+3 - A relação entre as tarifas de portagem das classes 4 e 1, a definir pelo ME, não pode ser superior a 2,5.
+
+4 - A relação entre as tarifas das classes 2 e 3 e a tarifa da classe 1, a definir pelo ME, não pode ser superior a, respetivamente, 1,75 e a 2,25.
 
 5 - A relação entre as tarifas das classes 2 e 3 e a tarifa da classe 1, a definir pelo MOPTC, não pode ser superior a, respectivamente, 1,75 e a 2,25.
 
@@ -23,6 +25,8 @@ Famalicão-Ceide - (euro) 0,046/km;
 Ceide-Ave - (euro) 0,050/km;
 
 Ave-Guimarães - (euro) 0,054/km.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 109/2015 - Diário da República n.º 117/2015, Série I de 2015-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2015-67522987), em vigor a partir de 2015-06-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
 

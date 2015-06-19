@@ -38,8 +38,6 @@
 
 ### Capítulo II — Sociedade Concessionária
 
-[Base XVII-A — Variação da tributação directa sobre o lucro das sociedades](anexo/base-xvii-a.md)
-
 [Base X — Objecto social](anexo/base-x.md)
 
 [Base XI — Estrutura accionista da Concessionária](anexo/base-xi.md)
@@ -56,11 +54,13 @@
 
 [Base XVII — Regime fiscal](anexo/base-xvii.md)
 
+[Base XVII-A — Variação da tributação directa sobre o lucro das sociedades](anexo/base-xvii-a.md)
+
 ### Capítulo III — Financiamento
 
-[Base XVIII-A — Refinanciamento da Concessão](anexo/base-xviii-a.md)
-
 [Base XVIII — Responsabilidade da Concessionária](anexo/base-xviii.md)
+
+[Base XVIII-A — Refinanciamento da Concessão](anexo/base-xviii-a.md)
 
 [Base XIX — Obrigações do Concedente](anexo/base-xix.md)
 
@@ -74,7 +74,9 @@
 
 [Base XXIII — Condução e controlo dos processos expropriativos](anexo/base-xxiii.md)
 
-### Capítulo IV-A — InIR, às bases da concessão da concepção, projecto, construção, financiamento, exploração e conservação de lanços de auto-estrada e conjuntos viários associados na zona norte de Portugal
+### Capítulo IV-A — Funções do IMT
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109/2015 - Diário da República n.º 117/2015, Série I de 2015-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2015-67522987), em vigor a partir de 2015-06-19
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
 
@@ -100,7 +102,7 @@
 
 [Base XXXII — Programa de Trabalhos](anexo/base-xxxii.md)
 
-[Base XXXIII — Aumento de número de vias das Auto-Estradas a construir](anexo/base-xxxiii.md)
+[Base XXXIII — Aumento do número de vias das Autoestradas](anexo/base-xxxiii.md)
 
 [Base XXXIV — Vias de comunicação e serviços afectados](anexo/base-xxxiv.md)
 
@@ -142,19 +144,23 @@
 
 [Base LI — Formas de pagamento das taxas de portagem](anexo/base-li.md)
 
-[Base LII — Não pagamento das taxas de portagem](anexo/base-lii.md)
+[Base LII — Não pagamento de taxas de portagem](anexo/base-lii.md)
 
-[Base LIII — Isenções de portagem](anexo/base-liii.md)
+[Base LIII — Isenções de pagamento de taxas de portagem](anexo/base-liii.md)
 
 [Base LIV — Risco geral de tráfego](anexo/base-liv.md)
 
 [Base LV — Operação e manutenção](anexo/base-lv.md)
 
+[Base LV-A — Encerramento de vias e trabalhos na via](anexo/base-lv-a.md)
+
 [Base LVI — Obrigações e direitos dos utilizadores e dos proprietários confinantes das Auto-Estradas](anexo/base-lvi.md)
 
-[Base LVII — Manutenção e disciplina de tráfego](anexo/base-lvii.md)
+[Base LVII — Disciplina de tráfego](anexo/base-lvii.md)
 
 [Base LVIII — Assistência aos utentes](anexo/base-lviii.md)
+
+[Base LVIII-A — Obrigações perante terceiros](anexo/base-lviii-a.md)
 
 [Base LIX — Reclamações dos utentes](anexo/base-lix.md)
 
@@ -172,13 +178,21 @@
 
 [Base LXV — Instalações de terceiros](anexo/base-lxv.md)
 
-### Capítulo VIII-A — Receitas da Concessionária
+### Capítulo VIII-A — Receitas da Concessionária e partilha de benefícios
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109/2015 - Diário da República n.º 117/2015, Série I de 2015-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2015-67522987), em vigor a partir de 2015-06-19
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
 
 [Base LXV-A — Receitas da Concessionária](anexo/base-lxv-a.md)
 
-[Base LXV-B — Pagamentos por disponibilidade](anexo/base-lxv-b.md)
+[Base LXV-B — Remuneração pela disponibilidade das Autoestradas](anexo/base-lxv-b.md)
+
+[Base LXV-BA — Pagamentos por conta da remuneração anual pela disponibilidade das Autoestradas](anexo/base-lxv-ba.md)
+
+[Base LXV-BB — Partilha de benefícios operacionais](anexo/base-lxv-bb.md)
+
+[Base LXV-BC — Partilha de redução de custos](anexo/base-lxv-bc.md)
 
 ### Capítulo VIII-B — Receitas da EP
 
@@ -186,7 +200,9 @@
 
 [Base LXV-C — Receitas de portagem](anexo/base-lxv-c.md)
 
-[Base LXV-D — Entrega das receitas das portagens à EP](anexo/base-lxv-d.md)
+[Base LXV-D — Entrega das receitas de portagem](anexo/base-lxv-d.md)
+
+[Base LXV-E — Período adicional de Concessão e partilha de Receitas Líquidas de Portagem](anexo/base-lxv-e.md)
 
 ### Capítulo IX — Modificações subjectivas na Concessão
 
@@ -234,6 +250,8 @@
 
 ### Capítulo XV — Condição financeira da Concessionária
 
+[Base XXXIII-A — Grandes Reparações de Pavimento](anexo/base-xxxiii-a.md)
+
 [Base LXXXII — Assunção de riscos](anexo/base-lxxxii.md)
 
 [Base LXXXIII — Caso Base](anexo/base-lxxxiii.md)
@@ -248,12 +266,20 @@
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
 
+[Base LXXXVI — Início da vigência da Concessão](anexo/base-lxxxvi.md)
+
 [Base LXXXVI-A — Prazos e sua contagem](anexo/base-lxxxvi-a.md)
 
-[Base LXXXVI — Início da vigência da Concessão](anexo/base-lxxxvi.md)
+[Base LXXXVI-B — Produção de efeitos das alterações ao Contrato de Concessão](anexo/base-lxxxvi-b.md)
+
+### Capítulo XVII-A — Comissão de Peritos
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109/2015 - Diário da República n.º 117/2015, Série I de 2015-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2015-67522987)
+
+[Base LXXXVI-C — Constituição e funcionamento da Comissão de Peritos](anexo/base-lxxxvi-c.md)
 
 ### Capítulo XVIII — Resolução de diferendos
 
-[Base LXXXVII — Processo de Resolução de Diferendos](anexo/base-lxxxvii.md)
+[Base LXXXVII — Processo de arbitragem](anexo/base-lxxxvii.md)
 
-[Base LXXXIX — Fase contenciosa](anexo/base-lxxxix.md)
+[Base LXXXIX — Tribunal arbitral](anexo/base-lxxxix.md)

@@ -13,3 +13,5 @@ Instalações de carácter industrial, nomeadamente fábricas, garagens, armazé
 2 - As disposições do número anterior ficam, respectivamente, condicionadas à publicação no Diário da República da aprovação pelo Ministro do Equipamento, do Planeamento e da Administração do Território, ou entidades a quem este tenha delegado, dos estudos prévios e das plantas parcelares dos projectos de execução.
 
 3 - O Instituto das Estradas de Portugal pode usar do direito de embargo relativamente a obras efectuadas com violação do disposto nos números anteriores, considerando-se nulos e de nenhum efeito os licenciamentos efectuados por quaisquer entidades nessas condições.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 34/2015 - Diário da República n.º 81/2015, Série I de 2015-04-27](https://diariodarepublica.pt/dr/detalhe/lei/34-2015-67085601), em vigor a partir de 2015-07-26

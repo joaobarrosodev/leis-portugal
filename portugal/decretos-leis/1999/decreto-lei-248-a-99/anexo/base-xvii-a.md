@@ -4,4 +4,6 @@
 
 2 - O acerto dos pagamentos anuais por disponibilidade referido no número anterior é objecto de acordo entre as Partes, devendo, em qualquer caso, o mesmo ser reflectido nos pagamentos por disponibilidade do ano em que produzir efeitos a variação prevista no número anterior.
 
+> Alterado pelo/a Base LXXXVII do/a [Decreto-Lei n.º 109/2015 - Diário da República n.º 117/2015, Série I de 2015-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2015-67522987)
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06

@@ -10,9 +10,9 @@ c) Remeter-lhe até ao dia 31 de Maio de cada ano os documentos de prestação d
 
 d) Dar-lhe conhecimento imediato de toda e qualquer situação que, quer na fase de construção quer na de exploração, corresponda a acontecimentos que alterem substancialmente o normal desenvolvimento dos trabalhos ou do regime da exploração, bem como da verificação de anomalias estruturais ou outras, que sejam significativas, relativas à conservação do Empreendimento Concessionado;
 
-e) Fornecer-lhe, por escrito e no menor prazo possível, relatório circunstanciado e fundamentado das situações constantes na alínea anterior, integrando eventualmente a contribuição de entidades exteriores à Concessionária e de reconhecida competência, com indicação das correspondentes medidas tomadas ou a implementar para a superação daquelas situações;
+e) Fornecer-lhe, por escrito e no menor prazo possível, relatório circunstanciado e fundamentado das situações a que se refere a alínea anterior, integrando eventualmente o contributo de entidades exteriores à Concessionária e de reconhecida competência, com indicação das correspondentes medidas tomadas ou a implementar para a superação daquelas situações;
 
-f) Remeter-lhe, trimestralmente, relatório com informação detalhada das estatísticas de tráfego elaboradas nos termos da base LX;
+f) Remeter-lhe, nos 30 dias subsequentes ao termo de cada trimestre, relatório com informação detalhada das estatísticas de tráfego elaboradas nos termos da base LX;
 
 g) Remeter-lhe uma versão revista do Caso Base, se e quando este for alterado nos termos do Contrato de Concessão, devendo as projecções financeiras revistas ser elaboradas na forma das projecções contidas no Caso Base;
 
@@ -22,6 +22,8 @@ i) Remeter-lhe, no primeiro trimestre de cada ano, um relatório, respeitante ao
 
 2 - O Concedente reserva-se o direito de solicitar todas as informações adicionais que julgar necessárias para seu completo esclarecimento, através de um delegado por si nomeado junto da Concessionária.
 
-3 - Das informações mencionadas nas alíneas a), b), c), d), e), g), h) e i) do n.º 1 deve ser remetida cópia à EP.
+3 - Das informações mencionadas nas alíneas a) a i) do n.º 1 deve ser remetida cópia à EP e à UTAP.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 109/2015 - Diário da República n.º 117/2015, Série I de 2015-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2015-67522987), em vigor a partir de 2015-06-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06

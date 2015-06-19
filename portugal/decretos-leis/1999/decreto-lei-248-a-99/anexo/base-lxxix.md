@@ -1,12 +1,12 @@
 ###### Base LXXIX — Resolução
 
-1 - O Concedente, sob proposta do MOPTC, e ouvidos o InIR e a IGF, pode pôr fim à Concessão através da resolução do Contrato de Concessão, em caso de violação grave, contínua, se aplicável, e não sanada ou não sanável das obrigações da Concessionária decorrentes do Contrato de Concessão.
+1 - O Concedente, sob proposta do ME, e ouvidos o IMT, a IGF e a UTAP, pode pôr fim à Concessão através da resolução do Contrato de Concessão, em caso de violação grave, contínua, se aplicável, e não sanada ou não sanável das obrigações da Concessionária decorrentes do Contrato de Concessão.
 
 2 - Constituem, nomeadamente, causas de resolução do Contrato de Concessão por parte do Concedente, as seguintes situações:
 
 a) Abandono da construção, exploração ou conservação da Concessão;
 
-b) Dissolução da Concessionária, ou sentença de declaração de insolvência da Concessionária;
+b) Dissolução ou sentença de declaração de insolvência da Concessionária;
 
 c) Não cumprimento reiterado das obrigações que originaram a aplicação das sanções previstas na base LXXV;
 
@@ -35,5 +35,7 @@ i) Qualquer actividade fraudulenta destinada a lesar o interesse do público.
 8 - A resolução do Contrato de Concessão origina o dever de indemnizar por parte da Concessionária, devendo a indemnização ser calculada nos termos gerais de direito e podendo o Concedente recorrer à caução caso a indemnização não seja paga voluntariamente pela Concessionária.
 
 9 - Ocorrendo resolução do Contrato de Concessão pela Concessionária por motivo imputável ao Concedente, este deve indemnizar a Concessionária nos termos gerais de direito e é responsável pela assunção de todas as obrigações da Concessionária emergentes dos Contratos de Financiamento, com excepção das relativas a incumprimentos verificados antes da ocorrência do motivo da resolução.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 109/2015 - Diário da República n.º 117/2015, Série I de 2015-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2015-67522987), em vigor a partir de 2015-06-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 44-E/2010 - Diário da República n.º 87/2010, 1º Suplemento, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-e-2010-510861), em vigor a partir de 2010-05-06
