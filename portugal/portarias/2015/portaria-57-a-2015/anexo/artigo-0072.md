@@ -76,7 +76,7 @@ d) Modelos computacionais dos protótipos com funções de simulação, quando a
 
 6- Os custos elegíveis apresentados nos pedidos de pagamento do beneficiário, assentam numa base de custos reais, tendo de ser justificados através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente, exceto quando prevista a modalidade de custos simplificados.
 
-7- Quando exista a possibilidade de imputação de custos indiretos, os mesmos serão calculados com base em custos simplificados, assentes, por norma, na aplicação da taxa máxima de 25% dos custos elegíveis diretos, com exclusão daqueles que configurem subcontratação e recursos disponibilizados por terceiros, de acordo com o previsto no artigo 20.º do Regulamento Delegado (UE) n.º 480/2014, da Comissão Europeia.
+7 - Quando exista a possibilidade de imputação de custos indiretos, os mesmos são calculados com base em custos simplificados, assentes na aplicação da taxa fixa de 25 % dos custos elegíveis diretos, com exclusão da subcontratação e recursos disponibilizados por terceiros, de acordo com o previsto no artigo 20.º do Regulamento Delegado (UE) n.º 480/2014, de 3 de março.
 
 8- Para efeitos da determinação dos custos com pessoal relacionados com a execução do projeto, podem, para além da imputação de custos reais, ser aplicados os seguintes métodos de custos simplificados:
 
@@ -101,3 +101,5 @@ a) Serem exclusivamente imputáveis ao estabelecimento do beneficiário onde se 
 b) Resultarem de aquisições em condições de mercado a terceiros não relacionados com o adquirente;
 
 c) Resultarem de aquisições a entidades acreditadas para a prestação do serviço em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

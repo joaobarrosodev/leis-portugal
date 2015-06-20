@@ -22,4 +22,6 @@ a) Data da entrada de candidatura;
 
 b) Outros critérios adicionais que venham a ser estabelecidos nos avisos para apresentação de candidaturas.
 
-7. São submetidos à hierarquização estabelecida neste artigo, os projetos que obtenham uma pontuação global igual ou superior a três e que cumpram as pontuações mínimas nos critérios estabelecidas nos avisos para apresentação de candidaturas.
+7 - [revogado]
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

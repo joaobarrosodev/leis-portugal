@@ -12,7 +12,7 @@ b) Adoção de novos, ou significativamente melhorados, processos ou métodos de
 
 a) Produção de novos bens e serviços ou melhorias significativas da produção atual através da transferência e aplicação de conhecimento;
 
-b) Adoção de novos, ou significativamente melhorados, processos ou métodos de fabrico, de logística e distribuição, bem como métodos organizacionais.
+b) Adoção de novos, ou significativamente melhorados, processos ou métodos de fabrico, de logística e distribuição, bem como métodos organizacionais ou de marketing.
 
 4 - No caso dos projetos previstos nos números anteriores:
 
@@ -37,3 +37,5 @@ b) Não são apoiados projetos de investimento de mera expansão ou de moderniza
 8 - Na área do empreendedorismo são ainda apoiados vales empreendedorismo, que permitem o financiamento de projetos de aquisição de serviços de consultoria na área do empreendedorismo imprescindíveis ao arranque de empresas, nomeadamente a elaboração de planos de negócios.
 
 9 - Nas tipologias de projetos referidas nos números anteriores, com exceção do número anterior, pode ser associada uma componente especifica de formação, que permita uma melhor eficácia dos processos de inovação das empresas, integrada no investimento do projeto em causa, podendo os avisos para apresentação de candidaturas prever a possibilidade de apresentar esta componente autonomamente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

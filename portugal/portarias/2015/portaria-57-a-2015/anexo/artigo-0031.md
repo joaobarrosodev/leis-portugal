@@ -4,9 +4,9 @@
 
 a) Majoração «tipo de empresa»:
 
-i) 15 pontos percentuais (p.p.) a atribuir a médias empresas e pequenas empresas que desenvolvam projetos com despesa elegível igual ou superior a 5 milhões de euros;
+i. 15 pontos percentuais (p. p.) a atribuir a médias empresas, independentemente da dimensão do projeto, e a micro e pequenas empresas que desenvolvam projetos com despesa elegível igual ou superior a 5 milhões de euros;
 
-ii) 25 p.p. a atribuir a pequenas empresas, em projetos com despesa elegível inferior a 5 milhões de euros;
+ii. 25 p. p. a atribuir a micro e pequenas empresas, em projetos com despesa elegível inferior a 5 milhões de euros;
 
 b) Majoração «territórios de baixa densidade»: 10 p.p. a atribuir a projetos localizados em territórios de baixa densidade;
 
@@ -35,3 +35,5 @@ a) Em 10 p.p. se a formação for dada a trabalhadores com deficiência ou desfa
 b) Em 10 p.p. se o incentivo for concedido a médias empresas e em 20 p.p. se for concedido a micro e pequenas empresas.
 
 6- O incentivo a conceder, nos projetos no âmbito do vale empreendedorismo, é calculado através da aplicação às despesas elegíveis de uma taxa máxima de 75%.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

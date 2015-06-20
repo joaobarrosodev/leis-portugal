@@ -2,7 +2,7 @@
 
 1- Os projetos I&D empresas, projetos demonstradores e programas mobilizadores respeitam o seguinte enquadramento europeu:
 
-a) O Regulamento (UE) n.º 1407/2013, de 18 de dezembro, relativo aos auxílios de minimis, para as despesas que se enquadram na subalínea vii) da alínea a) do n.º 1 do artigo 72.º do presente regulamento, relativas à participação em feiras e exposições, designadamente despesas incorridas com o aluguer, a montagem e o funcionamento dos stands, no caso de Não PME;
+a) O Regulamento (UE) n.º 1407/2013, de 18 de dezembro, relativo aos auxílios de minimis, para as despesas que se enquadram na subalínea viii) da alínea a) do n.º 1 do artigo 72.º do presente regulamento, relativas à participação em feiras e exposições, designadamente despesas incorridas com o aluguer, a montagem e o funcionamento dos stands, no caso de Não PME;
 
 b) O artigo 19.º do Regulamento (UE) n.º 651/2014, de 16 de junho, para as despesas que se enquadram na subalínea vii) da alínea a) do n.º 1 do artigo 72.º do presente regulamento, relativas à participação em feiras e exposições, designadamente despesas incorridas com o aluguer, a montagem e o funcionamento dos stands, no caso de PME;
 
@@ -32,6 +32,4 @@ c) O artigo 29.º do Regulamento (UE) n.º 651/2014, de 16 de junho, no caso de 
 
 5- Os projetos vale I&D respeitam o n.º 4 do artigo 28.º do Regulamento (UE) n.º 651/2014, de 16 de junho.
 
-PARTE III
-
-Sistema de apoio à modernização e capacitação da Administração Pública
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

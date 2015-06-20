@@ -4,7 +4,7 @@
 
 a) Majoração «Investigação industrial»: 25 p.p. a atribuir a atividades de I&D classificadas como tal;
 
-b) Majoração «Tipo de empresa»: 10 p.p. a atribuir a médias empresas ou 20 p.p. a atribuir a pequenas empresas;
+b) Majoração "Tipo de empresa": 10 p. p. a atribuir a médias empresas ou 20 p. p. a atribuir a micro e pequenas empresas;
 
 c) Majoração de 15 p.p. quando se verifique pelo menos uma das seguintes situações:
 
@@ -51,3 +51,5 @@ b) Em 10 p.p. se o incentivo for concedido a médias empresas e em 20 p.p. se fo
 9- O incentivo global atribuído a cada entidade beneficiária para atividades de investigação industrial e de desenvolvimento experimental não pode exceder, respetivamente, os limites máximos, expressos em ESB, de 80% e 60% das despesas elegíveis.
 
 10- No caso dos projetos do vale I&D, o incentivo a conceder é calculado através da aplicação às despesas elegíveis de uma taxa máxima de 75%.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

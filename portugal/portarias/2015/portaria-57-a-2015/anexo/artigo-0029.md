@@ -12,8 +12,10 @@ c) Não ter encerrado a mesma atividade, ou uma atividade semelhante, no Espaço
 
 a) Possuir situação líquida positiva;
 
-b) Não ter projetos aprovados nas prioridades de investimento identificadas no n.º 3 do artigo 21.º;
+b) Não ter projetos aprovados nas tipologias identificadas nos n.os 3 e 5 do artigo 21.º;
 
 c) Corresponder a uma empresa criada há menos de dois anos.
 
 3- Os critérios de elegibilidade dos beneficiários estabelecidos nos números anteriores devem ser reportados à data da candidatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

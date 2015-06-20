@@ -1,4 +1,4 @@
-###### Artigo 7.º — Despesas não elegíveis
+###### Artigo 7.º — Tipologia de projetos
 
 1 - Sem prejuízo de outras definidas para cada uma das tipologias de investimento do sistema de incentivos, são consideradas despesas não elegíveis as seguintes:
 
@@ -22,10 +22,8 @@ i) Aquisição de bens em estado de uso;
 
 j) Imposto sobre o valor acrescentado recuperável ainda que não tenha sido ou não venha a ser efetivamente recuperado pelo beneficiário;
 
-k) Aquisição de veículos automóveis, aeronaves e outro material de transporte ou aeronáutico, à exceção das despesas previstas no setor do turismo para a tipologia de investimento "Inovação empresarial e empreendedorismo";
-
-l) Juros durante o período de realização do investimento;
-
-m) Fundo de maneio.
+k) Aquisição de veículos automóveis, aeronaves e outro material de transporte, à exceção das despesas previstas no setor do turismo para a tipologia de investimento "Inovação empresarial e empreendedorismo".
 
 2 - Não é considerada elegível a despesa declarada pelo beneficiário, que não seja considerada adequada tendo em conta a sua razoabilidade face às condições de mercado, podendo as autoridades de gestão definir, em orientação técnica, os critérios que adotam na análise da elegibilidade de despesas e condições específicas de aplicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

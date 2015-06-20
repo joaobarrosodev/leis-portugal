@@ -8,7 +8,7 @@ b) Estudos, pesquisas e diagnósticos diretamente relacionados com o desenvolvim
 
 c) Serviços de terceiros, incluindo assistência técnica, científica e consultoria em áreas de conhecimento que ultrapassem a competência dos beneficiários;
 
-d) Promoção e divulgação das atividades e resultados do projeto, incluindo despesas com o desenvolvimento criativo, com a produção ou aquisição de média, matérias, gráficos de promoção e informação e materiais audiovisuais e multimédia;
+d) Promoção e divulgação das atividades e resultados do projeto, incluindo despesas com o desenvolvimento criativo, com a produção ou aquisição de média, materiais gráficos de promoção e informação e materiais audiovisuais e multimédia;
 
 e) Aluguer de espaços e equipamentos para ações de promoção e divulgação das atividades e resultados do projeto, incluindo suporte logístico;
 
@@ -77,3 +77,5 @@ a) Encargos com formadores para as horas em que os formandos participem na forma
 b) Taxa fixa até 40 % sobre os custos diretos, para cobrir os restantes custos.
 
 10 - Os custos elegíveis apresentados nos pedidos de pagamento do beneficiário, assentam numa base de custos reais, tendo de ser justificados através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente, exceto para as despesas que integram a alínea m) do n.º 1 e o n.º 2 do presente artigo, às quais pode ser aplicada a modalidade de custos simplificados, a definir em orientação técnica pelas autoridades de gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

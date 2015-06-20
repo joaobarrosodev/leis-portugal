@@ -12,8 +12,10 @@ c) As taxas previstas nas alíneas precedentes poderão ser majoradas nos seguin
 
 i. Em 10 pontos percentuais (p.p) para médias empresas;
 
-ii. Em 20 p.p. para pequenas empresas;
+ii. Em 20 p. p. para micro e pequenas empresas;
 
 d) O incentivo global atribuído a cada entidade beneficiária para atividades de investigação industrial e de desenvolvimento experimental não pode exceder, respetivamente, os limites máximos de 80 % e 60 % das despesas elegíveis.
 
 3 - No caso específico da despesa prevista na subalínea vi) da alínea a) do n.º 1 do art.º 111º e da participação de empresas em projetos de proteção de direitos de propriedade intelectual e internacionalização de I&DI, o incentivo a conceder é calculado através da aplicação às despesas elegíveis de uma taxa máxima de 50 %, sendo que, para as Não PME, as despesas elegíveis são integralmente apoiadas ao abrigo do regime de minimis.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

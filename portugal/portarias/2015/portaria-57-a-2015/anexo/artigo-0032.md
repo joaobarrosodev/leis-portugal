@@ -24,15 +24,15 @@ ii) Serviços de engenharia relacionados com a implementação do projeto;
 
 iii) Estudos, diagnósticos, auditorias, planos de marketing e projetos de arquitetura e de engenharia, associados ao projeto de investimento.
 
-d) Aquisição de serviços de execução de cadastro predial do prédio ou prédios em que incide a operação ou o projeto, incluindo aluguer de equipamento.
-
-e) Formação de recursos humanos no âmbito do projeto com as seguintes despesas elegíveis, de acordo com a natureza e limites previstos em diploma próprio:
+d) Formação de recursos humanos no âmbito do projeto com as seguintes despesas elegíveis, de acordo com a natureza e limites previstos em diploma próprio:
 
 i) Custos do pessoal, relativos a formadores, para as horas em que os formandos participem na formação;
 
 ii) Custos de funcionamento relativos a formadores e a formandos diretamente relacionados com o projeto de formação, como despesas de deslocação, material e fornecimentos diretamente relacionados com o projeto e amortização dos instrumentos e equipamentos, na medida em que forem exclusivamente utilizados no projeto de formação em causa;
 
 iii) Custos do pessoal, relativos a formandos, e custos indiretos gerais, relativamente ao número total de horas em que os formandos participam na formação.
+
+e) Aquisição de serviços de execução de cadastro predial do prédio ou prédios em que incide a operação ou o projeto, incluindo aluguer de equipamento.
 
 2- As despesas referidas no número anterior apenas são elegíveis se os bens e serviços adquiridos preencherem cumulativamente as seguintes condições:
 
@@ -63,3 +63,5 @@ b) Resultarem de aquisições em condições de mercado a terceiros não relacio
 c) Resultarem de aquisições a entidades acreditadas para a prestação do serviço em causa.
 
 9- Os custos elegíveis apresentados nos pedidos de pagamento do beneficiário, assentam numa base de custos reais, tendo de ser justificados através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente, exceto para as despesas que integram a alínea d) do n.º 1 do presente artigo, às quais pode ser aplicada a modalidade de custos simplificados, a definir em orientação técnica pelas autoridades de gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

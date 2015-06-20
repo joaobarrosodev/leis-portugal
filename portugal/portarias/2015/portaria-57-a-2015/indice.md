@@ -2,9 +2,19 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento Específico do Domínio da Competitividade e Internacionalização
+
+## Parte I — Disposições Gerais
+
 [Artigo 1.º — Objeto e âmbito](anexo/artigo-0001.md)
 
 [Artigo 2.º — Definições](anexo/artigo-0002.md)
+
+## Parte II — Sistema de incentivos às empresas
+
+## Título I — Disposições gerais
 
 [Artigo 3.º — Tipologias de investimento](anexo/artigo-0003.md)
 
@@ -14,7 +24,7 @@
 
 [Artigo 6.º — Cumulação de incentivos](anexo/artigo-0006.md)
 
-[Artigo 7.º — Despesas não elegíveis](anexo/artigo-0007.md)
+[Artigo 7.º — Tipologia de projetos](anexo/artigo-0007.md)
 
 [Artigo 8.º — Apresentação de candidatura](anexo/artigo-0008.md)
 
@@ -37,6 +47,10 @@
 [Artigo 17.º — Acreditação das entidades prestadoras de serviços nos vales](anexo/artigo-0017.md)
 
 [Artigo 18.º — Critérios de seleção das candidaturas](anexo/artigo-0018.md)
+
+## Título II — Disposições específicas
+
+#### Secção I — Inovação empresarial e empreendedorismo
 
 [Artigo 19.º — Objeto](anexo/artigo-0019.md)
 
@@ -80,6 +94,8 @@
 
 [Artigo 39.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0039.md)
 
+#### Secção II — Qualificação e internacionalização das PME
+
 [Artigo 40.º — Objeto](anexo/artigo-0040.md)
 
 [Artigo 41.º — Objetivos específicos](anexo/artigo-0041.md)
@@ -117,6 +133,8 @@
 [Artigo 57.º — Redução](anexo/artigo-0057.md)
 
 [Artigo 58.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0058.md)
+
+#### Secção III — Investigação e desenvolvimento tecnológico
 
 [Artigo 59.º — Objeto](anexo/artigo-0059.md)
 
@@ -162,6 +180,8 @@
 
 [Artigo 80.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0080.md)
 
+## Parte III — Sistema de apoio à modernização e capacitação da Administração Pública
+
 [Artigo 81.º — Objeto](anexo/artigo-0081.md)
 
 [Artigo 82.º — Objetivos específicos](anexo/artigo-0082.md)
@@ -201,6 +221,8 @@
 [Artigo 99.º — Redução ou revogação do apoio](anexo/artigo-0099.md)
 
 [Artigo 100.º — Acompanhamento e controlo](anexo/artigo-0100.md)
+
+## Parte IV — Sistema de apoio à investigação científica e tecnológica
 
 [Artigo 101.º — Objeto](anexo/artigo-0101.md)
 
@@ -252,6 +274,8 @@
 
 [Artigo 125.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0125.md)
 
+## Parte V — Sistema de apoio a ações coletivas
+
 [Artigo 126.º — Objeto](anexo/artigo-0126.md)
 
 [Artigo 127.º — Objetivos específicos](anexo/artigo-0127.md)
@@ -299,3 +323,19 @@
 [Artigo 148.º — Acompanhamento e controlo](anexo/artigo-0148.md)
 
 [Artigo 149.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0149.md)
+
+[Anexo A — Critérios de delimitação de intervenção das autoridades de gestão](anexo-a/anexo.md)
+
+[Anexo B — Restrições europeias](anexo-b/anexo.md)
+
+[Anexo C — Situação económico-financeira equilibrada e cobertura do projeto por capitais próprios](anexo-c/anexo.md)
+
+[Anexo D — Avaliação dos resultados gerados pelo projeto](anexo-d/anexo.md)
+
+[Anexo E — Modalidade de candidatura projeto conjunto](anexo-e/anexo.md)
+
+[Anexo F — Situação económico-financeira equilibrada e cobertura do projeto por capitais próprios](anexo-f/anexo.md)
+
+[Anexo G — Situação económico-financeira equilibrada e cobertura do projeto por capitais próprios](anexo-g/anexo.md)
+
+[Anexo H — Situação económico-financeira equilibrada](anexo-h/anexo.md)

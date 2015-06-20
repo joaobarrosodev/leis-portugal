@@ -26,7 +26,7 @@ k) Pagamentos em numerário, efetuados pelos beneficiários aos seus fornecedore
 
 l) Despesas objeto de financiamento por qualquer outro programa nacional ou europeu, com exceção das enquadráveis nos auxílios de Estado, conforme previsto no artigo 112.º;
 
-m) Despesas anteriores à data de início do projeto, com exceção do estabelecido no artigo 108.º ao presente regulamento;
+m) Despesas anteriores à data de início do projeto, no caso das empresas, com exceção do estabelecido no artigo 108.º;
 
 n) Despesas pagas no âmbito de contratos efetuados através de intermediários ou consultores, em que o montante a pagar é expresso em percentagem do montante cofinanciado ou das despesas elegíveis da operação;
 
@@ -37,3 +37,5 @@ p) Despesas comprovadas por documentos internos emitidos pelas entidades benefic
 2 - No caso de infraestruturas de investigação e de interesse estratégico, não são ainda elegíveis as despesas de manutenção e funcionamento.
 
 3 - As autoridades de gestão podem definir, em orientação técnica ou aviso para apresentação de candidaturas, limites à elegibilidade de despesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20
