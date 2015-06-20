@@ -114,7 +114,7 @@
 
 [Anexo II — (a que se refere o n.º 1 do artigo 5.º)](anexo-ii/anexo.md)
 
-[Anexo III — (a que se ferefe o artigo 14.º)](anexo-iii/anexo.md)
+[Anexo III — (a que se refere o artigo 14.º)](anexo-iii/anexo.md)
 
 [Anexo IV — (a que se refere o artigo 18.º)](anexo-iv/anexo.md)
 
