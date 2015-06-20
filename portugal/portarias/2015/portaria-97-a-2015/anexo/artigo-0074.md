@@ -20,9 +20,9 @@ c) Projetos de criação de novas empresas por jovens desempregados, nos termos 
 
 d) Projetos de criação de cooperativas por jovens;
 
-e) Projetos de empreendedorismo social, bem como a promoção de startups sociais;
+e) Projetos de empreendedorismo social, promoção de startups sociais, bem como ações de sensibilização e formação de promotores de empresas e ações de que decorra a criação líquida de emprego ou criação de empresas;
 
-f) Projetos de criação do próprio emprego ou empresa por parte de emigrantes com intenção de regressar a Portugal e empreender;
+f) Projetos de criação do próprio emprego ou empresa por parte de emigrantes com intenção de regressar a Portugal e empreender, bem como ações de divulgação, apoio e capacitação dos empreendedores;
 
 g) Projetos de investimento para a expansão de pequenas e microempresas existentes de base local ou para a criação de novas empresas e pequenos negócios, designadamente na área da valorização e exploração de recursos endógenos, do artesanato e da economia verde, incluindo o desenvolvimento de empresas em viveiros de empresas.
 
@@ -43,3 +43,5 @@ b) Apoio à criação de novas empresas, preferencialmente por desempregados e i
 7 - Os projetos devem, preferencialmente e em função do previsto no respetivo PO, promover a integração dos apoios FSE e FEDER, visando a criação de emprego de forma sustentável, bem como atender às prioridades definidas para os territórios da região do programa respetivo.
 
 8 - Os projetos de empreendedorismo elegíveis devem dar origem a produtos ou prestação de serviços e ter mecanismos de sustentabilidade financeira após o período de financiamento e ser orientados para resultados mensuráveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-C/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-c-2015-67552511), em vigor a partir de 2015-06-20, produz efeitos a partir de 2015-03-31
