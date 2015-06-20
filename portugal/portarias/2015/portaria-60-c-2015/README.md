@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-03-02 | Portaria n.º 60-C/2015 |
+| 2015-06-20 | leis-portugal (ato por identificar) |
