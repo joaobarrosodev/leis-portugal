@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-07-21 | DIRECTIVA 2011/61/UE |
 | 2013-06-20 | REGULAMENTO (UE) N. o 462/2013 |
 | 2014-05-23 | Diretiva 2014/51/UE |
+| 2015-06-21 | leis-portugal (ato por identificar) |
