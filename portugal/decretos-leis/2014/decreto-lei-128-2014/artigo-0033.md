@@ -11,3 +11,7 @@
 5 - Os requisitos previstos no artigo 11.º não se aplicam aos estabelecimentos de alojamento local referidos no n.º 2, bem como àqueles que venham a registar-se nos termos do n.º 4 do artigo 75.º do Decreto-Lei n.º 39/2008, de 7 de março, alterado pelos Decretos-Leis n.os 228/2009, de 14 de setembro, e 15/2014, de 23 de janeiro.
 
 6 - Os estabelecimentos de alojamento local referidos no n.º 2 que utilizem já a denominação «hostel» dispõem do prazo de cinco anos, a contar da data da entrada em vigor do presente decreto-lei, para se conformarem com os requisitos previstos no artigo 14.º
+
+7 - O presente decreto-lei aplica-se aos procedimentos em curso, sem prejuízo da salvaguarda dos atos praticados antes da sua entrada em vigor no âmbito de pedidos de controlo prévio apresentados nas autarquias para posterior exploração de um imóvel no regime do alojamento local.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2015 - Diário da República n.º 79/2015, Série I de 2015-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2015-67059141), em vigor a partir de 2015-06-22

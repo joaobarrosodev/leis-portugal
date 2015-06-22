@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Informação
 
-1 - A informação remetida ao Turismo de Portugal, I. P., nos termos do n.º 2 do artigo 5.º e do artigo 6.º, designadamente o nome e a capacidade do estabelecimento, o artigo matricial do prédio no qual se encontra instalado o estabelecimento, o nome ou firma e o número de identificação fiscal do requerente, e, se distinto do requerente, o nome ou firma e o número de identificação fiscal do titular da exploração do estabelecimento, é enviada, semestralmente, pelo Turismo de Portugal, I. P., à AT, nos termos definidos por protocolo a celebrar entre estas entidades.
+1 - A informação remetida automaticamente ao Turismo de Portugal, I.P., nos termos do n.º 2 do artigo 5.º e do artigo 6.º, designadamente o nome e a capacidade do estabelecimento, o artigo matricial do prédio no qual se encontra instalado o estabelecimento, o nome ou a firma e o número de identificação fiscal do declarante, e, se distinto do declarante, o nome ou a firma e o número de identificação fiscal do titular da exploração do estabelecimento, é enviada, semestralmente, pelo Turismo de Portugal, I.P., à AT, nos termos definidos por protocolo a celebrar entre estas entidades.
 
 2 - Antes da celebração do protocolo referido no número anterior o seu conteúdo deve ser comunicado à Comissão Nacional de Proteção de Dados para efeitos de emissão de parecer prévio.
 
@@ -9,3 +9,5 @@
 4 - A troca de informação referida nos números anteriores é efetuada via Plataforma de Interoperabilidade da Administração Pública.
 
 5 - O Turismo de Portugal, I. P., disponibiliza no seu sítio na Internet informação sobre os estabelecimentos de alojamento local.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2015 - Diário da República n.º 79/2015, Série I de 2015-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2015-67059141), em vigor a partir de 2015-06-22

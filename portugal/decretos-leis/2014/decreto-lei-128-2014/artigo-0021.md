@@ -6,6 +6,8 @@
 
 3 - A ASAE pode solicitar ao Turismo de Portugal, I. P., a qualquer momento, a realização de vistorias para a verificação do cumprimento do estabelecido no n.º 2 do artigo 2.º
 
-4 - Se da vistoria referida no número anterior ou no n.º 2 do artigo 8.º se concluir pelo incumprimento do estabelecido no n.º 2 do artigo 2.º, o Turismo de Portugal, I. P.,fixa um prazo não inferior a 30 dias, prorrogável, para que o estabelecimento inicie o processo de autorização de utilização para fins turísticos legalmente exigido.
+4 - Se da vistoria referida no número anterior, no n.º 2 do artigo 8.º ou no n.º 3 do artigo 11.º se concluir pelo incumprimento do estabelecido no n.º 2 do artigo 2.º, o Turismo de Portugal, I.P., fixa um prazo não inferior a 30 dias, prorrogável, para que o estabelecimento inicie o processo de autorização de utilização para fins turísticos legalmente exigido.
 
 5 - Findo o prazo fixado nos termos do número anterior sem que o estabelecimento tenha iniciado o processo de autorização de utilização para fins turísticos, o Turismo de Portugal, I. P.,informa a ASAE para os fins previstos no artigo 28.º, a câmara municipal territorialmente competente e a AT.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2015 - Diário da República n.º 79/2015, Série I de 2015-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2015-67059141), em vigor a partir de 2015-06-22

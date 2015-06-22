@@ -2,6 +2,10 @@
 
 1 - A capacidade máxima dos estabelecimentos de alojamento local, com exceção dos qualificados como «hostel», é de nove quartos e 30 utentes.
 
-2 - Cada proprietário, ou titular de exploração de alojamento local, só pode explorar, por edifício, o máximo de nove estabelecimentos de alojamento local na modalidade de apartamento.
+2 - É vedada a exploração, pelo mesmo proprietário ou titular de exploração, de mais de nove estabelecimentos de alojamento local na modalidade de apartamento, por edifício, se aquele número de estabelecimentos for superior a 75% do número de frações existentes no edifício.
 
-3 - Para o cálculo de exploração referido no número anterior, consideram-se os estabelecimentos de alojamento local na modalidade de apartamento registados em nome do cônjuge, descendentes e ascendentes do proprietário ou do titular de exploração e bem assim os registados em nome de pessoas coletivas distintas em que haja sócios comuns.
+3 - Se o número de estabelecimentos de alojamento local for superior a nove no mesmo edifício, o Turismo de Portugal, I.P., pode, a qualquer momento, fazer uma vistoria para efeitos de verificação do disposto no n.º 2 do artigo 2.º, sem prejuízo dos restantes procedimentos previstos no presente decreto-lei.
+
+4 - Para o cálculo de exploração referido no n.º 2, consideram-se os estabelecimentos de alojamento local na modalidade de apartamento registados em nome do cônjuge, descendentes e ascendentes do proprietário ou do titular de exploração e, bem assim, os registados em nome de pessoas coletivas distintas em que haja sócios comuns.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2015 - Diário da República n.º 79/2015, Série I de 2015-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2015-67059141), em vigor a partir de 2015-06-22
