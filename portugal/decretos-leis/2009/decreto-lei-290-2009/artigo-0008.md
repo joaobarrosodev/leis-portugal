@@ -11,3 +11,7 @@ c) Formação em contexto de trabalho, que visa promover o treino de competênci
 2 - A duração máxima das acções de qualificação das pessoas com deficiências e incapacidades deve ter como referência as 2900 horas, sem prejuízo do disposto no número seguinte.
 
 3 - As acções de qualificação das pessoas com deficiências e incapacidades podem ainda ter a duração das acções de qualificação prevista nos referenciais que integram o CNQ, com ou sem adaptações, ou a duração que venha a ser fixada em regulamentação específica.
+
+4 - A frequência de ações, pelos destinatários previstos no n.º 4 do artigo 6.º, pode ser precedida de uma fase prévia destinada à recuperação e atualização de competências pessoais e sociais, com uma duração máxima de 800 horas, a acrescer às horas previstas para as ações de qualificação, nos termos dos n.os 2 e 3 do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2015 - Diário da República n.º 116/2015, Série I de 2015-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927), em vigor a partir de 2015-06-22

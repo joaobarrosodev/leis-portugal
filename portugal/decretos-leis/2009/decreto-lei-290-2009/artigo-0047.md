@@ -1,4 +1,4 @@
-###### Artigo 47.º — Criação
+###### Artigo 47.º — Criação de centros de emprego protegido
 
 1 - Os centros de emprego protegido podem ser criados por iniciativa de pessoas colectivas de direito público que não façam parte da administração directa do Estado e por pessoas colectivas de direito privado sem fins lucrativos.
 
@@ -15,3 +15,5 @@ d) Interesse social e viabilidade do empreendimento;
 e) Número de postos de trabalho a ocupar por trabalhador em regime de emprego protegido e por outros trabalhadores;
 
 f) Composição da equipa de enquadramento e de acompanhamento e apoio aos trabalhadores em regime de emprego protegido, no âmbito da reabilitação e inserção profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2015 - Diário da República n.º 116/2015, Série I de 2015-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927), em vigor a partir de 2015-06-22

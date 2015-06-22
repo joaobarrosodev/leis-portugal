@@ -1,7 +1,19 @@
 ###### Artigo 70.º — Comparticipação na retribuição
 
-1 - A comparticipação prevista nos n.os 1 e 2 do artigo anterior corresponde à diferença a que o trabalhador tem direito nos termos dos n.os 1 e 2 do artigo 68.º e o IAS, sem prejuízo do disposto no número seguinte.
+1 - A comparticipação prevista nos n.os 1 e 2 do artigo anterior é atribuída de acordo com os seguintes escalões, sem prejuízo do disposto no número seguinte:
+
+a) Escalão 1, capacidade de trabalho entre 75 % e 90 %, 10 % da retribuição até um máximo de 25 % do IAS;
+
+b) Escalão 2, capacidade de trabalho entre 60 % e 74 %, 30 % da retribuição até um máximo de 75 % do IAS;
+
+c) Escalão 3, capacidade de trabalho entre 45 % e 59 %, 50 % da retribuição até um máximo de 120 % do IAS;
+
+d) Escalão 4, capacidade de trabalho entre 30 % e 44 %, 70 % da retribuição até um máximo de 170 % do IAS.
 
 2 - Durante o período de estágio a comparticipação na retribuição tem o valor de 70 % do IAS.
 
-3 - À entidade empregadora e ao IEFP, I. P., cabe a responsabilidade pelo pagamento das contribuições devidas à segurança social pelo valor correspondente à retribuição paga nos termos do presente artigo, cabendo aos trabalhadores o pagamento das mesmas pela totalidade da retribuição recebida.
+3 - Ao empregador e ao IEFP, I. P., cabe a responsabilidade com os custos das contribuições devidas à segurança social pelo valor correspondente à retribuição paga nos termos do presente artigo, cabendo aos trabalhadores os custos com as mesmas pela totalidade da retribuição recebida.
+
+4 - A comparticipação prevista no presente artigo é paga através de adiantamentos semestrais, com acerto de contas no semestre seguinte, salvo durante o período de estágio em que é paga através de reembolsos mensais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2015 - Diário da República n.º 116/2015, Série I de 2015-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927), em vigor a partir de 2015-06-22

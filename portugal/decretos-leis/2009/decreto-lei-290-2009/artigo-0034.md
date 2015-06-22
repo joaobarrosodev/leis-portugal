@@ -8,6 +8,8 @@
 
 4 - O apoio financeiro não pode exceder 50 % do valor da obra ou meio técnico adquirido, até ao limite de 16 vezes o valor do IAS.
 
-5 - Para efeitos do presente artigo, é aplicável o disposto no n.º 2 do artigo anterior.
+5 - Para efeitos do presente artigo é aplicável o disposto nos n.os 2 e 7 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2015 - Diário da República n.º 116/2015, Série I de 2015-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927), em vigor a partir de 2015-06-22
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 131/2013 - Diário da República n.º 175/2013, Série I de 2013-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2013-500020), em vigor a partir de 2013-09-12

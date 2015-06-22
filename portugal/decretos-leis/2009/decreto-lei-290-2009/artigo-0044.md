@@ -8,6 +8,8 @@ a) Comparticipação nas despesas de transporte e subsídio de alimentação com
 
 b) Comparticipação integral na bolsa mensal complementar, no «Contrato emprego-inserção».
 
-2 - Para efeitos da alínea a) do número anterior, são elegíveis as despesas de transporte de montante equivalente ao custo das viagens realizadas em transporte colectivo ou, no caso de não ser possível a utilização do transporte colectivo, até ao limite máximo mensal de 12,5 % do IAS, salvo situações excepcionais e devidamente fundamentadas, a apreciar pelo IEFP, I. P.
+3 - A comparticipação financeira prevista no presente artigo pode ser efetuada com base na modalidade de custos unitários, por mês e por beneficiário, nos termos previstos no regime jurídico do «Contrato emprego-inserção» e do «Contrato emprego-inserção +
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2015 - Diário da República n.º 116/2015, Série I de 2015-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927), em vigor a partir de 2015-06-22
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 131/2013 - Diário da República n.º 175/2013, Série I de 2013-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2013-500020), em vigor a partir de 2013-09-12

@@ -116,13 +116,15 @@
 
 [Artigo 44.º — Apoios financeiros](artigo-0044.md)
 
-#### Secção IV — Centros de emprego protegido
+#### Secção IV — Emprego protegido
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 108/2015 - Diário da República n.º 116/2015, Série I de 2015-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927), em vigor a partir de 2015-06-22
 
 [Artigo 45.º — Conceito](artigo-0045.md)
 
 [Artigo 46.º — Destinatários](artigo-0046.md)
 
-[Artigo 47.º — Criação](artigo-0047.md)
+[Artigo 47.º — Criação de centros de emprego protegido](artigo-0047.md)
 
 [Artigo 48.º — Tutela](artigo-0048.md)
 
@@ -136,7 +138,9 @@
 
 [Artigo 53.º — Apoio financeiro à construção, equipamento e instalação](artigo-0053.md)
 
-#### Secção V — Contrato de emprego apoiado em entidades empregadoras
+#### Secção V — Emprego apoiado em mercado aberto
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 108/2015 - Diário da República n.º 116/2015, Série I de 2015-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927), em vigor a partir de 2015-06-22
 
 [Artigo 54.º — Conceito](artigo-0054.md)
 
@@ -148,7 +152,7 @@
 
 [Artigo 58.º — Normas subsidiárias](artigo-0058.md)
 
-[Secção VI](seccao-vi.md)
+[Secção VI — Prestação da atividade nas modalidades de emprego protegido ou de emprego apoiado em mercado aberto](seccao-vi.md)
 
 [Artigo 59.º — Objecto](artigo-0059.md)
 
@@ -168,7 +172,7 @@
 
 [Artigo 67.º — Segurança social](artigo-0067.md)
 
-[Secção VII](seccao-vii.md)
+[Secção VII — Retribuição do trabalhador integrado em emprego protegido ou em emprego apoiado em mercado aberto](seccao-vii.md)
 
 [Artigo 68.º — Retribuição](artigo-0068.md)
 
@@ -192,11 +196,13 @@
 
 [Artigo 77.º — Revisão da avaliação](artigo-0077.md)
 
-### Capítulo V — Prémio de mérito
+### Capítulo V — Marca Entidade Empregadora Inclusiva
 
-[Artigo 78.º — Natureza e modalidades](artigo-0078.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 108/2015 - Diário da República n.º 116/2015, Série I de 2015-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927), em vigor a partir de 2015-06-22
 
-[Artigo 79.º — Categorias](artigo-0079.md)
+[Artigo 78.º — Natureza e objetivos](artigo-0078.md)
+
+[Artigo 79.º — Níveis de distinção](artigo-0079.md)
 
 [Artigo 80.º — Destinatários](artigo-0080.md)
 
@@ -231,6 +237,8 @@
 [Artigo 91.º — Âmbito](artigo-0091.md)
 
 ### Capítulo X — Disposições finais e transitórias
+
+[Artigo 91.º-A — Incumprimento](artigo-0091-a.md)
 
 [Artigo 92.º — Avaliação da capacidade produtiva](artigo-0092.md)
 
