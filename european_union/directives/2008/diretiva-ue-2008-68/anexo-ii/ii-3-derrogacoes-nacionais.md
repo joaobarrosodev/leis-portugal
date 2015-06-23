@@ -20,11 +20,11 @@ Teor do anexo da diretiva: Interdição de embalagem combinada.
 
 Teor da legislação nacional: Classes 1.4S, 2, 3 e 6.1; autorização da embalagem combinada de objetos da classe 1.4S (cartuchos para armas de pequeno calibre), aerossóis (classe 2) e materiais de limpeza e tratamento das classes 3 e 6.1 (n.^os^ ONU indicados) como conjuntos para serem comercializados numa embalagem combinada do grupo de embalagem II e em pequenas quantidades.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); derrogação 21*.
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung* — *GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350), derrogação 21*.
 
 Observações: n.º 30*, 30a, 30b, 30c, 30d, 30e, 30f e 30g na lista.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Transporte para fins próprios do transportador ferroviário.
 
@@ -34,9 +34,9 @@ Teor do anexo da diretiva: Informações sobre as matérias perigosas que devem 
 
 Teor da legislação nacional: O transporte de mercadorias perigosas em quantidades que não excedam os limites fixados na subsecção 1.1.3.6 para fins próprios do transportador ferroviário não carece da declaração de carregamento.
 
-Referência inicial à legislação nacional: *Arrêté du 5 juin 2001 relatif au transport des marchandises dangereuses par chemin de fer — artigo 20.º, n.º 2*.
+Referência inicial à legislação nacional: *Arrêté du 5 juin 2001 relatif au transport des marchandises dangereuses par chemin de fer, artigo 20.º, n.º 2*.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Isenção da obrigação de etiquetagem de certos furgões postais.
 
@@ -46,9 +46,9 @@ Teor do anexo da diretiva: Obrigatoriedade da etiquetagem dos vagões.
 
 Teor da legislação nacional: Apenas devem ser etiquetados os furgões postais que transportem mais de 3 toneladas de matérias de uma mesma classe (excluindo as classes 1, 6.2 e 7).
 
-Referência inicial à legislação nacional: *Arrêté du 5 juin 2001 relatif au transport des marchandises dangereuses par chemin de fer — artigo 21, n.º 1*.
+Referência inicial à legislação nacional: *Arrêté du 5 juin 2001 relatif au transport des marchandises dangereuses par chemin de fer, artigo 21, n.º 1*.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Os vagões que transportam mercadorias perigosas como encomendas expresso não precisam de levar etiquetas.
 
@@ -62,21 +62,21 @@ Referência inicial à legislação nacional: *Särskilda bestämmelser om vissa
 
 Observações: O RID define limites de quantidade para uma mercadoria poder ser considerada «encomenda expresso». Trata-se, portanto, de pequenas quantidades.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Transporte de fontes radioativas de baixo risco, nomeadamente relógios, detetores de fumo e bússolas.
 
-Referência ao anexo II, secção II.1, da Diretiva 2008/68/CE: Maioria das prescrições do RID
+Referência ao anexo II, secção II.1, da Diretiva 2008/68/CE: Maioria das prescrições do RID.
 
 Teor do anexo da diretiva: Prescrições relativas ao transporte de matérias da classe 7.
 
 Teor da legislação nacional: Isenção total das disposições da regulamentação nacional para certos produtos comerciais que incorporam quantidades reduzidas de matérias radioativas.
 
-Referência inicial à legislação nacional: *Packaging, Labelling and Carriage of Radioactive Material by Rail Regulations 1996: regra 2(6) (com a redação dada pelo Apêndice 5 de Carriage of Dangerous Goods (Amendment) Regulations 1999)*.
+Referência inicial à legislação nacional: *Packaging, Labelling and Carriage of Radioactive Material by Rail Regulations 1996: regra 2(6) (com a redação dada pelo apêndice 5* de *Carriage of Dangerous Goods (Amendment) Regulations 1999*).
 
 Observações: Esta derrogação é temporária e deixará de ser necessária quando forem incorporadas no RID alterações similares aos regulamentos da AIEA.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Flexibilização das restrições ao carregamento em comum de explosivos e de explosivos com outras mercadorias perigosas em vagões, veículos e contentores (N4/5/6).
 
@@ -86,7 +86,7 @@ Teor do anexo da diretiva: Restrições a certos tipos de carregamento em comum.
 
 Teor da legislação nacional: A legislação nacional é menos restritiva no que respeita ao carregamento em comum de explosivos, sob reserva de o transporte poder ser efetuado sem riscos.
 
-Referência inicial à legislação nacional: *Packaging, Labelling and Carriage of Radioactive Material by Rail Regulations 1996: regra 2(6) (com a redação dada pelo Apêndice 5 de Carriage of Dangerous Goods (Amendment) Regulations 1999)*.
+Referência inicial à legislação nacional: *Packaging, Labelling and Carriage of Radioactive Material by Rail Regulations 1996: regra 2(6) (com a redação dada pelo apêndice 5 de Carriage of Dangerous Goods (Amendment) Regulations 1999*).
 
 Observações: O Reino Unido pretende autorizar variantes das regras relativas ao carregamento em comum de explosivos de diferentes tipos e de explosivos com outras mercadorias perigosas. As variantes comportarão uma limitação de quantidade para uma ou várias partes constituintes do carregamento e apenas serão permitidas se tiverem sido tomadas todas as medidas razoavelmente exequíveis para evitar que os explosivos entrem em contacto com as outras mercadorias ou as possam pôr em perigo ou ser postos em perigo por elas.
 
@@ -96,11 +96,11 @@ Exemplos de variantes que o Reino Unido poderá querer autorizar:
 
 2. Os explosivos afetados aos n.^os^ ONU 0191, 0197, 0312, 0336, 0403, 0431 e 0453 poderão ser transportados conjuntamente com mercadorias perigosas (exceto gases inflamáveis, matérias infecciosas e matérias tóxicas) da categoria de transporte 2, mercadorias perigosas da categoria de transporte 3, ou qualquer combinação de ambas, num mesmo veículo, desde que o volume ou massa total das mercadorias perigosas da categoria de transporte 2 não exceda 500 quilos ou litros e que a massa líquida total dos explosivos não exceda 500 kg.
 
-3. Os explosivos classificados 1.4G poderão ser transportados conjuntamente com líquidos inflamáveis e gases inflamáveis da categoria de transporte 2, gases não-inflamáveis e não-tóxicos da categoria de transporte 3, ou qualquer combinação de ambos, num mesmo veículo, desde que o volume ou massa total das mercadorias perigosas da categoria de transporte 2 não exceda 200 quilos ou litros e que a massa líquida total dos explosivos não exceda 20 kg;
+3. Os explosivos classificados 1.4G poderão ser transportados conjuntamente com líquidos inflamáveis e gases inflamáveis da categoria de transporte 2, gases não-inflamáveis e não-tóxicos da categoria de transporte 3, ou qualquer combinação de ambos, num mesmo veículo, desde que o volume ou massa total das mercadorias perigosas não exceda 200 quilos ou litros e que a massa líquida total dos explosivos não exceda 20 kg;
 
 4. Os objetos explosivos afetados aos n.^os^ ONU 0106, 0107 e 0257 poderão ser transportados conjuntamente com objetos explosivos dos grupos de compatibilidade D, E ou F de que sejam componentes. A quantidade total de explosivos dos n.^os^ ONU 0106, 0107 e 0257 não deve exceder 20 kg.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Autorizar «quantidades totais máximas por unidade de transporte» diferentes para as mercadorias da classe 1 nas categorias de transporte 1 e 2 do quadro da subsecção 1.1.3.1.
 
@@ -114,9 +114,9 @@ Referência inicial à legislação nacional: *The Carriage of Dangerous Goods a
 
 Observações: Autorizar, para as mercadorias da classe 1, limites de quantidade diferentes e coeficientes de multiplicação diferentes para o carregamento em comum, nomeadamente «50» para a categoria de transporte 1 e «500» para a categoria de transporte 2. Para efeitos do cálculo para carregamentos em comum, os coeficientes de multiplicação serão «20» para a categoria de transporte 1 e «2» para a categoria de transporte 2.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
-Objeto: Adoção da derrogação RA–a–FR-6.
+Objeto: Adoção da derrogação RA-a-FR-6.
 
 Referência ao anexo II, secção II.1, da Diretiva 2008/68/CE: 5.3.1.3.2
 
@@ -128,7 +128,7 @@ Referência inicial à legislação nacional: *The Carriage of Dangerous Goods a
 
 Observações: O Reino Unido sempre aplicou esta disposição nacional.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Distribuição de mercadorias acondicionadas em embalagens interiores (excluindo mercadorias das classes 1, 4.2, 6.2 e 7) de postos de distribuição local a retalhistas ou utilizadores e de retalhistas a utilizadores finais.
 
@@ -142,7 +142,7 @@ Referência inicial à legislação nacional: *The Carriage of Dangerous Goods a
 
 Observações: As prescrições do RID não são adequadas para as fases finais do transporte de um posto de distribuição para um retalhista ou utilizador ou de um retalhista para um utilizador final. O objetivo desta derrogação é permitir que mercadorias para venda a retalho em embalagens interiores possam ser transportadas sem embalagem exterior no percurso ferroviário de uma operação de distribuição local.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Transporte de resíduos perigosos embalados.
 
@@ -152,11 +152,11 @@ Teor do anexo da diretiva: Classificação, embalagem e marcação.
 
 Teor da legislação nacional: Classes 2 a 6.1, 8 e 9: embalagem em comum e transporte de resíduos perigosos em volumes e em GRG; os resíduos devem ser acondicionados em embalagens interiores (tal como recolhidos) e classificados por grupos específicos (para evitar reações perigosas num grupo de resíduos); utilização de instruções escritas especiais de acordo com os grupos de resíduos, que servem também de documento de transporte; recolha de resíduos domésticos e de laboratórios, etc.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); derrogação 20*.
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung* — *GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350), derrogação 20*.
 
 Observações: n.º 6* na lista.
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Transporte local, em vagões-cisterna, de mercadorias com o n.º ONU 1381 (fósforo, amarelo, coberto de água), classe 4.2, grupo de embalagem I.
 
@@ -182,7 +182,7 @@ Referência inicial à legislação nacional: *Bestemmelser om transport af eksp
 
 Observações:
 
-Termo: 30 de junho de 2015
+Termo: 30 de junho de 2021
 
 Objeto: Transporte de mercadorias perigosas em túneis.
 
@@ -196,23 +196,35 @@ Referência inicial à legislação nacional: *Bestemmelser om transport af eksp
 
 Observações:
 
-Termo: 29 de fevereiro de 2016
-
-(a derrogação chegou ao seu termo)
+Termo: 28 de fevereiro de 2022
 
 Objeto: Transporte de resíduos perigosos para instalações de eliminação.
 
-Referência ao anexo II, secção II.1, da Diretiva 2008/68/CE: Parte 2 e capítulos 5.2 e 6.1
+Referência ao anexo II, secção II.1, da Diretiva 2008/68/CE: Partes 5 e 6.
 
-Teor do anexo da diretiva: Classificação, marcação e etiquetagem e disposições relativas à construção e ao ensaio das embalagens.
+Teor do anexo da diretiva: Prescrições relativas à construção e ao ensaio das embalagens.
 
-Teor da legislação nacional: A legislação estabelece critérios de classificação simplificados, disposições menos restritivas para a construção e o ensaio das embalagens e disposições de etiquetagem e marcação modificadas. Em vez de serem classificados de acordo com o RID, os resíduos perigosos são afetados a diferentes grupos. Cada grupo de resíduos contém matérias que, de acordo com o RID, podem ser embaladas conjuntamente (embalagem em comum). Em vez do número ONU, cada volume é marcado com o código do grupo de resíduos em causa.
+Teor da legislação nacional: O transporte de embalagens que contenham mercadorias perigosas como resíduos deve ser realizado em conformidade com as disposições da diretiva, a qual admite apenas algumas isenções. Não são permitidas isenções para todos os tipos de substâncias e artigos.
 
-Referência inicial à legislação nacional: *Särskilda bestämmelser om vissa inrikes transporter av farligt gods på väg och i terräng*.
+Principais isenções:
 
-Observações: Estas regras são aplicáveis apenas ao transporte de resíduos perigosos de instalações de reciclagem públicas para instalações de eliminação.
+As pequenas embalagens (menos de 30 kg) de mercadorias perigosas transportadas como resíduos podem ser acondicionadas em embalagens, incluindo os GRG e as grandes embalagens, sem satisfazer o disposto no anexo II, secção II.1, subsecções 6.1.5.2.1, 6.1.5.8.2, 6.5.6.1.2, 6.5.6.14.2, 6.6.5.2.1 e 6.6.5.4.3, da diretiva. As embalagens, incluindo os GRG e as grandes embalagens, não necessitam de ser submetidas a ensaios preparadas para o transporte com uma amostra representativa de pequenas embalagens interiores.
 
-Termo: 30 de junho de 2015
+Tal é permitido, desde que:
+
+— as embalagens, GRG ou grandes embalagens sejam conformes com um tipo submetido a ensaios e homologado nos termos das disposições aplicáveis aos grupos de embalagem I ou II, do anexo II, secção II.1, capítulos 6.1, 6.5 ou 6.6, da diretiva;
+
+— as pequenas embalagens sejam acondicionadas com material absorvente capaz de reter todo o líquido livre que possa derramar-se nas embalagens exteriores, GRG ou grandes embalagens durante o transporte; e
+
+— a massa bruta das embalagens, GRG ou grandes embalagens preparados para o transporte não seja superior à massa bruta autorizada indicada na marca «UN» do modelo-tipo para os grupos de embalagem I ou II das embalagens, os GRG ou as grandes embalagens; e
+
+— o documento de transporte contenha a menção «Embalado de acordo com a parte 16 do RID-S».
+
+Referência inicial à legislação nacional: *Apêndice S* — *Regras específicas para o transporte nacional ferroviario de mercadorias perigosas, definidas em conformidade com a lei relativa ao transporte de mercadorias perigosas*.
+
+Observações: As disposições do anexo II, secção II.1, subsecções 6.1.5.2.1, 6.1.5.8.2, 6.5.6.1.2, 6.5.6.14.2, 6.6.5.2.1 e 6.6.5.4.3, da diretiva são difíceis de aplicar, em virtude de as embalagens, GRG e grandes embalagens deverem ser submetidas a ensaios por meio de uma amostra representativa dos resíduos, o que é difícil de prever de antemão.
+
+Termo: 30 de junho de 2021
 
 Objeto: Transporte local de cianeto de hidrogénio estabilizado, líquido (ONU 1051), com 1 % ou menos de água em massa, em vagões-cisterna, em derrogação ao disposto no anexo II, secção II.1, ponto 4.3.2.1.1, da Diretiva 2008/68/CE.
 
