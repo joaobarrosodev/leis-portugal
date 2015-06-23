@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-09-22 | Decreto-Lei n.º 194/2003 |
 | 2004-01-20 | Lei Orgânica n.º 1/2004 |
 | 2006-12-15 | Lei Orgânica n.º 9/2015 e mais 1 ato |
+| 2015-06-23 | Lei Orgânica n.º 9/2015 e mais 1 ato |
