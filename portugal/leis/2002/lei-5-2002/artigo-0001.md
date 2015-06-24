@@ -4,7 +4,7 @@
 
 a) Tráfico de estupefacientes, nos termos dos artigos 21.º a 23.º e 28.º do Decreto-Lei n.º 15/93, de 22 de Janeiro;
 
-b) Terrorismo e organização terrorista;
+b) Terrorismo, organizações terroristas, terrorismo internacional e financiamento do terrorismo;
 
 c) Tráfico de armas;
 
@@ -33,6 +33,8 @@ o) Contrafacção de moeda e de títulos equiparados a moeda.
 2 - O disposto na presente lei só é aplicável aos crimes previstos nas alíneas j) a o) do número anterior se o crime for praticado de forma organizada.
 
 3 - O disposto nos capítulos II e III é ainda aplicável aos demais crimes referidos no n.º 1 do artigo 1.º da Lei n.º 36/94, de 29 de Setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 55/2015 - Diário da República n.º 120/2015, Série I de 2015-06-23](https://diariodarepublica.pt/dr/detalhe/lei/55-2015-67541736), em vigor a partir de 2015-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 60/2013 - Diário da República n.º 162/2013, Série I de 2013-08-23](https://diariodarepublica.pt/dr/detalhe/lei/60-2013-499058), em vigor a partir de 2013-08-28
 
