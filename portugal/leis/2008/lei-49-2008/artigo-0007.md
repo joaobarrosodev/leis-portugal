@@ -24,7 +24,7 @@ i) Branqueamento;
 
 j) Tráfico de influência, corrupção, peculato e participação económica em negócio;
 
-l) Organizações terroristas e terrorismo;
+l) Organizações terroristas, terrorismo, terrorismo internacional e financiamento do terrorismo;
 
 m) Praticados contra o Presidente da República, o Presidente da Assembleia da República, o Primeiro-Ministro, os presidentes dos tribunais superiores e o Procurador-Geral da República, no exercício das suas funções ou por causa delas;
 
@@ -89,5 +89,7 @@ e) Relativos ao mercado de valores mobiliários.
 5 - Nos casos previstos no número anterior, a investigação criminal é desenvolvida pelo órgão de polícia criminal que a tiver iniciado, por ter adquirido a notícia do crime ou por determinação da autoridade judiciária competente.
 
 6 - Ressalva-se do disposto no presente artigo a competência reservada da Polícia Judiciária Militar em matéria de investigação criminal, nos termos do respectivo Estatuto, sendo aplicável o mecanismo previsto no n.º 3 do artigo 8.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2015 - Diário da República n.º 120/2015, Série I de 2015-06-23](https://diariodarepublica.pt/dr/detalhe/lei/57-2015-67541738), em vigor a partir de 2015-06-24
 
 > Alterado pelo/a Artigo 63.º do/a [Lei n.º 34/2013 - Diário da República n.º 94/2013, Série I de 2013-05-16](https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089), em vigor a partir de 2013-06-15
