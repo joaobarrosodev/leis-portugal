@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-03-23 | Declaração de Retificação n.º 21/2013 e mais 1 ato |
 | 2014-09-05 | Lei Orgânica n.º 2/2014 |
 | 2015-05-14 | Lei n.º 27/2015 |
+| 2015-06-24 | Lei n.º 58/2015 |
