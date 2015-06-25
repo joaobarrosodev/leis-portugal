@@ -2,8 +2,8 @@
 
 |  | Apresentação individual | Apresentação conjunta |
 | --- | --- | --- |
-| Taxa | 1 714 EUR | 1 285 EUR |
+| Taxa | 1 739 EUR | 1 304 EUR |
 
 |  | Médias empresas (Apresentação individual) | Médias empresas (Apresentação conjunta) | Pequenas empresas (Apresentação individual) | Pequenas empresas (Apresentação conjunta) | Microempresas (Apresentação individual) | Microempresas (Apresentação conjunta) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Taxa | 1 114 EUR | 835 EUR | 600 EUR | 450 EUR | 86 EUR | 64 EUR |
+| Taxa | 1 131 EUR | 848 EUR | 609 EUR | 457 EUR | 87 EUR | 65 EUR |

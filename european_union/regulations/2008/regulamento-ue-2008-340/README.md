@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-04-17 | Regulamento (CE) n.° 340/2008 da Comissão, de 16 de Abril de 2008 |
 | 2013-03-22 | REGULAMENTO DE EXECUÇÃO (UE) N. o 254/2013 |
 | 2014-03-10 | M2 |
+| 2015-06-25 | REGULAMENTO DE EXECUÇÃO (UE) 2015/864 |

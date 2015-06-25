@@ -102,10 +102,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e348e5ea-05cc-11e4-831f-01aa75ed71a1.0016.03/DOC_1#src.E0001)) JO L 396 de 30.12.2006, p. 1. Rectificação no JO L 136 de 29.5.2007, p. 3. Regulamento alterado pelo Regulamento (CE) n.º 1354/2007 do Conselho (JO L 304 de 22.11.2007, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/1b073030-abf6-413c-b3a4-3439bffa3e1a.0015.02/DOC_1#src.E0001)) JO L 396 de 30.12.2006, p. 1. Rectificação no JO L 136 de 29.5.2007, p. 3. Regulamento alterado pelo Regulamento (CE) n.º 1354/2007 do Conselho (JO L 304 de 22.11.2007, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e348e5ea-05cc-11e4-831f-01aa75ed71a1.0016.03/DOC_1#src.E0002)) JO L 124 de 20.5.2003, p. 36.
+> ([^2^](http://publications.europa.eu/resource/cellar/1b073030-abf6-413c-b3a4-3439bffa3e1a.0015.02/DOC_1#src.E0002)) JO L 124 de 20.5.2003, p. 36.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e348e5ea-05cc-11e4-831f-01aa75ed71a1.0016.03/DOC_1#src.E0003)) JO L 248 de 16.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
+> ([^3^](http://publications.europa.eu/resource/cellar/1b073030-abf6-413c-b3a4-3439bffa3e1a.0015.02/DOC_1#src.E0003)) JO L 248 de 16.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e348e5ea-05cc-11e4-831f-01aa75ed71a1.0016.03/DOC_1#src.E0004)) JO L 257 de 27.10.1995, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/1b073030-abf6-413c-b3a4-3439bffa3e1a.0015.02/DOC_1#src.E0004)) JO L 257 de 27.10.1995, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
