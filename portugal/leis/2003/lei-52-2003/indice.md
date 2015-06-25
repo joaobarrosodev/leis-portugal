@@ -16,6 +16,8 @@
 
 [Artigo 6.º — Responsabilidade penal das pessoas colectivas e equiparadas](artigo-0006.md)
 
+[Artigo 6.º-A — Comunicação de decisão final condenatória](artigo-0006-a.md)
+
 [Artigo 7.º — Direito subsidiário](artigo-0007.md)
 
 [Artigo 8.º — Aplicação no espaço](artigo-0008.md)
