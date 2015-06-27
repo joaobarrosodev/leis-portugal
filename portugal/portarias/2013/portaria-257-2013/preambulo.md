@@ -13,5 +13,3 @@ Por último, e tendo em conta os resultados e experiência obtidos nos concursos
 Assim:
 
 Manda o Governo, pela Ministra da Agricultura e do Mar, ao abrigo do disposto no n.º 1 do artigo 17.º do Decreto-Lei n.º 86-A/2011, de 12 de julho, o seguinte:
-
-> Nota: [Artigo 24.º, Portaria n.º 303/2016 - Diário da República n.º 232/2016, Série I de 2016-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/303-2016-105300327) Os projetos contratualizados até 6 de dezembro de 2016, regem-se pelo disposto na presente Portaria.

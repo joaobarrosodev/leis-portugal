@@ -23,3 +23,9 @@ f) O prazo e as regras para a apresentação de projetos;
 g) O prazo para a decisão sobre a atribuição dos apoios;
 
 h) O orçamento disponível.
+
+5 - Os projetos apresentados a concurso têm um valor mínimo de investimento anual de 10.000 EUR.
+
+6 - No caso de projetos apresentados pelas entidades previstas nas alíneas a) e b) do artigo 6.º da presente portaria, o valor de investimento anual máximo é o equivalente a 25 % do valor das vendas e serviços prestados que constar nas demonstrações de resultados que forem referidas no aviso de abertura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 190/2015 - Diário da República n.º 123/2015, Série I de 2015-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/190-2015-67613391), em vigor a partir de 2015-06-27

@@ -10,6 +10,8 @@ b) Tendências do comércio de vinhos no mercado internacional;
 
 c) Evolução e tendências de mercados, considerando os padrões, comportamentos da procura e do consumo e a notoriedade dos vinhos portugueses.
 
-3 - Sem prejuízo do disposto no número anterior, a EG pode aceitar que a candidatura inclua outros mercados, desde que as ações, a desenvolver nos mesmos, contribuam para os objetivos estabelecidos nesta medida de apoio.
+3 - Sem prejuízo do disposto no número anterior, a EG pode aceitar outros mercados, desde que a candidatura inclua a sua caracterização.
 
-4 - Caso sejam considerados novos mercados, nos termos do número anterior, os mesmos devem constar do aviso de abertura do respetivo concurso.
+4 - O beneficiário não pode participar, de forma direta ou indireta, em mais do que um projeto, na mesma ação, no mesmo mercado e no mesmo período.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 190/2015 - Diário da República n.º 123/2015, Série I de 2015-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/190-2015-67613391), em vigor a partir de 2015-06-27

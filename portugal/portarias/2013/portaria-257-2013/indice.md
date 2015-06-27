@@ -54,8 +54,12 @@
 
 [Artigo 26.º — Entrada em vigor e produção de efeitos](artigo-0026.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 2 do artigo 5.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 3 do artigo 9.º)](anexo-ii/anexo.md)
 
 [Anexo III — (a que se refere o n.º 2 do artigo 13.º)](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se refere o n.º 5 do artigo 13.º)](anexo-iv/anexo.md)

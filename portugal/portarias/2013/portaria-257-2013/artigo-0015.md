@@ -15,3 +15,7 @@ d) Autorizar a EG e o IFAP, I. P., a obter, junto das entidades competentes, tod
 e) Manter contabilidade organizada, de acordo com sistema de normalização contabilística ou outra regulamentação aplicável;
 
 f) Conservar em boa ordem e devidamente organizados todos os documentos suscetíveis de comprovar as informações e declarações prestadas, a fundamentação das opções tomadas no âmbito do projeto, bem como, todos os originais dos documentos comprovativos da realização das despesas e evidências da realização das ações, durante cinco anos após o final do projeto, exceto se outro prazo se encontrar fixado em lei especial.
+
+g) Assegurar que o seu registo no sistema de identificação de beneficiários, junto do IFAP, I. P., se encontra devidamente atualizado, nomeadamente quanto aos representantes legais e à identificação da conta bancária a utilizar para registo de todas as despesas e receitas do projeto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 190/2015 - Diário da República n.º 123/2015, Série I de 2015-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/190-2015-67613391), em vigor a partir de 2015-06-27

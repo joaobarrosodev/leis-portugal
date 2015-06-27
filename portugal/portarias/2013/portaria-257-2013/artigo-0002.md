@@ -8,7 +8,7 @@ a) Proceder à abertura de concursos para seleção de projetos;
 
 b) Avaliar e selecionar os projetos apresentados;
 
-c) Decidir e fixar as taxas de apoio a conceder aos projetos;
+c) Decidir e fixar as taxas de apoio, os limites máximos da despesa elegível e os montantes de ajuda forfetária a conceder aos projetos;
 
 d) Analisar e decidir as modificações apresentadas aos projetos;
 
@@ -29,3 +29,5 @@ d) Proceder aos controlos administrativos e à coordenação dos controlos no lo
 4 - As entidades referidas podem ser apoiadas nas suas funções por outros organismos públicos, mediante celebração de protocolo de colaboração ou de outra forma acordada para o efeito.
 
 5 - As entidades intervenientes promovem o intercâmbio de dados e informação sobre esta medida de apoio, para um desempenho eficaz das funções atribuídas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 190/2015 - Diário da República n.º 123/2015, Série I de 2015-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/190-2015-67613391), em vigor a partir de 2015-06-27
