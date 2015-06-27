@@ -6,6 +6,8 @@
 
 3 - As ações previstas na alínea b) do n.º 1 do artigo 14.º apenas são elegíveis no ano letivo 2014/2015.
 
-4 - Às operações promovidas durante o ano de 2014 no âmbito das ações previstas nas alíneas d) e e) do n.º 1 do artigo 14.º, desenvolvidas pelo IEFP, I. P., para apoio aos cursos de aprendizagem e de educação e formação de adultos, previstos respetivamente nas alíneas d) e e) do n.º 1 do artigo 14.º, quando desenvolvidos pelo IEFP, I. P., através da sua rede de centros de gestão direta e participada, bem como relativamente às operações promovidas durante o ano de 2015 para apoio a bolsas de formação avançada, no âmbito das ações previstas na alínea c) do n.º 1 do artigo 21.º, desenvolvidas pela FCT, I. P., aplicam-se as regras de elegibilidade em vigor no QREN 2007-2013, desde que não contrariem os regulamentos comunitários e a decisão de aprovação do respetivo PO.
+4 - Às operações promovidas durante o ano de 2014 e 2015 no âmbito das ações previstas nas alíneas d) e e) do n.º 1 do artigo 14.º, desenvolvidas pelo IEFP, I. P., para apoio aos cursos de aprendizagem e de educação e formação de adultos, bem como relativamente às operações promovidas durante o ano de 2015 para apoio a bolsas de formação avançada, no âmbito das ações previstas na alínea c) do n.º 1 do artigo 21.º, desenvolvidas pela FCT, I. P., aplicam-se as regras de elegibilidade em vigor no QREN 2007-2013, desde que não contrariem os regulamentos comunitários e a decisão de aprovação do respetivo PO.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 190-A/2015 - Diário da República n.º 123/2015, 1º Suplemento, Série I de 2015-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/190-a-2015-67618688), em vigor a partir de 2015-06-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-A/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-a-2015-67552509), em vigor a partir de 2015-06-20
