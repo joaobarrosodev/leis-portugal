@@ -1,7 +1,9 @@
 ###### Artigo 19.º — Poderes de autoridade
 
-1 - O Turismo de Portugal, I. P., no âmbito da sua atividade de inspeção e fiscalização da exploração dos jogos de fortuna e azar concessionados pelo Estado e do funcionamento dos casinos e salas de bingo, exerce poderes e prerrogativas de autoridade pública administrativa.
+1 - O Turismo de Portugal, I.P., no âmbito da sua atividade de controlo, inspeção e regulação da exploração e prática dos jogos de base territorial e dos jogos e apostas online, exercida através da comissão de jogos e do Serviço de Regulação e Inspeção de Jogos, detém poderes e prerrogativas de autoridade pública administrativa e de entidade de regulação.
 
 2 - O Turismo de Portugal, I. P., detém ainda a qualidade de autoridade turística nacional, exercendo, nesse domínio, os poderes de autoridade necessários à prossecução das suas atribuições, nos termos e com a extensão definidos na legislação aplicável, designadamente no que respeita a acesso a locais fiscalizados e vistoriados, solicitação de documentação, solicitação de colaboração de outras autoridades públicas e policiais, suspensão ou cessação de atividades e encerramento de instalações.
 
 3 - No exercício das prerrogativas previstas no presente artigo, os dirigentes e os trabalhadores do Turismo de Portugal, I. P., são portadores de um documento de identificação próprio, de modelo a fixar por portaria do membro do Governo responsável pela área do turismo, devendo exibi-lo quando no exercício das suas funções.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28

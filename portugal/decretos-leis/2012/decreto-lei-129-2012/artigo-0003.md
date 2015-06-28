@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - O Turismo de Portugal, I. P., tem por missão o apoio ao investimento no setor do turismo, a qualificação e desenvolvimento das infraestruturas turísticas, a coordenação da promoção interna e externa de Portugal como destino turístico e o desenvolvimento da formação de recursos humanos do setor, bem como a regulação e fiscalização dos jogos de fortuna e azar.
+1 - O Turismo de Portugal, I. P., tem por missão o apoio ao investimento no setor do turismo, a qualificação e desenvolvimento das infraestruturas turísticas, a coordenação da promoção interna e externa de Portugal como destino turístico e o desenvolvimento da formação de recursos humanos do setor, bem como o controlo, inspeção e regulação da exploração e prática de jogos de fortuna ou azar de base territorial (jogos de base territorial) e de jogos de fortuna ou azar, de apostas desportivas à cota e de apostas hípicas, mútuas e à cota, quando praticados à distância, através de suportes eletrónicos, informáticos, telemáticos e interativos, ou por quaisquer outros meios (jogos e apostas online).
 
 2 - São atribuições do Turismo de Portugal, I. P.:
 
@@ -24,12 +24,20 @@ i) Acompanhar a evolução e o desenvolvimento da oferta turística nacional, de
 
 j) Promover uma política adequada de ordenamento turístico e de estruturação da oferta, em colaboração com os organismos competentes, intervindo na elaboração dos instrumentos de gestão territorial, participando no licenciamento ou autorização de empreendimentos e atividades, reconhecendo o seu interesse para o turismo, ou propondo ao membro do Governo responsável pela área o reconhecimento da respetiva utilidade turística;
 
-k) Apoiar o MEE em matéria de jogos de fortuna e azar;
+k) Assegurar a gestão financeira de fundos, constituídos na área de intervenção e atuação do Turismo de Portugal, I. P.
 
-l) Fiscalizar a exploração dos jogos de fortuna e azar concessionados pelo Estado e o funcionamento dos casinos e salas de bingo;
+l) Apoiar o Governo na definição da política nacional relativa à regulação do setor dos jogos de base territorial e dos jogos e apostas online, emitindo pareceres, estudos e informações;
 
-m) Apoiar tecnicamente e colaborar com as autoridades e agentes policiais, nomeadamente com a Autoridade de Segurança Alimentar e Económica (ASAE), na prevenção e punição de práticas ilícitas em matéria de jogos de fortuna e azar;
+m) [Revogada];
 
-n) Assegurar a gestão financeira de fundos, constituídos na área de intervenção e atuação do Turismo de Portugal, I. P.
+n) Colaborar na elaboração de diplomas legais no setor dos jogos de base territorial e dos jogos e apostas online, bem como propor a adoção de medidas legislativas e regulamentares no âmbito das suas atribuições;
 
-3 - O Serviço de Inspeção de Jogos constitui um serviço do Turismo de Portugal, I. P., de natureza inspetiva, dotado de poderes de autoridade pública, que partilha com os demais serviços as áreas de suporte à atividade, mantendo a sua autonomia técnica e funcional.
+o) Controlar, inspecionar e regular a exploração e prática dos jogos de base territorial, bem como o funcionamento dos casinos, das salas de jogo do bingo e de outros locais onde a exploração daqueles jogos venha a ser autorizada;
+
+p) Controlar, inspecionar e regular a exploração e prática de jogos e apostas online;
+
+q) Gerir, em nome e representação do Estado, os contratos de concessão dos jogos, bem como acompanhar o seu cumprimento, quando não esteja expressamente prevista a intervenção do membro do Governo responsável pela área do turismo, e sem prejuízo da faculdade de subdelegação.
+
+3 - As atribuições do Turismo de Portugal, I.P., em matéria de controlo, inspeção e regulação dos jogos de base territorial e dos jogos e apostas online, são prosseguidas pela comissão de jogos e pelo Serviço de Regulação e Inspeção de Jogos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28

@@ -28,6 +28,8 @@ j) Constituir equipas multidisciplinares, bem como designar as respetivas chefia
 
 k) Propor ao membro do Governo responsável pela área do turismo a constituição de equipas de turismo.
 
-4 - As competências do conselho diretivo relativas ao Serviço de Inspeção de Jogos são delegadas na comissão de jogos.
+4 - As competências do conselho diretivo relativas ao Serviço de Regulação e Inspeção de Jogos são delegadas na comissão de jogos.
 
 5 - O conselho diretivo pode ainda delegar competências no conselho de crédito.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28

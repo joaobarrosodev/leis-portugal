@@ -4,7 +4,7 @@
 
 2 - O Turismo de Portugal, I. P., dispõe ainda das seguintes receitas próprias:
 
-a) As receitas provenientes do imposto sobre o jogo e das concessões das zonas de jogo;
+a) As receitas provenientes dos impostos especiais sobre o jogo e das concessões das zonas de jogo;
 
 b) As doações, heranças ou legados de que for beneficiário;
 
@@ -31,3 +31,17 @@ l) As receitas que lhe sejam atribuídas mediante portaria dos membros do Govern
 m) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
 
 3 - Os saldos das receitas referidas no número anterior, apurados no final de cada ano económico, transitam para o ano seguinte, nos termos previstos no decreto-lei de execução orçamental anual.
+
+4 - Das receitas referidas no n.º 2, destinam-se a suportar os encargos com a prossecução da atividade de controlo, inspeção e regulação no âmbito dos jogos de base territorial e dos jogos e apostas online, para além das referidas no artigo 13.º, as seguintes:
+
+a) As provenientes dos impostos especiais sobre o jogo que, nos termos dos respetivos diplomas legais, lhes estejam afetas;
+
+b) As provenientes da emissão de licenças para a exploração de jogos e apostas online;
+
+c) O produto das taxas devidas pela prestação de serviços realizados no âmbito dessas competências;
+
+d) O produto das multas, das coimas, das custas dos processos e das sanções pecuniárias compulsórias aplicadas no âmbito dos processos administrativos e contraordenacionais relativos à exploração e prática dos jogos de base territorial e dos jogos e apostas online;
+
+e) O produto de outros valores de natureza pecuniária que lhes estejam afetos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28

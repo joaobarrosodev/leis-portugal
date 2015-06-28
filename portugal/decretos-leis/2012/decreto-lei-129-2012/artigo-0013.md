@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Compensação de encargos
 
-1 - Os encargos com o exercício da ação inspetiva e de combate ao jogo ilícito, decorrentes do funcionamento do Serviço de Inspeção de Jogos e da ação desenvolvida pela ASAE naquele domínio, são suportados pelas receitas provenientes:
+1 - Os encargos com o exercício da ação inspetiva nos casinos e nas salas de jogo do bingo e com o combate aos jogos ilícitos de fortuna ou azar de base territorial, decorrentes do funcionamento do Serviço de Regulação e Inspeção de Jogos e da ação desenvolvida pela ASAE naquele domínio, são suportados pelas receitas provenientes:
 
 a) De empresas concessionárias das zonas de jogo, nos termos definidos no presente artigo;
 
@@ -24,4 +24,6 @@ d) Zonas de jogo do Algarve, Funchal, Porto Santo, Açores, Troia e Vidago-Pedra
 
 6 - A entrega das contrapartidas a que se alude nos n.os 4 e 5 é feita à ordem do Turismo de Portugal, I. P., até ao dia 10 de cada mês.
 
-7 - O Turismo de Portugal, I. P., transfere anualmente para a ASAE, da verba referida no número anterior, o montante necessário para suportar os encargos decorrentes da participação daquele organismo no combate ao jogo ilícito, o qual não poderá ultrapassar 50 % dos custos de funcionamento do Serviço de Inspeção de Jogos.
+7 - O Turismo de Portugal, I.P., transfere anualmente para a ASAE, da verba referida no número anterior, o montante necessário para suportar os encargos decorrentes da participação desta autoridade no combate aos jogos ilícitos de fortuna ou azar de base territorial, o qual não pode ultrapassar 50% dos custos de funcionamento do Serviço de Regulação e Inspeção de Jogos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28
