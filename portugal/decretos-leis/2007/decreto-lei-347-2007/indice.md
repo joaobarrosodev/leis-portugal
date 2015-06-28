@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Delimitação das RH das Regiões Autónomas](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Mapa com a delimitação das regiões hidrográficas](anexo-i/anexo.md)
 
 [Anexo II — Descrição das RH](anexo-ii/anexo.md)
