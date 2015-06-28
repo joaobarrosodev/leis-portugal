@@ -48,7 +48,11 @@ v) A definição e o acompanhamento da realização de testes de performance;
 
 x) A colaboração com o Instituto Nacional de Investigação Agrária e Veterinária, I.P., designadamente através da disponibilização de informação técnica relacionada com as competências referidas nas alíneas anteriores;
 
-y) A preservação do património genético animal das raças Sorraia e Garrano.
+y) A preservação do património genético animal das raças Sorraia e Garrano;
+
+z) Regular e controlar as provas equestres e as corridas de cavalos sobre as quais se praticam apostas hípicas qualquer que seja a sua modalidade, realizadas no território continental, bem como, no mesmo âmbito assegurar a concessão da exploração de hipódromos e o seu controlo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 68/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2015-67098361), em vigor a partir de 2015-06-28
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 171/2014 - Diário da República n.º 217/2014, Série I de 2014-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2014-58815300), em vigor a partir de 2014-11-11
 
