@@ -48,7 +48,11 @@ u) Nas situações previstas na verba n.º 28 da Tabela Geral, o sujeito passivo
 
 v) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário.
 
+x) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário.
+
 4 - (Revogado.)
+
+> Retificado pelo/a [Declaração de Retificação n.º 12/2015 - Diário da República n.º 49/2015, Série I de 2015-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2015-66707710), em vigor a partir de 2015-01-18, produz efeitos a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 7/2015 - Diário da República n.º 8/2015, Série I de 2015-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328), produz efeitos a partir de 2015-07-01
 

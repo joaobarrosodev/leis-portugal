@@ -40,3 +40,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | Lei n.º 83-C/2013 |
 | 2015-01-01 | Lei n.º 82-B/2014 |
 | 2015-01-18 | Declaração de Retificação n.º 12/2015 |
+| 2015-06-28 | Decreto-Lei n.º 67/2015 e mais 1 ato |

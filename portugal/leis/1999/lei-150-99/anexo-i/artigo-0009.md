@@ -8,7 +8,9 @@
 
 4 - À tributação dos negócios jurídicos sobre bens imóveis, prevista na tabela geral, aplicam-se as regras de determinação da matéria tributável do Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis (CIMT).
 
-5 - Para efeitos da verba n.º 29 da Tabela Geral, o valor líquido global das entidades previstas na alínea v) do n.º 3 do artigo 3.º corresponde à média dos valores comunicados à CMVM ou divulgados pelas entidades gestoras, com exceção do valor correspondente aos ativos relativos a unidades de participação ou participações sociais detidas em organismos de investimento coletivo abrangidos pelo regime estabelecido no artigo 22.º do EBF, no último dia de cada mês do trimestre.
+5 - Para efeitos da verba n.º 29 da Tabela Geral, o valor líquido global das entidades previstas na alínea x) do n.º 3 do artigo 3.º corresponde à média dos valores comunicados à CMVM ou divulgados pelas entidades gestoras, com exceção do valor correspondente aos ativos relativos a unidades de participação ou participações sociais detidas em organismos de investimento coletivo abrangidos pelo regime estabelecido no artigo 22.º do EBF, no último dia de cada mês do trimestre.
+
+> Retificado pelo/a [Declaração de Retificação n.º 12/2015 - Diário da República n.º 49/2015, Série I de 2015-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2015-66707710), em vigor a partir de 2015-01-18, produz efeitos a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 7/2015 - Diário da República n.º 8/2015, Série I de 2015-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328), produz efeitos a partir de 2015-07-01
 

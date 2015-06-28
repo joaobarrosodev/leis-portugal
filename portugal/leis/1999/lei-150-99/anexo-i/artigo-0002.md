@@ -36,6 +36,8 @@ q) As entidades abrangidas pelo regime estabelecido no artigo 22.º do EBF, quan
 
 r) O subconcedente e o trespassante, respetivamente, nas subconcessões e trespasses de concessões feitos pelo Estado, pelas regiões autónomas ou pelas autarquias locais, para exploração de empresas ou de serviços de qualquer natureza, tenha ou não principiado a exploração.
 
+s) As entidades abrangidas pelo regime estabelecido no artigo 22.º do EBF, quando estas tenham personalidade jurídica, ou as respetivas sociedades gestoras, nos restantes casos.
+
 2 - Nas transmissões gratuitas, são sujeitos passivos do imposto as pessoas singulares para quem se transmitam os bens, sem prejuízo das seguintes regras:
 
 a) Nas sucessões por morte, o imposto é devido pela herança, representada pelo cabeça-de-casal, e pelos legatários;
@@ -45,6 +47,8 @@ b) Nas demais transmissões gratuitas, incluindo as aquisições por usucapião,
 3 - Não obstante o disposto no n.º 1, nos actos ou contratos da verba 1.1 da tabela geral, são sujeitos passivos do imposto as pessoas singulares ou colectivas para quem se transmitam os bens.
 
 4 - Nas situações previstas na verba n.º 28 da Tabela Geral, são sujeitos passivos do imposto os referidos no artigo 8.º do CIMI.
+
+> Retificado pelo/a [Declaração de Retificação n.º 12/2015 - Diário da República n.º 49/2015, Série I de 2015-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2015-66707710), em vigor a partir de 2015-01-18, produz efeitos a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 7/2015 - Diário da República n.º 8/2015, Série I de 2015-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328), produz efeitos a partir de 2015-07-01
 
