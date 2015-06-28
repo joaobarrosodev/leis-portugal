@@ -18,7 +18,11 @@
 
 [Artigo 8.º — Indicação dos nutrimentos](artigo-0008.md)
 
-[Artigo 9.º — Colocação no mercado](artigo-0009.md)
+[Artigo 9.º — Comercialização e notificação](artigo-0009.md)
+
+[Artigo 9.º-A — Processo de notificação](artigo-0009-a.md)
+
+[Artigo 9.º-B — Estudos ou pareceres](artigo-0009-b.md)
 
 [Artigo 10.º — Fiscalização](artigo-0010.md)
 
@@ -28,7 +32,9 @@
 
 [Artigo 13.º — Levantamento dos autos, instrução e aplicação de sanções](artigo-0013.md)
 
-[Artigo 14.º — Repartição do produto das coimas](artigo-0014.md)
+[Artigo 14.º — Destino das coimas](artigo-0014.md)
+
+[Artigo 14.º-A — Aplicação às Regiões Autónomas](artigo-0014-a.md)
 
 [Artigo 15.º — Norma transitória](artigo-0015.md)
 

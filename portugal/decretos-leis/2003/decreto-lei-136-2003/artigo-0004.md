@@ -1,13 +1,15 @@
 ###### Artigo 4.º — Vitaminas e minerais
 
-1 - Sem prejuízo do disposto no n.º 4, apenas as vitaminas e os minerais constantes do anexo I ao presente diploma, sob as formas enunciadas no anexo II ao presente diploma, podem ser utilizados no fabrico de suplementos alimentares.
+1 - Apenas as vitaminas e os minerais referidos nos anexos I e II do Regulamento (CE) n.º 1170/2009, da Comissão, de 30 de novembro de 2009, sob as formas enunciadas naquele Regulamento e nos Regulamentos (UE) n.os 1161/2011, da Comissão, de 14 de novembro de 2011, e 119/2014, da Comissão, de 7 de fevereiro de 2014, podem ser utilizados no fabrico de suplementos alimentares.
 
-2 - Às substâncias enumeradas no anexo II aplicam-se os critérios de pureza previstos na legislação em vigor relativa à utilização dos mesmos no fabrico de géneros alimentícios para fins diversos dos abrangidos pelo presente diploma.
+2 - Às vitaminas e minerais referidos no número anterior aplicam-se os critérios de pureza previstos na legislação em vigor relativa à utilização dos mesmos no fabrico de géneros alimentícios para fins diversos dos abrangidos pelo presente diploma.
 
-3 - Quanto às substâncias enunciadas no anexo II, para as quais não estejam especificados critérios de pureza na legislação vigente, até à adopção daqueles, aplicam-se os critérios de pureza geralmente aceites e recomendados por organismos internacionais.
+3 - Quanto às vitaminas e aos minerais referidos no n.º 1, para os quais não estejam especificados critérios de pureza na legislação vigente, até à adoção daqueles, aplicam-se os critérios de pureza geralmente aceites e recomendados por organismos internacionais.
 
-4 - Até 31 de Dezembro de 2009, em derrogação do disposto no n.º 1, pode ser autorizado o uso de vitaminas e de minerais não enumerados no anexo I, ou sob formas não enunciadas no anexo II.
+4 - (Revogado).
 
-5 - A autorização a que se refere o número anterior deve ser solicitada à autoridade competente até 31 de Maio de 2005, mas apenas para as substâncias que, em 12 de Julho de 2002, sejam utilizadas em um ou mais suplementos alimentares comercializados.
+5 - (Revogado).
 
-6 - A autoridade competente solicita o parecer da Autoridade Europeia para a Segurança dos Alimentos e só autoriza a comercialização dos produtos que contenham as vitaminas e os minerais referidos no n.º 4 desde que não haja um parecer desfavorável daquela.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118/2015 - Diário da República n.º 120/2015, Série I de 2015-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2015-67541745), em vigor a partir de 2015-06-28

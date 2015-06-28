@@ -6,6 +6,8 @@ a) «Suplementos alimentares», os géneros alimentícios que se destinam a comp
 
 b) «Substâncias nutrientes ou nutrimentos», as vitaminas e os minerais;
 
-c)  'Autoridade competente' o Gabinete de Planeamento e Políticas, organismo responsável pelas medidas de política relativas à qualidade e segurança alimentar.
+c)  «Autoridade competente», a Direção-Geral de Alimentação e Veterinária (DGAV), enquanto organismo responsável pela definição, execução e avaliação das políticas de segurança alimentar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118/2015 - Diário da República n.º 120/2015, Série I de 2015-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2015-67541745), em vigor a partir de 2015-06-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 296/2007 - Diário da República n.º 161/2007, Série I de 2007-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2007-640663), em vigor a partir de 2007-08-23

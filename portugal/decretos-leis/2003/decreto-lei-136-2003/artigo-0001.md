@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0046" title="Link para Directiva da Comunidade Europeia">2002/46/CE</a>, do Parlamento Europeu e do Conselho, de 10 de Junho, relativa à aproximação das legislações dos Estados membros respeitantes aos suplementos alimentares.
+O presente diploma transpõe para a ordem jurídica interna a Diretiva n.º 2002/46/CE, do Parlamento Europeu e do Conselho, de 10 de junho de 2002, alterada pela Diretiva n.º 2006/37/CE, da Comissão, de 30 de março de 2006, relativa à aproximação das legislações dos Estados-Membros respeitantes aos suplementos alimentares, com as alterações introduzidas pelos Regulamentos (CE) n.os 1137/2008, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, e 1170/2009, da Comissão, de 30 de novembro de 2009, e pelos Regulamentos (UE) n.os 1161/2011, da Comissão, de 14 de novembro de 2011, e 119/2014, da Comissão, de 7 de fevereiro de 2014.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118/2015 - Diário da República n.º 120/2015, Série I de 2015-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2015-67541745), em vigor a partir de 2015-06-28
