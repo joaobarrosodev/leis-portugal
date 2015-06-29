@@ -14,8 +14,10 @@ d) Quando haja dúvidas quanto à veracidade ou à adequação dos dados de iden
 
 3 - A verificação da identidade deve ser efectuada:
 
-a) No caso de pessoas singulares, mediante a apresentação de documento original válido com fotografia, do qual conste o nome completo, a data de nascimento e a nacionalidade;
+a) No caso de pessoas singulares, mediante a apresentação de documento original válido com fotografia, do qual conste o nome completo, a data de nascimento e a nacionalidade, ou, no caso dos jogos e apostas online, nos termos previstos no regime jurídico dos jogos e apostas online, aprovado pelo Decreto-Lei n.º 66/2015, de 29 de abril;
 
 b) No caso de pessoas colectivas, através do cartão de identificação de pessoa colectiva, de certidão do registo comercial ou, no caso de não residentes em território nacional, de documento equivalente.
 
 4 - Quando o cliente for uma pessoa colectiva ou um centro de interesses colectivos sem personalidade jurídica ou, em qualquer caso, sempre que haja conhecimento ou fundada suspeita de que um cliente não actua por conta própria, devem as entidades sujeitas obter do cliente informação que permita conhecer a identidade do beneficiário efectivo, devendo ser tomadas as adequadas medidas de verificação da mesma, em função do risco de branqueamento ou de financiamento do terrorismo.
+
+> Alterado pelo/a Artigo Único do/a [Lei n.º 62/2015 - Diário da República n.º 121/2015, Série I de 2015-06-24](https://diariodarepublica.pt/dr/detalhe/lei/62-2015-67579529), em vigor a partir de 2015-06-29

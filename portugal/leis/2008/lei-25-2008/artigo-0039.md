@@ -9,3 +9,7 @@ b) Fiscalizar o cumprimento das normas constantes da presente lei e dos correspo
 c) Instaurar e instruir os respectivos procedimentos contra-ordenacionais e, conforme o caso, aplicar ou propor a aplicação de sanções.
 
 2 - As autoridades de supervisão do sector financeiro procedem a consultas recíprocas, directamente ou através dos órgãos institucionais próprios, antes de emitirem regulamentação sobre a matéria prevista na presente lei, de molde a evitar qualquer eventual sobreposição, lacuna ou oposição entre as respectivas normas regulamentares.
+
+3 - No caso do Turismo de Portugal, I. P., as competências previstas no n.º 1 cabem à Comissão de Jogos e ao Serviço de Regulação e Inspeção de Jogos, nos termos previstos na respetiva lei orgânica.
+
+> Alterado pelo/a Artigo Único do/a [Lei n.º 62/2015 - Diário da República n.º 121/2015, Série I de 2015-06-24](https://diariodarepublica.pt/dr/detalhe/lei/62-2015-67579529), em vigor a partir de 2015-06-29

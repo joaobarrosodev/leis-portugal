@@ -6,6 +6,8 @@ a) Do Fundo de Garantia de Depósitos, criado pelo artigo 154.º do Regime Geral
 
 b) Do Sistema de Indemnização aos Investidores, criado pelo Decreto-Lei n.º 222/99, de 22 de Junho, no caso de coimas aplicadas em processos em que a competência decisória caiba à Comissão do Mercado de Valores Mobiliários;
 
-c) Do Turismo de Portugal, I. P., no caso de coimas aplicadas em processos em que a competência decisória caiba ao Serviço de Inspecção de Jogos do Turismo de Portugal, I. P.;
+c) Do Turismo de Portugal, I. P., no caso de coimas aplicadas em processos em que a competência decisória e instrutória caiba, respetivamente, à Comissão de Jogos e ao Serviço de Regulação e Inspeção de Jogos;
 
 d) Da autoridade responsável pela instrução do processo nos restantes casos.
+
+> Alterado pelo/a Artigo Único do/a [Lei n.º 62/2015 - Diário da República n.º 121/2015, Série I de 2015-06-24](https://diariodarepublica.pt/dr/detalhe/lei/62-2015-67579529), em vigor a partir de 2015-06-29
