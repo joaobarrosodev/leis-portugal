@@ -36,6 +36,8 @@
 
 [Artigo 17.º](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos da EPAL - Empresa Portuguesa das Águas Livres, S. A.
 
 ### Capítulo I — Denominação, duração, sede e objecto
