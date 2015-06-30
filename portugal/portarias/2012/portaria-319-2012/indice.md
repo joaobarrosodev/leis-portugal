@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS DO INSTITUTO DO EMPREGO E DA FORMAÇÃO PROFISSIONAL, I. P.
 
 ### Capítulo I — Disposições gerais
