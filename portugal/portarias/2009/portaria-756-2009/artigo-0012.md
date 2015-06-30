@@ -11,3 +11,5 @@
 5 - Os docentes designados para as funções de professor bibliotecário na sequência do procedimento concursal previsto no artigo anterior são destacados para o agrupamento ou escola não agrupada ao abrigo do artigo 68.º do Estatuto da Carreira Docente.
 
 6 - Findo o período previsto no número anterior, o docente regressa à escola de origem, nos termos da alínea a) do n.º 3 do artigo 69.º do ECD.
+
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30

@@ -23,3 +23,5 @@ C: 1 ponto por cada ano lectivo de exercício de funções em equipa(s) de coord
 7 - Da lista final de classificação cabe recurso hierárquico, sem efeito suspensivo, a interpor no prazo de cinco dias úteis a contar do dia seguinte à divulgação da lista prevista no n.º 1, para o director regional de educação.
 
 8 - A escola deverá comunicar à DGRHE o nome dos docentes que, em resultado do procedimento e selecção, exercerão as funções aqui previstas.
+
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30

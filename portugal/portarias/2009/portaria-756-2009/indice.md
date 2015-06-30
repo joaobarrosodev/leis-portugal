@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Designação de professores bibliotecários](artigo-0002.md)
@@ -14,6 +16,8 @@
 
 ### Capítulo II — Procedimento interno de designação
 
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30
+
 [Artigo 5.º — Procedimento](artigo-0005.md)
 
 [Artigo 6.º — Prazo do procedimento](artigo-0006.md)
@@ -21,6 +25,8 @@
 [Artigo 7.º — Ausência de docentes a designar](artigo-0007.md)
 
 ### Capítulo III — Procedimento de recrutamento externo ao agrupamento ou escola não agrupada
+
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30
 
 [Artigo 8.º — Procedimento concursal](artigo-0008.md)
 
@@ -34,9 +40,13 @@
 
 ### Capítulo IV — Coordenação interconcelhia das bibliotecas escolares
 
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30
+
 [Artigo 13.º — Coordenador interconcelhio das bibliotecas escolares](artigo-0013.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30
 
 [Artigo 14.º — Ausência de docentes a designar](artigo-0014.md)
 

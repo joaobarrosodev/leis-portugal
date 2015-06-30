@@ -13,3 +13,5 @@ d) Disponham de experiência profissional na área das bibliotecas escolares;
 e) Manifestem interesse em desempenhar as funções de professor bibliotecário.
 
 2 - Para o desempenho das funções de professor bibliotecário é designado o docente que, reunindo os requisitos previstos no número anterior, possua a pontuação mais elevada, de acordo com o n.º 2 do artigo 11.º
+
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30

@@ -10,4 +10,6 @@
 
 5 - Os CIBE podem desempenhar simultaneamente a função de professor bibliotecário no agrupamento de escolas ou escola não agrupada a cujo quadro pertencem.
 
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 230-A/2013 - Diário da República n.º 138/2013, 1º Suplemento, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/230-a-2013-679213), em vigor a partir de 2013-07-20

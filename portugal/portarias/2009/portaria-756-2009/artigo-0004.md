@@ -7,3 +7,5 @@
 3 - Na constituição da equipa da biblioteca escolar, deve ser ponderada a titularidade de formação de base que abranja as diferentes áreas do conhecimento de modo a permitir uma efectiva complementaridade de saberes.
 
 4 - O coordenador da equipa da biblioteca escolar é designado pelo director de entre os professores bibliotecários.
+
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30

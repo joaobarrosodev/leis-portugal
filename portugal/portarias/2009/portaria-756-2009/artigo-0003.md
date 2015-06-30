@@ -27,3 +27,5 @@ j) Representar a biblioteca escolar no conselho pedagógico, nos termos do regul
 3 - Sem prejuízo das funções previstas no n.º 1 do presente artigo, o professor bibliotecário pode optar por manter a leccionação de uma turma.
 
 4 - O professor bibliotecário que preste funções em regime de monodocência pode ter até cinco horas de apoios educativos.
+
+> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 192-A/2015 - Diário da República n.º 124/2015, 1º Suplemento, Série I de 2015-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/192-a-2015-67637938), em vigor a partir de 2015-06-30
