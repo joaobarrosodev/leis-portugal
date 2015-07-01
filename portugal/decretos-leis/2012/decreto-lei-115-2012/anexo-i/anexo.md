@@ -44,4 +44,8 @@ u) Museu Nacional do Teatro.
 
 v) Museu Nacional do Traje.
 
+w) Forte de Sacavém ou Reduto do Monte Cintra, em Sacavém.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 102/2015 - Diário da República n.º 109/2015, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2015-67409483), em vigor a partir de 2015-07-01
+
 > Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 205/2012 - Diário da República n.º 169/2012, Série I de 2012-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2012-174824)

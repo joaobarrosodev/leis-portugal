@@ -24,7 +24,7 @@ i) Assegurar o acompanhamento do comércio de bens culturais, bem como os proced
 
 j) Gerir os sistemas de informação sobre museus, sobre bens culturais móveis e integrados e sobre intervenções de conservação e restauro, tendo em vista a constituição de um sistema nacional de informação sobre património cultural móvel;
 
-k) Conservar, tratar e atualizar os arquivos documentais, e as bibliotecas afetas, bem como o banco de dados para o inventário do património arquitetónico e arqueológico;
+k) Conservar, tratar, desenvolver e atualizar os arquivos documentais e as bibliotecas afetas, bem como o banco de dados para o inventário do património arquitetónico e arqueológico, e assegurar o acesso do público a essa informação;
 
 l) Fomentar e acompanhar a execução de atividades de cooperação com outras instituições públicas ou da sociedade civil;
 
@@ -72,7 +72,7 @@ q) Promover a atividade de conceção, divulgação editorial e de promoção no
 
 r) Promover a conceção e a comercialização de produtos relacionados com a imagem do património cultural e a respetiva identidade no âmbito da sua área de intervenção;
 
-s) Articular com o Instituto da Habitação e da Reabilitação Urbana, I. P., a gestão e o desenvolvimento do Sistema de Informação para o Património (SIPA);
+s) Desenvolver e gerir o Sistema de Informação para o Património (SIPA);
 
 t) Celebrar protocolos de colaboração e contratos-programa com autarquias locais e outras entidades, nomeadamente, tendo em vista a qualificação e a gestão de museus;
 
@@ -91,3 +91,5 @@ z) Certificar a qualificação de entidades públicas ou privadas, coletivas ou 
 aa) Promover a realização de estudos técnico-científicos relativos ao património arqueológico, arquitetónico, artístico e nas arqueociências, estabelecendo parcerias com outras entidades, nomeadamente universidades e centros de investigação.
 
 4 - A DGPC exerce as atribuições das direções regionais de cultura na circunscrição territorial que corresponde ao nível ii da Nomenclatura das Unidades Territoriais para Fins Estatísticos (NUTS) no continente, de Lisboa e Vale do Tejo, no âmbito da salvaguarda, valorização e divulgação do património cultural imóvel, móvel e imaterial e do apoio a museus.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102/2015 - Diário da República n.º 109/2015, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2015-67409483), em vigor a partir de 2015-07-01
