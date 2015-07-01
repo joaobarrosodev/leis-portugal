@@ -6,7 +6,7 @@
 
 3. Inexactidões apuradas quando da verificação dos certificados e outros documentos.
 
-4. Indicações de incapacidade dos membros da tripulação para respeitarem o disposto, relativamente à comunicação a bordo, no artigo 18.º da Directiva 2008/106/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativa ao nível mínimo de formação dos marítimos ([^18^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#E0018)).
+4. Indicações de incapacidade dos membros da tripulação para respeitarem o disposto, relativamente à comunicação a bordo, no artigo 18.º da Directiva 2008/106/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativa ao nível mínimo de formação dos marítimos ([^19^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#E0019)).
 
 5. Certificado obtido de forma fraudulenta ou cujo detentor não é a pessoa em nome da qual foi inicialmente emitido.
 

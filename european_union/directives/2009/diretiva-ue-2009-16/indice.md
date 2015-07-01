@@ -220,42 +220,44 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0001)) JO C 318 de 23.12.2006, p. 195.
+> ([^1^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0001)) JO C 318 de 23.12.2006, p. 195.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0002)) JO C 229 de 22.9.2006, p. 38.
+> ([^2^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0002)) JO C 229 de 22.9.2006, p. 38.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 25 de Abril de 2007 (JO C 74 E de 20.3.2008, p. 584), posição comum do Conselho de 6 de Junho de 2008 (JO C 198 E de 5.8.2008, p. 1) e posição do Parlamento Europeu de 24 de Setembro de 2008 (ainda não publicada no Jornal Oficial), decisão do Conselho de 26 de Fevereiro de 2009 e resolução legislativa do Parlamento Europeu de 11 de Março de 2009 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 25 de Abril de 2007 (JO C 74 E de 20.3.2008, p. 584), posição comum do Conselho de 6 de Junho de 2008 (JO C 198 E de 5.8.2008, p. 1) e posição do Parlamento Europeu de 24 de Setembro de 2008 (ainda não publicada no Jornal Oficial), decisão do Conselho de 26 de Fevereiro de 2009 e resolução legislativa do Parlamento Europeu de 11 de Março de 2009 (ainda não publicada no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0004)) JO L 157 de 7.7.1995, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0004)) JO L 157 de 7.7.1995, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0005)) JO L 161 de 22.6.2007, p. 63.
+> ([^5^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0005)) JO L 161 de 22.6.2007, p. 63.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0006)) JO L 208 de 5.8.2002, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0006)) JO L 208 de 5.8.2002, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0007)) JO L 138 de 1.6.1999, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0007)) JO L 138 de 1.6.1999, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0009)) JO C 321 de 31.12.2003, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0009)) JO C 321 de 31.12.2003, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0010)) JO L 208 de 5.8.2002, p. 10.
+> ([^10^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0010)) JO L 208 de 5.8.2002, p. 10.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0011)) JO L 129 de 29.4.2004, p. 6.
+> ([^11^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0011)) JO L 129 de 29.4.2004, p. 6.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0012)) Ver página 11 do presente Jornal Oficial.
+> ([^12^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0012)) Ver página 11 do presente Jornal Oficial.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0013)) JO L 196 de 7.8.1996, p. 8.
+> ([^13^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0013)) JO L 196 de 7.8.1996, p. 8.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0014)) JO L 332 de 28.12.2000, p. 81.
+> ([^14^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0014)) JO L 332 de 28.12.2000, p. 81.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0015)) JO L 324 de 29.11.2002, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0015)) JO L 324 de 29.11.2002, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0016)) Ver página 128 do presente Jornal Oficial.
+> ([^16^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0016)) Ver página 128 do presente Jornal Oficial.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0017)) Ver página 24 do presente Jornal Oficial.
+> ([^17^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0017)) Ver página 24 do presente Jornal Oficial.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0018)) JO L 323 de 3.12.2008, p. 33.
+> ([^18^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0018)) JO L 123 de 19.5.2015, p. 55.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0019)) As autoridades cujos inspectores trabalhem no domínio da inspecção pelo Estado do porto apenas a tempo parcial converterão o número total desses inspectores no número equivalente de inspectores a tempo inteiro. Quando o mesmo inspector trabalhar em mais de um porto ou área geográfica, o equivalente do tempo parcial aplicável deve ser contabilizado em cada porto.
+> ([^19^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0019)) JO L 323 de 3.12.2008, p. 33.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/2ab32b49-2a66-422e-b85d-3573a36489d3.0018.03/DOC_1#src.E0020)) Estas informações devem ser fornecidas a nível nacional e para cada um dos portos do Estado-Membro em questão. Para efeitos do presente anexo, deve entender-se por porto um porto específico, ou a área geográfica coberta por um inspector ou uma equipa de inspectores, área essa que pode incluir vários portos, se adequado.
+> ([^20^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0020)) As autoridades cujos inspectores trabalhem no domínio da inspecção pelo Estado do porto apenas a tempo parcial converterão o número total desses inspectores no número equivalente de inspectores a tempo inteiro. Quando o mesmo inspector trabalhar em mais de um porto ou área geográfica, o equivalente do tempo parcial aplicável deve ser contabilizado em cada porto.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#src.E0021)) Estas informações devem ser fornecidas a nível nacional e para cada um dos portos do Estado-Membro em questão. Para efeitos do presente anexo, deve entender-se por porto um porto específico, ou a área geográfica coberta por um inspector ou uma equipa de inspectores, área essa que pode incluir vários portos, se adequado.
