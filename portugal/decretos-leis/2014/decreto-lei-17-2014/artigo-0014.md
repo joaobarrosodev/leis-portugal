@@ -21,3 +21,5 @@ g) Gerir e desenvolver o Sistema de Informação para o Património (SIPA);
 h) Assegurar o funcionamento do Observatório da Habitação e da Reabilitação Urbana.
 
 3 - O IHRU, I.P., é dirigido por um conselho diretivo, constituído por um presidente e dois vogais.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 102/2015 - Diário da República n.º 109/2015, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2015-67409483), em vigor a partir de 2015-07-01

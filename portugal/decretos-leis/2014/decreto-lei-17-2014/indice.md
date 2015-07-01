@@ -74,6 +74,8 @@
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 22.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 22.º)](anexo-ii/anexo.md)
