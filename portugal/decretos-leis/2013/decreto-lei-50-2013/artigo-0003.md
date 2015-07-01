@@ -2,11 +2,11 @@
 
 1 - É proibido facultar, independentemente de objetivos comerciais, vender ou, com objetivos comerciais, colocar à disposição, em locais públicos e em locais abertos ao público:
 
-a) Bebidas espirituosas, ou equiparadas, a quem não tenha completado 18 anos de idade;
+a)  A menores;
 
-b) Todas as bebidas alcoólicas, espirituosas e não espirituosas, a quem não tenha completado 16 anos de idade;
+b) Revogada;
 
-c) Todas as bebidas alcoólicas, espirituosas e não espirituosas, a quem se apresente notoriamente embriagado ou aparente possuir anomalia psíquica.
+c) A quem se apresente notoriamente embriagado ou aparente possuir anomalia psíquica.
 
 2 - É proibido às pessoas referidas no número anterior consumir bebidas alcoólicas em locais públicos e em locais abertos ao público.
 
@@ -37,3 +37,5 @@ iii) Dos estabelecimentos de diversão noturna e análogos.
 8 - O disposto no número anterior não se aplica aos recintos fixos de espetáculos de natureza artística onde simultaneamente se desenvolvam atividades de restauração ou de bebidas, designadamente casas de fado, cafés-teatro e salas de espetáculos de casinos, nem aos recintos de espetáculos em que se realizem feiras, quando exista uma área reservada exclusivamente à prestação de serviços de restauração e bebidas, ou em mostras e ações de degustação realizadas em áreas delimitadas para o efeito.
 
 9 - Os estabelecimentos a que se referem as subalíneas i) e iii) da alínea d) do n.º 4 e aqueles a que se refere o número anterior só devem permitir, para consumo de bebidas fora do espaço licenciado do estabelecimento, designadamente na via pública, a utilização de recipiente de material leve e não contundente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 106/2015 - Diário da República n.º 115/2015, Série I de 2015-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2015-67498687), em vigor a partir de 2015-07-01

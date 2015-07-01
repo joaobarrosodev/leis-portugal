@@ -6,6 +6,8 @@
 
 3 - Os avisos referidos nos números anteriores devem ser obrigatoriamente:
 
-a) Impressas;
+a) Impressos;
 
-b) Escritas em carateres facilmente legíveis e sobre fundo contrastante.
+b) Escritos em carateres facilmente legíveis e sobre fundo contrastante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 106/2015 - Diário da República n.º 115/2015, Série I de 2015-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2015-67498687), em vigor a partir de 2015-07-01
