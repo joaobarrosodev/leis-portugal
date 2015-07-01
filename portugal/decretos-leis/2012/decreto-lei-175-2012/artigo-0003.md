@@ -12,9 +12,9 @@ c) Elaborar ou apoiar a elaboração de projetos legislativos e regulamentares n
 
 d) Dinamizar e participar em ações, a nível nacional e internacional, de análise e de avaliação de intervenções nos domínios da habitação, do arrendamento e da reabilitação urbana;
 
-e) Desenvolver ou apoiar a promoção de ações de divulgação, de formação e de apoio técnico nos domínios do património arquitetónico, da habitação, do arrendamento e da reabilitação urbana, incluindo a realização de congressos, exposições e publicações;
+e) Desenvolver ou apoiar a promoção de ações de divulgação, de formação e de apoio técnico nos domínios da habitação, do arrendamento e da reabilitação urbana, incluindo a realização de congressos, exposições e publicações;
 
-f) Desenvolver, atualizar e gerir sistemas de informação, bancos de dados e arquivos documentais no domínio do património arquitetónico, do arrendamento, da habitação e da reabilitação urbana e assegurar o acesso do público a essa informação;
+f) Desenvolver, atualizar e gerir sistemas de informação, bancos de dados e arquivos documentais no domínio da habitação, do arrendamento e da reabilitação urbana e assegurar o acesso do público a essa informação;
 
 g) Elaborar, apoiar, acompanhar ou divulgar estudos estatísticos, técnicos e de investigação destinados a manter atualizado o conhecimento e a propor medidas nos domínios da habitação, do arrendamento, da reabilitação urbana e da gestão do património habitacional;
 
@@ -54,4 +54,6 @@ x) Conceder apoio técnico a autarquias locais e a outras instituições nos dom
 
 y) Assegurar o funcionamento do Observatório da Habitação e da Reabilitação Urbana (OHRU);
 
-z) Gerir e desenvolver o Sistema de Informação para o Património (SIPA), em articulação com a Direção-Geral do Património Cultural.
+z) (Revogada).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102/2015 - Diário da República n.º 109/2015, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2015-67409483), em vigor a partir de 2015-07-01

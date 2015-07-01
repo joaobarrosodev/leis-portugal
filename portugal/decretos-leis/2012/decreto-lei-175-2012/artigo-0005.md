@@ -1,12 +1,12 @@
 ###### Artigo 5.º — Conselho diretivo
 
-1 - O conselho diretivo é composto por um presidente e por dois vogais, nomeados por resolução do Conselho de Ministros, sob proposta da assembleia comum de participantes.
+1 - O conselho diretivo é composto por um presidente e por dois vogais, nomeados por Resolução do Conselho de Ministros, devendo o perfil, experiência profissional e competências de gestão de um dos vogais ser obrigatoriamente na área financeira.
 
 2 - Sem prejuízo das competências conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao conselho diretivo, no âmbito da orientação e gestão do IHRU, I. P.:
 
 a) Aprovar a participação em ações, a nível nacional e internacional, de análise e avaliação de intervenções nos setores da habitação e da reabilitação urbana;
 
-b) Decidir sobre a promoção de ações de divulgação, de formação e de apoio técnico nos domínios do património arquitetónico, da habitação e da reabilitação urbana;
+b) Decidir sobre a promoção de ações de divulgação, de formação e de apoio técnico nos domínios da habitação, do arrendamento e da reabilitação urbana;
 
 c) Decidir sobre a concessão de apoios financeiros e de financiamentos na prossecução das atribuições do IHRU, I. P.;
 
@@ -23,3 +23,5 @@ g) Aprovar os regulamentos internos que, nos termos da lei, não sejam de compet
 4 - No exercício das competências próprias de representação que lhe são atribuídas por lei, compete, nomeadamente, ao presidente do conselho diretivo assinar, em nome deste, os contratos de financiamento, nomeadamente de concessão ou contração de empréstimos, bem como os acordos de colaboração e os contratos-programa em que o IHRU, I. P., seja parte, com possibilidade de delegação.
 
 5 - Por razões de urgência devidamente fundamentadas, o presidente do conselho diretivo, ou quem o substituir, pode praticar atos da competência daquele órgão, os quais devem ser sujeitos a ratificação na reunião ordinária subsequente à prática dos mesmos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102/2015 - Diário da República n.º 109/2015, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2015-67409483), em vigor a partir de 2015-07-01
