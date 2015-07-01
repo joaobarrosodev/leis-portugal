@@ -12,6 +12,8 @@ d) Preencham os requisitos estabelecidos na alínea d) do artigo 3.º
 
 2 - É renovada a autorização de residência por dois anos nos termos da presente lei, desde que se mantenham os requisitos previstos na alínea d) do artigo 3.º
 
-3 - As condições para a aplicação do regime especial previsto no presente artigo, designadamente os requisitos quantitativos mínimos, os prazos mínimos de permanência e os meios de prova, são definidos por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros e da administração interna.
+3 - Revogado.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 63/2015 - Diário da República n.º 125/2015, Série I de 2015-06-30](https://diariodarepublica.pt/dr/detalhe/lei/63-2015-67637970), em vigor a partir de 2012-10-08
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

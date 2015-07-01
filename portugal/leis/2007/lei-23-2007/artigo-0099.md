@@ -10,9 +10,11 @@ c) Os menores adoptados pelo requerente quando não seja casado, pelo requerente
 
 d) Os filhos maiores, a cargo do casal ou de um dos cônjuges, que sejam solteiros e se encontrem a estudar num estabelecimento de ensino em Portugal;
 
-e) Os ascendentes na linha recta e em 1.º grau do residente ou do seu cônjuge, desde que se encontrem a seu cargo;
+e) Os filhos maiores, a cargo do casal ou de um dos cônjuges, que sejam solteiros e se encontrem a estudar, sempre que o titular do direito ao reagrupamento tenha autorização de residência concedida ao abrigo do artigo 90.º-A;
 
-f) Os irmãos menores, desde que se encontrem sob tutela do residente, de harmonia com decisão proferida pela autoridade competente do país de origem e desde que essa decisão seja reconhecida por Portugal.
+f) Os ascendentes na linha recta e em 1.º grau do residente ou do seu cônjuge, desde que se encontrem a seu cargo;
+
+g) Os irmãos menores, desde que se encontrem sob tutela do residente, de harmonia com decisão proferida pela autoridade competente do país de origem e desde que essa decisão seja reconhecida por Portugal.
 
 2 - Consideram-se ainda membros da família para efeitos de reagrupamento familiar do refugiado menor não acompanhado:
 
@@ -29,5 +31,7 @@ b) O seu tutor legal ou qualquer outro familiar, se o refugiado não tiver ascen
 a) Tenha entrado no território nacional não acompanhado nem se encontre a cargo de adulto responsável, por força da lei ou costume; ou
 
 b) Seja abandonado após a sua entrada em território nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2015 - Diário da República n.º 125/2015, Série I de 2015-06-30](https://diariodarepublica.pt/dr/detalhe/lei/63-2015-67637970), em vigor a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
