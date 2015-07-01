@@ -1,12 +1,14 @@
 ###### Artigo 1.º
 
-1 - São fixados em 5 %, 10 % e 18 %, respetivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a), b) e c) do n.º 1 do artigo 18.º do Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efetuadas na Região Autónoma dos Açores e nas importações cujo desembaraço alfandegário tenha lugar nesta Região.
+1 - São fixadas em 4 %, 9 % e 18 %, respetivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a), b) e c) do n.º 1 do artigo 18.º do Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efetuadas na Região Autónoma dos Açores e nas importações cujo desembaraço alfandegário tenha lugar nesta Região.
 
 2 - São fixadas em 5 %, 12 % e 22 %, respetivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a), b) e c) do n.º 1 do artigo 18.º do Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efetuadas na Região Autónoma da Madeira e nas importações cujo desembaraço alfandegário tenha lugar nesta região.
 
 3 - Para efeitos do disposto nos números anteriores, as operações tributáveis consideram-se localizadas no continente, na Região Autónoma dos Açores ou na Região Autónoma da Madeira, de acordo com os critérios estabelecidos pelo artigo 6.º do Código do Imposto sobre o Valor Acrescentado, com as devidas adaptações.
 
 4 - Não obstante o disposto no número anterior, as prestações de serviços de transporte entre o continente e as Regiões Autónomas dos Açores e da Madeira e vice-versa são consideradas, para efeitos do presente diploma, como tributáveis no local do estabelecimento estável a partir do qual são efetuadas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 63-A/2015 - Diário da República n.º 125/2015, 2º Suplemento, Série I de 2015-06-30](https://diariodarepublica.pt/dr/detalhe/lei/63-a-2015-67641518), em vigor a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 183.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
