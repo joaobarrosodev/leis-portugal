@@ -66,4 +66,16 @@ dd) Dois representantes das associações de doentes.
 
 6 - O conselho directivo do INFARMED, I. P., pode convidar a participar em reuniões do conselho consultivo outras pessoas ou entidades cujo contributo seja considerado relevante para os assuntos em discussão.
 
-7 - A participação nas reuniões do conselho consultivo não é remunerada.
+7 - O conselho consultivo funciona ainda como órgão de consulta do SiNATS, integrando, para o efeito, representantes das instituições de ensino superior, nomeados pelo Conselho de Reitores das Universidades Portuguesas, e competindo-lhe emitir parecer sobre:
+
+a) O plano anual de atividades do SiNATS;
+
+b) O relatório anual de atividades do SiNATS;
+
+c) A designação dos membros que integram a comissão referida na alínea b) do n.º 2 do artigo seguinte;
+
+d) O regulamento de funcionamento da CATS.
+
+8 - A participação nas reuniões do conselho consultivo não é remunerada.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01

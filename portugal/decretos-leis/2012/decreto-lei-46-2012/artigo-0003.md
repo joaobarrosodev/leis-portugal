@@ -28,6 +28,10 @@ l) Assegurar as demais obrigações internacionais do Estado no âmbito das suas
 
 m) Desenvolver actividades de cooperação nacional e internacional, de natureza bilateral ou multilateral, no âmbito das suas atribuições.
 
+n) Gerir o Sistema Nacional de Avaliação de Tecnologias de Saúde (SiNATS).
+
 3 - O INFARMED, I. P., presta e recebe colaboração dos serviços e organismos da administração directa e indirecta ou autónoma do Estado, no âmbito das suas atribuições.
 
 4 - No âmbito das suas atribuições, o INFARMED, I. P., pode, nos termos previstos na lei, estabelecer parcerias ou associar-se com outras entidades do sector público ou privado, com ou sem fins lucrativos, designadamente associações empresariais, universidades ou instituições e serviços integrados no Serviço Nacional de Saúde.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01

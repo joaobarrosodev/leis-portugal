@@ -6,7 +6,7 @@
 
 a) Comissão de Avaliação de Medicamentos, à qual compete, genericamente, sempre que solicitada, emitir pareceres em matérias relacionadas com medicamentos, designadamente nos domínios dos ensaios clínicos e da avaliação da qualidade, eficácia e segurança;
 
-b) Comissão de Avaliação Terapêutica e Económica, à qual compete, genericamente, sempre que solicitada, apreciar estudos de avaliação económica e propor medidas adequadas aos interesses da saúde pública e do Serviço Nacional de Saúde;
+b) Comissão de Avaliação de Tecnologias de Saúde (CATS), à qual compete, genericamente, emitir pareceres e recomendações, apreciar estudos de avaliação económica e propor medidas adequadas aos interesses da saúde pública e do Serviço Nacional de Saúde relativamente a tecnologias de saúde, no âmbito do SiNATS;
 
 c) A Comissão da Farmacopeia Portuguesa, à qual compete, genericamente, elaborar, rever, actualizar e interpretar a Farmacopeia Portuguesa, bem como emitir parecer, sempre que solicitada, sobre os assuntos com esta conexos;
 
@@ -27,3 +27,5 @@ g) A Comissão de Cosmetologia, à qual compete, genericamente, sempre que solic
 6 - A compensação pela prestação de serviços nas comissões técnicas especializadas dos membros que não sejam trabalhadores em funções públicas no INFARMED, I. P., é fixada por deliberação do conselho directivo, dentro dos parâmetros definidos por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças e da saúde.
 
 7 - Mediante proposta do conselho directivo, o membro do Governo responsável pela área da saúde pode criar, por despacho, outras comissões técnicas especializadas que se revelem necessárias à prossecução das atribuições do INFARMED, I. P.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
