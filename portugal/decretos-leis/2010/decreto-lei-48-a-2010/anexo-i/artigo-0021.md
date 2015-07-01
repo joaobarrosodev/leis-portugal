@@ -8,4 +8,6 @@
 
 4 - Cada titular de autorização de introdução no mercado não pode requerer comparticipação para mais de um medicamento genérico com a mesma composição quantitativa e qualitativa em substâncias activas, a mesma dosagem e a mesma forma farmacêutica, aplicando-se correspondentemente o preceituado na alínea b) do n.º 4 do artigo 19.º do Decreto-Lei n.º 176/2006, de 30 de Agosto.
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 19/2014 - Diário da República n.º 25/2014, Série I de 2014-02-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2014-570755), em vigor a partir de 2014-03-31

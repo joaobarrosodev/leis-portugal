@@ -28,6 +28,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
+
 [Artigo 1.º — Objecto](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Competência](anexo-i/artigo-0002.md)
@@ -40,6 +42,8 @@
 
 #### Secção I — Regime geral de comparticipação de medicamentos
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
+
 [Artigo 4.º — Condições de comparticipação de medicamentos](anexo-i/artigo-0004.md)
 
 [Artigo 5.º — Escalões de comparticipação de medicamentos](anexo-i/artigo-0005.md)
@@ -47,6 +51,8 @@
 [Artigo 6.º — Comparticipação de medicamentos sujeita a acordo](anexo-i/artigo-0006.md)
 
 ##### Subsecção I — Procedimentos relativos à comparticipação de medicamentos
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
 
 [Artigo 7.º — Pedido](anexo-i/artigo-0007.md)
 
@@ -70,6 +76,8 @@
 
 ##### Subsecção II — Vicissitudes e cessação da comparticipação
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
+
 [Artigo 17.º — Exclusão da comparticipação](anexo-i/artigo-0017.md)
 
 [Artigo 18.º — Caducidade decorrente de não comercialização](anexo-i/artigo-0018.md)
@@ -82,17 +90,25 @@
 
 #### Secção III — Da comparticipação de medicamentos genéricos
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
+
 [Artigo 21.º — Vantagem económica](anexo-i/artigo-0021.md)
 
 [Artigo 22.º — Aplicação subsidiária](anexo-i/artigo-0022.md)
 
 #### Secção IV — Medicamentos manipulados
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
+
 [Artigo 23.º — Comparticipação de medicamentos manipulados](anexo-i/artigo-0023.md)
 
 #### Secção V — Sistema de preços de referência
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
+
 ##### Subsecção I — Âmbito
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
 
 [Artigo 24.º — Sujeição ao sistema de preços de referência](anexo-i/artigo-0024.md)
 
@@ -115,6 +131,8 @@
 [Artigo 30.º-B — Critérios de graduação da medida da coima](anexo-i/artigo-0030-b.md)
 
 ### Capítulo III — Disposição final
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
 
 [Artigo 31.º — Dispensa de medicamentos](anexo-i/artigo-0031.md)
 

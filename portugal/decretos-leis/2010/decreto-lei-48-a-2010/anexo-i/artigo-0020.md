@@ -9,3 +9,5 @@
 4 - A comparticipação do Estado no preço dos medicamentos que venham a ser incluídos em sistemas de gestão integrada de doenças é objecto de regime especial a estabelecer em legislação própria.
 
 5 - O preço dos medicamentos que, por despacho do membro do Governo responsável pela área da saúde, sejam considerados imprescindíveis em termos de sustentação de vida é inteiramente suportado pelo Estado.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01

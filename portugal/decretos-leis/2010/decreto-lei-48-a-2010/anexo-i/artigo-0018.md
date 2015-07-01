@@ -16,4 +16,6 @@ b) Se após o início da comercialização, o medicamento não estiver disponív
 
 6 - A declaração da caducidade não impede o titular da autorização de introdução no mercado de formular novo pedido de comparticipação nos termos do presente regime.
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991), em vigor a partir de 2015-07-01
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106-A/2010 - Diário da República n.º 192/2010, 1º Suplemento, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2010-480967), em vigor a partir de 2010-10-02
