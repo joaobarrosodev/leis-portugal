@@ -12,7 +12,7 @@ c) Para as restantes importações, transmissões de bens e prestações de serv
 
 3 - As taxas a que se referem as alíneas a), b) e c) do n.º 1 são, respetivamente, de:
 
-a) 5 %, 10 % e 18 %, relativamente às operações que, de acordo com a legislação especial, se considerem efetuadas na Região Autónoma dos Açores;
+a) 4 %, 9 % e 18 %, relativamente às operações que, de acordo com a legislação especial, se considerem efetuadas na Região Autónoma dos Açores;
 
 b) 5 %, 12 % e 22 %, relativamente às operações que, de acordo com a legislação especial, se considerem efetuadas na Região Autónoma da Madeira.
 
@@ -31,6 +31,8 @@ b) Quando as mercadorias que compõem a unidade de venda sofram alterações da 
 8 - Quando não isentas, ao abrigo do artigo 13.º ou de outros diplomas, às importações de mercadorias que sejam objecto de pequenas remessas enviadas a particulares ou que sejam contidas nas bagagens pessoais dos viajantes, sujeitas ao direito aduaneiro forfetário previsto nas disposições preliminares da Pauta Aduaneira Comum, aplica-se a taxa referida na alínea c) do n.º 1, independentemente da sua natureza.
 
 9 - A taxa aplicável é a que vigora no momento em que o imposto se torna exigível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63-A/2015 - Diário da República n.º 125/2015, 2º Suplemento, Série I de 2015-06-30](https://diariodarepublica.pt/dr/detalhe/lei/63-a-2015-67641518), em vigor a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 194.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

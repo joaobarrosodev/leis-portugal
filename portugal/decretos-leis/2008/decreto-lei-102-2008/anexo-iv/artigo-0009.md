@@ -54,7 +54,7 @@ b) Por desportistas e artistas tauromáquicos, actuando quer individualmente que
 
 24) As transmissões, pelo seu valor facial, de selos do correio em circulação ou de valores selados, e bem assim as respectivas comissões de venda;
 
-25) O serviço público de remoção de lixos;
+25) (Revogada.)
 
 26) As prestações de serviços efectuadas por empresas funerárias e de cremação, bem como as transmissões de bens acessórias aos mesmos serviços;
 
@@ -109,6 +109,8 @@ c) Ensino de ballet e de música;
 36) Os serviços de alimentação e bebidas fornecidos pelas entidades patronais aos seus empregados;
 
 37) As actividades das empresas públicas de rádio e televisão que não tenham carácter comercial.
+
+> Alterado pelo/a Artigo 53.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 181.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
