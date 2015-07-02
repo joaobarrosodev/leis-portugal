@@ -1,0 +1,1 @@
+Por meu despacho de 22 de junho de 2015, foi concedida ao assistente técnico Gilberto Fernandes Paulo, licença sem remuneração, a seu pedido, por um período de 24 meses, nos termos dos artigos 280.º e 281.º da Lei n.º 35/2014, de 20 de junho, com efeitos a partir de 11 de junho de 2015.
