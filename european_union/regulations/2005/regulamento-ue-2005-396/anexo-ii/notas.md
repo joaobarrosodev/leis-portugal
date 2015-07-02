@@ -20,10 +20,6 @@ Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º
 
 > (+): Dimetoate — código 0140020: O limite máximo de resíduos foi definido temporariamente na pendência da conclusão da revisão ao abrigo do artigo 12.º, n.º 2
 
-> Etefão 0161030 (+) O LMR é válido até 1 de Julho de 2011, na pendência da apresentação e avaliação de ensaios de resíduos adicionais
-
-> Etefão 0401090 (+) O LMR é válido até 1 de Julho de 2011, na pendência da apresentação e avaliação de um estudo de metabolismo adicional
-
 > (+): Fenamifos — código 0233010: O limite máximo de resíduos foi definido temporariamente na pendência da conclusão da revisão ao abrigo do artigo 12.º, n.º 2
 
 > Fenepropimorfe — código 1000000: fenepropimorfe forma ácido carboxílico (BF 421-2), expresso em fenepropimorfe
