@@ -11,3 +11,5 @@ c) Dístico identificador de acordo com o modelo definido no n.º 2 do anexo IV,
 2 - Nos veículos a que se refere o número anterior deve ser anotado no certificado de matrícula a referência de que a instalação GN está conforme com aquele regulamento, através da menção "GN - Reg. 110".
 
 3 - Os veículos de matrícula portuguesa que já utilizem sistemas de alimentação a GN, aprovados em inspeção técnica anterior à entrada em vigor do presente regulamento, devem ter afixado à retaguarda um dístico identificador de acordo com o modelo definido no n.º 3 do anexo IV.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 196-B/2015 - Diário da República n.º 127/2015, 1º Suplemento, Série I de 2015-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/196-b-2015-67664940), em vigor a partir de 2015-07-03
