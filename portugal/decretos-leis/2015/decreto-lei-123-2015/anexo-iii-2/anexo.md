@@ -1,0 +1,3 @@
+## Anexo III — (a que se refere o artigo 9.º)
+
+Republicação do Decreto-Lei n.º 95/2011, de 8 de agosto
