@@ -50,4 +50,4 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+> Nota: [Artigo 7.º, Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018) Onde se lê «Instituto dos Mercados de Obras Públicas e Particulares e do Imobiliário (IMOPPI)» deve ler -se «Instituto da Construção e do Imobiliário, I. P. (InCI, I. P.)», onde se lê «conselho de administração» e «presidente do conselho de administração» deve ler -se «conselho directivo» e «presidente do conselho directivo», respectivamente, onde se lê «Ministro das Obras Públicas, Transportes e Habitação» deve ler -se «membro do Governo responsável pelo sector da construção» e onde se lê «conselho geral» deve ler -se «conselho consultivo»].

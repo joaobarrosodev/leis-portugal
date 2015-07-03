@@ -15,3 +15,5 @@ a) Até ao seu levantamento pelo presidente do conselho de administração do IM
 b) Até ao início da aplicação da sanção acessória de interdição do exercício da actividade.
 
 4 - Não obstante o disposto no número anterior, as medidas cautelares referidas no n.º 1 têm a duração máxima de um ano contado a partir da decisão que as imponha.
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03

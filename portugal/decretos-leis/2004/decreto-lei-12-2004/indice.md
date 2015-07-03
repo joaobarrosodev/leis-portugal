@@ -4,7 +4,11 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
+
 #### Secção I — Do âmbito e objecto da actividade
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
@@ -22,6 +26,8 @@
 
 #### Secção II — Dos alvarás
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
+
 [Artigo 7.º — Requisitos de ingresso e permanência](artigo-0007.md)
 
 [Artigo 8.º — Idoneidade](artigo-0008.md)
@@ -32,7 +38,11 @@
 
 ### Capítulo II — Da habilitação
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
+
 #### Secção I — Da classificação e reclassificação
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
 
 [Artigo 11.º — Ingresso](artigo-0011.md)
 
@@ -50,6 +60,8 @@
 
 #### Secção II — Da permanência
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
+
 [Artigo 18.º — Condições mínimas de permanência](artigo-0018.md)
 
 [Artigo 19.º — Revalidação](artigo-0019.md)
@@ -57,6 +69,8 @@
 [Artigo 20.º — Reavaliação](artigo-0020.md)
 
 ### Capítulo III — Do processo e registo de informação
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
 
 [Artigo 21.º — Instrução de processos](artigo-0021.md)
 
@@ -67,6 +81,8 @@
 [Artigo 23.º — Informações sobre as empresas](artigo-0023.md)
 
 ### Capítulo IV — Do exercício da actividade
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
 
 [Artigo 24.º — Deveres no exercício da actividade](artigo-0024.md)
 
@@ -80,17 +96,23 @@
 
 ### Capítulo V — Do contrato de empreitada de obra particular
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
+
 [Artigo 29.º — Forma e conteúdo](artigo-0029.md)
 
 [Artigo 30.º — Regime legal](artigo-0030.md)
 
 ### Capítulo VI — Obrigações dos donos das obras, das entidades licenciadoras e de outros
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
+
 [Artigo 31.º — Exigibilidade e verificação das habilitações](artigo-0031.md)
 
 [Artigo 32.º — Informações a prestar por donos de obras, entidades licenciadoras e outros](artigo-0032.md)
 
 ### Capítulo VII — Fiscalização e sanções
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
 
 [Artigo 33.º — Competências de inspecção e fiscalização do IMOPPI](artigo-0033.md)
 
@@ -126,6 +148,8 @@
 
 ### Capítulo VIII — Das taxas
 
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
+
 [Artigo 49.º — Taxas](artigo-0049.md)
 
 [Artigo 49.º-A — Modelos](artigo-0049-a.md)
@@ -133,6 +157,8 @@
 [Artigo 50.º — Cobrança coerciva](artigo-0050.md)
 
 ### Capítulo IX — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
 
 [Artigo 51.º — Impugnação das decisões](artigo-0051.md)
 

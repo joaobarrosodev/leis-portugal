@@ -11,3 +11,5 @@ a) Cada empresa associada ou agrupada é sempre solidariamente responsável com 
 b) A cada empresa associada é imputado, para efeitos de aplicação de sanções previstas no presente diploma, o incumprimento pelo consórcio das obrigações referidas na alínea anterior, bem como das demais resultantes do presente diploma;
 
 c) Sem prejuízo do disposto nos números anteriores, os agrupamentos de empresas ficam vinculados ao cumprimento das demais obrigações previstas no presente diploma, respondendo subsidiariamente as empresas agrupadas pelo pagamentos das coimas aplicadas ao agrupamento por decisão tornada definitiva nos termos do artigo 37.º
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
