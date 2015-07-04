@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1994-05-31 | Directiva 94/19/CE do Parlamento Europeu e do Conselho, de 30 de Maio de 1994 |
 | 2005-04-13 | DIRECTIVA 2005/1/CE |
 | 2009-03-16 | DIRECTIVA 2009/14/CE |
+| 2015-07-04 | leis-portugal (ato por identificar) |
