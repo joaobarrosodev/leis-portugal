@@ -28,11 +28,11 @@ v) a partilha de tarifas, riscos e receitas, conforme referido no Anexo I, Parte
 
 3. No setor dos transportes, e no âmbito dos objetivos gerais estabelecidos no artigo 3.º e dos objetivos setoriais específicos referidos no artigo 4.º, n.º 2, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 26.º, a fim de definir pormenorizadamente as prioridades de financiamento que devem ser traduzidas nos programas de trabalho previstos no artigo 17.º para o período de vigência do MIE relativamente às ações elegíveis a título do artigo 7.º, n.º 2. A Comissão adota um ato delegado até 22 de dezembro de 2014.
 
-4. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 26.º, a fim de elevar o limite estabelecido no artigo 14.º, n.º 2, até 20 %, no máximo, desde que se encontrem preenchidas as seguintes condições:
+4. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 26.º, a fim de elevar o limite estabelecido no artigo 14.º, n.º 2, até 10 %, no máximo, desde que se encontrem preenchidas as seguintes condições:
 
-i) avaliação positiva da fase-piloto da iniciativa "obrigações para o financiamento de projetos" realizada em 2015, e
+i) avaliação positiva da fase-piloto da Iniciativa Obrigações para Projetos realizada em 2015, e
 
-ii) adoção de instrumentos financeiros superior a 8 % em termos de compromissos contratuais para projetos.
+ii) adoção de instrumentos financeiros superior a 6,5 % em termos de compromissos contratuais para projetos.
 
 5. Sempre que se afigure necessário um desvio de mais de cinco pontos percentuais relativamente à dotação atribuída a um objetivo específico na área dos transportes, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 26.º, a fim de alterar as percentagens indicativas estabelecidas no Anexo I, Parte IV.
 

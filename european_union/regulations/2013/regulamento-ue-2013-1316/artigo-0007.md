@@ -10,7 +10,7 @@ b) Ações de execução da rede geral nos termos do Capítulo II do Regulamento
 
 c) Estudos para projetos de interesse comum nos termos definidos no artigo 8.º, n.º 1, alíneas b) e c) do Regulamento (UE) No 1315/2013;
 
-d) Estudos para projetos transfronteiriços prioritários definidos no Anexo III da Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/e36674b4-e1cb-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#E0022));
+d) Estudos para projetos transfronteiriços prioritários definidos no Anexo III da Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/cf51218a-55a8-483a-85db-86b720f8c1d8.0015.02/DOC_1#E0021));
 
 e) Ações de apoio a projetos de interesse comum, conforme definidas no artigo 8.º, n.º 1, alíneas a), d) e e), do Regulamento (UE) n.º 1315/2013;
 

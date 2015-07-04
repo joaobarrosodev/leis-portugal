@@ -2,7 +2,7 @@
 
 1. Os instrumentos financeiros estabelecidos em conformidade com o Título VIII do Regulamento (UE, Euratom) n.º 966/2012 podem ser utilizados para facilitar o acesso ao financiamento às entidades que executem ações que contribuam para projetos de interesse comum, conforme definidos nos Regulamentos (UE) n.º 1315/2013, (UE) n.º 347/2013 e num regulamento relativo às orientações para as redes transeuropeias na área das infraestruturas de telecomunicações, e para a realização dos seus objetivos. Os instrumentos financeiros baseiam-se em avaliações ex ante das imperfeições do mercado ou das situações de investimento insatisfatórias, assim como das necessidades de investimento. No Anexo I, Parte III, do presente regulamento estabelecem-se os principais termos, condições e procedimentos aplicáveis a cada instrumento financeiro.
 
-2. A contribuição total do orçamento da União para os instrumentos financeiros não pode exceder 10 % da dotação financeira total do MIE mencionada no artigo 5.º, n.º 1.
+2. A contribuição total do orçamento da União para os instrumentos financeiros não pode exceder 8,4 % da dotação financeira total do MIE referida no artigo 5.º, n.º 1.
 
 3. Todos os instrumentos financeiros criados ao abrigo do Regulamento (CE) n.º 680/2007 e o instrumento de partilha de risco para as obrigações para financiamento de projetos criadas ao abrigo da Decisão n.º 1639/2006/CE podem, se for caso disso e após avaliação prévia, ser fundidos com os criados nos termos do presente regulamento.
 
