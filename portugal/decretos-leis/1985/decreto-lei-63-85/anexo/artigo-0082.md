@@ -2,9 +2,11 @@
 
 1 - No preço de venda ao público de todos e quaisquer aparelhos mecânicos, químicos, eléctricos, electrónicos ou outros que permitam a fixação e reprodução de obras e, bem assim, de todos e quaisquer suportes materiais das fixações e reproduções que por qualquer desses meios possam obter-se, incluir-se-á uma quantia destinada a beneficiar os autores, os artistas, intérpretes ou executantes, os editores e os produtores fonográficos e videográficos.
 
-2 - A fixação do regime de cobrança e afectação do montante da quantia referida no número anterior é definida por decreto-lei.
+2 - (Revogado).
 
 3 - O disposto no n.º 1 deste artigo não se aplica quando os aparelhos e suportes ali mencionados sejam adquiridos por organismos de comunicação áudio-visual ou produtores de fonogramas e videogramas exclusivamente para as suas próprias produções ou por organismos que os utilizem para fins exclusivos de auxílio a diminuídos físicos visuais ou auditivos.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 49/2015 - Diário da República n.º 109/2015, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/lei/49-2015-67409481), em vigor a partir de 2015-07-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2004 - Diário da República n.º 199/2004, Série I-A de 2004-08-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605), em vigor a partir de 2004-09-23, produz efeitos a partir de 2002-12-22
 

@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-12-21 | Lei n.º 65/2012 |
 | 2013-12-07 | Lei n.º 82/2013 |
 | 2015-04-25 | Lei n.º 32/2015 |
+| 2015-07-05 | Lei n.º 49/2015 |
