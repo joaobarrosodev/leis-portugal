@@ -56,7 +56,7 @@ b) A requerimento dos proprietários dos imóveis, no prazo de 30 dias a contar 
 
 7 - A isenção a que se refere a alínea g) do n.º 1 é reconhecida pelo director-geral dos Impostos, em requerimento devidamente documentado, que deve ser apresentado pelos sujeitos passivos no serviço de finanças da área da situação do prédio, no prazo de 60 dias contados da verificação do facto determinante da isenção.
 
-8 - Nos restantes casos previstos neste artigo, a isenção é reconhecida pelo chefe do serviço de finanças da área da situação do prédio, em requerimento devidamente documentado, que deve ser apresentado pelos sujeitos passivos da área da situação do prédio, no prazo de 60 dias contados da verificação do facto determinante da isenção ou, quando aplicável, da entrada em vigor da isenção.
+Nos restantes casos previstos neste artigo, a isenção é reconhecida pelo chefe do serviço de finanças da área da situação do prédio, em requerimento devidamente documentado, que deve ser apresentado pelos sujeitos passivos no serviço de finanças da área da situação do prédio, no prazo de 60 dias contados da verificação do facto determinante da isenção ou, quando aplicável, da entrada em vigor da isenção.
 
 9 - Nas situações abrangidas nos n.os 7 e 8, se o pedido for apresentado para além do prazo aí referido, a isenção inicia-se a partir do ano imediato, inclusive, ao da sua apresentação
 

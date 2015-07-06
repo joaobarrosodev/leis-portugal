@@ -1,6 +1,10 @@
 ###### Artigo 7.º — Fiscalização
 
-Todas as pessoas, singulares ou colectivas, de direito público ou de direito privado, a quem sejam concedidos benefícios fiscais, automáticos ou dependentes de reconhecimento, ficam sujeitas a fiscalização da Direcção-Geral dos Impostos e das demais entidades competentes, para controlo da verificação dos pressupostos dos benefícios fiscais respectivos e do cumprimento das obrigações impostas aos titulares do direito aos benefícios.
+1 - Todas as pessoas, singulares ou coletivas, de direito público ou de direito privado, a quem sejam concedidos benefícios fiscais, automáticos ou dependentes de reconhecimento, ficam sujeitas a fiscalização da Autoridade Tributária e Aduaneira, da Direção Regional dos Assuntos Fiscais e das demais entidades competentes, para controlo da verificação dos pressupostos dos benefícios fiscais respetivos e do cumprimento das obrigações impostas aos titulares do direito aos benefícios.
+
+2 - As entidades licenciadas para operar na Zona Franca da Madeira que beneficiem dos regimes previstos nos artigos 36.º e 36.º-A são fiscalizadas nos termos do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2015 - Diário da República n.º 126/2015, Série I de 2015-07-01](https://diariodarepublica.pt/dr/detalhe/lei/64-2015-67647961), em vigor a partir de 2015-07-06
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 

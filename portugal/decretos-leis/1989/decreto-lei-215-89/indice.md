@@ -146,6 +146,8 @@
 
 [Artigo 36.º — Regime especial aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de Janeiro de 2007](anexo/artigo-0036.md)
 
+[Artigo 36.º-A — Regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2015](anexo/artigo-0036-a.md)
+
 ### Capítulo V — Benefícios fiscais relativos a relações internacionais
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01

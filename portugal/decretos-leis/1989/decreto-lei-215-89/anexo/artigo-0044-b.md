@@ -18,6 +18,8 @@ c) Quando o prédio aproveite águas residuais tratadas ou águas pluviais, nos 
 
 6 - Nas situações abrangidas pelo número anterior, se o pedido for apresentado para além do prazo referido, o benefício inicia-se a partir do ano imediato, inclusive, ao da sua apresentação.
 
-7 - Os benefícios previstos no presente artigo vigoram pelo período de cinco anos.
+7 - Os benefícios previstos no presente artigo são aplicáveis pelo período de cinco anos.
+
+> Retificado pelo/a [Declaração de Retificação n.º 6/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2015-66619889), em vigor a partir de 2015-01-05
 
 > Aditado pelo/a Artigo 10.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05
