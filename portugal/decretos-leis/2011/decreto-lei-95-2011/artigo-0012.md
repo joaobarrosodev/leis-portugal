@@ -1,15 +1,17 @@
-###### Artigo 12.º — Coníferas hospedeiras de viveiros localizados na ZR
+###### Artigo 12.º — Vegetais de coníferas hospedeiras provenientes da ZR
 
-1 - A circulação na ZR e a expedição para a ZI e para outros Estados membros da União Europeia ou a exportação para países terceiros de coníferas hospedeiras destinadas à plantação só é permitida desde que, após inspecção fitossanitária:
+1 - A circulação na ZT, bem como a expedição para a ZT, ZI e outros Estados-Membros, de coníferas hospedeiras provenientes da ZR, exceto ZT, assim como a expedição de coníferas hospedeiras provenientes da ZT para a ZI e outros Estados-Membros, destinadas ou não à plantação, só são permitidas desde que esses vegetais cumpram as seguintes exigências fitossanitárias cumulativas, tendo sido:
 
-a) Tenham sido identificadas como isentas de sinais ou sintomas de NMP; e
+a) Cultivados num local de produção em que não tenha sido detetado a presença do NMP e respetivos sintomas, desde o início do último ciclo vegetativo completo;
 
-b) Tenham sido produzidas em viveiro sem ocorrência de sintomas de NMP, nem na sua vizinhança imediata, desde o início do último ciclo vegetativo completo.
+b) Cultivados, durante o respetivo ciclo de vida, num estado de proteção física completa relativamente ao inseto vetor do NMP;
 
-2 - As coníferas hospedeiras destinadas à plantação não podem ser retiradas do local de produção e devem ser obrigatoriamente destruídas por queima e sob controlo oficial, sempre que sejam provenientes da área de produção de um viveiro, ou na sua vizinhança imediata, onde tenham sido observados sintomas de NMP desde o início do último ciclo vegetativo completo, ou identificada a infestação pelo NMP.
+c) Oficialmente inspecionados, testados e considerados isentos do NMP e do seu inseto vetor;
 
-3 - O cumprimento das exigências estabelecidas no n.º 1 é atestado:
+d) Transportados fora do período de voo do inseto vetor NMP ou em embalagens ou contentores fechados, garantindo que a infestação com o NMP ou com o seu vetor não pode ocorrer.
 
-a) Pela emissão de um passaporte fitossanitário, nos termos do artigo 13.º do Decreto-Lei n.º 154/2005, de 6 de Setembro, no caso de serem destinados à circulação na ZR e à expedição para a ZI e para outros Estados membros da União Europeia; ou
+2 - O cumprimento das exigências estabelecidas no número anterior é atestado pela emissão de um passaporte fitossanitário, nos termos do artigo 13.º do Decreto-Lei n.º 154/2005, de 6 de setembro.
 
-b) Pela emissão de um certificado fitossanitário, nos termos dos artigos 14.º e 23.º do Decreto-Lei n.º 154/2005, de 6 de Setembro, no caso de serem destinados à exportação para países terceiros.
+3 - Caso se verifique a presença do NMP num local de produção de coníferas hospedeiras destinadas à plantação localizado na ZR, as coníferas infestadas, após notificação pelos serviços oficiais competentes, devem ser de imediato destruídas sob controlo oficial e as restantes coníferas hospedeiras sujeitas às medidas de proteção fitossanitária adequadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

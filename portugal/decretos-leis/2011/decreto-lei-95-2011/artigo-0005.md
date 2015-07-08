@@ -1,3 +1,9 @@
-###### Artigo 5.º — Programa de Acção Nacional para Controlo do NMP
+###### Artigo 5.º — Plano de Ação Nacional para Controlo do nemátodo da madeira do pinheiro
 
-O Programa de Acção Nacional para Controlo do NMP (PANCNMP) define a estratégia e estabelece os mecanismos de actuação concertada entre as diferentes entidades envolvidas, a adoptar na prossecução dos objectivos e medidas definidos no presente decreto-lei, nos termos a aprovar por portaria do membro do Governo responsável pela área da agricultura.
+1 - O Plano de Ação Nacional para Controlo do NMP define a estratégia e estabelece os mecanismos de atuação concertada entre as diferentes entidades envolvidas, a adotar na prossecução dos objetivos e medidas definidas no presente decreto-lei.
+
+2 - O Plano é elaborado com periodicidade máxima de cinco anos pela DGAV e pelo ICNF, I. P., em articulação com a Guarda Nacional Republicana (GNR) e a Autoridade de Segurança Alimentar e Económica (ASAE), revisto sempre que se justifiquem alterações às medidas nele previstas e divulgado nos respetivos sítios na Internet.
+
+3 - Os Planos relativos às Regiões Autónomas são elaborados com a periodicidade máxima de cinco anos pelas entidades das respetivas administrações regionais com atribuições e competências nas matérias em causa, em articulação com a DGAV e o ICNF, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

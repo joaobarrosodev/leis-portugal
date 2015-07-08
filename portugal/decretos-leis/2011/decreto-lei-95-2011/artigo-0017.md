@@ -1,19 +1,19 @@
 ###### Artigo 17.º — Exigências fitossanitárias para madeira de coníferas e material de embalagem de madeira
 
-1 - Todo o material de embalagem referido na alínea a) do n.º 1 do artigo 14.º deve ser tratado e marcado de acordo com o disposto no artigo anterior e no anexo iv do presente decreto-lei, quando se destine à expedição para a ZI, ZT e outros Estados membros da União Europeia e à circulação entre o território continental e a ilha da Madeira.
+1 - O material de embalagem de madeira referido nas alíneas a) e b) do n.º 1 do artigo 14.º deve ser produzido a partir de madeira descascada, conforme especificado na NIMF n.º 15, e está sujeito às exigências e critérios técnicos específicos de fabrico, tratamento e marcação, previstos no presente capítulo e no anexo V ao presente decreto-lei, do qual faz parte integrante.
 
-2 - Todo o material de embalagem referido na alínea a) do n.º 1 do artigo 14.º, que tenha sido fabricado ou reparado na ZR a partir de 1 de Janeiro de 2010 e se destine à circulação na ZR, deve ser tratado e marcado de acordo com o disposto no artigo anterior e no anexo iv do presente decreto-lei.
+2 - Todo o material de embalagem referido na alínea a) do n.º 1 do artigo 14.º, que não se encontre tratado e marcado conforme especificado na NIMF n.º 15, deve ser tratado e marcado de acordo com o disposto no número anterior, quando se destine à expedição para a ZI, ZT e outros Estados-Membros e à circulação entre o território continental e a ilha da Madeira.
 
-3 - Todo o material de embalagem referido na alínea a) do n.º 1 do artigo 14.º, que seja proveniente dos outros Estados membros da União Europeia ou da ZI, que não se encontre tratado e marcado conforme especificado na Norma ISPM n.º 15, deve ser tratado e marcado de acordo com o disposto no artigo anterior e no anexo iv do presente decreto-lei, quando se destine a sair da ZR.
+3 - Os operadores económicos que procedem ao fabrico ou reparação de material de embalagem na ZR, quer se encontrem ou não registados para esse efeito, só podem colocar em circulação o material por eles fabricado ou reparado, depois de tratado e marcado de acordo com o disposto no n.º 1, independentemente do destino que lhe venha a ser dado, com exceção do transporte para destinos registados de tratamento e da circulação de colmeias e ninhos.
 
-4 - Todo o material de embalagem referido na alínea b) do n.º 1 do artigo 14.º deve ser tratado e marcado de acordo com o disposto no artigo anterior e no anexo iv do presente decreto-lei, quando se destine à exportação para países terceiros.
+4 - Todo o material de embalagem referido na alínea a) do n.º 1 do artigo 14.º, que seja proveniente dos outros Estados-Membros ou da ZI, que não se encontre tratado e marcado conforme especificado na NIMF n.º 15, deve ser tratado e marcado de acordo com o disposto no n.º 1, quando se destine a sair da ZR ou se destine à ZT proveniente da ZR, exceto ZT.
 
-5 - A madeira referida no n.º 2 do artigo 14.º, incluindo a que não manteve a sua superfície natural arredondada, assim como a casca isolada são sujeitas a tratamentos específicos e adequados de calor, de acordo com as condições e exigências estabelecidas no artigo seguinte.
+5 - Todo o material de embalagem referido na alínea b) do n.º 1 do artigo 14.º deve ser tratado e marcado de acordo com o disposto no artigo 15.º e no anexo V, quando se destine à exportação para países terceiros.
 
-6 - A madeira sob a forma de estilha, partículas, aparas e desperdícios, referida no n.º 2 do artigo 14.º, está sujeita a fumigação apropriada por forma a assegurar a ausência de NMP vivos, de acordo com as condições e exigências estabelecidas no artigo seguinte.
+6 - A madeira de coníferas referida no n.º 2 do artigo 14.º está sujeita às exigências de tratamento e requisitos técnicos específicos previstos no presente capítulo.
 
-7 - O cumprimento das exigências estabelecidas nos n.os 5 e 6 é atestado:
+7 - O cumprimento das exigências estabelecidas no número anterior é atestado pela emissão de passaporte fitossanitário, nos termos do artigo 13.º do Decreto-Lei n.º 154/2005, de 6 de setembro, aposto a cada unidade daqueles materiais, no caso de ser destinada à expedição para a ZI, ZT e outros Estados-Membros e à circulação entre o território continental e a ilha da Madeira.
 
-a) Pela emissão de um passaporte fitossanitário, nos termos do artigo 13.º do Decreto-Lei n.º 154/2005, de 6 de Setembro, aposto a cada unidade daqueles materiais, no caso de ser destinada à expedição para a ZI, ZT e outros Estados membros da União Europeia e à circulação entre o território continental e a ilha da Madeira; ou
+8 - A madeira de coníferas referida no n.º 2 do artigo 14.º, no período de 2 de abril a 31 de outubro, deve ser expedida descascada ou com uma cobertura de proteção que garanta que a infestação com o NMP ou com o seu vetor não pode ocorrer.
 
-b) Pela emissão de um certificado fitossanitário, nos termos dos artigos 14.º e 23.º do Decreto-Lei n.º 154/2005, de 6 de Setembro, no caso de ser destinada à exportação para países terceiros.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

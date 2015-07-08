@@ -1,7 +1,9 @@
 ###### Artigo 13.º — Dever de informação da presença do NMP
 
-1 - Qualquer pessoa, singular ou colectiva, que tenha detectado a existência de indícios da presença do NMP em território nacional deve, de imediato, informar a AFN e a DGADR.
+1 - Qualquer pessoa, singular ou coletiva, que tenha conhecimento ou suspeite da presença do NMP deve, de imediato, informar o ICNF, I. P., ou a DGAV, devendo, igualmente, sempre que solicitadas por estes serviços fornecer as informações que estiverem na sua posse relativas à presença do NMP.
 
-2 - Sempre que forem recolhidas amostras de coníferas hospedeiras para despiste do NMP, devem ser comunicados à AFN os locais de recolha e os resultados obtidos, sem prejuízo do necessário reconhecimento desses resultados por aquela Autoridade.
+2 - [Revogado.]
 
-3 - A AFN comunica aos interessados o resultado das monitorizações realizadas no âmbito das acções de prospecção do NMP.
+3 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

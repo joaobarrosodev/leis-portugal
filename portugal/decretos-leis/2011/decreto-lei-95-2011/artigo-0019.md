@@ -1,11 +1,19 @@
-###### Artigo 19.º — Exigências para empresas de fabrico de caixas para vinho
+###### Artigo 19.º — Exigências para fabrico e marcação de material de embalagem de madeira
 
-É autorizada a utilização dos materiais referidos no n.º 2 do artigo 14.º às empresas que procedem ao fabrico de caixas para vinho, desde que:
+1 - Os operadores económicos registados e autorizados a proceder ao fabrico e marcação de material de embalagem de madeira e que não procedem aos tratamentos previstos no artigo anterior devem, para esse efeito, cumprir com as seguintes exigências:
 
-a) Utilizem exclusivamente madeira previamente tratada por empresa autorizada de acordo com o disposto no artigo 15.º, e apresentem os passaportes fitossanitários da madeira adquirida;
+a) Utilizar exclusivamente madeira previamente tratada por um operador económico registado e autorizado para o efeito e acompanhada de passaporte fitossanitário;
 
-b) Mantenham os lotes adquiridos devidamente separados e identificados, de forma a garantir a rastreabilidade da madeira utilizada;
+b) Manter os lotes adquiridos devidamente separados e identificados, de forma a garantir a rastreabilidade da madeira utilizada;
 
-c) Utilizem a sua própria marca nas caixas por si fabricadas, de acordo com um dos modelos de marca previstos no anexo iv do presente decreto-lei, e nas quais inserem o respectivo número de registo de empresa autorizada, atribuído pela DGADR;
+c) Utilizar marca com o seu próprio número de registo no material de embalagem de madeira por si fabricado, de acordo com um dos modelos de marca previstos no anexo V;
 
-d) Cumpram os procedimentos estabelecidos pela DGADR publicitados no seu sítio da Internet.
+d) Cumprir os requisitos técnicos estabelecidos pela DGAV e publicitados no seu sítio na Internet e no balcão único eletrónico dos serviços a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho.
+
+2 - Nos locais de atividade aprovados dos operadores económicos referidos no número anterior só é permitida a existência de madeira não tratada, desde que armazenada e transformada de forma separada e devidamente identificada.
+
+3 - A marca a que se refere a alínea c) do n.º 1 é de uso exclusivo do respetivo operador registado, não podendo, em caso algum, ser aposta por qualquer outro operador económico.
+
+4 - É proibido a qualquer operador económico fabricar material de embalagem de madeira, cuja madeira se encontre previamente marcada por um operador económico registado ao abrigo do artigo 15.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

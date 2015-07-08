@@ -1,27 +1,37 @@
 ###### Artigo 26.º — Autos, instrução e decisão de processos
 
-1 - Sem prejuízo das competências atribuídas por lei às autoridades policiais, fiscalizadoras e de inspecção, o levantamento dos autos e instrução de processos de contra-ordenação são da competência:
+1 - Sem prejuízo das competências atribuídas por lei às autoridades policiais, fiscalizadoras e de inspeção, a instrução de processos de contraordenação são da competência:
 
-a) Da AFN, relativamente às infracções previstas nas alíneas a) a x), bem como nas alíneas nn) e oo) do n.º 1 do artigo 24.º no que se refere a actos fiscalizados pela AFN;
+a) Do ICNF, I. P., relativamente às infrações previstas nas alíneas a) e c) a w), bem como nas alíneas mm) e nn) do n.º 1 do artigo 24.º, no que se refere a atos fiscalizados pelo ICNF, I. P.;
 
-b) Das DRAP, relativamente às infracções previstas nas alíneas z) a dd), bem como nas alíneas nn) e oo) do n.º 1 do artigo 24.º no que se refere a actos fiscalizados pelas DRAP;
+b) Das DRAP, relativamente às infrações previstas nas alíneas b) e x) a aa), bem como nas alíneas mm) e nn) do n.º 1 do artigo 24.º, no que se refere a atos fiscalizados pelas DRAP;
 
-c) Da ASAE, relativamente às infracções previstas nas alíneas ee) a mm) do n.º 1 do artigo 24.º
+c) Da ASAE, relativamente às infrações previstas nas alíneas bb) a ll) do n.º 1 do artigo 24.º
 
-2 - A aplicação das coimas e das sanções acessórias compete ao presidente da AFN nos casos referidos na alínea a) do número anterior, ao director-geral de Agricultura e Desenvolvimento Rural relativamente a processos instaurados ao abrigo da alínea b) do número anterior, e à Comissão de Aplicação de Coimas em Matéria Económica e Publicidade nos casos a que se reporta a alínea c) do número anterior.
+2 - A aplicação das coimas e das sanções acessórias compete:
 
-3 - Quando os autos sejam levantados por entidades diversas das referidas no n.º 1, os mesmos são remetidos às entidades nele mencionadas para instrução dos correspondentes processos de contra-ordenação.
+a) Ao presidente do ICNF, I. P., nos casos referidos na alínea a) do número anterior;
 
-4 - Sem prejuízo do levantamento dos autos pela prática das infracções previstas nas alíneas ee) a mm) do n.º 1, os infractores são de imediato notificados pela entidade autuante para adoptar os procedimentos que se revelem possíveis em face das circunstâncias concretas, designadamente:
+b) Ao diretor-geral de Alimentação e Veterinária relativamente a processos instaurados ao abrigo da alínea b) do número anterior;
 
-a) Regressar com a mercadoria à origem da sua proveniência;
+c) Ao inspetor-geral da ASAE nos casos a que se reporta a alínea c) do número anterior.
 
-b) Deslocar-se com a mercadoria às instalações de um operador económico registado, à sua escolha e por si indicado, para efectuar o tratamento fitossanitário do material em infracção;
+3 - Quando os autos de notícia sejam levantados por entidades diversas das referidas nas alíneas a) a c) do n.º 1, os mesmos são remetidos às entidades nelas mencionadas para instrução dos correspondentes processos de contraordenação.
 
-c) Efectuar a descarga dos materiais em infracção no local da fiscalização, abandonando voluntariamente os mesmos.
+4 - Sem prejuízo do levantamento dos autos de notícia pela prática das infrações previstas nas alíneas bb) e dd) a ll) do n.º 1 do artigo 24.º, os infratores são de imediato notificados pela entidade autuante para adotar os procedimentos que se revelem possíveis em face das circunstâncias concretas, designadamente:
+
+a) Se o material não conforme for composto de materiais de embalagem de madeira efetivamente utilizados no transporte de mercadorias, devolução, sob controlo oficial, ao local de expedição, ou a um local perto da localização de interceção, para reembalagem desses objetos e destruição dos materiais de embalagem de madeira;
+
+b) Deslocar-se, sob controlo oficial, com a mercadoria às instalações de um operador económico registado, à sua escolha e por si indicado, para efetuar o tratamento fitossanitário do material em infração;
+
+c) Deslocar-se, sob controlo oficial, com a mercadoria a um local de queima apropriado, à sua escolha e por si indicado, para efetuar a destruição do material em infração.
 
 5 - A notificação referida no número anterior descreve os factos ocorridos, identifica o infractor e os procedimentos que este assume cumprir mediante assinatura.
 
 6 - Como medida cautelar do cumprimento do disposto nos n.os 4 e 5, a entidade autuante pode proceder à apreensão dos meios ou da documentação que suporta a infracção, os quais devem ser levantados pelo agente em infracção após apresentação de comprovativo idóneo do cumprimento da notificação.
 
-7 - Os autos levantados pelas contra-ordenações previstas nas alíneas ee), ii) e jj) do n.º 1 do artigo 24.º, bem como as decisões dos processos por infracção ao disposto no presente decreto-lei, são remetidos à DGADR.
+7 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08
+
+> Retificado pelo/a [Declaração de Rectificação n.º 30-A/2011 - Diário da República n.º 193/2011, 1º Suplemento, Série I de 2011-10-07](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/30-a-2011-434445), produz efeitos a partir de 2011-08-13

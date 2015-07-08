@@ -15,3 +15,5 @@ c) Cada novo componente introduzido apenas seja utilizado se a madeira for trata
 4 - O material de embalagem de madeira deve ser produzido a partir de madeira descascada.
 
 5 - A madeira referida no n.º 2 do artigo 14.º está sujeita às exigências de tratamento e critérios técnicos específicos previstos no presente capítulo, a cumprir obrigatoriamente pelos operadores económicos inscritos no registo oficial.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

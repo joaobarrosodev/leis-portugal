@@ -1,17 +1,15 @@
-###### Artigo 10.º — Circulação de madeira e sobrantes provenientes do abate de coníferas hospedeiras na ZR
+###### Artigo 10.º — Circulação de madeira e sobrantes na ZR
 
-1 - A circulação de madeira proveniente do abate e desramação de coníferas hospedeiras na ZR, incluindo sobrantes de exploração florestal, deve ser acompanhada da cópia impressa do formulário previsto no artigo 6.º
+1 - Sem prejuízo do disposto nos artigos 6.º a 9.º, a circulação da madeira e sobrantes de coníferas, com e sem sintomas de declínio, na ZR fica sujeita ao cumprimento das exigências fitossanitárias previstas:
 
-2 - Os operadores económicos que procedam à transformação, queima ou tratamento dos materiais referidos no número anterior, só os podem receber mediante a apresentação de cópia impressa do formulário previsto no artigo 6.º, que deve ser conservado por um período mínimo de dois anos.
+a) No capítulo III, caso sejam provenientes da restante ZR e LI para a ZT;
 
-3 - Sem prejuízo do disposto nos números anteriores, bem como nos artigos 7.º a 9.º, a circulação da madeira e sobrantes de coníferas hospedeiras, com e sem sintomas de declínio, resultantes da exploração florestal na ZR, fica sujeita ao cumprimento das exigências previstas:
+b) No anexo II ao presente decreto-lei, do qual faz parte integrante, caso sejam provenientes de um LI para a ZR, exceto ZT, no que respeita ao tipo de madeira nele tipificada;
 
-a) No n.º 1, caso sejam provenientes da restante ZR, excepto dos LI e da ZT, desde que não se destine à ZT;
+c) No anexo III ao presente decreto-lei, do qual faz parte integrante, caso sejam provenientes da restante ZR para a ZR, exceto ZT, no que respeita ao tipo de madeira nele tipificada;
 
-b) No capítulo iii, caso sejam provenientes da restante ZR, para a ZT;
+d) No anexo IV, caso sejam provenientes da ZT para a ZR, no que respeita ao tipo de madeira nele tipificada.
 
-c) No anexo ii do presente decreto-lei, do qual faz parte integrante, caso sejam provenientes dos LI;
+2 - Por despacho do presidente do ICNF, I. P., podem ser estabelecidas, a título excecional, medidas alternativas ou complementares às referidas no número anterior, na sequência de pedido escrito nesse sentido pelos interessados.
 
-d) No anexo ii do presente decreto-lei, caso sejam provenientes da ZT.
-
-4 - Por despacho do presidente da AFN, a título excepcional, podem ser estabelecidas medidas alternativas ou complementares às referidas no número anterior, na sequência de pedido escrito nesse sentido pelos interessados.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

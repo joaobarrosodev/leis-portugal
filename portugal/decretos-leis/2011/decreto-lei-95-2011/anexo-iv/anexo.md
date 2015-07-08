@@ -1,23 +1,21 @@
-## Anexo IV — Marcação do material de embalagem de madeira
+## Anexo IV — Medidas aplicáveis a circulação e armazenamento de madeiras de coníferas hospedeiras na zona de restrição provenientes da zona tampão (ZT)
 
-1 - Deve ser utilizada uma das seguintes marcas, a apor no material de embalagem, atestando o tratamento a que foi sujeito:
+TABELA I
 
-(ver documento original)
-
-2 - Marca aprovada na versão anterior da Norma ISPM n.º 15, que pode ser utilizada até que seja efectuada substituição dos «carimbos«/«ferros»:
+Circulação e armazenamento de madeira de coníferas de zona tampão (ZT) para local de intervenção (LI)
 
 (ver documento original)
 
-3 - Preenchimento da marca:
+TABELA II
 
-PT - código ISO de Portugal;
+Circulação e armazenamento de madeira de coníferas de zona tampão (ZT) para restante zona de restrição (restante ZR)
 
-0000 - número de registo oficial do operador económico atribuído pelos serviços oficiais;
+(ver documento original)
 
-YY - tipo de tratamento;
+TABELA III
 
-HT - tratamento pelo calor.
+Circulação e armazenamento de madeira de coníferas de zona tampão (ZT) para zona tampão (ZT)
 
-4 - A marcação, a tinta ou a fogo, deve estar de acordo com um dos modelos indicados no n.º 1, ser legível, permanente e intransmissível e colocada em local visível, de preferência em pelo menos duas faces opostas do material sujeito a marcação.
+(ver documento original)
 
-5 - Deve ser evitada a utilização das cores vermelha e laranja em virtude de estas serem usadas na identificação de material perigoso.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

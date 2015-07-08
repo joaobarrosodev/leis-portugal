@@ -1,21 +1,29 @@
 ###### Artigo 15.º — Registo oficial e especificidades das autorizações
 
-1 - Os operadores económicos responsáveis pelo cumprimento das exigências fitossanitárias aplicáveis ao fabrico, tratamento e marcação do material de embalagem de madeira e de madeira de coníferas, estabelecidas no presente capítulo, devem estar inscritos no registo oficial a que se refere o n.º 1 do artigo 4.º
+1 - Os operadores económicos registados a que se refere a alínea c) do n.º 1 do artigo 4.º são autorizados, caso a caso, a proceder ao tratamento da madeira de coníferas e de material de embalagem de madeira, em função das características da madeira que tratam, bem como a proceder ao fabrico e marcação de material de embalagem de madeira, nos termos definidos no presente capítulo.
 
-2 - Os operadores económicos registados são autorizados, caso a caso, a proceder ao tratamento da madeira e de material de embalagem de madeira, em função do tipo de tratamento e das características dos materiais que tratam, bem como a proceder ao fabrico e marcação de caixas de madeira para vinhos, nos termos definidos no presente capítulo.
+2 - Os operadores económicos registados são responsáveis pela:
 
-3 - Os operadores económicos registados são responsáveis pela aposição da sua marca atestando a sujeição ao tratamento do material de embalagem de madeira, bem como pela devida utilização do passaporte fitossanitário atestando a sujeição ao tratamento da madeira de coníferas.
+a) Aposição da sua marca atestando:
 
-4 - Os operadores económicos registados estão impedidos de atribuir a terceiros a marca referida no número anterior.
+i) A sujeição ao tratamento do material de embalagem de madeira realizado pelo próprio; ou
 
-5 - A DGADR publicita no seu sítio da Internet a listagem actualizada das autorizações concedidas.
+ii) Desde que não se encontrem autorizados a proceder ao tratamento, o fabrico do material de embalagem exclusivamente com madeira previamente sujeita a tratamento por outro operador económico registado e autorizado para o efeito;
 
-6 - Os operadores económicos registados estão sujeitos a inspecções oficiais numa base contínua:
+b) Devida utilização do passaporte fitossanitário, atestando a sujeição, pelo próprio, ao tratamento da madeira de coníferas.
 
-a) Para verificação da correcta realização dos tratamentos, marcação e garantia da eficácia dos mesmos, bem como da rastreabilidade da madeira;
+3 - Os operadores económicos registados estão impedidos de autorizar a aposição da sua própria marca por terceiros.
 
-b) Para verificação dos procedimentos utilizados no fabrico e marcação de caixas para vinho, para efeitos da confirmação da rastreabilidade da madeira usada no seu fabrico.
+4 - A DGAV publicita no seu sítio na Internet as listagens atualizadas dos operadores económicos registados e respetivas atividades autorizadas, as quais são também disponibilizadas através do sistema de pesquisa online de informação pública previsto no Decreto-Lei n.º 135/99, de 22 de abril, alterado pelos Decretos-Leis n.os 29/2000, de 13 de março, 72-A/2010, de 18 de junho, e 73/2014, de 13 de maio.
 
-7 - Sem prejuízo de responsabilidade contra-ordenacional, em caso de não cumprimento das exigências que consubstanciam cada autorização concedida e das demais medidas estabelecidas no presente decreto-lei, a DGADR pode proceder à suspensão ou ao cancelamento do registo oficial dos operadores económicos.
+5 - Os operadores económicos registados referidos no presente artigo estão sujeitos a ações de supervisão oficial para verificação do cumprimento dos requisitos legais previstos no presente decreto-lei e que consubstanciam cada atividade autorizada.
 
-8 - A notificação da suspensão ou do cancelamento do registo oficial aos interessados implica a cessação imediata das actividades autorizadas.
+6 - Os procedimentos de supervisão oficial são estabelecidos pela DGAV e publicitados no seu sítio na Internet.
+
+7 - Sem prejuízo de responsabilidade contraordenacional, em caso de não cumprimento das exigências que consubstanciam cada autorização concedida e das demais medidas estabelecidas no presente decreto-lei, a DGAV pode proceder à suspensão ou ao cancelamento do registo oficial dos operadores económicos.
+
+8 - A suspensão do registo oficial dura pelo período de tempo necessário à completa averiguação das causas das inconformidades verificadas, implementação de ações corretivas e avaliação da respetiva eficácia.
+
+9 - A notificação da suspensão ou do cancelamento do registo oficial aos interessados implica a cessação imediata das actividades autorizadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

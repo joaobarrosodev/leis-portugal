@@ -1,5 +1,7 @@
-## Anexo I — Medidas aplicáveis ao abate de coníferas hospedeiras do NMP na zona de restrição
+## Anexo I — Medidas aplicáveis à desramação e ao abate coníferas hospedeiras e eliminação de sobrantes resultantes do abate, na zona de restrição (ZR)
+
+TABELA
 
 (ver documento original)
 
-> Nota: [Declaração de Retificação n.º 38/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2015-70152050) Retifica o presente anexo, nos seguintes termos: na parte em que altera as alíneas da coluna «1 de novembro a 1 de abril» da tabela do anexo I ao Decreto-Lei n.º 95/2011, de 8 de agosto, onde se lê: «h) Queima em local apropriado; ou i) Transformação em estilha num destino» deve ler-se: «h) Queima em local apropriado; ou i) Transformação em estilha num destino registado podendo esta, caso tenha dimensões inferiores ou iguais a 3 cm, permanecer no local de abate; ou j) Transporte para destinos registados que garantam o seu processamento ou destruição.» na parte em que altera as alíneas da coluna «2 de abril a 31 de outubro» da tabela do anexo I ao Decreto-Lei n.º 95/2011, de 8 de agosto, onde se lê: «k) Queima imediata em local apropriado; ou» deve ler-se: «k) Queima imediata em local apropriado; ou l) Transformação imediata em estilha num destino registado podendo esta, caso tenha dimensões inferiores ou iguais a 3 cm, permanecer no local de abate; ou m) Transporte imediato para destinos registados que garantam o seu processamento ou destruição.»
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08
