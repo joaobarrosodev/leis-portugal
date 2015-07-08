@@ -64,7 +64,13 @@ v) No caso de representante legal que seja pessoa singular, o Estado onde se enc
 
 m) «Estado membro», o Estado membro da União Europeia;
 
-n) «Estado membro de acolhimento de entidades gestoras da União Europeia», qualquer Estado membro diverso do Estado membro de origem, no qual uma entidade gestora da União Europeia gere organismos de investimento alternativo da União Europeia ou comercializa unidades de participação de um organismo de investimento alternativo da União Europeia ou de um organismo de investimento alternativo de país terceiro;
+n) 'Estado membro de acolhimento de entidades gestoras da União Europeia', qualquer Estado-Membro diverso do Estado-Membro de origem, no qual uma entidade gestora da União Europeia:
+
+i) Gere organismos de investimento alternativo da União Europeia;
+
+ii) Comercializa unidades de participação de um organismo de investimento alternativo da União Europeia ou de um organismo de investimento alternativo de país terceiro; ou
+
+iii) Presta as atividades referidas no n.º 2 e na alínea b) do n.º 3 do artigo 68.º
 
 o) «Estado membro de acolhimento de entidades gestoras de países terceiros», o Estado membro diverso do Estado membro de referência, no qual uma entidade gestora de país terceiro gere organismos de investimento alternativo da União Europeia ou comercializa unidades de participação de um organismo de investimento alternativo da União Europeia ou de um organismo de investimento alternativo de país terceiro;
 
@@ -163,3 +169,5 @@ mm) «Suporte duradouro», qualquer instrumento que permita ao investidor armaze
 nn) «Valor líquido global do organismo de investimento coletivo ou de compartimento patrimonial autónomo deste», o montante correspondente ao valor total dos respetivos ativos menos o valor total dos seus passivos.
 
 2 - Todos os estabelecimentos criados em Portugal por uma entidade gestora da União Europeia são considerados uma única sucursal.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 124/2015 - Diário da República n.º 130/2015, Série I de 2015-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2015-69736205), em vigor a partir de 2015-07-08

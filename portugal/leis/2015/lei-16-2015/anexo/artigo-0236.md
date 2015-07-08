@@ -12,8 +12,10 @@ a) A CMVM e, sendo o caso, a autoridade competente do Estado membro de origem da
 
 b) O país terceiro em que o depositário está estabelecido não fazer parte da lista de Países e Territórios não Cooperantes do Grupo de Ação Financeira contra o branqueamento de capitais e o financiamento do terrorismo;
 
-c) A CMVM e, sendo o caso, a autoridade competente do Estado membro de origem da entidade gestora da União Europeia ter assinado com o país terceiro em que o depositário está estabelecido um acordo conforme com as normas do artigo 26.º do Modelo de Convenção Fiscal sobre o Rendimento e o Património da OCDE e que garanta um intercâmbio de informações eficaz em matéria fiscal, incluindo eventuais acordos fiscais multilaterais;
+c) O Estado Português e, sendo o caso, o Estado-Membro de origem da entidade gestora da União Europeia, ter assinado com o país terceiro em que o depositário está estabelecido um acordo conforme com as normas do artigo 26.º do Modelo de Convenção Fiscal sobre o Rendimento e o Património da OCDE e que garanta um intercâmbio de informações eficaz em matéria fiscal, incluindo eventuais acordos fiscais multilaterais.
 
 d) O depositário ser contratualmente responsável perante os participantes do organismo de investimento alternativo, de acordo com os n.os 1 a 4 do artigo 122.º, e concordar expressamente em cumprir o disposto no artigo 124.º
 
 3 - Recebido o processo de notificação previsto no n.º 3 do artigo anterior, para efeitos de comercialização em Portugal de organismos de investimento alternativo de país terceiro por entidade gestora da União Europeia, a CMVM, caso discorde da avaliação feita pela autoridade competente do Estado membro de origem da entidade gestora sobre a aplicação do disposto nas alíneas a), b) e d) do número anterior, pode submeter a questão à Autoridade Europeia dos Valores Mobiliários e dos Mercados tendo em vista a sua assistência na obtenção de um acordo entre as autoridades ou a adoção de uma decisão vinculativa pela mesma, nos termos do artigo 19.º do Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 124/2015 - Diário da República n.º 130/2015, Série I de 2015-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2015-69736205), em vigor a partir de 2015-07-08

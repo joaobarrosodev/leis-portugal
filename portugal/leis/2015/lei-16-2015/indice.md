@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regime Geral dos Organismos de Investimento Coletivo](anexo/anexo.md)
 
 ## Título I — Dos organismos de investimento coletivo
@@ -206,9 +208,9 @@
 
 [Artigo 78.º — Política de remuneração](anexo/artigo-0078.md)
 
-[Artigo 79.º — Avaliação e gestão de riscos](anexo/artigo-0079.md)
-
 ##### Subsecção II — Organização interna
+
+[Artigo 79.º — Avaliação e gestão de riscos](anexo/artigo-0079.md)
 
 [Artigo 80.º — Execução das operações sobre instrumentos financeiros por conta dos organismos de investimento coletivo geridos](anexo/artigo-0080.md)
 
@@ -238,13 +240,15 @@
 
 [Artigo 92.º — Benefícios a favor dos participantes](anexo/artigo-0092.md)
 
+#### Secção IV — Avaliação de ativos
+
 [Artigo 93.º — Princípios gerais](anexo/artigo-0093.md)
 
 [Artigo 94.º — Competência para a valorização](anexo/artigo-0094.md)
 
 [Artigo 95.º — Responsabilidade pela valorização](anexo/artigo-0095.md)
 
-#### Secção IV — Avaliação de ativos
+#### Secção V — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar organismos de investimento alternativo
 
 [Artigo 96.º — Pedido de autorização e elementos de conexão a Portugal](anexo/artigo-0096.md)
 
@@ -274,7 +278,7 @@
 
 [Artigo 109.º — Litígios da entidade gestora de país terceiro autorizada em Portugal](anexo/artigo-0109.md)
 
-#### Secção V — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar organismos de investimento alternativo
+#### Secção VI — Atividade na União Europeia de entidades gestoras estabelecidas em Portugal e de entidades gestoras de país terceiro autorizadas em Portugal
 
 [Artigo 110.º — Direito de exercer a atividade noutro Estado membro](anexo/artigo-0110.md)
 
@@ -284,11 +288,21 @@
 
 [Artigo 113.º — Colaboração na supervisão de entidades autorizadas em Portugal](anexo/artigo-0113.md)
 
-#### Secção VI — Atividade na União Europeia de entidades gestoras estabelecidas em Portugal e de entidades gestoras de país terceiro autorizadas em Portugal
+#### Secção VII — Atividade em Portugal de entidades gestoras autorizadas noutros Estados membros
 
 [Artigo 114.º — Direito de estabelecimento e liberdade de prestação de serviços](anexo/artigo-0114.md)
 
-#### Secção VII — Atividade em Portugal de entidades gestoras autorizadas noutros Estados membros
+[Artigo 115.º — Direito aplicável à constituição e funcionamento de organismo de investimento coletivo](anexo/artigo-0115.md)
+
+[Artigo 116.º — Instrução do pedido de gestão de organismo de investimento coletivo em valores mobiliários em Portugal](anexo/artigo-0116.md)
+
+[Artigo 117.º — Recusa de pedido de gestão de organismo de investimento coletivo em valores mobiliários em Portugal](anexo/artigo-0117.md)
+
+[Artigo 118.º — Informação para fins estatísticos](anexo/artigo-0118.md)
+
+#### Secção VIII — Atividade em Portugal com conexão a países terceiros
+
+[Artigo 119.º — Gestão de organismos de investimento alternativo de países terceiros não comercializados na União Europeia](anexo/artigo-0119.md)
 
 ### Capítulo II — Depositários
 
