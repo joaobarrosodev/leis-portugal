@@ -58,9 +58,11 @@
 
 [Artigo 21.º — Regime aplicável à promoção de actos de registo de veículos](artigo-0021.md)
 
-### Capítulo V — Penhora electrónica de automóveis
+### Capítulo V — Registos promovidos por agentes de execução
 
-[Artigo 22.º — Promoção online do registo da penhora de veículos](artigo-0022.md)
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 283/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/portaria/283-2013-499548), em vigor a partir de 2013-03-05
+
+[Artigo 22.º — Promoção online de registos por agente de execução](artigo-0022.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
