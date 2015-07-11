@@ -16,13 +16,17 @@ c) Percursos-tipo ou outras UFCD, assim como a duração semanal e total da form
 
 d) Plano de formação e custo total da formação, no caso de pretender que a formação seja desenvolvida por entidade formadora certificada;
 
-e) No caso de se pretender constituir como entidade enquadradora da formação prática em contexto de trabalho, deve sinalizar tal facto e referir as áreas nas quais pode assumir esta função.
+e) Indicação do tutor que irá assegurar o acompanhamento dos formandos na formação prática em contexto de trabalho, de acordo com o regulamento específico previsto no n.º 2 do artigo 19.º;
+
+f) No caso de se pretender constituir como entidade enquadradora da formação prática em contexto de trabalho, deve sinalizar tal facto e referir as áreas nas quais pode assumir esta função.
 
 As candidaturas são analisadas e classificadas pelo IEFP,I.P., através da Delegação Regional do Algarve, de acordo com as características dos trabalhadores a abranger, priorizando os trabalhadores com menos qualificações ou remunerações mais baixas.
 
 3 - A decisão sobre a candidatura apresentada é proferida pelo delegado regional do Algarve no prazo máximo de 15 dias consecutivos a contar da data da apresentação daquela.
 
 4 - Após a aprovação da candidatura, é assinado o termo de aceitação pela entidade empregadora, nos termos do regulamento específico previsto no n.º 2 do artigo 19.º
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 200/2015 - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/200-2015-69782193), em vigor a partir de 2015-07-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 136-A/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-a-2014-25345133), em vigor a partir de 2014-07-04
 

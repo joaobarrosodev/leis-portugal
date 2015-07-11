@@ -1,8 +1,10 @@
 ###### Artigo 3.º — Destinatários
 
-1 - São destinatários do Programa os trabalhadores dos empregadores candidatos, que se encontrem vinculados através de contrato de trabalho a termo certo ou a termo incerto, cujo prazo de duração termine entre 1 de setembro e 30 de novembro de 2014.
+1 - São destinatários do Programa os trabalhadores dos empregadores candidatos, que se encontrem vinculados através de contrato de trabalho a termo certo ou a termo incerto, cujo prazo de duração termine entre 1 de setembro e 30 de novembro de 2015.
 
 2 - Os trabalhadores mencionados no número anterior apenas podem beneficiar deste Programa uma única vez.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 200/2015 - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/200-2015-69782193), em vigor a partir de 2015-07-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 136-A/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-a-2014-25345133), em vigor a partir de 2014-07-04
 

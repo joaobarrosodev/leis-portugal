@@ -48,7 +48,7 @@
 
 ### Capítulo IV — Disposições finais
 
-[Artigo 19.º — Acompanhamento e regulamentação do Programa](artigo-0019.md)
+[Artigo 19.º — Acompanhamento, regulamentação e avaliação](artigo-0019.md)
 
 [Artigo 20.º — Vigência](artigo-0020.md)
 
