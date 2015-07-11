@@ -13,3 +13,7 @@ d) Secção S, classe 9602 - Atividades de salões de cabeleireiro e institutos 
 2 - O valor do incentivo, calculado nos termos do presente artigo, pode ser atribuído à mesma igreja ou comunidade religiosa radicada em Portugal, à mesma pessoa coletiva de utilidade pública de fins de beneficência, de assistência ou humanitários, ou à mesma instituição particular de solidariedade social, constante da lista oficial de instituições, escolhida pelo sujeito passivo para receber a consignação de quota do IRS prevista na Lei da Liberdade Religiosa, aprovada pela Lei n.º 16/2001, de 22 de junho.
 
 3 - Os n.os 2 a 8 do artigo 78.º-B são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo.
+
+4 - Nas atividades previstas no n.º 1 consideram-se abrangidas as atividades equivalentes previstas na tabela a que se refere o artigo 151.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/67-2015-69727378), em vigor a partir de 2015-07-11, produz efeitos a partir de 2015-01-01

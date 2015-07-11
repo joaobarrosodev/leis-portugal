@@ -10,9 +10,13 @@ ii) Secção G, classe 47730 - Comércio a retalho de produtos farmacêuticos, e
 
 iii) Secção G, classe 47740 - Comércio a retalho de produtos médicos e ortopédicos, em estabelecimentos especializados;
 
+iv) Secção G, Classe 47782 - Comércio a retalho de material ótico em estabelecimentos especializados;
+
 b) Que correspondam a prémios de seguros ou contribuições pagas a associações mutualistas ou a instituições sem fins lucrativos que tenham por objeto a prestação de cuidados de saúde que, em qualquer dos casos, cubram exclusivamente os riscos de saúde relativamente ao sujeito passivo ou aos seus dependentes, pagos por aquele ou por terceiros, desde que, neste caso, tenham sido comprovadamente tributados como rendimento do sujeito passivo;
 
 c) Que tenham sido objeto de comunicação nos termos dos n.os 2 e 5.
+
+d) Que conste de faturas que titulem prestações de serviços e aquisições de bens, tributados à taxa normal de IVA, comunicadas à Autoridade Tributária e Aduaneira nos termos do Decreto-Lei n.º 197/2012, de 24 de agosto, ou emitidas no Portal das Finanças, nos termos da Portaria n.º 426-B/2012, de 28 de dezembro, pelos emitentes que estejam enquadrados nos setores de atividade referidos na alínea a), desde que devidamente justificados através de receita médica.
 
 2 - Os estabelecimentos públicos de saúde são obrigados a comunicar à Autoridade Tributária e Aduaneira, através de modelo a aprovar por portaria do membro do Governo responsável pela área das finanças, o valor das taxas moderadoras pagas pelos sujeitos passivos, cujos montantes são considerados para efeitos da dedução à coleta prevista no número anterior.
 
@@ -23,3 +27,9 @@ c) Que tenham sido objeto de comunicação nos termos dos n.os 2 e 5.
 5 - Caso as despesas de saúde tenham sido realizadas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, neste último caso desde que exista intercâmbio de informações em matéria fiscal, pode o sujeito passivo comunicá-las através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte.
 
 6 - A dedução prevista no n.º 1 não abrange a parte das despesas no mesmo referida que tenha sido comparticipada por seguradoras, associações mutualistas ou instituições sem fins lucrativos que tenham por objeto a prestação de cuidados de saúde.
+
+7 - Para efeitos do disposto na alínea d) do n.º 1 os sujeitos passivos estão obrigados a indicar no Portal das Finanças quais as faturas que titulam aquisições devidamente justificadas através de receita médica.
+
+8 - Nas atividades previstas na alínea a) do n.º 1 consideram-se abrangidas as atividades equivalentes previstas na tabela a que se refere o artigo 151.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/67-2015-69727378), em vigor a partir de 2015-07-11, produz efeitos a partir de 2015-01-01

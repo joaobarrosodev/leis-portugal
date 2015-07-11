@@ -58,6 +58,8 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Código do Imposto sobre o Rendimento das Pessoas Singulares](anexo/anexo.md)
 
 ### Capítulo I — Incidência
