@@ -18,13 +18,15 @@
 
 [Artigo 8.º — Sanções acessórias](artigo-0008.md)
 
-[Artigo 9.º — Levantamento, instrução e decisão das contra-ordenações](artigo-0009.md)
+[Artigo 9.º — Instrução e decisão dos processos de contraordenação](artigo-0009.md)
 
-[Artigo 10.º — Afectação do produto das coimas](artigo-0010.md)
+[Artigo 10.º — Destino das coimas](artigo-0010.md)
 
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
 
 [Artigo 12.º — Norma transitória](artigo-0012.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Denominações, descrições e definições dos produtos](anexo-i/anexo.md)
 

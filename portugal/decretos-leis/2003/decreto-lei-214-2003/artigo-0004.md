@@ -24,10 +24,14 @@ c) A critérios de qualidade específicos.
 
 8 - Caso o mel seja originário de um ou vários Estados membros ou países terceiros, a indicação a que se refere o número anterior pode ser substituída por uma das seguintes indicações, consoante o caso:
 
-a) «Mistura de méis CE»;
+a) 'Mistura de méis UE';
 
-b) «Mistura de méis não CE»;
+b) 'Mistura de méis não UE';
 
-c) «Mistura de méis CE e não CE».
+c) 'Mistura de méis UE e não UE'.
 
 9 - As indicações a que se referem os n.os 7 e 8 são consideradas menções obrigatórias de rotulagem, nos termos da legislação em vigor.
+
+10 - O pólen, sendo um componente natural específico do mel, não deve ser considerado um ingrediente, na aceção da alínea f) do n.º 2 do artigo 2.º do Regulamento (UE) n.º 1169/2011, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, dos produtos referidos no anexo I.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2015 - Diário da República n.º 130/2015, Série I de 2015-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2015-69736207), em vigor a partir de 2015-07-12

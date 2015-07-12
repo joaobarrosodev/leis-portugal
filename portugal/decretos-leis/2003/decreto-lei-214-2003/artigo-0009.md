@@ -1,7 +1,7 @@
-###### Artigo 9.º — Levantamento, instrução e decisão das contra-ordenações
+###### Artigo 9.º — Instrução e decisão dos processos de contraordenação
 
-1 - O levantamento dos autos de contra-ordenação compete à DGFCQA, assim como às autoridades policiais e fiscalizadoras.
+1 - A entidade que levantar o auto de notícia remete o mesmo à ASAE para instrução do competente processo.
 
-2 - A instrução dos processos de contra-ordenação compete à entidade que levantar o auto de notícia ou, caso esta não tenha competência para o efeito, à DGFCQA.
+2 - A aplicação das coimas e sanções acessórias compete ao Inspetor-Geral da ASAE.
 
-3 - A aplicação de coimas e sanções acessórias compete ao director-geral de Fiscalização e Controlo da Qualidade Alimentar.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2015 - Diário da República n.º 130/2015, Série I de 2015-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2015-69736207), em vigor a partir de 2015-07-12
