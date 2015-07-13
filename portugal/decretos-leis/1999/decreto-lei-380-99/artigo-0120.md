@@ -7,3 +7,5 @@
 3 - As unidades de execução podem corresponder a uma unidade operativa de planeamento e gestão, à área abrangida por um plano de pormenor ou a parte desta.
 
 4 - Na falta de plano de pormenor aplicável à área abrangida pela unidade de execução, deve a câmara municipal promover, previamente à aprovação, um período de discussão pública em termos análogos aos previstos para o plano de pormenor.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

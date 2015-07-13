@@ -9,3 +9,5 @@ a) À localização dos espaços industriais, compatibilizando a racionalidade e
 b) À estratégia de localização, instalação e desenvolvimento de espaços turísticos comerciais e de serviços, compatibilizando o equilíbrio urbano e a qualidade ambiental com a criação de oportunidades de emprego e a equilibrada distribuição de usos e funções no território.
 
 3 - Os planos municipais de ordenamento do território estabelecerão, no quadro definido pelos instrumentos de gestão territorial cuja eficácia condicione o respectivo conteúdo, os parâmetros de ocupação e de utilização do solo, para os fins relativos à localização e distribuição das actividades económicas.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

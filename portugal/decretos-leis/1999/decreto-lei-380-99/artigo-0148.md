@@ -12,7 +12,7 @@ c) A resolução do Conselho de Ministros que aprova o plano regional de ordenam
 
 d) (Revogada.)
 
-e) A resolução do Conselho de Ministros ou, quando for o caso, o decreto-lei ou o decreto regulamentar que aprova o plano sectorial, incluindo os elementos referidos no n.º 1 do artigo 37.º;
+e) A resolução do Conselho de Ministros ou, quando for o caso, o acto que, nos termos da lei, aprova o plano sectorial, incluindo os elementos referidos no n.º 1 do artigo 37.º;
 
 f) A resolução do Conselho de Ministros que ratifica o plano director municipal, incluindo o regulamento, a planta de ordenamento e a planta de condicionantes;
 
@@ -22,7 +22,7 @@ h) A resolução do Conselho de Ministros que aprova as medidas preventivas, inc
 
 i) A resolução do Conselho de Ministros que suspende o plano regional de ordenamento do território, o plano sectorial de ordenamento do território e o plano especial de ordenamento do território;
 
-j) (Revogada.)
+j) A resolução do Conselho de Ministros que ratifica a suspensão do plano municipal de ordenamento do território, incluindo o respectivo texto das medidas preventivas e a planta de delimitação.
 
 3 - No caso da ratificação prevista na alínea f) do número anterior ser parcial, devem ser identificadas no regulamento publicado as disposições não ratificadas.
 
@@ -39,6 +39,26 @@ d) A deliberação municipal que aprova o plano municipal de ordenamento do terr
 e) A deliberação municipal que aprova as medidas preventivas, incluindo o respectivo texto e a planta de delimitação, bem como a deliberação municipal que aprova a prorrogação do prazo de vigência das medidas preventivas;
 
 f) A deliberação municipal que suspende o plano municipal de ordenamento do território, incluindo o texto das medidas preventivas respectivas e a planta de delimitação.
+
+5 - As alterações aos instrumentos de gestão territorial que incidam sobre as respectivas plantas e peças gráficas determinam a publicação integral das mesmas ou, quando for o caso, da folha ou folhas alteradas.
+
+6 - A publicação das plantas e demais peças gráficas referentes aos instrumentos de gestão territorial previstos nos n.os 2 e 4, bem como das suas alterações, é efectuada mediante ligação automática do local da publicação dos actos a que se referem no sítio da Internet do Diário da República ao local da sua publicação no Sistema Nacional de Informação Territorial (SNIT).
+
+7 - Compete à DGOTDU assegurar a criação e funcionamento da plataforma informática que garanta a permanente acessibilidade e legibilidade no SNIT das plantas e peças gráficas referidas no n.º 6, devendo assegurar que:
+
+a) As plantas e peças gráficas não são alteradas;
+
+b) Sempre que se proceda a alterações, revisões, adaptações ou rectificações das plantas e peças gráficas referidas no n.º 6, é disponibilizada nova versão integral das mesmas.
+
+8 - O envio dos instrumentos de gestão territorial para publicação no Diário da República é efectuado por via electrónica e através de uma plataforma informática, nos termos de portaria conjunta do membro do Governo responsável pela área do ordenamento do território e do membro do Governo com superintendência sobre a actividade da Imprensa Nacional-Casa da Moeda, S. A., relacionada com a edição do Diário da República.
+
+> Nota: [Artigo 2.º, Decreto-Lei n.º 181/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006) As alterações introduzidas à alínea j) do n.º 2 do presente artigo pelo Decreto-Lei n.º 181/2009, de 7 de agosto, produzem efeitos de 24 de setembro de 2007 a 25 de fevereiro de 2009.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), produz efeitos a partir de 2011-07-01
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 181/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006), produz efeitos a partir de 2007-09-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 46/2009 - Diário da República n.º 36/2009, Série I de 2009-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), em vigor a partir de 2009-02-25
 

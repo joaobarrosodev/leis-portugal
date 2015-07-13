@@ -15,3 +15,5 @@ c) As propostas do Governo para a cooperação neste domínio com as autarquias 
 d) As condições de realização dos programas de acção territorial previstos no artigo 17.º da lei de bases da política de ordenamento do território e de urbanismo;
 
 e) A identificação dos meios de financiamento das acções propostas.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

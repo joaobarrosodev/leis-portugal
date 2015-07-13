@@ -9,3 +9,5 @@
 4 - No caso previsto no n.º 2, o direito de preferência só pode ser exercido se o valor do terreno ou dos edifícios, de acordo com a avaliação efectuada por perito da lista oficial de escolha do preferente, for inferior em, pelo menos, 20% ao preço convencionado.
 
 5 - O preferente pode desistir da aquisição mediante notificação às partes.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

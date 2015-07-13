@@ -13,3 +13,5 @@ c) Os terrenos destinados a construção adjacentes a vias públicas de aglomera
 d) Os prédios urbanos que devam ser reconstruídos ou remodelados, em razão das suas pequenas dimensões, posição fora do alinhamento ou más condições de salubridade, segurança ou estética, quando o ou os proprietários não derem cumprimento, sem motivo legítimo, no prazo de 18 meses, à notificação que, para esse fim, lhes for feita, sem prejuízo do disposto no artigo seguinte.
 
 3 - Os prazos a que se referem as alíneas b), c) e d) do n.º 2 referem-se ao início das obras.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

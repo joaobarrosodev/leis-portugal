@@ -21,3 +21,5 @@ a) O programa nacional da política de ordenamento do território, os planos reg
 b) Os planos municipais de ordenamento do território estabelecerão, no quadro definido pelos instrumentos de gestão territorial cuja eficácia condicione o respectivo conteúdo, os parâmetros de ocupação e de utilização do solo adequados à salvaguarda e valorização dos recursos e valores naturais;
 
 c) Os planos especiais de ordenamento do território estabelecerão usos preferenciais, condicionados e interditos, determinados por critérios de conservação da natureza e da biodiversidade, por forma a compatibilizá-la com a fruição pelas populações.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

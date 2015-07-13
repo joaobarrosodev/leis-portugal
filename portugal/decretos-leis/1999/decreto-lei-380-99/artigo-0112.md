@@ -28,4 +28,6 @@ e) Cessar o interesse na salvaguarda das situações excepcionais de reconhecido
 
 9 - A prorrogação das medidas preventivas segue o procedimento previsto no presente decreto-lei para o seu estabelecimento.
 
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 46/2009 - Diário da República n.º 36/2009, Série I de 2009-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), em vigor a partir de 2009-02-25

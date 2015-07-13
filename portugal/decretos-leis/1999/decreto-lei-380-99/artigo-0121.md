@@ -9,3 +9,5 @@ a) Definindo as prioridades de actuação na execução do plano director munici
 b) Programando as operações de reabilitação, reconversão, consolidação e extensão urbana a realizar nas unidades operativas de planeamento e gestão;
 
 c) Definindo a estratégia de intervenção municipal nas áreas de edificação dispersa e no espaço rural.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

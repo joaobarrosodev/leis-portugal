@@ -15,3 +15,5 @@ e) Racionalizar o povoamento, a implantação de equipamentos estruturantes e a 
 f) Estabelecer os parâmetros de acesso às funções urbanas e às formas de mobilidade;
 
 g) Definir os princípios orientadores da disciplina de ocupação do território.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

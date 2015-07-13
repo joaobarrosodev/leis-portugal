@@ -7,3 +7,5 @@
 a) Contrato de urbanização, entre os proprietários ou os promotores da intervenção urbanística, na sequência da iniciativa municipal;
 
 b) Contrato de urbanização entre o município, os proprietários ou os promotores da intervenção urbanística e, eventualmente, outras entidades interessadas na execução do plano.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

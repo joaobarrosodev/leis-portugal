@@ -10,7 +10,7 @@
 
 a) Operações de loteamento e obras de urbanização, de construção, de ampliação, de alteração e de reconstrução, com excepção das que estejam isentas de procedimento de licenciamento ou comunicação prévia;
 
-b) (Revogada.)
+b) Obras de construção civil, ampliação, alteração e reconstrução, com excepção das que estejam isentas de procedimento de licenciamento ou comunicação prévia;
 
 c) Trabalhos de remodelação de terrenos;
 
@@ -27,6 +27,12 @@ e) Derrube de árvores em maciço ou destruição do solo vivo e do coberto vege
 8 - Quando as medidas preventivas envolvam a sujeição a parecer vinculativo, o órgão competente para o seu estabelecimento determinará quais as entidades a consultar.
 
 9 - Para salvaguardar situações excepcionais de reconhecido interesse nacional ou regional e garantir a elaboração dos planos especiais de ordenamento do território, o Governo pode estabelecer medidas preventivas e zonas de defesa e controlo urbano nos termos definidos na Lei dos Solos.
+
+> Nota: [Artigo 2.º, Decreto-Lei n.º 181/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006) As alterações introduzidas à alínea b) do n.º 4 do presente artigo pelo Decreto-Lei n.º 181/2009, de 7 de agosto, produzem efeitos de 24 de setembro de 2007 a 25 de fevereiro de 2009.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 181/2009 - Diário da República n.º 152/2009, Série I de 2009-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006), produz efeitos a partir de 2007-09-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 46/2009 - Diário da República n.º 36/2009, Série I de 2009-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), em vigor a partir de 2009-02-25
 
