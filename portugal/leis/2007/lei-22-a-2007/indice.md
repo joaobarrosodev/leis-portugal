@@ -168,6 +168,8 @@
 
 ##### Subsecção II — Pessoas com deficiência
 
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 68/2015 - Diário da República n.º 131/2015, Série I de 2015-07-08](https://diariodarepublica.pt/dr/detalhe/lei/68-2015-69736257), em vigor a partir de 2015-07-13, produz efeitos a partir de 2016-01-01
+
 [Artigo 54.º — Conteúdo da isenção](anexo-i/artigo-0054.md)
 
 [Artigo 55.º — Condições relativas ao sujeito passivo](anexo-i/artigo-0055.md)
@@ -175,6 +177,14 @@
 [Artigo 56.º — Instrução do pedido](anexo-i/artigo-0056.md)
 
 [Artigo 57.º — Condução do automóvel](anexo-i/artigo-0057.md)
+
+##### Subsecção II-A — Famílias numerosas
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 68/2015 - Diário da República n.º 131/2015, Série I de 2015-07-08](https://diariodarepublica.pt/dr/detalhe/lei/68-2015-69736257), em vigor a partir de 2015-07-13, produz efeitos a partir de 2016-01-01
+
+[Artigo 57.º-A — Conteúdo da isenção](anexo-i/artigo-0057-a.md)
+
+[Artigo 57.º-B — Condições relativas aos agregados familiares](anexo-i/artigo-0057-b.md)
 
 ##### Subsecção III — Transferência de residência
 

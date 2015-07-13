@@ -1,10 +1,12 @@
 ###### Artigo 52.º — Instituições particulares de solidariedade social
 
-1 - Estão isentos do imposto os veículos para transporte coletivo dos utentes com lotação de nove lugares, incluindo o do condutor, adquiridos a título gratuito ou oneroso, por instituições particulares de solidariedade social que se destinem ao transporte em atividades de interesse público e que se mostrem adequados à sua natureza e finalidades.
+1 - Estão isentos do imposto os veículos para transporte coletivo dos utentes com lotação de nove lugares, incluindo o do condutor, adquiridos a título gratuito ou oneroso, por instituições particulares de solidariedade social que se destinem ao transporte em atividades de interesse público e que se mostrem adequados à sua natureza e finalidades, desde que, em qualquer caso, possuam um nível de emissão de CO(índice 2) até 180 g/km.
 
 2 - O reconhecimento da isenção prevista no presente artigo depende de pedido dirigido à Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, anterior ou concomitante à apresentação do pedido de introdução no consumo, instruído com documento comprovativo actualizado do estatuto jurídico da instituição e documento comprovativo da aquisição.
 
 3 - Os veículos devem ostentar dizeres identificadores da entidade beneficiária, inscritos de forma permanente nas partes laterais e posterior, em dimensão não inferior à da matrícula, considerando-se, de outro modo, haver introdução ilegal no consumo.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 198.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
