@@ -20,6 +20,8 @@ b) Contratos de duração anual e contratos de duração temporária.
 
 6 - Para efeitos do disposto no presente diploma considera-se horário anual, aquele que corresponde ao intervalo entre o último dia estabelecido pelo calendário escolar para o início das aulas e 31 de agosto do mesmo ano escolar.
 
-7 - Os candidatos que reúnam as condições de renovação de contrato nos termos do artigo 42.º do presente diploma têm de manifestar, obrigatoriamente, como primeira preferência a escola do grupo de recrutamento a que se encontram vinculados no último contrato, ou a escola do grupo de recrutamento a que respeita o exercício de funções no ano escolar anterior a que se reporta o concurso, desde que titulares de habilitação profissional para o mesmo, sem prejuízo da indicação das demais preferências, que serão observadas caso se verifique a situação prevista no n.º 6 do artigo 42.º
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2015/M - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2015-69782195), em vigor a partir de 2015-07-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

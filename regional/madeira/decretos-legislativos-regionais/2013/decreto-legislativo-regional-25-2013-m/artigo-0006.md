@@ -26,16 +26,18 @@ g) Manifestação da intenção de continuar em concurso para efeitos de contrat
 
 6 - O tempo de serviço é contado até ao dia 31 de agosto imediatamente anterior à data de abertura do concurso, devendo ser apurado de acordo com:
 
-a) O registo biográfico do candidato, confirmado pela Direção Regional dos Recursos Humanos e da Administração Educativa, pelo órgão de administração e gestão do estabelecimento dos 2.º e 3.º ciclos do ensino básico e do ensino secundário e pelo delegado escolar nos estabelecimentos de educação e do 1.º ciclo do ensino básico onde o candidato exerce funções, tendo em consideração a última lista de antiguidade publicitada;
+a) O registo biográfico do candidato, confirmado pela Direção Regional dos Recursos Humanos e da Administração Educativa, pelo órgão de administração e gestão do estabelecimento dos 2.º e 3.º ciclos de ensino básico e do ensino secundário e pelo delegado escolar nos estabelecimentos de educação e do 1.º ciclo do ensino básico onde o candidato exerce funções;
 
 b) O disposto no Decreto Legislativo Regional n.º 15/2011/M, de 10 de agosto, para os candidatos provenientes do ensino privado;
 
 c) A apresentação da fotocópia simples da declaração emitida onde o serviço foi prestado, ou pelo serviço com competência para o certificar, para os candidatos com tempo de serviço docente, prestado até 31 de agosto do ano imediatamente anterior à data de abertura do concurso, relevante para efeitos de graduação e que não possa ser apurado através de registo biográfico.
 
-7 - Os candidatos ao concurso externo que se encontrem a completar um dos limites previstos no n.º 2 do artigo 42.º, para efeitos de candidatura, o tempo de serviço é contado até ao dia 31 de agosto desse ano.
+7 - Os candidatos ao concurso externo que se encontrem a completar o limite previsto no n.º 2 do artigo 42.º, para efeitos de candidatura, o tempo de serviço é contado até ao dia 31 de agosto desse ano.
 
-8 - No caso dos candidatos referidos no número anterior não completarem os limites previstos no n.º 2 do artigo 42.º, a candidatura ao concurso externo é nula, mantendo-se a candidatura apresentada para efeitos da 2.ª prioridade do concurso externo e do concurso para satisfação de necessidades temporárias, nos termos do n.º 6 do artigo 4.º
+8 - No caso de os candidatos referidos no número anterior não completarem o limite previsto no n.º 2 do artigo 42.º, a candidatura ao concurso externo é nula, mantendo-se a candidatura apresentada para efeitos da 2.ª prioridade do concurso externo e do concurso para satisfação de necessidades temporárias, nos termos do n.º 6 do artigo 4.º
 
 9 - A falta de habilitação determina a nulidade da colocação e da subsequente relação jurídica de emprego, a declarar pelo diretor regional dos Recursos Humanos e da Administração Educativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2015/M - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2015-69782195), em vigor a partir de 2015-07-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

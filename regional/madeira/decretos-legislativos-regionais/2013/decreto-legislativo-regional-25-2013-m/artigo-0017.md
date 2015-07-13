@@ -10,6 +10,8 @@
 
 5 - Os candidatos cujas reclamações forem indeferidas são notificados de tal facto no prazo de 30 dias úteis a contar do termo do prazo para apresentação das reclamações.
 
-6 - As reclamações dos candidatos que não forem notificados nos termos do número anterior consideram-se deferidas.
+6 - (Revogado.)
 
 7 - São admitidas desistências totais e parciais do concurso, por via eletrónica até ao termo do prazo para as reclamações, não sendo, porém, admitidas quaisquer alterações às preferências inicialmente manifestadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2015/M - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2015-69782195), em vigor a partir de 2015-07-13

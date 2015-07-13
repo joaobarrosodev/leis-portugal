@@ -10,10 +10,10 @@
 
 5 - Para efeitos de contratação inicial, são ordenados após as prioridades definidas no artigo 9.º, os indivíduos que no ano letivo anterior àquele a que respeita o concurso tenham adquirido habilitação profissional, após a publicação do aviso de abertura dos concursos, os quais formalizam a respetiva candidatura nos termos estabelecidos no aviso de abertura.
 
-6 - Os candidatos não colocados no concurso externo e os opositores à contratação inicial são ordenados de acordo com as seguintes prioridades:
+6 - Os candidatos não colocados no concurso externo e os opositores à contratação inicial são ordenados de acordo com a seguinte prioridade:
 
-a) 1.ª prioridade - docentes que reúnam as condições de renovação de contrato nos termos do artigo 42.º;
+Prioridade Única - Indivíduos qualificados profissionalmente para o grupo de recrutamento a que se candidatam.
 
-b) 2.ª prioridade - indivíduos qualificados profissionalmente para o grupo de recrutamento a que se candidatam.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2015/M - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2015-69782195), em vigor a partir de 2015-07-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

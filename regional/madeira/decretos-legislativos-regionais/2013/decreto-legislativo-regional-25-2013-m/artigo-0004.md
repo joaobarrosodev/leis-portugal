@@ -14,12 +14,14 @@ c) Concursos para a satisfação de necessidades temporárias.
 
 4 - O concurso externo destina-se ao recrutamento de candidatos que preenchendo os requisitos previstos no artigo 25.º do Estatuto, pretendam ingressar na carreira.
 
-5 - O ingresso na carreira é feito através do preenchimento de vagas nos quadros de zona pedagógica.
+5 - O ingresso na carreira é feito através do preenchimento de vagas nos mapas de escola, quadros de zona pedagógica e quadro de vinculação da Região Autónoma da Madeira.
 
 6 - Os concursos para a satisfação de necessidades temporárias visam suprir necessidades que não sejam satisfeitas pelos concursos interno e externo ou que ocorram no intervalo da sua abertura.
 
 7 - A satisfação de necessidades temporárias é assegurada pela colocação de docentes de carreira candidatos à mobilidade interna e pela contratação a termo resolutivo.
 
 8 - A satisfação de necessidades temporárias é assegurada pelos concursos de contratação inicial, de reserva de recrutamento e de contratação por oferta pública de emprego, com celebração de contrato de trabalho a termo resolutivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2015/M - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2015-69782195), em vigor a partir de 2015-07-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28
