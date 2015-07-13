@@ -25,3 +25,5 @@ i) Promover ações de sensibilização das populações quanto ao interesse e a
 3 - A Comissão Nacional da REN elabora, de dois em dois anos, um relatório de avaliação da REN.
 
 4 - As competências referidas nas alíneas g), h) e i) do n.º 2 podem ser objeto de delegação no secretariado técnico da REN.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13

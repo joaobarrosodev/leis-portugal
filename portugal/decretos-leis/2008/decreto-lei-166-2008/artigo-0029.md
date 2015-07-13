@@ -37,3 +37,5 @@ o) Por duas personalidades de reconhecido mérito nos domínios da economia.
 4 - O mandato dos membros da Comissão Nacional da REN é de três anos.
 
 5 - Sempre que a matéria em discussão na Comissão tenha incidência em atribuições de ministérios nela não representados, deve ser solicitada a participação de representantes desses ministérios na reunião.
+
+> Revogado pelo/a Artigo 205.º do/a [Decreto-Lei n.º 80/2015 - Diário da República n.º 93/2015, Série I de 2015-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), em vigor a partir de 2015-07-13
