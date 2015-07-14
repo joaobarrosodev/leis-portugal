@@ -8,6 +8,14 @@ b) Analisar as questões relacionadas com a participação cívica e a integraç
 
 c) Apreciar projectos de diplomas de carácter sectorial, na parte respeitante às questões de juventude.
 
+d) Identificar áreas de intervenção prioritária no domínio da juventude, no âmbito do Livro Branco da Juventude;
+
+e) Identificar as áreas de intervenção no âmbito das estratégias europeias acordadas pelos Estados-Membros da União Europeia para cada decénio;
+
+f) Estabelecer processos de diálogo estruturado.
+
 2 - A ordem de trabalhos de cada reunião é fixada pelo presidente depois de ouvidos os membros do CCJ.
 
-3 - As matérias discutidas no CCJ são objecto de elaboração de uma acta, contendo obrigatoriamente os pareceres emitidos por escrito pelos seus membros, não havendo lugar a votações.
+3 - As matérias discutidas no CCJ são objeto de elaboração de uma ata, contendo obrigatoriamente os pareceres emitidos por escrito pelos seus membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 129/2015 - Diário da República n.º 132/2015, Série I de 2015-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2015-69773245), em vigor a partir de 2015-07-14
