@@ -66,6 +66,8 @@
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 10.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que refere o n.º 2 do artigo 12.º)](anexo-ii/anexo.md)

@@ -6,8 +6,10 @@
 
 3 - Quando as contraordenações referidas no número anterior ocorram em áreas afetas às administrações portuárias, a instrução dos processos e aplicação das coimas e respetivas sanções acessórias compete igualmente às entidades competentes em razão da área de jurisdição em causa.
 
-4 - Quando esteja em causa a contraordenação prevista na alínea e) do n.º 1 do artigo 19.º, a instrução dos processos e a aplicação das coimas compete à APA, I. P.
+4 - A instrução dos processos e a aplicação das coimas relativamente às contraordenações previstas na alínea e) do n.º 1 do artigo 19.º, e a aplicação das respetivas sanções acessórias, são da competência dos órgãos locais da Autoridade Marítima Nacional.
 
 5 - Quando a entidade autuante não tenha competência para instruir o processo, o mesmo deve ser remetido para a entidade competente nos termos dos números anteriores.
 
 6 - O processo das contraordenações previstas no presente diploma segue o regime estabelecido na parte ii da lei-quadro das contraordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, revista e republicada pela Lei n.º 89/2009, de 31 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 132/2015 - Diário da República n.º 132/2015, Série I de 2015-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2015-69773249), em vigor a partir de 2015-07-14
