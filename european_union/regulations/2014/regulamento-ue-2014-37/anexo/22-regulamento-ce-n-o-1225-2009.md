@@ -114,7 +114,7 @@ b) No n.º 5, o primeiro período passa a ter a seguinte redação:
 
 11) O artigo 15.º passa a ter a seguinte redação:
 
-1. A Comissão é assistida por um comité. Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^59^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0082)).
+1. A Comissão é assistida por um comité. Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^45^](http://publications.europa.eu/resource/cellar/a639f781-7bb5-4beb-ad87-2d83a37c4e32.0016.02/DOC_1#E0082)).
 
 2. Caso se faça referência ao presente número, aplica-se o artigo 4.º do Regulamento (UE) n.º 182/2011.
 

@@ -16,7 +16,7 @@ Por conseguinte, o Regulamento (CE) n.º 2271/96 é alterado do seguinte modo:
 
 3) O artigo 8.º passa a ter a seguinte redação:
 
-1. Para efeitos da aplicação do artigo 7.º, alínea b), a Comissão é assistida pelo Comité "Legislação Extraterritorial". Os referidos atos de execução são adotados pelo procedimento de exame referido no n.º 2 do presente artigo. Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^36^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0039)).
+1. Para efeitos da aplicação do artigo 7.º, alínea b), a Comissão é assistida pelo Comité "Legislação Extraterritorial". Os referidos atos de execução são adotados pelo procedimento de exame referido no n.º 2 do presente artigo. Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/a639f781-7bb5-4beb-ad87-2d83a37c4e32.0016.02/DOC_1#E0039)).
 
 2. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 

@@ -24,7 +24,7 @@ A Comissão informa os Estados-Membros caso decida que a queixa não contém ele
 
 3) O artigo 7.º passa a ter a seguinte redação:
 
-a) A Comissão é assistida pelo comité "Entraves ao Comércio", a seguir designado por "comité". Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0035)).
+a) A Comissão é assistida pelo comité "Entraves ao Comércio", a seguir designado por "comité". Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/a639f781-7bb5-4beb-ad87-2d83a37c4e32.0016.02/DOC_1#E0035)).
 
 b) Caso se faça referência ao presente ponto, aplica-se o artigo 4.º do Regulamento (UE) n.º 182/2011.
 
@@ -70,6 +70,6 @@ A Comissão informa os Estados-Membros de que decidiu iniciar, tramitar ou encer
 
 8) É inserido o seguinte artigo:
 
-A Comissão inclui informações sobre a aplicação do presente regulamento no seu relatório anual sobre a aplicação e execução de medidas de defesa comercial que apresenta ao Parlamento Europeu e ao Conselho nos termos do artigo 22.º-A do Regulamento (CE) n.º 1225/2009 do Conselho ([^33^](http://publications.europa.eu/resource/cellar/705784e9-4163-4141-affd-25dfcc80bc9e.0016.02/DOC_1#E0036)).
+A Comissão inclui informações sobre a aplicação do presente regulamento no seu relatório anual sobre a aplicação e execução de medidas de defesa comercial que apresenta ao Parlamento Europeu e ao Conselho nos termos do artigo 22.º-A do Regulamento (CE) n.º 1225/2009 do Conselho ([^30^](http://publications.europa.eu/resource/cellar/a639f781-7bb5-4beb-ad87-2d83a37c4e32.0016.02/DOC_1#E0036)).
 
 9) É suprimido o artigo 14.º.
