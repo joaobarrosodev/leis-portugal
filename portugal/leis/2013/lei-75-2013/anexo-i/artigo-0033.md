@@ -42,7 +42,7 @@ s) Deliberar sobre a constituição e participação nas associações previstas
 
 t) Assegurar, incluindo a possibilidade de constituição de parcerias, o levantamento, classificação, administração, manutenção, recuperação e divulgação do património natural, cultural, paisagístico e urbanístico do município, incluindo a construção de monumentos de interesse municipal;
 
-u) Apoiar atividades de natureza social, cultural, educativa, desportiva, recreativa ou outra de interesse para o município, incluindo aquelas que contribuam para a promoção da saúde e prevenção das doenças;
+u) Promover a oferta de cursos de ensino e formação profissional dual, no âmbito do ensino não superior, e apoiar atividades de natureza social, cultural, educativa, desportiva, recreativa ou outra de interesse para o município, incluindo aquelas que contribuam para a promoção da saúde e prevenção das doenças;
 
 v) Participar na prestação de serviços e prestar apoio a pessoas em situação de vulnerabilidade, em parceria com as entidades competentes da administração central e com instituições particulares de solidariedade social, nas condições constantes de regulamento municipal;
 
@@ -113,5 +113,7 @@ bbb) Assegurar o apoio adequado ao exercício de competências por parte do Esta
 ccc) Apresentar propostas à assembleia municipal sobre matérias da competência desta.
 
 2 - A alienação de bens e valores artísticos do património do município é objeto de legislação especial.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17
 
 > Retificado pelo/a [Declaração de Retificação n.º 46-C/2013 - Diário da República n.º 212/2013, 2º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-c-2013-263234)
