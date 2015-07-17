@@ -18,7 +18,9 @@
 
 [Artigo 6.º — Cedências e parâmetros urbanísticos](artigo-0006.md)
 
-[Artigo 7.º — Construções existentes](artigo-0007.md)
+[Artigo 7.º — Processo de legalização de construções](artigo-0007.md)
+
+[Artigo 7.º-A — Legalização de construções que não careçam de transformação fundiária](artigo-0007-a.md)
 
 ### Capítulo III — Do regime da administração dos prédios integrados na AUGI
 
@@ -54,7 +56,7 @@
 
 #### Secção I — Reconversão por iniciativa dos particulares
 
-[Artigo 18.º — Pedido de loteamento](artigo-0018.md)
+[Artigo 18.º — Licenciamento da operação de loteamento](artigo-0018.md)
 
 [Artigo 19.º — Apreciação liminar](artigo-0019.md)
 
@@ -68,13 +70,13 @@
 
 [Artigo 24.º — Deliberação sobre o pedido de licenciamento da operação de loteamento](artigo-0024.md)
 
-[Artigo 25.º — Deliberação sobre o pedido de licenciamento de obras de urbanização](artigo-0025.md)
+[Artigo 25.º — Comunicação prévia de obras de urbanização](artigo-0025.md)
 
-[Artigo 26.º — Conteúdo da deliberação](artigo-0026.md)
+[Artigo 26.º — Comparticipação nos custos das obras de urbanização](artigo-0026.md)
 
 [Artigo 27.º — Caução de boa execução das obras](artigo-0027.md)
 
-[Artigo 28.º — Publicidade da deliberação](artigo-0028.md)
+[Artigo 28.º — Publicidade da deliberação sobre o pedido de loteamento](artigo-0028.md)
 
 [Artigo 29.º — Alvará de loteamento](artigo-0029.md)
 
@@ -124,7 +126,7 @@
 
 [Artigo 45.º — Loteadores ilegais](artigo-0045.md)
 
-[Artigo 46.º — Condições mínimas de habitabilidade](artigo-0046.md)
+[Artigo 46.º — Manutenção de construções](artigo-0046.md)
 
 [Artigo 47.º — Arrendamento](artigo-0047.md)
 
@@ -132,9 +134,11 @@
 
 [Artigo 49.º — Taxas](artigo-0049.md)
 
-[Artigo 50.º — Processo de legalização de construções](artigo-0050.md)
+[Artigo 50.º — Execução das obras pela câmara municipal](artigo-0050.md)
 
-[Artigo 51.º — Licenciamento condicionado](artigo-0051.md)
+[Artigo 50.º-A — Custos com as obras de urbanização](artigo-0050-a.md)
+
+[Artigo 51.º — Legalização condicionada de obras particulares](artigo-0051.md)
 
 [Artigo 52.º — Embargo e demolição](artigo-0052.md)
 
@@ -146,7 +150,9 @@
 
 [Artigo 56.º — Comparticipação nos custos das obras de urbanização](artigo-0056.md)
 
-[Artigo 56.º-A — Avaliação anual](artigo-0056-a.md)
+[Artigo 56.º-A — Informação sobre os processos de reconversão](artigo-0056-a.md)
+
+[Artigo 56.º-B — Plano de formação](artigo-0056-b.md)
 
 [Artigo 57.º — Prazos](artigo-0057.md)
 

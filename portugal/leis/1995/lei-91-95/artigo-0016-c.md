@@ -10,11 +10,13 @@
 
 5 - O montante dos juros cobrados é aplicado no processo de reconversão, revertendo, nas contas finais da administração conjunta, em benefício de todos os interessados.
 
-6 - Na penhora de quota indivisa para cobrança de comparticipação nas despesas de reconversão, a notificação prevista no n.º 1 do artigo 862.º do Código do Processo Civil é efectuada por afixação de editais na propriedade e na sede da junta ou juntas de freguesia e pela publicação de anúncios nos termos do disposto no n.º 3 do artigo 248.º do mesmo diploma, constando, como identificação dos notificandos, a menção «Os comproprietários do prédio» a que a quota indivisa respeita.
+6 - Na penhora de quota indivisa para cobrança de comparticipação nas despesas de reconversão, a notificação prevista no n.º 1 do artigo 781.º do Código do Processo Civil é efetuada por afixação de editais na propriedade e na sede da junta ou juntas de freguesia e pela publicação de anúncios nos termos do disposto no n.º 1 do artigo 240.º do mesmo diploma.
 
 7 - A comissão de administração deve ter disponível na respectiva sede a documentação da administração conjunta da AUGI para consulta dos interessados, em horário a fixar.
 
 8 - A comissão de administração remete à câmara municipal e ao serviço de finanças da localização da AUGI as contas anuais, intercalares e finais da administração conjunta.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/70-2015-69820477), em vigor a partir de 2015-07-17
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 

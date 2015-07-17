@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-08-28 | Lei n.º 64/2003 |
 | 2008-02-21 | Lei n.º 10/2008 |
 | 2013-11-27 | Lei n.º 79/2013 |
+| 2015-07-17 | Lei n.º 70/2015 |

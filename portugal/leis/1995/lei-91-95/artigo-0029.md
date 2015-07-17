@@ -1,12 +1,16 @@
 ###### Artigo 29.º — Alvará de loteamento
 
-Decididas as reclamações ou decorrido o prazo para a sua apresentação e prestada a garantia, se a ela houver lugar e se a mesma for prestada nos termos gerais, a câmara municipal emite o alvará de loteamento, que contém as especificações previstas no Decreto-Lei n.º 555/99, de 16 de Dezembro, com a redacção que lhe foi dada pela Lei n.º 60/2007, de 4 de Setembro, e ainda:
+1 - Na sequência da deliberação final sobre o pedido de loteamento, a câmara municipal emite o alvará de loteamento nos prazos e termos previstos no regime da urbanização e edificação.
 
-a) Lista dos factos sujeitos a registo predial, nomeadamente a hipoteca legal, o benefício da manutenção temporária previsto na alínea a) do n.º 3 do artigo 24.º e o ónus de não indemnização por demolição previsto no n.º 5 do artigo 7.º
+2 - O alvará de loteamento deve conter as especificações previstas no regime jurídico da urbanização e edificação e, ainda:
 
-b) Valor absoluto e a quota de comparticipação de cada lote nos custos das obras de urbanização e da caução prestada;
+a) A lista dos factos sujeitos a registo predial, nomeadamente a hipoteca legal, o benefício da manutenção temporária previsto na alínea a) do n.º 3 do artigo 24.º e o ónus de não indemnização por demolição previsto no n.º 8 do artigo 7.º;
 
-c) Valor das taxas de urbanização cujo pagamento haja sido diferido para momento posterior à respectiva emissão, devendo esta especificação constar da inscrição da autorização de loteamento na conservatória do registo predial.
+b) O valor absoluto e a quota de comparticipação de cada lote nos custos das obras de urbanização e da caução prestada;
+
+c) O valor das taxas de urbanização cujo pagamento haja sido diferido para momento posterior à respetiva emissão, devendo esta especificação constar da inscrição do alvará de loteamento na conservatória do registo predial.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/70-2015-69820477), em vigor a partir de 2015-07-17
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/10-2008-247995), em vigor a partir de 2008-02-21, produz efeitos a partir de 2008-01-01
 

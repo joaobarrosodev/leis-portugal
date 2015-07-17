@@ -1,6 +1,6 @@
-###### Artigo 18.º — Pedido de loteamento
+###### Artigo 18.º — Licenciamento da operação de loteamento
 
-1 - O pedido de loteamento é apresentado na câmara municipal e é instruído com os seguintes elementos:
+1 - As operações de loteamento no âmbito da reconversão de AUGI estão sujeitas ao procedimento de licenciamento previsto no regime jurídico da urbanização e edificação, com as adaptações previstas na presente lei, e são instruídas com os seguintes elementos:
 
 a) Certidão do registo predial referente ao prédio ou prédios abrangidos;
 
@@ -14,15 +14,19 @@ e) Planta síntese do loteamento pretendido;
 
 f) Listagem dos possuidores de cada uma das parcelas em que se subdividiu o loteamento ilegal, reportada à planta referida na alínea d) e à certidão registral;
 
-g) Fotocópia certificada das actas das reuniões da assembleia onde tenham sido tomadas as deliberações previstas nas alíneas a), b) e d) do n.º 2 do artigo 10.º 2 - Após a aprovação do loteamento, são apresentados na câmara municipal os seguintes elementos:
+g) Fotocópia certificada das actas das reuniões da assembleia onde tenham sido tomadas as deliberações previstas nas alíneas a), b) e d) do n.º 2 do artigo 10.º
+
+2 - Após a aprovação do loteamento e para efeitos de apresentação de comunicação prévia das obras de urbanização, são apresentados na câmara municipal os seguintes elementos:
 
 a) Projectos das redes viária, de electricidade, de águas, de esgotos e de arranjos de espaços exteriores, bem como o faseamento da sua execução;
 
-b) Orçamento das obras de urbanização e de outras operações previstas e o mapa contendo o valor absoluto e a quota de comparticipação de cada lote nos custos de execução das obras e da caução legal, nos termos do n.º 3 do artigo 26.º
+b) Orçamento das obras de urbanização e de outras operações previstas e o mapa contendo o valor absoluto e a quota de comparticipação de cada lote nos custos de execução das obras e da caução legal, nos termos do artigo 26.º
 
 3 - A câmara municipal pode dispensar a apresentação dos elementos referidos na alínea a) do número anterior, desde que seja reconhecido pelas entidades gestoras das redes que as mesmas já existem e estão em condições de funcionamento.
 
 4 - É sempre dispensada a apresentação de estudo de impacte ambiental.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/70-2015-69820477), em vigor a partir de 2015-07-17
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 

@@ -1,11 +1,7 @@
-###### Artigo 28.º — Publicidade da deliberação
+###### Artigo 28.º — Publicidade da deliberação sobre o pedido de loteamento
 
-1 - A deliberação de aprovação do projecto de loteamento é tornada pública pela câmara municipal no prazo de 15 dias por edital a afixar na propriedade, nas sedes do município e da junta ou juntas de freguesia e por anúncio publicado em dois dias consecutivos num dos jornais de divulgação nacional ou, se for o caso, no prazo de 15 dias após a data que deferiu o pedido de licenciamento das obras de urbanização.
+A deliberação final sobre o pedido de licenciamento da operação de loteamento é tornada pública no prazo de 15 dias por edital a afixar na propriedade, na sede do município e da junta ou juntas de freguesia e por anúncio publicado em dois dias consecutivos num dos jornais de divulgação nacional.
 
-2 - O prazo de afixação do edital é de 30 dias.
-
-3 - O processo de loteamento deve estar disponível para consulta pelos interessados na sede do município durante o prazo de afixação do edital.
-
-4 - Os interessados podem reclamar da deliberação nos termos do Código do Procedimento Administrativo.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/70-2015-69820477), em vigor a partir de 2015-07-17
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28

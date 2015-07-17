@@ -1,10 +1,12 @@
 ###### Artigo 57.º — Prazos
 
-1 - Para efeitos de aplicação da presente lei, devem as AUGI dispor de comissão de administração validamente constituída até 31 de dezembro de 2014 e de título de reconversão até 30 de junho de 2015.
+1 - Para efeitos de aplicação da presente lei, devem as AUGI dispor de comissão de administração validamente constituída até 31 de dezembro de 2016 e de título de reconversão até 30 de junho de 2021.
 
-2 - A câmara municipal pode delimitar as AUGI, fixando como respetiva modalidade de reconversão a iniciativa municipal sem o apoio da administração conjunta até 31 de dezembro de 2014.
+2 - A câmara municipal pode delimitar as AUGI, fixando como respetiva modalidade de reconversão a iniciativa municipal sem o apoio da administração conjunta até 31 de dezembro de 2015.
 
 3 - O prazo fixado no n.º 1 não se aplica à comissão de administração eleita nos termos do n.º 4 do artigo 8.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/70-2015-69820477), em vigor a partir de 2015-07-17
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 79/2013 - Diário da República n.º 229/2013, Série I de 2013-11-26](https://diariodarepublica.pt/dr/detalhe/lei/79-2013-503852), em vigor a partir de 2013-11-27
 
