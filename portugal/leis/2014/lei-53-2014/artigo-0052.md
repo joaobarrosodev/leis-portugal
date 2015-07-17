@@ -1,8 +1,6 @@
-###### Artigo 52.º
+###### Artigo 52.º — Regime transitório aplicável a municípios com programas de saneamento financeiro ou reequilíbrio em curso
 
-Regime transitório aplicável a municípios com programas de saneamento financeiro ou reequilíbrio em curso
-
-1 - O município em situação de rutura financeira, relativamente ao qual tenham sido aprovados planos de reequilíbrio ou saneamento financeiro anteriores à entrada em vigor da presente lei, ou que tenha aderido ao Programa de Apoio à Economia Local, aprovado pela Lei n.º 43/2012, de 28 de agosto, pode solicitar ao FAM, no prazo de 30 dias, a contar do momento da verificação dos pressupostos previstos no n.º 2 do artigo 61.º da Lei n.º 73/2013, de 3 de setembro, mediante o preenchimento de formulário eletrónico a aprovar, para o efeito, pela direção executiva, a suspensão da obrigação de apresentação da proposta de PAM.
+1 - O município em situação de saneamento financeiro ou de rutura financeira, relativamente ao qual tenham sido aprovados planos de reequilíbrio ou saneamento financeiro anteriores à entrada em vigor da presente lei, ou que tenha aderido ao Programa de Apoio à Economia Local, aprovado pela Lei n.º 43/2012, de 28 de agosto, pode solicitar ao FAM, no prazo de 30 dias, a contar do momento da verificação dos pressupostos previstos no n.º 2 do artigo 61.º do regime financeiro das autarquias locais e das entidades intermunicipais, aprovado pela Lei n.º 73/2013, de 3 de setembro, mediante o preenchimento de formulário eletrónico a aprovar, para o efeito, pela direção executiva, a suspensão da obrigação de apresentação da proposta de PAM.
 
 2 - Efetuado o pedido previsto no número anterior, o FAM tem 45 dias para aprovar a suspensão da obrigação de apresentação de uma proposta de PAM.
 
@@ -13,3 +11,5 @@ Regime transitório aplicável a municípios com programas de saneamento finance
 5 - Em caso de recusa inicial ou cessação da suspensão prevista no número anterior, o município tem um prazo de 90 dias para apresentar uma proposta de PAM.
 
 6 - Nas situações referidas no número anterior, o programa de saneamento financeiro ou reequilíbrio são substituídos pelo PAM.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17

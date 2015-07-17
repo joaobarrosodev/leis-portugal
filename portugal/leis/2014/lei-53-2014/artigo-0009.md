@@ -35,3 +35,7 @@ o) Representar o FAM em matérias que não estejam atribuídas expressamente a o
 p) Emitir parecer à proposta de orçamento dos municípios que tenham acedido ao FAM;
 
 q) Aplicar as sanções previstas no artigo 50.º
+
+r) Celebrar protocolos com entidades externas, sempre que se revele necessário ao cumprimento do seu objeto.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17

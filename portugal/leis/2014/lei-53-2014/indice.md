@@ -132,7 +132,7 @@
 
 ### Capítulo II — Disposições transitórias e finais
 
-[Artigo 52.º](artigo-0052.md)
+[Artigo 52.º — Regime transitório aplicável a municípios com programas de saneamento financeiro ou reequilíbrio em curso](artigo-0052.md)
 
 [Artigo 53.º — Submissão ao programa de ajustamento municipal](artigo-0053.md)
 
@@ -141,3 +141,5 @@
 [Artigo 55.º — Apoio transitório de urgência](artigo-0055.md)
 
 [Artigo 56.º — Entrada em vigor](artigo-0056.md)
+
+[Assinatura](assinatura.md)

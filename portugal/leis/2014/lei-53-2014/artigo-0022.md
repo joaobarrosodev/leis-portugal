@@ -12,7 +12,9 @@ d) O produto dos juros de mora e das coimas aplicadas no âmbito da presente lei
 
 e) As entregas realizadas pela Autoridade Tributária e Aduaneira (AT) correspondentes ao produto da cobrança dos impostos sobre o rendimento incidentes sobre a remuneração referida no n.º 5 do artigo 18.º;
 
-f) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
+f) Transferências provenientes do Orçamento do Estado;
+
+g) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
 
 2 - São despesas do FAM as necessárias à prossecução das suas competências, nomeadamente os encargos com os:
 
@@ -25,3 +27,5 @@ c) Honorários pagos pela prestação de serviços do fiscal único;
 d) Auditorias externas.
 
 3 - A Autoridade Tributária e Aduaneira entrega ao FAM, no prazo de 60 dias após a cobrança, os montantes correspondentes às receitas fiscais referidas na alínea e) do n.º 1.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17
