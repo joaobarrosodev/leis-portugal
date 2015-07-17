@@ -104,13 +104,17 @@
 
 [Artigo 40.º — Orientação e apoio tutorial dos alunos](artigo-0040.md)
 
-### Capítulo IV — Escolas profissionais públicas
+### Capítulo IV — Escolas profissionais públicas e escolas profissionais de âmbito municipal ou intermunicipal
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17
 
 #### Secção I — Forma e procedimento de criação
 
 [Artigo 41.º — Criação e extinção das escolas profissionais públicas](artigo-0041.md)
 
 [Artigo 42.º — Objetivos](artigo-0042.md)
+
+[Artigo 42.º-A — Criação de escolas profissionais de âmbito municipal ou intermunicipal](artigo-0042-a.md)
 
 #### Secção II — Organização, funcionamento e oferta formativa
 
@@ -177,3 +181,5 @@
 [Artigo 69.º — Norma revogatória](artigo-0069.md)
 
 [Artigo 70.º — Entrada em vigor](artigo-0070.md)
+
+[Assinatura](assinatura.md)
