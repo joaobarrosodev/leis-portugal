@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-09-03 | Lei n.º 73/2013 |
 | 2014-01-01 | Declaração de Retificação n.º 46-B/2013 |
 | 2015-01-05 | Lei n.º 82-D/2014 |
+| 2015-07-17 | Lei n.º 69/2015 |
