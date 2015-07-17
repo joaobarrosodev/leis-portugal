@@ -17,3 +17,7 @@ e) Distribuição de energia elétrica em baixa tensão.
 3 - Só podem ser criados serviços municipalizados quando esteja em causa a prossecução de atribuições municipais que fundamentem a respetiva gestão sob forma empresarial.
 
 4 - O disposto no n.º 1 não prejudica as situações já existentes à data da entrada em vigor da presente lei.
+
+5 - Os serviços intermunicipalizados podem também ter como objeto a organização e funcionamento de unidades de serviços partilhados dos respetivos municípios.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17

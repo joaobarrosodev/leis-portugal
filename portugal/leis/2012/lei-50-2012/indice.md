@@ -54,7 +54,11 @@
 
 [Artigo 22.º — Constituição de empresas locais](artigo-0022.md)
 
+[Artigo 22.º-A — Estatutos](artigo-0022-a.md)
+
 [Artigo 23.º — Fiscalização prévia pelo Tribunal de Contas](artigo-0023.md)
+
+[Artigo 23.º-A — Transformação de associação de municípios em empresa local](artigo-0023-a.md)
 
 [Artigo 24.º — Direitos societários](artigo-0024.md)
 
@@ -155,6 +159,8 @@
 [Artigo 66.º — Alienação obrigatória das participações locais](artigo-0066.md)
 
 [Artigo 67.º — Comunicação à Inspeção-Geral de Finanças](artigo-0067.md)
+
+[Artigo 67.º-A — Aplicação do Código do Imposto sobre o Rendimento das Pessoas Coletivas](artigo-0067-a.md)
 
 ### Capítulo VII — Disposições complementares, transitórias e finais
 

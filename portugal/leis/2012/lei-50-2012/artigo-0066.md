@@ -1,3 +1,7 @@
 ###### Artigo 66.º — Alienação obrigatória das participações locais
 
-As participações locais são objeto de alienação obrigatória sempre que as sociedades comerciais participadas incorram em alguma das situações tipificadas no n.º 1 do artigo 62.º
+1 - As participações locais são objeto de alienação obrigatória sempre que as sociedades comerciais participadas incorram em alguma das situações tipificadas no n.º 1 do artigo 62.º
+
+2 - A alienação obrigatória a que se refere o número anterior não é aplicável às participações locais em sociedades comerciais que exercem, a título principal, as atividades de ensino e formação profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17
