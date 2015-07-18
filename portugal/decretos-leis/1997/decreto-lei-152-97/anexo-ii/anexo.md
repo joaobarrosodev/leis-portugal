@@ -10,7 +10,7 @@ i) Lagos, cursos de água e afluentes de lagos/albufeiras/baías fechadas cujas 
 
 ii) Estuários, baías e outras águas costeiras cujas águas têm uma fraca renovação ou que recebem grandes quantidades de nutrientes. As descargas de pequenas aglomerações têm geralmente pouca importância nessas zonas, mas, no caso de grandes aglomerações, deve proceder-se à remoção do fósforo e ou azoto, excepto se se demonstrar que a remoção não terá qualquer efeito no nível de eutrofização;
 
-b) Águas doces de superfície destinadas à captação de água potável cujo teor em nitratos possa exceder a concentração de nitrato estabelecida nas disposições pertinentes da Directiva n.º  <a href="eurlex.asp?ano=1975&id=375L0440" title="  Link para Directiva da Comunidade Europeia">75/440/CEE</`��������,  de 16 de Julho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável, se não forem tomadas medidas de protecção;
+b) Águas doces de superfície destinadas à captação de água potável cujo teor em nitratos possa exceder a concentração de nitrato estabelecida nas disposições pertinentes da Directiva n.º  <a href="eurlex.asp?ano=1975&id=375L0440" title="  Link para Directiva da Comunidade Europeia">75/440/CEE</`����������������,  de 16 de Julho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável, se não forem tomadas medidas de protecção;
 
 c) Zonas em que é necessário outro tratamento para além do previsto no artigo 5.º para cumprir o disposto nas directivas do Conselho.
 
@@ -32,9 +32,9 @@ Zonas menos sensíveis - Águas costeiras
 
 (ver documento original)
 
-Nota. - Sistema de coordenadas: projecção Gauss do Datum Geodésico Hayford de Lisboa Militar.
+MAPA
 
-(ver documento original)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 133/2015 - Diário da República n.º 134/2015, Série I de 2015-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2015-69778945), em vigor a partir de 2015-07-18
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 198/2008 - Diário da República n.º 195/2008, Série I de 2008-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2008-452916)
 
