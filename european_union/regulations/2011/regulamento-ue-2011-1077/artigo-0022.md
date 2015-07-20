@@ -1,0 +1,3 @@
+###### Artigo 22.º — Acordo de sede e acordos sobre as instalações técnicas e as instalações de salvaguarda
+
+As disposições necessárias relativas à instalação da Agência nos Estados-Membros de acolhimento e às instalações a disponibilizar por esses Estados-Membros, bem como as regras específicas aplicáveis nos Estados de acolhimento ao Director Executivo, aos membros do Conselho de Administração, aos funcionários da Agência e respectivos familiares, são estabelecidas num acordo de sede relativo à sede da Agência e em acordos relativos às instalações técnicas e às instalações de salvaguarda, celebrados entre a Agência e os Estados-Membros de acolhimento depois de obtida a aprovação do Conselho de Administração.

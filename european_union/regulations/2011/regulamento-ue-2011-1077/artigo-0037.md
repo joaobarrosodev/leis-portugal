@@ -1,0 +1,3 @@
+###### Artigo 37.º — Participação dos países associados à execução, à aplicação e ao desenvolvimento do acervo de Schengen e às medidas relativas ao Eurodac
+
+Ao abrigo das cláusulas relevantes dos respectivos acordos de associação, devem ser tomadas disposições para, nomeadamente, especificar a natureza, o alcance e as regras pormenorizadas da participação destes países associados à execução, à aplicação e ao desenvolvimento do acervo de Schengen, bem como às medidas relativas ao Eurodac, nos trabalhos da Agência, incluindo as disposições relativas às contribuições financeiras, ao pessoal e aos direitos de voto.
