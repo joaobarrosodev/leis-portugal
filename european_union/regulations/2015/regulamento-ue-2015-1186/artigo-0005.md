@@ -1,0 +1,3 @@
+###### Artigo 5.º — Métodos de medição e de cálculo
+
+As informações a facultar nos termos dos artigos 3.º e 4.º devem ser obtidas por métodos de medição e de cálculo fiáveis, precisos e reprodutíveis, que tomem em consideração os métodos de medição e cálculo reconhecidos como os mais avançados, em conformidade com o previsto no anexo VIII.
