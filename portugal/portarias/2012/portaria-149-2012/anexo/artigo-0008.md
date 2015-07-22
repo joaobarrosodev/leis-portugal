@@ -15,3 +15,5 @@ e) Organizar e manter uma contabilidade analítica de gestão, elaborar a respet
 f) Administrar e inventariar os bens e equipamentos afetos à FCT, I. P., mantendo atualizado o respetivo cadastro;
 
 g) Assegurar a execução dos procedimentos legais respeitantes às aquisições de bens, serviços e equipamentos.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 216/2015 - Diário da República n.º 140/2015, Série I de 2015-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/216-2015-69846842), em vigor a partir de 2015-07-22

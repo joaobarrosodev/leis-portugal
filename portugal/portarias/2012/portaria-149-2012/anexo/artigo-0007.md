@@ -1,6 +1,6 @@
-###### Artigo 7.º — Departamento de Suporte Operativo
+###### Artigo 7.º — Departamento da Sociedade de Informação
 
-Compete ao Departamento de Suporte Operativo, abreviadamente designado por DSO:
+Compete ao Departamento da Sociedade de Informação, abreviadamente designado por DSI:
 
 a) Promover a articulação das iniciativas de natureza central, regional e local na área da ciência e da tecnologia, sem prejuízo das competências cometidas a outras unidades orgânicas;
 
@@ -21,3 +21,7 @@ h) Propor as ações necessárias à promoção da cibersegurança e da privacid
 i) Promover a utilização da sociedade da informação como instrumento de modernização e competitividade internacional, de cidadãos, entidades públicas e empresas;
 
 j) Propor as ações necessárias à inclusão de cidadãos e organizações na sociedade da informação e do conhecimento.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 216/2015 - Diário da República n.º 140/2015, Série I de 2015-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/216-2015-69846842), em vigor a partir de 2015-07-22
+
+> Retificado pelo/a [Declaração de Retificação n.º 33/2012 - Diário da República n.º 132/2012, Série I de 2012-07-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-2012-179553), produz efeitos a partir de 2012-05-17

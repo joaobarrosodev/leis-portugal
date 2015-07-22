@@ -25,3 +25,5 @@ j) Propor o estabelecimento de relações de cooperação ou associação cient�
 l) Promover a utilização do conhecimento científico e tecnológico como instrumento de modernização e competitividade internacional, de cidadãos, entidades públicas e empresas;
 
 m) Promover a cultura científica e tecnológica, a difusão e a divulgação do conhecimento científico e técnico e o ensino da ciência e da tecnologia.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 216/2015 - Diário da República n.º 140/2015, Série I de 2015-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/216-2015-69846842), em vigor a partir de 2015-07-22

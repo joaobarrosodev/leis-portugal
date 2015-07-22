@@ -31,3 +31,5 @@ e) Preparar, para sujeição a aprovação ministerial, as propostas de nomeaç�
 f) Apoiar e acompanhar a representação portuguesa nos grupos referidos na alínea anterior;
 
 g) Estabelecer relações de cooperação ou associação, no âmbito das suas atribuições, com outras entidades públicas ou privadas estrangeiras, nomeadamente no quadro dos países de língua oficial portuguesa, sem prejuízo das atribuições conferidas por lei a outras entidades.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 216/2015 - Diário da República n.º 140/2015, Série I de 2015-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/216-2015-69846842), em vigor a partir de 2015-07-22
