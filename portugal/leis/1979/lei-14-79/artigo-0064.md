@@ -7,3 +7,5 @@
 3 - O disposto no n.º 1 não se aplica à imprensa estatizada, que deve inserir sempre matéria respeitante à campanha eleitoral e cumprir, para efeito de igualdade de tratamento, o preceituado na legislação referida no número anterior.
 
 4 - As publicações referidas no n.º 1, que não tenham feito a comunicação ali prevista, não podem inserir propaganda eleitoral, mas apenas a matéria que eventualmente lhes seja enviada pela Comissão Nacional de Eleições.
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 72-A/2015 - Diário da República n.º 142/2015, 1º Suplemento, Série I de 2015-07-23](https://diariodarepublica.pt/dr/detalhe/lei/72-a-2015-69866640), em vigor a partir de 2015-07-24
