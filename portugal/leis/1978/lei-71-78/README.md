@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1978-12-27 | Lei n.º 71/78 |
 | 2000-04-17 | Lei n.º 4/2000 |
+| 2015-07-24 | Lei n.º 72-A/2015 |

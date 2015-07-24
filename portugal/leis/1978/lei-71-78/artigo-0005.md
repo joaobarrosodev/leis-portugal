@@ -10,7 +10,7 @@ c) Registar as coligações de partidos para fins eleitorais;
 
 d) Assegurar a igualdade de oportunidades de acção e propaganda das candidaturas durante as campanhas eleitorais;
 
-e) Registar a declaração de cada órgão de imprensa relativamente à posição que assume perante as campanhas eleitorais;
+e) [Revogada.]
 
 f) Proceder à distribuição dos tempos de antena na rádio e na televisão entre as diferentes candidaturas;
 
@@ -23,3 +23,5 @@ i) Elaborar o mapa dos resultados nacionais das eleições;
 j) Desempenhar as demais funções que lhe são atribuídas pelas leis eleitorais.
 
 2 - Para melhor exercício das suas funções, a Comissão Nacional de Eleições pode designar delegados onde o julgar necessário.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 72-A/2015 - Diário da República n.º 142/2015, 1º Suplemento, Série I de 2015-07-23](https://diariodarepublica.pt/dr/detalhe/lei/72-a-2015-69866640), em vigor a partir de 2015-07-24
