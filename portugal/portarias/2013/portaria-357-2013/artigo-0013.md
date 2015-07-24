@@ -17,3 +17,7 @@ b) Ser objeto, após o início da sua execução, de um pedido de pagamento ante
 a) Depois de verificada a execução das medidas específicas; ou
 
 b) Após o início da execução da medida específica, mediante a prestação de uma garantia, nos termos da alínea b) do n.º 1, a qual é liberada no prazo máximo de 45 dias após a comunicação da conclusão da medida específica, desde que se verifique estar totalmente executada.
+
+6 - Sempre que circunstâncias especiais devidamente fundamentadas o determinem, e sem prejuízo do disposto no n.º 3 do presente artigo, o prazo de apresentação dos pedidos de pagamento pode ser prorrogado pelo IFAP, I. P., mediante autorização do membro do Governo responsável pela área da agricultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 219/2015 - Diário da República n.º 142/2015, Série I de 2015-07-23](https://diariodarepublica.pt/dr/detalhe/portaria/219-2015-69866575), em vigor a partir de 2015-07-24
