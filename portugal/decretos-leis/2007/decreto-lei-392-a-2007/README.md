@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-12-27 | Decreto-Lei n.º 392-A/2007 |
+| 2015-07-26 | Lei n.º 34/2015 e mais 1 ato |
