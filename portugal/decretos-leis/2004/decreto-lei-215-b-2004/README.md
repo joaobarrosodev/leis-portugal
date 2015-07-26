@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-09-16 | Decreto-Lei n.º 215-B/2004 |
 | 2005-02-18 | Decreto-Lei n.º 39/2005 |
+| 2015-07-26 | Lei n.º 34/2015 |
