@@ -252,7 +252,9 @@ Duração da concessão
 
 9 - Prazos da concessão
 
-1 - No que respeita aos lanços referidos no n.º 1 e na alínea g) do n.º 2 da base 2, o prazo da concessão é de 27 anos a contar da data de assinatura do contrato de concessão, expirando automaticamente às 24 horas do dia em que ocorrer o 27.º aniversário dessa assinatura.
+1 - No que respeita aos lanços referidos no n.º 1 e na alínea g) do n.º 2 da base 2, o prazo da concessão é de 27 anos a contar das 24 horas do dia 1 de Janeiro de 2008, expirando automaticamente às 24 horas do dia em que ocorrer o 27.º aniversário desse dia.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 7/2008](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-2008-247742), publicado em 2008-02-18.
 
 2 - No que respeita aos lanços referidos nas alíneas a) a f), h) e i) do n.º 2 da base 2, o prazo da concessão é de cinco anos a contar do 60.º dia após a data de assinatura do contrato de concessão, expirando automaticamente às 24 horas do dia em que ocorrer o 5.º aniversário desse dia.
 
@@ -1838,7 +1840,7 @@ Vigência da concessão
 
 88 - Entrada em vigor
 
-O contrato de concessão entrará em vigor às 24 horas do dia da sua assinatura, contando-se a partir dessa data o prazo de vigência da concessão.
+O contrato de concessão entrará em vigor às 24 horas do dia 1 de Janeiro de 2008, contando-se a partir desse dia o prazo de vigência da concessão.
 
 CAPÍTULO XXV
 
