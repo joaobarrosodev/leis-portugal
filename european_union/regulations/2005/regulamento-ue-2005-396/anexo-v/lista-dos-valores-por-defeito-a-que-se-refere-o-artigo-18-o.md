@@ -1,17 +1,17 @@
 ### Lista dos valores por defeito a que se refere o artigo 18.º, n.º 1, alínea b)
 
-| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Alacloro | Anilazina | Benfuracarbe | Butilato | Captafol (F) | Clortal-dimetilo | Clortiamida | Diclobenil | Diniconazol | Flufenzina | Furatiocarbe | Hexaconazol | Lactofena | Mepronil | Monocrotofos | Monurão | Oxicarboxina | Propacloro: derivado oxalínico do propacloro, expresso em propacloro | Tolilfluanida (soma da tolilfluanida e da dimetilaminossulfotoluidida, expressa em tolilfluanida) (R) | Triclorfão | Tridemorfe (F) | Trifluralina |
+| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Alacloro | Anilazina | Benfuracarbe | Butilato | Captafol (F) | Clortal-dimetilo | Clortiamida | Diclobenil | Diniconazol | Flufenzina | Furatiocarbe | Hexaconazol | Lactofena | Mepronil | Monocrotofos | Monurão | Oxicarboxina | Propacloro: derivado oxalínico do propacloro, expresso em propacloro | Tolilfluanida (soma da tolilfluanida e da dimetilaminossulfotoluidida, expressa em tolilfluanida) (R) | Triclorfão | Tridemorfe (F) | Trifluralina |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) | (11) | (12) | (13) | (14) | (15) | (16) | (17) | (18) | (19) | (20) | (21) | (22) | (23) | (24) |
 | 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0110000 | i) **Citrinos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0110010 | Toranjas («Shaddock», pomelo, «sweety», tangelo (excepto mineola), «ugli» e outros híbridos) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0110030 | Limões (Cidra, limão-azedo) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0110040 | Limas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0110050 | Tangerinas (Clementina, mandarina, mineola e outros híbridos) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0110990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0120000 | ii) **Frutos de casca rija (com ou sem casca)** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0120000 | ii) **Frutos de casca rija (com ou sem casca)** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0120010 | Amêndoas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0120020 | Castanhas do brasil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0120030 | Castanhas de caju |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -24,20 +24,20 @@
 | 0120100 | Pistácios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0120110 | Nozes comuns |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0120990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0130000 | iii) **Frutos de pomóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0130000 | iii) **Frutos de pomóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0130010 | Maçãs (Maçã-brava) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0130020 | Peras («Pêra-Nashi») |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0130030 | Marmelos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0130040 | Nêsperas europeias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0130050 | Nêsperas do japão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0130990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0140000 | iv) **Frutos de prunóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0140000 | iv) **Frutos de prunóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0140010 | Damascos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0140040 | Ameixas (Ameixa «Damson», rainha-cláudia, mirabela, abrunho) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0140990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0150000 | v) **Bagas e frutos pequenos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0150000 | v) **Bagas e frutos pequenos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0151000 | a) *Uvas de mesa e para vinho* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0151010 | Uvas de mesa |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0151020 | Uvas para vinho |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -57,7 +57,7 @@
 | 0154070 | Azarolas («Kiwi berry» (Actinidia arguta)) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0154080 | Bagas de sabugueiro preto (Bagas de arónia, tramazeira, de espinheiro-amarelo, de espinheiro-alvar, de sorveira e outras bagas de árvores) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0154990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0160000 | vi) **Frutos diversos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0160000 | vi) **Frutos diversos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0161000 | a) *De pele comestível, pequenos* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0161010 | Tâmaras |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0161020 | Figos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -89,7 +89,7 @@
 | 0163110 | Corações da índia |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0163990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0210000 | i) **Raízes e tubérculos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0210000 | i) **Raízes e tubérculos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0211000 | a) *Batatas* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0212010 | Mandiocas (Taro, «edoe», «tannia») |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -110,13 +110,13 @@
 | 0213100 | Rutabagas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0213110 | Nabos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0213990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0220000 | ii) **Bolbos** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0220000 | ii) **Bolbos** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0220010 | Alhos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0220020 | Cebolas (Variedades de cebola) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0220030 | Chalotas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0220040 | Cebolinhas (Cebolinha-verde e variedades similares) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0220990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0230000 | iii) **Frutos de hortícolas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0230000 | iii) **Frutos de hortícolas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0231000 | a) *Solanáceas* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0231010 | Tomates (Tomate-cereja, tomate arbóreo, alquequenje, goji, (Lycium barbarum e L. chinense)) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -135,7 +135,7 @@
 | 0233990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0234000 | d) *Milho doce* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0239000 | e) *Outros frutos de hortícolas* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0240000 | iv) **Brássicas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0240000 | iv) **Brássicas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0241000 | a) *Couves de inflorescência* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0241010 | Brócolos (Couve-brócolo, brócolo-chinês, grelos de brócolos) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0241020 | Couves flor |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -150,7 +150,7 @@
 | 0243990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0244000 | d) *Couves rábano* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0251010 | Alfaces de cordeiro («Italian corn salad») |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface «lollo rosso», alface-icebergue, alface-romana) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0251030 | Escarolas (Chicória, chicória-vermelha, chicória-crespa, chicória-de-cabeça, pão-de-açúcar) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -160,15 +160,15 @@
 | 0251070 | Mostarda vermelha |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0251080 | Folhas e rebentos de Brassica spp.. (Mizuna, folhas de ervilhas e rabanetes e outras Brássicas de folhas jovens (culturas colhidas antes da oitava folha verdadeira)) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0251990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0252000 | b) *Espinafres e folhas semelhantes* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0252000 | b) *Espinafres e folhas semelhantes* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0252010 | Espinafres (Espinafres-da-nova-zelândia, amaranto) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0252020 | Beldroegas (Beldroega-de-inverno, beldroega-de-jardim, azedas, salicórnia, «Agretti» (Salsola soda)) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0252030 | Acelgas (Folhas de beterraba) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0252990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0253000 | c) *Folhas de videira* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0254000 | d) *Agriões de água* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0255000 | e) *Endívias* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0256000 | f) *Plantas aromáticas* | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0253000 | c) *Folhas de videira* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0254000 | d) *Agriões de água* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0255000 | e) *Endívias* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0256000 | f) *Plantas aromáticas* | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0256010 | Cerefólios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0256020 | Cebolinhos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0256030 | Aipos (folhas) (Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio e outras Apiáceas) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -180,14 +180,14 @@
 | 0256090 | Louro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0256100 | Estragão (Hissopo) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0256990 | Outros (Flores comestíveis) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0260000 | vi) **Leguminosas frescas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0260000 | vi) **Leguminosas frescas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão-de-sete-anos-branco, feijão-verde-de-vagem-direita, feijão-chicote) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar (ervilha-torta)) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0260040 | Ervilhas (sem vagem) (Ervilha (griséu), grão-de-bico) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0260050 | Lentilhas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0260990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0270010 | Espargos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0270020 | Cardos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0270030 | Aipos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -198,18 +198,18 @@
 | 0270080 | Rebentos de bambu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0270090 | Palmitos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0270990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0280000 | viii) **Cogumelos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0280000 | viii) **Cogumelos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0280010 | Cogumelos de cultura (Cogumelo cultivado, pleuroto, «shi-take») |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, «morel», boleto) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0280990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0290000 | (ix) **Algas marinhas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0290000 | (ix) **Algas marinhas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0300020 | Lentilhas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0300030 | Ervilhas (Ervilha-miúda, chícharo) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0300040 | Tremoços |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0300990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0401000 | i) **Sementes de oleaginosas** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0401010 | Sementes de linho |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0401020 | Amendoins |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -233,7 +233,7 @@
 | 0402030 | Frutos de palma |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0402040 | «Kapoc» |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0402990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0500000 | 5. **CEREAIS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0500020 | Trigo mourisco (Amaranto, quinoa) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0500030 | Milho |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -244,7 +244,7 @@
 | 0500080 | Sorgo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0500090 | Trigo (Espelta, triticale) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0500990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá (folhas e caules, secos, fermentados ou não, de Camellia sinensis)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0620000 | ii) **Grãos de café** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0630000 | iii) **Infusões de plantas (secas)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -267,8 +267,8 @@
 | 0639000 | d) *Outras infusões de plantas* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0640000 | iv) **Cacau (grãos fermentados)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0650000 | v) **Alfarroba** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0700000 | 7. **LÚPULO (seco), incluindo granulados e pó não concentrado** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0800000 | 8. **ESPECIARIAS** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (seco), incluindo granulados e pó não concentrado** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0800000 | 8. **ESPECIARIAS** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810000 | i) **Sementes** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0810010 | Anis |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0810020 | Nigela |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -309,13 +309,13 @@
 | 0870000 | vii) **Arilos** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0870010 | Muscadeira |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0870990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0900020 | Cana de açúcar |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0900030 | Raízes de chicória |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0900990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1010000 | i) **Carne, preparados à base de carne, miudezas, sangue, gorduras animais frescos (refrigerados ou congelados), salgados, em salmoura, secos, fumados ou transformados em farinhas ou pós outros produtos transformados tais como enchidos e preparações alimentares à base destes produtos** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  |  |
+| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1010000 | i) **Carne, preparados à base de carne, miudezas, sangue, gorduras animais frescos (refrigerados ou congelados), salgados, em salmoura, secos, fumados ou transformados em farinhas ou pós outros produtos transformados tais como enchidos e preparações alimentares à base destes produtos** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  |  |
 | 1011000 | a) *Suínos* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1011010 | Carne |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1011020 | Toucinho sem partes magras |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -365,13 +365,13 @@
 | 1017040 | Rim |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1017050 | Miudezas comestíveis |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1017990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1020000 | ii) **Leite e nata, não concentrados nem adicionados de açúcar ou de outros edulcorantes, manteiga e outras matérias gordas provenientes do leite, queijo e requeijão** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  |  |
+| 1020000 | ii) **Leite e nata, não concentrados nem adicionados de açúcar ou de outros edulcorantes, manteiga e outras matérias gordas provenientes do leite, queijo e requeijão** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  |  |
 | 1020010 | Bovinos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1020020 | Ovinos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1020030 | Caprinos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1020040 | Equídeos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1020990 | Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1030000 | iii) **Ovos de aves, frescos, conservados ou cozidos ovos de aves, sem casca, e gemas de ovos, frescos, secos, cozidos em água ou vapor, moldados, congelados ou conservados de outro modo, mesmo adicionados de açúcar ou de outros edulcorantes** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  |  |
+| 1030000 | iii) **Ovos de aves, frescos, conservados ou cozidos ovos de aves, sem casca, e gemas de ovos, frescos, secos, cozidos em água ou vapor, moldados, congelados ou conservados de outro modo, mesmo adicionados de açúcar ou de outros edulcorantes** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  |  |
 | 1030010 | Galinha |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1030020 | Pata |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1030030 | Gansa |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -384,17 +384,17 @@
 
 | **Resíduos de pesticidas e limites máximos de pesticidas (mg/kg)** |  |  |
 | --- | --- | --- |
-| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Difenilamina |
+| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Difenilamina |
 | (1) | (2) | (3) |
 | 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  |
-| 0110000 | i) **Citrinos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0110010 | Toranjas («Shaddock», pomelo, «sweety», tangelo (excepto mineola), «ugli» e outros híbridos) |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |
 | 0110030 | Limões (Cidra, limão-azedo) |  |
 | 0110040 | Limas |  |
 | 0110050 | Tangerinas (Clementina, mandarina, mineola e outros híbridos) |  |
 | 0110990 | Outros |  |
-| 0120000 | ii) **Frutos de casca rija (com ou sem casca)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0120000 | ii) **Frutos de casca rija (com ou sem casca)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0120010 | Amêndoas |  |
 | 0120020 | Castanhas do brasil |  |
 | 0120030 | Castanhas de caju |  |
@@ -408,19 +408,19 @@
 | 0120110 | Nozes comuns |  |
 | 0120990 | Outros |  |
 | 0130000 | iii) **Frutos de pomóideas** |  |
-| 0130010 | Maçãs (Maçã-brava) | **[(^3^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0073)** |
-| 0130020 | Peras («Pêra-Nashi») | **[(^3^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0073)** |
-| 0130030 | Marmelos | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0130040 | Nêsperas europeias | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0130050 | Nêsperas do japão | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0130990 | Outros | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0140000 | iv) **Frutos de prunóideas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0130010 | Maçãs (Maçã-brava) | **[(^3^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0073)** |
+| 0130020 | Peras («Pêra-Nashi») | **[(^3^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0073)** |
+| 0130030 | Marmelos | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0130040 | Nêsperas europeias | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0130050 | Nêsperas do japão | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0130990 | Outros | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0140000 | iv) **Frutos de prunóideas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0140010 | Damascos |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |
 | 0140040 | Ameixas (Ameixa «Damson», rainha-cláudia, mirabela, abrunho) |  |
 | 0140990 | Outros |  |
-| 0150000 | v) **Bagas e frutos pequenos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0150000 | v) **Bagas e frutos pequenos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0151000 | a) *Uvas de mesa e para vinho* |  |
 | 0151010 | Uvas de mesa |  |
 | 0151020 | Uvas para vinho |  |
@@ -440,7 +440,7 @@
 | 0154070 | Azarolas («Kiwi berry» (*Actinidia arguta*)) |  |
 | 0154080 | Bagas de sabugueiro preto (Bagas de arónia, tramazeira, de espinheiro-amarelo, de espinheiro-alvar, de sorveira e outras bagas de árvores) |  |
 | 0154990 | Outros |  |
-| 0160000 | vi) **Frutos diversos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0160000 | vi) **Frutos diversos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0161000 | a) *De pele comestível, pequenos* |  |
 | 0161010 | Tâmaras |  |
 | 0161020 | Figos |  |
@@ -471,7 +471,7 @@
 | 0163100 | Duriangos |  |
 | 0163110 | Corações da índia |  |
 | 0163990 | Outros |  |
-| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0210000 | i) **Raízes e tubérculos** |  |
 | 0211000 | a) *Batatas* |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |
@@ -586,13 +586,13 @@
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, «morel», boleto) |  |
 | 0280990 | Outros |  |
 | 0290000 | ix) **Algas marinhas** |  |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |
 | 0300020 | Lentilhas |  |
 | 0300030 | Ervilhas (Ervilha-miúda, chícharo) |  |
 | 0300040 | Tremoços |  |
 | 0300990 | Outros |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0401000 | i) **Sementes de oleaginosas** |  |
 | 0401010 | Sementes de linho |  |
 | 0401020 | Amendoins |  |
@@ -616,7 +616,7 @@
 | 0402030 | Frutos de palma |  |
 | 0402040 | «Kapoc» |  |
 | 0402990 | Outros |  |
-| 0500000 | 5. **CEREAIS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |
 | 0500020 | Trigo mourisco (Amaranto, quinoa) |  |
 | 0500030 | Milho |  |
@@ -627,7 +627,7 @@
 | 0500080 | Sorgo |  |
 | 0500090 | Trigo (Espelta, triticale) |  |
 | 0500990 | Outros |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá (folhas e caules, secos, fermentados ou não, de Camellia sinensis)** |  |
 | 0620000 | ii) **Grãos de café** |  |
 | 0630000 | iii) **Infusões de plantas (secas)** |  |
@@ -650,8 +650,8 @@
 | 0639000 | d) *Outras infusões de plantas* |  |
 | 0640000 | iv) **Cacau (grãos fermentados)** |  |
 | 0650000 | v) **Alfarroba** |  |
-| 0700000 | 7. **LÚPULO (seco), incluindo granulados e pó não concentrado** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0800000 | 8. **ESPECIARIAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (seco), incluindo granulados e pó não concentrado** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0800000 | 8. **ESPECIARIAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810000 | i) **Sementes** |  |
 | 0810010 | Anis |  |
 | 0810020 | Nigela |  |
@@ -692,12 +692,12 @@
 | 0870000 | vii) **Arilos** |  |
 | 0870010 | Muscadeira |  |
 | 0870990 | Outros |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |
 | 0900020 | Cana de açúcar |  |
 | 0900030 | Raízes de chicória |  |
 | 0900990 | Outros |  |
-| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 1010000 | i) **Carne, preparados à base de carne, miudezas, sangue, gorduras animais frescos (refrigerados ou congelados), salgados, em salmoura, secos, fumados ou transformados em farinhas ou pós outros produtos transformados tais como enchidos e preparações alimentares à base destes produtos** |  |
 | 1011000 | a) *Suínos* |  |
 | 1011010 | Carne |  |
@@ -767,9 +767,9 @@
 
 | **Resíduos de pesticidas e limites máximos de pesticidas (mg/kg)** |  |  |
 | --- | --- | --- |
-| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR a) [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Etalfluralina |
+| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR a) [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Etalfluralina |
 | (1) | (2) | (3) |
-| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0110000 | i) **Citrinos** |  |
 | 0110010 | Toranjas («Shaddock», pomelo, «sweety», tangelo (excepto mineola), «ugli» e outros híbridos) |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |
@@ -854,7 +854,7 @@
 | 0163100 | Duriangos |  |
 | 0163110 | Corações da índia |  |
 | 0163990 | Outros |  |
-| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0210000 | i) **Raízes e tubérculos** |  |
 | 0211000 | a) *Batatas* |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |
@@ -969,13 +969,13 @@
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, «morel», boleto) |  |
 | 0280990 | Outros |  |
 | 0290000 | ix) **Algas marinhas** |  |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |
 | 0300020 | Lentilhas |  |
 | 0300030 | Ervilhas (Ervilha-miúda, chícharo) |  |
 | 0300040 | Tremoços |  |
 | 0300990 | Outros |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0401000 | i) **Sementes de oleaginosas** |  |
 | 0401010 | Sementes de linho |  |
 | 0401020 | Amendoins |  |
@@ -999,7 +999,7 @@
 | 0402030 | Frutos de palma |  |
 | 0402040 | «Kapoc» |  |
 | 0402990 | Outros |  |
-| 0500000 | 5. **CEREAIS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0500000 | 5. **CEREAIS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0500010 | Cevada |  |
 | 0500020 | Trigo mourisco (Amaranto, quinoa) |  |
 | 0500030 | Milho |  |
@@ -1010,7 +1010,7 @@
 | 0500080 | Sorgo |  |
 | 0500090 | Trigo (Espelta, triticale) |  |
 | 0500990 | Outros |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0610000 | i) **Chá (folhas e caules, secos, fermentados ou não, de *Camellia sinensis*)** |  |
 | 0620000 | ii) **Grãos de café** |  |
 | 0630000 | iii) **Infusões de plantas (secas)** |  |
@@ -1033,8 +1033,8 @@
 | 0639000 | d) *Outras infusões de plantas* |  |
 | 0640000 | iv) **Cacau (grãos fermentados)** |  |
 | 0650000 | v) **Alfarroba** |  |
-| 0700000 | 7. **LÚPULO (seco), incluindo granulados e pó não concentrado** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 0800000 | 8. **ESPECIARIAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0700000 | 7. **LÚPULO (seco), incluindo granulados e pó não concentrado** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 0800000 | 8. **ESPECIARIAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0810000 | i) **Sementes** |  |
 | 0810010 | Anis |  |
 | 0810020 | Nigela |  |
@@ -1075,12 +1075,12 @@
 | 0870000 | vii) **Arilos** |  |
 | 0870010 | Muscadeira |  |
 | 0870990 | Outros |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0900010 | Beterraba sacarina (raiz) |  |
 | 0900020 | Cana de açúcar |  |
 | 0900030 | Raízes de chicória |  |
 | 0900990 | Outros |  |
-| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1010000 | i) **Carne, preparados à base de carne, miudezas, sangue, gorduras animais frescos (refrigerados ou congelados), salgados, em salmoura, secos, fumados ou transformados em farinhas ou pós outros produtos transformados tais como enchidos e preparações alimentares à base destes produtos** |  |
 | 1011000 | a) *Suínos* |  |
 | 1011010 | Carne |  |
@@ -1150,17 +1150,17 @@
 
 | **Resíduos de pesticidas e limites máximos de pesticidas (mg/kg)** |  |  |  |
 | --- | --- | --- | --- |
-| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Clorfenvinfos (F) | Vinclozolina (soma da vinclozolina e de todos os metabolitos que contenham a fracção 3,5-dicloroanilina, expressa em vinclozolina) (R) |
+| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Clorfenvinfos (F) | Vinclozolina (soma da vinclozolina e de todos os metabolitos que contenham a fracção 3,5-dicloroanilina, expressa em vinclozolina) (R) |
 | (1) | (2) | (3) | (4) |
-| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS FRUTOS DE CASCA RIJA** |  | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0110000 | i) **Citrinos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS FRUTOS DE CASCA RIJA** |  | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0110010 | Toranjas («Shaddock», pomelo, «sweety», tangelo (exceto mineola), «ugli» e outros híbridos) |  |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |  |
 | 0110030 | Limões (Cidra, limão-azedo, mão- de-Buda (*Citrus medica* var. *sarcodactylis*)) |  |  |
 | 0110040 | Limas |  |  |
 | 0110050 | Tangerinas (Clementina, mandarina, mineola e outros híbridos tangor (*Citrus reticulata* x *sinensis*)) |  |  |
 | 0110990 | Outros |  |  |
-| 0120000 | ii) **Frutos de casca rija** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0120000 | ii) **Frutos de casca rija** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0120010 | Amêndoas |  |  |
 | 0120020 | Castanhas-do-brasil |  |  |
 | 0120030 | Castanhas-de-caju |  |  |
@@ -1173,20 +1173,20 @@
 | 0120100 | Pistácios |  |  |
 | 0120110 | Nozes-comuns |  |  |
 | 0120990 | Outros |  |  |
-| 0130000 | iii) **Frutos de pomóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0130000 | iii) **Frutos de pomóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0130010 | Maçãs (Maçã-brava) |  |  |
 | 0130020 | Peras («Pera-Nashi») |  |  |
 | 0130030 | Marmelos |  |  |
 | 0130040 | Nêsperas-europeias |  |  |
 | 0130050 | Nêsperas-do-japão |  |  |
 | 0130990 | Outros |  |  |
-| 0140000 | iv) **Frutos de prunóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0140000 | iv) **Frutos de prunóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0140010 | Damascos |  |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |  |
 | 0140040 | Ameixas (Ameixa «Damson», rainha-cláudia, mirabela, abrunho, jujuba/maceira-brava/açufeifa (*Ziziphus zizyphus*)) |  |  |
 | 0140990 | Outros |  |  |
-| 0150000 | v) **Bagas e frutos pequenos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0150000 | v) **Bagas e frutos pequenos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0151000 | a) *Uvas de mesa e para vinho* |  |  |
 | 0151010 | Uvas de mesa |  |  |
 | 0151020 | Uvas para vinho |  |  |
@@ -1206,7 +1206,7 @@
 | 0154070 | Azarolas («Kiwi berry» (*Actinidia arguta*)) |  |  |
 | 0154080 | Bagas de sabugueiro-preto (Bagas de arónia, tramazeira, espinheiro-amarelo, espinheiro-alvar, sorveira e outras bagas de árvores) |  |  |
 | 0154990 | Outros |  |  |
-| 0160000 | vi) **Frutos diversos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0160000 | vi) **Frutos diversos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0161000 | a) *De pele comestível, pequenos* |  |  |
 | 0161010 | Tâmaras |  |  |
 | 0161020 | Figos |  |  |
@@ -1237,8 +1237,8 @@
 | 0163100 | Duriangos |  |  |
 | 0163110 | Corações-da-índia |  |  |
 | 0163990 | Outros |  |  |
-| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0210000 | i) **Raízes e tubérculos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0210000 | i) **Raízes e tubérculos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0211000 | a) *Batatas* |  |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |  |
 | 0212010 | Mandiocas (Taro, «edoe», «tannia») |  |  |
@@ -1259,13 +1259,13 @@
 | 0213100 | Rutabagas |  |  |
 | 0213110 | Nabos |  |  |
 | 0213990 | Outros |  |  |
-| 0220000 | ii) **Bolbos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0220000 | ii) **Bolbos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0220010 | Alhos |  |  |
 | 0220020 | Cebolas (Outras variedades de cebola, cebola-pérola) |  |  |
 | 0220030 | Chalotas |  |  |
 | 0220040 | Cebolinhas (Outras cebolinhas-verdes e variedades similares) |  |  |
 | 0220990 | Outros |  |  |
-| 0230000 | iii) **Frutos de hortícolas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0230000 | iii) **Frutos de hortícolas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0231000 | a) *Solanáceas* |  |  |
 | 0231010 | Tomates (Tomate-cereja, alquequenge (*Physalis* spp.), gogji, (*Lycium barbarum* e *L. chinense*), tomate arbóreo) |  |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |  |
@@ -1284,7 +1284,7 @@
 | 0233990 | Outros |  |  |
 | 0234000 | d) *Milho doce (Milho bebé)* |  |  |
 | 0239000 | e) *Outros frutos de hortícolas* |  |  |
-| 0240000 | iv) **Brássicas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0240000 | iv) **Brássicas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0241000 | a) *Couves de inflorescência* |  |  |
 | 0241010 | Brócolos (Couve-brócolo, grelos de brócolos, brócolo-chinês) |  |  |
 | 0241020 | Couves-flor |  |  |
@@ -1299,7 +1299,7 @@
 | 0243990 | Outros |  |  |
 | 0244000 | d) *Couves-rábano* |  |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |  |
-| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0251010 | Alfaces-de-cordeiro («Italian corn salad») |  |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface «lollo rosso», alface-icebergue, alface-romana) |  |  |
 | 0251030 | Escarolas (Chicória, chicória-vermelha, chicória-crespa, chicória (almeirão) de cabeça, pão-de-açúcar (*C. endivia* var. *crispum/C. intybus* var. *foliosum*), folha de dente-de-leão) |  |  |
@@ -1309,15 +1309,15 @@
 | 0251070 | Mostarda vermelha |  |  |
 | 0251080 | Folhas e rebentos de *Brassica* spp., incluindo nabiças (Mizuna, folhas de ervilhas e rabanetes e outras culturas de folhas jovens incluindo Brássicas (culturas colhidas antes da oitava folha verdadeira), folhas de couve-rábano ) |  |  |
 | 0251990 | Outros |  |  |
-| 0252000 | b) *Espinafres e folhas semelhantes* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0252000 | b) *Espinafres e folhas semelhantes* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0252010 | Espinafres (Espinafre-da-nova-zelândia, amaranto («pak-khom», «tampara»), folhas de tajal, pimenta d’agua/«bitawiri») |  |  |
 | 0252020 | Beldroegas (Beldroega-de-inverno/beldroega-de-cuba, beldroega-de-jardim, azedas, salicórnia, «Agretti» (*Salsola soda*)) |  |  |
 | 0252030 | Acelgas (Folha de beterraba) |  |  |
 | 0252990 | Outros |  |  |
-| 0253000 | c) *Folhas de videira (Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata))* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0254000 | d) *Agriões-de-água (Ipomeia/corriola chinesa/corriola de água/«kangkung» (ipomeia aquática), trevo-de-água, Neptunia oleracea)* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0255000 | e) *Endívias* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0256000 | f) *Plantas aromáticas* | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0253000 | c) *Folhas de videira (Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata))* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0254000 | d) *Agriões-de-água (Ipomeia/corriola chinesa/corriola de água/«kangkung» (ipomeia aquática), trevo-de-água, Neptunia oleracea)* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0255000 | e) *Endívias* | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0256000 | f) *Plantas aromáticas* | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0256010 | Cerefólios |  |  |
 | 0256020 | Cebolinhos |  |  |
 | 0256030 | Aipos (folhas) (Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio cheiroso e outras Apiáceas, salsa chinesa/tláspio/coentro bravo (*Eryngium foetidum*)) |  |  |
@@ -1329,14 +1329,14 @@
 | 0256090 | Louro (Erva-príncipe) |  |  |
 | 0256100 | Estragão (Hissopo) |  |  |
 | 0256990 | Outros |  |  |
-| 0260000 | vi) **Leguminosas frescas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0260000 | vi) **Leguminosas frescas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão rasteiro, feijão-de-sete-anos, feijão-verde-de-vagem-direita, feijão-chicote, grãos de guarée, soja) |  |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar/ervilha-torta) |  |  |
 | 0260040 | Ervilhas (sem vagem) (Ervilha (griséu), grão-de-bico) |  |  |
 | 0260050 | Lentilhas |  |  |
 | 0260990 | Outros |  |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0270010 | Espargos |  |  |
 | 0270020 | Cardos (Pedúnculo de *Borago officinalis*) |  |  |
 | 0270030 | Aipos |  |  |
@@ -1347,18 +1347,18 @@
 | 0270080 | Rebentos de bambu |  |  |
 | 0270090 | Palmitos |  |  |
 | 0270990 | Outros |  |  |
-| 0280000 | viii) **Cogumelos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0280000 | viii) **Cogumelos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0280010 | Cogumelos de cultura (Cogumelo cultivado, pleuroto, «shii-take», micélio de fungos (partes vegetativas)) |  |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, «morel», boleto) |  |  |
 | 0280990 | Outros |  |  |
-| 0290000 | ix) **Algas marinhas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0290000 | ix) **Algas marinhas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, faveira, feijão-frade) |  |  |
 | 0300020 | Lentilhas |  |  |
 | 0300030 | Ervilhas (Grão-de-bico, ervilha-miúda, chícharo) |  |  |
 | 0300040 | Tremoços |  |  |
 | 0300990 | Outros |  |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0401000 | i) **Sementes de oleaginosas** |  |  |
 | 0401010 | Sementes de linho |  |  |
 | 0401020 | Amendoins |  |  |
@@ -1382,7 +1382,7 @@
 | 0402030 | Frutos de palma |  |  |
 | 0402040 | «Kapoc» |  |  |
 | 0402990 | Outros |  |  |
-| 0500000 | 5. **CEREAIS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |  |
 | 0500020 | Trigo mourisco (*Amaranto, quinoa*) |  |  |
 | 0500030 | Milho |  |  |
@@ -1393,7 +1393,7 @@
 | 0500080 | Sorgo |  |  |
 | 0500090 | Trigo (Espelta, triticale) |  |  |
 | 0500990 | Outros (Sementes de alpista (*Phalaris canariensis*)) |  |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá** |  |  |
 | 0620000 | ii) **Grãos de café** |  |  |
 | 0630000 | iii) **Infusões de plantas (secas)** |  |  |
@@ -1416,8 +1416,8 @@
 | 0639000 | d) *Outras infusões de plantas* |  |  |
 | 0640000 | iv) **Grãos de cacau (fermentados ou secos)** |  |  |
 | 0650000 | v) **Alfarroba** |  |  |
-| 0700000 | 7. **LÚPULO (seco)** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0800000 | 8. **ESPECIARIAS** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (seco)** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0800000 | 8. **ESPECIARIAS** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810000 | i) **Sementes** |  |  |
 | 0810010 | Anis |  |  |
 | 0810020 | Nigela |  |  |
@@ -1458,12 +1458,12 @@
 | 0870000 | vii) **Arilos** |  |  |
 | 0870010 | Muscadeira |  |  |
 | 0870990 | Outros |  |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |  |
 | 0900020 | Cana-de-açúcar |  |  |
 | 0900030 | Raízes de chicória |  |  |
 | 0900990 | Outros |  |  |
-| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1010000 | i) **Tecidos** |  |  |
 | 1011000 | a) *Suínos* |  |  |
 | 1011010 | Músculo |  |  |
@@ -1533,17 +1533,17 @@
 
 | **Resíduos de pesticidas e limites máximos de pesticidas (mg/kg)** |  |  |  |
 | --- | --- | --- | --- |
-| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Ciclanilida (F) | Diniconazol (soma dos isómeros) |
+| Número decódigo | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Ciclanilida (F) | Diniconazol (soma dos isómeros) |
 | (1) | (2) | (3) | (4) |
-| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS FRUTOS DE CASCA RIJA** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0110000 | i) **Citrinos** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS FRUTOS DE CASCA RIJA** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0110000 | i) **Citrinos** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0110010 | Toranjas («Shaddock», pomelo, «sweety», tangelo (exceto mineola), «ugli» e outros híbridos) |  |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |  |
 | 0110030 | Limões (Cidra, limão-azedo, mão- de-Buda (*Citrus medica* var. *sarcodactylis*)) |  |  |
 | 0110040 | Limas |  |  |
 | 0110050 | Tangerinas (Clementina, mandarina, mineola e outros híbridos tangor (*Citrus reticulata* x *sinensis*)) |  |  |
 | 0110990 | Outros |  |  |
-| 0120000 | ii) **Frutos de casca rija** |  | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0120000 | ii) **Frutos de casca rija** |  | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0120010 | Amêndoas |  |  |
 | 0120020 | Castanhas-do-brasil |  |  |
 | 0120030 | Castanhas-de-caju |  |  |
@@ -1556,20 +1556,20 @@
 | 0120100 | Pistácios |  |  |
 | 0120110 | Nozes-comuns |  |  |
 | 0120990 | Outros |  |  |
-| 0130000 | iii) **Frutos de pomóideas** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0130000 | iii) **Frutos de pomóideas** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0130010 | Maçãs (Maçã-brava) |  |  |
 | 0130020 | Peras («Pera-Nashi») |  |  |
 | 0130030 | Marmelos |  |  |
 | 0130040 | Nêsperas-europeias |  |  |
 | 0130050 | Nêsperas-do-japão |  |  |
 | 0130990 | Outros |  |  |
-| 0140000 | iv) **Frutos de prunóideas** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0140000 | iv) **Frutos de prunóideas** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0140010 | Damascos |  |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |  |
 | 0140040 | Ameixas (Ameixa «Damson», rainha-cláudia, mirabela, abrunho, jujuba/maceira-brava/açufeifa (*Ziziphus zizyphus*)) |  |  |
 | 0140990 | Outros |  |  |
-| 0150000 | v) **Bagas e frutos pequenos** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0150000 | v) **Bagas e frutos pequenos** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0151000 | a) *Uvas de mesa e para vinho* |  |  |
 | 0151010 | Uvas de mesa |  |  |
 | 0151020 | Uvas para vinho |  |  |
@@ -1589,7 +1589,7 @@
 | 0154070 | Azarolas («Kiwi berry» (*Actinidia arguta*)) |  |  |
 | 0154080 | Bagas de sabugueiro-preto (Bagas de arónia, tramazeira, espinheiro-amarelo, espinheiro-alvar, sorveira e outras bagas de árvores) |  |  |
 | 0154990 | Outros |  |  |
-| 0160000 | vi) **Frutos diversos** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0160000 | vi) **Frutos diversos** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0161000 | a) *De pele comestível, pequenos* |  |  |
 | 0161010 | Tâmaras |  |  |
 | 0161020 | Figos |  |  |
@@ -1621,7 +1621,7 @@
 | 0163110 | Corações-da-índia |  |  |
 | 0163990 | Outros |  |  |
 | 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  |  |
-| 0210000 | i) **Raízes e tubérculos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0210000 | i) **Raízes e tubérculos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0211000 | a) *Batatas* |  |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |  |
 | 0212010 | Mandiocas (Taro, «edoe», «tannia») |  |  |
@@ -1642,13 +1642,13 @@
 | 0213100 | Rutabagas |  |  |
 | 0213110 | Nabos |  |  |
 | 0213990 | Outros |  |  |
-| 0220000 | ii) **Bolbos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0220000 | ii) **Bolbos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0220010 | Alhos |  |  |
 | 0220020 | Cebolas (Outras variedades de cebola, cebola-pérola) |  |  |
 | 0220030 | Chalotas |  |  |
 | 0220040 | Cebolinhas (Outras cebolinhas-verdes e variedades similares) |  |  |
 | 0220990 | Outros |  |  |
-| 0230000 | iii) **Frutos de hortícolas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0230000 | iii) **Frutos de hortícolas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0231000 | a) *Solanáceas* |  |  |
 | 0231010 | Tomates (Tomate-cereja, alquequenge (*Physalis* spp.), gogji, (*Lycium barbarum* e *L. chinense*), tomate arbóreo) |  |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |  |
@@ -1667,7 +1667,7 @@
 | 0233990 | Outros |  |  |
 | 0234000 | d) *Milho doce (Milho bebé)* |  |  |
 | 0239000 | e) *Outros frutos de hortícolas* |  |  |
-| 0240000 | iv) **Brássicas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0240000 | iv) **Brássicas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0241000 | a) *Couves de inflorescência* |  |  |
 | 0241010 | Brócolos (Couve-brócolo, grelos de brócolos, brócolo-chinês) |  |  |
 | 0241020 | Couves-flor |  |  |
@@ -1682,7 +1682,7 @@
 | 0243990 | Outros |  |  |
 | 0244000 | d) *Couves-rábano* |  |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |  |
-| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0251010 | Alfaces-de-cordeiro («Italian corn salad») |  |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface «lollo rosso», alface-icebergue, alface-romana) |  |  |
 | 0251030 | Escarolas (Chicória, chicória-vermelha, chicória-crespa, chicória (almeirão) de cabeça, pão-de-açúcar (*C. endivia* var. *crispum*/*C. intybus* var. *foliosum*), folha de dente-de-leão) |  |  |
@@ -1692,15 +1692,15 @@
 | 0251070 | Mostarda vermelha |  |  |
 | 0251080 | Folhas e rebentos de *Brassica* spp., incluindo nabiças (Mizuna, folhas de ervilhas e rabanetes e outras culturas de folhas jovens incluindo Brássicas (culturas colhidas antes da oitava folha verdadeira), folhas de couve-rábano ) |  |  |
 | 0251990 | Outros |  |  |
-| 0252000 | b) *Espinafres e folhas semelhantes* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0252000 | b) *Espinafres e folhas semelhantes* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0252010 | Espinafres (Espinafre-da-nova-zelândia, amaranto («pak-khom», «tampara»), folhas de tajal, pimenta d’agua/«bitawiri») |  |  |
 | 0252020 | Beldroegas (Beldroega-de-inverno/beldroega-de-cuba, beldroega-de-jardim, azedas, salicórnia, «Agretti» (*Salsola soda*)) |  |  |
 | 0252030 | Acelgas (Folha de beterraba) |  |  |
 | 0252990 | Outros |  |  |
-| 0253000 | c) *Folhas de videira (Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata))* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0254000 | d) *Agriões-de-água (Ipomeia/corriola chinesa/corriola de água/«kangkung» (ipomeia aquática), trevo-de-água, Neptunia oleracea)* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0255000 | e) *Endívias* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0256000 | f) *Plantas aromáticas* | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0253000 | c) *Folhas de videira (Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata))* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0254000 | d) *Agriões-de-água (Ipomeia/corriola chinesa/corriola de água/«kangkung» (ipomeia aquática), trevo-de-água, Neptunia oleracea)* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0255000 | e) *Endívias* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0256000 | f) *Plantas aromáticas* | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0256010 | Cerefólios |  |  |
 | 0256020 | Cebolinhos |  |  |
 | 0256030 | Aipos (folhas) (Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio cheiroso e outras Apiáceas, salsa chinesa/tláspio/coentro bravo (*Eryngium foetidum*)) |  |  |
@@ -1712,14 +1712,14 @@
 | 0256090 | Louro (Erva-príncipe) |  |  |
 | 0256100 | Estragão (Hissopo) |  |  |
 | 0256990 | Outros |  |  |
-| 0260000 | vi) **Leguminosas frescas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0260000 | vi) **Leguminosas frescas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão rasteiro, feijão-de-sete-anos, feijão-verde-de-vagem-direita, feijão-chicote, grãos de guarée, soja) |  |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar/ervilha-torta) |  |  |
 | 0260040 | Ervilhas (sem vagem) (Ervilha (griséu), grão-de-bico) |  |  |
 | 0260050 | Lentilhas |  |  |
 | 0260990 | Outros |  |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0270010 | Espargos |  |  |
 | 0270020 | Cardos (Pedúnculo de *Borago officinalis*) |  |  |
 | 0270030 | Aipos |  |  |
@@ -1730,18 +1730,18 @@
 | 0270080 | Rebentos de bambu |  |  |
 | 0270090 | Palmitos |  |  |
 | 0270990 | Outros |  |  |
-| 0280000 | viii) **Cogumelos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0280000 | viii) **Cogumelos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0280010 | Cogumelos de cultura (Cogumelo cultivado, pleuroto, «shii-take», micélio de fungos (partes vegetativas)) |  |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, «morel», boleto) |  |  |
 | 0280990 | Outros |  |  |
-| 0290000 | ix) **Algas marinhas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0290000 | ix) **Algas marinhas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, faveira, feijão-frade) |  |  |
 | 0300020 | Lentilhas |  |  |
 | 0300030 | Ervilhas (Grão-de-bico, ervilha-miúda, chícharo) |  |  |
 | 0300040 | Tremoços |  |  |
 | 0300990 | Outros |  |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0401000 | i) **Sementes de oleaginosas** |  |  |
 | 0401010 | Sementes de linho |  |  |
 | 0401020 | Amendoins |  |  |
@@ -1765,7 +1765,7 @@
 | 0402030 | Frutos de palma |  |  |
 | 0402040 | «Kapoc» |  |  |
 | 0402990 | Outros |  |  |
-| 0500000 | 5. **CEREAIS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |  |
 | 0500020 | Trigo mourisco (*Amaranto, quinoa*) |  |  |
 | 0500030 | Milho |  |  |
@@ -1776,7 +1776,7 @@
 | 0500080 | Sorgo |  |  |
 | 0500090 | Trigo (Espelta, triticale) |  |  |
 | 0500990 | Outros (Sementes de alpista (*Phalaris canariensis*)) |  |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá** |  |  |
 | 0620000 | ii) **Grãos de café** |  |  |
 | 0630000 | iii) **Infusões de plantas (secas)** |  |  |
@@ -1799,8 +1799,8 @@
 | 0639000 | d) *Outras infusões de plantas* |  |  |
 | 0640000 | iv) **Grãos de cacau (fermentados ou secos)** |  |  |
 | 0650000 | v) **Alfarroba** |  |  |
-| 0700000 | 7. **LÚPULO (seco)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0800000 | 8. **ESPECIARIAS** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (seco)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0800000 | 8. **ESPECIARIAS** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810000 | i) **Sementes** |  |  |
 | 0810010 | Anis |  |  |
 | 0810020 | Nigela |  |  |
@@ -1841,13 +1841,13 @@
 | 0870000 | vii) **Arilos** |  |  |
 | 0870010 | Muscadeira |  |  |
 | 0870990 | Outros |  |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |  |
 | 0900020 | Cana-de-açúcar |  |  |
 | 0900030 | Raízes de chicória |  |  |
 | 0900990 | Outros |  |  |
 | 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** |  |  |
-| 1010000 | i) **Tecidos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1010000 | i) **Tecidos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1011000 | a) *Suínos* |  |  |
 | 1011010 | Músculo |  |  |
 | 1011020 | Gordura |  |  |
@@ -1897,36 +1897,36 @@
 | 1017040 | Rim |  |  |
 | 1017050 | Miudezas comestíveis |  |  |
 | 1017990 | Outros |  |  |
-| 1020000 | ii) **Leite** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1020000 | ii) **Leite** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1020010 | Vaca |  |  |
 | 1020020 | Ovelha |  |  |
 | 1020030 | Cabra |  |  |
 | 1020040 | Égua |  |  |
 | 1020990 | Outros |  |  |
-| 1030000 | iii) **Ovos de aves** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1030000 | iii) **Ovos de aves** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1030010 | Galinha |  |  |
 | 1030020 | Pata |  |  |
 | 1030030 | Gansa |  |  |
 | 1030040 | Codorniz |  |  |
 | 1030990 | Outros |  |  |
-| 1040000 | iv) **Mel (Geleia real, pólen, favo de mel com mel (mel em favos))** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1060000 | vi) **Caracóis** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1040000 | iv) **Mel (Geleia real, pólen, favo de mel com mel (mel em favos))** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1060000 | vi) **Caracóis** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 
 | **Resíduos de pesticidas e limites máximos de pesticidas (mg/kg)** |  |  |
 | --- | --- | --- |
-| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | [**►M52**](http://publications.europa.eu/resource/celex/32014R0289) Tiobencarbe (4-clorobenzilmetilsulfona) (A)**◄** |
+| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | [**►M52**](http://publications.europa.eu/resource/celex/32014R0289) Tiobencarbe (4-clorobenzilmetilsulfona) (A)**◄** |
 | (1) | (2) | (3) |
 | 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS FRUTOS DE CASCA RIJA** |  |
-| 0110000 | i) **Citrinos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0110010 | Toranjas ("Shaddock", pomelo, "sweety", tangelo (exceto mineola), "ugli" e outros híbridos) |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |
 | 0110030 | Limões (Cidra, limão-azedo, mão- de-Buda (*Citrus medica* var. *sarcodactylis*)) |  |
 | 0110040 | Limas |  |
 | 0110050 | Tangerinas (Clementina, mandarina, mineola e outros híbridos tangor (*Citrus reticulata* x *sinensis*)) |  |
 | 0110990 | Outros |  |
-| 0120000 | ii) **Frutos de casca rija** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0120000 | ii) **Frutos de casca rija** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0120010 | Amêndoas |  |
 | 0120020 | Castanhas-do-brasil |  |
 | 0120030 | Castanhas-de-caju |  |
@@ -1939,20 +1939,20 @@
 | 0120100 | Pistácios |  |
 | 0120110 | Nozes-comuns |  |
 | 0120990 | Outros |  |
-| 0130000 | iii) **Frutos de pomóideas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0130000 | iii) **Frutos de pomóideas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0130010 | Maçãs (Maçã-brava) |  |
 | 0130020 | Peras ("Pera-Nashi") |  |
 | 0130030 | Marmelos |  |
 | 0130040 | Nêsperas-europeias |  |
 | 0130050 | Nêsperas-do-japão |  |
 | 0130990 | Outros |  |
-| 0140000 | iv) **Frutos de prunóideas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0140000 | iv) **Frutos de prunóideas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0140010 | Damascos |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |
 | 0140040 | Ameixas (Ameixa "Damson", rainha-cláudia, mirabela, abrunho, jujuba/maceira-brava/açufeifa (*Ziziphus zizyphus*)) |  |
 | 0140990 | Outros |  |
-| 0150000 | v) **Bagas e frutos pequenos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0150000 | v) **Bagas e frutos pequenos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0151000 | a) *Uvas de mesa e para vinho* |  |
 | 0151010 | Uvas de mesa |  |
 | 0151020 | Uvas para vinho |  |
@@ -1972,7 +1972,7 @@
 | 0154070 | Azarolas ("Kiwi berry" (*Actinidia arguta*)) |  |
 | 0154080 | Bagas de sabugueiro-preto (Bagas de arónia, tramazeira, espinheiro-amarelo, espinheiro-alvar, sorveira e outras bagas de árvores) |  |
 | 0154990 | Outros |  |
-| 0160000 | vi) **Frutos diversos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0160000 | vi) **Frutos diversos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0161000 | a) *De pele comestível, pequenos* |  |
 | 0161010 | Tâmaras |  |
 | 0161020 | Figos |  |
@@ -2004,7 +2004,7 @@
 | 0163110 | Corações-da-índia |  |
 | 0163990 | Outros |  |
 | 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  |
-| 0210000 | i) **Raízes e tubérculos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0210000 | i) **Raízes e tubérculos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0211000 | a) *Batatas* |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |
 | 0212010 | Mandiocas (Taro, "edoe", "tannia") |  |
@@ -2025,13 +2025,13 @@
 | 0213100 | Rutabagas |  |
 | 0213110 | Nabos |  |
 | 0213990 | Outros |  |
-| 0220000 | ii) **Bolbos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0220000 | ii) **Bolbos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0220010 | Alhos |  |
 | 0220020 | Cebolas (Outras variedades de cebola, cebola-pérola) |  |
 | 0220030 | Chalotas |  |
 | 0220040 | Cebolinhas (Outras cebolinhas-verdes e variedades similares) |  |
 | 0220990 | Outros |  |
-| 0230000 | iii) **Frutos de hortícolas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0230000 | iii) **Frutos de hortícolas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0231000 | a) *Solanáceas* |  |
 | 0231010 | Tomates (Tomate-cereja, alquequenge (*Physalis* spp.), gogji, (*Lycium barbarum* e *L. chinense*), tomate arbóreo) |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |
@@ -2050,7 +2050,7 @@
 | 0233990 | Outros |  |
 | 0234000 | d) *Milho doce (Milho bebé)* |  |
 | 0239000 | e) *Outros frutos de hortícolas* |  |
-| 0240000 | iv) **Brássicas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0240000 | iv) **Brássicas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0241000 | a) *Couves de inflorescência* |  |
 | 0241010 | Brócolos (Couve-brócolo, grelos de brócolos, brócolo-chinês) |  |
 | 0241020 | Couves-flor |  |
@@ -2065,7 +2065,7 @@
 | 0243990 | Outros |  |
 | 0244000 | d) *Couves-rábano* |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |
-| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0251010 | Alfaces-de-cordeiro ("Italian corn salad") |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface "lollo rosso", alface-icebergue, alface-romana) |  |
 | 0251030 | Escarolas (Chicória, chicória-vermelha, chicória-crespa, chicória (almeirão) de cabeça, pão-de-açúcar (*C. endivia* var. *crispum/C. intybus* var. *foliosum*), folha de dente-de-leão) |  |
@@ -2075,15 +2075,15 @@
 | 0251070 | Mostarda vermelha |  |
 | 0251080 | Folhas e rebentos de *Brassica* spp., incluindo nabiças (*Mizuna*, folhas de ervilhas e rabanetes e outras culturas de folhas jovens incluindo Brássicas (culturas colhidas antes da oitava folha verdadeira), folhas de couve-rábano) |  |
 | 0251990 | Outros |  |
-| 0252000 | b) *Espinafres e folhas semelhantes* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0252000 | b) *Espinafres e folhas semelhantes* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0252010 | Espinafres (Espinafre-da-nova-zelândia, amaranto ("pak-khom", "tampara"), folhas de tajal, pimenta d’agua/"bitawiri") |  |
 | 0252020 | Beldroegas (Beldroega-de-inverno/beldroega-de-cuba, beldroega-de-jardim, azedas, salicórnia, "Agretti" (*Salsola soda*)) |  |
 | 0252030 | Acelgas (Folha de beterraba) |  |
 | 0252990 | Outros |  |
-| 0253000 | c) *Folhas de videira (Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata))* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 0254000 | d) *Agriões-de-água (Ipomeia/corriola chinesa/corriola de água/"kangkung" (ipomeia aquática), trevo-de-água, Neptunia oleracea)* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 0255000 | e) *Endívias* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 0256000 | f) *Plantas aromáticas* | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0253000 | c) *Folhas de videira (Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata))* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 0254000 | d) *Agriões-de-água (Ipomeia/corriola chinesa/corriola de água/"kangkung" (ipomeia aquática), trevo-de-água, Neptunia oleracea)* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 0255000 | e) *Endívias* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 0256000 | f) *Plantas aromáticas* | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0256010 | Cerefólios |  |
 | 0256020 | Cebolinhos |  |
 | 0256030 | Aipos (folhas) (Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio cheiroso e outras Apiáceas, salsa chinesa/tláspio/coentro bravo (*Eryngium foetidum*)) |  |
@@ -2095,14 +2095,14 @@
 | 0256090 | Louro (Erva-príncipe) |  |
 | 0256100 | Estragão (Hissopo) |  |
 | 0256990 | Outros |  |
-| 0260000 | vi) **Leguminosas frescas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0260000 | vi) **Leguminosas frescas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão rasteiro, feijão-de-sete-anos, feijão-verde-de-vagem-direita, feijão-chicote, grãos de guarée, soja) |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar/ervilha-torta) |  |
 | 0260040 | Ervilhas (sem vagem) (Ervilha (griséu), grão-de-bico) |  |
 | 0260050 | Lentilhas |  |
 | 0260990 | Outros |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0270010 | Espargos |  |
 | 0270020 | Cardos (Pedúnculo de *Borago officinalis*) |  |
 | 0270030 | Aipos |  |
@@ -2113,18 +2113,18 @@
 | 0270080 | Rebentos de bambu |  |
 | 0270090 | Palmitos |  |
 | 0270990 | Outros |  |
-| 0280000 | viii) **Cogumelos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0280000 | viii) **Cogumelos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0280010 | Cogumelos de cultura (Cogumelo cultivado, pleuroto, "shii-take", micélio de fungos (partes vegetativas)) |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, "morel", boleto) |  |
 | 0280990 | Outros |  |
-| 0290000 | ix) **Algas marinhas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0290000 | ix) **Algas marinhas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, faveira, feijão-frade) |  |
 | 0300020 | Lentilhas |  |
 | 0300030 | Ervilhas (Grão-de-bico, ervilha-miúda, chícharo) |  |
 | 0300040 | Tremoços |  |
 | 0300990 | Outros |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0401000 | i) **Sementes de oleaginosas** |  |
 | 0401010 | Sementes de linho |  |
 | 0401020 | Amendoins |  |
@@ -2148,7 +2148,7 @@
 | 0402030 | Frutos de palma |  |
 | 0402040 | "Kapoc" |  |
 | 0402990 | Outros |  |
-| 0500000 | 5. **CEREAIS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0500000 | 5. **CEREAIS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0500010 | Cevada |  |
 | 0500020 | Trigo mourisco (*Amaranto, quinoa*) |  |
 | 0500030 | Milho |  |
@@ -2159,7 +2159,7 @@
 | 0500080 | Sorgo |  |
 | 0500090 | Trigo (Espelta, triticale) |  |
 | 0500990 | Outros (Sementes de alpista (*Phalaris canariensis*)) |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0610000 | i) **Chá** |  |
 | 0620000 | ii) **Grãos de café** |  |
 | 0630000 | iii) **Infusões de plantas (secas)** |  |
@@ -2182,9 +2182,9 @@
 | 0639000 | d) *Outras infusões de plantas* |  |
 | 0640000 | iv) **Grãos de cacau (fermentados ou secos)** |  |
 | 0650000 | v) **Alfarroba** |  |
-| 0700000 | 7. **LÚPULO (seco)** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0700000 | 7. **LÚPULO (seco)** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0800000 | 8. **ESPECIARIAS** |  |
-| 0810000 | i) **Sementes** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0810000 | i) **Sementes** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0810010 | Anis |  |
 | 0810020 | Nigela |  |
 | 0810030 | Sementes de aipo (Sementes de ligústica) |  |
@@ -2195,7 +2195,7 @@
 | 0810080 | Feno-grego (fenacho) |  |
 | 0810090 | Noz-moscada |  |
 | 0810990 | Outros |  |
-| 0820000 | ii) **Frutos e bagas** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0820000 | ii) **Frutos e bagas** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0820010 | Pimenta-da-jamaica |  |
 | 0820020 | Pimenta-de-Sichuan (pimenta-do-japão) |  |
 | 0820030 | Alcaravia |  |
@@ -2205,32 +2205,32 @@
 | 0820070 | Vagens de baunilha |  |
 | 0820080 | Tamarindos |  |
 | 0820990 | Outros |  |
-| 0830000 | iii) **Cascas** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0830000 | iii) **Cascas** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0830010 | Canela (Cássia) |  |
 | 0830990 | Outros |  |
 | 0840000 | iv) **Raízes e rizomas** |  |
-| 0840010 | Alcaçuz | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 0840020 | Gengibre | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 0840030 | Açafrão-da-índia (curcuma) | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0840010 | Alcaçuz | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 0840020 | Gengibre | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 0840030 | Açafrão-da-índia (curcuma) | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0840040 | Rábanos-silvestres | **(+)** |
-| 0840990 | Outros | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 0850000 | v) **Botões** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0840990 | Outros | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 0850000 | v) **Botões** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0850010 | Cravo-da-índia (cravinho) |  |
 | 0850020 | Alcaparra |  |
 | 0850990 | Outros |  |
-| 0860000 | vi) **Estigmas de flores** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0860000 | vi) **Estigmas de flores** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0860010 | Açafrão |  |
 | 0860990 | Outros |  |
-| 0870000 | vii) **Arilos** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0870000 | vii) **Arilos** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0870010 | Muscadeira |  |
 | 0870990 | Outros |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0900010 | Beterraba sacarina (raiz) |  |
 | 0900020 | Cana-de-açúcar |  |
 | 0900030 | Raízes de chicória |  |
 | 0900990 | Outros |  |
 | 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** |  |
-| 1010000 | i) **Tecidos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1010000 | i) **Tecidos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1011000 | a) *Suínos* |  |
 | 1011010 | Músculo |  |
 | 1011020 | Gordura |  |
@@ -2280,36 +2280,36 @@
 | 1017040 | Rim |  |
 | 1017050 | Miudezas comestíveis |  |
 | 1017990 | Outros |  |
-| 1020000 | ii) **Leite** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1020000 | ii) **Leite** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1020010 | Vaca |  |
 | 1020020 | Ovelha |  |
 | 1020030 | Cabra |  |
 | 1020040 | Égua |  |
 | 1020990 | Outros |  |
-| 1030000 | iii) **Ovos de aves** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1030000 | iii) **Ovos de aves** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1030010 | Galinha |  |
 | 1030020 | Pata |  |
 | 1030030 | Gansa |  |
 | 1030040 | Codorniz |  |
 | 1030990 | Outros |  |
-| 1040000 | iv) **Mel (Geleia real, pólen, favo de mel com mel (mel em favos))** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 1060000 | vi) **Caracóis** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 1040000 | iv) **Mel (Geleia real, pólen, favo de mel com mel (mel em favos))** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 1060000 | vi) **Caracóis** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 
 | **Resíduos de pesticidas e limites máximos de pesticidas (mg/kg)** |  |  |  |
 | --- | --- | --- | --- |
-| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Butralina | Daminozida (soma de daminozida e de 1,1-dimetil-hidrazina (UDHM), expressa em daminozida) |
+| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Butralina | Daminozida (soma de daminozida e de 1,1-dimetil-hidrazina (UDHM), expressa em daminozida) |
 | (1) | (2) | (3) | (4) |
 | 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS FRUTOS DE CASCA RIJA** |  |  |
-| 0110000 | i) **Citrinos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0110010 | Toranjas («Shaddock», pomelo, «sweety», tangelo (exceto mineola), «ugli» e outros híbridos) |  |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |  |
 | 0110030 | Limões (Cidra, limão-azedo, mão- de-Buda (*Citrus medica* var. *sarcodactylis*)) |  |  |
 | 0110040 | Limas |  |  |
 | 0110050 | Tangerinas (Clementina, mandarina, mineola e outros híbridos tangor (*Citrus reticulata* x *sinensis*)) |  |  |
 | 0110990 | Outros |  |  |
-| 0120000 | ii) **Frutos de casca rija** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0120000 | ii) **Frutos de casca rija** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0120010 | Amêndoas |  |  |
 | 0120020 | Castanhas-do-brasil |  |  |
 | 0120030 | Castanhas-de-caju |  |  |
@@ -2322,20 +2322,20 @@
 | 0120100 | Pistácios |  |  |
 | 0120110 | Nozes-comuns |  |  |
 | 0120990 | Outros |  |  |
-| 0130000 | iii) **Frutos de pomóideas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0130000 | iii) **Frutos de pomóideas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0130010 | Maçãs (Maçã-brava) |  |  |
 | 0130020 | Peras («Pera-Nashi») |  |  |
 | 0130030 | Marmelos |  |  |
 | 0130040 | Nêsperas-europeias |  |  |
 | 0130050 | Nêsperas-do-japão |  |  |
 | 0130990 | Outros |  |  |
-| 0140000 | iv) **Frutos de prunóideas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0140000 | iv) **Frutos de prunóideas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0140010 | Damascos |  |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |  |
 | 0140040 | Ameixas (Ameixa «Damson», rainha-cláudia, mirabela, abrunho, jujuba/maceira-brava/açufeifa (*Ziziphus zizyphus*)) |  |  |
 | 0140990 | Outros |  |  |
-| 0150000 | v) **Bagas e frutos pequenos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0150000 | v) **Bagas e frutos pequenos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0151000 | a) *Uvas de mesa e para vinho* |  |  |
 | 0151010 | Uvas de mesa |  |  |
 | 0151020 | Uvas para vinho |  |  |
@@ -2355,7 +2355,7 @@
 | 0154070 | Azarolas («Kiwi berry» (*Actinidia arguta*)) |  |  |
 | 0154080 | Bagas de sabugueiro-preto (Bagas de arónia, tramazeira, espinheiro-amarelo, espinheiro-alvar, sorveira e outras bagas de árvores) |  |  |
 | 0154990 | Outros |  |  |
-| 0160000 | vi) **Frutos diversos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0160000 | vi) **Frutos diversos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0161000 | a) *De pele comestível, pequenos* |  |  |
 | 0161010 | Tâmaras |  |  |
 | 0161020 | Figos |  |  |
@@ -2387,7 +2387,7 @@
 | 0163110 | Corações-da-índia |  |  |
 | 0163990 | Outros |  |  |
 | 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  |  |
-| 0210000 | i) **Raízes e tubérculos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0210000 | i) **Raízes e tubérculos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0211000 | a) *Batatas* |  |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |  |
 | 0212010 | Mandiocas (Taro, «edoe», «tannia») |  |  |
@@ -2408,13 +2408,13 @@
 | 0213100 | Rutabagas |  |  |
 | 0213110 | Nabos |  |  |
 | 0213990 | Outros |  |  |
-| 0220000 | ii) **Bolbos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0220000 | ii) **Bolbos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0220010 | Alhos |  |  |
 | 0220020 | Cebolas (Outras variedades de cebola, cebola-pérola) |  |  |
 | 0220030 | Chalotas |  |  |
 | 0220040 | Cebolinhas (Outras cebolinhas-verdes e variedades similares) |  |  |
 | 0220990 | Outros |  |  |
-| 0230000 | iii) **Frutos de hortícolas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0230000 | iii) **Frutos de hortícolas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0231000 | a) *Solanáceas* |  |  |
 | 0231010 | Tomates (Tomate-cereja, alquequenge (*Physalis* spp.), gogji, (*Lycium barbarum* e *L. chinense*), tomate arbóreo) |  |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |  |
@@ -2433,7 +2433,7 @@
 | 0233990 | Outros |  |  |
 | 0234000 | d) *Milho doce (Milho bebé)* |  |  |
 | 0239000 | e) *Outros frutos de hortícolas* |  |  |
-| 0240000 | iv) **Brássicas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0240000 | iv) **Brássicas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0241000 | a) *Couves de inflorescência* |  |  |
 | 0241010 | Brócolos (Couve-brócolo, grelos de brócolos, brócolo-chinês) |  |  |
 | 0241020 | Couves-flor |  |  |
@@ -2448,7 +2448,7 @@
 | 0243990 | Outros |  |  |
 | 0244000 | d) *Couves-rábano* |  |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |  |
-| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0251010 | Alfaces-de-cordeiro («Italian corn salad») |  |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface «lollo rosso», alface-icebergue, alface-romana) |  |  |
 | 0251030 | Escarolas (Chicória, chicória-vermelha, chicória-crespa, chicória (almeirão) de cabeça, pão-de-açúcar (*C. endivia* var. *crispum/C. intybus* var. *foliosum*), folha de dente-de-leão) |  |  |
@@ -2458,15 +2458,15 @@
 | 0251070 | Mostarda vermelha |  |  |
 | 0251080 | Folhas e rebentos de *Brassica* spp., incluindo nabiças (Mizuna, folhas de ervilhas e rabanetes e outras culturas de folhas jovens incluindo Brássicas (culturas colhidas antes da oitava folha verdadeira), folhas de couve-rábano ) |  |  |
 | 0251990 | Outros |  |  |
-| 0252000 | b) *Espinafres e folhas semelhantes* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0252000 | b) *Espinafres e folhas semelhantes* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0252010 | Espinafres (Espinafre-da-nova-zelândia, amaranto («pak-khom», «tampara»), folhas de tajal, pimenta d’agua/«bitawiri») |  |  |
 | 0252020 | Beldroegas (Beldroega-de-inverno/beldroega-de-cuba, beldroega-de-jardim, azedas, salicórnia, «Agretti» (*Salsola soda*)) |  |  |
 | 0252030 | Acelgas (Folha de beterraba) |  |  |
 | 0252990 | Outros |  |  |
-| 0253000 | c) *Folhas de videira (Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata))* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0254000 | d) *Agriões-de-água (Ipomeia/corriola chinesa/corriola de água/«kangkung» (ipomeia aquática), trevo-de-água, Neptunia oleracea)* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0255000 | e) *Endívias* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0256000 | f) *Plantas aromáticas* | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0253000 | c) *Folhas de videira (Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata))* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0254000 | d) *Agriões-de-água (Ipomeia/corriola chinesa/corriola de água/«kangkung» (ipomeia aquática), trevo-de-água, Neptunia oleracea)* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0255000 | e) *Endívias* | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0256000 | f) *Plantas aromáticas* | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0256010 | Cerefólios |  |  |
 | 0256020 | Cebolinhos |  |  |
 | 0256030 | Aipos (folhas) (Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio cheiroso e outras Apiáceas, salsa chinesa/tláspio/coentro bravo (*Eryngium foetidum*)) |  |  |
@@ -2478,14 +2478,14 @@
 | 0256090 | Louro (Erva-príncipe) |  |  |
 | 0256100 | Estragão (Hissopo) |  |  |
 | 0256990 | Outros |  |  |
-| 0260000 | vi) **Leguminosas frescas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0260000 | vi) **Leguminosas frescas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão rasteiro, feijão-de-sete-anos, feijão-verde-de-vagem-direita, feijão-chicote, grãos de guarée, soja) |  |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar/ervilha-torta) |  |  |
 | 0260040 | Ervilhas (sem vagem) (Ervilha (griséu), grão-de-bico) |  |  |
 | 0260050 | Lentilhas |  |  |
 | 0260990 | Outros |  |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0270010 | Espargos |  |  |
 | 0270020 | Cardos (Pedúnculo de *Borago officinalis*) |  |  |
 | 0270030 | Aipos |  |  |
@@ -2496,18 +2496,18 @@
 | 0270080 | Rebentos de bambu |  |  |
 | 0270090 | Palmitos |  |  |
 | 0270990 | Outros |  |  |
-| 0280000 | viii) **Cogumelos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0280000 | viii) **Cogumelos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0280010 | Cogumelos de cultura (Cogumelo cultivado, pleuroto, «shii-take», micélio de fungos (partes vegetativas)) |  |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, «morel», boleto) |  |  |
 | 0280990 | Outros |  |  |
-| 0290000 | ix) **Algas marinhas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0290000 | ix) **Algas marinhas** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, faveira, feijão-frade) |  |  |
 | 0300020 | Lentilhas |  |  |
 | 0300030 | Ervilhas (Grão-de-bico, ervilha-miúda, chícharo) |  |  |
 | 0300040 | Tremoços |  |  |
 | 0300990 | Outros |  |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 0401000 | i) **Sementes de oleaginosas** |  |  |
 | 0401010 | Sementes de linho |  |  |
 | 0401020 | Amendoins |  |  |
@@ -2531,7 +2531,7 @@
 | 0402030 | Frutos de palma |  |  |
 | 0402040 | «Kapoc» |  |  |
 | 0402990 | Outros |  |  |
-| 0500000 | 5. **CEREAIS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |  |
 | 0500020 | Trigo mourisco (Amaranto, quinoa) |  |  |
 | 0500030 | Milho |  |  |
@@ -2542,7 +2542,7 @@
 | 0500080 | Sorgo |  |  |
 | 0500090 | Trigo (Espelta, triticale) |  |  |
 | 0500990 | Outros (Sementes de alpista (*Phalaris canariensis*)) |  |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá** |  |  |
 | 0620000 | ii) **Grãos de café** |  |  |
 | 0630000 | iii) **Infusões de plantas (secas)** |  |  |
@@ -2565,9 +2565,9 @@
 | 0639000 | d) *Outras infusões de plantas* |  |  |
 | 0640000 | iv) **Grãos de cacau (fermentados ou secos)** |  |  |
 | 0650000 | v) **Alfarroba** |  |  |
-| 0700000 | 7. **LÚPULO (seco)** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (seco)** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0800000 | 8. **ESPECIARIAS** |  |  |
-| 0810000 | i) **Sementes** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0810000 | i) **Sementes** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810010 | Anis |  |  |
 | 0810020 | Nigela |  |  |
 | 0810030 | Sementes de aipo (Sementes de ligústica) |  |  |
@@ -2578,7 +2578,7 @@
 | 0810080 | Feno-grego (fenacho) |  |  |
 | 0810090 | Noz-moscada |  |  |
 | 0810990 | Outros |  |  |
-| 0820000 | ii) **Frutos e bagas** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0820000 | ii) **Frutos e bagas** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0820010 | Pimenta-da-jamaica |  |  |
 | 0820020 | Pimenta-de-Sichuan (pimenta-do-japão) |  |  |
 | 0820030 | Alcaravia |  |  |
@@ -2588,32 +2588,32 @@
 | 0820070 | Vagens de baunilha |  |  |
 | 0820080 | Tamarindos |  |  |
 | 0820990 | Outros |  |  |
-| 0830000 | iii) **Cascas** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0830000 | iii) **Cascas** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0830010 | Canela (Cássia) |  |  |
 | 0830990 | Outros |  |  |
 | 0840000 | iv) **Raízes e rizomas** |  |  |
-| 0840010 | Alcaçuz | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840020 | Gengibre | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840030 | Açafrão-da-índia (curcuma) | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840010 | Alcaçuz | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840020 | Gengibre | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840030 | Açafrão-da-índia (curcuma) | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0840040 | Rábanos-silvestres | **(+)** | **(+)** |
-| 0840990 | Outros | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0850000 | v) **Botões** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840990 | Outros | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0850000 | v) **Botões** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0850010 | Cravo-da-índia (cravinho) |  |  |
 | 0850020 | Alcaparra |  |  |
 | 0850990 | Outros |  |  |
-| 0860000 | vi) **Estigmas de flores** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0860000 | vi) **Estigmas de flores** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0860010 | Açafrão |  |  |
 | 0860990 | Outros |  |  |
-| 0870000 | vii) **Arilos** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0870000 | vii) **Arilos** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0870010 | Muscadeira |  |  |
 | 0870990 | Outros |  |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |  |
 | 0900020 | Cana-de-açúcar |  |  |
 | 0900030 | Raízes de chicória |  |  |
 | 0900990 | Outros |  |  |
 | 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL – ANIMAIS TERRESTRES** |  |  |
-| 1010000 | i) **Tecidos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 1010000 | i) **Tecidos** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 1011000 | a) *Suínos* |  |  |
 | 1011010 | Músculo |  |  |
 | 1011020 | Gordura |  |  |
@@ -2663,36 +2663,36 @@
 | 1017040 | Rim |  |  |
 | 1017050 | Miudezas comestíveis |  |  |
 | 1017990 | Outros |  |  |
-| 1020000 | ii) **Leite** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 1020000 | ii) **Leite** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 1020010 | Vaca |  |  |
 | 1020020 | Ovelha |  |  |
 | 1020030 | Cabra |  |  |
 | 1020040 | Égua |  |  |
 | 1020990 | Outros |  |  |
-| 1030000 | iii) **Ovos de aves** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 1030000 | iii) **Ovos de aves** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 | 1030010 | Galinha |  |  |
 | 1030020 | Pata |  |  |
 | 1030030 | Gansa |  |  |
 | 1030040 | Codorniz |  |  |
 | 1030990 | Outros |  |  |
-| 1040000 | iv) **Mel (Geleia real, pólen, favo de mel com mel (mel em favos))** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 1060000 | vi) **Caracóis** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
-| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072)** |
+| 1040000 | iv) **Mel (Geleia real, pólen, favo de mel com mel (mel em favos))** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | **0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 1060000 | vi) **Caracóis** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
+| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | **0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** | **0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072)** |
 
 | **Resíduos de pesticidas e limites máximos de resíduos (mg/kg)** |  |  |  |
 | --- | --- | --- | --- |
-| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Quinoclamina | Varfarina |
+| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Quinoclamina | Varfarina |
 | (1) | (2) | (3) | (4) |
-| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0110000 | i) **Citrinos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0110010 | Toranjas [“Shaddock”, pomelo, “sweety”, tangelo (exceto mineola), “ugli” e outros híbridos] |  |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |  |
 | 0110030 | Limões [Cidra, limão-azedo, mão-de-Buda (*Citrus medica var. sarcodactylis*)] |  |  |
 | 0110040 | Limas |  |  |
 | 0110050 | Tangerinas [Clementina, mandarina, mineola e outros híbridos; tangor (*Citrus reticulata x sinensis*)] |  |  |
 | 0110990 | Outros |  |  |
-| 0120000 | ii) **Frutos de casca rija** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0120000 | ii) **Frutos de casca rija** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0120010 | Amêndoas |  |  |
 | 0120020 | Castanhas-do-brasil |  |  |
 | 0120030 | Castanhas-de-caju |  |  |
@@ -2705,20 +2705,20 @@
 | 0120100 | Pistácios |  |  |
 | 0120110 | Nozes-comuns |  |  |
 | 0120990 | Outros |  |  |
-| 0130000 | iii) **Frutos de pomóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0130000 | iii) **Frutos de pomóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0130010 | Maçãs (Maçã-brava) |  |  |
 | 0130020 | Peras (“Pera-Nashi”) |  |  |
 | 0130030 | Marmelos |  |  |
 | 0130040 | Nêsperas-europeias |  |  |
 | 0130050 | Nêsperas-do-japão |  |  |
 | 0130990 | Outros |  |  |
-| 0140000 | iv) **Frutos de prunóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0140000 | iv) **Frutos de prunóideas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0140010 | Damascos |  |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |  |
 | 0140040 | Ameixas [Ameixa “Damson”, rainha-cláudia, mirabela, abrunho, jujuba/maceira-brava/açufeifa *(Ziziphus* *zizyphus*)] |  |  |
 | 0140990 | Outros |  |  |
-| 0150000 | v) **Bagas e frutos pequenos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0150000 | v) **Bagas e frutos pequenos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0151000 | a) **Uvas de mesa e para vinho** |  |  |
 | 0151010 | Uvas de mesa |  |  |
 | 0151020 | Uvas para vinho |  |  |
@@ -2738,7 +2738,7 @@
 | 0154070 | Azarolas ([“Kiwi berry” (*Actinidia arguta*)] |  |  |
 | 0154080 | Bagas de sabugueiro-preto (Bagas de arónia, tramazeira, espinheiro-amarelo, espinheiro-alvar, sorveira e outras bagas de árvores) |  |  |
 | 0154990 | Outros |  |  |
-| 0160000 | vi) **Frutos diversos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0160000 | vi) **Frutos diversos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0161000 | a) **De pele comestível, pequenos** |  |  |
 | 0161010 | Tâmaras |  |  |
 | 0161020 | Figos |  |  |
@@ -2769,8 +2769,8 @@
 | 0163100 | Duriangos |  |  |
 | 0163110 | Corações-da-índia |  |  |
 | 0163990 | Outros |  |  |
-| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0210000 | i) **Raízes e tubérculos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0210000 | i) **Raízes e tubérculos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0211000 | a) **Batatas** |  |  |
 | 0212000 | b) **Raízes e tubérculos tropicais** |  |  |
 | 0212010 | Mandiocas (Taro, “edoe”, “tannia”) |  |  |
@@ -2791,13 +2791,13 @@
 | 0213100 | Rutabagas |  |  |
 | 0213110 | Nabos |  |  |
 | 0213990 | Outros |  |  |
-| 0220000 | ii) **Bolbos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0220000 | ii) **Bolbos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0220010 | Alhos |  |  |
 | 0220020 | Cebolas (Outras variedades de cebola, cebola-pérola) |  |  |
 | 0220030 | Chalotas |  |  |
 | 0220040 | Cebolinhas (Outras cebolinhas-verdes e variedades similares) |  |  |
 | 0220990 | Outros |  |  |
-| 0230000 | iii) **Frutos de hortícolas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0230000 | iii) **Frutos de hortícolas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0231000 | a) **Solanáceas** |  |  |
 | 0231010 | Tomates [Tomate-cereja, alquequenge (*Physalis* spp.), goji (*Lycium barbarum* e *L. chinense*), tomate arbóreo] |  |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |  |
@@ -2816,7 +2816,7 @@
 | 0233990 | Outros |  |  |
 | 0234000 | d) **Milho doce (Milho bebé)** |  |  |
 | 0239000 | e) **Outros frutos de hortícolas** |  |  |
-| 0240000 | iv) **Brássicas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0240000 | iv) **Brássicas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0241000 | a) **Couves de inflorescência** |  |  |
 | 0241010 | Brócolos (Couve-brócolo, grelos de brócolos, brócolo-chinês) |  |  |
 | 0241020 | Couves-flor |  |  |
@@ -2831,7 +2831,7 @@
 | 0243990 | Outros |  |  |
 | 0244000 | d) **Couves-rábano** |  |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |  |
-| 0251000 | a) **Alfaces e outras saladas, incluindo Brássicas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0251000 | a) **Alfaces e outras saladas, incluindo Brássicas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0251010 | Alfaces-de-cordeiro (“Italian corn salad”) |  |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface “lollo rosso”, alface-icebergue, alface-romana) |  |  |
 | 0251030 | Escarolas [Chicória, chicória-vermelha, chicória-crespa, chicória (almeirão) de cabeça, pão-de-açúcar (*C. endivia* var. *crispum*/*C. intybus* var. *foliosum*), folha de dente-de-leão] |  |  |
@@ -2841,15 +2841,15 @@
 | 0251070 | Mostarda vermelha |  |  |
 | 0251080 | Folhas e rebentos de *Brassica* spp., incluindo nabiças (Mizuna, folhas de ervilhas e rabanetes e outras culturas de folhas jovens incluindo Brássicas (culturas colhidas antes da oitava folha verdadeira), folhas de couve-rábano) |  |  |
 | 0251990 | Outros |  |  |
-| 0252000 | b) **Espinafres e folhas semelhantes** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0252000 | b) **Espinafres e folhas semelhantes** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0252010 | Espinafres [Espinafre-da-nova-zelândia, amaranto (“pak-khom”, “tampara”), folhas de tajal, pimenta d'agua/“bitawiri”] |  |  |
 | 0252020 | Beldroegas [Beldroega-de-inverno/beldroega-de-cuba, beldroega-de-jardim, azedas, salicórnia, “Agretti” *(Salsola soda*)] |  |  |
 | 0252030 | Acelgas (Folha de beterraba) |  |  |
 | 0252990 | Outros |  |  |
-| 0253000 | c) **Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (*Acacia pennata*)]** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0254000 | d) **Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, *Neptunia oleracea*]** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0255000 | e) **Endívias** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0256000 | f) **Plantas aromáticas** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0253000 | c) **Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (*Acacia pennata*)]** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0254000 | d) **Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, *Neptunia oleracea*]** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0255000 | e) **Endívias** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0256000 | f) **Plantas aromáticas** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0256010 | Cerefólios |  |  |
 | 0256020 | Cebolinhos |  |  |
 | 0256030 | Aipos (folhas) [Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio cheiroso e outras Apiáceas, salsa chinesa/tláspio/coentro bravo (*Eryngium foetidum*)] |  |  |
@@ -2861,14 +2861,14 @@
 | 0256090 | Louro (Erva-príncipe) |  |  |
 | 0256100 | Estragão (Hissopo) |  |  |
 | 0256990 | Outros |  |  |
-| 0260000 | vi) **Leguminosas frescas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0260000 | vi) **Leguminosas frescas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão rasteiro, feijão-de-sete-anos, feijão-verde-de-vagem-direita, feijão-chicote, grãos de guaré, soja) |  |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar/ervilha-torta) |  |  |
 | 0260040 | Ervilhas (sem vagem) [Ervilha (griséu), grão-de-bico] |  |  |
 | 0260050 | Lentilhas |  |  |
 | 0260990 | Outros |  |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0270010 | Espargos |  |  |
 | 0270020 | Cardos (Pedúnculo de *Borago officinalis*) |  |  |
 | 0270030 | Aipos |  |  |
@@ -2879,18 +2879,18 @@
 | 0270080 | Rebentos de bambu |  |  |
 | 0270090 | Palmitos |  |  |
 | 0270990 | Outros |  |  |
-| 0280000 | viii) **Cogumelos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0280000 | viii) **Cogumelos** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0280010 | Cogumelos de cultura [Cogumelo cultivado, pleuroto, “shii-take”, micélio de fungos (partes vegetativas)] |  |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, “morel”, boleto) |  |  |
 | 0280990 | Outros |  |  |
-| 0290000 | ix) **Algas marinhas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0290000 | ix) **Algas marinhas** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, faveira, feijão-frade) |  |  |
 | 0300020 | Lentilhas |  |  |
 | 0300030 | Ervilhas (Grão-de-bico, ervilha-miúda, chícharo) |  |  |
 | 0300040 | Tremoços |  |  |
 | 0300990 | Outros |  |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0401000 | i) **Sementes de oleaginosas** |  |  |
 | 0401010 | Sementes de linho |  |  |
 | 0401020 | Amendoins |  |  |
@@ -2914,7 +2914,7 @@
 | 0402030 | Frutos de palma |  |  |
 | 0402040 | “Kapoc” |  |  |
 | 0402990 | Outros |  |  |
-| 0500000 | 5. **CEREAIS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |  |
 | 0500020 | Trigo mourisco (Amaranto, quinoa) |  |  |
 | 0500030 | Milho |  |  |
@@ -2925,7 +2925,7 @@
 | 0500080 | Sorgo |  |  |
 | 0500090 | Trigo (Espelta, triticale) |  |  |
 | 0500990 | Outros [Sementes de alpista (*Phalaris canariensis*)] |  |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá** |  |  |
 | 0620000 | ii) **Grãos de café** |  |  |
 | 0630000 | iii) **Infusões de plantas (*secas*)** |  |  |
@@ -2948,9 +2948,9 @@
 | 0639000 | d) **Outras infusões de plantas** |  |  |
 | 0640000 | iv) **Grãos de cacau (*fermentados ou secos*)** |  |  |
 | 0650000 | v) **Alfarroba** |  |  |
-| 0700000 | 7. **LÚPULO (*seco*)** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (*seco*)** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0800000 | 8. **ESPECIARIAS** |  |  |
-| 0810000 | i) **Sementes** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0810000 | i) **Sementes** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810010 | Anis |  |  |
 | 0810020 | Nigela |  |  |
 | 0810030 | Sementes de aipo (Sementes de ligústica) |  |  |
@@ -2961,7 +2961,7 @@
 | 0810080 | Feno-grego (fenacho) |  |  |
 | 0810090 | Noz-moscada |  |  |
 | 0810990 | Outros |  |  |
-| 0820000 | ii) **Frutos e bagas** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0820000 | ii) **Frutos e bagas** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0820010 | Pimenta-da-jamaica |  |  |
 | 0820020 | Pimenta-de-Sichuan (pimenta-do-japão) |  |  |
 | 0820030 | Alcaravia |  |  |
@@ -2971,32 +2971,32 @@
 | 0820070 | Vagens de baunilha |  |  |
 | 0820080 | Tamarindos |  |  |
 | 0820990 | Outros |  |  |
-| 0830000 | iii) **Cascas** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0830000 | iii) **Cascas** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0830010 | Canela (Cássia) |  |  |
 | 0830990 | Outros |  |  |
 | 0840000 | iv) **Raízes e rizomas** |  |  |
-| 0840010 | Alcaçuz | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840020 | Gengibre | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840030 | Açafrão-da-índia (curcuma) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840010 | Alcaçuz | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840020 | Gengibre | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840030 | Açafrão-da-índia (curcuma) | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0840040 | Rábanos-silvestres | **(+)** | **(+)** |
-| 0840990 | Outros | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0850000 | v) **Botões** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840990 | Outros | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0850000 | v) **Botões** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0850010 | Cravo-da-índia (cravinho) |  |  |
 | 0850020 | Alcaparra |  |  |
 | 0850990 | Outros |  |  |
-| 0860000 | vi) **Estigmas de flores** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0860000 | vi) **Estigmas de flores** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0860010 | Açafrão |  |  |
 | 0860990 | Outros |  |  |
-| 0870000 | vii) **Arilos** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0870000 | vii) **Arilos** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0870010 | Muscadeira |  |  |
 | 0870990 | Outros |  |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |  |
 | 0900020 | Cana-de-açúcar |  |  |
 | 0900030 | Raízes de chicória |  |  |
 | 0900990 | Outros |  |  |
-| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL — ANIMAIS TERRESTRES** |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1010000 | i) **Tecidos** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL — ANIMAIS TERRESTRES** |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1010000 | i) **Tecidos** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 1011000 | a) **Suínos** |  |  |
 | 1011010 | Músculo |  |  |
 | 1011020 | Gordura |  |  |
@@ -3046,36 +3046,36 @@
 | 1017040 | Rim |  |  |
 | 1017050 | Miudezas comestíveis |  |  |
 | 1017990 | Outros |  |  |
-| 1020000 | ii) **Leite** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 1020000 | ii) **Leite** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 1020010 | Vaca |  |  |
 | 1020020 | Ovelha |  |  |
 | 1020030 | Cabra |  |  |
 | 1020040 | Égua |  |  |
 | 1020990 | Outros |  |  |
-| 1030000 | iii) **Ovos de aves** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 1030000 | iii) **Ovos de aves** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 1030010 | Galinha |  |  |
 | 1030020 | Pata |  |  |
 | 1030030 | Gansa |  |  |
 | 1030040 | Codorniz |  |  |
 | 1030990 | Outros |  |  |
-| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 1060000 | vi) **Caracóis** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 1060000 | vi) **Caracóis** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 
 | **Resíduos de pesticidas e limites máximos de resíduos (mg/kg)** |  |  |  |
 | --- | --- | --- | --- |
-| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Etoxiquina (F) | Flusilazol (F) (R) |
+| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Etoxiquina (F) | Flusilazol (F) (R) |
 | (1) | (2) | (3) | (4) |
-| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0110000 | i) **Citrinos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0110010 | Toranjas [“Shaddock”, pomelo, “sweety”, tangelo (exceto mineola), “ugli” e outros híbridos] |  |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |  |
 | 0110030 | Limões [Cidra, limão-azedo, mão-de-Buda (*Citrus medica var. sarcodactylis*)] |  |  |
 | 0110040 | Limas |  |  |
 | 0110050 | Tangerinas [Clementina, mandarina, mineola e outros híbridos; tangor (*Citrus reticulata x sinensis*)] |  |  |
 | 0110990 | Outros |  |  |
-| 0120000 | ii) **Frutos de casca rija** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0120000 | ii) **Frutos de casca rija** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0120010 | Amêndoas |  |  |
 | 0120020 | Castanhas-do-brasil |  |  |
 | 0120030 | Castanhas-de-caju |  |  |
@@ -3088,20 +3088,20 @@
 | 0120100 | Pistácios |  |  |
 | 0120110 | Nozes-comuns |  |  |
 | 0120990 | Outros |  |  |
-| 0130000 | iii) **Frutos de pomóideas** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0130000 | iii) **Frutos de pomóideas** | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0130010 | Maçãs (Maçã-brava) |  |  |
 | 0130020 | Peras (“Pera-Nashi”) |  |  |
 | 0130030 | Marmelos |  |  |
 | 0130040 | Nêsperas-europeias |  |  |
 | 0130050 | Nêsperas-do-japão |  |  |
 | 0130990 | Outros |  |  |
-| 0140000 | iv) **Frutos de prunóideas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0140000 | iv) **Frutos de prunóideas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0140010 | Damascos |  |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |  |
 | 0140040 | Ameixas [Ameixa “Damson”, rainha-cláudia, mirabela, abrunho, jujuba/maceira-brava/açufeifa *(Ziziphus* *zizyphus*)] |  |  |
 | 0140990 | Outros |  |  |
-| 0150000 | v) **Bagas e frutos pequenos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0150000 | v) **Bagas e frutos pequenos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0151000 | a) **Uvas de mesa e para vinho** |  |  |
 | 0151010 | Uvas de mesa |  |  |
 | 0151020 | Uvas para vinho |  |  |
@@ -3121,7 +3121,7 @@
 | 0154070 | Azarolas ([“Kiwi berry” (*Actinidia arguta*)] |  |  |
 | 0154080 | Bagas de sabugueiro-preto (Bagas de arónia, tramazeira, espinheiro-amarelo, espinheiro-alvar, sorveira e outras bagas de árvores) |  |  |
 | 0154990 | Outros |  |  |
-| 0160000 | vi) **Frutos diversos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
+| 0160000 | vi) **Frutos diversos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
 | 0161000 | a) **De pele comestível, pequenos** |  |  |
 | 0161010 | Tâmaras |  |  |
 | 0161020 | Figos |  |  |
@@ -3153,7 +3153,7 @@
 | 0163110 | Corações-da-índia |  |  |
 | 0163990 | Outros |  |  |
 | 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  |  |
-| 0210000 | i) **Raízes e tubérculos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0210000 | i) **Raízes e tubérculos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0211000 | a) **Batatas** |  |  |
 | 0212000 | b) **Raízes e tubérculos tropicais** |  |  |
 | 0212010 | Mandiocas (Taro, “edoe”, “tannia”) |  |  |
@@ -3174,13 +3174,13 @@
 | 0213100 | Rutabagas |  |  |
 | 0213110 | Nabos |  |  |
 | 0213990 | Outros |  |  |
-| 0220000 | ii) **Bolbos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0220000 | ii) **Bolbos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0220010 | Alhos |  |  |
 | 0220020 | Cebolas (Outras variedades de cebola, cebola-pérola) |  |  |
 | 0220030 | Chalotas |  |  |
 | 0220040 | Cebolinhas (Outras cebolinhas-verdes e variedades similares) |  |  |
 | 0220990 | Outros |  |  |
-| 0230000 | iii) **Frutos de hortícolas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0230000 | iii) **Frutos de hortícolas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0231000 | a) **Solanáceas** |  |  |
 | 0231010 | Tomates [Tomate-cereja, alquequenge (*Physalis* spp.), goji (*Lycium barbarum* e *L. chinense*), tomate arbóreo] |  |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |  |
@@ -3199,7 +3199,7 @@
 | 0233990 | Outros |  |  |
 | 0234000 | d) **Milho doce (Milho bebé)** |  |  |
 | 0239000 | e) **Outros frutos de hortícolas** |  |  |
-| 0240000 | iv) **Brássicas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0240000 | iv) **Brássicas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0241000 | a) **Couves de inflorescência** |  |  |
 | 0241010 | Brócolos (Couve-brócolo, grelos de brócolos, brócolo-chinês) |  |  |
 | 0241020 | Couves-flor |  |  |
@@ -3214,7 +3214,7 @@
 | 0243990 | Outros |  |  |
 | 0244000 | d) **Couves-rábano** |  |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |  |
-| 0251000 | a) **Alfaces e outras saladas, incluindo Brássicas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0251000 | a) **Alfaces e outras saladas, incluindo Brássicas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0251010 | Alfaces-de-cordeiro (“Italian corn salad”) |  |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface “lollo rosso”, alface-icebergue, alface-romana) |  |  |
 | 0251030 | Escarolas [Chicória, chicória-vermelha, chicória-crespa, chicória (almeirão) de cabeça, pão-de-açúcar (*C. endivia* var. *crispum*/*C. intybus* var. *foliosum*), folha de dente-de-leão] |  |  |
@@ -3224,15 +3224,15 @@
 | 0251070 | Mostarda vermelha |  |  |
 | 0251080 | Folhas e rebentos de *Brassica* spp., incluindo nabiças (Mizuna, folhas de ervilhas e rabanetes e outras culturas de folhas jovens incluindo Brássicas (culturas colhidas antes da oitava folha verdadeira), folhas de couve-rábano) |  |  |
 | 0251990 | Outros |  |  |
-| 0252000 | b) **Espinafres e folhas semelhantes** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0252000 | b) **Espinafres e folhas semelhantes** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0252010 | Espinafres [Espinafre-da-nova-zelândia, amaranto (“pak-khom”, “tampara”), folhas de tajal, pimenta d'agua/“bitawiri”] |  |  |
 | 0252020 | Beldroegas [Beldroega-de-inverno/beldroega-de-cuba, beldroega-de-jardim, azedas, salicórnia, “Agretti” *(Salsola soda*)] |  |  |
 | 0252030 | Acelgas (Folha de beterraba) |  |  |
 | 0252990 | Outros |  |  |
-| 0253000 | c) **Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (*Acacia pennata*)]** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0254000 | d) **Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, *Neptunia oleracea*]** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0255000 | e) **Endívias** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0256000 | f) **Plantas aromáticas** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0253000 | c) **Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (*Acacia pennata*)]** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0254000 | d) **Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, *Neptunia oleracea*]** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0255000 | e) **Endívias** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0256000 | f) **Plantas aromáticas** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0256010 | Cerefólios |  |  |
 | 0256020 | Cebolinhos |  |  |
 | 0256030 | Aipos (folhas) [Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio cheiroso e outras Apiáceas, salsa chinesa/tláspio/coentro bravo (*Eryngium foetidum*)] |  |  |
@@ -3244,14 +3244,14 @@
 | 0256090 | Louro (Erva-príncipe) |  |  |
 | 0256100 | Estragão (Hissopo) |  |  |
 | 0256990 | Outros |  |  |
-| 0260000 | vi) **Leguminosas frescas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0260000 | vi) **Leguminosas frescas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão rasteiro, feijão-de-sete-anos, feijão-verde-de-vagem-direita, feijão-chicote, grãos de guaré, soja) |  |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar/ervilha-torta) |  |  |
 | 0260040 | Ervilhas (sem vagem) [Ervilha (griséu), grão-de-bico] |  |  |
 | 0260050 | Lentilhas |  |  |
 | 0260990 | Outros |  |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0270010 | Espargos |  |  |
 | 0270020 | Cardos (Pedúnculo de *Borago officinalis*) |  |  |
 | 0270030 | Aipos |  |  |
@@ -3262,18 +3262,18 @@
 | 0270080 | Rebentos de bambu |  |  |
 | 0270090 | Palmitos |  |  |
 | 0270990 | Outros |  |  |
-| 0280000 | viii) **Cogumelos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0280000 | viii) **Cogumelos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0280010 | Cogumelos de cultura [Cogumelo cultivado, pleuroto, “shii-take”, micélio de fungos (partes vegetativas)] |  |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, “morel”, boleto) |  |  |
 | 0280990 | Outros |  |  |
-| 0290000 | ix) **Algas marinhas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0290000 | ix) **Algas marinhas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, faveira, feijão-frade) |  |  |
 | 0300020 | Lentilhas |  |  |
 | 0300030 | Ervilhas (Grão-de-bico, ervilha-miúda, chícharo) |  |  |
 | 0300040 | Tremoços |  |  |
 | 0300990 | Outros |  |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0401000 | i) **Sementes de oleaginosas** |  |  |
 | 0401010 | Sementes de linho |  |  |
 | 0401020 | Amendoins |  |  |
@@ -3297,7 +3297,7 @@
 | 0402030 | Frutos de palma |  |  |
 | 0402040 | “Kapoc” |  |  |
 | 0402990 | Outros |  |  |
-| 0500000 | 5. **CEREAIS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |  |
 | 0500020 | Trigo mourisco (Amaranto, quinoa) |  |  |
 | 0500030 | Milho |  |  |
@@ -3308,7 +3308,7 @@
 | 0500080 | Sorgo |  |  |
 | 0500090 | Trigo (Espelta, triticale) |  |  |
 | 0500990 | Outros [Sementes de alpista (*Phalaris canariensis*)] |  |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá** |  |  |
 | 0620000 | ii) **Grãos de café** |  |  |
 | 0630000 | iii) **Infusões de plantas (*secas*)** |  |  |
@@ -3331,9 +3331,9 @@
 | 0639000 | d) **Outras infusões de plantas** |  |  |
 | 0640000 | iv) **Grãos de cacau (*fermentados ou secos*)** |  |  |
 | 0650000 | v) **Alfarroba** |  |  |
-| 0700000 | 7. **LÚPULO (*seco*)** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (*seco*)** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0800000 | 8. **ESPECIARIAS** |  |  |
-| 0810000 | i) **Sementes** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0810000 | i) **Sementes** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810010 | Anis |  |  |
 | 0810020 | Nigela |  |  |
 | 0810030 | Sementes de aipo (Sementes de ligústica) |  |  |
@@ -3344,7 +3344,7 @@
 | 0810080 | Feno-grego (fenacho) |  |  |
 | 0810090 | Noz-moscada |  |  |
 | 0810990 | Outros |  |  |
-| 0820000 | ii) **Frutos e bagas** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0820000 | ii) **Frutos e bagas** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0820010 | Pimenta-da-jamaica |  |  |
 | 0820020 | Pimenta-de-Sichuan (pimenta-do-japão) |  |  |
 | 0820030 | Alcaravia |  |  |
@@ -3354,32 +3354,32 @@
 | 0820070 | Vagens de baunilha |  |  |
 | 0820080 | Tamarindos |  |  |
 | 0820990 | Outros |  |  |
-| 0830000 | iii) **Cascas** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0830000 | iii) **Cascas** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0830010 | Canela (Cássia) |  |  |
 | 0830990 | Outros |  |  |
 | 0840000 | iv) **Raízes e rizomas** |  |  |
-| 0840010 | Alcaçuz | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840020 | Gengibre | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840030 | Açafrão-da-índia (curcuma) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840010 | Alcaçuz | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840020 | Gengibre | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840030 | Açafrão-da-índia (curcuma) | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0840040 | Rábanos-silvestres | **(+)** | **(+)** |
-| 0840990 | Outros | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0850000 | v) **Botões** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840990 | Outros | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0850000 | v) **Botões** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0850010 | Cravo-da-índia (cravinho) |  |  |
 | 0850020 | Alcaparra |  |  |
 | 0850990 | Outros |  |  |
-| 0860000 | vi) **Estigmas de flores** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0860000 | vi) **Estigmas de flores** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0860010 | Açafrão |  |  |
 | 0860990 | Outros |  |  |
-| 0870000 | vii) **Arilos** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0870000 | vii) **Arilos** | **0,1** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0870010 | Muscadeira |  |  |
 | 0870990 | Outros |  |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | **0,01** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |  |
 | 0900020 | Cana-de-açúcar |  |  |
 | 0900030 | Raízes de chicória |  |  |
 | 0900990 | Outros |  |  |
-| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL — ANIMAIS TERRESTRES** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 1010000 | i) **Tecidos** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL — ANIMAIS TERRESTRES** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 1010000 | i) **Tecidos** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1011000 | a) **Suínos** |  |  |
 | 1011010 | Músculo |  |  |
 | 1011020 | Gordura |  |  |
@@ -3429,35 +3429,35 @@
 | 1017040 | Rim |  |  |
 | 1017050 | Miudezas comestíveis |  |  |
 | 1017990 | Outros |  |  |
-| 1020000 | ii) **Leite** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1020000 | ii) **Leite** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1020010 | Vaca |  |  |
 | 1020020 | Ovelha |  |  |
 | 1020030 | Cabra |  |  |
 | 1020040 | Égua |  |  |
 | 1020990 | Outros |  |  |
-| 1030000 | iii) **Ovos de aves** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1030000 | iii) **Ovos de aves** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1030010 | Galinha |  |  |
 | 1030020 | Pata |  |  |
 | 1030030 | Gansa |  |  |
 | 1030040 | Codorniz |  |  |
 | 1030990 | Outros |  |  |
-| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** |  | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1060000 | vi) **Caracóis** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** |  | **0,05** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1060000 | vi) **Caracóis** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** |  | **0,02** [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 
 | **Resíduos de pesticidas e limites máximos de resíduos (mg/kg)** |  |  |
 | --- | --- | --- |
-| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Procimidona (R) |
+| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Procimidona (R) |
 | 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  |
-| 0110000 | i) **Citrinos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0110010 | Toranjas [“Shaddock”, pomelo, “sweety”, tangelo (exceto mineola), “ugli” e outros híbridos] |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |
 | 0110030 | Limões [Cidra, limão-azedo, mão-de-Buda (*Citrus medica var. sarcodactylis*)] |  |
 | 0110040 | Limas |  |
 | 0110050 | Tangerinas [Clementina, mandarina, mineola e outros híbridos; tangor (*Citrus reticulata* × *sinensis*)] |  |
 | 0110990 | Outros |  |
-| 0120000 | ii) **Frutos de casca rija** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0120000 | ii) **Frutos de casca rija** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0120010 | Amêndoas |  |
 | 0120020 | Castanhas-do-brasil |  |
 | 0120030 | Castanhas-de-caju |  |
@@ -3470,20 +3470,20 @@
 | 0120100 | Pistácios |  |
 | 0120110 | Nozes-comuns |  |
 | 0120990 | Outros |  |
-| 0130000 | iii) **Frutos de pomóideas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0130000 | iii) **Frutos de pomóideas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0130010 | Maçãs (Maçã-brava) |  |
 | 0130020 | Peras (“Pera-Nashi”) |  |
 | 0130030 | Marmelos |  |
 | 0130040 | Nêsperas-europeias |  |
 | 0130050 | Nêsperas-do-japão |  |
 | 0130990 | Outros |  |
-| 0140000 | iv) **Frutos de prunóideas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0140000 | iv) **Frutos de prunóideas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0140010 | Damascos |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |
 | 0140040 | Ameixas [Ameixa “Damson”, rainha-cláudia, mirabela, abrunho, jujuba/maceira-brava/açufeifa (*Ziziphus zizyphus*)] |  |
 | 0140990 | Outros |  |
-| 0150000 | v) **Bagas e frutos pequenos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0150000 | v) **Bagas e frutos pequenos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0151000 | a) *Uvas de mesa e para vinho* |  |
 | 0151010 | Uvas de mesa |  |
 | 0151020 | Uvas para vinho |  |
@@ -3503,7 +3503,7 @@
 | 0154070 | Azarolas ([“Kiwi berry” (*Actinidia arguta*)] |  |
 | 0154080 | Bagas de sabugueiro-preto (Bagas de arónia, tramazeira, espinheiro-amarelo, espinheiro-alvar, sorveira e outras bagas de árvores) |  |
 | 0154990 | Outros |  |
-| 0160000 | vi) **Frutos diversos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0160000 | vi) **Frutos diversos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0161000 | a) *De pele comestível, pequenos* |  |
 | 0161010 | Tâmaras |  |
 | 0161020 | Figos |  |
@@ -3535,7 +3535,7 @@
 | 0163110 | Corações-da-índia |  |
 | 0163990 | Outros |  |
 | 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  |
-| 0210000 | i) **Raízes e tubérculos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0210000 | i) **Raízes e tubérculos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0211000 | a) *Batatas* |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |
 | 0212010 | Mandiocas (Taro, “edoe”, “tannia”) |  |
@@ -3556,13 +3556,13 @@
 | 0213100 | Rutabagas |  |
 | 0213110 | Nabos |  |
 | 0213990 | Outros |  |
-| 0220000 | ii) **Bolbos** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0220000 | ii) **Bolbos** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0220010 | Alhos |  |
 | 0220020 | Cebolas (Outras variedades de cebola, cebola-pérola) |  |
 | 0220030 | Chalotas |  |
 | 0220040 | Cebolinhas (Outras cebolinhas-verdes e variedades similares) |  |
 | 0220990 | Outros |  |
-| 0230000 | iii) **Frutos de hortícolas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0230000 | iii) **Frutos de hortícolas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0231000 | a) Solanáceas |  |
 | 0231010 | Tomates [Tomate-cereja, alquequenge (*Physalis* spp.), goji (*Lycium barbarum* e *L. chinense*), tomate arbóreo] |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |
@@ -3581,7 +3581,7 @@
 | 0233990 | Outros |  |
 | 0234000 | d) *Milho doce (Milho bebé)* |  |
 | 0239000 | e) *Outros frutos de hortícolas* |  |
-| 0240000 | iv) **Brássicas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0240000 | iv) **Brássicas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0241000 | a) *Couves de inflorescência* |  |
 | 0241010 | Brócolos (Couve-brócolo, grelos de brócolos, brócolo-chinês) |  |
 | 0241020 | Couves-flor |  |
@@ -3596,7 +3596,7 @@
 | 0243990 | Outros |  |
 | 0244000 | d) *Couves-rábano* |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |
-| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0251010 | Alfaces-de-cordeiro (“Italian corn salad”) |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface “lollo rosso”, alface-icebergue, alface-romana) |  |
 | 0251030 | Escarolas [Chicória, chicória-vermelha, chicória-crespa, chicória (almeirão) de cabeça, pão-de-açúcar (*C. endivia* var. *crispum*/*C. intybus* var. *foliosum*), folha de dente-de-leão] |  |
@@ -3606,15 +3606,15 @@
 | 0251070 | Mostarda vermelha |  |
 | 0251080 | Folhas e rebentos de *Brassica* spp., incluindo nabiças (Mizuna, folhas de ervilhas e rabanetes e outras culturas de folhas jovens incluindo Brássicas (culturas colhidas antes da oitava folha verdadeira), folhas de couve-rábano) |  |
 | 0251990 | Outros |  |
-| 0252000 | b) **Espinafres e folhas semelhantes** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0252000 | b) **Espinafres e folhas semelhantes** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0252010 | Espinafres [Espinafre-da-nova-zelândia, amaranto (“pak-khom”, “tampara”), folhas de tajal, pimenta d'agua/“bitawiri”] |  |
 | 0252020 | Beldroegas [Beldroega-de-inverno/beldroega-de-cuba, beldroega-de-jardim, azedas, salicórnia, “Agretti” (*Salsola soda*)] |  |
 | 0252030 | Acelgas (Folha de beterraba) |  |
 | 0252990 | Outros |  |
-| 0253000 | c) *Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata)]* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0254000 | d) *Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, Neptunia oleracea]* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0255000 | e) *Endívias* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0256000 | f) *Plantas aromáticas* | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0253000 | c) *Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata)]* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0254000 | d) *Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, Neptunia oleracea]* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0255000 | e) *Endívias* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0256000 | f) *Plantas aromáticas* | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0256010 | Cerefólios |  |
 | 0256020 | Cebolinhos |  |
 | 0256030 | Aipos (folhas) [Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio cheiroso e outras Apiáceas, salsa chinesa/tláspio/coentro bravo (*Eryngium foetidum*)] |  |
@@ -3626,14 +3626,14 @@
 | 0256090 | Louro (Erva-príncipe) |  |
 | 0256100 | Estragão (Hissopo) |  |
 | 0256990 | Outros |  |
-| 0260000 | vi) **Leguminosas frescas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0260000 | vi) **Leguminosas frescas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão rasteiro, feijão-de-sete-anos, feijão-verde-de-vagem-direita, feijão-chicote, grãos de guaré, soja) |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar/ervilha-torta) |  |
 | 0260040 | Ervilhas (sem vagem) [Ervilha (griséu), grão-de-bico] |  |
 | 0260050 | Lentilhas |  |
 | 0260990 | Outros |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0270010 | Espargos |  |
 | 0270020 | Cardos (Pedúnculo de *Borago officinalis*) |  |
 | 0270030 | Aipos |  |
@@ -3644,18 +3644,18 @@
 | 0270080 | Rebentos de bambu |  |
 | 0270090 | Palmitos |  |
 | 0270990 | Outros |  |
-| 0280000 | viii) **Cogumelos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0280000 | viii) **Cogumelos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0280010 | Cogumelos de cultura [Cogumelo cultivado, pleuroto, “shii-take”, micélio de fungos (partes vegetativas)] |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, “morel”, boleto) |  |
 | 0280990 | Outros |  |
-| 0290000 | ix) **Algas marinhas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0290000 | ix) **Algas marinhas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, faveira, feijão-frade) |  |
 | 0300020 | Lentilhas |  |
 | 0300030 | Ervilhas (Grão-de-bico, ervilha-miúda, chícharo) |  |
 | 0300040 | Tremoços |  |
 | 0300990 | Outros |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0401000 | i) **Sementes de oleaginosas** |  |
 | 0401010 | Sementes de linho |  |
 | 0401020 | Amendoins |  |
@@ -3679,7 +3679,7 @@
 | 0402030 | Frutos de palma |  |
 | 0402040 | “Kapoc” |  |
 | 0402990 | Outros |  |
-| 0500000 | 5. **CEREAIS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |
 | 0500020 | Trigo mourisco (Amaranto, quinoa) |  |
 | 0500030 | Milho |  |
@@ -3690,7 +3690,7 @@
 | 0500080 | Sorgo |  |
 | 0500090 | Trigo (Espelta, triticale) |  |
 | 0500990 | Outros [Sementes de alpista (*Phalaris canariensis*)] |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá** |  |
 | 0620000 | ii) **Grãos de café** |  |
 | 0630000 | iii) **Infusões de plantas (*secas*)** |  |
@@ -3713,9 +3713,9 @@
 | 0639000 | d) *Outras infusões de plantas* |  |
 | 0640000 | iv) **Grãos de cacau (*fermentados ou secos*)** |  |
 | 0650000 | v) **Alfarroba** |  |
-| 0700000 | 7. **LÚPULO (*seco*)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (*seco*)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0800000 | 8. **ESPECIARIAS** |  |
-| 0810000 | i) **Sementes** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0810000 | i) **Sementes** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810010 | Anis |  |
 | 0810020 | Nigela |  |
 | 0810030 | Sementes de aipo (Sementes de ligústica) |  |
@@ -3726,7 +3726,7 @@
 | 0810080 | Feno-grego (fenacho) |  |
 | 0810090 | Noz-moscada |  |
 | 0810990 | Outros |  |
-| 0820000 | ii) **Frutos e bagas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0820000 | ii) **Frutos e bagas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0820010 | Pimenta-da-jamaica |  |
 | 0820020 | Pimenta-de-Sichuan (pimenta-do-japão) |  |
 | 0820030 | Alcaravia |  |
@@ -3736,32 +3736,32 @@
 | 0820070 | Vagens de baunilha |  |
 | 0820080 | Tamarindos |  |
 | 0820990 | Outros |  |
-| 0830000 | iii) **Cascas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0830000 | iii) **Cascas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0830010 | Canela (Cássia) |  |
 | 0830990 | Outros |  |
 | 0840000 | iv) **Raízes e rizomas** |  |
-| 0840010 | Alcaçuz | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840020 | Gengibre | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840030 | Açafrão-da-índia (curcuma) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840010 | Alcaçuz | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840020 | Gengibre | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840030 | Açafrão-da-índia (curcuma) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0840040 | Rábanos-silvestres | (+) |
-| 0840990 | Outros | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0850000 | v) **Botões** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840990 | Outros | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0850000 | v) **Botões** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0850010 | Cravo-da-índia (cravinho) |  |
 | 0850020 | Alcaparra |  |
 | 0850990 | Outros |  |
-| 0860000 | vi) **Estigmas de flores** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0860000 | vi) **Estigmas de flores** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0860010 | Açafrão |  |
 | 0860990 | Outros |  |
-| 0870000 | vii) **Arilos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0870000 | vii) **Arilos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0870010 | Muscadeira |  |
 | 0870990 | Outros |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |
 | 0900020 | Cana-de-açúcar |  |
 | 0900030 | Raízes de chicória |  |
 | 0900990 | Outros |  |
 | 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL — ANIMAIS TERRESTRES** |  |
-| 1010000 | i) **Tecidos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1010000 | i) **Tecidos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1011000 | a) *Suínos* |  |
 | 1011010 | Músculo |  |
 | 1011020 | Gordura |  |
@@ -3811,35 +3811,35 @@
 | 1017040 | Rim |  |
 | 1017050 | Miudezas comestíveis |  |
 | 1017990 | Outros |  |
-| 1020000 | ii) **Leite** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1020000 | ii) **Leite** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1020010 | Vaca |  |
 | 1020020 | Ovelha |  |
 | 1020030 | Cabra |  |
 | 1020040 | Égua |  |
 | 1020990 | Outros |  |
-| 1030000 | iii) **Ovos de aves** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1030000 | iii) **Ovos de aves** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1030010 | Galinha |  |
 | 1030020 | Pata |  |
 | 1030030 | Gansa |  |
 | 1030040 | Codorniz |  |
 | 1030990 | Outros |  |
-| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1060000 | vi) **Caracóis** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1060000 | vi) **Caracóis** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 
 | **Resíduos de pesticidas e limites máximos de resíduos (mg/kg)** |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Assulame | Cianamida incluindo sais expressos em cianamida | Propisocloro |
-| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0110000 | i) **Citrinos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  |
+| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Assulame | Cianamida incluindo sais expressos em cianamida | Propisocloro |
+| 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  |
 | 0110010 | Toranjas [“Shaddock”, pomelo, “sweety”, tangelo (exceto mineola), “ugli” e outros híbridos] |  |  |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |  |  |
 | 0110030 | Limões [Cidra, limão-azedo, mão-de-Buda (*Citrus medica var. sarcodactylis*)] |  |  |  |
 | 0110040 | Limas |  |  |  |
 | 0110050 | Tangerinas [Clementina, mandarina, mineola e outros híbridos; tangor (*Citrus reticulata* × *sinensis*)] |  |  |  |
 | 0110990 | Outros |  |  |  |
-| 0120000 | ii) **Frutos de casca rija** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  |
+| 0120000 | ii) **Frutos de casca rija** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  |
 | 0120010 | Amêndoas |  |  |  |
 | 0120020 | Castanhas-do-brasil |  |  |  |
 | 0120030 | Castanhas-de-caju |  |  |  |
@@ -3852,20 +3852,20 @@
 | 0120100 | Pistácios |  |  |  |
 | 0120110 | Nozes-comuns |  |  |  |
 | 0120990 | Outros |  |  |  |
-| 0130000 | iii) **Frutos de pomóideas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  |
+| 0130000 | iii) **Frutos de pomóideas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  |
 | 0130010 | Maçãs (Maçã-brava) |  |  |  |
 | 0130020 | Peras (“Pera-Nashi”) |  |  |  |
 | 0130030 | Marmelos |  |  |  |
 | 0130040 | Nêsperas-europeias |  |  |  |
 | 0130050 | Nêsperas-do-japão |  |  |  |
 | 0130990 | Outros |  |  |  |
-| 0140000 | iv) **Frutos de prunóideas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  |
+| 0140000 | iv) **Frutos de prunóideas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  |
 | 0140010 | Damascos |  |  |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |  |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |  |  |
 | 0140040 | Ameixas [Ameixa “Damson”, rainha-cláudia, mirabela, abrunho, jujuba/maceira-brava/açufeifa (*Ziziphus zizyphus*)] |  |  |  |
 | 0140990 | Outros |  |  |  |
-| 0150000 | v) *Bagas e frutos pequenos* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  |
+| 0150000 | v) *Bagas e frutos pequenos* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  |
 | 0151000 | a) *Uvas de mesa e para vinho* |  |  |  |
 | 0151010 | Uvas de mesa |  |  |  |
 | 0151020 | Uvas para vinho |  |  |  |
@@ -3885,7 +3885,7 @@
 | 0154070 | Azarolas ([“Kiwi berry” (*Actinidia arguta*)] |  |  |  |
 | 0154080 | Bagas de sabugueiro-preto (Bagas de arónia, tramazeira, espinheiro-amarelo, espinheiro-alvar, sorveira e outras bagas de árvores) |  |  |  |
 | 0154990 | Outros |  |  |  |
-| 0160000 | vi) *Frutos diversos* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |  |
+| 0160000 | vi) *Frutos diversos* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |  |
 | 0161000 | a) *De pele comestível, pequenos* |  |  |  |
 | 0161010 | Tâmaras |  |  |  |
 | 0161020 | Figos |  |  |  |
@@ -3916,8 +3916,8 @@
 | 0163100 | Duriangos |  |  |  |
 | 0163110 | Corações-da-índia |  |  |  |
 | 0163990 | Outros |  |  |  |
-| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 0210000 | i) **Raízes e tubérculos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 0210000 | i) **Raízes e tubérculos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0211000 | a) *Batatas* |  |  |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |  |  |
 | 0212010 | Mandiocas (Taro, “edoe”, “tannia”) |  |  |  |
@@ -3938,13 +3938,13 @@
 | 0213100 | Rutabagas |  |  |  |
 | 0213110 | Nabos |  |  |  |
 | 0213990 | Outros |  |  |  |
-| 0220000 | ii) **Bolbos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0220000 | ii) **Bolbos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0220010 | Alhos |  |  |  |
 | 0220020 | Cebolas (Outras variedades de cebola, cebola-pérola) |  |  |  |
 | 0220030 | Chalotas |  |  |  |
 | 0220040 | Cebolinhas (Outras cebolinhas-verdes e variedades similares) |  |  |  |
 | 0220990 | Outros |  |  |  |
-| 0230000 | iii) **Frutos de hortícolas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0230000 | iii) **Frutos de hortícolas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0231000 | a) Solanáceas |  |  |  |
 | 0231010 | Tomates [Tomate-cereja, alquequenge (*Physalis* spp.), goji (*Lycium barbarum* e *L. chinense*), tomate arbóreo] |  |  |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |  |  |
@@ -3963,7 +3963,7 @@
 | 0233990 | Outros |  |  |  |
 | 0234000 | d) *Milho doce (Milho bebé)* |  |  |  |
 | 0239000 | e) *Outros frutos de hortícolas* |  |  |  |
-| 0240000 | iv) **Brássicas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0240000 | iv) **Brássicas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0241000 | a) *Couves de inflorescência* |  |  |  |
 | 0241010 | Brócolos (Couve-brócolo, grelos de brócolos, brócolo-chinês) |  |  |  |
 | 0241020 | Couves-flor |  |  |  |
@@ -3978,7 +3978,7 @@
 | 0243990 | Outros |  |  |  |
 | 0244000 | d) *Couves-rábano* |  |  |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |  |  |
-| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0251010 | Alfaces-de-cordeiro (“Italian corn salad”) |  |  |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface “lollo rosso”, alface-icebergue, alface-romana) |  |  |  |
 | 0251030 | Escarolas [Chicória, chicória-vermelha, chicória-crespa, chicória (almeirão) de cabeça, pão-de-açúcar (*C. endivia* var. *crispum*/*C. intybus* var. *foliosum*), folha de dente-de-leão] |  |  |  |
@@ -3988,15 +3988,15 @@
 | 0251070 | Mostarda vermelha |  |  |  |
 | 0251080 | Folhas e rebentos de *Brassica* spp., incluindo nabiças (Mizuna, folhas de ervilhas e rabanetes e outras culturas de folhas jovens incluindo Brássicas (culturas colhidas antes da oitava folha verdadeira), folhas de couve-rábano) |  |  |  |
 | 0251990 | Outros |  |  |  |
-| 0252000 | b) *Espinafres e folhas semelhantes* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0252000 | b) *Espinafres e folhas semelhantes* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0252010 | Espinafres [Espinafre-da-nova-zelândia, amaranto (“pak-khom”, “tampara”), folhas de tajal, pimenta d'agua/“bitawiri”] |  |  |  |
 | 0252020 | Beldroegas [Beldroega-de-inverno/beldroega-de-cuba, beldroega-de-jardim, azedas, salicórnia, “Agretti” (*Salsola soda*)] |  |  |  |
 | 0252030 | Acelgas (Folha de beterraba) |  |  |  |
 | 0252990 | Outros |  |  |  |
-| 0253000 | c) *Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata)]* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0254000 | d) *Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, Neptunia oleracea]* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0255000 | e) *Endívias* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0256000 | f) *Plantas aromáticas* | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0253000 | c) *Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata)]* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0254000 | d) *Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, Neptunia oleracea]* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0255000 | e) *Endívias* | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0256000 | f) *Plantas aromáticas* | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0256010 | Cerefólios |  |  |  |
 | 0256020 | Cebolinhos |  |  |  |
 | 0256030 | Aipos (folhas) [Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio cheiroso e outras Apiáceas, salsa chinesa/tláspio/coentro bravo (*Eryngium foetidum*)] |  |  |  |
@@ -4008,14 +4008,14 @@
 | 0256090 | Louro (Erva-príncipe) |  |  |  |
 | 0256100 | Estragão (Hissopo) |  |  |  |
 | 0256990 | Outros |  |  |  |
-| 0260000 | vi) **Leguminosas frescas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0260000 | vi) **Leguminosas frescas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão rasteiro, feijão-de-sete-anos, feijão-verde-de-vagem-direita, feijão-chicote, grãos de guaré, soja) |  |  |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |  |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar/ervilha-torta) |  |  |  |
 | 0260040 | Ervilhas (sem vagem) [Ervilha (griséu), grão-de-bico] |  |  |  |
 | 0260050 | Lentilhas |  |  |  |
 | 0260990 | Outros |  |  |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0270010 | Espargos |  |  |  |
 | 0270020 | Cardos (Pedúnculo de *Borago officinalis*) |  |  |  |
 | 0270030 | Aipos |  |  |  |
@@ -4026,18 +4026,18 @@
 | 0270080 | Rebentos de bambu |  |  |  |
 | 0270090 | Palmitos |  |  |  |
 | 0270990 | Outros |  |  |  |
-| 0280000 | viii) **Cogumelos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0280000 | viii) **Cogumelos** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0280010 | Cogumelos de cultura [Cogumelo cultivado, pleuroto, “shii-take”, micélio de fungos (partes vegetativas)] |  |  |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, “morel”, boleto) |  |  |  |
 | 0280990 | Outros |  |  |  |
-| 0290000 | ix) **Algas marinhas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0290000 | ix) **Algas marinhas** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, faveira, feijão-frade) |  |  |  |
 | 0300020 | Lentilhas |  |  |  |
 | 0300030 | Ervilhas (Grão-de-bico, ervilha-miúda, chícharo) |  |  |  |
 | 0300040 | Tremoços |  |  |  |
 | 0300990 | Outros |  |  |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0401000 | i) **Sementes de oleaginosas** |  |  |  |
 | 0401010 | Sementes de linho |  |  |  |
 | 0401020 | Amendoins |  |  |  |
@@ -4061,7 +4061,7 @@
 | 0402030 | Frutos de palma |  |  |  |
 | 0402040 | “Kapoc” |  |  |  |
 | 0402990 | Outros |  |  |  |
-| 0500000 | 5. **CEREAIS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |  |  |
 | 0500020 | Trigo mourisco (Amaranto, quinoa) |  |  |  |
 | 0500030 | Milho |  |  |  |
@@ -4072,7 +4072,7 @@
 | 0500080 | Sorgo |  |  |  |
 | 0500090 | Trigo (Espelta, triticale) |  |  |  |
 | 0500990 | Outros [Sementes de alpista (*Phalaris canariensis*)] |  |  |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá** |  |  |  |
 | 0620000 | ii) **Grãos de café** |  |  |  |
 | 0630000 | iii) **Infusões de plantas (*secas*)** |  |  |  |
@@ -4095,9 +4095,9 @@
 | 0639000 | d) *Outras infusões de plantas* |  |  |  |
 | 0640000 | iv) **Grãos de cacau (*fermentados ou secos*)** |  |  |  |
 | 0650000 | v) **Alfarroba** |  |  |  |
-| 0700000 | 7. **LÚPULO (*seco*)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (*seco*)** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0800000 | 8. **ESPECIARIAS** |  |  |  |
-| 0810000 | i) **Sementes** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0810000 | i) **Sementes** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810010 | Anis |  |  |  |
 | 0810020 | Nigela |  |  |  |
 | 0810030 | Sementes de aipo (Sementes de ligústica) |  |  |  |
@@ -4108,7 +4108,7 @@
 | 0810080 | Feno-grego (fenacho) |  |  |  |
 | 0810090 | Noz-moscada |  |  |  |
 | 0810990 | Outros |  |  |  |
-| 0820000 | ii) **Frutos e bagas** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0820000 | ii) **Frutos e bagas** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0820010 | Pimenta-da-jamaica |  |  |  |
 | 0820020 | Pimenta-de-Sichuan (pimenta-do-japão) |  |  |  |
 | 0820030 | Alcaravia |  |  |  |
@@ -4118,32 +4118,32 @@
 | 0820070 | Vagens de baunilha |  |  |  |
 | 0820080 | Tamarindos |  |  |  |
 | 0820990 | Outros |  |  |  |
-| 0830000 | iii) **Cascas** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0830000 | iii) **Cascas** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0830010 | Canela (Cássia) |  |  |  |
 | 0830990 | Outros |  |  |  |
 | 0840000 | iv) **Raízes e rizomas** |  |  |  |
-| 0840010 | Alcaçuz | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840020 | Gengibre | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840030 | Açafrão-da-índia (curcuma) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840010 | Alcaçuz | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840020 | Gengibre | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840030 | Açafrão-da-índia (curcuma) | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0840040 | Rábanos-silvestres | (+) | (+) | (+) |
-| 0840990 | Outros | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0850000 | v) **Botões** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840990 | Outros | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0850000 | v) **Botões** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0850010 | Cravo-da-índia (cravinho) |  |  |  |
 | 0850020 | Alcaparra |  |  |  |
 | 0850990 | Outros |  |  |  |
-| 0860000 | vi) **Estigmas de flores** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0860000 | vi) **Estigmas de flores** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0860010 | Açafrão |  |  |  |
 | 0860990 | Outros |  |  |  |
-| 0870000 | vii) **Arilos** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0870000 | vii) **Arilos** | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0870010 | Muscadeira |  |  |  |
 | 0870990 | Outros |  |  |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |  |  |
 | 0900020 | Cana-de-açúcar |  |  |  |
 | 0900030 | Raízes de chicória |  |  |  |
 | 0900990 | Outros |  |  |  |
-| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL — ANIMAIS TERRESTRES** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |  |
-| 1010000 | i) **Tecidos** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL — ANIMAIS TERRESTRES** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |  |
+| 1010000 | i) **Tecidos** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1011000 | a) *Suínos* |  |  |  |
 | 1011010 | Músculo |  |  |  |
 | 1011020 | Gordura |  |  |  |
@@ -4193,35 +4193,35 @@
 | 1017040 | Rim |  |  |  |
 | 1017050 | Miudezas comestíveis |  |  |  |
 | 1017990 | Outros |  |  |  |
-| 1020000 | ii) **Leite** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1020000 | ii) **Leite** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1020010 | Vaca |  |  |  |
 | 1020020 | Ovelha |  |  |  |
 | 1020030 | Cabra |  |  |  |
 | 1020040 | Égua |  |  |  |
 | 1020990 | Outros |  |  |  |
-| 1030000 | iii) **Ovos de aves** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1030000 | iii) **Ovos de aves** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1030010 | Galinha |  |  |  |
 | 1030020 | Pata |  |  |  |
 | 1030030 | Gansa |  |  |  |
 | 1030040 | Codorniz |  |  |  |
 | 1030990 | Outros |  |  |  |
-| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** |  |  | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1060000 | vi) **Caracóis** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** |  |  | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1060000 | vi) **Caracóis** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** |  |  | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 
 | **Resíduos de pesticidas e limites máximos de resíduos (mg/kg)** |  |  |  |
 | --- | --- | --- | --- |
-| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0071) | Antraquinona (F) | Propanil |
+| Número de código | Grupos e exemplos de produtos individuais aos quais se aplicam os LMR [()](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0071) | Antraquinona (F) | Propanil |
 | 0100000 | 1. **FRUTOS FRESCOS OU CONGELADOS; FRUTOS DE CASCA RIJA** |  |  |
-| 0110000 | i) **Citrinos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0110000 | i) **Citrinos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0110010 | Toranjas [“Shaddock”, pomelo, “sweety”, tangelo (exceto mineola), “ugli” e outros híbridos] |  |  |
 | 0110020 | Laranjas (Bergamota, laranja-amarga, chinota e outros híbridos) |  |  |
 | 0110030 | Limões [Cidra, limão-azedo, mão-de-Buda (*Citrus medica var. sarcodactylis*)] |  |  |
 | 0110040 | Limas |  |  |
 | 0110050 | Tangerinas [Clementina, mandarina, mineola e outros híbridos; tangor (*Citrus reticulata* × *sinensis*)] |  |  |
 | 0110990 | Outros |  |  |
-| 0120000 | ii) **Frutos de casca rija** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0120000 | ii) **Frutos de casca rija** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0120010 | Amêndoas |  |  |
 | 0120020 | Castanhas-do-brasil |  |  |
 | 0120030 | Castanhas-de-caju |  |  |
@@ -4234,20 +4234,20 @@
 | 0120100 | Pistácios |  |  |
 | 0120110 | Nozes-comuns |  |  |
 | 0120990 | Outros |  |  |
-| 0130000 | iii) **Frutos de pomóideas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0130000 | iii) **Frutos de pomóideas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0130010 | Maçãs (Maçã-brava) |  |  |
 | 0130020 | Peras (“Pera-Nashi”) |  |  |
 | 0130030 | Marmelos |  |  |
 | 0130040 | Nêsperas-europeias |  |  |
 | 0130050 | Nêsperas-do-japão |  |  |
 | 0130990 | Outros |  |  |
-| 0140000 | iv) **Frutos de prunóideas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0140000 | iv) **Frutos de prunóideas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0140010 | Damascos |  |  |
 | 0140020 | Cerejas (Cereja-brava, ginja) |  |  |
 | 0140030 | Pêssegos (Nectarina e híbridos semelhantes) |  |  |
 | 0140040 | Ameixas [Ameixa “Damson”, rainha-cláudia, mirabela, abrunho, jujuba/maceira-brava/açufeifa (*Ziziphus zizyphus*)] |  |  |
 | 0140990 | Outros |  |  |
-| 0150000 | v) **Bagas e frutos pequenos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0150000 | v) **Bagas e frutos pequenos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0151000 | a) *Uvas de mesa e para vinho* |  |  |
 | 0151010 | Uvas de mesa |  |  |
 | 0151020 | Uvas para vinho |  |  |
@@ -4267,7 +4267,7 @@
 | 0154070 | Azarolas ([“Kiwi berry” (*Actinidia arguta*)] |  |  |
 | 0154080 | Bagas de sabugueiro-preto (Bagas de arónia, tramazeira, espinheiro-amarelo, espinheiro-alvar, sorveira e outras bagas de árvores) |  |  |
 | 0154990 | Outros |  |  |
-| 0160000 | vi) **Frutos diversos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0160000 | vi) **Frutos diversos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0161000 | a) *De pele comestível, pequenos* |  |  |
 | 0161010 | Tâmaras |  |  |
 | 0161020 | Figos |  |  |
@@ -4299,7 +4299,7 @@
 | 0163110 | Corações-da-índia |  |  |
 | 0163990 | Outros |  |  |
 | 0200000 | 2. **PRODUTOS HORTÍCOLAS FRESCOS OU CONGELADOS** |  |  |
-| 0210000 | i) **Raízes e tubérculos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0210000 | i) **Raízes e tubérculos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0211000 | a) *Batatas* |  |  |
 | 0212000 | b) *Raízes e tubérculos tropicais* |  |  |
 | 0212010 | Mandiocas (Taro, “edoe”, “tannia”) |  |  |
@@ -4320,13 +4320,13 @@
 | 0213100 | Rutabagas |  |  |
 | 0213110 | Nabos |  |  |
 | 0213990 | Outros |  |  |
-| 0220000 | ii) **Bolbos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0220000 | ii) **Bolbos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0220010 | Alhos |  |  |
 | 0220020 | Cebolas (Outras variedades de cebola, cebola-pérola) |  |  |
 | 0220030 | Chalotas |  |  |
 | 0220040 | Cebolinhas (Outras cebolinhas-verdes e variedades similares) |  |  |
 | 0220990 | Outros |  |  |
-| 0230000 | iii) **Frutos de hortícolas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0230000 | iii) **Frutos de hortícolas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0231000 | a) Solanáceas |  |  |
 | 0231010 | Tomates [Tomate-cereja, alquequenge (*Physalis* spp.), goji (*Lycium barbarum* e *L. chinense*), tomate arbóreo] |  |  |
 | 0231020 | Pimentos (Malagueta-piripiri) |  |  |
@@ -4345,7 +4345,7 @@
 | 0233990 | Outros |  |  |
 | 0234000 | d) *Milho doce (Milho bebé)* |  |  |
 | 0239000 | e) *Outros frutos de hortícolas* |  |  |
-| 0240000 | iv) **Brássicas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0240000 | iv) **Brássicas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0241000 | a) *Couves de inflorescência* |  |  |
 | 0241010 | Brócolos (Couve-brócolo, grelos de brócolos, brócolo-chinês) |  |  |
 | 0241020 | Couves-flor |  |  |
@@ -4360,7 +4360,7 @@
 | 0243990 | Outros |  |  |
 | 0244000 | d) *Couves-rábano* |  |  |
 | 0250000 | v) **Produtos hortícolas de folha e plantas aromáticas frescas** |  |  |
-| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0251000 | a) *Alfaces e outras saladas, incluindo Brássicas* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0251010 | Alfaces-de-cordeiro (“Italian corn salad”) |  |  |
 | 0251020 | Alfaces (Alface-repolhuda, alface “lollo rosso”, alface-icebergue, alface-romana) |  |  |
 | 0251030 | Escarolas [Chicória, chicória-vermelha, chicória-crespa, chicória (almeirão) de cabeça, pão-de-açúcar (*C. endivia* var. *crispum*/*C. intybus* var. *foliosum*), folha de dente-de-leão] |  |  |
@@ -4370,15 +4370,15 @@
 | 0251070 | Mostarda vermelha |  |  |
 | 0251080 | Folhas e rebentos de *Brassica* spp., incluindo nabiças (Mizuna, folhas de ervilhas e rabanetes e outras culturas de folhas jovens incluindo Brássicas (culturas colhidas antes da oitava folha verdadeira), folhas de couve-rábano) |  |  |
 | 0251990 | Outros |  |  |
-| 0252000 | b) *Espinafres e folhas semelhantes* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0252000 | b) *Espinafres e folhas semelhantes* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0252010 | Espinafres [Espinafre-da-nova-zelândia, amaranto (“pak-khom”, “tampara”), folhas de tajal, pimenta d'agua/“bitawiri”] |  |  |
 | 0252020 | Beldroegas [Beldroega-de-inverno/beldroega-de-cuba, beldroega-de-jardim, azedas, salicórnia, “Agretti”*(Salsola soda*)] |  |  |
 | 0252030 | Acelgas (Folha de beterraba) |  |  |
 | 0252990 | Outros |  |  |
-| 0253000 | c) *Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata)]* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0254000 | d) *Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, Neptunia oleracea]* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0255000 | e) *Endívias* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0256000 | f) *Plantas aromáticas* | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0253000 | c) *Folhas de videira [Espinafre-do-malabar, folha de bananeira, acácia trepadeira (Acacia pennata)]* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0254000 | d) *Agriões-de-água [Ipomeia/corriola chinesa/corriola de água/“kangkung” (ipomeia aquática), trevo-de-água, Neptunia oleracea]* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0255000 | e) *Endívias* | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0256000 | f) *Plantas aromáticas* | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0256010 | Cerefólios |  |  |
 | 0256020 | Cebolinhos |  |  |
 | 0256030 | Aipos (folhas) [Folhas de funcho, coentros, endro (aneto), folhas de alcaravia, ligústica, angélica, cerefólio cheiroso e outras Apiáceas, salsa chinesa/tláspio/coentro bravo (*Eryngium foetidum*)] |  |  |
@@ -4390,14 +4390,14 @@
 | 0256090 | Louro (Erva-príncipe) |  |  |
 | 0256100 | Estragão (Hissopo) |  |  |
 | 0256990 | Outros |  |  |
-| 0260000 | vi) **Leguminosas frescas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0260000 | vi) **Leguminosas frescas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0260010 | Feijões (com vagem) (Feijão-verde-de-vagem-curva, feijão rasteiro, feijão-de-sete-anos, feijão-verde-de-vagem-direita, feijão-chicote, grãos de guaré, soja) |  |  |
 | 0260020 | Feijões (sem vagem) (Fava, feijão-branco miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, feijão-frade) |  |  |
 | 0260030 | Ervilhas (com vagem) (Ervilha-de-quebrar/ervilha-torta) |  |  |
 | 0260040 | Ervilhas (sem vagem) [Ervilha (griséu), grão-de-bico] |  |  |
 | 0260050 | Lentilhas |  |  |
 | 0260990 | Outros |  |  |
-| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0270000 | vii) **Produtos hortícolas de caule (frescos)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0270010 | Espargos |  |  |
 | 0270020 | Cardos (Pedúnculo de *Borago officinalis*) |  |  |
 | 0270030 | Aipos |  |  |
@@ -4408,18 +4408,18 @@
 | 0270080 | Rebentos de bambu |  |  |
 | 0270090 | Palmitos |  |  |
 | 0270990 | Outros |  |  |
-| 0280000 | viii) **Cogumelos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0280000 | viii) **Cogumelos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0280010 | Cogumelos de cultura [Cogumelo cultivado, pleuroto, “shii-take”, micélio de fungos (partes vegetativas)] |  |  |
 | 0280020 | Cogumelos silvestres (Canterelo, trufa, “morel”, boleto) |  |  |
 | 0280990 | Outros |  |  |
-| 0290000 | ix) **Algas marinhas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0290000 | ix) **Algas marinhas** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0300000 | 3. **LEGUMINOSAS SECAS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0300010 | Feijões (Fava, feijão, feijão-branco-miúdo, feijão-sabre-do-madagáscar, feijão-espadinho, faveira, feijão-frade) |  |  |
 | 0300020 | Lentilhas |  |  |
 | 0300030 | Ervilhas (Grão-de-bico, ervilha-miúda, chícharo) |  |  |
 | 0300040 | Tremoços |  |  |
 | 0300990 | Outros |  |  |
-| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0400000 | 4. **SEMENTES E FRUTOS DE OLEAGINOSAS** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0401000 | i) **Sementes de oleaginosas** |  |  |
 | 0401010 | Sementes de linho |  |  |
 | 0401020 | Amendoins |  |  |
@@ -4443,7 +4443,7 @@
 | 0402030 | Frutos de palma |  |  |
 | 0402040 | “Kapoc” |  |  |
 | 0402990 | Outros |  |  |
-| 0500000 | 5. **CEREAIS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0500000 | 5. **CEREAIS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0500010 | Cevada |  |  |
 | 0500020 | Trigo mourisco (Amaranto, quinoa) |  |  |
 | 0500030 | Milho |  |  |
@@ -4454,7 +4454,7 @@
 | 0500080 | Sorgo |  |  |
 | 0500090 | Trigo (Espelta, triticale) |  |  |
 | 0500990 | Outros [Sementes de alpista (*Phalaris canariensis*)] |  |  |
-| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0600000 | 6. **CHÁ, CAFÉ, INFUSÕES DE PLANTAS E CACAU** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0610000 | i) **Chá** |  |  |
 | 0620000 | ii) **Grãos de café** |  |  |
 | 0630000 | iii) **Infusões de plantas (*secas*)** |  |  |
@@ -4477,9 +4477,9 @@
 | 0639000 | d) *Outras infusões de plantas* |  |  |
 | 0640000 | iv) **Grãos de cacau (*fermentados ou secos*)** |  |  |
 | 0650000 | v) **Alfarroba** |  |  |
-| 0700000 | 7. **LÚPULO (*seco*)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0700000 | 7. **LÚPULO (*seco*)** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0800000 | 8. **ESPECIARIAS** |  |  |
-| 0810000 | i) **Sementes** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0810000 | i) **Sementes** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0810010 | Anis |  |  |
 | 0810020 | Nigela |  |  |
 | 0810030 | Sementes de aipo (Sementes de ligústica) |  |  |
@@ -4490,7 +4490,7 @@
 | 0810080 | Feno-grego (fenacho) |  |  |
 | 0810090 | Noz-moscada |  |  |
 | 0810990 | Outros |  |  |
-| 0820000 | ii) **Frutos e bagas** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0820000 | ii) **Frutos e bagas** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0820010 | Pimenta-da-jamaica |  |  |
 | 0820020 | Pimenta-de-Sichuan (pimenta-do-japão) |  |  |
 | 0820030 | Alcaravia |  |  |
@@ -4500,32 +4500,32 @@
 | 0820070 | Vagens de baunilha |  |  |
 | 0820080 | Tamarindos |  |  |
 | 0820990 | Outros |  |  |
-| 0830000 | iii) **Cascas** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0830000 | iii) **Cascas** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0830010 | Canela (Cássia) |  |  |
 | 0830990 | Outros |  |  |
 | 0840000 | iv) **Raízes e rizomas** |  |  |
-| 0840010 | Alcaçuz | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840020 | Gengibre | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0840030 | Açafrão-da-índia (curcuma) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840010 | Alcaçuz | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840020 | Gengibre | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0840030 | Açafrão-da-índia (curcuma) | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0840040 | Rábanos-silvestres | (+) | (+) |
-| 0840990 | Outros | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 0850000 | v) **Botões** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0840990 | Outros | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 0850000 | v) **Botões** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0850010 | Cravo-da-índia (cravinho) |  |  |
 | 0850020 | Alcaparra |  |  |
 | 0850990 | Outros |  |  |
-| 0860000 | vi) **Estigmas de flores** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0860000 | vi) **Estigmas de flores** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0860010 | Açafrão |  |  |
 | 0860990 | Outros |  |  |
-| 0870000 | vii) **Arilos** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0870000 | vii) **Arilos** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0870010 | Muscadeira |  |  |
 | 0870990 | Outros |  |  |
-| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 0900000 | 9. **PLANTAS AÇUCAREIRAS** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 0900010 | Beterraba sacarina (raiz) |  |  |
 | 0900020 | Cana-de-açúcar |  |  |
 | 0900030 | Raízes de chicória |  |  |
 | 0900990 | Outros |  |  |
 | 1000000 | 10. **PRODUTOS DE ORIGEM ANIMAL — ANIMAIS TERRESTRES** |  |  |
-| 1010000 | i) **Tecidos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1010000 | i) **Tecidos** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1011000 | a) *Suínos* |  |  |
 | 1011010 | Músculo |  |  |
 | 1011020 | Gordura |  |  |
@@ -4575,19 +4575,19 @@
 | 1017040 | Rim |  |  |
 | 1017050 | Miudezas comestíveis |  |  |
 | 1017990 | Outros |  |  |
-| 1020000 | ii) **Leite** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1020000 | ii) **Leite** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1020010 | Vaca |  |  |
 | 1020020 | Ovelha |  |  |
 | 1020030 | Cabra |  |  |
 | 1020040 | Égua |  |  |
 | 1020990 | Outros |  |  |
-| 1030000 | iii) **Ovos de aves** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1030000 | iii) **Ovos de aves** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
 | 1030010 | Galinha |  |  |
 | 1030020 | Pata |  |  |
 | 1030030 | Gansa |  |  |
 | 1030040 | Codorniz |  |  |
 | 1030990 | Outros |  |  |
-| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1060000 | vi) **Caracóis** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
-| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/dd24852f-c378-4ab2-ac3b-25a627d9f185.0016.03/DOC_1#E0072) |
+| 1040000 | iv) **Mel [Geleia real, pólen, favo de mel com mel (mel em favos)]** | 0,02 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,05 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1050000 | v) **Anfíbios e répteis (Coxas de rã, crocodilo)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1060000 | vi) **Caracóis** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
+| 1070000 | vii) **Outros produtos de animais terrestres (Caça selvagem)** | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) | 0,01 [(^2^)](http://publications.europa.eu/resource/cellar/ad270ddc-f8e0-4002-a6fe-9131e66b0a64.0015.03/DOC_1#E0072) |
