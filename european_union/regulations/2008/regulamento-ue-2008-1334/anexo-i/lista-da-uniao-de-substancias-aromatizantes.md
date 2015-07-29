@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/6ba52b72-3d43-4dd6-9dc4-04816a6a6f61.0015.02/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/c3db8d1c-c1c7-42c8-852d-a129bcbf95e1.0015.02/DOC_1#E0022) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/6ba52b72-3d43-4dd6-9dc4-04816a6a6f61.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/c3db8d1c-c1c7-42c8-852d-a129bcbf95e1.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -77,7 +77,7 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 01.008 | Mirceno | 123-35-3 | 1327 | 2197 | No mínimo 90 %; componentes secundários: hidorcarbonetos terpénicos C15H24 (por exemplo, valenceno); a pureza mínima pode incluir vestígios de limoneno, de alfa e beta-pineno e de outros terpenos comuns C10H16. |  | 4 | AESA |
 | 01.009 | Canfeno | 79-92-5 | 1323 | 2227 | No mínimo 80 %; componentes secundários: 15-19 % de hidorcarbonetos terpénicos C15H24 (por exemplo, valenceno) |  | 2 | AESA |
 | 01.010 | 1-Isopropenil-4-metilbenzeno | 1195-32-0 | 1333 | 2260 |  |  |  | AESA |
-| 01.014 | 1-Metilnaftaleno | 90-12-0 | 1335 | 11009 |  |  | 4 | CMPAA/AESA |
+| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 01.016 | 1,4(8),12-Bisabolatrieno | 495-62-5 | 1336 | 10979 |  |  |  | AESA |
@@ -2243,16 +2243,19 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 13.049 | Propionato de tetra-hidrofurfurilo | 637-65-0 | 1445 | 11843 |  |  |  | AESA |
 | 13.050 | Dissulfureto de difurfurilo | 4437-20-1 | 1081 | 11480 |  |  |  | AESA |
 | 13.051 | Tioformato de S-furfurilo | 59020-90-5 | 1073 | 11770 |  |  |  | AESA |
-| 13.052 | Éter furfurílico e metílico | 13679-46-4 | 1520 | 10944 |  |  | 4 | AESA |
+| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.053 | Sulfureto de metilo e furfurilo | 1438-91-1 | 1076 | 11482 |  |  |  | AESA |
 | 13.054 | 2-Acetilfurano | 1192-62-7 | 1503 |  |  |  | 4 | AESA |
 | 13.055 | 2-Metilfurano-3-tiol | 28588-74-1 | 1060 | 11678 |  |  |  | AESA |
-| 13.056 | Sulfureto de difurfurilo | 13678-67-6 | 1080 | 11438 |  |  | 4 | AESA |
+| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.057 | Isovalerato de furfurilo | 13678-60-9 | 743 | 10642 |  |  |  | AESA |
 | 13.058 | 3-(5-Metil-2-furil)-butanal | 31704-80-0 | 1500 | 10355 |  |  | 4 | AESA |
 | 13.059 | 2-Pentilfurano | 3777-69-3 | 1491 | 10966 |  |  | 3 | AESA |
 | 13.060 | Cinamato de tetra-hidrofurfurilo | 65505-25-1 | 1447 | 11821 |  |  |  | AESA |
-| 13.061 | Éter difurfurílico | 4437-22-3 | 1522 | 10930 |  |  | 4 | AESA |
+| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.062 | Propionato de furfurilo | 623-19-8 | 740 | 10646 |  |  |  | AESA |
 | 13.063 | Propanotioato de S-furfurilo | 59020-85-8 | 1075 | 11484 |  |  |  | AESA |
 | 13.064 | Dissulfureto de metil-furfurilo | 57500-00-2 | 1078 | 11513 |  |  |  | AESA |
@@ -2305,7 +2308,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 13.119 | 2,5-Dimetilfuran-3(2H)-ona | 14400-67-0 |  | 11066 |  |  | 2 | AESA |
 | 13.120 | 2,5-Dimetiltetra-hidrofurano | 1003-38-9 |  |  |  |  |  | AESA |
 | 13.122 | 2-Furoato de etilo | 614-99-3 |  | 10588 |  |  |  | AESA |
-| 13.123 | Éter etílico e furfurílico | 6270-56-0 | 1521 | 10940 |  |  | 4 | AESA |
+| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.124 | Sulfureto de etilo e furfurilo | 2024-70-6 |  |  |  |  |  | AESA |
 | 13.125 | 2-Etil-5-metilfurano | 1703-52-2 |  | 10942 |  |  | 3 | AESA |
 | 13.127 | 2-Metilbutirato de furfurilo | 13678-61-0 |  | 10643 |  |  |  | AESA |
