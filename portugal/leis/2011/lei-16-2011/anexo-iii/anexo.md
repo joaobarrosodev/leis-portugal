@@ -2,38 +2,102 @@
 
 Competência profissional geral relativa à carta de maquinista
 
-O quadro de formação geral dos maquinistas deve contemplar os seguintes objectivos:
+O propósito da «formação geral» é proporcionar competências «gerais» em todos os aspetos importantes da profissão de maquinista. A formação geral incide nos conhecimentos e princípios elementares, que são válidos qualquer que seja o tipo e a natureza do material circulante e da infraestrutura. Esta formação pode ser organizada sem exercícios práticos.
 
-B.1 - Aquisição de conhecimentos:
+A competência no domínio dos tipos específicos de material circulante ou das normas de segurança e regras técnicas e de exploração de infraestruturas específicas não faz parte das competências «gerais». A formação destinada a proporcionar competências específicas no domínio do material circulante ou da infraestrutura relaciona-se com o certificado de maquinista e é especificada nos anexos IV e V.
 
-Das tecnologias ferroviárias, incluindo princípios sobre segurança e a filosofia que subjaz à regulamentação operacional;
+A formação geral abrange as matérias enumeradas nos pontos 1 a 7 abaixo. A ordenação das matérias não constitui uma ordem de prioridades.
 
-Dos riscos associados à exploração ferroviária e dos diversos meios a aplicar para os controlar;
+Os verbos utilizados na enumeração indicam a natureza da competência que o formando deve adquirir. O seu significado é dado no quadro.
 
-Dos princípios que orientam um ou vários modos de exploração ferroviária;
+(ver documento original)
 
-Dos comboios, da sua composição e dos requisitos técnicos relativos às unidades de tracção, vagões, carruagens e outro material circulante.
+1 - Trabalho do maquinista, ambiente de trabalho, papel e responsabilidades do maquinista na exploração ferroviária, exigências profissionais e pessoais das funções de maquinista:
 
-B.2 - O maquinista deve, em especial, ser capaz de:
+a) Conhecer as linhas gerais da legislação e as regras de exploração e segurança ferroviárias (requisitos e procedimentos respeitantes à certificação dos maquinistas, às mercadorias perigosas, à proteção do ambiente, à prevenção de incêndios, etc.);
 
-Entender as exigências específicas do desempenho de funções de condução de unidades motoras, a sua importância e exigências profissionais e pessoais;
+b) Compreender os requisitos específicos e as exigências profissionais e pessoais (isolamento no trabalho, trabalho por turnos em ciclos de 24 horas, proteção e segurança individuais, leitura e atualização de documentos, etc.);
 
-Aplicar as regras de segurança do pessoal;
+c) Compreender os comportamentos consentâneos com as responsabilidades cruciais para a segurança (uso de medicação, álcool, estupefacientes e outras substâncias psicoativas, doença, stress, fadiga, etc.);
 
-Identificar o material circulante;
+d) Saber identificar os documentos de referência e de exploração (por exemplo, guia de procedimentos, guia de itinerários, manual do maquinista, etc.);
 
-Conhecer e aplicar de forma precisa um método de trabalho;
+e) Saber identificar as responsabilidades e funções dos vários intervenientes;
 
-Identificar os documentos de referência e de aplicação, designadamente, manual de procedimentos e manual de linhas (tal como definidos na especificação técnica de interoperabilidade «Exploração»), manual de condução de unidades motoras e guia de reparações;
+f) Compreender a importância de ser rigoroso no desempenho das funções e nos métodos de trabalho;
 
-«Especificações técnicas de interoperabilidade» ou «ETI» as especificações de que são objecto os subsistemas ou partes de subsistemas para satisfazerem os requisitos essenciais e garantirem a interoperabilidade dos sistemas ferroviários transeuropeus de alta velocidade e convencionais;
+g) Compreender os requisitos de higiene e segurança no trabalho (por exemplo, código de conduta a adotar na via e suas imediações, código de conduta a adotar para entrar e sair com segurança da unidade de tração, ergonomia, regras de segurança do pessoal, equipamento de proteção pessoal, etc.);
 
-Interiorizar comportamentos compatíveis com as responsabilidades cruciais em matéria de segurança;
+h) Conhecer os princípios e aptidões comportamentais (gestão do stress, situações extremas, etc.);
 
-Conhecer os procedimentos aplicáveis aos acidentes com pessoas;
+i) Conhecer os princípios da proteção do ambiente (condução sustentável, etc.).
 
-Distinguir os riscos associados à exploração ferroviária em geral;
+2 - Tecnologias ferroviárias, incluindo os princípios de segurança subjacentes às regras de exploração:
 
-Conhecer os princípios que regem a segurança da circulação;
+a) Conhecer os princípios, as regras e as disposições de segurança ferroviária;
 
-Aplicar princípios básicos da electrotécnica, quando necessário.
+b) Identificar as responsabilidades e funções dos vários intervenientes.
+
+3 - Princípios elementares respeitantes à infraestrutura ferroviária:
+
+a) Conhecer os princípios e parâmetros sistémicos e estruturais;
+
+b) Conhecer as características gerais das vias, estações e estações de triagem;
+
+c) Conhecer as estruturas ferroviárias (pontes, túneis, agulhas, etc.);
+
+d) Conhecer os modos de exploração (via única, via dupla, etc.);
+
+e) Conhecer os sistemas de sinalização e de controlo de comboios;
+
+f) Conhecer as instalações de segurança (detetores de caixas de eixo quentes, detetores de fumo em túneis, etc.);
+
+g) Conhecer os sistemas de alimentação de energia de tração (catenária, terceiro carril, etc.).
+
+4 - Princípios elementares respeitantes às comunicações operacionais:
+
+a) Conhecer o significado das comunicações e os meios e os procedimentos de comunicação;
+
+b) Saber identificar as pessoas que precisa de contactar e o seu papel e responsabilidades (pessoal do gestor da infraestrutura, funções de outros membros do pessoal do comboio, etc.);
+
+c) Saber identificar as situações e ou causas que exigem o desencadear do processo de comunicação;
+
+d) Compreender os métodos de comunicação.
+
+5 - Comboios e sua composição e prescrições técnicas aplicáveis às unidades de tração, vagões, carruagens e outro material circulante:
+
+a) Conhecer os tipos genéricos de tração (elétrica, diesel, vapor, etc.);
+
+b) Saber descrever a configuração dos veículos (bogies, órgãos, cabina de condução, sistemas de proteção, etc.);
+
+c) Conhecer o conteúdo das marcações e os sistemas de marcação;
+
+d) Conhecer a documentação relativa à composição do comboio;
+
+e) Compreender os sistemas de frenagem e o cálculo do desempenho de frenagem;
+
+f) Saber identificar a velocidade do comboio;
+
+g) Saber identificar a carga máxima e as forças que se exercem no engate;
+
+h) Conhecer o funcionamento e a finalidade do sistema de gestão da circulação.
+
+6 - Perigos associados à exploração ferroviária em geral:
+
+a) Compreender os princípios que regem a segurança do tráfego;
+
+b) Conhecer os riscos da exploração ferroviária e os meios a utilizar para os controlar;
+
+c) Conhecer os incidentes com impacto na segurança e o comportamento e ou reação a ter;
+
+d) Conhecer os procedimentos a aplicar em acidentes com pessoas (por exemplo, em situações de evacuação).
+
+7 - Princípios elementares de física:
+
+a) Compreender as forças que se exercem nas rodas;
+
+b) Saber identificar os fatores que influenciam a aceleração e o desempenho de frenagem (condições meteorológicas, equipamento de freio, condições de aderência reduzidas, aplicação de areia, etc.);
+
+c) Compreender os princípios da eletricidade (circuitos, medição da tensão, etc.).
+
+> Alterado pelo/a Anexo III do/a [Decreto-Lei n.º 138/2015 - Diário da República n.º 147/2015, Série I de 2015-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2015-69905668), em vigor a partir de 2015-07-31

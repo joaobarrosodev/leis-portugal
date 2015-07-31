@@ -1,5 +1,7 @@
 ## Anexo I — (a que se referem os artigos 6.º, 7.º, 14.º, 15.º e 26.º)
 
+(a que se referem os artigos 6.º, 7.º, 14.º, 15.º, 26.º e 44.º)
+
 Requisitos mínimos para a saúde e boa condição física
 
 A.1 - Exames médicos e avaliações psicológicas antes da afectação à função:
@@ -94,11 +96,11 @@ Limitação significativa da mobilidade.
 
 A.4.2 - Requisitos em matéria de visão:
 
-i) Os requisitos gerais em matéria de visão são:
+i) Os requisitos gerais em matéria de visão, são:
 
 Acuidade visual à distância, assistida ou não: 0,8; mínimo de 0,3 para o olho com pior acuidade;
 
-Lentes de correcção máximas: hipermetropia +5/miopia -8. O médico do trabalho pode permitir valores diferentes em casos excepcionais, depois de parecer de um oftalmologista;
+Lentes de correção máximas: hipermetropia +5/miopia -8. O médico do trabalho pode permitir valores diferentes em casos excecionais, depois de parecer de um oftalmologista;
 
 Visão de perto e intermédia: suficiente, assistida ou não assistida;
 
@@ -108,9 +110,9 @@ Visão cromática normal: utilização de um teste reconhecido, designadamente, 
 
 Campo de visão: completo;
 
-Visão dos dois olhos: efectiva; não é exigida se a pessoa tiver uma adaptação adequada e suficiente experiência de compensação. Apenas no caso de ter perdido a visão binocular após ter iniciado o desempenho de funções;
+Visão dos dois olhos: efetiva;
 
-Visão binocular: efectiva;
+Visão binocular: efetiva;
 
 Reconhecimento de sinais coloridos: o teste deve basear-se no reconhecimento de cores simples e não de diferenças relativas;
 
@@ -151,3 +153,5 @@ iv) Os requisitos de audição enunciados acima devem ser satisfeitos sem a util
 A.4.4 - Gravidez:
 
 Em caso de fraca tolerância ou de afecção patológica, a gravidez deve ser considerada uma causa provisória de exclusão para a função de condução. A entidade empregadora deve assegurar a aplicação de todas as disposições legais que protegem as trabalhadoras grávidas.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 138/2015 - Diário da República n.º 147/2015, Série I de 2015-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2015-69905668), em vigor a partir de 2015-07-31

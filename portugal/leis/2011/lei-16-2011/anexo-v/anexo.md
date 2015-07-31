@@ -1,8 +1,8 @@
 ## Anexo V — (a que se referem os artigos 10.º e 22.º)
 
-Conhecimentos e competência profissionais sobre as infra-estruturas
+Conhecimentos e competências profissionais sobre as infraestruturas
 
-Matérias relativas às infra-estruturas
+Matérias relativas às infraestruturas
 
 D.1 - Teste dos freios:
 
@@ -94,48 +94,8 @@ Comunicar essas condições o mais rapidamente possível ao gestor de infra-estr
 
 Avaliar se a infra-estrutura permite ao veículo continuar a circular e em que condições.
 
-D.8 - Testes linguísticos:
+D.8. Testes linguísticos:
 
-Os maquinistas que tenham de comunicar com o gestor da infra-estrutura sobre questões críticas de segurança possuem capacidades linguísticas na língua indicada pelo gestor da infra-estrutura. A capacidade linguística permite comunicar activa e eficazmente em situações de rotina, difíceis e de emergência.
+Os maquinistas que tenham de comunicar com o gestor da infraestrutura sobre questões críticas de segurança devem ter aptidão linguística na língua indicada pelo gestor da infraestrutura. Esta aptidão linguística deve permitir-lhes comunicar ativa e eficazmente em situações de rotina, difíceis e de emergência. Devem também ser capazes de utilizar as mensagens e o método de comunicação especificados na ETI EGT (exploração e gestão do tráfego). Devem, ainda, ser capazes de compreender (audição e leitura) e de comunicar (oralmente e por escrito) ao nível B1 do Quadro Europeu Comum de Referência para as Línguas (QECR), estabelecido pelo Conselho da Europa.
 
-Os maquinistas utilizam as mensagens e o método de comunicação especificado na ETI «Exploração», correspondendo a comunicação ao nível 3 da seguinte tabela: A qualificação oral numa língua pode ser dividida em cinco níveis, com as respectivas descrições:
-
-Nível 5:
-
-Pode adaptar a maneira de falar a qualquer interlocutor;
-
-Pode apresentar uma opinião;
-
-Pode negociar;
-
-Pode persuadir;
-
-Pode aconselhar;
-
-Nível 4:
-
-Pode suportar situações totalmente imprevistas;
-
-Pode fazer suposições;
-
-Pode exprimir um parecer fundamentado;
-
-Nível 3:
-
-Pode fazer face a situações práticas que envolvam um elemento imprevisível;
-
-Pode descrever;
-
-Pode manter uma conversa simples;
-
-Nível 2:
-
-Pode fazer face a situações práticas simples;
-
-Pode fazer perguntas;
-
-Pode dar respostas;
-
-Nível 1:
-
-Pode falar utilizando frases memorizadas.
+> Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 138/2015 - Diário da República n.º 147/2015, Série I de 2015-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2015-69905668), em vigor a partir de 2015-07-31
