@@ -20,12 +20,12 @@ D 9 Tratamento físico-químico não especificado em qualquer outra parte do pre
 
 D 10 Incineração em terra
 
-D 11 Incineração no mar ([^32^](http://publications.europa.eu/resource/cellar/80ea9253-67b2-49a0-a46d-ee8cebf03472.0015.02/DOC_1#E0032))
+D 11 Incineração no mar ([^*5^](http://publications.europa.eu/resource/cellar/40835c86-a3d4-4f50-81f3-3366dacc9208.0015.02/DOC_3#E0010))
 
 D 12 Armazenamento permanente (por exemplo, armazenamento de contentores numa mina, etc.)
 
-D 13 Mistura anterior à execução de uma das operações enumeradas de D 1 a D 12 ([^33^](http://publications.europa.eu/resource/cellar/80ea9253-67b2-49a0-a46d-ee8cebf03472.0015.02/DOC_1#E0033))
+D 13 Mistura anterior à execução de uma das operações enumeradas de D 1 a D 12 ([^*6^](http://publications.europa.eu/resource/cellar/40835c86-a3d4-4f50-81f3-3366dacc9208.0015.02/DOC_3#E0011))
 
 D 14 Reembalagem anterior a uma das operações enumeradas de D 1 a D 13
 
-D 15 Armazenamento antes de uma das operações enumeradas de D 1 a D 14 (com exclusão do armazenamento temporário, antes da recolha, no local onde os resíduos foram produzidos) ([^34^](http://publications.europa.eu/resource/cellar/80ea9253-67b2-49a0-a46d-ee8cebf03472.0015.02/DOC_1#E0034))
+D 15 Armazenamento antes de uma das operações enumeradas de D 1 a D 14 (com exclusão do armazenamento temporário, antes da recolha, no local onde os resíduos foram produzidos) ([^*7^](http://publications.europa.eu/resource/cellar/40835c86-a3d4-4f50-81f3-3366dacc9208.0015.02/DOC_3#E0012))

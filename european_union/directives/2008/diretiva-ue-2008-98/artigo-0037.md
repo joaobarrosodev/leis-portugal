@@ -2,7 +2,7 @@
 
 1. De três em três anos, os Estados-Membros apresentam à Comissão informações sobre a aplicação da presente directiva, sob a forma de relatório sectorial em versão electrónica. Esse relatório deve ainda incluir informações sobre a gestão dos óleos usados e sobre os progressos realizados na execução dos programas de prevenção de resíduos e, se necessário, informações sobre as medidas previstas no artigo 8.º relativas à responsabilidade alargada do produtor.
 
-O relatório deve ser elaborado com base num questionário ou num esquema estabelecido pela Comissão nos termos do artigo 6.º da Directiva 91/692/CEE do Conselho, de 23 de Dezembro de 1991, relativa à normalização e à racionalização dos relatórios sobre a aplicação de determinadas directivas respeitantes ao ambiente ([^27^](http://publications.europa.eu/resource/cellar/80ea9253-67b2-49a0-a46d-ee8cebf03472.0015.02/DOC_1#E0027)). O relatório é enviado à Comissão no prazo de nove meses a contar do termo do período de três anos a que diz respeito.
+O relatório deve ser elaborado com base num questionário ou num esquema estabelecido pela Comissão nos termos do artigo 6.º da Directiva 91/692/CEE do Conselho, de 23 de Dezembro de 1991, relativa à normalização e à racionalização dos relatórios sobre a aplicação de determinadas directivas respeitantes ao ambiente ([^5^](http://publications.europa.eu/resource/cellar/40835c86-a3d4-4f50-81f3-3366dacc9208.0015.02/DOC_3#E0005)). O relatório é enviado à Comissão no prazo de nove meses a contar do termo do período de três anos a que diz respeito.
 
 2. A Comissão envia o questionário ou esquema aos Estados-Membros seis meses antes do início do período abrangido pelo relatório sectorial.
 
