@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-07-01 | REGULAMENTO (UE) N. o 696/2014 |
 | 2014-09-01 | REGULAMENTO (UE) N. o 1327/2014 |
 | 2015-05-21 | REGULAMENTO (UE) 2015/704 DA COMISSÃO de 30 de abril de 2015 |
+| 2015-07-31 | REGULAMENTO (UE) 2015/1125 e mais 1 ato |
