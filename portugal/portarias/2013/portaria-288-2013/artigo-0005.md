@@ -9,3 +9,5 @@
 4 - Na sequência do disposto no número anterior, a ERSE submete o Estudo, acompanhado da proposta de alteração dos preços dos termos tarifários a aplicar à energia elétrica injetada na rede, à apreciação do Conselho Tarifário, para efeitos de emissão de parecer, no prazo fixado para o efeito no Regulamento Tarifário do Setor Elétrico.
 
 5 - Decorridos 15 dias sobre o termo do prazo disponibilizado ao Conselho Tarifário para se pronunciar, a ERSE remete ao membro do Governo responsável pela área da energia o parecer do Conselho Tarifário, juntamente com a sua posição sobre o mesmo, aplicando-se o disposto no n.º 4 do artigo anterior.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 225/2015 - Diário da República n.º 147/2015, Série I de 2015-07-30](https://diariodarepublica.pt/dr/detalhe/portaria/225-2015-69905669), em vigor a partir de 2015-07-31

@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Decisão sobre repercussão dos CIEG nos produtores](artigo-0003.md)
 
-[Artigo 4.º — Procedimento aplicável ao Estudo elaborado no final do primeiro semestre](artigo-0004.md)
+[Artigo 4.º — Procedimento aplicável ao Estudo elaborado no final de cada semestre](artigo-0004.md)
 
 [Artigo 5.º — Procedimento aplicável ao Estudo elaborado no final do segundo semestre](artigo-0005.md)
 
