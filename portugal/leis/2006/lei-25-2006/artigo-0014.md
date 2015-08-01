@@ -10,4 +10,14 @@
 
 5 - Quando se verifique a existência de várias infracções cometidas pelo mesmo agente ou com a utilização do mesmo veículo pode efectuar-se uma única notificação.
 
+6 - Caso uma única notificação se revelar insuficiente para listar a totalidade das infrações cometidas em determinado período pelo agente, pode a administração tributária disponibilizar a informação relevante no Portal das Finanças, remetendo sempre segunda carta contendo a listagem das infrações cometidas.
+
+7 - Nos casos previstos no número anterior, a notificação deve conter:
+
+a) A indicação de que as infrações podem ser consultadas no Portal das Finanças; e
+
+b) A referência de que o agente pode consultar a listagem das infrações cometidas na segunda carta que receber.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 51/2015 - Diário da República n.º 110/2015, Série I de 2015-06-08](https://diariodarepublica.pt/dr/detalhe/lei/51-2015-67409561), em vigor a partir de 2015-08-01
+
 > Alterado pelo/a Artigo 177.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

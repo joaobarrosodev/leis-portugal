@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-12-01 | Lei Orgânica n.º 1/2011 |
 | 2012-01-01 | Lei n.º 64-B/2011 |
 | 2013-01-01 | Lei n.º 66-B/2012 |
+| 2015-08-01 | Lei n.º 51/2015 |

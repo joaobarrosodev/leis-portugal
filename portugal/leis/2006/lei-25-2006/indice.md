@@ -20,7 +20,7 @@
 
 [Artigo 6.º — Contra-ordenações praticadas no âmbito do sistema de cobrança manual de portagens](artigo-0006.md)
 
-[Artigo 7.º — Determinação da coima aplicável](artigo-0007.md)
+[Artigo 7.º — Determinação da coima aplicável e custas processuais](artigo-0007.md)
 
 [Artigo 8.º — Detecção da prática de contra-ordenações](artigo-0008.md)
 
