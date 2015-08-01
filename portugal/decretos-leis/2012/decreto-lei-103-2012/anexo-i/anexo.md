@@ -32,6 +32,6 @@ o) O arquivo distrital de Viana do Castelo;
 
 p) O arquivo distrital de Vila Real;
 
-q) O arquivo distrital de Viseu.
+q) O Arquivo Histórico Ultramarino.
 
-> Nota: [Artigo 6.º, Decreto-Lei n.º 62/2025 - Diário da República n.º 67/2025, Série I de 2025-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2025-913816379) A alteração à alínea r) do presente anexo, produz efeitos a partir da extinção do mandato da equipa de instalação do Arquivo Nacional do Som, nos termos do n.º 11 da Resolução do Conselho de Ministros n.º 36/2019, de 18 de fevereiro.
+> Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 141/2015 - Diário da República n.º 148/2015, Série I de 2015-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2015-69920316), em vigor a partir de 2015-08-01
