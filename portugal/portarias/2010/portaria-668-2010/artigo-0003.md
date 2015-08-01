@@ -22,6 +22,8 @@ i) Sousa, integrando os municípios de Felgueiras, Lousada, Paços de Ferreira, 
 
 2 - Os produtos com indicação de sub-região serão obtidos a partir de uvas produzidas e vinificadas exclusivamente na respectiva sub-região.
 
-3 - O uso da indicação da casta Alvarinho é exclusivo para os produtos da sub-região de Monção e Melgaço, devendo ser utilizada em conjugação com a indicação expressa da sub-região e no caso de a rotulagem indicar apenas a casta Alvarinho o produto deve ser 100 % proveniente desta casta.
+3 - Para os produtos com direito à indicação de sub-região, a indicação da casta Alvarinho na rotulagem é exclusivo para a sub-região de Monção e Melgaço.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 152/2015 - Diário da República n.º 101/2015, Série I de 2015-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/152-2015-67289947), em vigor a partir de 2015-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 216/2014 - Diário da República n.º 201/2014, Série I de 2014-10-17](https://diariodarepublica.pt/dr/detalhe/portaria/216-2014-58388707), em vigor a partir de 2014-10-18
