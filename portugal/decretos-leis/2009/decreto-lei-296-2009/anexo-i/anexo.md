@@ -4,4 +4,4 @@ Tabela remuneratória dos militares dos QP, em RC e RV
 
 (ver documento original)
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 64/2024 - Diário da República n.º 189/2024, Série I de 2024-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2024-889313169) O reposicionamento remuneratório no posto de Cabo/Cabo-de-Secção está previsto no artigo 3.º do Decreto-Lei n.º 64/2024, de 30 de setembro. O reposicionamento remuneratório no posto de Primeiro-Marinheiro/Cabo-Adjunto está previsto no artigo 4.º do Decreto-Lei n.º 64/2024, de 30 de setembro. O reposicionamento remuneratório no posto de Subsargento/Furriel está previsto no artigo 5.º do Decreto-Lei n.º 64/2024, de 30 de setembro.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 142/2015 - Diário da República n.º 148/2015, Série I de 2015-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2015-69920317), em vigor a partir de 2015-08-01
