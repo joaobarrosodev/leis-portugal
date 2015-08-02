@@ -4,7 +4,7 @@
 
 a) Associações de solidariedade social;
 
-b) [Revogada];
+b) Cooperativas de solidariedade social, credenciadas nos termos do artigo 9.º do Decreto-Lei n.º 7/98, de 15 de janeiro;
 
 c) Associações mutualistas ou de socorros mútuos;
 
@@ -23,3 +23,5 @@ a) Uniões;
 b) Federações;
 
 c) Confederações.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 76/2015 - Diário da República n.º 145/2015, Série I de 2015-07-28](https://diariodarepublica.pt/dr/detalhe/lei/76-2015-69879421), em vigor a partir de 2015-08-02
