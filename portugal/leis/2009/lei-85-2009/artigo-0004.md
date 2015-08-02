@@ -1,7 +1,7 @@
 ###### Artigo 4.º — Educação pré-escolar
 
-1 - A educação pré-escolar é universal para todas as crianças a partir do ano em que atinjam os 5 anos de idade.
+1 - A educação pré-escolar é universal para todas as crianças a partir do ano em que atinjam os 4 anos de idade.
 
 2 - A universalidade prevista no número anterior implica, para o Estado, o dever de garantir a existência de uma rede de educação pré-escolar que permita a inscrição de todas as crianças por ela abrangidas e o de assegurar que essa frequência se efectue em regime de gratuitidade da componente educativa.
 
-> Nota: [Artigo 2.º, Lei n.º 22/2025 - Diário da República n.º 44/2025, Série I de 2025-03-04](https://diariodarepublica.pt/dr/detalhe/lei/22-2025-909595543) A alteração ao presente artigo entra em vigor com a entrada em vigor do Orçamento do Estado subsequente à sua publicação.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 65/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/lei/65-2015-67664945), em vigor a partir de 2015-08-02
