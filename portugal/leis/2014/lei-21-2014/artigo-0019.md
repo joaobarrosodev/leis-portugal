@@ -2,9 +2,9 @@
 
 1 - O promotor notifica a CEC, através do RNEC, no prazo de 90 dias a contar da data de conclusão da participação do último participante no estudo clínico.
 
-2 - O investigador ou o promotor disponibiliza à CEC os resultados finais decorrentes da realização dos estudos clínicos registados no RNEC, sob a forma de relatório final do estudo clínico, de publicações ou de apresentações.
+2 - O investigador ou o promotor disponibiliza à CEC os resultados finais decorrentes da realização dos estudos clínicos registados no RNEC, sob a forma de relatório final do estudo clínico ou de resumo do relatório final no caso dos ensaios clínicos, de publicações ou de apresentações.
 
-3 - O relatório final, o desenho do estudo, os instrumentos de recolha de dados de domínio público, e a metainformação das bases de dados do estudo clínico devem ser disponibilizados à CEC, através do RNEC, no prazo de 12 meses após a conclusão da participação do último participante no estudo clínico.
+3 - O relatório final ou o resumo do relatório final no caso dos ensaios clínicos, o desenho do estudo, os instrumentos de recolha de dados de domínio público, e a metainformação das bases de dados do estudo clínico devem ser disponibilizados à CEC através do RNEC, no prazo de 12 meses após a conclusão da participação do último participante no estudo clínico.
 
 4 - As publicações e as apresentações relativas ao estudo clínico devem ser disponibilizadas à CEC, através do RNEC, no prazo de 30 dias após a sua divulgação.
 
@@ -19,3 +19,5 @@ b) Se a conclusão do estudo clínico tiver sido antecipada, o prazo referido no
 c) A notificação é elaborada e apresentada de acordo com as indicações pormenorizadas aprovadas por deliberação do conselho diretivo do INFARMED, I. P.
 
 7 - Nos ensaios clínicos e nos estudos clínicos com intervenção de dispositivos médicos, no caso de antecipação da conclusão do estudo por motivos de segurança, a notificação é transmitida no prazo de 15 dias, pelo INFARMED, I. P., às autoridades de todos os Estados membros e à Comissão Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2015 - Diário da República n.º 144/2015, Série I de 2015-07-27](https://diariodarepublica.pt/dr/detalhe/lei/73-2015-69879383), em vigor a partir de 2015-08-03

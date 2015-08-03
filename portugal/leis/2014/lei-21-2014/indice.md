@@ -30,6 +30,8 @@
 
 [Artigo 11.º — Monitor](artigo-0011.md)
 
+[Artigo 11.º-A — Auditor](artigo-0011-a.md)
+
 [Artigo 12.º — Centro de estudo clínico](artigo-0012.md)
 
 [Artigo 13.º — Contrato financeiro](artigo-0013.md)
@@ -143,3 +145,5 @@
 [Artigo 55.º — Regulamentação](artigo-0055.md)
 
 [Artigo 56.º — Entrada em vigor](artigo-0056.md)
+
+[Assinatura](assinatura.md)

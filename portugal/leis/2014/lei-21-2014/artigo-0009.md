@@ -16,12 +16,22 @@ f) Facultar ao investigador todos os dados químico-farmacêuticos, toxicológic
 
 g) Estabelecer e manter um sistema de segurança e vigilância do estudo clínico mediante monitorização efetuada sob responsabilidade de um profissional habilitado;
 
-h) Informar da existência dos pedidos e pareceres emitidos por comissões de ética sobre o mesmo estudo, ou suas variantes;
+h) Assegurar a realização de auditorias, quando necessárias, de acordo com as normas de boas práticas clínicas;
 
-i) Assegurar o cumprimento dos deveres de notificação, comunicação e de informação previstos na presente lei;
+i) Informar da existência dos pedidos e pareceres emitidos por comissões de ética sobre o mesmo estudo, ou suas variantes;
 
-j) Notificar a conclusão do estudo clínico, em conformidade com o disposto no artigo 19.º;
+j) Assegurar o cumprimento dos deveres de notificação, comunicação e de informação previstos na presente lei;
 
-k) Cumprir as demais obrigações legais e regulamentares aplicáveis.
+k) Notificar a conclusão do estudo clínico, em conformidade com o disposto no artigo 19.º;
+
+l) Cumprir as demais obrigações legais e regulamentares aplicáveis.
 
 2 - O promotor deve indicar a entidade e local junto da qual o participante pode obter mais informações pormenorizadas relativas ao estudo clínico.
+
+3 - Para efeitos do disposto nas alíneas g) e h) do n.º 1, o investigador e a instituição onde decorre o estudo clínico autorizam o acesso direto dos representantes do promotor, concretamente o monitor e o auditor, bem como dos serviços de fiscalização ou inspeção das autoridades reguladoras competentes, aos dados e documentos do estudo clínico, quando obtido consentimento informado do participante ou do respetivo representante legal.
+
+4 - O acesso referido no número anterior é efetuado por intermédio do investigador e na medida do estritamente necessário ao cumprimento das responsabilidades dos representantes do promotor, bem como das autoridades reguladoras competentes, pelos meios que menos risco importem para os dados pessoais, e com garantias de não discriminação dos seus titulares.
+
+5 - Os profissionais que acedem aos dados pessoais nos termos dos números anteriores devem garantir a confidencialidade da informação pessoal dos participantes no estudo clínico.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2015 - Diário da República n.º 144/2015, Série I de 2015-07-27](https://diariodarepublica.pt/dr/detalhe/lei/73-2015-69879383), em vigor a partir de 2015-08-03

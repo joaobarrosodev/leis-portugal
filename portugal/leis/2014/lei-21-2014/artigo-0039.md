@@ -38,7 +38,7 @@ o) Contribuir para a literacia e a divulgação social do papel da investigaçã
 
 4 - O INFARMED, I. P., deve assegurar a articulação do RNEC com informação residente na base de dados a que se refere o artigo anterior, sistemas de vigilância de saúde e de segurança, bem como com os registos públicos de estudos clínicos e repositórios científicos, promovendo a uniformização da informação, a interoperacionalidade e a comunicação entre estes.
 
-5 - Para a realização de um estudo clínico os investigadores e a respetiva equipa, os promotores, os monitores, as CES e os centros de estudos clínicos registam-se no RNEC.
+5 - Para a realização de um estudo clínico os investigadores e a respetiva equipa, os promotores, os monitores, os auditores, as CES e os centros de estudos clínicos registam-se no RNEC.
 
 6 - O investigador ou o promotor deve proceder ao registo do ensaio clínico ou do estudo clínico com intervenção de dispositivos médicos no RNEC previamente ou em simultâneo ao pedido de parecer à CEC ou ao pedido de autorização ao INFARMED, I. P., bem como ao registo da atualização dos respetivos dados.
 
@@ -47,3 +47,5 @@ o) Contribuir para a literacia e a divulgação social do papel da investigaçã
 8 - Compete à CEC e à autoridade competente verificar e validar os dados constantes do RNEC dos estudos que avalia e acompanha.
 
 9 - As normas de funcionamento do RNEC são aprovadas por portaria do membro do Governo responsável pela área da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2015 - Diário da República n.º 144/2015, Série I de 2015-07-27](https://diariodarepublica.pt/dr/detalhe/lei/73-2015-69879383), em vigor a partir de 2015-08-03
