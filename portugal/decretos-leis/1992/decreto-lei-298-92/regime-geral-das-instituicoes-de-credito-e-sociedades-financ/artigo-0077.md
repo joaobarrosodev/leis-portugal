@@ -14,6 +14,12 @@
 
 7 - A violação dos deveres previstos neste artigo constitui contra-ordenação punível nos termos da alínea h) do artigo 210.º do presente Regime Geral.
 
+8 - As instituições de crédito ficam obrigadas a enviar anualmente, no mês de janeiro, uma fatura-recibo, sem qualquer custo, discriminando todas as comissões e despesas associadas a conta de depósito à ordem suportadas no ano civil anterior, ao seu respetivo titular.
+
+9 - A fatura-recibo referida no número anterior designa uma declaração global recapitulativa de todas as comissões e despesas associadas a conta de depósito à ordem, não prejudicando as obrigações de faturação e declarativas previstas na legislação fiscal.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 66/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/66-2015-69727377), em vigor a partir de 2015-10-04
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, 1º Suplemento, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), produz efeitos a partir de 2008-10-12
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04

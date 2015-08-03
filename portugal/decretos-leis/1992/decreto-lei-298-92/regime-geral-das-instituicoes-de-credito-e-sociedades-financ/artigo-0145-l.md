@@ -18,6 +18,10 @@ c) Do produto gerado no encerramento das atividades da instituição de transiç
 
 6 - Não é aplicável o disposto nos artigos 120.º e seguintes do Código da Insolvência e Recuperação de Empresas às decisões adotadas no âmbito do presente capítulo.
 
+7 - Se nos casos previstos no n.º 2 não se proceder à revogação da autorização da instituição objeto de resolução simultaneamente ou em momento imediatamente posterior à aplicação das medidas aí referidas, o cumprimento das obrigações que não tenham sido transferidas para um adquirente ou para uma instituição de transição por força da aplicação das medidas de resolução previstas nas alíneas a) e b) do n.º 1 do artigo 145.º-E não é exigível à instituição objeto de resolução, com exceção daquelas cujo cumprimento o Banco de Portugal determine ser indispensável para a preservação e valorização do seu ativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140/2015 - Diário da República n.º 148/2015, Série I de 2015-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2015-69920314), em vigor a partir de 2015-08-03
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
