@@ -26,6 +26,8 @@ j) Acompanhar a aplicação do subsistema de avaliação do desempenho dos órg�
 
 k) Assegurar, através da Unidade Ministerial de Compras, a contratação pública centralizada de bens e serviços, e colaborar com os serviços centrais do MDN no levantamento e agregação de necessidades;
 
-l) Planear, dirigir e coordenar, em articulação com os serviços e organismos do MDN e os ramos das Forças Armadas, as atividades relativas ao turismo militar, assegurando uma visão integrada do património da defesa nacional, apresentando e executando propostas de carácter educativo e formativo que valorizem a história e cultura portuguesas.
+l) (Revogada).
 
 3 - A SG é dirigida por um secretário-geral, coadjuvado por um secretário-geral adjunto, cargos de direção superior de 1.º e 2.º graus, respetivamente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 146/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2015-69927762), em vigor a partir de 2015-08-04

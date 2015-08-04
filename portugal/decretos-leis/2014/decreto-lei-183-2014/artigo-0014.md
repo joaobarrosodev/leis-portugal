@@ -46,8 +46,12 @@ p) Assegurar, no âmbito das suas atribuições e em articulação com a DGPDN, 
 
 q) Assegurar, no âmbito das suas atribuições, a representação em organizações e entidades nacionais e internacionais, propondo, coordenando e desenvolvendo atividades de cooperação internacional na execução das políticas de defesa no domínio do armamento, equipamentos, infraestruturas e património.
 
+r) Planear, dirigir e coordenar, em articulação com os serviços e organismos do MDN e os ramos das Forças Armadas, as atividades relativas ao turismo militar, assegurando uma visão integrada do património da defesa nacional, apresentando e executando propostas de carácter educativo e formativo que valorizem a história e cultura portuguesas.
+
 3 - Junto da DGRDN funciona a Capelania-Mor do Serviço de Assistência Religiosa das Forças Armadas e das Forças de Segurança.
 
 4 - A DGRDN é dirigida por um diretor-geral, coadjuvado por dois subdiretores-gerais, cargos de direção superior de 1.º e 2.º graus, respetivamente.
 
 5 - O diretor-geral designa-se, nos fora adequados, por Diretor Nacional de Armamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 146/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2015-69927762), em vigor a partir de 2015-08-04
