@@ -250,6 +250,8 @@
 
 [Artigo 99.º — Taxa de recursos hídricos](artigo-0099.md)
 
+[Artigo 99.º-A — Lagoas Costeiras](artigo-0099-a.md)
+
 ### Capítulo VIII — Disposições complementares, transitórias e finais
 
 [Artigo 100.º — Indisponibilidade do balcão único eletrónico](artigo-0100.md)
@@ -271,6 +273,8 @@
 [Artigo 108.º — Regulamentação](artigo-0108.md)
 
 [Artigo 109.º — Entrada em vigor](artigo-0109.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — [a que se refere a alínea c) do n.º 2 do artigo 58.º]](anexo-i/anexo.md)
 
