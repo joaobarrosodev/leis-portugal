@@ -1,6 +1,6 @@
 ###### Artigo 25.º — Recrutamento
 
-1 - O recrutamento opera-se nos termos previstos na alínea d) do n.º 1 do artigo 54.º e no artigo 55.º da LVCR.
+1 - O recrutamento opera-se nos termos previstos na alínea d) do n.º 1 do artigo 37.º e no artigo 38.º da LTFP.
 
 2 - Apenas podem ser recrutados os candidatos que obtenham classificação final igual ou superior a 10 valores, sem arredondamentos.
 
@@ -19,3 +19,5 @@ d) Apresentem os documentos obrigatoriamente exigidos fora do prazo que lhes sej
 e) Não compareçam à outorga do contrato ou à aceitação, no prazo legal, por motivos que lhes sejam imputáveis.
 
 5 - Os candidatos que se encontrem nas situações referidas no número anterior são retirados da lista unitária de ordenação final.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 229-A/2015 - Diário da República n.º 149/2015, 1º Suplemento, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2015-69933711), em vigor a partir de 2015-08-04

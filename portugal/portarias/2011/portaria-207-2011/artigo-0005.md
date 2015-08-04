@@ -22,7 +22,7 @@ c) Identificação do local de trabalho onde as funções vão ser exercidas;
 
 d) Caracterização dos postos de trabalho, em conformidade com o estabelecido no mapa de pessoal aprovado, tendo em conta a atribuição, competência ou actividade a cumprir ou a executar, a carreira e categoria;
 
-e) Requisitos de admissão previstos no artigo 8.º da LVCR;
+e) Requisitos de admissão previstos no artigo 17.º da LTFP;
 
 f) Indicação sobre a necessidade de se encontrar previamente estabelecida uma relação jurídica de emprego público e, em caso afirmativo, sobre a sua determinabilidade;
 
@@ -53,3 +53,5 @@ s) Identificação dos documentos exigidos para efeitos de admissão ou avaliaç
 t) Forma de publicitação da lista unitária de ordenação final dos candidatos.
 
 4 - A publicação por extracto deve mencionar a identificação da entidade que realiza o procedimento, o número e caracterização dos postos de trabalho a ocupar, identificando a carreira, categoria e área de formação académica ou profissional exigida, o prazo de candidatura, bem como a referência ao Diário da República onde se encontra a publicação integral.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 229-A/2015 - Diário da República n.º 149/2015, 1º Suplemento, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2015-69933711), em vigor a partir de 2015-08-04

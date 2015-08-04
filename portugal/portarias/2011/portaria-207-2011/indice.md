@@ -50,6 +50,8 @@
 
 [Artigo 18.º — Início da utilização dos métodos de selecção](artigo-0018.md)
 
+[Artigo 18.º-A — Procedimentos urgentes](artigo-0018-a.md)
+
 #### Secção V — Métodos de selecção
 
 [Artigo 19.º — Métodos de selecção](artigo-0019.md)

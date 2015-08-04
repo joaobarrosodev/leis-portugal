@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Composição do júri
 
-1 - O júri é composto por um presidente e por quatro vogais, trabalhadores da entidade que realiza o procedimento e, ou, de outro órgão ou serviço.
+1 - O júri é composto por um presidente, por dois vogais efetivos e por dois vogais suplentes.
 
 2 - Todos os membros do júri devem ser titulares de categoria igual ou superior à categoria para que é aberto o procedimento concursal e devem pertencer à respectiva área de exercício profissional e, sempre que possível, ao serviço ou estabelecimento que realiza o procedimento.
 
@@ -15,3 +15,5 @@
 7 - No caso previsto no número anterior, a identificação do novo júri é publicitada pelos meios em que o tenha sido o procedimento concursal.
 
 8 - O novo júri dá continuidade e assume integralmente todas as operações do procedimento já efectuadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 229-A/2015 - Diário da República n.º 149/2015, 1º Suplemento, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2015-69933711), em vigor a partir de 2015-08-04
