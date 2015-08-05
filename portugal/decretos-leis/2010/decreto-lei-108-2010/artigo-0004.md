@@ -10,7 +10,7 @@ c) Elaborar, em colaboração com as entidades referidas nos n.os 2 e 3, a estra
 
 d) Assegurar os deveres de comunicação com a Comissão Europeia e outros organismos internacionais, no âmbito do presente decreto-lei;
 
-e) Realizar e coordenar as reuniões de acompanhamento da aplicação do presente decreto-lei com as entidades referidas nos números seguintes, a realizar pelo menos uma vez por semestre;
+e) Realizar e coordenar as reuniões de acompanhamento da aplicação do presente decreto-lei com as entidades referidas nos números seguintes, a realizar pelo menos uma vez por semestre, em conformidade com o artigo seguinte;
 
 f) Disponibilizar, de acordo com o disposto nas alíneas a), c), d), e), g), l), o) e s) do n.º 2 do artigo 2.º do Decreto-Lei n.º 49-A/2012, de 29 de fevereiro, a informação:
 
@@ -49,5 +49,7 @@ g) Instituto da Conservação da Natureza e das Florestas, I. P., o qual deve, n
 4 - Quaisquer outras entidades que, no âmbito das suas competências, tenham informação relevante para efeitos da aplicação do presente decreto-lei devem transmitir a mesma às entidades competentes referidas nos n.os 1 e 2.
 
 5 - As entidades referidas nos números anteriores asseguram, no quadro das suas competências, o financiamento das tarefas que lhes são cometidas na implementação deste decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 143/2015 - Diário da República n.º 148/2015, Série I de 2015-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2015-69920327), em vigor a partir de 2015-08-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 201/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2012-174560), em vigor a partir de 2012-08-28

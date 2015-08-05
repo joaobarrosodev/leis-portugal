@@ -12,6 +12,8 @@
 
 [Artigo 4.º — Autoridades competentes](artigo-0004.md)
 
+[Artigo 4.º-A — Reuniões de acompanhamento](artigo-0004-a.md)
+
 [Artigo 5.º — Região e sub-regiões marinhas e suas subdivisões](artigo-0005.md)
 
 [Artigo 6.º — Estratégias marinhas](artigo-0006.md)
