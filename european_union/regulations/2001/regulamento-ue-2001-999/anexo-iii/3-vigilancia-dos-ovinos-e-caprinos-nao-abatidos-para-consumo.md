@@ -6,7 +6,7 @@ Os Estados-Membros submeterão a testes, de acordo com as regras de amostragem e
 
 — não tenham sido abatidos para consumo humano.
 
-| População de ovelhas e borregas cobertas nos Estados-Membros | Dimensão mínima da amostra de ovinos mortos [(^1^)](http://publications.europa.eu/resource/cellar/98964eb6-556e-4254-b30b-d5fd2973c038.0015.02/DOC_1#E0033) |
+| População de ovelhas e borregas cobertas nos Estados-Membros | Dimensão mínima da amostra de ovinos mortos [(^1^)](http://publications.europa.eu/resource/cellar/3e8232d8-2b30-405d-afe5-e19ea4af3c4d.0015.02/DOC_1#E0033) |
 | --- | --- |
 | > 750 000 | 10 000 |
 | 100 000 -750 000 | 1 500 |
@@ -14,7 +14,7 @@ Os Estados-Membros submeterão a testes, de acordo com as regras de amostragem e
 | < 40 000 | 100 % até 100 |
 | (^1^)As dimensões mínimas das amostras são definidas em função da dimensão das populações de ovinos em cada Estado-Membro e destinam-se a estabelecer objectivos atingíveis. |  |
 
-| População de cabras que já pariram e cabras cobertas nos Estados-Membros | Dimensão mínima da amostra de caprinos mortos [(^1^)](http://publications.europa.eu/resource/cellar/98964eb6-556e-4254-b30b-d5fd2973c038.0015.02/DOC_1#E0034) |
+| População de cabras que já pariram e cabras cobertas nos Estados-Membros | Dimensão mínima da amostra de caprinos mortos [(^1^)](http://publications.europa.eu/resource/cellar/3e8232d8-2b30-405d-afe5-e19ea4af3c4d.0015.02/DOC_1#E0034) |
 | --- | --- |
 | > 750 000 | 10 000 |
 | 250 000 -750 000 | 1 500 |
