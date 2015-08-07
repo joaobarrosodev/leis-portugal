@@ -4,7 +4,7 @@
 
 a) Sejam inspeccionados ao abrigo do disposto no artigo 41.º ao entrarem nos seus portos;
 
-b) Não sejam autorizados a efectuar operações de desembarque ou transbordo nos seus portos ou nas águas sob sua jurisdição;
+b) não sejam autorizados a efetuar operações de desembarque ou transbordo nos seus portos nem a efetuar operações de transbordo nas águas sob sua jurisdição;
 
 c) Não beneficiem da assistência de navios de pesca, navios de apoio, navios de abastecimento, navios-mãe ou cargueiros que arvorem o seu pavilhão, nem sejam autorizados a participar em operações de transbordo ou de pesca conjunta com esses navios;
 

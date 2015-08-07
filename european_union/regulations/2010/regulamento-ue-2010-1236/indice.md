@@ -108,7 +108,7 @@
 
 [Artigo 41.º — Inspecções no porto](artigo-0041.md)
 
-[Artigo 42.º — Desembarques e transbordos](artigo-0042.md)
+[Artigo 42.º — Desembarques, transbordos e outras utilizações do porto](artigo-0042.md)
 
 [Artigo 43.º — Relatórios sobre as actividades de Partes não Contratantes](artigo-0043.md)
 
@@ -144,22 +144,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0001)) Parecer de 17 de Março de 2010 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0001)) Parecer de 17 de Março de 2010 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0002)) Posição do Parlamento Europeu de 19 de Outubro de 2010 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 29 de Novembro de 2010.
+> ([^2^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 19 de Outubro de 2010 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 29 de Novembro de 2010.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0003)) JO L 227 de 12.8.1981, p. 21.
+> ([^3^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0003)) JO L 227 de 12.8.1981, p. 21.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0004)) JO L 22 de 26.1.2009, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0004)) JO L 22 de 26.1.2009, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0005)) JO L 343 de 22.12.2009, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0005)) JO L 343 de 22.12.2009, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0007)) JO L 337 de 30.12.1999, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0007)) JO L 337 de 30.12.1999, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0008)) JO L 56 de 2.3.2005, p. 8.
+> ([^8^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0008)) JO L 56 de 2.3.2005, p. 8.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0009)) JO L 261 de 20.10.1993, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0009)) JO L 261 de 20.10.1993, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/713fcc72-8a54-4733-95c5-6c4b2565488a.0018.03/DOC_1#src.E0010)) JO L 286 de 29.10.2008, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0010)) Regulamento de Execução (UE) n.º 433/2012 da Comissão, de 23 de maio de 2012, que estabelece regras de execução do Regulamento (UE) n.º 1236/2010 que estabelece um regime de controlo e coerção aplicável na área da Convenção sobre a Futura Cooperação Multilateral nas Pescas do Atlântico Nordeste (JO L 136 de 25.5.2012, p. 41)
+
+> ([^11^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0011)) JO L 286 de 29.10.2008, p. 1.
