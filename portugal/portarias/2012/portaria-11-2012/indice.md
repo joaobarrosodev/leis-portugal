@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS DO INSTITUTO PORTUGUÊS DO DESPORTO E JUVENTUDE, I. P.
 
 [Artigo 1.º — Estrutura](anexo/artigo-0001.md)
@@ -48,7 +50,7 @@
 
 [Artigo 19.º — Divisão de Infra-estruturas Tecnológicas](anexo/artigo-0019.md)
 
-[Artigo 20.º — Divisão de Formação em Tecnologias de Informação e Comunicação](anexo/artigo-0020.md)
+[Artigo 20.º — Divisão de Modernização Administrativa e Desenvolvimento Organizacional](anexo/artigo-0020.md)
 
 [Artigo 21.º — Direções Regionais](anexo/artigo-0021.md)
 

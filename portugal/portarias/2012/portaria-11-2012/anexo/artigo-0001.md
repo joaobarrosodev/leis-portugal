@@ -20,7 +20,7 @@ h) O Departamento de Medicina Desportiva;
 
 i) O Centro Desportivo Nacional do Jamor;
 
-j) O Departamento das Pousadas de Juventude.
+j) Revogada.
 
 2 - Por deliberação do Conselho Diretivo podem ser criadas, modificadas ou extintas unidades orgânicas de segundo nível, integradas ou não em unidades orgânicas de primeiro nível, sendo as respetivas competências definidas naquele despacho, o qual é objeto de publicação no Diário da República.
 
@@ -40,7 +40,7 @@ f) A Divisão das Infra-estruturas Desportivas, integrada no Departamento de Inf
 
 g) A Divisão de Infra-estruturas Tecnológicas, integrada no Departamento de Infra-estruturas;
 
-h) A Divisão de Formação em Tecnologias de Informação e Comunicação (TIC), integrada no Departamento de Formação e Qualificação;
+h) Divisão de Modernização Administrativa e Desenvolvimento Organizacional, subordinada hierárquica e funcionalmente ao conselho diretivo;
 
 i) A delegação do Porto do Departamento de Medicina Desportiva.
 
@@ -51,3 +51,5 @@ i) A delegação do Porto do Departamento de Medicina Desportiva.
 6 - O IPDJ, I. P., dispõe de serviços territorialmente desconcentrados, com a natureza de unidades orgânicas de primeiro nível, designadas por Direções Regionais, cujo âmbito territorial corresponde ao nível ii da Nomenclatura das Unidades Territoriais para Fins Estatísticos (NUT II) do continente.
 
 7 - O IPDJ, I. P., assegura a criação de postos de atendimento locais até um número máximo de sessenta, na dependência das Direções Regionais em que territorialmente se integram, competindo-lhes divulgar os programas e iniciativas públicas nacionais e internacionais dirigidas aos jovens bem como garantir o acesso de proximidade a serviços que contribuem para a sua formação e desenvolvimento.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 231/2015 - Diário da República n.º 152/2015, Série I de 2015-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/231-2015-69956140), em vigor a partir de 2015-08-07

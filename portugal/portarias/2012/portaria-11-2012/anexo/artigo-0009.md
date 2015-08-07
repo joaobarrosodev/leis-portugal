@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Departamento de Formação e Qualificação
 
-1 - Ao Departamento de Formação e Qualificação compete elaborar, apoiar e executar programas de formação e qualificação, nas áreas do desporto, juventude e tecnologias de informação e comunicação.
+1 - Ao Departamento de Formação e Qualificação compete elaborar, apoiar e executar programas de formação e qualificação, nas áreas do desporto e juventude.
 
 2 - Ao Departamento de Formação e Qualificação, abreviadamente designado por DFQ, compete:
 
@@ -33,3 +33,5 @@ m) Assegurar a constituição de uma rede nacional de voluntários;
 n) Promover a adoção de melhores práticas, em especial o estabelecimento de modelos objetivos de avaliação segundo critérios de mérito, transparência, qualidade e clareza da informação prestada interna ou externamente;
 
 o) Assegurar as demais funções que lhe sejam cometidas pelo Conselho Diretivo.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 231/2015 - Diário da República n.º 152/2015, Série I de 2015-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/231-2015-69956140), em vigor a partir de 2015-08-07
