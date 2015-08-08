@@ -6,7 +6,7 @@ a) For ascendente, descendente, adoptante, adoptado, parente ou afim até ao seg
 
 b) Se encontrar numa relação familiar, de tutela ou curatela, ou de dependência hierárquica, económica ou de trabalho do agente e o crime for praticado com aproveitamento desta relação.
 
-2 - As agravações previstas no número anterior não são aplicáveis nos casos do n.º 2 do artigo 163.º, do n.º 2 do artigo 164.º, da alínea c) do n.º 2 do artigo 169.º e da alínea c) do n.º 2 do artigo 175.º
+2 - As agravações previstas no número anterior não são aplicáveis nos casos da alínea c) do n.º 2 do artigo 169.º e da alínea c) do n.º 2 do artigo 175.º
 
 3 - As penas previstas nos artigos 163.º a 167.º e 171.º a 174.º são agravadas de um terço, nos seus limites mínimo e máximo, se o agente for portador de doença sexualmente transmissível.
 
@@ -17,6 +17,8 @@ b) Se encontrar numa relação familiar, de tutela ou curatela, ou de dependênc
 6 - As penas previstas nos artigos 163.º, 164.º, 168.º, 175.º e no n.º 1 do artigo 176.º são agravadas de metade, nos seus limites mínimo e máximo, se a vítima for menor de 14 anos.
 
 7 - Se no mesmo comportamento concorrerem mais do que uma das circunstâncias referidas nos números anteriores só é considerada para efeito de determinação da pena aplicável a que tiver efeito agravante mais forte, sendo a outra ou outras valoradas na medida da pena.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 83/2015 - Diário da República n.º 151/2015, Série I de 2015-08-05](https://diariodarepublica.pt/dr/detalhe/lei/83-2015-69951093), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 

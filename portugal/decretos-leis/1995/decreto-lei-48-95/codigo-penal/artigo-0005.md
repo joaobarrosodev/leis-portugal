@@ -6,7 +6,7 @@ a) Quando constituírem os crimes previstos nos artigos 221.º, 262.º a 271.º,
 
 b) Contra portugueses, por portugueses que viverem habitualmente em Portugal ao tempo da sua prática e aqui forem encontrados.
 
-c) Quando constituírem os crimes previstos nos artigos 159.º a 161.º, 171.º, 172.º, 175.º, 176.º e 278.º a 280.º, desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português;
+c) Quando constituírem os crimes previstos nos artigos 144.º-A, 154.º-B e 154.º-C, 159.º a 161.º, 171.º, 172.º, 175.º, 176.º e 278.º a 280.º, desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português;
 
 d) Quando constituírem os crimes previstos nos artigos 144.º, 163.º e 164.º, sendo a vítima menor, desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português;
 
@@ -23,6 +23,8 @@ f) Por estrangeiros que forem encontrados em Portugal e cuja extradição haja s
 g) Por pessoa colectiva ou contra pessoa colectiva que tenha sede em território português.
 
 2 - A lei penal portuguesa é ainda aplicável a factos cometidos fora do território nacional que o Estado Português se tenha obrigado a julgar por tratado ou convenção internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 83/2015 - Diário da República n.º 151/2015, Série I de 2015-08-05](https://diariodarepublica.pt/dr/detalhe/lei/83-2015-69951093), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 

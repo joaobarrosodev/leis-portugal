@@ -16,7 +16,9 @@ d) 2 anos, nos casos restantes.
 
 4 - Quando a lei estabelecer para qualquer crime, em alternativa, pena de prisão ou de multa, só a primeira é considerada para efeito do disposto neste artigo.
 
-5 - Nos crimes contra a liberdade e autodeterminação sexual de menores, o procedimento criminal não se extingue, por efeito de prescrição, antes de o ofendido perfazer 23 anos.
+5 - Nos crimes contra a liberdade e autodeterminação sexual de menores, bem como no crime de mutilação genital feminina sendo a vítima menor, o procedimento criminal não se extingue, por efeito da prescrição, antes de o ofendido perfazer 23 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 83/2015 - Diário da República n.º 151/2015, Série I de 2015-08-05](https://diariodarepublica.pt/dr/detalhe/lei/83-2015-69951093), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 30/2015 - Diário da República n.º 78/2015, Série I de 2015-04-22](https://diariodarepublica.pt/dr/detalhe/lei/30-2015-67051302), em vigor a partir de 2015-04-27
 

@@ -2,7 +2,9 @@
 
 1 - Quem, por meio de violência, ameaça grave, ou depois de, para esse fim, a ter tornado inconsciente ou posto na impossibilidade de resistir, constranger outra pessoa a sofrer ou a praticar, consigo ou com outrem, acto sexual de relevo é punido com pena de prisão de 1 a 8 anos.
 
-2 - Quem, por meio não compreendido no número anterior e abusando de autoridade resultante de uma relação familiar, de tutela ou curatela, ou de dependência hierárquica, económica ou de trabalho, ou aproveitando-se de temor que causou, constranger outra pessoa a sofrer ou a praticar acto sexual de relevo, consigo ou com outrem, é punido com pena de prisão até dois anos.
+2 - Quem, por meio não compreendido no número anterior, constranger outra pessoa a sofrer ou a praticar ato sexual de relevo, consigo ou com outrem, é punido com pena de prisão até 5 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 83/2015 - Diário da República n.º 151/2015, Série I de 2015-08-05](https://diariodarepublica.pt/dr/detalhe/lei/83-2015-69951093), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 

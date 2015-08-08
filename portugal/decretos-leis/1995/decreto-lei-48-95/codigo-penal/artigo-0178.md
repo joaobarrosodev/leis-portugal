@@ -2,11 +2,15 @@
 
 1 - O procedimento criminal pelos crimes previstos nos artigos 163.º a 165.º, 167.º, 168.º e 170.º depende de queixa, salvo se forem praticados contra menor ou deles resultar suicídio ou morte da vítima.
 
-2 - O procedimento criminal pelo crime previsto no artigo 173.º depende de queixa, salvo se dele resultar suicídio ou morte da vítima.
+2 - Quando o procedimento pelos crimes previstos nos artigos 163.º e 164.º depender de queixa, o Ministério Público pode dar início ao mesmo, no prazo de seis meses a contar da data em que tiver tido conhecimento do facto e dos seus autores, sempre que o interesse da vítima o aconselhe.
 
-3 - Nos crimes contra a liberdade e autodeterminação sexual de menor não agravados pelo resultado, o Ministério Público, tendo em conta o interesse da vítima, pode determinar a suspensão provisória do processo, com a concordância do juiz de instrução e do arguido, desde que não tenha sido aplicada anteriormente medida similar por crime da mesma natureza.
+3 - O procedimento criminal pelo crime previsto no artigo 173.º depende de queixa, salvo se dele resultar suicídio ou morte da vítima.
 
-4 - No caso previsto no número anterior, a duração da suspensão pode ir até cinco anos.
+4 - Nos crimes contra a liberdade e autodeterminação sexual de menor não agravados pelo resultado, o Ministério Público, tendo em conta o interesse da vítima, pode determinar a suspensão provisória do processo, com a concordância do juiz de instrução e do arguido, desde que não tenha sido aplicada anteriormente medida similar por crime da mesma natureza.
+
+5 - No caso previsto no número anterior, a duração da suspensão pode ir até cinco anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 83/2015 - Diário da República n.º 151/2015, Série I de 2015-08-05](https://diariodarepublica.pt/dr/detalhe/lei/83-2015-69951093), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 

@@ -440,6 +440,8 @@
 
 [Artigo 144.º — Ofensa à integridade física grave](codigo-penal/artigo-0144.md)
 
+[Artigo 144.º-A — Mutilação genital feminina](codigo-penal/artigo-0144-a.md)
+
 [Artigo 145.º — Ofensa à integridade física qualificada](codigo-penal/artigo-0145.md)
 
 [Artigo 146.º — Ofensa à integridade física privilegiada](codigo-penal/artigo-0146.md)
@@ -465,6 +467,12 @@
 [Artigo 153.º — Ameaça](codigo-penal/artigo-0153.md)
 
 [Artigo 154.º — Coacção](codigo-penal/artigo-0154.md)
+
+[Artigo 154.º-A — Perseguição](codigo-penal/artigo-0154-a.md)
+
+[Artigo 154.º-B — Casamento forçado](codigo-penal/artigo-0154-b.md)
+
+[Artigo 154.º-C — Atos preparatórios](codigo-penal/artigo-0154-c.md)
 
 [Artigo 155.º — Agravação](codigo-penal/artigo-0155.md)
 
