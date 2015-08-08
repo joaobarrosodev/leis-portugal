@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Tipo de organização interna](artigo-0006.md)
 
-[Artigo 7.º — Estrutura matricial](artigo-0007.md)
+[Artigo 7.º — Estatuto remuneratório dos chefes de equipas multidisciplinares](artigo-0007.md)
 
 [Artigo 8.º — Receitas](artigo-0008.md)
 
@@ -31,5 +31,7 @@
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o artigo 10.º)](anexo/anexo.md)
