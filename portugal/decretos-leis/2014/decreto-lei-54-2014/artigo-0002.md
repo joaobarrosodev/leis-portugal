@@ -47,3 +47,7 @@ f) Assegurar as funções de unidade ministerial de compras, as funções de uni
 g) Coordenar as ações referentes à organização, comunicação e preservação do património arquivístico do MAOTE, procedendo à recolha e tratamento dos suportes documentais, bem como à conservação do arquivo histórico, e promovendo boas práticas de gestão documental nos serviços e organismos do MAOTE;
 
 h) Apoiar as atividades do MAOTE no âmbito da comunicação e das relações públicas.
+
+4 - A SG tem, ainda, por atribuição a prestação centralizada de serviços comuns, nos domínios da gestão dos recursos humanos, financeiros, patrimoniais e do apoio jurídico e de contencioso, aos serviços da administração direta integrados no MAOTE, sem prejuízo das competências próprias e delegadas dos respetivos dirigentes superiores.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 153/2015 - Diário da República n.º 153/2015, Série I de 2015-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2015-69968711), em vigor a partir de 2015-08-08
