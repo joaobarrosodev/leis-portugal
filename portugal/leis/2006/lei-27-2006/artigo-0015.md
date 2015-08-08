@@ -11,3 +11,5 @@ c) O estabelecimento das orientações relativas aos procedimentos de coordenaç
 d) A adopção de medidas preventivas adequadas à ocorrência.
 
 2 - A declaração da situação de alerta determina uma obrigação especial de colaboração dos meios de comunicação social, em particular das rádios e das televisões, com a estrutura de coordenação referida na alínea c) do artigo anterior, visando a divulgação das informações relevantes relativas à situação.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 80/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/lei/80-2015-69927759), em vigor a partir de 2015-08-08

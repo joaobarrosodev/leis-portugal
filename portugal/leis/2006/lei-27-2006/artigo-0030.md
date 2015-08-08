@@ -1,7 +1,9 @@
 ###### Artigo 30.º — Despacho de urgência
 
-1 - O despacho conjunto do Primeiro-Ministro e do Ministro da Administração Interna, previsto no artigo 20.º, pode, desde logo, adoptar as medidas estabelecidas no artigo 22.º, com excepção das previstas nas alíneas e) e f) do seu n.º 2.
+1 - O despacho do Primeiro-Ministro e do Ministro da Administração Interna, previsto no artigo 20.º, pode, desde logo, adotar as medidas estabelecidas no artigo 21.º, com exceção das previstas nas alíneas a) e d) do seu n.º 2.
 
-2 - Desde que previstas no plano de emergência aplicável, as medidas estabelecidas nos artigos 23.º e 24.º podem ser adoptadas no despacho referido no número anterior.
+2 - Desde que previstas no plano de emergência aplicável, as medidas estabelecidas nos artigos 23.º e 24.º podem ser adotadas no despacho referido no número anterior.
 
-3 - O despacho referido no n.º 1 produz os efeitos previstos nos artigos 15.º e 18.º
+3 - O despacho referido no n.º 1 produz os efeitos previstos nos artigos 14.º e 17.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 80/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/lei/80-2015-69927759), em vigor a partir de 2015-08-08

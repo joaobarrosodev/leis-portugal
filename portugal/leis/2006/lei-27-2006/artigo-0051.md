@@ -7,3 +7,7 @@
 3 - São reduzidas ao mínimo indispensável as formalidades de atravessamento das fronteiras por pessoas empenhadas em missões de protecção civil.
 
 4 - A Autoridade Nacional de Protecção Civil deve prever a constituição de equipas de resposta rápida modulares com graus de prontidão crescentes para efeitos de activação, para actuação dentro e fora do País.
+
+5 - Em caso de concessão de auxílio externo em território nacional, a Autoridade Nacional de Proteção Civil deve garantir a receção e o acompanhamento das equipas estrangeiras até ao final das operações, providenciado o apoio logístico necessário.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 80/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/lei/80-2015-69927759), em vigor a partir de 2015-08-08

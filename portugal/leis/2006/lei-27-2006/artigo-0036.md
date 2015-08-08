@@ -10,15 +10,15 @@ b) Apreciar as bases gerais da organização e do funcionamento dos organismos e
 
 c) Apreciar os acordos ou convenções sobre cooperação internacional em matéria de protecção civil;
 
-d) Apreciar os planos de emergência de âmbito nacional, distrital ou municipal;
+d) Aprovar os planos de emergência de proteção civil, nos termos previstos no n.º 5 do artigo 50.º;
 
-e) Dar parecer sobre os planos de emergência elaborados pelos Governos das Regiões Autónomas;
+e) Dar parecer sobre os planos de emergência de proteção civil de âmbito nacional e regional;
 
 f) Adoptar mecanismos de colaboração institucional entre todos os organismos e serviços com responsabilidades no domínio da protecção civil, bem como formas de coordenação técnica e operacional da actividade por aqueles desenvolvida, no âmbito específico das respectivas atribuições estatutárias;
 
 g) Proceder ao reconhecimento dos critérios e normas técnicas sobre a organização do inventário de recursos e meios, públicos e privados, mobilizáveis ao nível local, distrital, regional ou nacional, em caso de acidente grave ou catástrofe;
 
-h) Definir os critérios e normas técnicas sobre a elaboração de planos de emergência;
+h) Definir os critérios e as normas técnicas sobre a elaboração e operacionalização de planos de emergência de proteção civil;
 
 i) Definir as prioridades e objectivos a estabelecer com vista ao escalonamento de esforços dos organismos e estruturas com responsabilidades no domínio da protecção civil, relativamente à sua preparação e participação em tarefas comuns de protecção civil;
 
@@ -28,14 +28,18 @@ l) Apreciar e aprovar as formas de cooperação externa que os organismos e estr
 
 3 - Compete ainda à Comissão:
 
-a) Desencadear as acções previstas nos planos de emergência e assegurar a conduta das operações de protecção civil deles decorrentes;
+a) Determinar o acionamento dos planos de emergência de proteção civil de âmbito nacional ou supradistrital e desencadear as ações neles previstas.
 
 b) Possibilitar a mobilização rápida e eficiente das organizações e pessoal indispensáveis e dos meios disponíveis que permitam a conduta coordenada das acções a executar;
 
 c) Formular junto do Governo pedidos de auxílio a outros países e às organizações internacionais, através dos órgãos competentes;
 
-d) Determinar a realização de exercícios, simulacros ou treinos operacionais que contribuam para a eficácia de todos os serviços intervenientes em acções de protecção civil;
+d) Promover a realização de exercícios, simulacros ou treinos operacionais que contribuam para a eficácia de todos os serviços intervenientes em ações de proteção civil;
 
 e) Difundir os comunicados oficiais que se mostrem adequados às situações previstas na presente lei.
 
 4 - A Comissão assiste o Primeiro-Ministro e o Governo no exercício das suas competências em matéria de protecção civil, nomeadamente no caso previsto na alínea c) do n.º 2 do artigo 32.º
+
+5 - As normas de funcionamento da Comissão Nacional de Proteção Civil são definidas por portaria do membro do Governo responsável pela respetiva tutela.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 80/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/lei/80-2015-69927759), em vigor a partir de 2015-08-08

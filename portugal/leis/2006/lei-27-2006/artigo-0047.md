@@ -1,6 +1,6 @@
 ###### Artigo 47.º — Instituições de investigação técnica e científica
 
-1 - Os serviços e instituições de investigação técnica e científica, públicos ou privados, com competências específicas em domínios com interesse para a prossecução dos objectivos previstos no artigo 4.º da presente lei, cooperam com os órgãos de direcção, planeamento e coordenação que integram o sistema nacional de protecção civil.
+1 - Os serviços e instituições de investigação técnica e científica, públicos ou privados, com competências específicas em domínios com interesse para a prossecução dos objetivos fundamentais da proteção civil, cooperam com os órgãos de direção e coordenação, previstos na presente lei e com a autoridade nacional de proteção civil.
 
 2 - A cooperação desenvolve-se nos seguintes domínios:
 
@@ -11,3 +11,7 @@ b) Estudo de formas adequadas de protecção dos edifícios em geral, dos monume
 c) Investigação no domínio de novos equipamentos e tecnologias adequados à busca, salvamento e prestação de socorro e assistência;
 
 d) Estudo de formas adequadas de protecção dos recursos naturais.
+
+3 - Impende sobre as entidades com competência legalmente reconhecida no âmbito da monitorização de riscos o dever de comunicar à autoridade nacional de proteção civil, ou ao órgão competente nas regiões autónomas, a informação proveniente dos sistemas de vigilância e deteção de riscos de que são detentoras.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 80/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/lei/80-2015-69927759), em vigor a partir de 2015-08-08

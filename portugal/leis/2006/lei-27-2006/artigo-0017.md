@@ -1,13 +1,19 @@
-###### Artigo 17.º — Acto de declaração de contingência
+###### Artigo 17.º — Ato e âmbito material de declaração de contingência
 
-O acto que declara a situação de contingência menciona expressamente:
+1 - O ato que declara a situação de contingência reveste a forma de despacho e menciona expressamente:
 
 a) A natureza do acontecimento que originou a situação declarada;
 
 b) O âmbito temporal e territorial;
 
-c) A estrutura de coordenação e controlo dos meios e recursos a disponibilizar;
+c) O estabelecimento de diretivas específicas relativas à atividade operacional dos agentes de proteção civil e das entidades e instituições envolvidas nas operações de proteção e socorro;
 
 d) Os procedimentos de inventariação dos danos e prejuízos provocados;
 
-e) Os critérios de concessão de apoios materiais e financeiros.
+e) Os critérios de concessão de apoios materiais.
+
+2 - A declaração da situação de contingência determina o acionamento das estruturas de coordenação política e institucional territorialmente competentes.
+
+3 - A declaração da situação de contingência implica a ativação automática dos planos de emergência de proteção civil do respetivo nível territorial.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 80/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/lei/80-2015-69927759), em vigor a partir de 2015-08-08

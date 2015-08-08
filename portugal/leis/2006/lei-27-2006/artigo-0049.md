@@ -4,4 +4,6 @@
 
 2 - Consoante a natureza do fenómeno e a gravidade e extensão dos seus efeitos previsíveis, são chamados a intervir centros de coordenação operacional de nível nacional, regional ou distrital, especialmente destinados a assegurar o controlo da situação com recurso a centrais de comunicações integradas e eventual sobreposição com meios alternativos.
 
-3 - As matérias respeitantes a atribuições, competências, composição e modo de funcionamento dos centros de coordenação operacional, bem como da estrutura de comando operacional de âmbito nacional, regional ou distrital, serão definidas no diploma referido no n.º 2 do artigo anterior.
+3 - As matérias respeitantes a atribuições, competências, composição e modo de funcionamento dos centros de coordenação operacional, bem como da estrutura de comando operacional de âmbito nacional, regional ou distrital, são definidas no diploma referido no n.º 2 do artigo 48.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 80/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/lei/80-2015-69927759), em vigor a partir de 2015-08-08

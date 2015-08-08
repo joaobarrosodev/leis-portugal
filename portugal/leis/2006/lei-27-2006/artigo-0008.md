@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Alerta, contingência e calamidade
 
-1 - Sem prejuízo do carácter permanente da actividade de protecção civil, os órgãos competentes podem, consoante a natureza dos acontecimentos a prevenir ou a enfrentar e a gravidade e extensão dos seus efeitos actuais ou potenciais:
+1 - Sem prejuízo do caráter permanente da atividade de proteção civil, os órgãos competentes podem, consoante a natureza dos acontecimentos a prevenir ou a enfrentar e a gravidade e extensão dos seus efeitos atuais ou expectáveis:
 
 a) Declarar a situação de alerta;
 
@@ -8,10 +8,14 @@ b) Declarar a situação de contingência;
 
 c) Declarar a situação de calamidade.
 
-2 - Os actos referidos no número anterior correspondem ao reconhecimento da adopção de medidas adequadas e proporcionais à necessidade de enfrentar graus crescentes de perigo, actual ou potencial.
+2 - Os atos referidos no número anterior correspondem ao reconhecimento da adoção de medidas adequadas e proporcionais à necessidade de enfrentar graus crescentes de risco.
 
-3 - A declaração de situação de alerta, de situação de contingência e de situação de calamidade pode reportar-se a qualquer parcela do território, adoptando um âmbito inframunicipal, municipal, supramunicipal ou nacional.
+3 - A declaração de situação de contingência ou de situação de calamidade pressupõe, numa lógica de subsidiariedade, a existência prévia dos atos correspondentes aos patamares precedentes, salvo na ocorrência de fenómenos cuja gravidade e extensão justifiquem e determinem a declaração imediata de um dos patamares superiores.
 
-4 - Os poderes para declarar a situação de alerta ou de contingência encontram-se circunscritos pelo âmbito territorial de competência dos respectivos órgãos.
+4 - A declaração de situação de alerta, de situação de contingência e de situação de calamidade pode reportar-se a qualquer parcela do território, adotando um âmbito inframunicipal, municipal, supramunicipal, regional ou nacional.
 
-5 - O Ministro da Administração Interna pode declarar a situação de alerta ou a situação de contingência para a totalidade do território nacional ou com o âmbito circunscrito a uma parcela do território nacional.
+5 - Os poderes para declarar a situação de alerta ou de contingência encontram-se circunscritos pelo âmbito territorial de competência dos respectivos órgãos.
+
+6 - O Ministro da Administração Interna pode declarar a situação de alerta ou a situação de contingência para a totalidade do território nacional ou com o âmbito circunscrito a uma parcela do território nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 80/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/lei/80-2015-69927759), em vigor a partir de 2015-08-08

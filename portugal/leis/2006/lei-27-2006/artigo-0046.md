@@ -8,28 +8,18 @@ b) As forças de segurança;
 
 c) As Forças Armadas;
 
-d) As autoridades marítima e aeronáutica;
+d) Os órgãos da Autoridade Marítima Nacional;
 
-e) O INEM e demais serviços de saúde;
+e) A Autoridade Nacional da Aviação Civil;
 
-f) Os sapadores florestais.
+f) O INEM, I. P., e demais entidades públicas prestadoras de cuidados de saúde;
+
+g) Os sapadores florestais.
 
 2 - A Cruz Vermelha Portuguesa exerce, em cooperação com os demais agentes e de harmonia com o seu estatuto próprio, funções de protecção civil nos domínios da intervenção, apoio, socorro e assistência sanitária e social.
 
-3 - Impende especial dever de cooperação com os agentes de protecção civil mencionados no número anterior sobre as seguintes entidades:
+3 - (Revogado.)
 
-a) Associações humanitárias de bombeiros voluntários;
+4 - (Revogado.)
 
-b) Serviços de segurança;
-
-c) Instituto Nacional de Medicina Legal;
-
-d) Instituições de segurança social;
-
-e) Instituições com fins de socorro e de solidariedade;
-
-f) Organismos responsáveis pelas florestas, conservação da natureza, indústria e energia, transportes, comunicações, recursos hídricos e ambiente;
-
-g) Serviços de segurança e socorro privativos das empresas públicas e privadas, dos portos e aeroportos.
-
-4 - Os agentes e as instituições referidos no presente artigo, e sem prejuízo das suas estruturas de direcção, comando e chefia, articulam-se operacionalmente nos termos do Sistema Integrado de Operações de Protecção e Socorro (SIOPS).
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 80/2015 - Diário da República n.º 149/2015, Série I de 2015-08-03](https://diariodarepublica.pt/dr/detalhe/lei/80-2015-69927759)

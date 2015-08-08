@@ -36,7 +36,7 @@
 
 [Artigo 13.º — Competência para declaração de alerta](artigo-0013.md)
 
-[Artigo 14.º — Acto de declaração de alerta](artigo-0014.md)
+[Artigo 14.º — Ato e âmbito material de declaração de alerta](artigo-0014.md)
 
 [Artigo 15.º — Âmbito material da declaração de alerta](artigo-0015.md)
 
@@ -44,7 +44,7 @@
 
 [Artigo 16.º — Competência para declaração de contingência](artigo-0016.md)
 
-[Artigo 17.º — Acto de declaração de contingência](artigo-0017.md)
+[Artigo 17.º — Ato e âmbito material de declaração de contingência](artigo-0017.md)
 
 [Artigo 18.º — Âmbito material da declaração de contingência](artigo-0018.md)
 
@@ -54,7 +54,7 @@
 
 [Artigo 20.º — Reconhecimento antecipado](artigo-0020.md)
 
-[Artigo 21.º — Acto de declaração de calamidade](artigo-0021.md)
+[Artigo 21.º — Ato e âmbito material de declaração de calamidade](artigo-0021.md)
 
 [Artigo 22.º — Âmbito material da declaração de calamidade](artigo-0022.md)
 
@@ -84,7 +84,7 @@
 
 [Artigo 33.º — Primeiro-Ministro](artigo-0033.md)
 
-[Artigo 34.º — Presidente da Autoridade Nacional de Protecção Civil](artigo-0034.md)
+[Artigo 34.º — Autoridade política de âmbito distrital](artigo-0034.md)
 
 [Artigo 35.º — Presidente da câmara municipal](artigo-0035.md)
 
@@ -92,7 +92,7 @@
 
 [Artigo 36.º — Comissão Nacional de Protecção Civil](artigo-0036.md)
 
-[Artigo 37.º — Composição da Comissão Nacional de Protecção Civil](artigo-0037.md)
+[Artigo 37.º — Composição da Comissão Nacional de Proteção Civil](artigo-0037.md)
 
 [Artigo 38.º — Comissões distritais de protecção civil](artigo-0038.md)
 
@@ -102,7 +102,7 @@
 
 [Artigo 41.º — Composição das comissões municipais](artigo-0041.md)
 
-[Artigo 42.º — Subcomissões permanentes](artigo-0042.md)
+[Artigo 42.º — Subcomissões](artigo-0042.md)
 
 [Artigo 43.º — Unidades locais](artigo-0043.md)
 
@@ -114,15 +114,21 @@
 
 [Artigo 46.º — Agentes de protecção civil](artigo-0046.md)
 
+[Artigo 46.º-A — Entidades com dever de cooperação](artigo-0046-a.md)
+
 [Artigo 47.º — Instituições de investigação técnica e científica](artigo-0047.md)
 
 ### Capítulo V — Operações de protecção civil
 
 [Artigo 48.º — Sistema Integrado de Operações de Protecção e Socorro](artigo-0048.md)
 
+[Artigo 48.º-A — Espaços sob jurisdição da autoridade marítima nacional](artigo-0048-a.md)
+
 [Artigo 49.º — Centros de coordenação operacional](artigo-0049.md)
 
-[Artigo 50.º — Planos de prevenção e de emergência](artigo-0050.md)
+[Artigo 49.º-A — Prioridade dos meios e recursos](artigo-0049-a.md)
+
+[Artigo 50.º — Planos de emergência de proteção civil](artigo-0050.md)
 
 [Artigo 51.º — Auxílio externo](artigo-0051.md)
 
@@ -145,6 +151,8 @@
 ### Capítulo VII — Disposições finais
 
 [Artigo 59.º — Protecção civil em estado de excepção ou de guerra](artigo-0059.md)
+
+[Artigo 59.º-A — Símbolo de proteção civil](artigo-0059-a.md)
 
 [Artigo 60.º — Regiões Autónomas](artigo-0060.md)
 
