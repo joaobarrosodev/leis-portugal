@@ -27,3 +27,5 @@ j) Desenvolver e promover a implementação dos mecanismos de controlo inerentes
 l) Aplicar aos beneficiários as sanções previstas na lei quando se detectem infracções às normas e regulamentos da ADSE.
 
 3 - A ADSE é dirigida por um director-geral, coadjuvado por dois subdirectores-gerais, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 152/2015 - Diário da República n.º 153/2015, Série I de 2015-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2015-69968709), em vigor a partir de 2015-08-08

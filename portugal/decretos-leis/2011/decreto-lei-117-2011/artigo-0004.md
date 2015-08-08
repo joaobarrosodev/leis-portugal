@@ -16,8 +16,10 @@ f) A Autoridade Tributária e Aduaneira;
 
 g) A Direcção-Geral da Administração e do Emprego Público;
 
-h) A Direcção-Geral de Protecção Social aos Trabalhadores em Funções Públicas;
+h) (Revogada.)
 
 i) Os Serviços Sociais da Administração Pública;
 
 j) A Direcção-Geral da Qualificação dos Trabalhadores em Funções Públicas.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 152/2015 - Diário da República n.º 153/2015, Série I de 2015-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2015-69968709), em vigor a partir de 2015-08-08

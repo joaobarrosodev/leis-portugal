@@ -30,6 +30,8 @@ n) Definir, coordenar e avaliar as políticas de recursos humanos na Administra�
 
 o) Definir, coordenar e aplicar as políticas relativas à Administração Pública, designadamente nas áreas referentes à organização e gestão dos serviços, visando o aumento da eficácia e eficiência, a racionalização da actividade administrativa e a promoção da qualidade dos serviços públicos;
 
-p) Gerir o subsistema de saúde da Administração Pública;
+p) (Revogada.)
 
 q) Assegurar a acção social complementar da generalidade dos trabalhadores da Administração Pública.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 152/2015 - Diário da República n.º 153/2015, Série I de 2015-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2015-69968709), em vigor a partir de 2015-08-08
