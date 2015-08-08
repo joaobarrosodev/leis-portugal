@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Competências próprias das juntas de freguesia
 
-Além das competências próprias de que dispõem, nos termos da legislação em vigor, nomeadamente no artigo 34.º da Lei n.º 169/99, de 18 de setembro, alterada pela Lei n.º 5-A/2002, de 11 de janeiro, pelo Decreto-Lei n.º 268/2003, de 28 de outubro, pela Lei n.º 67/2007, de 31 de dezembro, e pela Lei Orgânica n.º 1/2011, de 30 de novembro, e sem prejuízo do disposto no artigo seguinte, as juntas de freguesia do concelho de Lisboa passam a ter ainda as seguintes competências próprias:
+1- Além das competências próprias de que dispõem, nos termos da legislação em vigor, nomeadamente no artigo 34.º da Lei n.º 169/99, de 18 de setembro, alterada pela Lei n.º 5-A/2002, de 11 de janeiro, pelo Decreto-Lei n.º 268/2003, de 28 de outubro, pela Lei n.º 67/2007, de 31 de dezembro, e pela Lei Orgânica n.º 1/2011, de 30 de novembro, e sem prejuízo do disposto no artigo seguinte, as juntas de freguesia do concelho de Lisboa passam a ter ainda as seguintes competências próprias:
 
 a) Gerir e assegurar a manutenção de espaços verdes;
 
@@ -53,3 +53,7 @@ q) Assegurar a gestão e manutenção corrente de feiras e mercados;
 r) Contribuir para as políticas municipais de habitação, através da identificação de carências habitacionais e fogos disponíveis e, ainda, da realização de intervenções pontuais para melhoria das condições de habitabilidade;
 
 s) Definir critérios especiais nos processos de realojamento.
+
+2 - As juntas de freguesia do concelho de Lisboa têm ainda competência para a fiscalização, o processamento das contraordenações e a aplicação das coimas e das sanções acessórias relativas às competências próprias referidas no artigo anterior, nos termos dos respetivos regimes jurídicos setoriais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 85/2015 - Diário da República n.º 153/2015, Série I de 2015-08-07](https://diariodarepublica.pt/dr/detalhe/lei/85-2015-69968703), em vigor a partir de 2015-08-08
