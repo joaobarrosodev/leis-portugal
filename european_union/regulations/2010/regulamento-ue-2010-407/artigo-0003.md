@@ -4,6 +4,10 @@
 
 2. O apoio financeiro da União deve ser concedido mediante uma decisão adoptada pelo Conselho, deliberando por maioria qualificada, sob proposta da Comissão.
 
+2-A. Se o Estado-Membro beneficiário for um Estado-Membro cuja moeda seja o euro, a concessão de apoio financeiro da União deve estar subordinada à adoção de disposições juridicamente vinculativas, com uma disposição, anterior ao desembolso, que seja específica para o efeito, que garantam que os Estados-Membros cuja moeda não seja o euro, são imediata e totalmente compensados por qualquer responsabilidade incorrida em resultado de um eventual não reembolso do apoio financeiro por parte do Estado-Membro beneficiário em conformidade com as suas condições.
+
+Devem ser também tomadas medidas apropriadas para assegurar que não terá lugar a sobrecompensação de Estados-Membros cuja moeda não seja o euro, quando se ativam os instrumentos para proteger o orçamento geral da União, nomeadamente a cobrança de créditos, se necessário por compensação dos créditos e dos pagamentos ao longo do tempo.
+
 3. A decisão que concede um empréstimo deve conter:
 
 a) O montante, a duração média, a fórmula de cálculo do preço, o número máximo de prestações, o período de disponibilidade do apoio financeiro da União e restantes regras necessárias para a execução do apoio;

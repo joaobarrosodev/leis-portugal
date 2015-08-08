@@ -24,6 +24,6 @@ Tendo em conta a proposta da Comissão Europeia,
 
 (8) A Comissão deverá examinar regularmente se continuam a persistir circunstâncias excepcionais que ameacem a estabilidade financeira de toda a União Europeia.
 
-(9) O actual mecanismo de apoio financeiro a médio prazo para Estados-Membros que não fizerem parte da área do euro instituído pelo Regulamento (CE) n.º 332/2002 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/77f7a889-a8e5-46d1-ac63-ace11a398bb0.0003.03/DOC_1#E0001)) deverá ser mantido,
+(9) O actual mecanismo de apoio financeiro a médio prazo para Estados-Membros que não fizerem parte da área do euro instituído pelo Regulamento (CE) n.º 332/2002 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c2efdf60-9d04-4c20-a7aa-02ed10e28218.0015.02/DOC_1#E0001)) deverá ser mantido,
 
 ADOPTOU O PRESENTE REGULAMENTO:
