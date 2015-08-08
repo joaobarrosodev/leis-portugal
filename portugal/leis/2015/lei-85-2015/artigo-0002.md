@@ -1,6 +1,4 @@
-###### Artigo 2.º
-
-Alteração à [Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/lei/56-2012-191865), de 8 de novembro
+###### Artigo 2.º — Alteração à [Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/lei/56-2012-191865), de 8 de novembro
 
 Os artigos 9.º, 12.º e 17.º da [Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/lei/56-2012-191865), de 8 de novembro, passam a ter a seguinte redação:
 
@@ -66,7 +64,7 @@ Artigo 12.º
 
 1 - (Anterior corpo do artigo.)
 
-2 - As juntas de freguesia do concelho de Lisboa têm ainda competência para a fiscalização, o processamento das contraordenações e a aplicação das coimas e das sanções acessórias relativas às competências próprias referidas no artigo anterior, nos termos dos respetivos regimes jurídicos setoriais.
+2 - As juntas de freguesia do concelho de Lisboa têm ainda competência para a fiscalização, o processamento das contraordenações e a aplicação das coimas e das sanções acessórias relativas às competências próprias referidas no número anterior, nos termos dos respetivos regimes jurídicos setoriais.
 
 Artigo 17.º
 
@@ -125,3 +123,5 @@ x) Parque das Nações - (euro) 3 357 148,78.
 2 - Para além das transferências financeiras previstas no artigo 37.º da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro, as freguesias situadas no concelho de Lisboa terão anualmente direito a um montante previsto na lei do Orçamento do Estado, que resulta da atualização dos valores definidos no número anterior por aplicação do índice de inflação anual para o concelho de Lisboa.
 
 3 - ...»
+
+> Alterado pelo/a [Declaração de Retificação n.º 40/2015](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2015-70300345), publicado em 2015-09-17.
