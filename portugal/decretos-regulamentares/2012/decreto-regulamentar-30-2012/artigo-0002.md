@@ -10,7 +10,7 @@ b) Promover o acompanhamento e avaliação do Programa Nacional de Política de 
 
 c) Apoiar a definição e a prossecução da política de cidades, nomeadamente através da preparação, coordenação e gestão de programas de cooperação técnica e financeira dirigida à promoção de boas práticas de gestão territorial e à qualificação do território e da gestão urbana, acompanhar e avaliar o funcionamento do sistema de gestão territorial e propor as medidas necessárias ao seu aperfeiçoamento;
 
-d) Coordenar, em articulação com o Gabinete Coordenador do Programa POLIS, as intervenções necessárias ao desenvolvimento, execução e acompanhamento do Programa de Requalificação Urbana e Valorização Ambiental de Cidades (POLIS) e das operações integradas de requalificação e valorização da orla costeira (POLIS LITORAL) até à sua conclusão;
+d) (Revogada);
 
 e) Coordenar as intervenções previstas no âmbito do Gabinete Coordenador do Programa FINISTERRA, até à sua conclusão;
 
@@ -35,3 +35,5 @@ o) Desenvolver, coordenar e gerir os sistemas nacionais de informação territor
 p) Promover e coordenar, em colaboração com outras entidades, a implementação da Convenção Europeia da Paisagem no território nacional e participar nos programas comunitários e internacionais que visem o reforço da sustentabilidade, da coesão, da competitividade e da boa governação do território e das cidades, bem como representar o Estado Português nos organismos e comités internacionais relativos ao ordenamento do território, urbanismo e informação geográfica;
 
 q) Desenvolver, divulgar e comercializar produtos e informação técnica ou de aplicação no âmbito do ordenamento do território, do urbanismo, da política de cidades e da informação geográfica, prestando o apoio técnico indispensável à sua utilização.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 153/2015 - Diário da República n.º 153/2015, Série I de 2015-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2015-69968711), em vigor a partir de 2015-08-08
