@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-08-16 | REGULAMENTO (UE) N. o 726/2010 |
 | 2013-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1212/2012 |
 | 2013-09-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 768/2013 |
+| 2015-08-09 | leis-portugal (ato por identificar) |
