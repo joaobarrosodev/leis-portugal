@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Iniciativa](artigo-0005.md)
 
-[Artigo 6.º — Inventariação](artigo-0006.md)
+[Artigo 6.º — Inventário Nacional do Património Cultural Imaterial](artigo-0006.md)
 
 [Artigo 7.º — Base de dados](artigo-0007.md)
 
@@ -36,11 +36,11 @@
 
 [Artigo 15.º — Decisão](artigo-0015.md)
 
-[Artigo 16.º — Inventário](artigo-0016.md)
+[Artigo 16.º — Salvaguarda do património cultural imaterial à escala internacional](artigo-0016.md)
 
 [Artigo 17.º — Salvaguarda urgente](artigo-0017.md)
 
-[Artigo 18.º — Revisão e actualização](artigo-0018.md)
+[Artigo 18.º — Revisão](artigo-0018.md)
 
 [Artigo 19.º — Elementos de documentação](artigo-0019.md)
 
@@ -71,3 +71,5 @@
 [Artigo 30.º — Procedimento transitório](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)

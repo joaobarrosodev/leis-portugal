@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Consulta pública
 
-1 - A Comissão promove consulta pública, através da página electrónica do Instituto dos Museus e da Conservação, I. P., do projecto de decisão de inscrição no inventário de uma manifestação do património cultural imaterial.
+1 - A Direção-Geral do Património Cultural promove consulta pública do projeto de decisão de proteção legal de uma manifestação do património cultural imaterial através de aviso a publicar no Diário da República, o qual deve prever o recurso a meios eletrónicos para a participação, nomeadamente o recurso a meios eletrónicos específicos para a Administração Pública e a plataformas de participação cívica de âmbito geral.
 
 2 - O prazo de consulta pública não pode ser inferior a 30 dias.
 
@@ -8,10 +8,12 @@
 
 a) O período da consulta pública;
 
-b) Os elementos que permitam a identificação clara e inequívoca da manifestação do património cultural imaterial objecto de inventariação;
+b) Os elementos que permitam a identificação clara e inequívoca da manifestação do património cultural imaterial objeto de proteção legal;
 
 c) Os locais onde é possível consultar a informação relevante sobre a manifestação do património cultural imaterial;
 
 d) A forma de os interessados apresentarem as respectivas observações.
 
-4 - As direcções regionais da cultura, em articulação com o Instituto dos Museus e da Conservação, I. P., promovem a mais ampla divulgação da consulta pública junto das câmaras municipais relevantes, em função da abrangência da manifestação do património cultural imaterial, bem como das comunidades, grupos ou indivíduos a que a mesma manifestação respeite.
+4 - As direções regionais de cultura, em articulação com a Direção-Geral do Património Cultural, promovem a mais ampla divulgação da consulta pública junto das câmaras municipais relevantes, em função da abrangência da manifestação do património cultural imaterial, bem como das comunidades, grupos ou indivíduos a que a mesma manifestação respeite.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2015 - Diário da República n.º 150/2015, Série I de 2015-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2015-69935162), em vigor a partir de 2015-08-09

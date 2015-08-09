@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Elementos
 
-1 - O pedido de inventariação de uma manifestação do património cultural imaterial é dirigido ao Instituto dos Museus e da Conservação, I. P., através de formulário electrónico próprio disponibilizado na respectiva página electrónica.
+1 - O pedido de proteção legal de uma manifestação do património cultural imaterial é dirigido à Direção-Geral do Património Cultural através de formulário eletrónico próprio disponibilizado na página eletrónica do «Inventário Nacional do Património Cultural Imaterial».
 
 2 - O formulário electrónico referido no número anterior é preenchido com os seguintes elementos:
 
@@ -32,10 +32,12 @@ n) As práticas costumeiras de divulgação e acesso;
 
 o) A documentação relevante.
 
-3 - Os elementos constantes das alíneas a), b) e c) do número anterior são, desde logo, disponibilizados na base de dados, mediante autorização expressa do proponente.
+3 - Os elementos constantes das alíneas a), b) e c) do número anterior são, desde logo, disponibilizados na base de dados do «Inventário Nacional do Património Cultural Imaterial», mediante autorização expressa do proponente.
 
 4 - Os elementos referidos no número anterior podem ser objecto de observações por qualquer interessado devidamente identificado para o efeito na base de dados.
 
-5 - As observações quando manifestamente desadequadas aos fins da inventariação podem ser removidas por iniciativa do Instituto dos Museus ou da Conservação, I. P., ou mediante pedido fundamentado de qualquer interessado.
+5 - As observações quando manifestamente desadequadas aos fins da proteção legal podem ser removidas por iniciativa da Direção-Geral do Património Cultural ou mediante pedido fundamentado de qualquer interessado.
 
-6 - O formulário electrónico referido no n.º 1, as respectivas normas de preenchimento e os elementos relevantes a juntar para a inventariação de uma manifestação do património cultural imaterial são aprovados por portaria do membro do Governo responsável pela área da cultura.
+6 - O formulário eletrónico referido no n.º 1, as respetivas normas de preenchimento e os elementos relevantes a constar da fundamentação do pedido de proteção legal de uma manifestação do património cultural imaterial são aprovados por portaria do membro do Governo responsável pela área da cultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2015 - Diário da República n.º 150/2015, Série I de 2015-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2015-69935162), em vigor a partir de 2015-08-09

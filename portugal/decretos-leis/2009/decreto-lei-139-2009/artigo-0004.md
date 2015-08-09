@@ -10,12 +10,14 @@ c) Fomentar o acesso à informação relativa às manifestações do património
 
 d) Assegurar a compatibilização e progressiva interoperatividade de bases de dados referentes a manifestações do património cultural imaterial.
 
-2 - Ao Instituto dos Museus e da Conservação, I. P., cabe, no âmbito do Ministério da Cultura, a responsabilidade da coordenação das diversas iniciativas a desenvolver no âmbito da salvaguarda do património cultural imaterial.
+2 - À Direção-Geral do Património Cultural cabe a responsabilidade da coordenação das diversas iniciativas a desenvolver no âmbito da salvaguarda do património cultural imaterial.
 
-3 - O Instituto dos Museus e da Conservação, I. P., pode prestar apoio técnico às candidaturas do Estado Português à Lista Representativa do Património Cultural Imaterial da Humanidade e à Lista do Património Cultural Que Necessita de Salvaguarda Urgente previstas pela Convenção para a Salvaguarda do Património Cultural Imaterial.
+3 - À Direção-Geral do Património Cultural compete decidir sobre os pedidos de registo de inventariação e de registo de salvaguarda urgente no «Inventário Nacional do Património Cultural Imaterial», assim como decidir sobre os respetivos procedimentos de revisão e atualização.
 
-4 - A Direcção-Geral das Artes presta, em articulação com o Instituto dos Museus e da Conservação, I. P., e as direcções regionais da cultura, o apoio técnico para a salvaguarda de manifestações do património cultural imaterial sempre que adequado.
+4 - As direções regionais de cultura prestam apoio às comunidades, grupos ou indivíduos na inventariação de manifestações do património cultural imaterial, respeitando as normas, metodologias e procedimentos de salvaguarda estabelecidos pela Direção-Geral do Património Cultural.
 
-5 - As direcções regionais da cultura desenvolvem, em articulação com o Instituto dos Museus e da Conservação, I. P., estratégias e acções para a salvaguarda de manifestações do património cultural imaterial envolvendo as comunidades, grupos e indivíduos.
+5 - As direções regionais de cultura desenvolvem, em articulação com a Direção-Geral do Património Cultural, estratégias e ações para a salvaguarda de manifestações do património cultural imaterial envolvendo as comunidades, grupos e indivíduos.
 
-6 - As direcções regionais da cultura prestam apoio às comunidades, grupos ou indivíduos na inventariação de manifestações do património cultural imaterial, respeitando as normas, metodologias e procedimentos de salvaguarda estabelecidas pelo Instituto dos Museus e da Conservação, I. P.
+6 - A Direção-Geral das Artes presta, em articulação com a Direção-Geral do Património Cultural e as direções regionais de cultura, o apoio à divulgação e à valorização de manifestações do património cultural imaterial, sempre que adequado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2015 - Diário da República n.º 150/2015, Série I de 2015-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2015-69935162), em vigor a partir de 2015-08-09
