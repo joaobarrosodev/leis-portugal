@@ -1,0 +1,3 @@
+###### Artigo 25.º — Incumprimento
+
+O não cumprimento por parte do beneficiário do subsídio de renda de quaisquer obrigações relativas ao acesso e manutenção do subsídio, nomeadamente a não entrega de elementos probatórios legalmente exigíveis, solicitados pelos serviços de segurança social ou pelo IHRU, I. P., no prazo que lhe for fixado para o efeito, ou o incumprimento do contrato subjacente à concessão do subsídio, determina a imediata cessação do pagamento do subsídio e a obrigação de restituição dos montantes indevidamente recebidos, sem prejuízo de outras sanções legais ou contratuais aplicáveis ao caso.
