@@ -4,4 +4,6 @@
 
 2 - Aos chefes de equipa de zona e aos vigilantes é mantida a respectiva pensão ou remuneração na reserva, sendo-lhes abonada uma terça parte da remuneração que compete às respectivas funções nos termos do número anterior.
 
-3 - Os chefes de equipa de zona e os vigilantes gozam de isenção de horário de trabalho, sendo-lhes aplicável, com as necessárias adaptações, o regime estabelecido para os trabalhadores previstos no n.º 2 do artigo 139.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela Lei n.º 59/2008, de 11 de Setembro, na modalidade de não sujeição aos limites máximos dos períodos normais de trabalho.
+3 - Os chefes de equipa de zona e os vigilantes gozam de isenção de horário de trabalho, sendo-lhes aplicável, com as necessárias adaptações, o regime estabelecido para os trabalhadores previstos no n.º 2 do artigo 117.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, alterada pela Lei n.º 82-B/2014, de 31 de dezembro, na modalidade de não sujeição aos limites máximos dos períodos normais de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 158/2015 - Diário da República n.º 154/2015, Série I de 2015-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2015-69977688), em vigor a partir de 2015-08-11
