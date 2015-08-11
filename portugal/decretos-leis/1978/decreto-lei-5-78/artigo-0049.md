@@ -18,4 +18,6 @@ g) Indicar, anualmente, quais as eleições de sócios que devem ser anuladas, n
 
 h) A apreciação de quaisquer assuntos que lhe sejam propostos pelo presidente da Academia, pelos presidentes das classes, ou por comissões constituídas por, pelo menos, três sócios efectivos.
 
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 157/2015 - Diário da República n.º 154/2015, Série I de 2015-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2015-69977687), em vigor a partir de 2015-08-11
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 179/96 - Diário da República n.º 222/1996, Série I-A de 1996-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1996-214974), em vigor a partir de 1996-09-29
