@@ -21,3 +21,5 @@ h) A fiscalização do cumprimento contratual;
 i) As tabelas de comparticipação;
 
 j) As condições de facturação.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 154/2015 - Diário da República n.º 153/2015, Série I de 2015-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2015-69968712), em vigor a partir de 2015-08-12
