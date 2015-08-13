@@ -28,7 +28,7 @@ m) Número de utente dos serviços de saúde;
 
 n) Número de identificação da segurança social.
 
-2 - Na ausência de informação sobre algum elemento referido no número anterior, o cartão de cidadão contém, na área destinada a esse elemento, a inscrição da letra «X» ou de outra menção prevista na lei.
+2  - Na ausência de informação sobre algum elemento referido no número anterior, com exceção do previsto na alínea c), o cartão de cidadão contém, na área destinada a esse elemento, a inscrição da letra "X" ou de outra menção prevista na lei.
 
 3 - Para além dos elementos de identificação do titular referidos no n.º 1, o cartão de cidadão contém as seguintes menções:
 
@@ -63,3 +63,5 @@ g) Tipo de documento;
 h) Número de documento;
 
 i) Data de validade.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 91/2015 - Diário da República n.º 156/2015, Série I de 2015-08-12](https://diariodarepublica.pt/dr/detalhe/lei/91-2015-69992903), em vigor a partir de 2015-08-13

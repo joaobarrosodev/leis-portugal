@@ -153,3 +153,5 @@
 [Artigo 62.º — Cartões substituídos](artigo-0062.md)
 
 [Artigo 63.º — Regulamentação](artigo-0063.md)
+
+[Assinatura](assinatura.md)
