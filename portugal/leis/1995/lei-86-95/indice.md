@@ -117,3 +117,5 @@
 [Artigo 44.º — Áreas expropriadas e nacionalizadas](artigo-0044.md)
 
 [Artigo 45.º — Norma revogatória](artigo-0045.md)
+
+[Assinatura](assinatura.md)
