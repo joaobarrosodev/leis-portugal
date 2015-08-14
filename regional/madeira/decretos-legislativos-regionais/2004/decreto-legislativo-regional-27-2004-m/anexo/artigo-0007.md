@@ -36,4 +36,8 @@ p) Constituir mandatários com os poderes que julgar convenientes;
 
 q) Deliberar sobre a participação da empresa no capital de outras empresas ou sociedades.
 
+r) Promover a cobrança coerciva de taxas, tarifas, rendas, ou de quaisquer outros rendimentos provenientes da sua atividade nos termos do disposto no artigo 14.º-A.
+
 3 - A competência do conselho de administração para a prática de actos administrativos define-se de acordo com as regras de direito público.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, produz efeitos a partir de 2015-01-01

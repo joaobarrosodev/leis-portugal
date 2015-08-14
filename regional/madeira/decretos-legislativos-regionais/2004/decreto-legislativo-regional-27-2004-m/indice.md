@@ -96,6 +96,8 @@
 
 [Artigo 14.º — Receitas](anexo/artigo-0014.md)
 
+[Artigo 14.º-A — Cobrança coerciva de dívidas](anexo/artigo-0014-a.md)
+
 [Artigo 15.º — Reservas e fundos](anexo/artigo-0015.md)
 
 [Artigo 16.º — Contabilidade e prestação de contas](anexo/artigo-0016.md)
