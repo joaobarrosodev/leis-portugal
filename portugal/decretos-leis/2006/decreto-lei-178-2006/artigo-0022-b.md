@@ -10,4 +10,6 @@
 
 5 - O operador responsável pela colocação do composto no mercado deve dispor de um técnico qualificado e de um laboratório, para o controlo analítico previsto no número anterior, podendo para o efeito recorrer a entidade externa.
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 103/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2015-67485179), em vigor a partir de 2015-08-14
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

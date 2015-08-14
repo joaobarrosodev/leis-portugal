@@ -38,9 +38,9 @@ i) A violação da obrigação de tratamento nos termos do n.º 3 do artigo 22.�
 
 j) A violação da obrigação de recolha selectiva nos termos do n.º 3 do artigo 22.º-A;
 
-l) A colocação no mercado de composto em violação dos requisitos e deveres previstos respectivamente nos n.os 1 e 2 do artigo 22.º-B;
+l) (Revogada);
 
-m) A colocação de composto no mercado em incumprimento do disposto nos n.os 3 e 4 do artigo 22.º-B;
+m) (Revogada);
 
 n) O exercício das actividades de tratamento de resíduos em violação das condições impostas no alvará de licença nos termos do artigo 33.º;
 
@@ -79,5 +79,7 @@ g) O incumprimento dos prazos de inscrição e de registo nos termos do artigo 4
 4 - A tentativa e a negligência são puníveis.
 
 5 - Pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, e rectificada pela Declaração de Rectificação n.º 70/2009, de 1 de Outubro, a condenação pela prática das infracções muito graves e graves previstas nos n.os 1 e 2 quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstractamente aplicável.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 103/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2015-67485179), em vigor a partir de 2015-08-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
