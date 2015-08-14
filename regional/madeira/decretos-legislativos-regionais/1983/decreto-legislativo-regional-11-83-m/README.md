@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1983-08-01 | Decreto Legislativo Regional n.º 11/83/M |
+| 2015-08-14 | leis-portugal (ato por identificar) |
