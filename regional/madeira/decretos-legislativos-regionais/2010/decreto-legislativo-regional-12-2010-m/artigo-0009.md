@@ -8,8 +8,10 @@
 
 4 - Para efeitos do disposto no número anterior, a Comissão de Recrutamento e Seleção para a Administração Regional da Madeira pode realizar entrevista de avaliação de competências exigíveis ao exercício de funções de gestor público e aplicar outros métodos de avaliação.
 
-5 - Não pode ocorrer a nomeação ou proposta de eleição de gestor público entre a convocação de eleições para a Assembleia Legislativa da Região Autónoma da Madeira ou a demissão do Governo Regional e a aprovação do programa do novo Governo Regional, salvo se se verificar a vacatura dos cargos em causa e a urgência da designação decorra da urgência de cumprimento dos prazos legais ou estatutários, caso em que as referidas nomeação ou proposta de que ainda não tenha resultado eleição dependem de confirmação pelo Governo Regional recém-nomeado.
+5 - Não pode ocorrer a nomeação ou proposta de eleição de gestor público entre a convocação de eleições para a Assembleia Legislativa da Madeira ou a demissão do Governo Regional e a aprovação do programa do novo Governo Regional, salvo, se verificada a vacatura dos cargos em causa ou a urgência da designação, caso em que as referidas nomeação ou proposta de que ainda não tenha resultado eleição dependem de confirmação pelo Governo Regional recém-nomeado.
 
 6 - A eleição é feita nos termos da lei comercial.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 31/2013/M - Diário da República n.º 250/2013, Série I de 2013-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080), em vigor a partir de 2014-02-01
