@@ -76,6 +76,8 @@
 
 [Artigo 13.º — Empréstimos de accionistas](anexo-ii/artigo-0013.md)
 
+[Artigo 13.º-A — Cobrança coerciva de dívidas](anexo-ii/artigo-0013-a.md)
+
 ### Capítulo III — Órgãos sociais
 
 #### Secção I — Da assembleia geral

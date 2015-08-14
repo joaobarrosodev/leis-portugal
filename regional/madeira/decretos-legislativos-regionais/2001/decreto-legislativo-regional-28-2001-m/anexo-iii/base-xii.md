@@ -14,7 +14,7 @@ e) Infra-estruturar todos os parques empresariais e parques industriais existent
 
 f) Respeitar as normas de construção e de segurança referentes às edificações e aos trabalhos ou obras cuja execução se revele necessária para infra-estruturar ou manter em funcionamento os parques empresariais;
 
-g) Suportar todos os custos de investimento e de funcionamento, de modo que os parques empresariais possam cumprir a sua função;
+g) Suportar todos os custos de investimento e de funcionamento, de modo que os parques empresariais possam cumprir a sua função, sem prejuízo do disposto na alínea e) da Base XI;
 
 h) Respeitar o conjunto de normas legais e regulamentares em vigor e que tenham relação, directa ou indirecta, com a sua actividade;
 
@@ -27,3 +27,5 @@ k) Assegurar o cumprimento das disposições legais e regulamentares que incidem
 l) Promover, nacional e internacionalmente, os parques empresariais de que exerça a gestão, no âmbito do desenvolvimento da Região Autónoma da Madeira:
 
 m) Procurar financiamentos, nos mercados nacional e internacional, em termos mais competitivos do que os que se encontram, actualmente, disponíveis para a expansão das suas actividades.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14
