@@ -4,10 +4,12 @@
 
 2 - O suplemento referido no n.º 1 é pago no ano seguinte àquele em que o acréscimo de produtividade teve lugar e por conta desse acréscimo.
 
-3 - Os funcionários públicos, com excepção dos aposentados, não pertencentes ao quadro da DRAF mas que se encontrem na situação de requisitados ou destacados ou na dependência funcional deste organismo e desde o momento em que iniciaram o exercício efectivo de funções na DRAF têm direito a auferir do acréscimo de produtividade previsto no n.º 1 do presente preceito desde que cumpram os requisitos legalmente exigidos no presente diploma.
+3 - Os trabalhadores em funções públicas que exerçam funções na Autoridade Tributária e Assuntos Fiscais da Região Autónoma da Madeira, AT-RAM, em regime de mobilidade, apenas têm direito a auferir do acréscimo de produtividade, previsto no n.º 1, quando as funções a exercer respeitem ao conteúdo funcional das carreiras especiais a que se refere o n.º 3 do artigo 2.º, e desde que cumpram os requisitos legalmente exigidos no presente diploma.
 
 4 - Não existe interrupção da contagem do tempo de serviço prestado para os funcionários públicos que transitam da extinta Direcção de Finanças da Região para a DRAF e que usufruíssem do suplemento de produtividade previsto para os funcionários da DGCI desde que estejam cumpridos os requisitos legais para a sua efectivação.
 
 5 - O direito ao FET-M não é cumulável com outros suplementos de igual natureza, nomeadamente com o suplemento de produtividade atribuído aos funcionários da DRAF, previsto e regulamentado pelos Decretos-Leis n.os 274/90, de 7 de Setembro, 124/96, de 10 de Agosto, e 107/97, de 8 de Maio, e restante legislação nacional sobre a matéria.
 
 6 - O presente artigo retroage os seus efeitos a 11 de Fevereiro de 2005.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, produz efeitos a partir de 2015-01-01
