@@ -40,6 +40,8 @@
 
 [Artigo 16.º — Receitas](artigo-0016.md)
 
+[Artigo 16.º-A](artigo-0016-a.md)
+
 [Artigo 17.º — Regime fiscal](artigo-0017.md)
 
 [Artigo 18.º — Resgate, sequestro e reversão](artigo-0018.md)
@@ -73,6 +75,8 @@
 ### Capítulo VIII — Entrada em vigor
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo](anexo/anexo.md)
 

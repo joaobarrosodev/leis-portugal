@@ -26,10 +26,12 @@ e) Emitir licenças para autorização de descargas de águas residuais urbanas 
 
 f) Propor à concedente e aplicar, nos termos da lei aplicável, taxas e tarifas a cobrar pela utilização do domínio público hídrico, pela ocupação e pelo exercício de qualquer atividade nos espaços dominiais sob sua gestão, bem como pelos serviços que preste, nos casos em que, por força das bases da concessão e do contrato de concessão, tal não competir à concedente;
 
-g) Cobrar as taxas e tarifas, sendo os créditos respetivos equiparados aos créditos do Estado para todos os efeitos legais e constituindo título executivo as respetivas faturas, certidões de dívida ou documentos equivalentes;
+g) Cobrar as taxas e tarifas e demais importâncias devidas pela utilização do sistema de águas e de resíduos, bem como por serviços prestados a entidades públicas ou privadas, nos termos do disposto no artigo 16.º-A;
 
 h) Proceder à fiscalização do cumprimento das disposições legais aplicáveis, bem como dos regulamentos de exploração e serviço, em coordenação com as demais entidades competentes, sem prejuízo das competências que lhes são legalmente atribuídas;
 
 i) Instruir, aplicar e decidir sanções em processo contraordenacional.
 
 2 - A atuação da ARM, S.A. no uso de poderes e prerrogativas de autoridade, previstos no número anterior, rege-se pelas normas de direito público aplicáveis.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14
