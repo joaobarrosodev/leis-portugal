@@ -89,3 +89,5 @@ Todavia, mesmo que esteja satisfeito o compromisso, deve comunicar a esse colega
 8.1 - O Técnico Responsável deve, na sua actividade associativa profissional actuar no sentido de promover o desenvolvimento da técnica e a melhor aplicação desta ao progresso económico-social da comunidade de que faz parte.
 
 8.2 - O Técnico Responsável deve, nas associações profissionais a que aderir, manter o prestígio da profissão por uma conduta irrepreensível e pelo valor da sua colaboração.
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15

@@ -1,3 +1,5 @@
 ### Capítulo V
 
 Das relações entre a entidade exploradora da instalação eléctrica e o técnico responsável pela exploração.
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15

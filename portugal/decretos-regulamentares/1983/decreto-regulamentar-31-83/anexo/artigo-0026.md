@@ -5,3 +5,5 @@
 2 - O relatório a que se refere o número anterior deverá igualmente ser apresentado quando o técnico assuma a responsabilidade pela exploração de uma instalação eléctrica e quando o contrato de prestação de serviços cesse antes do prazo estabelecido.
 
 3 - O prazo de 1 ano referido no n.º 1 é contado a partir da data em que o técnico responsável assuma as suas funções.
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15

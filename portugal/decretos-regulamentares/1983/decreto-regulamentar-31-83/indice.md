@@ -14,7 +14,11 @@
 
 ## Anexo
 
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
 
 [Artigo 1.º — (Objectivo)](anexo/artigo-0001.md)
 
@@ -24,6 +28,8 @@
 
 ### Capítulo II — Competência dos técnicos responsáveis
 
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
+
 [Artigo 4.º — (Técnicos responsáveis pelo projecto)](anexo/artigo-0004.md)
 
 [Artigo 5.º — (Técnicos responsáveis pela execução)](anexo/artigo-0005.md)
@@ -31,6 +37,8 @@
 [Artigo 6.º — (Técnicos responsáveis pela exploração)](anexo/artigo-0006.md)
 
 ### Capítulo III — Inscrição dos técnicos responsáveis
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
 
 [Artigo 7.º — Inscrição](anexo/artigo-0007.md)
 
@@ -46,13 +54,19 @@
 
 #### Secção I — Do projecto
 
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
+
 [Artigo 13.º — (Obrigações e direitos do técnico)](anexo/artigo-0013.md)
 
 #### Secção II — Da execução
 
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
+
 [Artigo 14.º — (Obrigações e direitos do técnico)](anexo/artigo-0014.md)
 
 #### Secção III — Da exploração
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
 
 [Artigo 15.º — (Inspecções da instalação eléctrica)](anexo/artigo-0015.md)
 
@@ -78,6 +92,8 @@
 
 ### Capítulo VI — Relações entre o técnico responsável e a Direcção-Geral de Energia
 
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
+
 [Artigo 25.º — Obrigatoriedade de inscrição dos electricistas](anexo/artigo-0025.md)
 
 [Artigo 26.º — (Relatório anual)](anexo/artigo-0026.md)
@@ -92,6 +108,8 @@
 
 ### Capítulo VIII — Sanções disciplinares
 
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
+
 [Artigo 30.º — (Sanções aplicáveis)](anexo/artigo-0030.md)
 
 [Artigo 31.º — (Comissões disciplinares)](anexo/artigo-0031.md)
@@ -99,6 +117,8 @@
 [Artigo 32.º — (Competência para a aplicação de sanções)](anexo/artigo-0032.md)
 
 ### Capítulo IX — Disposições gerais e transitórias
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
 
 [Artigo 33.º — (Passagem de cartão aos técnicos já inscritos)](anexo/artigo-0033.md)
 

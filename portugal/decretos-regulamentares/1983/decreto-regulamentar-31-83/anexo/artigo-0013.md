@@ -13,3 +13,5 @@
 6 - A responsabilidade do técnico responsável termina com a aprovação do projecto ou 2 anos após a sua entrega ao proprietário da Instalação eléctrica, caso o mesmo não seja submetido a aprovação.
 
 7 - Quaisquer alterações ao projecto durante o período em que vigorar a responsabilidade do técnico deverão ser feitas por ele ou ter o seu parecer favorável, por escrito.
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15

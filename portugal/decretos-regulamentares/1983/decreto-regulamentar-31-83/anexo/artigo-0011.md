@@ -9,3 +9,5 @@
 4 - Para a organização dos cadastros referidos no número anterior, o técnico responsável deve fornecer os elementos necessários à sua organização, nomeadamente o número e data de inscrição na Direcção-Geral de Energia, bem como os domínios e níveis em que está inscrito e os concelhos onde habitualmente exerce a sua actividade.
 
 5 - Os distribuidores públicos de energia eléctrica e outras entidades encarregadas da fiscalização de instalações eléctricas comunicarão à Direcção-Geral de Energia as faltas cometidas pelos técnicos responsáveis de que tenham conhecimento.
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15

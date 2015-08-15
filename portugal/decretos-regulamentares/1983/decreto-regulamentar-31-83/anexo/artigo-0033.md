@@ -23,3 +23,5 @@ Nível I. - Aos engenheiros electrotécnicos e engenheiros técnicos da especial
 Nível II. - Aos electricistas referidos no n.º 2 do artigo 6.º
 
 4 - É mantida a faculdade de assinar termos de responsabilidade aos indivíduos que, à data da publicação do presente Estatuto, eram considerados habilitados para o fazer e se encontrem inscritos na Direcção-Geral de Energia.
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15

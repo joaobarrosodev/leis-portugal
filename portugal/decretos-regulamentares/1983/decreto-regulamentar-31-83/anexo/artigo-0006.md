@@ -15,3 +15,5 @@ b) Engenheiros técnicos da especialidade de electrotecnia.
 a) Nível I. - Aos técnicos que possam assumir a responsabilidade pela exploração de qualquer instalação eléctrica;
 
 b) Nível II. - Aos técnicos que possam assumir a responsabilidade pela exploração das instalações eléctricas de potência nominal até 250 kVA e tensão até 30 kV.
+
+> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
