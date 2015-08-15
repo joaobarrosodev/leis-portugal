@@ -70,7 +70,7 @@
 
 [Artigo 22.º-A — Decisão](artigo-0022-a.md)
 
-[Artigo 23.º — (Apresentação de candidaturas)](artigo-0023.md)
+[Artigo 23.º — Apresentação de candidaturas](artigo-0023.md)
 
 [Artigo 24.º — (Requisitos de apresentação)](artigo-0024.md)
 
@@ -110,7 +110,7 @@
 
 ### Capítulo III — Constituição das assembleias de voto
 
-[Artigo 40.º — (Assembleias de voto)](artigo-0040.md)
+[Artigo 40.º — Assembleias de voto](artigo-0040.md)
 
 [Artigo 41.º — Dia e hora das assembleias de voto](artigo-0041.md)
 

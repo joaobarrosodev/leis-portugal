@@ -1,4 +1,4 @@
-###### Artigo 40.º — (Assembleias de voto)
+###### Artigo 40.º — Assembleias de voto
 
 1 - A cada freguesia corresponde uma assembleia de voto.
 
@@ -6,9 +6,11 @@
 
 3 - Até ao 35.º dia anterior ao dia da eleição, o presidente da câmara municipal determina os desdobramentos previstos no número anterior, comunicando-os imediatamente à correspondente junta de freguesia.
 
-4 - Da decisão referida no número anterior cabe recurso, a interpor no prazo de dois dias, por iniciativa das juntas de freguesia ou de, pelo menos, 10 eleitores de qualquer assembleia de voto, para o tribunal da comarca com jurisdição na sede do distrito ou Região Autónoma, que decide, em definitivo e em igual prazo.
+4 - Da decisão referida no número anterior cabe recurso, a interpor no prazo de dois dias, por iniciativa das juntas de freguesia ou de, pelo menos, 10 eleitores de qualquer assembleia de voto, para a secção da instância local do tribunal de comarca, competente em matéria cível, com jurisdição na área do município, a menos que na sede do município se encontre instalada uma secção da instância central daquele tribunal, com competência em matéria cível, caso em que o recurso será interposto para essa secção.
 
 5 - O mapa definitivo das assembleias e secções de voto é imediatamente afixado nas câmaras municipais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 10/2015 - Diário da República n.º 158/2015, Série I de 2015-08-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/10-2015-70014791), em vigor a partir de 2015-08-15
 
 > Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
 
