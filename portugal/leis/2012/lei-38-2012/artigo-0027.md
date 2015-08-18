@@ -2,11 +2,11 @@
 
 1 - O CNAD é o órgão consultivo da ADoP, competindo-lhe:
 
-a) Emitir parecer prévio, com força vinculativa, quanto à aplicação por parte das federações desportivas de sanções, decorrentes da utilização, por parte dos praticantes desportivos, de substâncias específicas, como tal definidas na lista de substâncias e métodos proibidos;
+a) Emitir parecer prévio, vinculativo, quanto à aplicação por parte das federações desportivas de sanções, decorrentes da utilização, por parte dos praticantes desportivos, de substâncias específicas, como tal definidas na lista de substâncias e métodos proibidos;
 
-b) Emitir parecer prévio, vinculativo, quanto à atenuação das sanções com base nas circunstâncias excecionais definidas pelo Código Mundial Antidopagem;
+b) Emitir parecer prévio, vinculativo, quanto à eliminação ou redução do período de suspensão, nos termos do artigo 67.º;
 
-c) Emitir parecer prévio, vinculativo, quanto ao agravamento das sanções com base nas circunstâncias excecionais definidas pelo Código Mundial Antidopagem;
+c) (Revogada.)
 
 d) Assegurar as demais funções que lhe sejam cometidas pela lei.
 
@@ -40,8 +40,10 @@ m) Um ex-praticante desportivo de alto rendimento, a designar pelo membro do Gov
 
 n) Um representante designado pelos órgãos de governo próprio de cada Região Autónoma.
 
-3 - O CNAD reúne ordinariamente uma vez por mês e, extraordinariamente, sempre que for convocado pelo presidente, por sua iniciativa ou a solicitação de um terço dos seus membros.
+3 - O CNAD reúne, ordinariamente, uma vez em cada três meses e, extraordinariamente, sempre que for convocado pelo presidente, por sua iniciativa ou a solicitação de um terço dos seus membros.
 
 4 - O CNAD pode solicitar o parecer de outros peritos nacionais ou internacionais, sempre que o julgue necessário.
 
 5 - O mandato dos membros do CNAD tem a duração de três anos, renovável por iguais períodos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2015 - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/lei/93-2015-70007180), em vigor a partir de 2015-08-18

@@ -8,6 +8,8 @@
 
 4 - Caso o praticante desportivo ou outra pessoa, quando confrontado com a prova da violação de uma norma, admitir tal infração, pode iniciar o período sancionatório na data da recolha da amostra ou da violação da norma, desde que metade do período sancionatório daí resultante seja cumprido a partir da data da imposição da pena.
 
-5 - Ao praticante desportivo é concedido um crédito equivalente ao período de suspensão provisória relativamente à sanção efetivamente deliberada, caso este respeite e reconheça tal inibição.
+5 - Qualquer período de suspensão cumprido no seguimento de decisão que venha a ser objeto de recurso é deduzido no período total de suspensão que venha, a final, a ser aplicado.
 
-6 - O praticante desportivo não pode beneficiar de qualquer redução do seu período de suspensão pelo facto de, em data anterior à sua suspensão provisória, ter decidido não competir ou ter sido suspenso pela sua equipa.
+6 - O praticante desportivo não pode beneficiar de qualquer redução do seu período de suspensão pelo facto de, em data anterior à sua suspensão preventiva, ter decidido não competir ou ter sido suspenso pela sua equipa.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2015 - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/lei/93-2015-70007180), em vigor a partir de 2015-08-18

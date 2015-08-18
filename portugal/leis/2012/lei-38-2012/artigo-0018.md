@@ -32,6 +32,10 @@ n) Prestar os serviços solicitados por outras entidades, nacionais ou estrangei
 
 o) Acompanhar a participação técnica nacional nas diferentes instâncias internacionais com responsabilidade na luta contra a dopagem no desporto;
 
-p) Avaliar os riscos de novas substâncias e métodos, ouvido o CNAD.
+p) Avaliar os riscos de novas substâncias e métodos, ouvido o CNAD e a CAUT;
 
-2 - A investigação a que se refere a alínea l) do número anterior deve respeitar os princípios de ética internacionalmente reconhecidos, evitar a administração de substâncias e métodos dopantes aos praticantes desportivos e ser apenas realizada se existirem garantias de que não haja uma utilização abusiva dos resultados para efeitos de dopagem.
+q) Estudar e definir as matérias e os conteúdos programáticos relativos à formação sobre a dopagem, nomeadamente no que respeita à formação de praticantes desportivos, pessoal de apoio, dirigentes e treinadores.
+
+2 - A investigação referida na alínea j) do número anterior deve respeitar os princípios de ética internacionalmente reconhecidos, evitar a administração de substâncias e métodos dopantes aos praticantes desportivos e ser apenas realizada se existirem garantias de que não haja uma utilização abusiva dos resultados para efeitos de dopagem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2015 - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/lei/93-2015-70007180), em vigor a partir de 2015-08-18

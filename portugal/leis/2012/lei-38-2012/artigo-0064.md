@@ -1,9 +1,23 @@
 ###### Artigo 64.º — Sanções ao pessoal de apoio do praticante desportivo
 
-1 - Ao pessoal de apoio do praticante desportivo que violar uma norma antidopagem descrita nas alíneas e) e i) do n.º 2 do artigo 3.º é aplicada a sanção de suspensão da atividade desportiva por um período de dois anos, para a primeira infração.
+1 - Ao pessoal de apoio do praticante desportivo que violar as normas antidopagem previstas nas alíneas e), i), e j) do n.º 2 do artigo 3.º é aplicada a seguinte sanção de suspensão da atividade desportiva, tratando-se de primeira infração:
 
-2 - Para o pessoal de apoio do praticante desportivo que for profissional de saúde, a sanção descrita no número anterior é agravada, nos seus limites mínimo e máximo, para o dobro.
+a) 4 anos, se a conduta for praticada a título doloso;
 
-3 - Ao pessoal de apoio do praticante desportivo que violar o período de suspensão preventiva ou efetiva, será iniciada a contagem do período de suspensão inicialmente imposto, desde a data da violação do período de suspensão.
+b) 2 anos, se a conduta for praticada a título de negligência.
 
-4 - Ao pessoal de apoio do praticante desportivo que praticar os ilícitos criminais previstos nos artigos 44.º, 45.º e 46.º é aplicada a sanção de suspensão da atividade desportiva pelo período de 4 a 25 anos, para a primeira infração.
+2 - Ao pessoal de apoio do praticante desportivo que violar a norma antidopagem prevista na alínea k) do n.º 2 do artigo 3.º é aplicada a seguinte sanção de suspensão da atividade desportiva, tratando-se de primeira infração:
+
+a) 2 anos, se a conduta for praticada a título doloso;
+
+b) 1 ano, se a conduta for praticada a título de negligência.
+
+3 - Para o pessoal de apoio do praticante desportivo que for profissional de saúde, as sanções descritas nos números anteriores são agravadas, nos seus limites mínimo e máximo, para o dobro.
+
+4 - O disposto no n.º 1, relativamente à violação da norma antidopagem prevista na alínea i) do n.º 2 do artigo 3.º, aplica-se às substâncias específicas, cabendo à ADoP a demonstração da conduta dolosa do pessoal de apoio do praticante desportivo.
+
+5 - Ao pessoal de apoio do praticante desportivo que violar o período de suspensão preventiva ou efetiva, será iniciada a contagem do período de suspensão inicialmente imposto, desde a data da violação do período de suspensão.
+
+6 - Ao pessoal de apoio do praticante desportivo que praticar os ilícitos criminais previstos nos artigos 44.º, 45.º e 46.º é aplicada a sanção de suspensão da atividade desportiva pelo período de 4 a 25 anos, para a primeira infração.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2015 - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/lei/93-2015-70007180), em vigor a partir de 2015-08-18

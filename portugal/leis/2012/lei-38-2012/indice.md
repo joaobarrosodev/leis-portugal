@@ -24,7 +24,7 @@
 
 [Artigo 10.º — Tratamento médico dos praticantes desportivos](artigo-0010.md)
 
-[Artigo 11.º — Revisão e recurso das decisões da Comissão de Autorização e Utilização Terapêutica](artigo-0011.md)
+[Artigo 11.º — Autorização de utilização terapêutica](artigo-0011.md)
 
 [Artigo 12.º — Regulamentos federativos antidopagem](artigo-0012.md)
 
@@ -76,7 +76,7 @@
 
 [Artigo 34.º — Responsabilidade da recolha e do transporte das amostras e dos procedimentos analíticos](artigo-0034.md)
 
-[Artigo 35.º — Notificação e análise da amostra B](artigo-0035.md)
+[Artigo 35.º — Análise e notificação](artigo-0035.md)
 
 [Artigo 36.º — Exames complementares](artigo-0036.md)
 
@@ -96,7 +96,11 @@
 
 [Artigo 41.º — Acesso e retificação](artigo-0041.md)
 
-[Artigo 42.º — Autorização para a cessão de dados](artigo-0042.md)
+[Artigo 42.º — Limites ao tratamento de dados pessoais](artigo-0042.md)
+
+[Artigo 42.º-A — Criação do perfil dos praticantes desportivos e do seu pessoal de apoio](artigo-0042-a.md)
+
+[Artigo 42.º-B — Notificação aos praticantes desportivos e pessoal de apoio](artigo-0042-b.md)
 
 ### Capítulo V — Regime sancionatório
 
@@ -144,7 +148,7 @@
 
 [Artigo 60.º — Impugnação de sanções disciplinares](artigo-0060.md)
 
-[Artigo 61.º — Presença ou uso de substâncias ou métodos proibidos](artigo-0061.md)
+[Artigo 61.º — Presença, uso ou posse de substâncias ou métodos proibidos](artigo-0061.md)
 
 [Artigo 62.º — Substâncias específicas](artigo-0062.md)
 
@@ -191,5 +195,7 @@
 [Artigo 81.º — Regulamentação](artigo-0081.md)
 
 [Artigo 82.º — Norma revogatória](artigo-0082.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — TABELA](anexo/anexo.md)

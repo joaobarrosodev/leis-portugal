@@ -1,13 +1,21 @@
 ###### Artigo 30.º — Programas pedagógicos
 
-Os programas a que se refere a alínea g) do n.º 1 do artigo 18.º devem fornecer informação atualizada e correta sobre as seguintes matérias:
+Os programas referidos na alínea g) do n.º 1 do artigo 18.º devem fornecer informação atualizada e correta, nomeadamente sobre as seguintes matérias:
 
-a) Substâncias e métodos que integram a lista de substâncias e métodos proibidos;
+a) Autorizações de utilização terapêutica;
 
-b) Consequências da dopagem na saúde;
+b) Consequências da dopagem ao nível da ética e da saúde;
 
-c) Procedimentos de controlo de dopagem;
+c) Direitos e responsabilidades dos praticantes desportivos e do pessoal de apoio, no âmbito da luta contra a dopagem;
 
-d) Suplementos nutricionais;
+d)  Procedimentos de controlo de dopagem;
 
 e) Direitos e responsabilidades dos praticantes desportivos e do pessoal de apoio no âmbito da luta contra a dopagem.
+
+f)  Substâncias e métodos que integram a lista de substâncias e métodos proibidos;
+
+g) Suplementos nutricionais;
+
+h) Violações de normas antidopagem e respetivas sanções.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2015 - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/lei/93-2015-70007180), em vigor a partir de 2015-08-18
