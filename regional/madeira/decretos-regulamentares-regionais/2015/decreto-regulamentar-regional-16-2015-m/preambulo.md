@@ -1,0 +1,23 @@
+Decreto Regulamentar Regional n.º 16/2015/M
+
+Aprova a Orgânica da Secretaria Regional da Saúde
+
+A criação da Secretaria Regional da Saúde, no quadro da composição do XII Governo Regional operada pelo Decreto Regulamentar Regional n.º 2/2015/M, de 12 de maio, avulta da necessidade de acautelar e acentuar a importância e a especificidade estruturante de que se reveste a política de saúde, dirigida à tutela de um bem essencial para a vida dos cidadãos, no âmbito de um novo ciclo da política social do Governo Regional da Madeira.
+
+É intenção do Governo Regional dotar a Secretaria Regional da Saúde, de uma estrutura organizacional compatível com a sustentabilidade do Sistema Regional de Saúde e adequada ao contexto atual de restrição orçamental e parcimónia de recursos. Esta estrutura permitirá uma maior racionalização e coordenação de meios, equipamentos e recursos, com vista a uma gestão eficaz e eficiente da prestação dos cuidados de saúde, nos diversos níveis de intervenção, promovendo-se um maior investimento na Medicina Preventiva nomeadamente nos Cuidados de Saúde Primários, enquanto porta de acesso ao Serviço Público de Saúde em ordem a uma adequada tutela dos interesses e direitos dos cidadãos.
+
+A par da conceção e definição das políticas de saúde, superiormente determinadas pela tutela, é imperioso que se distingam coerentemente os vários planos de intervenção organizacional, designadamente ao nível do planeamento e regulação, da gestão global e controlo do sistema e do plano da prestação dos cuidados de saúde. Ficam assim claramente definidas as três dimensões, uma estrutura reguladora, a Direção Regional de Saúde, outra gestora, a Administração Regional do Sistema de Saúde, e uma prestadora, o Serviço de Saúde da Região Autónoma da Madeira, E.P.E., adiante designada abreviadamente SESARAM, E.P.E..
+
+Neste contexto, será extinto, sendo objeto de fusão, o Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, dando lugar, através de diplomas próprios, à Administração Regional do Sistema de Saúde, IP-RAM e à Direção Regional de Saúde, entidades que integrarão as respetivas atribuições.
+
+A Direção Regional de Saúde terá por missão regulamentar, orientar e coordenar as atividades de promoção da saúde e prevenção da doença, definir as condições técnicas para a adequada prestação de cuidados de saúde, planear e programar a política regional para a qualidade no sistema de saúde, bem como assegurar a elaboração e acompanhar e monitorizar a execução do Plano Regional de Saúde e das relações nacionais e internacionais da SRS. Esta estrutura deverá manter uma regular proximidade com a Direção-Geral de Saúde.
+
+A função gestora do Sistema de Saúde será garantida pela Administração Regional do Sistema de Saúde, IP-RAM, enquanto Instituto Público, que terá por missão assegurar a gestão dos recursos financeiros e humanos da Secretaria Regional da Saúde e dos serviços públicos de saúde bem como todo o processo de contratualização pública, privada e social. No âmbito da contratualização este Instituto procederá à sua monitorização e respetivo controle.
+
+Quanto à função de prestação dos cuidados de saúde no âmbito do setor público, cabe ao Serviço de Saúde da Região Autónoma da Madeira, E.P.E..
+
+Mantém-se a tutela da Secretaria Regional da Saúde sobre as toxicodependências, quer ao nível da prevenção, da dissuasão e do tratamento.
+
+Atendendo à necessidade de proceder à adequação das novas exigências na área de execução orçamental e na sequência das recomendações da Secção Regional da Madeira do Tribunal de Contas, prevê-se, na dotação dos cargos de direção intermédia de 1.º grau do Gabinete e dos serviços dependentes, a existência de um lugar que se destina a garantir a criação da Unidade de Gestão no âmbito da Secretaria Regional da Saúde, nos termos do n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 16/2012/M, de 4 de julho.
+
+Assim, nos termos da alínea d) do n.º 1 do artigo 227.º e do n.º 6 do artigo 231.º da Constituição da República Portuguesa, das alíneas c) e d) do artigo 69.º e do n.º 1 do artigo 70.º do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela Lei n.º 13/91, de 5 de junho, e revisto pelas Leis n.os 130/99, de 21 de agosto e 12/2000, de 21 de junho, do n.º 1 do artigo 21.º e artigo 24.º do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, alterado pelo Decreto Legislativo Regional n.º 24/2012/M, de 30 de agosto e republicada em Anexo ao Decreto Legislativo Regional n.º 2/2013/M, de 2 de janeiro, e o Decreto Regulamentar Regional n.º 2/2015/M, de 12 de maio, o Governo Regional da Madeira decreta o seguinte:
