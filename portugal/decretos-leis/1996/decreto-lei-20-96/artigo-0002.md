@@ -1,3 +1,5 @@
 ###### Artigo 2.º
 
-O seguro de colheitas constitui um incentivo ao investimento agrícola e contribui para garantir a estabilidade dos rendimentos dos agricultores, servindo também como instrumento de política agrícola capaz de conduzir a um adequado ordenamento cultural.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 162/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2015-70014794), publicado em 2015-08-14.

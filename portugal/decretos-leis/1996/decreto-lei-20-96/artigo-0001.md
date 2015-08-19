@@ -1,9 +1,5 @@
 ###### Artigo 1.º
 
-Pelo presente diploma é instituído no território do continente o Sistema Integrado de Protecção contra as Aleatoriedades Climáticas, adiante designado por SIPAC, constituído por três componentes:
+(Revogado.)
 
-a) Seguro de colheitas;
-
-b) Fundo de calamidades;
-
-c) Compensação de sinistralidade.
+> Revogado pelo/a [Decreto-Lei n.º 162/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2015-70014794), publicado em 2015-08-14.

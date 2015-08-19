@@ -1,3 +1,5 @@
 ###### Artigo 21.º
 
-São revogados os Decretos-Leis n.os 283/90, 253/91 e 326/95, de 18 de Setembro, 18 de Julho e 5 de Dezembro, respectivamente.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 162/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2015-70014794), publicado em 2015-08-14.

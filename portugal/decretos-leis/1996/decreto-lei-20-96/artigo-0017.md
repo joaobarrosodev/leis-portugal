@@ -1,3 +1,5 @@
 ###### Artigo 17.º
 
-A comissão consultiva considera-se constituída logo que o seu presidente seja designado pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, devendo aquele notificar de imediato as restantes entidades com assento neste órgão para, no prazo de cinco dias, indicarem os seus representantes.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 162/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2015-70014794), publicado em 2015-08-14.

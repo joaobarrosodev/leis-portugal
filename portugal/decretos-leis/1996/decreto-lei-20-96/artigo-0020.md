@@ -1,3 +1,5 @@
 ###### Artigo 20.º
 
-Os direitos e obrigações do FCSC - Fundo de Compensação de Colheitas são assegurados, até à sua liquidação, nos termos a definir por portaria conjunta dos Ministros das Finanças e da Agricultura, do Desenvolvimento Rural e das Pescas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 162/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2015-70014794), publicado em 2015-08-14.

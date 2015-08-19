@@ -1,3 +1,5 @@
 ###### Artigo 3.º
 
-O seguro de colheitas é voluntário, assegurando ao agricultor uma indemnização calculada sobre o montante dos prejuízos verificados nas culturas que tenham origem em qualquer dos riscos abrangidos pela respectiva apólice.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 162/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2015-70014794), publicado em 2015-08-14.

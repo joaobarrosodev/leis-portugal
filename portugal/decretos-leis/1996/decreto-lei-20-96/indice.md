@@ -59,5 +59,3 @@
 [Artigo 21.º](artigo-0021.md)
 
 [Artigo 22.º](artigo-0022.md)
-
-[Assinatura](assinatura.md)
