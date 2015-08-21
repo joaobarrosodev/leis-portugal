@@ -13,3 +13,5 @@ d) Conceber, atualizar e aplicar um sistema de indicadores económico-financeiro
 e) Proceder à preparação, acompanhamento e avaliação dos contratos-programa anuais e plurianuais com as escolas e dos respetivos agrupamentos;
 
 f) Facultar às escolas apoio técnico-administrativo na área financeira, no sentido de facilitar a gestão por parte dos respetivos órgãos diretivos.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 255/2015 - Diário da República n.º 162/2015, Série I de 2015-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/255-2015-70054438), em vigor a partir de 2015-08-21

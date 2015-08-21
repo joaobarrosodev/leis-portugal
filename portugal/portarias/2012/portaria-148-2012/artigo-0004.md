@@ -13,3 +13,5 @@ d) Garantir a atualização dos instrumentos de planeamento financeiro, através
 e) Conceber indicadores financeiros destinados a apoiar o planeamento e a gestão dos sistemas de educação e de ciência e tecnologia;
 
 f) Promover e gerir programas setoriais transversais, integrando o respetivo planeamento orçamental.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 255/2015 - Diário da República n.º 162/2015, Série I de 2015-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/255-2015-70054438), em vigor a partir de 2015-08-21
