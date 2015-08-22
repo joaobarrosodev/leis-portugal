@@ -40,4 +40,6 @@ V
 
 Sede e delegações
 
-O Centro tem a sua sede no Monte de Caparica, concelho de Almada, e pode criar as delegações que se mostrarem comprovadamente necessárias, prevendo-se, desde já, a criação de uma delegação na cidade de Lisboa.
+O Centro tem a sua sede em Lisboa e pode criar as delegações que se mostrarem comprovadamente necessárias.
+
+> Alterado pelo/a [Portaria n.º 258/2015](https://diariodarepublica.pt/dr/detalhe/portaria/258-2015-70064735), publicado em 2015-08-21.
