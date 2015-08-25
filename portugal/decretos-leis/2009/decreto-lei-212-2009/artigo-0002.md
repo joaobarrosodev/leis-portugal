@@ -1,7 +1,11 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - O presente decreto-lei aplica-se aos técnicos que venham a prestar funções no âmbito das AEC desenvolvidas por parte dos municípios, nos termos da alínea c) do n.º 1 do artigo 2.º do Decreto-Lei n.º 144/2008, de 28 de Julho, ainda que os mesmos não tenham celebrado contratos de execução mas assegurem o exercício daquelas actividades.
+1 - O presente decreto-lei aplica-se aos municípios e aos agrupamentos de escolas da rede pública quando estes selecionem, recrutem e contratem os técnicos que venham a prestar funções no âmbito das AEC.
 
-2 - O presente decreto-lei aplica-se, ainda, nos agrupamentos de escolas da rede pública em que as AEC não sejam desenvolvidas nem asseguradas por parte dos municípios.
+2 - [Revogado].
 
-3 - Nos casos previstos no número anterior, as competências municipais a que se refere o presente decreto-lei são exercidas pelo director do agrupamento de escolas.
+3 - O disposto no presente decreto-lei não prejudica a possibilidade de os municípios contratualizarem parcerias com outras entidades para assegurar o desenvolvimento e concretização das AEC.
+
+4 - Nos casos previstos no n.º 1, as competências municipais a que se refere o presente decreto-lei são exercidas pelo diretor do agrupamento de escolas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 169/2015 - Diário da República n.º 164/2015, Série I de 2015-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2015-70086392), em vigor a partir de 2015-08-25
