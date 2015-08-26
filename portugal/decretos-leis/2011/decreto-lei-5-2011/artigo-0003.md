@@ -6,10 +6,28 @@
 
 a) Estejam em funcionamento no momento de entrada em vigor do presente decreto-lei;
 
-b) Entrem em exploração até 31 de dezembro de 2016; ou
+b) Entrem em exploração até 31 de dezembro de 2018; ou
 
-c) Entrem em exploração até 31 de dezembro de 2017, quando o estabelecimento da central dependa de prévia avaliação de impacte ambiental ou avaliação de incidências ambientais, nos termos da legislação aplicável.
+c) Entrem em exploração até 31 de dezembro de 2019, quando o estabelecimento da central dependa de prévia avaliação de impacte ambiental ou avaliação de incidências ambientais, nos termos da legislação aplicável.
 
 3 - Às centrais dedicadas de biomassa referidas na alínea a) do número anterior o coeficiente previsto no n.º 1 aplica-se a partir de 1 de Janeiro de 2013.
+
+4 - Sem prejuízo do disposto no n.º 2, apenas beneficiam do incentivo previsto no n.º 1 as centrais cujo processo de construção se inicie até 30 de junho de 2016 ou até 30 de junho de 2017 quando o estabelecimento da central dependa de prévia avaliação de impacte ambiental ou avaliação de incidências ambientais, nos termos da legislação aplicável.
+
+5 - Para efeitos do disposto no número anterior, considera-se que o processo de construção das centrais teve início quando se verifique de forma cumulativa os seguintes aspetos:
+
+a) Contrato de construção da central devidamente assinado;
+
+b) Contrato de aquisição dos equipamentos da central, designadamente da turbina ou caldeira, devidamente assinado;
+
+c) Contrato de financiamento ou outro contrato que demonstre o compromisso irrevogável por parte de entidades financiadoras em financiar a construção da central, devidamente assinado;
+
+d) Licença de produção válida, tendo sida requerida pelo promotor até 31 de dezembro de 2015, ou até 31 de dezembro de 2016, quando o estabelecimento da central dependa de prévia avaliação de impacte ambiental ou avaliação de incidências ambientais, nos termos da legislação aplicável; e
+
+e) Constituição de caução adicional à ordem da DGEG, no valor de (euro) 5.000 por cada MW de capacidade de injeção constante na licença de produção.
+
+6 - A caução referida na alínea e) do número anterior é devolvida ao requerente, a seu pedido, nos três meses subsequentes à emissão da licença de exploração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 166/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2015-70064732), em vigor a partir de 2015-08-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 179/2012 - Diário da República n.º 150/2012, Série I de 2012-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2012-179030), em vigor a partir de 2012-08-08
