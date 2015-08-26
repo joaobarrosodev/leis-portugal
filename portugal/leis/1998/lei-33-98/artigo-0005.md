@@ -22,4 +22,10 @@ i) Os responsáveis das associações económicas, patronais e sindicais, em nú
 
 j) Um conjunto de cidadãos de reconhecida idoneidade, designados pela assembleia municipal, em número a definir no regulamento de cada conselho, no máximo de 20.
 
+k) Entidades e organizações que intervenham no âmbito da violência doméstica;
+
+l) Os responsáveis, da área do município, por organizações no âmbito da segurança rodoviária.
+
 2 - O conselho é presidido pelo presidente da câmara municipal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 106/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/lei/106-2015-70095692), em vigor a partir de 2015-08-26

@@ -18,6 +18,14 @@ g) O acompanhamento e apoio das acções dirigidas, em particular, à prevençã
 
 h) O levantamento das situações sociais que, pela sua particular vulnerabilidade, se revelem de maior potencialidade criminógena e mais carecidas de apoio à inserção.
 
+i) Os dados relativos a violência doméstica;
+
+j) Os resultados da sinistralidade rodoviária municipal;
+
+k) As propostas de Plano Municipal de Segurança Rodoviária.
+
 2 - Os pareceres referidos no número anterior têm a periodicidade que for definida em regulamento de cada conselho, a aprovar nos termos do artigo 6.º
 
 3 - Os pareceres referidos no n.º 1 são apreciados pela assembleia municipal e pela câmara municipal, com conhecimento das autoridades de segurança com competência no território do município.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 106/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/lei/106-2015-70095692), em vigor a partir de 2015-08-26
