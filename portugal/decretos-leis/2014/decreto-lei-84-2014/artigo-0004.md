@@ -25,3 +25,7 @@ i) Apoiar ações de formação e de investigação e cooperar com instituiçõe
 j) Articular com as estruturas do SNS e com as autoridades de proteção civil as modalidades de resposta às situações de acidente grave ou catástrofe;
 
 k) Promover a cooperação com estabelecimentos de saúde de países terceiros, principalmente no espaço da Comunidade dos Países de Língua Portuguesa.
+
+l) Assegurar o funcionamento da Junta Médica Única, que funciona na dependência direta do diretor do HFAR, destinada à avaliação clínica, à atribuição do grau de incapacidade e ao estabelecimento do nexo de causalidade com o serviço militar, nos processos de combatentes no ultramar, com vista à qualificação de deficiente das Forças Armadas, nos termos previstos no Decreto-Lei n.º 43/76, de 20 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2015-70095696), em vigor a partir de 2015-08-26
