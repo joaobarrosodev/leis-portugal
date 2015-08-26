@@ -20,12 +20,14 @@ ii) Número de exemplares de cada espécie a abater, devendo, no caso da caça m
 
 iii) Número previsto de jornadas de caça e limite de peças a abater por jornada de caça;
 
-g) Após a aprovação do PAE, promover a divulgação das condições de candidatura e de acesso dos caçadores às jornadas de caça, com a antecedência mínima de 10 dias relativamente à data limite de recepção de candidaturas, nos locais de uso e costume e, pelo menos, num jornal de expansão nacional;
+g) Após a aprovação do PAE, promover a divulgação das condições de candidatura e de acesso dos caçadores às jornadas de caça, com a antecedência mínima de 10 dias relativamente à data limite de receção de candidaturas, nos locais de uso e costume das freguesias e dos municípios onde se situam as zonas de caça;
 
 h) Manter actualizada uma contabilidade simplificada, na qual sejam registadas as receitas e despesas efectuadas, e onde se possa apurar o resultado final;
 
 i) Apresentar anualmente, até 15 de Junho, à DGRF os resultados da exploração cinegética e da execução financeira respeitantes à época venatória anterior, em termos a regulamentar por meio portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas;
 
 j) A DGRF deve tratar estatisticamente os resultados da exploração cinegética recebidos das zonas de caça e remeter ao Instituto Nacional de Estatística o quadro de resultados obtidos, nomeadamente o número total de peças abatidas de cada espécie cinegética constante do anexo I do presente diploma, que dele faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), em vigor a partir de 2015-08-26
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

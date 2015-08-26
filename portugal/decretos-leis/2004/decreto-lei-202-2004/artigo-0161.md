@@ -6,4 +6,6 @@
 
 3 - Até à publicação da portaria referida no artigo 73.º, mantém-se em vigor o disposto no artigo 69.º do Decreto-Lei n.º 227-B/2000, de 15 de Setembro, com a redacção que lhe foi conferida pelo Decreto-Lei n.º 338/2001, de 26 de Dezembro.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), em vigor a partir de 2015-08-26
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

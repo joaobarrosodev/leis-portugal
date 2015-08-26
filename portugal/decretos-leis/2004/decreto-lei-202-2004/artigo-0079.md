@@ -10,7 +10,9 @@ a) Cartuchos carregados com múltiplos projécteis de diâmetro superior a 4,5 m
 
 b) Na caça às espécies de caça menor, cartuchos carregados com um projéctil único, vulgarmente designado por bala;
 
-c) Na caça às espécies de caça maior, cartuchos carregados com múltiplos projécteis, vulgarmente designados por chumbos.
+c) Na caça às espécies de caça maior, cartuchos carregados com múltiplos projécteis, vulgarmente designados por chumbos;
+
+d) Cartuchos carregados com múltiplos projéteis de chumbo, nas zonas húmidas identificadas na portaria a que se refere o n.º 2 do artigo 3.º
 
 4 - No exercício da caça com armas de fogo, os caçadores devem recolher os cartuchos vazios após a sua utilização.
 
@@ -19,3 +21,5 @@ c) Na caça às espécies de caça maior, cartuchos carregados com múltiplos pr
 6 - O disposto no número anterior não é aplicável às deslocações entre locais de espera, desde que a distância entre eles não exceda 100 m.
 
 7 - Exceptua-se do disposto na alínea b) do n.º 3 a caça às raposas e saca-rabos, durante as montarias e batidas de caça maior realizadas em terreno ordenado, em que é permitido o uso de bala.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), em vigor a partir de 2015-08-26

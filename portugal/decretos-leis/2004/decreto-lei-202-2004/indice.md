@@ -172,7 +172,7 @@
 
 [Artigo 68.º — Júri de exame](artigo-0068.md)
 
-[Artigo 69.º — Requerimento e emissão de carta de caçador](artigo-0069.md)
+[Artigo 69.º — Emissão de carta de caçador](artigo-0069.md)
 
 [Artigo 70.º — Equivalência de carta de caçador](artigo-0070.md)
 
