@@ -8,12 +8,16 @@
 
 4 - A admissão nas unidades de longa duração e manutenção e nas unidades de dia e de promoção da autonomia é determinada pela equipa coordenadora local, na decorrência de diagnóstico de situação de dependência por elas efectuado.
 
-5 - A admissão nas unidades de cuidados paliativos e nas equipas intra-hospitalares de suporte em cuidados paliativos é determinada por proposta médica.
+5 - [Revogado].
 
 6 - A admissão nas unidades de internamento depende, ainda, da impossibilidade de prestação de cuidados no domicílio e da não justificação de internamento em hospital de agudos.
 
-7 - A admissão nas equipas de suporte em cuidados paliativos é feita sob proposta, preferencialmente, das equipas prestadoras de cuidados continuados integrados dos centros de saúde de abrangência ou das equipas de gestão de altas dos hospitais de referência da zona.
+5 - [Revogado].
 
 8 - A admissão nas equipas prestadoras de cuidados continuados integrados é feita sob proposta dos médicos do centro de saúde correspondente ou das equipas de gestão de altas dos hospitais de referência da zona.
 
 9 - Quando se preveja a necessidade de cuidados de apoio social, a proposta é determinada pelo responsável social da equipa de coordenação local da referida área.
+
+10 - As regras de referenciação na Rede e de admissão nas unidades e equipas são definidas por portaria dos membros do Governo responsáveis pelas áreas da saúde e da segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2015 - Diário da República n.º 145/2015, Série I de 2015-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2015-69879425), em vigor a partir de 2015-08-27

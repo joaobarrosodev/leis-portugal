@@ -22,18 +22,12 @@ b) Unidades de média duração e reabilitação;
 
 c) Unidades de longa duração e manutenção;
 
-d) Unidades de cuidados paliativos.
+d) [Revogada].
 
 3 - Constitui unidade de ambulatório a unidade de dia e de promoção da autonomia.
 
-4 - São equipas hospitalares as:
+4 - São equipas hospitalares as equipas de gestão de altas.
 
-a) Equipas de gestão de altas;
+5 - São equipas domiciliárias as equipas de cuidados continuados integrados.
 
-b) Equipas intra-hospitalares de suporte em cuidados paliativos.
-
-5 - São equipas domiciliárias as:
-
-a) Equipas de cuidados continuados integrados;
-
-b) Equipas comunitárias de suporte em cuidados paliativos.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2015 - Diário da República n.º 145/2015, Série I de 2015-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2015-69879425), em vigor a partir de 2015-08-27

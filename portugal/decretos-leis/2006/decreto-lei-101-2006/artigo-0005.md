@@ -6,4 +6,6 @@ a) A reabilitação, a readaptação e a reintegração social;
 
 b) A provisão e manutenção de conforto e qualidade de vida, mesmo em situações irrecuperáveis.
 
-2 - A prestação de cuidados paliativos centra-se no alívio do sofrimento das pessoas, na provisão de conforto e qualidade de vida e no apoio às famílias, segundo os níveis de diferenciação consignados no Programa Nacional de Cuidados Paliativos, do Plano Nacional de Saúde.
+2 - As unidades da Rede podem coexistir com as unidades de cuidados paliativos previstas na Base XVI da Lei n.º 52/2012, de 5 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2015 - Diário da República n.º 145/2015, Série I de 2015-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2015-69879425), em vigor a partir de 2015-08-27

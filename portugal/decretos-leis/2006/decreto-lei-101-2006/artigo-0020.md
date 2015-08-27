@@ -19,3 +19,5 @@ h) Actividades de manutenção;
 i) Higiene, conforto e alimentação;
 
 j) Convívio e lazer.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 136/2015 - Diário da República n.º 145/2015, Série I de 2015-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2015-69879425), em vigor a partir de 2015-08-27

@@ -5,3 +5,9 @@
 2 - A avaliação integral referida no número anterior é efectuada em articulação com o centro de saúde e a entidade que presta apoio social.
 
 3 - A equipa de cuidados continuados integrados apoia-se nos recursos locais disponíveis, no âmbito de cada centro de saúde, conjugados com os serviços comunitários, nomeadamente as autarquias locais.
+
+4 - As equipas de cuidados continuados integrados são constituídas no âmbito das unidades de cuidados na comunidade, conforme previsto no Decreto-Lei n.º 28/2008, de 22 de fevereiro, alterado e republicado pelo Decreto-Lei n.º 137/2013, de 7 de outubro.
+
+5 - As equipas de cuidados continuados integrados podem integrar as equipas comunitárias de suporte em cuidados paliativos previstas na Base XVIII da Lei n.º 52/2012, de 5 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2015 - Diário da República n.º 145/2015, Série I de 2015-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2015-69879425), em vigor a partir de 2015-08-27

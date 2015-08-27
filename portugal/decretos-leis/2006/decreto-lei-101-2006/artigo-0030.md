@@ -13,3 +13,5 @@ d) A gestão e controlo dos procedimentos de articulação entre os recursos e o
 e) A assessoria e apoio às equipas de cuidados continuados integrados;
 
 f) A assessoria aos familiares e ou cuidadores.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 136/2015 - Diário da República n.º 145/2015, Série I de 2015-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2015-69879425), em vigor a partir de 2015-08-27
