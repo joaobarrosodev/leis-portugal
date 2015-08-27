@@ -1,10 +1,10 @@
 ###### Artigo 6.º — Coordenação e organização
 
-1 - A coordenação das unidades e equipas de cuidados continuados integrados de saúde mental é assegurada a nível nacional, sem prejuízo da coordenação operativa, regional e local nos termos a definir, quanto à constituição e competências das estruturas em causa, pela portaria referida no número seguinte.
+1 - A coordenação das unidades e equipas de cuidados continuados integrados de saúde mental é assegurada a nível nacional e regional pela coordenação a nível nacional, e a nível regional e local, da RNCCI.
 
-2 - A coordenação e organização das unidades e equipas de cuidados continuados integrados de saúde mental obedecem a critérios de complementaridade e ao princípio do respeito da prevalência do interesse da pessoa incapaz e são definidas por portaria dos membros do Governo responsáveis pelas áreas do trabalho, da solidariedade social e da saúde, de acordo com os princípios previstos no artigo 3.º, abrangendo, nomeadamente:
+2 - A organização das unidades e equipas de cuidados continuados integrados de saúde mental obedece a critérios de complementaridade e ao princípio do respeito da prevalência do interesse da pessoa incapaz e é definida por portaria dos membros do Governo responsáveis pelas áreas da saúde e da segurança social, de acordo com os princípios previstos no artigo 3.º, abrangendo, nomeadamente:
 
-a) A coordenação a nível nacional, regional e local e a necessária articulação com os parceiros que colaboram na prestação de cuidados continuados de saúde mental, bem como com outras entidades que considerem pertinentes para o exercício das suas competências;
+a) A necessária articulação com os parceiros que colaboram na prestação de cuidados continuados de saúde mental, bem como com outras entidades que considerem pertinentes para o exercício das suas competências;
 
 b) As especificidades inerentes aos serviços prestados em cada tipologia, assim como os técnicos necessários, nos termos do n.º 4 do artigo 8.º;
 
@@ -16,6 +16,6 @@ e) Os modelos de promoção e gestão da qualidade para aplicação obrigatória
 
 f) O processo periódico de avaliação das unidades e equipas, nos termos do artigo 26.º;
 
-g) A formação inicial e contínua dos recursos humanos das unidades e equipas, nos termos do n.º 1 do artigo 27.º;
+g) A formação inicial e contínua dos recursos humanos das unidades e equipas, nos termos do n.º 1 do artigo 27.º
 
-h) A cooperação e colaboração entre as diversas unidades e equipas de cuidados continuados integrados de saúde mental.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 136/2015 - Diário da República n.º 145/2015, Série I de 2015-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2015-69879425), em vigor a partir de 2015-08-27
