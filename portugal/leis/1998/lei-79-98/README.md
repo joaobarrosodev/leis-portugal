@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-11-24 | Lei n.º 79/98 |
 | 2008-11-01 | Lei n.º 62/2008 |
+| 2015-08-29 | Lei n.º 115/2015 |
