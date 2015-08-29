@@ -19,3 +19,5 @@
 [Artigo 8.º — Registo de interesses](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor e produção de efeitos](artigo-0009.md)
+
+[Assinatura](assinatura.md)
