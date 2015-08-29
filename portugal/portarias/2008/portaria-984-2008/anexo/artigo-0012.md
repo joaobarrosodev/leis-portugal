@@ -8,4 +8,6 @@
 
 3 - Sempre que se verifique a necessidade de apresentação de documentos adicionais para a clarificação do processo entregue, é o requerente para tal notificado, ou, no caso de existirem dúvidas fundadas sobre o conteúdo ou autenticidade de documentos, para que faça prova da sua autenticidade, nos termos legais.
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 263/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/263-2015-70133816), em vigor a partir de 2015-08-29
+
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 8/2010 - Diário da República n.º 3/2010, Série I de 2010-01-06](https://diariodarepublica.pt/dr/detalhe/portaria/8-2010-460175), em vigor a partir de 2010-01-07
