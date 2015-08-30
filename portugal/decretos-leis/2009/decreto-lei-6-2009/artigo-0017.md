@@ -4,7 +4,7 @@
 
 2 - A transferência de responsabilidade referida no número anterior pode ser parcial, quando relativa a alguns dos resíduos, ou total, quando abranja todos os resíduos.
 
-3 - A transferência de responsabilidades de cada produtor para a entidade gestora é objecto de contrato escrito com a duração mínima de dois anos, do qual constam, sob pena de nulidade, obrigatoriamente os seguintes elementos:
+3 - A transferência de responsabilidades de cada produtor para a entidade gestora é objeto de contrato escrito, do qual constam, sob pena de nulidade, obrigatoriamente os seguintes elementos:
 
 a) Características das pilhas e acumuladores abrangidos;
 
@@ -13,3 +13,13 @@ b) Previsão da quantidade de resíduos de pilhas e acumuladores recolhidos anua
 c) Acções de controlo a desenvolver pela entidade gestora, de forma a verificar o cumprimento das condições estipuladas no contrato;
 
 d) Prestações financeiras devidas à entidade gestora e a forma da sua actualização.
+
+e) A possibilidade de rescisão anual por parte do produtor;
+
+f) A possibilidade de denúncia, por qualquer das partes, mediante comunicação escrita à contraparte com a antecedência mínima de três meses em relação ao termo do prazo de vigência;
+
+g) A obrigatoriedade de transmissão de informação periódica por parte do produtor e a responsabilidade deste pela sua qualidade e veracidade, prevendo a necessidade de certificação dos dados transmitidos de forma proporcionada face à dimensão do produtor;
+
+h) A obrigatoriedade de prestação de informação, por parte da entidade gestora, sobre as ações desenvolvidas e os respetivos resultados alcançados, particularmente no que se refere às categorias de pilhas e acumuladores que dizem respeito ao produtor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30

@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
 
@@ -24,7 +24,9 @@
 
 [Artigo 9.º — Recolha de resíduos de pilhas e acumuladores portáteis](artigo-0009.md)
 
-[Artigo 10.º — Recolha de resíduos de baterias e acumuladores industriais e de baterias e acumuladores para veículos automóveis](artigo-0010.md)
+[Artigo 10.º — Recolha de resíduos de baterias e acumuladores industriais e de baterias e acumuladores para veículos automóveis provenientes de utilizadores finais particulares](artigo-0010.md)
+
+[Artigo 10.º-A — Recolha de resíduos de baterias e acumuladores industriais e de baterias e acumuladores para veículos automóveis provenientes de utilizadores finais não particulares](artigo-0010-a.md)
 
 [Artigo 11.º — Requisitos dos sistemas de recolha](artigo-0011.md)
 
@@ -46,9 +48,13 @@
 
 [Artigo 19.º — Financiamento da entidade gestora](artigo-0019.md)
 
+[Artigo 19.º-A — Pequenos produtores](artigo-0019-a.md)
+
 [Artigo 20.º — Licenciamento da entidade gestora](artigo-0020.md)
 
 [Artigo 21.º — Informação e sensibilização dos utilizadores](artigo-0021.md)
+
+[Artigo 21.º-A — Mecanismo de compensação entre entidades gestoras](artigo-0021-a.md)
 
 [Artigo 22.º — Sistema individual](artigo-0022.md)
 
@@ -58,7 +64,7 @@
 
 [Artigo 24.º — Entidade de registo](artigo-0024.md)
 
-[Artigo 25.º — Obrigações da entidade de registo](artigo-0025.md)
+[Artigo 25.º — Entidade responsável pelo registo de produtores](artigo-0025.md)
 
 [Artigo 26.º — Taxas](artigo-0026.md)
 

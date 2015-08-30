@@ -6,6 +6,14 @@ a) Pilhas ou acumuladores, incorporados ou não em aparelhos, que contenham um t
 
 b) Pilhas ou acumuladores portáteis, incluindo os incorporados em aparelhos, com um teor ponderal de cádmio superior a 20 ppm.
 
-2 - O disposto na alínea a) do número anterior não é aplicável às pilhas-botão com um teor ponderal de mercúrio inferior a 20 000 ppm.
+2 - O disposto na alínea a) do número anterior não é aplicável às pilhas-botão com um teor ponderal de mercúrio inferior a 20 000 ppm até 1 de outubro de 2015.
 
-3 - O disposto na alínea b) do n.º 1 não é aplicável às pilhas e acumuladores portáteis utilizados em sistemas de alarme e de emergência, incluindo iluminação de emergência, aparelhos médicos e ferramentas eléctricas sem fios.
+3 - O disposto na alínea b) do n.º 1 não é aplicável:
+
+a) Às pilhas e acumuladores portáteis utilizados em sistemas de alarme e de emergência, incluindo iluminação de emergência e aparelhos médicos;
+
+b) Às pilhas e acumuladores portáteis utilizados em ferramentas elétricas sem fios até 31 de dezembro de 2016.
+
+4 - As pilhas e acumuladores que não satisfaçam os requisitos do presente artigo mas que tenham sido legalmente colocados no mercado antes da data de aplicação das respetivas proibições podem continuar a ser comercializados até ao esgotamento das existências.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30

@@ -30,8 +30,12 @@ n) «Produtor» qualquer pessoa singular ou colectiva que coloque, no âmbito da
 
 o) «Reciclagem» a operação de gestão de resíduos prevista na alínea s) do artigo 3.º do Decreto-Lei n.º 178/2006, de 5 de Setembro;
 
-p) «Resíduo de pilha ou acumulador» uma pilha ou acumulador que constitua um resíduo na acepção da alínea u) do artigo 3.º do Decreto-Lei n.º 178/2006, de 5 de Setembro;
+p) «Resíduos de baterias e acumuladores provenientes de utilizadores finais particulares» resíduos de baterias e acumuladores provenientes do setor doméstico, bem como os provenientes de fontes comerciais, industriais, institucionais e outras que, pela sua natureza e quantidade, sejam semelhantes aos resíduos de baterias e acumuladores provenientes do setor doméstico;
 
-q) «Taxa de recolha» a percentagem mássica obtida através do quociente entre os resíduos de pilhas e acumuladores portáteis recolhidos a nível nacional num dado ano civil e a média das pilhas e acumuladores vendidos nesse ano civil e nos dois anos anteriores aos utilizadores finais directamente pelos produtores ou através de terceiros;
+q) «Resíduo de pilha ou acumulador» uma pilha ou acumulador que constitua um resíduo na acepção da alínea u) do artigo 3.º do Decreto-Lei n.º 178/2006, de 5 de Setembro;
 
-r) «Tratamento» qualquer actividade efectuada depois de os resíduos de pilhas e acumuladores terem sido entregues a uma instalação para fins de triagem, de preparação para a reciclagem ou de preparação para a eliminação.
+r) «Taxa de recolha» a percentagem mássica obtida através do quociente entre os resíduos de pilhas e acumuladores portáteis recolhidos a nível nacional num dado ano civil e a média das pilhas e acumuladores vendidos nesse ano civil e nos dois anos anteriores aos utilizadores finais directamente pelos produtores ou através de terceiros;
+
+s) «Tratamento» qualquer actividade efectuada depois de os resíduos de pilhas e acumuladores terem sido entregues a uma instalação para fins de triagem, de preparação para a reciclagem ou de preparação para a eliminação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30

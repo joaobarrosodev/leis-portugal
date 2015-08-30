@@ -4,8 +4,10 @@
 
 2 - Os fabricantes de aparelhos que contêm pilhas ou acumuladores incorporados devem assegurar que os mesmos são:
 
-a) Concebidos de modo a facilitar a remoção dos resíduos de pilhas ou acumuladores;
+a) Concebidos de modo a facilitar a remoção dos resíduos de pilhas ou acumuladores pelos utilizadores finais ou por profissionais qualificados que sejam independentes do fabricante;
 
-b) Acompanhados de instruções que informem o utilizador final sobre o tipo de pilhas ou acumuladores neles incorporados e sobre a remoção segura dos respectivos resíduos.
+b) Acompanhados de instruções que informem o utilizador final, ou os profissionais qualificados independentes, sobre o tipo de pilhas ou acumuladores neles incorporados e sobre a remoção segura dos respetivos resíduos.
 
 3 - O disposto no número anterior não é aplicável quando, por razões médicas, de segurança, de desempenho do aparelho ou de preservação de dados, seja necessária a continuidade do fornecimento de energia exigindo uma ligação permanente entre o aparelho e a pilha ou acumulador.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30

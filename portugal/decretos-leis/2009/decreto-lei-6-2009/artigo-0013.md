@@ -24,4 +24,8 @@ b) Quando resulte de um plano de gestão de resíduos, aprovado nos termos do De
 
 5 - Compete à Agência Portuguesa do Ambiente (APA) publicitar, no seu sítio na Internet, a avaliação ambiental referida no número anterior, bem como notificar a Comissão das medidas adoptadas nos termos do Decreto-Lei n.º 58/2000, de 18 de Abril, relativas aos procedimentos de informação no domínio das normas e regulamentação técnicas e às regras relativas aos serviços da sociedade de informação.
 
+6 - Os operadores de reciclagem devem calcular o rendimento dos seus processos de acordo com o método definido no Regulamento (UE) n.º 493/2012, da Comissão, de 11 de junho de 2012, e enviar à Agência Portuguesa do Ambiente, I. P. (APA, I. P.), o respetivo relatório nos prazos e com o conteúdo aí previstos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30
+
 > Retificado pelo/a [Declaração de Rectificação n.º 18-A/2009 - Diário da República n.º 46/2009, 1º Suplemento, Série I de 2009-03-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2009-344411), produz efeitos a partir de 2009-01-07

@@ -2,7 +2,7 @@
 
 1 - Constitui contra-ordenação ambiental muito grave, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, a prática dos seguintes actos:
 
-a) A colocação no mercado de pilhas ou acumuladores em violação do disposto nas alíneas a) ou b) do artigo 7.º;
+a) A colocação no mercado de pilhas ou acumuladores em violação do disposto nas alíneas a) ou b) do n.º 1 do artigo 7.º;
 
 b) Não cumprimento pelos produtores da obrigação de assegurar o tratamento, reciclagem e ou eliminação dos resíduos de pilhas e acumuladores recolhidos nos termos do n.º 1 do artigo 13.º;
 
@@ -22,7 +22,7 @@ a) Não cumprimento, pelos fabricantes de aparelhos que contenham pilhas ou acum
 
 b) Não cumprimento, por parte dos produtores de pilhas e acumuladores portáteis, ou por parte da entidade gestora do sistema integrado no caso de transferência de responsabilidade, das taxas de recolha fixadas no n.º 1 do artigo 8.º;
 
-c) Não cumprimento, por parte dos utilizadores finais, da obrigação de proceder à entrega de resíduos de pilhas ou acumuladores nos pontos de recolha selectiva destinados para o efeito, nos termos do n.º 1 do artigo 9.º e do n.º 1 do artigo 10.º;
+c) Não cumprimento, por parte dos utilizadores finais, da obrigação de proceder à entrega de resíduos de pilhas ou acumuladores nos pontos de recolha seletiva destinados para o efeito, nos termos do n.º 1 do artigo 9.º, do n.º 1 do artigo 10.º e do n.º 1 do artigo 10.º-A;
 
 d) Não cumprimento, por parte dos produtores, do dever de assegurar a instalação de pontos de recolha selectiva de pilhas e acumuladores portáteis e suportar os demais custos decorrentes da recolha selectiva, nos termos do n.º 2 do artigo 9.º;
 
@@ -30,11 +30,11 @@ e) Não cumprimento, por parte dos distribuidores de pilhas e acumuladores port�
 
 f) Não cumprimento, por parte dos distribuidores de pilhas e acumuladores portáteis, do dever de dispor de recipientes específicos para recolha selectiva, nos termos do n.º 5 do artigo 9.º;
 
-g) Não cumprimento, por parte dos produtores ou distribuidores de baterias e acumuladores industriais, da obrigação de aceitar a devolução dos respectivos resíduos, nos termos do n.º 2 do artigo 10.º;
+g) Não cumprimento, por parte dos distribuidores de baterias e acumuladores industriais e de baterias e acumuladores para veículos automóveis, da obrigação de aceitar a devolução dos respetivos resíduos, nos termos do n.º 2 do artigo 10.º;
 
-h) Não cumprimento, por parte dos produtores de baterias e acumuladores para veículos automóveis, do dever de assegurar a existência de pontos de recolha selectiva dos respectivos resíduos e suportar os inerentes custos de instalação e funcionamento, nos termos do n.º 3 do artigo 10.º;
+h) Não cumprimento, por parte dos produtores de baterias e acumuladores industriais e de baterias e acumuladores para veículos automóveis, do dever de assegurar a existência de pontos de recolha seletiva dos respetivos resíduos e suportar os inerentes custos de instalação e funcionamento, nos termos do n.º 3 do artigo 10.º e do n.º 2 do artigo 10.º-A;
 
-i) Não cumprimento da obrigação de acondicionamento dos resíduos de baterias e acumuladores nas condições previstas no n.º 5 do artigo 10.º;
+i) Não cumprimento da obrigação de acondicionamento dos resíduos de baterias e acumuladores nas condições previstas no n.º 5 do artigo 10.º e no n.º 3 do artigo 10.º-A;
 
 j) Não cumprimento, por parte dos produtores de pilhas, acumuladores ou baterias de pilhas, da obrigação de proceder à respectiva rotulagem nos termos do n.º 1 do artigo 12.º;
 
@@ -56,16 +56,20 @@ s) Não cumprimento, por parte da entidade gestora, das obrigações relativas �
 
 t) A adopção de um sistema individual de gestão de resíduos de pilhas e acumuladores, por parte dos produtores, sem a obtenção da autorização da APA prevista no n.º 2 do artigo 22.º;
 
-u) Não constituição, por parte dos produtores ou das entidades gestoras do sistema integrado de gestão de resíduos de pilhas e acumuladores, de uma entidade responsável pela organização e registo de produtores, nos termos do n.º 1 do artigo 23.º;
+u) [Revogada];
 
-v) Não cumprimento, por parte dos produtores, da obrigação de registo inicial ou periódico ou de comunicar correctamente as informações nos termos do n.º 2 do artigo 23.º;
+v) Não cumprimento, por parte dos produtores, da obrigação de registo inicial ou periódico ou de comunicar corretamente as informações, nos termos previstos no artigo 23.º;
 
-x) Violação, por parte da entidade de registo, da obrigação de reinvestir ou utilizar na sua actividade ou actividades conexas os resultados contabilísticos da sua actividade, nos termos do n.º 2 do artigo 24.º;
+x) [Revogada];
 
-z) Violação, por parte da entidade de registo, da proibição de distribuição de resultados, nos termos do n.º 2 do artigo 24.º;
+z) [Revogada];
 
-aa) Não cumprimento, por parte da entidade de registo, das obrigações previstas no artigo 25.º
+aa) [Revogada].
 
 3 - Pode ser objecto de publicidade, nos termos do artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, a condenação pela prática de contra-ordenações muito graves previstas no n.º 1 do presente artigo, bem como pela prática das infracções graves previstas no n.º 2, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstractamente aplicável.
+
+> Nota: [Artigo 5.º, Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699) A revogação das alíneas x), z) e aa) do n.º 2 do presente artigo só produz efeitos a partir da entrada em funcionamento do registo de produtores, nos termos do disposto no artigo 45.º do Decreto-Lei n.º 178/2006, de 5 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 266/2009 - Diário da República n.º 189/2009, Série I de 2009-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-2009-490706), em vigor a partir de 2009-10-04
