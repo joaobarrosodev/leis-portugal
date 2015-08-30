@@ -12,6 +12,8 @@
 
 [Artigo 4.º — Identificação das explorações e centros de agrupamento](artigo-0004.md)
 
+[Artigo 4.º-A — Constituição e atribuição de marca de exploração](artigo-0004-a.md)
+
 [Artigo 5.º — Obrigações dos detentores](artigo-0005.md)
 
 [Artigo 6.º — Proibição de abate de animais na exploração](artigo-0006.md)
@@ -22,7 +24,9 @@
 
 [Artigo 9.º — Financiamento do sistema](artigo-0009.md)
 
-### Capítulo II — Centros de agrupamento, comerciantes e transportadores
+### Capítulo II — Comerciantes e transportadores
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 174/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2015-70095700), em vigor a partir de 2015-08-30
 
 [Artigo 10.º — Centros de agrupamento](artigo-0010.md)
 

@@ -8,7 +8,7 @@
 
 a) As vacas aleitantes sejam mantidas em explorações em regime extensivo ou de ar livre;
 
-b) A área na qual os animais são mantidos apresentem deficiências naturais significativas susceptíveis de reduzir as possibilidades de maneio;
+b) A área na qual os animais são mantidos apresente deficiências naturais significativas suscetíveis de reduzir as possibilidades de maneio;
 
 c) Os animais terem reduzido contacto com seres humanos ou apresentarem comportamentos agressivos;
 
@@ -16,6 +16,8 @@ d) Poder ser claramente associado à mãe e ao número que lhe tenha sido atribu
 
 4 - As marcas auriculares devem ser atribuídas à exploração, distribuídas e aplicadas nos animais da forma determinada pela autoridade competente.
 
-5 - Na identificação de touros da raça brava de lide, inscritos no respectivo livro genealógico, destinados a certames culturais ou desportivos, com excepção de feiras e exposições, pode ser utilizado, em vez de marca auricular, o sistema de identificação previsto no Regulamento (CE) n.º <a href="eurlex.asp?ano=1999&id=399R2680" title="Link para Regulamento da Comunidade Europeia">2680/1999</a>, da Comissão, de 17 de Dezembro.
+5 - Na identificação de touros da raça brava de lide, inscritos no respetivo livro genealógico, destinados a certames culturais ou desportivos, com exceção de feiras e exposições, pode ser utilizado, em vez de marca auricular, o sistema de identificação previsto no Regulamento (CE) n.º 2680/1999, da Comissão, de 17 de dezembro.
 
-6 - Para efeitos do disposto no n.º 3, a DGV pode estabelecer critérios específicos que visem, nomeadamente, a restrições de autorizações de aplicação do regime nele previsto a determinadas regiões geográficas ou raças, devendo ainda assegurar a realização de um controlo anual a cada exploração que dele tenha sido beneficiária.
+6 - Para efeitos do disposto no n.º 3, a DGAV pode estabelecer critérios específicos que visem, nomeadamente, a restrições de autorizações de aplicação do regime nele previsto a determinadas regiões geográficas ou raças, devendo ainda assegurar a realização de um controlo anual a cada exploração que dele tenha sido beneficiária.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 174/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2015-70095700), em vigor a partir de 2015-08-30
