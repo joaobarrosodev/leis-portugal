@@ -14,4 +14,8 @@ c) Informar o técnico de reinserção social sobre alterações de residência 
 
 d) Obter autorização prévia do magistrado responsável pela execução para se deslocar ao estrangeiro.
 
+4 - Nos casos previstos no n.º 4 do artigo anterior, o regime de prova deve visar em particular a prevenção da reincidência, devendo para o efeito incluir sempre o acompanhamento técnico do condenado que se mostre necessário, designadamente através da frequência de programas de reabilitação para agressores sexuais de crianças e jovens.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 103/2015 - Diário da República n.º 164/2015, Série I de 2015-08-24](https://diariodarepublica.pt/dr/detalhe/lei/103-2015-70086390), em vigor a partir de 2015-09-23
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

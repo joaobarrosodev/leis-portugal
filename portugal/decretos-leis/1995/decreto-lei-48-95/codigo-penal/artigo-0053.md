@@ -6,4 +6,8 @@
 
 3 - O regime de prova é ordenado sempre que o condenado não tiver ainda completado, ao tempo do crime, 21 anos de idade ou quando a pena de prisão cuja execução for suspensa tiver sido aplicada em medida superior a três anos.
 
+4 - O regime de prova é também sempre ordenado quando o agente seja condenado pela prática de crime previsto nos artigos 163.º a 176.º-A, cuja vítima seja menor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 103/2015 - Diário da República n.º 164/2015, Série I de 2015-08-24](https://diariodarepublica.pt/dr/detalhe/lei/103-2015-70086390), em vigor a partir de 2007-09-23
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

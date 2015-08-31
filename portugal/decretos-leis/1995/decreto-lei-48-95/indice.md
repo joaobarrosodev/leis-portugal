@@ -208,6 +208,10 @@
 
 [Artigo 69.º-A — Declaração de indignidade sucessória](codigo-penal/artigo-0069-a.md)
 
+[Artigo 69.º-B — Proibição do exercício de funções por crimes contra a autodeterminação sexual e a liberdade sexual](codigo-penal/artigo-0069-b.md)
+
+[Artigo 69.º-C — Proibição de confiança de menores e inibição de responsabilidades parentais](codigo-penal/artigo-0069-c.md)
+
 ### Capítulo IV — Escolha e medida da pena
 
 #### Secção I — Regras gerais
@@ -523,6 +527,8 @@
 [Artigo 175.º — Lenocínio de menores](codigo-penal/artigo-0175.md)
 
 [Artigo 176.º — Pornografia de menores](codigo-penal/artigo-0176.md)
+
+[Artigo 176.º-A — Aliciamento de menores para fins sexuais](codigo-penal/artigo-0176-a.md)
 
 [Artigo 177.º — Agravação](codigo-penal/artigo-0177.md)
 
@@ -1073,5 +1079,7 @@
 [Artigo 387.º — Maus tratos a animais de companhia](codigo-penal/artigo-0387.md)
 
 [Artigo 388.º — Abandono de animais de companhia.](codigo-penal/artigo-0388.md)
+
+[Artigo 388.º-A — Penas acessórias](codigo-penal/artigo-0388-a.md)
 
 [Artigo 389.º — Conceito de animal de companhia](codigo-penal/artigo-0389.md)
