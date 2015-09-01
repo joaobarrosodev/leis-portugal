@@ -24,8 +24,10 @@ j) Velar pela constante actualização do pessoal médico;
 
 l) Acompanhar e avaliar sistematicamente outros aspectos relacionados com o exercício da medicina e com a formação dos médicos.
 
-2 - O diretor clínico pode exercer, a título excecional e não remunerado, atividade médica, apenas no âmbito da entidade pública empresarial em que ocupe cargo de administração e desde que por sua iniciativa e no seu próprio interesse o solicite, especificando os atos a realizar e o tempo a dedicar.
+2 - (Revogado).
 
-3 - O exercício da atividade prevista no número anterior depende de autorização prévia do conselho de administração, mediante pedido detalhado expresso por escrito do próprio diretor clínico quanto aos atos a realizar e ao tempo a dedicar, com demonstração do interesse público.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 183/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2015-70139963), em vigor a partir de 2015-09-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 244/2012 - Diário da República n.º 217/2012, Série I de 2012-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2012-191998), em vigor a partir de 2012-12-01
