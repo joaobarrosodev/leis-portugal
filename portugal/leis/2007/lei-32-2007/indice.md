@@ -129,3 +129,5 @@
 [Artigo 50.º — Direito subsidiário](artigo-0050.md)
 
 [Artigo 51.º — Norma transitória](artigo-0051.md)
+
+[Assinatura](assinatura.md)
