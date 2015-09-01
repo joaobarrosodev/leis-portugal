@@ -16,7 +16,11 @@
 
 [Artigo 5.º — Licenciamento](artigo-0005.md)
 
+[Artigo 5.º-A — Taxas](artigo-0005-a.md)
+
 [Artigo 6.º — Valências](artigo-0006.md)
+
+[Artigo 6.º-A — Acreditação](artigo-0006-a.md)
 
 [Artigo 7.º — Direcção técnica e outro pessoal](artigo-0007.md)
 
@@ -50,7 +54,7 @@
 
 [Artigo 20.º — Leitura de dosímetros](artigo-0020.md)
 
-[Artigo 21.º — Valor de dose efectiva](artigo-0021.md)
+[Artigo 21.º — Valor de dose](artigo-0021.md)
 
 [Artigo 22.º — Registo dosimétrico central](artigo-0022.md)
 
@@ -87,6 +91,8 @@
 [Artigo 36.º — Recurso](artigo-0036.md)
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Dosimetria](anexo-i/anexo.md)
 

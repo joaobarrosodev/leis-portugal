@@ -1,5 +1,7 @@
 ###### Artigo 32.º — Formadores
 
-1 - O formador deve possuir uma licenciatura em Física ou em Engenharia Física, com prova de conhecimentos práticos nas respectivas matérias.
+1 - O formador deve ser detentor do nível 1 ou 2 de qualificação profissional, nos termos definidos no Decreto-Lei n.º 227/2008, de 25 de novembro.
 
-2 - O formador, para além da formação referido no número anterior, deve possuir o certificado de aptidão profissional de formador - competência pedagógica, atribuído pelo Instituto do Emprego e Formação Profissional.
+2 - O formador, para além da qualificação referida no número anterior, deve ser titular do certificado de competências pedagógicas, atribuído pelo Instituto do Emprego e da Formação Profissional, I. P., ou ser detentor de habilitação profissional para a docência nos ensinos básico ou secundário, ou exercer funções docentes em instituição de ensino superior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2015-70139964), em vigor a partir de 2015-09-01

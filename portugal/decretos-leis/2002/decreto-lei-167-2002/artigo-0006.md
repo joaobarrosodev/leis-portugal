@@ -1,13 +1,15 @@
 ###### Artigo 6.º — Valências
 
-Para efeitos do disposto no artigo anterior, a entidade pode desenvolver, isolada ou conjuntamente, as actividades relativas às seguintes valências:
+Para efeitos do disposto no artigo 5.º, a entidade pode desenvolver, isolada ou conjuntamente, as atividades relativas às seguintes valências:
 
-a) Avaliação e verificação das condições de protecção radiológica das instalações e dos critérios de aceitabilidade dos equipamentos de medicina dentária ou de radiodiagnóstico ou de radioterapia ou de medicina nuclear ou ainda da indústria, investigação ou ensino;
+a) Estudo das condições de proteção e segurança radiológica de instalações e equipamentos que produzam ou utilizem radiações ionizantes;
 
-b) Assessoria técnica na área de radiodiagnóstico;
+b) Assessoria técnica nas áreas de atividade das instalações mencionadas na alínea anterior;
 
 c) Dosimetria individual e de área;
 
-d) Formação para as áreas de actividades incluídas nas alíneas anteriores;
+d) Formação em proteção e segurança radiológica;
 
-e) Inspecção das instalações e equipamentos para verificação da conformidade dos critérios de aceitabilidade, bem como da qualificação das pessoas profissionalmente expostas.
+e) Verificação das condições de proteção e segurança radiológica e da conformidade dos critérios de aceitabilidade em instalações e equipamentos que produzam ou utilizem radiações ionizantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2015-70139964), em vigor a partir de 2015-09-01

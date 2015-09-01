@@ -2,18 +2,24 @@
 
 Para efeitos de aplicação do presente diploma, entende-se por:
 
-a) Entidade - pessoa singular ou colectiva, de direito público ou privado, que leva a cabo as práticas ou as actividades laborais referidas no artigo 1.º, pelas quais seja juridicamente responsável nos termos da lei nacional;
+a) Acreditação - a declaração por um organismo nacional de acreditação de que um organismo de avaliação da conformidade cumpre, para executar as atividades específicas de avaliação da conformidade, os requisitos definidos em normas harmonizadas e, se for esse o caso, quaisquer requisitos adicionais, nomeadamente os estabelecidos em sistemas setoriais;
 
-b) Acreditação - reconhecimento formal, por um organismo autorizado, da competência técnica de uma entidade para efectuar uma determinada actividade, de acordo com as normas ou especificações técnicas aplicáveis. A acreditação é evidenciada através de um certificado emitido pelo organismo acreditador, em que é descrito o âmbito da acreditação, assim como os documentos de referência que a entidade cumpre. Confere o direito ao uso do símbolo de acreditação;
+b) Entidade ou entidades - pessoas singulares ou coletivas, de direito público ou privado, que levam a cabo as práticas ou as atividades laborais referidas no artigo 1.º, pelas quais sejam juridicamente responsáveis nos termos da lei nacional;
 
-c) Inspecção - avaliação da conformidade de um produto, processo ou serviço por meio de observação, medição, ensaio ou comparação das características relevantes relativamente a requisitos especificados;
+c) Início da atividade - data a partir da qual a entidade desenvolve a atividade em território nacional, em presença ou à distância;
 
-d) Titular - pessoa singular ou colectiva juridicamente responsável pela instalação;
+d) Inspeção - avaliação da conformidade de um produto, processo ou serviço por meio de observação, medição, ensaio ou comparação das características relevantes relativamente a requisitos especificados;
 
 e) Instalação radiológica - local onde funciona equipamento radiológico, médico ou industrial;
 
-f) Trabalhadores expostos - aqueles trabalhadores que, pelas circunstâncias em que se desenvolve o seu trabalho, estão sujeitos a um risco de exposição a radiações ionizantes susceptível de produzir doses superiores aos limites de dose fixados para os membros do público;
+f) Radiação ionizante - a transferência de energia sob a forma de partículas ou de ondas eletromagnéticas com um comprimento de onda igual ou inferior a 100 nm ou uma frequência igual ou superior a 3 x 10(elevado a 15) Hz e capazes de produzir iões direta ou indiretamente;
 
-g) Trabalhadores expostos da categoria A - os trabalhadores expostos susceptíveis de receber uma dose superior a 6 mSv por ano ou uma dose equivalente superior a 3/10 dos limites de dose fixados para o cristalino, para a pele e para as extremidades dos membros;
+g) Titular - pessoa singular ou coletiva juridicamente responsável pela instalação;
 
-h) Trabalhadores expostos da categoria B - os trabalhadores expostos não classificados na categoria A.
+h) Trabalhadores expostos - aqueles trabalhadores que, pelas circunstâncias em que se desenvolve o seu trabalho, estão sujeitos a um risco de exposição a radiações ionizantes suscetível de produzir doses superiores aos limites de dose fixados para os membros do público;
+
+i) Trabalhadores expostos da categoria A - os trabalhadores expostos suscetíveis de receber uma dose efetiva superior a 6 mSv por ano ou uma dose equivalente superior a 3/10 dos limites de dose fixados para o cristalino, para a pele e para as extremidades dos membros;
+
+j) Trabalhadores expostos da categoria B - os trabalhadores expostos não classificados na categoria A.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2015-70139964), em vigor a partir de 2015-09-01

@@ -20,10 +20,20 @@ h) Indicação dos procedimentos para garantir a protecção radiológica dos tr
 
 i) Indicação dos honorários previstos para os estudos a efectuar;
 
-j) Declaração de que se compromete a respeitar as disposições do presente decreto-lei.
+jj) Declaração no sentido de que se compromete a respeitar o disposto no presente diploma;
 
-2 - A licença de funcionamento é concedida pela Direcção-Geral da Saúde, após o parecer técnico do Instituto Tecnológico e Nuclear, a declaração de acreditação do Instituto Português da Qualidade e o parecer do Instituto do Emprego e Formação Profissional, quando for o caso.
+k) Protocolos de ensaio, com indicação do método e dos procedimentos escritos;
 
-3 - Os pareceres técnicos referidos no número anterior são vinculativos.
+l) Documento de certificação de entidade formadora, emitido pela Direção-Geral do Emprego e das Relações de Trabalho, caso pretenda desempenhar a valência prevista na alínea d) do artigo 6.º.
 
-4 - Em caso de discordância entre a entidade licenciadora e as entidades emissoras de parecer, poderá haver lugar a segunda opinião de entidade nacional ou internacional competente, a qual será vinculativa se for homologada pelo director-geral da Saúde.
+2 - A licença de funcionamento é concedida pela Direção-Geral da Saúde, após a emissão:
+
+a) Do parecer técnico do Instituto Superior Técnico; e
+
+b) Do certificado de competências pedagógicas dos formadores, pelo Instituto do Emprego e da Formação Profissional, I. P., quando for requerida a valência prevista na alínea d) do artigo 6.º.
+
+3 - Para efeitos do disposto na alínea a) do número anterior, os elementos transmitidos pela Direção-Geral da Saúde ao Instituto Superior Técnico devem incidir apenas em aspetos técnicos necessários para a emissão de parecer.
+
+4 - Sem prejuízo do disposto no n.º 2, a Direção-Geral da Saúde pode solicitar pareceres técnicos complementares a serviços ou organismos nacionais ou internacionais competentes, sempre que o entenda conveniente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2015-70139964), em vigor a partir de 2015-09-01

@@ -1,3 +1,9 @@
 ###### Artigo 10.º — Incompatibilidades
 
-É vedado aos dirigentes e a outro pessoal da entidade fazer parte dos serviços que avaliam ou inspeccionam, bem como desempenhar funções ou prestar quaisquer serviços, remunerados ou não, às autoridades competentes referidas no artigo 12.º
+1 - Qualquer indivíduo ou entidade que preste um serviço no âmbito das atividades referidas nas alíneas a), b) ou c) do artigo 6.º não pode prestar ao mesmo destinatário as atividades previstas na alínea e) do mesmo artigo.
+
+2 - A existência da incompatibilidade prevista no número anterior deve ser comunicada por qualquer das partes interessadas à Direção-Geral da Saúde, à qual compete decidir sobre a respetiva verificação.
+
+3 - A Direção-Geral da Saúde pode suspender a licença de funcionamento atribuída para o desenvolvimento da valência autorizada até à eliminação da incompatibilidade prevista no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2015-70139964), em vigor a partir de 2015-09-01

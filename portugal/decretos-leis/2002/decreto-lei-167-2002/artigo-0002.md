@@ -1,9 +1,5 @@
 ###### Artigo 2.º — Âmbito
 
-O presente diploma aplica-se às entidades que desenvolvam as seguintes actividades na área da protecção contra as radiações ionizantes:
+O presente diploma aplica-se às entidades que prestam serviços na área da proteção e segurança contra as radiações ionizantes, designadamente em instalações onde são desenvolvidas práticas nas áreas da medicina, indústria, investigação e ensino.
 
-a) Estudos das condições de protecção radiológica das instalações que produzam ou utilizem radiações ionizantes;
-
-b) Dosimetria individual e de área;
-
-c) Formação na área da protecção contra radiações ionizantes.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2015-70139964), em vigor a partir de 2015-09-01
