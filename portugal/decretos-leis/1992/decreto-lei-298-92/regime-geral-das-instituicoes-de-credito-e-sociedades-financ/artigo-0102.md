@@ -8,9 +8,15 @@
 
 4 - O Banco de Portugal estabelece, por aviso, os elementos e informações que devem acompanhar a comunicação prevista nos n.os 1 e 2.
 
-5 - O Banco de Portugal informa o proposto adquirente, por escrito, da recepção da comunicação, se estiver instruída com todos os elementos e informações que a devem acompanhar, e da data do termo do prazo previsto no n.º 4 do artigo 103.º, no prazo de dois dias úteis a contar da data da recepção da referida comunicação.
+5 - Para efeitos do disposto no presente artigo, deve o proposto adquirente informar o Banco de Portugal sobre a identidade do beneficiário ou beneficiários efetivos, na aceção do ponto 5 do artigo 2.º da Lei n.º 25/2008, de 5 de junho, da participação qualificada em causa, bem como quaisquer alterações posteriores à mesma.
 
-6 - Se a comunicação efectuada nos termos do presente artigo não estiver devidamente instruída, o Banco de Portugal informa o proposto adquirente, por escrito, dos elementos ou informações em falta, no prazo de dois dias úteis a contar da data de recepção da referida comunicação.
+6 - Para efeitos do disposto no número anterior e sem prejuízo do disposto no artigo 93.º, o Banco de Portugal pode solicitar ao proposto adquirente de uma participação qualificada, todas as informações relacionadas com a instituição participada, determinando a inibição dos direitos de voto a falta de resposta no prazo fixado pelo mesmo.
+
+7 - O Banco de Portugal informa o proposto adquirente, por escrito, da recepção da comunicação, se estiver instruída com todos os elementos e informações que a devem acompanhar, e da data do termo do prazo previsto no n.º 4 do artigo 103.º, no prazo de dois dias úteis a contar da data da recepção da referida comunicação.
+
+8 - Se a comunicação efectuada nos termos do presente artigo não estiver devidamente instruída, o Banco de Portugal informa o proposto adquirente, por escrito, dos elementos ou informações em falta, no prazo de dois dias úteis a contar da data de recepção da referida comunicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 118/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/118-2015-70139954), em vigor a partir de 2015-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
 

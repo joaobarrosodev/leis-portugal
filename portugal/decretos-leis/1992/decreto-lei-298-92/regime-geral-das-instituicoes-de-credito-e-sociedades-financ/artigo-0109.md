@@ -12,4 +12,8 @@
 
 6 - Os montantes de crédito referidos no presente artigo e no n.º 5 do artigo 85.º serão sempre agregados para efeitos do cômputo dos respectivos limites.
 
+7 - Os montantes de crédito concedidos, sob qualquer forma ou modalidade, incluindo a prestação de garantias, a pessoa que direta ou indiretamente detenha participação qualificada numa instituição de crédito e a sociedade que essa pessoa direta ou indiretamente domine, e às entidades participadas pela instituição de crédito, são discriminadas no relatório anual da instituição de crédito em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 118/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/118-2015-70139954), em vigor a partir de 2015-09-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
