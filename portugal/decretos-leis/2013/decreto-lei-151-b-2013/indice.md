@@ -44,7 +44,7 @@
 
 [Artigo 16.º — Parecer final e emissão da DIA](artigo-0016.md)
 
-[Artigo 17.º — Audiência prévia](artigo-0017.md)
+[Artigo 17.º — Audiência prévia e diligências complementares](artigo-0017.md)
 
 #### Secção III — Declaração de impacte ambiental
 
