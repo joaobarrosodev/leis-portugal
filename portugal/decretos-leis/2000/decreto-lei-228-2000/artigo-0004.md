@@ -4,9 +4,9 @@
 
 a) O governador do Banco de Portugal, que preside;
 
-b) O membro do conselho de administração do Banco de Portugal com o pelouro da supervisão das instituições de crédito e das sociedades financeiras;
+b) Um membro do conselho de administração do Banco de Portugal com o pelouro da supervisão;
 
-c) O presidente do Instituto de Seguros de Portugal;
+c) O presidente da Autoridade de Supervisão de Seguros e Fundos de Pensões;
 
 d) O presidente da Comissão do Mercado de Valores Mobiliários.
 
@@ -21,5 +21,7 @@ d) O presidente da Comissão do Mercado de Valores Mobiliários.
 6 - Em caso de ausência, por motivos justificados, os membros permanentes referidos nas alíneas b), c) e d) do n.º 1 podem fazer-se representar pelos substitutos legais ou estatutários, os quais têm todos os direitos e obrigações dos representados.
 
 7 - Podem ser convidados a participar nos trabalhos do Conselho outras entidades públicas ou privadas, designadamente representantes do Fundo de Garantia de Depósitos, do Fundo de Garantia do Crédito Agrícola Mútuo, do Sistema de Indemnização aos Investidores, do Fundo de Resolução, das entidades gestoras de mercados regulamentados, das contrapartes centrais e das entidades gestoras de sistemas de liquidação, de associações representativas de quaisquer categorias de instituições sujeitas a supervisão, bem como individualidades pertencentes ao universo académico ou outros peritos nas matérias objeto da atividade do Conselho.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 118/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/118-2015-70139954), em vigor a partir de 2015-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 143/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2013-503035), em vigor a partir de 2013-10-19

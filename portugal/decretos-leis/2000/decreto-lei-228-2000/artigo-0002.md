@@ -16,13 +16,17 @@ e) Formular propostas de regulamentação em matérias conexas com a esfera de a
 
 f) Emitir pareceres e formular recomendações concretas no âmbito das respetivas competências, nos termos do artigo 7.º;
 
-g) Coordenar a atuação conjunta das autoridades de supervisão junto quer de entidades nacionais, quer de entidades estrangeiras ou organizações internacionais;
+g) Pronunciar-se sobre quaisquer iniciativas legislativas relativas à regulação do setor financeiro que se insiram no âmbito das respetivas competências e prestar informações nos termos previstos no n.º 8;
 
-h) Acompanhar e avaliar os desenvolvimentos em matéria de estabilidade financeira, assegurar a troca de informação relevante neste domínio entre as autoridades de supervisão, estabelecendo os mecanismos adequados para o efeito, e decidir atuações coordenadas no âmbito das respetivas competências;
+h) Coordenar a atuação conjunta das autoridades de supervisão junto quer de entidades nacionais, quer de entidades estrangeiras ou organizações internacionais;
 
-i) Realizar quaisquer ações que, consensualmente, sejam consideradas, pelos seus membros, adequadas às finalidades indicadas nas alíneas anteriores e que estejam compreendidas na esfera de competências de qualquer das autoridades de supervisão;
+i) Acompanhar e avaliar os desenvolvimentos em matéria de estabilidade financeira, assegurar a troca de informação relevante neste domínio entre as autoridades de supervisão, estabelecendo os mecanismos adequados para o efeito, e decidir atuações coordenadas no âmbito das respetivas competências;
 
-j) Elaborar as linhas de orientação estratégica da atividade do Conselho.
+j) Realizar quaisquer ações que, consensualmente, sejam consideradas, pelos seus membros, adequadas às finalidades indicadas nas alíneas anteriores e que estejam compreendidas na esfera de competências de qualquer das autoridades de supervisão;
+
+k) Avaliar a legislação em vigor à luz da necessidade de garantir uma efetiva coordenação da atuação das entidades responsáveis pela regulação e supervisão do sistema financeiro português;
+
+l) Elaborar as linhas de orientação estratégica da atividade do Conselho.
 
 3 - No exercício de funções consultivas para com a autoridade macroprudencial nacional, compete designadamente ao Conselho:
 
@@ -38,7 +42,9 @@ b) Analisar propostas concretas de política macroprudencial, com o objetivo, no
 
 7 - As informações trocadas ao abrigo dos números anteriores estão abrangidas pelo dever de segredo que vincula legalmente as pessoas e entidades aí identificadas.
 
-8 - O Conselho elabora um relatório anual de atividades, que é enviado ao membro do Governo responsável pela área das finanças e publicado até ao dia 31 de março de cada ano.
+8 - O Conselho elabora um relatório anual de atividades, que é enviado à Assembleia da República e ao membro do Governo responsável pela área das finanças e publicado até ao dia 31 de março de cada ano.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 118/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/118-2015-70139954), em vigor a partir de 2015-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 143/2013 - Diário da República n.º 202/2013, Série I de 2013-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2013-503035), em vigor a partir de 2013-10-19
 
