@@ -12,8 +12,12 @@ d) Representar o Ministério nas ações administrativas e demais procedimentos 
 
 e) Prestar apoio ao Ministério Público, nos processos relacionados com a atividade do Ministério;
 
-f) Emitir parecer e elaborar projetos de resposta nos recursos hierárquicos interpostos para os membros do Governo do MAOTE;
+f) Prestar apoio ao Ministério Público, nos processos relacionados com a atividade do Ministério;
 
-g) Intervir em quaisquer processos de sindicância, inquéritos, averiguações ou disciplinares e emitir parecer que habilite os membros do Governo a proferir decisão em processos disciplinares, quando solicitada para o efeito;
+g) Emitir parecer e elaborar projetos de resposta nos recursos hierárquicos interpostos para os membros do Governo do MAOTE;
 
-h) Elaborar pareceres, informações e estudos de caráter jurídico sobre quaisquer assuntos de interesse para o MAOTE.
+h) Intervir em quaisquer processos de sindicância, inquéritos, averiguações ou disciplinares e emitir parecer que habilite os membros do Governo a proferir decisão em processos disciplinares, quando solicitada para o efeito;
+
+i) Elaborar pareceres, informações e estudos de caráter jurídico sobre quaisquer assuntos de interesse para o MAOTE.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 264/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/264-2015-70139956), em vigor a partir de 2015-09-01

@@ -12,4 +12,8 @@ d) Serviços de Recursos Humanos;
 
 e) Serviços de Apoio Jurídico.
 
-2 - As unidades referidas nas alíneas a) a e) do número anterior são dirigidas por diretores de serviços, cargos de direção intermédia de 1.º grau.
+f) Unidade Ministerial de Compras.
+
+2 - As unidades referidas nas alíneas a) a f) do número anterior são dirigidas por diretores de serviços, cargos de direção intermédia de 1.º grau.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 264/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/264-2015-70139956), em vigor a partir de 2015-09-01
