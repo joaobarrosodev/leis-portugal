@@ -1059,6 +1059,10 @@
 | **04.2.6** | **Produtos transformados à base de batata** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 100 | Curcumina | *quantum satis* |  | Unicamente grânulos e flocos secos de batata |  |
+| [▼M56](http://publications.europa.eu/resource/celex/32015R1378) |  |  |  |  |  |
+| E 101 | Riboflavinas | *quantum satis* |  | Unicamente grânulos e flocos secos de batata |  |
+| E 160a | Carotenos | *quantum satis* |  | Unicamente grânulos e flocos secos de batata |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente massa de batata e pedaços de batata pré-fritos |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 400 | (3) | Unicamente produtos à base de batata desidratados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) |  |  |
