@@ -10,10 +10,12 @@
 
 5 - A taxa de remuneração referida no número anterior considera o equilíbrio económico e financeiro das actividades reguladas e o prazo associado à recuperação integral dos proveitos permitidos que são objecto de alisamento quinquenal.
 
-6 - O regime de transferência intertemporal estabelecido nos números anteriores deixa de ter aplicação após o ano de 2020.
+6 - (Revogado).
 
-7 - Após a data referida no número anterior, deve ser revista a necessidade de estabelecimento de uma metodologia alternativa e adequada à realidade vigente no sector eléctrico.
+7 - (Revogado).
 
-8 - De acordo com o regime de transferência intertemporal estabelecido no presente artigo, só podem ser repercutidos nos proveitos a recuperar pelas empresas reguladas os ajustamentos tarifários referentes a sobrecustos com a produção em regime especial ocorridos até 31 de Dezembro de 2015.
+8 - De acordo com o regime de transferência intertemporal estabelecido no presente artigo, só podem ser repercutidos nos proveitos a recuperar pelas empresas reguladas os ajustamentos tarifários referentes a sobrecustos com a produção em regime especial ocorridos até 31 de dezembro de 2020.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 178/2015 - Diário da República n.º 167/2015, Série I de 2015-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2015-70128401), em vigor a partir de 2015-09-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21
