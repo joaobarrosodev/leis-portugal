@@ -23,6 +23,9 @@
 | Ácido bórico e boratos | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Ácido clavulânico | Ácido clavulânico | Bovinos, suínos | 100 μg/kg 100 μg/kg 200 μg/kg 400 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/antibióticos |
 | Bovinos | 200 μg/kg | Leite |  |  |  |  |
+| [▼M52](http://publications.europa.eu/resource/celex/32015R1078) |  |  |  |  |  |  |
+| Ácido clodrónico (sob a forma de sal dissódico) | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Não utilizar em animais produtores de leite para consumo humano | Sistema musculoesquelético/medicamentos para o tratamento de doenças ósseas |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Ácido clorídrico | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | A utilizar como excipiente | NENHUMA ENTRADA |
 | Ácido etilenodiaminotetraacético e seus sais | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Ácido fólico | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -476,6 +479,9 @@
 | Heptanoato de cobre | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Hesperidina | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Hesperidina metil calcona | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R1079) |  |  |  |  |  |  |
+| Hexaflumurão | Hexaflumurão | Peixes de barbatana | 500 μg/kg | Músculo e pele em proporções naturais | NENHUMA ENTRADA | Agentes antiparasitários/Agentes (ativos) contra os ectoparasitas |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Hexetidina | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Hidrato de terpina | NÃO SE APLICA | Bovinos, ovinos, caprinos, suínos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Hidrocarbonetos minerais, de baixa a elevada viscosidade incluindo ceras microcristalinas, aproximadamente C10-C60, compostos alifáticos, alifáticos ramificados e alicíclicos | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclui os compostos aromáticos e insaturados | NENHUMA ENTRADA |
@@ -486,6 +492,9 @@
 | p-Hidroxibenzoato de benzilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | 4-Hidroxibenzoato de butilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | 4-Hidroxibenzoato de butilo de sódio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M54](http://publications.europa.eu/resource/celex/32015R1080) |  |  |  |  |  |  |
+| 4-Hidroxibenzoato de propilo e seu sal de sódio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso como conservante | NENHUMA ENTRADA |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Hidróxido de alumínio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Hidróxido de cálcio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Hidróxido de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
