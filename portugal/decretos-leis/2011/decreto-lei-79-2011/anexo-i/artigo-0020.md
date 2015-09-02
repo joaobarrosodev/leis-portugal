@@ -4,7 +4,7 @@
 
 2 - Para cada animal, a base de dados informatizada deve conter, pelo menos, as seguintes informações:
 
-a) Código de identificação;
+a) Código ou códigos de identificação único, para os casos previstos no n.º 1 do artigo 4.º, no artigo 4.º-B, no n.º 1 do artigo 4.º-C e no artigo 4.º-D do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de julho de 2000;
 
 b) Data de nascimento;
 
@@ -12,15 +12,17 @@ c) Sexo;
 
 d) Raça ou cor;
 
-e) Código de identificação de mãe ou, no caso de um animal importado de um país terceiro, número de identificação atribuído após o controlo efectuado em conformidade com o Decreto-Lei n.º 142/2006, de 27 de Julho, alterado pelos Decretos-Leis n.os 214/2008, 10 de Novembro, e 316/2009, de 29 de Outubro, e que esteja relacionado com o número de identificação de origem;
+e) Código de identificação da mãe ou, no caso de um animal importado de um país terceiro, o código de identificação único do meio de identificação individual atribuído ao animal pelo Estado-Membro de destino, nos termos do Regulamento (CE) n.º 1760/2000, do Parlamento Europeu e do Conselho, de 17 de julho de 2000;
 
 f) Número de identificação da exploração em que nasceu;
 
-g) Números de identificação de todas as explorações em que permaneceu;
+g) Números de identificação de todas as explorações em que permaneceu e datas de cada mudança de exploração;
 
 h) Datas de cada transporte;
 
-i) Data da morte ou do abate.
+i) Data da morte ou do abate;
+
+j) O tipo de identificador eletrónico, se aplicado ao animal.
 
 3 - Para cada exploração, a base de dados informatizada deve conter, pelo menos, as seguintes informações:
 
@@ -41,3 +43,5 @@ b) Lista de todos os transportes de cada bovino a partir da exploração em que 
 7 - Todos os outros participantes da rede não referidos nos n.os 2 a 5 do artigo 19.º operam sob a responsabilidade da DGV, que deve proceder a inspecções periódicas da mesma.
 
 8 - Quando estiver instalado em todo o território nacional um sistema de rede de vigilância, reconhecido nos termos do presente artigo, ficam isentos do exame clínico referido nas alíneas a) e b) do n.º 2 do artigo 4.º, os transportes de animais abrangidos pelo presente regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 180/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2015-70133814), em vigor a partir de 2015-09-02
