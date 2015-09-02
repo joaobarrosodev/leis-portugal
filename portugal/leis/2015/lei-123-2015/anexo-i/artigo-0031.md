@@ -1,0 +1,17 @@
+###### Artigo 31.º — Organização
+
+1 - A Ordem, quanto à sua organização, está dividida em dois planos:
+
+a) Territorial;
+
+b) Por especialidades.
+
+2 - A Ordem organiza-se, no plano territorial, em três níveis:
+
+a) Nacional;
+
+b) Regional;
+
+c) Local.
+
+3 - A organização da Ordem, no plano das especialidades, opera-se pela constituição de colégios, agrupando os engenheiros de cada especialidade.
