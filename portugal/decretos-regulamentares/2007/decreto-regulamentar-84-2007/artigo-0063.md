@@ -62,4 +62,8 @@ e) Quando aplicável, documento comprovativo da frequência de estágio profissi
 
 13 - Sem prejuízo do disposto nos artigos 78.º ou 121.º-E da Lei n.º 23/2007, de 4 de julho, republicada em anexo à Lei n.º 29/2012, de 9 de agosto, o direito de residência não caduca antes de decorridos seis meses sobre o termo da validade do título a renovar.
 
+14 - A autorização de residência concedida nos termos da alínea p) do n.º 1 do artigo 122.º da Lei n.º 23/2007, de 4 de julho, alterada pelas Leis n.os 29/2012, de 9 de agosto, 56/2015, de 23 de junho, e 63/2015, de 30 de junho, e do n.º 18 do artigo 61.º do presente decreto regulamentar só é renovada caso se confirme a inserção no mercado de trabalho, devendo o processo de renovação ser instruído ainda com contrato de trabalho, contrato de prestação de serviços ou comprovativo de inscrição em ordem profissional reconhecida pela lei portuguesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 15-A/2015 - Diário da República n.º 171/2015, 1º Suplemento, Série I de 2015-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-a-2015-70167924), em vigor a partir de 2015-09-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

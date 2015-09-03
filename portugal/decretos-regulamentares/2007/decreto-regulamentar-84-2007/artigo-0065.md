@@ -8,4 +8,6 @@
 
 4 - À renovação do título de residência permanente por alteração dos elementos de identificação aplica-se o disposto nos n.os 10 e 11 do artigo 63.º
 
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 15-A/2015 - Diário da República n.º 171/2015, 1º Suplemento, Série I de 2015-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-a-2015-70167924)
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

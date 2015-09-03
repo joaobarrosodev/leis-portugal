@@ -154,9 +154,35 @@
 
 [Artigo 64.º — Pedido de concessão de autorização de residência permanente](artigo-0064.md)
 
+#### Secção IV — Autorização de residência para atividade de investimento
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 15-A/2015 - Diário da República n.º 171/2015, 1º Suplemento, Série I de 2015-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-a-2015-70167924), em vigor a partir de 2015-09-03
+
 [Artigo 65.º — Pedido de renovação do título de autorização de residência permanente](artigo-0065.md)
 
-#### Secção IV — Reagrupamento familiar
+[Artigo 65.º-A — Requisitos quantitativos mínimos relativos à atividade de investimento](artigo-0065-a.md)
+
+[Artigo 65.º-B — Requisito temporal mínimo de atividade de investimento](artigo-0065-b.md)
+
+[Artigo 65.º-C — Prazos mínimos de permanência](artigo-0065-c.md)
+
+[Artigo 65.º-D — Meios de prova para concessão de autorização de residência](artigo-0065-d.md)
+
+[Artigo 65.º-E — Meios de prova para renovação de autorização de residência](artigo-0065-e.md)
+
+[Artigo 65.º-F — Divulgação](artigo-0065-f.md)
+
+[Artigo 65.º-G — Verificação consular](artigo-0065-g.md)
+
+[Artigo 65.º-H — Grupo de acompanhamento](artigo-0065-h.md)
+
+[Artigo 65.º-I — Auditoria](artigo-0065-i.md)
+
+[Artigo 65.º-J — Manual de procedimentos do SEF](artigo-0065-j.md)
+
+#### Secção V — Reagrupamento familiar
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 15-A/2015 - Diário da República n.º 171/2015, 1º Suplemento, Série I de 2015-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-a-2015-70167924), em vigor a partir de 2015-09-03
 
 [Artigo 66.º — Pedido](artigo-0066.md)
 
@@ -166,7 +192,9 @@
 
 [Artigo 69.º — Cancelamento de autorização de residência](artigo-0069.md)
 
-#### Secção V — Do título de residência
+#### Secção VI — Do título de residência
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 15-A/2015 - Diário da República n.º 171/2015, 1º Suplemento, Série I de 2015-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-a-2015-70167924), em vigor a partir de 2015-09-03
 
 [Artigo 70.º — Natureza e condições de validade](artigo-0070.md)
 
@@ -228,7 +256,7 @@
 
 [Artigo 92.º — Monitorização e fiscalização](artigo-0092.md)
 
-[Artigo 92.º-A — Entidades interlocutoras](artigo-0092-a.md)
+[Artigo 92.º-A — Acompanhamento pelo Alto Comissariado para as Migrações, I. P.](artigo-0092-a.md)
 
 [Artigo 93.º — Norma revogatória](artigo-0093.md)
 
