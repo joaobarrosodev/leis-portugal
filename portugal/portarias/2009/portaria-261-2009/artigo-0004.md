@@ -7,3 +7,5 @@
 3 - No caso dos parques de campismo, é devida uma taxa de valor correspondente a metade da taxa base aplicável aos hotéis rurais fixada na portaria referida no n.º 1 deste artigo, acrescido de um adicional de (euro) 15 por cada hectare ou fracção.
 
 4 - As importâncias cobradas ao abrigo dos números anteriores constituem receita própria do ICNB, I. P.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
