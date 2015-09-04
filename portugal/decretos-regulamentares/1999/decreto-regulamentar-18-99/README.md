@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-08-27 | Decreto Regulamentar n.º 18/99 |
 | 2003-10-11 | Decreto Regulamentar n.º 17/2003 |
 | 2009-06-14 | Decreto-Lei n.º 108/2009 |
+| 2015-09-04 | Decreto-Lei n.º 186/2015 |
