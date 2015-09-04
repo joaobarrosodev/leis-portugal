@@ -20,4 +20,6 @@ f) Disponibilização de serviços de visitação e atividades de educação amb
 
 4 - O novo projeto referido no número anterior, o qual pode ser submetido a aprovação através do balcão único eletrónico de serviços a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e do sítio na Internet do Turismo de Portugal, I. P., considera-se aprovado caso o ICNF, I. P., não se pronuncie no prazo de 20 dias contado da data da sua receção.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

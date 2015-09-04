@@ -6,4 +6,8 @@
 
 3 - No prazo de 10 dias a contar da data da comunicação prévia ou do cumprimento do solicitado nos termos do número anterior, o Turismo de Portugal, I. P., comunica à Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM), à Direção-Geral da Autoridade Marítima (DGAM) e à Agência Portuguesa do Ambiente, I. P., o registo de operadores marítimo-turísticos e de empresas de animação turística cujo projeto de atividades inclua o exercício de atividades marítimo-turísticas e, no caso da DGRM, ainda quando o exercício dessas atividades também inclua a modalidade da pesca turística.
 
+4 - No prazo previsto no número anterior, o Turismo de Portugal, I. P., comunica ainda ao ICNF, I. P., o registo de empresas de animação turística que tenham obtido reconhecimento como turismo de natureza nos termos previstos nos n.os 1 e 6 do artigo 20.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

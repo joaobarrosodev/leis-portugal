@@ -6,7 +6,7 @@ a) Inscrição no RNAAT pela regular apresentação de mera comunicação prévi
 
 b) Contratação dos seguros obrigatórios ou dos seguros, garantias financeiras ou instrumentos equivalentes, nos termos dos artigos 27.º a 28.º-A.
 
-2 - A inscrição no RNAAT das empresas estabelecidas em território nacional é realizada através de formulário eletrónico disponibilizado no balcão único eletrónico de serviços, a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e no sítio na Internet do Turismo de Portugal, I. P., e deve incluir:
+2 - A inscrição no RNAAT das empresas estabelecidas em território nacional é realizada através de formulário eletrónico acessível ao público através do balcão do empreendedor previsto nos Decretos-Leis n.os 92/2010, de 26 de julho, e 48/2011, de 1 de abril, disponível através do Portal do Cidadão, e do sítio na Internet do Turismo de Portugal, I. P., e deve incluir:
 
 a) A identificação do interessado;
 
@@ -18,7 +18,7 @@ d) A indicação do nome adoptado para o estabelecimento e de marcas que a empre
 
 e) As actividades de animação turística que a empresa pretenda exercer, especificando, no caso das actividades marítimo-turísticas, as modalidades a exercer;
 
-f) A indicação de interesse em obter o reconhecimento da actividade de turismo de natureza, quando se verifique.
+f) A indicação do interesse em obter o reconhecimento de atividades como turismo de natureza, quando se verifique.
 
 3 - Sem prejuízo do disposto na alínea d) do artigo 5.º do Decreto-Lei n.º 92/2010, de 26 de julho, a mera comunicação prévia referida no número anterior é instruída com os seguintes elementos:
 
@@ -34,7 +34,7 @@ e) Programa detalhado das actividades a desenvolver, com indicação dos equipam
 
 f) Declaração de compromisso em como os equipamentos e as instalações, quando existam, satisfazem os requisitos legais;
 
-g) Documentos previstos no n.º 1 do artigo 20.º, quando se pretenda o reconhecimento de actividades de turismo de natureza.
+g) Documentos previstos no artigo 20.º e na portaria prevista no respetivo n.º 4, quando se pretenda o reconhecimento de atividades como turismo de natureza;
 
 h) Comprovativo do pagamento das taxas a que se refere o artigo 16.º, nos casos em que sejam devidas.
 
@@ -45,5 +45,7 @@ h) Comprovativo do pagamento das taxas a que se refere o artigo 16.º, nos casos
 6 - Nos termos da alínea a) do n.º 1 do artigo 11.º do Decreto-Lei n.º 92/2010, de 26 de julho, não pode haver duplicação entre as condições exigíveis para o cumprimento dos procedimentos previstos no presente decreto-lei e os requisitos e os controlos equivalentes, ou comparáveis quanto à finalidade, a que o requerente já tenha sido submetido em território nacional ou noutro Estado-Membro da União Europeia ou do Espaço Económico Europeu.
 
 7 - O disposto no número anterior não é aplicável ao cumprimento das condições referentes diretamente às instalações físicas localizadas em território nacional, nem aos respetivos controlos por autoridade competente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

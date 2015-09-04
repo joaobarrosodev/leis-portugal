@@ -52,11 +52,13 @@
 
 [Artigo 18.º — Validade e cancelamento do registo](artigo-0018.md)
 
-[Artigo — Sistema de informação](artigo-0019.md)
+[Artigo 19.º — Sistema de informação](artigo-0019.md)
 
 ### Capítulo V — Turismo de natureza
 
-[Artigo 20.º — Reconhecimento de atividades de turismo de natureza](artigo-0020.md)
+[Artigo 20.º — Turismo de natureza](artigo-0020.md)
+
+[Artigo 20.º-A — Marca nacional de áreas integradas no sistema nacional de áreas classificadas](artigo-0020-a.md)
 
 [Artigo 21.º — Critérios de reconhecimento](artigo-0021.md)
 

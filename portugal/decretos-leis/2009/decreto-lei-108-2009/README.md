@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-03-03 | leis-portugal (ato por identificar) |
 | 2013-08-03 | Decreto-Lei n.º 95/2013 |
+| 2015-09-04 | Decreto-Lei n.º 186/2015 |

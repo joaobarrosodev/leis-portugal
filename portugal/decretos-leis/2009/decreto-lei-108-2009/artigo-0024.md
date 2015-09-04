@@ -42,4 +42,6 @@ s) Mergulho, snorkeling e similares.
 
 3 - Sem prejuízo da demais legislação aplicável, as entidades referidas no n.º 4 do artigo 5.º, que pretendam exercer as atividades mencionadas no número anterior na Rede Nacional de Áreas Protegidas devem ainda enviar ao ICNF, I. P., a declaração de adesão formal a um código de conduta das empresas de turismo de natureza prevista na alínea b) do n.º 1 do artigo 20.º, aplicável com as devidas adaptações.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

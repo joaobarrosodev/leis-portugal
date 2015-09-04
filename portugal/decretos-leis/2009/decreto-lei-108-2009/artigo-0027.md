@@ -22,6 +22,8 @@ c) Um seguro de responsabilidade civil que cubra os danos patrimoniais e não pa
 
 8 - A comunicação prevista no número anterior deve ser efetuada no prazo de 30 dias a contar da data do vencimento do instrumento anterior ou da desadequação da sua garantia, no caso de a empresa se encontrar à data a prestar serviços em Portugal, ou, no caso contrário, no prazo de 30 dias a contar da sua reentrada em território nacional.
 
-9 - Os capitais mínimos a cobrir pelos seguros referidos no n.º 1, a fixar pela portaria mencionada no n.º 2, e no anexo iii do RAMT, a que alude o n.º 3, são atualizados anualmente, em função do índice de inflação publicado pelo INE, I. P., no ano imediatamente anterior, sendo os montantes decorrentes da atualização divulgados no portal do Turismo de Portugal, I. P., e no balcão único eletrónico dos serviços.
+9 - Os capitais mínimos a cobrir pelos seguros referidos no n.º 1, a fixar pela portaria mencionada no n.º 2, e no anexo III do RAMT, a que alude o n.º 3, são atualizados anualmente, em função do índice de inflação publicado pelo INE, I. P., no ano imediatamente anterior, sendo os montantes decorrentes da atualização divulgados no portal do Turismo de Portugal, I. P., e no balcão do empreendedor previsto nos Decretos-Leis n.os 92/2010, de 26 de julho, e 48/2011, de 1 de abril, disponível através do Portal do Cidadão.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

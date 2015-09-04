@@ -1,8 +1,8 @@
-###### Artigo — Sistema de informação
+###### Artigo 19.º — Sistema de informação
 
-1 - A tramitação dos procedimentos previstos no presente decreto-lei é realizada de forma desmaterializada, através do RNAAT, acessível através do balcão único eletrónico de serviços, a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e do sítio na Internet do Turismo de Portugal, I. P., os quais, entre outras funcionalidades, permitem:
+1 - A tramitação dos procedimentos previstos no presente decreto-lei é realizada de forma desmaterializada, através do RNAAT, acessível ao público através do balcão do empreendedor previsto nos Decretos-Leis n.os 92/2010, de 26 de julho, e 48/2011, de 1 de abril, disponível através do Portal do Cidadão, e do sítio na Internet do Turismo de Portugal, I. P., os quais, entre outras funcionalidades, permitem:
 
-a) O envio da mera comunicação prévia, da comunicação prévia com prazo, das propostas referidas no n.º 3 do artigo 22.º, e respetivos documentos;
+a) O envio da mera comunicação prévia, da comunicação prévia com prazo e, em ambos os casos, dos respetivos documentos
 
 b) As comunicação de alterações aos dados constantes do RNAAT;
 
@@ -21,5 +21,7 @@ f) (Revogada.)
 4 - As funcionalidades do sistema de informação incluem a rejeição liminar de operações de cuja execução resultariam vícios ou deficiências de instrução, designadamente recusando o recebimento de comunicações que contenham manifestas falhas de instrução do processo.
 
 5 - Os sistemas de informação produzem notificações automáticas para as entidades envolvidas sempre que novos elementos sejam adicionados ao processo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03

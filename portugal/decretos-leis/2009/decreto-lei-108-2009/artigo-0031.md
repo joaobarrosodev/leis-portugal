@@ -16,7 +16,7 @@ f) A utilização da designação «Turismo de Natureza» associada à exibiçã
 
 g) A não comunicação da alteração dos elementos constantes do registo, em violação do disposto no artigo 10.º ou dos n.os 6 a 8 do artigo 27.º;
 
-h) O exercício de atividades não reconhecidas como turismo de natureza na Rede Nacional de Áreas Protegidas, fora dos perímetros urbanos e da rede viária nacional, regional e local, aberta à circulação pública, em violação do disposto no artigo 24.º;
+h) O exercício de atividades não reconhecidas como turismo de natureza nas áreas integradas no SNAC, fora dos perímetros urbanos e da rede viária nacional, regional e local, aberta à circulação pública, em violação do disposto na alínea a) do n.º 1 do artigo 4.º;
 
 i) A violação ao disposto no artigo 25.º, relativamente às condições de funcionamento das instalações, equipamento e material utilizado;
 
@@ -39,5 +39,7 @@ n) O incumprimento pelas empresas que desenvolvam atividades marítimo-turístic
 6 - A tentativa e a negligência são puníveis, sendo os limites mínimos e máximos da coima aplicável reduzidos para metade.
 
 7 - Às contraordenações previstas no presente decreto-lei é aplicável o regime geral das contraordenações, aprovado pelo Decreto-Lei n.º 433/82, de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, e 244/95, de 16 de setembro, e pelas Leis n.os 323/2001, de 17 de dezembro, e 109/2001, de 24 de dezembro, com exceção da contraordenação ambiental prevista no n.º 4 à qual se aplica a Lei n.º 50/2006, de 29 de agosto, alterada pela Lei n.º 89/2009, de 31 de agosto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 95/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127), em vigor a partir de 2013-08-03
