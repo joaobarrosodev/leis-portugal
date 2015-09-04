@@ -12,6 +12,8 @@ b) Ao pedido de informação prévia, pedido de licenciamento e à admissão da 
 
 4 - [Revogado].
 
-5 - Juntamente com o parecer, são fixadas, em fase de projeto, a capacidade máxima do empreendimento e a respetiva classificação de acordo com o projeto apresentado, a confirmar nos termos previstos no artigo 36.º
+5 - No âmbito de pedidos de licenciamento ou de comunicações prévias para a realização de obras de edificação e juntamente com o parecer, são fixadas, em fase de projeto, a capacidade máxima do empreendimento e a respetiva classificação de acordo com o projeto apresentado, a confirmar nos termos previstos no artigo 36.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28

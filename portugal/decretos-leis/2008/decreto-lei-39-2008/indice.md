@@ -72,6 +72,8 @@
 
 [Artigo 20.º — Turismo de natureza](artigo-0020.md)
 
+[Artigo 20.º-A — Marca nacional de áreas integradas no sistema nacional de áreas classificadas](artigo-0020-a.md)
+
 ### Capítulo III — Competências
 
 [Artigo 21.º — Competências do Turismo de Portugal, I. P.](artigo-0021.md)
@@ -126,7 +128,7 @@
 
 [Artigo 38.º — Revisão da classificação](artigo-0038.md)
 
-[Artigo 39.º — Dispensa de requisitos](artigo-0039.md)
+[Artigo 39.º — Dispensa](artigo-0039.md)
 
 ### Capítulo VI — Registo Nacional de Empreendimentos Turísticos
 

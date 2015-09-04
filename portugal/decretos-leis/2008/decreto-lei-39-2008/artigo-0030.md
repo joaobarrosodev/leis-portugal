@@ -20,6 +20,10 @@
 
 10 - A instalação dos empreendimentos turísticos pode ser autorizada por fases, aplicando-se a cada uma delas o disposto na presente secção.
 
+11 - Aos procedimentos previstos no presente artigo é aplicável o disposto no artigo 28.º-A do Decreto-Lei n.º 135/99, de 22 de abril, alterado pelos Decretos-Leis n.os 29/2000, de 13 de março, 72-A/2010, de 18 de junho, e 73/2014, de 13 de maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2014-01-28
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2009-489771), em vigor a partir de 2009-09-15

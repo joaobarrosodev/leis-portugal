@@ -10,11 +10,13 @@
 
 5 - [Revogado].
 
-6 - O título constitutivo é registado nos serviços do registo predial previamente à celebração de qualquer contrato de transmissão ou contrato-promessa de transmissão dos lotes ou frações autónomas, após verificação pelo conservador dos requisitos constantes do artigo seguinte, e é oficiosamente comunicado ao Turismo de Portugal, I. P.
+6 - O título constitutivo é registado nos serviços do registo predial previamente à celebração de qualquer contrato de transmissão ou contrato-promessa de transmissão dos lotes ou frações autónomas, após verificação pelo conservador dos requisitos constantes do artigo seguinte, e é oficiosamente comunicado, preferencialmente por via eletrónica, ao Turismo de Portugal, I. P.
 
 7 - Deve fazer parte integrante dos contratos-promessa de transmissão, bem como dos contratos de transmissão de propriedade de lotes ou frações autónomas que integrem o empreendimento turístico em propriedade plural, uma cópia simples do título constitutivo devidamente registado, cópia simples do título referido no n.º 3 do artigo 45.º, bem como a indicação do valor da prestação periódica devida pelo titular daqueles lotes ou frações autónomas no primeiro ano, nos termos do título constitutivo, sob pena de nulidade do contrato.
 
 8 - O adquirente do direito sobre lote ou de fracção autónoma em empreendimento turístico, com base no qual tenha sido conferido à entidade exploradora do empreendimento o título referido no n.º 3 do artigo 45.º, sucede nos direitos e obrigações do transmitente daquele direito perante a entidade exploradora.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28
 
