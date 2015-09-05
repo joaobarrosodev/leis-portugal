@@ -14,4 +14,6 @@ b) Serviços complementares de diagnóstico e terapêutica;
 
 c) Serviços de apoio.
 
-5 - Para os efeitos dos números anteriores, a respectiva estrutura, organização e funcionamento constam do regulamento interno a que se refere o artigo 35.º
+5 - Para os efeitos dos números anteriores, a respectiva estrutura, organização e funcionamento constam do regulamento interno a que se refere o artigo 34.º
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-H/2003 - Diário da República n.º 226/2003, 1º Suplemento, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-h-2003-647728), produz efeitos a partir de 2003-09-01
