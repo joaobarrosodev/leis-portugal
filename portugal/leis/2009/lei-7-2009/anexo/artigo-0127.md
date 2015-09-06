@@ -26,13 +26,15 @@ j) Manter actualizado, em cada estabelecimento, o registo dos trabalhadores com 
 
 3 - O empregador deve proporcionar ao trabalhador condições de trabalho que favoreçam a conciliação da actividade profissional com a vida familiar e pessoal.
 
-4 - (Revogado.)
+4 - O empregador deve afixar nas instalações da empresa toda a informação sobre a legislação referente ao direito de parentalidade ou, se for elaborado regulamento interno a que alude o artigo 99.º, consagrar no mesmo toda essa legislação.
 
-5 - O empregador deve comunicar ao serviço com competência inspetiva do ministério responsável pela área laboral a adesão ao fundo de compensação do trabalho ou a mecanismo equivalente, previstos em legislação específica.
+5 - (Revogado).
 
-6 - A alteração do elemento referido no número anterior deve ser comunicada no prazo de 30 dias.
+6 - O empregador deve comunicar ao serviço com competência inspetiva do ministério responsável pela área laboral a adesão ao fundo de compensação do trabalho ou a mecanismo equivalente, previstos em legislação específica.
 
-7 - Constitui contraordenação leve a violação do disposto na alínea j) do n.º 1 e nos n.os 5 e 6.
+7 - A alteração do elemento referido no número anterior deve ser comunicada no prazo de 30 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 120/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/lei/120-2015-70152047), em vigor a partir de 2015-09-06
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/lei/69-2013-499541), em vigor a partir de 2013-10-01
 

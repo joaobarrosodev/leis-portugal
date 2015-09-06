@@ -4,8 +4,14 @@
 
 2 - Caso a proposta a que se refere o n.º 2 do artigo anterior seja aceite por, pelo menos, 75 % dos trabalhadores da equipa, secção ou unidade económica a quem for dirigida, o empregador pode aplicar o mesmo regime de banco de horas ao conjunto dos trabalhadores dessa estrutura, sendo aplicável o disposto no n.º 3 do artigo 206.º
 
-3 - O regime de banco de horas instituído nos termos dos números anteriores não se aplica a trabalhador abrangido por convenção coletiva que disponha de modo contrário a esse regime ou, relativamente ao regime referido no n.º 1, a trabalhador representado por associação sindical que tenha deduzido oposição a portaria de extensão da convenção coletiva em causa.
+3 - Excetua-se a aplicação do regime de banco de horas instituído nos termos dos números anteriores nas seguintes situações:
+
+a) Trabalhador abrangido por convenção coletiva que disponha de modo contrário a esse regime ou, relativamente ao regime referido no n.º 1, a trabalhador representado por associação sindical que tenha deduzido oposição a portaria de extensão da convenção coletiva em causa; ou
+
+b) Trabalhador com filho menor de 3 anos de idade que não manifeste, por escrito, a sua concordância.
 
 4 - Constitui contraordenação grave a prática de horário de trabalho em violação do disposto neste artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 120/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/lei/120-2015-70152047), em vigor a partir de 2015-09-06
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

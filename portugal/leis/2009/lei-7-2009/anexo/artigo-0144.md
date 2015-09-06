@@ -8,4 +8,6 @@
 
 4 - O empregador deve afixar informação relativa à existência de postos de trabalho permanentes que estejam disponíveis na empresa ou estabelecimento.
 
-5 - Constitui contra-ordenação leve a violação do disposto neste artigo.
+5 - Constitui contraordenação leve a violação do disposto nos n.os 1, 2 e 4 e contraordenação grave a violação do disposto no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 120/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/lei/120-2015-70152047), em vigor a partir de 2015-09-06

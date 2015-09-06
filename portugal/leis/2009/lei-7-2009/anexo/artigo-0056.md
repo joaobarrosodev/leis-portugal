@@ -14,4 +14,8 @@ c) Estabelecer um período para intervalo de descanso não superior a duas horas
 
 4 - O trabalhador que trabalhe em regime de horário flexível pode efectuar até seis horas consecutivas de trabalho e até dez horas de trabalho em cada dia e deve cumprir o correspondente período normal de trabalho semanal, em média de cada período de quatro semanas.
 
-5 - Constitui contra-ordenação grave a violação do disposto no n.º 1.
+5 - O trabalhador que opte pelo trabalho em regime de horário flexível, nos termos do presente artigo, não pode ser penalizado em matéria de avaliação e de progressão na carreira.
+
+6 - Constitui contra-ordenação grave a violação do disposto no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 120/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/lei/120-2015-70152047), em vigor a partir de 2015-09-06
