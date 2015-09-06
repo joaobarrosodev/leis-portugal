@@ -4,4 +4,8 @@
 
 2 - O montante a que se refere o número anterior não pode exceder o equivalente mensal à retribuição mínima mensal garantida durante o período de seis meses, prorrogável por igual período.
 
-3 - É aplicável às vítimas de violência doméstica o disposto no n.º 9 do artigo 4.º
+3 - Excecionalmente, em casos devidamente fundamentados, de especial situação de carência e de falta de meios de subsistência que o justifiquem, pode o montante do adiantamento da indemnização ser concedido numa única prestação.
+
+4 - É aplicável às vítimas de violência doméstica o disposto no n.º 9 do artigo 4.º
+
+> Alterado pelo/a [Lei n.º 121/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/lei/121-2015-70152048), em vigor a partir de 2015-09-06
