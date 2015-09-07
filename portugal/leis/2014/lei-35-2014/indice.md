@@ -400,6 +400,8 @@
 
 [Artigo 114.º — Jornada contínua](anexo/artigo-0114.md)
 
+[Artigo 114.º-A — Meia jornada](anexo/artigo-0114-a.md)
+
 [Artigo 115.º — Trabalho por turnos](anexo/artigo-0115.md)
 
 [Artigo 116.º — Regimes de turnos](anexo/artigo-0116.md)
