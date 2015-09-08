@@ -1,0 +1,16 @@
+# Portaria n.º 274/2015
+
+Estabelece o regime de aplicação das operações 8.1.1, «Florestação de terras agrícolas e não agrícolas», 8.1.2, «Instalação
+
+- Identificador: `pt:dre:70215252:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-114937726)
+- Registo no leis-portugal: `data/portugal/portarias/2015/portaria-274-2015.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2015-09-08 | Portaria n.º 274/2015 |
