@@ -6,9 +6,11 @@ a) Documento comprovativo da posse do grau de especialista da especialidade a qu
 
 b) Documento comprovativo, passado pelo estabelecimento ou estabelecimentos, do tempo de exercício das funções com o grau previsto na alínea anterior;
 
-c) Cópia da cédula profissional atribuída pela Ordem dos Médicos;
+c) Os candidatos ao grau de consultor que o pretendam obter numa área de subespecialização devem apresentar documento comprovativo da posse do título da subespecialidade a que respeita o procedimento;
 
-d) Sete exemplares do curriculum vitae.
+d) Cópia da cédula profissional atribuída pela Ordem dos Médicos;
+
+e) Sete exemplares do curriculum vitae.
 
 2 - Os órgãos ou serviços emitem a documentação solicitada pelos candidatos ou pelo júri, exigível para a candidatura, no prazo de três dias úteis contados da data do pedido.
 
@@ -17,3 +19,5 @@ d) Sete exemplares do curriculum vitae.
 4 - A não apresentação dos documentos exigidos, nos termos da presente portaria, determina a exclusão do candidato do procedimento, quando, nos termos da publicitação, a falta desses documentos impossibilite a sua admissão ou avaliação.
 
 5 - A apresentação de documento falso determina a participação à entidade competente para efeitos de procedimento disciplinar e ou penal.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 274-A/2015 - Diário da República n.º 175/2015, 1º Suplemento, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/274-a-2015-70208246), em vigor a partir de 2015-09-09
