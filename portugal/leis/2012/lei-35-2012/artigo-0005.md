@@ -4,7 +4,7 @@
 
 a) As contribuições das empresas participantes;
 
-b) O valor da remuneração anual paga ao Estado como contrapartida da prestação do serviço universal de disponibilização de uma lista telefónica completa e de um serviço completo de informações de listas, nos termos do respetivo contrato, quando aplicável;
+b) O valor da remuneração anual paga ao Estado como contrapartida da prestação do serviço universal ou de qualquer uma das suas componentes, nos termos do respetivo contrato, se e quando aplicável;
 
 c) O produto da aplicação de multas ou sanções contratuais ao prestador ou prestadores do serviço universal, ao abrigo dos contratos para a prestação do serviço universal;
 
@@ -19,3 +19,5 @@ f) Outras receitas que, nos termos da lei, sejam afetas ao fundo.
 3 - Os recursos financeiros do fundo de compensação são depositados numa conta bancária específica criada para o efeito junto do Instituto de Gestão da Tesouraria e do Crédito Público, I. P., o qual assegura condições de prestação de serviços, nomeadamente em termos de remuneração, equivalentes às do sistema bancário.
 
 4 - As receitas do fundo de compensação ficam consignadas ao financiamento dos custos líquidos do serviço universal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 149/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/149-2015-70241300), em vigor a partir de 2015-09-11

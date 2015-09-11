@@ -57,3 +57,5 @@
 [Artigo 22.º — Deveres de informação e auditorias](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)

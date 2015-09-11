@@ -8,4 +8,6 @@
 
 4 - O valor das contribuições devidas ao fundo de compensação que não seja pago através do processo de cobrança coerciva previsto no n.º 2 deve ser suportado rateadamente pelas demais entidades obrigadas a contribuir para o fundo, na proporção dos respetivos volumes de negócios, observando-se, com as devidas adaptações, o disposto nos n.os 5 a 7 do artigo 11.º e no artigo 12.º
 
-5 - Para além dos procedimentos previstos nos números anteriores, o ICP-ANACOM determina a suspensão imediata do exercício da atividade à empresa que se encontra em situação de incumprimento.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 149/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/149-2015-70241300), em vigor a partir de 2015-09-11

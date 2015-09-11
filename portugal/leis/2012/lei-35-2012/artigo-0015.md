@@ -6,6 +6,8 @@
 
 3 - O incumprimento das obrigações de informação a que se referem os números anteriores constitui incumprimento da obrigação de informação prevista no artigo 108.º da Lei n.º 5/2004, de 10 de fevereiro, alterada e republicada pela Lei n.º 51/2011, de 13 de setembro, cominado como contraordenação nos termos da alínea mm) do n.º 2 do artigo 113.º da mesma lei.
 
-4 - Em caso de cessação de atividade as empresas devem enviar ao ICP-ANACOM, no prazo de 15 dias úteis contados a partir da data de cessação, a declaração referida no n.º 1.
+4 - Em caso de cessação de atividade, as empresas devem enviar à ANACOM, no prazo de 15 dias úteis, a contar da data de cessação, uma declaração com o valor do volume de negócios e demais informação referida no n.º 1 relativa ao ano civil em curso, bem como, sempre que a cessação ocorra antes de 30 de junho, uma declaração com as mesmas informações relativas ao ano civil anterior.
 
 5 - Quando a situação referida no número anterior conduza à dissolução e liquidação das empresas, aplicam-se às contribuições devidas ao fundo de compensação as regras do Código das Sociedades Comerciais, nomeadamente as relativas à exigibilidade de créditos e débitos da sociedade, à liquidação do passivo social e à responsabilidade dos sócios pelo passivo superveniente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 149/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/149-2015-70241300), em vigor a partir de 2015-09-11

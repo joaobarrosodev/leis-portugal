@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Contribuição extraordinária
 
-1 - As empresas que oferecem, no território nacional, redes de comunicações públicas e ou serviços de comunicações eletrónicas acessíveis ao público estão obrigadas a efetuar uma contribuição extraordinária para o fundo de compensação, relativa a cada um dos anos de 2013, 2014 e 2015, exclusivamente destinada ao financiamento dos custos líquidos referidos no artigo anterior que vierem a ser aprovados pelo ICP-ANACOM em tais anos.
+1 - As empresas que oferecem, no território nacional, redes de comunicações públicas e ou serviços de comunicações eletrónicas acessíveis ao público estão obrigadas a efetuar uma contribuição extraordinária para o fundo de compensação, relativa a cada um dos anos de 2013, 2014, 2015 e 2016, exclusivamente destinada ao financiamento dos custos líquidos referidos no artigo anterior que vierem a ser aprovados pela ANACOM em tais anos.
 
 2 - Excluem-se do disposto no número anterior as empresas que, em cada um dos anos aí referidos, registem um volume de negócios elegível no setor das comunicações eletrónicas inferior a 1 % do volume de negócios elegível global do setor.
 
@@ -25,3 +25,5 @@ d) Do poder de gerir os respetivos negócios.
 a) Os juros a que se refere o n.º 4 do artigo seguinte;
 
 b) Outras receitas que nos termos da lei sejam afetas ao financiamento dos custos líquidos a compensar no período anterior à designação por concurso e que estejam disponíveis no fundo de compensação à data de início do procedimento de lançamento das contribuições.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 149/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/149-2015-70241300), em vigor a partir de 2015-09-11
