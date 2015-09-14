@@ -6,6 +6,12 @@ a) O Banco de Portugal, no que respeita a entidades que estejam sujeitas à sua 
 
 b) A Comissão do Mercado de Valores Mobiliários (CMVM), no que respeita a organismos de investimento coletivo e às empresas de investimento sujeitos à sua exclusiva supervisão;
 
-c) O Instituto de Seguros de Portugal, no que respeita a empresas de seguros e de resseguros, fundos de pensões e respetivas entidades gestoras sujeitos à sua supervisão.
+c) A Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), no que respeita a entidades que estejam sujeitas à sua supervisão, designadamente, empresas de seguros e de resseguros, fundos de pensões profissionais e respetivas entidades gestoras.
 
-2 - Nos termos do n.º 5 do artigo 10.º do Regulamento, a autoridade competente para a supervisão do cumprimento dos deveres impostos por este às contrapartes não financeiras, bem como para a averiguação das respetivas infrações, a instrução processual e a aplicação de coimas e sanções acessórias, é a CMVM.
+2 - Nos termos do n.º 5 do artigo 10.º do Regulamento, as autoridades competentes para a supervisão do cumprimento dos deveres impostos por este às contrapartes não financeiras, bem como para a averiguação das respetivas infrações, a instrução processual e a aplicação de coimas e sanções acessórias, são:
+
+a) A ASF, no que respeita a entidades que estejam sujeitas à sua supervisão, designadamente, fundos de pensões distintos dos referidos na alínea c) do número anterior e respetivas entidades gestoras e mediadores de seguros ou de resseguros desde que não sujeitos à supervisão de outra autoridade nos termos do número anterior;
+
+b) A CMVM, no que respeita às contrapartes não financeiras não incluídas na alínea anterior.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
