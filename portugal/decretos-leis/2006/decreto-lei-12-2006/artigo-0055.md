@@ -20,10 +20,12 @@ d) O valor actual das responsabilidades totais para efeitos de determinação da
 
 6 - O actuário responsável deve comunicar ao Instituto de Seguros de Portugal qualquer facto ou decisão de que tome conhecimento no desempenho das suas funções e que seja susceptível de:
 
-a) Constituir violação das normas legais ou regulamentares que regem a actividade dos fundos de pensões;
+a) Constituir violação das normas legais ou regulamentares que regem a atividade dos fundos de pensões ou irregularidade grave relacionada com a administração ou com a organização contabilística do fundo de pensões;
 
 b) Afectar materialmente a situação financeira do fundo de pensões ou o financiamento do plano de pensões.
 
 7 - A substituição de um actuário responsável deve ser efectuada no prazo máximo de 45 dias a contar da data da verificação do facto que determinou a necessidade de substituição e comunicada ao Instituto de Seguros de Portugal nos 15 dias seguintes à data em que o novo responsável entrou em funções.
 
 8 - As condições a preencher pelo actuário responsável são as estabelecidas por norma regulamentar do Instituto de Seguros de Portugal.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

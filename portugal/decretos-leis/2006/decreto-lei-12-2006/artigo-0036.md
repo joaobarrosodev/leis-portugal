@@ -4,12 +4,16 @@
 
 a) Adquirir acções próprias;
 
-b) Conceder crédito, com excepção de crédito hipotecário, aos seus trabalhadores.
+b) Conceder empréstimos, com exceção de empréstimo hipotecário aos seus trabalhadores.
 
 2 - À entidade gestora é especialmente vedado, quando actue como gestora do fundo de pensões:
 
-a) Contrair empréstimos, excepto com fins de liquidez, ou oferecer a terceiros os activos dos fundos de pensões para garantia, qualquer que seja a forma jurídica a assumir por essa garantia, excepto no âmbito de contratos de reporte ou de empréstimo, ou outros, com o objectivo de uma gestão eficaz de carteira, nos termos a definir por norma regulamentar do Instituto de Seguros de Portugal;
+a) Adquirir acções próprias;
 
-b) Adquirir acções próprias;
+b) Conceder empréstimos, salvo se se tratar de empréstimo hipotecário ou de empréstimos aos participantes, nos termos previstos no contrato constitutivo do fundo;
 
-c) Conceder crédito, salvo se se tratar de crédito hipotecário ou de crédito aos participantes nos termos previstos no contrato constitutivo do fundo.
+c) Contrair empréstimos, exceto quando seja justificado por inequívoca necessidade de liquidez do fundo de pensões;
+
+d) Oferecer os ativos dos fundos de pensões como garantia a terceiros, qualquer que seja a forma jurídica a assumir por essa garantia, exceto no âmbito de contratos de reporte ou de empréstimo de valores, ou outros, com o objetivo de uma gestão eficaz de carteira, nos termos a definir por norma regulamentar da ASF.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

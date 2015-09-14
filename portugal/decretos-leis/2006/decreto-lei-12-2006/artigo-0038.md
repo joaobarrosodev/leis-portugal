@@ -10,4 +10,18 @@ c) Adoptar na respectiva denominação a expressão «Sociedade Gestora de Fundo
 
 d) Ter por objecto exclusivo a gestão de fundos de pensões.
 
-2 - São aplicáveis às sociedades gestoras de fundos de pensões as disposições dos artigos 43.º a 50.º, quanto ao controlo dos detentores de participações qualificadas, dos artigos 51.º, 54.º e 55.º, quanto aos respectivos órgãos sociais, e do artigo 58.º, sobre o uso ilegal de denominação, todos do Decreto-Lei n.º 94-B/98, de 17 de Abril.
+2 - São aplicáveis às sociedades gestoras de fundos de pensões, com as necessárias adaptações, as disposições do regime jurídico de acesso e exercício da atividade seguradora e resseguradora, aprovado pela Lei n.º 147/2015, de 9 de setembro, relativas a:
+
+a) Controlo dos detentores de participações qualificadas;
+
+b) Registo das pessoas que dirigem efetivamente a empresa, a fiscalizam ou são responsáveis por funções-chave;
+
+c) Requisitos de qualificação e de idoneidade das pessoas que dirigem efetivamente a empresa, a fiscalizam, são responsáveis por funções-chave ou exercem funções-chave;
+
+d) Acumulação de cargos e incompatibilidades;
+
+e) Registo de acordos parassociais;
+
+f) Uso ilegal de denominação.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

@@ -14,20 +14,32 @@ d) Identificação dos associados;
 
 e) Indicação das pessoas que podem ser participantes, contribuintes e beneficiárias do fundo;
 
-f) Valor do património inicial do fundo, discriminando os bens que a este ficam adstritos;
+f) (Revogada.)
 
-g) Objectivo do fundo e respectivo plano ou planos de pensões a financiar;
+g) Objetivo do fundo e respetivo plano ou planos de pensões a financiar, dos quais deve constar, se for caso disso, o regime dos direitos adquiridos dos participantes;
 
-h) Regras de administração do fundo e representação dos associados;
+h) Condições em que são concedidas as pensões, se diretamente pelo fundo ou se através de contratos de seguro, sem prejuízo das regras previstas no artigo 8.º;
 
-i) Sem prejuízo do previsto no artigo 53.º, no caso de fundos que financiam planos contributivos, a forma de representação dos participantes e beneficiários, a qual não pode ser delegada no associado;
+i) Estabelecimento do rendimento mínimo garantido e duração desta garantia, especificando-se quem assume o risco de investimento;
 
-j) Condições em que se opera a transferência de gestão do fundo para outra entidade gestora ou do depósito dos títulos e outros documentos do fundo para outro depositário;
+j) Regras de administração do fundo e representação dos associados;
 
-l) Direitos dos participantes quando deixem de estar abrangidos pelo fundo e destes e dos beneficiários quando o fundo se extinguir ou quando qualquer dos associados se extinguir ou abandonar o fundo, sem prejuízo do disposto no artigo 30.º;
+l) Regras de solidariedade, caso existam, se houver mais do que um associado;
 
-m) Se podem ser concedidos empréstimos aos participantes e sob que forma;
+m) Sem prejuízo do previsto no artigo 53.º, no caso de fundos que financiam planos contributivos, a forma de representação dos participantes e beneficiários, a qual não pode ser delegada no associado;
 
-n) Condições em que as entidades gestoras e os associados se reservam o direito de modificar as cláusulas acordadas;
+n) Condições em que se opera a transferência de gestão do fundo para outra entidade gestora ou do depósito dos títulos e outros documentos do fundo para outro depositário;
 
-o) Causas de extinção do fundo, sem prejuízo do disposto no artigo 30.º
+o) Direitos dos participantes e dos beneficiários quando o fundo se extinguir ou quando qualquer dos associados se extinguir ou abandonar o fundo, sem prejuízo do disposto no artigo 30.º;
+
+p) Se podem ser concedidos empréstimos aos participantes e sob que forma;
+
+q) Condições em que as entidades gestoras e os associados se reservam o direito de modificar as cláusulas acordadas;
+
+r) Causas de extinção do fundo, sem prejuízo do disposto no artigo 30.º
+
+s) Regras de designação e representação dos associados, participantes e beneficiários na comissão de acompanhamento e funções da comissão;
+
+t) Menção expressa de que o plano de pensões resulta de instrumento de regulamentação coletiva de trabalho, se aplicável.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

@@ -2,22 +2,30 @@
 
 1 - Os fundos de pensões têm duração ilimitada.
 
-2 - A extinção de qualquer das entidades gestoras ou dos associados não determina a extinção do fundo se se proceder à respectiva substituição, devendo observar-se nesse caso o disposto no contrato constitutivo ou no regulamento de gestão.
+2 - A extinção de qualquer das entidades gestoras ou dos associados não determina a extinção do fundo de pensões, ou de uma quota-parte deste, se se proceder à respetiva substituição, devendo observar-se nesse caso o disposto no contrato constitutivo, no regulamento de gestão ou no contrato de adesão coletiva
 
 3 - A entidade gestora do fundo não pode dissolver-se sem primeiro ter garantido a continuidade da gestão efectiva do mesmo fundo por outra entidade habilitada.
 
-4 - Sem prejuízo do disposto no artigo 78.º, a entidade gestora deve proceder à extinção do fundo ou da adesão colectiva se o associado não proceder ao pagamento das contribuições necessárias ao cumprimento dos montantes mínimos de financiamento exigidos pelo normativo em vigor.
+4 - Salvo nos casos previstos no n.º 5 e no artigo 31.º-A, a extinção de um fundo de pensões, ou de uma quota-parte deste, ou a cessação de uma adesão coletiva, ou de uma sua quota-parte, é efetuada, após autorização prévia da ASF, mediante a celebração de um contrato de extinção escrito.
 
-5 - Os fundos de pensões extinguem-se necessariamente quando não existirem participantes nem beneficiários e quando, por qualquer causa, se esgotar o seu objecto, devendo proceder-se à liquidação do respectivo património.
+5 - Para além dos casos previstos no artigo 78.º, a entidade gestora procede através de resolução unilateral, por instrução da ASF ou por sua iniciativa precedida de autorização prévia da ASF, à extinção do fundo de pensões, ou de uma quota-parte deste ou à cessação de uma adesão coletiva, ou de uma sua quota-parte, nos seguintes casos:
 
-6 - A extinção de um fundo de pensões fechado ou de uma quota-parte deste ou, ainda, de um fundo de pensões aberto é efectuada, após autorização prévia do Instituto de Seguros de Portugal, mediante negócio jurídico de extinção escrito.
+a) Inexistência de participantes e beneficiários;
 
-7 - Excepto no caso a que se refere o n.º 8 do artigo 25.º, a cessação de uma adesão colectiva a um fundo de pensões aberto é efectuada mediante a celebração de um contrato de extinção entre o associado e a entidade gestora, cujo projecto deve ser comunicado previamente ao Instituto de Seguros de Portugal, e que pode ser celebrado 45 dias após essa comunicação caso o Instituto nada determine.
+b) Quando, por qualquer causa, se esgotar o seu objeto;
 
-8 - Sem prejuízo da autorização prévia do Instituto de Seguros de Portugal, quando se verificar uma insuficiência de financiamento do plano de pensões face às regras estabelecidas e se se concluir, com base em elementos documentais, que não foi possível obter acordo do associado, ou nos casos previstos no n.º 5, a entidade gestora deve resolver unilateralmente o contrato constitutivo ou de adesão colectiva.
+c) Ilegalidade do contrato.
 
-9 - O negócio jurídico de extinção de um fundo de pensões fechado, ou de uma quota-parte deste, ou de um fundo de pensões aberto, bem como a resolução unilateral ficam sujeitos a publicação obrigatória.
+6 - O contrato de extinção de um fundo de pensões, ou de uma quota-parte deste, ou de cessação de uma adesão coletiva, ou de uma sua quota-parte, bem como a resolução unilateral, ficam sujeitos a publicação obrigatória.
+
+7 - (Revogado.)
+
+8 - (Revogado.)
+
+9 - (Revogado.)
 
 10 - Sempre que o pedido de autorização prévia de extinção for relativo a um fundo de pensões aberto com adesão individual, o Instituto de Seguros de Portugal, antes de decidir, ouve a Comissão do Mercado de Valores Mobiliários.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

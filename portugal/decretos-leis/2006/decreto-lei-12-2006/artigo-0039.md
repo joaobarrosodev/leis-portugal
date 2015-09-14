@@ -36,6 +36,8 @@ IV) Previsão da margem de solvência e dos meios financeiros necessários à su
 
 3 - As hipóteses e os pressupostos em que se baseia a elaboração das projecções incluídas no programa previsto no número anterior são devida e especificamente fundamentados.
 
-4 - Ao processo de autorização aplica-se, com as necessárias adaptações, o disposto nos artigos 15.º e 16.º do Decreto-Lei n.º 94-B/98, de 17 de Abril.
+4 - Ao processo de autorização aplica-se, com as necessárias adaptações, o disposto nos artigos 55.º e 56.º do regime jurídico de acesso e exercício da atividade seguradora e resseguradora, aprovado pela Lei n.º 147/2015, de 9 de setembro.
 
-5 - O cumprimento do programa de actividades é verificado nos termos previstos no artigo 18.º do Decreto-Lei n.º 94-B/98, de 17 de Abril.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

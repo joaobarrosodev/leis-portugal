@@ -1,5 +1,9 @@
 ###### Artigo 34.º — Deveres gerais das entidades gestoras
 
-1 - A entidade gestora, no exercício das suas funções, age de modo independente e no exclusivo interesse dos associados, participantes e beneficiários.
+1 - A entidade gestora, no exercício das suas funções, age de modo independente e no exclusivo interesse dos beneficiários, participantes e associados.
 
-2 - A entidade gestora deve exercer as funções que lhe competem segundo critérios de elevada diligência e competência profissional, bem como actuar de forma célere e eficaz na colaboração com as demais estruturas de governação dos fundos de pensões e na prestação da informação exigida nos termos da lei.
+2 - A entidade gestora exerce as suas funções com elevada diligência e competência profissional, assegurando a racionalidade e o controlo de custos na gestão dos fundos de pensões.
+
+3 - A entidade gestora atua de forma célere e eficaz na colaboração com as demais estruturas de governação dos fundos de pensões e na prestação da informação exigida nos termos da lei.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

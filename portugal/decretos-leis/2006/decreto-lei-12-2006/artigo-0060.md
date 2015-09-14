@@ -21,3 +21,11 @@ d) Discriminação da informação enviada pela entidade gestora aos participant
 2 - Relativamente aos fundos e adesões que financiem planos contributivos, do documento previsto no número anterior deve constar ainda a quantificação das comissões eventualmente cobradas aos participantes contribuintes.
 
 3 - Mediante acordo prévio entre o associado e a entidade gestora, pode estipular-se, no contrato de gestão do fundo de pensões ou no contrato de adesão colectiva, que a obrigação de informação prevista neste artigo seja cumprida pelo associado ou pela comissão de acompanhamento, sem prejuízo da manutenção da responsabilidade da entidade gestora pelo seu cumprimento.
+
+4 - No caso previsto no número anterior, compete à entidade gestora controlar o efetivo cumprimento das obrigações de informação, devendo, em caso de incumprimento por parte do associado ou da comissão de acompanhamento, assegurar a prestação atempada de informação em substituição de tais entidades.
+
+5 - A informação prevista no presente artigo é dirigida pessoalmente ao participante, em papel ou noutro suporte duradouro.
+
+6 - Aos elementos de informação previstos nos n.os 1 e 2 podem acrescer, caso se revelem necessários a uma melhor e efetiva compreensão das características dos fundos de pensões ou dos planos de pensões, elementos específicos de informação a fixar por norma regulamentar da ASF.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

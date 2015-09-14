@@ -14,4 +14,6 @@ a) «Planos contributivos», quando existem contribuições dos participantes;
 
 b) «Planos não contributivos», quando o plano é financiado exclusivamente pelo associado.
 
-3 - Salvo disposição em contrário estabelecida no plano de pensões, os planos de pensões de benefício definido em que as contribuições efectuadas pelos participantes tenham carácter obrigatório estabelecido por lei ou por instrumento de regulação colectiva de trabalho seguem o regime aplicável aos planos não contributivos.
+3 - Salvo disposição em contrário estabelecida no plano de pensões, os planos de pensões de benefício definido em que as contribuições efetuadas pelos participantes tenham caráter obrigatório estabelecido por lei ou por instrumento de regulação coletiva de trabalho seguem o regime aplicável aos planos não contributivos, não se qualificando tais participantes como contribuintes.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

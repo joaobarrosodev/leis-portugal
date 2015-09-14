@@ -14,6 +14,10 @@
 
 [Artigo 5.º — Autonomia e regime dos fundos de pensões que financiam planos de benefícios de saúde](artigo-0005.md)
 
+[Artigo 5.º-A — Autonomia e regime dos fundos de pensões que financiam um mecanismo equivalente](artigo-0005-a.md)
+
+[Artigo 5.º-B — Prazos](artigo-0005-b.md)
+
 ## Título II — Planos de pensões
 
 [Artigo 6.º — Regras gerais](artigo-0006.md)
@@ -52,7 +56,7 @@
 
 #### Secção I — Constituição
 
-[Artigo 20.º — Autorização](artigo-0020.md)
+[Artigo 20.º — Autorização e notificação](artigo-0020.md)
 
 [Artigo 21.º — Contrato constitutivo de fundos de pensões fechados](artigo-0021.md)
 
@@ -76,11 +80,19 @@
 
 [Artigo 29.º — Suspensão de subscrição ou transferência de unidades de participação](artigo-0029.md)
 
-#### Secção IV — Extinção e liquidação
+#### Secção IV — Transferências
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2014-09-14, produz efeitos a partir de 2016-01-01
+
+[Artigo 29.º-A — Transferência para fundos de poupança](artigo-0029-a.md)
+
+#### Secção V — Extinção e liquidação
 
 [Artigo 30.º — Duração e extinção](artigo-0030.md)
 
 [Artigo 31.º — Liquidação](artigo-0031.md)
+
+[Artigo 31.º-A — Extinção decorrente de transferência](artigo-0031-a.md)
 
 ## Título IV — Estruturas de governação dos fundos de pensões
 
@@ -116,9 +128,9 @@
 
 [Artigo 44.º — Margem de solvência e fundo mínimo de garantia](artigo-0044.md)
 
-[Artigo 45.º — Constituição da margem de solvência](artigo-0045.md)
+[Artigo 45.º — Margem de solvência disponível](artigo-0045.md)
 
-[Artigo 46.º — Determinação da margem de solvência](artigo-0046.md)
+[Artigo 46.º — Margem de solvência exigida](artigo-0046.md)
 
 [Artigo 47.º — Insuficiência de margem de solvência](artigo-0047.md)
 
@@ -164,6 +176,8 @@
 
 [Artigo 62.º — Informação aos beneficiários](artigo-0062.md)
 
+[Artigo 62.º-A — Elementos de informação relativos aos participantes](artigo-0062-a.md)
+
 #### Secção II — Adesões individuais a fundos abertos
 
 [Artigo 63.º — Informação aos participantes](artigo-0063.md)
@@ -204,9 +218,11 @@
 
 [Artigo 77.º — Montante mínimo de solvência](artigo-0077.md)
 
-[Artigo 78.º — Insuficiência de financiamento do plano de pensões](artigo-0078.md)
+[Artigo 77.º-A — Requisito adicional de financiamento](artigo-0077-a.md)
 
-[Artigo 79.º — Pagamento de novas pensões](artigo-0079.md)
+[Artigo 78.º — Insuficiência ou ausência de financiamento do plano de pensões](artigo-0078.md)
+
+[Artigo 79.º — Pagamento de novas pensões e transferência de valores correspondentes a direitos adquiridos](artigo-0079.md)
 
 [Artigo 80.º — Indisponibilidade dos activos](artigo-0080.md)
 
@@ -246,13 +262,73 @@
 
 [Artigo 93.º — Poderes de supervisão](artigo-0093.md)
 
-[Artigo 94.º — Medidas de saneamento das entidades gestoras](artigo-0094.md)
+[Artigo 94.º — Medidas de recuperação das entidades gestoras](artigo-0094.md)
 
 [Artigo 95.º — Publicidade das decisões do Instituto de Seguros de Portugal](artigo-0095.md)
 
 [Artigo 96.º — Sanções](artigo-0096.md)
 
-## Título IX — Disposições finais e transitórias
+## Título IX — Sanções
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
+
+### Capítulo I — Ilícito penal
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
+
+[Artigo 96.º-A — Prática ilícita de atos ou operações de gestão de fundos de pensões](artigo-0096-a.md)
+
+[Artigo 96.º-B — Desobediência](artigo-0096-b.md)
+
+[Artigo 96.º-C — Penas acessórias](artigo-0096-c.md)
+
+### Capítulo II — Contraordenações
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
+
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
+
+[Artigo 96.º-D — Aplicação no espaço](artigo-0096-d.md)
+
+[Artigo 96.º-E — Responsabilidade](artigo-0096-e.md)
+
+[Artigo 96.º-F — Responsabilidade das pessoas coletivas](artigo-0096-f.md)
+
+[Artigo 96.º-G — Responsabilidade das pessoas singulares](artigo-0096-g.md)
+
+[Artigo 96.º-H — Graduação da sanção](artigo-0096-h.md)
+
+[Artigo 96.º-I — Reincidência](artigo-0096-i.md)
+
+[Artigo 96.º-J — Cumprimento do dever omitido](artigo-0096-j.md)
+
+[Artigo 96.º-K — Concurso de infrações](artigo-0096-k.md)
+
+[Artigo 96.º-L — Prescrição](artigo-0096-l.md)
+
+[Artigo 96.º-M — Processo e impugnação judicial](artigo-0096-m.md)
+
+#### Secção II — Ilícitos em especial
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
+
+[Artigo 96.º-N — Contraordenações simples](artigo-0096-n.md)
+
+[Artigo 96.º-O — Contraordenações graves](artigo-0096-o.md)
+
+[Artigo 96.º-P — Contraordenações muito graves](artigo-0096-p.md)
+
+[Artigo 96.º-Q — Punibilidade da negligência e da tentativa](artigo-0096-q.md)
+
+[Artigo 96.º-R — Sanções acessórias](artigo-0096-r.md)
+
+[Artigo 96.º-S — Direito subsidiário](artigo-0096-s.md)
+
+## Título X — Disposições finais e transitórias
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675)
 
 [Artigo 97.º — Direito subsidiário](artigo-0097.md)
 

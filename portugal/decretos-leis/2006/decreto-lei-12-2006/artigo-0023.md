@@ -46,10 +46,14 @@ u) Indicação do eventual estabelecimento de contratos de mandato da gestão de
 
 v) Sumária caracterização funcional do provedor dos participantes e beneficiários para as adesões individuais e referência ao respectivo regulamento de procedimentos.
 
-3 - Sem prejuízo do disposto no número seguinte, o valor das unidades de participação, a composição discriminada das aplicações do fundo e o número de unidades de participação devem ser publicados com periodicidade mínima mensal em meio adequado de divulgação, nos termos estabelecidos por norma regulamentar do Instituto de Seguros de Portugal, ouvida, no caso de fundos de pensões abertos com adesão individual, a Comissão do Mercado de Valores Mobiliários.
+3 - Sem prejuízo do disposto no número seguinte, o valor das unidades de participação, a composição discriminada das aplicações do fundo e o número de unidades de participação em circulação devem ser divulgados com periodicidade mínima trimestral, até ao último dia do mês subsequente ao trimestre a que a informação respeite no sítio da entidade gestora na Internet, devendo tal informação ficar disponível por um prazo mínimo de um ano.
 
 4 - O valor das unidades de participação dos fundos de pensões abertos é divulgado diariamente nos locais e meios de comercialização das mesmas, excepto no caso de fundos que apenas admitam adesões colectivas, em que é divulgado com periodicidade mínima mensal.
 
 5 - O regime de responsabilidade por erros de valorização é estabelecido por norma regulamentar do Instituto de Seguros de Portugal, ouvida a Comissão do Mercado de Valores Mobiliários.
+
+6 - Os fundos de pensões previstos no Decreto-Lei n.º 158/2002, de 2 de julho, alterado pelo Decreto-Lei n.º 125/2009, de 22 de maio, e pelas Leis n.os 57/2012, de 9 de novembro, e 44/2013, de 3 de julho, relativo aos planos poupança-reforma/educação, estão abrangidos pelo disposto no n.º 3.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

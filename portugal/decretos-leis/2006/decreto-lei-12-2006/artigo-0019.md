@@ -1,13 +1,9 @@
 ###### Artigo 19.º — Publicações obrigatórias
 
-1 - A publicação obrigatória de actos previstos previstos neste título é efectuada através de um dos seguintes meios:
+1 - Salvo disposição legal em contrário, os atos previstos no presente diploma sujeitos a publicação obrigatória são publicados no sítio na Internet da ASF.
 
-a) Sítio na Internet do Instituto de Seguros de Portugal;
+2 - A entidade gestora envia à ASF cópia dos atos sujeitos a publicação obrigatória no prazo de 30 dias a contar da data da respetiva celebração ou formalização.
 
-b) Meio de comunicação de grande divulgação no território nacional;
+3 - A publicação obrigatória dos atos previstos no presente diploma tem efeitos meramente declarativos.
 
-c) Diário da República;
-
-d) Sítio na Internet previsto no n.º 2 do artigo 70.º do Código do Registo Comercial, na redacção do Decreto-Lei n.º 11/2005, de 8 de Julho.
-
-2 - Nos casos em que a publicação se efectue através dos meios referidos nas alíneas b) a d) do número anterior, a entidade gestora envia ao Instituto de Seguros de Portugal cópia no prazo de três dias após a mesma, com vista à respectiva publicação oficiosa no sítio na Internet desse Instituto.
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

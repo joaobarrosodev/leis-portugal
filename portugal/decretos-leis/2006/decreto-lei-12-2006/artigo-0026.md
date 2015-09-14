@@ -24,8 +24,14 @@ h) Discriminação da informação enviada pela entidade gestora ao participante
 
 i) Em anexo, cópia do regulamento de gestão.
 
-4 - Os contribuintes pessoas singulares devem dar o seu acordo escrito ao regulamento de gestão do fundo, presumindo-se, na sua falta, que os mesmos não tomaram conhecimento daquele, assistindo-lhes, neste caso, o direito de resolução da adesão individual no prazo definido no artigo 27.º e de serem reembolsados nos termos previstos no artigo 28.º
+4 - Os contribuintes pessoas singulares devem dar o seu acordo escrito ao regulamento de gestão do fundo, presumindo-se, na sua falta, que os mesmos não tomaram conhecimento daquele, assistindo-lhes, sem prejuízo do disposto no artigo 27.º, o direito de resolução da adesão individual, salvo quando a falta da entidade gestora não tenha razoavelmente afetado a decisão de contratar do contribuinte.
 
-5 - É vedada a concessão de empréstimos aos participantes com base nas unidades de participação detidas.
+5 - O direito de resolução previsto no número anterior é exercido no prazo de 30 dias a contar da disponibilização de cópia do regulamento de gestão, tendo a cessação efeito retroativo e o aderente direito à devolução do valor das unidades de participação à data da devolução, exceto se este valor for inferior ao das contribuições pagas, caso em que o aderente tem direito à devolução do valor das referidas contribuições.
+
+6 - A alteração dos contratos de adesão individual e a transferência do valor patrimonial correspondente às unidades de participação efetua-se por acordo escrito, nos termos contratualmente previstos, sem prejuízo do cumprimento dos deveres de informação por parte da entidade gestora.
+
+7 - É vedada a concessão de empréstimos aos participantes com base nas unidades de participação detidas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

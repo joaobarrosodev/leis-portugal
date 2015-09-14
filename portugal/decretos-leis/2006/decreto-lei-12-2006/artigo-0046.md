@@ -1,15 +1,17 @@
-###### Artigo 46.º — Determinação da margem de solvência
+###### Artigo 46.º — Margem de solvência exigida
 
-1 - Sem prejuízo do estabelecido no n.º 3, o montante da margem de solvência é determinado da seguinte forma:
+1 - A margem de solvência exigida é determinada em função dos compromissos assumidos, nos seguintes termos:
 
-a) Se a sociedade gestora assume o risco de investimento, o valor correspondente a 4% do montante dos respectivos fundos de pensões;
+a) Se a sociedade gestora assume o risco de investimento, a margem de solvência exigida corresponde a 4 % do montante dos respetivos fundos de pensões;
 
-b) Se a sociedade gestora não assume o risco de investimento, o valor correspondente a 1% do montante dos respectivos fundos de pensões, desde que a duração do contrato de gestão seja superior a cinco anos e que o montante destinado a cobrir as despesas de gestão previstas naquele contrato seja fixado por prazo superior a cinco anos.
+b) Se a sociedade gestora não assume o risco de investimento, a margem de solvência exigida corresponde a:
 
-2 - O valor da margem de solvência, no que respeita às adesões individuais a fundos de pensões abertos, a fundos de pensões PPR/E e a fundos de pensões PPA, se a sociedade gestora não assume o risco de investimento, é o correspondente a 1% do montante da quota-parte do fundo relativa a essas adesões e do montante dos fundos de pensões PPR/E e PPA.
+i) 1 % do montante dos respetivos fundos de pensões, desde que o montante destinado a cobrir as despesas de gestão previstas no contrato de gestão esteja fixado para um período superior a cinco anos;
 
-3 - O montante da margem de solvência não pode, no entanto, ser inferior às seguintes percentagens do montante dos fundos de pensões geridos:
+ii) 25 % do total líquido das despesas administrativas do último exercício, desde que o montante destinado a cobrir as despesas de gestão previstas no contrato de gestão não esteja fixado para um período superior a cinco anos.
 
-a) Até (euro) 75 milhões - 1%;
+2 - (Revogado.)
 
-b) No excedente - 1(por mil).
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
