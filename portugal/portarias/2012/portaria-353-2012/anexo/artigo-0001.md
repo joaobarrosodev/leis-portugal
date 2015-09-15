@@ -10,7 +10,7 @@ b) Departamento de Instrumentos Financeiros;
 
 c) Departamento de Planeamento e Assuntos Internacionais;
 
-d) Departamento de Gestão de Áreas Classificadas, Públicas e de Proteção Florestal;
+d) Departamento de Gestão de Áreas Públicas e de Proteção Florestal;
 
 e) Departamento de Recursos Naturais e Conservação da Natureza;
 
@@ -29,3 +29,5 @@ d) Departamento de Conservação da Natureza e Florestas do Alentejo;
 e) Departamento de Conservação da Natureza e Florestas do Algarve.
 
 4 - As unidades, a integrar ou não nos departamentos, são criadas, modificadas ou extintas por deliberação do conselho diretivo, a publicar no Diário da República, não podendo exceder, em cada momento, o limite máximo de 40, sendo as respetivas competências definidas naquela deliberação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 276/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/portaria/276-2015-70241307), em vigor a partir de 2015-09-15

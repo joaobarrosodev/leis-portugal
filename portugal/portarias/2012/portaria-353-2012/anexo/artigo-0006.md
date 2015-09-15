@@ -1,14 +1,14 @@
-###### Artigo 6.º — Departamento de Gestão de Áreas Classificadas, Públicas e de Proteção Florestal
+###### Artigo 6.º — Departamento de Gestão de Áreas Públicas e de Proteção Florestal
 
-Compete ao Departamento de Gestão de Áreas Classificadas, Públicas e de Proteção Florestal, abreviadamente designado por DGACPPF:
+Compete ao Departamento de Gestão de Áreas Públicas e de Proteção Florestal, abreviadamente designado por DGAPPF:
 
-a) Compatibilizar o desenvolvimento socioeconómico com a conservação do património natural das áreas classificadas, envolvendo os agentes económicos e as populações locais, de forma a potenciar os valores naturais enquanto fator de competitividade;
+a) (Revogada);
 
-b) Promover a fruição pública das áreas classificadas através do desenvolvimento de programas no âmbito de turismo de natureza, visitação, sinalização, infraestruturação, animação, educação e sensibilização, bem como avaliar o respetivo desempenho;
+b) (Revogada);
 
-c) Valorizar as áreas classificadas através da promoção dos habitats e espécies associadas, potenciando os serviços dos ecossistemas;
+c) (Revogada);
 
-d) Identificar tendências, oportunidades, canais de distribuição e de comercialização, bem como promover produtos e serviços relevantes à sua certificação e implementar e gerir a marca de Parques de Portugal;
+d) (Revogada);
 
 e) Promover a proteção dos ecossistemas e os sistemas de produção florestal e o aumento da sua resiliência face aos agentes bióticos e abióticos;
 
@@ -29,3 +29,5 @@ l) Estabelecer procedimentos relativos aos atos de investimento e exploração n
 m) Promover a valorização do património florestal público e dos recursos silvestres associados, bem como a certificação da gestão e estabelecer a rede nacional de matas modelo;
 
 n) Fomentar o relacionamento entre a população e o património florestal público, nomeadamente no desenvolvimento do uso recreativo dos espaços florestais e sua regulamentação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 276/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/portaria/276-2015-70241307), em vigor a partir de 2015-09-15

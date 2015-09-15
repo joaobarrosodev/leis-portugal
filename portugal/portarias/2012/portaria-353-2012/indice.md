@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos do Instituto da Conservação da Natureza e das Florestas, I. P.
 
 [Artigo 1.º — Estrutura dos serviços](anexo/artigo-0001.md)
@@ -20,7 +22,7 @@
 
 [Artigo 5.º — Departamento de Planeamento e Assuntos Internacionais](anexo/artigo-0005.md)
 
-[Artigo 6.º — Departamento de Gestão de Áreas Classificadas, Públicas e de Proteção Florestal](anexo/artigo-0006.md)
+[Artigo 6.º — Departamento de Gestão de Áreas Públicas e de Proteção Florestal](anexo/artigo-0006.md)
 
 [Artigo 7.º — Departamento de Recursos Naturais e Conservação da Natureza](anexo/artigo-0007.md)
 
