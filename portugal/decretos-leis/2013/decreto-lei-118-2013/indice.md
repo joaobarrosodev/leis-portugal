@@ -80,11 +80,13 @@
 
 [Artigo 27.º — Eficiência dos sistemas técnicos](artigo-0027.md)
 
-##### Subsecção II — Edifícios sujeitos a grande intervenção
+##### Subsecção II — Edifícios sujeitos a intervenção
 
-[Artigo 28.º — Comportamento térmico de edifícios sujeitos a grande intervenção](artigo-0028.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15
 
-[Artigo 29.º — Eficiência dos sistemas técnicos de edifícios sujeitos a grande intervenção](artigo-0029.md)
+[Artigo 28.º — Comportamento térmico de edifícios sujeitos a intervenção](artigo-0028.md)
+
+[Artigo 29.º — Eficiência dos sistemas técnicos de edifícios sujeitos a intervenção](artigo-0029.md)
 
 ##### Subsecção III — Edifícios existentes
 
@@ -124,7 +126,9 @@
 
 [Artigo 41.º — Instalação, condução e manutenção de sistemas técnicos](artigo-0041.md)
 
-##### Subsecção II — Edifícios sujeitos a grande intervenção
+##### Subsecção II — Edifícios sujeitos a intervenção
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15
 
 [Artigo 42.º — Comportamento térmico](artigo-0042.md)
 

@@ -4,8 +4,10 @@
 
 2 - Tendo em vista o cumprimento dos objetivos indicados no número anterior, o presente capítulo estabelece, entre outros aspetos:
 
-a) Requisitos de qualidade térmica da envolvente nos novos edifícios e nas intervenções em edifícios existentes, expressos em termos de coeficiente de transmissão térmica da envolvente opaca e de fator solar dos vãos envidraçados;
+a) Requisitos de qualidade térmica e energéticos a que está sujeita a envolvente nos novos edifícios e nas intervenções em edifícios existentes, expressos em termos de coeficiente de transmissão térmica da envolvente opaca e de fator solar dos vãos envidraçados;
 
 b) Requisitos de ventilação dos espaços, impondo um valor mínimo de cálculo para a taxa de renovação do ar em edifícios novos e respetiva adaptação no caso de intervenções em edifícios existentes;
 
 c) Valores de necessidades nominais de energia útil para aquecimento e arrefecimento do edifício e limites a observar no caso de edifícios novos e de grandes intervenções em edifícios existentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15

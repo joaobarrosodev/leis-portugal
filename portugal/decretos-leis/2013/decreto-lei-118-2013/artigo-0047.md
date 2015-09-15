@@ -1,6 +1,6 @@
 ###### Artigo 47.º — Eficiência dos sistemas técnicos
 
-1 - Os edifícios de comércio e serviços existentes não estão sujeitos a requisitos de eficiência dos seus sistemas técnicos, exceto nas situações em que são sujeitos a grande intervenção nos termos do disposto no artigo 43.º.
+1 - Os edifícios de comércio e serviços existentes não estão sujeitos a requisitos de eficiência dos seus sistemas técnicos, exceto nas situações em que são sujeitos a intervenção nos termos do disposto no artigo 43.º
 
 2 - O desempenho energético dos edifícios de comércio e serviços existentes deve ser avaliado periodicamente com vista à identificação da necessidade e das oportunidades de redução dos respetivos consumos específicos de energia.
 
@@ -21,6 +21,8 @@ b) Elaboração de um relatório de avaliação energética, acompanhado dos ele
 6 - Os requisitos associados à avaliação energética são estabelecidos em portaria dos membros do Governo responsáveis pelas áreas da energia e da segurança social.
 
 7 - A avaliação referida no n.º 2 obedece às metodologias previstas em despacho da DGEG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-01
 
