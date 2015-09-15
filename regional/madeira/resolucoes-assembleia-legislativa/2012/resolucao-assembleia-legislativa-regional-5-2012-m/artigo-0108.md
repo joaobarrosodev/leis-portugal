@@ -17,3 +17,7 @@ f) Realizar audições parlamentares.
 2 - As comissões podem solicitar o depoimento de quaisquer cidadãos e requisitar a presença de quaisquer funcionários ou agentes da Administração Pública, bem como dirigentes ou empregados do sector empresarial da Região.
 
 3 - As diligências previstas neste artigo são efectuadas pelo presidente da comissão, delas sendo dado conhecimento ao Presidente da Assembleia Legislativa.
+
+4 - Os diplomas, requerimentos e pareceres das comissões, que não contenham matéria reservada, devem ser disponibilizados no portal da Assembleia Legislativa na internet.
+
+> Alterado pelo/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 9/2015/M](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/9-2015-70297427), publicado em 2015-09-15.

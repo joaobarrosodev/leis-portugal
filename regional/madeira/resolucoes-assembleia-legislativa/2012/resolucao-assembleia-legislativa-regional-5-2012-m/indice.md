@@ -50,7 +50,7 @@
 
 [Artigo 14.º — Direitos dos grupos parlamentares e partidos da oposição](artigo-0014.md)
 
-[Artigo 15.º — Deputados independentes](artigo-0015.md)
+[Artigo 15.º — Deputados não inscritos](artigo-0015.md)
 
 ## TÍTULO II — Organização da Assembleia Legislativa
 
@@ -80,7 +80,7 @@
 
 ##### DIVISÃO III — Conferência dos Representantes dos Grupos Parlamentares
 
-[Artigo 24.º — Conferência dos Representantes dos Grupos Parlamentares](artigo-0024.md)
+[Artigo 24.º — Conferência dos Representantes do Partidos](artigo-0024.md)
 
 #### SECÇÃO II — Mesa
 
@@ -130,6 +130,8 @@
 
 [Artigo 41.º — Competência](artigo-0041.md)
 
+[Artigo 41.º-A — Relatórios](artigo-0041-a.md)
+
 ##### DIVISÃO II — Comissões eventuais
 
 [Artigo 42.º — Constituição](artigo-0042.md)
@@ -151,6 +153,8 @@
 ### CAPÍTULO V — Designação de titulares de cargos exteriores à Assembleia Legislativa
 
 [Artigo 48.º — Sistema de eleição](artigo-0048.md)
+
+[Artigo 48.º-A — Informação dos trabalhos](artigo-0048-a.md)
 
 ## TÍTULO III — Funcionamento
 
@@ -212,7 +216,7 @@
 
 [Artigo 73.º — Continuidade das reuniões](artigo-0073.md)
 
-[Artigo 74.º — Direito de interrupção dos grupos parlamentares](artigo-0074.md)
+[Artigo 74.º — Direito de interrupção](artigo-0074.md)
 
 [Artigo 75.º — Período das reuniões](artigo-0075.md)
 
@@ -308,13 +312,13 @@
 
 [Artigo 117.º — Colaboração dos meios de comunicação social](artigo-0117.md)
 
-[Artigo 118.º — Diário da Assembleia Legislativa da Madeira](artigo-0118.md)
+[Artigo 118.º — Diário da Assembleia Legislativa da Região Autónoma da Madeira](artigo-0118.md)
 
-[Artigo 119.º — Conteúdo do Diário](artigo-0119.md)
+[Artigo 119.º — Conteúdo da 1.ª série do Diário](artigo-0119.md)
 
 [Artigo 120.º — Elaboração e aprovação do Diário](artigo-0120.md)
 
-[Artigo 121.º — Suplemento ao Diário](artigo-0121.md)
+[Artigo 121.º — Da 2.ª série do Diário](artigo-0121.md)
 
 [Artigo 122.º — Índice do Diário](artigo-0122.md)
 
@@ -522,7 +526,7 @@
 
 #### SECÇÃO IV — Perguntas ao Governo
 
-[Artigo 198.º — Formulação de perguntas](artigo-0198.md)
+[Artigo 198.º — Debate com o Governo](artigo-0198.md)
 
 [Artigo 199.º — Respostas](artigo-0199.md)
 
@@ -534,13 +538,15 @@
 
 [Artigo 203.º — Requerimentos não respondidos](artigo-0203.md)
 
+[Artigo 203.º-A — Reunião para o debate sobre o estado da Região](artigo-0203-a.md)
+
 #### SECÇÃO V — Interpelações e debates
 
 [Artigo 204.º — Reunião da Assembleia Legislativa](artigo-0204.md)
 
 [Artigo 205.º — Debates sobre assuntos de política geral ou sectorial](artigo-0205.md)
 
-[Artigo 206.º — Debates sobre questões de interesse público, actual e urgente](artigo-0206.md)
+[Artigo 206.º — Debates de urgência](artigo-0206.md)
 
 #### SECÇÃO VI — Petições
 

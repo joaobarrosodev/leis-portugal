@@ -1,5 +1,7 @@
 ###### Artigo 116.º — Publicidade das reuniões das comissões
 
-1 - As reuniões das comissões serão públicas, se estas assim o deliberarem.
+1 - As reuniões das Comissões são públicas.
 
-2 - As reuniões para a apreciação e votação dos projectos ou propostas de resolução, nos termos do disposto no artigo 164.º-A, são sempre públicas.
+2 - Em casos excecionais, poderão não sê-lo, se as Comissões assim o deliberarem.
+
+> Alterado pelo/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 9/2015/M](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/9-2015-70297427), publicado em 2015-09-15.

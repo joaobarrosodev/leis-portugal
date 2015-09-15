@@ -6,6 +6,8 @@
 
 3 - A distribuição dos tempos de intervenção é feita proporcionalmente pelos grupos parlamentares e deputados únicos representantes de partido em função da sua representatividade.
 
-4 - O tempo de intervenção do Governo é fixado pela Conferência dos Representantes dos Grupos Parlamentares, não podendo ser superior ao tempo de intervenção atribuído ao maior grupo parlamentar.
+4 - O tempo de intervenção do Governo é fixado pela Conferência dos representantes dos Partidos, não podendo ser superior ao tempo de intervenção atribuído ao maior grupo parlamentar.
 
 5 - O debate termina com as intervenções de um deputado do grupo parlamentar interpelante e do Presidente ou membro do Governo Regional que o encerra, não podendo nenhuma das intervenções exceder quinze minutos cada.
+
+> Alterado pelo/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 9/2015/M](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/9-2015-70297427), publicado em 2015-09-15.

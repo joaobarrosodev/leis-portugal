@@ -22,22 +22,28 @@ i) Presidir à Conferência dos Representantes dos Grupos Parlamentares, previst
 
 j) Mandar publicar no Diário da República as resoluções e as moções aprovadas pela Assembleia Legislativa;
 
-l) Assegurar a ordem e disciplina, bem como a segurança da Assembleia Legislativa, podendo para isso requisitar e usar os meios necessários, tomando as medidas que entender convenientes;
+k) Assegurar a ordem e disciplina, bem como a segurança da Assembleia Legislativa, podendo para isso requisitar e usar os meios necessários, tomando as medidas que entender convenientes;
 
-m) Ordenar as rectificações ao Diário;
+l) Ordenar as rectificações ao Diário;
 
-n) Apreciar a regularidade das candidaturas apresentadas pelos deputados para cargos electivos, bem como anunciar os resultados da eleição e proclamar os candidatos eleitos;
+m) Apreciar a regularidade das candidaturas apresentadas pelos deputados para cargos electivos, bem como anunciar os resultados da eleição e proclamar os candidatos eleitos;
 
-o) Dinamizar a constituição dos grupos parlamentares de amizade, das comissões mistas interparlamentares e de outros organismos que se ocupem do diálogo da Assembleia Legislativa com as Regiões amigas da Madeira, acompanhar e incentivar os respectivos trabalhos e velar pelo cumprimento dos regulamentos sobre a matéria;
+n) Dinamizar a constituição dos grupos parlamentares de amizade, das comissões mistas interparlamentares e de outros organismos que se ocupem do diálogo da Assembleia Legislativa com as Regiões amigas da Madeira, acompanhar e incentivar os respectivos trabalhos e velar pelo cumprimento dos regulamentos sobre a matéria;
 
-p) Convocar os presidentes das comissões e das subcomissões para se inteirar dos respectivos trabalhos;
+o) Convocar os presidentes das comissões e das subcomissões para se inteirar dos respectivos trabalhos;
 
-q) Em geral, assegurar o cumprimento do Regimento e das deliberações da Assembleia Legislativa.
+p) Em geral, assegurar o cumprimento do Regimento e das deliberações da Assembleia Legislativa.
 
-2 - Compete ao Presidente da Assembleia Legislativa, ouvida a Conferência dos Representantes dos Grupos Parlamentares:
+q) Recusar a admissão e consequente envio para o Plenário de requerimentos, votos ou resoluções que considerar injuriosos ou difamatórios de pessoas e instituições.
+
+2 - Do despacho de recusa da admissão da alínea q) do n.º 1, e envio para o Plenário, cabe recurso para a Conferência dos Representantes dos Partidos.
+
+3 - Compete ao Presidente da Assembleia Legislativa, ouvida a Conferência dos Representantes dos Grupos Parlamentares:
 
 a) Estabelecer protocolos de acordo e de assistência com as universidades;
 
 b) Superintender o portal da Assembleia Legislativa na Internet e as imagens difundidas no sistema de vídeo do Parlamento.
 
-3 - O Presidente da Assembleia Legislativa pode delegar nos Vice-Presidentes o exercício dos seus poderes e competências, por despacho publicado no Diário da Assembleia Legislativa da Madeira.
+4 - O Presidente da Assembleia Legislativa pode delegar nos Vice-Presidentes o exercício dos seus poderes e competências, por despacho publicado no Diário da Assembleia Legislativa da Madeira.
+
+> Alterado pelo/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 9/2015/M](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/9-2015-70297427), publicado em 2015-09-15.

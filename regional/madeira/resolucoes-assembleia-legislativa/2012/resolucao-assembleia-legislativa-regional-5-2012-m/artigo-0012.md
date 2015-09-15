@@ -8,7 +8,7 @@ b) Participar nas comissões da Assembleia Legislativa em função do número do
 
 c) Ser ouvido na fixação da ordem do dia e interpor recurso para o Plenário da ordem do dia fixada;
 
-d) Requerer, com a presença do Governo, o debate de questões de interesse público actual e urgente nos termos previstos no artigo 206.º do Regimento;
+d) Requerer, com a presença do Governo, debates de urgência, nos termos previstos no artigo 206.º do Regimento;
 
 e) Determinar a ordem do dia de um certo número de reuniões, nos termos do artigo 66.º do Regimento;
 
@@ -22,12 +22,14 @@ i) Requerer a constituição de comissões eventuais;
 
 j) Requerer o processamento de urgência de projectos ou propostas;
 
-l) Requerer a apreciação das contas da Região;
+k) Requerer a apreciação das contas da Região;
 
-m) Requerer a interrupção da reunião plenária, nos termos regimentais;
+l) Requerer a interrupção da reunião plenária, nos termos regimentais;
 
-n) Ser informado pelo Governo Regional, regular e directamente, sobre o andamento dos principais assuntos de interesse público nos termos do Estatuto da Região;
+m) Ser informado pelo Governo Regional, regular e directamente, sobre o andamento dos principais assuntos de interesse público nos termos do Estatuto da Região;
 
-o) Apresentar propostas de moção.
+n) Apresentar propostas de moção.
 
 2 - Cada grupo parlamentar tem direito a dispor de locais de trabalho na sede da Assembleia Legislativa ou fora dela, bem como de pessoal técnico e administrativo da sua confiança.
+
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 9/2015/M](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/9-2015-70297427), publicado em 2015-09-15.

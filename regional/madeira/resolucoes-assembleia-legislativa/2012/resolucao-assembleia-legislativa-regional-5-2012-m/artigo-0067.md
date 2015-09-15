@@ -2,8 +2,10 @@
 
 1 - Os membros do Governo Regional têm assento nas reuniões da Assembleia Legislativa e o direito ao uso da palavra para efeito de apresentação de comunicação, de intervenção e de prestação de esclarecimentos.
 
-2 - O Governo Regional pode tomar a iniciativa de promover um debate parlamentar sobre assunto de relevante interesse regional.
+2 - O Governo Regional pode tomar a iniciativa de promover um debate parlamentar sobre assunto de relevante interesse regional ou um debate de urgência.
 
-3 - A Assembleia Legislativa poderá fixar ordem do dia exclusivamente destinada aos membros do Governo Regional responderem às perguntas e aos pedidos de esclarecimento dos deputados, nos termos da alínea h) do n.º 1 do artigo 8.º e dos artigos 198.º e seguintes do Regimento.
+3 - (Revogado.)
 
-4 - O dia e hora das reuniões previstas no número anterior serão fixados por acordo entre o Presidente da Assembleia Legislativa e o Presidente do Governo.
+4 - (Revogado.)
+
+> Alterado pelo/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 9/2015/M](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/9-2015-70297427), publicado em 2015-09-15.

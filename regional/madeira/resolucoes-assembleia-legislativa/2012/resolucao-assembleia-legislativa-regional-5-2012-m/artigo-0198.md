@@ -1,9 +1,11 @@
-###### Artigo 198.º — Formulação de perguntas
+###### Artigo 198.º — Debate com o Governo
 
-1 - As perguntas ao Governo Regional serão apresentadas por escrito na Mesa, até oito dias antes da reunião plenária prevista no n.º 3 do artigo 67.º
+1 - O Presidente do Governo e o Governo comparecem mensalmente perante o Plenário, para um debate, em data a fixar pelo Presidente da Assembleia Legislativa, ouvidos o Governo e a Conferência dos Representantes dos Partidos.
 
-2 - Cada pergunta deverá definir com rigor o seu objecto.
+2 - O debate será temático, sendo a escolha do tema, efetuada de forma alternada entre a Assembleia Legislativa e a Conferência dos Representantes dos Partidos, com a antecedência mínima de setenta e duas horas.
 
-3 - O Presidente da Assembleia Legislativa enviará as perguntas ao Governo Regional, até cinco dias antes da reunião plenária e mandá-las-á publicar no Diário.
+3 - O debate será organizado pela Conferência dos Representantes dos Partidos.
 
-4 - A Sessão Plenária destinada a perguntas ao Governo deverá realizar-se no período de 30 dias a contar da apresentação do requerimento para a realização da sessão.
+4 - (Revogado.)
+
+> Alterado pelo/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 9/2015/M](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/9-2015-70297427), publicado em 2015-09-15.

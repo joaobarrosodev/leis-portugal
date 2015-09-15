@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-01-17 | Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 5/2012/M |
+| 2015-09-15 | Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 9/2015/M |

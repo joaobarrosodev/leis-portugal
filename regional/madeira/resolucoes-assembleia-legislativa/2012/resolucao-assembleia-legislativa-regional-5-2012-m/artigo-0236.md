@@ -1,23 +1,21 @@
 ###### Artigo 236.º — Regra supletiva
 
-1 - Se a Assembleia Legislativa nada determinar, o processo de urgência terá a tramitação seguinte:
+1 - Se a Assembleia Legislativa nada determinar, o prazo para exame em comissão no processo de urgência, é de cinco dias;
 
-a) O prazo para exame em comissão será de cinco dias.
+a) (Revogada.)
 
-2 - Na discussão na generalidade, salvo quando a Conferência dos Representantes dos Grupos Parlamentares dispuser diversamente, os grupos parlamentares, os deputados únicos representantes de partido e representante de partido não constituído em grupo e o Governo Regional não poderão exceder o tempo global de:
+2 - Na discussão da generalidade, salvo quando a Conferência dos Representantes dos Partidos dispuser diversamente, os grupos parlamentares, os deputados únicos representantes de partido e representante de partido não constituído em grupo e o Governo Regional, têm direito ao tempo estabelecido no artigo 97.º
 
-a) Um minuto por cada deputado de Grupo Parlamentar;
+a) (Revogada.)
 
-b) Dois minutos por cada deputado único representante de partido;
+b) (Revogada.)
 
-c) O Governo dispõe de tempo igual ao do grupo parlamentar com maior representatividade.
+c) (Revogada.)
 
-3 - As propostas de alteração devem ser apresentadas até ao início da discussão na especialidade.
+3 - A discussão na especialidade será feita em Comissão, no prazo máximo de cinco dias.
 
-4 - Não haverá discussão na especialidade sobre os artigos quanto aos quais não tenha havido propostas de alteração.
+4 - O prazo para a redacção final será de dois dias.
 
-5 - Na discussão na especialidade de propostas de alteração o tempo global para cada grupo parlamentar, deputado único ou Governo é metade do previsto no n.º 2.
+5 - Apenas o uso da palavra para efeitos do disposto nos artigos 88.º, 90.º e 91.º do Regimento não é considerado nos tempos globais referidos nos números anteriores.
 
-6 - O prazo para a redacção final será de dois dias.
-
-7 - Apenas o uso da palavra para efeitos do disposto nos artigos 88.º, 90.º e 91.º do Regimento não é considerado nos tempos globais referidos nos números anteriores.
+> Alterado pelo/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 9/2015/M](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/9-2015-70297427), publicado em 2015-09-15.
