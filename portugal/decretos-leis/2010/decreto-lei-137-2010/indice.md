@@ -8,6 +8,8 @@
 
 [Artigo 2.º-A — Atualização das ajudas de custo do pessoal com funções policiais da Polícia de Segurança Pública](artigo-0002-a.md)
 
+[Artigo 2.º-B — Atualização das ajudas de custo do pessoal com funções de investigação e fiscalização no Serviço de Estrangeiros e Fronteiras](artigo-0002-b.md)
+
 [Artigo 3.º — Alteração ao Decreto-Lei n.º 192/95, de 28 de Julho](artigo-0003.md)
 
 [Artigo 4.º — Redução do valor das ajudas de custo e do subsídio de transporte](artigo-0004.md)
