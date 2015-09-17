@@ -4,15 +4,15 @@
 
 a) Carreira de investigação e fiscalização:
 
-Inspector superior;
+Inspetor coordenador superior;
 
-Inspector;
+Inspetor coordenador;
 
-Inspector-adjunto principal;
+Inspetor chefe;
 
-Inspector-adjunto.
+Inspetor.
 
-b) A categoria de inspector-coordenador actualmente existente mantém-se até à vacatura do único lugar provido;
+b) (Revogada.)
 
 c) Carreira de vigilância e segurança:
 
@@ -25,5 +25,7 @@ Vigilante e segurança.
 3 - As categorias das carreiras referidas nos n.os 1 e 2 compreendem níveis integrados por escalões a que correspondem índices remuneratórios diferenciados.
 
 4 - As carreiras que integram os grupos de pessoal de informática, auxiliar e operário têm o regime previsto na lei geral.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 198/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2015-70309901), em vigor a partir de 2015-09-17
 
 > Alterado pelo/a MAPAS do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01
