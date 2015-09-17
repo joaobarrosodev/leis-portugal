@@ -1,0 +1,3 @@
+### 2.8.3. Compatibilidade biológica
+
+A compatibilidade biológica das misturas extemporâneas deve ser determinada e indicada. Devem ser descritos os efeitos (por exemplo, antagonismo, efeitos fungicidas) na atividade do microrganismo após mistura com outros microrganismos ou substâncias químicas. A possível interação do produto fitofarmacêutico com outros produtos químicos a aplicar às culturas nas condições de utilização previstas da preparação deve ser investigada, com base nos dados relativos à eficácia. Os intervalos entre a aplicação do pesticida biológico e dos pesticidas químicos devem ser especificados, se for caso disso, a fim de evitar perda de eficácia.

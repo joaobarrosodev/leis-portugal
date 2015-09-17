@@ -1,0 +1,7 @@
+### 4.4. Métodos e precauções recomendados relativos a: manuseamento, armazenagem, transporte ou incêndio
+
+Devem ser indicados (em pormenor) os métodos e as precauções recomendados relativos às técnicas de manuseamento na armazenagem de produtos fitofarmacêuticos, quer em armazém quer ao nível do utilizador, no transporte e em caso de incêndio. Devem ser fornecidas, quando pertinentes, informações sobre os produtos de combustão. Devem ser indicados os possíveis riscos e os métodos e técnicas para os minimizar. Deve indicar-se o modo de proceder para evitar ou minimizar a acumulação de desperdícios ou sobras.
+
+Quando pertinente, deve proceder-se a uma avaliação em conformidade com a norma ISO TR 9122.
+
+Devem ser indicadas a natureza e as características do vestuário e do equipamento de proteção propostos. Os dados fornecidos devem ser suficientes para avaliar a sua adequabilidade e eficácia em condições de utilização reais (por exemplo, no campo ou em estufa).

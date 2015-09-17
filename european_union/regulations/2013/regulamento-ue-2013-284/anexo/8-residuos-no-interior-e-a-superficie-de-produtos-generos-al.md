@@ -1,0 +1,3 @@
+### 8. RESÍDUOS NO INTERIOR E À SUPERFÍCIE DE PRODUTOS, GÉNEROS ALIMENTÍCIOS E ALIMENTOS PARA ANIMAIS, TRATADOS
+
+Aplicam-se as mesmas disposições especificadas na parte B, secção 6, do anexo do Regulamento (UE) n.º 283/2013; devem ser fornecidas as informações exigidas em conformidade com essa secção a não ser que seja possível extrapolar o comportamento do produto fitofarmacêutico em matéria de resíduos a partir dos dados disponíveis para o microrganismo. Deve ser dada especial atenção à influência de substâncias de formulação no comportamento do microrganismo e seus metabolitos em matéria de resíduos.

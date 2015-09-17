@@ -1,0 +1,5 @@
+### 6.3. Informação sobre a ocorrência, ou possível ocorrência, de desenvolvimento de resistência
+
+Devem ser apresentados dados laboratoriais e, quando existam, informações de campo sobre a ocorrência e o desenvolvimento de resistência ou de resistência-cruzada de populações de organismos prejudiciais às substâncias ativas, ou a substâncias ativas relacionadas. Ainda que não sejam diretamente relevantes para as utilizações em relação às quais é pedida a obtenção ou a renovação de uma autorização (diferentes espécies de organismos prejudiciais ou diferentes culturas), essas informações devem ser fornecidas, caso existam, dado que podem constituir uma indicação da possibilidade de desenvolvimento de resistência na população visada.
+
+Quando exista evidência ou informação que sugira a possibilidade de desenvolvimento de resistência, em utilização comercial, devem ser produzidas e apresentadas as provas respeitantes à sensibilidade da população do organismo prejudicial ao produto fitofarmacêutico. Nesses casos, deve ser indicada uma estratégia de gestão para minimizar a possibilidade de desenvolvimento de resistência ou de resistência cruzada nas espécies visadas.

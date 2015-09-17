@@ -1,0 +1,3 @@
+### 10.3.2.5. Outras vias de exposição para artrópodes não visados
+
+Sempre que os ensaios realizados em conformidade com os pontos 10.3.1 e 10.3.2.1 a 10.3.2.4 não forem adequados para artrópodes específicos (por exemplo, polinizadores e herbívoros), devem ser realizados ensaios adicionais, quando existirem indicações de que se verifica uma exposição através de outras vias que não por contacto (por exemplo, produtos fitofarmacêuticos que contêm substâncias ativas com atividade sistémica). Antes de realizar estes ensaios, o modelo proposto deve ser debatido com as autoridades competentes pertinentes.

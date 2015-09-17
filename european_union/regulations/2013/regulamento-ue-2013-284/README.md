@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-04-03 | Regulamento (UE) n. ° 284/2013 da Comissão, de 1 de março de 2013 |
+| 2015-09-17 | REGULAMENTO (UE) 2015/1475 |

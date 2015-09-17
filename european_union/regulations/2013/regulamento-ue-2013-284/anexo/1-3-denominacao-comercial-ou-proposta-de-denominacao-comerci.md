@@ -1,0 +1,3 @@
+### 1.3. Denominação comercial ou proposta de denominação comercial e número de código de desenvolvimento do produtor do produto fitofarmacêutico, se adequado
+
+Devem ser indicados todos os nomes comerciais, antigos ou atuais, bem como os nomes comerciais propostos e os números de código de desenvolvimento do produto fitofarmacêutico. Quando os nomes comerciais e os números de código se apliquem a produtos fitofarmacêuticos similares, mas diferentes, devem ser indicados todos os pormenores respeitantes a essas diferenças. O nome comercial proposto não deve dar origem a confusões com o nome comercial de produtos fitofarmacêuticos já autorizados. Cada número de código deve referir-se unicamente a um produto fitofarmacêutico.
