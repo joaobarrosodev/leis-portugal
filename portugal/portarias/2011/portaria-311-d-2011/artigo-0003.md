@@ -16,6 +16,8 @@ e) O valor bruto dos incrementos patrimoniais, não se aproveitando qualquer exc
 
 f) O valor bruto dos rendimentos de pensões;
 
-g) O valor global das prestações sociais pagas pelos serviços e entidades do Ministério da Solidariedade e da Segurança Social;
+g) Todas as prestações, subsídios ou apoios sociais atribuídos de forma continuada, com exceção das prestações por encargos familiares, encargos no domínio da deficiência e da dependência do subsistema de proteção familiar e prestações pecuniárias de caráter eventual concedidas, no âmbito do subsistema de ação social;
 
 h) O valor global dos apoios à habitação atribuídos com carácter de regularidade;
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 289-B/2015 - Diário da República n.º 182/2015, 1º Suplemento, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/portaria/289-b-2015-70331694), em vigor a partir de 2015-09-18
