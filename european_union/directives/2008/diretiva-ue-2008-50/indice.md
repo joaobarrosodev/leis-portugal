@@ -144,7 +144,7 @@
 
 [C. Localização em micro-escala dos pontos de amostragem](anexo-iii/c-localizacao-em-micro-escala-dos-pontos-de-amostragem.md)
 
-[D. Documentação e reavaliação da selecção dos locais](anexo-iii/d-documentacao-e-reavaliacao-da-seleccao-dos-locais.md)
+[D. Documentação e reavaliação da seleção dos locais](anexo-iii/d-documentacao-e-reavaliacao-da-selecao-dos-locais.md)
 
 ## ANEXO IV
 
@@ -164,29 +164,27 @@
 
 ### Métodos de referência para a avaliação das concentrações de dióxido de enxofre, dióxido de azoto e óxidos de azoto, partículas em suspensão (PM10 e PM2,5), chumbo, benzeno, monóxido de carbono e ozono
 
-### A. Métodos de medição de referência
+### A. Métodos de referência para avaliação das concentrações de dióxido de enxofre, dióxido de azoto e óxidos de azoto, partículas em suspensão (PM10 e PM2,5), chumbo, benzeno, monóxido de carbono e ozono
 
-[1. Método de referência para a medição do dióxido de enxofre](anexo-vi/1-metodo-de-referencia-para-a-medicao-do-dioxido-de-enxofre.md)
+[1. Método de referência para medição de dióxido de enxofre](anexo-vi/1-metodo-de-referencia-para-medicao-de-dioxido-de-enxofre.md)
 
-[2. Método de referência para a medição do dióxido de azoto e dos óxidos de azoto](anexo-vi/2-metodo-de-referencia-para-a-medicao-do-dioxido-de-azoto-e.md)
+[2. Método de referência para medição de dióxido de azoto e óxidos de azoto](anexo-vi/2-metodo-de-referencia-para-medicao-de-dioxido-de-azoto-e-ox.md)
 
-[3. Método de referência para a amostragem e medição do chumbo](anexo-vi/3-metodo-de-referencia-para-a-amostragem-e-medicao-do-chumbo.md)
+[3. Método de referência para amostragem e medição de chumbo](anexo-vi/3-metodo-de-referencia-para-amostragem-e-medicao-de-chumbo.md)
 
-[4. Método de referência para a amostragem e medição de PM10](anexo-vi/4-metodo-de-referencia-para-a-amostragem-e-medicao-de-pm10.md)
+[4. Método de referência para amostragem e medição de PM10](anexo-vi/4-metodo-de-referencia-para-amostragem-e-medicao-de-pm10.md)
 
-[5. Método de referência para a amostragem e medição de PM2,5](anexo-vi/5-metodo-de-referencia-para-a-amostragem-e-medicao-de-pm2-5.md)
+[5. Método de referência para amostragem e medição de PM2,5](anexo-vi/5-metodo-de-referencia-para-amostragem-e-medicao-de-pm2-5.md)
 
-[6. Método de referência para a amostragem e medição do benzeno](anexo-vi/6-metodo-de-referencia-para-a-amostragem-e-medicao-do-benzen.md)
+[6. Método de referência para amostragem e medição de benzeno](anexo-vi/6-metodo-de-referencia-para-amostragem-e-medicao-de-benzeno.md)
 
-[7. Método de referência para a medição do monóxido de carbono](anexo-vi/7-metodo-de-referencia-para-a-medicao-do-monoxido-de-carbono.md)
+[7. Método de referência para medição de monóxido de carbono](anexo-vi/7-metodo-de-referencia-para-medicao-de-monoxido-de-carbono.md)
 
-[8. Método de referência para a medição do ozono](anexo-vi/8-metodo-de-referencia-para-a-medicao-do-ozono.md)
+[8. Método de referência para medição de ozono](anexo-vi/8-metodo-de-referencia-para-medicao-de-ozono.md)
 
 [B. Demonstração da equivalência](anexo-vi/b-demonstracao-da-equivalencia.md)
 
 [C. Normalização](anexo-vi/c-normalizacao.md)
-
-[D. Introdução de equipamento novo](anexo-vi/d-introducao-de-equipamento-novo.md)
 
 [E. Reconhecimento mútuo dos dados](anexo-vi/e-reconhecimento-mutuo-dos-dados.md)
 
@@ -218,7 +216,7 @@
 
 ### Critérios de determinação do número mínimo de pontos de amostragem para a medição fixa de concentrações de ozono
 
-[A. Número mínimo de pontos de amostragem para medições fixas contínuas destinadas a avaliar a observância dos valores-alvo, dos objectivos a longo prazo e dos limiares de informação e alerta, caso a medição contínua seja a única fonte de informações](anexo-ix/a-numero-minimo-de-pontos-de-amostragem-para-medicoes-fixas.md)
+[A. Número mínimo de pontos de amostragem para medições fixas de concentrações de ozono](anexo-ix/a-numero-minimo-de-pontos-de-amostragem-para-medicoes-fixas.md)
 
 [B. Número mínimo de pontos de amostragem para medições fixas em zonas e aglomerações que cumpram os objectivos a longo prazo](anexo-ix/b-numero-minimo-de-pontos-de-amostragem-para-medicoes-fixas.md)
 
@@ -308,68 +306,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0001)) JO C 195 de 18.8.2006, p. 84.
+> ([^1^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0001)) Directiva 89/654/CEE do Conselho, de 30 de Novembro de 1989, relativa às prescrições mínimas de segurança e de saúde para os locais de trabalho (JO L 393 de 30.12.1989, p. 1). Directiva alterada pela Directiva 2007/30/CE do Parlamento Europeu e do Conselho (JO L 165 de 27.6.2007, p. 21).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0002)) JO C 206 de 29.8.2006, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0014)) JO L 334 de 30.11.2006, p. 1
 
-> ([^3^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 26 de Setembro de 2006 (JO C 306 E de 15.12.2006, p. 102), posição comum do Conselho de 25 de Junho de 2007 (JO C 236 E de 6.11.2007, p. 1) e posição do Parlamento Europeu de 11 de Dezembro de 2007. Decisão do Conselho de 14 de Abril de 2008.
+> ([^3^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0023)) JO L 76 de 6.4.1970, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/96/CE (JO L 363 de 20.12.2006, p. 81).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0004)) JO L 242 de 10.9.2002, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0024)) JO L 365 de 31.12.1994, p. 24. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0005)) JO L 296 de 21.11.1996, p. 55. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0025)) JO L 24 de 29.1.2008, p. 8.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0006)) JO L 163 de 29.6.1999, p. 41. Directiva alterada pela Decisão 2001/744/CE da Comissão (JO L 278 de 23.10.2001, p. 35).
+> ([^6^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0026)) JO L 59 de 27.2.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/105/CE.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0007)) JO L 313 de 13.12.2000, p. 12.
+> ([^7^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0027)) JO L 350 de 28.12.1998, p. 58. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0008)) JO L 67 de 9.3.2002, p. 14.
+> ([^8^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0028)) JO L 85 de 29.3.1999, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/42/CE do Parlamento Europeu e do Conselho (JO L 143 de 30.4.2004, p. 87).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0009)) JO L 35 de 5.2.1997, p. 14. Decisão alterada pela Decisão 2001/752/CE da Comissão (JO L 282 de 26.10.2001, p. 69).
+> ([^9^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0029)) JO L 121 de 11.5.1999, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 2005/33/CE do Parlamento Europeu e do Conselho (JO L 191 de 22.7.2005, p. 59).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0010)) JO L 23 de 26.1.2005, p. 3.
+> ([^10^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0030)) JO L 332 de 28.12.2000, p. 91.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0011)) JO L 171 de 27.6.1981, p. 11.
+> ([^11^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0031)) JO L 143 de 30.4.2004, p. 87.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0012)) JO L 309 de 27.11.2001, p. 22. Directiva com a última redacção que lhe foi dada pela Directiva 2006/105/CE do Conselho (JO L 363 de 20.12.2006, p. 368).
+> ([^12^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0032)) JO L 191 de 22.7.2005, p. 59.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0013)) JO L 309 de 27.11.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/105/CE do Conselho.
+> ([^13^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0033)) JO L 275 de 20.10.2005, p. 1. Directiva com última redacção que lhe foi dada pelo Regulamento (CE) n.º 715/2007 (JO L 171 de 29.6.2007, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0014)) JO L 189 de 18.7.2002, p. 12.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0015)) JO L 24 de 29.1.2008, p. 8.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0016)) JO L 87 de 25.3.2004, p. 50.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0017)) JO L 108 de 25.4.2007, p. 1.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0018)) JO C 321 de 31.12.2003, p. 1.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0019)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
-
-> ([^20^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0020)) Directiva 89/654/CEE do Conselho, de 30 de Novembro de 1989, relativa às prescrições mínimas de segurança e de saúde para os locais de trabalho (JO L 393 de 30.12.1989, p. 1). Directiva alterada pela Directiva 2007/30/CE do Parlamento Europeu e do Conselho (JO L 165 de 27.6.2007, p. 21).
-
-> ([^21^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0033)) JO L 334 de 30.11.2006, p. 1
-
-> ([^22^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0042)) JO L 76 de 6.4.1970, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/96/CE (JO L 363 de 20.12.2006, p. 81).
-
-> ([^23^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0043)) JO L 365 de 31.12.1994, p. 24. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
-
-> ([^24^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0044)) JO L 24 de 29.1.2008, p. 8.
-
-> ([^25^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0045)) JO L 59 de 27.2.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/105/CE.
-
-> ([^26^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0046)) JO L 350 de 28.12.1998, p. 58. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
-
-> ([^27^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0047)) JO L 85 de 29.3.1999, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/42/CE do Parlamento Europeu e do Conselho (JO L 143 de 30.4.2004, p. 87).
-
-> ([^28^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0048)) JO L 121 de 11.5.1999, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 2005/33/CE do Parlamento Europeu e do Conselho (JO L 191 de 22.7.2005, p. 59).
-
-> ([^29^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0049)) JO L 332 de 28.12.2000, p. 91.
-
-> ([^30^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0050)) JO L 143 de 30.4.2004, p. 87.
-
-> ([^31^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0051)) JO L 191 de 22.7.2005, p. 59.
-
-> ([^32^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0052)) JO L 275 de 20.10.2005, p. 1. Directiva com última redacção que lhe foi dada pelo Regulamento (CE) n.º 715/2007 (JO L 171 de 29.6.2007, p. 1).
-
-> ([^33^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#src.E0053)) JO L 114 de 27.4.2006, p. 64.
+> ([^14^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#src.E0034)) JO L 114 de 27.4.2006, p. 64.

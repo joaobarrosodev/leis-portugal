@@ -7,7 +7,7 @@ Na recolha de dados, bem como no cálculo dos parâmetros estatísticos, devem u
 | Valores horários | 75 % (45 minutos) |
 | Valores por período de 8 horas | 75 % dos valores (6 horas) |
 | Média horária máxima diária correspondente a um período de 8 horas | 75 % das médias horárias correspondentes a períodos de 8 horas (18 médias/dia) |
-| AOT40 | 90 % dos valores horários no período definido para o cálculo do valor AOT40 [(^1^)](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#E0028) |
+| AOT40 | 90 % dos valores horários no período definido para o cálculo do valor AOT40 [(^1^)](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#E0009) |
 | Média anual | 75 % dos valores horários no Verão (Abril a Setembro) e 75 % no Inverno (Janeiro a Março e Outubro a Dezembro), separadamente |
 | Número de excedências e de valores máximos por mês | 90 % dos valores médios máximos diários correspondentes a períodos de 8 horas (27 valores diários/mês) 90 % dos valores horários entre as 8:00 horas e as 20:00 horas CET/TEC |
 | Número de excedências e de valores máximos por ano | Cinco meses em seis, no Verão (Abril a Setembro) |

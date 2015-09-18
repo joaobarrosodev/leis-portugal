@@ -2,7 +2,7 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-1. «Ar ambiente»: o ar exterior da troposfera, excluindo os locais de trabalho, definidos na Directiva 89/654/CEE ([^20^](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#E0020)), onde são aplicáveis as disposições em matéria de saúde e segurança no trabalho e a que o público não tem acesso regular;
+1. «Ar ambiente»: o ar exterior da troposfera, excluindo os locais de trabalho, definidos na Directiva 89/654/CEE ([^1^](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#E0001)), onde são aplicáveis as disposições em matéria de saúde e segurança no trabalho e a que o público não tem acesso regular;
 
 2. «Poluente»: qualquer substância presente no ar ambiente que possa ter efeitos nocivos na saúde humana ou no ambiente na sua globalidade;
 

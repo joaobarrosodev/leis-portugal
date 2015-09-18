@@ -2,16 +2,16 @@
 
 |  | Dióxido de enxofre, dióxido de azoto e óxidos de azoto, monóxido de carbono | Benzeno | Partículas em suspensão (PM10/PM2,5) e chumbo | Ozono e NO/NO2 conexos |
 | --- | --- | --- | --- | --- |
-| Medições fixas [(^1^)](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#E0021) |  |  |  |  |
+| Medições fixas [(^1^)](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#E0002) |  |  |  |  |
 | Incerteza | 15 % | 25 % | 25 % | 15 % |
 | Número mínimo de dados a recolher | 90 % | 90 % | 90 % | 90 % no Verão 75 % no Inverno |
 | Período de referência mínimo: |  |  |  |  |
-| — Localizações urbanas de fundo e localizações orientadas para o tráfego | — | 35 % [(^2^)](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#E0022) | — | — |
+| — Localizações urbanas de fundo e localizações orientadas para o tráfego | — | 35 % [(^2^)](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#E0003) | — | — |
 | — Localizações industriais | — | 90 % | — | — |
 | Medições indicativas |  |  |  |  |
 | Incerteza | 25 % | 30 % | 50 % | 30 % |
 | Número mínimo de dados a recolher | 90 % | 90 % | 90 % | 90 % |
-| Período de referência mínimo | 14 % [(^4^)](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#E0024) | 14 % [(^3^)](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#E0023) | 14 % [(^4^)](http://publications.europa.eu/resource/cellar/82ce2cda-f20d-47e6-a4c1-3db90e90bf33.0009.03/DOC_1#E0024) | > 10 % no Verão |
+| Período de referência mínimo | 14 % [(^4^)](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#E0005) | 14 % [(^3^)](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#E0004) | 14 % [(^4^)](http://publications.europa.eu/resource/cellar/1ac2582f-048a-4afe-91ad-72e7cc066ec9.0015.02/DOC_2#E0005) | > 10 % no Verão |
 | Incerteza do modelo: |  |  |  |  |
 | Por hora | 50 % | — | — | 50 % |
 | Médias por períodos de 8 horas | 50 % | — | — | 50 % |
