@@ -100,6 +100,8 @@
 
 [Artigo 39.º — Entrada em vigor](artigo-0039.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — RNCCI - Rede Nacional de Cuidados Continuados Integrados Unidades de internamento de convalescença, de média duração e reabilitação, e de longa duração e manutenção](anexo-i/anexo.md)
 
 [Anexo II — RNCCI - Rede Nacional de Cuidados Continuados Integrados Unidades de dia e de promoção da autonomia](anexo-ii/anexo.md)
