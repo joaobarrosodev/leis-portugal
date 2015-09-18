@@ -1,9 +1,7 @@
 ###### Artigo 14.º — Dissolução do conselho de administração
 
-1 - Os membros do Governo Regional com competências em matérias de finanças e saúde podem dissolver o conselho de administração nos seguintes casos:
+1 - O Conselho de Administração pode ser dissolvido nos casos e nos termos previstos no Estatuto do Gestor Público Regional.
 
-a) Desvio substancial entre os orçamentos e a respectiva execução;
+2 - (Revogado.)
 
-b) Deterioração dos resultados da actividade, incluindo a qualidade dos serviços prestados.
-
-2 - Não há lugar a dissolução nos casos em que o conselho de administração tenha tomado todas as medidas adequadas para evitar a verificação dos factos referidos no número anterior.
+> Alterado pelo/a [Decreto Legislativo Regional n.º 22/2015/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2015-70325360), publicado em 2015-09-18.

@@ -1,6 +1,6 @@
-###### Artigo 9.º — Director clínico
+###### Artigo 9.º — Diretor clínico
 
-Ao director clínico compete a direcção de produção clínica do hospital E. P. E., que compreende a coordenação da assistência prestada aos doentes e a qualidade, correcção e prontidão dos cuidados de saúde prestados, designadamente:
+Ao diretor clínico compete a direção de produção clínica do hospital EPER., que compreende a coordenação da assistência prestada aos doentes e a qualidade, correção e prontidão dos cuidados de saúde prestados, designadamente:
 
 a) Coordenar a elaboração dos planos de acção apresentados pelos vários serviços e departamentos de acção médica a integrar no plano de acção global do hospital;
 
@@ -23,3 +23,5 @@ i) Participar na gestão do pessoal médico, designadamente nos processos de adm
 j) Velar pela constante actualização do pessoal médico;
 
 l) Acompanhar e avaliar sistematicamente outros aspectos relacionados com o exercício da medicina e com a formação dos médicos.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 22/2015/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2015-70325360), publicado em 2015-09-18.

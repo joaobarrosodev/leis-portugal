@@ -6,11 +6,11 @@ a) Propor os planos de acção anuais e plurianuais e respectivos orçamentos, b
 
 b) Celebrar contratos de gestão externos e internos;
 
-c) Definir as linhas de orientação a que devem obedecer a organização e o funcionamento do hospital E. P. E. nas áreas clínicas e não clínicas, propondo a criação de novos serviços, sua extinção ou modificação;
+c) Definir as linhas de orientação a que devem obedecer a organização e o funcionamento do hospital EPER. nas áreas clínicas e não clínicas, propondo a criação de novos serviços, sua extinção ou modificação;
 
 d) Definir as políticas referentes a recursos humanos, incluindo as remunerações dos trabalhadores e dos titulares dos cargos de direcção e chefia;
 
-e) Autorizar a realização de trabalho extraordinário e de prevenção dos trabalhadores do hospital E. P. E., independentemente do seu estatuto, bem como autorizar o respectivo pagamento;
+e) Autorizar a realização de trabalho extraordinário e de prevenção dos trabalhadores do hospital EPER., independentemente do seu estatuto, bem como autorizar o respetivo pagamento;
 
 f) Designar o pessoal para cargos de direcção e chefia;
 
@@ -22,7 +22,7 @@ i) Aprovar e submeter a homologação do membro do Governo Regional com competê
 
 j) Decidir sobre a realização de ensaios clínicos e terapêuticos, ouvida a comissão de ética, sem prejuízo do cumprimento das disposições aplicáveis;
 
-l) Acompanhar e avaliar sistematicamente a actividade desenvolvida pelo hospital E. P. E., designadamente responsabilizando os diferentes sectores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos da qualidade dos serviços prestados;
+l) Acompanhar e avaliar sistematicamente a atividade desenvolvida pelo hospital EPER., designadamente responsabilizando os diferentes setores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos da qualidade dos serviços prestados;
 
 m) Tomar conhecimento e determinar as medidas adequadas, se for caso disso, sobre as queixas e reclamações apresentadas pelos utentes;
 
@@ -34,10 +34,12 @@ p) Exercer a competência em matéria disciplinar prevista na lei, independentem
 
 q) Acompanhar a execução do orçamento, aplicando as medidas destinadas a corrigir os desvios em relação às previsões realizadas;
 
-r) Assegurar a regularidade da cobrança das dívidas e autorizar a realização e o pagamento da despesa do hospital E. P. E.;
+r) Assegurar a regularidade da cobrança das dívidas e autorizar a realização e o pagamento da despesa do hospital EPER.;
 
 s) Tomar as providências necessárias à conservação do património afecto ao desenvolvimento da sua actividade e autorizar as despesas inerentes, previstas no plano de investimentos.
 
-2 - Sem prejuízo do disposto no número anterior e em normas especiais, o conselho de administração detém, ainda, as competências legalmente atribuídas aos titulares dos cargos de direcção superior de 1.º grau relativamente aos funcionários e agentes da Administração Pública.
+2 - Sem prejuízo do disposto no número anterior e em normas especiais, o conselho de administração detém, ainda, as competências legalmente atribuídas aos titulares dos cargos de direção superior de 1.º grau relativamente aos trabalhadores da Administração Pública com relação jurídica de emprego público.
 
 3 - O conselho de administração pode delegar as suas competências nos seus membros ou demais pessoal de direcção e chefia, com excepção das previstas nas alíneas a) a j) do n.º 1, definindo em acta os limites e condições do seu exercício.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 22/2015/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2015-70325360), publicado em 2015-09-18.

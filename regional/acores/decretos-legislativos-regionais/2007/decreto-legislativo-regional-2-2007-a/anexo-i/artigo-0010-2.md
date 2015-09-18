@@ -1,8 +1,8 @@
-###### Artigo 10.º — Enfermeiro-director
+###### Artigo 10.º — Enfermeiro-diretor
 
-Compete ao enfermeiro-director a coordenação técnica da actividade de enfermagem do hospital E. P. E., velando pela sua qualidade, e, sem prejuízo do disposto em sede do regulamento interno, designadamente:
+Compete ao enfermeiro-diretor a coordenação técnica da atividade de enfermagem do hospital EPER., velando pela sua qualidade, e, sem prejuízo do disposto em sede do regulamento interno, designadamente:
 
-a) Coordenar a elaboração dos planos de acção de enfermagem apresentados pelos vários serviços a integrar no plano de acção global do hospital E. P. E.;
+a) Coordenar a elaboração dos planos de ação de enfermagem apresentados pelos vários serviços a integrar no plano de ação global do hospital EPER.;
 
 b) Colaborar com o director clínico na compatibilização dos planos de acção dos diferentes serviços de acção médica;
 
@@ -19,3 +19,5 @@ g) Propor a criação de um sistema efectivo de classificação de utentes que p
 h) Elaborar estudos para determinação de custos e benefícios no âmbito dos cuidados de enfermagem;
 
 i) Acompanhar e avaliar sistematicamente outros aspectos relacionados com o exercício da actividade de enfermagem e com a formação dos enfermeiros.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 22/2015/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2015-70325360), publicado em 2015-09-18.

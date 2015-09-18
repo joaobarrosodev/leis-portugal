@@ -78,11 +78,13 @@
 
 [Artigo 1.º — Natureza e duração](anexo-i/artigo-0001-2.md)
 
-[Artigo 2.º — Objecto](anexo-i/artigo-0002-2.md)
+[Artigo 2.º — Objeto](anexo-i/artigo-0002-2.md)
 
 [Artigo 3.º — Atribuições](anexo-i/artigo-0003-2.md)
 
 [Artigo 4.º — Capital estatutário](anexo-i/artigo-0004-2.md)
+
+[Artigo 4.º-A — Sede](anexo-i/artigo-0004-a.md)
 
 ### CAPÍTULO II — Órgãos sociais
 
@@ -96,9 +98,9 @@
 
 [Artigo 8.º — Presidente do conselho de administração](anexo-i/artigo-0008-2.md)
 
-[Artigo 9.º — Director clínico](anexo-i/artigo-0009-2.md)
+[Artigo 9.º — Diretor clínico](anexo-i/artigo-0009-2.md)
 
-[Artigo 10.º — Enfermeiro-director](anexo-i/artigo-0010-2.md)
+[Artigo 10.º — Enfermeiro-diretor](anexo-i/artigo-0010-2.md)
 
 [Artigo 11.º — Funcionamento do conselho de administração](anexo-i/artigo-0011-2.md)
 

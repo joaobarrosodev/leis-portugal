@@ -24,4 +24,6 @@ i) Elaborar relatórios da sua acção fiscalizadora, incluindo relatórios trim
 
 j) Pronunciar-se sobre assuntos que lhe sejam submetidos pelo conselho de administração, pelo Tribunal de Contas e pelas entidades que integram o controlo estratégico do sistema de controlo interno da administração financeira do Estado;
 
-l) Verificar se os critérios valorimétricos adoptados pelo hospital E. P. E. conduzem a uma correcta avaliação do património e dos resultados.
+l) Verificar se os critérios valorimétricos adotados pelo hospital EPER. conduzem a uma correta avaliação do património e dos resultados.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 22/2015/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2015-70325360), publicado em 2015-09-18.
