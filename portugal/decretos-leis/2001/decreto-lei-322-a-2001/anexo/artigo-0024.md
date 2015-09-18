@@ -60,7 +60,9 @@
 
 7.7 - O emolumento devido pelas certidões e fotocópias, quando cobrado no acto do pedido, é restituído no caso da recusa da sua emissão.
 
-8 - Pelo suprimento oficioso de deficiências que ocorra no âmbito do artigo 73.º, n.os 2, 3 ou 6, do Código do Registo Predial - (euro) 30.
+8 - Pelo suprimento oficioso de deficiências que ocorra no âmbito do artigo 73.º, n.os 2, 3 ou 7, do Código do Registo Predial - 30 (euro).
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2010-344272), em vigor a partir de 2010-10-01
 

@@ -36,7 +36,7 @@ q) Processo de impedimento do casamento;
 
 r) Processo de sanação da anulabilidade do casamento por falta de testemunhas;
 
-s) Certidões a que se referem o n.º 3 do artigo 189.º, a alínea g) do n.º 1 do artigo 210.º-F, os n.os 5 a 7 do artigo 215.º e a alínea e) do n.º 1 do artigo 272.º-B do Código do Registo Civil;
+s) Certidões a que se referem o n.º 2 do artigo 189.º, a alínea g) do n.º 1 do artigo 210.º-F, os n.os 5 a 7 do artigo 215.º e a alínea e) do n.º 1 do artigo 272.º-B do Código do Registo Civil;
 
 t) Certidões, fotocópias e comunicações que decorram do cumprimento de obrigações previstas no Código do Registo Civil, no Regulamento da Nacionalidade Portuguesa e em legislação avulsa aplicável ao registo civil e da nacionalidade e que não devam entrar em regra de custas;
 
@@ -63,6 +63,8 @@ a) Documento emitido pela competente autoridade administrativa;
 b) Declaração passada por instituição pública de assistência social onde o indivíduo se encontre internado.
 
 4 - Para efeitos do disposto no número anterior, nos actos, processos e procedimentos requeridos por mais de uma pessoa em que apenas um dos requerentes beneficie de gratuitidade, é devido pelo requerente não beneficiário o pagamento de metade do emolumento previsto para o acto ou processo.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2010-344272), em vigor a partir de 2010-10-01
 

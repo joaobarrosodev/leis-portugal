@@ -6,13 +6,13 @@ a) Averbamentos à descrição de alterações toponímicas, matriciais e de out
 
 b) Averbamentos a que se referem os artigos 98.º, n.º 3, e 101.º, n.os 4 e 5, do Código do Registo Predial;
 
-c) Averbamentos a que se referem os n.os 6 a 8 e 10 do artigo 92.º e o artigo 149.º do Código do Registo Predial;
+c) Certidões, fotocópias, informações e comunicações que decorram do cumprimento de obrigações legais e que não devam entrar em regra de custas;
 
 d) Averbamentos de actualização dos registos por efeito da redenominação automática dos valores monetários;
 
 e) Averbamentos do acto declarativo de utilidade pública, nos casos de expropriação de bens destinados a integrar o domínio público do Estado, quando requeridos por entidades públicas.
 
-f) (Revogada.)
+f) (Revogado.)
 
 2 - São ainda gratuitos os seguintes actos:
 
@@ -20,9 +20,11 @@ a) Rectificação de actos de registo ou documentos, resultante de erro ou inexa
 
 b) Conferência de fotocópias, nos termos do Decreto-Lei n.º 30/2000, de 13 de Março;
 
-c) Certidões, fotocópias e comunicações que decorram do cumprimento de obrigações legais e que não devam entrar em regra de custas.
+c) Certidões, fotocópias, informações e comunicações que decorram do cumprimento de obrigações legais e que não devam entrar em regra de custas;
 
 d) A recusa e a desistência de atos de registo quando o facto já se encontrar registado.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
 

@@ -98,6 +98,8 @@
 
 [Artigo 18.º — Emolumentos do registo civil e de nacionalidade](anexo/artigo-0018.md)
 
+[Artigo 18.º-A — Emolumentos do Certificado Sucessório Europeu](anexo/artigo-0018-a.md)
+
 [Artigo 19.º — Destino da receita emolumentar](anexo/artigo-0019.md)
 
 #### Secção II — Notariado

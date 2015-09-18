@@ -54,6 +54,8 @@ suporte de papel.
 
 números anteriores por cada prédio a mais, até ao limite de (euro) 30 000 - (euro) 50.
 
+7.1 - No caso de procedimento que titule atos de permuta, o acréscimo previsto no número anterior conta-se apenas a partir do terceiro prédio.
+
 8 - Pelo documento de retificação a título elaborado no âmbito do procedimento, por erro não
 
 imputável aos serviços - (euro) 50.
@@ -66,7 +68,9 @@ imputáveis aos serviços - (euro) 50.
 
 título de emolumentos pessoais, quando estes sejam devidos.
 
-11 - Constitui receita do IRN, I. P., metade dos emolumentos previstos neste artigo, assim como os emolumentos cobrados por força dos n.os 4, 5, 6, 8 e 9.
+11 - [Revogado].
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
 > Rectificado pelo/a [Declaração de Retificação n.º 65/2012 - Diário da República n.º 222/2012, Série I de 2012-11-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/65-2012-191097), em vigor a partir de 2002-01-01
 

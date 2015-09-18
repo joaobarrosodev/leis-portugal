@@ -106,9 +106,11 @@ cancelamento - (euro) 50.
 
 8.4.2 - A nível concelhio ... 150
 
-9 - Os emolumentos previstos nos n.os 8.1.1, 8.2 e 8.4.3 constituem receita do IRN, I. P., e do IGFEJ, I. P., na proporção de 85 % e 15 %, respetivamente.
+9 -(Revogado.)
 
-10 - Os emolumentos previstos nos n.os 8.3, 8.4.1 e 8.4.2 constituem receita do IRN, I. P.
+10 -(Revogado.)
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 19/2015 - Diário da República n.º 23/2015, Série I de 2015-02-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2015-66414231), em vigor a partir de 2015-06-04
 
