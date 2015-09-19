@@ -2,7 +2,7 @@
 
 1 - Os operadores de aeronave podem solicitar a atribuição de licenças de emissão a título gratuito para cada período referido nos n.os 1 e 2 do artigo 6.º
 
-2 - Os pedidos referidos no número anterior são efectuados à APA, mediante a apresentação dos dados relativos às toneladas-quilómetro, para as actividades de aviação enumeradas no anexo i realizadas por esse operador de aeronave no ano de monitorização, determinados nos termos do respectivo plano de monitorização e verificados nos termos do n.º 2 do artigo 16.º
+2 - Os pedidos referidos no número anterior são efetuados à APA, I. P., mediante a apresentação dos dados relativos às toneladas-quilómetro, monitorizados e comunicados em conformidade com o Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012, para as atividades de aviação enumeradas no anexo I, realizadas por esse operador de aeronave no ano de monitorização, determinados nos termos do respetivo plano de monitorização e verificados nos termos do n.º 2 do artigo 16.º
 
 3 - Para efeitos do número anterior, o ano de monitorização a considerar é o ano civil que termine 24 meses antes do início do período a que os pedidos dizem respeito e, relativamente ao período a que se refere o n.º 1 do artigo 6.º, o ano de monitorização é o ano de 2010.
 
@@ -19,3 +19,5 @@ b) Da quantidade de licenças de emissão a atribuir a cada operador de aeronave
 7 - O cálculo e a publicação referidas no número anterior efectuam-se no prazo de três meses a contar da data da aprovação da Decisão pela Comissão Europeia relativa ao total de licenças de emissão a atribuir, incluindo as de atribuição a título gratuito, ao número de licenças de emissão a leiloar, ao número de licenças de emissão a incluir na reserva especial para operadores de aeronaves, e ao valor de referência a utilizar para a atribuição das licenças de emissão a título gratuito.
 
 8 - Até 28 de Fevereiro de 2012 e até 28 de Fevereiro de cada ano subsequente, a APA concede aos operadores de aeronave a quantidade de licenças de emissão atribuídas para o ano em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2015-70280720), em vigor a partir de 2015-09-19

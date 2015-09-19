@@ -1,109 +1,39 @@
-## Anexo II — Princípios de monitorização e comunicação de informações das actividades de aviação a que se referem o n.º 1 do artigo 15.º e o n.º 2 do artigo 16.º
+## Anexo II — Regras de utilização de Unidade de redução de emissões e redução certificada de emissões
 
-Monitorização das emissões de dióxido de carbono
+As regras de utilização de Unidade de redução de emissões (URE) e redução certificada de emissões (RCE) são as seguintes:
 
-As emissões são monitorizadas através de cálculos. Os cálculos das emissões são efectuados utilizando a fórmula:
+1 - Na medida em que o nível de utilização autorizado das RCE e URE por parte do operador de aeronave para o período de 2008 a 2012 não tenha sido esgotado ou lhe seja conferido o direito de utilizar créditos nos termos dos n.os 10 e 11, este pode solicitar à Agência Portuguesa do Ambiente, I. P. (APA, I. P.), que lhe atribua licenças de emissão válidas a partir de 2013, em troca de RCE e URE emitidas relativamente a reduções de emissões até 2012 de tipos de projeto elegíveis para utilização no âmbito do regime comunitário durante o período de 2008 a 2012.
 
-Consumo de combustível x factor de emissão
+2 - Até 31 de março de 2015 a APA, I. P., procede à troca prevista no número anterior mediante pedido.
 
-O consumo de combustível inclui o combustível consumido pela unidade auxiliar de potência. Sempre que possível, deve ser utilizado o consumo real de combustível em cada voo, calculado através da seguinte fórmula:
+3 - Na medida em que o nível de utilização autorizado das RCE e URE por parte do operador de aeronave para o período de 2008 a 2012 não tenha sido esgotado ou lhe seja conferido o direito de utilizar créditos nos termos dos n.os 10 e 11, a APA, I. P., autoriza o operador a trocar RCE e URE de projetos registados antes de 2013, emitidas relativamente a reduções de emissões a partir de 2013, por licenças de emissão válidas a partir de 2013.
 
-Quantidade de combustível contida nos tanques da aeronave quando estiver completo o abastecimento de combustível para o voo - quantidade de combustível contida nos tanques da aeronave quando estiver completo o abastecimento de combustível para o voo seguinte + abastecimento de combustível para esse mesmo voo seguinte
+4 - O referido no número anterior é aplicável às RCE e URE para todos os tipos de projetos elegíveis para utilização no âmbito do regime comunitário no período de 2008 a 2012.
 
-Caso não estejam disponíveis dados reais relativos ao consumo de combustível, será utilizado um método por níveis normalizado, de modo a estimar os dados do consumo de combustível com base nas melhores informações disponíveis.
+5 - Na medida em que o nível de utilização autorizado das RCE e URE por parte do operador de aeronave para o período de 2008 a 2012 não tenha sido esgotado ou lhe seja conferido o direito de utilizar créditos nos termos dos n.os 10 e 11, a APA, I. P., autoriza o operador a trocar RCE emitidas relativamente a reduções de emissões a partir de 2013 por licenças de emissão de novos projetos iniciados a partir de 2013 em países menos desenvolvidos.
 
-São utilizados os factores de emissão por defeito do PIAC, retirados das Orientações de Inventário do PIAC de 2006, ou de actualizações das mesmas, a não ser que existam factores de emissão específicos para cada actividade identificados por laboratórios independentes acreditados que utilizem métodos analíticos reconhecidos de maior precisão. O factor de emissão para a biomassa é igual a zero.
+6 - O disposto no número anterior é aplicável a RCE para todos os tipos de projetos elegíveis para utilização no âmbito do regime comunitário durante o período de 2008 a 2012 até os referidos países ratificarem um acordo relevante com a União europeia ou até 2020, consoante o que ocorrer primeiro.
 
-É efectuado um cálculo separado para cada voo e cada combustível.
+7 - Na medida em que o nível de utilização autorizado das RCE e URE por parte do operador de aeronave para o período de 2008 a 2012 não tenha sido esgotado ou lhe seja conferido o direito de utilizar créditos nos termos dos n.os 10 e 11, os créditos de projetos ou de outras atividades de redução de emissões podem ser utilizados no regime comunitário nos termos de acordos celebrados com países terceiros, especificando níveis de utilização.
 
-Comunicação de informações sobre as emissões
+8 - Nos termos dos acordos referidos no número anterior, os operadores podem utilizar créditos de atividades de projeto nesses países terceiros a fim de cumprirem as suas obrigações decorrentes do regime comunitário.
 
-Cada operador de aeronave deve incluir as seguintes informações no relatório a apresentar nos termos do n.º 3 do artigo 15.º:
+9 - Uma vez obtido um acordo internacional sobre as alterações climáticas, a partir de 1 de janeiro de 2013 apenas podem ser aceites no regime comunitário créditos de projetos de países terceiros que ratifiquem esse acordo.
 
-A) Dados de identificação do operador de aeronave, incluindo:
+10 - Os operadores do setor da aviação podem utilizar créditos até um montante correspondente às percentagens definidas no Regulamento (UE) n.º 1123/2013, da Comissão, de 8 de novembro de 2013, relativo à determinação dos direitos a créditos internacionais.
 
-Nome do operador de aeronave;
+11 - A partir de 1 de janeiro de 2013, podem ser aplicadas medidas de limitação da utilização de créditos específicos em relação a tipos de projeto, a definir pela Comissão Europeia.
 
-Estado membro responsável pelo operador de aeronave;
+12 - A aprovação de atividades de projeto relativas à produção de energia hidroelétrica com uma capacidade geradora superior a 20 MW deve respeitar os melhores critérios e orientações de avaliação ambiental, aos níveis nacional e internacional, incluindo os constantes do relatório da Comissão Mundial de Barragens, no seu relatório final de novembro de 2000, intitulado 'Barragens e desenvolvimento. Um novo quadro para a tomada de decisões'.
 
-Endereço do operador de aeronave, incluindo o código postal e o país e, quando for diferente, o seu endereço de contacto no território nacional;
+13 - As atividades de projeto previstas pelo artigo 6.º do Protocolo de Quioto que venham a ter lugar no território nacional, reduzindo ou limitando, direta ou indiretamente, as emissões de uma ou mais instalações, só podem dar lugar à atribuição de URE após anulação de uma quantidade equivalente de licenças de emissão detida pela própria instalação ou conjunto de instalações.
 
-Números de registo das aeronaves e tipos de aeronave utilizados durante o período abrangido pelo relatório para realizar as actividades de aviação enumeradas no anexo i em relação às quais é considerado o operador de aeronave;
+14 - As decisões sobre a anulação de licenças de emissão referidas nos números anteriores competem à APA, I. P.
 
-Número e entidade emissora do certificado de operador aéreo e da licença de exploração ao abrigo dos quais foram realizadas as actividades de aviação enumeradas no anexo i em relação às quais é considerado o operador de aeronave;
+15 - Os Estados membros tomarão todas as medidas necessárias para assegurar que as bases de referência para as atividades de projeto definidas por decisões posteriormente adotadas ao abrigo da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas ou do Protocolo de Quioto, empreendidas em países que assinaram um Tratado de Adesão com a União Europeia, respeitem plenamente o acervo comunitário, incluindo as derrogações provisórias previstas nesse Tratado de Adesão.
 
-Endereço, números de telefone e de fax e endereço electrónico de uma pessoa de contacto; e
+16 - A Comunidade e os seus Estados membros apenas autorizam atividades de projeto se todos os participantes no projeto tiverem sede num país que seja parte no acordo internacional referente a esses projetos ou num país ou entidade subfederal ou regional que esteja ligado ao regime comunitário nos termos do artigo 25.º
 
-Nome do proprietário da aeronave;
+17 - Qualquer Estado membro que autorize a participação de entidades privadas ou públicas nas atividades de projeto permanece responsável pelo cumprimento das suas obrigações por força da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas e do Protocolo de Quioto e deve garantir que essa participação seja compatível com as orientações, modalidades e procedimentos pertinentes, adotados por força daquela Convenção-Quadro ou deste protocolo.
 
-B) Em relação a cada um dos tipos de combustível para os quais são calculadas as emissões:
-
-Consumo de combustível;
-
-Factor de emissão;
-
-Emissões totais agregadas de todos os voos efectuados durante o período coberto pelo relatório, abrangidos pelas actividades de aviação enumeradas no anexo i, em relação aos quais é considerado o operador de aeronave;
-
-Emissões agregadas de:
-
-Todos os voos efectuados durante o período coberto pelo relatório, abrangidos pelas actividades de aviação enumeradas no anexo i, em relação aos quais é considerado o operador de aeronave, com partida de um aeródromo situado no território de um Estado membro e com chegada a um aeródromo situado no território do mesmo Estado membro;
-
-Todos os outros voos efectuados durante o período coberto pelo relatório abrangidos pelas actividades de aviação enumeradas no anexo i, em relação aos quais é considerado o operador de aeronave;
-
-Emissões agregadas de todos os voos efectuados durante o período coberto pelo relatório, abrangidos pelas actividades de aviação enumeradas no anexo i, em relação aos quais é considerado o operador de aeronave, e que:
-
-Partam de cada um dos Estados membros; e
-
-Cheguem a cada um dos Estados membros, provenientes de um país terceiro;
-
-Incerteza.
-
-Monitorização dos dados relativos às toneladas-quilómetro para efeitos dos artigos 9.º e 10.º
-
-Para efeitos do pedido de atribuição de licenças de emissão nos termos dos n.os 1 e 2 do artigo 9.º ou do n.º 4 do artigo 10.º, a actividade de aviação é medida em dados relativos às toneladas-quilómetro, calculadas utilizando a seguinte fórmula:
-
-Toneladas-quilómetro = distância x carga
-
-em que:
-
-Se entende por «distância» a distância ortodrómica entre o aeródromo de partida e o aeródromo de chegada mais um factor adicional fixo de 95 km;
-
-E por «carga» a massa total das mercadorias, correio e passageiros transportados.
-
-Para efeitos do cálculo da carga:
-
-O número de passageiros é o número de pessoas a bordo, com exclusão dos membros da tripulação;
-
-Um operador de aeronave pode optar entre aplicar a massa real ou a massa normalizada para os passageiros e a bagagem registada que constam da sua documentação sobre massa e centragem para os voos relevantes, ou ainda um valor por defeito de 100 kg por cada passageiro e respectiva bagagem registada.
-
-Comunicação dos dados relativos às toneladas-quilómetro para efeitos dos artigos 9.º e 10.º
-
-Cada operador de aeronave deve incluir as seguintes informações nos pedidos apresentados ao abrigo dos n.os 1 e 2 do artigo 9.º ou do n.º 4 do artigo 10.º:
-
-A) Dados de identificação do operador de aeronave, incluindo:
-
-Nome do operador de aeronave;
-
-Estado membro responsável pelo operador de aeronave;
-
-Endereço do operador de aeronave, incluindo o código postal e o país e, quando for diferente, o seu endereço de contacto no território nacional;
-
-Números de registo das aeronaves e tipos de aeronave utilizados, durante o ano coberto pelo pedido, para realizar as actividades de aviação enumeradas no anexo i em relação às quais é considerado o operador de aeronave;
-
-Número e entidade emissora do certificado de operador aéreo e da licença de exploração ao abrigo dos quais foram realizadas as actividades de aviação enumeradas no anexo i em relação às quais é considerado o operador de aeronave;
-
-Endereço, números de telefone e de fax e endereço electrónico de uma pessoa de contacto; e
-
-Nome do proprietário da aeronave;
-
-B) Dados relativos às toneladas-quilómetro:
-
-Número de voos por par de aeródromos;
-
-Número de passageiros-quilómetro por par de aeródromos;
-
-Número de toneladas-quilómetro por par de aeródromos;
-
-Método escolhido para o cálculo da massa dos passageiros e da bagagem registada;
-
-Número total de toneladas-quilómetro para todos os voos efectuados durante o ano a que respeita o relatório, abrangidos pelas actividades de aviação enumeradas no anexo i, em relação aos quais é considerado o operador de aeronave.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 195/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2015-70280720), em vigor a partir de 2015-09-19

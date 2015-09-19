@@ -14,4 +14,6 @@ b) Entre pessoas no interior da Comunidade e pessoas de países terceiros consta
 
 5 - As licenças de emissão podem, a qualquer momento, ser anuladas a pedido do seu titular.
 
-6 - As formalidades relativas à transferência, reconhecimento, devolução e anulação de licenças são as definidas pelo Regulamento (CE) n.º 2216/2004, da Comissão, de 21 de Dezembro, alterado pelo Regulamento (CE) n.º 916/2007, da Comissão, de 31 de Julho, e pelo Regulamento (CE) n.º 994/2008, da Comissão, de 8 de Outubro.
+6 - As formalidades relativas à transferência, atribuição, devolução e supressão de licenças são as definidas pelo Regulamento (UE) n.º 389/2013 da Comissão, de 2 de maio de 2013.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2015-70280720), em vigor a partir de 2015-09-19

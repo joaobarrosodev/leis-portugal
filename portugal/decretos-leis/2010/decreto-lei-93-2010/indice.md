@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Autoridade competente](artigo-0004.md)
 
-[Artigo 5.º — Atribuições do INAC, I. P.](artigo-0005.md)
+[Artigo 5.º — Competências de outras entidades](artigo-0005.md)
 
 ### Capítulo III — Licenças de emissão
 
@@ -72,8 +72,10 @@
 
 [Artigo 29.º — Alteração ao Decreto-Lei n.º 233/2004, de 14 de Dezembro](artigo-0029.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Actividades de aviação](anexo-i/anexo.md)
 
-[Anexo II — Princípios de monitorização e comunicação de informações das actividades de aviação a que se referem o n.º 1 do artigo 15.º e o n.º 2 do artigo 16.º](anexo-ii/anexo.md)
+[Anexo II — Regras de utilização de Unidade de redução de emissões e redução certificada de emissões](anexo-ii/anexo.md)
 
 [Anexo III — Critérios de verificação a que se refere o artigo 16.º](anexo-iii/anexo.md)

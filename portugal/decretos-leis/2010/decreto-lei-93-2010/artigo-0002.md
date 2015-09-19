@@ -2,6 +2,8 @@
 
 O presente decreto-lei aplica-se aos operadores de aeronaves:
 
-a) Titulares de uma licença de exploração válida emitida pelo Instituto Nacional de Aviação Civil, I. P. (INAC, I. P.), em conformidade com as disposições do Regulamento (CE) n.º 1008/2008, do Parlamento Europeu e do Conselho, de 24 de Setembro, relativo a regras comuns de exploração dos serviços aéreos na Comunidade e que constem da lista de operadores de aeronave; ou
+a) Titulares de uma licença de exploração válida emitida pela Autoridade Nacional da Aviação Civil (ANAC), em conformidade com as disposições do Regulamento (CE) n.º 1008/2008, do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, relativo a regras comuns de exploração dos serviços aéreos na Comunidade, independentemente de constarem da lista de operadores de aeronave da Comissão Europeia publicada pelo Regulamento (CE) n.º 748/2009, de 5 de agosto de 2009, alterado pelo Regulamento (UE) 2015/180, da Comissão, de 9 de fevereiro de 2015; ou
 
-b) Que não disponham de licença de exploração válida ou que possuam uma licença de exploração proveniente de países terceiros e cuja estimativa mais elevada de emissões em relação aos voos realizados por esse operador no ano de base sejam atribuíveis ao Estado Português, desde que constem da lista de operadores de aeronave.
+b) Titulares de uma licença de exploração proveniente de países terceiros e cuja estimativa mais elevada de emissões em relação aos voos realizados por esse operador no ano de base sejam atribuíveis ao Estado Português, independentemente de constarem da lista de operadores de aeronave da Comissão Europeia, publicada pelo Regulamento (CE) n.º 748/2009, de 5 de agosto de 2009, alterado pelo Regulamento (UE) 2015/180, da Comissão, de 9 de fevereiro de 2015.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2015-70280720), em vigor a partir de 2015-09-19

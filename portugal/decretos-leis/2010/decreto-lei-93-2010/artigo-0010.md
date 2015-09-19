@@ -6,7 +6,7 @@
 
 a) Iniciem uma actividade de aviação abrangida pelo anexo i depois do ano de monitorização para o qual tenham sido apresentados os dados relativos às toneladas-quilómetro, ao abrigo do n.º 2 do artigo 9.º, relativamente a um dos períodos a que se refere o n.º 2 do artigo 6.º;
 
-b) Cujos dados relativos às toneladas-quilómetro registem um aumento anual superior a 18 % entre o ano de monitorização para o qual tenham sido apresentados dados referentes às toneladas-quilómetro, ao abrigo do n.º 2 do artigo 9.º, relativamente a um dos períodos a que se refere o n.º 2 do artigo 6.º, e o segundo ano civil desse período.
+b) Cujos dados relativos às toneladas-quilómetro registem um aumento médio anual superior a 18 % entre o ano de monitorização para o qual tenham sido apresentados dados referentes às toneladas-quilómetro, ao abrigo do disposto no n.º 2 do artigo 9.º, relativamente a um dos períodos a que se refere o n.º 2 do artigo 6.º, e o segundo ano civil desse período.
 
 3 - As actividades referidas nas alíneas a) ou b) do número anterior não podem constituir, no todo ou em parte, uma continuação da actividade de aviação previamente realizada por outro operador de aeronave.
 
@@ -16,7 +16,7 @@ b) Cujos dados relativos às toneladas-quilómetro registem um aumento anual sup
 
 6 - O pedido de atribuição de licenças de emissão a título gratuito a partir da reserva especial a que se refere o n.º 4 deve ser instruído com os seguintes elementos:
 
-a) Dados verificados relativos às toneladas-quilómetro, de acordo com o procedimento referido no n.º 2 do artigo 16.º e nos anexos ii e iii, relativos às actividades de aviação enumeradas no anexo i, realizadas pelo operador de aeronave no segundo ano civil do período a que se refere o n.º 2 do artigo 6.º a que o pedido diz respeito;
+a) Dados verificados relativos às toneladas-quilómetro, de acordo com o procedimento referido no n.º 2 do artigo 16.º, das atividades de aviação enumeradas no anexo I, realizadas pelo operador de aeronave no segundo ano civil do período a que se refere o n.º 2 do artigo 6.º a que o pedido diz respeito;
 
 b) Documentação que permita demonstrar que os critérios de elegibilidade referidos nos n.os 2 e 3 se encontram preenchidos;
 
@@ -47,3 +47,5 @@ b) Licenças de emissão a atribuir a cada operador de aeronave para cada ano, d
 11 - As regras sobre o funcionamento da reserva especial, incluindo a avaliação da conformidade com os critérios de elegibilidade previstos nos n.os 2 e 3, são definidas por regulamento comunitário.
 
 12 - Até 28 de Fevereiro de cada ano, a APA concede aos operadores de aeronave a quantidade de licenças de emissão atribuídas para o ano em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2015-70280720), em vigor a partir de 2015-09-19

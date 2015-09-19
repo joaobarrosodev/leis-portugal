@@ -1,8 +1,8 @@
 ###### Artigo 4.º — Autoridade competente
 
-Compete à Agência Portuguesa do Ambiente (APA):
+Compete à Agência Portuguesa do Ambiente, I. P. (APA, I. P.):
 
-a) Atribuir a qualificação, mediante a atribuição de certificado, de verificador dos relatórios de emissões anuais e dos relatórios de dados relativos às toneladas-quilómetro dos operadores de aeronave, bem como renovar e retirar a referida qualificação;
+a) Assegurar a realização de ações de formação, com caráter obrigatório, para os auditores que atuam em nome de um verificador com vista à harmonização da interpretação das regras de aplicação do regime CELE, e dos processos que lhe estão associados, bem como a atribuição de certificados do aproveitamento nas referidas ações de formação;
 
 b) Avaliar os relatórios de emissões anuais e os relatórios de dados relativos às toneladas-quilómetro apresentados pelos operadores de aeronave;
 
@@ -21,3 +21,5 @@ h) Analisar os pedidos de atribuição de licenças de emissão a título gratui
 i) Calcular a quantidade de licenças de emissão a atribuir aos operadores de aeronave nos termos dos artigos 9.º e 10.º;
 
 j) Elaborar e enviar à Comissão Europeia o relatório anual sobre a aplicação do presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2015-70280720), em vigor a partir de 2015-09-19
