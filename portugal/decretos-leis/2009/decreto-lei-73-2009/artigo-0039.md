@@ -2,12 +2,18 @@
 
 1 - Sem prejuízo da responsabilidade civil, criminal ou disciplinar, constitui contra-ordenação:
 
-a) A utilização não agrícola de solos integrados na RAN sem parecer prévio favorável, em infracção ao disposto no artigo 23.º;
+a) A realização de quaisquer ações interditas nos termos do artigo 21.º;
 
-b) A utilização não agrícola de solos integrados na RAN em infracção ao disposto no artigo 24.º
+b) A utilização não agrícola de solos integrados na RAN em infração ao disposto nos n.os 1 e 4 do artigo 22.º ou no artigo 25.º;
 
-2 - A contra-ordenação prevista na alínea a) do número anterior é punível com a coima graduada de (euro) 1000 até ao máximo de (euro) 3500, no caso de pessoa singular, ou até (euro) 35 000, no caso de pessoa colectiva.
+c) A utilização não agrícola de solos integrados na RAN sem parecer prévio favorável, em infracção ao disposto no artigo 23.º;
 
-3 - A contra-ordenação prevista na alínea b) do n.º 1 é punível com a coima graduada de (euro) 500 até ao máximo de (euro) 1750 no caso de pessoa singular, ou até (euro) 17 500, no caso de pessoa colectiva.
+d) O incumprimento do disposto no n.º 5 do artigo 29.º
+
+2 - As contraordenações previstas nas alíneas a) a c) do número anterior são puníveis com coima de (euro) 1000 a (euro) 3500 ou de (euro) 1000 a (euro) 35 000, consoante se trate de pessoa singular ou de pessoa coletiva.
+
+3 - A contraordenação prevista na alínea d) do n.º 1 é punível com coima de (euro) 500 a (euro) 1750 ou de (euro) 500 a (euro) 17 500, consoante se trate de pessoa singular ou de pessoa coletiva.
 
 4 - A tentativa e a negligência são puníveis, sendo os limites referidos nos números anteriores reduzidos para metade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902), em vigor a partir de 2015-09-21

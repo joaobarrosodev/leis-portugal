@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Utilização de áreas da RAN para outros fins
 
-1 - As utilizações não agrícolas de áreas integradas na RAN só podem verificar-se quando não exista alternativa viável fora das terras ou solos da RAN, no que respeita às componentes técnica, económica, ambiental e cultural, devendo localizar-se nas terras e solos classificadas como de menor aptidão, e quando estejam em causa:
+1 - As utilizações não agrícolas de áreas integradas na RAN só podem verificar-se quando, cumulativamente, não causem graves prejuízos para os objetivos a que se refere o artigo 4.º e não exista alternativa viável fora das terras ou solos da RAN, no que respeita às componentes técnica, económica, ambiental e cultural, devendo localizar-se, preferencialmente, nas terras e solos classificados como de menor aptidão, e quando estejam em causa:
 
 a) Obras com finalidade agrícola, quando integradas na gestão das explorações ligadas à actividade agrícola, nomeadamente, obras de edificação, obras hidráulicas, vias de acesso, aterros e escavações, e edificações para armazenamento ou comercialização;
 
@@ -12,13 +12,13 @@ d) Instalações ou equipamentos para produção de energia a partir de fontes d
 
 e) Prospecção geológica e hidrogeológica e exploração de recursos geológicos, e respectivos anexos de apoio à exploração, respeitada a legislação específica, nomeadamente no tocante aos planos de recuperação exigíveis;
 
-f) Estabelecimentos industriais ou comerciais complementares à actividade agrícola, tal como identificados no regime de exercício da actividade industrial, aprovado pelo Decreto-Lei n.º 209/2008, de 29 de Outubro;
+f) Estabelecimentos industriais, comerciais ou de serviços complementares à atividade agrícola, tal como identificados no regime de licenciamento de estabelecimentos industriais, comerciais ou de serviços aplicável;
 
-g) Estabelecimentos de turismo em espaço rural, turismo de habitação e turismo de natureza, complementares à actividade agrícola;
+g) Empreendimentos de turismo no espaço rural e de turismo de habitação, bem como empreendimentos reconhecidos como turismo de natureza, complementares à atividade agrícola;
 
 h) Instalações de recreio e lazer complementares à actividade agrícola e ao espaço rural;
 
-i) Instalações desportivas especializadas destinadas à prática de golfe declarados de interesse para o turismo pelo Turismo de Portugal, I. P., desde que não impliquem alterações irreversíveis na topografia do solo e não inviabilizem a sua eventual reutilização pela actividade agrícola;
+i) Instalações desportivas especializadas destinadas à prática de golfe, com parecer favorável pelo Turismo de Portugal, I. P., desde que não impliquem alterações irreversíveis na topografia do solo e não inviabilizem a sua eventual reutilização pela atividade agrícola;
 
 j) Obras e intervenções indispensáveis à salvaguarda do património cultural, designadamente de natureza arqueológica, recuperação paisagística ou medidas de minimização determinados pelas autoridades competentes na área do ambiente;
 
@@ -30,6 +30,12 @@ n) Obras de reconstrução e ampliação de construções já existentes, desde 
 
 o) Obras de captação de águas ou de implantação de infra-estruturas hidráulicas.
 
+p) Obras decorrentes de exigências legais supervenientes relativas à regularização de atividades económicas previamente exercidas.
+
 2 - Apenas pode ser permitida uma única utilização não agrícola das áreas integradas na RAN, no que se refere às alíneas b) e c) do número anterior.
 
-3 - Compete aos membros do Governo responsáveis pelas áreas do ambiente, do ordenamento do território, da economia, da agricultura, do desenvolvimento rural, das obras públicas e transportes aprovar, por portaria, os limites e as condições a observar para a viabilização das utilizações referidas no n.º 1, nomeadamente assentes em factores demográficos ou de ordenamento do território, após audição das entidades regionais da RAN.
+3 - Compete aos membros do Governo responsáveis pelas áreas do ordenamento do território, do desenvolvimento rural e da tutela respetiva aprovar, por portaria, os limites e as condições a observar para a viabilização das utilizações referidas no n.º 1, após audição das entidades regionais da RAN.
+
+4 - As utilizações não agrícolas previstas nas alíneas b) e c) do n.º 1 constituem, respetivamente, o agricultor e o proprietário na obrigação de alteração do domicílio fiscal para a área da residência própria e permanente ali referida.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902), em vigor a partir de 2015-09-21

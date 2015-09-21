@@ -9,3 +9,7 @@ a) As áreas com solos das classes de capacidade de uso A, B e Ch, previstas no 
 b) As áreas com unidades de solos classificados como baixas aluvionares e coluviais;
 
 c) As áreas em que as classes e unidades referidas nas alíneas a) e b) estejam maioritariamente representadas, quando em complexo com outras classes e unidades de solo.
+
+3 - As áreas beneficiadas por obras de aproveitamento hidroagrícola não inseridas em solo urbano identificado nos planos territoriais de âmbito intermunicipal ou municipal são classificadas como RAN.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902), em vigor a partir de 2015-09-21

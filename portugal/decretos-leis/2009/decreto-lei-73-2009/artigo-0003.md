@@ -18,9 +18,11 @@ g) «Assento de lavoura» a área onde estão implantadas as instalações neces
 
 h) «Exploração agrícola» a unidade técnico-económica de produção, submetida a uma gestão única, com uma localização determinada, constituída por um ou mais blocos de terras, que integra, além das actividades agrícolas, as outras actividades produtivas directamente relacionadas com a actividade agrícola e que utilizem terras ou outros recursos da exploração;
 
-i) «Manchas de estrutura complexa» as áreas constituídas por solos de duas ou de três classes, cuja identificação cartográfica individual não é possível em virtude do seu modo de ocorrência;
+i) 'Habitação para residência própria e permanente' a edificação que se destina a satisfazer as necessidades de habitação própria do proprietário e do agregado familiar, na qual tem centralizada a organização da sua vida pessoal, familiar e social, com carácter de habitualidade e estabilidade;
 
-j) «Prédio misto» o terreno constituído por parte rústica e parte urbana, sem que qualquer das partes possa separadamente ser classificada como prédio rústico ou prédio urbano;
+j) «Manchas de estrutura complexa» as áreas constituídas por solos de duas ou de três classes, cuja identificação cartográfica individual não é possível em virtude do seu modo de ocorrência;
+
+k) «Prédio misto» o terreno constituído por parte rústica e parte urbana, sem que qualquer das partes possa separadamente ser classificada como prédio rústico ou prédio urbano;
 
 l) «Prédio rústico» o terreno situado fora de um aglomerado urbano, que não se possa considerar como terreno para construção e desde que tenha como destino normal uma utilização geradora de rendimentos agrícolas, ou aqueles que não possuindo a afectação indicada, não se encontrem construídos ou disponham apenas de edifícios rurais de carácter acessório, sem autonomia económica e de reduzido valor e ainda as águas, as plantações e os edifícios e construções rurais directamente afectos à produção de rendimentos agrícolas, pecuários ou florestais, nele localizados, que inclui os assentos de lavoura;
 
@@ -33,3 +35,5 @@ o) «Solos coluviais» os solos incipientes (coluviossolos), de origem coluvial 
 p) «Terra» a porção do território, que resulta da interacção de todos os elementos do meio que afectam o seu potencial de utilização, incluindo, além do solo, os factores relevantes do clima, litologia, geomorfologia, hidrologia, coberto vegetal, ocupação agro-florestal, e ainda os resultados da actividade humana;
 
 q) «Unidades de terra» as porções do território possuindo elevado grau de homogeneidade no que respeita às suas características físicas, nomeadamente nas aspectos agro-climáticos, morfológicos e pedológicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902), em vigor a partir de 2015-09-21

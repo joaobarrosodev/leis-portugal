@@ -36,7 +36,7 @@
 
 [Artigo 13.º — Elaboração](artigo-0013.md)
 
-[Artigo 14.º — Acompanhamento e aprovação da proposta de delimitação da RAN no âmbito da formação de planos municipais de ordenamento do território](artigo-0014.md)
+[Artigo 14.º — Acompanhamento e aprovação da proposta de delimitação da RAN](artigo-0014.md)
 
 [Artigo 15.º — Acompanhamento e aprovação da proposta de delimitação da RAN no âmbito da formação de planos especiais de ordenamento do território](artigo-0015.md)
 
@@ -104,7 +104,7 @@
 
 [Artigo 43.º — Cessação das acções violadoras do regime da RAN](artigo-0043.md)
 
-[Artigo 44.º — Reposição da situação anterior à infracção](artigo-0044.md)
+[Artigo 44.º — Reposição da legalidade](artigo-0044.md)
 
 ### Capítulo IX — Disposições transitórias e finais
 
@@ -120,6 +120,10 @@
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 4 do artigo 6.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 4 do artigo 7.º)](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere o n.º 2 do artigo 25.º)](anexo-iii/anexo.md)

@@ -1,5 +1,7 @@
 ###### Artigo 10.º — Solos não integrados na RAN
 
-1 - Não integram a RAN as terras ou solos que integrem o perímetro urbano identificado em plano municipal de ordenamento do território como solo urbanizado, solos cuja urbanização seja possível programar ou solo afecto a estrutura ecológica necessária ao equilíbrio do sistema urbano.
+1 - Não integram a RAN as terras ou solos que integrem o solo urbano identificado nos planos territoriais de âmbito intermunicipal ou municipal.
 
 2 - Quando exista reclassificação de áreas integradas na RAN como solo urbano, aplica-se o procedimento previsto no artigo 14.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902), em vigor a partir de 2015-09-21

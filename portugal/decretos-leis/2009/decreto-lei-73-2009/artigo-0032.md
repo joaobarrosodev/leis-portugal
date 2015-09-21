@@ -12,8 +12,12 @@ d) Emitir os pareceres que lhe sejam solicitados pelo membro do Governo respons�
 
 e) Assegurar, sem prejuízo das especificidades regionais, a uniformidade de critérios de actuação das entidades regionais da RAN, podendo, para o efeito, emitir as orientações genéricas que se mostrem necessárias;
 
-f) Emitir os pareceres previstos nos n.os 6 e 7 do artigo 14.º;
+f) Proferir a decisão prevista nos n.os 8 e 10 do artigo 14.º;
 
 g) Conhecer dos recursos previstos no n.º 10 do artigo 23.º
 
+h) Emitir o parecer e elaborar a proposta referidos no n.º 8 do artigo 25.º
+
 2 - As orientações genéricas previstas na alínea e) do número anterior são homologadas pelo membro do Governo responsável pela área do desenvolvimento rural.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902), em vigor a partir de 2015-09-21

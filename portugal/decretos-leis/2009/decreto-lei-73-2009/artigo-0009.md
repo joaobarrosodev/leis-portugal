@@ -8,10 +8,12 @@ b) O aproveitamento seja determinante para a viabilidade económica de exploraç
 
 c) Assumam interesse estratégico, pedogenético ou patrimonial.
 
-2 - A integração específica referida no número anterior pode ser efectuada no âmbito da elaboração, alteração ou revisão de plano municipal ou especial de ordenamento do território.
+2 - A integração específica referida no número anterior pode ser efetuada no âmbito da elaboração, alteração ou revisão dos planos territoriais de âmbito intermunicipal ou municipal.
 
 3 - No caso referido no número anterior, o procedimento aplicável é o previsto nos artigos 13.º e seguintes.
 
 4 - A integração específica também pode ser determinada por despacho do membro do Governo responsável pela área da agricultura, depois de ouvidas as entidades administrativas representativas de interesses a ponderar e após parecer favorável da entidade regional da RAN e da câmara municipal em causa.
 
-5 - Nos casos previstos no número anterior, aplica-se o disposto no artigo 97.º do Decreto-Lei n.º 380/99, de 22 de Setembro.
+5 - Nos casos previstos no número anterior, os planos territoriais de âmbito intermunicipal ou municipal de ordenamento do território em vigor na área em causa são objeto de alteração por adaptação, nos termos previstos no regime jurídico dos instrumentos de gestão territorial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902), em vigor a partir de 2015-09-21

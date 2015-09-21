@@ -2,16 +2,22 @@
 
 A entidade nacional da RAN tem a seguinte composição:
 
-a) O director-geral de Agricultura e Desenvolvimento Rural, que presidirá;
+a) O diretor-geral de agricultura e desenvolvimento rural, que preside e tem voto de qualidade, sem prejuízo da faculdade de delegar essa competência;
 
 b) Um representante do membro do Governo responsável pela área da agricultura e do desenvolvimento rural;
 
 c) Um representante do membro do Governo responsável pela área do ambiente e do ordenamento do território;
 
-d) Um representante do membro do Governo responsável pela área das obras públicas;
+d) Um representante do membro do Governo responsável pela área da conservação da natureza;
 
-e) Um representante do membro do Governo responsável pela área da economia;
+e) Um representante do membro do Governo responsável pela área do património imobiliário do Estado;
 
-f) Um representante do membro do Governo responsável pela administração local;
+f) Um representante do membro do Governo responsável pela área das obras públicas;
 
-g) Um representante da Associação Nacional dos Municípios Portugueses (ANMP).
+g) Um representante do membro do Governo responsável pela área da economia;
+
+h) Um representante do membro do Governo responsável pela administração local;
+
+i) Um representante da Associação Nacional dos Municípios Portugueses (ANMP).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902), em vigor a partir de 2015-09-21

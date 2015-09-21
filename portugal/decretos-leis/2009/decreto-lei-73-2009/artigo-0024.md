@@ -7,3 +7,5 @@
 3 - A comunicação é efectuada à entidade regional da RAN territorialmente competente a qual dispõe do prazo de 25 dias para rejeitar a comunicação, com fundamento na violação do presente regime.
 
 4 - A rejeição da comunicação prévia implica a impossibilidade de realização da utilização pretendida.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 199/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902), em vigor a partir de 2015-09-21
