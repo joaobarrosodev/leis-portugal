@@ -16,8 +16,10 @@
 
 8 - Os provimentos referidos no presente artigo não conferem, só por si, vínculo à função pública.
 
-9 - As remunerações do chefe do Gabinete do Presidente, dos assessores e dos secretários pessoais dos gabinetes são equiparadas, respectivamente, às de chefe de gabinete, adjunto e secretário pessoal dos membros do Governo, com ressalva do abono para despesas de representação.
+9 - As remunerações do chefe do Gabinete do Presidente, dos assessores e dos secretários pessoais dos gabinetes são equiparadas, respetivamente, às de chefe de gabinete, adjunto e secretário pessoal dos membros do Governo.
 
 10 - Aos membros dos Gabinetes é aplicável o regime de garantias e deveres do pessoal dos gabinetes dos membros do Governo.
 
 11 - O desempenho de funções nos Gabinetes é incompatível com o exercício da advocacia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2015-70309898), em vigor a partir de 2015-09-21

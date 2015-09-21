@@ -36,19 +36,31 @@
 
 [Artigo 13.º — Competências](artigo-0013.md)
 
+[Artigo 13.º-A — Direção do Departamento Administrativo e Financeiro](artigo-0013-a.md)
+
 ### Capítulo V — Núcleo de Apoio Documental e Informação Jurídica
 
 [Artigo 14.º — Competências](artigo-0014.md)
 
 [Artigo 15.º — Direcção do Núcleo de Apoio Documental e Informação Jurídica](artigo-0015.md)
 
-### Capítulo VI — Centro de Informática
+[Artigo 15.º-A — Assessores do Núcleo de Apoio Documental e Informação Jurídica](artigo-0015-a.md)
+
+### Capítulo VI — Gabinete de Relações Externas
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 197/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2015-70309898), em vigor a partir de 2015-09-21
+
+[Artigo 15.º-B — Competências](artigo-0015-b.md)
+
+[Artigo 15.º-C — Dependência](artigo-0015-c.md)
+
+### Capítulo VII — Centro de Informática
 
 [Artigo 16.º — Competências](artigo-0016.md)
 
 [Artigo 17.º — Direcção do Centro de Informática](artigo-0017.md)
 
-### Capítulo VII — Gabinetes
+### Capítulo VIII — Gabinetes
 
 [Artigo 18.º — Gabinetes](artigo-0018.md)
 
@@ -58,7 +70,7 @@
 
 [Artigo 21.º — Requisição de pessoal e prestação de serviços](artigo-0021.md)
 
-### Capítulo VIII — Dos quadros e regimes de pessoal
+### Capítulo IX — Dos quadros e regimes de pessoal
 
 [Artigo 22.º — Composição dos quadros de pessoal](artigo-0022.md)
 
@@ -76,7 +88,7 @@
 
 [Artigo 29.º — Direitos e deveres do pessoal](artigo-0029.md)
 
-### Capítulo IX — Disposições finais e transitórias
+### Capítulo X — Disposições finais e transitórias
 
 [Artigo 30.º — Cartão de identidade dos juízes](artigo-0030.md)
 
@@ -93,3 +105,5 @@
 [Artigo 36.º — Transição do pessoal](artigo-0036.md)
 
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
+
+[Assinatura](assinatura.md)
