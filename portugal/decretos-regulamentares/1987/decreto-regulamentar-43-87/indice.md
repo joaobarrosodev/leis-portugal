@@ -104,7 +104,7 @@
 
 [Artigo 44.º — Caracterização da sinalização das artes](artigo-0044.md)
 
-[Artigo 45.º — Identificação das artes e apetrechos de pesca](artigo-0045.md)
+[Artigo 45.º — Marcação e identificação das artes de pesca](artigo-0045.md)
 
 [Artigo 46.º — Assinalamento das fases da faina da pesca](artigo-0046.md)
 
@@ -154,7 +154,7 @@
 
 [Artigo 63.º — Embarcações de pesca local](artigo-0063.md)
 
-[Artigo 64.º — Embarcações de pesca costeira](artigo-0064.md)
+[Artigo 64.º — Áreas de operação das embarcações de pesca costeira](artigo-0064.md)
 
 [Artigo 65.º — Embarcações de pesca do largo](artigo-0065.md)
 

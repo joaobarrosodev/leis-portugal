@@ -13,3 +13,5 @@ b) Caracterização da actividade eventualmente desenvolvida pelo requerente no 
 c) Áreas de operação e espécies a explorar, bem como os períodos de utilização de cada arte.
 
 4 - O Ministro da Agricultura, Pescas e Alimentação ou os órgãos próprios das regiões autónomas poderão, no âmbito das suas competências, definidas no artigo 8.º do Decreto-Lei n.º 278/87, fixar números máximos de autorizações para o exercício da pesca, para a actividade das embarcações e para a utilização das artes de pesca.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 15/2007 - Diário da República n.º 62/2007, Série I de 2007-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2007-520253), produz efeitos a partir de 2007-01-01

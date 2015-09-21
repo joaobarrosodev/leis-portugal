@@ -1,10 +1,10 @@
 ###### Artigo 67.º — Requisitos das embarcações de pesca local
 
-1 - Os requisitos específicos a que as embarcações de pesca local devem obedecer, com ressalva do disposto no n.º 2 do artigo seguinte, são:
+1 - Os requisitos específicos a que as embarcações de pesca local devem obedecer, com ressalva do disposto nos n.os 2 e 3, são:
 
 a) Comprimento de fora a fora - até 9 m;
 
-b) Potência do motor - não superior a 100 cv ou 75 kW, quando de convés fechado, e não superior 60 cv ou 45 kW, quando de convés aberto.
+b) Potência do motor propulsor - não superior a 100 cv ou 75 kW.
 
 2 - Sem prejuízo do disposto no número seguinte, as embarcações de convés aberto que, nos termos da alínea a) do n.º 1 do artigo 63.º, podem exercer a pesca nas águas interiores não marítimas devem ter as seguintes características:
 
@@ -13,6 +13,10 @@ a) Comprimento de fora a fora - não superior a 7 m, ou não superior a 9 m, no 
 b) Potência do motor - não superior a 35 cv ou 25 kW.
 
 3 - Em situações devidamente identificadas e de âmbito marcadamente local, podem ser autorizadas a pescar nas águas interiores não marítimas embarcações com requisitos técnicos diferentes dos fixados nos números anteriores e nas condições a estabelecer nos regulamentos de incidência local a que se refere o artigo 59.º
+
+4 - As embarcações da pesca local que usem um único motor propulsor podem dispor de um segundo motor propulsor amovível, de potência não superior a 35 cv ou 26 kW, utilizado exclusivamente como alternativo no caso de falha do motor principal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 16/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/16-2015-70309904), em vigor a partir de 2015-09-21
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 

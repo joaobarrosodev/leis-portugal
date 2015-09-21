@@ -1,10 +1,10 @@
-###### Artigo 64.º — Embarcações de pesca costeira
+###### Artigo 64.º — Áreas de operação das embarcações de pesca costeira
 
 1 - As embarcações de pesca costeira são as que podem operar nas áreas definidas nos n.os 2, 3 e 4, sem prejuízo do disposto no n.º 5.
 
 2 - As registadas nos portos do continente:
 
-a) Na área limitada a norte pelo paralelo 48º N., a oeste pelo meridiano 14º W., a sul pelo paralelo 30º N. e a leste pela costa africana, pela linha que une Orão a Almeria e pela costa europeia;
+a) Na área limitada a norte pelo paralelo 48ºN., a oeste pelo meridiano 14ºW., a sul pelo paralelo 30ºN., e a leste pela costa africana, pela linha que une Orão a Almeria e pela costa europeia;
 
 b) Na área limitada a norte pelo paralelo 30º N., a oeste pelo meridiano 16º W., a sul pelo paralelo 25º N. e a leste pela costa africana;
 
@@ -22,17 +22,19 @@ a) Na área circunscrita pelo limite exterior das subáreas dos Açores e da Mad
 
 b) No banco Chaucer.
 
-5 - Sem prejuízo do disposto no número seguinte, ficam proibidas de operar a menos de 6 milhas e 12 milhas de distância à linha da costa portuguesa ou ao alinhamento dos cabos Raso, Espichel e Sines as embarcações de pesca costeira que, respectivamente, tenham mais de 100 TAB e 200 TAB ou, com GT superior a 100 e 260, conforme o seu registo na pesca haja ocorrido antes ou depois de 31 de Dezembro de 1999.
+5 - As embarcações de pesca costeira com arqueação bruta (GT) superior a 100 e a 260 ficam proibidas de operar, respetivamente, a menos de 6 milhas e 12 milhas de distância à linha da costa portuguesa ou ao alinhamento dos cabos Raso e Espichel e ao alinhamento dos cabos Espichel e Sines.
 
-6 - Ficam proibidos de operar a menos de 6 milhas da costa as embarcações 'cercadores' que tenham mais de 110 TAB ou 24 m de comprimento entre perpendiculares, conforme o seu registo de pesca haja ocorrido antes ou depois de 31 de Dezembro de 1999.
+6 - (Revogado.)
 
-7 - O disposto no n.º 5 não se aplica às embarcações que nas águas adjacentes às subáreas da zona económica exclusiva dos Açores e da Madeira se dedicam, exclusiva ou principalmente, à pesca de tunídeos e similares com isco vivo.
+7 - A limitação da área de operação estabelecida no n.º 5 não se aplica à pesca do cerco nem à pesca à linha na modalidade de vara e salto.
 
 8 - O Ministro da Agricultura, Pescas e Alimentação ou os órgãos próprios das regiões autónomas poderão fixar, respectivamente, para as embarcações de pesca costeira registadas em portos do continente ou em portos das regiões, áreas de operação mais restritas do que as definidas nos números anteriores, atendendo aos requisitos de segurança estabelecidos pela entidade competente.
 
 9 - O Ministro da Agricultura, Pescas e Alimentação poderá autorizar embarcações de pesca costeira a exercer a sua actividade fora das áreas de operação definidas nos n.os 2, 3 e 4, nas águas atlânticas compreendidas nas regiões comunitárias 2, 3, 4 e 5, desde que satisfaçam determinados requisitos técnicos e de segurança, nomeadamente a autonomia, estabelecidos pela entidade competente.
 
 10 - Fora das regiões referidas nos números anteriores as embarcações de pesca costeira só podem operar a partir de bases, flutuantes ou em terra, de navios-mãe ou em frotas combinadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 16/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/16-2015-70309904), em vigor a partir de 2015-09-21
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 

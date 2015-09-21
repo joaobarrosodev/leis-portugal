@@ -16,4 +16,6 @@ c) Bóias intermédias - cada uma, de dia, com uma bandeira ou um reflector e, d
 
 5 - Para efeitos do disposto neste artigo, consideram-se como oeste os quadrantes sudoeste e noroeste da agulha, incluindo o norte, e como leste os quadrantes nordeste e sueste da agulha, incluindo o sul.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar n.º 16/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/16-2015-70309904), em vigor a partir de 2015-09-21
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958)

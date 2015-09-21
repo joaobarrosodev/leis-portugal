@@ -1,3 +1,7 @@
 ###### Artigo 78.º — Taxas
 
-A concessão de licenças de pesca está sujeita ao pagamento de taxas pelos respectivos beneficiários, cujos montantes e formas de cobrança serão estabelecidos por despachos conjuntos dos Ministros da Defesa Nacional, das Finanças e da Agricultura, Pescas e Alimentação.
+1 - A concessão de licenças de pesca está sujeita ao pagamento de taxas pelos respetivos beneficiários, cujos montantes e formas de cobrança são estabelecidos por portaria dos membros do Governo responsáveis pelas áreas das finanças e do mar.
+
+2 - Os valores das taxas são automaticamente atualizados a 1 de março de cada ano, por aplicação do índice de preços no consumidor, publicado pelo Instituto Nacional de Estatística, I. P., arredondando-se o resultado para a casa decimal superior, devendo a DGRM proceder à divulgação dos valores em vigor no seu sítio na Internet.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 16/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/16-2015-70309904), em vigor a partir de 2015-09-21

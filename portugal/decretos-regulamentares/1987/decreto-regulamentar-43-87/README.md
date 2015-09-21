@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-09-16 | Decreto Regulamentar n.º 28/90 |
 | 1998-12-02 | Decreto-Lei n.º 383/98 |
 | 2000-06-04 | Decreto Regulamentar n.º 7/2000 |
+| 2015-09-21 | Decreto Regulamentar n.º 16/2015 |

@@ -1,6 +1,6 @@
 ###### Artigo 77.º — Emissão e formalização das licenças
 
-1 - As licenças de pesca serão tituladas por documento de modelo a aprovar pelo Ministro da Agricultura, Pescas e Alimentação, a emitir pela DGP.
+1 - As licenças de pesca são tituladas por documento a emitir pela DGPA, cuja informação mínima é aprovada por portaria do membro do Governo responsável pelo sector das pescas.
 
 2 - Para efeitos do disposto no n.º 1, à DGPA compete:
 
@@ -15,6 +15,8 @@ c) Para efeitos do disposto no n.º 1, compete às capitanias do porto de regist
 4 - Nos casos previstos na alínea a) do n.º 2, a DGPA notificará os interessados da remessa das licenças para a capitania do porto de registo, fixando um prazo de 30 dias para o seu levantamento.
 
 5 - A DGPA procederá à anulação das licenças não levantadas até ao dia 31 de Janeiro do ano a que respeitam, bem como das não levantadas nos termos da parte final do número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 15/2007 - Diário da República n.º 62/2007, Série I de 2007-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2007-520253), produz efeitos a partir de 2007-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
