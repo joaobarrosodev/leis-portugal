@@ -4,8 +4,10 @@
 
 2 - As autoridades judiciárias podem ainda aceder à informação sobre identificação criminal das pessoas que coabitem com as referidas no número anterior.
 
-3 - A informação referida nos números anteriores abrange o teor integral do registo criminal, salvo a informação definitivamente cancelada, e pode ser obtida por acesso directo, nos termos do artigo 14.º da Lei n.º 57/98, de 18 de Agosto.
+3 - A informação referida nos números anteriores abrange o teor integral do registo criminal, salvo a informação definitivamente cancelada.
 
 4 - Tratando-se de procedimento não judicial, a Comissão de Protecção de Crianças e Jovens, ou a entidade que for competente, solicita informação ao Ministério Público, que pode proceder de acordo com o n.º 1.
 
 5 - As entidades que acedam a informação constante do registo criminal nos termos do presente artigo asseguram a sua reserva, salvo no que seja indispensável à tramitação e decisão dos respectivos procedimentos.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 103/2015 - Diário da República n.º 164/2015, Série I de 2015-08-24](https://diariodarepublica.pt/dr/detalhe/lei/103-2015-70086390), em vigor a partir de 2015-09-23

@@ -4,10 +4,14 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Aferição de idoneidade no acesso a funções que envolvam contacto regular com menores](artigo-0002.md)
+[Artigo 2.º — Medidas de prevenção de contacto profissional com menores](artigo-0002.md)
 
 [Artigo 3.º — Aferição de idoneidade na tomada de decisões de confiança de menores](artigo-0003.md)
 
 [Artigo 4.º — Identificação criminal](artigo-0004.md)
 
 [Artigo 5.º — Alteração à Lei n.º 57/98, de 18 de Agosto](artigo-0005.md)
+
+[Artigo 6.º — Verificação anual](artigo-0006.md)
+
+[Assinatura](assinatura.md)
