@@ -32,7 +32,7 @@ CF = classificação de frequência do período frequentado;
 
 PEA = classificação da prova extraordinária de avaliação.
 
-12 - A prova extraordinária de avaliação deverá abranger a totalidade do programa do ano curricular em causa, sendo os procedimentos específicos a observar no seu desenvolvimento os que constam do anexo iii.
+12 - A prova extraordinária de avaliação deverá abranger a totalidade do programa do ano curricular em causa, sendo os procedimentos específicos a observar no seu desenvolvimento os que constam do anexo xii.
 
 13 - Quando a disciplina é sujeita, no ano curricular em causa, a exame final nacional no plano de estudo do aluno, considera-se a classificação do período frequentado como classificação anual de frequência da disciplina.
 
@@ -57,3 +57,5 @@ c) Para efeitos de atribuição de classificação final de disciplina, nos caso
 d) No caso de disciplinas sujeitas a exame final nacional no plano de estudo do aluno, este é admitido a exame ou progride sem classificação nesse ano curricular, consoante se trate ou não de ano terminal da mesma, sendo a classificação interna final da disciplina igual à classificação obtida em exame ou à média aritmética simples, arredondada às unidades, das classificações anuais de frequência obtidas no(s) ano(s)em que foi atribuída classificação, sem prejuízo da alínea seguinte;
 
 e) Se a classificação interna final, calculada nos termos da alínea anterior, for inferior a 10 valores, esta não é considerada para efeitos do cálculo da classificação final da disciplina, prevista no n.º 2 do artigo 15.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 51/2012 - Diário da República n.º 184/2012, Série I de 2012-09-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/51-2012-176048), produz efeitos a partir de 2012-08-15

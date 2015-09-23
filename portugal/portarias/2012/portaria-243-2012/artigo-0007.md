@@ -24,8 +24,10 @@ d) Prova escrita com componente prática (EP) - prova que pode exigir, da parte 
 
 5 - São obrigatórios momentos formais de avaliação da oralidade ou da dimensão prática ou experimental, integrados no processo de ensino, de acordo com as alíneas seguintes:
 
-a) Na disciplina de Português, a componente de oralidade tem um peso de 25 % no cálculo da classificação a atribuir em cada momento formal de avaliação, nos termos da alínea a) do n.º 2 do artigo 9.º;
+a) Na disciplina de Português, a componente de oralidade tem um peso de pelo menos 20 % no cálculo da classificação a atribuir em cada momento formal de avaliação, nos termos da alínea a) do n.º 2 do artigo 9.º;
 
 b) Nas disciplinas de Língua Estrangeira e Português Língua Não Materna (PLNM) a componente de oralidade tem um peso de 30 % no cálculo da classificação a atribuir em cada momento formal de avaliação, nos termos da alínea a) do n.º 2 do artigo 9.º;
 
 c) Nas disciplinas bienais de Física e Química A e de Biologia e Geologia, nas disciplinas anuais de Biologia, de Física, de Geologia e de Química, a componente prática e ou experimental têm um peso mínimo de 30 % no cálculo da classificação a atribuir em cada momento formal de avaliação, nos termos da alínea a) do n.º 2 do artigo 9.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 304-B/2015 - Diário da República n.º 185/2015, 1º Suplemento, Série I de 2015-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/304-b-2015-70361628), em vigor a partir de 2015-09-23

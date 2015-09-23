@@ -22,7 +22,7 @@ f) O aluno pode, no final do 12.º ano, tenha ou não concluído este ano de esc
 
 5 - O percurso formativo do aluno pode ainda ser diversificado e complementado, mediante a inscrição noutras disciplinas, realização de exame nacional ou prova de equivalência à frequência, conforme os casos, de acordo com a oferta da escola, sem prejuízo do disposto nas alíneas seguintes:
 
-a) O registo da frequência e do aproveitamento em disciplinas complementares consta do processo do aluno, expressamente como disciplina de complemento do currículo, contando a respetiva classificação para o cálculo da média final de curso, por opção do aluno, desde que integrem o plano de estudos do respetivo curso;
+a) O registo da frequência e do aproveitamento em disciplinas complementares consta do processo do aluno, expressamente como disciplinas de complemento do currículo, contando a respetiva classificação para o cálculo da média final de curso, por opção do aluno, desde que integrem o plano de estudos do respetivo curso;
 
 b) A classificação obtida nestas disciplinas não é considerada para efeitos de transição de ano e de conclusão de curso, sem prejuízo do disposto na alínea seguinte;
 
@@ -37,3 +37,5 @@ d) A Língua Estrangeira I, como disciplina facultativa a que se refere a alíne
 8 - As escolas, no âmbito da sua autonomia e no desenvolvimento do seu projeto educativo, podem apresentar propostas que, cumprindo as matrizes curriculares legalmente estabelecidas, as complementem.
 
 9 - As propostas referidas no número anterior devem sempre atender à necessidade de incorporar, no plano de estudos respetivo, a natureza complementar da oferta, bem como à disponibilidade de recursos humanos e financeiros, cabendo a sua apreciação pedagógica e aprovação à Direção-Geral da Educação.
+
+> Retificado pelo/a [Declaração de Retificação n.º 51/2012 - Diário da República n.º 184/2012, Série I de 2012-09-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/51-2012-176048), produz efeitos a partir de 2012-08-15

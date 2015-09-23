@@ -26,6 +26,8 @@ f) Ficha de avaliação do aluno relativa aos três períodos letivos.
 
 7 - Da deliberação do conselho pedagógico e respetiva fundamentação é dado conhecimento ao interessado, através de carta registada com aviso de receção, no prazo máximo de 30 dias úteis contados a partir da data da receção do pedido de revisão.
 
-8 - Da deliberação que recaiu sobre o pedido de revisão pode ser interposto, no prazo de cinco dias úteis após a data da receção da resposta, recurso hierárquico para os diretores dos serviços territorialmente competentes do Ministério da Educação e Ciência, quando o mesmo for baseado em vício de forma existente no processo.
+8 - O encarregado de educação pode ainda, se assim o entender, no prazo de cinco dias úteis após a data de receção da resposta ao pedido de revisão, interpor recurso hierárquico para o órgão competente do Ministério da Educação e Ciência, quando o mesmo for baseado em vício de forma existente no processo.
 
 9 - Da decisão do recurso hierárquico não cabe qualquer outra forma de impugnação administrativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 304-B/2015 - Diário da República n.º 185/2015, 1º Suplemento, Série I de 2015-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/304-b-2015-70361628), em vigor a partir de 2015-09-23

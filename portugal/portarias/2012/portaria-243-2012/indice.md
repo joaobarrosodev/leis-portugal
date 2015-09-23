@@ -68,9 +68,11 @@
 
 ### Capítulo IV — Disposições finais e transitórias
 
-[Artigo 26.º — Plano de estudos anteriores](artigo-0026.md)
+[Artigo 26.º — Planos de estudos anteriores](artigo-0026.md)
 
 [Artigo 27.º — Revogação](artigo-0027.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Matriz - Parte A](anexo-i/anexo.md)
 

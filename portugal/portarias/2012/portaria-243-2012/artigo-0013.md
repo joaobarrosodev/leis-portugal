@@ -24,7 +24,7 @@ b) No momento previsto na alínea anterior é indicada a disciplina bienal da co
 
 10 - Os candidatos a que se refere a alínea e) do n.º 3 do artigo 11.º podem apresentar-se à realização de exames finais nacionais dos 11.º e 12.º anos de escolaridade.
 
-11 - Os alunos excluídos por faltas em qualquer disciplina, de acordo com o n.º 2 do artigo 4.º da presente portaria, só podem apresentar-se ao respetivo exame final nacional no mesmo ano letivo, na 2.ª fase, na qualidade autopropostos.
+11 - Os alunos excluídos por faltas em qualquer disciplina, de acordo com o n.º 2 do artigo 4.º da presente portaria, só podem apresentar-se ao respetivo exame final nacional no mesmo ano letivo, na 2.ª fase, na qualidade de autopropostos.
 
 12 - Aos alunos do 11.º ano é autorizada a realização de exames finais nacionais a qualquer disciplina sujeita a exame nacional e terminal neste ano de escolaridade.
 
@@ -39,3 +39,5 @@ b) No momento previsto na alínea anterior é indicada a disciplina bienal da co
 17 - Nos cursos científico-humanísticos a mudança de curso com recurso ao regime de equivalência será objeto de regulamentação própria a aprovar pelo membro do Governo responsável pela área da educação, e de acordo com as condições gerais definidas na presente portaria.
 
 18 - Os procedimentos específicos a observar no desenvolvimento da avaliação sumativa externa são objeto de regulamentação própria, a aprovar por despacho pelo membro do Governo responsável pela área da educação.
+
+> Retificado pelo/a [Declaração de Retificação n.º 51/2012 - Diário da República n.º 184/2012, Série I de 2012-09-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/51-2012-176048), produz efeitos a partir de 2012-08-15
