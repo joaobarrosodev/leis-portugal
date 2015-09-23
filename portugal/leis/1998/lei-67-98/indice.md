@@ -126,6 +126,8 @@
 
 [Artigo 45.º — Viciação ou destruição de dados pessoais](artigo-0045.md)
 
+[Artigo 45.º-A — Inserção de dados falsos](artigo-0045-a.md)
+
 [Artigo 46.º — Desobediência qualificada](artigo-0046.md)
 
 [Artigo 47.º — Violação do dever de sigilo](artigo-0047.md)
@@ -141,3 +143,5 @@
 [Artigo 51.º — Disposição revogatória](artigo-0051.md)
 
 [Artigo 52.º — Entrada em vigor](artigo-0052.md)
+
+[Assinatura](assinatura.md)
