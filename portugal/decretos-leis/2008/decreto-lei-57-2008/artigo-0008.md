@@ -10,13 +10,13 @@ c) Afirmar que um código de conduta foi aprovado por um organismo público ou o
 
 d) Afirmar que um profissional, incluindo as suas práticas comerciais, ou um bem ou serviço foram aprovados, reconhecidos ou autorizados por um organismo público ou privado quando tal não corresponde à verdade ou fazer tal afirmação sem respeitar os termos da aprovação, do reconhecimento ou da autorização;
 
-e) Propor a aquisição de um bem ou serviço por um preço inferior àquele praticado no mercado por outros fornecedores ou prestadores de serviços sabendo ou não podendo desconhecer que não tem condições para o cumprir, não dispondo, ou não indicando quem disponha, nas mesmas condições e em igual grau de acessibilidade para o consumidor, de existências em quantidade suficiente, por um período de tempo compatível com a procura previsível face ao volume e meios de publicidade realizada ao bem ou serviço em causa, e o preço indicado;
+e) Propor a aquisição de bens ou serviços a um determinado preço sem revelar a existência de quaisquer motivos razoáveis que o profissional possa ter para acreditar que não pode, ele próprio, fornecer ou indicar outro profissional que forneça os bens ou serviços em questão ou equivalentes, àquele preço durante um período e em quantidades razoáveis, tendo em conta o bem ou serviço, o volume da publicidade feita ao mesmo e os preços indicados;
 
-f) Propor a aquisição de bens ou de serviços a um determinado preço e, com a intenção de promover um bem ou serviço diferente, recusar posteriormente o fornecimento aos consumidores do bem ou do serviço publicitado;
+f) Propor a aquisição de bens ou serviços a um determinado preço e, com a intenção de promover um bem ou serviço diferente, recusar posteriormente apresentar aos consumidores o bem ou o serviço publicitado;
 
-g) Recusar as encomendas relativas a este bem ou serviço ou a sua entrega ou o fornecimento num prazo razoável; ou
+g) Propor a aquisição de bens ou serviços a um determinado preço e, com a intenção de promover um bem ou serviço diferente, recusar as encomendas relativas a este bem ou serviço ou a sua entrega ou fornecimento num prazo razoável;
 
-h) Apresentar amostra defeituosa ou demonstração insuficiente;
+h) Propor a aquisição de bens ou serviços a um determinado preço e, com a intenção de promover um bem ou serviço diferente, apresentar uma amostra defeituosa do produto;
 
 i) Declarar falsamente que o bem ou serviço está disponível apenas durante um período muito limitado ou que só está disponível em condições especiais por um período muito limitado a fim de obter uma decisão imediata e privar os consumidores da oportunidade ou do tempo suficientes para tomarem uma decisão esclarecida;
 
@@ -32,9 +32,9 @@ o) Fazer afirmações substancialmente inexactas relativas à natureza e à ampl
 
 p) Promover um bem ou serviço análogo ao produzido ou oferecido por um fabricante específico de maneira a levar deliberadamente o consumidor a pensar que, embora não seja esse o caso, o bem ou serviço provêm desse mesmo fabricante;
 
-q) Sem prejuízo do disposto nos Decretos-Leis n.os 240/2006, de 22 de Dezembro, 172/2007, de 8 de Maio, e 81/2006, de 20 de Abril, fazer o arredondamento em alta do preço, da duração temporal ou de outro factor, directa ou indirectamente, relacionado com o fornecimento do bem ou com a prestação do serviço que não tenha uma correspondência exacta e directa no gasto ou utilização efectivos realizados pelo consumidor e que conduza ao aumento do preço a pagar por este;
+q) (Revogada);
 
-r) Criar, explorar ou promover um sistema de promoção em pirâmide em que o consumidor dá a sua própria contribuição em troca da possibilidade de receber uma contrapartida que decorra essencialmente da entrada de outros consumidores no sistema;
+r) Criar, explorar ou promover um sistema de promoção em pirâmide em que o consumidor dá a sua própria contribuição em troca da possibilidade de receber uma contrapartida que decorra essencialmente da entrada de outros consumidores no sistema e não da venda ou do consumo de produtos;
 
 s) Alegar que o profissional está prestes a cessar a sua actividade ou a mudar de instalações quando tal não corresponde à verdade;
 
@@ -53,3 +53,5 @@ aa) Incluir no material de promoção comercial factura ou documento equiparado 
 ab) Alegar falsamente ou dar a impressão de que o profissional não está a agir para fins relacionados com a sua actividade comercial, industrial, artesanal ou profissional ou apresentar-se falsamente como consumidor;
 
 ac) Dar a impressão falsa de que o serviço pós-venda relativo ao bem ou serviço está disponível em Estado membro distinto daquele em que o bem ou serviço é vendido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2015 - Diário da República n.º 186/2015, Série I de 2015-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2015-70361622), em vigor a partir de 2015-09-24

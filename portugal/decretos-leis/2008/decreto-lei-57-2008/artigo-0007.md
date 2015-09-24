@@ -21,3 +21,7 @@ g) Os direitos do consumidor, em particular os direitos de substituição, de re
 a) Qualquer actividade de promoção comercial relativa a um bem ou serviço, incluindo a publicidade comparativa, que crie confusão com quaisquer bens ou serviços, marcas, designações comerciais e outros sinais distintivos de um concorrente;
 
 b) O incumprimento pelo profissional de compromisso efectivo decorrente do código de conduta a que está vinculado no caso de ter informado, na prática comercial, de que se encontrava vinculado àquele código.
+
+3 - Nas relações entre empresas é enganosa a prática comercial que contenha informação falsa ou que, mesmo sendo factualmente correta, por qualquer razão, nomeadamente a sua apresentação geral, induza ou seja suscetível de induzir em erro em relação aos elementos identificados nas alíneas a) a d) e f) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2015 - Diário da República n.º 186/2015, Série I de 2015-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2015-70361622), em vigor a partir de 2015-09-24
