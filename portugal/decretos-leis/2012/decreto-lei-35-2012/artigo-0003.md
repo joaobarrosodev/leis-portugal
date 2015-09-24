@@ -16,7 +16,7 @@ e) Coordenar e centralizar a produção de informação e estatísticas dos pres
 
 f) Assegurar a prestação centralizada de actividades comuns nas áreas dos recursos humanos e financeiros para os serviços do MS integrados na administração directa do Estado;
 
-g) Coordenar e acompanhar a gestão da Rede Nacional de Cuidados Continuados Integrados, em articulação com os demais organismos competentes;
+g) Coordenar e acompanhar a gestão da Rede Nacional de Cuidados Continuados Integrados, incluindo a área de saúde mental, em articulação com os demais organismos competentes;
 
 h) Assegurar e coordenar a elaboração do orçamento do MS e do SNS, bem como acompanhar e gerir a respectiva execução;
 
@@ -28,7 +28,15 @@ k) Acompanhar a coordenação e a gestão da Rede Nacional de Cuidados Paliativo
 
 l) Prosseguir as atribuições conferidas por lei em matéria de terapêuticas não convencionais;
 
-m) Prosseguir as atribuições conferidas por lei em matéria de prestação de cuidados de saúde transfronteiriços.
+m) Prosseguir as atribuições conferidas por lei em matéria de prestação de cuidados de saúde transfronteiriços;
+
+n) Assegurar e gerir, diretamente ou por intermédio de entidade contratada para o efeito, um centro de conferência de faturas do SNS, de medicamentos, de meios complementares de diagnóstico e terapêutica, e de outras áreas de prestações de saúde;
+
+o) Assegurar a harmonização em matéria de tabelas e nomenclaturas do Serviço Nacional de Saúde com os subsistemas públicos de saúde;
+
+p) Participar, nos termos da lei, no Colégio de Governo dos Subsistemas Públicos de Saúde;
+
+q) Assegurar o Inventário Nacional dos Profissionais de Saúde.
 
 3 - Para efeitos do disposto na alínea d) do número anterior a ACSS, I. P., contratualiza com a SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E., o respectivo contrato-programa.
 
@@ -41,5 +49,7 @@ m) Prosseguir as atribuições conferidas por lei em matéria de prestação de 
 7 - No âmbito das suas atribuições, a ACSS, I. P., pode emitir instruções genéricas que vinculam os organismos e serviços do Ministério da Saúde, os serviços e estabelecimentos do SNS, bem como as entidades que integram funcionalmente o SNS, designadamente os estabelecimentos com gestão privada e as entidades com convenção com o SNS.
 
 8 - As entidades integradas no SNS, independentemente da natureza jurídica, incluindo as entidades com contrato ou convenção no âmbito do SNS devem prestar à ACSS, I. P., toda a informação indispensável à prossecução das suas atribuições, nomeadamente a necessária à coordenação, monitorização e controlo das actividades do SNS.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 206/2015 - Diário da República n.º 186/2015, Série I de 2015-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2015-70361623), em vigor a partir de 2015-09-24
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 173/2014 - Diário da República n.º 224/2014, Série I de 2014-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2014-58940164), em vigor a partir de 2014-12-01

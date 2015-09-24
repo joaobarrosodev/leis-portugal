@@ -30,6 +30,10 @@
 
 [Artigo 13.º — Peritos](artigo-0013.md)
 
+[Artigo 13.º-A — Instrumentos de gestão de pessoal](artigo-0013-a.md)
+
+[Artigo 13.º-B — Controlo financeiro](artigo-0013-b.md)
+
 [Artigo 14.º — Sucessão](artigo-0014.md)
 
 [Artigo 15.º — Critérios de selecção do pessoal](artigo-0015.md)
