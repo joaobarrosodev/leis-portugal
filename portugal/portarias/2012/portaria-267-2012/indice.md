@@ -8,6 +8,14 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+## Anexo — ESTATUTOS DO INFARMED - AUTORIDADE NACIONAL DO MEDICAMENTO E PRODUTOS DE SAÚDE, I. P.
+
+[Artigo 1.º — Estrutura](anexo/artigo-0001.md)
+
+[Artigo 2.º — Cargos dirigentes intermédios](anexo/artigo-0002.md)
+
+[Artigo 3.º — Direção de Avaliação de Medicamentos](anexo/artigo-0003.md)
+
 [Artigo 4.º — Direção de Gestão do Risco de Medicamentos](anexo/artigo-0004.md)
 
 [Artigo 5.º — Direção de Produtos de Saúde](anexo/artigo-0005.md)
@@ -16,7 +24,7 @@
 
 [Artigo 7.º — Direção de Comprovação da Qualidade](anexo/artigo-0007.md)
 
-[Artigo 8.º — Direção de Avaliação Económica e Observação do Mercado](anexo/artigo-0008.md)
+[Artigo 8.º — Direção de Avaliação das Tecnologias de Saúde](anexo/artigo-0008.md)
 
 [Artigo 9.º — Direção de Gestão de Informação e Comunicação](anexo/artigo-0009.md)
 
@@ -26,6 +34,6 @@
 
 [Artigo 12.º — Gabinete de Planeamento e Qualidade](anexo/artigo-0012.md)
 
-[Artigo 13.º — Organismo notificado](anexo/artigo-0013.md)
+[Artigo 13.º — Direção de Informação e Planeamento Estratégico](anexo/artigo-0013.md)
 
 [Artigo 14.º — Gabinete Jurídico e de Contencioso](anexo/artigo-0014.md)
