@@ -1,0 +1,3 @@
+## Anexo III — Apartamentos turísticos
+
+(a que se refere o artigo 3.º)
