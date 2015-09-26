@@ -1,6 +1,6 @@
-###### Artigo 5.º — Requisitos obrigatórios comuns
+###### Artigo 5.º — Requisitos obrigatórios comuns de classificação
 
-Os empreendimentos turísticos previstos no artigo 1.º devem possuir os seguintes equipamentos e características:
+Os empreendimentos turísticos previstos no artigo 1.º devem cumprir os seguintes requisitos obrigatórios comuns de classificação:
 
 a) Apresentar adequadas condições de higiene e limpeza, conservação e funcionamento das instalações e equipamentos;
 
@@ -15,3 +15,5 @@ e) Sistema de prevenção de riscos de incêndio de acordo com o disposto em dip
 f) Água corrente quente e fria;
 
 g) Telefone ligado à rede exterior, quando estiver disponível o respectivo serviço público.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 309/2015 - Diário da República n.º 188/2015, Série I de 2015-09-25](https://diariodarepublica.pt/dr/detalhe/portaria/309-2015-70386134), em vigor a partir de 2015-09-26
