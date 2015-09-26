@@ -12,17 +12,21 @@ Assim:
 
 Nos termos do artigo 35.º do Código do Procedimento Administrativo, da alínea e) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a realização da despesa resultante da participação do Estado Português no projeto de desenvolvimento e produção da aeronave KC-390, até ao montante máximo de (euro) 30 000 000.
+1 - Autorizar a realização da despesa resultante da participação do Estado Português no projeto de desenvolvimento e produção da aeronave KC-390, até ao montante máximo de EUR 38 300 000.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 78/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/78-2015-70331761), publicado em 2015-09-21.
 
 2 - Determinar que os encargos resultantes da participação referida no número anterior não podem exceder, em cada ano económico, os seguintes montantes:
 
-2012 - (euro) 18 160 000;
+2012 - EUR 4 008 944,20;
 
-2013 - (euro) 11 740 000;
+2013 - EUR 17 176 549,22;
 
-2014 - (euro) 50 000;
+2014 - EUR 8 764 506,58;
 
-2015 - (euro) 50 000.
+2015 - EUR 8 350 000,00.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 78/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/78-2015-70331761), publicado em 2015-09-21.
 
 3 - Estabelecer que o montante fixado para cada ano económico pode ser acrescido do saldo apurado no ano que antecede.
 
