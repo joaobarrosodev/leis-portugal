@@ -1,8 +1,10 @@
-###### Artigo 166.º — Publicidade
+###### Artigo 166.º — Destino dos bens em caso de extinção
 
-1 - São aplicáveis às pessoas coletivas reguladas neste capítulo as disposições legais referentes às sociedades comerciais, no tocante à publicação da respetiva constituição, sede, estatutos, composição dos órgãos sociais e ainda relatórios e contas anuais, devidamente aprovados, bem como os pareceres dos respetivos órgãos de fiscalização.
+1 - Extinta a pessoa coletiva, se existirem bens que lhe tenham sido doados ou deixados com qualquer encargo ou que estejam afetados a um certo fim, o tribunal, a requerimento do Ministério Público, dos liquidatários, de qualquer associado ou interessado, ou ainda de herdeiros do doador ou do autor da deixa testamentária, atribui-los-á, com o mesmo encargo ou afetação, a outra pessoa coletiva.
 
-2 - O ato de constituição, os estatutos e as suas alterações não produzem efeitos em relação a terceiros enquanto não forem publicados nos termos do número anterior.
+2 - Os bens não abrangidos pelo número anterior têm o destino que lhes for fixado pelos estatutos ou por deliberação dos associados, sem prejuízo do disposto em leis especiais; na falta de fixação ou de lei especial, o tribunal, a requerimento do Ministério Público, dos liquidatários ou de qualquer associado ou interessado, determinará que sejam atribuídos a outra pessoa coletiva ou ao Estado, assegurando, tanto quanto possível, a realização dos fins da pessoa extinta.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301)
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/2012 - Diário da República n.º 131/2012, Série I de 2012-07-09](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), em vigor a partir de 2012-07-14
 

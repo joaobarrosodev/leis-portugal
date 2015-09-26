@@ -12,8 +12,10 @@ b) Se o património afetado for insuficiente ou inadequado, designadamente se es
 
 c) Se os estatutos apresentarem alguma desconformidade com a lei.
 
-4 - A entidade competente para o reconhecimento promove a publicação no jornal oficial, a expensas da fundação, da decisão de reconhecimento, do ato de instituição e dos estatutos e suas alterações, sem o que tais atos não produzem efeitos em relação a terceiros.
+4 - A entidade competente para o reconhecimento promove a publicação no jornal oficial da decisão de reconhecimento ou da sua recusa.
 
 5 - Negado o reconhecimento por insuficiência do património, fica a instituição sem efeito, se o instituidor for vivo; mas, se já houver falecido, serão os bens entregues a uma associação ou fundação de fins análogos, que a entidade competente designar, salvo disposição do instituidor em contrário.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301)
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/2012 - Diário da República n.º 131/2012, Série I de 2012-07-09](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), em vigor a partir de 2012-07-14

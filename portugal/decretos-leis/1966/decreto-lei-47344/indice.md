@@ -446,7 +446,7 @@
 
 [Artigo 165.º — (Responsabilidade civil das pessoas colectivas)](anexo/artigo-0165.md)
 
-[Artigo 166.º — Publicidade](anexo/artigo-0166.md)
+[Artigo 166.º — Destino dos bens em caso de extinção](anexo/artigo-0166.md)
 
 #### Secção II — Associações
 
@@ -4908,9 +4908,11 @@
 
 [Artigo 1902.º — (Actos praticados por um dos pais)](anexo/artigo-1902.md)
 
-[Artigo 1903.º — (Impedimento de um dos pais)](anexo/artigo-1903.md)
+[Artigo 1903.º — Impedimento de um ou de ambos os pais](anexo/artigo-1903.md)
 
 [Artigo 1904.º — Morte de um dos progenitores](anexo/artigo-1904.md)
+
+[Artigo 1904.º-A — Exercício conjunto das responsabilidades parentais pelo único progenitor da criança e pelo seu cônjuge ou unido de facto](anexo/artigo-1904-a.md)
 
 [Artigo 1905.º — Alimentos devidos ao filho em caso de divórcio, separação judicial de pessoas e bens, declaração de nulidade ou anulação do casamento](anexo/artigo-1905.md)
 
@@ -5098,27 +5100,27 @@
 
 [Artigo 1974.º — (Requisitos gerais)](anexo/artigo-1974.md)
 
-[Artigo 1975.º — (Proibição de várias adopções do mesmo adoptado)](anexo/artigo-1975.md)
+[Artigo 1975.º — Proibição de adoções simultâneas e sucessivas](anexo/artigo-1975.md)
 
-[Artigo 1976.º — (Adopção pelo tutor ou administrador legal de bens)](anexo/artigo-1976.md)
+[Artigo 1976.º — Adoção pelo tutor ou administrador legal de bens](anexo/artigo-1976.md)
 
 [Artigo 1977.º — (Espécies de adopção)](anexo/artigo-1977.md)
 
 [Artigo 1978.º — Confiança com vista a futura adopção](anexo/artigo-1978.md)
 
-[Artigo 1978.º-A — Efeitos da confiança judicial e da medida de promoção e protecção de confiança a pessoa seleccionada para a adopção ou a instituição com vista a futura adopção.](anexo/artigo-1978-a.md)
+[Artigo 1978.º-A — Efeitos da medida de promoção e proteção de confiança com vista a futura adoção](anexo/artigo-1978-a.md)
 
 ### Capítulo II — Adopção plena
 
-[Artigo 1979.º — (Quem pode adoptar plenamente)](anexo/artigo-1979.md)
+[Artigo 1979.º — Quem pode adotar](anexo/artigo-1979.md)
 
-[Artigo 1980.º — (Quem pode ser adoptado plenamente)](anexo/artigo-1980.md)
+[Artigo 1980.º — Quem pode ser adotado](anexo/artigo-1980.md)
 
 [Artigo 1981.º — (Consentimento para a adopção)](anexo/artigo-1981.md)
 
 [Artigo 1982.º — (Forma e tempo do consentimento)](anexo/artigo-1982.md)
 
-[Artigo 1983.º — Caducidade do consentimento](anexo/artigo-1983.md)
+[Artigo 1983.º — Irreversibilidade do consentimento](anexo/artigo-1983.md)
 
 [Artigo 1984.º — Audição obrigatória](anexo/artigo-1984.md)
 
@@ -5130,13 +5132,17 @@
 
 [Artigo 1988.º — Nome próprio e apelidos do adoptado](anexo/artigo-1988.md)
 
-[Artigo 1989.º — (Irrevogabilidade da adopção plena)](anexo/artigo-1989.md)
+[Artigo 1989.º — Irrevogabilidade da adoção](anexo/artigo-1989.md)
 
 [Artigo 1990.º — (Revisão da sentença)](anexo/artigo-1990.md)
+
+[Artigo 1990.º-A — Acesso ao conhecimento das origens](anexo/artigo-1990-a.md)
 
 [Artigo 1991.º — (Legitimidade e prazo para a revisão)](anexo/artigo-1991.md)
 
 ### Capítulo III — Adopção restrita
+
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247)
 
 [Artigo 1992.º — (Quem pode adoptar restritamente)](anexo/artigo-1992.md)
 

@@ -1,8 +1,16 @@
-###### Artigo 1980.º — (Quem pode ser adoptado plenamente)
+###### Artigo 1980.º — Quem pode ser adotado
 
-1 - Podem ser adoptados plenamente os menores filhos do cônjuge do adoptante e aqueles que tenham sido confiados ao adoptante mediante confiança administrativa, confiança judicial ou medida de promoção e protecção de confiança a pessoa seleccionada para a adopção.
+1 - Podem ser adotadas as crianças:
 
-2 - O adoptando deve ter menos de quinze anos à data da petição judicial de adopção; poderá, no entanto, ser adoptado quem, a essa data, tenha menos de dezoito anos e não se encontre emancipado quando, desde idade não superior a quinze anos, tenha sido confiado aos adoptantes ou a um deles ou quando for filho do cônjuge do adoptante.
+a) Que tenham sido confiadas ao adotante mediante confiança administrativa ou medida de promoção e proteção de confiança com vista a futura adoção;
+
+b) Filhas do cônjuge do adotante.
+
+2 - O adotando deve ter menos de 15 anos à data do requerimento de adoção.
+
+3 - Pode, no entanto, ser adotado quem, à data do requerimento, tenha menos de 18 anos e não se encontre emancipado quando, desde idade não superior a 15 anos, tenha sido confiado aos adotantes ou a um deles ou quando for filho do cônjuge do adotante.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 31/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109), em vigor a partir de 2003-09-22
 

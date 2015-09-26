@@ -1,6 +1,10 @@
-###### Artigo 1983.º — Caducidade do consentimento
+###### Artigo 1983.º — Irreversibilidade do consentimento
 
-O consentimento caduca se, no prazo de três anos, o menor não tiver sido adoptado nem confiado mediante confiança administrativa, confiança judicial ou medida de promoção e protecção de confiança a pessoa ou a instituição com vista a futura adopção.
+1 - O consentimento é irrevogável e não está sujeito a caducidade.
+
+2 - Se, no prazo de três anos após a prestação do consentimento, a criança não tiver sido adotada, nem decidida a sua confiança administrativa, nem tiver sido aplicada medida de promoção e proteção de confiança com vista a futura adoção, o Ministério Público promove as iniciativas processuais cíveis ou de proteção adequadas ao caso.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 31/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109), em vigor a partir de 2003-09-22
 

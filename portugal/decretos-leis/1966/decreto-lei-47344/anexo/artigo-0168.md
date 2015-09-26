@@ -4,7 +4,9 @@
 
 2 - O notário, a expensas da associação, promove de imediato a publicação da constituição e dos estatutos, bem como as alterações destes, nos termos legalmente previstos para os actos das sociedades comerciais.
 
-3 - (Revogado.)
+3 - O ato de constituição, os estatutos e as suas alterações não produzem efeitos em relação a terceiros, enquanto não forem publicados nos termos do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301)
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/2012 - Diário da República n.º 131/2012, Série I de 2012-07-09](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), em vigor a partir de 2012-07-14
 
