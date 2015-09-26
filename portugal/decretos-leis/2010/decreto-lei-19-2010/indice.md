@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Cessão de posições jurídicas](artigo-0011.md)
 
+[Artigo 11.º-A — Posições jurídicas](artigo-0011-a.md)
+
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
 [Assinatura](assinatura.md)
