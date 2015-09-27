@@ -1,17 +1,9 @@
-###### Artigo 43.º — Direitos do arquitecto
+###### Artigo 43.º — Regime laboral
 
-1 - Os arquitectos têm direito de requerer a intervenção da Ordem para a defesa dos seus direitos ou interesses legítimos em matéria profissional, nos termos previstos no presente Estatuto.
+1 - A admissão de trabalhadores pela Ordem deve efetuar-se através de procedimento que assegure o respeito pelos princípios da igualdade, transparência, publicidade e da fundamentação.
 
-2 - Constituem, designadamente, direitos do arquitecto no exercício da profissão:
+2 - O convite da contratação e a respetiva decisão final devem ser publicitados em jornal diário de circulação nacional e no sítio eletrónico da Ordem.
 
-a) O direito de exercer a sua profissão, de acordo com a sua vocação, formação e experiência, sem interferência na sua autonomia técnica nem concorrência de profissionais sem formação adequada;
+3 - Aos trabalhadores da Ordem é aplicável o regime previsto no Código do Trabalho.
 
-b) O direito de autor sobre as obras de arquitectura;
-
-c) O direito à co-autoria dos trabalhos em que colabore, na medida da sua responsabilidade, e a fazê-la figurar em publicações e no currículo profissional;
-
-d) O direito a publicitar a sua actividade e a divulgar as suas obras ou estudos;
-
-e) O direito à actualização da sua formação e valorização profissional e social;
-
-f) O direito aos meios e à assistência necessários às tarefas de que é incumbido e a uma remuneração condigna do seu trabalho.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

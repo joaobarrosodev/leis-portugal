@@ -1,9 +1,11 @@
-###### Artigo 34.º — Organização
+###### Artigo 34.º — Objeto dos referendos
 
-1 - Compete ao conselho directivo nacional fixar a data do referendo interno e organizar o respectivo processo.
+1 - Compete à assembleia de delegados fixar a data do referendo interno, as questões a apreciar e organizar o respetivo processo.
 
-2 - O teor das questões a submeter a referendo interno é divulgado junto de todos os membros da Ordem e deve ser objecto de reuniões de esclarecimento e debate.
+2 - As questões a submeter a referendo interno são divulgadas junto de todos os membros da Ordem e devem ser objeto de reuniões de esclarecimento e debate.
 
-3 - Sem prejuízo do disposto no número seguinte, as propostas de alteração às questões a submeter a referendo interno devem ser dirigidas por escrito ao conselho directivo nacional, durante o período de esclarecimento e debate, por membros da Ordem devidamente identificados.
+3 - Sem prejuízo do disposto no número seguinte, as propostas de alteração às questões a submeter a referendo interno devem ser dirigidas por escrito ao presidente da assembleia de delegados durante o período de esclarecimento e debate, por membros da Ordem devidamente identificados.
 
-4 - As propostas de referendo interno subscritas por um míninio de 3% dos membros efectivos da Ordem no pleno gozo dos seus direitos não podem ser objecto de alteração.
+4 - As propostas de referendo interno subscritas por um mínimo de 5 % dos membros efetivos da Ordem com inscrição em vigor e no pleno exercício dos seus direitos não podem ser objeto de alteração.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

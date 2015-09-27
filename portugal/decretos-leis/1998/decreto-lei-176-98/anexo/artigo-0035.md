@@ -1,7 +1,11 @@
-###### Artigo 35.º — Efeitos
+###### Artigo 35.º — Organização dos referendos
 
-1 - O efeito vinculativo do referendo interno depende de o número de votantes ser superior a metade dos membros efectivos inscritos nos cadernos eleitorais.
+1 - Compete à assembleia de delegados fixar a data do referendo interno, as questões a apreciar e organizar o respetivo processo.
 
-2 - Quando se trate de projectos de propostas relativos à dissolução da Ordem, a aprovação carece do voto expresso de dois terços dos membros inscritos nos cadernos eleitorais.
+2 - As questões a submeter a referendo interno são divulgadas junto de todos os membros da Ordem e devem ser objeto de reuniões de esclarecimento e debate.
 
-3 - Os resultados dos referendos internos são divulgados pelo conselho directivo nacional após a recepção dos apuramentos parciais.
+3 - Sem prejuízo do disposto no número seguinte, as propostas de alteração às questões a submeter a referendo interno devem ser dirigidas por escrito ao presidente da assembleia de delegados durante o período de esclarecimento e debate, por membros da Ordem devidamente identificados.
+
+4 - As propostas de referendo interno subscritas por um mínimo de 5 % dos membros efetivos da Ordem com inscrição em vigor e no pleno exercício dos seus direitos não podem ser objeto de alteração.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

@@ -1,7 +1,25 @@
-###### Artigo 2.º — Âmbito
+###### Artigo 2.º — Âmbito e sede
 
-1 - A Ordem compreende as Secções Regionais do Norte e do Sul, sem prejuízo de, por deliberação da assembleia geral, poderem ser criadas novas secções regionais e definido o respectivo âmbito de competência regional.
+1 - As atribuições da Ordem respeitam a todo o território nacional.
 
-2 - A Secção Regional do Norte tem sede no Porto e abrange a área correspondente aos distritos de Viana do Castelo, Braga, Vila Real, Bragança, Porto, Aveiro, Coimbra, Viseu e Guarda.
+2 - A Ordem tem sede em Lisboa.
 
-3 - A Secção Regional do Sul tem sede em Lisboa e abrange a área correspondente aos distritos de Castelo Branco, Leiria, Santarém, Lisboa, Portalegre, Évora, Beja, Setúbal e Faro, bem como às Regiões Autónomas dos Açores e da Madeira.
+3 - A Ordem compreende as seguintes estruturas regionais, denominadas secções:
+
+a) A secção regional do Norte;
+
+b) A secção regional do Centro;
+
+c) A secção regional de Lisboa e Vale do Tejo;
+
+d) A secção regional do Alentejo;
+
+e) A secção regional do Algarve;
+
+f) A secção regional da Madeira;
+
+g) A secção regional dos Açores.
+
+4 - Sem prejuízo do disposto no artigo 88.º as secções referidas no número anterior são constituídas com a base territorial correspondente às cinco unidades de nível II (NUT II) e às regiões autónomas dos Açores e da Madeira.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

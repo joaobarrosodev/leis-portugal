@@ -1,15 +1,13 @@
-###### Artigo 28.º — Competência do conselho regional de delegados
+###### Artigo 28.º — Composição e funcionamento dos conselhos diretivos regionais
 
-1 - Compete ao conselho regional de delegados:
+1 - Em cada secção regional funciona um conselho diretivo regional, constituído por um presidente, um vice-presidente e de três a sete vogais, nos termos do regulamento de organização e funcionamento das estruturas regionais e locais.
 
-a) Examinar a gestão financeira do conselho directivo regional;
+2 - As listas de candidatura devem apresentar até três candidatos suplentes, nos termos do regulamento de organização e funcionamento das estruturas regionais e locais.
 
-b) Apreciar a actividade associativa na região;
+3 - Na primeira sessão do triénio, cada conselho diretivo regional elege, de entre os seus membros, um secretário e um tesoureiro.
 
-c) Exercer funções consultivas a solicitação dos restantes órgãos regionais;
+4 - O presidente do conselho diretivo regional convoca e dirige as reuniões, com voto de qualidade e representa a respetiva secção, designadamente nas reuniões periódicas com o conselho diretivo nacional nos termos da alínea d) do artigo 21.º
 
-d) Pronunciar-se sobre a gestão financeira da secção regional, dar parecer vinculativo sobre a utilização dos fundos de reserva regionais e sobre a criação de delegações;
+5 - O presidente pode convocar, para tomar parte nas reuniões do conselho diretivo regional, sem direito de voto, os presidentes de outros órgãos regionais ou locais.
 
-e) Estabelecer os critérios para a nomeação de representantes da secção regional no júri de concursos.
-
-2 - O presidente do conselho regional de delegados pode assistir, sem direito a voto, às reuniões do conselho directivo regional da secção correspondente.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

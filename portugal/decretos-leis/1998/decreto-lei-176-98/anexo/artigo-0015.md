@@ -1,11 +1,17 @@
-###### Artigo 15.º — Conselho nacional de delegados
+###### Artigo 15.º — Congresso
 
-1 - O conselho nacional de delegados é composto por um número mínimo de 16 membros, eleitos de acordo com o método da representação proporcional, e, por inerência, pelos presidentes dos conselhos regionais de delegados e um dos membros do conselho fiscal nacional, do conselho nacional de disciplina e do conselho nacional de admissão.
+1 - O congresso reúne trienalmente e nele podem participar os membros efetivos com inscrição em vigor e no pleno exercício dos seus direitos, os membros extraordinários, as pessoas que satisfaçam as condições de inscrição, bem como as demais que, para o efeito, sejam expressamente convidadas.
 
-2 - As listas de candidatura à eleição do conselho devem incluir membros inscritos em cada uma das secções regionais e três candidatos suplentes.
+2 - O congresso é organizado pelo conselho diretivo nacional, em colaboração com o conselho diretivo da região onde for realizado e é dirigido pelo presidente da mesa da assembleia geral.
 
-3 - O presidente do conselho é o primeiro candidato da lista mais votada e o vice-presidente e os dois secretários são eleitos na primeira reunião em que aquele presida.
+3 - O congresso realiza-se alternadamente no território das várias secções regionais.
 
-4 - O conselho nacional de delegados funciona na sede da Ordem e reúne mediante convocação do presidente ou a solicitação de qualquer órgão nacional ou de um conselho regional de delegados.
+4 - Compete ao congresso:
 
-5 - O conselho nacional de delegados só pode deliberar com a presença da maioria dos seus membros, incluindo o presidente ou o vice-presidente, e as suas deliberações são tomadas à pluralidade de votos, dispondo o presidente ou o vice-presidente, na ausência do primeiro, de voto de qualidade.
+a) Pronunciar-se sobre o exercício da profissão e seu estatuto, bem como sobre o aperfeiçoamento da arquitetura nas suas componentes artística, técnica e humanística;
+
+b) Discutir as comunicações de carácter científico, artístico, técnico e cultural que lhe forem apresentadas;
+
+c) Aprovar as moções de orientação e as recomendações de carácter associativo e profissional.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

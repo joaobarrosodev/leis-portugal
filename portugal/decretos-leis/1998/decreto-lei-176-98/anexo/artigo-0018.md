@@ -1,31 +1,23 @@
-###### Artigo 18.º — Competência do conselho directivo nacional
+###### Artigo 18.º — Assembleia de delegados
 
-Compete ao conselho directivo nacional:
+1 - A assembleia de delegados é composta por 21 membros, eleitos pelo sistema de representação proporcional segundo o método da média mais alta de Hondt, nos círculos territoriais previstos no n.º 3 do artigo 2.º
 
-a) Definir a posição da Ordem perante os órgãos de soberania e da Administração Pública, no que se relacione com a prossecução dos fins institucionais da Ordem;
+2 - Os presidentes das assembleias regionais integram a assembleia de delegados.
 
-b) Emitir parecer sobre projectos de diplomas legislativos que interessem ao exercício da profissão de arquitecto e propor as alterações legislativas que se julguem por convenientes, ouvidos os conselhos directivos regionais;
+3 - Cada círculo territorial elege pelo menos um representante, sendo os restantes repartidos pelos círculos territoriais proporcionalmente ao número de eleitores de cada um, de acordo com os respetivos cadernos eleitorais.
 
-c) Dirigir os serviços de âmbito nacional da Ordem;
+4 - Incumbe à mesa da assembleia geral repartir o número de lugares pelos diversos círculos, nos termos dos números anteriores e proceder à sua divulgação oficial.
 
-d) Zelar pelo respeito e cumprimento do Estatuto e elaborar os regulamentos internos necessários à sua execução e à prossecução dos fins institucionais da Ordem, ouvidos os órgãos competentes;
+5 - As listas devem incluir, para cada círculo eleitoral, os candidatos nele inscritos ao respetivo número de lugares e ainda o número de suplentes estabelecido.
 
-e) Fazer executar as deliberações da assembleia geral e do conselho nacional de delegados;
+6 - O presidente da assembleia de delegados é designado pela lista mais votada entre os seus candidatos eleitos e o vice-presidente e os dois secretários são eleitos na primeira reunião em que aquele presida.
 
-f) Submeter à assembleia geral o orçamento da Ordem para o ano civil seguinte e o relatório e contas respeitantes ao ano civil anterior;
+7 - A primeira reunião da assembleia de delegados é dirigida pelo eleito mais velho e secretariada pelo mais novo, até à designação do presidente.
 
-g) Arrecadar e distribuir receitas, realizar despesas, aceitar doações e heranças ou legados, bem como alienar ou onerar bens, nos termos da alínea g) do artigo 16.º do presente Estatuto;
+8 - A assembleia de delegados reúne na sede nacional ou nas sedes regionais, conforme determinação do presidente, ordinariamente quatro vezes por ano e, extraordinariamente, por convocação do seu presidente ou a solicitação do presidente de qualquer outro órgão nacional.
 
-h) Cobrar as receitas gerais da Ordem, quando a cobrança não pertença aos conselhos directivos regionais, e autorizar despesas de conta do orçamento geral da Ordem;
+9 - A assembleia de delegados só pode deliberar com a presença da maioria dos seus membros, incluindo o presidente ou o vice-presidente, e as suas deliberações são tomadas à pluralidade de votos, dispondo o presidente ou o vice-presidente, na ausência do primeiro, de voto de qualidade em caso de empate.
 
-i) Constituir organizações temáticas para a execução de tarefas ou a elaboração de estudos sobre assuntos de interesse para a Ordem;
+10 - As reuniões da assembleia de delegados podem ser abertas aos membros da Ordem nos termos do seu regimento.
 
-j) Dirigir as relações internacionais da Ordem;
-
-l) Organizar o congresso e fixar os seus temas, ouvido o conselho nacional de delegados e as assembleias regionais;
-
-m) Admitir a inscrição dos arquitectos e autorizar o uso do título profissional;
-
-n) Dar execução às decisões disciplinares do conselho nacional de disciplina;
-
-o) Propor ao conselho nacional de delegados a aprovação dos regulamentos das especialidades.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

@@ -1,31 +1,17 @@
-###### Artigo 9.º — Órgãos
+###### Artigo 9.º — Membros extraordinários
 
-1 - A Ordem dos Arquitectos compreende órgãos nacionais e regionais.
+1 - A condição de membro extraordinário da Ordem abrange as seguintes categorias:
 
-2 - São órgãos nacionais:
+a) Membros honorários;
 
-a) O congresso;
+b) Membros correspondentes;
 
-b) A assembleia geral;
+c) Membros estagiários.
 
-c) O conselho nacional de delegados;
+2 - São membros honorários as pessoas singulares ou coletivas que a Ordem entenda distinguir em razão de importantes contributos no âmbito dos seus objetivos.
 
-d) O conselho directivo nacional;
+3 - São membros correspondentes as pessoas singulares ou coletivas, nacionais ou estrangeiras, que, pela sua atividade, possam contribuir para a realização dos fins da Ordem, os estudantes de arquitetura e os membros de associações congéneres estrangeiras, em condições de reciprocidade.
 
-e) O conselho fiscal nacional;
+4 - São membros estagiários as pessoas singulares com formação no domínio da arquitetura, reconhecida nos termos legais e do presente Estatuto, durante o período de estágio.
 
-f) O conselho nacional de disciplina;
-
-g) O conselho nacional de admissão.
-
-3 - São órgãos regionais:
-
-a) As assembleias regionais;
-
-b) Os conselhos regionais de delegados;
-
-c) Os conselhos directivos regionais;
-
-d) Os conselhos regionais de disciplina;
-
-e) Os conselhos regionais de admissão.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

@@ -1,13 +1,11 @@
-###### Artigo 22.º — Composição, funcionamento e competência do conselho de admissão nacional
+###### Artigo 22.º — Conselho de disciplina nacional
 
-1 - O conselho nacional de admissão é composto por um presidente e dois vogais, eleitos pela assembleia geral, e reúne na sua sede, por convocação do seu presidente.
+1 - O conselho de disciplina nacional é o órgão que zela pelo cumprimento do presente Estatuto e pela legalidade da atividade exercida pelos demais órgãos da Ordem, exercendo os poderes em matéria disciplinar e de deontologia, sendo independente no exercício das funções e dispondo de dotação própria no orçamento da Ordem.
 
-2 - Compete ao conselho nacional de admissão:
+2 - O conselho de disciplina nacional é constituído por um presidente e por quatro vogais eleitos em assembleia geral e reúne na sede, por convocação do presidente.
 
-a) Julgar os recursos em matéria de admissão dos conselhos regionais de admissão;
+3 - As listas de candidatura devem apresentar dois candidatos suplentes.
 
-b) Propor ao conselho directivo nacional as condições de realização periódica das provas de admissão à Ordem;
+4 - No exercício das suas competências o conselho de disciplina nacional pode ser apoiado por um jurista designado por aquele.
 
-c) Propor ao conselho directivo nacional critérios objectivos de dispensa de provas de admissão, a rever periodicamente, os quais se basearão nos currículos dos cursos, nos meios de ensino e nos métodos de avaliação;
-
-d) Eleger de entre os seus membros um delegado ao conselho nacional de delegados.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

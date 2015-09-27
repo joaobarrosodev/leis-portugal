@@ -1,5 +1,19 @@
-###### Artigo 58.º — Termo da instrução
+###### Artigo 58.º — Deveres do arquiteto para com a Ordem
 
-1 - Finda a instrução, o relator profere despacho de acusação ou emite parecer fundamentado em que conclua no sentido do arquivamento do processo.
+Constituem deveres do arquiteto para com a Ordem:
 
-2 - Não sendo proferido despacho de acusação, o relator apresenta o parecer na primeira reunião do conselho nacional ou regional de disciplina, consoante o caso, a fim de ser deliberado o arquivamento do processo ou determinado que o mesmo prossiga com a realização de diligências suplementares ou com o despacho de acusação, podendo, neste último caso, ser designado novo relator.
+a) Cumprir o disposto no presente Estatuto, as deliberações e os regulamentos próprios;
+
+b) Colaborar na prossecução das suas atribuições e exercer os cargos para que tenha sido eleito;
+
+c) Informar, no momento da inscrição, sobre o exercício de qualquer cargo ou outra atividade profissional, para efeitos de verificação de incompatibilidades;
+
+d) Suspender imediatamente o exercício da profissão quando ocorrer incompatibilidade superveniente;
+
+e) Pagar pontualmente as quotas e outros encargos devidos à Ordem, estabelecidos nos termos do presente Estatuto, sem o que não pode participar na vida institucional da Ordem e beneficiar dos serviços prestados por esta;
+
+f) Comunicar, no prazo de 30 dias, qualquer mudança de domicílio profissional;
+
+g) Colaborar e responder às solicitações dos conselhos de disciplina.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

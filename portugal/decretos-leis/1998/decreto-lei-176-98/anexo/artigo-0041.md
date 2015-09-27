@@ -1,9 +1,7 @@
-###### Artigo 41.º — Orçamento
+###### Artigo 41.º — Fundos de reserva regionais
 
-1 - O orçamento geral da Ordem consta da previsão orçamental dos custos e proveitos ordinários, a nível nacional e regional, e integra um orçamento relativo ao plano de actividade de cada conselho directivo.
+1 - Os fundos de reserva regionais, depositados em numerário, destinam-se a fazer face a despesas extraordinárias e são constituídos anualmente no montante estabelecido no plano de atividades e orçamento.
 
-2 - Os conselhos directivos regionais enviam ao conselho directivo nacional até 31 de Outubro o plano das suas actividades para o ano seguinte, acompanhado da respectiva previsão orçamental para inclusão no orçamento geral.
+2 - Os conselhos diretivos regionais podem dispor do respetivo fundo de reserva, mediante parecer favorável da assembleia regional.
 
-3 - O orçamento geral é aprovado em assembleia geral, com parecer do conselho fiscal nacional.
-
-4 - O orçamento dos conselhos directivos, quando deficitário, deve ser coberto, ou pelo saldo de anos anteriores, ou pelos fundos de reserva ou de comparticipação respectivos.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

@@ -1,15 +1,17 @@
-###### Artigo 13.º — Congresso
+###### Artigo 13.º — Candidaturas e elegibilidade
 
-1 - O congresso realiza-se de três em três anos e nele podem participar, além dos membros efectivos e extraordinários, as pessoas que satisfaçam as condições de inscrição fixadas, bem como as que para o efeito sejam convidadas.
+1 - Apenas os membros efetivos com a inscrição em vigor e no pleno exercício dos seus direitos podem ser candidatos ou subscritores de candidaturas aos órgãos da Ordem.
 
-2 - O congresso é organizado pelo conselho directivo nacional em colaboração com o conselho directivo regional da região onde aquele se realize e é presidido pelo presidente da mesa da assembleia geral.
+2 - Quanto aos órgãos executivos o mandato obedece aos seguintes requisitos de elegibilidade:
 
-3 - O congresso é realizado alternadamente nas várias secções regionais.
+a) Não ser titular de cargo de direção em outras associações de arquitetos;
 
-4 - Compete ao congresso:
+b) Não ser titular de cargo político público.
 
-a) Pronunciar-se sobre o exercício da profissão e seu estatuto, bem como sobre o aperfeiçoamento da arquitectura nas suas componentes artística, técnica e humanística;
+3 - A eleição para os órgãos nacionais ou regionais da Ordem depende de proposta de candidatura, subscrita pelo número de membros efetivos em condições de elegibilidade estabelecido no regulamento eleitoral, apresentada aos presidentes das respetivas assembleias.
 
-b) Discutir as comunicações de carácter científico, artístico, técnico e cultural que lhe forem apresentadas;
+4 - A apresentação das listas candidatas aos vários órgãos sociais, as quais são individualizadas para cada órgão, tem lugar até ao 60.º dia anterior à data marcada para o ato eleitoral.
 
-c) Aprovar as moções de orientação e as recomendações de carácter associativo e profissional.
+5 - Cada proposta de candidatura nacional ou regional compreende, sob pena de imediata rejeição, a declaração de aceitação e a indicação do candidato a presidente e a vice-presidente, quando for o caso.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

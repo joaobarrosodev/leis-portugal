@@ -1,17 +1,9 @@
-###### Artigo 24.º — Competência das assembleias regionais
+###### Artigo 24.º — Conselho fiscal
 
-Compete às assembleias regionais:
+1 - O conselho fiscal nacional é constituído por um presidente e dois vogais, eleitos em assembleia geral, e reúne na sede, por convocação do seu presidente.
 
-a) Eleger e destituir os órgãos regionais;
+2 - O conselho fiscal integra ainda um revisor oficial de contas, designado pelos membros eleitos, sem direito a voto, com exceção da matéria prevista na alínea b) do artigo 25.º
 
-b) Apreciar o plano de actividades do conselho directivo regional e o seu relatório anual;
+3 - As listas de candidatura devem apresentar um candidato suplente.
 
-c) Pronunciar-se sobre problemas de carácter profissional e associativo;
-
-d) Apreciar a actividade dos órgãos sociais regionais e aprovar moções e recomendações de carácter profissional e associativo;
-
-e) Pronunciar-se sobre a criação de novas secções regionais;
-
-f) Pronunciar-se sobre propostas de alteração ao Estatuto;
-
-g) Pronunciar-se sobre os temas do congresso.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

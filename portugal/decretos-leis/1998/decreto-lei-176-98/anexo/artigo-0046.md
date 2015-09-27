@@ -1,15 +1,13 @@
-###### Artigo 46.º — Enumeração das incompatibilidades
+###### Artigo 46.º — Modos de exercício da profissão
 
-O exercício da arquitectura é incompatível com as funções e actividades seguintes:
+A profissão de arquiteto pode ser exercida:
 
-a) Titular ou membro de órgãos de soberania, à excepção da Assembleia da República, e respectivos assessores, membros e funcionários ou agentes contratados dos respectivos gabinetes;
+a) Por conta própria, como profissional independente ou como empresário em nome individual;
 
-b) Titular ou membro de governo regional e respectivos assessores, membros e funcionários ou agentes contratados dos respectivos gabinetes;
+b) Como sócio, administrador ou gerente de uma sociedade de profissionais com atividade no domínio da arquitetura;
 
-c) Governador civil ou vice-governador civil;
+c) Como trabalhador nomeado ou contratado para funções públicas da administração central, direta ou indireta, regional ou local;
 
-d) Presidente ou vereador de câmara municipal no âmbito do que a lei determine;
+d) Como trabalhador de outro arquiteto, de outros profissionais ou de uma pessoa coletiva.
 
-e) Gestor público, nos termos do respectivo estatuto;
-
-f) Quaisquer outras que por lei especial sejam consideradas incompatíveis com o exercício da profissão de arquitecto.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

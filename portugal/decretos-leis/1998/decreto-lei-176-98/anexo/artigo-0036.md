@@ -1,15 +1,9 @@
-###### Artigo 36.º — Receitas a nível nacional
+###### Artigo 36.º — Efeitos dos referendos
 
-Constituem receitas da Ordem a nível nacional:
+1 - O efeito vinculativo do referendo interno depende do número de votantes ser superior a metade dos membros efetivos no pleno exercício dos seus direitos, em conformidade com os cadernos eleitorais.
 
-a) A percentagem das quotizações cobradas pelas secções regionais que for estabelecida pela assembleia geral;
+2 - Quando se trate de questões relativas à dissolução da Ordem, a aprovação carece do voto expresso de dois terços dos membros efetivos no pleno exercício dos seus direitos, em conformidade com os cadernos eleitorais.
 
-b) O produto eventual da actividade editorial, dos serviços e outras actividades de âmbito nacional;
+3 - Os resultados dos referendos internos são divulgados pela assembleia de delegados após a receção dos apuramentos parciais.
 
-c) Heranças, legados, donativos e subsídios;
-
-d) Os juros dos depósitos bancários, incluindo os de fundo de reserva e do fundo de comparticipação;
-
-e) O rendimento dos bens móveis e imóveis da Ordem;
-
-f) O produto das taxas de inscrição.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

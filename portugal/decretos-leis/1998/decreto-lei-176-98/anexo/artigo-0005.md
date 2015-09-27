@@ -1,7 +1,15 @@
-###### Artigo 5.º — Membros efectivos
+###### Artigo 5.º — Membros efetivos
 
-1 - Podem inscrever-se como membros efectivos os titulares de licenciatura ou diploma equivalente no domínio da arquitectura, reconhecido nos termos legais e do presente Estatuto.
+1 - Podem inscrever-se como membros efetivos os titulares de formação habilitante no domínio da arquitetura que tenham completado com aproveitamento estágio profissional nos termos do presente Estatuto.
 
-2 - Podem ainda inscrever-se na Ordem, para o efeito do exercício em Portugal da profissão de arquitecto, os nacionais de outros Estados membros da Comunidade Europeia quando titulares das habilitações académicas e profissionais requeridas legalmente para o exercício desta profissão no respectivo Estado de origem, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0384" title="Link para Directiva da Comunidade Europeia">85/384/CEE</a>, do Conselho, e respectivo diploma de transposição.
+2 - Para efeitos do disposto no número anterior, considera-se como formação habilitante no domínio da arquitetura:
 
-3 - Os nacionais de Estados não pertencentes à Comunidade Europeia podem inscrever-se na Ordem, em condições de reciprocidade, desde que obtenham a equiparação do seu diploma nos termos da legislação em vigor.
+a) A titularidade do grau de licenciado em arquitetura ou no domínio da arquitetura que satisfaça os requisitos dos n.os 1 e 2 do artigo 43.º da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio, conferido na sequência de um ciclo de estudos realizado no quadro da organização de estudos anterior ao regime de organização de estudos introduzido pelo Decreto-Lei n.º 74/2006, de 24 de março, alterado pelos Decretos-Leis n.os 107/2008, de 25 de junho, 230/2009, de 14 de setembro, e 115/2013, de 7 de agosto;
+
+b) A titularidade do grau de mestre em arquitetura ou no domínio da arquitetura que satisfaça os requisitos dos n.os 1 e 2 do artigo 43.º da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio, conferido na sequência de um ciclo de estudos integrado de mestrado realizado no quadro da organização de estudos introduzida pelo Decreto-Lei n.º 74/2006, de 24 de março, alterado pelos Decretos-Leis n.os 107/2008, de 25 de junho, 230/2009, de 14 de setembro, e 115/2013, de 7 de agosto;
+
+c) A titularidade de um grau académico superior estrangeiro no domínio da arquitetura a que tenha sido conferida equivalência aos graus a que se referem as alíneas a) ou b) ou que tenham sido reconhecidos com o nível destes.
+
+3 - Podem ainda inscrever-se como membros efetivos as sociedades de profissionais de arquitetura e as organizações associativas de profissionais de outros Estados membros.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

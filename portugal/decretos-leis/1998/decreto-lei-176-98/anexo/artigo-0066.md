@@ -1,7 +1,5 @@
-###### Artigo 66.º — Execução das decisões
+###### Artigo 66.º — Desistência da participação
 
-1 - Compete ao conselho directivo nacional ou regional, consoante o caso, dar execução às decisões disciplinares.
+A desistência da participação disciplinar pelo participante extingue o processo disciplinar, salvo se a infração imputada afetar a dignidade do membro visado e, neste caso, este manifestar de forma inequívoca intenção de que o processo prossiga, ou o prestígio da Ordem ou da profissão.
 
-2 - O cumprimento da pena de suspensão tem início a partir do dia da respectiva notificação.
-
-3 - Se à data do início da suspensão estiver suspensa ou cancelada a inscrição do arguido, o cumprimento da pena de suspensão tem início a partir do dia imediato àquele em que tiver lugar o levantamento da suspensão da inscrição, ou a reinscrição, ou a partir da data em que termina a execução da anterior pena de suspensão.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

@@ -1,9 +1,11 @@
-###### Artigo 54.º — Prescrição do procedimento disciplinar
+###### Artigo 54.º — Deveres do arquiteto como servidor do interesse público
 
-1 - O procedimento disciplinar prescreve no prazo de três anos sobre a prática da infracção, salvo o disposto no número seguinte.
+O arquiteto, no exercício da sua profissão, deve:
 
-2 - O procedimento disciplinar de titulares de órgãos da Ordem prescreve no prazo de três anos sobre a cessação das respectivas funções.
+a) Atuar de forma que o seu trabalho, como criação artística e técnica, contribua para melhorar a qualidade do ambiente e do património cultural;
 
-3 - As infracções disciplinares que constituam simultaneamente ilícito penal prescrevem no mesmo prazo que o procedimento criminal, quando este for superior.
+b) Utilizar processos e adotar soluções capazes de assegurar a qualidade da construção, o bem-estar e a segurança das pessoas;
 
-4 - A responsabilidade disciplinar permanece durante o período de suspensão da Ordem, e não cessa pela demissão da Ordem, relativamente a factos anteriormente praticados.
+c) Favorecer a integração social, estimulando a participação dos cidadãos no debate arquitetónico e no processo decisório em tudo o que respeita ao ambiente.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

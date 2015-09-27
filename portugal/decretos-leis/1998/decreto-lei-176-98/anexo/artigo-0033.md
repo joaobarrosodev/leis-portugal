@@ -1,7 +1,9 @@
-###### Artigo 33.º — Objecto
+###### Artigo 33.º — Colégios
 
-1 - A Ordem pode realizar, a nível nacional, referendos internos com carácter vinculativo aos seus membros, destinados a submeter a votação as questões que o conselho directivo nacional considere suficientemente relevantes.
+1 - Podem ser constituídos colégios com funções de estudo, formação e divulgação, no domínio da arquitetura, sempre que estejam em causa áreas com características técnicas e científicas particulares, que assumam importância cultural, social ou económica e impliquem uma especialização do conhecimento ou da prática profissional.
 
-2 - As questões devem ser formuladas com clareza e para respostas de sim ou não.
+2 - A qualidade de membro do colégio não diferencia o arquiteto dos demais arquitetos não inscritos no referido colégio, nomeadamente quanto à possibilidade de, em exclusivo, praticar qualquer ato da profissão, ainda que lhe seja outorgada a qualificação de especialista.
 
-3 - As questões referentes a matérias que o presente Estatuto cometa à competência deliberativa de qualquer órgão nacional só podem ser submetidas a referendo mediante autorização desse órgão.
+3 - Os colégios referidos nos números anteriores não constituem colégios de especialidade para efeitos do disposto no n.º 2 do artigo 14.º da Lei n.º 2/2013, de 10 de janeiro, sendo a respetiva constituição e modo de funcionamento definidos por regulamento interno.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

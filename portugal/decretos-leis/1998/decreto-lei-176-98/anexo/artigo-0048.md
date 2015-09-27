@@ -1,13 +1,5 @@
-###### Artigo 48.º — Deveres de isenção
+###### Artigo 48.º — Organizações associativas de profissionais de outros Estados membros
 
-O arquitecto, no desempenho da sua actividade profissional, deve:
+O regime jurídico de inscrição das organizações associativas de profissionais de outros Estados membros na Ordem consta do diploma que regula a constituição e funcionamento das sociedades de profissionais.
 
-a) Evitar todas as situações incompatíveis com as suas obrigações profissionais;
-
-b) Declarar às pessoas envolvidas, antes de assumir qualquer compromisso profissional, toda a ligação de interesses que possam pôr em dúvida ou afectar o desenvolvimento das actividades profissionais;
-
-c) Abster-se de se envolver em situações que possam comprometer o desempenho da sua actividade com independência e imparcialidade;
-
-d) Recusar-se a assinar quaisquer trabalhos nos quais não tenha participado;
-
-e) Basear a promoção da sua actividade profissional em informações verdadeiras.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

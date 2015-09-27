@@ -1,37 +1,11 @@
-###### Artigo 26.º — Competência do conselho directivo regional
+###### Artigo 26.º — Composição e funcionamento das assembleias regionais
 
-Compete ao conselho directivo regional:
+1 - Em cada secção regional funciona uma assembleia regional, constituída por todos os membros inscritos por essa secção e no pleno exercício dos seus direitos.
 
-a) Representar a Ordem na respectiva área, designadamente perante os organismos regionais e locais;
+2 - A mesa da assembleia regional é constituída por um presidente, dois secretários e um suplente.
 
-b) Promover a filiação da respectiva secção em organizações de âmbito regional, nacionais ou estrangeiras, com objectivos afins, ouvido o conselho directivo nacional;
+3 - As assembleias regionais reúnem ordinariamente para a eleição da respetiva mesa e dos restantes órgãos regionais, bem como para apreciar o plano anual de atividades e o respetivo relatório do conselho diretivo regional.
 
-c) Cooperar com os demais órgãos da Ordem na prossecução das suas atribuições;
+4 - Ao funcionamento das assembleias regionais aplicam-se, com as necessárias adaptações, as regras estabelecidas no presente Estatuto e no regimento da assembleia geral.
 
-d) Administrar e dirigir os serviços regionais;
-
-e) Zelar pelo respeito e cumprimento do presente Estatuto, dos regulamentos e das orientações gerais da Ordem definidas pelos órgãos nacionais competentes;
-
-f) Submeter à apreciação da assembleia regional o plano de actividades e o relatório anual;
-
-g) Cobrar as quotas dos membros inscritos na respectiva secção, bem como outras receitas próprias dos serviços a seu cargo, e autorizar despesas, nos termos do orçamento;
-
-h) Admitir a inscrição de membros residentes na área da respectiva região;
-
-i) Enviar ao conselho directivo nacional a lista de todos os membros inscritos, para efeitos de registo e autorização do uso do título profissional;
-
-j) Prestar serviços aos arquitectos e outras entidades;
-
-l) Criar delegações e dinamizar a criação de núcleos, de acordo com os regulamentos internos;
-
-m) Enviar ao conselho directivo nacional a parte das receitas das quotizações dos membros nela inscritos fixada em assembleia geral;
-
-n) Constituir comissões de trabalho de âmbito regional e nomear os seus membros;
-
-o) Pronunciar-se, a solicitação do conselho directivo nacional, sobre projectos de diplomas legislativos e regulamentares;
-
-p) Dar execução às decisões disciplinares dos conselhos regionais de disciplina;
-
-q) Certificar a inscrição dos arquitectos e conceder o respectivo título profissional;
-
-r) Dar assessoria à organização de concursos e nomear representantes de júris.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

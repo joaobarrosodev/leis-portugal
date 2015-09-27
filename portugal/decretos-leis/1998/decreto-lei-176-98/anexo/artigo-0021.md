@@ -1,15 +1,55 @@
-###### Artigo 21.º — Composição, funcionamento e competência do conselho fiscal nacional
+###### Artigo 21.º — Competência do conselho diretivo nacional
 
-1 - O conselho fiscal nacional é constituído por um presidente e dois vogais eleitos em assembleia geral e reúne na sede, por convocação do seu presidente.
+Compete ao conselho diretivo nacional:
 
-2 - Compete ao conselho fiscal nacional:
+a) Definir a posição da Ordem perante os órgãos de soberania e da administração pública, no que se relacione com a prossecução das atribuições da Ordem;
 
-a) Examinar pelo menos trimestralmente a gestão financeira da Ordem;
+b) Emitir parecer, e participar nos trabalhos preparatórios, relativamente a projetos de diplomas legislativos que interessem ao exercício da profissão de arquiteto e propor as alterações legislativas que se julguem por convenientes, ouvidos os conselhos diretivos regionais;
 
-b) Dar parecer sobre o relatório, contas e orçamento anuais apresentados pelo conselho directivo nacional;
+c) Dirigir os serviços de âmbito nacional da Ordem;
 
-c) Assistir às reuniões dos conselhos directivos sempre que o julgue conveniente, sem direito a voto;
+d) Coordenar a atividade da Ordem, reunindo com os conselhos diretivos regionais, pelo menos semestralmente, a fim de assegurar a participação destes na definição das orientações nacionais;
 
-d) Emitir parecer sobre a utilização de fundos e sobre a alienação de bens imóveis da Ordem;
+e) Diligenciar pelo respeito e cumprimento do presente Estatuto e elaborar os regulamentos internos necessários à sua execução e à prossecução dos fins institucionais da Ordem, ouvidos os órgãos competentes;
 
-e) Eleger de entre os seus membros um delegado ao conselho nacional de delegados.
+f) Fazer executar as deliberações da assembleia geral e da assembleia de delegados;
+
+g) Propor à assembleia de delegados o plano geral de atividades e orçamento da Ordem para o ano civil seguinte e o relatório e contas respeitantes ao ano civil anterior;
+
+h) Propor à assembleia de delegados o valor da quota a pagar pelos membros e a fórmula de repartição da receita de quotização entre os conselhos diretivo nacional e regionais, ouvidos os últimos;
+
+i) Arrecadar e distribuir receitas, realizar despesas, aceitar doações e heranças ou legados, bem como alienar ou onerar bens;
+
+j) Cobrar as receitas gerais da Ordem, quando a cobrança não pertença aos conselhos diretivos regionais, e autorizar despesas por conta do orçamento geral da Ordem;
+
+k) Prestar serviços aos membros e a outras entidades;
+
+l) Estabelecer os critérios para a nomeação de peritos nos casos de solicitação de autoridades judiciais ou administrativas;
+
+m) Constituir organizações temáticas para a execução de tarefas ou a elaboração de estudos sobre assuntos de interesse para a Ordem;
+
+n) Dirigir as relações internacionais da Ordem;
+
+o) Organizar o congresso e fixar os seus temas, ouvida a assembleia de delegados;
+
+p) Reconhecer as qualificações profissionais obtidas fora do território nacional nos termos da transposição para a ordem jurídica interna da Diretiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, para efeito de inscrição de membros ou para o registo de arquitetos em livre prestação de serviços;
+
+q) Conceder o título profissional de arquiteto;
+
+r) Atribuir o estatuto de membro correspondente mediante requerimento do candidato;
+
+s) Atribuir o estatuto de membro honorário, mediante proposta escrita e devidamente fundamentada por qualquer dos seus membros;
+
+t) Definir as condições de realização periódica do estágio, no âmbito do presente Estatuto e do respetivo regulamento;
+
+u) Executar as decisões disciplinares do conselho de disciplina nacional;
+
+v) Propor à assembleia de delegados a aprovação de regulamentos;
+
+w) Propor à assembleia de delegados a nomeação do provedor da arquitetura, o seu regulamento e a respetiva remuneração;
+
+x) Admitir a inscrição de membro da Ordem e conceder os títulos de especialidade;
+
+y) Aprovar o respetivo regimento.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

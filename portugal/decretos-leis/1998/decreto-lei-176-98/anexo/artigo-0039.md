@@ -1,13 +1,9 @@
-###### Artigo 39.º — Receitas das secções regionais
+###### Artigo 39.º — Fundo de comparticipação
 
-Constituem receitas das secções regionais:
+1 - O fundo de comparticipação, depositado em numerário, destina-se a cobrir, total ou parcialmente, eventuais saldos negativos das secções regionais ou das despesas com iniciativas cujo interesse transcenda o âmbito regional, e é constituído, anualmente, pelo montante estabelecido no plano geral de atividades e orçamento.
 
-a) O produto das taxas de certificação;
+2 - Para utilização do fundo, o conselho diretivo nacional carece de parecer favorável do conselho fiscal nacional.
 
-b) A percentagem das quotizações cobradas que for estabelecida pela assembleia geral;
+3 - Presume-se favorável o parecer requerido há mais de 15 dias sem pronúncia do conselho fiscal nacional.
 
-c) O produto da actividade editorial, dos serviços e outras actividades de âmbito regional;
-
-d) O rendimento dos bens móveis e imóveis da Ordem confiados à guarda e gestão da secção regional, ou por seu intermédio adquiridos;
-
-e) Os juros dos depósitos bancários das secções regionais.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

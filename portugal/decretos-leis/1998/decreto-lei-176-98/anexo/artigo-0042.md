@@ -1,9 +1,15 @@
-###### Artigo 42.º — Exercício da profissão
+###### Artigo 42.º — Regime financeiro
 
-1 - Só os arquitectos inscritos na Ordem podem, no território nacional, usar o título profissional de arquitecto e praticar os actos próprios da profissão.
+1 - Na sua atividade, a Ordem encontra-se sujeita ao regime estabelecido no Código dos Contratos Públicos, aplicável com as necessárias adaptações, e à jurisdição do Tribunal de Contas, nos termos estabelecidos na Lei de Organização e Processo e Regulamento Geral do Tribunal de Contas, aprovada pela Lei n.º 98/97, de 26 de agosto.
 
-2 - Para efeitos de inscrição na Ordem, devem os arquitectos demonstrar possuir as capacidades e os conhecimentos descritos no artigo 3.º da Directiva n.º <a href="eurlex.asp?ano=1985&id=385L0384" title="Link para Directiva da Comunidade Europeia">85/384/CEE</a>, do Conselho, e respectivo diploma de transposição.
+2 - Na sua atividade, a Ordem está ainda sujeita às regras de equilíbrio orçamental e de limitação do endividamento estabelecidas em diploma próprio e ao regime da normalização contabilística para as entidades do sector não lucrativo, que integra o Sistema de Normalização Contabilística.
 
-3 - Os actos próprios da profissão de arquitecto consubstanciam-se em estudos, projectos, planos e actividades de consultadoria, gestão e direcção de obras, planificação, coordenação e avaliação, reportadas ao domínio da arquitectura, o qual abrange a edificação, o urbanismo, a concepção e desenho do quadro espacial da vida da população, visando a integração harmoniosa das actividades humanas no território, a valorização do património construído e do ambiente.
+3 - O plano geral de atividades e orçamento da Ordem deve ter em conta o plano de atividades de cada conselho diretivo e a previsão orçamental dos respetivos custos e proveitos ordinários, a nível nacional e regional.
 
-4 - A intervenção do arquitecto é obrigatória na elaboração ou avaliação dos projectos e planos no domínio da arquitectura.
+4 - Os conselhos diretivos regionais enviam ao conselho diretivo nacional, até 31 de outubro, de cada ano, o plano das suas atividades para o ano seguinte, acompanhado da respetiva previsão orçamental para os efeitos previstos no número anterior.
+
+5 - O plano geral de atividades e orçamento é aprovado em assembleia de delegados com parecer do conselho fiscal nacional.
+
+6 - Os planos de atividades e as previsões orçamentais dos conselhos diretivos, quando deficitários, devem ser cobertos pelo saldo de anos anteriores ou pelos fundos de reserva ou de comparticipação respetivos.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

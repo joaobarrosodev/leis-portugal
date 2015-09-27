@@ -1,9 +1,13 @@
-###### Artigo 10.º — Regras gerais
+###### Artigo 10.º — Cancelamento ou suspensão da inscrição
 
-1 - Os titulares dos órgãos da Ordem são eleitos por um período de três anos, não sendo permitida a acumulação de cargos.
+1 - O cancelamento da inscrição de um membro tem lugar a pedido do interessado.
 
-2 - Nos cargos do conselho directivo nacional e nos conselhos directivos regionais não é permitida a reeleição para um terceiro mandato consecutivo nem nos três anos subsequentes ao termo do segundo mandato consecutivo.
+2 - É suspensa a inscrição nas seguintes situações:
 
-3 - Excepto nos cargos previstos no número anterior quando exercidos com carácter de regularidade e permanência, desde que remuneração seja inscrita no orçamento em verba própria, a actividade exercida em qualquer órgão da Ordem é gratuita.
+a) A pedido do interessado;
 
-4 - Excluindo os membros dos conselhos de delegados, o falecimento ou impedimento prolongado de um membro de qualquer outro órgão pode conduzir à sua substituição por cooptação, proposta pelo órgão respectivo, por uma única vez e desde que objecto de ratificação pelo conselho de delegados respectivo.
+b) Aos membros aos quais tenha sido aplicada a sanção disciplinar de suspensão;
+
+c) Quando se verifique uma situação de incompatibilidade.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

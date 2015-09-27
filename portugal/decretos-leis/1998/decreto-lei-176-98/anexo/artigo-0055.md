@@ -1,19 +1,15 @@
-###### Artigo 55.º — Penas
+###### Artigo 55.º — Deveres de isenção
 
-1 - As penas disciplinares são as seguintes:
+O arquiteto, no desempenho da sua atividade profissional, deve:
 
-a) Advertência;
+a) Evitar todas as situações incompatíveis com as suas obrigações profissionais;
 
-b) Censura;
+b) Declarar às pessoas envolvidas, antes de assumir qualquer compromisso profissional, qualquer ligação a interesses que possam pôr em dúvida ou afetar o desenvolvimento das atividades profissionais;
 
-c) Suspensão até 6 meses;
+c) Abster-se do envolvimento em situações que possam comprometer o desempenho da sua atividade com independência e imparcialidade;
 
-d) Suspensão de 6 meses a 2 anos;
+d) Recusar-se a assinar quaisquer trabalhos nos quais não tenha participado;
 
-e) Suspensão de 2 a 10 anos.
+e) Basear a promoção da sua atividade profissional em informações verdadeiras.
 
-2 - A pena prevista na alínea c) só pode ser aplicada por infracção disciplinar em caso de negligência grave ou de acentuado desinteresse pelo cumprimento dos deveres profissionais consagrados nos artigos 47.º e 48.º, nas alíneas c) e d) do artigo 49.º, no artigo 50.º e nas alíneas a), c) e d) do artigo 51.º
-
-3 - A pena prevista na alínea d) do n.º 1 só pode ser aplicada por infracção disciplinar que afecte gravemente a dignidade e o prestígio profissional do arquitecto.
-
-4 - A pena prevista na alínea e) do n.º 1 é aplicável quando tenha sido cometida infracção disciplinar que também constitua crime punível com pena de prisão superior a dois anos ou em caso de reincidência da infracção referida no número anterior.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

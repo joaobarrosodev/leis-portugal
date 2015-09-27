@@ -1,11 +1,13 @@
-###### Artigo 32.º — Delegações e núcleos
+###### Artigo 32.º — Provedor da arquitetura
 
-1 - Podem ser criadas delegações em localidades que não coincidam com a sede das secções regionais.
+1 - Compete ao provedor da arquitetura defender os interesses dos destinatários dos serviços profissionais prestados pelos membros da Ordem.
 
-2 - As delegações exercem as competências que lhe forem delegadas pelo conselho directivo regional da respectiva área.
+2 - O provedor da arquitetura exerce o seu mandato pelo tempo do mandato dos membros do conselho diretivo nacional, independentemente de eventual destituição destes, e não pode ser destituído, salvo por falta grave no exercício das suas funções.
 
-3 - As delegações são dirigidas por um presidente, com o apoio de um secretariado, de acordo com regras fixadas pelo conselho directivo regional.
+3 - Compete ao provedor analisar as queixas apresentadas pelos destinatários dos serviços e fazer recomendações, tanto para a resolução dessas queixas, como em geral para o aperfeiçoamento do desempenho da Ordem.
 
-4 - Podem ser constituídos núcleos quando corresponda à vontade de 50% dos arquitectos residentes na sua área territorial que, de acordo com o regulamento respectivo, apresentem ao conselho directivo regional o seu programa de actividade, com indicação da duração, orçamento e responsáveis pela sua execução.
+4 - O cargo de provedor é remunerado nos termos do regulamento aprovado pela assembleia de delegados.
 
-5 - Compete ao conselho directivo regional verificar a conformidade da constituição e funcionamento dos núcleos com os estatutos e regulamento respectivo.
+5 - No caso de ser membro da Ordem, a pessoa designada para o cargo de provedor requer a suspensão da sua inscrição nos termos do presente Estatuto e do regulamento de inscrição.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27

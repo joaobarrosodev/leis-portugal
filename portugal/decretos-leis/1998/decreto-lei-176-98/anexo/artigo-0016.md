@@ -1,19 +1,17 @@
-###### Artigo 16.º — Competência do conselho nacional de delegados
+###### Artigo 16.º — Assembleia geral
 
-Ao conselho nacional de delegados compete:
+1 - A assembleia geral é composta por todos os membros efetivos que se encontrem com inscrição em vigor e no pleno exercício dos seus direitos.
 
-a) Aprovar os regulamentos de deontologia, das especialidades e o seu próprio regulamento;
+2 - A assembleia geral reúne ordinariamente para eleger a mesa e os órgãos nacionais, e extraordinariamente por convocação do presidente nos termos do número seguinte.
 
-b) Apreciar e pronunciar-se sobre a actividade de todos os órgãos sociais, com excepção das assembleias regionais e da assembleia geral, elaborando, pelo menos, um parecer anual sobre a sua actividade;
+3 - O presidente convoca a assembleia geral a pedido da assembleia de delegados, do conselho diretivo nacional, do conselho fiscal nacional, de uma assembleia regional, ou de 5 % dos membros efetivos que se encontrem com inscrição em vigor e no pleno exercício dos seus direitos.
 
-c) Resolver os conflitos de competência entre órgãos sociais;
+4 - A mesa da assembleia geral é composta por cinco membros, um presidente e dois secretários, eleitos em assembleia geral, e dois vice-presidentes, eleitos em assembleia geral de entre os presidentes das assembleias regionais.
 
-d) Decidir os recursos interpostos das deliberações dos conselhos directivos regionais e nacional e dos conselhos regionais de delegados;
+5 - A assembleia geral reúne na sede nacional ou nas sedes regionais, conforme previsto na convocatória, por determinação do presidente, ou no local onde funcione o congresso, quando em sessão simultânea com este.
 
-e) Propor à assembleia geral a criação de especialidades;
+6 - Se, à hora marcada na convocatória da assembleia geral, não se encontrarem presentes, pelo menos, metade dos membros efetivos que se encontrem com inscrição em vigor e no pleno exercício dos seus direitos, a reunião terá início uma hora depois, com a presença de qualquer número de membros.
 
-f) Pronunciar-se sobre o plano de actividades do conselho directivo nacional, sobre projectos de regulamentos do conselho directivo nacional, sobre propostas do conselho directivo nacional para filiação em instituições com objectivos afins aos da Ordem, sobre os temas do congresso e sobre propostas de alteração do presente Estatuto;
+7 - O disposto no número anterior não se aplica, às reuniões extraordinárias da assembleia geral, convocadas por solicitação de 5 % dos seus membros efetivos que se encontrem com inscrição em vigor e no pleno exercício dos seus direitos, caso em que a assembleia geral só reúne na presença de metade dos requerentes.
 
-g) Aprovar as propostas elaboradas pelo conselho directivo nacional sobre alienação ou oneração de bens imóveis, ouvido o conselho fiscal nacional;
-
-h) Exercer funções consultivas a solicitação dos órgãos sociais.
+> Alterado pelo/a Anexo I do/a [Lei n.º 113/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/113-2015-70133805), em vigor a partir de 2015-09-27
