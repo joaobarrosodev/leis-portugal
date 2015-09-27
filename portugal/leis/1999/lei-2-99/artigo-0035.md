@@ -4,7 +4,7 @@
 
 a) De 100000$00 a 500000$00, a inobservância do disposto nos n.os 2 e 3 do artigo 15.º, no artigo 16.º, no n.º 2 do artigo 18.º, nos n.os 2 e 3 do artigo 19.º e no n.º 1 do artigo 26.º;
 
-b) De 200000$00 a 1000000$00, a inobservância do disposto no n.º 3 do artigo 5.º, nos n.os 2 a 6 do artigo 26.º e no n.º 2 do artigo 28.º, bem como a redacção, impressão ou difusão de publicações que não contenham os requisitos exigidos pelo n.º 1 do artigo 15.º;
+b) De 200000$00 a 1000000$00, a inobservância do disposto nos n.os 2 a 6 do artigo 26.º, no n.º 2 do artigo 28.º, e no n.º 2 do artigo 28.º, bem como a redacção, impressão ou difusão de publicações que não contenham os requisitos exigidos pelo n.º 1 do artigo 15.º;
 
 c) De 500000$00 a 1000000$00, a inobservância do disposto no artigo 17.º;
 
@@ -21,3 +21,5 @@ d) De 500000$00 a 3000000$00, a não satisfação ou recusa infundadas do direit
 6 - A tentativa e a negligência são puníveis.
 
 7 - No caso de comportamento negligente, os limites mínimos e máximos das coimas aplicáveis são reduzidos para metade.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 9/99 - Diário da República n.º 53/1999, Série I-A de 1999-03-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-1999-151289)

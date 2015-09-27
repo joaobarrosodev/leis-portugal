@@ -103,3 +103,5 @@
 [Artigo 39.º — Identificação do autor do escrito](artigo-0039.md)
 
 [Artigo 40.º — Norma revogatória](artigo-0040.md)
+
+[Assinatura](assinatura.md)
