@@ -740,8 +740,11 @@
 | *Rosmarini folium* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Ruscus aculeatus* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | *Ruta graveolens* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por mil. Não utilizar em animais produtores de leite para consumo humano. | NENHUMA ENTRADA |
-| Salicilato de alumínio básico | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso oral. Não utilizar em animais produtores de leite para consumo humano. | NENHUMA ENTRADA |
-| Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico. |  |  |  |
+| [▼M55](http://publications.europa.eu/resource/celex/32015R1308) |  |  |  |  |  |  |
+| Salicilato de alumínio básico | Ácido salicílico | Bovinos, caprinos, equídeos, coelhos | 200 μg/kg 500 μg/kg 1 500 μg/kg 1 500 μg/kg | Músculo Tecido adiposo Fígado Rim | Os LMR provisórios expiram em 31 de dezembro de 2016 | Agentes antidiarreicos e anti-inflamatórios intestinais |
+| Bovinos, caprinos, equídeos | 9 μg/kg | Leite |  |  |  |  |
+|  | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à exceção de bovinos, caprinos, equídeos, coelhos e peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico. |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Salicilato de hidroxietilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes de barbatana | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Salicilato de metilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos, à excepção de peixes | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | [▼M22](http://publications.europa.eu/resource/celex/32012R1191) |  |  |  |  |  |  |
