@@ -106,6 +106,8 @@ h) [...]
 
 i) [...]
 
-j) A cobrança do valor pelo reabastecimento do veículo sem observância dos critérios de cálculo referidos no n.º 9 do artigo 9.º
+j) A cobrança do valor pelo reabastecimento do veículo sem observância dos critérios de cálculo referidos no n.º 8 do artigo 9.º
 
 4 - É sancionado com coima de (euro) 60 a (euro) 150, no caso de pessoas singulares ou coletivas, o estacionamento na via pública, fora dos locais especialmente fixados para o efeito, de veículos afetos à atividade de rent-a-car, quando não alugados, em infração ao disposto no n.º 4 do artigo 6.º»
+
+> Alterado pelo/a [Declaração de Retificação n.º 46/2015](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-2015-70716379), publicado em 2015-10-16.
