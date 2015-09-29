@@ -16,7 +16,7 @@ d) As importâncias recebidas pelo locador a título de caução;
 
 e) Os serviços complementares convencionados, respetivo preço e condições, e, tratando-se de seguros, as suas coberturas e exclusões;
 
-f) A data e local do início e fim do aluguer, bem como as condições a observar pelo locatário aquando da entrega do veículo no termo do contrato;
+f) A data e local do início e fim do aluguer, bem como as condições a observar pelo locatário aquando da entrega do veículo no termo do contrato, com menção clara de que a devolução do veículo com nível de combustível inferior ao que tinha à data do seu levantamento pode implicar a cobrança de determinado valor a fixar de acordo com o n.º 9;
 
 g) O nome, endereço e número de telefone do serviço de assistência.
 
@@ -32,10 +32,14 @@ a) A aceitação pelo locatário de vícios não aparentes ou não reconhecívei
 
 b) A renúncia ao direito de oposição pelo locatário de valores relativos a despesas apresentadas pelo locador;
 
-c) A cobrança de taxas pelo reabastecimento do veículo pelo locador;
+c) (Revogada).
 
 d) Obrigações de pagamento de despesas pelo locatário que não se encontrem devidamente discriminadas e previstas no contrato, com exceção do valor das taxas de portagem, nos termos do disposto no artigo 18.º-A da Portaria n.º 314-B/2010, de 14 de junho, alterada pelas Portarias n.os 1033-C/2010, de 6 de outubro, 1296-A/2010, de 20 de dezembro, e 135-A/2011, de 4 de abril;
 
 e) Que a celebração do contrato fica dependente da autorização do locatário para a utilização, por qualquer forma, em bases de dados de clientes incumpridores e da sua comunicação às empresas do setor, dos dados pessoais fornecidos por este no âmbito do contrato;
 
 f) Que a celebração do contrato fica dependente da celebração de outros contratos, designadamente de seguros não obrigatórios.
+
+8 - Nos casos em que o locatário devolva o veículo com o nível de combustível inferior àquele que tinha à data do seu levantamento, o locador pode cobrar um valor fixado de acordo com o princípio da proporcionalidade, que não ultrapasse a média dos custos incorridos pelo locador para o reabastecimento dos veículos, devendo a média ser calculada, em cada estabelecimento, tendo por base os custos relativos à afetação de recursos humanos e à deslocação do veículo para o reabastecimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2015 - Diário da República n.º 187/2015, Série I de 2015-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2015-70373436), em vigor a partir de 2015-09-29

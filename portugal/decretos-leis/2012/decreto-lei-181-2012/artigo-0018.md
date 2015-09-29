@@ -24,7 +24,7 @@ b) A utilização de veículos sem observância do disposto na alínea d) do n.�
 
 a) A inexistência do número mínimo de veículos previsto no artigo 4.º por período superior a 180 dias;
 
-b) O estacionamento na via pública, fora dos locais especialmente fixados para o efeito, de veículos afetos à atividade de rent-a-car, quando não alugados, em infração ao disposto no n.º 4 do artigo 6.º;
+b) (Revogada);
 
 c) A não disponibilização ao público dos veículos de aluguer nos locais destinados para o efeito, em infração ao disposto no n.º 1 do artigo 7.º;
 
@@ -38,4 +38,10 @@ g) O incumprimento dos deveres do locador a que se refere o artigo 12.º;
 
 h) A celebração de contrato adicional em violação do disposto no artigo 13.º;
 
-i) O incumprimento do dever de registo de contratos a que se refere o artigo 14.º
+i) O incumprimento do dever de registo de contratos a que se refere o artigo 14.º;
+
+j) A cobrança do valor pelo reabastecimento do veículo sem observância dos critérios de cálculo referidos no n.º 9 do artigo 9.º
+
+4 - É sancionado com coima de (euro) 60 a (euro) 150, no caso de pessoas singulares ou coletivas, o estacionamento na via pública, fora dos locais especialmente fixados para o efeito, de veículos afetos à atividade de rent-a-car, quando não alugados, em infração ao disposto no n.º 4 do artigo 6.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2015 - Diário da República n.º 187/2015, Série I de 2015-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2015-70373436), em vigor a partir de 2015-09-29
