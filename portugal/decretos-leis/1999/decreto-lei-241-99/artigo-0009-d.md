@@ -1,15 +1,7 @@
 ###### Artigo 9.º-D — Competências
 
-1 - O conselho pedagógico é o órgão responsável nos domínios pedagógico-didáctico, da orientação e acompanhamento dos alunos, competindo-lhe, em especial:
+1 - Sem prejuízo das competências atribuídas por lei ou pelo regulamento interno, compete ao conselho pedagógico exercer as competências legais definidas no regime de autonomia, administração e gestão dos estabelecimentos públicos da educação pré-escolar e dos ensinos básico e secundário.
 
-a) Aprovar o seu regulamento interno;
+2 - [Revogado].
 
-b) Definir critérios gerais nos domínios da informação e da orientação escolar e vocacional, do acompanhamento pedagógico e da avaliação dos alunos;
-
-c) Definir princípios gerais nos domínios da articulação e diversificação curricular, dos apoios e complementos educativos e das modalidades especiais de educação escolar;
-
-d) Adoptar os manuais escolares, ouvidas as estruturas de orientação educativa;
-
-e) Definir os critérios gerais a que deve obedecer a elaboração dos horários.
-
-2 - O director assume, por inerência, as funções de presidente do conselho pedagógico.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 211/2015 - Diário da República n.º 190/2015, Série I de 2015-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2015-70402846), em vigor a partir de 2015-09-30

@@ -12,7 +12,7 @@
 
 [Artigo 4.º — Princípios de actuação](artigo-0004.md)
 
-[Artigo 5.º — Organização interna](artigo-0005.md)
+[Artigo 5.º — Gestão](artigo-0005.md)
 
 ### Capítulo II — Conselho de patronos
 
@@ -74,13 +74,15 @@
 
 ### Capítulo VI — Disposições finais
 
+[Artigo 21.º-A — Contrato de autonomia](artigo-0021-a.md)
+
 [Artigo 22.º — Avaliação](artigo-0022.md)
 
 [Artigo 23.º — Nome da Escola](artigo-0023.md)
 
 [Artigo 24.º — Apoio à comissão instaladora](artigo-0024.md)
 
-[Artigo 24.º-A — Propinas e outros valores](artigo-0024-a.md)
+[Artigo 24.º-A — Propinas](artigo-0024-a.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
