@@ -13,3 +13,5 @@ c) Resgatar os títulos de capital.
 3 - Quando à cooperativa em liquidação não suceder nenhuma entidade cooperativa nova, a aplicação do saldo de reservas obrigatórias reverte para outra cooperativa, preferencialmente do mesmo município, a determinar pela federação ou confederação representativa da actividade principal da cooperativa.
 
 4 - Às reservas constituídas nos termos do artigo 71.º deste Código é aplicável, em matéria de liquidação, e no caso de os estatutos nada disporem, o estabelecido nos n.os 2 e 3 deste artigo.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

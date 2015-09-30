@@ -5,3 +5,5 @@
 2 - A deliberação da direcção sobre o requerimento de admissão é susceptível de recurso para a primeira assembleia geral subsequente.
 
 3 - Têm legitimidade para recorrer os membros da cooperativa e o candidato, podendo este assistir a essa assembleia geral e participar na discussão deste ponto da ordem de trabalhos, sem direito a voto.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

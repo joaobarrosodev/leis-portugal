@@ -5,3 +5,5 @@ São causa de perda de mandato dos membros dos órgãos das cooperativas:
 a) A declaração de falência dolosa;
 
 b) A condenação por crimes contra o sector público ou contra o sector cooperativo e social, designadamente pela apropriação de bens do sector cooperativo e social e por administração danosa em unidade económica nele integrada.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

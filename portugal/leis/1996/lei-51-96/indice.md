@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Noção](artigo-0002.md)
@@ -24,6 +26,8 @@
 
 ### Capítulo II — Constituição
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 [Artigo 10.º — Forma de constituição](artigo-0010.md)
 
 [Artigo 11.º — Assembleia de fundadores](artigo-0011.md)
@@ -41,6 +45,8 @@
 [Artigo 17.º — Responsabilidade antes do registo](artigo-0017.md)
 
 ### Capítulo III — Capital social, jóia e títulos de investimento
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 18.º — Variabilidade e montante mínimo do capital](artigo-0018.md)
 
@@ -70,6 +76,8 @@
 
 ### Capítulo IV — Dos cooperadores
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 [Artigo 31.º — Cooperadores](artigo-0031.md)
 
 [Artigo 32.º — Número mínimo](artigo-0032.md)
@@ -88,7 +96,11 @@
 
 ### Capítulo V — Dos órgãos das cooperativas
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 #### Secção I — Princípios gerais
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 39.º — Órgãos](artigo-0039.md)
 
@@ -101,6 +113,8 @@
 [Artigo 43.º — Funcionamento dos órgãos](artigo-0043.md)
 
 #### Secção II — Assembleia geral
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 44.º — Definição, composição e deliberações da assembleia geral](artigo-0044.md)
 
@@ -126,6 +140,8 @@
 
 #### Secção III — Direcção
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 [Artigo 55.º — Composição da direcção](artigo-0055.md)
 
 [Artigo 56.º — Competência da direcção](artigo-0056.md)
@@ -138,6 +154,8 @@
 
 #### Secção IV — Conselho fiscal
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 [Artigo 60.º — Composição](artigo-0060.md)
 
 [Artigo 61.º — Competência](artigo-0061.md)
@@ -147,6 +165,8 @@
 [Artigo 63.º — Quórum](artigo-0063.md)
 
 #### Secção V — Da responsabilidade dos órgãos das cooperativas
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 64.º — Proibições impostas aos directores, aos gerentes e outros mandatários e aos membros do conselho fiscal](artigo-0064.md)
 
@@ -160,6 +180,8 @@
 
 ### Capítulo VI — Reservas e distribuição de excedentes
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 [Artigo 69.º — Reserva legal](artigo-0069.md)
 
 [Artigo 70.º — Reserva para educação e formação cooperativas](artigo-0070.md)
@@ -172,6 +194,8 @@
 
 ### Capítulo VII — Da fusão e cisão das cooperativas
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 [Artigo 74.º — Formas de fusão de cooperativas](artigo-0074.md)
 
 [Artigo 75.º — Cisão de cooperativas](artigo-0075.md)
@@ -179,6 +203,8 @@
 [Artigo 76.º — Protecção dos cooperadores e de terceiros nos casos de fusão e de cisão](artigo-0076.md)
 
 ### Capítulo VIII — Dissolução, liquidação e transformação
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 77.º — Dissolução](artigo-0077.md)
 
@@ -189,6 +215,8 @@
 [Artigo 80.º — Nulidade de transformação](artigo-0080.md)
 
 ### Capítulo IX — Uniões, federações e confederações
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 81.º — Uniões, federações e confederações de cooperativas](artigo-0081.md)
 
@@ -204,6 +232,8 @@
 
 ### Capítulo X — Do Instituto António Sérgio do Sector Cooperativo (INSCOOP)
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 [Artigo 87.º — Atribuições do INSCOOP](artigo-0087.md)
 
 [Artigo 88.º — Actos de comunicação obrigatória](artigo-0088.md)
@@ -211,6 +241,8 @@
 [Artigo 89.º — Dissolução das cooperativas](artigo-0089.md)
 
 ### Capítulo XI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 90.º — Regulamentos internos das cooperativas](artigo-0090.md)
 

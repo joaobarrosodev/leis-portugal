@@ -29,3 +29,5 @@ m) Fixar a remuneração dos membros dos órgãos sociais da cooperativa, quando
 n) Decidir do exercício do direito da acção civil ou penal, nos termos do artigo 68.º;
 
 o) Apreciar e votar as matérias especialmente previstas neste Código, na legislação complementar aplicável ao respectivo ramo do sector cooperativo ou nos estatutos.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

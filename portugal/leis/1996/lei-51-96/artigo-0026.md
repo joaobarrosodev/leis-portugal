@@ -21,3 +21,5 @@ e) Apresentem prémios de emissão.
 5 - As cooperativas só podem adquirir títulos de investimento próprios, a título gratuito.
 
 6 - Os títulos de investimento das cooperativas são equiparados às obrigações das sociedades comerciais, na parte não regulada por este Código.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

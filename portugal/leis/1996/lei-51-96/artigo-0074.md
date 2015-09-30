@@ -15,3 +15,5 @@ a) Se verifique a inexistência ou paralisia dos órgãos sociais, assim como a 
 b) Sejam desenvolvidas actividades alheias aos objectivos da cooperativa;
 
 c) Seja notório o carácter doloso da ineficiência da respectiva gestão.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

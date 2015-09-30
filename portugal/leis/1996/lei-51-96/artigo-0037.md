@@ -25,3 +25,5 @@ d) Da omissão de quaisquer diligências essenciais para a descoberta da verdade
 8 - Da deliberação da assembleia geral que decidir a exclusão cabe sempre recurso para os tribunais.
 
 9 - Ao membro da cooperativa excluído aplica-se o disposto na parte final do n.º 1 e o disposto nos n.os 3 e 4 do artigo anterior.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

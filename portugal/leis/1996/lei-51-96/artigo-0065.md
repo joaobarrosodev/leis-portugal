@@ -15,3 +15,5 @@ e) Usando o respectivo mandato, com ou sem utilização de bens ou créditos da 
 2 - A delegação de competências da direcção em um ou mais gerentes ou outros mandatários não isenta de responsabilidade os directores, salvo o disposto no artigo 67.º deste Código.
 
 3 - Os gerentes respondem, nos mesmos termos que os directores, perante a cooperativa e terceiros pelo desempenho das suas funções.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

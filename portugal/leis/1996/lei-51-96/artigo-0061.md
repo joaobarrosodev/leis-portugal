@@ -11,3 +11,5 @@ c) Elaborar relatório sobre a acção fiscalizadora exercida durante o ano e em
 d) Requerer a convocação extraordinária da assembleia geral, nos termos do n.º 3 do artigo 45.º;
 
 e) Verificar o cumprimento dos estatutos e da lei.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

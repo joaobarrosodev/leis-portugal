@@ -5,3 +5,5 @@
 2 - A cooperativa será representada na acção pela direcção ou pelos cooperadores que para esse feito forem eleitos pela assembleia geral.
 
 3 - A deliberação da assembleia geral pode ser tomada na sessão convocada para apreciação do relatório de gestão e contas do exercício, mesmo que a respectiva proposta não conste da ordem de trabalhos.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

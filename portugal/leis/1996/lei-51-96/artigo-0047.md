@@ -11,3 +11,5 @@
 5 - A convocatória será sempre afixada nos locais em que a cooperativa tenha a sua sede ou outras formas de representação social.
 
 6 - A convocatória da assembleia geral extraordinária deve ser feita no prazo de 15 dias após o pedido ou requerimento previstos no n.º 3 do artigo 45.º, devendo a reunião realizar-se no prazo máximo de 30 dias, contados da data da recepção do pedido ou requerimento.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

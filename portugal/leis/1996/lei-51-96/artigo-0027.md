@@ -12,4 +12,6 @@
 
 6 - Não pode ser deliberada uma emissão de títulos de investimento enquanto não estiver subscrita e realizada uma emissão anterior.
 
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
+
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 204/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2004-480515), em vigor a partir de 2004-08-24

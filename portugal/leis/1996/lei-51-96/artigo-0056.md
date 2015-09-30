@@ -19,3 +19,5 @@ g) Representar a cooperativa em juízo e fora dele;
 h) Escriturar os livros, nos termos da lei;
 
 i) Praticar os actos necessários à defesa dos interesses da cooperativa e dos cooperadores, bem como à salvaguarda dos princípios cooperativos, em tudo o que se não insira na competência de outros órgãos.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

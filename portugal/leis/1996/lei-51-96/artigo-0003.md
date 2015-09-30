@@ -15,3 +15,5 @@ As cooperativas, na sua constituição e funcionamento, obedecem aos seguintes p
 6.º princípio - Intercooperação. - As cooperativas servem os seus membros mais eficazmente e dão mais força ao movimento cooperativo, trabalhando em conjunto, através de estruturas locais, regionais, nacionais e internacionais;
 
 7.º princípio - Interesse pela comunidade. - As cooperativas trabalham para o desenvolvimento sustentável das suas comunidades, através de políticas aprovadas pelos membros.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

@@ -7,3 +7,5 @@
 3 - As confederações têm funções de representação, de coordenação e de prestação de serviços, podendo exercer qualquer actividade permitida por lei e compatível com os princípios cooperativos.
 
 4 - Os órgãos das confederações são os previstos para as cooperativas do primeiro grau, sendo a mesa da assembleia geral, a direcção e o conselho fiscal compostos por pessoas singulares membros das estruturas cooperativas que integram a confederação.
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

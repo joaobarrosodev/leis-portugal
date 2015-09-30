@@ -1,3 +1,5 @@
 ###### Artigo 22.º — Subscrição de capital social no acto de admissão
 
 No acto de admissão os membros de uma cooperativa estão sujeitos ao disposto nos artigos 19.º a 21.º
+
+> Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
