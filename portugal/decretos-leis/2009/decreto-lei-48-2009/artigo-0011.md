@@ -1,29 +1,67 @@
 ###### Artigo 11.º — Competência
 
-1 - O director é o responsável pela administração e gestão da Escola, designadamente em matéria administrativo-financeira, competindo-lhe especialmente:
+1 - O diretor tem os poderes de administração e gestão da Escola nas áreas pedagógica, cultural, administrativa, financeira e patrimonial.
 
-a) Elaborar e submeter à aprovação do conselho de patronos a proposta de regulamento interno;
+2 - Compete ao diretor:
 
-b) Definir o regime de funcionamento da Escola;
+a) Representar a Escola;
 
-c) Superintender na constituição de turmas e na elaboração de horários;
+b)  Distribuir o serviço docente e não docente;
 
-d) Distribuir o serviço docente e não docente;
+c) Designar os coordenadores de departamento e os diretores de turma;
 
-e) Designar os directores de turma;
+d) Exercer o poder hierárquico em relação ao pessoal docente e não docente;
 
-f) Gerir as instalações, espaços e equipamentos, bem como outros recursos educativos;
+e) Exercer o poder disciplinar em relação aos alunos;
 
-g) Proceder à selecção e recrutamento de pessoal docente e não docente;
+f) Intervir nos termos da lei no processo de avaliação de desempenho do pessoal docente;
 
-h) Autorizar a realização de despesas e o respectivo pagamento, fiscalizar a cobrança de receitas e verificar a legalidade da gestão financeira da Escola;
+g) Proceder à avaliação de desempenho do pessoal não docente;
 
-i) Estabelecer protocolos e celebrar acordos de cooperação com outras escolas ou instituições de formação;
+h) Gerir as instalações, espaços e equipamentos, bem como outros recursos educativos;
 
-j) Promover e incentivar o relacionamento com a comunidade educativa.
+i) Proceder à selecção e recrutamento de pessoal docente e não docente;
 
-2 - A Escola é representada, designadamente, em juízo ou na prática de actos jurídicos, pelo director, o subdirector ou por mandatários especialmente designados.
+j) Celebrar, renovar e rescindir contratos de trabalho do pessoal docente e não docente contratados localmente;
 
-3 - Quando seja docente portador de qualificação profissional, o director preside por inerência ao conselho pedagógico.
+k) Autorizar a realização de despesas e o respectivo pagamento, fiscalizar a cobrança de receitas e verificar a legalidade da gestão financeira da Escola;
 
-4 - O subdirector exerce as funções que lhe sejam delegadas pelo director, substituindo-o nas suas faltas e impedimentos.
+l) Estabelecer protocolos e celebrar acordos de cooperação com outras escolas ou instituições de formação;
+
+m) Promover e incentivar o relacionamento com a comunidade educativa;
+
+n) Elaborar o orçamento;
+
+o) Praticar todos os atos necessários ao normal funcionamento dos serviços e órgãos no âmbito da gestão dos recursos financeiros, materiais e patrimoniais, designadamente:
+
+i) Autorizar, dentro dos limites estabelecidos pelo respetivo orçamento anual, transferências de verbas subordinadas à mesma classificação orgânica e a antecipação até dois duodécimos por rubrica, com limites fixados pelo Ministério das Finanças;
+
+ii) Autorizar a constituição de fundos permanentes das dotações do respetivo orçamento, com exceção das rubricas referentes a pessoal, até ao limite de um duodécimo;
+
+iii) Celebrar contratos de seguro e de arrendamento e autorizar a respetiva atualização, nos termos da lei.
+
+3 - Ouvido o conselho pedagógico, compete, ainda, ao diretor:
+
+a) Elaborar e submeter à aprovação do conselho de patronos:
+
+i) As alterações ao regulamento interno;
+
+ii) Os planos anual e plurianual de atividades;
+
+iii) O relatório de atividades;
+
+iv) As propostas de celebração de contrato de autonomia;
+
+b) Aprovar o plano de formação e atualização do pessoal docente e não docente;
+
+c) Definir o regime de funcionamento da Escola;
+
+d) Superintender na constituição de turmas e na elaboração de horários.
+
+4 - O diretor submete à aprovação do conselho de patronos o projeto educativo elaborado pelo conselho pedagógico.
+
+5 - O diretor pode delegar nos subdiretores as competências referidas nos números anteriores, com exceção da prevista na alínea f) do n.º 2.
+
+6 - O diretor é substituído, nas suas ausências e impedimentos, pelo subdiretor que designar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214/2015 - Diário da República n.º 190/2015, Série I de 2015-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2015-70402849), em vigor a partir de 2015-09-30

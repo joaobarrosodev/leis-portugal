@@ -1,19 +1,21 @@
 ###### Artigo 12.º — Função e composição
 
-1 - O conselho pedagógico é o órgão de coordenação e supervisão pedagógica e orientação educativa da Escola.
+1 - O conselho pedagógico é o órgão de coordenação e supervisão pedagógica e orientação educativa da Escola, de orientação e acompanhamento dos alunos e da formação inicial e contínua do pessoal docente.
 
-2 - A composição do conselho pedagógico é estabelecida nos termos do regulamento interno, não podendo o número de membros ser superior a 12 e observando o seguintes princípios:
+2 - A composição do conselho pedagógico é da responsabilidade da Escola, a definir no regulamento interno, não devendo ultrapassar o máximo de 17 membros, observando os seguintes princípios:
 
-a) Participação das estruturas de gestão e articulação curricular coordenadores dos departamentos curriculares;
+a) Participação dos coordenadores dos departamentos curriculares;
 
 b) Participação das demais estruturas de coordenação e supervisão pedagógica e de orientação educativa, assegurando uma representação pluridisciplinar e das diferentes ofertas formativas;
 
-c) Representação dos pais e encarregados de educação e dos alunos, estes últimos apenas no caso do ensino secundário.
+c) (Revogada).
 
-3 - Nas reuniões em que sejam tratados assuntos que envolvam a avaliação dos alunos apenas participam os membros docentes.
+3 - O diretor é, por inerência, o presidente do conselho pedagógico.
 
-4 - O exercício dos cargos do conselho pedagógico não é remunerado.
+4 - (Revogado).
 
-5 - Os representantes dos pais e encarregados de educação são designados em assembleia de pais e encarregados de educação.
+5 - (Revogado).
 
-6 - Os representantes dos alunos, nos termos da alínea c) do n.º 1, são eleitos anualmente pela assembleia de delegados de turma de entre os seus membros.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214/2015 - Diário da República n.º 190/2015, Série I de 2015-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2015-70402849), em vigor a partir de 2015-09-30

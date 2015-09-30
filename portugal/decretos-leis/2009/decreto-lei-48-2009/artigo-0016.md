@@ -1,19 +1,19 @@
 ###### Artigo 16.º — Pessoal docente
 
-1 - Só pode exercer funções docentes na Escola o pessoal que detenha as habilitações académicas e profissionais exigidas para o exercício das mesmas funções em estabelecimentos públicos portugueses de educação pré-escolar e dos ensinos básico e secundário.
+1 - Aos docentes da Escola é aplicado o Estatuto da Carreira Docente dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de abril (ECD).
 
-2 - O recrutamento de pessoal para o exercício de funções docentes na Escola é feito através da contratação local, nos seguintes termos:
+2 - O recrutamento para o exercício de funções docentes na Escola é efetuado localmente, com recurso ao procedimento de contratação de escola, nos termos dos artigos 38.º e seguintes do Decreto-Lei n.º 132/2012, de 27 de junho, alterado pelo Decreto-Lei n.º 146/2013, de 22 de outubro, pela Lei n.º 80/2013, de 28 de novembro, e pelo Decreto-Lei n.º 83-A/2014, de 23 de maio.
 
-a) De pessoal detentor da necessária habilitação académica e profissional para o exercício de funções docentes;
+3 - Esgotada localmente a possibilidade de contratação de pessoal para o exercício de funções docentes, com os requisitos previstos nas alíneas b) e f) do artigo 22.º do ECD e a título excecional, pode proceder-se à contratação de trabalhadores com o grau académico de licenciado, habilitados cientificamente para a docência da área disciplinar ou disciplinas em falta ou sem a realização da prova de avaliação de conhecimentos e capacidades.
 
-b) De pessoal portador de grau académico de licenciado ou de bacharel, habilitado cientificamente para a docência da área disciplinar ou disciplinas em falta, desde que esgotada a possibilidade prevista na alínea anterior;
+4 - Podem, também, exercer funções docentes na Escola, em regime de mobilidade, os professores integrados na carreira do ensino público português.
 
-c) De técnicos especializados, em regime de prestação de serviços, para a leccionação de disciplinas ou módulos de uma disciplina de natureza profissional, tecnológica, vocacional ou artística.
+5 - Podem, ainda, exercer funções na Escola, docentes que se encontrem em licença sem vencimento.
 
-3 - O exercício de funções docentes na Escola pode ser assegurado, complementarmente, por pessoal docente da carreira do ensino público português portador de qualificação profissional para a docência, de acordo com as formas de mobilidade previstas no Estatuto da Carreira Docente dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril, na sua redacção actual, abreviadamente designado por Estatuto da Carreira Docente.
+6 - Para o exercício de coordenação educativa e supervisão pedagógica, em regime de exclusividade ou em acumulação com a função docente e por recurso à mobilidade, pode ainda ser colocado na Escola pessoal da carreira docente do ensino público português.
 
-4 - Para o exercício de funções docentes na Escola, pode o pessoal docente de carreira do ensino público português portador de qualificação profissional para a docência solicitar licença sem remuneração.
+7 - À contratação do pessoal docente recrutado nos termos do n.º 2 aplica-se o regime jurídico de trabalho local, não conferindo a mesma qualquer vínculo à Administração Pública Portuguesa, nos termos do artigo 5.º do Decreto-Lei n.º 83-A/2014, de 23 de maio.
 
-5 - Excepcionalmente, para o exercício de funções de coordenação educativa e de supervisão pedagógica, exclusiva ou cumulativamente com a função docente, pode, ainda, mediante as formas de mobilidade previstas no Estatuto da Carreira Docente, ser colocado pessoal docente da carreira do ensino público português portador de qualificação profissional para a docência.
+8 - A remuneração do pessoal docente referido no número anterior é fixada nos termos do artigo 43.º do Decreto-Lei n.º 132/2012, de 27 de junho, alterado pelo Decreto-Lei n.º 146/2013, de 22 de outubro, pela Lei n.º 80/2013, de 28 de novembro, e pelo Decreto-Lei n.º 83-A/2014, de 23 de maio.
 
-> Nota: [Artigo 10.º, Decreto-Lei n.º 78/2025 - Diário da República n.º 90/2025, Série I de 2025-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2025-917593145) O disposto nos n.os 9 a 11 do presente artigo apenas é aplicável às colocações de docentes que tenham lugar a partir do dia 1 de setembro de 2025.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214/2015 - Diário da República n.º 190/2015, Série I de 2015-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2015-70402849), em vigor a partir de 2015-09-30

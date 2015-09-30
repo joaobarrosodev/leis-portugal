@@ -30,7 +30,7 @@
 
 #### Secção III — Direcção
 
-[Artigo 10.º — Composição e nomeação](artigo-0010.md)
+[Artigo 10.º — Composição e designação](artigo-0010.md)
 
 [Artigo 11.º — Competência](artigo-0011.md)
 
@@ -60,6 +60,8 @@
 
 [Artigo 21.º — Avaliação](artigo-0021.md)
 
+[Artigo 21.º-A — Contrato de autonomia](artigo-0021-a.md)
+
 [Artigo 22.º — Organização interna](artigo-0022.md)
 
 [Artigo 23.º — Regime transitório para o pessoal docente](artigo-0023.md)
@@ -79,3 +81,5 @@
 [Artigo 30.º — Prazos](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)
