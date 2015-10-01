@@ -8,8 +8,10 @@ b) Preparar os relatórios sobre os dados nacionais relativos à qualidade dos c
 
 c) Preparar anualmente, para envio à Comissão Europeia, um relatório dos volumes totais de gasolina e de combustível para motores de ignição por compressão comercializados no território;
 
-d) Coordenar a execução do sistema de controlo pelas DRE;
+d) Coordenar o sistema de controlo da qualidade dos combustíveis líquidos, executado pela ENMC, E. P. E.;
 
 e) Dar conhecimento à Agência Portuguesa do Ambiente (APA) dos relatórios mencionados na alínea b).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-E/2015 - Diário da República n.º 191/2015, 1º Suplemento, Série I de 2015-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-e-2015-70409927), em vigor a partir de 2015-10-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01
