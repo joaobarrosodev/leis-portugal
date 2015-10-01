@@ -12,6 +12,8 @@ d) O jovem atinja a maioridade ou, nos casos em que tenha solicitado a continua�
 
 e) Seja proferida decisão em procedimento cível que assegure o afastamento da criança ou do jovem da situação de perigo.
 
-2 - Após a cessação da medida aplicada em comissão de protecção, a criança, o jovem e a sua família poderão continuar a ser apoiados pela comissão, nos termos e pelo período que forem acordados.
+2 - Aquando da cessação da medida aplicada, a comissão de proteção ou o tribunal efetuam as comunicações eventualmente necessárias junto das entidades referidas no artigo 7.º, tendo em vista o acompanhamento da criança, jovem e sua família, pelo período que se julgue adequado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 31/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109), em vigor a partir de 2003-09-22

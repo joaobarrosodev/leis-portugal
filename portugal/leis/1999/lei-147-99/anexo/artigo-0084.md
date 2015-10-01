@@ -1,5 +1,5 @@
 ###### Artigo 84.º — Audição da criança e do jovem
 
-1 - As crianças e os jovens com mais de 12 anos, ou com idade inferior quando a sua capacidade para compreender o sentido da intervenção o aconselhe, são ouvidos pela comissão de protecção ou pelo juiz sobre as situações que deram origem à intervenção e relativamente à aplicação, revisão ou cessação de medidas de promoção e protecção.
+As crianças e os jovens são ouvidos pela comissão de proteção ou pelo juiz sobre as situações que deram origem à intervenção e relativamente à aplicação, revisão ou cessação de medidas de promoção e proteção, nos termos previstos nos artigos 4.º e 5.º do Regime Geral do Processo Tutelar Cível, aprovado pela Lei n.º 141/2015, de 8 de setembro.
 
-2 - A criança ou o jovem tem direito a ser ouvido individualmente ou acompanhado pelos pais, pelo representante legal, por advogado da sua escolha ou oficioso ou por pessoa da sua confiança.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01

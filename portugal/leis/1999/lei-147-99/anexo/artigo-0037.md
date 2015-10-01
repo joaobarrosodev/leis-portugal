@@ -1,3 +1,9 @@
-###### Artigo 37.º — Medidas provisórias
+###### Artigo 37.º — Medidas cautelares
 
-As medidas provisórias são aplicáveis nas situações de emergência ou enquanto se procede ao diagnóstico da situação da criança e à definição do seu encaminhamento subsequente, não podendo a sua duração prolongar-se por mais de seis meses.
+1 - A título cautelar, o tribunal pode aplicar as medidas previstas nas alíneas a) a f) do n.º 1 do artigo 35.º, nos termos previstos no n.º 1 do artigo 92.º, ou enquanto se procede ao diagnóstico da situação da criança e à definição do seu encaminhamento subsequente.
+
+2 - As comissões podem aplicar as medidas previstas no número anterior enquanto procedem ao diagnóstico da situação da criança e à definição do seu encaminhamento subsequente, sem prejuízo da necessidade da celebração de um acordo de promoção e proteção segundo as regras gerais.
+
+3 - As medidas aplicadas nos termos dos números anteriores têm a duração máxima de seis meses e devem ser revistas no prazo máximo de três meses.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01

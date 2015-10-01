@@ -6,4 +6,6 @@
 
 3 - A nomeação do patrono é efectuada nos termos da lei do apoio judiciário.
 
-4 - No debate judicial é obrigatória a constituição de advogado ou a nomeação de patrono à criança ou jovem.
+4 - No debate judicial é obrigatória a constituição de advogado ou a nomeação de patrono aos pais quando esteja em causa a aplicação da medida prevista na alínea g) do n.º 1 do artigo 35.º e, em qualquer caso, à criança ou jovem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01

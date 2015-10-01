@@ -54,6 +54,10 @@
 
 [Artigo 13.º — Colaboração](anexo/artigo-0013.md)
 
+[Artigo 13.º-A — Acesso a dados pessoais sensíveis](anexo/artigo-0013-a.md)
+
+[Artigo 13.º-B — Reclamações](anexo/artigo-0013-b.md)
+
 [Artigo 14.º — Apoio logístico](anexo/artigo-0014.md)
 
 ##### Subsecção II — Competências, composição e funcionamento
@@ -69,6 +73,8 @@
 [Artigo 19.º — Funcionamento da comissão alargada](anexo/artigo-0019.md)
 
 [Artigo 20.º — Composição da comissão restrita](anexo/artigo-0020.md)
+
+[Artigo 20.º-A — Apoio técnico](anexo/artigo-0020-a.md)
 
 [Artigo 21.º — Competência da comissão restrita](anexo/artigo-0021.md)
 
@@ -108,11 +114,11 @@
 
 [Artigo 36.º — Acordo](anexo/artigo-0036.md)
 
-[Artigo 37.º — Medidas provisórias](anexo/artigo-0037.md)
+[Artigo 37.º — Medidas cautelares](anexo/artigo-0037.md)
 
 [Artigo 38.º — Competência para aplicação das medidas](anexo/artigo-0038.md)
 
-[Artigo 38.º-A — Confiança a pessoa seleccionada para a adopção ou a instituição com vista a futura adopção](anexo/artigo-0038-a.md)
+[Artigo 38.º-A — Confiança a pessoa selecionada para a adoção, a família de acolhimento ou a instituição com vista a futura adoção](anexo/artigo-0038-a.md)
 
 #### Secção II — Medidas no meio natural de vida
 
@@ -134,27 +140,29 @@
 
 ##### Subsecção I — Acolhimento familiar
 
-[Artigo 46.º — Definição](anexo/artigo-0046.md)
+[Artigo 46.º — Definição e pressupostos](anexo/artigo-0046.md)
 
 [Artigo 47.º — Tipos de famílias de acolhimento](anexo/artigo-0047.md)
 
 [Artigo 48.º — Modalidades de acolhimento familiar](anexo/artigo-0048.md)
 
-##### Subsecção II — Acolhimento em instituição
+##### Subsecção II — Acolhimento residencial
 
-[Artigo 49.º — Noção de acolhimento em instituição](anexo/artigo-0049.md)
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01
 
-[Artigo 50.º — Modalidades de acolhimento em instituição](anexo/artigo-0050.md)
+[Artigo 49.º — Definição e finalidade](anexo/artigo-0049.md)
 
-[Artigo 51.º — Lares de infância e juventude](anexo/artigo-0051.md)
+[Artigo 50.º — Acolhimento residencial](anexo/artigo-0050.md)
+
+[Artigo 51.º — Modalidades da integração](anexo/artigo-0051.md)
 
 #### Secção IV — Das instituições de acolhimento
 
 [Artigo 52.º — Natureza das instituições de acolhimento](anexo/artigo-0052.md)
 
-[Artigo 53.º — Funcionamento das instituições de acolhimento](anexo/artigo-0053.md)
+[Artigo 53.º — Funcionamento das casas de acolhimento](anexo/artigo-0053.md)
 
-[Artigo 54.º — Equipa técnica](anexo/artigo-0054.md)
+[Artigo 54.º — Recursos humanos](anexo/artigo-0054.md)
 
 #### Secção V — Acordo de promoção e protecção e execução das medidas
 
@@ -176,7 +184,7 @@
 
 [Artigo 62.º — Revisão das medidas](anexo/artigo-0062.md)
 
-[Artigo 62.º-A — Medida de confiança a pessoa seleccionada para a adopção ou a instituição com vista a futura adopção](anexo/artigo-0062-a.md)
+[Artigo 62.º-A — Medida de confiança a pessoa selecionada para a adoção, a família de acolhimento ou a instituição com vista a adoção](anexo/artigo-0062-a.md)
 
 [Artigo 63.º — Cessação das medidas](anexo/artigo-0063.md)
 
@@ -224,11 +232,13 @@
 
 [Artigo 82.º — Jovem arguido em processo penal](anexo/artigo-0082.md)
 
+[Artigo 82.º-A — Gestor de processo](anexo/artigo-0082-a.md)
+
 [Artigo 83.º — Aproveitamento dos actos anteriores](anexo/artigo-0083.md)
 
 [Artigo 84.º — Audição da criança e do jovem](anexo/artigo-0084.md)
 
-[Artigo 85.º — Audição dos titulares do poder paternal](anexo/artigo-0085.md)
+[Artigo 85.º — Audição dos titulares das responsabilidades parentais](anexo/artigo-0085.md)
 
 [Artigo 86.º — Informação e assistência](anexo/artigo-0086.md)
 
@@ -252,7 +262,7 @@
 
 [Artigo 94.º — Informação e audição dos interessados](anexo/artigo-0094.md)
 
-[Artigo 95.º — Falta do consentimento](anexo/artigo-0095.md)
+[Artigo 95.º — Falta de consentimento](anexo/artigo-0095.md)
 
 [Artigo 96.º — Diligências nas situações de guarda ocasional](anexo/artigo-0096.md)
 
@@ -290,6 +300,8 @@
 
 [Artigo 112.º — Decisão negociada](anexo/artigo-0112.md)
 
+[Artigo 112.º-A — Acordo tutelar cível](anexo/artigo-0112-a.md)
+
 [Artigo 113.º — Acordo de promoção e protecção](anexo/artigo-0113.md)
 
 [Artigo 114.º — Debate judicial](anexo/artigo-0114.md)
@@ -309,6 +321,8 @@
 [Artigo 121.º — Decisão](anexo/artigo-0121.md)
 
 [Artigo 122.º — Leitura da decisão](anexo/artigo-0122.md)
+
+[Artigo 122.º-A — Notificação da decisão](anexo/artigo-0122-a.md)
 
 [Artigo 123.º — Recursos](anexo/artigo-0123.md)
 

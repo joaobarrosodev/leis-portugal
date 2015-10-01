@@ -4,8 +4,10 @@
 
 2 - Os exames médicos referidos no número anterior são realizados por pessoal médico devidamente qualificado, sendo garantido à criança ou ao jovem o necessário apoio psicológico.
 
-3 - Aos exames médicos é correspondentemente aplicável o disposto nos artigos 9.º e 10.º
+3 - Aos exames médicos é correspondentemente aplicável o disposto nos artigos 9.º e 10.º, salvo nas situações de emergência previstas no artigo 91.º
 
 4 - Os exames têm carácter de urgência e, salvo quando outro prazo for exigido pela sua natureza, os respectivos relatórios são apresentados no prazo máximo de 30 dias.
 
 5 - A comissão de protecção ou o tribunal podem, quando necessário para assegurar a protecção da criança ou do jovem, requerer ao tribunal certidão dos relatórios dos exames efectuados em processos relativos a crimes de que tenham sido vítimas, que possam ser utilizados como meios de prova.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01
