@@ -30,17 +30,19 @@ i) O incumprimento do previsto no artigo 24.º;
 
 j) O incumprimento do disposto no artigo 26.º;
 
-l) A inobservância das determinações e instruções da ASST e ou do IPS, I. P.;
+l) A inobservância das determinações e instruções da DGS e ou do IPST, I. P.;
 
-m) A resistência no fornecimento de informações solicitadas pela ASST e ou IPS, I. P., bem como todo e qualquer comportamento que se traduza na falta de colaboração com estas entidades;
+m) A resistência no fornecimento de informações solicitadas pela DGS, IPST, I. P., e ou IGAS, bem como todo e qualquer comportamento que se traduza na falta de colaboração com estas entidades;
 
 n) As infracções que tenham servido para facilitar ou encobrir infracções leves;
 
 o) A reincidência na prática de infracções leves nos últimos seis meses.
 
+p) O não envio do relatório de atividades do ano anterior, de acordo com o disposto no n.º 1 do artigo 28.º
+
 4 - Constituem contra-ordenações muito graves:
 
-a) O exercício de actividades não autorizadas pela ASST em desrespeito continuado pelo previsto no artigo 5.º;
+a) O exercício de atividades não autorizadas pela DGS em desrespeito continuado pelo previsto no artigo 5.º;
 
 b) O incumprimento do disposto no artigo 11.º;
 
@@ -68,10 +70,12 @@ n) As infracções que afectem a qualidade e segurança do sangue e dos componen
 
 o) As infracções que tenham servido para facilitar ou encobrir infracções graves ou muito graves;
 
-p) O incumprimento reiterado das determinações e instruções da ASST e ou do IPS, I. P.;
+p) O incumprimento reiterado das determinações e instruções da DGS e ou do IPST, I. P.;
 
-q) A recusa no fornecimento de informações solicitadas pela ASST e ou IPS, I. P., bem como todo e qualquer comportamento que se traduza em recusa de colaboração com estas entidades;
+q) A recusa no fornecimento de informações solicitadas pela DGS, IPST, I. P., e ou IGAS, bem como todo e qualquer comportamento que se traduza em recusa de colaboração com estas entidades;
 
 r) A reincidência na prática de infracções graves nos últimos cinco anos.
 
 5 - Nas contra-ordenações previstas nos números anteriores são puníveis a negligência e a tentativa, sendo os montantes das coimas referidos no número seguinte reduzidos a metade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 185/2015 - Diário da República n.º 171/2015, Série I de 2015-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2015-70171999), em vigor a partir de 2015-10-01

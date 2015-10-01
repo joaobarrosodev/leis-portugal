@@ -6,10 +6,12 @@
 
 3 - Os serviços de sangue devem poder identificar, de modo inequívoco, os serviços a quem forneceram as unidades de sangue e componentes.
 
-4 - Os serviços de medicina transfusional e instalações onde se efectuam transfusões devem possuir um sistema de registo que identifique cada unidade de sangue ou componente sanguíneo recebido, incluindo as unidades processadas localmente, e qual o seu destino final, quer tenha sido transfundido, devolvido ou destruído.
+4 - Os serviços de medicina transfusional e os pontos transfusionais referidos no n.º 4 do artigo 10.º devem possuir um sistema de registo que identifique cada unidade de sangue ou componente sanguíneo recebido, incluindo as unidades processadas localmente, e qual o seu destino final, quer tenha sido transfundido, devolvido ou destruído.
 
 5 - Os serviços devem dispor de um procedimento que permita verificar se cada unidade disponibilizada foi transfundida ao receptor previsto.
 
 6 - O sistema de rotulagem do sangue e dos componentes sanguíneos colhidos, analisados, processados, armazenados, libertados ou distribuídos deve estar em conformidade com o sistema de informação e satisfazer os requisitos de rotulagem constantes do anexo viii ao presente decreto-lei, que dele faz parte integrante.
 
 7 - Os dados necessários para assegurar a rastreabilidade integral, previstos no anexo ix ao presente decreto-lei, que dele faz parte integrante, são conservados pelo prazo mínimo de 30 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 185/2015 - Diário da República n.º 171/2015, Série I de 2015-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2015-70171999), em vigor a partir de 2015-10-01

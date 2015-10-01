@@ -26,7 +26,7 @@
 
 [Artigo 9.º — Pessoal dos serviços de sangue](artigo-0009.md)
 
-[Artigo 10.º — Serviços de medicina transfusional](artigo-0010.md)
+[Artigo 10.º — Serviços de medicina transfusional e pontos transfusionais](artigo-0010.md)
 
 ### Capítulo IV — Qualidade e segurança do sangue e dos componentes sanguíneos
 
