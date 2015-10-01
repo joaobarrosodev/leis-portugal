@@ -119,3 +119,5 @@
 [Artigo 47.º — Disposições transitórias](artigo-0047.md)
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
+
+[Assinatura](assinatura.md)
