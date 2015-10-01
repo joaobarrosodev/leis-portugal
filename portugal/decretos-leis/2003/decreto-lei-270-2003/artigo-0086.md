@@ -16,6 +16,4 @@ d) A complexidade do sistema de metropolitano ou metropolitano ligeiro de superf
 
 4 - Na avaliação do critério constante da alínea d) do número anterior, deve ser considerado o grau de abertura ou fecho da rede e a eventual separação da entidade operadora do transporte da entidade gestora da infra-estrutura.
 
-> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537)
-
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
