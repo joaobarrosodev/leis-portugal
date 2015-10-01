@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo A — ESTATUTOS DA COMISSÃO DE RECRUTAMENTO E SELECÇÃO PARA A ADMINISTRAÇÃO PÚBLICA](anexo-a/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -48,6 +50,8 @@
 
 [Artigo 11.º — Competências](anexo-a/artigo-0011.md)
 
+[Artigo 11.º-A — Competências do presidente](anexo-a/artigo-0011-a.md)
+
 [Artigo 12.º — Regulamentos](anexo-a/artigo-0012.md)
 
 ### Capítulo IV — Organização e funcionamento
@@ -60,7 +64,7 @@
 
 [Artigo 16.º — Dever de colaboração](anexo-a/artigo-0016.md)
 
-[Artigo 17.º — Publicidade](anexo-a/artigo-0017.md)
+[Artigo 17.º — Informação e publicidade](anexo-a/artigo-0017.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
