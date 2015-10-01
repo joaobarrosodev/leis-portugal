@@ -6,7 +6,7 @@
 
 a) Termo de responsabilidade, conforme modelo constante do anexo ao presente decreto-lei, do qual faz parte integrante;
 
-b) Certificado do registo criminal, constituindo indício de falta de idoneidade o facto de o detentor ter sido condenado, por sentença transitada em julgado, por qualquer dos crimes previstos no presente decreto-lei, por crime de homicídio por negligência, por crime doloso contra a vida, a integridade física, a liberdade pessoal, a liberdade e autodeterminação sexual, a saúde pública ou a paz pública, tráfico de estupefacientes e substâncias psicotrópicas, tráfico de pessoas, tráfico de armas, ou por outro crime doloso cometido com uso de violência;
+b) Certificado do registo criminal, constituindo indício de falta de idoneidade o facto de o detentor ter sido condenado, por sentença transitada em julgado, por qualquer dos crimes previstos no presente decreto-lei, por crime de homicídio por negligência, por crime doloso contra a vida, a integridade física, a liberdade pessoal, a liberdade e autodeterminação sexual, a saúde pública ou a paz pública, tráfico de estupefacientes e substâncias psicotrópicas, tráfico de pessoas, tráfico de armas, crimes contra animais de companhia, ou por outro crime doloso cometido com uso de violência;
 
 c) Documento que certifique a formalização de um seguro de responsabilidade civil, nos termos do disposto no artigo 10.º;
 
@@ -35,5 +35,7 @@ b) Quando a permanência em território nacional seja de duração igual ou supe
 i) Apresentar-se ao veterinário municipal da área em que se encontra, o qual procede ao registo do animal ou animais no Sistema de Identificação de Caninos e Felinos (SICAFE), aprovado pelo Decreto-Lei n.º 313/2003, de 17 de dezembro, alterado pela Lei n.º 49/2007, de 31 de agosto;
 
 ii) Sem prejuízo do disposto no n.º 3 do artigo 19.º, proceder à esterilização do animal ou animais, no prazo de 15 dias, remetendo o comprovativo daquela intervenção à direcção de serviços veterinários da respectiva área, no prazo máximo de 15 dias após a realização da mesma, a qual dá conhecimento ao médico veterinário do ponto de entrada.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 110/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/110-2015-70114079), em vigor a partir de 2015-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2013 - Diário da República n.º 127/2013, Série I de 2013-07-04](https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605), em vigor a partir de 2013-08-03
