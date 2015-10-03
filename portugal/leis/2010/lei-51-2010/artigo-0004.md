@@ -31,3 +31,5 @@ n) A colaboração na definição e implementação de uma política nacional de
 o) A promoção do desenvolvimento das ciências da nutrição e ou da dietética e do seu ensino;
 
 p) Quaisquer outras tarefas que lhe sejam cometidas por lei.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 126/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/126-2015-70179155), em vigor a partir de 2015-10-03

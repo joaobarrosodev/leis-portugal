@@ -10,9 +10,11 @@
 
 [Artigo 4.º — Atribuições](artigo-0004.md)
 
-[Artigo 5.º — Tutela administrativa da Ordem dos Nutricionistas](artigo-0005.md)
+[Artigo 5.º — Tutela administrativa](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo
 
