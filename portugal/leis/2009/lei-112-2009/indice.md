@@ -14,6 +14,8 @@
 
 [Artigo 4.º — Plano Nacional Contra a Violência Doméstica](artigo-0004.md)
 
+[Artigo 4.º-A — Análise retrospetiva de situações de homicídio em violência doméstica](artigo-0004-a.md)
+
 ### Capítulo III — Princípios
 
 [Artigo 5.º — Princípio da igualdade](artigo-0005.md)
@@ -68,9 +70,13 @@
 
 [Artigo 27.º — Gabinetes de atendimento e informação à vítima nos órgãos de polícia criminal](artigo-0027.md)
 
+[Artigo 27.º-A — Intervenção dos órgãos de polícia criminal](artigo-0027-a.md)
+
 [Artigo 28.º — Celeridade processual](artigo-0028.md)
 
 [Artigo 29.º — Denúncia do crime](artigo-0029.md)
+
+[Artigo 29.º-A — Medidas de proteção à vítima](artigo-0029-a.md)
 
 [Artigo 30.º — Detenção](artigo-0030.md)
 
@@ -82,11 +88,19 @@
 
 [Artigo 34.º — Tomada de declarações](artigo-0034.md)
 
+[Artigo 34.º-A — Avaliação de risco da vítima na fase de julgamento](artigo-0034-a.md)
+
+[Artigo 34.º-B — Suspensão da execução da pena de prisão](artigo-0034-b.md)
+
 [Artigo 35.º — Meios técnicos de controlo à distância](artigo-0035.md)
 
 [Artigo 36.º — Consentimento](artigo-0036.md)
 
 [Artigo 37.º — Comunicação obrigatória e tratamento de dados](artigo-0037.md)
+
+[Artigo 37.º-A — Base de Dados de Violência Doméstica](artigo-0037-a.md)
+
+[Artigo 37.º-B — Comunicação obrigatória de decisões judiciais](artigo-0037-b.md)
 
 [Artigo 38.º — Medidas de apoio à reinserção do agente](artigo-0038.md)
 
@@ -110,7 +124,7 @@
 
 [Artigo 47.º — Abono de família](artigo-0047.md)
 
-[Artigo 48.º — Formação profissional](artigo-0048.md)
+[Artigo 48.º — Acesso ao emprego e a formação profissional](artigo-0048.md)
 
 [Artigo 49.º — Tratamento clínico](artigo-0049.md)
 
@@ -120,9 +134,13 @@
 
 [Artigo 52.º — Falsas declarações](artigo-0052.md)
 
-### Capítulo V — Rede institucional
+### Capítulo V — Rede nacional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158)
 
 [Artigo 53.º — Rede nacional de apoio às vítimas de violência doméstica](artigo-0053.md)
+
+[Artigo 53.º-A — Articulação no âmbito da rede e com outros intervenientes](artigo-0053-a.md)
 
 [Artigo 54.º — Gratuitidade](artigo-0054.md)
 
@@ -134,13 +152,17 @@
 
 [Artigo 58.º — Comissão para a Cidadania e a Igualdade de Género](artigo-0058.md)
 
-[Artigo 59.º — Rede de casas de apoio a vítimas de violência doméstica](artigo-0059.md)
+[Artigo 58.º-A — Competências do Instituto da Segurança Social, I. P.](artigo-0058-a.md)
+
+[Artigo 59.º — Cobertura territorial da rede nacional](artigo-0059.md)
 
 [Artigo 60.º — Casas de abrigo](artigo-0060.md)
 
-[Artigo 61.º — Centros de atendimento](artigo-0061.md)
+[Artigo 61.º — Estruturas de atendimento](artigo-0061.md)
 
-[Artigo 62.º — Centros de atendimento especializado](artigo-0062.md)
+[Artigo 61.º-A — Respostas de acolhimento de emergência](artigo-0061-a.md)
+
+[Artigo 62.º — Respostas específicas de organismos da Administração Pública](artigo-0062.md)
 
 [Artigo 63.º — Objectivos das casas de abrigo](artigo-0063.md)
 

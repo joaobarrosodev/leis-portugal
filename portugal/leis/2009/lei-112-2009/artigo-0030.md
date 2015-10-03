@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Detenção
 
-1 - Em caso de flagrante delito por crime de violência doméstica, a detenção efectuada mantém-se até o detido ser apresentado a audiência de julgamento sob a forma sumária ou a primeiro interrogatório judicial para eventual aplicação de medida de coacção ou de garantia patrimonial, sem prejuízo do disposto no n.º 3 do artigo 143.º, no n.º 1 do artigo 261.º, no n.º 3 do artigo 382.º e no n.º 2 do artigo 385.º do Código de Processo Penal.
+1 - Em caso de flagrante delito por crime de violência doméstica, a detenção efetuada mantém-se até o detido ser apresentado a audiência de julgamento sob a forma sumária ou a primeiro interrogatório judicial para eventual aplicação de medida de coação ou de garantia patrimonial, sem prejuízo do disposto no n.º 3 do artigo 143.º, no n.º 1 do artigo 261.º, no n.º 4 do artigo 382.º e no n.º 3 do artigo 385.º do Código de Processo Penal.
 
 2 - Para além do previsto no n.º 1 do artigo 257.º do Código de Processo Penal, a detenção fora de flagrante delito pelo crime previsto no número anterior pode ser efectuada por mandado do juiz ou do Ministério Público, se houver perigo de continuação da actividade criminosa ou se tal se mostrar imprescindível à protecção da vítima.
 
@@ -8,4 +8,6 @@
 
 a) Se encontre verificado qualquer dos requisitos previstos no número anterior; e
 
-b) Não for possível, dada a situação de urgência e de perigo na demora, esperar pela intervenção da autoridade judiciária.
+b) Não for possível, dada a situação de urgência e de perigo na demora, aguardar pela intervenção da autoridade judiciária.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158), em vigor a partir de 2015-10-03

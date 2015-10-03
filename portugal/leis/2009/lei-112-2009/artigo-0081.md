@@ -2,4 +2,6 @@
 
 1 - Até à sua revisão, mantém-se em vigor, com as necessárias adaptações, o Decreto Regulamentar n.º 1/2006, de 25 de Janeiro.
 
-2 - As condições de utilização inicial dos meios técnicos de teleassistência e de controlo à distância previstos na presente lei ocorrem durante um período experimental de três anos e podem ser limitadas às comarcas onde existam os meios técnicos necessários.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158), em vigor a partir de 2015-10-03

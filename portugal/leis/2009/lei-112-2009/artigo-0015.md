@@ -32,8 +32,10 @@ b) Os elementos pertinentes que lhe permitam, após a acusação ou a decisão i
 
 c) A sentença do tribunal.
 
-3 - Devem ser promovidos os mecanismos adequados para fornecer à vítima a informação sobre a libertação de agente detido ou condenado pela prática do crime de violência doméstica, no âmbito do processo penal.
+3 - Devem ser promovidos os mecanismos adequados para fornecer à vítima a informação sobre a libertação de agente detido, preso preventivamente ou condenado pela prática do crime de violência doméstica, no âmbito do processo penal.
 
 4 - A vítima deve ainda ser informada, sempre que tal não perturbe o normal desenvolvimento do processo penal, sobre o nome do agente responsável pela investigação, bem como da possibilidade de entrar em contacto com o mesmo para obter informações sobre o estado do processo penal.
 
 5 - Deve ser assegurado à vítima o direito de optar por não receber as informações referidas nos números anteriores, salvo quando a comunicação das mesmas for obrigatória nos termos do processo penal aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158), em vigor a partir de 2015-10-03
