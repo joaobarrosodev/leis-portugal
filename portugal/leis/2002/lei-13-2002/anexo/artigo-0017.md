@@ -6,6 +6,8 @@
 
 3 - O pleno da secção só pode funcionar com a presença de, pelo menos, dois terços dos juízes.
 
-4 - O julgamento em plenário efectua-se nos termos da secção IV deste capítulo.
+4 - Salvo no caso de recurso para a uniformização de jurisprudência ou quando tal seja necessário à observância do disposto no número anterior, não podem intervir no julgamento no Pleno os juízes que tenham votado a decisão recorrida.
 
 5 - As decisões são tomadas em conferência.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-10-03

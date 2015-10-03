@@ -6,7 +6,15 @@
 
 3 - O desdobramento ou agregação previstos nos números anteriores são determinados por portaria do Ministro da Justiça, sob proposta do Conselho Superior dos Tribunais Administrativos e Fiscais.
 
-4 - Mediante decreto-lei podem ser criados tribunais administrativos especializados, bem como secções especializadas nos tribunais superiores.
+4 - Os presidentes dos tribunais administrativos de círculo são nomeados pelo Conselho Superior dos Tribunais Administrativos e Fiscais, para um mandato de três anos, que pode ser renovado por uma só vez, mediante avaliação favorável, resultante de auditoria sobre os termos em que foram exercidos os poderes de gestão do movimento processual do tribunal, a realizar por entidade externa, designada para o efeito pelo Conselho Superior dos Tribunais Administrativos e Fiscais.
+
+5 - A nomeação a que se refere o número anterior, para o exercício de funções de presidente dos tribunais administrativos de círculo com mais de três juízes, pressupõe habilitação prévia com curso de formação próprio ministrado pelo Centro de Estudos Judiciários, com identificação das respetivas áreas de competência, nos termos a definir por portaria do membro do Governo responsável pela área da justiça, que aprova o respetivo regulamento.
+
+6 - No caso previsto no n.º 3, o tribunal administrativo e fiscal dispõe de um único presidente, designado pelo Conselho Superior dos Tribunais Administrativos e Fiscais.
+
+7 - Mediante decreto-lei, podem ser criadas secções especializadas ou tribunais especializados.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-10-03
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 166/2009 - Diário da República n.º 147/2009, Série I de 2009-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2009-493057), em vigor a partir de 2010-01-01
 

@@ -1,9 +1,11 @@
 ###### Artigo 40.º — Funcionamento
 
-1 - Os tribunais administrativos de círculo funcionam com juiz singular, a cada juiz competindo o julgamento, de facto e de direito, dos processos que lhe sejam distribuídos.
+1 - Exceto nos casos em que a lei processual administrativa preveja o julgamento em formação alargada, os tribunais administrativos de círculo funcionam apenas com juiz singular, a cada juiz competindo a decisão, de facto e de direito, dos processos que lhe sejam distribuídos.
 
-2 - Nas acções administrativas comuns que sigam o processo ordinário, o julgamento da matéria de facto é feito em tribunal colectivo, se tal for requerido por qualquer das partes e desde que nenhuma delas requeira a gravação da prova.
+2 - [Revogado].
 
-3 - Nas acções administrativas especiais de valor superior à alçada, o tribunal funciona em formação de três juízes, à qual compete o julgamento da matéria de facto e de direito.
+3 - [Revogado].
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-10-03
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01

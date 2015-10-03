@@ -140,6 +140,8 @@
 
 [Artigo 43.º — Presidente do tribunal](anexo/artigo-0043.md)
 
+[Artigo 43.º-A — Competência do presidente do tribunal](anexo/artigo-0043-a.md)
+
 [Artigo 44.º — Competência dos tribunais administrativos de círculo](anexo/artigo-0044.md)
 
 ### Capítulo VI — Tribunais tributários

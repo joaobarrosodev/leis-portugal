@@ -32,7 +32,9 @@ n) Gerir a bolsa de juízes;
 
 o) Estabelecer os critérios que devem presidir à distribuição nos tribunais administrativos, no respeito pelo princípio do juiz natural;
 
-p) Exercer os demais poderes conferidos no presente Estatuto e na lei.
+p) Nomear, de entre juízes jubilados que tenham exercido funções nos tribunais superiores da jurisdição administrativa e fiscal, o presidente do órgão deontológico no âmbito da arbitragem administrativa e tributária sob a organização do Centro de Arbitragem Administrativa;
+
+q) Exercer os demais poderes conferidos no presente Estatuto e na lei.
 
 3 - O Conselho pode delegar no presidente, ou em outros dos seus membros, a competência para:
 
@@ -41,5 +43,7 @@ a) Praticar actos de gestão corrente e aprovar inspecções;
 b) Nomear os juízes para uma das secções do Supremo Tribunal Administrativo e dos tribunais centrais administrativos;
 
 c) Ordenar inspecções extraordinárias, averiguações, inquéritos e sindicâncias.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-10-03
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01

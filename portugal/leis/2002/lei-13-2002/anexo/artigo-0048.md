@@ -1,35 +1,13 @@
 ###### Artigo 48.º — Presidente do tribunal
 
-1 - Os presidentes dos tribunais tributários são nomeados pelo Conselho Superior dos Tribunais Administrativos e Fiscais para um mandato de cinco anos.
+1 - É aplicável, quanto à nomeação e competências dos presidentes dos tribunais tributários, o disposto no presente Estatuto para os presidentes dos tribunais administrativos de círculo.
 
-2 - Os presidentes dos tribunais tributários com mais de três juízes são nomeados de entre juízes com a categoria de conselheiro ou de desembargador e não têm processos distribuídos.
+2 - [Revogado].
 
-3 - É da competência do presidente do tribunal tributário:
+3 - [Revogado].
 
-a) Representar o tribunal e assegurar as suas relações com os demais órgãos de soberania e quaisquer autoridades;
+4 - [Revogado].
 
-b) Dirigir o tribunal, emitindo as ordens de serviço que tenha por necessárias;
-
-c) Assegurar o andamento dos processos no respeito pelos prazos estabelecidos, podendo determinar a substituição provisória do relator, por redistribuição, em caso de impedimento prolongado;
-
-d) Planear e organizar os recursos humanos do tribunal, assegurando uma equitativa distribuição de processos pelos juízes e o acompanhamento do seu trabalho;
-
-e) Solicitar o suprimento de necessidades de resposta adicional através do recurso à bolsa de juízes;
-
-f) Planear e organizar o quadro de juízes do tribunal, assegurando uma equitativa distribuição de processos pelos juízes, o acompanhamento do seu trabalho e a realização de reuniões periódicas, apresentando ao Conselho Superior dos Tribunais Administrativos e Fiscais relatórios sobre as mesmas;
-
-g) Providenciar pela redistribuição equitativa dos processos no caso de alteração do número de juízes;
-
-h) Fixar os turnos de juízes;
-
-i) Exercer a acção disciplinar sobre os funcionários de justiça em serviço no tribunal, relativamente a penas de gravidade inferior à de multa;
-
-j) Dar posse ao secretário judicial;
-
-l) Elaborar um relatório anual sobre o estado dos serviços;
-
-m) Exercer as demais funções que lhe sejam atribuídas por lei.
-
-4 - Sem prejuízo do disposto no n.º 2, o Conselho Superior dos Tribunais Administrativos e Fiscais estabelece em que condições há distribuição de processos aos presidentes dos tribunais tributários e, quando as circunstâncias o justifiquem, determina a redução do número dos processos que, nesse caso, lhes devem ser distribuídos.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-10-03
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01
