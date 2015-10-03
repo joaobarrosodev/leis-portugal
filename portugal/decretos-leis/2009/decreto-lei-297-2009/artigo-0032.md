@@ -8,4 +8,6 @@ b) Os da reserva e os da reforma, por ordem decrescente dos postos e, dentro des
 
 2 - As listas de antiguidade das categorias profissionais são divididas em duas partes, nos termos previstos presente decreto-lei, uma relativa aos militares das Forças Armadas em serviço na Guarda e outra aos militares da Guarda.
 
-3 - A lista de antiguidade no posto de cabo, na parte respeitante aos militares da Guarda, é constituída por duas partes, uma relativa aos promovidos por habilitação com curso adequado e outra relativa aos promovidos por antiguidade, sem prejuízo do disposto no artigo 282.º
+3 - A lista de antiguidade no posto de cabo, na parte respeitante aos militares da Guarda, é constituída por duas partes, uma relativa aos promovidos por habilitação com curso adequado e outra relativa aos promovidos por antiguidade, sem prejuízo do disposto no artigo 279.º
+
+> Retificado pelo/a [Declaração de Rectificação n.º 92/2009 - Diário da República n.º 231/2009, Série I de 2009-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/92-2009-482611), produz efeitos a partir de 2010-01-01

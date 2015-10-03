@@ -685,3 +685,5 @@
 [Artigo 303.º — Norma revogatória](artigo-0303.md)
 
 [Artigo 304.º — Entrada em vigor](artigo-0304.md)
+
+[Assinatura](assinatura.md)
