@@ -26,7 +26,13 @@ x) Contribuições em espécie, em condições a definir em orientação técnic
 
 b) Custos indiretos.
 
-2 - No caso dos projetos de desenvolvimento e implementação de infraestruturas de investigação, são elegíveis a construção ou adaptação de infraestruturas físicas, equipamento, nomeadamente sistemas computacionais e de programação e redes de comunicação que promovam o acesso aberto digital, e outros recursos científicos tais como arquivos e bases de dados científicos.
+2 - No caso dos projetos de desenvolvimento e implementação de infraestruturas de investigação, são elegíveis as seguintes despesas:
+
+a) A construção ou adaptação de infraestruturas físicas;
+
+b) A aquisição de instrumentos e equipamento científico e técnico, nomeadamente sistemas computacionais e de programação e redes de comunicação que promovam o acesso aberto digital, e outros recursos científicos tais como arquivos e bases de dados científicos;
+
+c) As despesas com recursos humanos, considerados indispensáveis para a implementação e para o desenvolvimento da infraestrutura, em condições a definir nos Avisos para Apresentação de Candidaturas.
 
 3 - No âmbito de projetos inseridos na tipologia internacionalização de I&DI apenas são elegíveis as seguintes despesas:
 
@@ -55,3 +61,5 @@ b) Metodologia de cálculo simplificado assente na aplicação de uma taxa horá
 c) Metodologia de custo padrão no caso de despesas com bolseiros de investigação, tendo por base os valores de referência previstos no anexo I do regulamento de bolsas de investigação da Fundação para a Ciência e Tecnologia para as diferentes categorias de bolseiros.
 
 9 - Às despesas no âmbito dos projetos realizados ao abrigo do presente sistema de apoio é aplicável o disposto no n.º 4 do artigo 15.º do Decreto-Lei n.º 159/2014, de 27 de outubro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 328-A/2015 - Diário da República n.º 193/2015, 4º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/328-a-2015-70423751), em vigor a partir de 2015-10-03, produz efeitos a partir de 2015-03-04
