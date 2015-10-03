@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/c3db8d1c-c1c7-42c8-852d-a129bcbf95e1.0015.02/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/d93152d4-123d-4a75-9b81-0f5b7bafd529.0015.02/DOC_1#E0022) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/c3db8d1c-c1c7-42c8-852d-a129bcbf95e1.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/d93152d4-123d-4a75-9b81-0f5b7bafd529.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -536,7 +536,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.114 | 4-Metilpent-2-enal | 5362-56-1 | 1208 | 10364 |  |  | 2 | AESA |
 | 05.115 | 2-Fenilpent-4-enal | 24401-36-3 | 1476 | 10377 |  |  |  | AESA |
 | 05.116 | 3,5,5-Trimetil-hexanal | 5435-64-3 | 269 | 10384 |  |  |  | CMPAA |
-| 05.117 | p-Menta-1,8-dien-7-al | 2111-75-3 | 973 | 11788 |  |  | 2 | AESA |
+| [▼M8](http://publications.europa.eu/resource/celex/32015R1760) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.118 | 4-Metoxicinamaldeído | 1963-36-6 | 687 | 11919 |  |  |  | AESA |
 | 05.119 | (1R)2,2,3-Trimetilciclopent-3-en-1-il-acetaldeído | 4501-58-0 | 967 | 10325 |  |  |  | AESA |
 | 05.120 | Dodeca-2,6-dienal | 21662-13-5 | 1197 |  |  |  | 2 | AESA |
