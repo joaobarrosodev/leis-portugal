@@ -96,7 +96,7 @@
 
 [Artigo 28.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0028.md)
 
-[Artigo 29.º — Caixas económicas e caixas de crédito agrícola mútuo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029.md)
+[Artigo 29.º — Caixas económicas anexas e caixas de crédito agrícola mútuo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029.md)
 
 [Artigo 29.º-A — Intervenção da Comissão do Mercado de Valores Mobiliários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-a.md)
 
