@@ -53,3 +53,7 @@ c) 10 dias úteis, de 1 de janeiro de 2021 a 31 de dezembro de 2023.
 20 - O Fundo de Garantia do Crédito Agrícola Mútuo realiza um teste de esforço aos seus mecanismos, nos termos do disposto no n.º 14 do artigo 14.º do Decreto-Lei n.º 345/98, de 9 de novembro, com a redação dada pela presente lei, até 3 de julho de 2017.
 
 21 - As alterações e os aditamentos introduzidos pela presente lei à Lei n.º 63-A/2008, de 24 de novembro, não são aplicáveis às operações de capitalização em curso à data da sua entrada em vigor.
+
+22 - O disposto nos n.os 1 e 3 a 7 do artigo 145.º-AU do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, tem natureza clarificadora e interpretativa dos regimes legais em vigor.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 66/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/66-2015-69727377), em vigor a partir de 2015-10-04

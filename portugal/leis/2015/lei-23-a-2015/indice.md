@@ -32,6 +32,8 @@
 
 [Artigo 15.º — Republicação](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Republicação do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro](anexo-i/anexo.md)
 
 ## Título I — Disposições gerais
