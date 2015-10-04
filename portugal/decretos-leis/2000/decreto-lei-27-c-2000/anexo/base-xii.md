@@ -8,4 +8,6 @@
 
 4 - A declaração a que se refere o n.º 2 da base v não prejudica as demais limitações e obrigações impostas pela legislação relativa à proteção das pessoas singulares no que concerne ao tratamento de dados pessoais.
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 66/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/66-2015-69727377), em vigor a partir de 2015-10-04
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 225/2012 - Diário da República n.º 201/2012, Série I de 2012-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2012-192418), em vigor a partir de 2012-10-18

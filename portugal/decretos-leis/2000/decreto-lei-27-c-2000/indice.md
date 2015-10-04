@@ -38,6 +38,8 @@
 
 ## Anexo — BASES DE PROTOCOLO ANEXAS
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 66/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/66-2015-69727377), em vigor a partir de 2015-10-04
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 19/2011 - Diário da República n.º 98/2011, Série I de 2011-05-20](https://diariodarepublica.pt/dr/detalhe/lei/19-2011-287779), em vigor a partir de 2011-05-21
 
 [Base I — Objeto](anexo/base-i.md)

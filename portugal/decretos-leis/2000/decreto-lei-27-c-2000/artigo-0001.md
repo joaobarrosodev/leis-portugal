@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Âmbito
 
-1 - É instituído o sistema de acesso, pelas pessoas singulares, aos serviços mínimos bancários, nos termos e condições deste diploma e dos constantes das bases dos protocolos a ele anexas, do qual são parte integrante, a celebrar com as instituições de crédito que pretendam aderir a este sistema.
+1 - É instituído o sistema de acesso, pelas pessoas singulares, aos serviços mínimos bancários, nos termos e condições deste diploma.
 
 2 - Para efeitos do presente diploma, entende-se por:
 
@@ -35,6 +35,8 @@ i) 'Ultrapassagem de crédito' descoberto aceite tacitamente pela instituição 
 j) 'Suporte duradouro' qualquer instrumento que permita ao interessado ou ao titular de conta de serviços mínimos bancários armazenar informações que lhe sejam pessoalmente dirigidas, de modo que esta, no futuro, possa aceder facilmente à informação armazenada durante um período de tempo adequado aos fins a que esta se destina e, bem assim, reproduzir essa informação de forma integral e inalterada.
 
 3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 66/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/66-2015-69727377), em vigor a partir de 2015-10-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 225/2012 - Diário da República n.º 201/2012, Série I de 2012-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2012-192418), em vigor a partir de 2012-10-18
 
