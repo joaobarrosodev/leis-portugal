@@ -192,7 +192,13 @@
 
 [Artigo 67.º — (Substituição de defensor)](codigo-de-processo-penal/artigo-0067.md)
 
-## Título IV — Do assistente
+## Título IV — Vítima
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 130/2015 - Diário da República n.º 173/2015, Série I de 2015-09-04](https://diariodarepublica.pt/dr/detalhe/lei/130-2015-70186239), em vigor a partir de 2015-10-04
+
+[Artigo 67.º-A — Vítima](codigo-de-processo-penal/artigo-0067-a.md)
+
+## Título V — Do assistente
 
 [Artigo 68.º — (Assistente)](codigo-de-processo-penal/artigo-0068.md)
 
@@ -200,7 +206,7 @@
 
 [Artigo 70.º — (Representação judiciária dos assistentes)](codigo-de-processo-penal/artigo-0070.md)
 
-## Título V — Das partes civis
+## Título VI — Das partes civis
 
 [Artigo 71.º — (Princípio de adesão)](codigo-de-processo-penal/artigo-0071.md)
 

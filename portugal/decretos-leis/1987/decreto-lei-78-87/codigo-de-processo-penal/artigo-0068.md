@@ -20,9 +20,13 @@ a) Até cinco dias antes do início do debate instrutório ou da audiência de j
 
 b) Nos casos do artigo 284.º e da alínea b) do n.º 1 do artigo 287.º, no prazo estabelecido para a prática dos respectivos actos.
 
+c) No prazo para interposição de recurso da sentença.
+
 4 - O juiz, depois de dar ao Ministério Público e ao arguido a possibilidade de se pronunciarem sobre o requerimento, decide por despacho, que é logo notificado àqueles.
 
 5 - Durante o inquérito, a constituição de assistente e os incidentes a ela respeitantes podem correr em separado, com junção dos elementos necessários à decisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 130/2015 - Diário da República n.º 173/2015, Série I de 2015-09-04](https://diariodarepublica.pt/dr/detalhe/lei/130-2015-70186239), em vigor a partir de 2015-10-04
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-10-29
 

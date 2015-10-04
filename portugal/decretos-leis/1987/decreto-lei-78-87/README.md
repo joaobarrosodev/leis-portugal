@@ -34,3 +34,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-09-05 | Lei Orgânica n.º 2/2014 |
 | 2015-05-14 | Lei n.º 27/2015 |
 | 2015-06-24 | Lei n.º 58/2015 |
+| 2015-10-04 | Lei n.º 130/2015 |
