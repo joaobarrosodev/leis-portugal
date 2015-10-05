@@ -12,7 +12,7 @@
 | Biodiesel de girassol | 18 | 18 |
 | Biodiesel de soja | 19 | 19 |
 | Biodiesel de óleo de palma | 14 | 14 |
-| Biodiesel de óleo vegetal ou animal [(^1^)](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0037) residual | 0 | 0 |
+| Biodiesel de óleo vegetal ou animal [(^1^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0039) residual | 0 | 0 |
 | Óleo vegetal, tratado com hidrogénio, de colza | 30 | 30 |
 | Óleo vegetal, tratado com hidrogénio, de girassol | 18 | 18 |
 | Óleo vegetal, tratado com hidrogénio, de óleo de palma | 15 | 15 |

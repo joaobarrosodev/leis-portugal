@@ -14,7 +14,7 @@ c) Preveja que a soma de todos os lotes retirados da mistura seja descrita como 
 
 As informações referidas no primeiro parágrafo incluem, nomeadamente, informações sobre o cumprimento dos critérios de sustentabilidade referidos nos n.^os^ 2 a 5 do artigo 7.º-B, informações adequadas e relevantes sobre as medidas tomadas para a protecção dos solos, da água e do ar, a reconstituição dos terrenos degradados, a prevenção do consumo excessivo de água em zonas em que a água é escassa, e informações adequadas e relevantes sobre as medidas tomadas para ter em conta as questões referidas no segundo parágrafo do n.º 7 do artigo 7.º-B.
 
-A Comissão estabelece, pelo procedimento consultivo a que se refere o n.º 3 do artigo 11.º, a lista das informações adequadas e relevantes referidas nos dois primeiros parágrafos do presente número e que os Estados-Membros devem solicitar aos operadores económicos. A Comissão assegura, nomeadamente, que o fornecimento de tais informações não represente uma carga administrativa excessiva para os operadores em geral ou para os pequenos agricultores e organizações de produtores e cooperativas de pequenas dimensões, em particular.
+A Comissão adota atos de execução pelo procedimento de exame referido no artigo 11.º, n.º 3, a fim de estabelecer a lista das informações adequadas e relevantes referidas nos dois primeiros parágrafos do presente número. A Comissão assegura, nomeadamente, que a prestação dessas informações não represente uma carga administrativa excessiva para os operadores em geral ou para os pequenos agricultores, organizações de produtores e cooperativas, em particular.
 
 As obrigações estabelecidas no presente número aplicam-se tanto aos biocombustíveis produzidos na Comunidade como aos importados.
 
@@ -30,11 +30,47 @@ A Comissão pode decidir que os terrenos incluídos em programas nacionais ou re
 
 5. A Comissão só aprova decisões ao abrigo do n.º 4 se o acordo ou regime em questão corresponder a padrões adequados de fiabilidade, transparência e auditoria independente. Os regimes para a medição das reduções de emissões de gases com efeito de estufa devem também obedecer aos requisitos metodológicos estabelecidos no anexo IV. As listas de zonas ricas em biodiversidade referidas no artigo 7.º-B, n.º 3, alínea b), subalínea ii) devem obedecer a normas adequadas em termos de objectividade e coerência com as normas internacionalmente reconhecidas e prever procedimentos de recurso adequados.
 
-6. As decisões a que se refere o n.º 4 são aprovadas pelo procedimento consultivo a que se refere o n.º 3 do artigo 11.º Essas decisões são válidas por um período máximo de cinco anos.
+Os regimes voluntários referidos no n.º 4 (a seguir designados «regimes voluntários») devem publicar periodicamente, pelo menos uma vez por ano, uma lista dos respetivos organismos de certificação utilizados para efeitos de auditoria independente, indicando para cada organismo de certificação a entidade ou autoridade pública nacional pela qual foi reconhecido e a entidade ou autoridade pública nacional responsável pela sua monitorização.
+
+A fim de evitar, em especial, a fraude, a Comissão pode, com base numa análise de risco ou nos relatórios referidos no segundo parágrafo do n.º 6 do presente artigo, especificar as normas da auditoria independente e exigir que as mesmas sejam aplicadas por todos os regimes voluntários. Tal deve ser efetuado através de atos de execução adotados pelo procedimento de exame referido no artigo 11.º, n.º 3. Esses atos devem fixar um prazo para a execução das normas pelos regimes voluntários. A Comissão pode revogar decisões que reconheçam regimes voluntários caso estes não apliquem as referidas normas no prazo previsto.
+
+6. As decisões a que se refere o n.º 4 do presente artigo são adotadas pelo procedimento de exame referido no artigo 11.º, n.º 3. Essas decisões são válidas por um prazo máximo de cinco anos.
+
+A Comissão impõe que cada regime voluntário, sobre o qual tenha sido tomada uma decisão nos termos do n.º 4, apresente até 6 de outubro de 2016 e, posteriormente, todos os anos até 30 de abril, um relatório à Comissão sobre cada um dos pontos indicados no terceiro parágrafo do presente número. Em geral, o relatório abrange o ano civil anterior. O primeiro relatório abrange pelo menos seis meses a partir de 9 de setembro de 2015. A exigência de apresentação de relatório aplica-se apenas aos regimes voluntários que tenham funcionado durante pelo menos 12 meses.
+
+Até 6 de abril de 2017, a Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho em que analisa os relatórios referidos no segundo parágrafo do presente número e passa em revista o funcionamento dos acordos referidos no n.º 4 ou dos regimes voluntários relativamente aos quais tenha sido adotada uma decisão nos termos do presente artigo, e identifica as melhores práticas. O relatório baseia-se nas informações mais fidedignas disponíveis, incluindo a consulta das partes interessadas, e na experiência prática obtida com a aplicação dos acordos ou regimes em causa. O relatório analisa os seguintes aspetos:
+
+em geral:
+
+a) A independência, as modalidades e a frequência das auditorias, tanto em relação ao declarado relativamente a esses tópicos na documentação sobre o regime em causa no momento que o regime foi aprovado pela Comissão, como em relação às melhores práticas do setor;
+
+b) A disponibilidade, a experiência e a transparência na aplicação de métodos para identificar e resolver a não conformidade, dando especial atenção à resolução de situações ou alegações de irregularidades graves por parte de membros do regime;
+
+c) A transparência, particularmente em relação à acessibilidade do regime, a disponibilidade de traduções nas línguas aplicáveis dos países e regiões de que as matérias-primas são originárias, a acessibilidade de uma lista de operadores certificados e certificados relevantes, e a acessibilidade dos relatórios de auditoria;
+
+d) O envolvimento das partes interessadas, em particular no que respeita à consulta das comunidades indígenas e locais previamente à tomada de decisões durante a elaboração e revisão do regime, bem como durante as auditorias, e a resposta dada aos respetivos contributos;
+
+e) A robustez global do regime, particularmente à luz das regras de acreditação, qualificação e independência dos auditores e entidades pertinentes do regime;
+
+f) As atualizações do regime em função do mercado, a quantidade de matérias-primas e de biocombustíveis certificados, por país de origem e tipo, o número de participantes;
+
+g) A facilidade e eficácia da aplicação de um sistema de rastreabilidade das provas de conformidade com os critérios de sustentabilidade que o regime dá aos seus membros, destinando-se esse sistema a prevenir atividades fraudulentas, visando em especial a deteção, o tratamento e o seguimento de casos em que haja suspeita de fraude ou outras irregularidades e, se adequado, de casos em que tenham sido detetadas fraudes ou irregularidades;
+
+e, nomeadamente:
+
+h) As opções para as entidades serem autorizadas a reconhecer e monitorizar os organismos de certificação;
+
+i) Os critérios de reconhecimento ou acreditação dos organismos de certificação;
+
+j) As regras sobre a forma como a monitorização dos organismos de certificação deve ser realizada;
+
+k) Os meios de favorecer ou melhorar a promoção das boas práticas.
+
+Os Estados-Membros podem notificar o seu regime nacional à Comissão. A Comissão dá prioridade à avaliação desse regime. A decisão sobre a forma como tal regime nacional notificado cumpre as condições previstas na presente diretiva é tomada nos termos do procedimento de exame referido no artigo 11.º, n.º 3, para facilitar o reconhecimento mútuo bilateral ou multilateral dos regimes, com vista a verificar o cumprimento dos critérios de sustentabilidade para os biocombustíveis. Se a decisão for positiva, os regimes estabelecidos nos termos do presente artigo não podem recusar o reconhecimento mútuo ao regime desse Estado-Membro no que respeita à verificação do cumprimento dos critérios de sustentabilidade definidos no artigo 7.º-B, n.^os^ 2 a 5.
 
 7. Caso um operador económico forneça provas ou dados obtidos nos termos de um acordo ou regime que tenha sido objecto de decisão ao abrigo do n.º 4, de acordo com o âmbito dessa decisão, os Estados-Membros não devem exigir que o fornecedor apresente provas adicionais do cumprimento dos critérios de sustentabilidade definidos nos n.^os^ 2 a 5 do artigo 7.º-B ou informações sobre as medidas referidas no segundo parágrafo do n.º 3 do presente artigo.
 
-8. A pedido de um Estado-Membro ou por iniciativa própria, a Comissão examina a aplicação do artigo 7.º-B em relação a uma fonte de biocombustível e, no prazo de seis meses a contar da recepção do pedido e pelo procedimento consultivo a que se refere o n.º 3 do artigo 11.º, decide se o Estado-Membro em questão pode ter em conta o biocombustível proveniente dessa fonte para os efeitos do artigo 7.º-A.
+8. A pedido de um Estado-Membro ou por sua própria iniciativa, a Comissão examina a aplicação do artigo 7.º-B em relação a uma fonte de biocombustível e, no prazo de seis meses a contar da receção do pedido, decide, pelo procedimento de exame referido no artigo 11.º, n.º 3, se o Estado-Membro em questão pode ter em conta o biocombustível proveniente dessa fonte para efeitos do artigo 7.º-A.
 
 9. Até 31 de Dezembro de 2012, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre:
 

@@ -2,12 +2,12 @@
 
 *Tipo*: **Gasolina**
 
-| Parâmetro [(^1^)](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0024) | Unidade | Limites [(^2^)](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0025) |  |
+| Parâmetro [(^1^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0024) | Unidade | Limites [(^2^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0025) |  |
 | --- | --- | --- | --- |
 | Mínimo | Máximo |  |  |
-| Índice de octano research (RON) |  | 95 [(^3^)](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0026) | — |
+| Índice de octano research (RON) |  | 95 [(^3^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0026) | — |
 | Índice de octano-motor (MON) |  | 85 | — |
-| Tensão de vapor, período de Verão [(^4^)](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0027) | kPa | — | 60,0 [(^5^)](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0028) |
+| Tensão de vapor, período de Verão [(^4^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0027) | kPa | — | 60,0 [(^5^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0028) |
 | Destilação: |  |  |  |
 | — percentagem evaporada a 100 °C | % v/v | 46,0 | — |
 | — percentagem evaporada a 150 °C | % v/v | 75,0 | — |
@@ -23,7 +23,7 @@
 | — álcool terbutílico | % v/v | — | 15,0 |
 | — álcool isobutílico | % v/v | — | 15,0 |
 | — éteres contendo 5 ou mais átomos de carbono por molécula | % v/v | — | 22,0 |
-| — Outros compostos oxigenados [(^6^)](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0029) | % v/v | — | 15,0 |
+| — Outros compostos oxigenados [(^6^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0029) | % v/v | — | 15,0 |
 | Teor de enxofre | mg/kg | — | 10,0 |
 | Teor de chumbo | g/l | — | 0,005 |
 | (^1^) [**►M6**](http://publications.europa.eu/resource/celex/32014L0077) **◄** (^2^)Os valores indicados na especificação são os «valores reais». Para fixar os seus valores-limite, aplicaram-se os termos da norma EN ISO 4259:2006 «Petroleum products — Determination and application of precision data in relation to methods of test» e, para fixar um valor mínimo, tomou-se em consideração uma diferença mínima de 2R acima de zero (R = reprodutibilidade). Os resultados das medições individuais são interpretados com base nos critérios constantes da norma EN ISO 4259:2006. (^3^)Os Estados-Membros podem decidir continuar a autorizar a colocação no mercado de gasolina sem chumbo «regular» com um número mínimo de octanas motor (MON) de 81 e um número mínimo de octanas teórico (RON) de 91. (^4^)O período de Verão começa, no máximo, a 1 de Maio e não termina antes de 30 de Setembro. Para os Estados-Membros com temperaturas estivais baixas, o período de Verão começa, no máximo, a 1 de Junho e não termina antes de 31 de Agosto. (^5^)No caso dos Estados-Membros com temperaturas estivais baixas e que beneficiam de uma derrogação ao abrigo dos n.^os^ 4 ou 5 do artigo 3.º, a pressão máxima de vapor é de 70kPa. No caso dos Estados-Membros que beneficiam de uma derrogação ao abrigo do n.º 4 do artigo 3.º relativa à gasolina com etanol, a pressão máxima de vapor é de 60kPa, à qual se acrescenta a derrogação à pressão do vapor especificada no anexo III. (^6^) [**►M6**](http://publications.europa.eu/resource/celex/32014L0077) **◄** |  |  |  |

@@ -4,7 +4,7 @@
 
 2. Enquanto se aguarda a definição do método de ensaio referido no n.º 1, a presença do aditivo metálico tricarbonilo metilciclopentadienilo de manganês (MMT) nos combustíveis é limitada a 6 mg de manganês por litro a partir de 1 de Janeiro de 2011. O limite será de 2 mg de manganês por litro a partir de 1 de Janeiro de 2014.
 
-3. O limite para o teor de MMT nos combustíveis fixado no n.º 2 deve ser revisto com base nos resultados da avaliação efectuada através do método de ensaio referido no n.º 1. Pode ser reduzido a zero se a avaliação do risco o justificar. Não pode ser aumentado, a menos que a avaliação do risco o justifique. Esta medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 11.º
+3. À luz da avaliação efetuada com a metodologia de ensaio referida no n.º 1, o Parlamento Europeu e o Conselho podem rever o limite do teor de MMT do combustível indicado no n.º 2 com base numa proposta legislativa da Comissão.
 
 4. Os Estados-Membros garantem a colocação de um rótulo que indique o teor dos aditivos metálicos presentes nos combustíveis em todos os locais em que sejam colocados à disposição dos consumidores combustíveis com aditivos metálicos.
 

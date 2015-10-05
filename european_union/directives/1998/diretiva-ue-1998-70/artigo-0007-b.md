@@ -4,13 +4,11 @@
 
 Todavia, os biocombustíveis produzidos a partir de resíduos e detritos não provenientes da agricultura, da aquacultura, das pescas ou da exploração florestal só têm de satisfazer os critérios de sustentabilidade estabelecidos no n.º 2 do presente artigo para serem considerados para efeitos do artigo 7.º-A.
 
-2. A redução de emissões de gases com efeito de estufa resultante da utilização de biocombustíveis considerados para efeitos do n.º 1 deve ser, pelo menos, de 35 %.
+2. A redução de emissões de gases com efeito de estufa resultante da utilização de biocombustíveis contabilizados para os fins referidos no n.º 1 é de, pelo menos, 60 % relativamente a biocombustíveis produzidos em instalações que entraram em funcionamento após 5 de outubro de 2015. Uma instalação encontra-se «em funcionamento» se a produção física de biocombustíveis tiver tido lugar.
 
-Com efeitos a partir de 1 de Janeiro de 2017, a redução de emissões de gases com efeito de estufa resultante da utilização de biocombustíveis a considerar para efeitos do n.º 1 deve ser, pelo menos, de 50 %. A partir de 1 de Janeiro de 2018, a redução deve ser, pelo menos, de 60 % para os biocombustíveis provenientes de instalações cuja produção tenha tido início em 1 de Janeiro de 2017 ou após essa data.
+Para efeitos do n.º 1, no caso de instalações em funcionamento em ou antes de 5 de outubro de 2015, os biocombustíveis devem dar origem a uma redução das emissões de gases com efeito de estufa de, pelo menos, 35 % até 31 de dezembro de 2017, e de, pelo menos, 50 % a partir de 1 de janeiro de 2018.
 
-A redução de emissões de gases com efeito de estufa resultantes da utilização de biocombustíveis são calculadas nos termos do n.º 1 do artigo 7.º-D.
-
-No caso dos biocombustíveis produzidos por instalações em funcionamento em 23 de Janeiro de 2008, o primeiro parágrafo aplica-se a partir de 1 de Abril de 2013.
+A redução das emissões de gases com efeito de estufa resultante da utilização de biocombustíveis é calculada de acordo com o estabelecido no artigo 7.º-D, n.º 1.
 
 3. Os biocombustíveis considerados para efeitos do n.º 1 não devem ser produzidos a partir de matérias-primas provenientes de terrenos ricos em biodiversidade, isto é, terrenos que em Janeiro de 2008 ou após essa data tivessem um dos seguintes estatutos, independentemente de o terem ou não actualmente:
 
@@ -28,8 +26,6 @@ i) terrenos de pastagem naturais, ou seja, que continuariam a ser terrenos de pa
 
 ii) terrenos de pastagem não naturais, ou seja, terrenos de pastagem que deixariam de ser terrenos de pastagem caso não tivesse havido intervenção humana, com grande variedade de espécies e não degradados, a menos que se comprove que a colheita de matérias-primas é necessária para a preservação do seu estatuto de terrenos de pastagem.
 
-A Comissão estabelece os critérios e os limites geográficos para determinar os terrenos de pastagem abrangidos pela alínea c) do primeiro parágrafo. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 11.º
-
 4. Os biocombustíveis considerados para efeitos do n.º 1 não devem ser produzidos a partir de matérias-primas provenientes de terrenos com elevado teor de carbono, isto é, terrenos que em Janeiro de 2008 tinham um dos seguintes estatutos mas já não o têm:
 
 a) Zonas húmidas, isto é, terrenos cobertos de água ou saturados de água permanentemente ou durante uma parte significativa do ano;
@@ -42,7 +38,7 @@ O disposto no presente número não se aplica se, no momento da obtenção da ma
 
 5. Os biocombustíveis considerados para efeitos do n.º 1 não podem ser produzidos a partir de matérias-primas provenientes de terrenos que, em Janeiro de 2008, tivessem o estatuto de zonas húmidas, a menos que se comprove que o cultivo e a colheita dessas matérias-primas não implica a drenagem de solos anteriormente não drenados.
 
-6. As matérias-primas agrícolas cultivadas na Comunidade e utilizadas para a produção de biocombustíveis considerados para efeitos do artigo 7.º-A devem ser obtidas de acordo com os requisitos e normas previstos nas disposições referidas na rubrica «Ambiente» da parte A e no ponto 9 do anexo II do Regulamento (CE) n.º 73/2009 do Conselho, de 19 de Janeiro de 2009, que estabelece regras comuns para os regimes de apoio directo aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores ([^21^](http://publications.europa.eu/resource/cellar/bb19e9aa-e527-42cf-a54a-1e8b9abee3e6.0014.02/DOC_2#E0021)), e de acordo com os requisitos mínimos de boas condições agrícolas e ambientais definidos no n.º 1 do artigo 6.º do mesmo regulamento.
+6. As matérias-primas agrícolas cultivadas na Comunidade e utilizadas para a produção de biocombustíveis considerados para efeitos do artigo 7.º-A devem ser obtidas de acordo com os requisitos e normas previstos nas disposições referidas na rubrica «Ambiente» da parte A e no ponto 9 do anexo II do Regulamento (CE) n.º 73/2009 do Conselho, de 19 de Janeiro de 2009, que estabelece regras comuns para os regimes de apoio directo aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores ([^20^](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0020)), e de acordo com os requisitos mínimos de boas condições agrícolas e ambientais definidos no n.º 1 do artigo 6.º do mesmo regulamento.
 
 7. A Comissão apresenta ao Parlamento Europeu e ao Conselho, de dois em dois anos, tanto em relação aos países terceiros como aos Estados-Membros que constituam uma fonte importante de matérias-primas para os biocombustíveis consumidos na Comunidade, um relatório sobre as medidas nacionais tomadas para garantir o cumprimento dos critérios de sustentabilidade referidos nos n.^os^ 2 a 5 e a protecção dos solos, da água e do ar. O primeiro relatório deve ser apresentado em 2012.
 
