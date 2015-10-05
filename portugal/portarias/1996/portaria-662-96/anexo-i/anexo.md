@@ -90,15 +90,17 @@ Direitos
 
 a) Exercer as suas atribuições em todo o território continental;
 
-b) Exercer as suas atribuições por um período não inferior a 10 anos, o qual poderá ser prorrogado, sucessivamente, por prazos a definir pela DGE, mas não inferiores a 5 anos nem superiores a 10 anos.
+b) Exercer as suas atribuições, por um período de 5 anos, não prorrogável.
 
-2 - A prorrogação do prazo previsto na alínea b) do número anterior deve ser solicitada à DGE com a antecedência de um ano relativamente ao termo do prazo.
+2 - (Revogado.)
+
+3 - O período que estiver a decorrer nos termos da alínea b) do n.º 1 mantém-se, para além do termo que lhe corresponda, até à celebração do contrato de adjudicação do procedimento concursal que estiver em curso, ao abrigo do n.º 1 do artigo 8.º, não podendo esta extensão exceder seis meses contados do termo do referido período, prorrogáveis por uma vez, pela DGEG.
 
 Artigo 8.º
 
 Processo de reconhecimento
 
-1 - O reconhecimento da ANIIE é da competência da DGE.
+1 - A seleção e o reconhecimento da ANIIE, efetuados através de procedimento concursal, são da competência da DGEG.
 
 2 - Para efeitos do número anterior, a entidade candidata deve remeter à DGE os seguintes documentos:
 
@@ -188,7 +190,7 @@ Relações entre a ANIIE e os serviços oficiais
 
 2 - A ANIIE deve elaborar relatório anual, mencionando, nomeadamente, o número de instalações eléctricas inspeccionadas e certificadas, a taxa de amostragem e a lista ponderada das cláusulas impostas, e enviar cópia do mesmo à DGE.
 
-3 - Em caso de extinção ou no termo do prazo associado ao seu reconhecimento, a ANIIE deve entregar à DGE, nos 90 dias imediatos, todos os processos, arquivos e demais documentação relativos às suas atribuições previstas neste Regulamento.
+3 - Em caso de extinção ou no termo do prazo associado ao seu reconhecimento, a ANIIE deve entregar à DGEG, nos 90 dias imediatos, todos os processos, arquivos, demais documentação, bases de dados, aplicações informáticas e respetivos direitos, relativos às suas atribuições previstas neste Regulamento.
 
 Artigo 16.º
 
@@ -201,5 +203,7 @@ Artigo 17.º
 Disposição final
 
 (Revogado)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2015 - Diário da República n.º 193/2015, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/325-2015-70427489), em vigor a partir de 2015-10-05
 
 > Alterado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15
