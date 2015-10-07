@@ -1,13 +1,11 @@
-###### Artigo 80.º — Deveres para com a Ordem
+###### Artigo 80.º — Quotas
 
-O psicólogo, no exercício da sua profissão, deve:
+1 - As quotas são anuais, sem prejuízo do seu pagamento semestral, trimestral ou mensal.
 
-a) Respeitar o presente Estatuto e regulamentos da Ordem;
+2 - O regime de cobrança de quotas é definido em regulamento próprio.
 
-b) Cumprir as deliberações da Ordem;
+3 - O regulamento referido no número anterior pode prever um montante de quotas diferente consoante a antiguidade da inscrição.
 
-c) Colaborar nas atribuições da Ordem e exercer os cargos para os quais tenha sido eleito;
+4 - As receitas de quotas são afetas às atribuições da Ordem nos termos a definir no orçamento e plano de atividades anuais.
 
-d) Pagar pontualmente as quotas devidas à Ordem que forem estabelecidas nos termos do presente Estatuto;
-
-e) Comunicar, no prazo de 30 dias, qualquer mudança de domicílio profissional.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

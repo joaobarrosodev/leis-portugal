@@ -1,7 +1,5 @@
-###### Artigo 27.º — Competências da assembleia de representantes
+###### Artigo 27.º — Assembleia de representantes
 
-Compete à assembleia de representantes:
+A assembleia de representantes é composta por 50 membros.
 
-a) Eleger e destituir, nos termos do presente Estatuto, a sua mesa;
-
-b) Aprovar o orçamento e plano de actividades, relatório e contas da direcção, projectos de alteração do Estatuto, de aprovação de regulamentos, de quotas e taxas, de criação de colégios de especialidade ou de celebração de protocolos com associações congéneres sob proposta da direcção.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

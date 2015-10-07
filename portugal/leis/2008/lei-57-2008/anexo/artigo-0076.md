@@ -1,17 +1,27 @@
-###### Artigo 76 — Deveres gerais
+###### Artigo 76.º — Deveres dos membros efetivos
 
-O psicólogo, na sua actividade profissional, deve:
+Constituem deveres dos membros efetivos:
 
-a) Abster-se de sancionar documentos ou de fazer declarações que indevidamente resultem em favorecimento próprio ou de outrem;
+a) Participar na vida da Ordem;
 
-b) Evitar a deturpação da interpretação do conteúdo, explícito ou implícito, de documentos de apoio técnico ao exercício da profissão, com o intuito de iludir a boa fé de outrem;
+b) Respeitar os princípios definidos no código deontológico;
 
-c) Defender os princípios da ética da profissão, recusando colaborar ou participar em qualquer serviço ou empreendimento que julgue ferir esses princípios;
+c) Prestar a comissões e grupos de trabalho a colaboração que lhes seja solicitada;
 
-d) Exercer a sua actividade em áreas dentro da psicologia para as quais tenha recebido formação específica;
+d) Contribuir para a boa reputação da Ordem e procurar alargar o seu âmbito de influência;
 
-e) Recusar quaisquer interferências no exercício da sua actividade que ponham em causa aspectos técnico-científicos ou éticos do exercício profissional, sejam quais forem as suas funções e dependências hierárquicas ou o local onde exerce a sua actividade;
+e) Desempenhar as funções para as quais sejam designados;
 
-f) Abster-se de utilizar materiais específicos da profissão para os quais não tenha recebido formação, que saiba desactualizados ou que sejam desadequados ao contexto de aplicação.
+f) Cumprir e fazer cumprir as deliberações dos órgãos da Ordem;
+
+g) Pagar as quotas e suportar os demais encargos regulamentares;
+
+h) Atualizar os respetivos conhecimentos para o exercício da profissão, no caso dos profissionais;
+
+i) Agir solidariamente na defesa dos interesses coletivos dos membros da Ordem;
+
+j) Utilizar as vinhetas profissionais, nos termos do regulamento de utilização de vinhetas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.
 
 > Retificado pelo/a [Declaração de Rectificação n.º 56/2008 - Diário da República n.º 194/2008, Série I de 2008-10-07](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2008-452931), com efeitos a partir de 2008-10-04.

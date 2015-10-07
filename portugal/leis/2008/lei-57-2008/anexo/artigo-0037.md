@@ -1,5 +1,5 @@
-###### Artigo 37.º — Vinculação
+###### Artigo 37.º — Elegibilidade
 
-1 - Para que a Ordem fique obrigada são necessárias as assinaturas do bastonário e de um outro membro em efectividade de funções.
+Para a candidatura ao cargo de bastonário é necessário que o membro efetivo tenha, no mínimo, 10 anos de exercício profissional.
 
-2 - A direcção pode constituir mandatário para a prática de certos e determinados actos, devendo para tal fixar com precisão o âmbito e temporalidade dos poderes conferidos.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

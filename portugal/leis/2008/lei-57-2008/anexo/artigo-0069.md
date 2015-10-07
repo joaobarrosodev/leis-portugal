@@ -1,5 +1,9 @@
-###### Artigo 69.º — Infracção disciplinar
+###### Artigo 69.º — Membros honorários
 
-1 - Considera-se infracção disciplinar toda a acção ou omissão que consista em violação dolosa ou culposa, por qualquer membro da Ordem, dos deveres consignados no Estatuto, no código deontológico ou nos regulamentos.
+1 - São admitidas como membros honorários as pessoas singulares ou coletivas que, exercendo ou tendo exercido atividade de reconhecido interesse público e contribuído para a dignificação e o prestígio da profissão de psicólogo, sejam consideradas como merecedoras de tal distinção.
 
-2 - Qualquer pessoa singular ou colectiva pode dar conhecimento à Ordem de actos susceptíveis de constituir infracção disciplinar praticados por psicólogos inscritos.
+2 - A qualidade de membro honorário é conferida por proposta apresentada pela direção e aprovada pela assembleia de representantes.
+
+3 - Os membros honorários gozam dos direitos e estão sujeitos aos deveres que expressamente lhes caibam, nos termos do presente Estatuto.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

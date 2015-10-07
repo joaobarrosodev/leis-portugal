@@ -1,9 +1,15 @@
-###### Artigo 82.º — Comissão instaladora
+###### Artigo 82.º — Infração disciplinar
 
-1 - Até à realização das primeiras eleições a Ordem é interinamente gerida por uma comissão instaladora.
+1 - Considera-se infração disciplinar toda a ação ou omissão que consista na violação, por qualquer membro da Ordem, dos deveres consignados nos presentes Estatutos e nos respetivos regulamentos.
 
-2 - A comissão instaladora é composta por cinco elementos, um dos quais o seu presidente.
+2 - A infração disciplinar é:
 
-3 - A comissão instaladora é nomeada pelo membro do Governo responsável pela área da saúde, no prazo de 60 dias, após audição das associações profissionais interessadas.
+a) Leve, quando o arguido viole de forma pouco intensa os deveres profissionais a que se encontra adstrito no exercício da profissão;
 
-4 - O mandado da comissão instaladora tem uma duração nunca superior a um ano a partir da data da sua nomeação, cessando com a investidura dos órgãos nacionais da Ordem, simbolizada pela posse do bastonário.
+b) Grave, quando o arguido viole de forma séria os deveres profissionais a que se encontra adstrito no exercício da profissão;
+
+c) Muito grave, quando o arguido viole os deveres profissionais a que está adstrito no exercício da profissão, afetando com a sua conduta a dignidade e o prestígio profissional de tal forma que fique definitivamente inviabilizado o exercício da profissão.
+
+3 - As infrações disciplinares previstas no presente Estatuto e demais disposições legais e regulamentares aplicáveis são puníveis a título de dolo ou negligência.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

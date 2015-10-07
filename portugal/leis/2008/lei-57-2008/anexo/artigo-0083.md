@@ -1,19 +1,11 @@
-###### Artigo 83.º — Competência da comissão instaladora
+###### Artigo 83.º — Jurisdição disciplinar
 
-1 - Compete à comissão instaladora:
+1 - Os membros da Ordem estão sujeitos ao poder disciplinar dos órgãos da Ordem, nos termos previstos no presente Estatuto e no regulamento disciplinar.
 
-a) Preparar os regulamentos internos necessários ao funcionamento da Ordem, nomeadamente os respeitantes aos actos eleitorais;
+2 - Durante o tempo de suspensão da inscrição o membro da Ordem continua sujeito ao poder disciplinar da Ordem.
 
-b) Promover as inscrições na Ordem nos termos da lei e do presente Estatuto;
+3 - O cancelamento da inscrição não faz cessar a responsabilidade disciplinar por infrações anteriormente praticadas.
 
-c) Elaborar e manter actualizado o registo nacional dos psicólogos;
+4 - A punição com a sanção de expulsão não faz cessar a responsabilidade disciplinar do membro da Ordem relativamente às infrações por ele cometidas antes da respetiva decisão definitiva que as tenha aplicado.
 
-d) Dirigir a actividade da Ordem a nível nacional em conformidade com o presente Estatuto;
-
-e) Preparar os actos eleitorais e proceder à convocação das primeiras eleições para os órgãos nacionais e regionais da Ordem, nos termos do presente Estatuto, até 30 dias antes do termo do seu mandato;
-
-f) Realizar todos os actos necessários à instalação e normal funcionamento da Ordem;
-
-g) Conferir posse ao bastonário que for eleito e prestar contas do mandato exercido.
-
-2 - Para a prossecução das suas competências, a comissão instaladora rege-se, com as necessárias adaptações, pelo regime previsto no presente Estatuto.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

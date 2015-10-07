@@ -25,3 +25,5 @@ j) A participação na elaboração da legislação que diga respeito à respect
 l) A participação nos processos oficiais de acreditação e na avaliação dos cursos que dão acesso à profissão;
 
 m) Quaisquer outras que lhe sejam cometidas por lei.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

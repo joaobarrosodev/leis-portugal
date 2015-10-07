@@ -1,15 +1,5 @@
-###### Artigo 65.º — Receitas
+###### Artigo 65.º — Categorias dos membros da Ordem
 
-Constituem receitas da Ordem:
+A Ordem tem membros efetivos, estagiários, correspondentes, honorários e beneméritos.
 
-a) As quotas pagas pelos seus membros;
-
-b) O produto da venda das suas publicações;
-
-c) As doações, heranças, legados e subsídios;
-
-d) Os rendimentos de bens que lhe sejam afectos;
-
-e) As receitas provenientes de actividades e projectos;
-
-f) Outras receitas de bens próprios ou por prestação de serviços.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

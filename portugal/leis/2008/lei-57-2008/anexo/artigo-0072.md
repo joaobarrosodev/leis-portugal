@@ -1,21 +1,17 @@
-###### Artigo 72.º — Penas disciplinares
+###### Artigo 72.º — Organizações associativas de profissionais de outros Estados membros
 
-1 - As penas disciplinares são as seguintes:
+1 - As organizações associativas de profissionais equiparados a psicólogos, constituídas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, cujo capital com direito de voto caiba maioritariamente aos profissionais em causa e ou a outras organizações associativas cujo capital e direitos de voto caiba maioritariamente àqueles profissionais, podem inscrever as respetivas representações permanentes em Portugal, constituídas nos termos da lei comercial, como membros da Ordem, sendo enquanto tal equiparadas a sociedades de psicólogos para efeitos da presente lei.
 
-a) Advertência;
+2 - Os requisitos de capital referidos no número anterior não são aplicáveis caso esta não disponha de capital social, aplicando-se, em seu lugar, o requisito de atribuição da maioria de direitos de voto aos profissionais ali referidos.
 
-b) Repreensão registada;
+3 - O juízo de equiparação a que se refere o n.º 1 é regido:
 
-c) Suspensão até ao máximo de seis meses;
+a) Quanto a nacionais de Estado membro da União Europeia ou do Espaço Económico Europeu, pelo n.º 4 do artigo 1.º da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio;
 
-d) Expulsão.
+b) Quanto a nacionais de países terceiros cujas qualificações tenham sido obtidas fora de Portugal, pelo regime de reciprocidade internacionalmente vigente.
 
-2 - A pena prevista na alínea a) é aplicada ao membro que desrespeite qualquer instrução ou ordem que lhe seja dada por qualquer um dos órgãos.
+4 - O regime jurídico de inscrição das organizações associativas de profissionais de outros Estados membros consta do diploma que regula a constituição e funcionamento das sociedades de profissionais.
 
-3 - A pena prevista na alínea b) é aplicada ao membro que cometa infracção disciplinar em caso de negligência grave ou que reincida na infracção referida no número anterior.
+5 - Às organizações associativas de profissionais de outros Estados membros não é reconhecida capacidade eleitoral.
 
-4 - A pena prevista na alínea c) é aplicada ao membro que cometa infracção disciplinar que afecte gravemente a dignidade e o prestígio da profissão.
-
-5 - A pena prevista na alínea d) é aplicável quando, tendo em conta a natureza da profissão, a infracção disciplinar tenha posto em causa a vida, a integridade física das pessoas ou seja gravemente lesiva da honra ou do património alheios ou de valores equivalentes.
-
-6 - A aplicação de qualquer das penas referidas no n.º 1 a membro que exerça algum cargo nos órgãos da Ordem implica a destituição desse cargo.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

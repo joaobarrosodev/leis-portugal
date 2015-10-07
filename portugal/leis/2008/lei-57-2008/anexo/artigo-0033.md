@@ -1,7 +1,27 @@
-###### Artigo 33.º — Funcionamento
+###### Artigo 33.º — Competência
 
-1 - A direcção reúne ordinariamente uma vez por mês e extraordinariamente sempre que convocada pelo seu presidente.
+Compete à direção:
 
-2 - A direcção só pode deliberar validamente quando esteja presente mais de metade dos seus membros.
+a) Decidir sobre a aceitação de inscrições ou mandar cancelá-las, a pedido dos próprios ou por decisão do conselho jurisdicional;
 
-3 - As deliberações são tomadas por maioria simples dos membros presentes, dispondo o presidente de voto de qualidade.
+b) Elaborar e manter atualizado o registo de todos os membros;
+
+c) Dar execução às deliberações da assembleia de representantes;
+
+d) Elaborar e propor à assembleia de representantes a aprovação de regulamentos;
+
+e) Submeter à assembleia de representantes as propostas de criação de novas especialidades;
+
+f) Dirigir a atividade da Ordem;
+
+g) Emitir, diretamente ou através de comissões constituídas para o efeito, pareceres e informações a entidades públicas e privadas, no âmbito das atribuições da Ordem;
+
+h) Cobrar as receitas e efetuar as despesas previstas no orçamento;
+
+i) Elaborar e apresentar à assembleia de representantes o plano e o relatório de atividades, as contas e o orçamento anuais;
+
+j) Contratar o revisor oficial de contas que integra o conselho fiscal, sob proposta dos membros deste;
+
+k) Aprovar o respetivo regimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

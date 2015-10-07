@@ -1,21 +1,19 @@
-###### Artigo 61.º — Direitos dos membros efectivos
+###### Artigo 61.º — Suspensão e cancelamento
 
-Constituem direitos dos membros efectivos:
+1 - São suspensos da Ordem os membros que:
 
-a) O exercício da profissão de psicólogo;
+a) Sejam sujeitos à medida disciplinar de suspensão;
 
-b) Ser apoiado pela Ordem para defesa dos seus direitos e interesses profissionais;
+b) Por sua iniciativa requeiram a suspensão;
 
-c) Ser informado acerca de todos os estudos, disposições e pareceres relativos ao exercício da profissão;
+c) Se encontrem em situação de incompatibilidade com o exercício da profissão.
 
-d) Requerer a atribuição de níveis de qualificação, bem como de títulos de especialização;
+2 - É cancelada a inscrição na Ordem aos membros que:
 
-e) Sugerir e discutir a criação de especialidades;
+a) Sejam sujeitos à medida disciplinar de expulsão;
 
-f) Beneficiar da actividade editorial e utilizar os serviços oferecidos pela Ordem:
+b) Deixem de exercer, voluntariamente, a atividade profissional e declarem junto da direção a intenção de cancelamento.
 
-g) Eleger e ser eleito para os órgãos da Ordem;
+3 - Em caso de aplicação de sanção que tenha como efeito a interdição do exercício da profissão, cessa imediatamente a inscrição na Ordem.
 
-h) Participar nas actividades e exercer quaisquer funções no âmbito da Ordem, nos termos do Estatuto;
-
-i) Participar e beneficiar da actividade social, cultural, recreativa e científica da Ordem.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

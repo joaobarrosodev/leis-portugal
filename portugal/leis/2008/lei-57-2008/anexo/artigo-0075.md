@@ -1,21 +1,23 @@
-###### Artigo 75.º — Princípios gerais
+###### Artigo 75.º — Direitos dos membros efetivos
 
-No exercício da sua actividade profissional, devem ser respeitados pelo psicólogo os seguintes princípios gerais:
+1 - Constituem direitos dos membros efetivos:
 
-a) Actuar com independência e isenção profissional;
+a) O exercício da atividade de psicólogo;
 
-b) Prestigiar e dignificar a profissão;
+b) Ser apoiado pela Ordem para defesa dos seus direitos e interesses profissionais;
 
-c) Colocar a sua capacidade ao serviço do interesse público;
+c) Ser informado acerca de todos os estudos, disposições e pareceres relativos ao exercício da profissão;
 
-d) Empenhar-se no estabelecimento de uma dinâmica de cooperação social com o objectivo de melhorar o bem-estar individual e colectivo;
+d) Beneficiar da atividade editorial e utilizar os serviços oferecidos pela Ordem;
 
-e) Defender e fazer defender o sigilo profissional;
+e) Eleger e ser eleito para os órgãos da Ordem, salvo as incapacidades previstas no presente Estatuto;
 
-f) Exigir aos seus membros e colaboradores o respeito pela confidencialidade;
+f) Participar nas atividades e exercer quaisquer funções no âmbito da Ordem, nos termos do presente Estatuto;
 
-g) Utilizar os instrumentos científicos adequados ao rigor exigido na prática da sua profissão;
+g) Participar e beneficiar da atividade social, cultural, recreativa e científica da Ordem.
 
-h) Conhecer e agir com respeito pelos preceitos legais e regulamentares;
+2 - Os membros estagiários gozam dos direitos que não lhes estejam vedados e que não sejam incompatíveis com a sua condição.
 
-i) Respeitar as normas de incompatibilidade que decorram da lei.
+3 - O não pagamento de contribuições por um período superior a seis meses, após aviso prévio, determina o impedimento de participação na vida institucional da Ordem, bem como de usufruir dos seus serviços, enquanto perdurar aquela situação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

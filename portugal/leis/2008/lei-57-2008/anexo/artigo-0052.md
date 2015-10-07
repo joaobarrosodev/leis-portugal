@@ -1,13 +1,9 @@
-###### Artigo 52.º — Estágios profissionais
+###### Artigo 52.º — Recursos
 
-1 - Para a passagem a membro efectivo da Ordem, o respectivo membro tem obrigatoriamente de realizar um estágio profissional promovido e organizado pela respectiva Ordem.
+1 - Os atos praticados pelos órgãos regionais da Ordem admitem recurso hierárquico, sendo o prazo de interposição de oito dias úteis.
 
-2 - O estágio profissional tem uma duração de:
+2 - Os atos e omissões dos órgãos da Ordem no exercício de poderes públicos ficam sujeitos ao contencioso administrativo, nos termos das leis do processo administrativo.
 
-a) 12 meses para os mestres que tenham realizado o 1.º e 2.º ciclo de estudos em Psicologia com estágio curricular incluído;
+3 - Sem prejuízo do disposto no número anterior, os recursos contenciosos ali referidos não podem ser interpostos antes de serem esgotados os recursos internos previstos no presente Estatuto, designadamente os recursos para o conselho jurisdicional.
 
-b) 12 meses para os licenciados em Psicologia que tenham realizado uma licenciatura de quatro ou cinco anos com estágio curricular incluído;
-
-c) 18 meses para os licenciados em Psicologia que tenham realizado uma licenciatura de quatro anos sem estágio curricular incluído.
-
-3 - Os estágios profissionais regem-se por regulamento próprio a elaborar pela direcção e levado à aprovação da assembleia de representantes no primeiro semestre de funcionamento da Ordem.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

@@ -1,17 +1,9 @@
-###### Artigo 51.º — Inscrição
+###### Artigo 51.º — Relatório anual e deveres de informação
 
-1 - Podem inscrever-se na Ordem:
+1 - A Ordem elabora anualmente um relatório sobre a prossecução das suas atribuições, que é apresentado à Assembleia da República e ao Governo até 31 de março de cada ano.
 
-a) Os mestres em Psicologia que tenham realizado estudos superiores de 1.º e 2.º ciclo em Psicologia;
+2 - A Ordem presta à Assembleia da República e ao Governo toda a informação que lhe seja solicitada relativamente à prossecução das suas atribuições.
 
-b) Os licenciados em Psicologia que tenham realizado uma licenciatura com a duração de quatro ou cinco anos, anterior à data de 31 de Dezembro de 2007;
+3 - O bastonário deve corresponder ao pedido das comissões parlamentares competentes para prestar as informações e esclarecimentos de que estas necessitem.
 
-c) Os profissionais nacionais de outros Estados membros da União Europeia que sejam titulares das habilitações académicas e profissionais requeridas legalmente para o exercício da profissão no respectivo Estado de origem;
-
-d) Os nacionais de outros Estados em condições de reciprocidade desde que obtenham a equiparação nos termos da lei em vigor.
-
-2 - A passagem a membro efectivo da Ordem depende da realização de estágio profissional.
-
-3 - A inscrição na Ordem para o exercício da profissão só pode ser recusada com fundamento na falta de formação académica superior que integre reconhecida formação e prática curricular na área da psicologia, salvaguardando a expulsão prevista na alínea d) do n.º 1 do artigo 72.º
-
-4 - A inscrição na Ordem pode ser feita em qualquer das especialidades reconhecidas pela Ordem.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

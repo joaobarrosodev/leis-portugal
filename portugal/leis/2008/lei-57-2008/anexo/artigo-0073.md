@@ -1,3 +1,5 @@
-###### Artigo 73.º — Graduação
+###### Artigo 73.º — Outros prestadores de serviços
 
-Na aplicação das penas deve atender-se aos antecedentes profissionais e disciplinares do arguido, ao grau de culpabilidade, à gravidade e consequências da infracção e a todas as demais circunstâncias agravantes ou atenuantes.
+As pessoas coletivas que prestem serviços de psicologia e não se constituam sob a forma de sociedades de profissionais não estão sujeitas a inscrição na Ordem, sem prejuízo da obrigatoriedade de inscrição na Ordem dos profissionais que aí exercem a respetiva atividade nos termos do presente Estatuto.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

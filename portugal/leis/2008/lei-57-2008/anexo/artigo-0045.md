@@ -1,25 +1,15 @@
 ###### Artigo 45.º — Competência
 
-1 - Compete à assembleia regional:
+Compete ao conselho fiscal:
 
-a) Eleger a sua mesa e os membros da direcção regional;
+a) Examinar e emitir parecer sobre as contas anuais a apresentar pela direção à assembleia de representantes;
 
-b) Aprovar o orçamento, o plano de actividades e contas da direcção regional;
+b) Verificar a gestão patrimonial e financeira da Ordem;
 
-c) Deliberar sobre assuntos de âmbito regional por iniciativa própria ou a pedido da direcção regional.
+c) Apresentar à direção as sugestões que entenda de interesse;
 
-2 - Compete à direcção regional:
+d) Acompanhar a atividade da direção;
 
-a) Representar a Ordem na respectiva área geográfica, designadamente perante as entidades públicas que aí exerçam atribuições, sempre que mandatada para o efeito pela direcção;
+e) Elaborar as atas das suas reuniões.
 
-b) Dar execução às deliberações da assembleia de representantes e da assembleia regional e às directrizes da direcção;
-
-c) Exercer poderes delegados pela direcção;
-
-d) Executar o orçamento para a delegação regional;
-
-e) Gerir os serviços regionais;
-
-f) Elaborar e apresentar à direcção o relatório e as contas anuais aprovados pela assembleia regional;
-
-g) Deliberar sobre qualquer assunto que não esteja compreendido nas competências específicas dos restantes órgãos.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

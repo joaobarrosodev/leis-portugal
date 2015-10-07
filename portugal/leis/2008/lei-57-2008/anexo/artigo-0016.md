@@ -1,5 +1,9 @@
-###### Artigo 16.º — Boletins de voto
+###### Artigo 16.º — Suprimento de irregularidades
 
-1 - Os boletins de voto são editados pela Ordem, mediante controlo da mesa eleitoral.
+1 - A mesa eleitoral deve verificar a regularidade das candidaturas nos cinco dias subsequentes ao encerramento do prazo para entrega das listas.
 
-2 - Os boletins de voto, bem como as listas de candidatura, são enviados a todos os membros da assembleia eleitoral até 10 dias úteis antes da data marcada para o acto eleitoral e estão disponíveis no local de voto.
+2 - Com vista ao suprimento das eventuais irregularidades encontradas, a documentação é devolvida ao primeiro subscritor da lista, o qual deve saná-la no prazo de três dias úteis.
+
+3 - Findo o prazo referido no número anterior sem que se proceda à regularização das candidaturas, consideram-se as mesmas automaticamente rejeitadas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

@@ -1,9 +1,9 @@
-###### Artigo 70.º — Prescrição da responsabilidade disciplinar
+###### Artigo 70.º — Membros beneméritos
 
-1 - As infracções disciplinares prescrevem no prazo de cinco anos a contar da prática do acto ou do último acto em caso de prática continuada.
+1 - São admitidas como membros beneméritos as pessoas singulares ou coletivas que, tendo prestado contributo pecuniário ou patrimonial em favor da Ordem, sejam consideradas como merecedoras de tal distinção.
 
-2 - Se as infracções constituírem simultaneamente infracções penais, prescrevem no mesmo prazo que o procedimento criminal, se este for superior.
+2 - A qualidade de membro benemérito é conferida por proposta apresentada pela direção e aprovada pela assembleia de representantes.
 
-3 - A responsabilidade disciplinar também prescreve se, desde a participação a qualquer órgão da Ordem da infracção cometida, não se iniciar o procedimento disciplinar competente num período de nove meses.
+3 - Os membros beneméritos gozam dos direitos e estão sujeitos aos deveres que expressamente lhes caibam, nos termos do presente Estatuto.
 
-4 - Apenas se considera a prescrição de infracções disciplinares nos termos do n.º 1 relativamente às infracções disciplinares cometidas após a instalação da Ordem.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

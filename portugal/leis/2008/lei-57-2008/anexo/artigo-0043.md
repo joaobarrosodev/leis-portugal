@@ -1,11 +1,7 @@
-###### Artigo 43.º — Competência
+###### Artigo 43.º — Funcionamento
 
-Compete ao conselho fiscal:
+1 - O conselho jurisdicional reúne na sede da Ordem, quando convocado pelo seu presidente.
 
-a) Examinar e emitir parecer sobre as contas anuais a apresentar pela direcção à assembleia de representantes;
+2 - As deliberações são tomadas por maioria, dispondo o presidente de voto de qualidade, e não há lugar a abstenções.
 
-b) Apresentar à direcção as sugestões que entenda de interesse;
-
-c) Fiscalizar as actas lavradas nas reuniões da direcção;
-
-d) Elaborar actas das suas reuniões.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

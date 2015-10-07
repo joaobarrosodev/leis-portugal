@@ -1,5 +1,19 @@
-###### Artigo 29.º — Convocatória
+###### Artigo 29.º — Funcionamento
 
-1 - A assembleia de representantes é convocada pelo seu presidente mediante aviso postal expedido para cada um dos membros efectivos, com pelo menos 15 dias de antecedência em relação à data designada para a realização da assembleia.
+1 - A assembleia de representantes reúne ordinariamente:
 
-2 - Da convocatória devem constar a ordem de trabalhos, o horário e o local de realização da assembleia.
+a) Para a eleição da mesa da assembleia de representantes;
+
+b) Para a aprovação do orçamento e plano de atividades, bem como do relatório e contas da direção.
+
+2 - A assembleia de representantes reúne extraordinariamente sempre que as circunstâncias o aconselhem e o seu presidente a convoque, por sua iniciativa ou a pedido da direção, de qualquer das direções regionais ou de um mínimo de um terço dos seus membros.
+
+3 - Se à hora marcada para o início da assembleia de representantes não se encontrar presente pelo menos metade dos membros efetivos, a assembleia inicia as suas funções meia hora depois, com a presença de qualquer número de membros.
+
+4 - A assembleia de representantes só pode deliberar eficazmente com a presença de, pelo menos, um terço dos membros efetivos.
+
+5 - A assembleia de representantes destinada à discussão e votação do relatório e contas da direção realiza-se até ao fim do mês de março do ano seguinte ao do exercício respetivo.
+
+6 - A assembleia de representantes destinada à discussão e votação do relatório de atividades a apresentar à Assembleia da República e ao Governo realiza-se até ao dia 20 de março do ano seguinte ao do exercício respetivo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

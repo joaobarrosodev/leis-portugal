@@ -1,13 +1,25 @@
-###### Artigo 28.º — Funcionamento
+###### Artigo 28.º — Competências da assembleia de representantes
 
-1 - A assembleia de representantes reúne ordinariamente:
+Compete à assembleia de representantes:
 
-a) Para a eleição da mesa da assembleia de representantes e do conselho jurisdicional;
+a) Eleger e destituir, nos termos do presente Estatuto, a sua mesa;
 
-b) Para a aprovação do orçamento e plano de actividades, bem como do relatório e contas da direcção.
+b) Aprovar o orçamento e plano de atividades;
 
-2 - A assembleia de representantes reúne extraordinariamente, sempre que as circunstâncias o aconselhem e o seu presidente a convoque, por sua iniciativa ou a pedido da direcção, de qualquer das direcções regionais ou de um mínimo de um terço dos seus membros.
+c) Aprovar o relatório e contas da direção e o relatório de atividades a apresentar à Assembleia da República e ao Governo;
 
-3 - Se à hora marcada para o início da assembleia de representantes não se encontrar presente pelo menos metade dos membros efectivos, a assembleia iniciará as suas funções uma hora depois, com a presença de qualquer número de membros.
+d) Aprovar os projetos de alteração do presente Estatuto;
 
-4 - A assembleia de representantes destinada à discussão e votação do relatório e contas da direcção realiza-se até ao fim do mês de Março do ano imediato ao do exercício respectivo.
+e) Aprovar propostas de criação de novas especialidades;
+
+f) Aprovar as propostas de regulamentos apresentadas pela direção;
+
+g) Aprovar o montante das quotas e taxas, sob proposta da direção, bem como o respetivo regime de cobrança;
+
+h) Aprovar a celebração de protocolos com associações congéneres, sob proposta da direção;
+
+i) Aprovar o seu regimento;
+
+j) Decidir quaisquer questões que não estejam atribuídas a outros órgãos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

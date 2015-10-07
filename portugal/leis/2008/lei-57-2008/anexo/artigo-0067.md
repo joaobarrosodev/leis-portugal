@@ -1,5 +1,5 @@
-###### Artigo 67.º — Princípio da responsabilidade
+###### Artigo 67.º — Membros estagiários
 
-1 - Os membros da Ordem respondem disciplinarmente, nos termos do presente Estatuto e dos regulamentos disciplinares.
+Consideram-se membros estagiários os profissionais cuja formação referida no artigo 54.º tenha sido obtida em Portugal e não tenham realizado ou concluído o estágio profissional, bem como os profissionais referidos no n.º 9 do artigo 55.º
 
-2 - A responsabilidade disciplinar é independente da responsabilidade civil e criminal.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

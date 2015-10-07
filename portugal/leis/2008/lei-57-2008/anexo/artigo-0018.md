@@ -1,9 +1,5 @@
-###### Artigo 18.º — Votação
+###### Artigo 18.º — Identidade dos eleitores
 
-1 - As eleições fazem-se por sufrágio universal.
+A identificação dos eleitores é feita através da cédula profissional ou, na sua falta, através de documento de identificação civil.
 
-2 - Apenas têm direito de voto os membros no pleno gozo dos seus direitos.
-
-3 - No caso de voto por correspondência, o boletim é encerrado em sobrescrito registado acompanhado de carta assinada pelo votante e de fotocópia da cédula profissional.
-
-4 - É vedado o voto por procuração.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

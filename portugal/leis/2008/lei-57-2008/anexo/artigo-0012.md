@@ -1,7 +1,5 @@
-###### Artigo 12.º — Candidaturas
+###### Artigo 12.º — Mesa eleitoral
 
-1 - As listas para os órgãos nacionais e regionais são apresentadas perante o respectivo presidente da mesa da assembleia de representantes.
+Nas eleições para os órgãos, a mesa da assembleia de representantes assume as funções de mesa eleitoral.
 
-2 - Cada lista é subscrita por um mínimo de 100 membros efectivos, para os órgãos nacionais e de 30 para os órgãos regionais, devendo incluir os nomes de todos os candidatos a cada um dos órgãos, com a declaração de aceitação.
-
-3 - As candidaturas são apresentadas até 15 de Setembro do ano imediatamente anterior ao triénio subsequente.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.

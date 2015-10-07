@@ -1,15 +1,5 @@
-###### Artigo 49.º — Competência
+###### Artigo 49.º — Conselho de especialidade
 
-Compete ao conselho de especialidade:
+Cada colégio de especialidade profissional é dirigido por um conselho de especialidade, composto por um presidente, um secretário e três vogais, eleitos por quatro anos pelos membros da respetiva especialidade, de acordo com regulamento próprio, aprovado pela direção.
 
-a) Propor à direcção os critérios para atribuição do título de psicólogo especialista;
-
-b) Atribuir o título de psicólogo especialista no domínio do respectivo exercício profissional da psicologia;
-
-c) Elaborar e manter actualizado o quadro geral dos psicólogos especialistas;
-
-d) Promover o estreitamento das relações científicas e profissionais no âmbito nacional e internacional em cada especialidade;
-
-e) Zelar pela valorização científica, técnica e profissional dos seus membros;
-
-f) Elaborar actas das suas reuniões.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 138/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/138-2015-70196965), em vigor a partir de 2015-10-07.
