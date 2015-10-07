@@ -2,13 +2,13 @@
 
 1. O financiamento da União é concedido sob a forma de:
 
-a) Subvenções sem convite à apresentação de propostas, ou contratos celebrados na sequência de concursos públicos, a: i) organizações europeias de normalização e organismos nacionais de normalização, para executar as atividades referidas no artigo 15.º, n.º 1, ii) organismos identificados por um ato de base, na aceção do artigo 49.º do Regulamento (CE, Euratom) n.º 1605/2002, para executar, em colaboração com as organizações europeias de normalização, as atividades referidas no artigo 15.º, n.º 1, alínea c), do presente regulamento;
+a) Subvenções sem convite à apresentação de propostas, ou contratos celebrados na sequência de concursos públicos, a:
 
 i) organizações europeias de normalização e organismos nacionais de normalização, para executar as atividades referidas no artigo 15.º, n.º 1,
 
 ii) organismos identificados por um ato de base, na aceção do artigo 49.º do Regulamento (CE, Euratom) n.º 1605/2002, para executar, em colaboração com as organizações europeias de normalização, as atividades referidas no artigo 15.º, n.º 1, alínea c), do presente regulamento;
 
-b) Subvenções após convite à apresentação de propostas, ou contratos celebrados na sequência de concursos públicos, a outros organismos referidos no artigo 15.º, n.º 2, alínea b), para: i) prestar apoio à elaboração e revisão das normas europeias ou dos produtos de normalização europeus referidos no artigo 15.º, n.º 1, alínea a), ii) executar os trabalhos preparatórios ou acessórios referidos no artigo 15.º, n.º 1, alínea c), iii) executar as atividades referidas no artigo 15.º, n.º 1, alínea g);
+b) Subvenções após convite à apresentação de propostas, ou contratos celebrados na sequência de concursos públicos, a outros organismos referidos no artigo 15.º, n.º 2, alínea b), para:
 
 i) prestar apoio à elaboração e revisão das normas europeias ou dos produtos de normalização europeus referidos no artigo 15.º, n.º 1, alínea a),
 
