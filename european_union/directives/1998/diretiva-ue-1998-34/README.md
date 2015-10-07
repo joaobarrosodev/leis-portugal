@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-07-21 | Directiva 98/34/CE do Parlamento Europeu e do Conselho de 22 de Junho de 1998 |
 | 2007-01-01 | Directiva 98/48/CE e mais 2 atos |
 | 2013-01-01 | REGULAMENTO (UE) N. o 1025/2012 |
+| 2015-10-07 | leis-portugal (ato por identificar) |
