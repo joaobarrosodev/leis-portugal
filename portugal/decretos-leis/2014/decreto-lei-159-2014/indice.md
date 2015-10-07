@@ -65,3 +65,5 @@
 [Artigo 31.º — Norma transitória](artigo-0031.md)
 
 [Artigo 32.º — Norma final](artigo-0032.md)
+
+[Assinatura](assinatura.md)

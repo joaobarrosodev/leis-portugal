@@ -61,3 +61,7 @@ e) Superveniência das situações previstas no artigo 14.º ou decorrentes de a
 f) Existência de dívidas a formandos, no âmbito dos financiamentos do FSE.
 
 11 - Os termos e as condições do processo de pagamento e de suspensão de pagamentos no âmbito do FEADER e do FEAMP são os previstos no Regulamento (UE) n.º 1306/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, e no Regulamento n.º 508/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, respetivamente, bem como na demais legislação europeia e nacional aplicável.
+
+12 - Para os projetos cofinanciados pelo FSE, em situações excecionais, devidamente fundamentadas, pode ser fixado, por deliberação da CIC Portugal 2020, um sistema de financiamento específico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215/2015 - Diário da República n.º 195/2015, Série I de 2015-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2015-70462181), em vigor a partir de 2015-10-07

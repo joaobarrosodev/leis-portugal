@@ -25,3 +25,7 @@ j) Assegurar o fornecimento de elementos necessários às atividades de monitori
 k) Adotar comportamentos que respeitem os princípios da transparência, da concorrência e da boa gestão dos dinheiros públicos, de modo a prevenir situações suscetíveis de configurar conflito de interesses, designadamente nas relações estabelecidas entre os beneficiários e os seus fornecedores ou prestadores de serviços.
 
 2 - As obrigações dos beneficiários de medidas de apoio ao desenvolvimento rural financiadas pelo FEADER, às quais se aplica o sistema integrado de gestão e de controlo, nos termos do artigo 67.º do Regulamento (UE) n.º 1306/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, ou de outros sistemas simplificados, são definidas na legislação europeia e na regulamentação específica aplicáveis.
+
+3 - A responsabilidade subsidiária pela reposição de montantes prevista na alínea f) do n.º 1 cabe aos titulares dos órgãos de direção, de administração ou de gestão, e a outras pessoas que exerçam funções de administração ou de gestão, em exercício de funções à data da prática dos factos que a determinem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215/2015 - Diário da República n.º 195/2015, Série I de 2015-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2015-70462181), em vigor a partir de 2015-10-07

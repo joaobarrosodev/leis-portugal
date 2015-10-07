@@ -41,3 +41,7 @@ m) O prazo para a assinatura e devolução do termo de aceitação ou contrato.
 7 - Estão sujeitas a nova decisão das respetivas autoridades de gestão, as alterações aos elementos constantes das alíneas a), b), i), j) e k) do número anterior, sejam as mesmas anteriores ou posteriores à assinatura do termo de aceitação ou à celebração do contrato de financiamento.
 
 8 - As alterações referidas no número anterior, feitas a pedido do beneficiário final, só são concretizadas após anuência explícita da autoridade de gestão, a qual deve integrar o processo da operação.
+
+9 - Sem prejuízo do prazo legalmente previsto para a audiência dos interessados, em caso de apresentação de alegações o prazo previsto no n.º 1 pode ser alargado até 40 dias úteis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215/2015 - Diário da República n.º 195/2015, Série I de 2015-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2015-70462181), em vigor a partir de 2015-10-07

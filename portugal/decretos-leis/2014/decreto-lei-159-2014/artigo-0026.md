@@ -24,7 +24,7 @@ b) Sujeição ao pagamento de juros à taxa fixada nos termos do n.º 1 do artig
 
 10 - A cobrança coerciva de créditos prevista no número anterior pode ser promovida pela Autoridade Tributária e Aduaneira, nos termos a definir por protocolo a celebrar, para o efeito, entre este serviço e as entidades competentes para promover a reposição.
 
-11 - Em sede de execução fiscal, além da responsabilidade prevista no n.º 3 do artigo 21.º, os titulares dos órgãos de direção, de administração e de gestão dos beneficiários, à data da notificação que determina a restituição dos apoios, respondem subsidiariamente pelos montantes em dívida, nos termos previstos no artigo 153.º do Código de Procedimento e de Processo Tributário.
+11 - Em sede de execução fiscal, os titulares dos órgãos de direção, de administração ou de gestão dos beneficiários, à data da prática dos factos que determinam a restituição dos apoios, respondem subsidiariamente pelos montantes em dívida, nos termos previstos no artigo 153.º do Código de Procedimento e de Processo Tributário.
 
 12 - Não é desencadeado processo de recuperação por reposição, sempre que o montante em dívida seja igual ou inferior ao estabelecido anualmente no decreto-lei de execução orçamental.
 
@@ -41,3 +41,5 @@ a) Privilégio mobiliário geral, graduando-se logo após os créditos referidos
 b) Privilégio imobiliário, graduando-se logo após os créditos referidos no artigo 748.º do Código Civil;
 
 c) Hipoteca legal, graduando-se logo após os créditos referidos na alínea a) do artigo 705.º do Código Civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215/2015 - Diário da República n.º 195/2015, Série I de 2015-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2015-70462181), em vigor a partir de 2015-10-07
