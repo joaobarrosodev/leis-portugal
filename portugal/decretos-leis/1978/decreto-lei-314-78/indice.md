@@ -4,9 +4,13 @@
 
 ## Título I — Dos tribunais de menores
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 ### Capítulo I — Natureza, fins e organização
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -20,6 +24,8 @@
 
 ### Capítulo II — Funcionamento
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 5.º — (Funcionamento)](artigo-0005.md)
@@ -32,6 +38,8 @@
 
 ### Capítulo III — Atribuições dos magistrados
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 9.º — (Juízes)](artigo-0009.md)
@@ -41,6 +49,8 @@
 [Artigo 11.º — (Envio de mapas)](artigo-0011.md)
 
 ### Capítulo IV — Medidas aplicáveis
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -84,9 +94,13 @@
 
 ### Capítulo V — Processo tutelar
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -125,6 +139,8 @@
 [Artigo 46.º — (Revisão de decisões)](artigo-0046.md)
 
 #### Secção II — Formalismo processual
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -178,13 +194,19 @@
 
 ## Título II — Dos estabelecimentos tutelares de menores
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 ### Capítulo I — Organização e funcionamento
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 #### Secção I — Dependência, fins e classificação
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -197,6 +219,8 @@
 [Artigo 74.º — (Número, sede e denominação)](artigo-0074.md)
 
 #### Secção II — Centros de observação e acção social
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -248,6 +272,8 @@
 
 #### Secção III — Estabelecimentos de reeducação
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 98.º — (Natureza)](artigo-0098.md)
@@ -274,6 +300,8 @@
 
 #### Secção IV — Institutos médico-psicológicos
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 109.º — (Natureza)](artigo-0109.md)
@@ -285,6 +313,8 @@
 [Artigo 112.º — (Disposições subsidiárias)](artigo-0112.md)
 
 #### Secção V — Lares de semi-internato
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -304,6 +334,8 @@
 
 #### Secção VI — Lares de transição
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 120.º — (Natureza e fins)](artigo-0120.md)
@@ -313,6 +345,8 @@
 [Artigo 122.º — (Disposições subsidiárias)](artigo-0122.md)
 
 #### Secção VII — Lares residenciais
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -326,6 +360,8 @@
 
 #### Secção VIII — Centros de acolhimento especializado
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 127.º — (Natureza e fins)](artigo-0127.md)
@@ -335,6 +371,8 @@
 [Artigo 129.º — (Disposições subsidiárias)](artigo-0129.md)
 
 ### Capítulo II — Estabelecimentos tutelares administrados por entidades particulares especializadas
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -356,6 +394,8 @@
 
 ### Capítulo III — Colaboração de entidades particulares com os serviços tutelares de menores
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 138.º — (Colaboração com entidades particulares)](artigo-0138.md)
@@ -363,6 +403,8 @@
 [Artigo 139.º — (Acordos com entidades particulares)](artigo-0139.md)
 
 ### Capítulo IV — Disposições gerais
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 > Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
@@ -380,7 +422,11 @@
 
 ## Título III — Dos processos tutelares cíveis
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 [Artigo 146.º — Competência dos tribunais de família e menores em matéria tutelar cível](artigo-0146.md)
 
@@ -428,6 +474,8 @@
 
 ### Capítulo II — Processos
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 [Secção I — Consentimento prévio](seccao-i.md)
 
 [Artigo 162.º — Petição](artigo-0162.md)
@@ -470,6 +518,8 @@
 
 #### Secção II — Regulação do exercício do poder paternal e resolução de questões a este respeitantes
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 [Artigo 174.º — (Homologação do acordo)](artigo-0174.md)
 
 [Artigo 175.º — (Conferência)](artigo-0175.md)
@@ -496,6 +546,8 @@
 
 #### Secção III — Alimentos devidos a menores
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 [Artigo 186.º — (Petição)](artigo-0186.md)
 
 [Artigo 187.º — (Conferência)](artigo-0187.md)
@@ -508,6 +560,8 @@
 
 #### Secção IV — Entrega judicial de menor
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 [Artigo 191.º — (Articulados e termos posteriores)](artigo-0191.md)
 
 [Artigo 192.º — (Inquérito e diligências)](artigo-0192.md)
@@ -515,6 +569,8 @@
 [Artigo 193.º — (Termos posteriores)](artigo-0193.md)
 
 #### Secção V — Inibição e limitações ao exercício do poder paternal
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 [Artigo 194.º — (Fundamentos da inibição)](artigo-0194.md)
 
@@ -534,6 +590,8 @@
 
 #### Secção VI — Averiguação oficiosa de maternidade ou de paternidade
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 [Artigo 202.º — (Instrução)](artigo-0202.md)
 
 [Artigo 203.º — (Carácter secreto do processo)](artigo-0203.md)
@@ -548,17 +606,25 @@
 
 #### Secção VII — Processos regulados no Código de Processo Civil
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 [Artigo 208.º — (Tramitação)](artigo-0208.md)
 
 #### Secção VIII — Processos regulados no Código do Registo Civil
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 [Artigo 209.º — (Tramitação)](artigo-0209.md)
 
 #### Secção IX — Acção tutelar comum
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 [Artigo 210.º — (Tramitação)](artigo-0210.md)
 
 ## Título IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
 
 [Artigo 211.º — (Dúvidas de execução)](artigo-0211.md)
 

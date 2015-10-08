@@ -9,3 +9,5 @@
 4 - Não havendo contestação, ou sendo esta manifestamente improcedente, é ordenada a entrega e designado o local onde deve efectuar-se, só presidindo o juiz à diligência quando o julgue conveniente; o requerido será notificado para proceder à entrega pela forma determinada, sob pena de desobediência.
 
 5 - Se houver contestação e necessidade de provas, o juiz só decidirá depois de produzidas as provas que admitir.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08

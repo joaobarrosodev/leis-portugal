@@ -7,3 +7,5 @@
 3 - No caso de o requerente apresentar alegações e oferecer provas, o juiz decidirá, depois de produzidas as provas que admitir, ordenando a entrega ou o depósito.
 
 4 - Quando o requerente da entrega for algum dos pais e estes vivam separados, o menor poderá ser entregue àquele que o juiz considere mais idóneo, sem prejuízo de se definir o seu destino em acção de regulação do poder paternal.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08

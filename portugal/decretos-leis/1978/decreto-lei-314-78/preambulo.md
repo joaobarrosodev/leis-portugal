@@ -61,5 +61,3 @@ Dado, porém, que se trata de matéria sujeita a frequentes alterações e que i
 Assim:
 
 Usando das autorizações concedidas pelas Leis n.º 17/78, de 28 de Março, e n.º 48/78, de 22 de Julho, o Governo decreta, nos termos das alíneas b) e c) do n.º 1 do artigo 201.º da Constituição, o seguinte:
-
-> Rectificado pelo/a [Declaração - Diário da República n.º 32/1979, Série I de 1979-02-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-393182), em vigor a partir de 1979-02-07

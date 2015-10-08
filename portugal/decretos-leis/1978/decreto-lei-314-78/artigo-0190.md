@@ -10,4 +10,6 @@
 
 5 - O disposto neste artigo e no anterior é aplicável qualquer que seja o processo em que tenha sido fixada a obrigação alimentícia.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
 > Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/95 - Diário da República n.º 63/1995, Série I-A de 1995-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1995-185720), em vigor a partir de 1995-03-20

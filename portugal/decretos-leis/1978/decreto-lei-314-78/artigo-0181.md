@@ -9,3 +9,5 @@
 4 - Não tendo sido convocada a conferência ou quando nesta os pais não chegaram a acordo, o juiz mandará proceder a inquérito sumário e a quaisquer outras diligências que entenda necessárias e, por fim, decidirá.
 
 5 - Se tiver havido condenação em multa e esta não for paga no prazo de dez dias, será extraída certidão do processo, a remeter ao tribunal competente para execução.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
