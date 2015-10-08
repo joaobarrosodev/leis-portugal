@@ -19,3 +19,5 @@
 9 - A monitorização das substâncias prioritárias na água, nos sedimentos e no biota deve ser efectuada com a frequência adequada para pôr em evidência as modificações eventuais do meio aquático tendo em conta, nomeadamente, as variações naturais do regime hidrológico e a possibilidade de permitir obter dados suficientes para uma análise fiável das tendências a longo prazo.
 
 10 - A monitorização das substâncias prioritárias a que se refere o número anterior deve ser incluída, consoante os casos, no programa de vigilância, no programa operacional ou no programa de investigação a que se refere o anexo vi do Decreto-Lei n.º 77/2006, de 30 de Março, e deve ter lugar pelo menos uma vez em cada três anos.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 218/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2015-70476206), em vigor a partir de 2015-10-08

@@ -20,11 +20,15 @@
 
 [Artigo 7.º — Garantia de qualidade e harmonização de resultados analíticos](artigo-0007.md)
 
+[Artigo 7.º-A — Disposições específicas para certas substâncias](artigo-0007-a.md)
+
 [Artigo 8.º — Inventário de emissões, descargas e perdas de substâncias prioritárias e outros poluentes](artigo-0008.md)
 
 [Artigo 9.º — Zonas de mistura](artigo-0009.md)
 
 [Artigo 10.º — Poluição fora de território sob jurisdição nacional](artigo-0010.md)
+
+[Artigo 10.º-A — Lista de vigilância](artigo-0010-a.md)
 
 ### Capítulo III — Disposições finais
 
@@ -38,10 +42,18 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Lista das substâncias prioritárias no domínio da política da água](anexo-i/anexo.md)
+[Anexo I — Listas das substâncias prioritárias no domínio da política da água](anexo-i/anexo.md)
 
 [Anexo II — Lista de outros poluentes no domínio da política da água](anexo-ii/anexo.md)
 
+[Parte A](anexo-ii/parte-a.md)
+
+[Parte B — Aplicação das normas de qualidade ambiental (NQA) estabelecidas na parte A](anexo-ii/parte-b.md)
+
 ## Anexo III — Normas de qualidade ambiental (NQA) para substâncias prioritárias e outros poluentes
+
+[Parte A — Normas de qualidade ambiental para substâncias prioritárias, expressas em (mi)g/l](anexo-iii/parte-a.md)
+
+[Parte B — Normas de qualidade ambiental para outros poluentes, expressas em (mi)g/l](anexo-iii/parte-b.md)
 
 [Parte C](anexo-iii/parte-c.md)

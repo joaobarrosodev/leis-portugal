@@ -25,3 +25,5 @@ b) «Limite de detecção (LD)», o sinal de saída ou o valor de concentração
 10 - As ARH devem certificar-se de que os laboratórios que, no âmbito do presente decreto-lei, efectuam as análises das substâncias prioritárias e de outros poluentes estão acreditados por organismo nacional ou internacional de acreditação ou que, não estando acreditados, dispõem de um sistema interno de garantia e de controlo de qualidade.
 
 11 - As ARH devem ainda certificar-se de que os laboratórios podem demonstrar a sua aptidão através da participação em testes de intercalibração organizados por entidades acreditadas ou por organizações internacionais que satisfaçam os requisitos do Guia ISO/IEC 17043 ou de outras normas equivalentes aceites a nível internacional.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 218/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2015-70476206), em vigor a partir de 2015-10-08
