@@ -32,7 +32,11 @@ Requisitos essenciais
 
 1.4.3 - O material circulante e os sistemas de alimentação de energia devem ser concebidos e realizados para serem electromagneticamente compatíveis com as instalações, os equipamentos e as redes públicas ou privadas com as quais possa haver interferências.
 
-1.4.4 - A exploração do sistema ferroviário deve respeitar os níveis regulamentares em matéria de poluição sonora.
+1.4.4 - O projeto e a exploração do sistema ferroviário devem impedir que este origine um nível de ruído inadmissível:
+
+Nas zonas próximas da infraestrutura ferroviária, tal como definida no artigo 3.º da Diretiva n.º 2012/34/UE, do Parlamento e do Conselho, de 21 de novembro de 2012; e
+
+Na cabina de condução.
 
 1.4.5 - A exploração do sistema ferroviário não deve, em estado normal de manutenção, provocar, no solo, um nível de vibrações inadmissível para as actividades nas áreas próximas da infra-estrutura e em condições normais de manutenção.
 
@@ -157,5 +161,7 @@ b) Um acesso fácil dos utilizadores às informações.
 2.7.5. - Acessibilidade
 
 2.7.5.1. - Devem ser tomadas medidas adequadas a fim de assegurar que os subsistemas de aplicações telemáticas para os serviços de passageiros proporcionem a funcionalidade necessária para garantir acessibilidade às pessoas com deficiência ou com mobilidade reduzida.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 179/2014 - Diário da República n.º 244/2014, Série I de 2014-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2014-65943541), em vigor a partir de 2015-12-23
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 41/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2014-571935), em vigor a partir de 2014-03-19

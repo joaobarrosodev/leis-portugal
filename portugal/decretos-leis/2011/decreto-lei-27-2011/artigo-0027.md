@@ -2,7 +2,7 @@
 
 1 - O IMTT, I. P., pode conceder autorizações a tipos de veículos, sendo que, quando autorizar um veículo, deve simultaneamente autorizar o tipo de veículo.
 
-2 - Um veículo conforme com um tipo já autorizado num Estado-membro, é autorizado em território nacional com base numa declaração de conformidade com esse tipo apresentada pelo requerente, sem mais verificações.
+2 - Um veículo conforme com um tipo já autorizado em Portugal é autorizado com base numa declaração de conformidade com esse tipo apresentada pelo requerente, sem mais verificações.
 
 3 - Caso as disposições aplicáveis das ETI e as regras nacionais com base nas quais um tipo de veículo foi autorizado sejam alteradas, o IMTT, I. P., pode decidir se as autorizações de tipo já concedidas continuam válidas ou devem ser renovadas.
 
@@ -17,5 +17,7 @@
 a) Os procedimentos de verificação das ETI aplicáveis, no caso dos veículos conformes com as ETI;
 
 b) Os procedimentos de verificação definidos nos módulos D ou E da Decisão 93/465/CEE, no caso dos veículos não conformes com as ETI.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 179/2014 - Diário da República n.º 244/2014, Série I de 2014-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2014-65943541), em vigor a partir de 2015-12-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2014-571935), em vigor a partir de 2014-03-19

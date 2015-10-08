@@ -116,7 +116,7 @@
 
 [Anexo IV — (a que se refere o artigo 11.º)](anexo-iv/anexo.md)
 
-[Anexo V — (a que se refere o artigo 11.º)](anexo-v/anexo.md)
+[Anexo V — (a que se refere o artigo 14.º)](anexo-v/anexo.md)
 
 [Anexo VI — (a que se refere o artigo 16.º)](anexo-vi/anexo.md)
 
