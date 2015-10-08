@@ -67,3 +67,5 @@
 [Artigo 32.º — Alteração ao Código Civil](artigo-0032.md)
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
+
+[Assinatura](assinatura.md)

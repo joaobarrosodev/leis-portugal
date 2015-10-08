@@ -6,11 +6,7 @@
 
 3 - As pessoas referidas no artigo 10.º da presente lei dirigem a sua pretensão à comissão de protecção de crianças e jovens, ou ao tribunal, em que já corra termos processo respeitante à mesma criança ou jovem ou, na sua inexistência, ao Ministério Público, ao organismo competente da segurança social ou a instituição por esta habilitada nos termos do n.º 3 do artigo 12.º
 
-4 - No prazo de 10 dias após a sua notificação, a criança ou o jovem, os seus pais, representante legal, a pessoa que tenha a guarda de facto e os padrinhos podem requerer a apreciação judicial:
-
-a) Da decisão de não homologação do compromisso de apadrinhamento civil pelo Ministério Público;
-
-b) Do despacho de confirmação, pelo Ministério Público, do parecer negativo à constituição do apadrinhamento civil, previsto no artigo 15.º, seguindo o processo os seus termos como processo judicial quando o juiz dele discordar.
+4 - (Revogado.)
 
 5 - Nos casos em que pode haver lugar a dispensa do consentimento, nos termos do n.º 4 do artigo 14.º, o tribunal notifica o Ministério Público, a criança ou o jovem maior de 12 anos, os pais, o representante legal ou quem detiver a guarda de facto para alegarem por escrito, querendo, e apresentarem prova no prazo de 10 dias.
 
@@ -21,3 +17,5 @@ b) Do despacho de confirmação, pelo Ministério Público, do parecer negativo 
 8 - O processo judicial de apadrinhamento civil é tramitado por via electrónica nos termos gerais das normas de processo civil.
 
 9 - Em qualquer estado da causa e sempre que o entenda conveniente, oficiosamente, com o consentimento dos interessados, ou a requerimento destes, pode o juiz determinar a intervenção de serviços públicos ou privados de mediação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08

@@ -14,12 +14,14 @@ e) A criança ou jovem assuma de modo persistente comportamentos que afectem gra
 
 f) Houver acordo dos padrinhos e do afilhado maior.
 
-2 - A decisão de revogação do apadrinhamento civil cabe à entidade que o constituiu.
+2 - A decisão de revogação do apadrinhamento civil cabe ao tribunal.
 
-3 - Pedida a revogação e havendo oposição de alguma das pessoas que deram o consentimento, a decisão compete ao tribunal, por iniciativa do Ministério Público.
+3 - (Revogado.)
 
-4 - Ao previsto nos n.os 2 e 3 do presente artigo aplicam-se, com as devidas adaptações, os critérios de fixação de competência estabelecidos no artigo 18.º, cabendo a decisão à entidade que, no momento, se mostrar territorialmente competente.
+4 - Ao previsto no n.º 2 do presente artigo aplicam-se, com as devidas adaptações, os critérios de fixação de competência estabelecidos no artigo 18.º, cabendo a decisão à entidade que, no momento, se mostrar territorialmente competente.
 
 5 - O processo judicial de revogação do apadrinhamento civil é tramitado por via electrónica nos termos gerais das normas de processo civil.
 
 6 - Em qualquer estado da causa e sempre que o entenda conveniente, oficiosamente, com o consentimento dos interessados, ou a requerimento destes, pode o juiz determinar a intervenção de serviços públicos ou privados de mediação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08

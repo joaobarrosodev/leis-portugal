@@ -6,6 +6,8 @@
 
 3 - Se os pais da criança ou do jovem tiverem falecido, se estiverem inibidos do exercício das responsabilidades parentais ou se forem incógnitos, são ainda aplicáveis, com as devidas adaptações, os artigos 1943.º e 1944.º do mesmo Código.
 
-4 - As obrigações estabelecidas nos artigos referidos no número anterior são cumpridas perante as entidades que constituem o vínculo de apadrinhamento civil.
+4 - As obrigações estabelecidas nos artigos referidos no número anterior são cumpridas perante o tribunal.
 
 5 - É aplicável, com as necessárias adaptações, o disposto nos artigos 2.º a 4.º do Decreto-Lei n.º 272/2001, de 13 de Outubro.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
