@@ -25,3 +25,5 @@ h) Dados de base e cálculos levados a efeito para determinação da tarifação
 4 - O INTF solicita as informações que considere relevantes ao gestor da infra-estrutura, aos operadores de transporte ferroviário ou a terceiros.
 
 5 - O INTF decide o recurso no prazo de 30 dias úteis a contar da recepção do processo e de toda a informação relevante, confirmando ou determinando a alteração da decisão do gestor da infra-estrutura.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

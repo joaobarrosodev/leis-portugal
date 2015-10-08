@@ -13,3 +13,5 @@ c) À protecção aos utilizadores, bem como às condições de saúde, seguran�
 3 - A titularidade de licença válida é condição necessária, embora não suficiente, de obtenção de acesso à infra-estrutura.
 
 4 - As licenças validamente emitidas por outros Estados membros da União Europeia são válidas em território nacional, conferindo os mesmos direitos que as emitidas para empresas nacionais.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

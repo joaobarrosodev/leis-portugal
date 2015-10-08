@@ -15,3 +15,5 @@ d) A metodologia de cálculo da compensação seja tornada pública antecipadame
 e) O sistema seja disponibilizado a todas as empresas em condições semelhantes e não discriminatórias.
 
 3 - O sistema de compensação criado pela portaria conjunta a que se refere o n.º 1 constará do directório da rede e vigora pelo período deste, só podendo ser alterado no âmbito da emissão de um novo documento.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

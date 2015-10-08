@@ -9,3 +9,5 @@
 4 - Se a decisão favorável do pedido de abatimento ou isenção de tarifas para recuperação total de custos não for suficiente para viabilizar a prestação do serviço, nomeadamente nos casos em que o operador também não consegue suportar a tarifa-base, o pedido deve ser indeferido.
 
 5 - O diferencial nas receitas do gestor da infra-estrutura resultante da aplicação de abatimentos ou isenções às tarifas para recuperação total de custos será compensado pelo Estado por forma a manter o equilíbrio financeiro do gestor da infra-estrutura assegurado pelo artigo 63.º
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

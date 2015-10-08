@@ -9,3 +9,5 @@
 4 - O custo da publicação referida no número anterior corre por conta dos requerentes.
 
 5 - Sem prejuízo do disposto no presente capítulo, cabe ao INTF, por via de regulamento, estabelecer os procedimentos necessários para obtenção de licença e as metodologias a adoptar na avaliação do cumprimento dos requisitos referidos no n.º 1 do artigo 8.º
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

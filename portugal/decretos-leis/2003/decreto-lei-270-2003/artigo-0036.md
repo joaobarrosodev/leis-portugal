@@ -9,3 +9,5 @@ a) As marchas de comboios na infra-estrutura, incluindo o tipo de marcha, a tone
 b) As horas de chegada e de partida dos comboios nas estações de origem e de destino, bem como as horas de chegada, partida ou passagem nas estações intermédias e em pontos de controlo;
 
 c) As margens.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

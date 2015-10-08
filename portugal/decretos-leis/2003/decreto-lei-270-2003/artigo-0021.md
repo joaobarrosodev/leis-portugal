@@ -5,3 +5,5 @@
 2 - As condições que regulam esses acordos devem ter um carácter não discriminatório e obedecerão a todas as disposições legais e regulamentares aplicáveis em matéria de repartição de capacidade da infra-estrutura ferroviária, aplicação de tarifas pela utilização da infra-estrutura ferroviária e certificação de segurança.
 
 3 - Os acordos, necessariamente reduzidos a escrito, são notificados obrigatoriamente ao INTF.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

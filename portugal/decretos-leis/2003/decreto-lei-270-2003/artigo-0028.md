@@ -26,4 +26,6 @@ f) Prestação de socorro ferroviário que exceda as obrigações constantes do 
 
 5 - Pela prestação dos serviços adicionais o gestor da infra-estrutura ou outro prestador dos mesmos só poderá cobrar as tarifas ou preços que resultem das regras impostas pelo presente diploma e pelos regulamentos a que se refere o n.º 2 do artigo 52.º, nos casos previstos no artigo 55.º
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

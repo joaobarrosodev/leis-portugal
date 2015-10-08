@@ -45,3 +45,5 @@ n) A verificação das alterações a que se refere o n.º 1 do artigo 18.º
 9 - Sem prejuízo dos casos comprovadamente urgentes, os actos de suspensão ou de revogação de licenças praticados pelo INTF estão sujeitos à tramitação prevista no Código do Procedimento Administrativo, nomeadamente no que respeita ao direito de audiência prévia dos interessados.
 
 10 - A suspensão ou revogação de licenças, bem como a concessão de licenças provisórias, são comunicadas de imediato pelo INTF à Comissão Europeia.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

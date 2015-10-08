@@ -14,4 +14,6 @@ b) Quando ocorra alteração relevante da situação jurídica de uma empresa ti
 
 5 - A informação a que se refere o número anterior conterá ainda a discriminação de receitas e despesas por actividade, para efeitos de avaliação do impacte dos subsídios e subvenções nos preços finais praticados, nos termos a definir por instrução do IMTT.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15

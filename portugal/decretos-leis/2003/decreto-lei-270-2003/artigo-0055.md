@@ -7,3 +7,5 @@
 3 - Quando se trate de serviços referidos na alínea d) do n.º 1 do artigo 28.º, a definição das tarifas ou preços a cobrar deverá ter em conta a situação concorrencial dos transportes ferroviários.
 
 4 - O disposto nos números anteriores não se aplica nos casos em que as tarifas ou preços relativos à prestação de serviços adicionais ou auxiliares sejam fixados por autoridade administrativa legalmente competente, ou ao abrigo de regras por ela emitidas.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

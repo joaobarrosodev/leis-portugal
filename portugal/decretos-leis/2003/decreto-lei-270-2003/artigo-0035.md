@@ -12,4 +12,6 @@
 
 6 - Não se considera transmissão de capacidade a utilização desta por uma empresa de transporte ferroviário que exerça a actividade de um candidato que não tenha essa qualidade.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

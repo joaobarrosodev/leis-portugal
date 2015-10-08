@@ -15,3 +15,5 @@ c) Serão calculadas por forma a não absorverem os aumentos de produtividade da
 4 - As tarifas para recuperação total de custos não podem implicar a exclusão da utilização da infra-estrutura por parte de operadores que prestem serviços em segmentos de mercado que possam suportar a tarifa-base, acrescida, se o mercado o permitir, de uma taxa de rentabilidade.
 
 5 - As tarifas previstas no n.º 1 constarão do directório da rede e vigoram pelo período deste, só podendo ser alteradas no âmbito da emissão de um novo documento.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

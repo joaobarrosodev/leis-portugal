@@ -11,3 +11,5 @@
 5 - Se o considerar necessário, o gestor da infra-estrutura pode exigir às empresas de transporte ferroviário que coloquem à sua disposição os recursos adequados ao rápido restabelecimento da situação normal, nos termos previstos no directório da rede.
 
 6 - Nos casos previstos no número anterior, e nos termos previstos no directório da rede, o gestor da infra-estrutura compensará financeiramente as empresas de transporte ferroviário pelos custos da disponibilização de recursos adequada ao restabelecimento da normalidade da situação.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

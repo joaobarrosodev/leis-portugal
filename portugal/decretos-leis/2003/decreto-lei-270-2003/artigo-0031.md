@@ -70,4 +70,6 @@ d) Promoção da concorrência no âmbito da prestação de serviços ferroviár
 
 5 - O capítulo previsto no número anterior apresentará, pormenorizadamente, a metodologia, as regras e, sendo o caso, as escalas utilizadas para a aplicação das tarifas previstas na secção VI do presente capítulo e informações sobre as alterações ao montante das tarifas já decididas ou previstas.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

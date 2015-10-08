@@ -7,3 +7,5 @@
 3 - A análise deve contemplar a infra-estrutura, os procedimentos de operação, a natureza dos diferentes serviços explorados e o reflexo de todos estes factores na capacidade de infra-estrutura.
 
 4 - As medidas propostas deverão, em especial, incluir a modificação de itinerários, a reprogramação dos horários dos serviços, alterações da velocidade, bem como intervenções que beneficiem a infra-estrutura.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

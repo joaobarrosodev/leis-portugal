@@ -15,3 +15,5 @@ c) Se destinem a incentivar a utilização de linhas consideravelmente subutiliz
 4 - Os descontos incidem sempre sobre as tarifas aplicadas a uma secção específica da infra-estrutura.
 
 5 - Os descontos constam obrigatoriamente no directório da rede e serão disponibilizados a todos os operadores que efectuem serviços semelhantes nos troços abrangidos.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08

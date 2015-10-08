@@ -7,3 +7,5 @@
 3 - Caso constate, oficiosamente ou na sequência de reclamação, que uma ou mais empresas que exploram as instalações ou prestam os serviços referidos no artigo 22.º concedem acesso a um requerente ou parte interessada mediante condições não equitativas ou discriminatórias, o INTF pode determinar que sejam observadas as condições equitativas e não discriminatórias em que deve ser assegurado o acesso.
 
 4 - A apresentação de qualquer queixa ou reclamação não tem efeito suspensivo.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08
