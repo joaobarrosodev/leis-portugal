@@ -10,7 +10,7 @@ c) Endereço da empresa;
 
 d) Número de identificação da empresa para efeitos de IVA;
 
-e) Número de identificação para efeitos de impostos especiais de consumo ([^9^](http://publications.europa.eu/resource/cellar/d4dab0f9-0612-4b34-891b-47eba06c3771.0018.03/DOC_1#E0009));
+e) Número de identificação para efeitos de impostos especiais de consumo ([^9^](http://publications.europa.eu/resource/cellar/90e87ee7-1fb1-47f7-bf0e-f609b3c31554.0015.02/DOC_1#E0009));
 
 f) A informação de que o número de identificação de IVA e/ou o número de identificação para efeitos de impostos especiais de consumo estão ou não activos;
 

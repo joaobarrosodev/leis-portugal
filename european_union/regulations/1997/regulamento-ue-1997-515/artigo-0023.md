@@ -8,6 +8,8 @@
 
 Nesse caso, a Comissão assegurará a gestão técnica das infra-estruturas.
 
-4. As operações relativas à aplicação da regulamentação agrícola em relação às quais devem ser introduzidas informações no SIA serão determinadas pela Comissão [**►M2**](http://publications.europa.eu/resource/celex/32008R0766) pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 43.º **◄**
+4. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 43.º, para determinar as operações respeitantes à aplicação da regulamentação agrícola em relação às quais devem ser introduzidas informações no SIA.
+
+Estes atos delegados são adotados até 29 de fevereiro de 2016.
 
 6. Os Estados-membros e a Comissão, a seguir designados «parceiros do SIA», participarão no SIA nas condições estabelecidas no presente título.

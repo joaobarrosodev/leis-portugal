@@ -6,7 +6,7 @@
 
 a) Aceder ou extrair o conteúdo dos dados, independentemente do meio ou da forma, e a reutilizar dados no respeito da legislação aplicável em matéria de direitos de propriedade intelectual; as condições e modalidades do acesso aos dados ou da respectiva extracção são objecto de um acordo técnico entre a Comissão, que age em nome da Comunidade, e o prestador de serviços;
 
-b) Comparar e examinar os dados tornados acessíveis ou extraídos do repertório, indexá-los, enriquecê-los através de outras fontes de dados e analisá-los no respeito das disposições do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de Dezembro de 2000, relativo à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados ([^10^](http://publications.europa.eu/resource/cellar/d4dab0f9-0612-4b34-891b-47eba06c3771.0018.03/DOC_1#E0010));
+b) Comparar e examinar os dados tornados acessíveis ou extraídos do repertório, indexá-los, enriquecê-los através de outras fontes de dados e analisá-los no respeito das disposições do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de Dezembro de 2000, relativo à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados ([^10^](http://publications.europa.eu/resource/cellar/90e87ee7-1fb1-47f7-bf0e-f609b3c31554.0015.02/DOC_1#E0010));
 
 c) Pôr os dados deste repertório à disposição das autoridades a que se refere o n.º 1 do artigo 1.º, utilizando meios electrónicos de processamento de dados.
 

@@ -1,39 +1,11 @@
 ###### Artigo 43.º
 
-1. A Comissão é assistida por um comité.
+1. O poder de adotar atos delegados é conferido à Comissão nas condições estabelecidas no presente artigo.
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
+2. O poder de adotar os atos delegados referidos no artigo 23.º, n.º 4, é conferido à Comissão por um prazo de cinco anos a contar de 8 de outubro de 2015. A Comissão elabora um relatório relativo à delegação de poderes pelo menos nove meses antes do final do prazo de cinco anos. A delegação de poderes é tacitamente prorrogada por prazos de igual duração, salvo se o Parlamento Europeu ou o Conselho a tal se opuserem pelo menos três meses antes do final de cada prazo.
 
-3. As seguintes medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2:
+3. A delegação de poderes referida no artigo 23.º, n.º 4, pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou de uma data posterior nela indicada. A decisão de revogação não afeta os atos delegados já em vigor.
 
-a) Decidir dos elementos a incluir no SIA, conforme previsto no artigo 25.º;
+4. Assim que adotar um ato delegado, a Comissão notifica-o simultaneamente ao Parlamento Europeu e ao Conselho.
 
-b) Determinar as operações relativas à aplicação da regulamentação agrícola em relação às quais devem ser introduzidas informações no SIA, conforme previsto no n.º 4 do artigo 23.º
-
-4. O comité analisa todas as questões relativas à aplicação do presente regulamento que o seu presidente possa suscitar, por sua própria iniciativa ou a pedido do representante de um Estado-Membro, nomeadamente referentes:
-
-— ao funcionamento em termos gerais das normas da assistência mútua previstas no presente regulamento,
-
-— à fixação das regras práticas de transmissão das informações referidas nos artigos 15.º a 17.º,
-
-— às informações comunicadas à Comissão nos termos dos artigos 17.º e 18.º, para delas extrair as devidas ilações, determinar as medidas necessárias para pôr termo às práticas contrárias às regulamentações aduaneira ou agrícola de que haja conhecimento e, eventualmente, sugerir a alteração das disposições comunitárias existentes ou a preparação de disposições complementares,
-
-— à organização das operações aduaneiras conjuntas, nomeadamente as vigilâncias especiais a que se refere o artigo 7.º,
-
-— à preparação dos inquéritos efectuados pelos Estados-Membros e coordenados pela Comissão e das missões comunitárias a que se refere o artigo 20.º,
-
-— às medidas adoptadas para proteger a confidencialidade das informações, nomeadamente dos dados pessoais, objecto de intercâmbio ao abrigo do presente regulamento, distintas das previstas no título V,
-
-— à implantação e ao correcto funcionamento do SIA e a todas as medidas técnicas e operacionais necessárias para garantir a segurança do sistema,
-
-— à necessidade de conservar os dados no SIA,
-
-— às medidas adoptadas para proteger a confidencialidade das informações introduzidas no SIA ao abrigo do presente regulamento, nomeadamente dos dados pessoais, e para assegurar o cumprimento das obrigações dos responsáveis pelo tratamento dessas informações,
-
-— às medidas adoptadas nos termos do n.º 2 do artigo 38.º
-
-5. O comité examina todos os problemas relativos ao funcionamento do SIA com que se confrontem as autoridades de controlo nacionais a que se refere o artigo 37.º O comité reúne-se na sua formação *ad hoc* pelo menos uma vez por ano.
-
-6. Para efeitos do presente artigo, o comité terá acesso directo aos dados introduzidos no SIA e poderá utilizá-los directamente.
-
-7. O comité aprovará o seu regulamento interno.
+5. Os atos delegados adotados nos termos do artigo 23.º, n.º 4, só entram em vigor se não tiverem sido formulado objeções pelo Parlamento Europeu ou pelo Conselho no prazo de dois meses a contar da notificação desse ato ao Parlamento Europeu e ao Conselho, ou se, antes do termo desse prazo, o Parlamento Europeu e o Conselho tiverem informado a Comissão de que não têm objeções a formular. O referido prazo é prorrogado por dois meses por iniciativa do Parlamento Europeu ou do Conselho.

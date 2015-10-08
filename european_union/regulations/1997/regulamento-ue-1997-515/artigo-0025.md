@@ -1,6 +1,6 @@
 ###### Artigo 25.º
 
-1. Os elementos a incluir no SIA para cada uma das categorias referidas nas alíneas a) a h) do artigo 24.º, na medida em que essa acção seja necessária à realização do objectivo do sistema, são determinados pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 43.º Da categoria referida na alínea e) do artigo 24.º não devem em caso algum constar dados pessoais.
+1. A Comissão adota, por meio de atos de execução, disposições sobre os elementos a incluir no SIA para cada uma das categorias referidas no artigo 24.º, na medida em que tal seja necessário para a realização do objetivo do SIA. Os dados pessoais não podem figurar na categoria referida no artigo 24.º, alínea e). Estes atos de execução são adotados pelo procedimento de exame a que se refere o artigo 43.º-A, n.º 2, até 29 de fevereiro de 2016.
 
 2. No que diz respeito às categorias referidas nas alíneas a) a d) do artigo 24.º, as informações inseridas a título de dados pessoais limitam-se às seguintes:
 
