@@ -6,6 +6,14 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
+## Regulamento do Regime de Apoio à Cessação Temporária das Atividades de Pesca com Recurso a Artes de Cerco
+
+[Artigo 1.º — Objeto](regulamento-do-regime-de-apoio-a-cessacao-temporaria-das-ati/artigo-0001.md)
+
+[Artigo 2.º — Definições](regulamento-do-regime-de-apoio-a-cessacao-temporaria-das-ati/artigo-0002.md)
+
 [Artigo 3.º — Condições específicas de acesso](regulamento-do-regime-de-apoio-a-cessacao-temporaria-das-ati/artigo-0003.md)
 
 [Artigo 4.º — Condições de acesso relativas aos tripulantes](regulamento-do-regime-de-apoio-a-cessacao-temporaria-das-ati/artigo-0004.md)

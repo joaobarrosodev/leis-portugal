@@ -6,7 +6,7 @@ a) A embarcação ser detentora de licença de pesca para artes de cerco;
 
 b) A embarcação ter operado, no decurso do ano de 2015 e até ao início da paragem da atividade, pelo menos 45 dias;
 
-c) A embarcação apresentar, em 2015 e até à data do início da paragem da atividade, um volume de descargas de sardinha não inferior a 7,5 % do total do pescado descarregado.
+c) A embarcação apresentar, em 2015 e até à data do início da paragem da atividade, um volume de descargas de sardinha não inferior a 5 % do total do pescado descarregado.
 
 2 - Excetuam-se do disposto na alínea b) do número anterior as embarcações que não tenham registado a atividade mínima exigida devido a uma das seguintes circunstâncias:
 
@@ -15,3 +15,5 @@ a) Terem sido sujeitas a reparações, devidamente comprovadas;
 b) Serem embarcações novas, construídas em substituição de outras embarcações que cumpram as condições de acesso ao presente regime;
 
 c) Terem cumprido um período de cessação temporária de atividade iniciado em 2014 e concluído em 2015, descontando-se os dias de paragem efetuados em 2015.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 339/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/portaria/339-2015-70485724), em vigor a partir de 2015-10-09

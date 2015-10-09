@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+O presente regulamento estabelece um regime de apoio à cessação temporária das atividades de pesca, de que são beneficiários os armadores e pescadores de embarcações licenciadas para as artes de cerco abrangidas pelo Plano de Ajustamento do Esforço de Pesca - Pequenos Pelágicos.
