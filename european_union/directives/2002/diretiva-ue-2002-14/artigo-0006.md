@@ -1,0 +1,7 @@
+###### Artigo 6.º — Informações confidenciais
+
+1. Os Estados-Membros devem estabelecer que, nas condições e nos limites fixados na legislação nacional, os representantes dos trabalhadores, bem como os peritos que eventualmente os assistam, não sejam autorizados a revelar aos trabalhadores, nem a terceiros, informações que, no interesse legítimo da empresa ou do estabelecimento, lhes tenham sido expressamente comunicadas a título confidencial. Esta obrigação aplica-se independentemente do local em que se encontrem e mesmo após o termo dos respectivos mandatos. Contudo, um Estado-Membro pode autorizar os representantes dos trabalhadores ou quem os assista a transmitir informações confidenciais a trabalhadores e a terceiros que estejam vinculados a uma obrigação de confidencialidade.
+
+2. Os Estados-Membros devem estabelecer que, em casos específicos e nas condições e nos limites fixados na legislação nacional, o empregador não é obrigado a comunicar informações ou a proceder a consultas cuja natureza seja susceptível, segundo critérios objectivos, de afectar gravemente o funcionamento da empresa ou do estabelecimento ou de a prejudicar.
+
+3. Sem prejuízo dos procedimentos nacionais existentes, os Estados-Membros devem estabelecer vias de recurso administrativo ou judicial aplicáveis no caso de o empregador exigir confidencialidade ou não prestar informações nos termos dos n.^os^ 1 e 2. Podem estabelecer, além disso, procedimentos destinados a salvaguardar a confidencialidade das informações em questão.

@@ -1,0 +1,3 @@
+###### Artigo 5.º — Informação e consulta decorrentes de um acordo
+
+Os Estados-Membros podem confiar aos parceiros sociais a nível apropriado, incluindo a nível da empresa ou do estabelecimento, a tarefa de definir livremente e em qualquer momento, por via de acordo, as regras em matéria de informação e de consulta dos trabalhadores. Esses acordos e os acordos vigentes na data a que se refere o artigo 11.º, bem como quaisquer subsequentes renovações desses acordos, podem prever, no respeito dos princípios enunciados no artigo 1.º e nas condições e nos limites fixados pelos Estados-Membros, disposições diversas das referidas no artigo 4.º
