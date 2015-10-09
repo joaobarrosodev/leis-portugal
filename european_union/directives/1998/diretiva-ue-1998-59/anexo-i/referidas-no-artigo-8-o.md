@@ -1,6 +1,4 @@
-## ANEXO I — PARTE A
-
-Directivas revogadas (referidas no artigo 8º)
+### (referidas no artigo 8.º)
 
 Directiva 75/129/CEE do Conselho e sua modificação:
 

@@ -2,38 +2,64 @@
 
 [preambulo](preambulo.md)
 
-#### SECÇÃO I — Definições e âmbito de aplicação
+## SECÇÃO I
 
-[Artigo 1º](artigo-0001.md)
+### Definições e âmbito de aplicação
 
-#### SECÇÃO II — Informação e consulta
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2º](artigo-0002.md)
+## SECÇÃO II
 
-#### SECÇÃO III — Processo de despedimento e colectivo
+### Informação e consulta
 
-[Artigo 3º](artigo-0003.md)
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 4º](artigo-0004.md)
+## SECÇÃO III
 
-#### SECÇÃO IV — Disposições finais
+### Processo de despedimento e colectivo
 
-[Artigo 5º](artigo-0005.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 6º](artigo-0006.md)
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 7º](artigo-0007.md)
+## SECÇÃO IV
 
-[Artigo 8º](artigo-0008.md)
+### Disposições finais
 
-[Artigo 9º](artigo-0009.md)
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 10º](artigo-0010.md)
+[Artigo 6.º](artigo-0006.md)
 
-[ANEXO I — PARTE A](anexo-i/anexo.md)
+[Artigo 7.º](artigo-0007.md)
 
-## PARTE B — Lista dos prazos de transposição para o direito nacional (referidas no artigo 8º)
+[Artigo 8.º](artigo-0008.md)
 
->POSIÇÃO NUMA TABELA>
+[Artigo 9.º](artigo-0009.md)
 
-## ANEXO II — >POSIÇÃO NUMA TABELA>
+[Artigo 10.º](artigo-0010.md)
+
+## ANEXO I
+
+### PARTE A
+
+### Directivas revogadas
+
+[(referidas no artigo 8.º)](anexo-i/referidas-no-artigo-8-o.md)
+
+### PARTE B
+
+### Lista dos prazos de transposição para o direito nacional
+
+[(referidas no artigo 8.º)](anexo-i/referidas-no-artigo-8-o-2.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/4536855b-5b01-4f1a-a4b0-f83f971714c8.0015.02/DOC_1#src.E0001)) JO C 210 de 6. 7. 1998.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/4536855b-5b01-4f1a-a4b0-f83f971714c8.0015.02/DOC_1#src.E0002)) JO C 158 de 26. 5. 1997, p. 11.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/4536855b-5b01-4f1a-a4b0-f83f971714c8.0015.02/DOC_1#src.E0003)) JO L 48 de 22. 2. 1975, p. 29. Directiva alterada pela Directiva 92/56/CEE (JO L 245 de 26. 8. 1992, p. 3).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/4536855b-5b01-4f1a-a4b0-f83f971714c8.0015.02/DOC_1#src.E0004)) JO C 13 de 12. 2. 1974, p. 1.

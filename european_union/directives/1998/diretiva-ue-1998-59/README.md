@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-08-12 | Directiva 98/59/CE do Conselho de 20 de Julho de 1998 |
+| 2015-10-09 | DIRETIVA (UE) 2015/1794 |

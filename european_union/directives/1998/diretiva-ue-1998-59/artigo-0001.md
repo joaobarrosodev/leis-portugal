@@ -1,4 +1,4 @@
-###### Artigo 1º
+###### Artigo 1.º
 
 1. Para efeitos da aplicação da presente directiva:
 
@@ -6,11 +6,11 @@ a) Entende-se por «despedimentos colectivos» os despedimentos efectuados por u
 
 i) ou, num período de 30 dias:
 
-- no mínimo 10 trabalhadores, nos estabelecimentos que empreguem habitualmente mais de 20 e menos de 100,
+— no mínimo 10 trabalhadores, nos estabelecimentos que empreguem habitualmente mais de 20 e menos de 100,
 
-- no mínimo 10 % do número dos trabalhadores, nos estabelecimentos que empreguem habitualmente no mínimo 100 e menos de 300 trabalhadores,
+— no mínimo 10 % do número dos trabalhadores, nos estabelecimentos que empreguem habitualmente no mínimo 100 e menos de 300 trabalhadores,
 
-- no mínimo 30 trabalhadores, nos estabelecimentos que empreguem habitualmente no mínimo 300;
+— no mínimo 30 trabalhadores, nos estabelecimentos que empreguem habitualmente no mínimo 300;
 
 ii) ou, num período de 90 dias, no mínimo 20 trabalhadores, qualquer que seja o número de trabalhadores habitualmente empregados nos estabelecimentos em questão;
 
@@ -22,6 +22,4 @@ Para o cálculo do número de despedimentos previsto no primeiro parágrafo, al�
 
 a) Aos despedimentos colectivos efectuados no âmbito de contratos de trabalho a prazo ou à tarefa, salvo se estes despedimentos forem efectuados antes do termo ou do cumprimento destes contratos;
 
-b) Aos trabalhadores das administrações públicas ou dos estabelecimentos de direito público (ou das entidades equivalentes nos Estados-membros que não conheçam esta noção);
-
-c) As tripulações dos navios de mar.
+b) Aos trabalhadores das administrações públicas ou dos estabelecimentos de direito público (ou das entidades equivalentes nos Estados-membros que não conheçam esta noção).
