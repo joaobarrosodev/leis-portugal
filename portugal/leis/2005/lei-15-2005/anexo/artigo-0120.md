@@ -11,3 +11,5 @@
 5 - O relator pode autorizar a informação pública da pendência de processo disciplinar contra advogado determinado, sem identificar os factos e a fase processual.
 
 6 - O arguido e o interessado, quando advogado, que não respeitem a natureza secreta do processo incorrem em responsabilidade disciplinar.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

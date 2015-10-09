@@ -43,3 +43,5 @@ c) Instruir os processos em que sejam arguidos o bastonário, antigos bastonári
 d) Instruir e julgar, em 1.ª instância, os processos em que sejam arguidos os antigos membros do conselho superior ou do conselho geral e os antigos ou actuais membros dos conselhos distritais e dos conselhos de deontologia;
 
 e) Dar laudo sobre honorários, quando solicitado pelos tribunais, pelos outros conselhos ou, em relação às respectivas contas, por qualquer advogado ou seu representante ou qualquer consulente ou constituinte.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

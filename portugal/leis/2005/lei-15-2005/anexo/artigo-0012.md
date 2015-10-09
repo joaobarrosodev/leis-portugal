@@ -19,3 +19,5 @@
 9 - Na situação prevista no n.º 7, os membros em exercício continuam em funções até à tomada de posse dos novos membros eleitos.
 
 10 - Se não for apresentada qualquer lista, o órgão cessante apresenta uma, com dispensa do estabelecido no n.º 2, no prazo de oito dias após a perempção do prazo para a apresentação das listas nos termos gerais.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

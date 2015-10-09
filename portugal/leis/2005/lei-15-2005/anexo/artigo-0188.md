@@ -11,3 +11,5 @@
 5 - O estágio termina com uma avaliação individualizada do respectivo processo de formação, dependendo a atribuição do título de advogado de aprovação em exame nacional de avaliação e agregação.
 
 6 - O conselho geral regulamenta o modelo concreto de formação inicial e complementar durante o estágio, estrutura orgânica dos serviços de formação e respectivas competências, sistema de avaliação contínua, regime de acolhimento e integração no modelo de estágio de formação externa facultada por outras instituições e organização e realização dos exames finais de avaliação e agregação.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

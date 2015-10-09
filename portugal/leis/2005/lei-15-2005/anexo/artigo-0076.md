@@ -9,3 +9,5 @@
 4 - São nulas as estipulações contratuais bem como quaisquer orientações ou instruções da entidade contratadora que restrinjam a isenção e a independência do advogado ou que, de algum modo, violem os princípios deontológicos da profissão.
 
 5 - As incompatibilidades ou os impedimentos são declarados e aplicados pelo conselho geral ou pelo conselho distrital que for o competente, o qual aprecia igualmente a validade das estipulações, orientações e instruções a que se refere o número anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

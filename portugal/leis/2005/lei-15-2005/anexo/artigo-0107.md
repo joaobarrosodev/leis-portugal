@@ -17,3 +17,5 @@ f) Não assinar pareceres, peças processuais ou outros escritos profissionais q
 g) Comunicar, atempadamente, a impossibilidade de comparecer a qualquer diligência aos outros advogados que nela devam intervir.
 
 2 - O advogado a quem se pretende cometer assunto anteriormente confiado a outro advogado não deve iniciar a sua actuação sem antes diligenciar no sentido de a este serem pagos os honorários e demais quantias que a este sejam devidas, devendo expor ao colega, oralmente ou por escrito, as razões da aceitação do mandato e dar-lhe conta dos esforços que tenha desenvolvido para aquele efeito.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

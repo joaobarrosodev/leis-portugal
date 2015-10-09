@@ -53,3 +53,5 @@ x) Exercer as demais atribuições que as leis e os regulamentos lhe confiram.
 4 - O conselho distrital pode também delegar nas delegações ou delegados alguma ou algumas das suas competências e deliberar a atribuição de dotações orçamentais a determinadas delegações.
 
 5 - O disposto no número anterior pode ser aplicado a agrupamentos de delegações constituídas nos termos do disposto no artigo 59.º
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

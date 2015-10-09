@@ -17,3 +17,5 @@
 8 - A confiança do processo no termos do número anterior deve ser precedida de despacho do relator.
 
 9 - Não sendo possível proferir de imediato o despacho referido no número anterior, a secretaria contacta o relator pelo meio mais expedito, devendo este, pelo mesmo meio, comunicar a sua decisão, da qual é lavrada cota no processo.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

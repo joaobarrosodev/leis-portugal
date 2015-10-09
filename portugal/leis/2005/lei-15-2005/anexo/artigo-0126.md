@@ -11,3 +11,5 @@
 5 - A pena de suspensão é aplicável aos casos de culpa grave e consiste no afastamento total do exercício da advocacia durante o período de aplicação da pena.
 
 6 - As penas de expulsão e de suspensão por período superior a três anos só podem ser aplicadas por infracção disciplinar que afecte gravemente a dignidade e o prestígio profissional.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

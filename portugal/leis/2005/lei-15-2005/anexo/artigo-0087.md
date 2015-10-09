@@ -27,3 +27,5 @@ f) A factos de que tenha tido conhecimento no âmbito de quaisquer negociações
 7 - O dever de guardar sigilo quanto aos factos descritos no n.º 1 é extensivo a todas as pessoas que colaborem com o advogado no exercício da sua actividade profissional, com a cominação prevista no n.º 5.
 
 8 - O advogado deve exigir das pessoas referidas no número anterior o cumprimento do dever aí previsto em momento anterior ao início da colaboração.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

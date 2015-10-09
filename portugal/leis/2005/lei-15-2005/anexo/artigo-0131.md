@@ -11,3 +11,5 @@ b) Como limite mínimo, a mais elevada das penas concretamente aplicadas às vá
 3 - Sem prejuízo da situação prevista na segunda parte da alínea a) do número anterior, quando as penas concretamente aplicadas às infracções em concurso forem umas de suspensão e outras de multa, de censura ou de advertência, a diferente natureza destas mantém-se na pena única resultante da aplicação dos critérios estabelecidos nos números anteriores.
 
 4 - Cumulativamente com a pena única é aplicada ao advogado arguido a obrigação de restituição imposta nos termos dos n.os 3 e 4 do artigo 125.º, ainda que apenas determinada por uma das infracções em concurso.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

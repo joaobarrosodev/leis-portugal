@@ -9,3 +9,5 @@ b) O exercício do mandato com representação, com poderes para negociar a cons
 c) O exercício de qualquer mandato com representação em procedimentos administrativos, incluindo tributários, perante quaisquer pessoas colectivas públicas ou respectivos órgãos ou serviços, ainda que se suscitem ou discutam apenas questões de facto.
 
 2 - O mandato forense não pode ser objecto, por qualquer forma, de medida ou acordo que impeça ou limite a escolha pessoal e livre do mandatário pelo mandante.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

@@ -37,3 +37,5 @@ q) Exercer as demais atribuições que a lei e os regulamentos lhe confiram.
 2 - O presidente do conselho distrital pode delegar em um ou mais vice-presidentes a competência prevista na alínea l) do número anterior.
 
 3 - O presidente do conselho distrital pode, ainda, delegar qualquer uma das suas restantes competências em algum ou alguns dos seus membros, bem como nas delegações ou nos respectivos delegados, podendo os membros com poderes delegados funcionar em comissão.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

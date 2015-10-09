@@ -19,3 +19,5 @@
 9 - Na fase de instrução, o interessado e o arguido não podem indicar, cada um, mais de 3 testemunhas por cada facto, com o limite máximo de 10 testemunhas.
 
 10 - Consideram-se não escritos os nomes das testemunhas arroladas que ultrapassem o limite definido no número anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

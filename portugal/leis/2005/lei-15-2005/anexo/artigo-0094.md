@@ -11,3 +11,5 @@
 5 - O advogado deve abster-se de aceitar um novo cliente se tal puser em risco o cumprimento do dever de guardar sigilo profissional relativamente aos assuntos de um anterior cliente, ou se do conhecimento destes assuntos resultarem vantagens ilegítimas ou injustificadas para o novo cliente.
 
 6 - Sempre que o advogado exerça a sua actividade em associação, sob a forma de sociedade ou não, o disposto nos números anteriores aplica-se quer à associação quer a cada um dos seus membros.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

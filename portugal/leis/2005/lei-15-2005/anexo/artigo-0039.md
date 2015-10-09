@@ -43,3 +43,5 @@ s) Exercer as demais funções que as leis e os regulamentos lhe confiram.
 3 - O bastonário pode, com o acordo do conselho geral, delegar a representação da Ordem dos Advogados ou atribuir funções especificamente determinadas a qualquer advogado.
 
 4 - O bastonário pode ainda consultar os antigos bastonários, individualmente ou em reunião por ele presidida, e delegar neles a sua representação, incumbindo-os de funções especificamente determinadas.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

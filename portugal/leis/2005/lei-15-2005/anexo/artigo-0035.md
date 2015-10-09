@@ -7,3 +7,5 @@
 3 - Com os avisos convocatórios de assembleias gerais cuja ordem de trabalhos compreenda a realização de eleições são enviados os boletins de voto correspondentes a todos os candidatos admitidos, sem prejuízo da possibilidade de se determinar a realização da votação exclusivamente por via electrónica, com dispensa do envio de tais boletins.
 
 4 - Para efeito de validade das deliberações da assembleia geral, só são consideradas essenciais as formalidades da convocatória referidas no n.º 1.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

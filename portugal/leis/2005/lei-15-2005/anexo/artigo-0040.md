@@ -19,3 +19,5 @@ g) Usar de voto de qualidade, em caso de empate, em deliberações do conselho s
 h) Em caso de urgência e de manifesta impossibilidade de reunir, exercer a competência atribuída ao conselho superior, devendo dar conhecimento ao mesmo na primeira reunião seguinte;
 
 i) Exercer as demais atribuições que a lei ou os regulamentos lhe confiram.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

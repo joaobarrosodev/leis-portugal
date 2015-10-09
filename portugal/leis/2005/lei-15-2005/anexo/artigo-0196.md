@@ -54,4 +54,6 @@ Na Bulgária - (ver documento original);
 
 Na Roménia - Avocat.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 > Alterado pelo/a Artigo único do/a [Lei n.º 12/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/lei/12-2010-334880), em vigor a partir de 2010-06-30

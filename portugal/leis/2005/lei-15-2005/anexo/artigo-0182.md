@@ -9,3 +9,5 @@
 4 - No requerimento pode o interessado indicar, para uso no exercício da profissão, nome abreviado, que não é admitido se susceptível de provocar confusão com outro anteriormente requerido ou inscrito, excepto se o possuidor deste com isso tenha concordado.
 
 5 - No caso de recusa de inscrição preparatória, pode o interessado recorrer para o conselho geral e, no de recusa de inscrição no quadro da Ordem dos Advogados, cabe recurso para o conselho superior.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

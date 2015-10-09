@@ -13,3 +13,5 @@
 6 - Admitido o recurso que subir imediatamente, é notificado o recorrido para responder no prazo de 15 dias, sendo-lhe facultada a consulta do processo.
 
 7 - Junta a resposta do recorrido, deve a mesma ser notificada ao recorrente quando este não seja o bastonário e os autos remetidos ao órgão competente para julgamento do recurso.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

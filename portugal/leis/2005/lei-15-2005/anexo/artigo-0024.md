@@ -15,3 +15,5 @@ c) Os membros das delegações, os delegados e os restantes advogados são equip
 4 - O advogado que desempenhe ou tenha desempenhado funções nos conselhos da Ordem dos Advogados ou na Caixa de Previdência dos Advogados e Solicitadores, enquanto se encontre no exercício dos cargos e nos seis anos subsequentes, fica isento do dever de prestar quaisquer serviços de nomeação oficiosa.
 
 5 - Em caso de justificada necessidade, o conselho distrital pode fazer cessar a isenção prevista no número anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

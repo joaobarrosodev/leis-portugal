@@ -11,3 +11,5 @@
 5 - Até à comparência do advogado que represente a Ordem dos Advogados podem ser tomadas as providências indispensáveis para que se não inutilizem ou desencaminhem quaisquer papéis ou objectos.
 
 6 - O auto de diligência faz expressa menção das pessoas presentes, bem como de quaisquer ocorrências sobrevindas no seu decurso.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

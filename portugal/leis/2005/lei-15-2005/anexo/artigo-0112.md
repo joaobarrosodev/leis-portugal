@@ -15,3 +15,5 @@ c) Nas infracções permanentes, desde o dia em que cessar a consumação.
 4 - A prescrição do procedimento disciplinar tem sempre lugar quando, desde o seu início e ressalvado o tempo de suspensão, tiver decorrido o prazo normal de prescrição acrescido de metade.
 
 5 - A prescrição é de conhecimento oficioso, podendo o advogado arguido, no entanto, requerer a continuação do processo.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

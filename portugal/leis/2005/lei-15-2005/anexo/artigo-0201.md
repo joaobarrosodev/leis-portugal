@@ -5,3 +5,5 @@
 2 - A responsabilidade disciplinar perante a Ordem dos Advogados é independente da responsabilidade disciplinar perante a organização profissional do respectivo Estado de origem, valendo, no entanto, a comunicação por esta última dos factos que determinaram a instauração de um processo disciplinar ou a aplicação de uma sanção a um advogado que também exerça a sua actividade em Portugal como participação disciplinar para efeitos do disposto no regulamento disciplinar.
 
 3 - Sem prejuízo do disposto no número anterior, o advogado da União Europeia que tenha sido suspenso ou proibido de exercer a profissão pela organização profissional do Estado de origem fica automaticamente impedido de exercer a sua actividade em Portugal com o seu título profissional de origem, enquanto durar aquela suspensão ou proibição.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

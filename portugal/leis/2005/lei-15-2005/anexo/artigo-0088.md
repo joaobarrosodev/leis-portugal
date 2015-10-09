@@ -11,3 +11,5 @@
 5 - Da decisão do presidente do conselho distrital que indefira o pedido cabe recurso para o bastonário, que decide, no mesmo prazo.
 
 6 - Sem prejuízo do disposto nos números anteriores, em caso de manifesta urgência, o advogado pode exercer o direito de resposta referido no n.º 2, de forma tão restrita e contida quanto possível, devendo informar, no prazo de cinco dias úteis, o presidente do conselho distrital competente das circunstâncias que determinaram tal conduta e do conteúdo das declarações proferidas.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

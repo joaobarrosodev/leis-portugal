@@ -11,3 +11,5 @@ c) O advogado deve manter registos completos e precisos relativos a todas as ope
 2 - O conselho geral pode estabelecer, através de regulamento, regras complementares aplicáveis aos fundos a que o presente artigo se reporta, incluindo a sua centralização num sistema de gestão que por aquele conselho vier a ser aprovado.
 
 3 - O disposto nos números anteriores não se aplica às provisões destinadas a honorários, pelas quais haja sido dada quitação ao cliente.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09

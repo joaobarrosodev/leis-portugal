@@ -4,9 +4,15 @@
 
 ## Anexo — ESTATUTO DA ORDEM DOS ADVOGADOS
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 ## Título I — Ordem dos Advogados
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 1.º — Denominação, natureza e sede](anexo/artigo-0001.md)
 
@@ -26,7 +32,11 @@
 
 ### Capítulo II — Órgãos da Ordem dos Advogados
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 9.º — Enumeração](anexo/artigo-0009.md)
 
@@ -64,6 +74,8 @@
 
 #### Secção II — Congresso dos advogados portugueses
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 26.º — Constituição](anexo/artigo-0026.md)
 
 [Artigo 27.º — Competência](anexo/artigo-0027.md)
@@ -77,6 +89,8 @@
 [Artigo 31.º — Congresso extraordinário](anexo/artigo-0031.md)
 
 #### Secção III — Assembleia geral
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 32.º — Constituição e competência](anexo/artigo-0032.md)
 
@@ -92,15 +106,21 @@
 
 #### Secção IV — Bastonário
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 38.º — Presidente da Ordem dos Advogados](anexo/artigo-0038.md)
 
 [Artigo 39.º — Competência](anexo/artigo-0039.md)
 
 #### Secção V — Presidente do conselho superior
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 40.º — Competência](anexo/artigo-0040.md)
 
 #### Secção VI — Conselho superior
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 41.º — Composição](anexo/artigo-0041.md)
 
@@ -110,6 +130,8 @@
 
 #### Secção VII — Conselho geral
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 44.º — Composição](anexo/artigo-0044.md)
 
 [Artigo 45.º — Competência](anexo/artigo-0045.md)
@@ -118,11 +140,15 @@
 
 #### Secção VIII — Assembleias distritais
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 47.º — Assembleias distritais](anexo/artigo-0047.md)
 
 [Artigo 48.º — Reuniões das assembleias distritais](anexo/artigo-0048.md)
 
 #### Secção IX — Conselhos distritais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 49.º — Constituição](anexo/artigo-0049.md)
 
@@ -130,9 +156,13 @@
 
 #### Secção X — Presidentes dos conselhos distritais
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 51.º — Competência](anexo/artigo-0051.md)
 
 #### Secção XI — Conselhos de deontologia
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 52.º — Composição](anexo/artigo-0052.md)
 
@@ -142,9 +172,13 @@
 
 #### Secção XII — Presidentes dos conselhos de deontologia
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 55.º — Competência](anexo/artigo-0055.md)
 
 #### Secção XIII — Delegações
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 56.º — Assembleias de comarca](anexo/artigo-0056.md)
 
@@ -158,7 +192,11 @@
 
 ## Título II — Exercício da advocacia
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 61.º — Exercício da advocacia em território nacional](anexo/artigo-0061.md)
 
@@ -192,6 +230,8 @@
 
 ### Capítulo II — Incompatibilidades e impedimentos
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 76.º — Princípios gerais](anexo/artigo-0076.md)
 
 [Artigo 77.º — Incompatibilidades](anexo/artigo-0077.md)
@@ -208,7 +248,11 @@
 
 ## Título III — Deontologia profissional
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 ### Capítulo I — Princípios gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 83.º — Integridade](anexo/artigo-0083.md)
 
@@ -229,6 +273,8 @@
 [Artigo 91.º — Patrocínio contra advogados e magistrados](anexo/artigo-0091.md)
 
 ### Capítulo II — Relações com os clientes
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 92.º — Princípios gerais](anexo/artigo-0092.md)
 
@@ -254,6 +300,8 @@
 
 ### Capítulo III — Relações com os tribunais
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 103.º — Dever de lealdade](anexo/artigo-0103.md)
 
 [Artigo 104.º — Relação com as testemunhas](anexo/artigo-0104.md)
@@ -261,6 +309,8 @@
 [Artigo 105.º — Dever de correcção](anexo/artigo-0105.md)
 
 ### Capítulo IV — Relações entre advogados
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 106.º — Dever de solidariedade](anexo/artigo-0106.md)
 
@@ -270,7 +320,11 @@
 
 ## Título IV — Acção disciplinar
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 109.º — Jurisdição disciplinar](anexo/artigo-0109.md)
 
@@ -300,6 +354,8 @@
 
 ### Capítulo II — Titulares dos órgãos jurisdicionais
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 122.º — Independência](anexo/artigo-0122.md)
 
 [Artigo 123.º — Irresponsabilidade](anexo/artigo-0123.md)
@@ -307,6 +363,8 @@
 [Artigo 124.º — Processos disciplinares contra titulares de cargos da Ordem](anexo/artigo-0124.md)
 
 ### Capítulo III — Penas, sua medida, graduação e execução
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 125.º — Penas disciplinares](anexo/artigo-0125.md)
 
@@ -338,7 +396,11 @@
 
 ### Capítulo IV — Processo
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 139.º — Formas do processo](anexo/artigo-0139.md)
 
@@ -351,6 +413,8 @@
 [Artigo 143.º — Cumprimento dos prazos](anexo/artigo-0143.md)
 
 #### Secção II — Processo
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 144.º — Distribuição do processo](anexo/artigo-0144.md)
 
@@ -380,6 +444,8 @@
 
 ### Capítulo V — Recursos ordinários
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 157.º — Deliberações recorríveis](anexo/artigo-0157.md)
 
 [Artigo 158.º — Legitimidade para a interposição do recurso](anexo/artigo-0158.md)
@@ -391,6 +457,8 @@
 [Artigo 161.º — Baixa do processo ao conselho de deontologia](anexo/artigo-0161.md)
 
 ### Capítulo VI — Recurso de revisão
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 162.º — Fundamentos e admissibilidade da revisão](anexo/artigo-0162.md)
 
@@ -406,15 +474,21 @@
 
 ### Capítulo VII — Execução de penas
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 168.º — Início de produção de efeitos das penas](anexo/artigo-0168.md)
 
 [Artigo 169.º — Competência para a execução de decisões disciplinares](anexo/artigo-0169.md)
 
 ### Capítulo VIII — Reabilitação do advogado expulso
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 170.º — Regime](anexo/artigo-0170.md)
 
 ### Capítulo IX — Averiguação de inidoneidade para o exercício da profissão
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 171.º — Instauração do processo](anexo/artigo-0171.md)
 
@@ -423,6 +497,8 @@
 [Artigo 173.º — Reabilitação do advogado a quem haja sido reconhecida inidoneidade para o exercício da profissão](anexo/artigo-0173.md)
 
 ## Título V — Receitas e despesas da Ordem dos Advogados
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 174.º — Quotas para a Ordem dos Advogados](anexo/artigo-0174.md)
 
@@ -436,7 +512,11 @@
 
 ## Título VI — Advogados, advogados estagiários e sociedades de advogados
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 ### Capítulo I — Inscrição
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 179.º — Inscrição na Ordem dos Advogados e domicílio profissional](anexo/artigo-0179.md)
 
@@ -449,6 +529,8 @@
 [Artigo 183.º — Exercício da advocacia por não inscritos](anexo/artigo-0183.md)
 
 ### Capítulo II — Estágio
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 184.º — Objectivos do estágio e sua orientação](anexo/artigo-0184.md)
 
@@ -464,11 +546,15 @@
 
 ### Capítulo III — Formação contínua
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 190.º — Objectivos](anexo/artigo-0190.md)
 
 [Artigo 191.º — Regulamentação](anexo/artigo-0191.md)
 
 ### Capítulo IV — Inscrição como advogado
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 192.º — Requisitos de inscrição](anexo/artigo-0192.md)
 
@@ -479,6 +565,8 @@
 [Artigo 195.º — Publicação obrigatória](anexo/artigo-0195.md)
 
 ### Capítulo V — Advogados de outros Estados membros da União Europeia
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 196.º — Reconhecimento do título profissional](anexo/artigo-0196.md)
 
@@ -496,11 +584,15 @@
 
 ### Capítulo VI — Sociedades de advogados
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
+
 [Artigo 203.º — Lei especial](anexo/artigo-0203.md)
 
 [Artigo 204.º — Tribunal arbitral](anexo/artigo-0204.md)
 
 ## Título VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
 
 [Artigo 205.º — Regime transitório](anexo/artigo-0205.md)
 

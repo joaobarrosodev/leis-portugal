@@ -13,3 +13,5 @@ c) Elaborar propostas para apreciação e deliberação dos respectivos conselho
 d) Apresentar os orçamentos e os relatórios de contas e actividades aos conselhos distritais para aprovação, de acordo com as necessidades e prioridades das suas áreas de intervenção, ouvidas as delegações e os delegados das suas circunscrições.
 
 3 - Os agrupamentos de delegações podem promover reuniões a nível dos vários conselhos distritais, ou mesmo a nível nacional, para discussão e aprovação de conclusões e propostas a apresentar aos órgãos da Ordem dos Advogados, através dos conselhos distritais.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09
