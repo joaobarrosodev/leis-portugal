@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-03-22 | Directiva 2001/23/CE do Conselho, de 12 de Março de 2001 |
+| 2015-10-09 | DIRETIVA (UE) 2015/1794 |
