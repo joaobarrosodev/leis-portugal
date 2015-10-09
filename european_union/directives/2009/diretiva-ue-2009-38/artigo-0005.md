@@ -4,7 +4,7 @@
 
 2. Para o efeito, deve ser constituído um grupo especial de negociação de acordo com as seguintes directrizes:
 
-a) Os Estados-Membros determinam o modo de eleição ou de designação dos membros do grupo especial de negociação que devem ser eleitos ou designados no seu território. Os Estados-Membros devem dispor que os trabalhadores de empresas e/ou estabelecimentos nos quais não existam representantes dos trabalhadores por motivos alheios à sua vontade têm o direito de eleger ou de designar, eles próprios, membros do grupo especial de negociação. O segundo parágrafo não prejudica as legislações e/ou práticas nacionais que estabelecem limiares para constituição de um órgão de representação dos trabalhadores;
+a) Os Estados-Membros determinam o modo de eleição ou de designação dos membros do grupo especial de negociação que devem ser eleitos ou designados no seu território.
 
 b) Os membros do grupo especial de negociação são eleitos ou designados em número proporcional ao número de trabalhadores empregados em cada Estado-Membro pela empresa de dimensão comunitária ou pelo grupo de empresas de dimensão comunitária, sendo atribuído, relativamente a cada Estado-Membro, um lugar por cada fracção de trabalhadores empregados nesse Estado-Membro correspondente a 10 %, ou a uma fracção desta percentagem, do número de trabalhadores empregados em todos os Estados-Membros;
 

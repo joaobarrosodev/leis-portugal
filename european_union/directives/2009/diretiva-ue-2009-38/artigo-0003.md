@@ -6,13 +6,13 @@
 
 a) Tem a maioria do capital subscrito dessa empresa,
 
-b) Dispõe da maioria dos votos correspondentes às partes de capital emitidas por essa empresa, ou
+b) Dispõe da maioria dos votos correspondentes às partes de capital emitidas por essa empresa,
 
 c) Pode nomear mais de metade dos membros do conselho de administração, do órgão de direcção ou de fiscalização da empresa.
 
 3. Para efeitos do n.º 2, os direitos de voto e de nomeação da empresa que exerce o controlo compreendem os direitos de qualquer outra empresa controlada, bem como os de quaisquer pessoas ou entidades que actuem em nome próprio, mas por conta da empresa que exerce o controlo ou de qualquer outra empresa controlada.
 
-4. Não obstante os n.^os^ 1 e 2, uma empresa não é considerada uma «empresa que exerce o controlo» de outra empresa de que tem participações quando se tratar de uma sociedade abrangida pelo n.º 5, alíneas a) ou c), do artigo 3.º do Regulamento (CE) n.º 139/2004 do Conselho, de 20 de Janeiro de 2004, relativo ao controlo das concentrações de empresas [([^9])](http://publications.europa.eu/resource/cellar/fff55ca4-a291-499a-8c52-25e71391771a.0018.02/DOC_1#ntr9-L_2009122PT.01002801-E0009).
+4. Não obstante os n.^os^ 1 e 2, uma empresa não é considerada uma «empresa que exerce o controlo» de outra empresa de que tem participações quando se tratar de uma sociedade abrangida pelo n.º 5, alíneas a) ou c), do artigo 3.º do Regulamento (CE) n.º 139/2004 do Conselho, de 20 de Janeiro de 2004, relativo ao controlo das concentrações de empresas ([^9^](http://publications.europa.eu/resource/cellar/6a46ce43-8cdc-4c1d-a032-733f42c67663.0015.02/DOC_1#E0009)).
 
 5. Não se presume a existência de influência dominante apenas pelo facto de uma pessoa mandatada exercer as suas funções, nos termos da legislação de um Estado-Membro relativa à liquidação, falência, insolvência, cessação de pagamentos, concordata ou a outro processo análogo.
 

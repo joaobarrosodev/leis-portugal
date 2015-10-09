@@ -11,5 +11,3 @@
 5. Não obstante o n.º 2, sempre que um grupo de empresas de dimensão comunitária, na acepção da alínea c) do n.º 1 do artigo 2.º, compreenda uma ou mais empresas ou grupos de empresas que sejam empresas ou grupos de empresas de dimensão comunitária, na acepção das alíneas a) ou c) do n.º 1 do artigo 2.º, o conselho de empresa europeu deve ser instituído a nível do grupo, salvo disposições em contrário previstas nos acordos referidos no artigo 6.º
 
 6. Salvo estipulação nos acordos referidos no artigo 6.º de um âmbito de aplicação mais amplo, os poderes e as competências dos conselhos de empresa europeus e o alcance dos procedimentos de informação e consulta dos trabalhadores criados para atingir o objectivo referido no n.º 1 abrangem, no caso de uma empresa de dimensão comunitária, todos os estabelecimentos situados nos Estados-Membros e, no caso de um grupo de empresas de dimensão comunitária, todas as empresas do grupo situadas nos Estados-Membros.
-
-7. Os Estados-Membros podem dispor que a presente directiva não é aplicável às tripulações da marinha mercante.

@@ -6,11 +6,13 @@ a) «Empresa de dimensão comunitária», qualquer empresa que empregue, pelo me
 
 b) «Grupo de empresas», um grupo composto pela empresa que exerce o controlo e pelas empresas controladas;
 
-c) «Grupo de empresas de dimensão comunitária», um grupo de empresas que preencha as seguintes condições: — empregue, pelos menos, 1 000 trabalhadores nos Estados-Membros, — possua, pelo menos, duas empresas membros do grupo em Estados-Membros diferentes e ainda — e inclua, pelo menos, uma empresa do grupo que empregue, no mínimo, 150 trabalhadores num Estado-Membro e, pelo menos, outra empresa do grupo que empregue, no mínimo, 150 trabalhadores noutro Estado-Membro;
+c) «Grupo de empresas de dimensão comunitária», um grupo de empresas que preencha as seguintes condições:
 
 — empregue, pelos menos, 1 000 trabalhadores nos Estados-Membros,
 
-— possua, pelo menos, duas empresas membros do grupo em Estados-Membros diferentes e ainda
+— possua, pelo menos, duas empresas membros do grupo em Estados-Membros diferentes
+
+— e ainda
 
 — e inclua, pelo menos, uma empresa do grupo que empregue, no mínimo, 150 trabalhadores num Estado-Membro e, pelo menos, outra empresa do grupo que empregue, no mínimo, 150 trabalhadores noutro Estado-Membro;
 
