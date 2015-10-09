@@ -4,8 +4,4 @@
 
 2. Os Estados-Membros podem, a título excepcional, excluir do âmbito de aplicação da presente directiva os créditos de certas categorias de trabalhadores assalariados devido à existência de outras formas de garantia, se for determinado que estas asseguram aos interessados uma protecção equivalente à que resulta da presente directiva.
 
-3. Caso tal disposição seja já aplicável na sua legislação nacional, os Estados-Membros podem continuar a excluir do âmbito de aplicação da presente directiva:
-
-a) Os trabalhadores domésticos contratados por uma pessoa singular;
-
-b) Os pescadores remunerados à percentagem.
+3. Caso tal disposição seja já aplicável na sua legislação nacional, os Estados-Membros podem continuar a excluir do âmbito de aplicação da presente diretiva os trabalhadores domésticos contratados por uma pessoa singular.

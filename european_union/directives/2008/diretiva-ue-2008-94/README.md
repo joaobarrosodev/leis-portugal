@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-10-28 | Directiva 2008/94/CE do Parlamento Europeu e do Conselho, de 22 de Outubro de 2008 |
+| 2015-10-09 | DIRETIVA (UE) 2015/1794 |

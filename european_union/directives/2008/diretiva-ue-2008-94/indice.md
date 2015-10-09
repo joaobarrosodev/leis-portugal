@@ -58,18 +58,40 @@
 
 [Artigo 18.º](artigo-0018.md)
 
+## ANEXO I
+
+### PARTE A
+
+### Directiva revogada com as sucessivas alterações
+
+[(referidas no artigo 16.º)](anexo-i/referidas-no-artigo-16-o.md)
+
+### PARTE B
+
+### Acto de alteração não revogado
+
+[(referido no artigo 16.º)](anexo-i/referido-no-artigo-16-o.md)
+
+### PARTE C
+
+### Lista dos prazos de transposição para o direito nacional e de aplicação
+
+[(referidos no artigo 16.º)](anexo-i/referidos-no-artigo-16-o.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c0f7945e-1bbd-4ad4-8e34-fb3294326a9d.0018.02/DOC_1#ntc1-L_2008283PT.01003601-E0001) [JO C 161 de 13.7.2007, p. 75](http://publications.europa.eu/resource/oj/JOC_2007_161_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/7fe6afae-d0ff-431a-8586-c6e0a45ad270.0015.02/DOC_1#src.E0001)) JO C 161 de 13.7.2007, p. 75.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/c0f7945e-1bbd-4ad4-8e34-fb3294326a9d.0018.02/DOC_1#ntc2-L_2008283PT.01003601-E0002) Parecer do Parlamento Europeu de 19 de Junho de 2007 ([JO C 146 E de 12.6.2008, p. 71](http://publications.europa.eu/resource/oj/JOC_2008_146_E_TOC)) e Decisão do Conselho de 25 de Setembro de 2008.
+> ([^2^](http://publications.europa.eu/resource/cellar/7fe6afae-d0ff-431a-8586-c6e0a45ad270.0015.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 19 de Junho de 2007 (JO C 146 E de 12.6.2008, p. 71) e Decisão do Conselho de 25 de Setembro de 2008.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/c0f7945e-1bbd-4ad4-8e34-fb3294326a9d.0018.02/DOC_1#ntc3-L_2008283PT.01003601-E0003) [JO L 283 de 28.10.1980, p. 23](http://publications.europa.eu/resource/oj/JOL_1980_283_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/7fe6afae-d0ff-431a-8586-c6e0a45ad270.0015.02/DOC_1#src.E0003)) JO L 283 de 28.10.1980, p. 23.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/c0f7945e-1bbd-4ad4-8e34-fb3294326a9d.0018.02/DOC_1#ntc4-L_2008283PT.01003601-E0004) Ver partes A e B do anexo I.
+> ([^4^](http://publications.europa.eu/resource/cellar/7fe6afae-d0ff-431a-8586-c6e0a45ad270.0015.02/DOC_1#src.E0004)) Ver partes A e B do anexo I.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/c0f7945e-1bbd-4ad4-8e34-fb3294326a9d.0018.02/DOC_1#ntc5-L_2008283PT.01003601-E0005) [JO L 14 de 20.1.1998, p. 9](http://publications.europa.eu/resource/oj/JOL_1998_014_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/7fe6afae-d0ff-431a-8586-c6e0a45ad270.0015.02/DOC_1#src.E0005)) JO L 14 de 20.1.1998, p. 9.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/c0f7945e-1bbd-4ad4-8e34-fb3294326a9d.0018.02/DOC_1#ntc6-L_2008283PT.01003601-E0006) [JO L 175 de 10.7.1999, p. 43](http://publications.europa.eu/resource/oj/JOL_1999_175_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/7fe6afae-d0ff-431a-8586-c6e0a45ad270.0015.02/DOC_1#src.E0006)) JO L 175 de 10.7.1999, p. 43.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/c0f7945e-1bbd-4ad4-8e34-fb3294326a9d.0018.02/DOC_1#ntc7-L_2008283PT.01003601-E0007) [JO L 206 de 29.7.1991, p. 19](http://publications.europa.eu/resource/oj/JOL_1991_206_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/7fe6afae-d0ff-431a-8586-c6e0a45ad270.0015.02/DOC_1#src.E0007)) JO L 206 de 29.7.1991, p. 19.
