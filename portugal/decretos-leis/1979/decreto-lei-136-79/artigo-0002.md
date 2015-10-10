@@ -7,3 +7,5 @@
 3 - A fusão ou transformação de caixas económicas só com carácter excepcional pode ser autorizada pelo Ministro das Finanças e do Plano, ouvido o Banco de Portugal.
 
 4 - A denominação de caixa económica ou outra que sugira a ideia de instituição desta natureza só pode ser usada por caixas legalmente constituídas.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10

@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-06-11 | Decreto-Lei n.º 182/90 |
 | 1997-11-30 | Decreto-Lei n.º 319/97 |
 | 2007-05-16 | Decreto-Lei n.º 188/2007 |
+| 2015-10-10 | Decreto-Lei n.º 190/2015 |

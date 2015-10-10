@@ -10,6 +10,8 @@
 
 5 - A Caixa Económica de Lisboa e a Caixa Económica das Forças Armadas continuam a ser regidas pela legislação que lhes é própria.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
+
 > Alterado pelo/a Artigo do/a [Decreto-Lei n.º 281/80 - Diário da República n.º 187/1980, Série I de 1980-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/281-1980-470815), em vigor a partir de 1980-08-19
 
 > Retificado pelo/a [Declaração - Diário da República n.º 146/1979, Série I de 1979-06-27](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-381128), produz efeitos a partir de 1979-05-23

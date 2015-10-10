@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
+
 [Artigo 1.º — (Noção)](artigo-0001.md)
 
 [Artigo 2.º — (Constituição e fusão)](artigo-0002.md)
@@ -14,9 +16,11 @@
 
 ### Capítulo II — Actividades das caixas
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
+
 #### Secção I — Operações activas e cambiais
 
-[Artigo 12.º-A — Outras operações](artigo-0012-a.md)
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
 
 [Artigo 5.º — (Operações de crédito)](artigo-0005.md)
 
@@ -34,7 +38,11 @@
 
 [Artigo 12.º — (Seguro das garantias)](artigo-0012.md)
 
+[Artigo 12.º-A — Outras operações](artigo-0012-a.md)
+
 #### Secção II — Operações passivas
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
 
 [Artigo 13.º — (Operações passivas)](artigo-0013.md)
 
@@ -42,11 +50,15 @@
 
 #### Secção III — Prestação de serviços
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
+
 [Artigo 15.º — (Prestação de serviços)](artigo-0015.md)
 
 [Artigo 16.º — (Condições especiais para sócios)](artigo-0016.md)
 
 ### Capítulo III — Garantias de liquidez e solvabilidade
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
 
 [Artigo 17.º — (Composição e percentagem de disponibilidades de caixa)](artigo-0017.md)
 
@@ -54,11 +66,17 @@
 
 ### Capítulo IV — Órgãos sociais
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
+
 #### Secção I — Assembleia geral
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
 
 [Artigo 19.º — (Assembleia geral)](artigo-0019.md)
 
 #### Secção II — Administração e fiscalização
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
 
 [Artigo 20.º — (Administração)](artigo-0020.md)
 
@@ -70,6 +88,8 @@
 
 ### Capítulo V — Contas e resultados
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
+
 [Artigo 24.º — (Contas)](artigo-0024.md)
 
 [Artigo 25.º — (Provisões)](artigo-0025.md)
@@ -79,6 +99,8 @@
 [Artigo 27.º — (Afectação de resultados)](artigo-0027.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10
 
 [Artigo 28.º — (Obrigação de prestação de informações)](artigo-0028.md)
 

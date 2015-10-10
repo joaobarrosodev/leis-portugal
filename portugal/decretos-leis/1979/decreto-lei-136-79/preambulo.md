@@ -29,5 +29,3 @@ Continuam, no entanto, a existir regimes especiais aplicáveis às caixas econó
 Assim, tendo em conta o disposto nos n.os 2 e 4 do artigo 3.º da Lei n.º 46/77, de 8 de Julho:
 
 O Governo decreta, nos termos da alínea c) do n.º 1 do artigo 201.º da Constituição, o seguinte:
-
-> Retificado pelo/a [Declaração - Diário da República n.º 146/1979, Série I de 1979-06-27](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-381128), produz efeitos a partir de 1979-05-23
