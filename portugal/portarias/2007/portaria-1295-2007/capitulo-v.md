@@ -6,7 +6,7 @@
 
 23.º As inutilizações de estampilhas, ocorridas durante o processo de fabrico nos entrepostos de produção situados no território nacional, podem ser objecto de procedimento simplificado de justificação.
 
-24.º - Para efeitos do número anterior, consideram-se automaticamente justificadas as inutilizações de estampilhas até ao limite de 1,5% das estampilhas consumidas anualmente, no decorrer do processo produtivo.
+24.º Para efeitos do número anterior, consideram-se automaticamente justificadas as inutilizações de estampilhas até ao limite de 1 % das estampilhas consumidas anualmente, no decorrer do processo produtivo.
 
 25.º As estampilhas especiais não utilizadas até 31 de Dezembro do ano a que respeitem devem ser destruídas sob controlo presencial das autoridades aduaneiras, nos termos do n.º 21.º
 
@@ -33,6 +33,8 @@ b) Estampilha especial, aprovada pela presente portaria, respeitante ao ano econ
 31.º As Portarias n.os 443/90, de 16 de Junho, e 67/94, de 31 de Janeiro, vigoram até 31 de Dezembro de 2007, sendo revogadas com a entrada em vigor da presente portaria.
 
 32.º O modelo de estampilha referido no n.º 2 da presente portaria só poderá ser utilizado nas embalagens de produtos de tabaco manufacturado introduzidas no consumo a partir de 1 de Janeiro de 2008.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 329/2015 - Diário da República n.º 194/2015, Série I de 2015-10-05](https://diariodarepublica.pt/dr/detalhe/portaria/329-2015-70423760), em vigor a partir de 2015-10-10, produz efeitos a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 412/2012 - Diário da República n.º 243/2012, Série I de 2012-12-17](https://diariodarepublica.pt/dr/detalhe/portaria/412-2012-189942), em vigor a partir de 2013-01-01
 
