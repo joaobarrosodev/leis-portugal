@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Acesso](artigo-0002.md)
@@ -24,6 +26,8 @@
 
 ### Capítulo II — Dos contratos
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10
+
 [Artigo 10.º — Objecto do penhor](artigo-0010.md)
 
 [Artigo 11.º — Contrato](artigo-0011.md)
@@ -43,6 +47,8 @@
 [Artigo 18.º — Resgate](artigo-0018.md)
 
 ### Capítulo III — Da venda
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10
 
 [Artigo 19.º — Anúncios](artigo-0019.md)
 
@@ -72,15 +78,21 @@
 
 ### Capítulo IV — Dos seguros
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10
+
 [Artigo 32.º — Obrigação específica de indemnizar](artigo-0032.md)
 
 [Artigo 33.º — Seguro obrigatório](artigo-0033.md)
 
 ### Capítulo V — Da cessação, encerramento e liquidação
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10
+
 [Artigo 34.º — Cessação da actividade](artigo-0034.md)
 
 ### Capítulo VI — Fiscalização e sanções
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10
 
 [Artigo 35.º — Contra-ordenações](artigo-0035.md)
 
@@ -93,6 +105,8 @@
 [Artigo 39.º — Produto das coimas](artigo-0039.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10
 
 [Artigo 40.º — Regiões Autónomas](artigo-0040.md)
 

@@ -7,3 +7,5 @@
 3 - O disposto nos números anteriores é igualmente aplicável no caso de caducidade do licenciamento.
 
 4 - No caso previsto neste artigo, deve o prestamista comunicar o facto às entidades licenciadora e fiscalizadora.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10

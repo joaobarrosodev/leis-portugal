@@ -17,3 +17,5 @@ e) Condenação, com trânsito em julgado, por crime de emissão de cheque sem p
 f) Condenação, com trânsito em julgado, por crime de falsificação, suborno e tráfico de influência;
 
 g) Inibição para o exercício do comércio, seja qual for a causa que o determine.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10

@@ -23,3 +23,5 @@ i) Valor por cobrar, caso exista;
 j) Identificação do adquirente.
 
 2 - O mapa referido no número anterior é feito em duplicado, destinando-se um exemplar à Inspecção-Geral das Actividades Económicas e o outro ao prestamista, para que o possa exibir aos interessados.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10

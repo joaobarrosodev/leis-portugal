@@ -7,3 +7,5 @@
 a) As instituições de crédito;
 
 b) As associações de socorros mútuos, quando a prossecução de tal fim esteja prevista nos seus estatutos.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 160/2015 - Diário da República n.º 155/2015, Série I de 2015-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2015-69982739), em vigor a partir de 2015-10-10
