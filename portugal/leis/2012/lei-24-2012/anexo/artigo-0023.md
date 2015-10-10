@@ -18,12 +18,14 @@ g) A existência de dúvidas ou litígios, ainda que potenciais, sobre os bens a
 
 2 - A recusa de reconhecimento da fundação por insuficiência de meios prevista na alínea c) do número anterior determina:
 
-a) A ineficácia da instituição da fundação, se o instituidor for vivo ou o instituidor ou instituidores sejam pessoas coletivas;
+a) A ineficácia da instituição da fundação, se o instituidor for vivo ou o instituidor ou instituidores forem pessoas coletivas;
 
-b) A entrega, salvo disposição estatutária em contrário, dos bens a uma associação ou fundação de fins análogos, a designar por esta ordem:
+b) A entrega, salvo se o instituidor for vivo ou se existir disposição estatutária em contrário, dos bens a uma associação ou fundação de fins análogos, a designar por esta ordem:
 
 i) Pelo instituidor no ato de instituição;
 
 ii) Pelos órgãos próprios da fundação;
 
 iii) Pela entidade competente para o reconhecimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

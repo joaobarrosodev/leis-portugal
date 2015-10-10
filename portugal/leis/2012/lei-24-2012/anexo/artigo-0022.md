@@ -42,4 +42,18 @@ d) Avaliação dos imóveis por perito idóneo.
 
 5 - Na análise do pedido de reconhecimento, o órgão instrutor pode, no uso da sua competência na matéria, solicitar outros elementos que entenda necessários para a decisão.
 
-6 - A decisão final é tomada no prazo máximo de 90 dias a contar da entrada do pedido de reconhecimento.
+6 - O procedimento de reconhecimento pode ser simplificado quando estejam reunidas as seguintes condições cumulativas:
+
+a) A fundação tenha sido criada apenas por pessoas de direito privado e não tenha o propósito de ser constituída como instituição particular de solidariedade social ou de prosseguir os objetivos das fundações de cooperação para o desenvolvimento ou das fundações para a criação de estabelecimentos de ensino superior;
+
+b) A dotação patrimonial inicial da fundação seja apenas constituída por numerário;
+
+c) O texto dos estatutos obedeça a modelo previamente aprovado.
+
+7 - No caso previsto no número anterior, na apresentação do pedido de reconhecimento são dispensados os elementos referidos nas alíneas g) e i) do n.º 2.
+
+8 - O modelo de estatutos referido na alínea c) do n.º 6 é aprovado por despacho do membro do Governo responsável pelo reconhecimento de fundações, ouvido o Conselho Consultivo das Fundações.
+
+9 - A decisão final é tomada no prazo máximo de 90 dias ou de 30 dias a contar da entrada do pedido de reconhecimento, consoante se trate, respetivamente, de procedimento normal ou simplificado.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

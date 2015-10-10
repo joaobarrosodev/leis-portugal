@@ -1,15 +1,17 @@
 ###### Artigo 40.º — Reconhecimento
 
-1 - O reconhecimento das fundações de solidariedade social é da competência do Primeiro-Ministro, com a faculdade de delegação.
+1 - Sem prejuízo das competências das regiões autónomas nos termos do disposto nos respetivos estatutos político-administrativos, o reconhecimento das fundações de solidariedade social é da competência do Primeiro-Ministro, com a faculdade de delegação.
 
-2 - O procedimento de reconhecimento inicia-se com um pedido apresentado, para esse efeito, nos serviços competentes do Ministério da Solidariedade e Segurança Social.
+2 - O procedimento de reconhecimento inicia-se com a apresentação do respetivo pedido junto da entidade competente para o reconhecimento e é efetuado exclusivamente através do preenchimento do formulário eletrónico adequado e de acordo com as indicações constantes do portal da Presidência do Conselho de Ministros, na Internet.
 
-3 - O pedido de reconhecimento é instruído com os elementos referidos no artigo 22.º
+3 - O pedido de reconhecimento é instruído com os elementos referidos no artigo 22.º, bem como de declaração, se for caso disso, da pretensão de constituição como instituição particular de solidariedade social.
 
-4 - No prazo de 45 dias, os serviços competentes do Ministério da Solidariedade e Segurança Social emitem parecer sobre o pedido de reconhecimento.
+4 - Quando se trate de fundações de solidariedade social que se pretendam constituir como instituições particulares de solidariedade social, a entidade competente para o reconhecimento solicita aos serviços competentes do Ministério da Solidariedade, Emprego e Segurança Social a emissão de parecer sobre o pedido de reconhecimento, o qual deve ser remetido junto com o respetivo processo à entidade competente para o reconhecimento no prazo máximo de 45 dias.
 
-5 - No caso das fundações de solidariedade social com fins principais ou exclusivos de promoção e proteção da saúde e das fundações de solidariedade social do âmbito do Ministério da Educação, é ainda emitido parecer vinculativo, no prazo de 15 dias, pelos serviços competentes do Ministério da Saúde ou do Ministério da Educação e da Ciência, consoante os casos, que o remetem aos serviços competentes do Ministério da Solidariedade e Segurança Social.
+5 - No caso das fundações de solidariedade social com fins principais ou exclusivos de promoção e proteção da saúde e das fundações de solidariedade social do âmbito do Ministério da Educação, é ainda solicitado aos serviços competentes do Ministério da Saúde ou do Ministério da Educação e Ciência, consoante os casos, a emissão de parecer vinculativo, o qual deve ser remetido no prazo de 15 dias aos serviços competentes do Ministério da Solidariedade, Emprego e Segurança Social.
 
 6 - No prazo de 45 dias ou, tratando-se de fundações de solidariedade social com fins principais ou exclusivos de promoção e proteção da saúde ou de fundações de solidariedade social do âmbito do Ministério da Educação, de 60 dias a contar da apresentação do pedido de reconhecimento, os serviços competentes do Ministério da Solidariedade e Segurança Social remetem para a entidade competente para o reconhecimento o respetivo processo, acompanhado de parecer definitivo.
 
 7 - Os pareceres referidos nos números anteriores são obrigatórios e vinculativos para a entidade competente para o reconhecimento, constituindo a sua falta fundamento de recusa do reconhecimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

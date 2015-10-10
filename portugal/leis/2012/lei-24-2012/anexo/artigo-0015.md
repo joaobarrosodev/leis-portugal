@@ -2,6 +2,8 @@
 
 1 - As fundações privadas podem ser criadas por uma ou mais pessoas de direito privado ou por pessoas de direito privado com pessoas coletivas públicas, desde que estas, isolada ou conjuntamente, não detenham sobre a fundação uma influência dominante.
 
-2 - As fundações de solidariedade social são criadas, exclusivamente, por iniciativa de particulares nos termos do Estatuto das Instituições Particulares de Solidariedade Social (IPSS), aprovado pelo Decreto-Lei n.º 119/83, de 25 de fevereiro, alterado pelos Decretos-Leis n.os 386/83, de 15 de outubro, 9/85, de 9 de janeiro, 89/85, de 1 de abril, 402/85, de 11 de outubro, e 29/86, de 19 de fevereiro.
+2 - As fundações de solidariedade social constituídas como instituições particulares de solidariedade social são criadas, exclusivamente, por iniciativa de particulares nos termos do Estatuto das Instituições Particulares de Solidariedade Social, aprovado pelo Decreto-Lei n.º 119/83, de 25 de fevereiro, alterado pelos Decretos-Leis n.os 9/85, de 9 de janeiro, 89/85, de 1 de abril, 402/85, de 11 de outubro, 29/86, de 19 de fevereiro, e 172-A/2014, de 14 de novembro.
 
 3 - As fundações referidas nos números anteriores constituem-se nos termos da lei civil.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

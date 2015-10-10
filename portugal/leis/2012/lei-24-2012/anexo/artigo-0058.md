@@ -22,4 +22,6 @@ c) Aquelas cujo capital seja detido numa percentagem superior a 10 % pela própr
 
 6 - O disposto nos números anteriores é aplicável, com as necessárias adaptações, aos membros dos órgãos de direção ou de fiscalização.
 
-7 - Aos membros dos órgãos da fundação é aplicável o regime definido na presente lei-quadro e, subsidiariamente, o regime constante da lei quadro dos institutos públicos.
+7 - Aos membros dos órgãos da fundação é aplicável o regime definido na presente lei-quadro e, no caso dos membros nomeados por entidades públicas, aplica-se, subsidiariamente, o regime constante da lei-quadro dos institutos públicos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

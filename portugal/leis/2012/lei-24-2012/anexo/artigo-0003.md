@@ -6,7 +6,7 @@
 
 a) A assistência a pessoas com deficiência;
 
-b) A assistência a refugiados e emigrantes;
+b) A assistência a refugiados e migrantes;
 
 c) A assistência às vítimas de violência;
 
@@ -60,6 +60,10 @@ a) «Instituição» ou «criação», a atribuição de meios patrimoniais à f
 
 b) «Fundador» ou «instituidor», a entidade que realiza a atribuição de meios patrimoniais à futura pessoa coletiva fundacional;
 
-c) «Apoio financeiro», todo e qualquer tipo de subvenção, subsídio, benefício, auxílio, ajuda, patrocínio, indemnização, compensação, prestação, garantia, concessão, cessão, pagamento, doação, participação ou vantagem financeira e qualquer outro apoio independentemente da sua natureza, designação e modalidade, temporário ou definitivo, incluindo bens móveis, imóveis e outros direitos, que sejam concedidos pela administração direta ou indireta do Estado, Regiões Autónomas, autarquias locais, outras pessoas coletivas da administração autónoma e demais pessoas coletivas públicas;
+c) 'Apoio financeiro', todo e qualquer subsídio, subvenção, auxílio, ajuda, patrocínio, garantia, concessão, doação, participação, vantagem financeira ou qualquer outro financiamento independentemente da sua designação, temporário ou definitivo, que sejam concedidos pela administração direta ou indireta do Estado, regiões autónomas, autarquias locais, outras pessoas coletivas da administração autónoma e demais pessoas coletivas públicas;
 
-d) «Rendimentos», os aumentos nos benefícios económicos durante o período contabilístico, na forma de influxos ou aumentos de ativos ou diminuições de passivos que resultem em aumentos nos fundos patrimoniais, que não sejam os relacionados com as contribuições dos fundadores nesses fundos.
+d) 'Rendimentos', os aumentos nos benefícios económicos durante o período contabilístico, na forma de influxos ou aumentos de ativos ou diminuições de passivos que resultem em aumentos nos fundos patrimoniais.
+
+4 - Para efeitos do disposto na alínea c) do número anterior, não se consideram financiamento os pagamentos efetuados a título de indemnização ou derivados de obrigações contratuais, nem as verbas decorrentes de candidaturas a fundos comunitários.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

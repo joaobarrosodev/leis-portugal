@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Norma revogatória](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
 ## Título I — Disposições gerais
@@ -164,6 +166,6 @@
 
 [Artigo 59.º — Regime sancionatório](anexo/artigo-0059.md)
 
-[Artigo 60.º — Publicidade](anexo/artigo-0060.md)
+[Artigo 60.º — Extinção](anexo/artigo-0060.md)
 
-[Artigo 61.º — Destino dos bens em caso de extinção](anexo/artigo-0061.md)
+[Artigo 61.º — Publicidade](anexo/artigo-0061.md)

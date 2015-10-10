@@ -2,7 +2,7 @@
 
 1 - As fundações públicas estaduais organizam-se e dispõem de serviços nos termos e condições previstos na lei quadro dos institutos públicos.
 
-2 - Às fundações públicas regionais e locais aplica-se o disposto na lei quadro dos institutos públicos, com as necessárias adaptações e com as seguintes especificidades:
+2 - Sem prejuízo das competências das regiões autónomas nos termos do disposto nos respetivos estatutos político-administrativos, às fundações públicas regionais e locais aplica-se o disposto na lei-quadro dos institutos públicos, com as necessárias adaptações e com as seguintes especificidades:
 
 a) O conselho diretivo é o órgão responsável pela definição, orientação e execução das linhas gerais de atuação da fundação, bem como pela direção dos respetivos serviços, em conformidade com a lei e com as orientações dos órgãos regionais ou locais, consoante os casos;
 
@@ -17,3 +17,5 @@ e) Compete ao presidente do conselho diretivo assegurar as relações com os ór
 f) O fiscal único é nomeado de entre revisores oficiais de contas ou sociedades de revisores oficiais de contas;
 
 g) O mandato do fiscal único tem a duração de cinco anos e é renovável uma única vez.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

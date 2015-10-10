@@ -1,5 +1,9 @@
-###### Artigo 60.º — Publicidade
+###### Artigo 60.º — Extinção
 
-1 - No prazo de 30 dias, são comunicadas à Presidência do Conselho de Ministros e enviadas no mesmo prazo para publicação no Diário da República, devendo ainda ser publicadas em dois jornais diários de circulação nacional, ou num desses e num jornal local que abranja o município em que se localize a sede da fundação, as alterações aos estatutos, a atribuição de fim ou fins diferentes, as decisões de fusão ou extinção, as modificações ou ampliações das entidades que concedem apoios financeiros e as alterações na composição dos órgãos sociais.
+1 - A decisão de extinção de fundação pública de direito privado é precedida de audição dos instituidores particulares, quando existam.
 
-2 - O disposto no número anterior aplica-se à publicação obrigatória do relatório e contas anual, acompanhado do parecer do conselho fiscal ou auditor oficial, nos termos legalmente exigidos para as sociedades anónimas.
+2 - Em caso de extinção de fundação pública de direito privado, o património remanescente após liquidação reverte para a pessoa coletiva de direito público que a tenha criado ou, tendo havido várias, para todas, na medida do seu contributo para o património inicial da fundação ou do número de membros dos órgãos de administração, de direção ou de fiscalização da fundação que podia designar.
+
+3 - Se a fundação pública de direito privado tiver instituidores particulares, a parte do património que lhes corresponderia em caso de extinção segue o disposto no artigo 12.º
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10
