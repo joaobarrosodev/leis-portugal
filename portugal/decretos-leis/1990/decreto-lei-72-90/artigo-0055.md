@@ -1,6 +1,6 @@
 ###### Artigo 55.º — Aplicação de valores
 
-O activo das associações mutualistas pode ser representado por:
+1 - O activo das associações mutualistas pode ser representado por:
 
 a) Numerário e depósitos à ordem;
 
@@ -19,3 +19,7 @@ g) Empréstimos sobre títulos do Estado ou sobre imóveis localizados em Portug
 h) Empréstimos aos associados caucionados pelas reservas matemáticas, até 80% do seu valor;
 
 i) Capital de caixa económica anexa à associação mutualista ou capital resultante de exploração de instalações, equipamentos sociais e serviços dela dependentes.
+
+2 - Os empréstimos a que se refere a alínea h) do número anterior apenas podem ser concedidos no âmbito das finalidades de beneficência referidas nos n.os 1 e 2 do artigo 2.º.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 190/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306), em vigor a partir de 2015-10-10

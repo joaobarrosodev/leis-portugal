@@ -6,7 +6,7 @@ a) Convocar a assembleia geral e dirigir os respectivos trabalhos;
 
 b) Rubricar os livros de actas e assinar os termos de abertura e encerramento;
 
-c) Dar passe aos titulares dos órgãos associados;
+c) Dar passe aos titulares dos órgãos associativos;
 
 d) Verificar a regularidade das listas concorrentes às eleições e a elegibilidade dos candidatos;
 
@@ -21,3 +21,5 @@ g) Exercer as competências que lhe sejam conferidas pela lei, estatutos ou deli
 a) Lavrar as actas e emitir as respectivas certidões;
 
 b) Preparar o expediente e dar-lhe seguimento.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 99/1990, 2º Suplemento, Série I de 1990-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-182461), em vigor a partir de 1990-03-08

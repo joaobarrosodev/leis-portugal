@@ -28,6 +28,8 @@
 
 [Artigo 12.º — Exclusividade de denominação](artigo-0012.md)
 
+[Artigo 12.º-A — Caixas económicas](artigo-0012-a.md)
+
 ### Capítulo II — Das instituições e dos associados
 
 #### Secção I — Da constituição e dos estatutos e regulamentos
