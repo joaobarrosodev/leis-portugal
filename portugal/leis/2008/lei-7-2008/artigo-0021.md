@@ -8,7 +8,7 @@
 
 a) Associações de pescadores;
 
-b) Federações desportivas titulares do estatuto de utilidade pública desportiva;
+b) Federações desportivas de pesca titulares do estatuto de utilidade pública desportiva;
 
 c) Autarquias locais e suas associações;
 
@@ -21,3 +21,5 @@ d) Entidades colectivas ou singulares com actividades no domínio do turismo, em
 6 - A concessão das zonas de pesca está sujeita ao pagamento de uma taxa anual.
 
 7 - São encargos das entidades gestoras das zonas de pesca lúdica as acções consignadas nos respectivos planos de gestão e exploração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13

@@ -78,7 +78,7 @@
 
 [Artigo 32.º — Aplicação das penas e sanções acessórias](artigo-0032.md)
 
-[Artigo 33.º — Instrução e decisão de processos de contra-ordenação](artigo-0033.md)
+[Artigo 33.º — Instrução e decisão dos processos de contraordenação](artigo-0033.md)
 
 [Artigo 34.º — Afectação do produto das coimas](artigo-0034.md)
 
@@ -88,7 +88,7 @@
 
 [Artigo 36.º — Fiscalização da pesca](artigo-0036.md)
 
-[Artigo 37.º — Receitas do Estado](artigo-0037.md)
+[Artigo 37.º — Receitas](artigo-0037.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
 
@@ -101,3 +101,5 @@
 [Artigo 41.º — Norma revogatória](artigo-0041.md)
 
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
+
+[Assinatura](assinatura.md)

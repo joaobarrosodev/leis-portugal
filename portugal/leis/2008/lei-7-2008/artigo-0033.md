@@ -1,5 +1,7 @@
-###### Artigo 33.º — Instrução e decisão de processos de contra-ordenação
+###### Artigo 33.º — Instrução e decisão dos processos de contraordenação
 
-1 - A competência para instruir os processos de contra-ordenação por ilícitos previstos na presente lei e sua regulamentação incumbe à Direcção-Geral dos Recursos Florestais.
+1 - Compete ao Instituto da Conservação da Natureza e das Florestas, I. P., a instrução dos processos de contraordenação por ilícitos previstos na presente lei e na sua regulamentação.
 
-2 - Compete ao director-geral dos Recursos Florestais a decisão dos processos, nomeadamente a aplicação das penas e sanções acessórias previstas na presente lei, em legislação complementar e na lei geral.
+2 - Compete ao conselho diretivo do Instituto da Conservação da Natureza e das Florestas, I. P., a decisão dos processos, nomeadamente a aplicação das penas e das sanções acessórias previstas na presente lei, em legislação complementar e na lei geral.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13

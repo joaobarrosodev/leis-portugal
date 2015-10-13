@@ -10,4 +10,6 @@
 
 5 - Para fins didácticos, técnicos ou científicos, pode ser autorizada a pesca de espécies aquícolas, nos termos a definir em regulamento próprio do membro do Governo responsável pela área da pesca.
 
-6 - A definição das disposições relativas à captura de espécies aquícolas é da competência do membro do Governo responsável pela área das pescas, sem prejuízo das competências do membro do Governo responsável pela área do ambiente.
+6 - As disposições relativas à captura de espécies aquícolas são estabelecidas por portaria do membro do Governo responsável pela área da pesca nas águas interiores, sem prejuízo das competências do membro do Governo responsável pela área do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13

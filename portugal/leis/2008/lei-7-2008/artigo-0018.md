@@ -8,13 +8,13 @@ b) Deter ou pescar e não devolver imediatamente à água espécies aquícolas c
 
 c) Pescar fora do período designado por jornada de pesca, fora dos respectivos períodos de pesca ou por processos e meios não autorizados, salvo em condições a regular;
 
-d) Deter exemplares de espécies aquícolas cujas dimensões não respeitem as normas regulamentares estabelecidas;
+d) Deter exemplares de espécies aquícolas cujas dimensões não respeitem as normas regulamentares estabelecidas, exceto em unidades de aquicultura e de detenção de espécies aquícolas em cativeiro;
 
 e) Pescar ou deter exemplares de espécies aquícolas em número superior ao que estiver autorizado, por jornada de pesca e por pescador;
 
-f) Utilizar na pesca materiais explosivos, correntes eléctricas, substâncias tóxicas ou anestesiantes susceptíveis de causar a morte ou o atordoamento dos peixes, fisgas, tridentes ou arpões, armas de fogo, paus, pedras, bem como meios e processos considerados de pesca subaquática;
+f) Utilizar na pesca materiais explosivos, correntes elétricas, substâncias tóxicas ou anestesiantes suscetíveis de causar a morte ou o atordoamento dos peixes, fisgas, tridentes ou arpões, armas de fogo, paus, pedras, bem como meios e processos considerados de pesca subaquática, ressalvando a pesca de espécies aquícolas para fins didáticos, técnicos ou científicos em conformidade com o disposto na regulamentação da presente lei;
 
-g) Utilizar quaisquer meios ou processos de pesca que não se destinem a capturar o peixe pela boca, ressalvando a prática da pesca profissional em conformidade com o disposto na presente lei e sua regulamentação;
+g) Utilizar quaisquer meios ou processos de pesca que não se destinem a capturar o peixe pela boca, ressalvando a prática da pesca profissional e a pesca de espécies aquícolas para fins didáticos, técnicos ou científicos em conformidade com o disposto na regulamentação da presente lei;
 
 h) Transferir espécies aquícolas para repovoamento das águas interiores fora das condições previstas no artigo 15.º;
 
@@ -26,6 +26,8 @@ l) Exercer a pesca profissional fora dos locais delimitados para a prática dest
 
 m) Pescar em pegos isolados, excepto em situações a regular;
 
-n) Executar intervenções não autorizadas nas águas interiores, bem como nos seus leitos e margens, que causem a perturbação ou morte de espécies aquícolas, a deterioração da qualidade dos seus habitats ou que ponham em causa a degradação dos ecossistemas aquáticos;
+n) Fazer intervenções não autorizadas nas águas interiores ou nos seus leitos e margens que causem a perturbação ou morte de espécies aquícolas ou a deterioração da qualidade dos seus habitats, ou que ponham em causa a conservação dos ecossistemas aquáticos;
 
 o) Pescar nos perímetros de protecção das captações superficiais destinadas à produção de água para consumo humano.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13

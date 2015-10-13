@@ -8,7 +8,7 @@ a) A detenção ou a pesca e não devolução imediata à água de espécimes de
 
 b) A pesca fora do período designado por jornada de pesca ou fora dos respectivos períodos de pesca é punida com coima de valor mínimo de (euro) 5000 e máximo de (euro) 50 000, no caso de pessoa singular, e de valor mínimo de (euro) 10 000 e máximo de (euro) 70 000, no caso de pessoa colectiva;
 
-c) A utilização de quaisquer meios ou processos de pesca que não se destinem a capturar o peixe pela boca, ressalvando a prática da pesca profissional em conformidade com o disposto na presente lei e sua regulamentação, é punida com coima de valor mínimo de (euro) 5000 e máximo de (euro) 50 000, no caso de pessoa singular, e de valor mínimo de (euro) 10 000 e máximo de (euro) 70 000, no caso de pessoa colectiva;
+c) A utilização de quaisquer meios ou processos de pesca que não se destinem a capturar o peixe pela boca, ressalvando a prática da pesca profissional e da pesca de espécies aquícolas para fins didáticos, técnicos ou científicos em conformidade com o disposto na presente lei e na sua regulamentação, é punida com coima de valor mínimo de (euro) 5000 e máximo de (euro) 50 000, no caso de pessoa singular, e de valor mínimo de (euro) 10 000 e máximo de (euro) 70 000, no caso de pessoa coletiva;
 
 d) A transferência de espécies aquícolas para repovoamento das águas interiores, fora das condições previstas no artigo 15.º, é punida com coima de valor mínimo de (euro) 5000 e máximo de (euro) 50 000, no caso de pessoa singular, e de valor mínimo de (euro) 10 000 e máximo de (euro) 70 000, no caso de pessoa colectiva;
 
@@ -30,7 +30,7 @@ m) O incumprimento do disposto no n.º 2 do artigo 16.º é punido com coima de 
 
 n) O incumprimento do disposto no artigo 17.º é punido com coima de valor mínimo de (euro) 1500 e máximo de (euro) 16 000, em caso de pessoa singular, e de valor mínimo de (euro) 5000 e máximo de (euro) 25 000, em caso de pessoa colectiva;
 
-o) O exercício da pesca lúdica fora dos locais ou âmbito geográfico autorizados para esta actividade é punido com coima de valor mínimo de (euro) 250 e máximo de (euro) 2000, em caso de pessoa singular, e de valor mínimo de (euro) 500 e máximo (euro) 2500, em caso de pessoa colectiva;
+o) O exercício da pesca lúdica ou da pesca desportiva fora dos locais ou âmbito geográfico autorizados para estas atividades é punido com coima de valor mínimo de (euro) 250 e máximo de (euro) 2000, em caso de pessoa singular, e de valor mínimo de (euro) 500 e máximo de (euro) 2500, em caso de pessoa coletiva;
 
 p) O incumprimento das normas contidas nas alíneas d) e e) do artigo 18.º é punido com coima de valor mínimo de (euro) 150 e máximo de (euro) 2000, em caso de pessoa singular, e de valor mínimo de (euro) 300 e máximo de (euro) 2500, em caso de pessoa colectiva;
 
@@ -42,7 +42,7 @@ s) O incumprimento das normas contidas na alínea m) e o) do artigo 18.º é pun
 
 t) O incumprimento das restantes normas constantes do artigo 18.º é punido com coima de valor mínimo de (euro) 250 e máximo de (euro) 30 000, em caso de pessoa singular, e de valor mínimo de (euro) 1000 e máximo de (euro) 50 000, em caso de pessoa colectiva;
 
-u) A falta da carta de pescador, lúdica ou profissional, é punida com coima de valor mínimo de (euro) 250 e máximo de (euro) 2000, em caso de pessoa singular, e de valor mínimo de (euro) 300 e máximo de (euro) 2500, em caso de pessoa colectiva, sendo esta infracção cumulável com outras cometidas pelo agente;
+u) [Revogada];
 
 v) A falta da licença de pesca lúdica ou profissional é punida com coima de valor mínimo de (euro) 100 e máximo de (euro) 2000, em caso de pessoa singular, e de valor mínimo de (euro) 300 e máximo de (euro) 2500, em caso de pessoa colectiva;
 
@@ -55,3 +55,5 @@ z) A pesca ou a prática de actos que estejam proibidos nas zonas de protecção
 3 - A fixação concreta da coima depende da gravidade da infracção, da culpa do agente, da sua situação económica e do benefício económico obtido.
 
 4 - A coima deve, sempre que possível, exceder o benefício económico que o agente retirou da prática da infracção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13

@@ -23,3 +23,5 @@ b) Pesca desportiva;
 c) Pesca profissional.
 
 6 - As condições de emissão da carta de pescador bem como as provas constitutivas do exame a que se refere a alínea c) do n.º 1 são fixadas em regulamento, no prazo máximo de três anos, devendo ser estabelecido um regime transitório.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13

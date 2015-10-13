@@ -10,8 +10,12 @@ a) Ser maior de 16 anos;
 
 b) Não estar sujeito a proibição de pescar por disposição legal ou decisão administrativa ou decisão judicial;
 
-c) Possuir carta de pescador ou estar dispensado da sua obtenção, nos termos do artigo anterior.
+c) [Revogada].
 
-4 - Podem ser criadas licenças especiais para o exercício da pesca nas zonas de pesca lúdica, nas zonas de pesca profissional, nas pesqueiras fixas e para espécies aquícolas de relevante importância desportiva ou profissional.
+4 - Podem ser criadas licenças especiais para a pesca nas zonas de pesca lúdica, nas zonas de pesca profissional e nas pesqueiras fixas, e para a pesca de espécies aquícolas de importância lúdica, desportiva ou profissional relevante.
 
-5 - A emissão das licenças de pesca está sujeita ao pagamento de uma taxa.
+5 - A emissão de licenças de pesca compete ao Instituto da Conservação da Natureza e das Florestas, I. P., às entidades das Regiões Autónomas competentes para o efeito e às entidades gestoras de zonas de pesca lúdica, no caso da licença especial para estas zonas.
+
+6 - A emissão das licenças de pesca, feita preferencialmente de forma desmaterializada, está sujeita ao pagamento de uma taxa a fixar por portaria dos membros do Governo responsáveis pelas áreas das finanças e da pesca nas águas interiores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13

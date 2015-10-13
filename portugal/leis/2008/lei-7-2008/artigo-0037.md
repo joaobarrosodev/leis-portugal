@@ -1,7 +1,11 @@
-###### Artigo 37.º — Receitas do Estado
+###### Artigo 37.º — Receitas
 
-Constituem receitas do Estado, nos termos do decreto-lei a que se refere o artigo 40.º:
+1 - Constituem receitas do Instituto da Conservação da Natureza e das Florestas, I. P., nos termos do decreto-lei a que se refere o artigo 40.º:
 
-a) O produto das licenças e taxas provenientes da execução da presente lei;
+a) O produto das licenças e taxas provenientes da execução da presente lei, sem prejuízo do referido no n.º 2;
 
 b) O produto da venda dos instrumentos utilizados nas infracções à presente lei, quando seja declarada a sua perda a favor do Estado ou quando abandonados pelo infractor.
+
+2 - Constitui receita das entidades gestoras das zonas de pesca lúdica, o produto das licenças especiais de pesca para o exercício da pesca nessas zonas.»
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13

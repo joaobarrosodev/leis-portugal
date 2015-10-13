@@ -2,7 +2,7 @@
 
 Para os efeitos da presente lei, considera-se:
 
-a) «Águas interiores» todas as águas superficiais doces lênticas ou lóticas (correntes) e as águas de transição não submetidas à jurisdição da autoridade marítima;
+a) 'Águas interiores' todas as águas superficiais doces lênticas ou lóticas (correntes) e as águas de transição não submetidas à jurisdição da Autoridade Marítima Nacional;
 
 b) «Águas livres» as águas públicas não submetidas a planos de gestão e exploração nem a medidas de protecção específicas;
 
@@ -12,7 +12,7 @@ d) «Águas públicas» as águas pertencentes ao domínio público e as águas 
 
 e) «Águas de transição» as águas superficiais na proximidade das fozes dos rios, parcialmente salgadas em resultado da proximidade de águas costeiras, que são também significativamente influenciadas por cursos de água doce;
 
-f) «Aquicultura» a cultura de organismos aquáticos, nomeadamente peixes, crustáceos, bivalves ou anfíbios, entendendo-se por cultura qualquer forma de intervenção no processo de desenvolvimento destinada a aumentar a produção;
+f) 'Aquicultura' a cultura de organismos aquáticos, nomeadamente peixes, crustáceos, bivalves, anfíbios, algas ou plantas, entendendo-se por cultura qualquer forma de intervenção no processo de desenvolvimento destinada a aumentar a produção;
 
 g) «Caudal ecológico» o regime de caudais que permite assegurar a conservação e manutenção dos ecossistemas aquáticos naturais, o desenvolvimento e a produção das espécies aquícolas com interesse desportivo ou comercial, assim como a conservação e manutenção dos ecossistemas ripícolas;
 
@@ -32,7 +32,7 @@ o) «Pesca» a prática de quaisquer actos conducentes à captura de espécies a
 
 p) «Pesca lúdica» a pesca exercida como actividade de lazer ou recreio em que não podem ser comercializados os exemplares capturados;
 
-q) «Pesca desportiva» a pesca lúdica exercida em competição organizada tendo em vista a obtenção de marcas desportivas, incluindo o treino e a aprendizagem;
+q) 'Pesca desportiva' a pesca praticada em competição organizada tendo em vista a obtenção de marcas, classificações ou qualificações desportivas, incluindo o treino e a aprendizagem;
 
 r) «Pesca profissional» a pesca exercida como actividade comercial, praticada por indivíduos devidamente licenciados;
 
@@ -40,8 +40,10 @@ s) «Pesqueira fixa» a obra hidráulica permanente, construída no leito ou mar
 
 t) «Processos de pesca ou métodos de pesca» o conjunto das diferentes técnicas de utilização dos meios de pesca;
 
-u) «Recursos aquícolas ou espécies aquícolas» o conjunto de espécies da fauna passível de ser considerado alvo intencional de pesca ou aquicultura, tais como peixes, crustáceos, bivalves e anfíbios ocorrentes nas águas interiores, e que figurem na lista de espécies a publicar com vista à regulamentação da presente lei, considerando o seu valor aquícola, em conformidade com as convenções internacionais e as directivas comunitárias transpostas para a legislação portuguesa;
+u) 'Recursos aquícolas ou espécies aquícolas' as espécies da fauna e da flora que podem ser consideradas alvo intencional de pesca ou aquicultura, considerando o seu valor aquícola e de acordo com o direito em vigor em Portugal, incluindo convenções internacionais e direito da União Europeia;
 
 v) «Repovoamento» a disseminação ou libertação, num determinado território ou massa de água, de um ou mais espécimes de uma espécie aquícola indígena ou de uma espécie não indígena aí previamente introduzida e apresentando populações já bem estabelecidas e espontâneas;
 
 x) «Utilizador dos recursos aquícolas das águas interiores» toda a pessoa singular ou colectiva que usufrua dos recursos aquícolas das águas interiores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13

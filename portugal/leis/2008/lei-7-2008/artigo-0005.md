@@ -8,8 +8,10 @@ b) Promover o ordenamento aquícola das águas interiores, em articulação com 
 
 c) Promover e incentivar a participação, no ordenamento e gestão dos recursos aquícolas, das organizações de pescadores, de agricultores, de defesa do ambiente e de produtores florestais, das autarquias e de outras entidades interessadas na conservação, protecção e utilização dos recursos aquícolas;
 
-d) Regular o exercício da pesca e da aquicultura;
+d) Promover e regular o exercício da pesca e da aquicultura;
 
 e) Promover a investigação científica para um melhor conhecimento e preservação dos ecossistemas aquáticos;
 
 f) Assegurar o cumprimento dos objectivos de qualidade das massas de água previstos no contexto dos instrumentos de planeamento dos recursos hídricos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13
