@@ -16,10 +16,12 @@ b) Os dividendos e remunerações de capital;
 
 c) As dotações do Orçamento do Estado para projetos especiais a cargo da AICEP, E. P. E.;
 
-d) As remunerações por serviços prestados a empresas, por solicitação destas, institutos ou outras entidades que se situem para além do âmbito corrente dos serviços da AICEP, E. P. E.;
+d) Comissões de gestão respeitantes à participação portuguesa em exposições universais e internacionais, fixadas e regulamentadas por despacho dos membros do Governo responsáveis pelas áreas das finanças, dos negócios estrangeiros e da economia;
 
 e) O produto da venda de publicações e outros documentos;
 
 f) Os rendimentos provenientes da gestão do seu património mobiliário e imobiliário e de outros bens próprios e do produto da sua alienação e da constituição de direitos sobre eles, designadamente os montantes de empréstimos ou outras operações financeiras que seja, nos termos legais, autorizada a contrair;
 
 g) Quaisquer outras receitas que lhe sejam atribuídas por lei, ato ou contrato ou lhe possam advir do exercício das suas atribuições.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 219/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2015-70485719), em vigor a partir de 2015-10-13

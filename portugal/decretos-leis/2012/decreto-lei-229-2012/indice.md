@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTOS DA AGÊNCIA PARA O INVESTIMENTO E COMÉRCIO EXTERNO DE PORTUGAL, E. P. E.](anexo/anexo.md)
 
 ### Capítulo I — Natureza, regime, sede e capital

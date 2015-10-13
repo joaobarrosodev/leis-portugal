@@ -12,4 +12,8 @@ d) A promoção e divulgação no exterior, ou que neste se reflita, das ativida
 
 e) O apoio a projetos de internacionalização de empresas portuguesas, independentemente da sua dimensão e natureza jurídica, em cooperação com outros organismos públicos com responsabilidades ao nível do desenvolvimento e capacitação empresarial, nomeadamente o IAPMEI, I. P.;
 
-f) A promoção da imagem de Portugal no exterior e das marcas portuguesas de modo global e com impacto nas vertentes de promoção de exportações, internacionalização e captação de investimento, em articulação com o Turismo de Portugal, I. P., e com outras entidades competentes.
+f) A promoção da imagem de Portugal no exterior e das marcas portuguesas de modo global e com impacto nas vertentes de promoção de exportações, internacionalização e captação de investimento, em articulação com o Turismo de Portugal, I. P., e com outras entidades competentes;
+
+g) O planeamento, a organização e a articulação da participação portuguesa em exposições universais e internacionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 219/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2015-70485719), em vigor a partir de 2015-10-13

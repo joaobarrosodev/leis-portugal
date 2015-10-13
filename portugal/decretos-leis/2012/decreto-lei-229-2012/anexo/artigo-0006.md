@@ -12,7 +12,7 @@ d) Promover condições favoráveis à captação de investimento estrangeiro pa
 
 e) Apoiar, coordenar e estimular o desenvolvimento de ações de cooperação externa no domínio do setor empresarial;
 
-f) Apoiar, coordenar e estimular iniciativas de divulgação e promoção no exterior das competências, produtos e serviços das empresas portugueses;
+f) Apoiar, coordenar e estimular iniciativas de divulgação e promoção no estrangeiro das competências, produtos e serviços das empresas nacionais, incluindo as referentes à participação portuguesa em exposições universais e internacionais;
 
 g) Gerir, negociar e participar no desenvolvimento, caso a caso, de apoios ao investimento em Portugal e às empresas portuguesas no exterior, no âmbito dos sistemas de incentivos em vigor;
 
@@ -33,3 +33,5 @@ n) Colaborar, em articulação estratégica com o Ministério dos Negócios Estr
 o) Promover o fortalecimento da diplomacia económica de forma unificada com os serviços periféricos externos do MNE;
 
 p) A recolha, tratamento e difusão das informações macroeconómicas e de mercados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 219/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2015-70485719), em vigor a partir de 2015-10-13
