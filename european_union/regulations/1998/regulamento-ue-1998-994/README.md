@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-05-14 | Regulamento (CE) nº 994/98 do Conselho de 7 de Maio de 1998 |
 | 2013-08-20 | REGULAMENTO (UE) N. o 733/2013 |
+| 2015-10-14 | leis-portugal (ato por identificar) |
