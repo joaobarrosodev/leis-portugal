@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-03-27 | Regulamento (CE) n° 659/1999 do Conselho de 22 de Março de 1999 |
 | 2007-01-01 | REGULAMENTO (CE) N.O 1791/2006 e mais 1 ato |
 | 2013-08-20 | REGULAMENTO (UE) N. o 517/2013 e mais 1 ato |
+| 2015-10-14 | leis-portugal (ato por identificar) |

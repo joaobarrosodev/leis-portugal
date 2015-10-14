@@ -1,3 +1,0 @@
-###### Artigo 9.º — Revogação de uma decisão
-
-A Comissão pode revogar uma decisão tomada nos termos dos n.^os^ 2 ou 3 do artigo 4.º ou dos n.^os^ 2, 3 e 4 do artigo 7.º, depois de ter dado ao Estado-membro em questão a possibilidade de apresentar as suas observações, se para tomar essa decisão tiver utilizado, como factor determinante, informações incorrectas prestadas durante o procedimento. Antes de revogar uma decisão e de tomar uma nova decisão, a Comissão dará início ao procedimento formal de investigação nos termos do n.º 4 do artigo 4.º Os artigos 6.º, 7.º e 10.º, o n.º 1 do artigo 11.º e os artigos 13.º, 14.º e 15.º são aplicáveis *mutatis mutandis*.
