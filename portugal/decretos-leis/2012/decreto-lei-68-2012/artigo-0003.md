@@ -1,8 +1,10 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - O IPMA, I. P., é o laboratório de Estado que tem por missão promover e coordenar a investigação científica, o desenvolvimento tecnológico, a inovação e a prestação de serviços no domínio do mar e da atmosfera, assegurando a implementação das estratégias e políticas nacionais nas suas áreas de atuação, contribuindo para o desenvolvimento económico e social, sendo investido nas funções de autoridade nacional nos domínios da meteorologia, meteorologia aeronáutica, do clima, da sismologia e do geomagnetismo.
+1 - O IPMA, I. P., é o laboratório de Estado que tem por missão assegurar a prossecução das estratégias e políticas nacionais nos domínios do mar e da atmosfera promovendo e coordenando a investigação, o desenvolvimento tecnológico, a inovação e a prestação de serviços.
 
-2 - São atribuições do IPMA, I. P.:
+2 - O IPMA, I. P., é investido nas funções de autoridade nacional de meteorologia, com exceção da meteorologia aeronáutica civil.
+
+3 - São atribuições do IPMA, I. P.:
 
 a) Promover, coordenar e realizar atividades de investigação, experimentação e demonstração no domínio das ciências e tecnologias nas áreas dos recursos marinhos, da pesca, da aquicultura e da indústria transformadora do pescado, da meteorologia, do clima, da biologia marinha, da geofísica, da geologia marinha, dos serviços marítimos e da segurança marítima e contribuir para o desenvolvimento de novas áreas de atividade e usos do oceano;
 
@@ -42,7 +44,7 @@ r) Assegurar a representação nacional e internacional nas áreas da sua compet
 
 s) Promover a difusão de conhecimentos e de resultados obtidos em atividades de investigação e de desenvolvimento tecnológico, assegurando a salvaguarda dos direitos de propriedade intelectual, bem como recolher, classificar, publicar e difundir bibliografia e outros elementos de informação científica e técnica.
 
-3 - Para a prossecução das suas atribuições, o IPMA, I. P., pode ainda:
+4 - Para a prossecução das suas atribuições, o IPMA, I. P., pode ainda:
 
 a) Colaborar, nos termos da lei, com empresas, instituições, associações e fundações com objetos sociais afins ou complementares;
 
@@ -50,4 +52,4 @@ b) Acolher investigadores no âmbito de programas cooperativos de investigação
 
 c) Estabelecer ou colaborar em programas de formação.
 
-4 - O IPMA, I. P., exerce as suas atribuições em articulação, sempre que necessário, com os serviços e instituições de outras áreas da Administração Pública ou do sector privado, nomeadamente no âmbito da investigação científica e da cultura.
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 236/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2015-70686130), em vigor a partir de 2015-10-15

@@ -8,4 +8,6 @@ a) Prosseguir as políticas de ciência e tecnologia definidas para o IPMA, I. P
 
 b) Deliberar sobre a celebração de contratos, protocolos e convénios, com entidades nacionais ou estrangeiras, públicas ou privadas, necessários à prossecução da sua missão e atribuições.
 
-3 - O conselho diretivo exerce as funções de Autoridade para a Meteorologia Aeronáutica, prevista no Regulamento (CE) n.º 550/2004, do Parlamento e do Conselho, de 10 de Março de 2004.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 236/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2015-70686130), em vigor a partir de 2015-10-15
