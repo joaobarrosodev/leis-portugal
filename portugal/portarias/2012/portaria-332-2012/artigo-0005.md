@@ -28,8 +28,12 @@ c) Determinação do preço do CIEG em horas de vazio:
 
 8 - Os custos de sustentabilidade são distribuídos, pelos clientes finais em cada nível de tensão ou tipo de fornecimento, de forma diretamente proporcional à energia elétrica entregue, expressa em kWh, no ponto de consumo de cada cliente final face à totalidade da energia elétrica entregue ao conjunto dos clientes finais correspondente a cada nível de tensão ou tipo de fornecimento.
 
-> Alterado pelo/a [Despacho n.º 14451-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série II de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/despacho/14451-b-2014-59108599), em vigor a partir de 2014-11-03, produz efeitos a partir de 2015-01-01
+> Nota: [Despacho n.º 14451-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série II de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/despacho/14451-b-2014-59108599) Os fatores K são alterados nos termos previstos na seguinte tabela: (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 359/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/359-2015-70686129), em vigor a partir de 2015-10-15, produz efeitos a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 251-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série I de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/251-b-2014-59423276), em vigor a partir de 2014-11-29, produz efeitos a partir de 2015-01-01
+
+> Alterado pelo/a [Despacho n.º 14451-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série II de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/despacho/14451-b-2014-59108599), em vigor a partir de 2014-11-03, produz efeitos a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 212-A/2014 - Diário da República n.º 198/2014, 1º Suplemento, Série I de 2014-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/212-a-2014-58333667), em vigor a partir de 2014-10-15
