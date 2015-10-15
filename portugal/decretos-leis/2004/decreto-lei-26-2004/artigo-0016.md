@@ -1,7 +1,9 @@
 ###### Artigo 16.º — Princípio da livre escolha
 
-1 - Sem prejuízo das normas relativas à competência territorial, os interessados escolhem livremente o notário.
+1 - Sem prejuízo das normas relativas à competência territorial, e de normas constantes de diplomas que atribuem outras competências específicas aos notários, os interessados escolhem livremente o notário.
 
-2 - É vedado ao notário publicitar a sua actividade, recorrendo a qualquer forma de comunicação com o objectivo de promover a solicitação de clientela.
+2 - (Revogado.)
 
-3 - Exclui-se do âmbito do número anterior a publicidade informativa, nomeadamente o uso de placas afixadas no exterior dos cartórios e a utilização de cartões de visita ou papel de carta, desde que com simples menção do nome do notário, título académico, currículo, endereço do cartório e horário de abertura ao público, bem como a respectiva divulgação em suporte digital.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15

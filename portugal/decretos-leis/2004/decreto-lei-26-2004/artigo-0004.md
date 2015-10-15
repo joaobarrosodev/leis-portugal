@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Função notarial
 
-1 - Compete, em geral, ao notário redigir o instrumento público conforme a vontade dos interessados, a qual deve indagar, interpretar e adequar ao ordenamento jurídico, esclarecendo-os do seu valor e alcance.
+1 - Compete, em geral, ao notário redigir o instrumento público conforme a vontade dos interessados, a qual deve indagar, interpretar e adequar ao ordenamento jurídico, esclarecendo-os do seu valor e alcance e exercer todas as demais competências que lhe sejam atribuídas por lei.
 
 2 - Em especial, compete ao notário, designadamente:
 
@@ -43,5 +43,7 @@ s) Exercer as demais funções que resultam das disposições do presente Estatu
 3 - A solicitação dos interessados, o notário pode requisitar por qualquer via, a outros serviços públicos, os documentos necessários à instrução dos actos da sua competência.
 
 4 - Incumbe ao notário, a pedido dos interessados, preencher a requisição de registo, em impresso de modelo aprovado, e remetê-la à competente conservatória do registo predial ou comercial, acompanhada dos respectivos documentos e preparo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2011 - Diário da República n.º 17/2011, Série I de 2011-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2011-280947), em vigor a partir de 2011-01-30

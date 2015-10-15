@@ -1,9 +1,5 @@
-###### Artigo 73.º — Prescrição das penas
+###### Artigo 73.º — Unidade e acumulação de infrações
 
-As penas disciplinares prescrevem nos prazos seguintes, contados da data em que a decisão se tornou irrecorrível:
+Sem prejuízo da aplicação das sanções acessórias referidas no artigo anterior, não pode aplicar-se ao mesmo notário mais do que uma sanção disciplinar por cada facto punível.
 
-a) Seis meses, para as penas de repreensão escrita e de multa;
-
-b) Três anos, para as penas de suspensão;
-
-c) Cinco anos, para a pena de interdição definitiva do exercício da actividade.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15

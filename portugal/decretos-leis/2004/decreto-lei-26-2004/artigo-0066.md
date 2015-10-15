@@ -1,11 +1,13 @@
-###### Artigo 66.º — Nulidades
+###### Artigo 66.º — Desistência da participação
 
-1 - É insuprível a nulidade resultante da falta de audiência do arguido em artigos de acusação nos quais as infracções sejam suficientemente individualizadas e referidas aos correspondentes preceitos legais, bem como a que resulte de omissão de quaisquer diligências essenciais para a descoberta da verdade.
+1 - A desistência da participação disciplinar pelo participante extingue o processo disciplinar, salvo se a infração imputada afetar o prestígio da atividade notarial ou da Ordem dos Notários ou a dignidade do notário visado e, neste caso, este manifestar intenção de que o processo prossiga.
 
-2 - As restantes nulidades consideram-se supridas se não forem reclamadas pelo arguido até à decisão final.
+2 - (Revogado.)
 
-3 - Do despacho que indefira o requerimento de quaisquer diligências probatórias cabe recurso hierárquico para o Ministro da Justiça, a interpor no prazo de 10 dias.
+3 - (Revogado.)
 
-4 - O recurso previsto no número anterior sobe imediatamente nos próprios autos, considerando-se procedente se, no prazo de 20 dias, não for proferida decisão que expressamente lhe negue provimento.
+4 - (Revogado.)
 
-5 - A decisão que negue provimento ao recurso previsto no número anterior só pode ser impugnada no recurso interposto da decisão final.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15

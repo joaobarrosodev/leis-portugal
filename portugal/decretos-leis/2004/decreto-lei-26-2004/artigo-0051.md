@@ -9,3 +9,7 @@
 4 - No fim daquele prazo, o notário remete ao Conselho do Notariado o inventário dos livros e documentos notariais e, bem assim, o selo branco, tratando-se de notário falecido, e demais documentos ou bens que devem ser entregues ao Conselho do Notariado.
 
 5 - O Conselho do Notariado promove a publicação, por extracto, no Diário da República e em jornal da circunscrição territorial respectiva, bem como a afixação na porta do cartório notarial, da transferência dos livros e documentos notariais, com a indicação do encerramento do cartório e do local onde os mesmos podem ser consultados.
+
+6 - Caso não seja possível, nos termos do disposto nos números anteriores, assegurar a entrega, a outro notário ou notários, dos livros e documentos notariais, os mesmos devem ser entregues à Ordem dos Notários que se responsabiliza pela sua guarda, conservação e digitalização, tendo em vista a criação de um sistema de arquivo eletrónico de documentos notariais.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15

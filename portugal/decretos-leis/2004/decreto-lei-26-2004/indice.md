@@ -76,7 +76,15 @@
 
 [Artigo 27.º — Estágio](artigo-0027.md)
 
+[Artigo 27.º-A — Abertura dos períodos de estágio](artigo-0027-a.md)
+
+[Artigo 27.º-B — Patrono](artigo-0027-b.md)
+
+[Artigo 27.º-C — Deveres dos estagiários](artigo-0027-c.md)
+
 [Artigo 28.º — Organização do estágio](artigo-0028.md)
+
+[Artigo 28.º-A — Suspensão e prorrogação do estágio](artigo-0028-a.md)
 
 [Artigo 29.º — Informação do estágio](artigo-0029.md)
 
@@ -186,55 +194,65 @@
 
 [Artigo 61.º — Infracção disciplinar](artigo-0061.md)
 
-[Artigo 62.º — Competência disciplinar](artigo-0062.md)
+[Artigo 62.º — Jurisdição disciplinar](artigo-0062.md)
 
-[Artigo 63.º — Participação](artigo-0063.md)
+[Artigo 63.º — Independência da responsabilidade disciplinar](artigo-0063.md)
 
-[Artigo 64.º — Natureza secreta do processo](artigo-0064.md)
+[Artigo 64.º — Prescrição do procedimento disciplinar](artigo-0064.md)
 
-[Artigo 65.º — Prescrição do procedimento disciplinar](artigo-0065.md)
+#### Secção II — Do exercício da ação disciplinar
 
-[Artigo 66.º — Nulidades](artigo-0066.md)
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15
 
-[Artigo 67.º — Penas disciplinares](artigo-0067.md)
+[Artigo 65.º — Exercício da ação disciplinar](artigo-0065.md)
 
-[Artigo 68.º — Aplicação das penas](artigo-0068.md)
+[Artigo 66.º — Desistência da participação](artigo-0066.md)
 
-[Artigo 69.º — Medida e graduação das penas](artigo-0069.md)
+[Artigo 67.º — Instauração do processo disciplinar](artigo-0067.md)
 
-[Artigo 70.º — Circunstâncias atenuantes especiais](artigo-0070.md)
+[Artigo 68.º — Legitimidade processual](artigo-0068.md)
 
-[Artigo 71.º — Circunstâncias agravantes](artigo-0071.md)
+[Artigo 69.º — Direito subsidiário](artigo-0069.md)
 
-[Artigo 72.º — Causas de exclusão da ilicitude e da culpa](artigo-0072.md)
+#### Secção III — Das sanções disciplinares
 
-[Artigo 73.º — Prescrição das penas](artigo-0073.md)
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15
 
-[Artigo 74.º — Publicidade das penas](artigo-0074.md)
+[Artigo 70.º — Aplicação de sanções disciplinares](artigo-0070.md)
 
-#### Secção II — Instrução do processo
+[Artigo 71.º — Graduação](artigo-0071.md)
 
-[Artigo 75.º — Instrução do processo](artigo-0075.md)
+[Artigo 72.º — Aplicação de sanções acessórias](artigo-0072.md)
 
-[Artigo 76.º — Nomeação do instrutor](artigo-0076.md)
+[Artigo 73.º — Unidade e acumulação de infrações](artigo-0073.md)
 
-[Artigo 77.º — Natureza da instrução e forma dos actos](artigo-0077.md)
+[Artigo 74.º — Suspensão da execução das sanções](artigo-0074.md)
 
-[Artigo 78.º — Apensação do processo](artigo-0078.md)
+[Artigo 75.º — Aplicação das sanções de suspensão superior a dois anos e interdição definitiva do exercício da atividade profissional](artigo-0075.md)
 
-[Artigo 79.º — Local de instrução](artigo-0079.md)
+[Artigo 76.º — Execução das sanções](artigo-0076.md)
 
-[Artigo 80.º — Meios de prova](artigo-0080.md)
+[Artigo 77.º — Início de produção de efeitos das sanções disciplinares](artigo-0077.md)
 
-[Artigo 81.º — Termo da instrução](artigo-0081.md)
+[Artigo 78.º — Prazo para pagamento da multa](artigo-0078.md)
 
-#### Secção III — Defesa do arguido
+[Artigo 79.º — Comunicação e publicidade](artigo-0079.md)
 
-[Artigo 82.º — Notificação da acusação](artigo-0082.md)
+[Artigo 80.º — Prescrição das sanções disciplinares](artigo-0080.md)
 
-[Artigo 83.º — Prazo para a defesa](artigo-0083.md)
+[Artigo 81.º — Princípio do cadastro na Ordem](artigo-0081.md)
 
-[Artigo 84.º — Suspensão preventiva](artigo-0084.md)
+#### Secção IV — Do processo
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15
+
+[Artigo 82.º — Obrigatoriedade do processo disciplinar](artigo-0082.md)
+
+[Artigo 83.º — Instauração, instrução e decisão do processo](artigo-0083.md)
+
+[Artigo 84.º — Formas do processo](artigo-0084.md)
+
+[Artigo 84.º-A — Tramitação do processo](artigo-0084-a.md)
 
 [Artigo 85.º — Exercício do direito de defesa](artigo-0085.md)
 
@@ -242,29 +260,25 @@
 
 [Artigo 87.º — Realização de novas diligências](artigo-0087.md)
 
-[Artigo 88.º — Confiança do processo](artigo-0088.md)
+#### Secção V — Das garantias
 
-#### Secção IV — Julgamento
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15
 
-[Artigo 89.º — Relatório final](artigo-0089.md)
+[Artigo 88.º — Decisões recorríveis](artigo-0088.md)
 
-[Artigo 90.º — Decisão](artigo-0090.md)
+[Artigo 89.º — Revisão](artigo-0089.md)
+
+[Artigo 90.º — Reabilitação](artigo-0090.md)
 
 [Artigo 91.º — Notificação](artigo-0091.md)
 
 [Artigo 92.º — Prazo para decisão](artigo-0092.md)
 
-#### Secção V — Garantias
-
 [Artigo 93.º — Garantias impugnatórias](artigo-0093.md)
 
 [Artigo 94.º — Garantias jurisdicionais](artigo-0094.md)
 
-#### Secção VI — Processo de inquérito
-
 [Artigo 95.º — Processo de inquérito](artigo-0095.md)
-
-#### Secção VII — Revisão
 
 [Artigo 96.º — Requisitos da revisão](artigo-0096.md)
 
@@ -279,8 +293,6 @@
 [Artigo 101.º — Efeitos da revisão procedente](artigo-0101.md)
 
 [Artigo 102.º — Direitos do arguido](artigo-0102.md)
-
-#### Secção VIII — Disposições finais
 
 [Artigo 103.º — Produção de efeitos das penas](artigo-0103.md)
 
@@ -355,5 +367,7 @@
 [Artigo 128.º — Competências atribuídas aos órgãos da Ordem dos Notários](artigo-0128.md)
 
 [Artigo 129.º — Revisão do regime do notariado](artigo-0129.md)
+
+[Artigo 130.º — Lei n.º 9/2009, de 4 de março](artigo-0130.md)
 
 [Anexo — Mapa notarial](anexo/anexo.md)

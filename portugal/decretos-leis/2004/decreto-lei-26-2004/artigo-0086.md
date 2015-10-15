@@ -9,3 +9,5 @@
 4 - Não podem ser indicadas mais de 5 testemunhas por cada facto e o seu total não pode exceder o número de 20, sem prejuízo do disposto no artigo seguinte.
 
 5 - A falta de resposta dentro do prazo marcado vale como efectiva audiência do arguido.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15

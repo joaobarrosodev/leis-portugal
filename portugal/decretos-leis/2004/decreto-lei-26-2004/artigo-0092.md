@@ -5,3 +5,5 @@
 2 - Este prazo pode ser prorrogado até 90 dias, em casos de excepcional complexidade, por despacho fundamentado da entidade que tiver instaurado o processo.
 
 3 - Não sendo cumpridos os prazos constantes deste artigo, é o processo redistribuído a outro instrutor nos mesmos termos e condições, devendo os factos ser comunicados à entidade competente para efeito de procedimento disciplinar, a instaurar contra o instrutor faltoso.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 155/2015 - Diário da República n.º 180/2015, Série I de 2015-09-15](https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420), em vigor a partir de 2015-10-15
