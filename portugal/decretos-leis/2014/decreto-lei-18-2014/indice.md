@@ -76,6 +76,8 @@
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Cargos de direção superior da administração direta](anexo-i/anexo.md)
 
 [Anexo II — Dirigentes de organismos da administração indireta](anexo-ii/anexo.md)
