@@ -1,37 +1,35 @@
-###### Artigo 76.º — Deveres em geral
+###### Artigo 76.º — Aplicação das sanções disciplinares
 
-1 - Os membros efectivos estão obrigados a:
+1 - As sanções disciplinares são as seguintes:
 
-a) Exercer a profissão com os adequados conhecimentos científicos e técnicos, com o respeito pela vida, pela dignidade humana e pela saúde e bem-estar da população, adoptando todas as medidas que visem melhorar a qualidade dos cuidados e serviços de enfermagem;
+a) Advertência escrita;
 
-b) Cumprir e zelar pelo cumprimento da legislação referente ao exercício da profissão;
+b) Censura escrita;
 
-c) O cumprimento das convenções e recomendações internacionais que lhes sejam aplicáveis e que tenham sido, respectivamente, ratificadas ou adoptadas pelos órgãos de soberania competentes;
+c) Suspensão do exercício profissional até ao máximo de cinco anos;
 
-d) Exercer os cargos para que tenham sido eleitos ou nomeados e cumprir os respectivos mandatos;
+d) Expulsão.
 
-e) Colaborar em todas as iniciativas que sejam de interesse e prestígio para a profissão;
+2 - A sanção de advertência escrita é aplicável a infrações leves, praticadas com negligência.
 
-f) Contribuir para a dignificação da profissão;
+3 - A sanção de censura escrita é aplicável a infrações leves praticadas com dolo e a infrações graves a que não corresponda sanção de suspensão.
 
-g) Participar na prossecução das finalidades da Ordem;
+4 - A sanção de suspensão do exercício da atividade profissional até cinco anos é aplicável a infrações graves que afetem a dignidade e o prestígio da profissão, designadamente mediante a lesão da vida, grave lesão da integridade física, saúde ou outros direitos e interesses relevantes de terceiros.
 
-h) Cumprir as obrigações emergentes do presente Estatuto, do código deontológico e demais legislação aplicável;
+5 - O encobrimento do exercício ilegal da enfermagem é punido com sanção de suspensão nunca inferior a dois anos.
 
-i) Comunicar os factos de que tenham conhecimento e possam comprometer a dignidade da profissão ou a saúde dos indivíduos ou sejam susceptíveis de violar as normas legais do exercício da profissão;
+6 - A pena de suspensão do exercício profissional é, ainda, aplicável no caso de infração disciplinar por incumprimento culposo do dever consignado na alínea m) do n.º 1 do artigo 97.º por um período superior a 12 meses.
 
-j) Comunicar o extravio da cédula profissional no prazo de cinco dias úteis;
+7 - A aplicação da pena de suspensão, no caso previsto no número anterior, fica prejudicada e extingue-se, por efeito do pagamento voluntário das quotas em dívida, caso tenha sido aplicada.
 
-l) Comunicar a mudança de domicílio profissional e o novo endereço no prazo de 30 dias úteis;
+8 - A sanção de expulsão é aplicável a infrações muito graves.
 
-m) Pagar as quotas e taxas em vigor.
+9 - A aplicação e execução da sanção de suspensão do exercício profissional produz os seus efeitos de modo independente em relação a quaisquer sanções de natureza suspensiva, decorrentes dos mesmos factos que sejam aplicadas noutras sedes jurisdicionais, não sendo os seus efeitos consumidos por estas.
 
-2 - Os membros honorários e correspondentes estão obrigados a:
+10 - No caso de profissionais em regime de livre prestação de serviços em território nacional, as sanções previstas nos n.os 4 e 8 assumem a forma de interdição temporária ou definitiva do exercício da atividade profissional neste território, consoante os casos, aplicando-se, com as devidas adaptações, o disposto no artigo 94.º
 
-a) Cumprir as disposições do Estatuto e dos regulamentos estabelecidos pela Ordem;
+11 - A aplicação de sanção mais grave do que a de advertência escrita, a membro da Ordem que exerça algum cargo nos órgãos da Ordem, determina a imediata destituição desse cargo.
 
-b) Participar na prossecução das finalidades da Ordem;
+12 - Sempre que a infração resulte da violação de um dever por omissão, o cumprimento das sanções aplicadas não dispensa o arguido do cumprimento daquele, se tal ainda for possível.
 
-c) Contribuir para a dignificação da Ordem e da profissão;
-
-d) Prestar a comissões e grupos de trabalho a colaboração que lhes for solicitada.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

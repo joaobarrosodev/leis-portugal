@@ -1,9 +1,25 @@
-###### Artigo 40.º — Mandato
+###### Artigo 40.º — Títulos de especialidade
 
-1 - Os titulares e membros dos órgãos da Ordem são eleitos para mandatos com a duração de quatro anos, a iniciar em 1 de Janeiro e a terminar a 31 de Dezembro.
+1 - A Ordem atribui os seguintes títulos de enfermeiro especialista:
 
-2 - Os titulares e membros dos órgãos da Ordem não podem ser eleitos por mais de dois mandatos consecutivos.
+a) Enfermeiro especialista em enfermagem de saúde materna e obstétrica;
 
-3 - Sempre que se revelar necessário proceder a eleições intercalares para qualquer dos órgãos da Ordem, o respectivo mandato não excederá a vigência do mandato dos restantes órgãos.
+b) Enfermeiro especialista em enfermagem de saúde infantil e pediátrica;
+
+c) Enfermeiro especialista em enfermagem de saúde mental e psiquiátrica;
+
+d) Enfermeiro especialista em enfermagem de reabilitação;
+
+e) Enfermeiro especialista em enfermagem médico-cirúrgica;
+
+f) Enfermeiro especialista em enfermagem comunitária.
+
+2 - A obtenção do título de especialista é regida por regulamento proposto pelo conselho de enfermagem ao conselho diretivo e aprovado pela assembleia geral.
+
+3 - O regulamento a que se refere o número anterior só produz efeitos após homologação pelo membro do Governo responsável pela área da saúde.
+
+4 - A criação de novas especialidades obedece ao disposto no presente Estatuto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01

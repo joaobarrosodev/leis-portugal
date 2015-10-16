@@ -1,13 +1,11 @@
-###### Artigo 36.º — Composição e competência
+###### Artigo 36.º — Composição
 
-1 - Os conselhos fiscais regionais são compostos por três membros efectivos com, pelo menos, cinco anos de exercício da profissão, eleitos por sufrágio directo, em lista única, sendo o primeiro o presidente.
+1 - O conselho de enfermagem é o órgão científico e profissional da Ordem e é constituído por um presidente e 10 vogais.
 
-2 - Compete aos conselhos fiscais regionais:
+2 - O presidente e cinco vogais do conselho de enfermagem são eleitos por sufrágio universal, direto, secreto e periódico.
 
-a) Examinar, pelo menos trimestralmente, a gestão financeira da competência dos conselhos directivos regionais;
+3 - Os presidentes dos conselhos de enfermagem regionais são, por inerência, os restantes cinco vogais do conselho de enfermagem.
 
-b) Dar parecer sobre o relatório e contas, bem como sobre a proposta de orçamento, apresentados pelos respectivos conselhos directivos regionais;
+4 - Os membros do conselho de enfermagem referidos no n.º 2, se forem especialistas, têm de ser titulares de diferentes especialidades.
 
-c) Participar, sem direito a voto, nas reuniões dos respectivos conselhos directivos, sempre que o considerem conveniente;
-
-d) Fiscalizar as actas lavradas nas reuniões do conselho directivo regional.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

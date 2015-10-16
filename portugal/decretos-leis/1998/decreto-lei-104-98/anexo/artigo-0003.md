@@ -1,8 +1,10 @@
-###### Artigo 3.º — Atribuições
+###### Artigo 3.º — Fins e atribuições
 
-1 - A Ordem tem como desígnio fundamental promover a defesa da qualidade dos cuidados de enfermagem prestados à população, bem como o desenvolvimento, a regulamentação e o controlo do exercício da profissão de enfermeiro, assegurando a observância das regras de ética e deontologia profissional.
+1 - A Ordem tem como desígnio fundamental a defesa dos interesses gerais dos destinatários dos serviços de enfermagem e a representação e defesa dos interesses da profissão.
 
-2 - São atribuições da Ordem:
+2 - A Ordem tem por fins regular e supervisionar o acesso à profissão de enfermeiro e o seu exercício, aprovar, nos termos da lei, as normas técnicas e deontológicas respetivas, zelar pelo cumprimento das normas legais e regulamentares da profissão e exercer o poder disciplinar sobre os seus membros.
+
+3 - São atribuições da Ordem:
 
 a) Zelar pela função social, dignidade e prestígio da profissão de enfermeiro, promovendo a valorização profissional e científica dos seus membros;
 
@@ -10,32 +12,46 @@ b) Assegurar o cumprimento das regras de deontologia profissional;
 
 c) Contribuir, através da elaboração de estudos e formulação de propostas, para a definição da política da saúde;
 
-d) Definir o nível de qualificação profissional dos enfermeiros e regulamentar o exercício da profissão;
+d) Regular o acesso e o exercício da profissão;
 
-e) Regulamentar as condições de inscrição na Ordem dos Enfermeiros e de reingresso de exercício profissional, nos termos legalmente aplicáveis;
+e) Definir o nível de qualificação profissional e regular o exercício profissional;
 
-f) Verificar a satisfação das condições de inscrição a que se referem os artigos 6.º e 7.º;
+f) Acreditar e creditar ações de formação contínua;
 
-g) Atribuir o título profissional de enfermeiro e de enfermeiro especialista com emissão da inerente cédula profissional;
+g) Regulamentar as condições de inscrição na Ordem e do reingresso ao exercício da profissão, nos termos legalmente aplicáveis;
 
-h) Efectuar e manter actualizado o registo de todos os enfermeiros;
+h) Verificar a satisfação das condições de inscrição a que se referem os artigos 6.º e 7.º;
 
-i) Proteger o título e a profissão de enfermeiro, promovendo procedimento legal contra quem o use ou exerça a profissão ilegalmente;
+i) Atribuir o título profissional de enfermeiro e de enfermeiro especialista com emissão da inerente cédula profissional;
 
-j) Exercer jurisdição disciplinar sobre os enfermeiros;
+j) Efetuar e manter atualizado o registo de todos os enfermeiros;
 
-l) Promover a solidariedade entre os seus membros;
+k) Proteger o título e a profissão de enfermeiro, promovendo procedimento legal contra quem o use ou exerça a profissão ilegalmente;
 
-m) Fomentar o desenvolvimento da formação e da investigação em enfermagem, pronunciar-se sobre os modelos de formação e a estrutura geral dos cursos de enfermagem;
+l) Exercer jurisdição disciplinar sobre os enfermeiros;
 
-n) Ser ouvida em processos legislativos que respeitem à prossecução das suas atribuições;
+m) Participar na elaboração da legislação que diga respeito à profissão de enfermeiro;
 
-o) Prestar a colaboração científica e técnica solicitada por qualquer entidade nacional ou estrangeira, pública ou privada, quando exista interesse público;
+n) Promover a solidariedade entre os seus membros;
 
-p) Promover o intercâmbio de ideias, experiências e conhecimentos científicos entre os seus membros e organismos congéneres, nacionais ou estrangeiros, que se dediquem aos problemas da saúde e da enfermagem;
+o) Fomentar o desenvolvimento da formação e da investigação em enfermagem e pronunciar-se sobre os modelos de formação e a estrutura geral dos cursos de enfermagem;
 
-q) Colaborar com as organizações de classe que representam os enfermeiros em matérias de interesse comum, por iniciativa própria ou por iniciativa daquelas organizações.
+p) Prestar a colaboração científica e técnica solicitada por qualquer entidade nacional ou estrangeira, pública ou privada, quando exista interesse público;
 
-3 - Incumbe ainda à Ordem representar os enfermeiros junto dos órgãos de soberania e colaborar com o Estado e demais entidades públicas sempre que estejam em causa matérias relacionadas com a prossecução das atribuições da Ordem, designadamente nas acções tendentes ao acesso dos cidadãos aos cuidados de saúde e aos cuidados de enfermagem.
+q) Promover o intercâmbio de ideias, experiências e conhecimentos científicos entre os seus membros e entidades congéneres, nacionais ou estrangeiros, que se dediquem às áreas da saúde e da enfermagem;
+
+r) Colaborar com as organizações de classe que representam os enfermeiros em matérias de interesse comum, por iniciativa própria ou por iniciativa daquelas organizações;
+
+s) Participar nos processos oficiais de acreditação e na avaliação dos cursos que dão acesso à profissão de enfermeiro;
+
+t) Reconhecer as qualificações profissionais obtidas fora de Portugal, nos termos da lei, do direito da União Europeia ou de convenção internacional;
+
+u) Quaisquer outras que lhe sejam cometidas por lei.
+
+4 - Incumbe ainda à Ordem representar os enfermeiros junto dos órgãos de soberania e colaborar com o Estado e demais entidades públicas sempre que estejam em causa matérias relacionadas com a prossecução das atribuições da Ordem, designadamente nas ações tendentes ao acesso dos cidadãos aos cuidados de saúde e aos cuidados de enfermagem.
+
+5 - A Ordem está impedida de exercer ou de participar em atividades de natureza sindical ou que se relacionem com a regulação das relações económicas ou profissionais dos seus membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01

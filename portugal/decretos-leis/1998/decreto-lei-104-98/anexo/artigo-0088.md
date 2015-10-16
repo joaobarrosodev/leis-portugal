@@ -1,15 +1,5 @@
-###### Artigo 88.º — Da excelência do exercício
+###### Artigo 88.º — Obrigatoriedade
 
-O enfermeiro procura, em todo o acto profissional, a excelência do exercício, assumindo o dever de:
+A aplicação de uma sanção disciplinar é sempre precedida do apuramento dos factos e da responsabilidade disciplinar em processo próprio, nos termos previstos no presente Estatuto e no regulamento disciplinar.
 
-a) Analisar regularmente o trabalho efectuado e reconhecer eventuais falhas que mereçam mudança de atitude;
-
-b) Procurar adequar as normas de qualidade dos cuidados às necessidades concretas da pessoa;
-
-c) Manter a actualização contínua dos seus conhecimentos e utilizar de forma competente as tecnologias, sem esquecer a formação permanente e aprofundada nas ciências humanas;
-
-d) Assegurar, por todos os meios ao seu alcance, as condições de trabalho que permitam exercer a profissão com dignidade e autonomia, comunicando, através das vias competentes, as deficiências que prejudiquem a qualidade de cuidados;
-
-e) Garantir a qualidade e assegurar a continuidade dos cuidados das actividades que delegar, assumindo a responsabilidade pelos mesmos;
-
-f) Abster-se de exercer funções sob influência de substâncias susceptíveis de produzir perturbação das faculdades físicas ou mentais.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

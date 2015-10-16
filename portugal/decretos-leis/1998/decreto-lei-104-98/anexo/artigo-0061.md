@@ -1,3 +1,11 @@
-###### Artigo 61.º — Graduação das penas
+###### Artigo 61.º — Proclamação de resultados
 
-Na aplicação das penas deve atender-se aos antecedentes profissionais e disciplinares do arguido, ao grau de culpa, às consequências da infracção e a todas as demais circunstâncias atenuantes ou agravantes.
+1 - Não havendo recursos pendentes, é feita a proclamação das listas vencedoras, no prazo de 10 dias úteis.
+
+2 - São vencedoras as listas que obtenham a maioria dos votos.
+
+3 - As listas vencedoras para os órgãos nacionais são proclamadas pela mesa da assembleia geral.
+
+4 - As listas vencedoras para os órgãos regionais são proclamadas pelas respetivas mesas das assembleias regionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

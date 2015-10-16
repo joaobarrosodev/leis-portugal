@@ -1,9 +1,9 @@
-###### Artigo 56.º — Prescrição da responsabilidade disciplinar
+###### Artigo 56.º — Assembleia eleitoral
 
-1 - A responsabilidade disciplinar prescreve três anos após a finalização dos actos ou omissões que a constituíram, salvo se antes do decurso do prazo houver lugar a quaisquer diligências visando o respectivo apuramento.
+1 - A assembleia eleitoral funciona em secções de voto, uma em cada secção regional, assumindo as mesas das assembleias regionais funções de mesas de voto.
 
-2 - A responsabilidade disciplinar prescreve também, e sem prejuízo do estabelecido no número anterior, se, tendo sido apresentada a qualquer órgão da Ordem participação ou queixa visando enfermeiro, não for desencadeado procedimento disciplinar ou de inquérito no prazo de quatro meses.
+2 - Quando tal se justifique, a comissão eleitoral pode constituir outras secções de voto, fixando a composição das mesas de voto respetivas por indicação das respetivas mesas das assembleias regionais.
 
-3 - A responsabilidade disciplinar, se conexa com responsabilidade criminal, prescreve nos prazos desta última, quando superiores.
+3 - A convocatória da assembleia eleitoral fixa o horário de funcionamento das secções de voto, por um período não inferior a 12 horas.
 
-4 - O pedido de cancelamento da inscrição como membro da Ordem não faz cessar a responsabilidade disciplinar por infracções anteriormente praticadas.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

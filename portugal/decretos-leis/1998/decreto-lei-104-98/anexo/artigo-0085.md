@@ -1,11 +1,7 @@
-###### Artigo 85.º — Do dever de sigilo
+###### Artigo 85.º — Comunicação e publicidade
 
-O enfermeiro, obrigado a guardar segredo profissional sobre o que toma conhecimento no exercício da sua profissão, assume o dever de:
+1 - A aplicação de qualquer das sanções previstas nas alíneas c) e d) do n.º 1 do artigo 76.º é comunicada pelo conselho diretivo regional à entidade empregadora, à sociedade de profissionais ou organização associativa por conta da qual o arguido prestava serviços à data dos factos.
 
-a) Considerar confidencial toda a informação acerca do destinatário de cuidados e da família, qualquer que seja a fonte;
+2 - A aplicação de qualquer das sanções previstas nas alíneas c) e d) do n.º 1 do artigo 76.º é comunicada pelo conselho diretivo às autoridades competentes noutro Estado membro da União Europeia ou do Espaço Económico Europeu para o controlo da atividade do arguido estabelecido nesse mesmo Estado membro.
 
-b) Partilhar a informação pertinente só com aqueles que estão implicados no plano terapêutico, usando como critérios orientadores o bem-estar, a segurança física, emocional e social do indivíduo e família, assim como os seus direitos;
-
-c) Divulgar informação confidencial acerca do indivíduo e família só nas situações previstas na lei, devendo, para tal efeito, recorrer a aconselhamento deontológico e jurídico;
-
-d) Manter o anonimato da pessoa sempre que o seu caso for usado em situações de ensino, investigação ou controlo da qualidade de cuidados.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

@@ -1,7 +1,7 @@
-###### Artigo 73.º — Incumprimento da pena disciplinar
+###### Artigo 73.º — Instauração do processo disciplinar
 
-1 - Quando o arguido não cumpra a pena que lhe foi aplicada, o presidente do conselho jurisdicional regional suspende a inscrição do enfermeiro punido, até ao seu pleno cumprimento.
+1 - Qualquer órgão da Ordem, oficiosamente ou tendo por base queixa, denúncia ou participação apresentada por pessoa devidamente identificada, contendo factos suscetíveis de integrarem infração disciplinar do membro da Ordem, comunica, de imediato, os factos ao órgão competente para a instauração de processo disciplinar.
 
-2 - O cumprimento da pena de suspensão deve ter início no dia imediato à data da respectiva notificação.
+2 - Quando se conclua que a participação é infundada, dela se dá conhecimento ao membro da Ordem visado e são emitidas as certidões que o mesmo entenda necessárias para a tutela dos seus direitos e interesses legítimos.
 
-3 - Se à data do início da suspensão estiver suspensa ou cancelada a inscrição do arguido, o cumprimento da pena tem início a partir do dia imediato àquele em que tiver lugar o levantamento da suspensão da inscrição ou da reinscrição e ainda a partir do termo da anterior pena de suspensão.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

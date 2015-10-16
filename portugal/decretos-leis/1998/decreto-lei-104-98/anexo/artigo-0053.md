@@ -1,7 +1,13 @@
-###### Artigo 53.º — Responsabilidade disciplinar
+###### Artigo 53.º — Apresentação de candidaturas
 
-1 - Os enfermeiros estão sujeitos à jurisdição disciplinar da Ordem, nos termos previstos no presente Estatuto e nos respectivos regulamentos.
+1 - As candidaturas para os órgãos nacionais e regionais são apresentadas perante os presidentes das mesas da assembleia geral e das assembleias regionais, respetivamente.
 
-2 - A responsabilidade disciplinar perante a Ordem coexiste com quaisquer outras previstas por lei, podendo, porém, ser determinada a suspensão do processo disciplinar até à decisão a proferir noutra jurisdição.
+2 - As candidaturas para os órgãos nacionais e para os órgãos regionais são apresentadas em lista única.
 
-3 - Sempre que da prática do exercício da enfermagem resulte violação de normas de natureza deontológica, é reconhecido à Ordem o poder de instaurar inquérito ou procedimento disciplinar ao abrigo do presente Estatuto.
+3 - As candidaturas para os órgãos nacionais e para os órgãos regionais podem ser independentes.
+
+4 - O prazo de apresentação das candidaturas decorre até 1 de outubro do último ano do respetivo mandato.
+
+5 - Cada candidatura para os órgãos nacionais e regionais deve ser subscrita por um mínimo de 250 e 100 membros da Ordem, respetivamente, para os órgãos nacionais e regionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

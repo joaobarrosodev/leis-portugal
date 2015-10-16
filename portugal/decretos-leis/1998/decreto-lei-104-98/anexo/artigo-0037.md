@@ -1,27 +1,45 @@
-###### Artigo 37.º — Composição e competência
+###### Artigo 37.º — Competência
 
-1 - O conselho de enfermagem regional é constituído por um presidente e quatro vogais, sendo eleitos por sufrágio directo, correspondendo aos elementos da lista mais votada.
+Compete ao conselho de enfermagem:
 
-2 - Os membros referidos no número anterior, se forem especialistas, têm de ser titulares de diferentes especialidades.
+a) Definir os critérios e a matriz de validação, para efeitos da individualização das especialidades;
 
-3 - Compete ao conselho de enfermagem regional:
+b) Elaborar o regulamento de reconhecimento de novas especialidades, a propor ao conselho diretivo;
 
-a) Promover o desenvolvimento e valorização científica, técnica, cultural e profissional dos seus membros a nível regional;
+c) Reconhecer especialidades em enfermagem, a propor ao conselho diretivo;
 
-b) Zelar pela observância dos padrões de qualidade dos cuidados de enfermagem e pela qualidade do exercício profissional dos enfermeiros;
+d) Elaborar o regulamento da certificação individual de competências, a propor ao conselho diretivo;
 
-c) Estimular a implementação de sistemas de melhoria contínua da qualidade do exercício profissional dos enfermeiros;
+e) Elaborar o regulamento de atribuição dos títulos de enfermeiro e de enfermeiro especialista, a propor ao conselho diretivo;
 
-d) Acompanhar o exercício profissional na área da respectiva secção regional;
+f) Definir os padrões de qualidade de cuidados de enfermagem, a propor ao conselho diretivo;
 
-e) Acompanhar o desenvolvimento da formação e investigação em enfermagem na área da secção regional;
+g) Acompanhar o desenvolvimento de métodos, instrumentos e programas de melhoria contínua da qualidade dos cuidados, a nível nacional e internacional;
 
-f) Verificar o cumprimento dos requisitos previstos nos artigos 6.º e 7.º para efeitos de inscrição na Ordem, na área da respectiva secção regional, de acordo com o respectivo regulamento;
+h) Colaborar com entidades nacionais ou internacionais no âmbito da qualidade;
 
-g) Assegurar a concretização do processo de certificação individual de competências, na área da respectiva secção regional, de acordo com o respectivo regulamento;
+i) Apreciar o acompanhamento do exercício profissional a nível nacional;
 
-h) Propor ao conselho directivo regional a admissão à Ordem, na área da respectiva secção regional;
+j) Fomentar e acompanhar o desenvolvimento da formação em enfermagem;
 
-i) Atribuir os títulos de enfermeiro e enfermeiro especialista.
+k) Fomentar a investigação em enfermagem como meio de desenvolvimento do exercício profissional;
+
+l) Promover o desenvolvimento das relações científicas e profissionais, nos diferentes domínios da enfermagem, a nível nacional e internacional;
+
+m) Proceder a estudos e emitir pareceres sobre matérias específicas de enfermagem;
+
+n) Apoiar o conselho diretivo e jurisdicional nos assuntos profissionais relativos aos cuidados de enfermagem gerais;
+
+o) Definir as condições de reconhecimento de qualificações profissionais obtidas fora do território nacional, nos termos da lei, do direito da União Europeia ou de convenção internacional;
+
+p) Definir os processos de reconhecimento de competência acrescida, a propor ao conselho diretivo;
+
+q) Definir os procedimentos de revalidação e de reabilitação, determinando as suas condições de apreciação e verificação, a propor ao conselho diretivo, após parecer do conselho jurisdicional;
+
+r) Organizar uma revista científica;
+
+s) Elaborar e aprovar o seu regimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01

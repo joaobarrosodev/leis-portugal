@@ -1,9 +1,7 @@
-###### Artigo 63.º — Competência e instrução
+###### Artigo 63.º — Posse dos membros eleitos
 
-1 - A instrução do procedimento disciplinar é da competência do conselho jurisdicional da secção regional do domicílio do arguido.
+1 - O presidente cessante da assembleia geral confere posse aos membros eleitos para os órgãos nacionais.
 
-2 - Na instrução deve o instrutor fazer prevalecer a verdade material, remover os obstáculos ao seu regular e rápido andamento e recusar o que for inútil ou dilatório, sem prejuízo do direito de defesa e do princípio do contraditório.
+2 - Os presidentes cessantes das assembleias regionais conferem posse aos membros eleitos para os órgãos regionais.
 
-3 - O instrutor pode requisitar a realização de diligências ao presidente do conselho directivo regional em cuja área foram praticados os factos em causa.
-
-4 - Na instrução do procedimento são admissíveis todos os meios de prova permitidos em direito.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

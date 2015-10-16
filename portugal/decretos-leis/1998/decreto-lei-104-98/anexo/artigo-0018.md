@@ -1,7 +1,5 @@
-###### Artigo 18.º — Competência dos membros da mesa
+###### Artigo 18.º — Composição
 
-1 - Compete ao presidente convocar a assembleia, nos termos do presente Estatuto, e dirigir as reuniões.
+A assembleia geral é constituída por todos os membros efetivos da Ordem com cédula profissional válida e no pleno gozo e exercício dos seus direitos.
 
-2 - Compete ao vice-presidente substituir o presidente nas suas faltas ou impedimentos.
-
-3 - Compete aos secretários a elaboração das actas, que serão lidas e aprovadas na assembleia geral seguinte, e coadjuvar o presidente nos actos necessários ao normal funcionamento da assembleia.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

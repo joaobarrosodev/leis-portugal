@@ -1,7 +1,25 @@
-###### Artigo 35.º — Composição e competência
+###### Artigo 35.º — Competência
 
-1 - O conselho jurisdicional regional é constituído por três membros efectivos com, pelo menos, cinco anos de exercício da profissão, eleitos por sufrágio directo, em lista única.
+1 - Compete ao conselho fiscal:
 
-2 - Compete ao conselho jurisdicional regional instruir os procedimentos disciplinares que respeitem aos membros da Ordem, com excepção dos que sejam da competência do conselho jurisdicional.
+a) Acompanhar e fiscalizar a gestão patrimonial e financeira da Ordem;
 
-3 - Das decisões do conselho jurisdicional regional cabe recurso para o conselho jurisdicional, nos termos do regulamento disciplinar.
+b) Apreciar e emitir parecer sobre o relatório, contas e orçamento anuais, elaborados pelo conselho diretivo, para serem apresentados à assembleia geral;
+
+c) Apreciar a contabilidade de âmbito nacional da Ordem;
+
+d) Apreciar e fiscalizar as atas lavradas nas reuniões do conselho diretivo, no que respeita a deliberações inscritas na sua competência;
+
+e) Apresentar ao conselho diretivo as propostas que considere adequadas para melhorar a situação patrimonial e financeira da Ordem;
+
+f) Pronunciar-se sobre qualquer assunto que lhe seja apresentado por outro órgão nacional, relativamente a matéria cuja fiscalização lhe está cometida;
+
+g) Elaborar e aprovar o seu regimento;
+
+h) Participar, sem direito a voto, nas reuniões do conselho diretivo, sempre que este o considere conveniente.
+
+2 - O conselho fiscal deve comunicar ao conselho diretivo qualquer situação que identifique e implique desvio orçamental ou comprometa ou possa comprometer o equilíbrio contabilístico e financeiro da Ordem.
+
+3 - O conselho fiscal pode solicitar ao conselho diretivo e aos conselhos diretivos regionais informações ou documentação que considere necessária ao cumprimento das suas atribuições.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

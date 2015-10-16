@@ -1,9 +1,9 @@
-###### Artigo 91.º — Dos deveres para com outras profissões
+###### Artigo 91.º — Suspensão preventiva
 
-Como membro da equipa de saúde, o enfermeiro assume o dever de:
+1 - Após a audição do arguido, ou se este, tendo sido notificado, não comparecer para ser ouvido, pode ser ordenada a sua suspensão preventiva, mediante deliberação tomada por maioria qualificada de dois terços dos membros do plenário do conselho jurisdicional.
 
-a) Actuar responsavelmente na sua área de competência e reconhecer a especificidade das outras profissões de saúde, respeitando os limites impostos pela área de competência de cada uma;
+2 - A suspensão a que se refere o número anterior só pode ser decretada nos casos em que haja indícios da prática de infração disciplinar à qual corresponda uma das sanções previstas nas alíneas c) e d) do n.º 1 do artigo 76.º
 
-b) Trabalhar em articulação e complementaridade com os restantes profissionais de saúde;
+3 - A suspensão preventiva não pode exceder três meses e é sempre descontada na sanção de suspensão.
 
-c) Integrar a equipa de saúde, em qualquer serviço em que trabalhe, colaborando, com a responsabilidade que lhe é própria, nas decisões sobre a promoção da saúde, a prevenção da doença, o tratamento e recuperação, promovendo a qualidade dos serviços.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

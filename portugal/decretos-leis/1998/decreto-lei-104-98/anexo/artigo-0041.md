@@ -1,7 +1,7 @@
-###### Artigo 41.º — Apresentação de candidaturas
+###### Artigo 41.º — Composição e funcionamento
 
-1 - As candidaturas para os órgãos nacionais e regionais são apresentadas perante os presidentes das mesas da assembleia geral e das assembleias regionais, respectivamente.
+1 - Cada colégio elege uma mesa, com um presidente e dois secretários, por sufrágio direto, secreto e periódico de entre os membros detentores da respetiva especialidade.
 
-2 - O prazo de apresentação das candidaturas decorre até 31 de Outubro do último ano do respectivo mandato.
+2 - Cada colégio reúne, obrigatoriamente, uma vez por ano, até 1 de fevereiro.
 
-3 - Cada candidatura deve ser subscrita por um mínimo de 100 membros, efectivos, para os órgãos nacionais, e de 25, para os órgãos regionais.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

@@ -1,11 +1,5 @@
-###### Artigo 79.º — Dos deveres deontológicos em geral
+###### Artigo 79.º — Acumulação de infrações
 
-O enfermeiro, ao inscrever-se na Ordem, assume o dever de:
+Sem prejuízo do disposto no presente Estatuto quanto às sanções acessórias, não pode aplicar-se ao mesmo membro da Ordem mais do que uma sanção disciplinar por cada facto punível.
 
-a) Cumprir as normas deontológicas e as leis que regem a profissão;
-
-b) Responsabilizar-se pelas decisões que toma e pelos actos que pratica ou delega;
-
-c) Proteger e defender a pessoa humana das práticas que contrariem a lei, a ética ou o bem comum, sobretudo quando carecidas de indispensável competência profissional;
-
-d) Ser solidário com a comunidade, de modo especial em caso de crise ou catástrofe, actuando sempre de acordo com a sua área de competência.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

@@ -1,3 +1,5 @@
-###### Artigo 59.º — Desistência
+###### Artigo 59.º — Campanha eleitoral
 
-A desistência de procedimento disciplinar pelo interessado extingue a responsabilidade disciplinar, salvo se o facto imputado afectar a dignidade e o prestígio da Ordem, da enfermagem ou do enfermeiro arguido, cabendo a este, em último caso, requerer a sua continuação.
+A Ordem comparticipa nos encargos da campanha eleitoral de cada lista em montante igual para todas elas, nos termos fixados pelo conselho diretivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

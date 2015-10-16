@@ -1,7 +1,9 @@
-###### Artigo 58.º — Natureza secreta do processo
+###### Artigo 58.º — Competência das comissões de fiscalização
 
-1 - Até à notificação da acusação, o processo disciplinar é secreto.
+Compete às comissões de fiscalização:
 
-2 - O instrutor pode, contudo, autorizar a consulta do processo pelo interessado ou pelo arguido, quando não haja inconveniente para a instrução.
+a) Fiscalizar o ato eleitoral;
 
-3 - O arguido e qualquer interessado, se enfermeiro, que não respeitem a natureza secreta do processo incorrem em responsabilidade disciplinar.
+b) Elaborar um relatório das irregularidades detetadas, o qual deve ser enviado às assembleias regionais, e à comissão eleitoral.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

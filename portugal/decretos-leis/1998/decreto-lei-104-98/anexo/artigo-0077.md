@@ -1,19 +1,31 @@
-###### Artigo 77.º — Incompatibilidades
+###### Artigo 77.º — Graduação
 
-1 - O exercício da profissão de enfermeiro é incompatível com a titularidade dos cargos e o exercício das actividades seguintes:
+1 - Na aplicação das sanções deve atender-se aos antecedentes profissionais e disciplinares do arguido, ao grau de culpa, à gravidade e às consequências da infração, à situação económica do arguido e a todas as demais circunstâncias agravantes ou atenuantes.
 
-a) Delegado de informação médica e de comercialização de produtos médicos ou sócio ou gerente de empresa com essa actividade;
+2 - São circunstâncias atenuantes:
 
-b) Farmacêutico, técnico de farmácia ou proprietário, sócio ou gerente de empresa proprietária de farmácia;
+a) O exercício efetivo da atividade profissional por um período superior a cinco anos, seguidos ou interpolados, sem a aplicação de qualquer sanção disciplinar;
 
-c) Proprietário, sócio ou gerente de empresa proprietária de laboratório de análises clínicas, de preparação de produtos farmacêuticos ou de equipamentos técnico-sanitários;
+b) A confissão espontânea da infração ou das infrações;
 
-d) Proprietário, sócio ou gerente de empresa proprietária de agência funerária;
+c) A colaboração do arguido para a descoberta da verdade;
 
-e) Quaisquer outras que por lei sejam consideradas incompatíveis com o exercício da enfermagem.
+d) A reparação dos danos causados pela conduta lesiva.
 
-2 - Os membros da Ordem que fiquem em situação de incompatibilidade, nos termos do número anterior, devem requerer a suspensão da sua inscrição no prazo máximo de 30 dias após a posse do respectivo cargo.
+3 - São circunstâncias agravantes:
 
-3 - Não sendo os factos comunicados à Ordem no prazo de 30 dias, pode o conselho jurisdicional regional propor a suspensão da inscrição.
+a) A premeditação na prática da infração e na preparação da mesma;
+
+b) O conluio;
+
+c) A reincidência, considerando-se como tal a prática de infração antes de decorrido o prazo de cinco anos após o dia em que se tornar definitiva a condenação por cometimento de infração anterior;
+
+d) A acumulação de infrações, sempre que duas ou mais infrações sejam cometidas no mesmo momento ou quando outra seja cometida antes de ter sido punida a anterior;
+
+e) O facto de a infração ou infrações serem cometidas durante o cumprimento de sanção disciplinar ou no decurso do período de suspensão de sanção disciplinar;
+
+f) A produção de prejuízos de valor considerável, entendendo-se como tal sempre que exceda o valor de metade da alçada dos tribunais da relação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01

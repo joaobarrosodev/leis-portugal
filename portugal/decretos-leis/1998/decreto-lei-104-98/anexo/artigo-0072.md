@@ -1,5 +1,5 @@
-###### Artigo 72.º — Competência
+###### Artigo 72.º — Desistência da participação
 
-1 - Compete ao presidente do conselho directivo regional dar execução a todas as decisões proferidas nos processos em que sejam arguidos enfermeiros com domicílio profissional na área da respectiva secção.
+A desistência da participação disciplinar pelo participante extingue o processo disciplinar, salvo se a infração imputada afetar a dignidade do membro da Ordem visado e, neste caso, este manifeste intenção de continuação do processo, ou o prestígio da Ordem ou da profissão, em qualquer uma das suas especialidades.
 
-2 - Compete ao presidente do conselho jurisdicional regional zelar pelo cumprimento da pena aplicada.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

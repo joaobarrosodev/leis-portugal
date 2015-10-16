@@ -1,23 +1,17 @@
-###### Artigo 23.º — Competência
+###### Artigo 23.º — Funcionamento e validade das deliberações
 
-1 - Compete ao bastonário:
+1 - A assembleia geral tem lugar no dia, hora e local designados na convocatória, quando estejam presentes 5 % dos membros efetivos.
 
-a) Representar a Ordem em juízo e fora dele, designadamente perante os órgãos de soberania;
+2 - Na falta de quórum, a assembleia geral tem lugar 30 minutos depois, com qualquer número de membros efetivos.
 
-b) Dirigir os serviços da Ordem de âmbito nacional;
+3 - As deliberações da assembleia geral são válidas quando forem respeitadas as formalidades da convocatória e recaírem sobre assuntos da sua competência, constantes da ordem de trabalhos.
 
-c) Presidir ao conselho directivo;
+4 - A alteração da ordem de trabalhos pela assembleia só pode ter lugar quando estejam presentes pelo menos 10 % dos membros da Ordem.
 
-d) Conferir posse aos membros eleitos para os órgãos nacionais e apreciar os seus pedidos de exoneração;
+5 - As deliberações da assembleia geral sobre propostas de alteração do presente Estatuto só são válidas quando sufragadas por dois terços dos respetivos membros efetivos, presentes na reunião.
 
-e) Despachar o expediente corrente do conselho directivo;
+6 - A assembleia geral convocada nos termos da alínea d) do n.º 3 do artigo 20.º só tem lugar quando pelo menos dois terços dos requerentes estiverem presentes.
 
-f) Presidir à comissão científica da revista da Ordem;
+7 - Os requerentes faltosos ficam impedidos de exercer o direito de convocação da assembleia geral até final do mandato e por período não inferior a dois anos.
 
-g) Assistir, querendo, às reuniões de todos os órgãos colegiais da Ordem, só tendo direito de voto nos órgãos a que preside;
-
-h) Interpor recurso para o conselho jurisdicional das deliberações de todos os órgãos da Ordem que julgue contrárias às leis, regulamentos ou aos interesses da Ordem ou dos seus membros;
-
-i) Exercer as demais competências que a lei ou os regulamentos lhe confiram.
-
-2 - O bastonário pode delegar competências em qualquer um dos vice-presidentes do conselho directivo.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

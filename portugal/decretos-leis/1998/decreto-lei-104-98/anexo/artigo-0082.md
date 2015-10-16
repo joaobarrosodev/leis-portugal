@@ -1,11 +1,7 @@
-###### Artigo 82.º — Dos direitos à vida e à qualidade de vida
+###### Artigo 82.º — Execução das sanções
 
-O enfermeiro, no respeito do direito da pessoa à vida durante todo o ciclo vital, assume o dever de:
+1 - Compete ao presidente do conselho diretivo regional dar execução às decisões proferidas em sede de processo disciplinar, designadamente, praticar os atos necessários à efetiva suspensão ou ao cancelamento da inscrição dos membros da Ordem a quem sejam aplicadas as sanções de suspensão e de expulsão, respetivamente.
 
-a) Atribuir à vida de qualquer pessoa igual valor, pelo que protege e defende a vida humana em todas as circunstâncias;
+2 - A aplicação de sanção de suspensão ou de expulsão implica a proibição temporária ou definitiva, respetivamente, da prática de qualquer ato profissional e a entrega da cédula profissional na sede da Ordem ou na secção regional em que o arguido tenha o seu domicílio profissional, nos casos aplicáveis.
 
-b) Respeitar a integridade bio-psicossocial, cultural e espiritual da pessoa;
-
-c) Participar nos esforços profissionais para valorizar a vida e a qualidade de vida;
-
-d) Recusar a participação em qualquer forma de tortura, tratamento cruel, desumano ou degradante.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

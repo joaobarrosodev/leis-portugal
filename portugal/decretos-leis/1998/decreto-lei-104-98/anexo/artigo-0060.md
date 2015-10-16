@@ -1,23 +1,9 @@
-###### Artigo 60.º — Penas disciplinares e acessórias
+###### Artigo 60.º — Recurso
 
-1 - As penas disciplinares são as seguintes:
+1 - Pode ser deduzida reclamação do ato eleitoral, no prazo de cinco dias úteis, com fundamento em irregularidades, o qual deve ser apresentado à mesa da assembleia regional.
 
-a) Advertência escrita;
+2 - Da decisão da mesa da assembleia regional cabe recurso para a comissão eleitoral.
 
-b) Censura escrita;
+3 - As reclamações e recursos são decididos no prazo de cinco dias úteis, a contar da data da respetiva apresentação.
 
-c) Suspensão do exercício profissional até cinco anos;
-
-d) Expulsão.
-
-2 - As penas acessórias são as seguintes:
-
-a) Perda de honorários;
-
-b) Publicidade da pena.
-
-3 - A pena acessória da perda de honorários consiste na devolução dos honorários já recebidos com origem no acto profissional objecto da infracção punida ou, no caso de ainda não terem sido pagos, na perda do direito de os receber, só podendo a pena ser aplicada cumulativamente com a pena de suspensão até cinco anos.
-
-4 - A publicidade da pena consiste na afixação de aviso nos estabelecimentos de saúde, ou publicação em órgãos de comunicação social, de âmbito nacional, regional ou local, da pena aplicada.
-
-5 - A aplicação de qualquer das penas referidas nas alíneas b), c) e d) do n.º 1 a um membro de qualquer órgão da Ordem implica a demissão do cargo.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

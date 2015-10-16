@@ -1,5 +1,49 @@
-###### Artigo 96.º — Constituição do fundo de reserva
+###### Artigo 96.º — Direitos dos membros
 
-1 - É constituído um fundo de reserva, representado em dinheiro depositado, correspondendo a 20% do saldo anual das contas de gerência.
+1 - Constituem direitos dos membros efetivos da Ordem:
 
-2 - O fundo de reserva destina-se a fazer face a despesas extraordinárias.
+a) Exercer livremente a profissão, sem qualquer tipo de limitações, a não ser as decorrentes do código deontológico, das leis vigentes e do regulamento do exercício da enfermagem;
+
+b) Usar os títulos profissionais que lhe sejam atribuídos;
+
+c) Participar nas atividades da Ordem;
+
+d) Intervir nas assembleias geral e regionais;
+
+e) Consultar as atas das assembleias;
+
+f) Requerer a convocação de assembleias gerais ou regionais;
+
+g) Eleger e ser eleito para os órgãos da Ordem;
+
+h) Utilizar os serviços da Ordem.
+
+2 - Constituem ainda direitos dos membros efetivos da Ordem:
+
+a) Ser ouvido na elaboração e aplicação da legislação relativa à profissão;
+
+b) O respeito pelas suas convicções políticas, religiosas, ideológicas e filosóficas;
+
+c) Usufruir de condições de trabalho que garantam o respeito pela deontologia da profissão e pelo direito dos cidadãos a cuidados de enfermagem de qualidade;
+
+d) As condições de acesso à formação para atualização e aperfeiçoamento profissional;
+
+e) A objeção de consciência;
+
+f) A informação sobre os aspetos relacionados com o diagnóstico clínico, tratamento e bem-estar dos indivíduos, famílias e comunidades ao seu cuidado;
+
+g) Beneficiar da atividade editorial da Ordem;
+
+h) Reclamar e recorrer das deliberações dos órgãos da Ordem contrárias ao disposto no presente Estatuto, nos regulamentos e na demais legislação aplicável;
+
+i) Participar na vida da Ordem, nomeadamente nos seus grupos de trabalho;
+
+j) Solicitar a intervenção da Ordem na defesa dos seus direitos e interesses profissionais, para garantia da sua dignidade e da qualidade dos serviços de enfermagem.
+
+3 - Constituem direitos dos membros honorários e correspondentes da Ordem:
+
+a) Participar nas atividades da Ordem;
+
+b) Intervir, sem direito a voto, na assembleia geral e nas assembleias regionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

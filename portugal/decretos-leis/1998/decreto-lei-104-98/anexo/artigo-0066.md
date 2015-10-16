@@ -1,7 +1,15 @@
-###### Artigo 66.º — Notificação da acusação
+###### Artigo 66.º — Infração disciplinar
 
-1 - A notificação da acusação é feita pessoalmente ou por carta registada, com aviso de recepção, no prazo máximo de oito dias a contar da data do respectivo despacho.
+1 - Considera-se infração disciplinar toda a ação ou omissão que consista em violação, por qualquer membro da Ordem, dos deveres consignados na lei, no presente Estatuto e nos respetivos regulamentos.
 
-2 - A notificação é feita para o domicílio profissional do arguido, ou para a sua residência habitual, se não tiver a inscrição em vigor.
+2 - A infração disciplinar é:
 
-3 - No caso de ausência em parte incerta, ou no estrangeiro, a notificação é feita por edital a afixar no domicílio profissional ou na sua residência habitual.
+a) Leve, quando o arguido viole de forma pouco intensa os deveres profissionais a que se encontra adstrito no exercício da profissão, não causando prejuízo ao destinatário dos cuidados nem a terceiro, nem pondo em causa o prestígio da profissão;
+
+b) Grave, quando o arguido viole de forma séria os deveres profissionais a que se encontra adstrito no exercício da profissão, causando prejuízo ao destinatário dos cuidados ou a terceiro, ou pondo em causa o prestígio da profissão, ou ainda quando o comportamento constitua crime punível com pena de prisão até três anos;
+
+c) Muito grave, quando o arguido viole os deveres profissionais a que se encontra adstrito no exercício da profissão, com lesão da vida ou grave lesão da integridade física ou saúde dos destinatários dos cuidados ou grave perigo para a saúde pública, ou ainda quando o comportamento constitua crime punível com pena de prisão superior a três anos.
+
+3 - As infrações disciplinares previstas no presente Estatuto e demais disposições legais e regulamentares aplicáveis são puníveis a título de dolo ou negligência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

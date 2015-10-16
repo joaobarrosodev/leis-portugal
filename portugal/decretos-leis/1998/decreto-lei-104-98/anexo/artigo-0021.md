@@ -1,7 +1,7 @@
-###### Artigo 21.º — Funcionamento
+###### Artigo 21.º — Sede de reuniões
 
-1 - O conselho directivo reúne ordinariamente, quando convocado pelo seu presidente, pelo menos uma vez por mês.
+1 - As reuniões da assembleia geral podem realizar-se em qualquer capital de distrito.
 
-2 - O conselho directivo reúne extraordinariamente por iniciativa do presidente ou a solicitação, por escrito, de um terço dos seus membros.
+2 - As reuniões extraordinárias da assembleia geral realizam-se no Porto, em Coimbra ou em Lisboa.
 
-3 - O presidente é obrigado a proceder à convocação da reunião sempre que a maioria dos vogais o solicite por escrito, indicando o assunto que deseja ver tratado.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

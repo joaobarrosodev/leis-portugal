@@ -1,17 +1,9 @@
-###### Artigo 26.º — Funcionamento
+###### Artigo 26.º — Composição
 
-1 - O conselho jurisdicional funciona na sede da Ordem e reúne quando convocado pelo seu presidente.
+1 - O conselho diretivo é constituído pelo bastonário e por 10 vogais, dos quais cinco são, por inerência, os presidentes dos conselhos diretivos regionais.
 
-2 - Na primeira sessão de cada quadriénio, o conselho jurisdicional elege de entre os seus membros dois vice-presidentes e quatro secretários.
+2 - O bastonário, dois vice-presidentes, dois secretários e um tesoureiro são eleitos por sufrágio universal, direto, secreto e periódico.
 
-3 - O conselho jurisdicional reúne em sessão plenária e por secções, cada uma delas constituída por cinco membros.
+3 - O bastonário pode, quando julgar aconselhável, convocar para as reuniões do conselho diretivo os presidentes do conselho jurisdicional, do conselho fiscal, do conselho de enfermagem e das mesas dos colégios da especialidade, os quais têm, neste caso, direito de voto.
 
-4 - A composição das secções é fixada na primeira sessão de cada exercício.
-
-5 - O presidente do conselho jurisdicional preside às sessões plenárias e à 1.ª secção, com direito a voto, podendo também presidir, sem direito a voto, à 2.ª secção, a qual é presidida, na ausência do presidente, por um dos vice-presidentes.
-
-6 - Cada secção é secretariada por um dos secretários.
-
-7 - As secções deliberam validamente quando estiverem presentes quatro quintos dos seus membros.
-
-8 - As deliberações são tomadas por maioria, dispondo o presidente de voto de qualidade.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

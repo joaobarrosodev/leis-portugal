@@ -1,27 +1,19 @@
-###### Artigo 43.º — Organização do processo eleitoral
+###### Artigo 43.º — Composição e competência
 
-1 - A organização do processo eleitoral compete à mesa da assembleia geral e às mesas das assembleias regionais, que devem, nomeadamente:
+1 - A comissão de atribuição de títulos é nomeada pelo conselho diretivo, por um período de dois anos, ouvido o conselho de enfermagem, sendo constituída, no mínimo, por nove elementos, os quais são indicados de entre enfermeiros e enfermeiros especialistas de cada uma das especialidades reconhecidas pela Ordem.
 
-a) Convocar as assembleias eleitorais;
+2 - Cabe à comissão de atribuição de títulos:
 
-b) Organizar os cadernos eleitorais;
+a) Analisar os pedidos de inscrição com vista à atribuição de título de enfermeiro e enfermeiro especialista;
 
-c) Promover a constituição das comissões de fiscalização.
+b) Analisar e deliberar sobre os pedidos de reconhecimento de títulos de formação obtidos na União Europeia, por nacionais dos seus Estados membros, destinados ao exercício das profissões em território português, nos termos da legislação em vigor;
 
-2 - Com a marcação da data das eleições, é designada pela mesa da assembleia geral uma comissão eleitoral, composta por cinco membros efectivos, em representação de cada uma das secções regionais.
+c) Analisar e deliberar sobre os pedidos de reconhecimento dos títulos de formação obtidos em países terceiros à União Europeia com os quais Portugal tenha estabelecido acordos, destinados ao exercício das profissões em território português, nos termos previstos em lei especial;
 
-3 - O presidente da comissão eleitoral é eleito de entre os seus membros.
+d) Verificar o cumprimento dos requisitos previstos para efeitos de atribuição do título de enfermeiro e enfermeiro especialista, de acordo com o disposto no presente Estatuto;
 
-4 - À comissão eleitoral compete:
+e) Atribuir os títulos de enfermeiro e enfermeiro especialista.
 
-a) Confirmar a organização dos cadernos eleitorais;
+3 - A comissão de atribuição de títulos é apoiada por assessores jurídicos, nomeados pelo conselho diretivo.
 
-b) Apreciar as reclamações sobre os cadernos eleitorais;
-
-c) Verificar a regularidade das candidaturas;
-
-d) Decidir as reclamações sobre o processo eleitoral;
-
-e) Decidir os recursos sobre o processo eleitoral;
-
-f) Apreciar os relatórios das comissões de fiscalização.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

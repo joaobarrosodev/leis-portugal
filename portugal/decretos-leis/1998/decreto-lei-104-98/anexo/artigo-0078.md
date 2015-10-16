@@ -1,23 +1,25 @@
-###### Artigo 78.º — Princípios gerais
+###### Artigo 78.º — Aplicação de sanções acessórias
 
-1 - As intervenções de enfermagem são realizadas com a preocupação da defesa da liberdade e da dignidade da pessoa humana e do enfermeiro.
+1 - Cumulativamente com a aplicação das sanções disciplinares, podem ser aplicadas, a título de sanções acessórias:
 
-2 - São valores universais a observar na relação profissional:
+a) Perda de honorários;
 
-a) A igualdade;
+b) Multa;
 
-b) A liberdade responsável, com a capacidade de escolha, tendo em atenção o bem comum;
+c) Publicidade da sanção;
 
-c) A verdade e a justiça;
+d) Impedimento à participação nas atividades da Ordem e à eleição para os respetivos órgãos.
 
-d) O altruísmo e a solidariedade;
+2 - A aplicação de qualquer das sanções referidas nas alíneas b), c) e d) do n.º 1 do artigo 76.º a um membro de órgão da Ordem implica a demissão do cargo.
 
-e) A competência e o aperfeiçoamento profissional.
+3 - A sanção acessória da perda de honorários consiste na devolução dos honorários já recebidos com origem no ato profissional objeto da infração punida ou, no caso de ainda não terem sido pagos, na perda do direito de os receber, só podendo a sanção ser aplicada cumulativamente com a sanção de suspensão até cinco anos.
 
-3 - São princípios orientadores da actividade dos enfermeiros:
+4 - A sanção de multa consiste no pagamento de um montante até ao máximo de 60 vezes o valor mensal de quotização, devendo ser paga no prazo de 30 dias, a contar da notificação do acórdão em que foi determinada.
 
-a) A responsabilidade inerente ao papel assumido perante a sociedade;
+5 - A publicidade da sanção consiste na afixação de aviso nos estabelecimentos de saúde, ou publicação em órgãos de comunicação social, de âmbito nacional, regional ou local, da sanção aplicada.
 
-b) O respeito pelos direitos humanos na relação com os clientes;
+6 - As sanções acessórias podem ser cumuladas entre si.
 
-c) A excelência do exercício na profissão em geral e na relação com outros profissionais.
+7 - Na aplicação das sanções acessórias deve atender-se aos critérios previstos no n.º 1 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

@@ -1,13 +1,7 @@
-###### Artigo 83.º — Do direito ao cuidado
+###### Artigo 83.º — Início de produção de efeitos das sanções disciplinares
 
-O enfermeiro, no respeito do direito ao cuidado na saúde ou doença, assume o dever de:
+1 - As sanções disciplinares iniciam a produção dos seus efeitos no dia seguinte àquele em que a decisão se torne definitiva.
 
-a) Co-responsabilizar-se pelo atendimento do indivíduo em tempo útil, de forma a não haver atrasos no diagnóstico da doença e respectivo tratamento;
+2 - Se, na data em que a decisão se torna definitiva, estiver suspensa a inscrição do arguido por motivos não disciplinares, o cumprimento da sanção disciplinar de suspensão tem início no dia seguinte ao do levantamento da suspensão.
 
-b) Orientar o indivíduo para outro profissional de saúde mais bem colocado para responder ao problema, quando o pedido ultrapasse a sua competência;
-
-c) Respeitar e possibilitar ao indivíduo a liberdade de opção de ser cuidado por outro enfermeiro, quando tal opção seja viável e não ponha em risco a sua saúde;
-
-d) Assegurar a continuidade dos cuidados, registando fielmente as observações e intervenções realizadas;
-
-e) Manter-se no seu posto de trabalho enquanto não for substituído, quando a sua ausência interferir na continuidade de cuidados.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16

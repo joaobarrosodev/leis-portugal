@@ -1,15 +1,31 @@
-###### Artigo 98.º — Condições de exercício dos membros dos órgãos da Ordem
+###### Artigo 98.º — Incompatibilidades e impedimentos
 
-1 - Os membros dos órgãos executivos da Ordem que sejam trabalhadores por conta de outrem têm direito, para o exercício das suas funções no âmbito dos cargos para que foram eleitos, a:
+1 - O exercício da profissão de enfermeiro é incompatível com a titularidade dos cargos e o exercício das atividades seguintes:
 
-a) Licença sem vencimento, com a duração máxima do respectivo mandato, a atribuir nos termos da legislação laboral aplicável a cada trabalhador;
+a) Delegado de informação médica e de comercialização de produtos médicos ou sócio ou gerente de empresa com essa atividade;
 
-b) Um crédito de horas correspondente a 24 dias de trabalho por ano, que podem utilizar em períodos de meio dia, que contam, para todos os efeitos legais, como serviço efectivo.
+b) Farmacêutico, técnico de farmácia ou proprietário, sócio ou gerente de empresa proprietária de farmácia;
 
-2 - Os membros dos órgãos não executivos da Ordem usufruem do direito a 24 faltas justificadas, que contam para todos os efeitos legais como serviço efectivo, salvo quanto à remuneração ou retribuição.
+c) Proprietário, sócio ou gerente de empresa proprietária de laboratório de análises clínicas, de preparação de produtos farmacêuticos ou de equipamentos técnico-sanitários;
 
-3 - A Ordem comunica, por meios idóneos e seguros, incluindo o correio electrónico, às entidades empregadoras das quais dependam os membros dos seus órgãos, as datas e o número de dias de que estes necessitam para o exercício das respectivas funções.
+d) Proprietário, sócio ou gerente de empresa proprietária de agência funerária;
 
-4 - A comunicação prevista no número anterior é feita com uma antecedência mínima de cinco dias, ou, em caso de reuniões ou actividades de natureza extraordinária dos órgãos da Ordem, logo que as mesmas sejam convocadas.
+e) Quaisquer outras que, por lei, sejam consideradas incompatíveis com o exercício da enfermagem.
+
+2 - É incompatível com a titularidade de membro dos órgãos da Ordem o exercício de:
+
+a) Quaisquer funções dirigentes na Administração Pública;
+
+b) Cargos dirigentes em sindicatos ou associações de enfermagem;
+
+c) Qualquer outra função relativamente à qual se verifique manifesto conflito de interesses.
+
+3 - Constituem exceções ao disposto no número anterior, os cargos de gestão e direção de enfermagem e os cargos dirigentes em instituições de ensino superior.
+
+4 - Os membros da Ordem que fiquem em situação de incompatibilidade ou de impedimento, nos termos dos números anteriores, devem requerer a suspensão da sua inscrição no prazo máximo de 30 dias, a contar da data em que se verifique qualquer uma dessas situações.
+
+5 - Não sendo os factos comunicados à Ordem no prazo de 30 dias, pode o conselho jurisdicional regional propor a suspensão da inscrição.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 156/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), em vigor a partir de 2015-10-16
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01
