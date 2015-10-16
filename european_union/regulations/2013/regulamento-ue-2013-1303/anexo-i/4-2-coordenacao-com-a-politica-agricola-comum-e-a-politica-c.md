@@ -1,0 +1,5 @@
+### 4.2. Coordenação com a Política Agrícola Comum e a Política Comum das Pescas
+
+1. O FEADER faz parte integrante da Política Agrícola Comum e completa as medidas empreendidas no âmbito do Fundo Europeu Agrícola de Garantia, que presta um apoio direto aos agricultores e às medidas de mercado. Por conseguinte, os Estados-Membros devem gerir estas intervenções em conjunto para maximizar as sinergias e o valor acrescentado do apoio da União.
+
+2. O FEAMP visa alcançar os objetivos da reforma da política comum da pesca e da política marítima integrada. Os Estados-Membros devem, pois, utilizar o FEAMP para apoiar os esforços no sentido de melhorar a recolha de dados e reforçar o controlo, e assegurar que as sinergias são igualmente centradas em apoio das prioridades da política marítima integrada, como o conhecimento do meio marinho, o ordenamento do espaço marítimo, a gestão integrada das zonas costeiras, a vigilância marítima integrada, a proteção do ambiente marinho e da biodiversidade e a adaptação aos efeitos negativos das alterações climáticas nas zonas costeiras.

@@ -1,8 +1,8 @@
-###### Artigo 69.º — Regras específicas de elegibilidade para os empréstimos e ajuda reembolsável
+###### Artigo 69.º — Regras específicas de elegibilidade das subvenções e da ajuda reembolsável
 
 1. As contribuições em espécie que consistam no fornecimento de obras, bens, serviços, terrenos e imóveis, cujo pagamento em dinheiro comprovado mediante fatura ou outro documento de valor probatório equivalente não tenha sido efetuado, podem ser consideradas elegíveis desde que as regras de elegibilidade dos FEEI e do programa permitam essa possibilidade e estejam preenchidas as seguintes condições:
 
-a) O apoio público pago à operação que inclua contribuições em espécie não excede o total da despesa elegível, excluindo as contribuições em espécie, no final da operação;
+a) O apoio público pago à operação que inclua contribuições em espécie não excede o total das despesas elegíveis, excluindo as contribuições em espécie, no final da operação;
 
 b) O valor atribuído às contribuições em espécie não excede os custos geralmente aceites no mercado em causa;
 
@@ -12,7 +12,7 @@ d) No caso do fornecimento de terrenos ou imóveis, pode ser efetuado um pagamen
 
 e) No caso de contribuições em espécie sob a forma de trabalho não remunerado, o valor desse trabalho é determinado em função do tempo efetivamente despendido e da taxa de remuneração de um trabalho equivalente.
 
-O valor dos terrenos ou imóveis a que se refere a alínea d) do primeiro parágrafo deve ser certificado por um perito independente qualificado ou por um organismo oficial devidamente autorizado, não excedendo o limite estabelecido no n.º 3, alínea b);
+O valor dos terrenos ou imóveis a que se refere o primeiro parágrafo, alínea d), deve ser certificado por um perito independente qualificado ou por um organismo oficial devidamente autorizado, e não pode exceder o limite estabelecido no n.º 3, alínea b).
 
 2. Os custos de amortização podem ser considerados elegíveis caso cumpram as seguintes condições:
 
@@ -28,6 +28,6 @@ d) As subvenções públicas não contribuíram para a aquisição dos ativos am
 
 a) Os juros sobre dívidas, exceto para subvenções concedidas sob a forma de juros bonificados ou prémios de garantias;
 
-b) A aquisição de terrenos não construídos ou construídos, num montante superior a 10 % do total da despesa elegível para a operação em causa. Para zonas degradadas e zonas anteriormente utilizadas para fins industriais que incluam edifícios, este limite passa para 15 %. Em casos excecionais e devidamente justificados, essas percentagens podem ser superiores para operações relativas à preservação do ambiente;
+b) A aquisição de terrenos sem construção ou com construção, num montante superior a 10 % do total das despesas elegíveis para a operação em causa. Para áreas degradadas e áreas anteriormente utilizadas para fins industriais que incluam edifícios, este limite passa para 15 %. Em casos excecionais e devidamente justificados, essas percentagens podem ser superiores para operações relativas à preservação do ambiente;
 
-c) O imposto sobre o valor acrescentado, exceto quando não for recuperável ao abrigo da legislação nacional em matéria de IVA.
+c) O imposto sobre o valor acrescentado, exceto se não for recuperável ao abrigo da legislação nacional sobre o IVA.

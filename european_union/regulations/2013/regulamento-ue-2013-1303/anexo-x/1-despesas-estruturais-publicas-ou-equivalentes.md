@@ -1,0 +1,5 @@
+### 1. DESPESAS ESTRUTURAIS PÚBLICAS OU EQUIVALENTES
+
+Nos Estados-Membros em que as regiões menos desenvolvidas abranjam pelo menos 65 % da população, para determinar as despesas estruturais públicas ou equivalentes, será utilizado o valor da formação bruta de capital fixo comunicado nos Programas de Estabilidade e Convergência elaborados pelos Estados-Membros, em conformidade com o Regulamento (CE) n.º 1466/97 do Conselho, com vista a apresentar a sua estratégia orçamental a médio prazo. O valor a utilizar deve ser notificado no contexto do saldo do setor público administrativo e da dívida e relacionado as perspetivas orçamentais do mesmo setor público, devendo ser apresentado em forma de percentagem do PIB.
+
+Nos Estados-Membros em que as regiões menos desenvolvidas abranjam mais de 15 % e menos 65 % da população, para determinar as despesas estruturais públicas ou equivalentes será utilizado o valor total da formação bruta de capital fixo nas regiões menos desenvolvidas. Esse valor deve ser comunicado no mesmo formato, como previsto no primeiro parágrafo.

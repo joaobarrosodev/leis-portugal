@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-12-20 | Regulamento (UE) n. ° 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 |
+| 2015-10-16 | REGULAMENTO (UE) 2015/1839 |

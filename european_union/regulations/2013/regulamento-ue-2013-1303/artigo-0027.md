@@ -12,7 +12,7 @@ Cada programa prevê igualmente disposições destinadas a assegurar uma execuç
 
 a) Indicadores financeiros relativos às despesas afetadas;
 
-b) Indicadores de realizações relativos às operações apoiadas;
+b) Indicadores de realização relativos às operações apoiadas;
 
 c) Indicadores de resultados relacionados com cada prioridade.
 

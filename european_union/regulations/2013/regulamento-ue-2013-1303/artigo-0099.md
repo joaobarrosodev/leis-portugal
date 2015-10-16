@@ -2,4 +2,4 @@
 
 Salvo acordo em contrário entre a Comissão e o Estado-Membro, os programas operacionais abrangidos pelo FEDER e o FSE devem ter um âmbito geográfico adequado e corresponder, no mínimo, ao nível NUTS 2, em conformidade com o sistema institucional e legal do Estado-Membro em causa.
 
-Os programas operacionais apoiados pelo Fundo de Coesão são elaborados ao nível nacional.
+Os programas operacionais apoiados pelo Fundo de Coesão são elaborados a nível nacional.

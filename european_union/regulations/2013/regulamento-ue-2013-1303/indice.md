@@ -70,7 +70,7 @@
 
 [Artigo 20.º — Reserva de desempenho](artigo-0020.md)
 
-[Artigo 21.º — Análise do desempenho](artigo-0021.md)
+[Artigo 21.º — Análise de desempenho](artigo-0021.md)
 
 [Artigo 22.º — Aplicação do quadro de desempenho](artigo-0022.md)
 
@@ -96,7 +96,7 @@
 
 [Artigo 27.º — Conteúdo dos programas](artigo-0027.md)
 
-[Artigo 28.º — Disposições específicas sobre o conteúdo dos programas relativos a instrumentos conjuntos para garantias não niveladas e titularizações que possibilitam uma redução das necessidades de capital pelo BEI](artigo-0028.md)
+[Artigo 28.º — Disposições específicas sobre o conteúdo dos programas relativos a instrumentos conjuntos para garantias não niveladas e titularizações que possibilitam uma redução das necessidades de capital a executar pelo BEI](artigo-0028.md)
 
 [Artigo 29.º — Procedimento de adoção dos programas](artigo-0029.md)
 
@@ -134,21 +134,21 @@
 
 [Artigo 40.º — Gestão e controlo de instrumentos financeiros](artigo-0040.md)
 
-[Artigo 41.º — Pedidos de pagamento incluindo a despesa aferente aos instrumentos financeiros](artigo-0041.md)
+[Artigo 41.º — Pedidos de pagamento, incluindo despesas para os instrumentos financeiros](artigo-0041.md)
 
-[Artigo 42.º — Despesa elegível no encerramento](artigo-0042.md)
+[Artigo 42.º — Despesas elegíveis no encerramento](artigo-0042.md)
 
-[Artigo 43.º — Juros e outras receitas do apoio dos FEEI aos instrumentos financeiros](artigo-0043.md)
+[Artigo 43.º — Juros e outras receitas geradas pelo apoio dos FEEI aos instrumentos financeiros](artigo-0043.md)
 
 [Artigo 44.º — Reutilização de recursos atribuíveis ao apoio dos FEEI até ao termo do período de elegibilidade](artigo-0044.md)
 
-[Artigo 45.º — Utilização de recursos após o termo do período de elegibilidade](artigo-0045.md)
+[Artigo 45.º — Reutilização de recursos após o termo do período de elegibilidade](artigo-0045.md)
 
-[Artigo 46.º — Relatório sobre a aplicação dos instrumentos financeiros](artigo-0046.md)
+[Artigo 46.º — Relatório sobre a execução dos instrumentos financeiros](artigo-0046.md)
 
 ## TÍTULO V
 
-### CONTROLO E AVALIAÇÃO
+### MONITORIZAÇÃO E AVALIAÇÃO
 
 ## CAPÍTULO I
 
@@ -160,7 +160,7 @@
 
 [Artigo 47.º — Comité de acompanhamento](artigo-0047.md)
 
-[Artigo 48.º — Composição do Comité de acompanhamento](artigo-0048.md)
+[Artigo 48.º — Composição do comité de acompanhamento](artigo-0048.md)
 
 [Artigo 49.º — Funções do comité de acompanhamento](artigo-0049.md)
 
@@ -172,7 +172,7 @@
 
 ### Progresso estratégico
 
-[Artigo 52.º — Relatório intercalar](artigo-0052.md)
+[Artigo 52.º — Relatórios intercalares](artigo-0052.md)
 
 [Artigo 53.º — Apresentação de relatórios pela Comissão e debate sobre os FEEI](artigo-0053.md)
 
@@ -194,7 +194,7 @@
 
 [Artigo 58.º — Assistência técnica por iniciativa da Comissão](artigo-0058.md)
 
-[Artigo 59.º — Assistência técnica de iniciativa dos Estados-Membros](artigo-0059.md)
+[Artigo 59.º — Assistência técnica por iniciativa dos Estados-Membros](artigo-0059.md)
 
 ## TÍTULO VII
 
@@ -210,27 +210,27 @@
 
 ## CAPÍTULO II
 
-### Regras especiais para o apoio dos FEEI às PPP
+### Regras especiais para o apoio dos feei às PPP
 
 [Artigo 62.º — PPP](artigo-0062.md)
 
-[Artigo 63.º — Beneficiários de operações PPP](artigo-0063.md)
+[Artigo 63.º — Beneficiário de operações PPP](artigo-0063.md)
 
 [Artigo 64.º — Apoio às operações PPP](artigo-0064.md)
 
 ## CAPÍTULO III
 
-### Elegibilidade da despesa e durabilidade
+### Elegibilidade das despesas e durabilidade
 
 [Artigo 65.º — Elegibilidade](artigo-0065.md)
 
-[Artigo 66.º — Modalidades de intervenção](artigo-0066.md)
+[Artigo 66.º — Formas de apoio](artigo-0066.md)
 
 [Artigo 67.º — Formas das subvenções e ajuda reembolsável](artigo-0067.md)
 
-[Artigo 68.º — Financiamento de taxa fixa para custos indiretos e custos de pessoal objeto de subvenção e ajuda reembolsável](artigo-0068.md)
+[Artigo 68.º — Financiamento de taxa fixa para custos indiretos e custos de pessoal objeto de subvenções e de ajuda reembolsável](artigo-0068.md)
 
-[Artigo 69.º — Regras específicas de elegibilidade para os empréstimos e ajuda reembolsável](artigo-0069.md)
+[Artigo 69.º — Regras específicas de elegibilidade das subvenções e da ajuda reembolsável](artigo-0069.md)
 
 [Artigo 70.º — Elegibilidade das operações em função da localização](artigo-0070.md)
 
@@ -258,7 +258,7 @@
 
 ## TÍTULO IX
 
-### GESTÃO FINANCEIRA, FISCALIZAÇÃO E APROVAÇÃO DE CONTAS E CORREÇÕES FINANCEIRAS, ANULAÇÃO
+### GESTÃO FINANCEIRA, FISCALIZAÇÃO E APROVAÇÃO DAS CONTAS, CORREÇÕES FINANCEIRAS E ANULAÇÃO
 
 ## CAPÍTULO I
 
@@ -266,9 +266,9 @@
 
 [Artigo 76.º — Autorizações orçamentais](artigo-0076.md)
 
-[Artigo 77.º — Disposições comuns em matéria de pagamentos](artigo-0077.md)
+[Artigo 77.º — Disposições comuns sobre os pagamentos](artigo-0077.md)
 
-[Artigo 78.º — Regras comuns de cálculo dos pagamentos intercalares e dos pagamentos do saldo final](artigo-0078.md)
+[Artigo 78.º — Regras comuns de cálculo dos pagamentos intermédios e dos pagamentos do saldo final](artigo-0078.md)
 
 [Artigo 79.º — Pedidos de pagamento](artigo-0079.md)
 
@@ -282,7 +282,7 @@
 
 ## CAPÍTULO II
 
-### Verificação e aprovação das contas
+### Fiscalização e aprovação das contas
 
 [Artigo 84.º — Prazo para a fiscalização e aprovação das contas pela Comissão](artigo-0084.md)
 
@@ -324,9 +324,9 @@
 
 [Artigo 91.º — Recursos para a coesão económica, social e territorial](artigo-0091.md)
 
-[Artigo 92.º — Recursos para os objetivos de Investimento no Crescimento e no Emprego e da Cooperação Territorial Europeia](artigo-0092.md)
+[Artigo 92.º — Recursos para o objetivo de Investimento no Crescimento e no Emprego e para o objetivo da Cooperação Territorial Europeia](artigo-0092.md)
 
-[Artigo 93.º — Não transferibilidade dos recursos entre categorias de regiões](artigo-0093.md)
+[Artigo 93.º — Não transferibilidade dos recursos entre categorias de região](artigo-0093.md)
 
 [Artigo 94.º — Não transferibilidade dos recursos entre objetivos](artigo-0094.md)
 
@@ -338,7 +338,7 @@
 
 ## CAPÍTULO I
 
-### Disposições gerais sobre os Fundos
+### Disposições gerais sobre os fundos
 
 [Artigo 96.º — Conteúdo, adoção e alteração dos programas operacionais do objetivo de Investimento no Crescimento e no Emprego](artigo-0096.md)
 
@@ -356,13 +356,13 @@
 
 [Artigo 101.º — Informações necessárias para a aprovação de grandes projetos](artigo-0101.md)
 
-[Artigo 102.º — Decisão sobre um grande projeto](artigo-0102.md)
+[Artigo 102.º — Decisão sobre grandes projetos](artigo-0102.md)
 
-[Artigo 103.º — Decisão sobre um grande projeto sujeito a uma execução faseada](artigo-0103.md)
+[Artigo 103.º — Decisão sobre grandes projetos sujeitos a execução faseada](artigo-0103.md)
 
 ## CAPÍTULO III
 
-### Plano de ação conjunto
+### Planos de ação conjuntos
 
 [Artigo 104.º — Âmbito de aplicação](artigo-0104.md)
 
@@ -372,9 +372,9 @@
 
 [Artigo 107.º — Decisão sobre o plano de ação conjunto](artigo-0107.md)
 
-[Artigo 108.º — Comité de direção e alteração do plano de ação conjunto](artigo-0108.md)
+[Artigo 108.º — Comité de direção e alteração dos planos de ação conjuntos](artigo-0108.md)
 
-[Artigo 109.º — Gestão financeira e controlo do plano de ação conjunto](artigo-0109.md)
+[Artigo 109.º — Gestão financeira e controlo dos planos de ação conjuntos](artigo-0109.md)
 
 ## TÍTULO III
 
@@ -390,7 +390,7 @@
 
 [Artigo 112.º — Transmissão de dados financeiros](artigo-0112.md)
 
-[Artigo 113.º — Relatório de Coesão](artigo-0113.md)
+[Artigo 113.º — Relatório de coesão](artigo-0113.md)
 
 [Artigo 114.º — Avaliação](artigo-0114.md)
 
@@ -456,15 +456,15 @@
 
 ## TÍTULO II
 
-### GESTÃO FINANCEIRA, ELABORAÇÃO FISCALIZAÇÃO E APROVAÇÃO E ENCERRAMENTO DE CONTAS E CORREÇÕES FINANCEIRAS
+### GESTÃO FINANCEIRA, ELABORAÇÃO, FISCALIZAÇÃO E APROVAÇÃO DE CONTAS E CORREÇÕES FINANCEIRAS
 
 ## CAPÍTULO I
 
 ### Gestão financeira
 
-[Artigo 129.º — Disposições comuns em matéria de pagamentos](artigo-0129.md)
+[Artigo 129.º — Disposições comuns sobre pagamentos](artigo-0129.md)
 
-[Artigo 130.º — Regras comuns de cálculo dos pagamentos intercalares e dos pagamentos do saldo final](artigo-0130.md)
+[Artigo 130.º — Regras comuns de cálculo dos pagamentos intermédios e dos pagamentos do saldo final](artigo-0130.md)
 
 [Artigo 131.º — Pedidos de pagamento](artigo-0131.md)
 
@@ -474,13 +474,13 @@
 
 [Artigo 134.º — Pagamento do pré-financiamento](artigo-0134.md)
 
-[Artigo 135.º — Prazo de apresentação dos pedidos de pagamento intercalares e respetivo pagamento](artigo-0135.md)
+[Artigo 135.º — Prazo de apresentação dos pedidos de pagamento intermédios e do respetivo pagamento](artigo-0135.md)
 
 [Artigo 136.º — Anulação](artigo-0136.md)
 
 ## CAPÍTULO II
 
-### Elaboração, fiscalização, aprovação e encerramento das contas e suspensão dos pagamentos
+### Elaboração, fiscalização e aprovação das contas, encerramento dos programas operacionais e suspensão de pagamentos
 
 ## Secção I
 
@@ -488,9 +488,9 @@
 
 [Artigo 137.º — Elaboração das contas](artigo-0137.md)
 
-[Artigo 138.º — Apresentação de informação](artigo-0138.md)
+[Artigo 138.º — Apresentação de informações](artigo-0138.md)
 
-[Artigo 139.º — Fiscalização e aprovação de contas](artigo-0139.md)
+[Artigo 139.º — Fiscalização e aprovação das contas](artigo-0139.md)
 
 [Artigo 140.º — Disponibilização de documentos](artigo-0140.md)
 
@@ -504,7 +504,7 @@
 
 ### Suspensão de pagamentos
 
-[Artigo 142.º — Suspensão dos pagamentos](artigo-0142.md)
+[Artigo 142.º — Suspensão de pagamentos](artigo-0142.md)
 
 ## CAPÍTULO III
 
@@ -512,13 +512,13 @@
 
 ## Secção I
 
-### Correções financeiras efetuadas pelos estados-membros
+### Correções financeiras efetuadas pelos Estados-Membros
 
 [Artigo 143.º — Correções financeiras efetuadas pelos Estados-Membros](artigo-0143.md)
 
 ## Secção II
 
-### Correções financeiras efetuadas pela comissão
+### Correções financeiras efetuadas pela Comissão
 
 [Artigo 144.º — Critérios das correções financeiras](artigo-0144.md)
 
@@ -536,11 +536,11 @@
 
 ## PARTE V
 
-### DELEGAÇÕES DE PODER, DISPOSIÇÕES DE EXECUÇÃO, TRANSITÓRIAS E FINAIS
+### DELEGAÇÃO DE PODERES E DISPOSIÇÕES DE EXECUÇÃO, TRANSITÓRIAS E FINAIS
 
 ## CAPÍTULO I
 
-### Delegações de poder e disposições de execução
+### Delegação de poderes e disposições de execução
 
 [Artigo 149.º — Exercício da delegação](artigo-0149.md)
 
@@ -558,82 +558,258 @@
 
 [Artigo 154.º — Entrada em vigor](artigo-0154.md)
 
+## ANEXO I
+
+### QUADRO ESTRATÉGICO COMUM
+
+[1. INTRODUÇÃO](anexo-i/1-introducao.md)
+
+[2. CONTRIBUTO DOS FEEI PARA A ESTRATÉGIA DA UNIÃO PARA UM CRESCIMENTO INTELIGENTE, SUSTENTÁVEL E INCLUSIVO E COERÊNCIA COM A GOVERNAÇÃO ECONÓMICA DA UNIÃO](anexo-i/2-contributo-dos-feei-para-a-estrategia-da-uniao-para-um-cre.md)
+
+### 3. ABORDAGEM INTEGRADA AOS FEEI E DISPOSIÇÕES PARA A SUA UTILIZAÇÃO
+
+[3.1. Introdução](anexo-i/3-1-introducao.md)
+
+[3.2. Coordenação e complementaridade](anexo-i/3-2-coordenacao-e-complementaridade.md)
+
+[3.3. Incentivar as abordagens integradas](anexo-i/3-3-incentivar-as-abordagens-integradas.md)
+
+[4. COORDENAÇÃO E SINERGIAS ENTRE OS FEEI E OUTRAS POLÍTICAS E INSTRUMENTOS DA UNIÃO](anexo-i/4-coordenacao-e-sinergias-entre-os-feei-e-outras-politicas-e.md)
+
+[4.1. Introdução](anexo-i/4-1-introducao.md)
+
+[4.2. Coordenação com a Política Agrícola Comum e a Política Comum das Pescas](anexo-i/4-2-coordenacao-com-a-politica-agricola-comum-e-a-politica-c.md)
+
+[4.3. O Horizonte 2020 e outros programas da União geridos centralizadamente nos domínios da investigação e inovação](anexo-i/4-3-o-horizonte-2020-e-outros-programas-da-uniao-geridos-cen.md)
+
+[4.4. Financiamento de demonstração para a reserva destinada aos novos operadores (NER) 300 (^22^)](anexo-i/4-4-financiamento-de-demonstracao-para-a-reserva-destinada-a.md)
+
+[4.5. O programa para o ambiente e a ação climática (LIFE) (^23^) e o acervo ambiental](anexo-i/4-5-o-programa-para-o-ambiente-e-a-acao-climatica-life-23-e.md)
+
+[4.6. Erasmus+ (^24^)](anexo-i/4-6-erasmus-24.md)
+
+[4.7. Programa da União Europeia para o Emprego e a Inovação Social («EaSI») (^25^)](anexo-i/4-7-programa-da-uniao-europeia-para-o-emprego-e-a-inovacao-s.md)
+
+[4.8. Mecanismo «Interligar a Europa» (MIE) (^26^)](anexo-i/4-8-mecanismo-interligar-a-europa-mie-26.md)
+
+[4.9. Instrumento de Pré-Adesão (IPA), Instrumento Europeu de Vizinhança e Fundo Europeu de Desenvolvimento (FED)](anexo-i/4-9-instrumento-de-pre-adesao-ipa-instrumento-europeu-de-viz.md)
+
+### 5. OS PRINCÍPIOS HORIZONTAIS A QUE SE REFEREM OS ARTIGOS 5.º, 7.º E 8.º E OS OBJETIVOS POLÍTICOS TRANSVERSAIS
+
+[5.1. Parceria e governação a vários níveis](anexo-i/5-1-parceria-e-governacao-a-varios-niveis.md)
+
+[5.2. Desenvolvimento sustentável](anexo-i/5-2-desenvolvimento-sustentavel.md)
+
+[5.3. Promoção da igualdade entre homens e mulheres e não discriminação](anexo-i/5-3-promocao-da-igualdade-entre-homens-e-mulheres-e-nao-disc.md)
+
+[5.4. Acessibilidade](anexo-i/5-4-acessibilidade.md)
+
+[5.5. Reagir às alterações demográficas](anexo-i/5-5-reagir-as-alteracoes-demograficas.md)
+
+[5.6. Adaptação às alterações climáticas e sua mitigação](anexo-i/5-6-adaptacao-as-alteracoes-climaticas-e-sua-mitigacao.md)
+
+[6. DISPOSIÇÕES PARA ABORDAR OS PRINCIPAIS DESAFIOS TERRITORIAIS](anexo-i/6-disposicoes-para-abordar-os-principais-desafios-territoria.md)
+
+### 7. ATIVIDADES DE COOPERAÇÃO
+
+[7.1. Coordenação e complementaridade](anexo-i/7-1-coordenacao-e-complementaridade.md)
+
+[7.2. Cooperação transfronteiriça, transnacional e inter-regional no âmbito do FEDER](anexo-i/7-2-cooperacao-transfronteirica-transnacional-e-inter-region.md)
+
+[7.3. Contribuição dos programas principais para estratégias macrorregionais e para as estratégias relativas às bacias marítimas](anexo-i/7-3-contribuicao-dos-programas-principais-para-estrategias-m.md)
+
+[7.4. Cooperação transnacional ao abrigo do FSE](anexo-i/7-4-cooperacao-transnacional-ao-abrigo-do-fse.md)
+
+## ANEXO II
+
+[MÉTODO PARA ESTABELECER O QUADRO DE DESEMPENHO](anexo-ii/metodo-para-estabelecer-o-quadro-de-desempenho.md)
+
+## ANEXO III
+
+### DISPOSIÇÕES PARA DETERMINAR O ÂMBITO DE APLICAÇÃO E O NÍVEL DE SUSPENSÃO DAS AUTORIZAÇÕES OU PAGAMENTOS A QUE SE REFERE O ARTIGO 23.º, N.º 11
+
+[1. DETERMINAR O NÍVEL DE SUSPENSÃO DAS AUTORIZAÇÕES](anexo-iii/1-determinar-o-nivel-de-suspensao-das-autorizacoes.md)
+
+[2. DETERMINAR O ÂMBITO DA SUSPENSÃO DAS AUTORIZAÇÕES ENTRE OS PROGRAMAS E PRIORIDADES](anexo-iii/2-determinar-o-ambito-da-suspensao-das-autorizacoes-entre-os.md)
+
+[3. DETERMINAR O NÍVEL FINAL DE SUSPENSÃO DAS AUTORIZAÇÕES PARA OS PROGRAMAS ABRANGIDOS PELO ÂMBITO DA SUSPENSÃO](anexo-iii/3-determinar-o-nivel-final-de-suspensao-das-autorizacoes-par.md)
+
+[4. DEFINIR O ALCANCE E O NÍVEL DE SUSPENSÃO DE PAGAMENTOS](anexo-iii/4-definir-o-alcance-e-o-nivel-de-suspensao-de-pagamentos.md)
+
+## ANEXO IV
+
+[EXECUÇÃO DE INSTRUMENTOS FINANCEIROS: ACORDOS DE FINANCIAMENTO](anexo-iv/execucao-de-instrumentos-financeiros-acordos-de-financiament.md)
+
+## ANEXO V
+
+[DEFINIÇÃO DE TAXAS FIXAS PARA OS PROJETOS GERADORES DE RECEITA LÍQUIDA](anexo-v/definicao-de-taxas-fixas-para-os-projetos-geradores-de-recei.md)
+
+## ANEXO VI
+
+[REPARTIÇÃO ANUAL DAS DE AUTORIZAÇÕES PARA O PERÍODO DE 2014 A 2020](anexo-vi/reparticao-anual-das-de-autorizacoes-para-o-periodo-de-2014.md)
+
+## ANEXO VII
+
+### METODOLOGIA PARA A DETERMINAÇÃO DOS MONTANTES ATRIBUÍDOS
+
+[Método de determinação dos montantes atribuídos às regiões menos desenvolvidas elegíveis a título do objetivo «investimento no crescimento e no emprego», como referido no artigo 90.º, n.º 2, primeiro parágrafo, alínea a).](anexo-vii/metodo-de-determinacao-dos-montantes-atribuidos-as-regioes-m.md)
+
+[Método de determinação dos montantes atribuídos às regiões em transição elegíveis a título do objetivo «investimento no crescimento e no emprego», como referido no artigo 90.º, n.º 2, primeiro parágrafo, alínea b).](anexo-vii/metodo-de-determinacao-dos-montantes-atribuidos-as-regioes-e.md)
+
+[Método de determinação dos montantes atribuídos às regiões mais desenvolvidas elegíveis a título do objetivo «investimento no crescimento e no emprego», como referido no artigo 90.º, n.º 2, primeiro parágrafo, alínea c).](anexo-vii/metodo-de-determinacao-dos-montantes-atribuidos-as-regioes-m-2.md)
+
+[Método de afetação para os Estados-Membros elegíveis a título do Fundo de Coesão a que se refere o artigo 90.º, n.º 3](anexo-vii/metodo-de-afetacao-para-os-estados-membros-elegiveis-a-titul.md)
+
+[Método de afetação para o Objetivo da Cooperação Territorial Europeia a que se refere o artigo 4.º do Regulamento CTE.](anexo-vii/metodo-de-afetacao-para-o-objetivo-da-cooperacao-territorial.md)
+
+[Método de determinação do financiamento adicional destinado às regiões referidas no artigo 92.º, n.º 1, alínea e).](anexo-vii/metodo-de-determinacao-do-financiamento-adicional-destinado.md)
+
+[Limites máximos relativos às transferências dos fundos de apoio à coesão](anexo-vii/limites-maximos-relativos-as-transferencias-dos-fundos-de-ap.md)
+
+[Disposições complementares](anexo-vii/disposicoes-complementares.md)
+
+[Ajustamentos adicionais nos termos do artigo 92.º, n.º 2](anexo-vii/ajustamentos-adicionais-nos-termos-do-artigo-92-o-n-o-2.md)
+
+## ANEXO VIII
+
+[METODOLOGIA RELATIVA À DOTAÇÃO ESPECÍFICA PARA A INICIATIVA PARA O EMPREGO DOS JOVENS PREVISTA NO ARTIGO 91.º](anexo-viii/metodologia-relativa-a-dotacao-especifica-para-a-iniciativa.md)
+
+## ANEXO IX
+
+[METODOLOGIA PARA DETERMINAR PERCENTAGEM MÍNIMA PARA O FSE](anexo-ix/metodologia-para-determinar-percentagem-minima-para-o-fse.md)
+
+## ANEXO X
+
+### ADICIONALIDADE
+
+[1. DESPESAS ESTRUTURAIS PÚBLICAS OU EQUIVALENTES](anexo-x/1-despesas-estruturais-publicas-ou-equivalentes.md)
+
+[2. VERIFICAÇÃO](anexo-x/2-verificacao.md)
+
+[2.1. Verificação ex ante](anexo-x/2-1-verificacao-ex-ante.md)
+
+[2.2. Verificação intercalar](anexo-x/2-2-verificacao-intercalar.md)
+
+[2.3. Verificação ex post](anexo-x/2-3-verificacao-ex-post.md)
+
+[3. TAXAS DE CORREÇÃO FINANCEIRA NA SEQUÊNCIA DA VERIFICAÇÃO EX POST](anexo-x/3-taxas-de-correcao-financeira-na-sequencia-da-verificacao-e.md)
+
+## ANEXO XI
+
+### Condicionalidades ex ante
+
+[PARTE I: Condicionalidades ex ante temáticas](anexo-xi/parte-i-condicionalidades-ex-ante-tematicas.md)
+
+[PARTE II: Condicionalidades ex ante gerais](anexo-xi/parte-ii-condicionalidades-ex-ante-gerais.md)
+
+## ANEXO XII
+
+### INFORMAÇÃO E COMUNICAÇÃO SOBRE O APOIO PRESTADO PELOS FUNDOS
+
+[1. LISTA DE OPERAÇÕES](anexo-xii/1-lista-de-operacoes.md)
+
+[2. MEDIDAS DE INFORMAÇÃO E COMUNICAÇÃO DESTINADAS AO PÚBLICO](anexo-xii/2-medidas-de-informacao-e-comunicacao-destinadas-ao-publico.md)
+
+[2.1. Atribuições dos Estados-Membros e da autoridade de gestão](anexo-xii/2-1-atribuicoes-dos-estados-membros-e-da-autoridade-de-gesta.md)
+
+[2.2. Responsabilidades dos beneficiários](anexo-xii/2-2-responsabilidades-dos-beneficiarios.md)
+
+### 3. MEDIDAS DE INFORMAÇÃO PARA POTENCIAIS BENEFICIÁRIOS E BENEFICIÁRIOS
+
+[3.1. Medidas de informação destinadas a potenciais beneficiários](anexo-xii/3-1-medidas-de-informacao-destinadas-a-potenciais-beneficiar.md)
+
+[3.2. Ações de informação destinadas aos beneficiários](anexo-xii/3-2-acoes-de-informacao-destinadas-aos-beneficiarios.md)
+
+[4. ELEMENTOS DA ESTRATÉGIA DE COMUNICAÇÃO](anexo-xii/4-elementos-da-estrategia-de-comunicacao.md)
+
+## ANEXO XIII
+
+### CRITÉRIOS PARA A DESIGNAÇÃO DA AUTORIDADE DE GESTÃO E DE CERTIFICAÇÃO
+
+[1. AMBIENTE DE CONTROLO INTERNO](anexo-xiii/1-ambiente-de-controlo-interno.md)
+
+[2. GESTÃO DE RISCOS](anexo-xiii/2-gestao-de-riscos.md)
+
+### 3. ATIVIDADES DE GESTÃO E CONTROLO
+
+[A. Autoridade de gestão](anexo-xiii/a-autoridade-de-gestao.md)
+
+[B. Autoridade de certificação](anexo-xiii/b-autoridade-de-certificacao.md)
+
+### 4. MONITORIZAÇÃO
+
+[A. Autoridade de gestão](anexo-xiii/a-autoridade-de-gestao-2.md)
+
+[B. Autoridade de certificação](anexo-xiii/b-autoridade-de-certificacao-2.md)
+
+## ANEXO XIV
+
+[TABELA DE CORRESPONDÊNCIA](anexo-xiv/tabela-de-correspondencia.md)
+
+[Declaração conjunta do Conselho e da Comissão sobre o artigo 67.º](anexo-xiv/declaracao-conjunta-do-conselho-e-da-comissao-sobre-o-artigo.md)
+
+[Declaração conjunta do Parlamento Europeu, do Conselho e da Comissão sobre a revisão do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho no que se refere à reconstituição de dotações](anexo-xiv/declaracao-conjunta-do-parlamento-europeu-do-conselho-e-da-c.md)
+
+[Declaração conjunta do Parlamento Europeu, do Conselho e da Comissão sobre o artigo 1.º](anexo-xiv/declaracao-conjunta-do-parlamento-europeu-do-conselho-e-da-c-2.md)
+
+[Declaração conjunta do Parlamento Europeu e do Conselho sobre a exclusão de qualquer retroatividade relativamente à aplicação do artigo 5.º, n.º 3](anexo-xiv/declaracao-conjunta-do-parlamento-europeu-e-do-conselho-sobr.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc1-L_2013347PT.01032001-E0001) [JO C 191 de 29.6.2012, p. 30](http://publications.europa.eu/resource/oj/JOC_2012_191_R_TOC); [JO C 44 de 15.2.2013, p. 76](http://publications.europa.eu/resource/oj/JOC_2013_044_R_TOC); e [JO C 271 de 19.9.2013, p. 101](http://publications.europa.eu/resource/oj/JOC_2013_271_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0001)) Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao financiamento, à gestão e à monitorização da Política Agrícola Comum e que revoga os Regulamentos (CEE) n.º 352/78, (CE) n.º 165/94, (CE) n.º 2799/98, (CE) n.º 814/2000, (CE) n.º 1290/2005 e (CE) n.º 485/2008 do Conselho (Ver página 549 do presente Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc2-L_2013347PT.01032001-E0002) [JO C 225 de 27.7.2012, p. 58](http://publications.europa.eu/resource/oj/JOC_2012_225_R_TOC); e [JO C 17 de 19.1.2013, p. 56](http://publications.europa.eu/resource/oj/JOC_2013_017_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0002)) Recomendação do Conselho, de 13 de julho de 2010, sobre as orientações gerais das políticas económicas dos Estados-Membros da União (JO L 191 de 23.7.2010 p. 28).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc3-L_2013347PT.01032001-E0003) [JO C 47 de 17.2.2011, p. 1](http://publications.europa.eu/resource/oj/JOC_2011_047_R_TOC); [JO C 13 de 16.1.2013, p. 1](http://publications.europa.eu/resource/oj/JOC_2013_013_R_TOC); e [JO C 267 de 17.9.2013, p. 1](http://publications.europa.eu/resource/oj/JOC_2013_267_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0003)) Decisão 2010/707/UE do Conselho, de 21 de outubro de 2010, relativa às orientações para as políticas de emprego dos Estados-Membros (JO L 308 de 24.11.2010, p. 46).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc4-L_2013347PT.01032001-E0004) Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo às disposições financeiras aplicáveis ao orçamento geral da União e que revoga o Regulamento (CE, Euratom) n.º 1605/2002 ([JO L 298 de 26.10.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_298_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0004)) Regulamento (CE) n.º 1998/2006 da Comissão, de 15 de dezembro de 2006, relativo à aplicação dos artigos 87.º e 88.º do Tratado aos auxílios *de minimis* (JO L 379 de 28.12.2006, p. 5).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc5-L_2013347PT.01032001-E0005) Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho de 17 de dezembro de 2013, relativo ao Fundo Social Europeu e que revoga o Regulamento (CE) n.º 1081/2006 do Conselho (Ver página 470 do presente Jornal Oficial).
+> ([^5^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0005)) Regulamento (CE) n.º 1535/2007 da Comissão, de 20 de dezembro de 2007, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios *de minimis* nos setores da agricultura e das pescas (JO L 337 de 21.12.2007, p. 35).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc6-L_2013347PT.01032001-E0006) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013,que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho (Ver página 608 do presente Jornal Oficial).
+> ([^6^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0006)) Regulamento (CE) n.º 875/2007 da Comissão, de 24 de Julho de 2007, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios *de minimis* no sector das pescas e que altera o Regulamento (CE) n.o 1860/2004 (JO L 875 de 25.7.2007, p. 6).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc7-L_2013347PT.01032001-E0007) Regulamento (CE) n.º 73/2009 do Conselho, de 19 de Janeiro de 2009, que estabelece regras comuns para os regimes de apoio direto aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores, que altera os Regulamentos (CE) n.º 1290/2005, (CE) n.º 247/2006 e (CE) n.º 378/2007 e revoga o Regulamento (CE) n.º 1782/2003 ([JO L 30 de 31.1.2009, p. 16](http://publications.europa.eu/resource/oj/JOL_2009_030_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0007)) Diretiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços (JO L 134 de 30.4.2004, p. 114).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc8-L_2013347PT.01032001-E0008) Regulamento (UE) n.º 1291/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013 que cria o Horizonte 2020 - Programa-Quadro de investigação e de inovação (2014-2020) e revoga a Decisão n.º 1982/2006/CE (Ver página 104 do presente Jornal Oficial).
+> ([^8^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0008)) Regulamento (CE) n.º 1082/2006 do Parlamento Europeu e do Conselho, de 5 de julho de 2006, relativo aos agrupamentos europeus de cooperação territorial (AECT) (JO L 210 de 31.7.2006, p. 19).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc9-L_2013347PT.01032001-E0009) Regulamento (UE) n.º 1301/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 relativo ao Fundo Europeu de Desenvolvimento Regional e que estabelece disposições específicas relativas ao objetivo de investimento no crescimento e no emprego, e que revoga o Regulamento (CE) n.º 1080/2006 (Ver página 289 do presente Jornal Oficial).
+> ([^9^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0009)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc10-L_2013347PT.01032001-E0010) Regulamento (UE) n.º 1300/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 relativo ao Fundo de Coesão e que revoga o Regulamento do Conselho (CE) n.º 1084/2006 (Ver página 281 do presente Jornal Oficial).
+> ([^10^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0010)) Regulamento (UE) n.º 1176/2011 do Parlamento Europeu e do Conselho, de 16 de novembro de 2011, relativo à prevenção e à correção de desequilíbrios macroeconómicos (JO L 306 de 23.11.2011, p. 25).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc11-L_2013347PT.01032001-E0011) Regulamento (UE) n.º 1299/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 relativo às disposições específicas aplicáveis ao apoio prestado pelo Fundo Europeu de Desenvolvimento Regional ao objetivo da Cooperação Territorial Europeia (Ver página 259 do presente Jornal Oficial).
+> ([^11^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0011)) Regulamento (UE) n.º 407/2010 do Conselho, de 11 de maio de 2010, que cria um mecanismo europeu de estabilização financeira (JO L 118 de 12.5.2010, p. 1).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc12-L_2013347PT.01032001-E0012) Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e que revoga o Regulamento (CE) n.º 1698/2005 do Conselho (Ver página 487 do presente Jornal Oficial).
+> ([^12^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0012)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc13-L_2013347PT.01032001-E0013) Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) ([JO L 154, de 21.6.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_154_R_TOC)).
+> ([^13^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0013)) Regulamento (UE) n.º 472/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo ao reforço da supervisão económica e orçamental dos Estados-Membros da área do euro afetados ou ameaçados por graves dificuldades no que diz respeito à sua estabilidade financeira (JO L 140 de 27.5.2013, p. 1).
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc14-L_2013347PT.01032001-E0014) Regulamento (CE) n.º 105/2007 da Comissão, de 1 de Fevereiro de 2007, que altera os anexos do Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) ([JO L 39 de 10.2.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_039_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0014)) Regulamento (CE) n.º 1467/97 do Conselho de 7 de julho de 1997 relativo à aceleração e clarificação da aplicação do procedimento relativo aos défices excessivos (JO L 209 de 2.8.1997, p. 6).
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc15-L_2013347PT.01032001-E0015) Regulamento (UE, Euratom) n.º 1311/2013 do Conselho, de 2 de Dezembro de 2013. que estabelece o quadro financeiro plurianual para o período 2014-2010 (Ver página 884 do presente Jornal Oficial).
+> ([^15^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0015)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho 26 de junho de 2013 relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc16-L_2013347PT.01032001-E0016) Regulamento (UE) n.º 1316/2013 do Parlamento Europeu e do Conselho de 11 de dezembro de 2013, que institui o Mecanismo Interligar a Europa, altera o Regulamento (UE) n.º 913/2010 e revoga o Regulamento (CE) n.º 67/2010 ([JO L 348 de 20.12.2013, p. 129](http://publications.europa.eu/resource/oj/JOL_2013_348_R_TOC)).
+> ([^16^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0016)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc17-L_2013347PT.01032001-E0017) Regulamento (CE) n.º 1466/97 do Conselho, de 7 de julho de 1997, relativo ao reforço da supervisão das situações orçamentais e à supervisão e coordenação das políticas económicas ([JO L 209, de 2.8.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_209_R_TOC)).
+> ([^17^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0017)) Diretiva 2001/42/CE do Parlamento Europeu e do Conselho, de 27 de junho de 2001, relativa à avaliação dos efeitos de determinados planos e programas no ambiente (JO L 197 de 21.7.2001, p. 30).
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc18-L_2013347PT.01032001-E0018) Regulamento (CE) n.º 1083/2006 do Conselho, de 11 de julho de 2006, que estabelece disposições gerais sobre o Fundo Europeu de Desenvolvimento Regional, o Fundo Social Europeu e o Fundo de Coesão, e que revoga o Regulamento (CE) n.º 1260/1999 ([JO L 210 de 31.7.2006, p. 25](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC)).
+> ([^18^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0018)) Regulamento (CE) n.º 2223/96 do Conselho, de 25 de junho de 1996, relativo ao Sistema europeu de contas nacionais e regionais na Comunidade (JO L 310 de 30.11.1996, p. 1).
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc19-L_2013347PT.01032001-E0019) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55, de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
+> ([^19^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0019)) Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de julho de 2006, relativo ao Fundo Europeu das Pescas (JO L 223 de 15.8.2006, p. 1).
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc20-L_2013347PT.01032001-E0020) Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao financiamento, à gestão e à monitorização da Política Agrícola Comum e que revoga os Regulamentos (CEE) n.º 352/78, (CE) n.º 165/94, (CE) n.º 2799/98, (CE) n.º 814/2000, (CE) n.º 1290/2005 e (ce) n.º 485/2008 do Conselho (Ver página 549 do presente Jornal Oficial).
+> ([^20^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0020)) Regulamento (CE) n.º 659/1999 do Conselho, de 22 de março de 1999, que estabelece as regras de execução do artigo 93.º do Tratado CE (JO L 83 de 27.3.1999, p. 1).
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc21-L_2013347PT.01032001-E0021) Recomendação do Conselho, de 13 de julho de 2010, sobre as orientações gerais das políticas económicas dos Estados-Membros da União ([JO L 191 de 23.7.2010 p. 28](http://publications.europa.eu/resource/oj/JOL_2010_191_R_TOC)).
+> ([^21^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0021)) Regulamento (UE) n.º 1287/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013 que cria um Programa para a Competitividade das Empresas e das Pequenas e Médias Empresas (COSME) (2014-2020) e que revoga a Decisão n.º 1639/2006/CE (Ver página 33 do presente Jornal Oficial).
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc22-L_2013347PT.01032001-E0022) Decisão 2010/707/UE do Conselho, de 21 de outubro de 2010, relativa às orientações para as políticas de emprego dos Estados-Membros ([JO L 308 de 24.11.2010, p. 46](http://publications.europa.eu/resource/oj/JOL_2010_308_R_TOC)).
+> ([^22^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0022)) Decisão 2010/670/UE da Comissão, de 3 de novembro de 2010, que estabelece critérios e medidas para o financiamento de projetos de demonstração comercial tendo em vista a captura e o armazenamento geológico de CO2 em condicionalidades de segurança ambiental, bem como de projetos de demonstração de tecnologias inovadoras de aproveitamento de energias renováveis no contexto do regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade estabelecido pela Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 290 de 6.11.2010, p. 39).
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc23-L_2013347PT.01032001-E0023) Regulamento (CE) n.º 1998/2006 da Comissão, de 15 de dezembro de 2006, relativo à aplicação dos artigos 87.º e 88.º do Tratado aos auxílios de minimis ([JO L 379 de 28.12.2006, p. 5](http://publications.europa.eu/resource/oj/JOL_2006_379_R_TOC)).
+> ([^23^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0023)) Regulamento (UE) n.º 1293/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013 que estabelece um Programa para o Ambiente e a Ação Climática (LIFE) e que revoga o Regulamento (CE) n.º 614/2007 (JO L 347 de 20.12.2013, p. 185).
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc24-L_2013347PT.01032001-E0024) Regulamento (CE) n.º 1535/2007 da Comissão, de 20 de dezembro de 2007, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios de minimis nos setores da agricultura e das pescas ([JO L 337 de 21.12.2007, p. 35](http://publications.europa.eu/resource/oj/JOL_2007_337_R_TOC)).
+> ([^24^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0024)) Regulamento (UE) n.º 1288/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013 que cria o Programa «Erasmus +» o programa da União para o ensino, a formação, a juventude e o desporto e que revoga as Decisões n.^os^ 1719/2006/CE, 1720/2006/CE e 1298/2008/CE (JO L 347 de 20.12.2013, p. 50).
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc25-L_2013347PT.01032001-E0025) Regulamento (CE) n.º 1535/2007 da Comissão, de 20 de dezembro de 2007, relativo à aplicação dos artigos 87.º e 88.º do Tratado CE aos auxílios de minimis nos setores da agricultura e das pescas ([JO L 337 de 21.12.2007, p. 35](http://publications.europa.eu/resource/oj/JOL_2007_337_R_TOC)).
+> ([^25^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0025)) Regulamento (UE) n.º 1296/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013 que cria um Programa da União Europeia para o Emprego e a Inovação Social («EaSI») e que altera a Decisão n.º 283/2010/UE que estabelece um Instrumento de Microfinanciamento Europeu Progress para o Emprego e a Inclusão Social (JO L 347 de 20.12.2013, p. 238).
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc26-L_2013347PT.01032001-E0026) Diretiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços ([JO L 134 de 30.4.2004, p. 114](http://publications.europa.eu/resource/oj/JOL_2004_134_R_TOC)).
+> ([^26^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0026)) Regulamento (UE) n.º 1316/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013,que cria o Mecanismo Interligar a Europa, altera o Regulamento (UE) n.º 913/2010 e revoga os Regulamentos (CE) n.º 680/2007 e (CE) n.º 67/2010 (JO L 348 de 22.12.2013, p. 129).
 
-> [(^27^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc27-L_2013347PT.01032001-E0027) Regulamento (CE) n.º 1082/2006 do Parlamento Europeu e do Conselho, de 5 de julho de 2006, relativo aos agrupamentos europeus de cooperação territorial (AECT) ([JO L 210 de 31.7.2006, p. 19](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC)).
+> ([^27^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0027)) Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de outubro de 2000, que estabelece um quadro de ação comunitária no domínio da política da água (JO L 327 de 22.12.2000, p. 1).
 
-> [(^28^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc28-L_2013347PT.01032001-E0028) Recomendação da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([JO L 124 de 20.5.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_124_R_TOC)).
+> ([^28^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0028)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
 
-> [(^29^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc29-L_2013347PT.01032001-E0029) Regulamento (UE) n.º 1176/2011 do Parlamento Europeu e do Conselho, de 16 de novembro de 2011, relativo à prevenção e à correção de desequilíbrios macroeconómicos ([JO L 306 de 23.11.2011, p. 25](http://publications.europa.eu/resource/oj/JOL_2011_306_R_TOC)).
-
-> [(^30^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc30-L_2013347PT.01032001-E0030) Regulamento (UE) n. o 407/2010 do Conselho, de 11 de Maio de 2010, que cria um mecanismo europeu de estabilização financeira ([JO L 118 de 12.5.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_118_R_TOC)).
-
-> [(^31^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc31-L_2013347PT.01032001-E0031) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de Fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros ([JO L 53 de 23.2.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_053_R_TOC)).
-
-> [(^32^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc32-L_2013347PT.01032001-E0032) Regulamento (UE) n.º 472/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo ao reforço da supervisão económica e orçamental dos Estados-Membros da área do euro afetados ou ameaçados por graves dificuldades no que diz respeito à sua estabilidade financeira ([JO L 140 de 27.5.2013, p. 1](http://publications.europa.eu/resource/oj/JOL_2013_140_R_TOC)).
-
-> [(^33^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc33-L_2013347PT.01032001-E0033) Regulamento (CE) n.º 1467/97 do Conselho de 7 de Julho de 1997 relativo à aceleração e clarificação da aplicação do procedimento relativo aos défices excessivos ([JO L 209 de 2.8.1997, p. 6](http://publications.europa.eu/resource/oj/JOL_1997_209_R_TOC)).
-
-> [(^34^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc34-L_2013347PT.01032001-E0034) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho 26 de junho de 2013 relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 ([JO L 176 de 27.6 de 2013, p. 1](http://publications.europa.eu/resource/oj/JOL_2013_176_R_TOC)).
-
-> [(^35^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc35-L_2013347PT.01032001-E0035) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE ([JO L 176 de 27.6.2013, p. 338](http://publications.europa.eu/resource/oj/JOL_2013_176_R_TOC)).
-
-> [(^36^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc36-L_2013347PT.01032001-E0036) Diretiva 2001/42/CE do Parlamento Europeu e do Conselho, de 27 de junho de 2001, relativa à avaliação dos efeitos de determinados planos e programas no ambiente ([JO L 197 de 21.7.2001, p. 30](http://publications.europa.eu/resource/oj/JOL_2001_197_R_TOC)).
-
-> [(^37^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc37-L_2013347PT.01032001-E0037) Regulamento (CE) n.º 2223/96 do Conselho de 25 de Junho de 1996 relativo ao Sistema europeu de contas nacionais e regionais na Comunidade ([JO L 310 de 30.11.1996, p. 1](http://publications.europa.eu/resource/oj/JOL_1996_310_R_TOC)).
-
-> [(^38^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc38-L_2013347PT.01032001-E0038) Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas ([JO L 223 de 15.8.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_223_R_TOC)).
-
-> [(^39^)](http://publications.europa.eu/resource/cellar/fcd9e6d2-6c02-11e3-9afb-01aa75ed71a1.0020.03/DOC_1#ntc39-L_2013347PT.01032001-E0039) Regulamento (CE) n.º 659/1999 do Conselho, de 22 de março de 1999, que estabelece as regras de execução do artigo 93.º do Tratado CE ([JO L 83 de 27.3.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_083_R_TOC)).
+> ([^29^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#src.E0029)) Diretiva CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).

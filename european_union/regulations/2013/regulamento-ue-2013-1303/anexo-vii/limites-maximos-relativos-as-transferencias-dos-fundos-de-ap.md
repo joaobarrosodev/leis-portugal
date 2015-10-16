@@ -1,0 +1,9 @@
+#### Limites máximos relativos às transferências dos fundos de apoio à coesão
+
+10. A fim de contribuir para os objetivos de concentrar de forma adequada os fundos de coesão nas regiões menos desenvolvidas e nos Estados-Membros menos desenvolvidos, e de reduzir as disparidades das intensidades médias da ajuda *per capita*, o limite máximo de transferências (*capping*) a partir dos fundos para cada Estado-Membro, nos termos do presente regulamento, será de 2,35 % do PIB do Estado-Membro. O limite será aplicado numa base anual, sujeito a ajustamentos necessários para ter em conta a antecipação da Iniciativa para o Emprego dos Jovens e reduzirá — se aplicável — proporcionalmente todas as transferências (exceto para as regiões mais desenvolvidas e o «Objetivo da Cooperação Territorial Europeia») para o Estado-Membro em causa, por forma a se obter o nível máximo de transferência. No que respeita aos Estados-Membros que aderiram à União Europeia antes de 2013 e cujo crescimento médio real do PIB no período de 2008-2010 tenha sido inferior a – 1 %, a percentagem máxima de transferência será 2,59 %.
+
+11. Os limites máximos referidos no n.º 10 *supra* incluem as contribuições do FEDER para o financiamento da vertente transfronteiriça do Instrumento Europeu de Vizinhança e o instrumento de assistência de pré-adesão. Estes limites máximos não incluem a dotação específica de 3 000 000 000 EUR destinada à Iniciativa para o Emprego dos Jovens.
+
+12. Os cálculos do PIB efetuados pela Comissão serão baseados nos dados estatísticos disponíveis em maio de 2012. As taxas nacionais de crescimento do PIB para 2014-2020, projetadas pela Comissão em maio de 2012, serão aplicadas separadamente a cada um dos Estados-Membros.
+
+13. As regras descritas no n.º 10 não podem levar a que os montantes atribuídos por Estado-Membro sejam superiores a 110 % do seu nível em termos reais para o período 2007-2013.

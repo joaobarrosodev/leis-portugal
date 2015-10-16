@@ -1,0 +1,3 @@
+#### Método de afetação para o Objetivo da Cooperação Territorial Europeia a que se refere o artigo 4.º do Regulamento CTE.
+
+8. A atribuição de recursos por Estado-Membro, abrangendo a cooperação transfronteiriça e transnacional, incluindo a contribuição do FEDER para o Instrumento Europeu de Vizinhança e o instrumento de assistência de pré-adesão, é determinada pela soma ponderada da percentagem da população das regiões fronteiriças e da percentagem da população total de cada Estado-Membro. A ponderação é determinada pelas quotas-partes respetivas das vertentes transfronteiriça e transnacional. As quotas-partes das componentes da cooperação transfronteiriças e transnacional são de 77,9 % e 22,1 %.

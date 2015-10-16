@@ -1,28 +1,28 @@
 ###### Artigo 65.º — Elegibilidade
 
-1. A elegibilidade da despesa é determinada de acordo com as regras nacionais, exceto quando sejam estabelecidas regras específicas no presente regulamento ou com base no presente regulamento ou, ainda, nas regras específicas dos Fundos.
+1. A elegibilidade das despesas é determinada de acordo com as regras nacionais, exceto quando sejam estabelecidas regras específicas no presente regulamento ou com base no presente regulamento ou, ainda, nas regras específicas dos Fundos.
 
-2. A despesa é elegível para contribuição dos FEEI se for incorrida pelo beneficiário e paga entre a data de apresentação do programa à Comissão, ou 1 de janeiro de 2014, se esta data for anterior, e 31 de dezembro de 2023. Além disso, a despesa só é elegível para contribuição do FEADER se a ajuda relevante for efetivamente paga, pelo organismo pagador, entre 1 de janeiro de 2014 e 31 de dezembro de 2023.
+2. As despesas são elegíveis para contribuição dos FEEI se forem incorridas pelo beneficiário e pagas entre a data de apresentação do programa à Comissão, ou 1 de janeiro de 2014, se esta data for anterior, e 31 de dezembro de 2023. Além disso, as despesas só são elegíveis para contribuição do FEADER se a ajuda relevante for efetivamente paga, pelo organismo pagador, entre 1 de janeiro de 2014 e 31 de dezembro de 2023.
 
-3. Em derrogação do n.º 2, as despesas no âmbito da Iniciativa para o Emprego de Jovens são elegíveis a partir de 1 de setembro de 2013.
+3. Em derrogação do n.º 2, as despesas no âmbito da Iniciativa para o Emprego dos Jovens são elegíveis a partir de 1 de setembro de 2013.
 
 4. No caso de custos reembolsados nos termos do artigo 67.º, n.º 1, primeiro parágrafo, alíneas b) e c), as ações objeto de reembolso têm de ser realizadas entre 1 de janeiro de 2014 e 31 de dezembro de 2023.
 
-5. Em derrogação do n.º 4, a data de início para os custos reembolsados nos termos do artigo 67.º, n.º 1, primeiro parágrafo, alíneas b) e c) relativamente a ações no âmbito da Iniciativa Emprego dos Jovens é 1 de setembro de 2013.
+5. Em derrogação do n.º 4, a data de início para os custos reembolsados nos termos do artigo 67.º, n.º 1, primeiro parágrafo, alíneas b) e c), relativamente a ações no âmbito da Iniciativa para o Emprego dos Jovens é 1 de setembro de 2013.
 
-6. As operações não podem ser selecionadas, para apoio dos FEEI, quando tenham sido materialmente concluídas ou totalmente executadas antes da apresentação do pedido de financiamento ao abrigo do programa, pelo beneficiário, à autoridade de gestão, independentemente de todos os pagamentos correspondentes terem sido efetuados pelo beneficiário.
+6. As operações não podem ser selecionadas, para apoio dos FEEI, quando se encontrem fisicamente concluídas ou totalmente executadas antes da apresentação do pedido de financiamento ao abrigo do programa, pelo beneficiário, à autoridade de gestão, independentemente de todos os pagamentos correspondentes terem sido efetuados pelo beneficiário.
 
-7. O presente artigo não prejudica a aplicação das regras de elegibilidade para a assistência técnica concedida por iniciativa da Comissão, como previsto no artigo 58.º.
+7. O presente artigo não prejudica a aplicação das regras de elegibilidade para a assistência técnica concedida por iniciativa da Comissão previstas no artigo 58.º.
 
-8. O presente número aplica-se às operações geradoras de receita líquida durante a sua execução e às quais não seja aplicável o disposto no artigo 61.º, n.^os^ 1 a 6.
+8. O presente número aplica-se às operações geradoras de receita líquida durante a sua execução e às quais não se aplique o artigo 61.º, n.^os^ 1 a 6.
 
-À despesa elegível da operação a cofinanciar a partir dos FEEI é deduzida a receita líquida não tomada em consideração no momento da aprovação da operação gerada diretamente apenas durante a sua execução, o mais tardar no momento do pedido de pagamento final apresentado pelo beneficiário. Nos casos em que não sejam elegíveis para cofinanciamento todos os custos, a receita líquida deve ser afetada proporcionalmente à parte elegível e à parte não elegível dos custos.
+Às despesas elegíveis da operação a cofinanciar a partir dos FEEI é deduzida a receita líquida não tomada em consideração no momento da aprovação da operação gerada diretamente apenas durante a sua execução, o mais tardar no momento do pedido de pagamento final apresentado pelo beneficiário. Nos casos em que não sejam elegíveis para cofinanciamento todos os custos, a receita líquida deve ser afetada proporcionalmente à parte elegível e à parte não elegível dos custos.
 
-O presente número não é aplicável:
+O presente número não se aplica:
 
 a) À assistência técnica
 
-b) À instrumentos financeiros;
+b) Aos instrumentos financeiros;
 
 c) À ajuda reembolsável sujeita a uma obrigação de reembolso integral;
 
@@ -30,17 +30,17 @@ d) Aos prémios;
 
 e) Às operações sujeitas às regras dos auxílios estatais;
 
-f) Às operações cujo apoio público assuma a forma de montantes fixos ou custos unitários tabelados, desde que a receita líquida tenha sido considerada ex ante;
+f) Às operações cujo apoio público assuma a forma de montantes fixos ou de uma tabela normalizada de custos unitários, desde que a receita líquida tenha sido considerada *ex ante*;
 
-g) Às operações executadas no âmbito de um plano de ação conjunto, desde que a receita líquida tenha sido considerada ex ante;
+g) Às operações executadas no âmbito de um plano de ação conjunto, desde que a receita líquida tenha sido considerada *ex ante*;
 
-h) Às operações cujos montantes ou taxas de apoio estejam definidos no anexo I ao Regulamento FEADER, ou
+h) Às operações cujos montantes ou taxas de apoio estejam definidos no anexo II do Regulamento FEADER ou no Regulamento FEAMP, com exceção das operações ao abrigo do Regulamento FEAMP que remetam para o presente número; ou
 
 i) Às operações cujo custo total elegível não ultrapasse os 50 000 EUR.
 
-Para efeitos do presente artigo e do artigo 61.º, não é considerado receita e não é deduzido da despesa elegível da operação o pagamento recebido pelo beneficiário em aplicação de uma penalização contratual relativa ao incumprimento do contrato entre o beneficiário e terceiros, ou que tenha resultado do facto de um terceiro escolhido de acordo com as regras sobre contratos públicos ter retirado a sua oferta (depósito).
+Para efeitos do presente artigo e do artigo 61.º, não é considerado receita e não é deduzido das despesas elegíveis da operação o pagamento recebido pelo beneficiário em aplicação de uma penalização contratual relativa ao incumprimento do contrato entre o beneficiário e terceiros, ou que tenha resultado do facto de um terceiro escolhido de acordo com as regras sobre contratos públicos ter retirado a sua oferta (depósito).
 
-9. No caso de alteração de um programa, a despesa tornada elegível em virtude dessa alteração só pode ser considerada elegível a partir da data de apresentação do pedido de alteração à Comissão ou, caso se aplique o artigo 96.º, n.º 11, a partir da data de entrada em vigor da decisão que altera o programa.
+9. No caso de alteração de um programa, as despesas tornadas elegíveis em virtude dessa alteração só podem ser consideradas elegíveis a partir da data de apresentação do pedido de alteração à Comissão ou, caso se aplique o artigo 96.º, n.º 11, a partir da data de entrada em vigor da decisão que altera o programa.
 
 As regras específicas dos Fundos para o FEAMP podem derrogar o primeiro parágrafo.
 
