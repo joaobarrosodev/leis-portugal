@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-01-02 | Decreto-Lei n.º 319/2002 |
 | 2010-05-06 | Portaria n.º 312/2010 - 2.ª Série |
 | 2013-11-20 | Portaria n.º 335/2013 |
+| 2015-10-16 | Portaria n.º 362/2015 |
