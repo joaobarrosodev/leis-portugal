@@ -12,6 +12,8 @@
 
 [Artigo 4.º — Venda ao público](artigo-0004.md)
 
+[Artigo 4.º-A — Práticas proibidas](artigo-0004-a.md)
+
 [Artigo 5.º — Verificação dos prazos](artigo-0005.md)
 
 [Artigo 6.º — Venda por correspondência ou assinatura](artigo-0006.md)
@@ -43,6 +45,12 @@
 [Artigo 17.º — Avaliação](artigo-0017.md)
 
 [Artigo 18.º — Contra-ordenações](artigo-0018.md)
+
+[Artigo 18.º-A — Sanção aplicável](artigo-0018-a.md)
+
+[Anexo 18.º-B — Medidas cautelares](anexo-18-o-b/anexo.md)
+
+[Artigo 18.º-C — Sanções pecuniárias compulsórias](anexo-18-o-b/artigo-0018-c.md)
 
 [Artigo 19.º — Aplicação de coimas](anexo-18-o-b/artigo-0019.md)
 
