@@ -21,3 +21,5 @@ f) Presta contas do mandato exercido.
 4 - O período de instalação não pode exceder o prazo de um ano a contar da data da entrada em vigor do presente diploma, cessando com a investidura dos órgãos nacionais da Ordem.
 
 5 - O termo do período de instalação requer uma declaração formal pública da direcção da Ordem.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 159/2015 - Diário da República n.º 183/2015, Série I de 2015-09-18](https://diariodarepublica.pt/dr/detalhe/lei/159-2015-70325351), em vigor a partir de 2015-10-18

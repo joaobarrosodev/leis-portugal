@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Regime de transição](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA ORDEM DOS BIÓLOGOS
 
 ### Capítulo I — Disposições gerais
