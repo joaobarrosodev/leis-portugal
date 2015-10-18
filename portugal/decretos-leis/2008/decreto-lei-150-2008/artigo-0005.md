@@ -10,10 +10,12 @@ a) Emitir parecer sobre o relatório de actividades e a conta de gerência;
 
 b) Acompanhar com regularidade a gestão através dos balancetes e mapas demonstrativos da execução orçamental;
 
-c) Manter informado o director e os membros do Governo competentes sobre o resultado de verificações ou de exames a que proceda;
+c) Manter informada a APA, I. P., e os membros do Governo responsáveis pelas áreas das finanças e do ambiente, sobre o resultado de verificações ou de exames a que proceda;
 
 d) Propor a realização de auditorias externas quando as mesmas se revelem necessárias ou convenientes;
 
-e) Pronunciar-se sobre qualquer outra matéria no domínio da gestão económica e financeira sempre que lhe seja solicitado pelos membros do Governo competentes ou pelo director do FIA.
+e) Pronunciar -se sobre qualquer outra matéria no domínio da gestão económica e financeira sempre que lhe seja solicitado pelos membros do Governo responsáveis pelas áreas das finanças e do ambiente ou pela APA, I. P..
 
 4 - O fiscal único exerce as suas funções com independência técnica e funcional e no estrito respeito dos deveres de imparcialidade, isenção e sigilo sobre os factos de que tenha conhecimento no exercício ou por causa dessas funções.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 233/2015 - Diário da República n.º 200/2015, Série I de 2015-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2015-70641447), em vigor a partir de 2015-10-18

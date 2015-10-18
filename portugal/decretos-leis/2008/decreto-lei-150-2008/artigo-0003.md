@@ -12,4 +12,8 @@ d) Reparação de danos ambientais cuja prevenção ou reparação não possa se
 
 e) Actuação em quaisquer outras situações de mora, dificuldade ou impossibilidade de imputação ou ressarcimento de danos a componentes ambientais naturais ou humanos.
 
-2 - O FIA pode estabelecer mecanismos de articulação com outros fundos públicos, de direito nacional, comunitário ou internacional, que tenham como objectivo a prevenção e reparação de danos ambientais ou a concretização de políticas associadas à defesa do ambiente.
+2 - O FIA tem ainda por missão financiar, através da verba proveniente da Taxa de Gestão de Resíduos (TGR), medidas e projetos que contribuam para o cumprimento dos objetivos nacionais em matéria de resíduos.
+
+3 - O FIA pode estabelecer mecanismos de articulação com outros fundos públicos, de direito nacional, comunitário ou internacional, que tenham como objectivo a prevenção e reparação de danos ambientais ou a concretização de políticas associadas à defesa do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 233/2015 - Diário da República n.º 200/2015, Série I de 2015-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2015-70641447), em vigor a partir de 2015-10-18

@@ -21,3 +21,7 @@ h) O produto das heranças, legados, doações ou contribuições mecenáticas q
 i) Quaisquer outras receitas que lhe venham a ser atribuídas ou consignadas por lei ou por negócio jurídico.
 
 2 - Os saldos que vierem a ser apurados no fim de cada ano económico transitam para o ano seguinte, nos termos do decreto de execução orçamental em vigor.
+
+3 - O regulamento de gestão do FIA estabelece as linhas de orientação para aplicação do produto da TGR afeto ao FIA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 233/2015 - Diário da República n.º 200/2015, Série I de 2015-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2015-70641447), em vigor a partir de 2015-10-18

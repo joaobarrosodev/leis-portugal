@@ -1,10 +1,10 @@
 ###### Artigo 4.º — Direcção
 
-1 - O FIA é dirigido por um director, coadjuvado por um subdirector, que são, por inerência, o secretário-geral e um secretário-geral-adjunto do ministério responsável pela área do ambiente.
+1 - O FIA é dirigido pelo conselho diretivo da Agência Portuguesa do Ambiente, I. P. (APA, I. P.).
 
-2 - Sem prejuízo das competências que lhe sejam conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao director dirigir e orientar a acção do FIA, nomeadamente:
+2 - Compete ao conselho diretivo da APA, I. P., com a faculdade de delegação, dirigir e orientar a ação do FIA, nomeadamente:
 
-a) Elaborar o plano anual de atividades, os documentos plurianuais de planeamento e um relatório anual de atividades de onde conste a descrição das receitas obtidas e respetiva aplicação, bem como a identificação e descrição das atividades promovidas e financiadas pelo Fundo no ano anterior e respetivos critérios de seleção, que deve ser publicado no sítio na Internet da APA, I. P., pela sua gestão até ao dia 31 de março do ano seguinte;
+a) Elaborar o plano anual de atividades, os documentos plurianuais de planeamento e um relatório anual de atividades onde conste a descrição das receitas obtidas e respetiva aplicação, bem como a identificação e descrição das atividades promovidas e financiadas pelo FIA no ano anterior, devendo estas últimas ser publicadas no sítio na Internet da APA, I. P., até ao dia 31 de março do ano seguinte;
 
 b) Elaborar o orçamento anual e assegurar a respectiva execução;
 
@@ -18,7 +18,7 @@ f) Decidir da aplicação financeira das receitas;
 
 g) Elaborar o relatório e contas de gerência;
 
-h) Apreciar os projectos de intervenção que lhe sejam submetidos;
+h) Proceder à análise, avaliação e aprovação das candidaturas e dos projetos a financiar pelo FIA;
 
 i) Acompanhar, avaliar e controlar a execução dos projectos financiados pelo FIA;
 
@@ -26,8 +26,12 @@ j) Zelar pela existência e funcionamento de um sistema de informação relativo
 
 l) Elaborar os regulamentos necessários ao funcionamento do FIA;
 
-m) Exercer as demais competências conferidas pelo presente decreto-lei.
+m) Atribuir aos sistemas de gestão de resíduos urbanos o incentivo ao desempenho previsto no artigo 6.º-B;
 
-3 - O subdirector exerce as competências que lhe sejam delegadas ou subdelegadas pelo director, competindo-lhe ainda substituir o director nas suas faltas e impedimentos.
+n) Exercer as demais competências que lhe sejam conferidas por lei.
+
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 233/2015 - Diário da República n.º 200/2015, Série I de 2015-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2015-70641447), em vigor a partir de 2015-10-18
 
 > Alterado pelo/a Artigo 19.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05
