@@ -16,8 +16,10 @@ i) Em caso de resina de origem nacional, a identificação dos prédios de extra
 
 ii) Em caso de resina importada, a identificação do país de origem e a quantidade importada;
 
-f) A indicação do destino da resina, nacional ou importada, com identificação do operador de resina recetor e menção da residência ou sede, o número de identificação fiscal e o local ou locais de receção da pinha.
+f) A indicação do destino da resina, nacional ou importada, com identificação do operador de resina recetor e menção da residência ou sede, o número de identificação fiscal e o local ou locais de receção da resina.
 
 2 - No caso de extração de resina a declaração deve ser apresentada anualmente.
 
 3 - A omissão ou deficiência essencial da declaração de resina quanto a qualquer dos seus requisitos mínimos, equivale à sua falta, sem prejuízo de eventual responsabilidade contraordenacional que ao caso couber.
+
+> Alterado pelo/a [Declaração de Retificação n.º 47/2015](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/47-2015-70737911), publicado em 2015-10-19.
