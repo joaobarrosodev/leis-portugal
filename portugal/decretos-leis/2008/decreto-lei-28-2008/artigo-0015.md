@@ -20,6 +20,10 @@ c) A formação em gestão, preferencialmente na área da saúde.
 
 3 - O processo de designação do coordenador da unidade de saúde pública envolve as diligências e formalidades previstas para a designação da autoridade de saúde, nos termos da legislação aplicável, não sendo aplicável, neste caso, o disposto no n.º 1.
 
+4 - O coordenador da UCC criada nos termos do disposto no n.º 5 do artigo 11.º é designado mediante parecer prévio do diretor executivo do ACES relativo à adequação do respetivo perfil técnico, em conformidade com a alínea b) do n.º 1 e atentos os critérios preferenciais previstos no n.º 2 do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 239/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), em vigor a partir de 2015-10-19
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2013 - Diário da República n.º 193/2013, Série I de 2013-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2013-500071), em vigor a partir de 2013-10-12
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28

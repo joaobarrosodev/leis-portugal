@@ -96,6 +96,8 @@
 
 [Artigo 37.º — Gabinete do cidadão](artigo-0037.md)
 
+[Artigo 37.º-A — Comissão de Qualidade e Segurança do Doente](artigo-0037-a.md)
+
 ### Capítulo IV — Instrumentos de gestão
 
 [Artigo 38.º — Instrumentos de gestão](artigo-0038.md)
@@ -111,6 +113,8 @@
 [Artigo 42.º — Vigência transitória do Decreto-Lei n.º 157/99, de 10 de Maio](artigo-0042.md)
 
 [Artigo 42.º-A — Centros de saúde integrados em unidades locais de saúde](artigo-0042-a.md)
+
+[Artigo 42.º-B — Unidades de cuidados na comunidade criadas por municípios](artigo-0042-b.md)
 
 [Artigo 43.º — Regulamentação](artigo-0043.md)
 

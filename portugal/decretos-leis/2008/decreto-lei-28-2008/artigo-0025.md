@@ -8,7 +8,7 @@ a) O ACES que integra até 25 unidades funcionais pode designar até um máximo 
 
 b) O ACES que integra mais de 25 unidades funcionais pode designar até um máximo de quatro vogais.
 
-3 - O presidente é um médico da especialidade de medicina geral e familiar habilitado com o grau de consultor, salvo em situação excecional, devidamente fundamentada, em que pode ser habilitado com o grau de especialista.
+3 - O presidente é um médico da especialidade de medicina geral e familiar, a exercer funções no ACES, com a categoria de assistente graduado sénior, salvo em situação excecional, devidamente fundamentada, em que pode ter a categoria de assistente graduado.
 
 4 - Para efeitos do disposto no n.º 2, são vogais do conselho clínico e de saúde, pelo menos:
 
@@ -20,11 +20,11 @@ c) Um técnico superior de saúde ou do serviço social ou técnico de diagnóst
 
 5 - O presidente é designado por deliberação fundamentada do conselho directivo da respectiva ARS, I. P., sob proposta do director executivo.
 
-5 - Os vogais são designados pelo conselho directivo da respectiva ARS, I. P., sob proposta fundamentada do presidente do conselho clínico.
-
 6 - Os vogais são designados pelo conselho diretivo da respetiva ARS, I. P., sob proposta fundamentada do presidente do conselho clínico e de saúde.
 
 7 - Os membros do conselho clínico devem possuir conhecimentos técnicos em cuidados de saúde primários, prática em processos de garantia de qualidade dos cuidados e em processos de auditoria, bem como dominar as técnicas de gestão do risco.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 239/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), em vigor a partir de 2015-10-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28
 
