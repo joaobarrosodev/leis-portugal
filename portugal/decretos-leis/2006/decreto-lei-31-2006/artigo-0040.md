@@ -1,3 +1,15 @@
-###### Artigo 40.º — Regime sancionatório
+###### Artigo 40.º — Fiscalização
 
-O regime sancionatório aplicável às disposições do presente decreto-lei e da legislação complementar é estabelecido em decreto-lei específico.
+1 - Sem prejuízo das competências próprias de outras entidades, nos termos da respetiva legislação especial, a fiscalização do cumprimento das disposições do presente decreto-lei e regulamentação complementar incumbe às seguintes entidades:
+
+a) ENMC, E.P.E., no que respeita à supervisão do funcionamento do SPN;
+
+b) DGEG no que respeita ao licenciamento das instalações da sua competência, e à regulamentação técnica das instalações.
+
+2 - A ENMC, E.P.E., e a DGEG colaboram entre si, no sentido de assegurar o bom desempenho da fiscalização do cumprimento das disposições do presente decreto-lei.
+
+3 - O interveniente do SPN que esteja a ser fiscalizado deve facultar às entidades fiscalizadoras referidas no n.º 1, a entrada nas suas instalações, bem como fornecer as informações que sejam, fundamentadamente, solicitadas.
+
+4 - A ENMC, E.P.E., pode solicitar a colaboração das demais entidades com competências de licenciamento das instalações nos termos da legislação aplicável
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20

@@ -8,4 +8,10 @@ b) Através de condutas.
 
 2 - As condições a que deve obedecer o acesso, o licenciamento e o exercício da actividade de transporte pelos meios referidos na alínea a) do número anterior são estabelecidas no âmbito da legislação do sector dos transportes e demais legislação específica aplicável.
 
-3 - O exercício da actividade de transporte por conduta não carece de licenciamento autónomo, mas depende do licenciamento das instalações a conceder pelo Ministro da Economia e da Inovação, tendo em conta a idoneidade e capacidade técnica, económica e financeira do requerente, a conformidade do respectivo projecto com a política energética nacional, o plano de ordenamento do território e os objectivos de política ambiental, nos termos a definir em legislação complementar.
+3 - O exercício da atividade de transporte por conduta não carece de licenciamento autónomo, mas depende da verificação das seguintes condições:
+
+a) O licenciamento das instalações, no âmbito da legislação aplicável, a conceder pelo membro do Governo responsável pela área da energia e tendo em conta a idoneidade nos termos previstos no artigo 15.º; e
+
+b) A certificação do interveniente pela ENMC, E.P.E., nos termos do artigo 12.º-C.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20

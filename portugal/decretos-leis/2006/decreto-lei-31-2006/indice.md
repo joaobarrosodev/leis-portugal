@@ -32,13 +32,23 @@
 
 [Artigo 12.º — Actividades do SPN](artigo-0012.md)
 
+[Artigo 12.º-A — Separação jurídica e patrimonial](artigo-0012-a.md)
+
+[Artigo 12.º-B — Separação contabilística](artigo-0012-b.md)
+
+[Artigo 12.º-C — Certificação](artigo-0012-c.md)
+
+[Artigo 12.º-D — Acompanhamento e reapreciação das condições do certificado](artigo-0012-d.md)
+
 [Artigo 13.º — Intervenientes no SPN](artigo-0013.md)
+
+[Artigo 13.º-A — Registo e cadastro centralizado](artigo-0013-a.md)
 
 #### Secção II — Refinação de petróleo bruto e tratamento de produtos de petróleo
 
-[Artigo 14.º — Refinação](artigo-0014.md)
+[Artigo 14.º — Refinação e tratamento de produtos de petróleo](artigo-0014.md)
 
-[Artigo 15.º — Tratamento de produtos de petróleo](artigo-0015.md)
+[Artigo 15.º — Idoneidade](artigo-0015.md)
 
 #### Secção III — Armazenamento
 
@@ -60,23 +70,39 @@
 
 [Artigo 21.º — Recepção, expedição, importação e exportação](artigo-0021.md)
 
+[Artigo 21.º-A — Comercialização de gás de petróleo liquefeito](artigo-0021-a.md)
+
+[Artigo 21.º-B — Comercialização de GPL a granel](artigo-0021-b.md)
+
+[Artigo 21.º-C — Comercialização de GPL engarrafado](artigo-0021-c.md)
+
 ### Capítulo III — Consumidores
 
 [Artigo 22.º — Direitos](artigo-0022.md)
 
 [Artigo 23.º — Deveres](artigo-0023.md)
 
+[Artigo 23.º-A — Monitorização da qualidade de serviço aos consumidores](artigo-0023-a.md)
+
+[Artigo 23.º-B — Transparência e divulgação](artigo-0023-b.md)
+
 ### Capítulo IV — Acesso de terceiros e regulação
 
-[Artigo 24.º — Acesso de terceiros às grandes instalações de armazenamento, de transporte e de distribuição](artigo-0024.md)
+[Artigo 24.º — Acesso às grandes instalações de armazenamento e transporte de petróleo bruto e produtos de petróleo](artigo-0024.md)
 
-[Artigo 25.º — Regulação](artigo-0025.md)
+[Artigo 24.º-A — Congestionamentos físicos](artigo-0024-a.md)
+
+[Artigo 24.º-B — Instalações de armazenamento distribuição de GPL canalizado](artigo-0024-b.md)
+
+[Artigo 24.º-C — Obrigações de informação e simplificação administrativa](artigo-0024-c.md)
+
+[Artigo 25.º — Supervisão](artigo-0025.md)
 
 [Artigo 26.º — Âmbito e competências de regulação](artigo-0026.md)
 
 ### Capítulo V — Segurança do abastecimento
 
-[Artigo 27.º — Monitorização da segurança do abastecimento](artigo-0027.md)
+[Artigo 27.º — Monitorização do mercado e da segurança do abastecimento](artigo-0027.md)
 
 [Artigo 28.º — Garantia de abastecimento](artigo-0028.md)
 
@@ -94,7 +120,13 @@
 
 [Artigo 34.º — Utilidade pública](artigo-0034.md)
 
-### Capítulo VI — Disposições finais e transitórias
+[Artigo 34.º-A — Interesse público](artigo-0034-a.md)
+
+[Artigo 34.º-B — Código do Procedimento Administrativo](artigo-0034-b.md)
+
+### Capítulo VII — Disposições complementares, transitórias e finais
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20
 
 [Artigo 35.º — Continuação de actividade e pedidos pendentes](artigo-0035.md)
 
@@ -102,14 +134,28 @@
 
 [Artigo 37.º — Características e utilização dos produtos de petróleo](artigo-0037.md)
 
-[Artigo 38.º — Arbitragem](artigo-0038.md)
+[Artigo 38.º — Mediação](artigo-0038.md)
 
 [Artigo 39.º — Garantias](artigo-0039.md)
 
-[Artigo 40.º — Regime sancionatório](artigo-0040.md)
+[Artigo 40.º — Fiscalização](artigo-0040.md)
+
+[Artigo 40.º-A — Suspensão provisória](artigo-0040-a.md)
+
+[Artigo 40.º-B — Contraordenações e coimas](artigo-0040-b.md)
+
+[Artigo 40.º-C — Sanções acessórias](artigo-0040-c.md)
+
+[Artigo 40.º-D — Instrução dos processos e aplicação das coimas e sanções acessórias](artigo-0040-d.md)
+
+[Artigo 40.º-E — Destino do produto das coimas](artigo-0040-e.md)
+
+[Artigo 40.º-F — Regime subsidiário](artigo-0040-f.md)
 
 [Artigo 41.º — Regime transitório](artigo-0041.md)
 
 [Artigo 42.º — Norma revogatória](artigo-0042.md)
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
+
+[Assinatura](assinatura.md)

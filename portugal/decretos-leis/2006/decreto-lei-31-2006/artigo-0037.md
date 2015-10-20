@@ -4,4 +4,6 @@
 
 2 - Não é permitida a comercialização a clientes finais, nem a utilização, por estes clientes, de produtos de petróleo que não cumpram as especificações legais.
 
-3 - A utilização de produtos de petróleo pode ser restringida ou condicionada por razões relacionadas com a protecção da saúde, do meio ambiente e do património arquitectónico e paisagístico.
+3 - A utilização de produtos de petróleo pode ser restringida ou condicionada por razões relacionadas com a proteção da saúde, do ambiente e do património, cabendo ao membro do Governo responsável pela área da energia definir essa restrição e à ENMC, E.P.E., monitorizar o seu cumprimento pelos intervenientes do SPN.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20

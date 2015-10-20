@@ -1,5 +1,9 @@
 ###### Artigo 34.º — Utilidade pública
 
-1 - O Governo, através do Ministro da Economia e da Inovação, pode declarar a utilidade pública das instalações petrolíferas.
+1 - O membro do Governo responsável pela área da energia pode, mediante despacho, declarar a utilidade pública de instalações petrolíferas.
 
-2 - A declaração de utilidade pública pressupõe o reconhecimento do interesse da instalação para a economia nacional e o seu carácter estruturante para a segurança ou para a autonomia do abastecimento, tendo por efeito a expropriação de bens imóveis, nos termos do Código das Expropriações, e a constituição de servidões e a utilização dos bens do domínio público, nas condições definidas pela legislação aplicável.
+2 - O reconhecimento do interesse da instalação para a economia nacional e o seu caráter estruturante para a segurança ou autonomia do abastecimento, pode fundamentar a declaração de utilidade pública tendo por efeito a expropriação de bens imóveis, nos termos do Código das Expropriações, bem como a constituição de servidões ou a requisição e a utilização de bens de domínio público, nas condições definidas pela legislação aplicável.
+
+3 - As grandes instalações de armazenamento e os centros de operação logística objeto de expropriação são concessionados em regime de serviço público.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20

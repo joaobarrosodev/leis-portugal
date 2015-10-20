@@ -6,10 +6,24 @@ a) Os comercializadores grossistas;
 
 b) Os comercializadores retalhistas.
 
-2 - As condições do exercício da actividade de comercialização são estabelecidas em legislação complementar, que determina os requisitos aplicáveis ao exercício da actividade, bem como as obrigações a que ficam sujeitos, nomeadamente, quanto:
+2 - No exercício da sua atividade os comercializadores grossistas devem cumprir as seguintes condições:
 
-a) À obrigação e regularidade do fornecimento;
+a) Obrigação e regularidade do fornecimento;
 
-b) À publicitação dos preços praticados;
+b) Prestação de informação às entidades administrativas competentes;
 
-c) À prestação de informação às entidades administrativas competentes.
+c) Constituição das reservas petrolíferas obrigatórias, nos termos da legislação aplicável.
+
+3 - O disposto na alínea a) do número anterior é objeto de regulamento pela ENMC, E.P.E., após consulta ao Conselho Nacional para os Combustíveis.
+
+4 - Os comercializadores grossistas apresentam a declaração de responsabilidade relativa ao cumprimento das condições estabelecidas no n.º 2 juntamente com a declaração e documentação exigida nos termos do artigo 15.º
+
+5 - As alterações dos dados incluídos na declaração original são comunicadas à ENMC, E.P.E., pelo comercializador grossista no mês seguinte ao da sua ocorrência.
+
+6 - A ENMC, E.P.E., publica no seu portal a lista de comercializadores grossistas de produtos petrolíferos.
+
+7 - As relações contratuais entre comercializadores grossistas e comercializadores retalhistas não devem incidir sobre a fixação direta ou indireta do preço de venda ao consumidor.
+
+8 - Os comercializadores retalhistas estão sujeitos à monitorização da qualidade de serviço aos consumidores nos termos do artigo 23.º-A.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20

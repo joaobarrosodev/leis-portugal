@@ -8,4 +8,10 @@ b) Através de condutas, designadamente redes e ramais de gasodutos.
 
 2 - As condições a que deve obedecer o acesso, o licenciamento e o exercício da actividade de distribuição de produtos de petróleo, pelos meios referidos na alínea a) do número anterior, são estabelecidas no âmbito da legislação do sector dos transportes e demais legislação específica aplicável.
 
-3 - O exercício da actividade de distribuição de produtos de petróleo por conduta não carece de licenciamento autónomo, mas depende do licenciamento das instalações, tendo em conta a idoneidade e capacidade técnica, económica e financeira do requerente, e a conformidade do respectivo projecto com a política energética nacional, com os planos de ordenamento do território e com os objectivos de política ambiental, nos termos definidos em legislação complementar.
+3 - O exercício da atividade de distribuição de produtos de petróleo por conduta não carece de licenciamento autónomo, mas depende da verificação das seguintes condições:
+
+a) O licenciamento das instalações no âmbito da legislação aplicável e tendo em conta a idoneidade nos termos previstos no artigo 15.º; e
+
+b) A certificação do interveniente pela ENMC, E.P.E., nos termos do artigo 12.º-C.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20

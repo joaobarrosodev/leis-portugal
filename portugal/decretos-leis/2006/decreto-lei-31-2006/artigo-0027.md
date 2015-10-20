@@ -1,13 +1,19 @@
-###### Artigo 27.º — Monitorização da segurança do abastecimento
+###### Artigo 27.º — Monitorização do mercado e da segurança do abastecimento
 
-1 - Compete ao Governo, através da DGGE e com a colaboração da EGREP, a monitorização da segurança do abastecimento do SPN, nos termos dos números seguintes e da legislação complementar.
+1 - Compete à ENMC, E.P.E., a monitorização do mercado no âmbito do SPN.
 
-2 - Para efeitos do número anterior, a DGGE deve, nomeadamente:
+2 - Para efeitos do disposto no número anterior, a ENMC, E.P.E., deve, nomeadamente:
 
 a) Acompanhar as condições de aprovisionamento do País em petróleo bruto e produtos de petróleo, em função das necessidades futuras do consumo;
 
 b) Acompanhar o desenvolvimento e a utilização das capacidades de refinação, armazenamento, transporte, distribuição e comercialização de produtos de petróleo.
 
-3 - A DGGE apresenta ao Ministro da Economia e da Inovação, em data estabelecida em legislação complementar, uma proposta de relatório de monitorização, indicando, também, as medidas adoptadas e a adoptar tendo em vista reforçar a segurança de abastecimento do SPN.
+c) Promover o livre acesso à compra e venda de produtos petrolíferos;
+
+d) Constituir e gerir a manutenção das reservas estratégicas, nos termos do Decreto-Lei n.º 165/2013, de 16 de dezembro, alterado pelo Decreto-Lei n.º 130/2014, de 29 de agosto.
+
+3 - Até ao final de cada ano, a ENMC, E.P.E., após parecer da DGEG, apresenta ao membro do Governo responsável pela área da energia o relatório de monitorização do mercado e da segurança do abastecimento, com indicação das medidas adotadas e a adotar tendo em vista o reforço da segurança de abastecimento do SPN.
 
 4 - O Governo faz publicar o relatório sobre a monitorização da segurança de abastecimento e dele dá conhecimento à Assembleia da República.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20

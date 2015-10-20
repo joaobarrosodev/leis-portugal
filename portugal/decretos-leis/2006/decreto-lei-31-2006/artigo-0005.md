@@ -10,6 +10,8 @@ a) A segurança, a regularidade e a qualidade do abastecimento;
 
 b) A protecção dos consumidores;
 
-c) A satisfação de necessidades de consumidores prioritários, nomeadamente nos sectores da saúde, protecção civil, Forças Armadas e assistência social;
+c) A satisfação de necessidades de consumidores prioritários, nomeadamente nos sectores da saúde, proteção civil, Forças Armadas, forças de segurança e assistência social;
 
 d) Promoção da eficiência energética e da utilização racional dos meios e dos produtos de petróleo e protecção do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20
