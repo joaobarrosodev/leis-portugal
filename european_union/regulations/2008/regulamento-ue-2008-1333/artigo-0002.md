@@ -10,7 +10,7 @@ b) Substâncias utilizadas para a protecção das plantas e dos produtos vegetai
 
 c) Substâncias adicionadas aos géneros alimentícios como nutrientes;
 
-d) Substâncias utilizadas no tratamento da água destinada ao consumo humano abrangidas pela Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano ([^29^](http://publications.europa.eu/resource/cellar/4971596a-f5c7-4342-b1c2-e9de6533a852.0015.02/DOC_1#E0029));
+d) Substâncias utilizadas no tratamento da água destinada ao consumo humano abrangidas pela Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano ([^29^](http://publications.europa.eu/resource/cellar/d504d368-a26a-4dd7-bc99-5da4734b2b8a.0015.02/DOC_1#E0029));
 
 e) Aromas abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1334/2008 [relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios].
 

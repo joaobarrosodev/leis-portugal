@@ -2610,6 +2610,8 @@
 | E 504 | Carbonatos de magnésio | *quantum satis* |  |  |  |
 | E 511 | Cloreto de magnésio | *quantum satis* |  | Unicamente sal marinho |  |
 | E 530 | Óxido de magnésio | *quantum satis* |  |  |  |
+| [▼M57](http://publications.europa.eu/resource/celex/32015R1739) |  |  |  |  |  |
+| E 534 | Tartarato de ferro | 110 | (92) |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício – silicatos | 10 000 |  | Período de aplicação: até 31 de janeiro de 2014 |  |
 | E 551-553 | Dióxido de silício – silicatos | 10 000 |  | Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
@@ -2620,10 +2622,15 @@
 | (57): O teor máximo encontra-se expresso em ferrocianeto de potássio anidro |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (38): Expresso em alumínio |  |  |  |  |  |
+| [▼M57](http://publications.europa.eu/resource/celex/32015R1739) |  |  |  |  |  |
+| (92): Expresso em relação ao resíduo seco |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.1.2** | **Sucedâneos de sal** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 10 000 | (1) (4) |  |  |
+| [▼M57](http://publications.europa.eu/resource/celex/32015R1739) |  |  |  |  |  |
+| E 534 | Tartarato de ferro | 110 | (92) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 535-538 | Ferrocianetos | 20 | (1) (57) |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício – silicatos | 20 000 |  | Período de aplicação: até 31 de janeiro de 2014 |  |
@@ -2634,6 +2641,9 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (57): O teor máximo encontra-se expresso em ferrocianeto de potássio anidro |  |  |  |  |  |
+| [▼M57](http://publications.europa.eu/resource/celex/32015R1739) |  |  |  |  |  |
+| (92): Expresso em relação ao resíduo seco |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.2** | **Plantas aromáticas, especiarias e temperos** |  |  |  |  |
 | **12.2.1** | **Plantas aromáticas e especiarias** |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 150 | (3) | Unicamente canela (*Cinnamomum ceylanicum*) |  |
