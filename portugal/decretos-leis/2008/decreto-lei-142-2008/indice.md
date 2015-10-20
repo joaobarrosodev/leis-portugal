@@ -22,6 +22,10 @@
 
 ### Capítulo II — Sistema Nacional de Áreas Classificadas
 
+[Artigo 9.º — Âmbito do Sistema Nacional de Áreas Classificadas](artigo-0009.md)
+
+[Artigo 9.º-A — Marcas associadas ao Sistema Nacional de Áreas Classificadas e sinalização](artigo-0009-a.md)
+
 #### Secção I — Rede Nacional de Áreas Protegidas
 
 [Artigo 10.º — Constituição](artigo-0010.md)
@@ -50,7 +54,11 @@
 
 [Artigo 22.º — Delimitações especiais](artigo-0022.md)
 
-[Artigo 23.º — Planos de ordenamento de áreas protegidas](artigo-0023.md)
+[Artigo 23.º — Programas especiais das áreas protegidas](artigo-0023.md)
+
+[Artigo 23.º-A — Áreas sujeitas a regimes de proteção](artigo-0023-a.md)
+
+[Artigo 23.º-B — Atividades condicionadas](artigo-0023-b-o.md)
 
 [Artigo 24.º — Sinalização](artigo-0024.md)
 
@@ -133,3 +141,5 @@
 [Artigo 53.º — Norma revogatória](artigo-0053.md)
 
 [Artigo 54.º — Regiões Autónomas](artigo-0054.md)
+
+[Assinatura](assinatura.md)

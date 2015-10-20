@@ -8,6 +8,8 @@ b) Grave, quando a espécie em causa esteja inscrita no Cadastro com a categoria
 
 c) Leve, quando a espécie em causa esteja inscrita no Cadastro com a categoria de ameaça «vulnerável».
 
-2 - Constitui ainda contra-ordenação ambiental leve, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, o uso não autorizado das marcas associadas ao SNAC.
+2 - [Revogado].
 
-3 - A prática das acções referidas no n.º 1 não constitui contra-ordenação desde que autorizada pela autoridade nacional, designadamente para fins científicos.
+3 - A prática das ações referidas no n.º 1 não constitui contraordenação desde que autorizada pela autoridade nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242/2015 - Diário da República n.º 202/2015, Série I de 2015-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2015-70693924), em vigor a partir de 2015-10-20

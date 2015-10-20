@@ -9,3 +9,5 @@
 a) A fixação do prazo para a emissão de autorizações e pareceres pela autoridade nacional deve respeitar o disposto no n.º 7 do artigo 23.º;
 
 b) Deve ser incluída disposição que determine que a ausência de autorização ou parecer no prazo fixado nos termos da alínea anterior equivale à emissão de autorização ou parecer favorável.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 242/2015 - Diário da República n.º 202/2015, Série I de 2015-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2015-70693924), em vigor a partir de 2015-10-20
