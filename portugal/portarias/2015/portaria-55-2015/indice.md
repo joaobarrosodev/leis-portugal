@@ -54,6 +54,8 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista de raças autóctones e classificação quanto ao grau de risco de extinção](anexo-i/anexo.md)
 
 [Anexo II — Tabela de conversão em cabeças normais (CN)](anexo-ii/anexo.md)
