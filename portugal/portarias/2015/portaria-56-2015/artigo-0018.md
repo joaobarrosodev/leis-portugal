@@ -22,4 +22,6 @@ e) No que respeita ao apoio «Manutenção de rotação de sequeiro cereal-pousi
 
 f) No que respeita ao apoio «Manutenção de rotação de sequeiro cereal-pousio», no «AZ Outras Áreas Estepárias», candidatem uma superfície com dimensão igual ou superior a cinco ha de cereais praganosos de sequeiro e pousio, em subparcelas situadas na área geográfica de aplicação do apoio.
 
-2 - Para efeitos da subalínea i) da alínea a) do número anterior, é elegível a totalidade da superfície de prados e pastagens permanentes de baldio, desde que pelo menos 80 % da mesma se encontre situada dentro da área geográfica de aplicação do apoio.
+2 - Para efeitos da subalínea i) da alínea a) do número anterior, é elegível a totalidade da superfície de prados e pastagens permanentes prática local em zona de baldio, desde que pelo menos 80 % da área de baldio se encontre situada dentro da área geográfica de aplicação do apoio.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21

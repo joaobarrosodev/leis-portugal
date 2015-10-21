@@ -25,3 +25,5 @@ j) Nas explorações com superfície sujeita a compromisso superior a 50 ha seme
 k) Não instalar cercas, sem parecer prévio vinculativo da ELA ou estrutura equivalente a designar pelo ICNF, I. P.;
 
 l) Não instalar bosquetes ou sebes arbóreas, nem proceder a qualquer densificação do coberto arbóreo, sem parecer prévio vinculativo da ELA ou estrutura equivalente a designar pelo ICNF, I. P.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21
