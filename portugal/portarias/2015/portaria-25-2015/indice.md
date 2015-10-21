@@ -66,9 +66,11 @@
 
 [Artigo 25.º — Transição](artigo-0025.md)
 
-[Artigo 26.º — Notificação relativa à agricultura biológica](artigo-0026.md)
+[Artigo 26.º — Agricultura biológica e produção integrada](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Tabela de conversão](anexo-i/anexo.md)
 

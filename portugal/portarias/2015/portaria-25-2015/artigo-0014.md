@@ -32,7 +32,7 @@ e) Frutos secos e olival - 60 árvores por ha;
 
 f) Vinha - 2.000 cepas por ha, exceto nos casos de áreas ocupadas com vinha conduzida em pérgula ou de áreas situadas na Região Demarcada dos Vinhos Verdes, em que a densidade mínima é de 1.000 cepas por hectare.
 
-4 - Os beneficiários do apoio previsto no presente capítulo devem ainda cumprir, no caso de culturas permanentes regadas, as seguintes condições:
+4 - Os beneficiários do apoio previsto no presente capítulo devem ainda cumprir, no caso de culturas permanentes regadas, com exceção da vinha, as seguintes condições:
 
 a) Realizar análise de terras, que inclua teor de matéria orgânica, no decurso do quarto ano do compromisso;
 
@@ -45,3 +45,5 @@ d) Controlar o desenvolvimento vegetativo da entrelinha através de cortes, sem 
 5 - Os beneficiários do apoio previsto no presente capítulo devem ainda concluir, no prazo de um ano após o início do compromisso «produção integrada», ação de formação específica homologada pelo Ministério da Agricultura e do Mar nos termos da Portaria n.º 354/2013, de 9 de dezembro, salvo se já tiverem concluído a mesma em data anterior à apresentação de candidatura.
 
 6 - Nas subparcelas inseridas em parcelas de referência com IQFP superior a dois, as eventuais mobilizações para efeitos de instalação de culturas permanentes devem ser realizadas segundo as curvas de nível.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21
