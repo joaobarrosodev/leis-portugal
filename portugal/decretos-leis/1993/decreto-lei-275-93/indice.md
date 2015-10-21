@@ -136,9 +136,9 @@
 
 [Artigo 53.º — Extensão do regime](artigo-0053.md)
 
-[Artigo 53.º-B — Direitos de habitação turística em bens móveis](artigo-0053-b.md)
-
 [Artigo 53.º-A — Direitos de habitação turística em bens móveis](artigo-0053-a.md)
+
+[Artigo 53.º-B — Sinal ou antecipação do pagamento nos contratos de revenda](artigo-0053-b.md)
 
 ### Capítulo III — Das infracções e sua sanção
 
