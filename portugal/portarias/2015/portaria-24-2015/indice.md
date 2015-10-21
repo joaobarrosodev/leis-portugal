@@ -44,6 +44,8 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Montantes do apoio](anexo-i/anexo.md)
 
 [Anexo II — Tabela de conversão em cabeças normais](anexo-ii/anexo.md)
