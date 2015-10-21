@@ -28,4 +28,6 @@ g) Tomate: 9-15 unidades/kg.
 
 7 - O cartaz previsto no artigo 14.º do Regulamento (CE) n.º 288/2009 será elaborado com a participação dos alunos do 1.º ciclo dos agrupamentos de escolas e escolas não agrupadas, destinatários do RFE.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1386/2009 - Diário da República n.º 218/2009, Série I de 2009-11-10](https://diariodarepublica.pt/dr/detalhe/portaria/1386-2009-483434), em vigor a partir de 2009-11-11

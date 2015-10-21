@@ -14,7 +14,11 @@
 
 ## Anexo — REGULAMENTO DO REGIME DE FRUTA ESCOLAR
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
@@ -36,13 +40,19 @@
 
 ### Capítulo II — Procedimento
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01
+
 [Artigo 10.º — Pedidos de pagamento](anexo/artigo-0010.md)
 
 ### Capítulo III — Controlo
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01
+
 [Artigo 11.º — Controlo e sanções](anexo/artigo-0011.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01
 
 [Artigo 12.º — Comunicações](anexo/artigo-0012.md)
 

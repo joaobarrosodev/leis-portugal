@@ -21,3 +21,5 @@ iii) Implementação das medidas de acompanhamento a que alude o artigo 3.º do 
 5 - Os custos de comunicação referidos na subalínea ii) da alínea b) do n.º 1 são pagos até ao limite do montante a fixar nos termos do n.º 2, sem exceder 5 % do montante da ajuda comunitária atribuída, e não são cumuláveis com outros regimes de ajuda comunitária.
 
 6 - Os custos com a implementação das medidas de acompanhamento, a título da subalínea iii) da alínea b) do n.º 1, são pagos até ao limite do montante a fixar nos termos do n.º 2.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01

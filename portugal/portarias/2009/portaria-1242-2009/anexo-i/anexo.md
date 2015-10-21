@@ -25,3 +25,5 @@ i) Comunicar ao IFAP, I. P., até 31 de Julho, o número de alunos dos estabelec
 j) Articular com elementos a designar pelos estabelecimentos de ensino, com vista a possibilitar o cumprimento, por estes, do dever de efectiva disponibilização dos produtos.
 
 2 - Às entidades a que se refere o artigo 6.º do RFE, responsáveis pelas medidas de acompanhamento e pela avaliação e monitorização, aplica-se, com as devidas adaptações, o disposto no número anterior.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01

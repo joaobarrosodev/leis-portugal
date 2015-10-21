@@ -16,4 +16,6 @@ c) As entidades referidas no artigo 8.º, para realização da monitorização e
 
 > Nota: [Artigo 5.º, Portaria n.º 206/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/portaria/206-2012-178547) A alteração introduzida ao presente artigo pela Portaria n.º 206/2012, aplica-se ao ano letivo 2011-2012.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 206/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/portaria/206-2012-178547), em vigor a partir de 2012-07-06

@@ -9,3 +9,5 @@
 4 - Os estabelecimentos de ensino apresentam às DRE, até ao dia 15 de Outubro de cada ano lectivo, propostas de medidas a implementar adequadas às disponibilidades orçamentais.
 
 5 - As DRE comunicam ao IFAP, I. P., e aos municípios, até ao dia 31 de Outubro de cada ano lectivo, as medidas de acompanhamento aprovadas.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 375/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/375-2015-70748600), em vigor a partir de 2015-10-21, produz efeitos a partir de 2014-08-01
