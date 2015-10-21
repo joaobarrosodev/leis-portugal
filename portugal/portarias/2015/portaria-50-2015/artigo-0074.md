@@ -16,4 +16,6 @@ d) Destruição de instalações pecuárias não imputável ao beneficiário;
 
 e) Epizootia que afete parte dos efetivos ou razões sanitárias de ordem zootécnica que não resultem de incúria do beneficiário;
 
-f) Roubo ou outras razões imputáveis a circunstâncias naturais da vida da manada ou rebanho, designadamente morte do animal em consequência de doença ou na sequência de acidente cuja responsabilidade não possa ser imputada ao beneficiário, quando não seja possível manter os animais nem proceder à sua substituição.
+f) Roubo ou outras razões imputáveis a circunstâncias naturais da vida da manada, do rebanho ou do cão de guarda de rebanho, desde que mantido o compromisso previsto na alínea d) do n.º 1 do artigo 55.º, designadamente, morte do animal em consequência de doença ou na sequência de acidente, cuja responsabilidade não possa ser imputada ao beneficiário, quando não seja possível manter os animais nem proceder à sua substituição.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21, produz efeitos a partir de 2015-02-26

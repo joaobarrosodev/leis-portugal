@@ -9,3 +9,7 @@ b) Deter, durante o período de retenção para cada espécie, um efetivo pecuá
 c) Manter níveis de encabeçamento máximo por hectare de superfície forrageira, em pastoreio de 0,6 CN de bovinos, ovinos ou caprinos, do próprio ou de outrem, ou de 0,75 CN por superfície forrageira, quando o efetivo inclua suínos em regime de montanheira;
 
 d) Não praticar culturas temporárias com exceção de culturas melhoradoras, definidas em orientação técnica disponibilizada no portal do PDR 2020, em www.pdr-2020.pt, desde que não se proceda a reviramento de solo.
+
+e) Manter a subparcela ou subparcelas agrícolas sob compromisso, pelo período de duração dos compromissos.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21, produz efeitos a partir de 2015-02-26

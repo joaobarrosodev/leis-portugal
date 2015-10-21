@@ -19,3 +19,7 @@ d) Não efetuar mobilizações do solo, exceto em situação de infestação, ap
 e) Não fazer cortes para feno em lameiros de sequeiro, exceto, após parecer favorável da DRAP, se tal constituir uma técnica cultural de manutenção da pastagem;
 
 f) Manter em bom funcionamento os sistemas de rega tradicionais e de drenagem existentes.
+
+g) Manter a subparcela ou subparcelas agrícolas sob compromisso, pelo período de duração dos compromissos.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21, produz efeitos a partir de 2015-02-26

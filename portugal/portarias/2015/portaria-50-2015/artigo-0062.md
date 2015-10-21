@@ -1,6 +1,10 @@
 ###### Artigo 62.º — Compromissos dos beneficiários
 
-1 - Para além do disposto no artigo 6.º os beneficiários do apoio previsto no presente capítulo, durante todo o período do compromisso, são obrigados a manter os critérios de elegibilidade, em cada ano do compromisso.
+1 - Para além do disposto no artigo 6.º, os beneficiários do apoio previsto no presente capítulo são obrigados a manter:
+
+a) Os critérios de elegibilidade, em cada ano de compromisso;
+
+b) A subparcela ou subparcelas agrícolas sob compromisso, pelo período de duração dos compromissos.
 
 2 - Os beneficiários do apoio previsto no presente capítulo, no caso de culturas temporárias, devem ainda, durante todo o período de compromisso:
 
@@ -17,3 +21,5 @@ d) Manter, quando aplicável, o sistema de rega tradicional funcional.
 a) Não mobilizar o solo;
 
 b) Deter, durante o período de retenção para cada espécie, um efetivo pecuário em pastoreio, do próprio, de ovinos e caprinos com um encabeçamento mínimo de 0,2 CN por hectare de superfície forrageira.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21, produz efeitos a partir de 2015-02-26

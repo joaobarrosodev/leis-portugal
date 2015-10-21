@@ -8,6 +8,8 @@ b) Semear, anualmente, um mínimo de 25 % da superfície sob compromisso;
 
 c) Manter, em cada ano de compromisso, durante o período de retenção para cada espécie, a exploração com um encabeçamento de bovinos, ovinos e caprinos do próprio ou de outrem em pastoreio, expressos em CN, por hectare, igual ou inferior a:
 
+d) Manter a subparcela ou subparcelas agrícolas sob compromisso pelo período de duração dos compromissos.
+
 i) 2 CN/hectare de superfície agrícola, no caso de explorações em zona de montanha com dimensão superior a 3 hectares de superfície agrícola;
 
 ii) 2 CN/hectare de superfície forrageira, no caso de explorações nas restantes zonas e com dimensão superior a 3 hectares de superfície agrícola.
@@ -28,8 +30,10 @@ d) Recurso a outras técnicas alternativas.
 
 5 - O caso previsto na alínea d) do n.º 3 está sujeito a parecer prévio favorável da Direção Regional de Agricultura e Pescas (DRAP), que o comunica ao IFAP, I. P., no prazo de 15 dias úteis após a sua emissão.
 
-6 - Os casos previstos no n.º 3 implicam a perda do apoio no respetivo ano de compromisso.
+6 - Os casos previstos nas alíneas a), b) e d) do n.º 3 implicam a perda do apoio no respetivo ano do compromisso.
 
 7 - Os beneficiários do presente apoio são ainda obrigados a conservar o restolho no solo, sendo permitido o pastoreio direto, com exceção do disposto no número seguinte.
 
 8 - No caso da cultura do arroz, na ceifa, os beneficiários têm de conservar o restolho no solo podendo eliminá-lo apenas com técnicas que não impliquem o reviramento do solo.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21, produz efeitos a partir de 2015-02-26
