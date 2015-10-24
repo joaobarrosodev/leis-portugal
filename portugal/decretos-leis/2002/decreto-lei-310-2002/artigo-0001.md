@@ -2,7 +2,7 @@
 
 O presente diploma regula o regime jurídico de acesso, exercício e fiscalização das seguintes atividades:
 
-a) Guarda-nocturno;
+a) Revogada;
 
 b) Venda ambulante de lotarias;
 
@@ -19,6 +19,8 @@ g) Venda de bilhetes para espectáculos ou divertimentos públicos em agências 
 h) Realização de fogueiras e queimadas;
 
 i) (Revogada.)
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 105/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/lei/105-2015-70095691), em vigor a partir de 2015-10-24
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 204/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799), em vigor a partir de 2012-08-30
 
