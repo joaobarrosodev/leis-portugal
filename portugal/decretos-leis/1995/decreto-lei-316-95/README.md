@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-11-28 | Decreto-Lei n.º 316/95 |
+| 2015-10-24 | Lei n.º 105/2015 |

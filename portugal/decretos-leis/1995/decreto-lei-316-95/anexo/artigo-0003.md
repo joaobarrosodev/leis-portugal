@@ -1,5 +1,5 @@
 ###### Artigo 3.º — Pedido de licenciamento
 
-1 - O pedido de licenciamento é dirigido, sob a forma de requerimento, ao governador civil e nele devem constar o nome e o domicílio do requerente.
+(Revogado.)
 
-2 - O requerimento deve ser instruído com cópia do bilhete de identidade e do cartão de contribuinte, certificado do registo criminal, documento comprovativo das habilitações literárias e demais documentos a fixar por portaria do Ministro da Administração Interna.
+> Revogado pelo/a [Lei n.º 105/2015](https://diariodarepublica.pt/dr/detalhe/lei/105-2015-70095691), publicado em 2015-08-25.

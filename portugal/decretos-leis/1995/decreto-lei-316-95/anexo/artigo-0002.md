@@ -1,5 +1,5 @@
 ###### Artigo 2.º — Licença
 
-1 - É da competência do governador civil a atribuição da licença para o exercício da actividade de guarda-nocturno.
+(Revogado.)
 
-2 - A licença é intransmissível e tem validade anual.
+> Revogado pelo/a [Lei n.º 105/2015](https://diariodarepublica.pt/dr/detalhe/lei/105-2015-70095691), publicado em 2015-08-25.

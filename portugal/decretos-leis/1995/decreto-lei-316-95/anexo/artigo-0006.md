@@ -1,5 +1,5 @@
 ###### Artigo 6.º — Regime
 
-1 - O regime da actividade de guarda-nocturno é objecto de portaria do Ministro da Administração Interna.
+(Revogado.)
 
-2 - Fica a cargo dos governos civis a atribuição de um subsídio mensal de fardamento equivalente ao atribuído às forças de segurança.
+> Revogado pelo/a [Lei n.º 105/2015](https://diariodarepublica.pt/dr/detalhe/lei/105-2015-70095691), publicado em 2015-08-25.
