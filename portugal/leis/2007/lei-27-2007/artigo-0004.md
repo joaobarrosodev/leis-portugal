@@ -24,4 +24,6 @@ c) A indicação das participações daqueles titulares e detentores noutros ór
 
 5 - O disposto nos n.os 2 e 3 é aplicável, com as necessárias adaptações, às pessoas colectivas de forma não societária que prosseguem a actividade de televisão, designadamente associações, cooperativas ou fundações.
 
+> Revogado pelo/a Artigo 20.º do/a [Lei n.º 78/2015 - Diário da República n.º 146/2015, Série I de 2015-07-29](https://diariodarepublica.pt/dr/detalhe/lei/78-2015-69889523), em vigor a partir de 2015-10-27
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11
