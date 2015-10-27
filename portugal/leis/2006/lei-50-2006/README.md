@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-08-29 | Lei n.º 50/2006 |
 | 2009-09-05 | leis-portugal (ato por identificar) |
+| 2015-10-27 | Lei n.º 114/2015 |

@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Sanções acessórias
 
-1 - Pela prática de contra-ordenações ambientais graves e muito graves podem ser aplicadas ao infractor as seguintes sanções acessórias:
+1 - Pela prática de contraordenações graves e muito graves podem ser aplicadas ao infrator as seguintes sanções acessórias:
 
 a) Apreensão e perda a favor do Estado dos objectos pertencentes ao arguido, utilizados ou produzidos aquando da infracção;
 
@@ -35,5 +35,7 @@ m) Apreensão de animais.
 5 - Quando se verifique obstrução à execução das medidas previstas nas alíneas f), i) e j) do n.º 1 do presente artigo, pode igualmente ser solicitada às entidades competentes a notificação dos distribuidores de energia eléctrica para interromperem o fornecimento desta.
 
 6 - No caso de ser aplicada a sanção prevista na alínea m) do n.º 1 deve a autoridade administrativa comunicar de imediato à entidade licenciadora da respectiva actividade para que esta a execute.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/114-2015-70133806), em vigor a partir de 2015-10-27
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 89/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/lei/89-2009-488489), em vigor a partir de 2009-09-05

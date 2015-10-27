@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Determinação das medidas cautelares
 
-1 - Quando se revele necessário para a instrução do processo ou quando estejam em causa a saúde, a segurança das pessoas e bens e o ambiente, a autoridade administrativa pode determinar uma ou mais das seguintes medidas:
+1 - Quando se revele necessário para a instrução do processo de contraordenação ambiental ou quando estejam em causa a saúde, a segurança das pessoas e bens e o ambiente, a autoridade administrativa pode determinar uma ou mais das seguintes medidas:
 
 a) Suspensão da laboração ou o encerramento preventivo no todo ou em parte da unidade poluidora;
 
@@ -31,3 +31,5 @@ d) Até à ultrapassagem do prazo de instrução estabelecido pelo artigo 48.º
 4 - A determinação da suspensão e do encerramento preventivo previstos no n.º 1 podem ser objecto de publicação pela autoridade administrativa, sendo as custas da publicação suportadas pelo infractor.
 
 5 - Quando, nos termos da alínea c) do n.º 1, seja determinada a suspensão total das actividades ou das funções exercidas pelo arguido e este venha a ser condenado, no mesmo processo, em sanção acessória que consista em interdição ou inibição do exercício das mesmas actividades ou funções, é descontado por inteiro, no cumprimento da sanção acessória, o tempo de duração da suspensão preventiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/114-2015-70133806), em vigor a partir de 2015-10-27

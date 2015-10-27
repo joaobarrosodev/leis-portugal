@@ -5,3 +5,7 @@
 2 - O tribunal notifica as autoridades administrativas para estas trazerem à audiência os elementos que reputem convenientes para uma correcta decisão do caso.
 
 3 - O tribunal deve comunicar à autoridade administrativa que decidiu o processo os despachos, a sentença, bem como outras decisões finais.
+
+4 - Dos despachos e sentenças que ponham termo ao processo em sede judicial cabe recurso, a interpor no prazo de 20 dias contados nos termos do disposto no regime geral das contraordenações.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/114-2015-70133806), em vigor a partir de 2015-10-27

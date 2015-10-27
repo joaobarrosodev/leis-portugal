@@ -12,4 +12,6 @@ d) 10 % para o Estado.
 
 2 - Enquanto não entrar em vigor o decreto-lei referido no n.º 2 do artigo 69.º, a parte das coimas atribuível ao Fundo continua a ser receita do Estado.
 
+> Revogado pelo/a [Declaração de Rectificação n.º 70/2009 - Diário da República n.º 191/2009, Série I de 2009-10-01](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/70-2009-490965), produz efeitos a partir de 2009-09-05
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 89/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/lei/89-2009-488489), em vigor a partir de 2009-09-05

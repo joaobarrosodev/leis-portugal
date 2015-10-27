@@ -4,7 +4,9 @@
 
 ## Parte I — Da contra-ordenação e da coima
 
-## Título I — Da contra-ordenação ambiental
+## Título I — Disposições gerais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 114/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/114-2015-70133806), em vigor a partir de 2015-10-27
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
@@ -52,6 +54,8 @@
 
 [Artigo 20.º — Da sanção aplicável](artigo-0020.md)
 
+[Artigo 20.º-A — Suspensão da sanção](artigo-0020-a.md)
+
 ### Capítulo II — Coimas
 
 [Artigo 21.º — Classificação das contra-ordenações](artigo-0021.md)
@@ -59,6 +63,10 @@
 [Artigo 22.º — Montantes das coimas](artigo-0022.md)
 
 [Artigo 23.º — Critérios especiais de medida da coima](artigo-0023.md)
+
+[Artigo 23.º-A — Atenuação especial da coima](artigo-0023-a.md)
+
+[Artigo 23.º-B — Termos da atenuação especial](artigo-0023-b.md)
 
 [Artigo 24.º — Cumprimento do dever omitido](artigo-0024.md)
 
@@ -98,6 +106,18 @@
 
 [Artigo 40.º — Prescrição](artigo-0040.md)
 
+## Título V — Contraordenações do ordenamento do território
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 114/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/114-2015-70133806), em vigor a partir de 2015-10-27
+
+[Artigo 40.º-A — Contraordenações por violação de planos territoriais](artigo-0040-a.md)
+
+[Artigo 40.º-B — Contraordenações por violação de programas especiais](artigo-0040-b.md)
+
+[Artigo 40.º-C — Competências para a fiscalização](artigo-0040-c.md)
+
+[Artigo 40.º-D — Competências para a instauração e decisão](artigo-0040-d.md)
+
 ## Parte II — Do processo de contra-ordenação
 
 ## Título I — Das medidas cautelares
@@ -122,11 +142,15 @@
 
 [Artigo 47.º — Identificação pelas autoridades administrativas](artigo-0047.md)
 
+[Artigo 47.º-A — Advertência](artigo-0047-a.md)
+
 [Artigo 48.º — Instrução](artigo-0048.md)
 
 [Artigo 49.º — Direito de audiência e defesa do arguido](artigo-0049.md)
 
 [Artigo 49.º-A — Redução da coima](artigo-0049-a.md)
+
+[Artigo 49.º-B — Certidão de dívida](artigo-0049-b.md)
 
 [Artigo 50.º — Comparência de testemunhas e peritos](artigo-0050.md)
 
@@ -139,6 +163,8 @@
 [Artigo 53.º — Juros](artigo-0053.md)
 
 [Artigo 54.º — Pagamento voluntário da coima](artigo-0054.md)
+
+[Artigo 54.º-A — Pagamento da coima a prestações](artigo-0054-a.md)
 
 [Artigo 55.º — Participação das autoridades administrativas](artigo-0055.md)
 
@@ -184,14 +210,20 @@
 
 [Artigo 71.º — Competência genérica do inspector-geral do Ambiente e do Ordenamento do Território](artigo-0071.md)
 
+[Artigo 71.º-A — Instrução genérica de processos e aplicação de sanções](artigo-0071-a.md)
+
 [Artigo 72.º — Actualização das coimas](artigo-0072.md)
 
-[Artigo 73.º — Autoridade administrativa](artigo-0073.md)
+[Artigo 73.º — Destino das coimas](artigo-0073.md)
 
-[Artigo 74.º — Reformatio in pejus](artigo-0074.md)
+[Artigo 74.º — Autoridade administrativa](artigo-0074.md)
 
-[Artigo 75.º — Salvaguarda do regime das contra-ordenações no âmbito do meio marinho](artigo-0075.md)
+[Artigo 75.º — Reformatio in pejus](artigo-0075.md)
 
-[Artigo 76.º — Disposição transitória](artigo-0076.md)
+[Artigo 75.º-A — Impugnação judicial de contraordenações](artigo-0075-a.md)
+
+[Artigo 76.º — Salvaguarda do regime das contra-ordenações no âmbito do meio marinho](artigo-0076.md)
+
+[Artigo 77.º — Disposição transitória](artigo-0077.md)
 
 [Assinatura](assinatura.md)
