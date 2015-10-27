@@ -2,7 +2,7 @@
 
 1. Os Estados-membros tomarão as medidas necessárias para garantir que os consumidores tenham acesso a informações adequadas e actualizadas sobre a qualidade da água destinada ao consumo humano.
 
-2. Sem prejuízo da Directiva 90/313/CEE do Conselho, de 7 de Junho de 1990, relativa à liberdade de acesso à informação em matéria de ambiente ([^12^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0012)), os Estados-membros publicarão um relatório trienal sobre a qualidade da água destinada ao consumo humano com o objectivo de informar os consumidores. O primeiro desses relatórios abrangerá os anos de 2002, 2003 e 2004. Cada relatório incluirá, no mínimo, abastecimentos superiores a uma média de 1 000 m^3^ por dia ou a 5 000 pessoas, abrangerá três anos civis e será publicado antes do final do ano civil seguinte ao período de informação.
+2. Sem prejuízo da Directiva 90/313/CEE do Conselho, de 7 de Junho de 1990, relativa à liberdade de acesso à informação em matéria de ambiente ([^12^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0012)), os Estados-membros publicarão um relatório trienal sobre a qualidade da água destinada ao consumo humano com o objectivo de informar os consumidores. O primeiro desses relatórios abrangerá os anos de 2002, 2003 e 2004. Cada relatório incluirá, no mínimo, abastecimentos superiores a uma média de 1 000 m^3^ por dia ou a 5 000 pessoas, abrangerá três anos civis e será publicado antes do final do ano civil seguinte ao período de informação.
 
 3. Os Estados-membros enviarão os respectivos relatórios à Comissão no prazo de dois meses após a sua publicação.
 

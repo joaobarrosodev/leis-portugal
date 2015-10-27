@@ -78,35 +78,45 @@
 
 ## ANEXO II
 
-### CONTROLO
+### MONITORIZAÇÃO
 
-### QUADRO A
+#### PARTE A
 
-### Parâmetros a analisar
+[Objetivos gerais e programas de monitorização da água destinada ao consumo humano](anexo-ii/objetivos-gerais-e-programas-de-monitorizacao-da-agua-destin.md)
 
-[1. Controlo de rotina](anexo-ii/1-controlo-de-rotina.md)
+#### PARTE B
 
-[2. Controlo de inspecção](anexo-ii/2-controlo-de-inspeccao.md)
+#### Parâmetros e frequências
 
-### QUADRO B1
+[1. Enquadramento geral](anexo-ii/1-enquadramento-geral.md)
 
-[Frequência mínima de amostragem e análise da água destinada ao consumo humano fornecida por uma rede de distribuição ou por um camião-cisterna ou utilizada numa empresa da indústria alimentar](anexo-ii/frequencia-minima-de-amostragem-e-analise-da-agua-destinada.md)
+[2. Lista de parâmetros](anexo-ii/2-lista-de-parametros.md)
 
-### QUADRO B2
+[3. Frequências de amostragem](anexo-ii/3-frequencias-de-amostragem.md)
 
-[Frequência mínima de amostragem e análise de águas colocadas à venda em garrafas ou outros recipientes](anexo-ii/frequencia-minima-de-amostragem-e-analise-de-aguas-colocadas.md)
+#### PARTE C
+
+[Avaliação de risco](anexo-ii/avaliacao-de-risco.md)
+
+#### PARTE D
+
+[Métodos de amostragem e pontos de amostragem](anexo-ii/metodos-de-amostragem-e-pontos-de-amostragem.md)
 
 ## ANEXO III
 
 [ESPECIFICAÇÕES PARA A ANÁLISE DOS PARÂMETROS](anexo-iii/especificacoes-para-a-analise-dos-parametros.md)
 
-[1. PARÂMETROS PARA OS QUAIS SÃO DEFINIDOS MÉTODOS DE ANÁLISE](anexo-iii/1-parametros-para-os-quais-sao-definidos-metodos-de-analise.md)
+### PARTE A
 
-[Nota 1:](anexo-iii/nota-1.md)
+[Parâmetros microbiológicos para os quais são definidos métodos de análise](anexo-iii/parametros-microbiologicos-para-os-quais-sao-definidos-metod.md)
 
-[2. PARÂMETROS PARA OS QUAIS SÃO ESPECIFICADAS AS CARACTERÍSTICAS DO MÉTODO DE ANÁLISE](anexo-iii/2-parametros-para-os-quais-sao-especificadas-as-caracteristi.md)
+### PARTE B
 
-[3. PARÂMETROS PARA OS QUAIS NÃO É ESPECIFICADO QUALQUER MÉTODO DE ANÁLISE](anexo-iii/3-parametros-para-os-quais-nao-e-especificado-qualquer-metod.md)
+### Parâmetros químicos e indicadores para os quais são definidas características de desempenho
+
+[1. Parâmetros químicos e indicadores](anexo-iii/1-parametros-quimicos-e-indicadores.md)
+
+[2. Notas dos quadros 1 e 2](anexo-iii/2-notas-dos-quadros-1-e-2.md)
 
 [ANEXO IV](anexo-iv/anexo.md)
 
@@ -114,30 +124,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0001)) JO C 131 de 30.5.1995, p. 5,
+> ([^1^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0001)) JO C 131 de 30.5.1995, p. 5,
 
 > e JO C 213 de 15.7.1997, p. 8.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0002)) JO C 82 de 19.3.1996, p. 64.
+> ([^2^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0002)) JO C 82 de 19.3.1996, p. 64.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0003)) JO C 100 de 2.4.1996, p. 134.
+> ([^3^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0003)) JO C 100 de 2.4.1996, p. 134.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 12 de Dezembro de 1996 (JO C 20 de 20.1.1997, p. 133), posição comum do Conselho de 19 de Dezembro de 1997 (JO C 91 de 26.3.1998, p. 1) e decisão do Parlamento Europeu de 13 de Maio de 1998 (JO C 167 de 1.6.1998, p. 92).
+> ([^4^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 12 de Dezembro de 1996 (JO C 20 de 20.1.1997, p. 133), posição comum do Conselho de 19 de Dezembro de 1997 (JO C 91 de 26.3.1998, p. 1) e decisão do Parlamento Europeu de 13 de Maio de 1998 (JO C 167 de 1.6.1998, p. 92).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0005)) JO L 229 de 30.8.1980, p. 11. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^5^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0005)) JO L 229 de 30.8.1980, p. 11. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0006)) JO L 230 de 19.8.1991, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 96/68/CE (JO L 277 de 30.10.1996, p. 25).
+> ([^6^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0006)) JO L 230 de 19.8.1991, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 96/68/CE (JO L 277 de 30.10.1996, p. 25).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0007)) JO L 123 de 24.4.1998, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0007)) JO L 123 de 24.4.1998, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0008)) JO L 229 de 30.8.1980, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 96/70/CE (JO L 299 de 23.11.1996, p. 26).
+> ([^8^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0008)) JO L 229 de 30.8.1980, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 96/70/CE (JO L 299 de 23.11.1996, p. 26).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0009)) JO L 22 de 9.2.1965, p. 369. Directiva com a última redacção que lhe foi dada pela Directiva 93/39/CEE (JO L 214 de 24.8.1993, p. 22).
+> ([^9^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0009)) JO L 22 de 9.2.1965, p. 369. Directiva com a última redacção que lhe foi dada pela Directiva 93/39/CEE (JO L 214 de 24.8.1993, p. 22).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0010)) JO L 40 de 11.2.1989, p. 12. Directiva com a redacção que lhe foi dada pela Directiva 93/68/CEE (JO L 220 de 30.8.1993, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0010)) JO L 40 de 11.2.1989, p. 12. Directiva com a redacção que lhe foi dada pela Directiva 93/68/CEE (JO L 220 de 30.8.1993, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0011)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^11^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0011)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0012)) JO L 158 de 23.6.1990, p. 56.
+> ([^12^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0012)) JO L 158 de 23.6.1990, p. 56.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#src.E0013)) *p.m:* a aditar em função do resultado do estudo actualmente em curso.
+> ([^13^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0013)) *p.m:* a aditar em função do resultado do estudo actualmente em curso.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0014)) Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de outubro de 2000, que estabelece um quadro de ação comunitária no domínio da política da água (JO L 327 de 22.12.2000, p. 1).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#src.E0015)) Diretiva 2009/90/CE da Comissão, de 31 de julho de 2009, que estabelece, nos termos da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, especificações técnicas para a análise e monitorização químicas do estado da água (JO L 201 de 1.8.2009, p. 36).

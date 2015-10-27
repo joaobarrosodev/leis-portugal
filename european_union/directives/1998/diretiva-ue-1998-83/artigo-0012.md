@@ -2,7 +2,7 @@
 
 1. A Comissão é assistida por um Comité.
 
-2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE ([^11^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0011)), tendo-se em conta o disposto no seu artigo 8.º
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE ([^11^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0011)), tendo-se em conta o disposto no seu artigo 8.º
 
 O prazo previsto no n.º 3 do artigo 4.º da Decisão 1999/468/CE é de três meses.
 

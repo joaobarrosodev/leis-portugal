@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-12-05 | Directiva 98/83/CE do Conselho de 3 de Novembro de 1998 |
 | 2009-08-07 | leis-portugal (ato por identificar) |
+| 2015-10-27 | DIRETIVA (UE) 2015/1787 DA COMISSÃO de 6 de outubro de 2015 |

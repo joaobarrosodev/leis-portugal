@@ -6,15 +6,15 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 1 do seu artigo 130.ºS,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 189.ºC ([^4^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0004)),
+Deliberando nos termos do artigo 189.ºC ([^4^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0004)),
 
-(1) Considerando que é necessário adaptar a Directiva 80/778/CEE do Conselho, de 15 de Julho de 1980, relativa à qualidade das águas destinadas ao consumo humano ([^5^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0005)), ao progresso científico e tecnológico; que a experiência adquirida com a aplicação da referida directiva mostra que é necessário criar um quadro jurídico adequado, flexível e transparente que permita aos Estados-membros enfrentar quaisquer incumprimentos das normas; que, além disso, a directiva deve ser reanalisada em função do Tratado da União Europeia, nomeadamente, do princípio da subsidiariedade;
+(1) Considerando que é necessário adaptar a Directiva 80/778/CEE do Conselho, de 15 de Julho de 1980, relativa à qualidade das águas destinadas ao consumo humano ([^5^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0005)), ao progresso científico e tecnológico; que a experiência adquirida com a aplicação da referida directiva mostra que é necessário criar um quadro jurídico adequado, flexível e transparente que permita aos Estados-membros enfrentar quaisquer incumprimentos das normas; que, além disso, a directiva deve ser reanalisada em função do Tratado da União Europeia, nomeadamente, do princípio da subsidiariedade;
 
 (2) Considerando que, nos termos do artigo 3.ºB do Tratado, que prevê que a Comunidade actuará nos limites do necessário para atingir os objectivos do Tratado, a Directiva 80/778/CEE deve ser revista de forma a incidir no cumprimento dos parâmetros de qualidade e sanitários essenciais, deixando aos Estados-membros a liberdade de acrescentarem parâmetros secundários, se o considerarem necessário;
 
@@ -34,7 +34,7 @@ Deliberando nos termos do artigo 189.ºC ([^4^](http://publications.europa.eu/re
 
 (10) Considerando que é necessário excluir do âmbito da presente directiva as águas minerais naturais e as águas que são produtos medicinais, uma vez que foram estabelecidas regras especiais para esses tipos de águas;
 
-(11) Considerando que são necessárias medidas para todos os parâmetros directamente relacionados com a saúde e para outros parâmetros, em caso de deterioração da qualidade da água; que, além disso, essas medidas não devem pôr em causa a aplicação da Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado ([^6^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0006)), e da Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^7^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0007));
+(11) Considerando que são necessárias medidas para todos os parâmetros directamente relacionados com a saúde e para outros parâmetros, em caso de deterioração da qualidade da água; que, além disso, essas medidas não devem pôr em causa a aplicação da Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado ([^6^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0006)), e da Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^7^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0007));
 
 (12) Considerando que é necessário estabelecer valores paramétricos específicos para as substâncias relevantes em toda a Comunidade, a um nível suficientemente estrito para garantir que se atinja o objectivo da directiva;
 

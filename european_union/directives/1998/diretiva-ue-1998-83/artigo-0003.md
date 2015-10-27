@@ -2,9 +2,9 @@
 
 1. A presente directiva não é aplicável a:
 
-a) Águas minerais naturais como tal reconhecidas pelas autoridades nacionais competentes, nos termos da Directiva 80/777/CEE do Conselho, de 15 de Julho de 1980, relativa à aproximação das legislações dos Estados-membros respeitantes à exploração e à comercialização de águas minerais naturais ([^8^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0008));
+a) Águas minerais naturais como tal reconhecidas pelas autoridades nacionais competentes, nos termos da Directiva 80/777/CEE do Conselho, de 15 de Julho de 1980, relativa à aproximação das legislações dos Estados-membros respeitantes à exploração e à comercialização de águas minerais naturais ([^8^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0008));
 
-b) Águas que são produtos medicinais, na acepção da Directiva 65/65/CEE, de 26 de Janeiro de 1965, relativa à aproximação das disposições legislativas, regulamentares e administrativas, respeitantes aos medicamentos ([^9^](http://publications.europa.eu/resource/cellar/92140479-c608-4f36-844b-1c1f23ea4f51.0018.03/DOC_1#E0009)).
+b) Águas que são produtos medicinais, na acepção da Directiva 65/65/CEE, de 26 de Janeiro de 1965, relativa à aproximação das disposições legislativas, regulamentares e administrativas, respeitantes aos medicamentos ([^9^](http://publications.europa.eu/resource/cellar/0f1c2c16-693b-4d61-9312-3e0c47df5819.0015.02/DOC_1#E0009)).
 
 2. Os Estados-membros podem isentar do disposto na presente directiva:
 
