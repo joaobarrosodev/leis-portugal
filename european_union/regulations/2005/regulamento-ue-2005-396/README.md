@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-05-18 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1096/2014 e mais 5 atos |
 | 2015-07-02 | REGULAMENTO (UE) 2015/399 e mais 3 atos |
 | 2015-07-29 | REGULAMENTO (UE) 2015/1101 DA COMISSÃO de 8 de julho de 2015 |
+| 2015-10-28 | REGULAMENTO (UE) 2015/400 e mais 2 atos |

@@ -34,8 +34,6 @@ Canfecloro — código 1000000: soma dos três compostos indicadores Parlar n.º
 
 > **Folpete (R)**: A definição de resíduo para efeitos de controlo do cumprimento para os seguintes códigos é «a soma de captana e folpete»: 0130000; 0152000; 0153010; 0153030; 0154030; 0154040; 0231010; 0260010; 0260020;
 
-> Iprodiona — código 1000000: soma de vinclozolina, iprodiona, procimidona e de todos os metabolitos que contenham a fracção 3,5-dicloroanilina, expressa em 3,5-dicloroanilina
-
 > Cresoxime-metilo - código 1010000: 490M1, expresso em cresoxime-metilo
 
 > Cresoxime-metilo - código 1020000: 490M9, expresso em cresoxime-metilo
