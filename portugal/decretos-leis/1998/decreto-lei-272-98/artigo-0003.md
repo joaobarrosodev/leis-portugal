@@ -1,7 +1,23 @@
 ###### Artigo 3.º — Autorização para operação do sistema de transmissão de dados em radiodifusão
 
-1 - A operação do sistema RDS está sujeita a autorização, a qual só pode ser conferida a operadores de radiodifusão sonora.
+1 - A operação do sistema RDS está sujeita a autorização da Autoridade Nacional de Comunicações (ANACOM), a qual só pode ser conferida a operadores de rádio.
 
-2 - A autorização para a operação do sistema RDS é da competência do Instituto das Comunicações de Portugal (ICP), salvo quando envolva a utilização de radiotexto (RT), caso em que a autorização compete conjuntamente ao ICP e ao Instituto da Comunicação Social (ICS).
+2 - A autorização referida no número anterior depende de requerimento do operador de rádio, no qual deve ser indicado, nomeadamente:
 
-3 - A prestação de serviços de telecomunicações de uso público endereçados está sujeita ao disposto no Decreto-Lei n.º 381-A/97, de 30 de Dezembro, podendo a sua exploração ser prosseguida directamente pelo operador de radiodifusão sonora ou por terceiros, nos termos daquele diploma.
+a) O serviço de programas a que respeite;
+
+b) O âmbito e a área de cobertura do respetivo serviço de programas;
+
+c) O nome do canal de programa pretendido;
+
+d) A intenção de utilizar radiotexto na operação do sistema.
+
+3 - Nos casos em que a operação do sistema RDS envolva a transmissão de mensagens através da utilização de radiotexto, a ANACOM promove a consulta prévia da Entidade Reguladora para a Comunicação Social (ERC).
+
+4 - A consulta referida no número anterior tem por objetivo aferir se as mensagens a transmitir através de radiotexto atentam contra a dignidade da pessoa humana ou são contrárias à lei.
+
+5 - A ERC emite parecer vinculativo no prazo de 10 dias úteis, a contar da data da receção do pedido de consulta formulado pela ANACOM, em simultâneo, se aplicável, com o parecer referido no n.º 6 do artigo 4.º
+
+6 - A prestação de serviços de comunicações eletrónicas está sujeita ao disposto na Lei n.º 5/2004, de 10 de fevereiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 248/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2015-70832991), em vigor a partir de 2015-10-29

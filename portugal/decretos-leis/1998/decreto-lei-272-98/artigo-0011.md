@@ -1,7 +1,9 @@
 ###### Artigo 11.º — Competência
 
-1 - Salvo o disposto no número seguinte, a aplicação das coimas previstas no presente diploma é da competência do conselho de administração do ICP, cabendo a este Instituto a instrução dos respectivos processos.
+1 - Sem prejuízo do disposto no número seguinte, a aplicação das coimas previstas no presente diploma é da competência da ANACOM, cabendo a esta entidade a instrução dos respetivos processos.
 
-2 - A aplicação da coima por violação do disposto no n.º 2 do artigo 7.º compete ao ICS, ao qual incumbe a instrução dos respectivos processos.
+2 - A aplicação de coimas pela prática dos ilícitos previstos na alínea f) do n.º 1 do artigo anterior e a instrução dos respetivos processos compete à ERC.
 
-3 - O montante das coimas reverte para o Estado em 60% e para o ICP em 40%, salvo na situação prevista no número anterior em que 40% da coima reverte para o ICS.
+3 - O montante das coimas reverte em 60 % para o Estado e em 40 % para a ANACOM ou para a ERC, consoante o caso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 248/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2015-70832991), em vigor a partir de 2015-10-29

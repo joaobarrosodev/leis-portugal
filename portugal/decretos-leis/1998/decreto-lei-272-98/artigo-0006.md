@@ -6,4 +6,6 @@
 
 3 - Para efeitos do disposto no n.º 1, os operadores devem requerer ao ICP a atribuição de um código de identificação de canal de programa adicional, destinado a ser utilizado durante as emissões por todos os operadores associados à difusão simultânea da programação.
 
-4 - Exceptuam-se do disposto no número anterior os operadores de radiodifusão autorizados a utilizar estações retransmissoras nos termos do n.º 1 do artigo 25.º do Decreto-Lei n.º 130/97, de 27 de Maio.
+4 - Excetuam-se do disposto no número anterior os operadores de rádio autorizados a utilizar estações retransmissoras nos termos do artigo 14.º da Lei n.º 54/2010, de 24 de dezembro, alterada pelas Leis n.os 38/2014, de 9 de julho, e 78/2015, de 29 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 248/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2015-70832991)
