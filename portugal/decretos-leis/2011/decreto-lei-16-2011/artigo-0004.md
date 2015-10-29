@@ -21,3 +21,5 @@ h) Ao início, duração e regime de renovação e conversão da cedência dos e
 i) Aos critérios de comparticipação financeira dos utentes e famílias.
 
 2 - O contrato de gestão referido no número anterior é celebrado no prazo de 60 dias após a entrada em vigor do presente decreto-lei.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 240/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2015-70686134), em vigor a partir de 2015-10-29
