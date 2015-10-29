@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | ►A1 |
 | 2013-12-19 | DECISÃO N. o 1359/2013/UE |
 | 2014-04-30 | REGULAMENTO (UE) N. o 421/2014 |
+| 2015-10-29 | DECISÃO (UE) 2015/1814 |
