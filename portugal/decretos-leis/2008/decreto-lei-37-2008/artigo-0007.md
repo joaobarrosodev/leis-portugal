@@ -12,4 +12,6 @@ b) No ensino politécnico, um conselho técnico-científico, um conselho pedagó
 
 4 - O comandante ou director de cada um dos estabelecimentos de ensino superior público militar poderá presidir a qualquer dos órgãos de conselho sempre que, face à natureza dos assuntos a tratar, considere conveniente tal procedimento.
 
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 249/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992), em vigor a partir de 2015-10-29
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2010 - Diário da República n.º 63/2010, Série I de 2010-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2010-612663), em vigor a partir de 2010-04-01

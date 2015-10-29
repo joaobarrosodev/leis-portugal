@@ -25,3 +25,5 @@ i) Três individualidades, civis ou militares, de reconhecido mérito e competê
 3 - Os membros do Conselho do Ensino Superior Militar são nomeados por despacho conjunto dos membros do Governo responsáveis pelas áreas da Defesa Nacional, da Administração Interna e da Ciência, Tecnologia e Ensino Superior.
 
 4 - A remuneração do presidente do CESM é fixada por despacho conjunto do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 249/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992), em vigor a partir de 2015-10-29

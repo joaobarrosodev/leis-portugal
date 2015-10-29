@@ -30,4 +30,6 @@ c) Cursos de formação complementar ao longo da carreira.
 
 7 - Os estabelecimentos de ensino superior público militar gozam de autonomia pedagógica, científica, cultural, administrativa e disciplinar, concretizadas nos respectivos estatutos.
 
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 249/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992), em vigor a partir de 2015-10-29
+
 > Alterado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929), em vigor a partir de 2014-09-02

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objecto, âmbito e especificidade
 
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 249/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992), em vigor a partir de 2015-10-29
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Especificidade](artigo-0003.md)
 
 ### Capítulo II — Estabelecimentos, avaliação e qualidade
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 249/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992), em vigor a partir de 2015-10-29
 
 [Artigo 4.º — Estabelecimentos de ensino](artigo-0004.md)
 
@@ -31,6 +35,8 @@
 [Artigo 12.º — Informação](artigo-0012.md)
 
 ### Capítulo III — Graus académicos e diplomas
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 249/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992), em vigor a partir de 2015-10-29
 
 [Artigo 13.º — Graus académicos](artigo-0013.md)
 
@@ -62,6 +68,8 @@
 
 ### Capítulo IV — Conselho do Ensino Superior Militar
 
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 249/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992), em vigor a partir de 2015-10-29
+
 [Artigo 27.º — Natureza e objectivos](artigo-0027.md)
 
 [Artigo 28.º — Composição](artigo-0028.md)
@@ -75,6 +83,8 @@
 [Artigo 32.º — Apoio ao Conselho do Ensino Superior Militar](artigo-0032.md)
 
 ### Capítulo V — Normas finais e transitórias
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 249/2015 - Diário da República n.º 211/2015, Série I de 2015-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992), em vigor a partir de 2015-10-29
 
 [Artigo 33.º — Funcionamento, orçamento e pessoal](artigo-0033.md)
 
