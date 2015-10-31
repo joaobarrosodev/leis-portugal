@@ -4,6 +4,8 @@
 
 > Nota: [Artigo 2.º, Portaria n.º 210/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/210-2012-179573) A atualização das retribuições mínimas operada pela Portaria n.º 210/2012 produz efeitos desde 1 de abril de 2012, com exceção da retribuição prevista no nível XI, cujo valor corresponde à retribuição mínima mensal garantida em vigor.
 
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 382/2015 - Diário da República n.º 209/2015, Série I de 2015-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/382-2015-70804090), em vigor a partir de 2015-10-31, produz efeitos a partir de 2015-10-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 210/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/210-2012-179573), em vigor a partir de 2012-07-17
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1068/2010 - Diário da República n.º 203/2010, Série I de 2010-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/1068-2010-307862), em vigor a partir de 2010-10-24, produz efeitos a partir de 2010-01-01

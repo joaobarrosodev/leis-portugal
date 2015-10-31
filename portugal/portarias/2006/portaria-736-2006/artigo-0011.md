@@ -1,12 +1,14 @@
 ###### Artigo 11.º — Subsídio de refeição
 
-1 - O trabalhador tem direito a um subsídio de refeição no valor de (euro) 3,45 por cada dia completo de trabalho.
+1 - O trabalhador tem direito a um subsídio de refeição no valor de 4,00 (euro) por cada dia completo de trabalho.
 
 2 - O trabalhador a tempo parcial tem direito ao subsídio previsto no número anterior ou, caso seja mais favorável, ao definido pelos usos da empresa, excepto quando a sua prestação de trabalho diário for inferior a cinco horas, sendo então calculado em proporção do respectivo período normal de trabalho semanal.
 
 3 - O subsídio de refeição não é considerado para o cálculo dos subsídios de férias e de Natal.
 
 4 - O trabalhador não tem direito ao subsídio de refeição se o empregador fornecer integralmente as refeições ou comparticipar no respectivo preço com um valor não inferior ao previsto no n.º 1.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 382/2015 - Diário da República n.º 209/2015, Série I de 2015-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/382-2015-70804090), em vigor a partir de 2015-10-31, produz efeitos a partir de 2015-10-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 210/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/210-2012-179573), em vigor a partir de 2012-07-17, produz efeitos a partir de 2012-04-01
 
