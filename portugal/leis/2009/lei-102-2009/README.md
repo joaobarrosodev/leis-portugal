@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-11-26 | Lei n.º 42/2012 |
 | 2014-02-27 | Declaração de Retificação n.º 20/2014 e mais 1 ato |
 | 2015-06-01 | Decreto-Lei n.º 88/2015 |
+| 2015-11-01 | Lei n.º 146/2015 |
