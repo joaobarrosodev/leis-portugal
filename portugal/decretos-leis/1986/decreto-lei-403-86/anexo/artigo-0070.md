@@ -16,11 +16,13 @@ f) O averbamento de cancelamento a que se refere o n.º 2 do artigo 27.º
 
 2 - As publicações referidas no número anterior devem ser feitas em sítio na Internet de acesso público, regulado por portaria do Ministro da Justiça, no qual a informação objecto de publicidade possa ser acedida, designadamente por ordem cronológica.
 
-3 - Pelas publicações é devida uma taxa que constitui receita do serviço incumbido da manutenção do sítio referido no número anterior.
+3 - (Revogado.)
 
 4 - A constituição e o encerramento da liquidação de um agrupamento europeu de interesse económico, bem como os factos cujo registo determina a abertura ou o cancelamento da matrícula de uma sociedade anónima europeia, são publicados no Jornal Oficial da União Europeia após a publicação referida no n.º 2.
 
 5 - (Revogado.)
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 

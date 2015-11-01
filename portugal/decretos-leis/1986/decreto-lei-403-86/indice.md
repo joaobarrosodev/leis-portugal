@@ -336,9 +336,9 @@
 
 [Artigo 109.º-A — Direito subsidiário](anexo/artigo-0109-a.md)
 
-[Artigo 111.º — Efeitos da impugnação](anexo/artigo-0111.md)
+[Artigo 110.º — Impugnação da recusa de emissão de certidões](anexo/artigo-0110.md)
 
-[Artigo 110.º — Impugnação da conta dos actos e da recusa de emissão de certidões](anexo/artigo-0110.md)
+[Artigo 111.º — Efeitos da impugnação](anexo/artigo-0111.md)
 
 [Artigo 112.º — Registos dependentes](anexo/artigo-0112.md)
 
