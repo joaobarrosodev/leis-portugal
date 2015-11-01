@@ -30,4 +30,6 @@ f) A morada do escritório.
 
 9 - Aplica-se ao requerimento em papel, com as necessárias adaptações, o disposto no n.º 9 do artigo anterior.
 
+> Alterado pelo/a Artigo 16.º do/a [Portaria n.º 349/2015 - Diário da República n.º 200/2015, Série I de 2015-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/349-2015-70641445), em vigor a partir de 2015-11-01
+
 > Alterado pelo/a Artigo 13.º do/a [Portaria n.º 233/2014 - Diário da República n.º 221/2014, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/portaria/233-2014-58895504), em vigor a partir de 2014-11-15

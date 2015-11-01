@@ -32,4 +32,6 @@ f) A morada do escritório.
 
 10. Até que se encontre disponível a funcionalidade prevista no número anterior, o exequente, depois de submeter o requerimento executivo, deve aceder à plataforma informática de suporte ao procedimento extrajudicial pré-executivo, e aí indicar a referência de pagamento emitida após submissão do requerimento executivo, para que seja confirmada a remessa à distribuição sem que haja lugar ao pagamento do valor ali indicado.
 
+> Alterado pelo/a Artigo 16.º do/a [Portaria n.º 349/2015 - Diário da República n.º 200/2015, Série I de 2015-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/349-2015-70641445), em vigor a partir de 2015-11-01
+
 > Alterado pelo/a Artigo 13.º do/a [Portaria n.º 233/2014 - Diário da República n.º 221/2014, Série I de 2014-11-14](https://diariodarepublica.pt/dr/detalhe/portaria/233-2014-58895504), em vigor a partir de 2014-11-15
