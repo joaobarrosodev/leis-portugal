@@ -8,7 +8,7 @@ b) O estabelecimento da filiação;
 
 c) O casamento dos pais, entre si, posterior ao registo de nascimento do filho;
 
-d) A adopção plena e a revisão da respectiva sentença e a adopção restrita, sua conversão, revisão e revogação;
+d) A adoção e a revisão da respetiva sentença;
 
 e) A regulação do exercício do poder paternal, sua cessação e a alteração que respeite à confiança do filho;
 
@@ -51,6 +51,10 @@ r) Em geral, todos os factos jurídicos que modifiquem os elementos de identific
 a) Aos assentos de nascimento dos filhos maiores da pessoa que mudou de sexo, a requerimento daqueles;
 
 b) Ao assento de nascimento do outro cônjuge com consentimento deste prestado através de declaração perante oficial do registo civil ou de documento autêntico ou autenticado.
+
+5 - Após o averbamento do facto referido na alínea d) deverá ser feita a comunicação a que se reporta o n.º 3 do artigo 56.º do Regime Jurídico do Processo de Adoção, a efetuar com preservação dos elementos de identificação dos adotantes, designadamente identidade, filiação, residência, número de documentos de identificação e do tribunal por onde correu o processo de adoção.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), em vigor a partir de 2015-12-07
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2011 - Diário da República n.º 52/2011, Série I de 2011-03-15](https://diariodarepublica.pt/dr/detalhe/lei/7-2011-278187), em vigor a partir de 2011-03-20
 
