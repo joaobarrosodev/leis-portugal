@@ -10,4 +10,6 @@
 
 5 - Não há lugar à cobrança ou à restituição se uma vez elaborada a conta referente a acto de registo for apurado a título de crédito ou de restituição importância inferior a (euro) 4.
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 122/2009 - Diário da República n.º 98/2009, Série I de 2009-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2009-608757), em vigor a partir de 2009-05-22

@@ -5,3 +5,5 @@
 2 - Sempre que haja lugar à cobrança de qualquer importância, não especificada na conta, por despesas ou pagamento de serviços inerentes ao acto, é obrigatoriamente passado recibo, em duplicado, no qual, além do lançamento da importância total da conta, será feita a discriminação pormenorizada das verbas a ela estranhas, com a indicação das despesas e serviços a que correspondem.
 
 3 - Em registos e notariado o serviço prestado é pago por emolumentos. As taxas de reembolso destinam-se apenas a compensar as despesas dos serviços.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01

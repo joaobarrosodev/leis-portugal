@@ -11,3 +11,5 @@
 5 - O duplicado da conta é entregue às partes, devendo cobrar-se recibo da entrega no original correspondente.
 
 6 - Havendo restituição de excedente de preparo, deverá o interessado escrever por extenso, na nota de recebimento, a quantia que lhe foi devolvida, assinando em seguida.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01

@@ -16,4 +16,6 @@ b) O interessado não tenha recebido o cheque em virtude de extravio de correspo
 
 6 - O requerimento a que se refere o número anterior deve ser efetuado no prazo de 60 dias a contar do conhecimento efetivo da perda de validade do cheque.
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
+
 > Aditado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
