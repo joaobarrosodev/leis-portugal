@@ -7,3 +7,5 @@
 3 - As quantias cobradas em excesso por erro dos serviços são oficiosamente restituídas.
 
 4 - As quantias remetidas em excesso por erro dos requerentes são-lhes restituídas, deduzidos os custos calculados para a restituição, se forem razoavelmente superiores a estes; em caso contrário, são contabilizadas como emolumentos.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
