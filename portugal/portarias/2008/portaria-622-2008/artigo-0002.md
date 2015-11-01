@@ -32,11 +32,13 @@ b) Por cada prédio a mais - (euro) 5.
 
 8 - O montante devido pelo pedido de certidões e fotocópias, nos termos dos números anteriores, é restituído no caso da recusa da sua emissão.
 
-9 - As taxas previstas neste artigo constituem receita do Instituto dos Registos e do Notariado, I. P.
+9 - (Revogado.)
 
 10 - (Revogado.)
 
 11 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 358/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/358-2015-70686128), em vigor a partir de 2015-11-01
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 286/2012 - Diário da República n.º 183/2012, Série I de 2012-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/286-2012-176062), em vigor a partir de 2012-10-01
 
