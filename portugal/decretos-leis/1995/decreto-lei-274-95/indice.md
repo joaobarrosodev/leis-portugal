@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Local de prestação de cuidados médicos](artigo-0006.md)
 
-[Artigo 7.º — Médico](artigo-0007.md)
+[Artigo 7.º — Prestação de cuidados médicos](artigo-0007.md)
 
 [Artigo 8.º — Antídotos](artigo-0008.md)
 
