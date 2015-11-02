@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-05-15 | REGULAMENTO (UE) 2015/639 DA COMISSÃO de 23 de abril de 2015 e mais 2 atos |
 | 2015-09-01 | REGULAMENTO (UE) 2015/1362 e mais 1 ato |
 | 2015-10-20 | REGULAMENTO (UE) 2015/1739 |
+| 2015-11-02 | REGULAMENTO (UE) 2015/1832 |

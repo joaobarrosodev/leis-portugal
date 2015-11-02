@@ -3294,7 +3294,8 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.1.4** | **Bebidas aromatizadas** |  |  |  |  |
-| Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
+| [▼M58](http://publications.europa.eu/resource/celex/32015R1832) |  |  |  |  |  |
+| Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966 e E 967 não podem ser utilizados O aditivo E 968 não pode ser utilizado, exceto nos casos especificamente previstos na presente categoria de géneros alimentícios |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Exceto leite achocolatado e produtos de malte Período de aplicação: até 31 de julho de 2014 |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (74) | Exceto leite achocolatado e produtos de malte Período de aplicação: a partir de 1 de agosto de 2014 |  |
@@ -3349,6 +3350,8 @@
 | E 961 | Neotame | 20 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 2 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
+| [▼M58](http://publications.europa.eu/resource/celex/32015R1832) |  |  |  |  |  |
+| E 968 | Eritritol | 16 000 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar, unicamente como intensificador de sabor |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 6 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
