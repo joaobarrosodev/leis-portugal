@@ -832,8 +832,11 @@
 | Tilmicosina | Tilmicosina | Aves de capoeira | 75 μg/kg 75 μg/kg 1 000 μg/kg 250 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano | Agentes anti-infecciosos/antibióticos |
 | Todas as outras espécies destinadas à produção de alimentos | 50 μg/kg 50 μg/kg 1 000 μg/kg 1 000 μg/kg 50 μg/kg | Músculo Pele e tecido adiposo Fígado Rim Leite |  |  |  |  |
 | Tilosina | Tilosina A | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 100 μg/kg 100 μg/kg 100 μg/kg 50 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-infecciosos/antibióticos |
-| Tilvalosina | Soma de tilvalosina e 3-O-acetiltilosina | Suínos | 50 μg/kg 50 μg/kg 50 μg/kg 50 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
-| Aves de capoeira | 50 μg/kg 50 μg/kg | Pele e tecido adiposo Fígado | Não utilizar em animais produtores de ovos para consumo humano |  |  |  |
+| [▼M57](http://publications.europa.eu/resource/celex/32015R1492) |  |  |  |  |  |  |
+| Tilvalosina | Tilvalosina | Suínos | 50 μg/kg 50 μg/kg 50 μg/kg 50 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | NENHUMA ENTRADA | Agentes anti-infecciosos/Antibióticos |
+| Aves de capoeira | 200 μg/kg | Ovos |  |  |  |  |
+| Soma de tilvalosina e de 3-0-acetiltilosina | Aves de capoeira | 50 μg/kg 50 μg/kg | Pele e tecido adiposo Fígado |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Timerfonato | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso como conservante em vacinas multidose numa concentração que não ultrapasse 0,02 % | NENHUMA ENTRADA |
 | Timidina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Timol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -888,6 +891,9 @@
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Vedaprofeno | Vedaprofeno | Equídeos | 50 μg/kg 20 μg/kg 100 μg/kg 1 000 μg/kg | Músculo Tecido adiposo Fígado Rim | NENHUMA ENTRADA | Agentes anti-inflamatórios/Agentes anti-inflamatórios não esteróides |
 | Vincamina | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Unicamente para utilização em animais recém-nascidos | NENHUMA ENTRADA |
+| [▼M56](http://publications.europa.eu/resource/celex/32015R1491) |  |  |  |  |  |  |
+| Virginiamicina | Virginiamicina fator S 1 | Aves de capoeira | 10 μg/kg 30 μg/kg 10 μg/kg 60 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano | Agentes anti-infecciosos/Antibióticos |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Virola sebifera* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por mil | NENHUMA ENTRADA |
 | *Viscum album* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
 | Vitamina A | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
