@@ -11,6 +11,8 @@
 | Bergamo | IT BGO 4 | A |  | HC(2), NHC(2) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
 | Bologna-Borgo Panigale | IT BLQ 4 | A |  | HC(2), NHC(2) | O(14) |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
+| Cagliari | IT CAG 1 | P |  | HC, NHC(2) |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) ————— |  |  |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
@@ -33,8 +35,8 @@
 | Terminal Darsena Toscana | HC, NHC |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Livorno-Pisa | IT PSA 4 | A |  | HC(2), NHC(2) |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) ————— |  |  |  |  |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
-| Milano-Linate (*) | IT LIN 4 | A |  | HC(2) (*), NHC-T(2) (*), NHC-NT (*) |  |
 | Milano-Malpensa | IT MXP 4 | A | Magazzini aeroportuali ALHA | HC(2), NHC(2) |  |
 | SEA |  | U, E |  |  |  |
 | Cargo City MLE | HC(2) | O |  |  |  |
@@ -56,8 +58,8 @@
 | FLE | HC(2), NHC(2) |  |  |  |  |
 | Isola Veterinaria ADR |  | U, E, O |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Salerno | IT SAL 1 | P |  | HC, NHC |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
+| Salerno | IT SAL 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Taranto | IT TAR 1 | P |  | HC, NHC-NT |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
@@ -70,8 +72,7 @@
 | Venezia | IT VCE 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
 | [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
 | Venezia | IT VCE 1 | P |  | HC, NHC |  |
-| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
-| Verona (*) | IT VRN 4 | A |  | HC(2) (*), NHC(2) (*) |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Vado Ligure Savona | IT VDL 1 | P |  | HC(2),NHC-NT(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

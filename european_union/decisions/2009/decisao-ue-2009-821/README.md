@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-04-05 | Decisão de Execução da Comissão de 3 de abril de 2014 |
 | 2014-10-10 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 8 de outubro de 2014 |
 | 2015-06-16 | DECISÃO DE EXECUÇÃO (UE) 2015/919 |
+| 2015-11-07 | DECISÃO DE EXECUÇÃO (UE) 2015/1997 |

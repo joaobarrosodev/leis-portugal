@@ -2,9 +2,11 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
-| À Coruña-Laxe | ES LCG 1 | P | À Coruña | HC, NHC |  |
-| Laxe (*) | HC (*) |  |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
+| A Coruña | ES LCG 1 | P |  | HC, NHC |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
+| A Pobra-Ribeira | ES ZJF 1 | P | A Pobra do Caramiñal | HC-T(FR)(3) |  |
+| Ribeira | HC-T(FR)(3) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Algeciras | ES ALG 1 | P | Productos | HC, NHC |  |
 | Animales |  | U, E, O |  |  |  |
@@ -89,10 +91,8 @@
 | Pescanova | HC-T(FR)(2)(3) |  |  |  |  |
 | Fandicosta (*) | HC-T(FR)(2)(3) (*) |  |  |  |  |
 | Frig. Morrazo | HC-T(FR)(3) |  |  |  |  |
-| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
-| Vilagarcía-Ribeira-Caramiñal | ES RIB 1 | P | Vilagarcía | HC, NHC |  |
-| Ribeira | HC-T(FR)(3) |  |  |  |  |
-| Caramiñal | HC-T(FR)(3) |  |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
+| Vilagarcía | ES VIL 1 | P | Vilagarcía | HC, NHC |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Vitoria (*) | ES VIT 4 | A |  | HC(2) (*), NHC-NT(2) (*), NHC-T(CH)(2) (*) | U (*), E (*), O (*) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

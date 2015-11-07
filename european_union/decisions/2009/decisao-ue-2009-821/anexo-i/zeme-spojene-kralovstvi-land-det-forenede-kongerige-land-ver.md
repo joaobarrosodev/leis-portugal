@@ -9,8 +9,8 @@
 | Bristol | GB BRS 1 | P |  | HC-T(FR)(1), HC-NT(1), NHC-NT |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
 | Edinburgh | GB EDI 4 | A | Extrordinair |  | O(14) |
-| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
-| Falmouth | GB FAL 1 | P |  | HC-T(1)(3), HC-NT(1)(3) |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
+| Falmouth (*) | GB FAL 1 | P |  | HC-T(1)(3) (*), NHC-NT(1)(3) (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Felixstowe | GB FXT 1 | P | TCEF | HC-T(1), NHC-T(FR), NHC-NT |  |
 | ATEF | HC-NT(1) |  |  |  |  |
@@ -21,9 +21,8 @@
 | Glasgow (*) | GB GLW 4 | A |  | HC-T(1)(2) (*), HC-NT(1)(2) (*), NHC-NT(2) (*) |  |
 | Grimsby–Immingham | GB GSY 1 | P | Centre 1 | HC-T(FR)(1) |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) ————— |  |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Heathrow | GB LHR 4 | A | Centre 1 | HC-T(1)(2), HC-NT(1)(2), NHC(2) |  |
-| Centre 2 | HC-T(1)(2), HC-NT(1)(2) |  |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
+| Heathrow | GB LHR 4 | A | Eurobip | HC(1)(2), NHC(2) |  |
 | Animal Reception Centre |  | U, E, O |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Hull (*) | GB HUL 1 | P |  | HC-T(1,3) (*), HC-NT (1,3) (*) |  |

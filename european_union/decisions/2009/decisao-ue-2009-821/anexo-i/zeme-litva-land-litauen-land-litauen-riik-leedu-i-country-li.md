@@ -14,6 +14,7 @@
 | Laistų | HC |  |  |  |  |
 | Pilies | LT PLM 1 | P |  | HC-T(FR)(2), HC-NT(2), NHC-T(FR)(2), NHC-NT(2) |  |
 | Panemunė(13) | LT PNK 3 | R |  | HC, NHC |  |
-| Pagėgiai(13) | LT PGG 2 | F |  | HC, NHC |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Šalčininkai(13) | LT SLK 3 | R |  | HC, NHC |  |
 | Vilnius | LT VNO 4 | A |  | HC, NHC | O |

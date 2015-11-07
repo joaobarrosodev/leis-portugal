@@ -2,17 +2,17 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
 | Amsterdam | NL AMS 4 | A | Aviapartner Cargo B.V. | HC(2), NHC-T(FR), NHC-NT(2) | O(14) |
-| Schiphol Animal Centre |  | U(8), E |  |  |  |
+| Schiphol Animal Centre |  | U, E, O(14) |  |  |  |
 | KLM-2 |  | U, E, O(14) |  |  |  |
 | Freshport | HC(2), NHC(2) | O(14) |  |  |  |
-| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
-| Amesterdão | NL AMS 1 | P | Cornelis Vrolijk | HC-T(FR)(2)(3) |  |
+| Amsterdam | NL AMS 1 | P | Cornelis Vrolijk | HC-T(FR)(2)(3) |  |
 | Daalimpex, Velsen | HC-T |  |  |  |  |
 | PCA | HC(2), NHC(2) |  |  |  |  |
 | Kloosterboer Ijmuiden | HC-T(FR) |  |  |  |  |
 | Blankendaal Coldstores, Velsen | HC-T(FR)(2) |  |  |  |  |
+| Vriescentrum Vink Beverwijk BV | HC-T(FR)(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Eemshaven | NL EEM 1 | P |  | HC-T(2), NHC-T(FR)(2) |  |
 | Harlingen | NL HAR 1 | P | Daalimpex | HC-T |  |
