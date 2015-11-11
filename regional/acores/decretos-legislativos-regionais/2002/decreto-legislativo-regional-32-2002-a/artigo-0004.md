@@ -8,10 +8,14 @@ b) Saneamento básico, compreendendo sistemas de captação, adução, armazenag
 
 c) Infra-estruturas municipais de transporte, designadamente no que toca à construção e reparação da rede viária municipal, incluindo o respectivo equipamento e obras de arte;
 
-d) Grande reparação de edifícios escolares propriedade dos municípios;
+d) Construção, ampliação ou grande reparação de edifícios escolares propriedade dos municípios;
 
 e) Turismo, cultura, lazer e desporto;
 
 f) Construção, reconstrução ou grandes reparações de edifícios sede de juntas de freguesia e de associações de freguesias cujo investimento revista carácter urgente, tendo em vista assegurar a funcionalidade dos órgãos da freguesia.
 
 2 - A cooperação técnico-financeira tem carácter complementar, abrangendo apenas, de entre os empreendimentos a que se referem as alíneas a) a e) do número anterior, aqueles que sejam também objecto de comparticipação comunitária.
+
+3 - Podem também revestir a modalidade de cooperação financeira os contratos ARAAL através dos quais a Região comparticipe os municípios pelos prejuízos causados pela ocorrência de intempéries, situações imprevisíveis e excecionais, independentemente de configurarem, ou não, situações de calamidade pública.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 24/2015/A - Diário da República n.º 220/2015, Série I de 2015-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2015-70961399), em vigor a partir de 2015-11-11

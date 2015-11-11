@@ -48,6 +48,8 @@
 
 [Artigo 18.º — Processamento e comprovação](artigo-0018.md)
 
+[Artigo 18.º-A — Concessão excecional de auxílios financeiros](artigo-0018-a.md)
+
 #### Secção II — Contratos de colaboração
 
 [Artigo 19.º — Empreendimentos abrangidos](artigo-0019.md)
@@ -65,6 +67,8 @@
 [Artigo 23.º — Acordos de cooperação, colaboração ou coordenação](artigo-0023.md)
 
 [Artigo 24.º — Áreas abrangidas](artigo-0024.md)
+
+[Artigo 24.º-A — Concessão excecional de auxílios financeiros](artigo-0024-a.md)
 
 ### Capítulo IV — Regime de contratos
 

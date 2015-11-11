@@ -2,4 +2,6 @@
 
 1 - As situações de cooperação, colaboração ou coordenação constituídas segundo regimes anteriores continuam a reger-se pela legislação ao abrigo da qual foram criadas.
 
-2 - O regime constante do presente diploma, nos casos em que a sua aplicação se mostre, em concreto, mais favorável às autarquias locais, aplica-se aos processos pendentes até 31 de Dezembro de 2001.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 24/2015/A - Diário da República n.º 220/2015, Série I de 2015-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2015-70961399), em vigor a partir de 2015-11-11
