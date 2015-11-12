@@ -120,7 +120,7 @@
 
 [CONTROLO DE QUALIDADE](anexo-ii/controlo-de-qualidade.md)
 
-[VIGILÂNCIA DAS DIOXINAS](anexo-ii/vigilancia-das-dioxinas.md)
+[VIGILÂNCIA DAS DIOXINAS DE ÓLEOS, GORDURAS E PRODUTOS DERIVADOS](anexo-ii/vigilancia-das-dioxinas-de-oleos-gorduras-e-produtos-derivad.md)
 
 [ARMAZENAMENTO E TRANSPORTE](anexo-ii/armazenamento-e-transporte.md)
 
@@ -164,28 +164,36 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0001)) JO C 32 de 5.2.2004, p. 97.
+> ([^1^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0001)) JO C 32 de 5.2.2004, p. 97.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 31 de Março de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 21 de Dezembro de 2004.
+> ([^2^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 31 de Março de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 21 de Dezembro de 2004.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0003)) JO L 31 de 1.2.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
+> ([^3^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0003)) JO L 31 de 1.2.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0004)) JO L 332 de 30.12.1995, p. 15. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0004)) JO L 332 de 30.12.1995, p. 15. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0005)) JO L 213 de 21.7.1982, p. 8. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0005)) JO L 213 de 21.7.1982, p. 8. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0006)) JO L 208 de 24.7.1998, p. 43.
+> ([^6^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0006)) JO L 208 de 24.7.1998, p. 43.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0007)) JO L 165 de 30.4.2004, p. 1 (Rectificação: JO L 191 de 28.5.2004, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0007)) JO L 165 de 30.4.2004, p. 1 (Rectificação: JO L 191 de 28.5.2004, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0009)) JO L 139 de 30.4.2004, p. 1 (Rectificação: JO L 226 de 25.6.2004, p. 3).
+> ([^9^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0009)) JO L 139 de 30.4.2004, p. 1 (Rectificação: JO L 226 de 25.6.2004, p. 3).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0010)) JO L 268 de 18.10.2003, p. 29.
+> ([^10^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0010)) JO L 268 de 18.10.2003, p. 29.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0011)) JO L 140 de 30.5.2002, p. 10.
+> ([^11^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0011)) Regulamento (UE) n.º 68/2013 da Comissão, de 16 de janeiro de 2013, relativo ao Catálogo de matérias-primas para alimentação animal (JO L 29 de 30.1.2013, p. 1)..
 
-> ([^12^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0012)) JO L 54 de 26.2.2009, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0012)) JO L 140 de 30.5.2002, p. 10.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#src.E0013)) JO L 300 de 14.11.2009, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0013)) Regulamento (CE) n.º 767/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, relativo à colocação no mercado e à utilização de alimentos para animais (JO L 229 de 1.9.2009, p. 1)..
+
+> ([^14^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0014)) JO L 54 de 26.2.2009, p. 1.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0015)) Regulamento (CE) n.º 1069/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que define regras sanitárias relativas a subprodutos animais e produtos derivados não destinados ao consumo humano e que revoga o Regulamento (CE) n.º 1774/2002 (regulamento relativo aos subprodutos animais) (JO L 300 de 14.11.2009, p. 1).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0016)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
+
+> ([^17^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#src.E0017)) Regulamento (UE) 2015/786 da Comissão, de 19 de maio de 2015, que define critérios de aceitabilidade dos processos de descontaminação aplicáveis aos produtos destinados à alimentação animal, previstos na Diretiva 2002/32/CE do Parlamento Europeu e do Conselho (JO L 125 de 21.5.2015, p. 10).

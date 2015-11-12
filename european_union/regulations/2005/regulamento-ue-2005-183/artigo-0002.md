@@ -16,7 +16,7 @@ i) produtores de géneros alimentícios, a título privado e doméstico,
 
 ii) não criados para a produção de géneros alimentícios;
 
-b) À alimentação de animais produtores de géneros alimentícios, a título privado e doméstico, nem às actividades a que se refere a alínea c) do n..º 2 do artigo 1.º do Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à higiene dos géneros alimentícios ([^9^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#E0009));
+b) À alimentação de animais produtores de géneros alimentícios, a título privado e doméstico, nem às actividades a que se refere a alínea c) do n..º 2 do artigo 1.º do Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à higiene dos géneros alimentícios ([^9^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#E0009));
 
 c) À alimentação de animais não criados para a produção de géneros alimentícios;
 

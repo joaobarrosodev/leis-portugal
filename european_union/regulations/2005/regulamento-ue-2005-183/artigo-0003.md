@@ -6,7 +6,7 @@ a) «Higiene dos alimentos para animais»: as medidas e condições necessárias
 
 b) «Operador de uma empresa do sector dos alimentos para animais»: a pessoa singular ou colectiva responsável pelo cumprimento dos requisitos definidos no presente regulamento na empresa do sector dos alimentos para animais sob seu controlo;
 
-c) «Aditivos para alimentos para animais»: as substâncias ou microrganismos autorizados ao abrigo do Regulamento (CE) n.º 1831/2003 do Parlamento Europeu e do Conselho, de 22 de Setembro de 2003, relativo aos aditivos destinados à alimentação animal ([^10^](http://publications.europa.eu/resource/cellar/a453ce9d-0ec2-45b6-8f13-3422fa5ddf28.0018.03/DOC_1#E0010));
+c) «Aditivos para alimentos para animais»: as substâncias ou microrganismos autorizados ao abrigo do Regulamento (CE) n.º 1831/2003 do Parlamento Europeu e do Conselho, de 22 de Setembro de 2003, relativo aos aditivos destinados à alimentação animal ([^10^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#E0010));
 
 d) «Estabelecimento»: qualquer unidade de uma empresa do sector dos alimentos para animais;
 
