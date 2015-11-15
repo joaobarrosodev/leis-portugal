@@ -10,21 +10,19 @@ Tendo em conta o Tratado sobre o Funcionamento da União Europeia, nomeadamente 
 
 Tendo em conta a proposta da Comissão Europeia,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/cb6f0e75-5f2a-494a-b159-47bb2c9abc41.0004.02/DOC_1#ntr1-L_2010295PT.01003501-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/2d139ca2-4440-48a3-82c8-e64813422663.0017.02/DOC_1#E0001)),
 
 Após consulta ao Comité das Regiões,
 
-Tendo em conta o parecer da Autoridade Europeia para a Protecção de Dados [([^2])](http://publications.europa.eu/resource/cellar/cb6f0e75-5f2a-494a-b159-47bb2c9abc41.0004.02/DOC_1#ntr2-L_2010295PT.01003501-E0002),
+Tendo em conta o parecer da Autoridade Europeia para a Protecção de Dados ([^2^](http://publications.europa.eu/resource/cellar/2d139ca2-4440-48a3-82c8-e64813422663.0017.02/DOC_1#E0002)),
 
-Deliberando de acordo com o processo legislativo ordinário [([^3])](http://publications.europa.eu/resource/cellar/cb6f0e75-5f2a-494a-b159-47bb2c9abc41.0004.02/DOC_1#ntr3-L_2010295PT.01003501-E0003),
-
-Considerando o seguinte:
+Deliberando de acordo com o processo legislativo ordinário ([^3^](http://publications.europa.eu/resource/cellar/2d139ca2-4440-48a3-82c8-e64813422663.0017.02/DOC_1#E0003)),
 
 (1) Importa assegurar um alto nível geral de segurança no sector da aviação civil na Europa e não poupar esforços para reduzir o número de acidentes e incidentes, de modo a garantir a confiança do público no transporte aéreo.
 
 (2) A pronta realização de investigações de segurança aos acidentes e incidentes de aviação civil reforça a segurança da aviação e contribui para prevenir a ocorrência de acidentes e incidentes.
 
-(3) A comunicação, análise e divulgação de conclusões relativas a incidentes relacionados com a segurança revestem-se de uma importância fundamental para a melhoria da segurança aérea. Por conseguinte, a Comissão deverá apresentar uma proposta de revisão da Directiva 2003/42/CE do Parlamento Europeu e do Conselho, de 13 de Junho de 2003, relativa à comunicação de ocorrências na aviação civil [([^4])](http://publications.europa.eu/resource/cellar/cb6f0e75-5f2a-494a-b159-47bb2c9abc41.0004.02/DOC_1#ntr4-L_2010295PT.01003501-E0004), antes de 31 de Dezembro de 2011.
+(3) A comunicação, análise e divulgação de conclusões relativas a incidentes relacionados com a segurança revestem-se de uma importância fundamental para a melhoria da segurança aérea. Por conseguinte, a Comissão deverá apresentar uma proposta de revisão da Directiva 2003/42/CE do Parlamento Europeu e do Conselho, de 13 de Junho de 2003, relativa à comunicação de ocorrências na aviação civil ([^4^](http://publications.europa.eu/resource/cellar/2d139ca2-4440-48a3-82c8-e64813422663.0017.02/DOC_1#E0004)), antes de 31 de Dezembro de 2011.
 
 (4) As investigações de segurança deverão ter por único objectivo prevenir acidentes e incidentes futuros, sem apurar culpas nem imputar responsabilidades.
 
@@ -32,7 +30,7 @@ Considerando o seguinte:
 
 (6) De acordo com as normas e práticas recomendadas internacionais estabelecidas no anexo 13 da Convenção de Chicago, a investigação dos acidentes e dos incidentes graves deverá ser efectuada sob a responsabilidade do Estado no qual o acidente ou o incidente grave ocorreram, ou do Estado de Registo, quando não se possa determinar de forma conclusiva que o local do acidente ou do incidente grave se situa no território de um Estado. Qualquer Estado poderá delegar noutro Estado a tarefa de realizar a investigação ou solicitar a sua assistência. As investigações de segurança na União deverão realizar-se de forma idêntica.
 
-(7) Os ensinamentos retirados da aplicação da Directiva 94/56/CE do Conselho, de 21 de Novembro de 1994, que estabelece os princípios fundamentais que regem os inquéritos sobre os acidentes e os incidentes no domínio da aviação civil [([^5])](http://publications.europa.eu/resource/cellar/cb6f0e75-5f2a-494a-b159-47bb2c9abc41.0004.02/DOC_1#ntr5-L_2010295PT.01003501-E0005), deverão ser usados de modo a aumentar a eficácia da investigação e a prevenção dos acidentes e incidentes de aviação civil na União.
+(7) Os ensinamentos retirados da aplicação da Directiva 94/56/CE do Conselho, de 21 de Novembro de 1994, que estabelece os princípios fundamentais que regem os inquéritos sobre os acidentes e os incidentes no domínio da aviação civil ([^5^](http://publications.europa.eu/resource/cellar/2d139ca2-4440-48a3-82c8-e64813422663.0017.02/DOC_1#E0005)), deverão ser usados de modo a aumentar a eficácia da investigação e a prevenção dos acidentes e incidentes de aviação civil na União.
 
 (8) Deverão ser tidas em conta as alterações que foram sendo introduzidas no quadro institucional e regulamentar aplicável à segurança da aviação civil na União desde a adopção da Directiva 94/56/CE e, em especial, desde a criação da Agência Europeia para a Segurança da Aviação («AESA»). A dimensão das recomendações de segurança à escala da União deverá também ser tida em conta, dado que a segurança da aviação está cada vez mais regulamentada a nível da União.
 

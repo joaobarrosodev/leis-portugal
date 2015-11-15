@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Obrigação de investigação
 
-1. Todos os acidentes ou incidentes graves que envolvam aeronaves não especificadas no anexo II do Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho, de 20 de Fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação [([^6])](http://publications.europa.eu/resource/cellar/cb6f0e75-5f2a-494a-b159-47bb2c9abc41.0004.02/DOC_1#ntr6-L_2010295PT.01003501-E0006), devem ser objecto de uma investigação de segurança no Estado-Membro em cujo território ocorreu o acidente ou incidente grave.
+1. Todos os acidentes ou incidentes graves que envolvam aeronaves não especificadas no anexo II do Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho, de 20 de Fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação ([^6^](http://publications.europa.eu/resource/cellar/2d139ca2-4440-48a3-82c8-e64813422663.0017.02/DOC_1#E0006)), devem ser objecto de uma investigação de segurança no Estado-Membro em cujo território ocorreu o acidente ou incidente grave.
 
 2. Caso uma aeronave não especificada no anexo II do Regulamento (CE) n.º 216/2008, registada num Estado-Membro, esteja envolvida num acidente ou incidente grave e não seja possível determinar de forma conclusiva que o local da ocorrência se situa no território de certo Estado, a autoridade responsável pelas investigações de segurança do Estado-Membro de registo deve realizar uma investigação de segurança.
 
