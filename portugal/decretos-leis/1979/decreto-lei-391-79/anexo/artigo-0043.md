@@ -14,4 +14,6 @@ Toda a pessoa singular ou colectiva que pretenda exercer a actividade de ensaiad
 
 6) Possuir um laboratório equipado com a aparelhagem indispensável para a execução dos ensaios, segundo os métodos usados nas contrastarias.
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 75/2004 - Diário da República n.º 74/2004, Série I-A de 2004-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2004-210424), em vigor a partir de 2004-04-01

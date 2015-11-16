@@ -16,4 +16,6 @@ Na marcação dos artefactos de ourivesaria e medalhas comemorativas respeitar-s
 
 7.ª Os artefactos de ourivesaria e medalhas comemorativas importados que se destinem à comercialização no território nacional serão marcados, observadas as condições legais, com o punção do importador e o da contrastaria, salvo se, quando provenientes de outro Estado membro da União Europeia, obedecerem às condições previstas nas alíneas c) ou d) do n.º 1 do artigo 11.º Se os artefactos forem provenientes de países contratantes de convenção ou acordo internacional de que o Estado Português seja signatário ou aderente e já estiverem marcados em conformidade com as normas fixadas nessa convenção ou acordo poderão ser marcados com o punção especial de contrastaria, enquanto as autoridades alfandegárias o julguem conveniente, para significar que foram respeitadas as formalidades aduaneiras ao darem entrada no País.
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21

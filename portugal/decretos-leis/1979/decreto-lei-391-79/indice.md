@@ -14,7 +14,11 @@
 
 ## Anexo — REGULAMENTO DAS CONTRASTARIAS
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 ### Capítulo I — (Da sua constituição, objectivo e garantias)
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
 
 [Artigo 1.º](anexo/artigo-0001.md)
 
@@ -30,6 +34,8 @@
 
 ### Capítulo II — (Dos toques)
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 [Artigo 7.º](anexo/artigo-0007.md)
 
 [Artigo 8.º](anexo/artigo-0008.md)
@@ -40,6 +46,8 @@
 
 ### Capítulo III — (Das marcas de garantia)
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 [Artigo 11.º](anexo/artigo-0011.md)
 
 [Artigo 12.º](anexo/artigo-0012.md)
@@ -47,6 +55,8 @@
 [Artigo 13.º](anexo/artigo-0013.md)
 
 ### Capítulo IV — (Das matrículas e licenças)
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
 
 [Artigo 14.º](anexo/artigo-0014.md)
 
@@ -72,6 +82,8 @@
 
 ### Capítulo V — (Da indústria)
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 [Artigo 25.º](anexo/artigo-0025.md)
 
 [Artigo 26.º](anexo/artigo-0026.md)
@@ -84,6 +96,8 @@
 
 ### Capítulo VI — (Do comércio)
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 [Artigo 30.º](anexo/artigo-0030.md)
 
 [Artigo 31.º](anexo/artigo-0031.md)
@@ -94,6 +108,8 @@
 
 ### Capítulo VII — (Da importação e exportação)
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 [Artigo 34.º](anexo/artigo-0034.md)
 
 [Artigo 35.º](anexo/artigo-0035.md)
@@ -101,6 +117,8 @@
 [Artigo 36.º](anexo/artigo-0036.md)
 
 ### Capítulo VIII — (Dos avaliadores oficiais)
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
 
 [Artigo 37.º](anexo/artigo-0037.md)
 
@@ -115,6 +133,8 @@
 [Artigo 42.º](anexo/artigo-0042.md)
 
 ### Capítulo IX — (Dos ensaiadores-fundidores de metais preciosos)
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
 
 [Artigo 43.º](anexo/artigo-0043.md)
 
@@ -131,6 +151,8 @@
 [Artigo 49.º](anexo/artigo-0049.md)
 
 ### Capítulo X — (Dos ensaios e marcação)
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
 
 [Artigo 50.º](anexo/artigo-0050.md)
 
@@ -149,6 +171,8 @@
 [Artigo 57.º](anexo/artigo-0057.md)
 
 ### Capítulo XI — (Da fiscalização)
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
 
 [Artigo 58.º](anexo/artigo-0058.md)
 
@@ -174,6 +198,8 @@
 
 ### Capítulo XII — (Do contencioso)
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 [Artigo 69.º](anexo/artigo-0069.md)
 
 [Artigo 70.º](anexo/artigo-0070.md)
@@ -192,6 +218,8 @@
 
 ### Capítulo XIII — (Dos punções)
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 [Artigo 77.º](anexo/artigo-0077.md)
 
 [Artigo 78.º](anexo/artigo-0078.md)
@@ -203,6 +231,8 @@
 [Artigo 81.º](anexo/artigo-0081.md)
 
 ### Capítulo XIV — (Das receitas)
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
 
 [Artigo 82.º](anexo/artigo-0082.md)
 
@@ -236,6 +266,8 @@
 
 ### Capítulo XV — (Do Conselho Técnico de Ourivesaria)
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 [Artigo 97.º](anexo/artigo-0097.md)
 
 [Artigo 98.º](anexo/artigo-0098.md)
@@ -247,6 +279,8 @@
 [Artigo 101.º](anexo/artigo-0101.md)
 
 ### Capítulo XVI — (Disposições gerais e transitórias)
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
 
 [Artigo 102.º](anexo/artigo-0102.md)
 

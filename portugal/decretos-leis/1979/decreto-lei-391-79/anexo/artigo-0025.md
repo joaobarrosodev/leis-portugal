@@ -39,3 +39,5 @@ e) Nos artefactos de joalharia, pode a parte anterior ser revestida ou forrada d
 9.º Não serão permitidas na sua composição partes de metal pobre, com excepção de mecanismos internos, molas, lâminas de facas e outros acessórios que se reconheça de forma iniludível não poderem ser fabricados de metal precioso, por razões de ordem técnica ou por prejudiciais ao uso a que se destina o artefacto, os quais não poderão ser soldados a metal precioso e deverão distinguir-se deste pela cor, quando não possam admitir a aposição da palavra «metal»;
 
 10.º Salvo os casos previstos na regra precedente, não poderão conter oculto metal precioso de toque inferior ou qualquer outra matéria, quer se confunda ou não com metal precioso.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16

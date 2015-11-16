@@ -16,6 +16,8 @@ b) Os relógios de uso pessoal com caixas de metal precioso de toque não inferi
 
 6 - Consideram-se artefactos de metal precioso os artefactos de ourivesaria de toque superior a 500(por mil) e artefactos de liga de metal precioso os artefactos de toque igual ou superior a 375(por mil) mas igual ou inferior a 500(por mil).
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 384/89 - Diário da República n.º 257/1989, Série I de 1989-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-1989-550069), em vigor a partir de 1989-11-13

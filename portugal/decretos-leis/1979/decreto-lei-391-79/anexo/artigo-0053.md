@@ -7,3 +7,5 @@
 3 - É permitido ao apresentante de artefactos ou medalhas comemorativas rejeitados na sua totalidade por deficiência de toque, no caso de não se verificar a mistura do mesmo lote, requerer a sua marcação para comércio externo desde que os toques encontrados não sejam inferiores aos toques mínimos fixados para exportação.
 
 4 - Será permitido ao apresentante de artefactos ou medalhas comemorativas rejeitados por deficiência de toque requerer que sejam retirados sem marca e intactos, sempre que se prove ser tecnicamente possível a recuperação da diferença do toque, depois de tratamento químico adequado.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16

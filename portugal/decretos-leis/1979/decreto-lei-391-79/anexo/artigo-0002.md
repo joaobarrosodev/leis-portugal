@@ -7,3 +7,5 @@
 3 - A Contrastaria do Porto conservará em Gondomar, para servir a indústria local, um posto de recepção e entrega de artefactos de ourivesaria, que funcionará na sua directa dependência.
 
 4 - A área da Contrastaria de Lisboa abrange os distritos de Beja, Évora, Faro, Leiria, Lisboa, Portalegre, Santarém e Setúbal e, ainda, as Regiões Autónomas dos Açores e da Madeira, e a da Contrastaria do Porto compreende os distritos de Aveiro, Braga, Bragança, Castelo Branco, Coimbra, Guarda, Porto, Viana do Castelo, Vila Real e Viseu.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16

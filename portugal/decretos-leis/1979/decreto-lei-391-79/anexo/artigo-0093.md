@@ -9,3 +9,5 @@ No primeiro caso - exame ou peritagem de artefactos de ourivesaria, medalhas com
 No segundo caso - ensaio e marcação dos ditos objectos -, os emolumentos são os devidos por estas operações, acrescidos de uma percentagem adicional e num mínimo a definir por portaria.
 
 Em ambos os casos, o pagamento de eventuais despesas de deslocação dos peritos e de ajudas de custo será de conta do apresentante.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
