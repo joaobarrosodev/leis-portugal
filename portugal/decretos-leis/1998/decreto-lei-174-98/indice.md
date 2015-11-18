@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Regime de transição](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA ORDEM DOS ECONOMISTAS
 
 ### Capítulo I — Disposições gerais
