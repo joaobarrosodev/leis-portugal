@@ -1,0 +1,1 @@
+O Secretário de Estado da Energia, Artur Álvaro Laureano Homem da Trindade, em 2 de dezembro de 2013 - O Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, Miguel de Castro Neto, em 29 de novembro de 2013.

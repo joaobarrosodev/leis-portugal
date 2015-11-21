@@ -6,4 +6,6 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Elementos para licenciamento](anexo/anexo.md)
