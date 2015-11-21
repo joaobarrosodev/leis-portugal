@@ -16,7 +16,7 @@ b) A Comissão não tenha emitido um parecer fundamentado sobre eventuais infrac
 
 3. A Comissão informa os países participantes do seu parecer sobre o conteúdo da declaração de encerramento no prazo de cinco meses a contar da data da sua recepção.
 
-3. Caso a Comissão não apresente observações no prazo de cinco meses, considera-se que a declaração de encerramento foi aceite.
+Caso a Comissão não apresente observações no prazo de cinco meses, considera-se que a declaração de encerramento foi aceite.
 
 4. Sob reserva das disponibilidades orçamentais, a Comissão efectua o pagamento do saldo final no prazo de quarenta e cinco dias a contar da última das seguintes datas:
 
@@ -32,6 +32,6 @@ b) Envio de uma nota de débito referente a montantes indevidamente pagos pela C
 
 c) Anulação da autorização orçamental correspondente ao saldo final.
 
-5. A Comissão informa os países participantes da data de encerramento do programa transfronteiriço no prazo de dois meses.
+A Comissão informa os países participantes da data de encerramento do programa transfronteiriço no prazo de dois meses.
 
 6. Sem prejuízo dos resultados de eventuais auditorias a efectuar pela Comissão ou pelo Tribunal de Contas, o saldo final pago pela Comissão no que respeita ao programa transfronteiriço pode ser rectificado no prazo de nove meses a contar da data em que tiver sido efectuado o pagamento ou, em caso de saldo negativo a reembolsar pelos países participantes, no prazo de nove meses a contar da data em que tiver sido emitida a nota de débito. A rectificação do saldo não afecta a data de encerramento do programa transfronteiriço prevista no n.º 5.

@@ -2,11 +2,11 @@
 
 1. As estruturas operacionais dos países beneficiários participantes num programa transfronteiriço enviam à Comissão e aos respectivos coordenadores nacionais IPA um relatório anual e um relatório final sobre a execução do programa transfronteiriço após a análise efectuada pelo comité misto de acompanhamento.
 
-1. No caso da gestão descentralizada, os relatórios são enviados aos respectivos gestores nacionais.
+No caso da gestão descentralizada, os relatórios são enviados aos respectivos gestores nacionais.
 
-1. O relatório anual é apresentado até 30 de Junho de cada ano e, pela primeira vez, no segundo ano seguinte à adopção do programa transfronteiriço.
+O relatório anual é apresentado até 30 de Junho de cada ano e, pela primeira vez, no segundo ano seguinte à adopção do programa transfronteiriço.
 
-1. O relatório final é apresentado, o mais tardar, seis meses após o encerramento do programa transfronteiriço.
+O relatório final é apresentado, o mais tardar, seis meses após o encerramento do programa transfronteiriço.
 
 2. Os relatórios referidos no n.º 1 incluem as seguintes informações:
 
@@ -24,8 +24,8 @@ iii) a utilização da assistência técnica;
 
 d) Medidas adoptadas tendo em vista fornecer informações sobre o programa transfronteiriço e assegurar a sua publicidade.
 
-2. Sempre que adequado, as informações referidas nas alíneas a) a d) deste número podem ser prestadas de forma resumida.
+Sempre que adequado, as informações referidas nas alíneas a) a d) deste número podem ser prestadas de forma resumida.
 
-2. As informações referidas na alínea b) são incluídas nos relatórios apenas no caso de a gestão ser descentralizada.
+As informações referidas na alínea b) são incluídas nos relatórios apenas no caso de a gestão ser descentralizada.
 
-2. Pode ser dispensada a inclusão das informações referidas na alínea c) se não tiverem ocorrido alterações significativas desde o relatório anterior.
+Pode ser dispensada a inclusão das informações referidas na alínea c) se não tiverem ocorrido alterações significativas desde o relatório anterior.

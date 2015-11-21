@@ -8,7 +8,7 @@
 
 4. Para cada programa transfronteiriço entre países beneficiários, as estruturas operacionais pertinentes criam um secretariado técnico conjunto para apoiar as estruturas operacionais e o comité misto de acompanhamento referido no artigo 142.º no desempenho das respectivas funções.
 
-4. O secretariado técnico conjunto pode dispor de antenas estabelecidas em cada país participante.
+O secretariado técnico conjunto pode dispor de antenas estabelecidas em cada país participante.
 
 5. Caso exista uma gestão descentralizada, as funções e responsabilidades das estruturas operacionais são, *mutatis mutandis*, as enumeradas no artigo 28.º Além disso, são aplicáveis as seguintes disposições:
 
@@ -18,6 +18,6 @@ b) O gestor nacional de cada país beneficiário participante designa, após con
 
 c) Para a parte do programa transfronteiriço relativo ao respectivo país, as agências de execução assegurarão a gestão dos contratos públicos e respectiva adjudicação, bem como dos aspectos ligados ao pagamento, ao registo contabilístico e aos relatórios financeiros respeitantes aos contratos de serviços, de fornecimentos e de obras, bem como a concessão, os pagamentos, o registo contabilístico e os relatórios financeiros relativos às subvenções.
 
-5. O disposto no artigo 76.º é aplicável *mutatis mutandis*, se pertinente.
+O disposto no artigo 76.º é aplicável *mutatis mutandis*, se pertinente.
 
 6. Caso se trate de uma gestão centralizada, as funções e responsabilidades das estruturas operacionais são definidas nos programas transfronteiriços pertinentes.

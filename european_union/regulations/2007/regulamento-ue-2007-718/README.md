@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-12-14 | Regulamento de Execução (UE) n. o 1292/2011 |
 | 2012-09-14 | Regulamento de Execução (UE) n. o 813/2012 |
 | 2013-05-26 | Regulamento de Execução (UE) n. o 484/2013 |
+| 2015-11-21 | REGULAMENTO DE EXECUÇÃO (UE) 2015/2093 |

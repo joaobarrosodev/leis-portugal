@@ -2,9 +2,9 @@
 
 1. Até 30 de Junho de cada ano, e pela primeira vez até 30 de Junho de 2008, a estrutura operacional apresentará um relatório sectorial anual à Comissão e ao coordenador nacional do IPA.
 
-1. O mais tardar seis meses após o prazo limite para a elegibilidade de despesas, é apresentado um relatório sectorial final à Comissão e ao coordenador nacional do IPA. O relatório sectorial final deve referir-se à totalidade do período de execução e incluir o último relatório sectorial anual.
+O mais tardar seis meses após o prazo limite para a elegibilidade de despesas, é apresentado um relatório sectorial final à Comissão e ao coordenador nacional do IPA. O relatório sectorial final deve referir-se à totalidade do período de execução e incluir o último relatório sectorial anual.
 
-1. Os relatórios sectoriais são elaborados em relação aos programas em causa.
+Os relatórios sectoriais são elaborados em relação aos programas em causa.
 
 2. Os relatórios sectoriais são examinados pelo comité de controlo sectorial antes da sua transmissão à Comissão e ao coordenador nacional do IPA.
 
@@ -44,7 +44,7 @@ iii) as acções para reforçar a integração no mercado de trabalho e, desse m
 
 iv) as acções para reforçar a integração no mercado de trabalho e a inserção social de outros grupos desfavorecidos, designadamente as pessoas com deficiência.
 
-3. As informações referidas nas alíneas d) e g) não serão fornecidas se não ocorrerem alterações significativas relativamente ao relatório anterior.
+As informações referidas nas alíneas d) e g) não serão fornecidas se não ocorrerem alterações significativas relativamente ao relatório anterior.
 
 4. Os relatórios sectoriais são considerados admissíveis se contiverem todas as informações adequadas enumeradas no n.º 3. O coordenador nacional do IPA e a estrutura operacional são informados pela Comissão da admissibilidade do relatório sectorial anual no prazo de 10 dias úteis a contar da data da sua recepção.
 

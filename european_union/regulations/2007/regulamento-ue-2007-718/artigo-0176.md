@@ -2,7 +2,7 @@
 
 1. A assistência referida no n.º 2, alínea c), do artigo 171.º é concedida para investimentos corpóreos e incorpóreos para a transformação e comercialização dos produtos agrícolas e da pesca abrangidos pelo anexo I do Tratado. Esta assistência visa ajudar as empresas a modernizarem-se de acordo com as normas comunitárias e a melhorarem os seus resultados globais. Os investimentos devem contribuir para a melhoria da situação dos sectores da produção agrícola de base em causa.
 
-1. Os investimentos ao nível do comércio retalhista são excluídos do apoio.
+Os investimentos ao nível do comércio retalhista são excluídos do apoio.
 
 2. A assistência no âmbito da presente medida pode ser concedida para investimentos em empresas:
 
@@ -12,7 +12,7 @@ b) Que cumpram as normas mínimas nacionais em matéria de protecção do ambien
 
 3. Em derrogação do disposto na alínea b) do n.º 2, se, aquando da recepção do pedido, tiverem sido introduzidas recentemente normas mínimas nacionais com base em normas comunitárias, a assistência pode ser concedida independentemente do não cumprimento dessas normas, na condição de a empresa passar a satisfazer as novas normas após a realização do investimento.
 
-3. Além disso, a Comissão pode, com base num pedido devidamente fundamentado do país beneficiário, autorizar uma derrogação à alínea b) do n.º 2 no que respeita ao não cumprimento das normas mínimas nacionais com base nas normas comunitárias introduzidas na legislação nacional, até um ano antes de data de apresentação do pedido.
+Além disso, a Comissão pode, com base num pedido devidamente fundamentado do país beneficiário, autorizar uma derrogação à alínea b) do n.º 2 no que respeita ao não cumprimento das normas mínimas nacionais com base nas normas comunitárias introduzidas na legislação nacional, até um ano antes de data de apresentação do pedido.
 
 4. Pode ser concedida assistência para investimentos em estabelecimentos que fazem parte de empresas:
 

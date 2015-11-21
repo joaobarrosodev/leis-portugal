@@ -2,7 +2,7 @@
 
 1. Para cada componente ou programa IPA, será criada uma estrutura operacional encarregada da gestão e da execução da assistência concedida no âmbito do Regulamento IPA.
 
-1. A estrutura operacional deve ser um organismo ou conjunto de organismos pertencentes à administração pública do país beneficiário.
+A estrutura operacional deve ser um organismo ou conjunto de organismos pertencentes à administração pública do país beneficiário.
 
 2. A estrutura operacional será responsável pela gestão e execução do programa ou programas em causa, de acordo com o princípio da boa gestão financeira. Para o efeito, desempenha, nomeadamente, as seguintes funções:
 

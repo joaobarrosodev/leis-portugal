@@ -516,6 +516,8 @@
 
 [Artigo 159.º — Instrumentos de engenharia financeira](artigo-0159.md)
 
+[Artigo 159.º-A — Contribuição para um fundo fiduciário da União destinado às ações externas](artigo-0159-a.md)
+
 ## Secção 2
 
 ### Gestão financeira
@@ -666,34 +668,36 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0001)) JO L 210 de 31.7.2006, p. 82.
+> ([^1^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0001)) JO L 210 de 31.7.2006, p. 82.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0002)) JO L 248 de 16.9.2002, p. 1. Regulamento alterado pelo Regulamento (CE, Euratom) n.º 1995/2006 (JO L 390 de 30.12.2006, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0002)) JO L 248 de 16.9.2002, p. 1. Regulamento alterado pelo Regulamento (CE, Euratom) n.º 1995/2006 (JO L 390 de 30.12.2006, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0003)) JO L 375 de 23.12.1989, p. 11.
+> ([^3^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0003)) JO L 375 de 23.12.1989, p. 11.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0004)) JO L 161 de 26.6.1999, p. 73.
+> ([^4^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0004)) JO L 161 de 26.6.1999, p. 73.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0005)) JO L 161 de 26.6.1999, p. 87.
+> ([^5^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0005)) JO L 161 de 26.6.1999, p. 87.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0006)) JO L 342 de 27.12.2001, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0006)) JO L 342 de 27.12.2001, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0007)) JO L 306 de 7.12.2000, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0007)) JO L 306 de 7.12.2000, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0008)) JO L 357 de 31.12.2002 p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0008)) JO L 357 de 31.12.2002 p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0009)) JO L 371 de 27.12.2006, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0009)) JO L 371 de 27.12.2006, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0010)) JO L 8 de 12.1.2001, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0010)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0011)) JO L 310 de 9.11.2006, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0011)) Regulamento (UE, Euratom) n.º 966/2012, de 25 de outubro de 2012, relativo às disposições financeiras aplicáveis ao orçamento geral da União e que revoga o Regulamento (CE, Euratom) n.º 1605/2002 (JO L 298 de 26.10.2012, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0012)) JO L 210 de 31.7.2006, p. 25.
+> ([^12^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0012)) JO L 310 de 9.11.2006, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0013)) JO L 371 de 27.12.2006, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0013)) JO L 210 de 31.7.2006, p. 25.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0014)) JO L 277 de 21.10.2005, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0014)) JO L 371 de 27.12.2006, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0015)) JO L 375 de 31.12.1991, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0015)) JO L 277 de 21.10.2005, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#src.E0016)) JO L 209 de 11.8.2005, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0016)) JO L 375 de 31.12.1991, p. 1.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#src.E0017)) JO L 209 de 11.8.2005, p. 1.

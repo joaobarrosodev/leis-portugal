@@ -36,8 +36,8 @@ a) Os custos de serviços profissionais prestados por uma autoridade pública qu
 
 b) Os custos da prestação de serviços relacionados com a preparação e execução das operações por parte de uma autoridade pública, que constitua o beneficiário final e que execute as operações por sua conta, sem recurso a outros prestadores externos de serviços, caso consistam em custos adicionais e se relacionem com o pagamento directo e efectivo de despesas com a operação co-financiada.
 
-4. A autoridade pública em causa facturar os custos referidos na alínea a) ao beneficiário final ou certifica esses custos com base em documentos de valor probatório equivalente, que permitam a identificação dos custos efectivos pagos por essa autoridade relativamente a essa operação.
+A autoridade pública em causa facturar os custos referidos na alínea a) ao beneficiário final ou certifica esses custos com base em documentos de valor probatório equivalente, que permitam a identificação dos custos efectivos pagos por essa autoridade relativamente a essa operação.
 
-4. Os custos referidos na alínea b) devem ser certificados com base em documentos que permitam a identificação dos custos efectivamente pagos pela autoridade pública em causa relativamente a essa operação.
+Os custos referidos na alínea b) devem ser certificados com base em documentos que permitam a identificação dos custos efectivamente pagos pela autoridade pública em causa relativamente a essa operação.
 
 5. Sem prejuízo do disposto nos n.^os^ 1 a 4, os países participantes no programa transfronteiriço podem prever regras adicionais quanto à elegibilidade das despesas.

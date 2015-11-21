@@ -4,9 +4,9 @@
 
 2. O país beneficiário só poderá beneficiar da assistência concedida no âmbito do Regulamento IPA quando o acordo-quadro referido no n.º 1 tiver sido celebrado e se encontrar em vigor.
 
-2. Se tiver sido celebrado um acordo sectorial com o país beneficiário, a assistência concedida ao abrigo do Regulamento IPA só poderá ser concedida, ao abrigo da componente IPA em causa nesse acordo sectorial, após a entrada em vigor do acordo-quadro e do acordo sectorial.
+Se tiver sido celebrado um acordo sectorial com o país beneficiário, a assistência concedida ao abrigo do Regulamento IPA só poderá ser concedida, ao abrigo da componente IPA em causa nesse acordo sectorial, após a entrada em vigor do acordo-quadro e do acordo sectorial.
 
-2. Em derrogação do disposto no primeiro parágrafo, caso não tenha sido celebrado qualquer acordo-quadro ou o acordo-quadro em vigor, concluído nos termos dos Regulamentos (CEE) n.º 3906/89 ([^3^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#E0003)), (CE) n.º 1267/1999 ([^4^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#E0004)), (CE) n.º 1268/1999 ([^5^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#E0005)), (CE) n.º 2500/2001 ([^6^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#E0006)) ou (CE) n.º 2666/2000 ([^7^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#E0007)) do Conselho, não estabelecer as disposições mínimas enumeradas no n.º 3 *infra*, as referidas disposições mínimas serão estabelecidas nas convenções de financiamento.
+Em derrogação do disposto no primeiro parágrafo, caso não tenha sido celebrado qualquer acordo-quadro ou o acordo-quadro em vigor, concluído nos termos dos Regulamentos (CEE) n.º 3906/89 ([^3^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#E0003)), (CE) n.º 1267/1999 ([^4^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#E0004)), (CE) n.º 1268/1999 ([^5^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#E0005)), (CE) n.º 2500/2001 ([^6^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#E0006)) ou (CE) n.º 2666/2000 ([^7^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#E0007)) do Conselho, não estabelecer as disposições mínimas enumeradas no n.º 3 *infra*, as referidas disposições mínimas serão estabelecidas nas convenções de financiamento.
 
 3. O acordo-quadro deve estabelecer as disposições aplicáveis em matéria de:
 
@@ -26,7 +26,7 @@ iii) a delegação, pela Comissão, de competências em matéria de gestão, em 
 
 e) Elaboração de uma declaração anual de fiabilidade pelo gestor orçamental nacional, como previsto no artigo 27.º;
 
-f) Normas aplicáveis à adjudicação de contratos públicos, em conformidade com o Regulamento (CE, Euratom) n.º 1605/2002 e com o Regulamento (CE, Euratom) n.º 2342/2002 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#E0008)), que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002;
+f) Normas aplicáveis à adjudicação de contratos públicos, em conformidade com o Regulamento (CE, Euratom) n.º 1605/2002 e com o Regulamento (CE, Euratom) n.º 2342/2002 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#E0008)), que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002;
 
 g) Encerramento de programas, tal como previsto nos artigos 47.º e 56.º
 
@@ -44,4 +44,4 @@ l) Requisitos de informação e de publicidade.
 
 5. Em cada país beneficiário, o acordo-quadro é aplicável a todas as convenções de financiamento, como previsto no artigo 8.º
 
-5. Quando existir um acordo sectorial relativo a uma determinada componente IPA, este acordo será aplicável a todas as convenções de financiamento celebradas no âmbito dessa componente.
+Quando existir um acordo sectorial relativo a uma determinada componente IPA, este acordo será aplicável a todas as convenções de financiamento celebradas no âmbito dessa componente.

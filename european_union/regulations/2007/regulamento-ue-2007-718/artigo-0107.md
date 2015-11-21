@@ -2,9 +2,9 @@
 
 1. As auditorias referidas no n.º 1, alínea b), do artigo 105.º são realizadas para cada período de doze meses a partir de 1 de Julho do ano seguinte à adopção do programa transfronteiriço, com base numa amostra das acções seleccionadas por um método estabelecido ou aprovado pela autoridade de auditoria, em concertação com a Comissão.
 
-1. As auditorias são realizadas no local, com base na documentação e registos na posse do beneficiário final.
+As auditorias são realizadas no local, com base na documentação e registos na posse do beneficiário final.
 
-1. Os países participantes asseguram a repartição adequada dessas auditorias durante o período de execução.
+Os países participantes asseguram a repartição adequada dessas auditorias durante o período de execução.
 
 2. Essas auditorias permitem verificar se são cumpridas as seguintes condições:
 

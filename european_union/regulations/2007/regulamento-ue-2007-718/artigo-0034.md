@@ -2,7 +2,7 @@
 
 1. Em caso de gestão descentralizada, e sem prejuízo das acreditações conferidas pelo responsável pela acreditação e pelo gestor orçamental nacional, os contratos e adendas assinados, as despesas incorridas e os pagamentos efectuados pelas autoridades nacionais só podem beneficiar de financiamento ao abrigo do Regulamento IPA após a Comissão ter procedido à delegação da gestão nas estruturas e autoridades interessadas, salvo disposição em contrário no n.º 2.
 
-1. A data limite para a elegibilidade das despesas é fixada na parte II ou nas eventuais convenções de financiamento.
+A data limite para a elegibilidade das despesas é fixada na parte II ou nas eventuais convenções de financiamento.
 
 2. A assistência técnica destinada a apoiar a criação dos sistemas de gestão e de controlo pode beneficiar de apoio antes da delegação inicial das competências de gestão, mas apenas no que respeita às despesas efectuadas após 1 de Janeiro de 2007.
 
@@ -18,7 +18,7 @@ c) Aquisição, arrendamento ou locação de terrenos e de construções existen
 
 d) Multas, sanções pecuniárias e despesas de contencioso;
 
-e) despesas de funcionamento, salvo disposição em contrário ao abrigo de acordos-quadro concluídos com organizações internacionais;
+e) Despesas de funcionamento, salvo disposição em contrário ao abrigo de acordos-quadro concluídos com organizações internacionais;
 
 f) Equipamentos em segunda-mão;
 

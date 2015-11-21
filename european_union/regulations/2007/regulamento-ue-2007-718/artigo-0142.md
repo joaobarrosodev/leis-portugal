@@ -2,13 +2,13 @@
 
 1. No caso de programas transfronteiriços geridos entre si, os países beneficiários participantes estabelecem um comité misto de acompanhamento para cada programa transfronteiriço. O comité misto de acompanhamento desempenha o papel do comité de acompanhamento sectorial referido no artigo 59.º Em derrogação do disposto no n.º 1 do artigo 59.º, o comité misto de acompanhamento é instituído no prazo de três meses a contar da data da entrada em vigor do primeiro acordo de financiamento relativo ao programa.
 
-1. Os comités mistos de acompanhamento reúnem-se, pelo menos, duas vezes por ano, por iniciativa dos países participantes ou da Comissão.
+Os comités mistos de acompanhamento reúnem-se, pelo menos, duas vezes por ano, por iniciativa dos países participantes ou da Comissão.
 
 2. Cada comité misto de acompanhamento elabora o seu regulamento interno no respeito do quadro institucional, jurídico e financeiro dos países participantes e em cumprimento de um mandato do comité misto de acompanhamento emitido pela Comissão, a fim de desempenhar as suas atribuições em conformidade com o presente regulamento. O comité adopta o seu regulamento interno.
 
 3. O comité misto de acompanhamento é presidido por um representante de um dos países participantes.
 
-3. Cada país participante designa os seus representantes, incluindo os representantes das estruturas operacionais responsáveis pelo programa, para participarem no comité misto de acompanhamento. No que diz respeito à sua composição, ter-se-á devidamente em conta o disposto no artigo 87.º
+Cada país participante designa os seus representantes, incluindo os representantes das estruturas operacionais responsáveis pelo programa, para participarem no comité misto de acompanhamento. No que diz respeito à sua composição, ter-se-á devidamente em conta o disposto no artigo 87.º
 
 4. A Comissão participa nos trabalhos do comité misto de acompanhamento a título consultivo.
 

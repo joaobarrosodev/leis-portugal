@@ -2,7 +2,7 @@
 
 1. As estruturas operacionais elaboram um relatório sectorial anual e um relatório sectorial final sobre a execução dos programas relativamente aos quais são responsáveis, de acordo com os procedimentos definidos na parte II relativamente a cada componente do IPA.
 
-1. Os relatórios anuais sectoriais sobre a aplicação abrangem o exercício financeiro. Os relatórios sectoriais finais sobre a execução devem abranger a totalidade do período de execução e podem incluir o último relatório sectorial anual.
+Os relatórios anuais sectoriais sobre a aplicação abrangem o exercício financeiro. Os relatórios sectoriais finais sobre a execução devem abranger a totalidade do período de execução e podem incluir o último relatório sectorial anual.
 
 2. Os relatórios referidos no n.º 1 são enviados ao coordenador nacional do IPA, ao gestor orçamental nacional e à Comissão, após exame efectuado pelos comités de acompanhamento sectorial.
 

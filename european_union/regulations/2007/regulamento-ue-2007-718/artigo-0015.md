@@ -6,8 +6,8 @@
 
 3. Se o responsável pela acreditação decidir revogar ou suspender a acreditação do gestor orçamental nacional serão aplicáveis as seguintes disposições:
 
-3. Enquanto a acreditação não estiver em vigor, a Comissão cessará as transferências de fundos para o país beneficiário.
+Enquanto a acreditação não estiver em vigor, a Comissão cessará as transferências de fundos para o país beneficiário.
 
-3. Durante esse período, todas as contas em euros ou as contas em euros associadas às componentes em causa serão bloqueadas e nenhum outro pagamento efectuado pelo fundo nacional a partir dessas contas pode beneficiar de financiamento comunitário.
+Durante esse período, todas as contas em euros ou as contas em euros associadas às componentes em causa serão bloqueadas e nenhum outro pagamento efectuado pelo fundo nacional a partir dessas contas pode beneficiar de financiamento comunitário.
 
-3. Sem prejuízo de qualquer outro ajustamento financeiro, a Comissão pode proceder a correcções financeiras nos termos do artigo 49.º em relação ao país beneficiário, pelo incumprimento verificado anteriormente dos requisitos necessários para a delegação de competências em matéria de gestão.
+Sem prejuízo de qualquer outro ajustamento financeiro, a Comissão pode proceder a correcções financeiras nos termos do artigo 49.º em relação ao país beneficiário, pelo incumprimento verificado anteriormente dos requisitos necessários para a delegação de competências em matéria de gestão.

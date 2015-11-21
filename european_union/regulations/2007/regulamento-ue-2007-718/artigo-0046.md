@@ -12,4 +12,4 @@ c) Sejam necessários esclarecimentos no que diz respeito às informações cont
 
 3. A Comissão cessa a suspensão quando o país beneficiário tiver tomado as medidas necessárias para sanar a deficiência, irregularidade ou falta de clareza referidas no n.º 1.
 
-3. Caso essas medidas não tenham sido tomadas pelo país beneficiário, a Comissão pode decidir anular uma parte ou a totalidade da contribuição comunitária para o programa, de acordo com o artigo 51.º
+Caso essas medidas não tenham sido tomadas pelo país beneficiário, a Comissão pode decidir anular uma parte ou a totalidade da contribuição comunitária para o programa, de acordo com o artigo 51.º

@@ -8,11 +8,11 @@
 
 4. O gestor orçamental nacional efectua uma avaliação da estrutura operacional, que inclui os organismos nacionais existentes, no que diz respeito aos requisitos referidos no artigo 11.º Estabelece, em especial, uma lista de eventuais requisitos, ao abrigo do presente regulamento, tal como previsto no artigo 11.º, que a estrutura operacional não respeita, com base num parecer de um auditor externo funcionalmente independente de todos os intervenientes no sistema de gestão e de controlo.
 
-4. A lista de desvios é enviada à Comissão, pelo menos quatro meses após a entrada em vigor do presente regulamento.
+A lista de desvios é enviada à Comissão, pelo menos quatro meses após a entrada em vigor do presente regulamento.
 
 5. Sempre que se considerar que a situação de não respeito referida no n.º 4 é compatível com um funcionamento eficiente e eficaz das estruturas operacionais, o gestor orçamental nacional pode decidir acreditar as entidades em causa ao abrigo do presente regulamento.
 
-5. Pelo menos cinco meses após a entrada em vigor do presente regulamento, envia à Comissão uma decisão relativa à acreditação dos organismos em causa. Esta decisão inclui um roteiro, acompanhado de objectivos em termos de prazos, determinando as medidas a tomar com vista a sanar a situação de não respeito, tal como indicado na lista referida no n.º 4. O roteiro é acordado conjuntamente com a Comissão.
+Pelo menos cinco meses após a entrada em vigor do presente regulamento, envia à Comissão uma decisão relativa à acreditação dos organismos em causa. Esta decisão inclui um roteiro, acompanhado de objectivos em termos de prazos, determinando as medidas a tomar com vista a sanar a situação de não respeito, tal como indicado na lista referida no n.º 4. O roteiro é acordado conjuntamente com a Comissão.
 
 6. Sempre que não se considerar que a situação de não respeito referida no n.º 4 é compatível com um funcionamento eficiente e eficaz das estruturas operacionais, o gestor orçamental nacional envida esforços para acreditar a estrutura operacional em causa, de acordo com o disposto no artigo 13.º
 

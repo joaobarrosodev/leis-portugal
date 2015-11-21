@@ -4,4 +4,4 @@
 
 2. Podem ser estabelecidas novas disposições nos acordos sectoriais e nas convenções de financiamento referidos nos artigos 7.º e 8.º
 
-2. As disposições devem ser compatíveis com as normas pertinentes aplicáveis aos programas de desenvolvimento rural nos Estados-Membros.
+As disposições devem ser compatíveis com as normas pertinentes aplicáveis aos programas de desenvolvimento rural nos Estados-Membros.

@@ -65,7 +65,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 1085/2006 do Conselho, de 17 de Julho de 2006, que institui um Instrumento de Assistência de Pré-Adesão (IPA) ([^1^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#E0001)), nomeadamente o n.º 3 do artigo 3.º,
+Tendo em conta o Regulamento (CE) n.º 1085/2006 do Conselho, de 17 de Julho de 2006, que institui um Instrumento de Assistência de Pré-Adesão (IPA) ([^1^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#E0001)), nomeadamente o n.º 3 do artigo 3.º,
 
 (1) O objectivo do Regulamento (CE) n.º 1085/2006 (a seguir designado «Regulamento IPA») consiste em prestar assistência de pré-adesão aos países beneficiários, apoiando-os na sua transição do anexo II para o anexo I do referido regulamento, até a adesão destes países à União Europeia.
 
@@ -87,7 +87,7 @@ Tendo em conta o Regulamento (CE) n.º 1085/2006 do Conselho, de 17 de Julho de 
 
 (10) A Comissão e os países beneficiários devem assinar acordos-quadro que estabeleçam os princípios que regem a sua cooperação ao abrigo do presente regulamento.
 
-(11) Importa especificar qual dos métodos de gestão previstos no Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^2^](http://publications.europa.eu/resource/cellar/38c4bf52-f9b3-4595-9ff8-dd6de598bd85.0018.03/DOC_1#E0002)), será aplicado em relação a cada uma das componentes previstas no Regulamento IPA.
+(11) Importa especificar qual dos métodos de gestão previstos no Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^2^](http://publications.europa.eu/resource/cellar/53a461df-2433-4173-890c-d068ea751382.0015.02/DOC_1#E0002)), será aplicado em relação a cada uma das componentes previstas no Regulamento IPA.
 
 (12) Na medida em que o Regulamento IPA prevê a concessão de assistência no contexto do processo de pré-adesão, deve ser adoptada, no âmbito da sua aplicação e sempre que possível, a gestão de fundos descentralizada, de modo a reforçar a apropriação da gestão da assistência por parte dos países beneficiários. Todavia, sempre que necessário, deve ser possível aplicar a gestão centralizada, a gestão conjunta ou a gestão partilhada.
 

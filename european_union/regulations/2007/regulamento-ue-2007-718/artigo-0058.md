@@ -10,8 +10,8 @@
 
 5. Salvo disposição em contrário do mandato do comité de acompanhamento conferido pela Comissão, aplica-se o disposto no presente número.
 
-5. O comité de acompanhamento do IPA inclui entre os seus membros representantes da Comissão, o coordenador nacional do IPA, o gestor orçamental nacional, os representantes das estruturas operacionais e o coordenador estratégico.
+O comité de acompanhamento do IPA inclui entre os seus membros representantes da Comissão, o coordenador nacional do IPA, o gestor orçamental nacional, os representantes das estruturas operacionais e o coordenador estratégico.
 
-5. O representante da Comissão e o coordenador nacional do IPA presidem conjuntamente às reuniões do comité de acompanhamento do IPA.
+O representante da Comissão e o coordenador nacional do IPA presidem conjuntamente às reuniões do comité de acompanhamento do IPA.
 
-5. O comité de acompanhamento do IPA reúne-se, pelo menos, uma vez por ano. Podem igualmente ser convocadas reuniões intercalares, em especial numa base temática.
+O comité de acompanhamento do IPA reúne-se, pelo menos, uma vez por ano. Podem igualmente ser convocadas reuniões intercalares, em especial numa base temática.

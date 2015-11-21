@@ -6,7 +6,7 @@
 
 3. O comité de controlo sectorial é co-presidido pelo responsável pela estrutura operacional e pela Comissão. A sua composição é decidida pela estrutura operacional, com o acordo da Comissão.
 
-3. O comité de controlo sectorial compreende a Comissão, o coordenador nacional do IPA, o coordenador estratégico para as componentes de desenvolvimento regional e de desenvolvimento dos recursos humanos e a estrutura operacional do programa. Se oportuno, o comité pode incluir também os representantes da sociedade civil e dos parceiros socioeconómicos. Pode participar, a título consultivo, um representante do Banco Europeu de Investimento para os programas operacionais em que o BEI participa.
+O comité de controlo sectorial compreende a Comissão, o coordenador nacional do IPA, o coordenador estratégico para as componentes de desenvolvimento regional e de desenvolvimento dos recursos humanos e a estrutura operacional do programa. Se oportuno, o comité pode incluir também os representantes da sociedade civil e dos parceiros socioeconómicos. Pode participar, a título consultivo, um representante do Banco Europeu de Investimento para os programas operacionais em que o BEI participa.
 
 4. O comité de controlo sectorial deve:
 

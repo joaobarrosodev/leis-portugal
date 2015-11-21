@@ -12,7 +12,7 @@ d) A autoridade de auditoria deve enviar à Comissão, em conformidade com o n.�
 
 e) Devem estar em vigor as certificações emitidas pelo responsável pela certificação e pelo gestor orçamental nacional e a delegação de competências de gestão conferida pela Comissão continua a ser válida.
 
-1. Caso não seja respeitada um ou mais das condições mencionadas no presente número, o país beneficiário tomará as medidas necessárias para sanar a situação, caso tal seja solicitado pela Comissão e no prazo por esta fixado.
+Caso não seja respeitada um ou mais das condições mencionadas no presente número, o país beneficiário tomará as medidas necessárias para sanar a situação, caso tal seja solicitado pela Comissão e no prazo por esta fixado.
 
 2. Caso se afigure que as regras aplicáveis não foram respeitadas ou que os fundos comunitários foram utilizados indevidamente, a Comissão pode reduzir os pagamentos intermédios a favor do país beneficiário ou suspendê-los numa base temporária, de acordo com o disposto no artigo 46.º, informando, em conformidade, o país beneficiário.
 

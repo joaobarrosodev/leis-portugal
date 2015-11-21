@@ -2,7 +2,7 @@
 
 1. Para além dos custos mencionados no n.º 2 do artigo 34.º, os custos referidos na alínea c) do n.º 3 são considerados elegíveis no âmbito da presente componente.
 
-1. As medidas de assistência técnica elegíveis nos termos do n.º 2 do artigo 34.º são as mencionadas no artigo 182.º
+As medidas de assistência técnica elegíveis nos termos do n.º 2 do artigo 34.º são as mencionadas no artigo 182.º
 
 2. Para além das disposições do n.º 3 do artigo 34.º, no âmbito da presente componente não são elegíveis as seguintes despesas:
 
@@ -20,6 +20,6 @@ b) Compra ou locação-compra de novas máquinas e equipamentos, incluindo progr
 
 c) Custos gerais relacionados com as despesas indicadas nas alíneas a) e b), como honorários de arquitectos, engenheiros e consultores, estudos de viabilidade e aquisição de patentes e de licenças são elegíveis até um limite máximo de 12 % dos custos indicados nas alíneas a) e b).
 
-3. As disposições pormenorizadas para a aplicação do presente número serão fixadas nos acordos sectoriais definidos no artigo 7.º ou nas convenções de financiamento definidas no artigo 8.º
+As disposições pormenorizadas para a aplicação do presente número serão fixadas nos acordos sectoriais definidos no artigo 7.º ou nas convenções de financiamento definidas no artigo 8.º
 
 4. Os projectos de investimento permanecem elegíveis para financiamento comunitário desde que não sofram uma modificação substancial no prazo de cinco anos a contar da data do pagamento final pela estrutura operacional.

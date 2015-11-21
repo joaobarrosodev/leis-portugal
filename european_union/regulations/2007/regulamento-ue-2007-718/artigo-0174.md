@@ -10,7 +10,7 @@ b) Que cumpram as normas mínimas nacionais em matéria de protecção do ambien
 
 3. Em derrogação do disposto na alínea b) do n.º 2, se, aquando da recepção do pedido, tiverem sido introduzidas recentemente normas mínimas nacionais com base nas normas comunitárias, a assistência pode ser concedida independentemente do não cumprimento dessas normas, na condição de a exploração satisfazer as novas normas no final da realização do investimento.
 
-3. Além disso, a Comissão pode, com base num pedido devidamente fundamentado do país beneficiário, autorizar uma derrogação à alínea b) do n.º 2 no que respeita ao não cumprimento das normas mínimas nacionais com base nas normas comunitárias introduzidas na legislação nacional, até um ano antes de data de apresentação do pedido.
+Além disso, a Comissão pode, com base num pedido devidamente fundamentado do país beneficiário, autorizar uma derrogação à alínea b) do n.º 2 no que respeita ao não cumprimento das normas mínimas nacionais com base nas normas comunitárias introduzidas na legislação nacional, até um ano antes de data de apresentação do pedido.
 
 4. A assistência será concedida na condição de os investimentos cumprirem as normas comunitárias pertinentes no final da sua realização.
 

@@ -6,8 +6,8 @@
 
 3. Se a delegação de competências de gestão for revogada ou suspensa pela Comissão, serão aplicáveis as seguintes disposições:
 
-3. A Comissão cessará as transferências de fundos para o país beneficiário.
+A Comissão cessará as transferências de fundos para o país beneficiário.
 
-3. Sem prejuízo de qualquer outro ajustamento financeiro, a Comissão pode proceder a correcções financeiras em relação ao país beneficiário, nos termos do artigo 49.º, pelo incumprimento verificado anteriormente dos requisitos necessários para a delegação de competências em matéria de gestão.
+Sem prejuízo de qualquer outro ajustamento financeiro, a Comissão pode proceder a correcções financeiras em relação ao país beneficiário, nos termos do artigo 49.º, pelo incumprimento verificado anteriormente dos requisitos necessários para a delegação de competências em matéria de gestão.
 
-3. A Comissão pode estipular, numa decisão específica, outras consequências da referida suspensão ou revogação.
+A Comissão pode estipular, numa decisão específica, outras consequências da referida suspensão ou revogação.

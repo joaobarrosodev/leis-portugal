@@ -20,8 +20,10 @@ v) criação e desenvolvimento de instrumentos financeiros que facilitem o acess
 
 vi) fornecimento de infra-estruturas e serviços a nível local que contribuam para facilitar o estabelecimento de novas empresas, bem como o desenvolvimento e a expansão das já existentes,
 
-vii) criação de infra-estruturas de ensino e formação, sempre que necessário para o desenvolvimento regional e em estreita colaboração com a componente «desenvolvimento dos recursos humanos».
+vii) investimentos na educação e na formação, nomeadamente na formação profissional,
+
+viii) investimentos nas infraestruturas sociais e de saúde que contribuam para o desenvolvimento regional e local.
 
 2. No âmbito desta componente, a assistência técnica pode ser concedida para estudos preliminares e apoio técnico relativo a actividades elegíveis, incluindo as necessárias para a sua execução.
 
-2. A assistência técnica pode também financiar as actividades preparatórias, de gestão, acompanhamento, avaliação, informação e controlo, bem como as actividades destinadas a reforçar as capacidades administrativas para a execução da assistência prestada através desta componente ao abrigo do regulamento IPA.
+A assistência técnica pode também financiar as actividades preparatórias, de gestão, acompanhamento, avaliação, informação e controlo, bem como as actividades destinadas a reforçar as capacidades administrativas para a execução da assistência prestada através desta componente ao abrigo do regulamento IPA.

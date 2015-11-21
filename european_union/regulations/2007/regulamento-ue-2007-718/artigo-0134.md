@@ -2,7 +2,7 @@
 
 1. Sem prejuízo das regras que regem os auxílios estatais ao abrigo do artigo 87.º do Tratado, a autoridade de gestão assegura que todos os documentos comprovativos relativos às despesas e às auditorias respeitantes ao programa transfronteiriço em causa sejam mantidos à disposição da Comissão e do Tribunal de Contas por um período de três anos após a data de encerramento do programa transfronteiriço, tal como definido no n.º 5 do artigo 133.º
 
-1. Esse prazo será suspenso, quer no caso de uma acção judicial, quer a pedido devidamente fundamentado da Comissão.
+Esse prazo será suspenso, quer no caso de uma acção judicial, quer a pedido devidamente fundamentado da Comissão.
 
 2. Os documentos são conservados sob a forma de documentos originais ou de cópias autenticadas, em suportes de dados comummente aceites.
 

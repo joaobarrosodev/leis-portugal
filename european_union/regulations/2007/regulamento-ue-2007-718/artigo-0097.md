@@ -6,7 +6,7 @@ A nível do projecto e em casos excepcionais, podem ser elegíveis as despesas i
 
 2. Os países participantes de cada um dos programas asseguram a legalidade e a regularidade destas despesas.
 
-2. A selecção das operações fora da zona elegível, referida no n.º 1, é confirmada:
+A selecção das operações fora da zona elegível, referida no n.º 1, é confirmada:
 
 a) Pela autoridade de gestão, referida no artigo 102.º, relativamente aos programas ou a parte de programas executados no quadro da gestão partilhada com os Estados-Membros;
 

@@ -32,8 +32,8 @@ f) Utilização da assistência colocada à disposição da autoridade de gestã
 
 g) No caso de programas executados ao abrigo das disposições transitórias referidas no artigo 99.º, os progressos realizados na execução no âmbito de uma gestão partilhada em todo o território abrangido pelo programa transfronteiriço.
 
-2. Sempre que adequado, as informações referidas nas alíneas a) a g) do presente número podem ser prestadas de forma resumida.
+Sempre que adequado, as informações referidas nas alíneas a) a g) do presente número podem ser prestadas de forma resumida.
 
-2. É desnecessário incluir as informações referidas nas alíneas c) e f) se não se tiverem verificado alterações significativas desde o relatório anterior.
+É desnecessário incluir as informações referidas nas alíneas c) e f) se não se tiverem verificado alterações significativas desde o relatório anterior.
 
 3. A Comissão informa os países participantes do seu parecer sobre o conteúdo de um relatório anual de execução apresentado pela autoridade de gestão no prazo de três meses a contar da data de recepção. No caso específico do relatório final sobre um programa transfronteiriço, esse prazo será, no máximo, de cinco meses a contar da data de recepção do relatório. Se a Comissão não responder no prazo fixado, considera-se que o relatório foi aceite.

@@ -18,4 +18,4 @@ b) O gestor orçamental delegado da Comissão tiver de efectuar verificações a
 
 c) Forem necessários esclarecimentos no que respeita às informações contidas no mapa de despesas.
 
-4. O coordenador nacional do IPA e o gestor orçamental nacional são imediatamente informados dos motivos da interrupção. A interrupção é suspensa assim que o país beneficiário adoptar as medidas necessárias.
+O coordenador nacional do IPA e o gestor orçamental nacional são imediatamente informados dos motivos da interrupção. A interrupção é suspensa assim que o país beneficiário adoptar as medidas necessárias.
