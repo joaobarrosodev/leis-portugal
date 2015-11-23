@@ -1,25 +1,31 @@
 ###### Artigo 12.º — Categorias e factores do risco
 
-1 - As utilizações-tipo dos edifícios e recintos em matéria de risco de incêndio podem ser da 1.ª, 2.ª, 3.ª e 4.ª categorias, nos termos dos quadros i a x do anexo iii e são consideradas respectivamente de risco reduzido, risco moderado, risco elevado e risco muito elevado.
+1 - As utilizações-tipo dos edifícios e recintos em matéria de risco de incêndio podem ser da 1.ª, 2.ª, 3.ª e 4.ª categorias, nos termos dos quadros I a X do anexo III e são consideradas respetivamente de risco reduzido, risco moderado, risco elevado e risco muito elevado.
 
-2 - São factores de risco:
+2 - São fatores de risco:
 
-a) Utilização-tipo i - altura da utilização-tipo e número de pisos abaixo do plano de referência, a que se refere o quadro i;
+a) Utilização-tipo I - altura da utilização-tipo e número de pisos abaixo do plano de referência, a que se refere o quadro I;
 
-b) Utilização-tipo ii - espaço coberto ou ao ar livre, altura da utilização-tipo, número de pisos abaixo do plano de referência e a área bruta, a que se refere o quadro ii;
+b) Utilização-tipo II - espaço coberto ou ao ar livre, altura da utilização-tipo, número de pisos abaixo do plano de referência e a área bruta, a que se refere o quadro II;
 
-c) Utilizações-tipo iii e x - altura da utilização-tipo e efectivo, a que se referem os quadros iii e viii, respectivamente;
+c) Utilizações-tipo III e X - altura da utilização-tipo e efetivo, a que se referem os quadros III e VIII, respetivamente;
 
-d) Utilizações-tipo iv, v e vii - altura da utilização-tipo, efectivo, efectivo em locais de tipo D ou E e, apenas para a 1.ª categoria, saída independente directa ao exterior de locais do tipo D ou E, ao nível do plano de referência, a que se referem os quadros iv e vi, respectivamente;
+d) Utilizações-tipo IV e V - altura da utilização-tipo, efetivo, efetivo em locais de risco D ou E e, apenas para a 1.ª categoria, saída independente direta ao exterior de locais de risco D, ao nível do plano de referência, a que se refere o quadro IV;
 
-e) Utilizações-tipo vi e ix - espaço coberto ou ao ar livre, altura da utilização-tipo, número de pisos abaixo do plano de referência e efectivo, a que se refere o quadro v;
+e) Utilizações-tipo VI e IX - espaço coberto ou ao ar livre, altura da utilização-tipo, número de pisos abaixo do plano de referência e efetivo, a que se refere o quadro V;
 
-f) Utilização-tipo viii - altura da utilização-tipo, número de pisos abaixo do plano de referência e efectivo, a que se refere o quadro vii;
+f) Utilização-tipo VII - altura da utilização-tipo, efetivo e efetivo em locais de risco E, a que se refere o quadro VI;
 
-g) Utilização-tipo xi - altura da utilização-tipo, número de pisos abaixo do plano de referência, efectivo e carga de incêndio, calculada com base no valor de densidade de carga de incêndio modificada, a que se refere o quadro ix;
+g) Utilização-tipo VIII - altura da utilização-tipo, número de pisos abaixo do plano de referência e efetivo, a que se refere o quadro VII;
 
-h) Utilização-tipo xii - espaço coberto ou ao ar livre, número de pisos abaixo do plano de referência e densidade de carga de incêndio modificada, a que se refere o quadro x.
+h) Utilização-tipo XI - altura da utilização-tipo, número de pisos abaixo do plano de referência, efetivo e a densidade de carga de incêndio modificada, a que se refere o quadro IX;
 
-3 - O efectivo dos edifícios e recintos corresponde ao somatório dos efectivos de todos os seus espaços susceptíveis de ocupação, determinados de acordo com os critérios definidos no regulamento técnico mencionado no artigo 15.º
+i) Utilização-tipo XII - espaço coberto ou ao ar livre, número de pisos abaixo do plano de referência e densidade de carga de incêndio modificada, a que se refere o quadro X.
+
+3 - O efetivo dos edifícios e recintos corresponde ao somatório dos efetivos de todos os seus espaços suscetíveis de ocupação, determinados de acordo com os critérios definidos no regulamento técnico mencionado no artigo 15.º
 
 4 - A densidade de carga de incêndio modificada a que se referem as alíneas g) e h) do n.º 2 é determinada com base nos critérios técnicos definidos em despacho do presidente da ANPC.
+
+5 - A carga de incêndio modificada a que se referem a alínea n) do n.º 3 do artigo 10.º e o n.º 3 do artigo anterior é determinada com base nos critérios técnicos definidos em despacho do presidente da ANPC.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23

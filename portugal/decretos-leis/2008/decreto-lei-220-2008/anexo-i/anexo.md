@@ -1,6 +1,8 @@
 ## Anexo I — Classes de reacção ao fogo para produtos de construção, a que se refere o n.º 3 do artigo 9.º
 
-A classificação de desempenho de reacção ao fogo para produtos de construção é a constante dos quadros seguintes e atende aos seguintes factores, dependendo do produto em questão:
+Classes de reação ao fogo para produtos de construção, a que se refere o n.º 3 do artigo 9.º
+
+A classificação de desempenho de reação ao fogo para produtos de construção é a constante dos quadros seguintes e atende aos seguintes fatores, dependendo do produto em questão:
 
 (Delta)T - aumento de temperatura [ºC];
 
@@ -18,28 +20,30 @@ LFS - propagação lateral das chamas «comparado com o bordo da amostra» [m];
 
 SMOGRA - taxa de propagação do fumo [m2 s(elevado a -2)];
 
-TSP(índice 600 s) - produção total de fumo em 600 s [m2];
+TSP(índice 600s) - produção total de fumo em 600 s [m2];
 
 F(índice s) - propagação das chamas [mm];
 
-Libertação de gotículas ou partículas incandescentes;
+Libertação de gotas ou partículas inflamadas;
 
 Fluxo crítico - fluxo radiante correspondente à extensão máxima da chama «só para pavimentos».
 
 QUADRO I
 
-Classes de reacção ao fogo para produtos de construção, excluindo pavimentos
+Classes de reação ao fogo para produtos de construção, excluindo pavimentos
 
 (ver documento original)
 
 QUADRO II
 
-Classes de reacção ao fogo para produtos de construção de pavimentos, incluindo os seus revestimentos
+Classes de reação ao fogo para produtos de construção de pavimentos, incluindo os seus revestimentos
 
 (ver documento original)
 
 QUADRO III
 
-Classes de reacção ao fogo de produtos lineares para isolamento térmico de condutas
+Classes de reação ao fogo de produtos lineares para isolamento térmico de condutas
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23

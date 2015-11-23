@@ -19,3 +19,5 @@ QUADRO III
 Resistência ao fogo padrão de produtos de construção
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23

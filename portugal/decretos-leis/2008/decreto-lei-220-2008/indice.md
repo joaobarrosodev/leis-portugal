@@ -34,11 +34,13 @@
 
 [Artigo 14.º — Perigosidade atípica](artigo-0014.md)
 
+[Artigo 14.º-A — Edifícios e recintos existentes](artigo-0014-a.md)
+
 ### Capítulo III — Condições de SCIE
 
 [Artigo 15.º — Condições técnicas de SCIE](artigo-0015.md)
 
-[Artigo 16.º — Projectos e planos de SCIE](artigo-0016.md)
+[Artigo 16.º — Projetos de SCIE e medidas de autoproteção](artigo-0016.md)
 
 [Artigo 17.º — Operações urbanísticas](artigo-0017.md)
 
@@ -52,9 +54,9 @@
 
 [Artigo 22.º — Implementação das medidas de autoprotecção](artigo-0022.md)
 
-[Artigo 23.º — Comércio e instalação de equipamentos em SCIE](artigo-0023.md)
+[Artigo 23.º — Comércio, instalação e manutenção de equipamentos e sistemas de SCIE](artigo-0023.md)
 
-[Artigo 24.º — Fiscalização](artigo-0024.md)
+[Artigo 24.º — Competência de fiscalização](artigo-0024.md)
 
 ### Capítulo IV — Processo contra-ordenacional
 

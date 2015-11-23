@@ -1,11 +1,15 @@
 ###### Artigo 19.º — Inspecções
 
-1 - Os edifícios ou recintos e suas fracções estão sujeitos a inspecções regulares, a realizar pela ANPC ou por entidade por ela credenciada, para verificação da manutenção das condições de SCIE aprovadas e da execução das medidas de autoprotecção, a pedido das entidades responsáveis referidas nos n.os 3 e 4 do artigo 6.º
+1 - Todos os edifícios ou recintos e suas frações estão sujeitos a inspeções a realizar pela ANPC ou por entidade por ela credenciada.
 
-2 - Exceptuam-se do disposto no número anterior os edifícios ou recintos e suas fracções das utilizações-tipo i, ii, iii, vi, vii, viii, ix, x, xi e xii da 1.ª categoria de risco.
+2 - As inspeções classificam-se em regulares e extraordinárias.
 
-3 - As inspecções regulares referidas no n.º 1 devem ser realizadas de três em três anos no caso da 1.ª categoria de risco, de dois em dois anos no caso da 2.ª categoria de risco e anualmente para as 3.ª e 4.ª categorias de risco.
+3 - As inspeções regulares são obrigatórias e devem ser realizadas no prazo máximo de seis anos no caso da 1.ª categoria de risco, cinco anos no caso da 2.ª categoria de risco, quatro anos no caso da 3.ª categoria de risco e três anos no caso da 4.ª categoria de risco, a pedido das entidades responsáveis referidas nos n.os 3 e 4 do artigo 6.º
 
-4 - As entidades responsáveis, referidas nos n.os 3 e 4 do artigo 6.º, podem solicitar à ANPC a realização de inspecções extraordinárias.
+4 - Excetuam-se do disposto no número anterior os edifícios ou recintos e suas frações das utilizações-tipo I, II, III, VI, VII, VIII, IX, X, XI e XII da 1.ª categoria de risco e os edifícios de utilização exclusiva da utilização-tipo I da 2.ª categoria de risco.
 
-5 - Compete às entidades, referidas nos n.os 3 e 4 do artigo 6.º, assegurar a regularização das condições que não estejam em conformidade com o presente decreto-lei e sua legislação complementar, dentro dos prazos fixados nos relatórios das inspecções referidas nos números anteriores.
+5 - As inspeções extraordinárias são realizadas por iniciativa da ANPC ou de outra entidade com competência fiscalizadora.
+
+6 - Compete às entidades referidas nos n.os 3 e 4 do artigo 6.º, independentemente da instauração de processo contraordenacional, assegurar a regularização das condições que não estejam em conformidade com a legislação de SCIE aplicável, dentro dos prazos fixados nos relatórios das inspeções referidas no presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23

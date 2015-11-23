@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Medidas de autoprotecção
 
-1 - A autoprotecção e a gestão de segurança contra incêndios em edifícios e recintos, durante a exploração ou utilização dos mesmos, para efeitos de aplicação do presente decreto-lei e legislação complementar, baseiam-se nas seguintes medidas:
+1 - A autoproteção e a gestão de segurança contra incêndio em edifícios e recintos, durante a exploração ou utilização dos mesmos, para efeitos de aplicação do presente decreto-lei e legislação complementar, baseiam-se nas seguintes medidas:
 
 a) Medidas preventivas, que tomam a forma de procedimentos de prevenção ou planos de prevenção, conforme a categoria de risco;
 
@@ -10,10 +10,12 @@ c) Registo de segurança onde devem constar os relatórios de vistoria ou inspec
 
 d) Formação em SCIE, sob a forma de acções destinadas a todos os funcionários e colaboradores das entidades exploradoras, ou de formação específica, destinada aos delegados de segurança e outros elementos que lidam com situações de maior risco de incêndio;
 
-e) Simulacros, para teste do plano de emergência interno e treino dos ocupantes com vista a criação de rotinas de comportamento e aperfeiçoamento de procedimentos.
+e) Simulacros para teste das medidas de autoproteção e treino dos ocupantes com vista à criação de rotinas de comportamento e aperfeiçoamento de procedimentos.
 
-2 - O plano de segurança interno é constituído pelo plano de prevenção, pelo plano de emergência interno e pelos registos de segurança.
+2 - As medidas de autoproteção respeitantes a cada utilização-tipo, de acordo com a respetiva categoria de risco, são as definidas no regulamento técnico referido no artigo 15.º, sujeitas a parecer obrigatório da ANPC.
 
-3 - Os simulacros de incêndio são realizados com a periodicidade máxima, definida no regulamento técnico mencionado no artigo 15.º
+3 - Sem prejuízo do disposto no n.º 2 do artigo 34.º, para efeitos de parecer sobre as medidas de autoproteção a implementar de acordo com o regulamento técnico referido no artigo 15.º o processo é entregue na ANPC, pelas entidades referidas no artigo 6.º, até 30 dias antes da entrada em funcionamento do edifício, no caso de obras de construção nova, de alteração, ampliação ou mudança de uso.
 
-4 - As medidas de autoprotecção respeitantes a cada utilização-tipo, de acordo com a respectiva categoria de risco são as definidas no regulamento técnico a que se refere o artigo 15.º
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23
