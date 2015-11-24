@@ -28,6 +28,10 @@
 
 [Artigo 11.º — Obrigação de pagamento](artigo-0011.md)
 
+[Artigo 11.º-A — Suspensão das entregas](artigo-0011-a.md)
+
+[Artigo 11.º-B — Dispensa de entregas ao Fundo de Compensação do Trabalho](artigo-0011-b.md)
+
 [Artigo 12.º — Montante das entregas](artigo-0012.md)
 
 [Artigo 13.º — Formas de pagamento das entregas](artigo-0013.md)
@@ -139,3 +143,5 @@
 [Artigo 60.º — Avaliação da implementação](artigo-0060.md)
 
 [Artigo 61.º — Entrada em vigor](artigo-0061.md)
+
+[Assinatura](assinatura.md)
