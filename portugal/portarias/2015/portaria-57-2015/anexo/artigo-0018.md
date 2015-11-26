@@ -12,4 +12,6 @@
 
 a) Nos casos em que tenha sido formalizada a cláusula contratual prevista nos n.os 2 e 3 do artigo 9.º;
 
-b) Nos casos em que a diminuição da área elegível decorra de alteração de critérios de elegibilidade.
+b) Nos casos em que a diminuição da área elegível decorra de alteração de critérios de elegibilidade, nomeadamente, em áreas de baldio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 409/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/portaria/409-2015-71100901), em vigor a partir de 2015-11-26, produz efeitos a partir de 2015-02-28

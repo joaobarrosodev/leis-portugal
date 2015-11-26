@@ -6,7 +6,13 @@
 
 [Artigo 2.º — Anexos](artigo-0002.md)
 
-## Anexo — Regulamento de aplicação do regime de pagamento base, pagamento por práticas agrícolas benéficas para o clima e para o ambiente, pagamento para os jovens agricultores, pagamento específico para o algodão e regime da pequena agricultura
+[Artigo 3.º — Norma revogatória](anexo-vi/artigo-0003.md)
+
+[Artigo 4.º — Entrada em vigor](anexo-vi/artigo-0004.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
 
 ### Capítulo I — Objeto e definições
 
@@ -94,10 +100,10 @@
 
 [Artigo 35.º — Disposição transitória](anexo/artigo-0035.md)
 
-[Anexo I — Lista negativa das atividades económicas (CAE Rev.3) para efeitos de definição de agricultor ativo](anexo-i/anexo.md)
+[Anexo I — (a que se refere o n.º 1 do artigo 4.º)](anexo-i/anexo.md)
 
-[Anexo II — Regras de elegibilidade para efeitos do RPB das parcelas agrícolas](anexo-ii/anexo.md)
+[Anexo II — (a que se refere o n.º 2 do artigo 15.º)](anexo-ii/anexo.md)
 
-[Anexo III — Tabela de conversão em cabeças normais (CN)](anexo-iii/anexo.md)
+[Anexo III — (a que se refere o n.º 7 do artigo 15.º)](anexo-iii/anexo.md)
 
-[Anexo IV — Medidas e ações dos programas de desenvolvimento rural para efeitos da verificação da formação e competência adquirida](anexo-iv/anexo.md)
+[Anexo IV — (a que se referem o n.º 2 do artigo 12.º e o n.º 1 do artigo 27.º)](anexo-iv/anexo.md)
