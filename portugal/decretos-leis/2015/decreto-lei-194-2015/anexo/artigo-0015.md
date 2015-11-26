@@ -12,7 +12,7 @@ a) Os pré-certificados têm um prazo de validade de 10 anos, salvo o disposto n
 
 b) Os certificados SCE têm um prazo de validade de 10 anos;
 
-c) Os certificados SCE para GES sujeitos a avaliação energética periódica, nos termos do artigo 47.º, têm um prazo de validade de seis anos.
+c) Os certificados SCE para GES sujeitos a avaliação energética periódica, nos termos do artigo 47.º, têm um prazo de validade de oito anos.
 
 4 - Ressalva-se do disposto no número anterior:
 
@@ -49,3 +49,5 @@ d) Não conste do registo pesquisável na zona pública do Portal SCE;
 e) Haja outro pré-certificado ou certificado registado, para o mesmo edifício, com data de emissão posterior, caso em que vale o documento mais recente;
 
 f) Contenha erros ou omissões detetados em procedimentos de verificação de qualidade, nos casos constantes de regulamento da DGEG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26

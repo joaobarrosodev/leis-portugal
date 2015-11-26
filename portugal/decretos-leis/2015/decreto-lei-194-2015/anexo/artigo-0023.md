@@ -4,7 +4,7 @@
 
 a) Projeto e construção de edifícios novos;
 
-b) Grande intervenção na envolvente ou qualquer intervenção nos sistemas técnicos de edifícios existentes;
+b) Intervenção na envolvente ou qualquer intervenção nos sistemas técnicos de edifícios existentes;
 
 c) Avaliação energética dos edifícios novos, sujeitos a grande intervenção e existentes, no âmbito do SCE.
 
@@ -21,3 +21,5 @@ c) No caso de edifícios mistos, para as frações destinadas a habitação, ind
 a) Edifícios não destinados a habitação;
 
 b) Os monumentos e edifícios individualmente classificados ou em vias de classificação e os edifícios integrados em conjuntos ou sítios classificados ou em vias de classificação, nos termos do Decreto-Lei n.º 309/2009, de 23 de outubro, alterado pelos Decretos-Leis n.os 115/2011, de 5 de dezembro, e 265/2012, de 28 de dezembro, reconhecidos pela entidade licenciadora ou por outra entidade competente para o efeito, na medida em que o cumprimento de certos requisitos mínimos de desempenho energético poderia alterar de forma inaceitável o seu carácter ou o seu aspeto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26
