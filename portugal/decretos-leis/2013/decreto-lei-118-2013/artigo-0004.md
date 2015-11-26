@@ -6,7 +6,7 @@ a) As instalações industriais, pecuárias ou agrícolas não residenciais com 
 
 b) Os edifícios utilizados como locais de culto ou para atividades religiosas;
 
-c) Os edifícios ou frações exclusivamente destinados a estacionamentos não climatizados, a oficinas e a armazéns em que a presença humana não seja significativa, não ocorrendo por mais de 2 horas/dia e não representando uma ocupação superior a 0,025 pessoas/m2, estacionamento, oficinas e similares;
+c) Os edifícios ou frações exclusivamente destinados a estacionamentos não climatizados, a oficinas e a armazéns em que a presença humana não seja significativa, não ocorrendo por mais de 2 horas/dia e não representando uma ocupação superior a 0,025 pessoas/m2;
 
 d) Os edifícios unifamiliares na medida em que constituam edifícios autónomos com área útil igual ou inferior a 50 m2;
 
@@ -23,5 +23,7 @@ h) (Revogada);
 i) (Revogada);
 
 j) Os edifícios de comércio e serviços inseridos em instalações sujeitas ao regime aprovado pelo Decreto-Lei n.º 71/2008, de 15 de abril, alterado pela Lei n.º 7/2013, de 22 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15

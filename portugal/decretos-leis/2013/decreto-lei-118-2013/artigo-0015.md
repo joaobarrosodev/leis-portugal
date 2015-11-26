@@ -50,4 +50,6 @@ e) Haja outro pré-certificado ou certificado registado, para o mesmo edifício,
 
 f) Contenha erros ou omissões detetados em procedimentos de verificação de qualidade, nos casos constantes de regulamento da DGEG.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26
+
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-01

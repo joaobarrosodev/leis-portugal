@@ -12,7 +12,7 @@ b) Do fator solar dos vãos envidraçados horizontais e verticais a intervencion
 
 4 - O valor da taxa de renovação horária nominal de ar para a estação de aquecimento e de arrefecimento de um edifício de habitação sujeito a grande intervenção, calculada de acordo com o definido pela DGEG, deve ser igual ou superior ao valor mínimo de renovações horárias determinado em portaria do membro do Governo responsável pela área da energia.
 
-5 - Nas situações descritas nos números anteriores em que, para a aplicação de um ou mais dos requisitos aí previstos, exista inviabilidade de ordem técnica ou funcional e ou económica, reconhecidas pela entidade gestora do sistema de certificação energética, e ainda de ordem arquitetónica, reconhecida por entidade competente para o efeito, na medida em que o cumprimento de certos requisitos mínimos de desempenho energético poderia alterar de forma inaceitável o carácter ou o aspeto dos edifícios, excluindo os previstos na alínea b) do n.º 3 do artigo 23.º, pode o técnico autor do projeto adotar soluções alternativas para os elementos a intervencionar onde se verifique tal inviabilidade, desde que:
+5 - Nas situações descritas nos números anteriores em que, para a aplicação de um ou mais dos requisitos aí previstos, exista inviabilidade de ordem técnica ou funcional e ou económica, reconhecidas pela entidade gestora do sistema de certificação energética, e ainda de valor arquitetónico reconhecido por entidade competente para o efeito, na medida em que o cumprimento de certos requisitos mínimos de desempenho energético poderia alterar de forma inaceitável o caráter ou o aspeto dos edifícios, excluindo os previstos na alínea b) do n.º 3 do artigo 23.º, pode o técnico autor do projeto adotar soluções alternativas para os elementos a intervencionar onde se verifique tal inviabilidade, desde que:
 
 a) Justifique a inviabilidade existente;
 
@@ -25,5 +25,7 @@ c) Demonstre que, com as soluções alternativas preconizadas, o desempenho do e
 7 - As moradias unifamiliares na medida em que constituam edifícios autónomos com uma área útil inferior a 50 m2, sujeitas a grande intervenção, estão dispensadas da verificação dos requisitos de comportamento térmico estabelecidos no presente artigo.
 
 8 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15
