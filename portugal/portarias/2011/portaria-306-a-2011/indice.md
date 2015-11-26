@@ -14,4 +14,6 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Meios Complementares de Diagnóstico e Terapêutica](anexo/anexo.md)
