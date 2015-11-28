@@ -10,4 +10,6 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Modelo do título de viagem para os cidadãos estrangeiros residentes em Portugal na qualidade de refugiados](anexo/anexo.md)
