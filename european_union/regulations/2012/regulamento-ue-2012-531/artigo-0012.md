@@ -1,0 +1,7 @@
+###### Artigo 12.º — Tarifas grossistas para os serviços regulamentados de itinerância de dados
+
+1. Com efeito a partir de 1 de julho de 2012, o valor da tarifa grossista média que o operador de uma rede visitada pode cobrar ao prestador doméstico de um cliente de itinerância pela prestação de serviços regulamentados de itinerância de dados através dessa rede visitada não pode exceder um limite de salvaguarda de 0,25 EUR por cada megabyte de dados transmitidos. O limite de salvaguarda é reduzido para 0,15 EUR por cada megabyte de dados transmitidos a partir de 1 de julho de 2013 e para 0,05 EUR por cada megabyte de dados transmitidos a partir de 1 de julho de 2014, e, sem prejuízo do disposto no artigo 19.º, mantém-se em 0,05 EUR por cada megabyte de dados transmitidos até 30 de junho de 2022.
+
+2. A tarifa grossista média a que se refere o n.º 1 é aplicável entre quaisquer dois operadores e é calculada durante um período de 12 meses ou durante outro período mais curto remanescente antes de 30 de junho de 2022.
+
+3. A tarifa grossista média a que se refere o n.º 1 é calculada dividindo a receita grossista total do operador da rede visitada ou do operador da rede doméstica, a título da prestação de serviços regulamentados de itinerância de dados durante o período em apreço, pelo número total de megabytes de dados efetivamente consumidos com a prestação desses serviços durante o mesmo período, com agregação ao kilobyte em nome do prestador de serviços de itinerância ou do operador da rede doméstica em causa durante aquele período.
