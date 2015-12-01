@@ -41,3 +41,5 @@
 [Artigo 19.º — Alteração à Lei n.º 65/93, de 26 de Agosto](artigo-0019.md)
 
 [Artigo 20.º — Norma revogatória](artigo-0020.md)
+
+[Assinatura](assinatura.md)
