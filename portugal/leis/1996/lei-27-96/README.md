@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-08-01 | Lei n.º 27/96 |
 | 2011-12-01 | Lei Orgânica n.º 1/2011 |
+| 2015-12-01 | Decreto-Lei n.º 214-G/2015 |
