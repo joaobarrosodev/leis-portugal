@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-10-31 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1085/2011 |
 | 2013-08-03 | REGULAMENTO DE EXECUÇÃO (UE) N. o 737/2013 |
 | 2014-07-27 | REGULAMENTO DE EXECUÇÃO (UE) N. o 796/2014 |
+| 2015-12-01 | leis-portugal (ato por identificar) |
