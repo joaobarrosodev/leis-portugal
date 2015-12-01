@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-06-28 | Decreto-Lei n.º 26/2010 |
 | 2013-01-01 | Decreto-Lei n.º 266-B/2012 |
 | 2015-01-07 | Declaração de Retificação n.º 46-A/2014 e mais 1 ato |
+| 2015-12-01 | Decreto-Lei n.º 214-G/2015 |
