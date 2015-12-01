@@ -44,7 +44,7 @@
 
 [Artigo 18.º — Regime especial de eficácia dos recursos](artigo-0018.md)
 
-[Artigo 19.º — Efeitos do caso julgado](artigo-0019.md)
+[Artigo 19.º — Decisões transitadas em julgado](artigo-0019.md)
 
 [Artigo 20.º — Regime especial de preparos e custas](artigo-0020.md)
 
