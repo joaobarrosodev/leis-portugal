@@ -1,9 +1,11 @@
 ###### Artigo 70.º — Alteração da instância
 
-1 - Quando a pretensão do interessado seja indeferida pela Administração na pendência do processo, pode o autor alegar novos fundamentos e oferecer diferentes meios de prova em favor da sua pretensão.
+1 - Quando a pretensão do interessado seja indeferida na pendência de processo intentado em situação de inércia ou de recusa de apreciação de requerimento, pode o autor alegar novos fundamentos e oferecer diferentes meios de prova em favor da sua pretensão.
 
-2 - A faculdade conferida pelo número anterior é extensiva aos casos em que o indeferimento seja anterior, mas só tenha sido notificado ao autor após a propositura da acção.
+2 - A faculdade conferida pelo número anterior é extensiva aos casos em que o indeferimento seja anterior, mas só tenha sido notificado ao autor após a propositura da ação.
 
-3 - Quando, na pendência do processo, seja proferido um acto administrativo que não satisfaça integralmente a pretensão do interessado, pode ser cumulado o pedido de anulação ou declaração de nulidade ou inexistência deste acto, devendo o novo articulado ser apresentado no prazo de 30 dias.
+3 - Quando, na pendência do processo, seja proferido um ato administrativo que não satisfaça integralmente a pretensão do interessado, o autor pode promover a alteração do objeto do processo, para o efeito de pedir a anulação parcial do novo ato ou a condenação da entidade demandada à prática do ato necessário à satisfação integral da sua pretensão.
 
-4 - O prazo referido no número anterior é contado desde o momento da notificação do novo acto, considerando-se como tal, quando não tenha havido notificação, o conhecimento, obtido no processo, do autor, da data, do sentido e dos fundamentos da decisão.
+4 - Em todas as situações previstas nos números anteriores, o autor deve apresentar articulado próprio no prazo de 30 dias, contado desde a data da notificação do ato, considerando-se como tal, quando não tenha havido notificação, a data do conhecimento do ato obtido no processo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-12-01

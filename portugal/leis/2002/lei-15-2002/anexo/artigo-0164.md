@@ -1,12 +1,12 @@
 ###### Artigo 164.º — Petição de execução
 
-1 - Quando a Administração não dê execução espontânea à sentença no prazo estabelecido no n.º 1 do artigo 162.º, pode o interessado pedir a respectiva execução ao tribunal que tenha proferido a sentença em primeiro grau de jurisdição.
+1 - Quando a Administração não dê execução espontânea à sentença no prazo estabelecido no n.º 1 do artigo 162.º, o interessado e o Ministério Público, quando tenha sido autor no processo ou estejam em causa os valores referidos no n.º 2 do artigo 9.º, podem pedir a respetiva execução ao tribunal que tenha proferido a sentença em primeiro grau de jurisdição.
 
-2 - Caso outra solução não resulte de lei especial, a petição de execução, que é autuada por apenso aos autos em que foi proferida a decisão exequenda, deve ser apresentada no prazo de seis meses contado desde o termo do prazo do n.º 1 do artigo 162.º ou da notificação da invocação de causa legítima de inexecução.
+2 - Caso outra solução não resulte de lei especial, a petição de execução, que é autuada por apenso aos autos em que foi proferida a decisão exequenda, deve ser apresentada no prazo de um ano, contado desde o termo do prazo do n.º 1 do artigo 162.º ou da notificação da invocação de causa legítima de inexecução.
 
-3 - Na petição, o exequente pode pedir a declaração de nulidade dos actos desconformes com a sentença, bem como a anulação daqueles que mantenham, sem fundamento válido, a situação ilegal.
+3 - Na petição, o exequente pode pedir a declaração de nulidade dos atos desconformes com a sentença, bem como a anulação daqueles que mantenham, sem fundamento válido, a situação ilegal.
 
-4 - Na petição, o exequente deve especificar os actos e operações em que entende que a execução deve consistir, podendo requerer, para além da indemnização moratória a que tenha direito:
+4 - Na petição, o exequente deve especificar os atos e operações em que entende que a execução deve consistir, podendo requerer, para além da indemnização moratória a que tenha direito:
 
 a) A entrega judicial da coisa devida;
 
@@ -19,3 +19,5 @@ d) Estando em causa a prestação de facto infungível, a fixação de um prazo 
 5 - Se a Administração tiver invocado a existência de causa legítima de inexecução, segundo o disposto no n.º 3 do artigo anterior, deve o exequente deduzir, se for caso disso, as razões da sua discordância e juntar cópia da notificação a que se refere aquele preceito.
 
 6 - No caso de concordar com a invocação da existência de causa legítima de inexecução, o exequente pode requerer, no prazo estabelecido no n.º 2, a fixação da indemnização devida, segundo o disposto no artigo 166.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-12-01

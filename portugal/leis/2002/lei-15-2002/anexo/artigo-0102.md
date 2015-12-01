@@ -1,6 +1,6 @@
 ###### Artigo 102.º — Tramitação
 
-1 - Os processos do contencioso pré-contratual obedecem à tramitação estabelecida no capítulo III do título III, salvo o preceituado nos números seguintes.
+1 - Os processos do contencioso pré-contratual obedecem à tramitação estabelecida no capítulo III do título II, salvo o preceituado nos números seguintes.
 
 2 - Só são admissíveis alegações no caso de ser requerida ou produzida prova com a contestação.
 
@@ -12,6 +12,12 @@ b) 10 dias para a decisão do juiz ou relator, ou para este submeter o processo 
 
 c) 5 dias para os restantes casos.
 
-4 - O objecto do processo pode ser ampliado à impugnação do contrato, segundo o disposto no artigo 63.º
+4 - O objeto do processo pode ser ampliado à impugnação do contrato, segundo o disposto no artigo 63.º
 
-5 - Se, na pendência do processo, se verificar que à satisfação dos interesses do autor obsta a existência de uma situação de impossibilidade absoluta, o tribunal não profere a sentença requerida mas convida as partes a acordarem, no prazo de 20 dias, no montante da indemnização a que o autor tem direito, seguindo-se os trâmites previstos no artigo 45.º
+5 - Quando o considere aconselhável ao mais rápido esclarecimento da questão, o tribunal pode, oficiosamente ou a requerimento de qualquer das partes, optar pela realização de uma audiência pública para discussão da matéria de facto e de direito.
+
+6 - No âmbito do contencioso pré-contratual, há lugar à aplicação do disposto nos artigos 45.º e 45-A.º, quando se preencham os respetivos pressupostos.
+
+7 - O disposto no número anterior é também aplicável nas situações em que, tendo sido cumulado pedido respeitante à invalidade de contrato por violação das regras relativas ao respetivo procedimento de formação, o tribunal proceda, segundo o disposto na lei substantiva, ao afastamento dessa invalidade em resultado da ponderação dos interesses públicos e privados em presença.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-12-01

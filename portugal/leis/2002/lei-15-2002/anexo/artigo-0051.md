@@ -1,9 +1,17 @@
-###### Artigo 51.º — Princípio geral
+###### Artigo 51.º — Atos impugnáveis
 
-1 - Ainda que inseridos num procedimento administrativo, são impugnáveis os actos administrativos com eficácia externa, especialmente aqueles cujo conteúdo seja susceptível de lesar direitos ou interesses legalmente protegidos.
+1 - Ainda que não ponham termo a um procedimento, são impugnáveis todas as decisões que, no exercício de poderes jurídico-administrativos, visem produzir efeitos jurídicos externos numa situação individual e concreta, incluindo as proferidas por autoridades não integradas na Administração Pública e por entidades privadas que atuem no exercício de poderes jurídico-administrativos.
 
-2 - São igualmente impugnáveis as decisões materialmente administrativas proferidas por autoridades não integradas na Administração Pública e por entidades privadas que actuem ao abrigo de normas de direito administrativo.
+2 - São designadamente impugnáveis:
 
-3 - Salvo quando o acto em causa tenha determinado a exclusão do interessado do procedimento e sem prejuízo do disposto em lei especial, a circunstância de não ter impugnado qualquer acto procedimental não impede o interessado de impugnar o acto final com fundamento em ilegalidades cometidas ao longo do procedimento.
+a) As decisões tomadas no âmbito de procedimentos administrativos sobre questões que não possam ser de novo apreciadas em momento subsequente do mesmo procedimento;
 
-4 - Se contra um acto de indeferimento for deduzido um pedido de estrita anulação, o tribunal convida o autor a substituir a petição, para o efeito de formular o adequado pedido de condenação à prática do acto devido, e, se a petição for substituída, a entidade demandada e os contra-interessados são de novo citados para contestar.
+b) As decisões tomadas em relação a outros órgãos da mesma pessoa coletiva, passíveis de comprometer as condições do exercício de competências legalmente conferidas aos segundos para a prossecução de interesses pelos quais esses órgãos sejam diretamente responsáveis.
+
+3 - Os atos impugnáveis de harmonia com o disposto nos números anteriores que não ponham termo a um procedimento só podem ser impugnados durante a pendência do mesmo, sem prejuízo da faculdade de impugnação do ato final com fundamento em ilegalidades cometidas durante o procedimento, salvo quando essas ilegalidades digam respeito a ato que tenha determinado a exclusão do interessado do procedimento ou a ato que lei especial submeta a um ónus de impugnação autónoma.
+
+4 - Se contra um ato de indeferimento ou de recusa de apreciação de requerimento não tiver sido deduzido o adequado pedido de condenação à prática de ato devido, o tribunal convida o autor a substituir a petição, para o efeito de deduzir o referido pedido.
+
+5 - Na hipótese prevista no número anterior, quando haja lugar à substituição da petição, considera-se a nova petição apresentada na data do primeiro registo de entrada, sendo a entidade demandada e os contrainteressados de novo citados para contestar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-12-01

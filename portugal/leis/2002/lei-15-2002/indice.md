@@ -26,23 +26,27 @@
 
 [Artigo 1.º — Direito aplicável](anexo/artigo-0001.md)
 
-[Artigo 2.º — Tutela jurisdicional efectiva](anexo/artigo-0002.md)
+[Artigo 2.º — Tutela jurisdicional efetiva](anexo/artigo-0002.md)
 
 [Artigo 3.º — Poderes dos tribunais administrativos](anexo/artigo-0003.md)
 
 [Artigo 4.º — Cumulação de pedidos](anexo/artigo-0004.md)
 
-[Artigo 5.º — Regime de admissibilidade da cumulação de pedidos](anexo/artigo-0005.md)
+[Artigo 5.º — Cumulação de pedidos em processos urgentes](anexo/artigo-0005.md)
 
 [Artigo 6.º — Igualdade das partes](anexo/artigo-0006.md)
 
 [Artigo 7.º — Promoção do acesso à justiça](anexo/artigo-0007.md)
 
+[Artigo 7.º-A — Dever de gestão processual](anexo/artigo-0007-a.md)
+
 [Artigo 8.º — Princípio da cooperação e boa-fé processual](anexo/artigo-0008.md)
 
 ### Capítulo II — Das partes
 
-[Artigo 9.º — Legitimidade activa](anexo/artigo-0009.md)
+[Artigo 8.º-A — Personalidade e capacidade judiciárias](anexo/artigo-0008-a.md)
+
+[Artigo 9.º — Legitimidade ativa](anexo/artigo-0009.md)
 
 [Artigo 10.º — Legitimidade passiva](anexo/artigo-0010.md)
 
@@ -78,15 +82,15 @@
 
 ### Capítulo IV — Dos actos processuais
 
-[Artigo 23.º — Entrega ou remessa das peças processuais](anexo/artigo-0023.md)
+[Artigo 23.º — Regime aplicável](anexo/artigo-0023.md)
 
-[Artigo 24.º — Duplicados e cópias](anexo/artigo-0024.md)
+[Artigo 24.º — Realização de atos processuais](anexo/artigo-0024.md)
 
 [Artigo 25.º — Citações e notificações](anexo/artigo-0025.md)
 
 [Artigo 26.º — Distribuição](anexo/artigo-0026.md)
 
-[Artigo 27.º — Poderes do relator](anexo/artigo-0027.md)
+[Artigo 27.º — Poderes do relator nos processos em primeiro grau de jurisdição em tribunais superiores](anexo/artigo-0027.md)
 
 [Artigo 28.º — Apensação de processos](anexo/artigo-0028.md)
 
@@ -112,13 +116,19 @@
 
 [Artigo 36.º — Processos urgentes](anexo/artigo-0036.md)
 
-## Título II — Da acção administrativa comum
+## Título II — Da acção administrativa
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
+
+### Capítulo I — Disposições gerais
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 37.º — Objecto](anexo/artigo-0037.md)
 
 [Artigo 38.º — Acto administrativo inimpugnável](anexo/artigo-0038.md)
 
-[Artigo 39.º — Interesse processual em acções de simples apreciação](anexo/artigo-0039.md)
+[Artigo 39.º — Interesse processual](anexo/artigo-0039.md)
 
 [Artigo 40.º — Legitimidade em acções relativas a contratos](anexo/artigo-0040.md)
 
@@ -130,41 +140,43 @@
 
 [Artigo 44.º — Fixação de prazo e imposição de sanção pecuniária compulsória](anexo/artigo-0044.md)
 
-[Artigo 45.º — Modificação objectiva da instância](anexo/artigo-0045.md)
+[Artigo 45.º — Modificação do objeto do processo](anexo/artigo-0045.md)
 
-## Título III — Da acção administrativa especial
-
-### Capítulo I — Disposições gerais
+[Artigo 45.º-A — Extensão de regime](anexo/artigo-0045-a.md)
 
 [Artigo 46.º — Objecto](anexo/artigo-0046.md)
 
 [Artigo 47.º — Cumulação de pedidos](anexo/artigo-0047.md)
 
-[Artigo 48.º — Processos em massa](anexo/artigo-0048.md)
+[Artigo 48.º — Seleção de processos com andamento prioritário](anexo/artigo-0048.md)
 
 [Artigo 49.º — Norma remissiva](anexo/artigo-0049.md)
 
 ### Capítulo II — Disposições particulares
 
+> Aditado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
+
 #### Secção I — Impugnação de actos administrativos
 
-[Artigo 50.º — Objecto e efeitos da impugnação](anexo/artigo-0050.md)
+[Artigo 50.º — Objeto e efeitos da impugnação](anexo/artigo-0050.md)
 
-##### Subsecção I — Do acto administrativo impugnável
+##### Subsecção I — Da impugnabilidade dos atos administrativos
 
-[Artigo 51.º — Princípio geral](anexo/artigo-0051.md)
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
+
+[Artigo 51.º — Atos impugnáveis](anexo/artigo-0051.md)
 
 [Artigo 52.º — Irrelevância da forma do acto](anexo/artigo-0052.md)
 
-[Artigo 53.º — Impugnação de acto meramente confirmativo](anexo/artigo-0053.md)
+[Artigo 53.º — Impugnação de atos confirmativos e de execução](anexo/artigo-0053.md)
 
-[Artigo 54.º — Impugnação de acto administrativo ineficaz](anexo/artigo-0054.md)
+[Artigo 54.º — Impugnação de ato administrativo ineficaz](anexo/artigo-0054.md)
 
 ##### Subsecção II — Da legitimidade
 
-[Artigo 55.º — Legitimidade activa](anexo/artigo-0055.md)
+[Artigo 55.º — Legitimidade ativa](anexo/artigo-0055.md)
 
-[Artigo 56.º — Aceitação do acto](anexo/artigo-0056.md)
+[Artigo 56.º — Aceitação do ato](anexo/artigo-0056.md)
 
 [Artigo 57.º — Contra-interessados](anexo/artigo-0057.md)
 
@@ -182,15 +194,15 @@
 
 [Artigo 62.º — Prossecução da acção pelo Ministério Público](anexo/artigo-0062.md)
 
-[Artigo 63.º — Modificação objectiva de instância](anexo/artigo-0063.md)
+[Artigo 63.º — Ampliação da instância](anexo/artigo-0063.md)
 
-[Artigo 64.º — Revogação do acto impugnado com efeitos retroactivos](anexo/artigo-0064.md)
+[Artigo 64.º — Anulação administrativa, sanação e revogação do ato impugnado com efeitos retroativos](anexo/artigo-0064.md)
 
 [Artigo 65.º — Revogação do acto impugnado sem efeitos retroactivos](anexo/artigo-0065.md)
 
 #### Secção II — Condenação à prática de acto devido
 
-[Artigo 66.º — Objecto](anexo/artigo-0066.md)
+[Artigo 66.º — Objeto](anexo/artigo-0066.md)
 
 [Artigo 67.º — Pressupostos](anexo/artigo-0067.md)
 
@@ -202,79 +214,127 @@
 
 [Artigo 71.º — Poderes de pronúncia do tribunal](anexo/artigo-0071.md)
 
-#### Secção III — Impugnação de normas e declaração de ilegalidade por omissão
+#### Secção III — Impugnação de normas e condenação à emissão de normas
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 72.º — Objecto](anexo/artigo-0072.md)
 
 [Artigo 73.º — Pressupostos](anexo/artigo-0073.md)
 
-[Artigo 74.º — Inexistência de prazo](anexo/artigo-0074.md)
+[Artigo 74.º — Prazos](anexo/artigo-0074.md)
 
 [Artigo 75.º — Decisão](anexo/artigo-0075.md)
 
 [Artigo 76.º — Efeitos da declaração de ilegalidade com força obrigatória geral](anexo/artigo-0076.md)
 
-[Artigo 77.º — Declaração de ilegalidade por omissão](anexo/artigo-0077.md)
+[Artigo 77.º — Condenação à emissão de normas](anexo/artigo-0077.md)
+
+#### Secção IV — Acções relativas à validade e execução de contratos
+
+> Aditado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
+
+[Artigo 77.º-A — Legitimidade](anexo/artigo-0077-a.md)
+
+[Artigo 77.º-B — Prazos](anexo/artigo-0077-b.md)
 
 ### Capítulo III — Marcha do processo
 
-#### Secção I — Dos articulados
+> Aditado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
+
+#### Secção I — Articulados
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 78.º — Requisitos da petição inicial](anexo/artigo-0078.md)
+
+[Artigo 78.º-A — Contrainteressados](anexo/artigo-0078-a.md)
 
 [Artigo 79.º — Instrução da petição](anexo/artigo-0079.md)
 
 [Artigo 80.º — Recusa da petição pela secretaria](anexo/artigo-0080.md)
 
-[Artigo 81.º — Citação da entidade demandada e dos contra-interessados](anexo/artigo-0081.md)
+[Artigo 81.º — Citação dos demandados](anexo/artigo-0081.md)
 
-[Artigo 82.º — Publicação de anúncio](anexo/artigo-0082.md)
+[Artigo 82.º — Prazo da contestação e cominação](anexo/artigo-0082.md)
 
-[Artigo 83.º — Contestação da entidade administrativa e dos contra-interessados](anexo/artigo-0083.md)
+[Artigo 83.º — Conteúdo e instrução da contestação](anexo/artigo-0083.md)
+
+[Artigo 83.º-A — Reconvenção](anexo/artigo-0083-a.md)
+
+#### Secção II — Trâmites subsequentes
+
+> Aditado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 84.º — Envio do processo administrativo](anexo/artigo-0084.md)
 
 [Artigo 85.º — Intervenção do Ministério Público](anexo/artigo-0085.md)
 
+[Artigo 85.º-A — Réplica e tréplica](anexo/artigo-0085-a.md)
+
 [Artigo 86.º — Articulados supervenientes](anexo/artigo-0086.md)
 
-#### Secção II — Saneamento, instrução e alegações
+#### Secção III — Saneamento, instrução e alegações
 
-[Artigo 87.º — Despacho saneador](anexo/artigo-0087.md)
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
-[Artigo 88.º — Suprimento de excepções dilatórias e aperfeiçoamento dos articulados](anexo/artigo-0088.md)
+[Artigo 87.º — Despacho pré-saneador](anexo/artigo-0087.md)
 
-[Artigo 89.º — Fundamentos que obstam ao prosseguimento do processo](anexo/artigo-0089.md)
+[Artigo 87.º-A — Audiência prévia](anexo/artigo-0087-a.md)
 
-[Artigo 90.º — Instrução do processo](anexo/artigo-0090.md)
+[Artigo 87.º-B — Não realização da audiência prévia](anexo/artigo-0087-b.md)
 
-[Artigo 91.º — Discussão da matéria de facto e alegações facultativas](anexo/artigo-0091.md)
+[Artigo 87.º-C — Tentativa de conciliação e mediação](anexo/artigo-0087-c.md)
 
-#### Secção III — Julgamento
+[Artigo 88.º — Despacho saneador](anexo/artigo-0088.md)
+
+[Artigo 89.º — Exceções](anexo/artigo-0089.md)
+
+[Artigo 89.º-A — Despacho de prova e aditamento ou alteração do rol de testemunhas](anexo/artigo-0089-a.md)
+
+[Artigo 90.º — Instrução e decisão parcelar da causa](anexo/artigo-0090.md)
+
+[Artigo 91.º — Audiência final](anexo/artigo-0091.md)
+
+[Artigo 91.º-A — Alegações escritas](anexo/artigo-0091-a.md)
+
+#### Secção IV — Julgamento
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 92.º — Conclusão ao relator e vista aos juízes-adjuntos](anexo/artigo-0092.md)
 
-[Artigo 93.º — Julgamento em formação alargada e reenvio prejudicial para o Supremo Tribunal Administrativo](anexo/artigo-0093.md)
+[Artigo 93.º — Julgamento em formação alargada e consulta prejudicial para o Supremo Tribunal Administrativo](anexo/artigo-0093.md)
 
-[Artigo 94.º — Conteúdo da sentença ou acórdão](anexo/artigo-0094.md)
+[Artigo 94.º — Conteúdo da sentença](anexo/artigo-0094.md)
 
-[Artigo 95.º — Objecto e limites da decisão](anexo/artigo-0095.md)
+[Artigo 95.º — Objeto e limites da decisão](anexo/artigo-0095.md)
 
 [Artigo 96.º — Diferimento do acórdão](anexo/artigo-0096.md)
 
-## Título IV — Dos processos urgentes
+## Título III — dos processos urgentes
 
-### Capítulo I — Das impugnações urgentes
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
-#### Secção I — Contencioso eleitoral
+### Capítulo I — Ação administrativa urgente
+
+> Aditado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 97.º — Âmbito](anexo/artigo-0097.md)
 
-[Artigo 98.º — Pressupostos](anexo/artigo-0098.md)
+#### Secção I — Contencioso eleitoral
 
-[Artigo 99.º — Tramitação](anexo/artigo-0099.md)
+[Artigo 98.º — Contencioso eleitoral](anexo/artigo-0098.md)
 
-#### Secção II — Contencioso pré-contratual
+#### Secção II — Contencioso dos procedimentos de massa
+
+> Aditado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
+
+[Artigo 99.º — Contencioso dos procedimentos de massa](anexo/artigo-0099.md)
+
+#### Secção III — Contencioso pré-contratual
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 100.º — Âmbito](anexo/artigo-0100.md)
 
@@ -282,15 +342,21 @@
 
 [Artigo 102.º — Tramitação](anexo/artigo-0102.md)
 
-[Artigo 103.º — Audiência pública](anexo/artigo-0103.md)
+[Artigo 103.º — Impugnação dos documentos conformadores do procedimento](anexo/artigo-0103.md)
+
+[Artigo 103.º-A — Efeito suspensivo automático](anexo/artigo-0103-a.md)
+
+[Artigo 103.º-B — Adoção de medidas provisórias](anexo/artigo-0103-b.md)
 
 ### Capítulo II — Das intimações
 
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
+
 #### Secção I — Intimação para a prestação de informações, consulta de processos ou passagem de certidões
 
-[Artigo 104.º — Pressupostos](anexo/artigo-0104.md)
+[Artigo 104.º — Objeto](anexo/artigo-0104.md)
 
-[Artigo 105.º — Prazo](anexo/artigo-0105.md)
+[Artigo 105.º — Pressupostos](anexo/artigo-0105.md)
 
 [Artigo 106.º — Efeito interruptivo do prazo de impugnação](anexo/artigo-0106.md)
 
@@ -302,11 +368,19 @@
 
 [Artigo 109.º — Pressupostos](anexo/artigo-0109.md)
 
-[Artigo 110.º — Tramitação](anexo/artigo-0110.md)
+[Artigo 110.º — Despacho liminar e tramitação subsequente](anexo/artigo-0110.md)
 
-[Artigo 111.º — Situações de especial urgência](anexo/artigo-0111.md)
+[Artigo 110.º-A — Substituição da petição e decretamento provisório de providência cautelar](anexo/artigo-0110-a.md)
 
-## Título V — Dos processos cautelares
+[Artigo 111.º — Decisão e seus efeitos](anexo/artigo-0111.md)
+
+## Título IV — Dos processos urgentes
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
+
+## Título IV — Dos processos cautelares
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 ### Capítulo I — Disposições comuns
 
@@ -314,13 +388,13 @@
 
 [Artigo 113.º — Relação com a causa principal](anexo/artigo-0113.md)
 
-[Artigo 114.º — Momento e forma do pedido](anexo/artigo-0114.md)
+[Artigo 114.º — Requerimento cautelar](anexo/artigo-0114.md)
 
-[Artigo 115.º — Contra-interessados](anexo/artigo-0115.md)
+[Artigo 115.º — Contrainteressados](anexo/artigo-0115.md)
 
 [Artigo 116.º — Despacho liminar](anexo/artigo-0116.md)
 
-[Artigo 117.º — Citação dos contra-interessados](anexo/artigo-0117.md)
+[Artigo 117.º — Citação](anexo/artigo-0117.md)
 
 [Artigo 118.º — Produção de prova](anexo/artigo-0118.md)
 
@@ -338,7 +412,7 @@
 
 [Artigo 125.º — Notificação e publicação](anexo/artigo-0125.md)
 
-[Artigo 126.º — Indemnização](anexo/artigo-0126.md)
+[Artigo 126.º — Utilização abusiva da providência cautelar](anexo/artigo-0126.md)
 
 [Artigo 127.º — Garantia da providência](anexo/artigo-0127.md)
 
@@ -352,13 +426,15 @@
 
 [Artigo 131.º — Decretamento provisório da providência](anexo/artigo-0131.md)
 
-[Artigo 132.º — Providências relativas a procedimentos de formação de contratos](anexo/artigo-0132.md)
+[Artigo 132.º — Processos cautelares relativos a procedimentos de formação de contratos](anexo/artigo-0132.md)
 
 [Artigo 133.º — Regulação provisória do pagamento de quantias](anexo/artigo-0133.md)
 
 [Artigo 134.º — Produção antecipada de prova](anexo/artigo-0134.md)
 
-## Título VI — Dos conflitos de competência jurisdicional e de atribuições
+## Título V — Dos conflitos de competência jurisdicional e de atribuições
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 135.º — Lei aplicável](anexo/artigo-0135.md)
 
@@ -370,11 +446,13 @@
 
 [Artigo 139.º — Decisão](anexo/artigo-0139.md)
 
-## Título VII — Dos recursos jurisdicionais
+## Título VI — Dos recursos jurisdicionais
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 140.º — Regime aplicável](anexo/artigo-0140.md)
+[Artigo 140.º — Espécies de recursos e regime aplicável](anexo/artigo-0140.md)
 
 [Artigo 141.º — Legitimidade](anexo/artigo-0141.md)
 
@@ -384,7 +462,7 @@
 
 [Artigo 144.º — Interposição de recurso e alegações](anexo/artigo-0144.md)
 
-[Artigo 145.º — Notificação dos recorridos e subida do recurso](anexo/artigo-0145.md)
+[Artigo 145.º — Despacho sobre o requerimento](anexo/artigo-0145.md)
 
 [Artigo 146.º — Intervenção do Ministério Público, conclusão ao relator e aperfeiçoamento das alegações de recurso](anexo/artigo-0146.md)
 
@@ -400,11 +478,13 @@
 
 [Artigo 151.º — Revista per saltum para o Supremo Tribunal Administrativo](anexo/artigo-0151.md)
 
+### Capítulo III — Recursos extraordinários
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
+
 [Artigo 152.º — Recurso para uniformização de jurisprudência](anexo/artigo-0152.md)
 
 [Artigo 153.º — Relator por vencimento](anexo/artigo-0153.md)
-
-### Capítulo III — Recurso de revisão
 
 [Artigo 154.º — Objecto](anexo/artigo-0154.md)
 
@@ -412,7 +492,9 @@
 
 [Artigo 156.º — Tramitação](anexo/artigo-0156.md)
 
-## Título VIII — Do processo executivo
+## Título VII — Do processo executivo
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 ### Capítulo I — Disposições gerais
 
@@ -468,7 +550,9 @@
 
 [Artigo 179.º — Decisão judicial](anexo/artigo-0179.md)
 
-## Título IX — Tribunal arbitral e centros de arbitragem
+## Título VIII — Tribunais arbitrais e centros de arbitragem
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 180.º — Tribunal arbitral](anexo/artigo-0180.md)
 
@@ -480,13 +564,19 @@
 
 [Artigo 184.º — Competência para outorgar compromisso arbitral](anexo/artigo-0184.md)
 
-[Artigo 185.º — Exclusão da arbitragem](anexo/artigo-0185.md)
+[Artigo 185.º — Limites da arbitragem](anexo/artigo-0185.md)
+
+[Artigo 185.º-A — Impugnação das decisões arbitrais](anexo/artigo-0185-a.md)
+
+[Artigo 185.º-B — Publicidade das decisões arbitrais](anexo/artigo-0185-b.md)
 
 [Artigo 186.º — Impugnação da decisão arbitral](anexo/artigo-0186.md)
 
 [Artigo 187.º — Centros de arbitragem](anexo/artigo-0187.md)
 
-## Título X — Disposições finais e transitórias
+## Título IX — Disposições finais e transitórias
+
+> Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
 [Artigo 188.º — Informação anual à Comissão das Comunidades Europeias](anexo/artigo-0188.md)
 

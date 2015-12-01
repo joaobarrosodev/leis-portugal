@@ -13,3 +13,5 @@ c) Declaração da ilegalidade de uma norma emitida ao abrigo de disposições d
 d) Declaração da ilegalidade da não emanação de uma norma que devesse ter sido emitida ao abrigo de disposições de direito administrativo.
 
 3 - A impugnação de actos administrativos praticados no âmbito do procedimento de formação de contratos rege-se pelo disposto no presente título, sem prejuízo do regime especial dos artigos 100.º e seguintes, apenas respeitante à impugnação de actos relativos à formação dos contratos aí especificamente previstos.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-12-01

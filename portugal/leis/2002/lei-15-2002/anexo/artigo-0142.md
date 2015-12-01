@@ -1,12 +1,12 @@
 ###### Artigo 142.º — Decisões que admitem recurso
 
-1 - O recurso das decisões que, em primeiro grau de jurisdição, tenham conhecido do mérito da causa é admitido nos processos de valor superior à alçada do tribunal do qual se recorre.
+1 - O recurso das decisões que, em primeiro grau de jurisdição, tenham conhecido do mérito da causa é admitido nos processos de valor superior à alçada do tribunal de que se recorre, quando a decisão impugnada seja desfavorável ao recorrente em valor superior a metade da alçada desse tribunal, atendendo-se, em caso de fundada dúvida acerca do valor da sucumbência, somente ao valor da causa.
 
-2 - Para os efeitos do disposto no número anterior, consideram-se incluídas nas decisões sobre o mérito da causa as que, em sede executiva, declarem a existência de causa legítima de inexecução, pronunciem a invalidade de actos desconformes ou fixem indemnizações fundadas na existência de causa legítima de inexecução.
+2 - Para os efeitos do disposto no número anterior, consideram-se incluídas nas decisões sobre o mérito da causa as que, em sede executiva, declarem a existência de causa legítima de inexecução, pronunciem a invalidade de atos desconformes ou fixem indemnizações fundadas na existência de causa legítima de inexecução.
 
-3 - Para além dos casos previstos na lei processual civil, é sempre admissível recurso, seja qual for o valor da causa, das decisões:
+3 - Para além dos casos previstos na lei processual civil, é sempre admissível recurso, independentemente do valor da causa e da sucumbência, das decisões:
 
-a) De improcedência de pedidos de intimação para protecção de direitos, liberdades e garantias;
+a) De improcedência de pedidos de intimação para proteção de direitos, liberdades e garantias;
 
 b) Proferidas em matéria sancionatória;
 
@@ -14,6 +14,8 @@ c) Proferidas contra jurisprudência uniformizada pelo Supremo Tribunal Administ
 
 d) Que ponham termo ao processo sem se pronunciarem sobre o mérito da causa.
 
-4 - O recurso de revista para o Supremo Tribunal Administrativo só é admissível nos casos e termos previstos no capítulo seguinte.
+4 - [Revogado].
 
-5 - As decisões proferidas em despachos interlocutórios devem ser impugnadas no recurso que venha a ser interposto da decisão final, excepto nos casos de subida imediata previstos no Código de Processo Civil.
+5 - As decisões proferidas em despacho interlocutório podem ser impugnadas no recurso que venha a ser interposto da decisão final, exceto nos casos em que é admitida apelação autónoma nos termos da lei processual civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-12-01

@@ -1,37 +1,31 @@
 ###### Artigo 78.º — Requisitos da petição inicial
 
-1 - A instância constitui-se com a propositura da acção e esta considera-se proposta com a recepção da petição inicial na secretaria do tribunal ao qual é dirigida ou com a remessa da mesma, nos termos em que esta é admitida na lei processual civil.
+1 - A instância constitui-se com a propositura da ação e esta considera-se proposta logo que a petição inicial seja recebida na secretaria do tribunal ao qual é dirigida.
 
-2 - Na petição, deduzida por forma articulada, deve o autor:
+2 - Na petição inicial, deduzida por forma articulada, deve o autor:
 
 a) Designar o tribunal em que a acção é proposta;
 
-b) Indicar o seu nome e residência;
+b) Identificar as partes, incluindo eventuais contrainteressados, indicando os seus nomes, domicílios ou sedes e, sempre que possível, não se tratando de entidades públicas, números de identificação civil, de identificação fiscal ou de pessoa coletiva, profissões e locais de trabalho;
 
 c) Indicar o domicílio profissional do mandatário judicial;
 
-d) Identificar o acto jurídico impugnado, quando seja o caso;
+d) Indicar a forma do processo;
 
-e) Indicar o órgão que praticou ou devia ter praticado o acto, ou a pessoa colectiva de direito público ou o ministério a que esse órgão pertence;
+e) Identificar o acto jurídico impugnado, quando seja o caso;
 
-f) Indicar o nome e a residência dos eventuais contra-interessados;
+f) Expor os factos essenciais que constituem a causa de pedir e as razões de direito que servem de fundamento à ação;
 
-g) Expor os factos e as razões de direito que fundamentam a acção;
+g) Formular o pedido;
 
-h) Formular o pedido;
+h) Declarar o valor da causa.
 
-i) Declarar o valor da causa;
+3 - Para o efeito do disposto na alínea b) do número anterior, a indicação como parte demandada do órgão que emitiu ou devia ter emitido uma norma ou um ato administrativo é suficiente para que, nos processos com esse objeto, se considere indicada, quando o devesse ter sido, a pessoa coletiva, o ministério ou a secretaria regional, pelo que a citação que venha a ser dirigida ao órgão se considera feita, nesse caso, à pessoa coletiva, ao ministério ou à secretaria regional a que o órgão pertence.
 
-j) Indicar a forma do processo;
+4 - Quando o autor pretenda apresentar rol de testemunhas e requerer outros meios de prova, deve fazê-lo no final da petição, podendo indicar, quando seja caso disso, que os documentos necessários à prova constam do processo administrativo.
 
-l) Indicar os factos cuja prova se propõe fazer, juntando os documentos que desde logo provem, esses factos ou informando que eles constam do processo administrativo;
+5 - [Revogado].
 
-m) Identificar os documentos que acompanham a petição.
-
-3 - Para o efeito do disposto na alínea e) do número anterior, a indicação do órgão que praticou ou devia ter praticado o acto é suficiente para que se considere indicada, quando o devesse ter sido, a pessoa colectiva ou o ministério, pelo que a citação que venha a ser dirigida ao órgão se considera feita, nesse caso, à pessoa colectiva ou ao ministério a que o órgão pertence.
-
-4 - O autor pode requerer, na petição, a dispensa da produção de qualquer prova, bem como da apresentação de alegações.
-
-5 - É estabelecido, por portaria do Ministro da Justiça, o modelo a que devem obedecer os articulados no que se refere à indicação das menções que deles devam constar.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-12-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

@@ -1,5 +1,7 @@
 ###### Artigo 121.º — Decisão da causa principal
 
-1 - Quando a manifesta urgência na resolução definitiva do caso, atendendo à natureza das questões e à gravidade dos interesses envolvidos, permita concluir que a situação não se compadece com a adopção de uma simples providência cautelar e tenham sido trazidos ao processo todos os elementos necessários para o efeito, o tribunal pode, ouvidas as partes pelo prazo de 10 dias, antecipar o juízo sobre a causa principal.
+1 - Quando, existindo processo principal já intentado, se verifique que foram trazidos ao processo cautelar todos os elementos necessários para o efeito e a simplicidade do caso ou a urgência na sua resolução definitiva o justifique, o tribunal pode, ouvidas as partes pelo prazo de 10 dias, antecipar o juízo sobre a causa principal, proferindo decisão que constituirá a decisão final desse processo.
 
-2 - A decisão de antecipar o juízo sobre a causa principal é passível de impugnação nos termos gerais.
+2 - O recurso da decisão final do processo principal, proferida nos termos do número anterior, tem efeito meramente devolutivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-12-01
