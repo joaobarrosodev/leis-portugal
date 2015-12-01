@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-08-24 | Lei n.º 46/2007 |
+| 2015-12-01 | Decreto-Lei n.º 214-G/2015 |
