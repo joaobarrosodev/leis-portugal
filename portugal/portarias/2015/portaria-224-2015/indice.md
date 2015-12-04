@@ -58,6 +58,8 @@
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Especificações técnicas das vinhetas](anexo-i/anexo.md)
 
 [Anexo II — Modelo de vinheta identificativa do prescritor](anexo-ii/anexo.md)

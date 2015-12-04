@@ -47,3 +47,7 @@ iv) Data do termo da vigência da linha de prescrição;
 v) Os elementos previstos nas alíneas a) a f) do número anterior.
 
 4 - Por opção do utente, a receita desmaterializada pode incluir o seu número de contacto telefónico móvel, para efeitos de comunicação do código de dispensa e dos direitos de opção.
+
+5 - Para efeitos do disposto na alínea e) do n.º 1, nos casos em que não seja de imediato apurada a entidade financeira responsável distinta do SNS, nomeadamente por motivos de acidente ou ocorrência semelhante, os sistemas de prescrição eletrónica devem assegurar a sinalização dessa situação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 417/2015 - Diário da República n.º 238/2015, Série I de 2015-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/417-2015-72812702), em vigor a partir de 2015-12-04
