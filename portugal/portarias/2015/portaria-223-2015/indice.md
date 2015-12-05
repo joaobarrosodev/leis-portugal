@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Pagamento](artigo-0009.md)
 
+[Artigo 9.º-A — Responsabilidade de terceiros](artigo-0009-a.md)
+
 [Artigo 10.º — Receituário sinistrado e falência de sistemas](artigo-0010.md)
 
 [Artigo 11.º — Instruções gerais](artigo-0011.md)
@@ -31,3 +33,5 @@
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
