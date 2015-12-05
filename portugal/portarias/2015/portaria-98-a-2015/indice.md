@@ -37,3 +37,11 @@
 [Artigo 11.º — Disposição transitória](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — Declaração Modelo 2 do Imposto do Selo](anexo-i/anexo.md)
+
+[Anexo II — RECIBO DE RENDA ELETRÓNICO INSTRUÇÕES DE PREENCHIMENTO](anexo-ii/anexo.md)
+
+[Anexo III — DECLARAÇÃO MODELO 44 INSTRUÇÕES DE PREENCHIMENTO](anexo-iii/anexo.md)
