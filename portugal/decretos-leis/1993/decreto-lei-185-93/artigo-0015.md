@@ -6,6 +6,8 @@
 
 3 - Não é aplicável o disposto no n.º 1 se o menor for da nacionalidade do candidato a adoptante ou filho do cônjuge deste ou se o interesse do menor aconselhar a adopção no estrangeiro.
 
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), em vigor a partir de 2015-12-07
+
 > Alterado pelo/a [Lei n.º 28/2007 - Diário da República n.º 148/2007, Série I de 2007-08-02](https://diariodarepublica.pt/dr/detalhe/lei/28-2007-636450), em vigor a partir de 2007-08-07, produz efeitos a partir de 2007-08-07
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 31/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109), em vigor a partir de 2003-09-22, produz efeitos a partir de 2003-09-22

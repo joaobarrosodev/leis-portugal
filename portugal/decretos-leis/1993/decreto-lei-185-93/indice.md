@@ -12,6 +12,8 @@
 
 ### Capítulo III — Intervenção dos organismos de segurança social
 
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), em vigor a partir de 2015-12-07
+
 [Artigo 3.º — Comunicação ao Ministério Público, às comissões de protecção de menores e aos organismos de segurança social](artigo-0003.md)
 
 [Artigo 4.º — Estudo da situação do menor](artigo-0004.md)
@@ -42,6 +44,8 @@
 
 ### Capítulo IV — Colocação no estrangeiro de menores residentes em Portugal com vista à sua adopção
 
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), em vigor a partir de 2015-12-07
+
 [Artigo 14.º — Necessidade de prévia decisão judicial](artigo-0014.md)
 
 [Artigo 15.º — Princípio da subsidiariedade](artigo-0015.md)
@@ -61,6 +65,8 @@
 [Artigo 22.º — Revisão da decisão](artigo-0022.md)
 
 ### Capítulo V — Adopção por residentes em Portugal de menores residentes no estrangeiro
+
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), em vigor a partir de 2015-12-07
 
 [Artigo 23.º — Candidatura](artigo-0023.md)
 
