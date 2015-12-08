@@ -6,6 +6,8 @@
 
 a) Os serviços de interesse económico geral;
 
-b) A compra e venda de bens e as prestações de serviços, na medida em que estejam sujeitas a regulação setorial, nomeadamente no setor financeiro, postal, dos transportes, comunicações eletrónicas e energia;
+b) A compra e venda de bens e as prestações de serviços, na medida em que estejam sujeitas a regulação setorial;
 
-c) A compra e venda de bens e as prestações de serviços com origem ou destino em país não pertencente à União Europeia ou ao Espaço Económico Europeu, sem prejuízo do disposto no n.º 1 do artigo 4.º
+c) (Revogada).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2015-70485721), em vigor a partir de 2015-12-08

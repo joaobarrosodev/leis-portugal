@@ -38,6 +38,8 @@ vi) Como contribuição para abertura de novos estabelecimentos ou remodelação
 
 vii) Como condição para iniciar uma relação comercial com um fornecedor.
 
-4 - Nos contratos sujeitos à lei portuguesa, qualquer cláusula contratual que viole o disposto no presente artigo é nula e tem-se por não escrita.
+4 - Qualquer cláusula contratual que viole o disposto no presente artigo é nula e tem-se por não escrita.
 
 5 - As práticas negociais não proibidas pelo presente artigo, nomeadamente em virtude da dimensão ou do setor de atividade dos intervenientes, devem ser objeto de autorregulação nos instrumentos a que se refere o artigo 16.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2015-70485721), em vigor a partir de 2015-12-08
