@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-08-04 | DIRECTIVA 2004/66/CE DO CONSELHO de 26 de Abril de 2004 e mais 1 ato |
 | 2007-01-01 | DIRECTIVA 2006/98/CE DO CONSELHO de 20 de Novembro de 2006 |
 | 2014-04-15 | DIRETIVA 2014/48/UE DO CONSELHO de 24 de março de 2014 |
+| 2015-12-08 | leis-portugal (ato por identificar) |
