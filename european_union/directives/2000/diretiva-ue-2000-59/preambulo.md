@@ -6,13 +6,13 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 80.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/3a97a791-7c64-48e6-a994-828635b791d2.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/af5d77d3-5a86-4a53-b1e2-8c528ac0a734.0015.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/3a97a791-7c64-48e6-a994-828635b791d2.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/af5d77d3-5a86-4a53-b1e2-8c528ac0a734.0015.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/3a97a791-7c64-48e6-a994-828635b791d2.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/af5d77d3-5a86-4a53-b1e2-8c528ac0a734.0015.02/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/3a97a791-7c64-48e6-a994-828635b791d2.0018.03/DOC_1#E0004)), à luz do projecto comum aprovado pelo Comité de Conciliação em 18 de Julho de 2000,
+Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/af5d77d3-5a86-4a53-b1e2-8c528ac0a734.0015.02/DOC_1#E0004)), à luz do projecto comum aprovado pelo Comité de Conciliação em 18 de Julho de 2000,
 
 (1) A política comunitária para o ambiente visa um nível de protecção elevado. Ela baseia-se nos princípios da precaução, do poluidor-pagador e da acção preventiva.
 
@@ -20,9 +20,9 @@ Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.eu
 
 (3) A Comunidade está seriamente preocupada com a poluição dos mares e costas dos Estados-Membros causada por descargas de resíduos de navios e de resíduos da carga e, em especial, com a aplicação da Convenção Internacional para a Prevenção da Poluição por Navios de 1973, alterada pelo Protocolo de 1978 (Marpol 73/78), que define que resíduos os navios podem descarregar para o meio marinho e requer que os Estados partes asseguram a disponibilidade de meios de recepção adequados nos portos. Todos os Estados-Membros ratificaram a Marpol 73/78.
 
-(4) Pode aumentar-se a protecção do meio marinho reduzindo as descargas no mar de resíduos gerados em navios e de resíduos da carga. Tal pode conseguir-se melhorando a disponibilidade e a utilização dos meios de recepção e melhorando o regime de aplicação. Na sua Resolução, de 8 de Junho de 1993, sobre uma política comum de segurança marítima ([^5^](http://publications.europa.eu/resource/cellar/3a97a791-7c64-48e6-a994-828635b791d2.0018.03/DOC_1#E0005)), o Conselho incluiu entre as suas acções prioritárias o desenvolvimento da disponibilidade e da utilização dos meios de recepção na Comunidade.
+(4) Pode aumentar-se a protecção do meio marinho reduzindo as descargas no mar de resíduos gerados em navios e de resíduos da carga. Tal pode conseguir-se melhorando a disponibilidade e a utilização dos meios de recepção e melhorando o regime de aplicação. Na sua Resolução, de 8 de Junho de 1993, sobre uma política comum de segurança marítima ([^5^](http://publications.europa.eu/resource/cellar/af5d77d3-5a86-4a53-b1e2-8c528ac0a734.0015.02/DOC_1#E0005)), o Conselho incluiu entre as suas acções prioritárias o desenvolvimento da disponibilidade e da utilização dos meios de recepção na Comunidade.
 
-(5) A Directiva 95/21/CE do Conselho, de 19 de Junho de 1995, relativa à aplicação, aos navios que escalem os portos da Comunidade ou naveguem em águas sob jurisdição dos Estados-Membros, das normas internacionais respeitantes à segurança da navegação, à prevenção da poluição e às condições de vida de trabalho a bordo dos navios (inspecção pelo Estado do porto) ([^6^](http://publications.europa.eu/resource/cellar/3a97a791-7c64-48e6-a994-828635b791d2.0018.03/DOC_1#E0006)), estabelece que os navios que representem um risco irrazoável de danos para o meio marinho não devem ser autorizados a sair para o mar.
+(5) A Directiva 95/21/CE do Conselho, de 19 de Junho de 1995, relativa à aplicação, aos navios que escalem os portos da Comunidade ou naveguem em águas sob jurisdição dos Estados-Membros, das normas internacionais respeitantes à segurança da navegação, à prevenção da poluição e às condições de vida de trabalho a bordo dos navios (inspecção pelo Estado do porto) ([^6^](http://publications.europa.eu/resource/cellar/af5d77d3-5a86-4a53-b1e2-8c528ac0a734.0015.02/DOC_1#E0006)), estabelece que os navios que representem um risco irrazoável de danos para o meio marinho não devem ser autorizados a sair para o mar.
 
 (6) A poluição dos mares tem, por natureza, repercussões transnacionais; à luz do princípio da subsidiariedade, uma acção a nível comunitário constitui o modo mais eficaz de garantir normas ambientais comuns para os navios e portos em toda a Comunidade.
 
@@ -54,7 +54,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.eu
 
 (20) Um sistema de informação para identificação dos navios poluidores ou potencialmente poluidores facilitaria a aplicação da presente directiva e contribuiria para a avaliação da sua execução. O sistema de informação SIRENAC, criado no âmbito do Memorando de Acordo de Paris para a Inspecção pelo Estado do Porto, fornece muita da informação adicional necessária para esse efeito.
 
-(21) É necessário que um comité composto de representantes dos Estados-Membros assista a Comissão na aplicação efectiva da presente directiva. As medidas necessárias à execução da presente directiva são medidas de âmbito geral na acepção do artigo 2.º da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/3a97a791-7c64-48e6-a994-828635b791d2.0018.03/DOC_1#E0007)), pelo que essas medidas devem ser aprovadas pelo procedimento de regulamentação a que se refere o artigo 5.º da referida decisão.
+(21) É necessário que um comité composto de representantes dos Estados-Membros assista a Comissão na aplicação efectiva da presente directiva. As medidas necessárias à execução da presente directiva são medidas de âmbito geral na acepção do artigo 2.º da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/af5d77d3-5a86-4a53-b1e2-8c528ac0a734.0015.02/DOC_1#E0007)), pelo que essas medidas devem ser aprovadas pelo procedimento de regulamentação a que se refere o artigo 5.º da referida decisão.
 
 (22) Certas disposições da presente directiva poderão, sem que se alargue o seu âmbito de aplicação, ser modificadas de acordo com aquele procedimento a fim de ter em conta disposições comunitárias ou da OMI que no futuro entrem em vigor, de modo a assegurar a sua aplicação harmonizada,
 
