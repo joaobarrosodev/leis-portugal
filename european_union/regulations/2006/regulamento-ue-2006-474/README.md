@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-04-12 | Regulamento de Execução (UE) n. o 368/2014 |
 | 2014-12-13 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1318/2014 |
 | 2015-06-28 | REGULAMENTO DE EXECUÇÃO (UE) 2015/1014 |
+| 2015-12-13 | REGULAMENTO DE EXECUÇÃO (UE) 2015/2322 |
