@@ -1,3 +1,0 @@
-###### Artigo 13.º–A — Ajudas estatais
-
-Sem prejuízo do n.º 5 do artigo 6.º do presente regulamento, e em derrogação do artigo 180.º do Regulamento (CE) n.º 1234/2007 ([^11^](http://publications.europa.eu/resource/cellar/e9b1a8b7-2827-4863-97ed-7e79a757322b.0017.03/DOC_1#E0011)) e do artigo 3.º do Regulamento (CE) n.º 1184/2006 ([^12^](http://publications.europa.eu/resource/cellar/e9b1a8b7-2827-4863-97ed-7e79a757322b.0017.03/DOC_1#E0012)), os artigos 87.º, 88.º e 89.º do Tratado não são aplicáveis aos pagamentos efectuados pelos Estados-Membros em conformidade com o presente regulamento ao abrigo dos artigos 3.º, 6.º, 7.º, 8.º, 9.º e 11.º do presente regulamento.
