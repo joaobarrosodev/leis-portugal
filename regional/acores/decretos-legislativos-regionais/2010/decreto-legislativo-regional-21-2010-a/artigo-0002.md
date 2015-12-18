@@ -33,3 +33,5 @@ h) As modalidades e os critérios de avaliação das aprendizagens.
 8 - O processo educativo do aluno, formalizado em modelo a aprovar por despacho do membro do Governo Regional com competência em matéria de educação, acompanha o percurso escolar do aluno, facilitando a sua integração aquando da transição entre turmas, ciclos ou escolas.
 
 9 - A elaboração e actualização do processo educativo do aluno é da responsabilidade do educador/professor titular de turma ou do director de turma, nos 2.º e 3.º ciclos, e contém toda a informação sobre o aluno que possa contribuir para a construção de respostas educativas adequadas às suas características.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

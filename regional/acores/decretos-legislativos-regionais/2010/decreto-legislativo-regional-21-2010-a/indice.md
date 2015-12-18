@@ -26,6 +26,8 @@
 
 [Artigo 10.º — Produção de efeitos](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Matriz curricular do pré-escolar](anexo-i/anexo.md)
 
 [Anexo II — Matriz curricular do 1.º ciclo](anexo-ii/anexo.md)
