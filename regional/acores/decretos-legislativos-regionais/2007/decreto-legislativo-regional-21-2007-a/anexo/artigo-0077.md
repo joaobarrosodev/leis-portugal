@@ -1,9 +1,11 @@
 ###### Artigo 77.º — Reclamação e recurso
 
-1 - Homologada a avaliação, esta é imediatamente dada a conhecer ao avaliado, através da assinatura presencial do documento de avaliação ou, caso o docente não se encontre na escola e não seja viável o seu contacto, através do envio por correio registado com aviso de recepção de cópia da grelha de avaliação correspondente e da menção qualitativa atribuída.
+1 - Homologada a avaliação, esta é imediatamente dada a conhecer ao avaliado, podendo dela apresentar reclamação escrita, no prazo de dez dias úteis, sendo a respetiva decisão proferida em quinze dias úteis.
 
-2 - O docente avaliado pode apresentar reclamação escrita, no prazo de 10 dias úteis, sendo a decisão sobre a reclamação proferida em 15 dias úteis.
+2 - [Revogado].
 
-3 - O docente pode apresentar recurso, com efeito suspensivo, no prazo de cinco dias úteis após o conhecimento ou a recepção da notificação, para o director regional competente em matéria de administração educativa, que decide no prazo máximo de 30 dias.
+3 - O docente pode apresentar recurso, com efeito suspensivo, no prazo de cinco dias úteis após o conhecimento ou a receção da notificação, para o diretor regional competente em matéria de educação, que decide no prazo máximo de trinta dias.
 
 4 - O recurso não pode fundamentar-se na comparação entre resultados de avaliações, do próprio ou de outros.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

@@ -7,3 +7,5 @@ a) Esteja em gozo de licença por maternidade ou seja previsível que tal venha 
 b) Esteja legalmente impedido por motivo de doença prolongada, nos termos do artigo 49.º do Decreto-Lei n.º 100/99, de 31 de Março.
 
 2 - O docente que não se encontre numa das condições previstas no número anterior e recuse realizar ou prosseguir a profissionalização é, à data do termo do ano escolar em que o facto ocorra, automaticamente exonerado do lugar do quadro em que se encontre provido, não relevando o ano em causa para o cumprimento do prazo fixado no artigo 217.º do presente Estatuto.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

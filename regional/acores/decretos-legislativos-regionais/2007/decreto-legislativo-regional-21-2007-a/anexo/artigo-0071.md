@@ -1,29 +1,27 @@
 ###### Artigo 71.º — Processo de avaliação
 
-1 - Sem prejuízo da calendarização específica que deva ser adoptada nos processos de avaliação dos docentes do quadro que cessem funções no final do ano escolar, ou que reúnam os requisitos de tempo de serviço docente para progressão na carreira e dos docentes contratados, aos quais deve ser dada prioridade, o processo de avaliação do desempenho compreende as seguintes fases sequenciais:
+1 - A avaliação do desempenho docente integra um conjunto de áreas distintas a avaliar, respetivamente pelo órgão executivo e pelo coordenador de departamento.
 
-a) O docente elabora, em cada período de avaliação, um relatório de auto-avaliação sobre a sua prática profissional, identificando a formação contínua realizada e certificada;
+2 - Com respeito pelos objetivos e pelas dimensões da avaliação estabelecidos nos artigos 66.º e 68.º do presente Estatuto, as áreas a que se refere o número anterior são as definidas no diploma regulamentar referido no n.º 5 do artigo 66.º, podendo, ainda, no início de cada período avaliativo, ser apresentadas pelos avaliados ou pelos avaliadores, ou por ambos, propostas de áreas adicionais específicas a incluir na avaliação do desempenho dos docentes.
 
-b) O docente integrado na carreira entrega o relatório de auto-avaliação e o formulário de avaliação preenchidos na parte que se lhe refere ao coordenador de departamento curricular até 30 dias antes da data em que complete o tempo de serviço necessário à progressão na carreira, sendo essa a data de referência para a entrega daqueles documentos no que se refere ao primeiro período avaliativo;
+3 - Quando as áreas específicas referidas no número anterior sejam iguais para todos os docentes da unidade orgânica ou para um determinado grupo disciplinar e, sem prejuízo de a decisão final caber ao órgão executivo, deve ser ouvido o conselho pedagógico.
 
-c) O docente contratado entrega o relatório de auto-avaliação e o formulário de avaliação preenchidos na parte que se lhe refere ao coordenador de departamento curricular até 10 de Julho;
+4 - Nas situações em que sejam definidas áreas específicas individualmente, as mesmas devem ser acordadas entre o avaliado e o avaliador, cabendo a decisão final, em caso de discordância, ao avaliador, ouvido o conselho pedagógico.
 
-d) O coordenador de departamento curricular e o conselho executivo reúnem com cada um dos avaliados e apresentam a proposta de notação a atribuir em cada item;
+5 - A observação de aulas é obrigatória apenas para efeitos de avaliação do desempenho de Muito Bom ou Excelente, ou quando haja indícios de avaliação de Regular ou Insuficiente.
 
-e) O conselho executivo e o coordenador de departamento entregam o relatório de auto-avaliação e o formulário preenchidos à comissão coordenadora da avaliação;
+6 - Para efeitos do número anterior, considera-se que há indícios da atribuição da menção de Regular ou Insuficiente quando o órgão executivo tenha conhecimento da existência de factos que indiciem incapacidade científica, pedagógica ou do controlo disciplinar dos alunos.
 
-f) A comissão coordenadora da avaliação devolve ao conselho executivo os documentos de avaliação, acompanhados das deliberações que sobre eles entenda tomar;
+7 - O processo de avaliação do desempenho consubstancia-se na elaboração de um relatório de autoavaliação com uma vertente reflexiva sobre o desempenho ao longo do período em avaliação e com a identificação de áreas de melhoria e de interesse a desenvolver no escalão ou período avaliativo seguinte.
 
-g) O presidente do conselho executivo procede à homologação da classificação final.
+8 - O relatório de autoavaliação terá um número máximo de páginas, exceto quando os docentes se candidatem a menção superior a Bom.
 
-2 - Na reunião a que se refere a alínea d) do número anterior, o avaliado é convidado a pronunciar-se sobre a avaliação que lhe é proposta, podendo, se assim o desejar, registar a sua posição quanto à mesma, em declaração escrita a apensar ao formulário de avaliação.
+9 - Os docentes que se candidatam a menção superior a Bom, ou os que durante o período avaliativo lecionaram em mais do que uma escola, devem fazer acompanhar o relatório de autoavaliação de um portfolio com um número máximo, a definir, de evidências que espelhem o trabalho realizado no período em avaliação.
 
-3 - A validação das propostas de avaliação final correspondentes à menção qualitativa de Insuficiente, Muito bom e de Excelente implica confirmação formal, assinada por todos os membros da comissão coordenadora da avaliação, do cumprimento dos correspondentes requisitos.
+10 - A avaliação do relatório de autoavaliação é efetuada por áreas e traduzida numa menção global, nos termos fixados no decreto regulamentar regional a que se refere o n.º 5 do artigo 66.º
 
-4 - As funções atribuídas nos números anteriores ao coordenador de departamento são exercidas, no que respeita à avaliação de docentes em período probatório, pelo professor orientador do período probatório.
+11 - Para a avaliação das aulas observadas é utilizada a ficha normalizada de modelo previsto no decreto regulamentar regional referido no número anterior.
 
-5 - Sem prejuízo do disposto no n.º 2 do artigo 68.º, o relatório e o formulário de avaliação a que se refere a alínea b) do n.º 1 do presente artigo reportam-se a todos os anos escolares completos desde o último período avaliativo.
-
-6 - O processo de avaliação do desempenho deve estar concluído, no que se refere ao segundo período avaliativo, no mês em que o docente complete o tempo de serviço necessário à progressão na carreira, sendo esse o mês de referência para a conclusão do processo de avaliação relativo ao primeiro período avaliativo.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

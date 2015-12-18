@@ -4,7 +4,7 @@
 
 2 - No âmbito do disposto no número anterior, o docente:
 
-a) Promove aprendizagens significativas no âmbito dos objectivos do projecto curricular de turma, desenvolvendo as competências essenciais e estruturantes que o integram;
+a) Promove aprendizagens significativas no âmbito dos objetivos do projeto curricular da escola, desenvolvendo as competências essenciais e estruturantes que o integram;
 
 b) Utiliza, de forma integrada, saberes próprios da sua especialidade e saberes transversais e multidisciplinares adequados ao respectivo nível e ciclo de ensino;
 
@@ -23,3 +23,5 @@ h) Assegura a realização de actividades educativas de apoio aos alunos e coope
 i) Incentiva a construção participada de regras de convivência democrática e gere, com segurança e flexibilidade, situações problemáticas e conflitos interpessoais de natureza diversa;
 
 j) Utiliza a avaliação, nas suas diferentes modalidades e áreas de aplicação, como elemento regulador e promotor da qualidade do ensino, da aprendizagem e da sua própria formação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

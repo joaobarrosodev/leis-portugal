@@ -6,7 +6,7 @@ a) Apoiar, em ambiente lectivo ou fora dele, a actividade dos docentes a quem es
 
 b) Executar as tarefas de natureza técnico-pedagógica específicas que, no âmbito do modelo de apoio educativo da unidade orgânica, constarem no seu projecto educativo;
 
-c) Substituir nas suas faltas e impedimentos os docentes a quem estejam atribuídas turmas;
+c) Substituir os docentes a quem estejam atribuídas turmas, nas suas faltas e impedimentos, depois de esgotadas as soluções existentes na unidade orgânica, de acordo com o estipulado no artigo 112.º, que possibilitem a plena ocupação dos alunos;
 
 d) Coordenar, participar ou apoiar as actividades de natureza curricular e extracurricular realizadas no âmbito do modelo de apoio educativo da unidade orgânica;
 
@@ -14,4 +14,6 @@ e) Executar as demais tarefas de natureza técnico-pedagógica de que sejam incu
 
 2 - Os professores de apoio educativo nas escolas básicas integradas não estão afectos a qualquer dos estabelecimentos de educação e ensino nelas integrados.
 
-3 - No exercício das suas funções, os professores de apoio educativo podem, por decisão do conselho executivo da unidade orgânica, ser deslocados, a todo o tempo, para qualquer dos estabelecimentos de educação e ensino nela integrados.
+3 - No exercício das suas funções, os professores de apoio educativo podem, por decisão do órgão executivo da unidade orgânica, ser deslocados, a todo o tempo, para qualquer dos estabelecimentos de educação e ensino nela integrados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

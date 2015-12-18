@@ -1,8 +1,8 @@
 ###### Artigo 159.º — Concessão da licença sabática
 
-1 - São concedidas duas licenças sabáticas em cada ano escolar, podendo este número ser aumentado, por despacho do membro do Governo Regional competente em matéria de educação, tendo em conta o número de docentes que reúnam condições de elegibilidade para requererem a licença sabática, bem como as disponibilidades e as necessidades do sistema educativo.
+1 - Por despacho do membro do Governo Regional competente em matéria de educação, tendo em conta o número de docentes que reúnam condições de elegibilidade para requererem a licença sabática, bem como as disponibilidades e as necessidades do sistema educativo, podem ser concedidas até cinco licenças sabáticas em cada ano escolar.
 
-2 - A licença sabática é solicitada ao director regional competente em matéria de administração educativa, em requerimento entregue nos serviços administrativos da unidade orgânica onde o docente presta serviço, até ao dia 15 de Maio do ano escolar anterior àquele em que se pretende gozá-la, donde conste:
+2 - A licença sabática é solicitada ao membro do Governo Regional competente em matéria de educação, em requerimento entregue nos serviços administrativos da unidade orgânica em que o docente presta serviço, até ao dia 15 de maio do ano escolar anterior àquele em que pretende gozá-la, e dele devem constar:
 
 a) Identificação, residência, escola de origem, local de exercício de funções, categoria profissional, grupo de docência e tempo de serviço efectivo do interessado;
 
@@ -33,3 +33,5 @@ a) Plano do trabalho a desenvolver, com indicação dos objectivos, metodologia,
 b) Parecer do orientador ou do especialista da respectiva área científica em que conste a identificação do docente, o tema do trabalho, bem como a relevância do projecto, assim como a data prevista para a sua conclusão;
 
 c) Curriculum vitae do orientador ou do especialista, indicando a categoria profissional e os graus académicos de que é titular, com menção da respectiva área científica e experiência anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

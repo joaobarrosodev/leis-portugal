@@ -7,3 +7,5 @@
 3 - A desistência do docente em profissionalização é para todos os efeitos legais, incluindo o limite de repetição, considerada como falta de aproveitamento.
 
 4 - Quando durante o ano lectivo se verifique a exclusão por faltas, a desistência ou se conclua pelo não aproveitamento do docente em profissionalização, este deixa de imediato de beneficiar da redução da componente lectiva para profissionalização, devendo o conselho executivo atribuir-lhe serviço docente até completar o horário a que legalmente esteja obrigado.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

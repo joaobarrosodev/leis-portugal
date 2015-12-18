@@ -150,13 +150,13 @@
 
 [Artigo 45.º — Formas de vinculação](anexo/artigo-0045.md)
 
-[Artigo 46.º — Nomeação provisória](anexo/artigo-0046.md)
+[Artigo 46.º — Vínculo provisório](anexo/artigo-0046.md)
 
-[Artigo 47.º — Período probatório](anexo/artigo-0047.md)
+[Artigo 47.º — Período probatório e acompanhamento dos docentes contratados a termo resolutivo](anexo/artigo-0047.md)
 
-[Artigo 48.º — Interrupção do período probatório](anexo/artigo-0048.md)
+[Artigo 48.º — Interrupção do período probatório e do acompanhamento dos docentes contratados a termo resolutivo](anexo/artigo-0048.md)
 
-[Artigo 49.º — Professor orientador do período probatório](anexo/artigo-0049.md)
+[Artigo 49.º — Professor orientador do período probatório e professor acompanhante](anexo/artigo-0049.md)
 
 [Artigo 50.º — Contrato a termo resolutivo](anexo/artigo-0050.md)
 
@@ -214,13 +214,15 @@
 
 [Artigo 75.º — Formação contínua](anexo/artigo-0075.md)
 
-[Artigo 76.º — Sistema de classificação](anexo/artigo-0076.md)
+[Artigo 76.º — Sistema de avaliação](anexo/artigo-0076.md)
 
 [Artigo 77.º — Reclamação e recurso](anexo/artigo-0077.md)
 
 [Artigo 78.º — Efeitos da avaliação](anexo/artigo-0078.md)
 
 [Artigo 79.º — Garantias do processo de avaliação](anexo/artigo-0079.md)
+
+[Artigo 79.º-A — Avaliação do desempenho dos órgãos executivos](anexo/artigo-0079-a.md)
 
 ### Capítulo IX — Aquisição de outras habilitações e capacitações
 
@@ -242,7 +244,7 @@
 
 [Artigo 87.º — Cálculo da remuneração horária](anexo/artigo-0087.md)
 
-[Artigo 88.º — Remuneração por trabalho extraordinário](anexo/artigo-0088.md)
+[Artigo 88.º — Remuneração por trabalho suplementar](anexo/artigo-0088.md)
 
 [Artigo 89.º — Prémios de desempenho](anexo/artigo-0089.md)
 
@@ -278,7 +280,7 @@
 
 [Artigo 102.º — Efeitos da permuta](anexo/artigo-0102.md)
 
-[Artigo 103.º — Deslocação de docentes contratados](anexo/artigo-0103.md)
+[Artigo 103.º — Deslocação de docentes](anexo/artigo-0103.md)
 
 [Artigo 104.º — Requisição](anexo/artigo-0104.md)
 
@@ -302,7 +304,9 @@
 
 [Artigo 113.º — Apoio a actividades específicas](anexo/artigo-0113.md)
 
-### Capítulo XIII — Exercício de funções docentes por outros funcionários
+### Capítulo XIII — Exercício de funções docentes por outros trabalhadores
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 [Artigo 114.º — Exercício a tempo inteiro de funções docentes](anexo/artigo-0114.md)
 
@@ -324,7 +328,7 @@
 
 [Artigo 122.º — Actividades educativas de substituição](anexo/artigo-0122.md)
 
-[Artigo 123.º — Serviço docente extraordinário](anexo/artigo-0123.md)
+[Artigo 123.º — Trabalho suplementar](anexo/artigo-0123.md)
 
 [Artigo 124.º — Redução da componente lectiva](anexo/artigo-0124.md)
 
@@ -353,6 +357,8 @@
 [Artigo 136.º — Tempo parcial](anexo/artigo-0136.md)
 
 ### Capítulo XV — Férias, faltas e licenças
+
+[Artigo 137.º — Regime geral](anexo/artigo-0137.md)
 
 #### Secção I — Férias
 
@@ -390,11 +396,11 @@
 
 #### Secção III — Licenças
 
-[Artigo 153.º — Licença sem vencimento até 90 dias](anexo/artigo-0153.md)
+[Artigo 153.º — Licença sem remuneração até noventa dias](anexo/artigo-0153.md)
 
-[Artigo 154.º — Licença sem vencimento por um ano](anexo/artigo-0154.md)
+[Artigo 154.º — Licença sem remuneração por um ano por motivo de interesse público](anexo/artigo-0154.md)
 
-[Artigo 155.º — Licença sem vencimento de longa duração](anexo/artigo-0155.md)
+[Artigo 155.º — Licença sem remuneração de longa duração](anexo/artigo-0155.md)
 
 ### Capítulo XVI — Licença sabática
 
@@ -432,7 +438,7 @@
 
 [Artigo 171.º — Equiparação a bolseiro em regime de tempo parcial](anexo/artigo-0171.md)
 
-[Artigo 172.º — Equiparação a bolseiro sem vencimento](anexo/artigo-0172.md)
+[Artigo 172.º — Equiparação a bolseiro sem remuneração](anexo/artigo-0172.md)
 
 [Artigo 173.º — Procedimento](anexo/artigo-0173.md)
 
@@ -478,9 +484,9 @@
 
 [Artigo 192.º — Processo disciplinar](anexo/artigo-0192.md)
 
-[Artigo 193.º — Aplicação das penas](anexo/artigo-0193.md)
+[Artigo 193.º — Aplicação das sanções disciplinares](anexo/artigo-0193.md)
 
-[Artigo 194.º — Aplicação de penas aos contratados](anexo/artigo-0194.md)
+[Artigo 194.º — Aplicação de sanções aos contratados a termo resolutivo](anexo/artigo-0194.md)
 
 ### Capítulo XX — Realização de estágios pedagógicos
 
@@ -494,7 +500,7 @@
 
 [Artigo 199.º — Competências do orientador cooperante](anexo/artigo-0199.md)
 
-[Artigo 200.º — Gratificação e horário do orientador cooperante](anexo/artigo-0200.md)
+[Artigo 200.º — Gratificação do orientador cooperante](anexo/artigo-0200.md)
 
 [Artigo 201.º — Selecção dos alunos estagiários](anexo/artigo-0201.md)
 
@@ -506,7 +512,7 @@
 
 ### Capítulo XXI — Profissionalização em exercício
 
-[Artigo 205.º — Objecto e condições](anexo/artigo-0205.md)
+[Artigo 205.º — Profissionalização em exercício](anexo/artigo-0205.md)
 
 [Artigo 206.º — Participação da escola no processo formativo](anexo/artigo-0206.md)
 
@@ -556,7 +562,9 @@
 
 [Artigo 226.º — Comunicação e divulgação](anexo/artigo-0226.md)
 
-#### Secção III — Avaliação, certificação e creditação
+#### Secção III — Avaliação, certificação e acreditação
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 [Artigo 227.º — Avaliação das acções de formação](anexo/artigo-0227.md)
 
@@ -568,7 +576,9 @@
 
 [Artigo 231.º — Créditos de formação](anexo/artigo-0231.md)
 
-#### Secção IV — Oferta de formação
+#### Secção IV — Entidades formadoras
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 [Artigo 232.º — Entidades formadoras](anexo/artigo-0232.md)
 
@@ -582,7 +592,7 @@
 
 [Artigo 236.º — Acreditação de acções de formação](anexo/artigo-0236.md)
 
-[Artigo 237.º — Requisitos](anexo/artigo-0237.md)
+[Artigo 237.º — Requisitos para atribuição do estatuto de formador](anexo/artigo-0237.md)
 
 [Artigo 238.º — Estatuto do formador de centro de formação](anexo/artigo-0238.md)
 
@@ -617,6 +627,8 @@
 [Artigo 251.º — Formulários de registo](anexo/artigo-0251.md)
 
 [Artigo 252.º — Docentes em outros serviços](anexo/artigo-0252.md)
+
+[Artigo 252.º-A — Crédito horário](anexo/artigo-0252-a.md)
 
 [Artigo 253.º — Correspondência orgânica](anexo/artigo-0253.md)
 

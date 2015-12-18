@@ -17,3 +17,5 @@ c) Tenham, pelo menos, 15 anos de bom e efectivo serviço prestado como docente 
 5 - Para efeitos do disposto no número anterior, considera-se como graduação profissional a classificação académica, arredondada por excesso à décima mais próxima, acrescida de meio valor por cada ano completo de serviço docente prestado até 31 de Agosto do ano imediatamente anterior.
 
 6 - Os docentes que sejam exonerados nos termos dos n.os 2 e 3 do artigo 214.º do presente Estatuto, não podem beneficiar do regime estabelecido nos números anteriores.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

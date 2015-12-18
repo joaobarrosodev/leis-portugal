@@ -8,12 +8,14 @@ b) As aulas de substituição resultantes da necessidade de suprir as ausências
 
 2 - A componente lectiva do pessoal docente da educação pré-escolar e do 1.º ciclo do ensino básico é de vinte e cinco horas semanais.
 
-3 - A componente lectiva dos docentes da educação e ensino especial dos grupos de recrutamento 120 e 700 é de vinte e duas horas semanais.
+3 - A componente letiva dos docentes da Educação e Ensino Especial é de vinte e duas horas semanais, contabilizadas em tempos de quarenta e cinco minutos.
 
-4 - A componente lectiva do pessoal docente dos restantes ciclos, níveis e grupos de recrutamento de ensino é de vinte e duas horas semanais.
+4 - A componente letiva do pessoal docente dos restantes níveis, ciclos e grupos de docência é de vinte e duas horas semanais.
 
-5 - A componente lectiva do pessoal docente dos restantes ciclos, níveis e grupos de recrutamento de ensino é de vinte e duas horas semanais.
+5 - Consideram-se como horas letivas semanais, a que se referem os n.os 2 e 4, a carga horária semanal nos termos que estiverem definidos nas matrizes curriculares dos respetivos níveis e ciclos de ensino.
 
-6 - Cada aula pode ser constituída por um tempo lectivo de duração não inferior a quarenta e cinco minutos, ou por dois tempos que, no seu conjunto, não ultrapassem cento e dez minutos.
+6 - [Revogado].
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Direitos profissionais
 
-1 - São garantidos ao pessoal docente os direitos estabelecidos para os funcionários e agentes da administração regional autónoma em geral, bem como os direitos profissionais decorrentes do presente Estatuto.
+1 - São garantidos ao pessoal docente os direitos estabelecidos para os trabalhadores da administração regional autónoma em geral, bem como os direitos profissionais decorrentes do presente Estatuto.
 
 2 - São direitos profissionais específicos do pessoal docente:
 
@@ -23,3 +23,7 @@ h) Direito à dignificação da profissão docente;
 i) Direito à estabilidade profissional e de emprego;
 
 j) Direito à não discriminação.
+
+k) Direito a assistência jurídica nas suas relações com os alunos e encarregados de educação, em processos de que for parte por atos ocorridos no exercício e por causa das suas funções, nos termos regulados em diploma próprio.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

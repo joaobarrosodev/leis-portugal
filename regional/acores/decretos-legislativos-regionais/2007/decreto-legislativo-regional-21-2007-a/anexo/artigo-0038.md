@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Concursos interno e externo
 
-1 - O concurso interno de provimento é aberto a pessoal docente pertencente aos quadros dependentes de qualquer das administrações educativas nacionais.
+1 - O concurso interno de provimento é aberto a pessoal docente pertencente aos quadros de escola dependentes de qualquer das administrações educativas nacionais.
 
 2 - O concurso externo de provimento é aberto a indivíduos portadores de qualificação profissional para a docência, certificada nos termos legalmente fixados para tal.
 
@@ -9,3 +9,5 @@
 4 - O concurso externo de provimento para recrutamento de pessoal docente não se encontra sujeito às restrições vigentes para a admissão de pessoal na função pública.
 
 5 - Os opositores ao concurso interno, externo e a oferta de emprego podem concorrer simultaneamente a todos os grupos de recrutamento para os quais possuam habilitação para a docência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

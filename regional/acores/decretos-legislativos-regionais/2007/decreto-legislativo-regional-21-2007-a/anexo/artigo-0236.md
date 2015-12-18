@@ -19,3 +19,7 @@ g) Forma de avaliação da acção e dos formandos.
 2 - A acreditação da acção fixa o número de créditos a atribuir, a área do conhecimento e os grupos de recrutamento para a qual é conferida, bem como os perfis dos respectivos destinatários.
 
 3 - O prazo para decisão sobre o pedido de acreditação das acções de formação é de 30 dias, findo o qual se presume o deferimento tácito.
+
+4 - O processo de reconhecimento e certificação das ações de curta duração é da competência das entidades formadoras.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

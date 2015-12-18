@@ -8,18 +8,24 @@ a) Actividades em salas de estudo;
 
 b) Clubes temáticos;
 
-c) Actividades de uso de tecnologias de informação e comunicação;
+c) Atividades que promovam o gosto pela leitura e pela escrita;
 
-d) Leitura orientada;
+d) Jogos educativos;
 
-e) Pesquisa bibliográfica;
+e) Discussão sobre temas da atualidade regional, nacional, europeia e internacional;
 
-f) Actividades desportivas;
+f) Discussão sobre temas no âmbito da formação cívica;
 
-g) Actividades oficinais, musicais e teatrais.
+g) Atividades formativas no âmbito do uso de tecnologias de informação e comunicação;
 
-3 - Integram-se ainda entre as actividades educativas, a realização das substituições de curta duração a que se refere a alínea e) do n.º 5 do artigo 121.º do presente Estatuto.
+h) Actividades desportivas;
+
+i) Actividades oficinais, musicais e teatrais.
+
+3 - [Revogado].
 
 4 - Para professores com horário completo sem redução da componente lectiva ao abrigo do artigo 124.º do Estatuto, não devem ser atribuídas actividades de acompanhamento dos alunos em caso de ausência do professor, a menos que, depois de esgotado o recurso aos demais docentes, continue a verificar-se necessidade de suprir as situações de ausência.
 
 5 - Para professores com horário completo e redução da componente lectiva ao abrigo do artigo 124.º do Estatuto, a componente não lectiva a nível do estabelecimento inclui a parte correspondente à redução da componente lectiva em função da idade e do tempo de serviço, 50  % das quais, até ao máximo de dois tempos semanais, podem ser usadas em actividades de acompanhamento dos alunos em caso de ausência do professor.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

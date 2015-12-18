@@ -24,6 +24,8 @@ d) Idade.
 
 5 - O tempo de serviço é sempre contado até ao dia 31 de Agosto que antecede a respectiva candidatura.
 
-6 - Sem prejuízo dos números anteriores, a tramitação processual do recrutamento para contratação de pessoal para o exercício de funções docentes, nomeadamente no que se refere a prazos, obedece aos mesmos procedimentos dos outros contratos previstos no presente Estatuto.
+6 - Sem prejuízo do disposto nos números anteriores, a tramitação processual do recrutamento para contratação a termo resolutivo de pessoal para o exercício de funções docentes, nomeadamente no que se refere a prazos, obedece aos mesmos procedimentos dos outros contratos previstos no presente Estatuto.
 
-7 - Aos contratados nos termos do presente artigo, colocados em regime de substituição temporária ou horário incompleto, que denunciem o contrato para aceitarem colocação no âmbito da sua habilitação, em horário completo ou mais favorável ou que ocorra até final do ano escolar não é aplicada a penalidade por desistência do lugar previsto no Regulamento de Concurso do Pessoal Docente da Educação Pré-Escolar e Ensinos Básico e Secundário.
+7 - Aos contratados a termo resolutivo, colocados em regime de substituição temporária ou horário incompleto, que denunciem o contrato para aceitarem colocação no âmbito da sua habilitação, em horário completo ou mais favorável ou que ocorra até final do ano escolar, em unidade orgânica da rede pública regional, não é aplicada a penalidade por desistência do lugar previsto no Regulamento de Concurso do Pessoal Docente da Educação Pré-Escolar e Ensinos Básico e Secundário.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

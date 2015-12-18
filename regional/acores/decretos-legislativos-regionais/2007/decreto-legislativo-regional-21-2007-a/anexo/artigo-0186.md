@@ -1,3 +1,5 @@
 ###### Artigo 186.º — Acumulação de outras funções com serviço docente
 
-Quando um funcionário ou agente da administração central, regional ou local não pertencente à carreira docente seja autorizado, nos termos gerais da função pública, a acumular com funções docentes, a duração da actividade docente em conjunto com a restante, não pode ultrapassar o limite de cinquenta horas semanais.
+Quando um trabalhador da administração central, regional ou local não pertencente à carreira docente seja autorizado, nos termos gerais da função pública, a acumular com funções docentes, a duração da atividade docente, em conjunto com a restante, não pode ultrapassar o limite de cinquenta horas semanais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

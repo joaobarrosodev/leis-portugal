@@ -14,7 +14,7 @@ a) Estarem organizados segundo modelo legalmente fixado e serem conferidos por e
 
 b) Versarem um tema enquadrado na área das Ciências da Educação ou em área directamente conexa com a área científica correspondente ao grupo de recrutamento a que o docente pertence.
 
-6 - A concessão da bonificação de tempo de serviço para efeitos de progressão na carreira é concedida por despacho do director regional competente em matéria de administração educativa, mediante requerimento do interessado instruído com os seguintes documentos:
+6 - A concessão da bonificação de tempo de serviço para efeitos de progressão na carreira é concedida por despacho do diretor regional competente em matéria de educação, mediante requerimento do interessado instruído com os seguintes documentos:
 
 a) Requerimento contendo a identificação do docente e a indicação do quadro e grupo de docência em que se integra;
 
@@ -31,5 +31,7 @@ f) Cópia da dissertação;
 g) Outros elementos que permitam a caracterização do grau e a determinação do seu enquadramento científico.
 
 7 - O reposicionamento produz efeitos no 1.º dia do ano escolar subsequente àquele em que tenha sido proferido o despacho referido no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

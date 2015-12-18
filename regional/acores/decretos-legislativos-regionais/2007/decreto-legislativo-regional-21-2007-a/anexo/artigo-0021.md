@@ -2,4 +2,6 @@
 
 1 - A formação do pessoal docente compreende a formação inicial, a formação especializada e a formação contínua, previstas, respectivamente, nos artigos 34.º, 36.º e 38.º da Lei de Bases do Sistema Educativo.
 
-2 - Sempre que o docente não disponha de licenciatura adequada, a formação especializada prevista no número anterior, quando confira aquele grau, reveste a natureza de formação complementar.
+2 - [Revogado].
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

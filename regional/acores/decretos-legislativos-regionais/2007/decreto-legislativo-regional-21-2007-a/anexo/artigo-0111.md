@@ -1,8 +1,8 @@
 ###### Artigo 111.º — Transição entre estabelecimentos de ensino
 
-1 - Quando a distribuição do serviço docente implique a deslocação do docente para estabelecimento diferente da sede da unidade orgânica, o conselho executivo procede à distribuição do pessoal docente procurando, quando possível, conciliar as necessidades de pessoal de cada estabelecimento com os interesses dos docentes.
+1 - Quando a distribuição do serviço docente implique a deslocação do docente para estabelecimento diferente da sede da unidade orgânica, o órgão executivo procede à distribuição do pessoal docente procurando, quando possível, conciliar as necessidades de pessoal de cada estabelecimento com os interesses dos docentes.
 
-2 - Para efeitos do disposto no número anterior, sempre que o conselho executivo ou a administração educativa determinem ser necessária a redistribuição de pessoal docente entre estabelecimentos por não existirem em número suficiente ou por existirem em excesso, através dos serviços administrativos da escola, solicita candidaturas de entre pessoal docente da unidade orgânica, para satisfação das necessidades apuradas.
+2 - Para efeitos do disposto no número anterior, sempre que o órgão executivo ou o diretor regional competente em matéria de educação determinem ser necessária a redistribuição de pessoal docente entre estabelecimentos, por não existir em número suficiente ou por existir em excesso, aqueles órgãos solicitam, através dos serviços administrativos da escola, candidaturas de entre pessoal docente da unidade orgânica, para satisfação das necessidades apuradas.
 
 3 - O prazo para apresentação das candidaturas a que se refere o número anterior não pode ser inferior a cinco dias úteis.
 
@@ -27,3 +27,5 @@ c) Docente com menor tempo de serviço na unidade orgânica;
 d) Docente com menos idade.
 
 6 - Os docentes pertencentes aos quadros de escola que sejam distribuídos nos termos do presente artigo mantêm-se no estabelecimento onde lhe foi atribuído serviço até que ocorra nova distribuição, por sua iniciativa ou em resultado de nesse estabelecimento existirem docentes em excesso, situação em que se aplica o regime de distribuição previsto no artigo anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

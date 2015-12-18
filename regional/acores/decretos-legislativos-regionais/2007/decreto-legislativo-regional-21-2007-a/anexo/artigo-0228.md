@@ -6,4 +6,6 @@
 
 3 - A responsabilidade final da avaliação cabe à entidade formadora.
 
-4 - Do resultado da avaliação realizada nos termos dos números anteriores cabe recurso para o órgão científico-pedagógico da entidade formadora.
+4 - Do resultado da avaliação realizada nos termos dos números anteriores cabe recurso para o órgão competente da entidade formadora.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

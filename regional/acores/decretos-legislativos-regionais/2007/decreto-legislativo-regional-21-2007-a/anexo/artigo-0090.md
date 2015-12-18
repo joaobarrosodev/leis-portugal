@@ -4,7 +4,7 @@
 
 2 - A resolução a que se refere o número anterior fixa, para cada época de concurso interno e externo, os níveis e grupos disciplinares ou especialidades a que os incentivos se aplicam e as unidades orgânicas abrangidas.
 
-3 - Os incentivos à estabilidade destinam-se a educadores de infância e professores dos ensinos básico e secundário dos quadros, desde que os mesmos se encontrem no desempenho efectivo de funções lectivas ou integrem o conselho executivo da respectiva unidade orgânica.
+3 - Os incentivos à estabilidade destinam-se a educadores de infância e professores dos ensinos básico e secundário dos quadros, desde que os mesmos se encontrem no desempenho efetivo de funções letivas ou integrem o órgão executivo da respetiva unidade orgânica.
 
 4 - Constituem incentivos à estabilidade do pessoal docente:
 
@@ -15,3 +15,5 @@ b) Bonificação de juros bancários;
 c) Acesso prioritário à formação;
 
 d) Compensação de tempo de serviço.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

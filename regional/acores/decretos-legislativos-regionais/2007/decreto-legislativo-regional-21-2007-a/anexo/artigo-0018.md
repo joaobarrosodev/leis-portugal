@@ -2,9 +2,9 @@
 
 Constituem deveres específicos dos docentes para com a escola e outros docentes:
 
-a) Colaborar na organização da escola, cooperando com os conselhos executivos e as estruturas de gestão pedagógica e com o restante pessoal docente e não docente tendo em vista o seu bom funcionamento e o cumprimento integral das actividades lectivas;
+a) Colaborar na organização da escola, cooperando com os órgãos executivos e as estruturas de gestão pedagógica e com o restante pessoal docente e não docente, tendo em vista o seu bom funcionamento e o cumprimento integral das atividades letivas;
 
-b) Cumprir os regulamentos, desenvolver e executar os projectos educativos e planos de actividades e observar as orientações emanadas do conselho executivo e das estruturas de coordenação pedagógica da escola;
+b) Cumprir os regulamentos, desenvolver e executar os projetos educativos e planos de atividades e observar as orientações emanadas do órgão executivo e das estruturas de coordenação pedagógica da escola;
 
 c) Co-responsabilizar-se pela preservação e uso adequado das instalações e equipamentos e propor medidas de melhoramento e remodelação;
 
@@ -17,3 +17,5 @@ f) Reflectir, nas várias estruturas pedagógicas, sobre o trabalho realizado in
 g) Cooperar com os outros docentes na avaliação do seu desempenho;
 
 h) Defender e promover o bem-estar de todos os docentes, protegendo-os de quaisquer situações de violência física ou psicológica, se necessário solicitando a intervenção de pessoas e entidades alheias à instituição escolar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

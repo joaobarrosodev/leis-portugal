@@ -19,3 +19,5 @@ e) No termo do processo formativo, elaborar e remeter à instituição de ensino
 4 - A gratificação a que se refere o número anterior é apenas devida em cada mês de efectiva orientação, cessando a partir do mês seguinte àquele em que ocorra a desistência do docente em profissionalização ou qualquer outro facto que faça cessar a orientação.
 
 5 - O exercício das funções de professor orientador confere direito a uma redução de duas horas na componente lectiva semanal do seu horário por cada docente em profissionalização a acompanhar.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

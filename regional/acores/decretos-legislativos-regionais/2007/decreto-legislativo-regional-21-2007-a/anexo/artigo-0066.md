@@ -23,3 +23,7 @@ g) Promover a transparência e a simplicidade dos procedimentos que motivem os d
 h) Promover a excelência e a qualidade dos serviços prestados à comunidade.
 
 4 - Os docentes que exerçam cargos ou funções que não envolvam a prestação efectiva de serviço lectivo, e cujo enquadramento normativo ou estatuto salvaguarde o direito de progressão na carreira de origem, são dispensados da avaliação de desempenho a que se refere o presente Estatuto, considerando-se avaliados com a menção qualitativa mínima que for exigida para efeitos de progressão na carreira docente, relativamente ao período de exercício naqueles cargos ou funções.
+
+5 - Sem prejuízo do disposto nos artigos seguintes, a regulamentação do regime de avaliação do desempenho docente estabelecida no presente Estatuto é definida por decreto regulamentar regional.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

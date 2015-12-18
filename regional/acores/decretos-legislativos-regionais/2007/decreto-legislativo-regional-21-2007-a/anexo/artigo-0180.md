@@ -26,4 +26,6 @@ d) Para acções de formação profissional ou o exercício da actividade de for
 
 4 - Alternativamente, e após opção expressa pelo próprio, o docente pode ser autorizado a desenvolver actividades de formação, em regime de acumulação, até ao limite anual de cento e cinquenta horas lectivas.
 
-5 - O limite global de horas lectivas a que se referem os números anteriores é sucessivamente reduzido, no caso dos professores dos 2.º e 3.º ciclos do ensino básico e do ensino secundário, na proporção da redução da componente lectiva de que estes docentes beneficiem ao abrigo do artigo 124.º do presente Estatuto, arredondada à unidade.
+5 - O limite global de horas letivas a que se referem os números anteriores é sucessivamente reduzido, no caso dos professores dos 2.º e 3.º ciclos do ensino básico e do ensino secundário, em igual número ao da redução da componente letiva de que estes docentes beneficiem ao abrigo do artigo 124.º do presente Estatuto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

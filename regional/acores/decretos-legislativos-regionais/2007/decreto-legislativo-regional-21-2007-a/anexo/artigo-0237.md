@@ -1,4 +1,4 @@
-###### Artigo 237.º — Requisitos
+###### Artigo 237.º — Requisitos para atribuição do estatuto de formador
 
 1 - Consideram-se formadores acreditados, no âmbito das áreas de formação previstas no artigo 223.º, os indivíduos que possuam uma das seguintes habilitações:
 
@@ -23,5 +23,7 @@ b) Curso de formação de formadores com duração superior a cento e vinte hora
 3 - Podem ainda ser formadores, mediante autorização fundamentada do director regional competente em matéria de educação, os indivíduos, docentes ou não docentes, possuidores de currículo relevante nas matérias sobre as quais incida a formação.
 
 4 - O estatuto de formador a que se referem os números anteriores é concedido, por um período de seis anos, renovável e para uma determinada área de formação, a qual deve constar explicitamente do respectivo processo e do documento autorizador.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

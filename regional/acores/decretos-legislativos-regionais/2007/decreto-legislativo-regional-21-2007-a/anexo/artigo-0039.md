@@ -20,8 +20,14 @@ e) Possuir a robustez física, o perfil psíquico e as características de perso
 
 5 - A existência de alcoolismo ou de dependência de drogas ilícitas é impeditiva do exercício da função docente.
 
-6 - Aos candidatos pode ser exigida prova do domínio perfeito da língua portuguesa, a qual, sem prejuízo do disposto no n.º 8, é obrigatória quando não tenham nacionalidade portuguesa e não sejam nacionais de país lusófono.
+6 - O documento comprovativo de robustez física e psíquica para o exercício de funções docentes é apresentado e arquivado no processo individual do docente, aquando da celebração do primeiro contrato no âmbito do sistema educativo regional público, sendo dispensado para a celebração dos contratos subsequentes, em todas as situações em que não tenha havido uma interrupção de contrato superior a cento e oitenta dias.
 
-7 - Para efeitos do número anterior, o director regional competente em matéria de educação nomeia um júri composto por três docentes de língua portuguesa, de nomeação definitiva em quadro de escola e com pelo menos cinco anos de serviço, aos quais compete a elaboração e condução da respectiva prova.
+7 - Nas situações em que não haja obrigação de apresentação do documento referido no número anterior, o docente deve entregar, aquando da celebração do respetivo contrato, uma declaração na qual assegure o cumprimento daqueles requisitos.
 
-8 - Estão dispensados da realização da prova a que se referem os números anteriores os candidatos que comprovem ter pelo menos cinco anos de serviço prestado em estabelecimento de educação ou ensino, de qualquer grau ou nível, da rede pública portuguesa.
+8 - Aos candidatos pode ser exigida prova do domínio perfeito da língua portuguesa, a qual, sem prejuízo do disposto no n.º 10, é obrigatória quando não tenham nacionalidade portuguesa e não sejam nacionais de país lusófono.
+
+9 - Para efeitos do número anterior, o diretor regional competente em matéria de educação nomeia um júri composto por três docentes de língua portuguesa, com vínculo definitivo em quadro de escola e com pelo menos cinco anos de serviço, aos quais compete a elaboração e condução da respetiva prova.
+
+10 - Estão dispensados da realização da prova a que se referem os números anteriores os candidatos que comprovem ter pelo menos cinco anos de serviço prestado em estabelecimento de educação ou ensino, de qualquer grau ou nível, da rede pública portuguesa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

@@ -2,11 +2,15 @@
 
 1 - A carreira docente é remunerada de acordo com as escalas indiciárias constantes do anexo i do presente Estatuto, do qual faz parte integrante.
 
-2 - (Revogado).
+2 - A retribuição mensal devida pelo exercício de funções docentes em regime de contrato de trabalho a termo resolutivo, com horário completo, nos termos do artigo 50.º do presente Estatuto, é igualmente determinada pelos índices constantes do anexo I do presente Estatuto, sendo aplicável aos docentes licenciados profissionalizados em exercício de funções com habilitação própria o índice 151 ou 167, consoante corresponda, ou não, ao primeiro ano de serviço.
 
-3 - (Revogado).
+3 - A retribuição horária devida pela prestação de funções em regime de contrato a termo resolutivo ou de prestação de serviços como formador de cursos profissionais ministrados em escolas públicas é igualmente determinada pelos índices constantes no anexo I para os docentes contratados a termo resolutivo, considerando-se como profissionalizados os que sejam detentores de certificado de formador válido para a área a ministrar.
 
-4 - O valor a que corresponde o índice 100 das escalas indiciárias e índices referidos nos números anteriores é o que estiver fixado para os docentes directamente dependentes da administração central.
+4 - O docente contratado a termo resolutivo que tenha completado mil quatrocentos e sessenta e um dias de serviço efetivo em horário anual, completo e sucessivo, prestado com menção qualitativa mínima de Bom e cujo tempo seja considerado para efeitos de progressão na carreira, passa a ser remunerado pelo índice 188 da mesma escala indiciária.
+
+5 - O valor a que corresponde o índice 100 das escalas indiciárias e índices referidos nos números anteriores é o que estiver fixado para os docentes directamente dependentes da administração central.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2014/A - Diário da República n.º 231/2014, Série I de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2014-59118383), em vigor a partir de 2014-11-29, produz efeitos a partir de 2014-09-01
 

@@ -2,12 +2,12 @@
 
 Compete ao orientador cooperante:
 
-a) Participar na elaboração do projecto formativo e acompanhar a sua aprovação pelo conselho pedagógico;
+b) Participar nas ações de formação destinadas a orientadores cooperantes que sejam promovidas pela instituição de ensino superior responsável pelo curso de mestrado;
 
-b) Participar nas acções de formação destinadas a orientadores cooperantes que sejam promovidas pela instituição de ensino superior responsável pela licenciatura;
+c) Acompanhar e orientar o aluno estagiário nas vertentes de formação e ação pedagógica realizadas na escola cooperante;
 
-c) Acompanhar e orientar o aluno estagiário nas vertentes de formação e acção pedagógica realizadas na escola;
-
-d) Manter um acompanhamento constante da actividade do aluno estagiário, informando o conselho executivo, o conselho pedagógico, a comissão especializada de formação, quando constituída, bem como a instituição de ensino superior, de todas as matérias que respeitem a essa actividade;
+d) Manter um acompanhamento constante da atividade do aluno estagiário, informando o órgão executivo, o conselho pedagógico, a comissão especializada de formação, quando constituída, bem como a instituição de ensino superior, de todas as matérias que respeitem a essa atividade;
 
 e) Elaborar e remeter à instituição de ensino superior responsável pela formação os relatórios, nos termos fixados por ela, contendo uma apreciação fundamentada do desempenho pelo aluno estagiário da função docente, nomeadamente nos domínios pedagógico e didáctico.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

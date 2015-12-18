@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Deveres profissionais
 
-1 - O pessoal docente está obrigado ao cumprimento dos deveres estabelecidos para os funcionários e agentes da administração regional autónoma em geral e dos deveres profissionais decorrentes do presente Estatuto.
+1 - O pessoal docente está obrigado ao cumprimento dos deveres estabelecidos para os trabalhadores da administração regional autónoma em geral e dos deveres profissionais decorrentes do presente Estatuto.
 
 2 - O pessoal docente, no exercício das funções que lhe estão atribuídas nos termos do presente Estatuto, está ainda obrigado ao cumprimento dos seguintes deveres profissionais genéricos:
 
@@ -24,6 +24,8 @@ i) Promover a liberdade, a democracia e os direitos humanos através da educaç�
 
 j) Salvaguardar a essência da profissão docente, consubstanciada no acto de educar e de ensinar;
 
-l) Participar em todas as dimensões da organização e da vida escolar, contribuindo para a vitalidade democrática dos órgãos de administração e gestão das escolas;
+k) Participar em todas as dimensões da organização e da vida escolar, aceitando os cargos para os quais for eleito ou designado, contribuindo para a vitalidade democrática dos órgãos de administração e gestão das escolas, salvo nos casos em que, por despacho do órgão executivo, sejam reconhecidos motivos atendíveis e fundamentados que impossibilitem aquele exercício;
 
-m) Pugnar pela dignidade profissional e pelo estrito cumprimento do conteúdo funcional da profissão.
+l) Pugnar pela dignidade profissional e pelo estrito cumprimento do conteúdo funcional da profissão.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

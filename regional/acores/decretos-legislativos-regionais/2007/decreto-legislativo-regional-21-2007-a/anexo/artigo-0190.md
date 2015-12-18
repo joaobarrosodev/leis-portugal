@@ -1,5 +1,7 @@
 ###### Artigo 190.º — Responsabilidade disciplinar
 
-1 - Os docentes são disciplinarmente responsáveis perante o presidente do conselho executivo da unidade orgânica onde prestam funções.
+1 - Os docentes são disciplinarmente responsáveis perante o presidente do órgão executivo da unidade orgânica onde prestam funções.
 
-2 - Os membros do conselho executivo são disciplinarmente responsáveis perante o director regional competente em matéria de administração educativa.
+2 - Os membros do órgão executivo são disciplinarmente responsáveis perante o diretor regional competente em matéria de educação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

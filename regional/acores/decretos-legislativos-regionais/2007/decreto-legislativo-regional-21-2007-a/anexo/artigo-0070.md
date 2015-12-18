@@ -1,25 +1,31 @@
 ###### Artigo 70.º — Comissão coordenadora da avaliação
 
-1 - Em cada unidade orgânica do sistema educativo funciona uma comissão coordenadora da avaliação composta por um presidente e quatro vogais, eleitos, nos termos do número seguinte, entre os docentes com nomeação definitiva no quadro da unidade orgânica com, pelo menos, cinco anos de serviço.
+1 - Em cada unidade orgânica do sistema educativo funciona uma comissão coordenadora da avaliação composta por um número ímpar de docentes, eleitos entre os docentes com vínculo definitivo ao quadro da unidade orgânica, sendo o presidente, sem prejuízo do disposto no n.º 4, obrigatoriamente membro do conselho pedagógico.
 
-2 - Sem prejuízo do disposto no n.º 4, o presidente da comissão é obrigatoriamente o presidente do conselho pedagógico, sendo os vogais eleitos por maioria absoluta dos membros docentes daquele conselho em efectividade de funções, para mandatos coincidentes com o mandato do presidente.
+2 - [Revogado].
 
-3 - O mandato da comissão coincide com o mandato do presidente do conselho pedagógico, procedendo-se à eleição para completamento de mandato, nos termos do número anterior, dos vogais substitutos que se mostrem necessários.
+3 - O mandato dos elementos da comissão coordenadora da avaliação coincide com o mandato do conselho pedagógico, procedendo-se à eleição para completamento de mandato, nos termos do n.º 1, dos elementos substitutos que se mostrem necessários.
 
-4 - Quando o presidente do conselho pedagógico seja membro do conselho executivo ou seu assessor, é substituído na presidência da comissão coordenadora da avaliação por um docente especificamente eleito para tal nos termos dos n.os 1 e 2 do mesmo artigo.
+4 - Os docentes avaliadores não podem ser eleitos para integrar a comissão coordenadora da avaliação.
 
-5 - Compete à comissão coordenadora da avaliação:
+5 - Compete à comissão coordenadora da avaliação, designadamente:
 
-a) Garantir o rigor do sistema de avaliação, designadamente através da emissão de directivas para a sua aplicação e da validação ou confirmação dos dados constantes das fichas de avaliação;
+a) [Revogado].
 
-b) Validar as menções qualitativas de Excelente, Muito bom ou Insuficiente;
+b) Validar as menções qualitativas atribuídas;
 
-c) Proceder à avaliação do desempenho nos casos de impedimento ou ausência de avaliador e propor as medidas de acompanhamento e correcção do desempenho insuficiente;
+c) Proceder ao balanço anual da avaliação do desempenho docente;
 
-d) Atribuir a classificação final de desempenho.
+d) Apresentar sugestões com o objetivo de promover a transparência e a simplificação dos procedimentos;
 
-6 - As directivas a que se refere a alínea a) do número anterior devem ser objecto de parecer do conselho pedagógico e de ratificação do conselho executivo no âmbito das respectivas competências.
+e) Propor áreas prioritárias a integrar na avaliação do desempenho docente, incluindo a do órgão executivo;
 
-7 - A comissão delibera por maioria e sempre na presença de todos os seus membros.
+f) Propor docentes a quem poderá ser atribuída a menção superior a Bom, sem prejuízo da necessária anuência dos mesmos.
+
+6 - [Revogado].
+
+7 - A comissão coordenadora da avaliação delibera por maioria dos seus membros.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

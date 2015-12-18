@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-04-21 | Decreto Legislativo Regional n.º 4/2009/A |
 | 2009-07-22 | Decreto Legislativo Regional n.º 11/2009/A |
 | 2014-11-29 | Decreto Legislativo Regional n.º 23/2014/A |
+| 2015-12-18 | Decreto Legislativo Regional n.º 25/2015/A |

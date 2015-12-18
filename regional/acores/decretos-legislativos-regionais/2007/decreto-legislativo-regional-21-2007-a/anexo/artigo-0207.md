@@ -9,3 +9,5 @@ b) Outros docentes de nomeação provisória nos quadros.
 2 - A lista a que se refere o número anterior é actualizada anualmente após a conclusão do concurso externo para ingresso de pessoal docente, sendo os novos docentes de nomeação provisória inseridos na lista no lugar correspondente à sua graduação.
 
 3 - Os docentes são chamados para realizar a profissionalização em serviço por ordem decrescente de graduação na respectiva lista.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

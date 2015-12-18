@@ -8,6 +8,8 @@
 
 4 - A falta ao serviço lectivo, quando dependa de autorização, apenas pode ser permitida desde que se encontrem reunidos, cumulativamente, os seguintes requisitos:
 
-a) O docente tenha apresentado ao conselho executivo da unidade orgânica o plano da aula a que pretende faltar;
+a) O docente tenha apresentado ao órgão executivo da unidade orgânica o plano da aula a que pretende faltar;
 
 b) Esteja assegurada a substituição do docente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

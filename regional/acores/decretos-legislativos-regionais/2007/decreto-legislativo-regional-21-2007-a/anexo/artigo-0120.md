@@ -6,7 +6,7 @@
 
 3 - O docente incumbido de leccionar uma aula de substituição deve ser avisado, pelo menos, no dia anterior à realização da mesma.
 
-4 - O conselho executivo da unidade orgânica deve providenciar para que a aula de substituição seja leccionada por um docente com formação adequada, de acordo com o planeamento diário elaborado pelo professor titular de turma.
+4 - O órgão executivo da unidade orgânica deve providenciar para que a aula de substituição seja lecionada por um docente com formação adequada, de acordo com o planeamento diário elaborado pelo professor titular de turma.
 
 5 - A atribuição de serviço na leccionação de aulas de substituição segue a seguinte ordem de prioridade:
 
@@ -17,5 +17,7 @@ b) Docentes do quadro com horário lectivo incompleto;
 c) Docentes com horário lectivo completo sem redução da componente lectiva ao abrigo do artigo 124.º do presente Estatuto, preferindo o que tenha mais anos de serviço.
 
 d) Docentes com horário completo e redução da componente lectiva ao abrigo do artigo 124.º do presente Estatuto, preferindo o mais jovem;
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

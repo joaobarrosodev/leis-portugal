@@ -6,6 +6,8 @@
 
 3 - Para além da identificação do formando, dos formadores e da entidade formadora, dos certificados de formação devem constar a data, a designação, a duração e a modalidade da acção de formação realizada e a classificação qualitativa atribuída e o número de créditos.
 
-4 - Sempre que a organização dos cursos de formação seja modular, o certificado do curso deve identificar os módulos que os constituem e as respectivas designações.
+4 - [Revogado].
 
-5 - Quando a acção de formação revista as modalidades de estágio ou de projecto, o certificado deve referir ainda o local onde os mesmos se realizaram.
+5 - [Revogado].
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

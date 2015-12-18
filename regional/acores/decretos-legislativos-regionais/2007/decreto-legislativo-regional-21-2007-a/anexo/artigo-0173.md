@@ -1,6 +1,6 @@
 ###### Artigo 173.º — Procedimento
 
-1 - O requerimento a solicitar a concessão de equiparação a bolseiro é dirigido ao director regional competente em matéria de administração educativa até 15 de Maio do ano lectivo anterior, dele devendo constar:
+1 - O requerimento a solicitar a concessão de equiparação a bolseiro é dirigido ao diretor regional competente em matéria de educação, até 15 de maio do ano letivo anterior, dele devendo constar:
 
 a) Identificação, residência, escola de origem, local de exercício de funções, categoria profissional, grupo de docência e tempo de serviço efectivo do interessado;
 
@@ -18,7 +18,7 @@ a) Cópia do registo biográfico;
 
 b) Currículo académico e profissional;
 
-c) Parecer do conselho executivo da unidade orgânica onde o docente presta serviço, ouvido o conselho pedagógico;
+c) Parecer do órgão executivo da unidade orgânica onde o docente presta serviço, ouvido o conselho pedagógico;
 
 d) Outros elementos que o docente deva juntar para clarificação do pedido ou prova dos factos mencionados no currículo.
 
@@ -35,3 +35,5 @@ c) Parecer do orientador, em caso de mestrado e doutoramento.
 5 - Quando o projecto revestir a forma de autoformação, não integrada em qualquer das modalidades referidas no n.º 3 do presente artigo, deve ser acompanhado de parecer de especialista da respectiva área de investigação.
 
 6 - No caso de concessão de equiparação a bolseiro por anos sucessivos, o exercício do direito fica apenas condicionado à apresentação de requerimento e relatório do trabalho desenvolvido, dentro do prazo previsto no n.º 1 deste artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

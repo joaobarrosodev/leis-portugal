@@ -70,6 +70,8 @@ f) Planificação das aulas e outros instrumentos de avaliação utilizados com 
 
 13 - Nas situações em que o número dos docentes a avaliar por período de avaliação seja, num determinado departamento, igual ou superior a 20, ou quando nenhum dos avaliadores pertença ao grupo de recrutamento do avaliado, deve o coordenador, ouvido o conselho executivo, relativamente aos docentes que considere necessário, delegar as suas funções de avaliador num docente do quadro de nomeação definitiva da unidade orgânica, aplicando-se-lhe o disposto nos n.os 9 e 10 do artigo 69.º
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2009/A - Diário da República n.º 139/2009, Série I de 2009-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2009-492723), em vigor a partir de 2009-07-22, produz efeitos a partir de 2009-04-21
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

@@ -6,4 +6,6 @@
 
 3 - Se o afastamento do lugar de origem ultrapassar quatro anos, a situação de requisição e de destacamento determina a abertura de vaga.
 
-4 - Os docentes abrangidos pelo disposto no número anterior são nomeados num lugar do quadro de origem, o qual é extinto quando vagar, sendo-lhe aplicável o disposto no artigo 111.º do presente Estatuto.
+4 - Os docentes abrangidos pelo disposto no número anterior são integrados num lugar do quadro de origem, o qual é extinto quando vagar, sendo-lhes aplicável o disposto no artigo 111.º do presente Estatuto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

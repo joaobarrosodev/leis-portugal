@@ -4,8 +4,10 @@
 
 2 - Para os efeitos do disposto no número anterior, o número de aulas semanais a atribuir ao docente não pode ser superior ao número de horas que constituem a componente lectiva semanal a que está obrigado, não devendo ser atribuídos mais de três níveis curriculares disciplinares ou não disciplinares distintos, salvaguardadas as situações em que o número de docentes ao serviço do estabelecimento de ensino não permita outra distribuição.
 
-3 - É vedada ao docente a prestação diária de mais de cinco horas lectivas consecutivas ou sete interpoladas.
+3 - É vedada ao docente a prestação diária de mais de cinco horas letivas consecutivas ou sete interpoladas, exceto nas situações em que haja concordância do mesmo.
 
-4 - Os docentes que gozem de dispensa para amamentação ou aleitação têm o seu horário ajustado para que não haja coincidência entre as horas destinadas a amamentação ou aleitação e a sua componente lectiva, excepto nos casos em que tal não seja, comprovadamente, possível.
+4 - [Revogado].
 
 5 - Excepto nos casos em que a lei disponha diferentemente, a componente lectiva tem precedência sobre qualquer outro serviço oficial, sendo vedada a convocação de reuniões ou distribuição de tarefas de qualquer natureza que impliquem a não realização de aulas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

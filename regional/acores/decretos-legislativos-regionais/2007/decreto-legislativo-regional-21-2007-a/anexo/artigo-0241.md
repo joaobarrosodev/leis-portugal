@@ -1,9 +1,11 @@
 ###### Artigo 241.º — Irregularidades
 
-1 - Detectada a ocorrência de irregularidades nos processos de formação em curso, os formandos ou formadores, os conselhos executivos das unidades orgânicas ou os serviços da administração educativa comunicam a ocorrência aos serviços de tutela inspectiva da educação, entidade que procede à averiguação dos factos, dando-lhe o encaminhamento que legalmente caiba face ao ocorrido.
+1 - Detetada a ocorrência de irregularidades nos processos de formação em curso, os formandos ou formadores, os órgãos executivos das unidades orgânicas ou os serviços da administração educativa comunicam a ocorrência ao serviço de tutela inspetiva da educação, entidade que procede à averiguação dos factos, dando-lhe o encaminhamento que legalmente caiba face ao ocorrido.
 
-2 - Na situação a que se refere o número anterior, os serviços de tutela inspectiva da educação promove a audição do centro responsável pela acção de formação.
+2 - Na situação a que se refere o número anterior, o serviço de tutela inspetiva da educação promove a audição da entidade formadora responsável pela ação de formação.
 
-3 - Em caso de fundada suspeita de irregularidades graves no funcionamento dos centros e na realização de acções de formação, o director regional competente em matéria de administração educativa determina a suspensão preventiva da acreditação e propõe a instauração de processo administrativo de averiguações.
+3 - Em caso de fundada suspeita de irregularidades graves no funcionamento das entidades formadoras e na realização de ações de formação, o diretor regional competente em matéria de educação determina a suspensão preventiva da acreditação e propõe a instauração de processo de inquérito.
 
-4 - O não cumprimento pelos centros ou pelos formadores neles integrados dos deveres a que estão sujeitos dá lugar, conforme a sua gravidade, à suspensão temporária da acreditação ou ao seu cancelamento definitivo, sem prejuízo da efectivação da responsabilidade disciplinar, civil ou criminal que ao caso couber.
+4 - O não cumprimento, pelas entidades formadoras ou pelos formadores, dos deveres a que estão sujeitos dá lugar, conforme a sua gravidade, à suspensão temporária da acreditação ou ao seu cancelamento definitivo, sem prejuízo da efetivação da responsabilidade disciplinar, civil ou criminal que ao caso couber.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

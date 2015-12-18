@@ -1,9 +1,11 @@
-###### Artigo 205.º — Objecto e condições
+###### Artigo 205.º — Profissionalização em exercício
 
-1 - A profissionalização em exercício visa, nos termos do artigo 65.º da Lei de Bases do Sistema Educativo, assegurar aos docentes devidamente habilitados em exercício efectivo de funções educativas ou que, por necessidade do sistema, venham a ingressar nos 2.º e 3.º ciclos do ensino básico e no ensino secundário, formação profissional equivalente à ministrada nas instituições de formação inicial, para os respectivos níveis de ensino.
+1 - Compete ao diretor regional competente em matéria de educação a homologação dos processos de profissionalização em exercício dos docentes que, reunindo os requisitos fixados pelo Decreto-Lei n.º 287/88, de 19 de agosto, com as alterações introduzidas pelos Decretos-Leis n.os 345/89, 15-A/99 e 127/2000, respetivamente de 11 de outubro, 19 de janeiro e 6 de julho, se encontrem em exercício de funções na Região.
 
-2 - Da profissionalização prevista no número anterior são excluídos os docentes que se encontrem em regime de conversão total ou parcial da componente lectiva por razões de doença ou incapacidade.
+2 - A classificação profissional é publicada no Jornal Oficial e produz efeitos no dia 1 do mês seguinte.
 
-3 - O disposto no n.º 1 não abrange os professores de técnicas especiais e de educação moral e religiosa que se consideram dispensados da profissionalização.
+3 - [Revogado].
 
-4 - Sem prejuízo do disposto nos artigos seguintes, a duração do processo de profissionalização em exercício, as suas componentes de formação, o regime de faltas, a avaliação e a certificação são os que estão fixados pelo Decreto-Lei n.º 287/88, de 19 de Agosto, com as alterações introduzidas pelo Decreto-Lei n.º 345/89, de 11 de Outubro.
+4 - [Revogado].
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

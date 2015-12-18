@@ -23,3 +23,5 @@ d) Destinatários das acções de formação a realizar.
 5 - Para os efeitos do presente Estatuto, devem as instituições de ensino superior particular e cooperativo apresentar documento comprovativo da autorização ou homologação superior de funcionamento da instituição, bem como dos cursos que ministram, no caso das instituições de ensino superior.
 
 6 - O prazo para decisão sobre o pedido de acreditação das entidades formadoras é de 60 dias, findo o qual se presume o deferimento tácito.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

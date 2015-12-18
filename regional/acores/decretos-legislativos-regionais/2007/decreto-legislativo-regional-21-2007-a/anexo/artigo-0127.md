@@ -20,7 +20,7 @@ b) A situação clínica do docente não seja impeditiva do desempenho de tarefa
 
 4 - A possibilidade do desempenho de tarefas de responsabilidade, autonomia ou complexidade equivalentes às anteriormente desempenhadas ao nível do estabelecimento de educação ou de ensino, bem como a possibilidade de recuperação dentro do prazo máximo de 24 meses, deve constar expressamente do relatório da primeira junta médica a que o docente se apresentar.
 
-5 - A apresentação a junta médica para efeitos do n.º 1 tem lugar por iniciativa do docente ou, quando se verifiquem indícios de perturbação física ou psíquica que comprometa o normal desempenho das funções, por decisão do conselho executivo da respectiva unidade orgânica, caso em que a submissão à junta médica se considera de manifesta urgência.
+5 - A apresentação a junta médica para efeitos do n.º 1 tem lugar por iniciativa do docente ou, quando se verifiquem indícios de perturbação física ou psíquica que comprometa o normal desempenho das funções, por decisão do órgão executivo da respetiva unidade orgânica, caso em que a submissão à junta médica se considera de manifesta urgência.
 
 6 - Os educadores de infância e os professores do 1.º ciclo do ensino básico em regime de monodocência apenas podem ser totalmente dispensados do cumprimento da componente lectiva.
 
@@ -28,4 +28,6 @@ b) A situação clínica do docente não seja impeditiva do desempenho de tarefa
 
 8 - Decorrido o prazo de 24 meses, seguidos ou interpolados, na situação de dispensa da componente lectiva, o docente é mandado comparecer à junta médica para verificação da aptidão ou incapacidade para o exercício de funções docentes.
 
-9 - O docente que for considerado pela junta médica incapaz para o exercício de funções docentes mas apto para o desempenho de outras é submetido a um processo de reclassificação ou reconversão profissional, por iniciativa própria ou do conselho executivo da unidade orgânica a que pertence, nos termos da lei geral sobre a matéria, com as especialidades constantes dos artigos seguintes.
+9 - O docente que for considerado pela junta médica incapaz para o exercício de funções docentes mas apto para o desempenho de outras é submetido a um processo de reclassificação ou reconversão profissional, por iniciativa própria ou do órgão executivo da unidade orgânica a que pertence, nos termos da lei geral sobre a matéria, com as especialidades constantes dos artigos seguintes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

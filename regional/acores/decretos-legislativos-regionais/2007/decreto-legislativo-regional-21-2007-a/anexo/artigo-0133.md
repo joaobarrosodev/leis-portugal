@@ -10,7 +10,7 @@ c) As aptidões do docente relativamente à área funcional de inserção da nov
 
 d) O interesse e a conveniência do serviço onde se opera a reclassificação ou reconversão profissional.
 
-2 - O docente cuja reclassificação ou reconversão profissional não puder ser feita no âmbito do procedimento a que se refere o número anterior, por razões que lhe sejam exclusivamente imputáveis, é desligado do serviço para efeitos de aposentação logo que reunidas as condições mínimas de tempo de serviço legalmente exigidas, salvo se o mesmo optar pela licença sem vencimento de longa duração.
+2 - O docente cuja reclassificação ou reconversão profissional não puder ser feita no âmbito do procedimento a que se refere o número anterior, por razões que lhe sejam exclusivamente imputáveis, é desligado do serviço para efeitos de aposentação logo que reunidas as condições mínimas de tempo de serviço legalmente exigidas, salvo se o mesmo optar pela licença sem remuneração de longa duração.
 
 3 - Para efeitos do disposto no número anterior, consideram-se razões exclusivamente imputáveis ao docente:
 
@@ -20,6 +20,8 @@ b) A recusa de colocação em serviço situado dentro do perímetro do concelho 
 
 c) A falta de aptidão para o lugar da nova carreira ou categoria.
 
-4 - O docente pode ainda, a todo o tempo, optar pela licença sem vencimento de longa duração, nos termos da lei geral, com dispensa dos requisitos exigidos.
+4 - O docente pode ainda, a todo o tempo, optar pela licença sem remuneração de longa duração, nos termos da lei geral, com dispensa dos requisitos exigidos.
 
 5 - O docente que tenha sido reclassificado integra, na nova carreira, o quadro regional de ilha respectivo, em lugar a aditar automaticamente e a extinguir quando vagar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo do disposto no presente Estatuto e nas prioridades fixadas por cada unidade orgânica ou pelo departamento da administração regional autónoma competente em matéria de educação, cabe ao docente a escolha da acção ou das acções mais adequadas às suas necessidades individuais de formação.
 
-2 - Cada docente tem direito a participar em acções de formação que, isolada ou conjuntamente, confiram um número de créditos suficiente para satisfazer os requisitos para progressão na carreira que legalmente estejam fixados.
+2 - [Revogado].
 
 3 - A dispensa para a frequência pelo docente de uma acção de formação cujo horário interfira com a sua actividade lectiva está condicionada ao cumprimento, cumulativo, das seguintes condições:
 
@@ -15,3 +15,5 @@ c) Estar assegurada a substituição do serviço lectivo.
 4 - Apenas pode ser autorizada a dispensa para participação em acções de formação que envolvam deslocações inter-ilhas ou para fora do arquipélago quando, comprovadamente, durante o mesmo ano escolar não seja possível a frequência de acção de formação similar na ilha onde o docente presta serviço.
 
 5 - Para efeitos do disposto no número anterior, as ilhas do Faial e do Pico e as ilhas das Flores e do Corvo são consideradas como uma única ilha.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

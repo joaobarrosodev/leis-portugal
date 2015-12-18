@@ -1,6 +1,6 @@
 ###### Artigo 179.º — Autorização
 
-1 - O exercício em acumulação de quaisquer funções ou actividades públicas e privadas carece de autorização prévia do director regional competente em matéria de administração educativa, ressalvado o disposto no número seguinte.
+1 - O exercício em acumulação de quaisquer funções ou atividades públicas e privadas carece de autorização prévia do diretor regional competente em matéria de educação, ressalvado o disposto no número seguinte.
 
 2 - Para efeitos do disposto no presente Estatuto, não se consideram em regime de acumulação:
 
@@ -19,3 +19,5 @@ f) A participação em conselhos consultivos, comissões de fiscalização ou ou
 g) A elaboração de provas de exame ou outras provas de avaliação externa do rendimento escolar dos alunos;
 
 h) As actividades a que se refere o artigo 30.º do presente Estatuto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

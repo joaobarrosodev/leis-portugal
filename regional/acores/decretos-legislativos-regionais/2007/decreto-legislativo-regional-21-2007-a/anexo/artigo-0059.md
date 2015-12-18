@@ -2,7 +2,7 @@
 
 1 - As funções do pessoal docente são exercidas com responsabilidade profissional e autonomia técnica e científica, sem prejuízo do número seguinte.
 
-2 - O docente desenvolve a sua actividade de acordo com as orientações de política educativa e observando as exigências dos currículos nacional e regional, dos programas e das orientações programáticas em vigor, do projecto educativo da escola e do projecto curricular da turma.
+2 - O docente desenvolve a sua atividade de acordo com as orientações de política educativa e observando as exigências dos currículos nacional e regional, dos programas e das orientações programáticas em vigor e dos projetos educativo e curricular da escola.
 
 3 - São funções genéricas do pessoal docente:
 
@@ -56,9 +56,9 @@ aa) Avaliar as suas práticas, conhecimentos científicos e pedagógicos e gerir
 
 4 - Para além das tarefas genéricas a que se refere o número anterior, aos docentes podem ser atribuídas as seguintes tarefas específicas de coordenação, orientação e avaliação:
 
-a) Coordenação pedagógica do ano, ciclo ou curso;
+a) Coordenação pedagógica do ano, ciclo, curso ou grupos disciplinares;
 
-b) Direcção de centros de formação das associações de escolas;
+b) [Revogado].
 
 c) Exercício dos cargos de direcção da unidade orgânica;
 
@@ -66,10 +66,14 @@ d) Coordenação de departamentos curriculares e conselhos de docentes;
 
 e) Orientação da prática pedagógica supervisionada a nível da escola;
 
-f) Coordenação de programas de desenvolvimento;
+f) Coordenação de programas de desenvolvimento e de promoção do sucesso escolar;
 
 g) Exercício das funções de professor-supervisor;
 
 h) Participação no processo de avaliação do desempenho do pessoal docente e não docente das escolas;
 
 i) Participação nos processos de auto-avaliação e hetero-avaliação das unidades orgânicas e do sistema educativo regional.
+
+j) Coordenação da formação contínua.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

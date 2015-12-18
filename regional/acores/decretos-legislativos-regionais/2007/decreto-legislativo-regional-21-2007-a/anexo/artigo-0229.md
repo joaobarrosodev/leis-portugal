@@ -5,3 +5,5 @@
 2 - Os professores que realizam estágios devem elaborar um relatório de avaliação dos mesmos.
 
 3 - A entidade formadora deve avaliar a participação dos professores na concepção, desenvolvimento e realização dos projectos.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

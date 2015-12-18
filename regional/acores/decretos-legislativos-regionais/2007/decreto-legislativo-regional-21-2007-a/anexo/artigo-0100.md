@@ -1,6 +1,6 @@
 ###### Artigo 100.º — Requerimento de permuta
 
-1 - O requerimento de permuta deve ser endereçado ao director regional competente em matéria de administração educativa, até 10 dias úteis após a publicação no Jornal Oficial do aviso de publicitação das listas de colocações definitivas resultantes do concurso interno.
+1 - O requerimento de permuta deve ser endereçado ao diretor regional competente em matéria de educação, até dez dias úteis após a publicação na BEP-Açores do aviso de publicitação das listas de colocações definitivas resultantes do concurso externo de provimento.
 
 2 - O requerimento, assinado pelos dois docentes interessados na permuta, é instruído com os seguintes documentos:
 
@@ -12,4 +12,6 @@ c) Declaração, sob compromisso de honra, de que satisfazem os requisitos de ad
 
 d) Declaração, sob compromisso de honra, de não se candidatarem a mobilidade pelo período mínimo de quatro anos escolares.
 
-3 - O despacho sobre o pedido de permuta é proferido pelo director regional competente em matéria de administração educativa até 10 dias úteis após a recepção do pedido.
+3 - O despacho sobre o pedido de permuta é proferido pelo diretor regional competente em matéria de educação até dez dias úteis após a receção do pedido.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

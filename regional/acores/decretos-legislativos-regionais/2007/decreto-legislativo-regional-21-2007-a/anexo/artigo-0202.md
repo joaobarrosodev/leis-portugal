@@ -1,6 +1,6 @@
 ###### Artigo 202.º — Estatuto do aluno estagiário
 
-1 - A permanência na escola dos alunos estagiários rege-se pelo que esteja estabelecido nos regulamentos da instituição de ensino superior e no regulamento interno da escola onde estagiam.
+1 - A permanência na escola cooperante dos alunos estagiários rege-se pelo que esteja estabelecido no regulamento da instituição de ensino superior e no regulamento interno da escola onde estagiam.
 
 2 - Na sua relação com a comunidade educativa, o aluno estagiário deve orientar a sua conduta pelo cumprimento dos deveres gerais e específicos dos docentes previstos no presente Estatuto.
 
@@ -19,3 +19,5 @@ d) Quando se encontrem nas situações previstas nas alíneas b) e c), tal resul
 5 - O valor da bolsa é fixado em dez vezes o valor correspondente ao índice 45 da carreira docente por ano escolar, pago em duas prestações iguais, uma no 1.º trimestre do ano escolar e outra até ao seu termo.
 
 6 - Os alunos estagiários, mesmo quando não sejam bolseiros, podem adquirir refeições nas escolas onde estagiem ao preço fixado para os alunos que beneficiem do escalão menos favorável do apoio social escolar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
