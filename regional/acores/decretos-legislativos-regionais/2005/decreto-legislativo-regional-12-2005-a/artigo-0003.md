@@ -40,7 +40,9 @@ s) «Desporto escolar» o conjunto de práticas lúdico-desportivas e de formaç
 
 t) «Atividades culturais escolares» o conjunto de atividades culturais e de formação desenvolvidas como complemento curricular e ocupação de tempos livres dos alunos, devendo este assentar num regime de participação voluntário, integrado no plano de atividades da unidade orgânica e coordenado no âmbito do sistema educativo;
 
-u) «Projeto curricular de turma» o documento que estabelece a estratégia de concretização e desenvolvimento do currículo e do projeto curricular de escola, adaptados às características de cada sala de atividades ou turma, através de programas próprios, a desenvolver pelos educadores de infância, professores titulares de turma ou pelos conselhos de turma, consoante os ciclos, os níveis ou as modalidades de ensino.
+u) [Revogada].
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2013/A - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2013-499551), em vigor a partir de 2013-08-31
 
