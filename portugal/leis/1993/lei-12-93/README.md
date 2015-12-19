@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1993-04-22 | Lei n.º 12/93 |
 | 2013-06-17 | Lei n.º 2/2015 e mais 1 ato |
+| 2015-12-19 | Decreto-Lei n.º 168/2015 |
