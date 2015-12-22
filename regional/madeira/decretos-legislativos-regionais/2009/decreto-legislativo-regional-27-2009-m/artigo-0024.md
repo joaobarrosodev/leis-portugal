@@ -7,3 +7,5 @@ a) O aumento para 35 % e 10 % das percentagens máximas previstas no n.º 5 do a
 b) A atribuição pelo membro do Governo Regional competente do reforço de dotações orçamentais visando a mudança de posições remuneratórias dos trabalhadores ou a atribuição de prémios de desempenho;
 
 c) A possibilidade de consagração de reforços orçamentais visando o suporte e dinamização de novos projectos de melhoria do serviço.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 12/2015/M - Diário da República n.º 248/2015, Série I de 2015-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2015-72942084), em vigor a partir de 2015-12-22

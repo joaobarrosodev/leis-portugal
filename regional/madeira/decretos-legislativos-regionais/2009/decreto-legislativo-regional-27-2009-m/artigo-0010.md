@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Parâmetros de avaliação
 
-1 - A avaliação do desempenho dos serviços realiza-se atendendo a parâmetros de entre os seguintes:
+1 - A avaliação do desempenho realiza-se com base nos seguintes parâmetros:
 
 a) «Objectivos de eficácia», entendida como medida em que um serviço atinge os seus objectivos e obtém ou ultrapassa os resultados esperados;
 
@@ -23,3 +23,5 @@ c) Não atingiu o objectivo.
 a) Os indicadores de desempenho para cada objectivo e respectivas fontes de verificação;
 
 b) Os mecanismos de operacionalização que sustentam os níveis de graduação indicados no número anterior, podendo ser fixadas ponderações diversas a cada parâmetro e objectivo, de acordo com a natureza dos serviços.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2015/M - Diário da República n.º 248/2015, Série I de 2015-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2015-72942084), em vigor a partir de 2015-12-22

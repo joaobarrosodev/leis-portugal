@@ -4,14 +4,16 @@
 
 a) Negociar os objectivos com o avaliado, de acordo com os objectivos e resultados fixados para a sua unidade orgânica ou em execução das respectivas competências, e fixar os indicadores de medida do desempenho, designadamente os critérios de superação de objectivos, no quadro das orientações gerais fixadas pelo conselho coordenador da avaliação;
 
-b) Rever regularmente com o avaliado os objectivos anuais negociados, ajustá-los, se necessário, e reportar ao avaliado a evolução do seu desempenho e possibilidades de melhoria;
+b) Rever regularmente com o avaliado os objetivos negociados, ajustá-los, se necessário, e reportar ao avaliado a evolução do seu desempenho e possibilidades de melhoria;
 
 c) Negociar as competências que integram o segundo parâmetro de avaliação, nos termos da alínea b) do artigo 42.º e do artigo 45.º;
 
-d) Avaliar anualmente os trabalhadores directamente subordinados, assegurando a correcta aplicação dos princípios integrantes da avaliação;
+d)  Avaliar os trabalhadores diretamente subordinados, assegurando a correta aplicação dos princípios integrantes da avaliação;
 
 e) Ponderar as expectativas dos trabalhadores no processo de identificação das respectivas necessidades de desenvolvimento;
 
 f) Fundamentar as avaliações de Desempenho relevante e Desempenho inadequado, para os efeitos previstos na presente lei.
 
 2 - O superior hierárquico imediato deve recolher e registar os contributos que reputar adequados e necessários a uma justa avaliação, designadamente quando existam trabalhadores com responsabilidade efectiva de acompanhamento e orientação sobre o trabalho desenvolvido pelos avaliados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2015/M - Diário da República n.º 248/2015, Série I de 2015-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2015-72942084), em vigor a partir de 2015-12-22

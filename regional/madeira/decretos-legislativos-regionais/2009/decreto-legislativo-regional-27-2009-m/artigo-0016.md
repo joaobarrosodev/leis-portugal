@@ -6,6 +6,8 @@
 
 3 - Os serviços referidos no n.º 1 devem ainda efectuar uma análise comparada de todos os serviços do respectivo departamento governamental com vista a:
 
-a) Identificar, anualmente, os serviços que se distinguiram positivamente ao nível do seu desempenho e propor ao respectivo membro do Governo a lista dos merecedores da distinção de mérito, mediante justificação circunstanciada;
+a) Identificar, anualmente, os serviços que se distinguiram positivamente ao nível do seu desempenho;
 
 b) Identificar, anualmente, os serviços com maiores desvios, não justificados, entre objectivos e resultados ou que, por outras razões consideradas pertinentes, devam ser objecto de hetero-avaliação e disso dar conhecimento ao órgão com competência de natureza inspectiva em matéria de controlo da administração financeira da Região Autónoma da Madeira, doravante designado por órgão inspectivo, para os efeitos previstos no presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2015/M - Diário da República n.º 248/2015, Série I de 2015-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2015-72942084), em vigor a partir de 2015-12-22

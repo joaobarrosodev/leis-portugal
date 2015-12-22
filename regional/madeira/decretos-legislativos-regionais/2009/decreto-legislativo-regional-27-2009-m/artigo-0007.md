@@ -1,4 +1,4 @@
-###### Artigo 7.º — Sistema de planeamento e de gestão
+###### Artigo 7.º — Sistema de planeamento e ciclo de gestão
 
 1 - O SIADAP-RAM articula-se com o sistema de planeamento de cada departamento do Governo Regional, constituindo um instrumento de aferição do cumprimento dos respectivos objectivos estratégicos, baseado em indicadores de medida dos resultados a obter pelos serviços e pressupondo a coordenação entre todos eles e aquele que, em cada departamento governamental, exerce atribuições em matéria de planeamento, estratégia e avaliação.
 
@@ -17,3 +17,5 @@ d) Monitorização e eventual revisão dos objectivos do serviço e de cada unid
 e) Elaboração do relatório de actividades, com demonstração qualitativa e quantitativa dos resultados alcançados, nele integrando o balanço social e o relatório de auto-avaliação previsto no presente diploma.
 
 4 - Compete, em cada departamento do Governo Regional, ao serviço com atribuições em matéria de planeamento, estratégia e avaliação assegurar a coerência, coordenação e acompanhamento do ciclo de gestão dos serviços com os objectivos globais do departamento e a sua harmonização com o SIADAP-RAM.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2015/M - Diário da República n.º 248/2015, Série I de 2015-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2015-72942084), em vigor a partir de 2015-12-22

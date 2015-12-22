@@ -9,3 +9,5 @@ a) Evolução positiva e significativa nos resultados obtidos pelo serviço em c
 b) Excelência de resultados obtidos, demonstrada, designadamente, por comparação com padrões nacionais ou internacionais, tendo em conta igualmente melhorias de eficiência;
 
 c) Manutenção do nível de excelência antes atingido, se possível com a demonstração referida na alínea anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 12/2015/M - Diário da República n.º 248/2015, Série I de 2015-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2015-72942084), em vigor a partir de 2015-12-22

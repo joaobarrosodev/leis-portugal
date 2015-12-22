@@ -4,6 +4,8 @@
 
 a) As competências a desenvolver pelos trabalhadores são definidas e listadas em perfis específicos, decorrentes da análise e qualificação das funções correspondentes à respectiva carreira, categoria, área funcional ou posto de trabalho, e concretizam-se nos modelos específicos de adaptação do SIADAP-RAM 3;
 
-b) A identificação das competências a demonstrar no desempenho anual de cada trabalhador é efectuada de entre as relacionadas com a respectiva carreira, categoria, área funcional ou posto de trabalho, preferencialmente por acordo entre os intervenientes na avaliação.
+b) A identificação das competências a demonstrar no desempenho de cada trabalhador é efetuada de entre as relacionadas com a respetiva carreira, categoria, área funcional ou posto de trabalho, preferencialmente por acordo entre os intervenientes na avaliação.
 
 2 - A selecção das competências a avaliar é efectuada de entre as constantes da lista a que se refere o n.º 6 do artigo 33.º sempre que se não verifique o previsto na alínea a) do número anterior, traduzida nos instrumentos regulamentares de adaptação do SIADAP-RAM.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2015/M - Diário da República n.º 248/2015, Série I de 2015-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2015-72942084), em vigor a partir de 2015-12-22

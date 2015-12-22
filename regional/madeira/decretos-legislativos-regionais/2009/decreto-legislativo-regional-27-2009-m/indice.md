@@ -20,15 +20,15 @@
 
 [Artigo 6.º — Objectivos](artigo-0006.md)
 
-[Artigo 7.º — Sistema de planeamento e de gestão](artigo-0007.md)
+[Artigo 7.º — Sistema de planeamento e ciclo de gestão](artigo-0007.md)
 
-[Artigo 8.º — Subsistemas do SIADAP](artigo-0008.md)
+[Artigo 8.º — Subsistemas do SIADAP-RAM](artigo-0008.md)
 
 ## Título II — Subsistema de avaliação do desempenho dos serviços da administração pública regional (SIADAP-RAM 1)
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 9.º — Estrutura do SIADAP-RAM 1](artigo-0009.md)
+[Artigo 9.º — Quadro de avaliação e responsabilização](artigo-0009.md)
 
 [Artigo 10.º — Parâmetros de avaliação](artigo-0010.md)
 
@@ -52,7 +52,7 @@
 
 [Artigo 19.º — Hetero-avaliação](artigo-0019.md)
 
-[Artigo 20.º — Programa de hetero-avaliações](artigo-0020.md)
+[Artigo 20.º — Programa anual de heteroavaliações](artigo-0020.md)
 
 [Artigo 21.º — Apresentação de resultados](artigo-0021.md)
 
@@ -74,7 +74,7 @@
 
 [Artigo 26.º — Parâmetros de avaliação](artigo-0026.md)
 
-[Artigo 27.º — Avaliação intercalar](artigo-0027.md)
+[Artigo 27.º — Monitorização intercalar](artigo-0027.md)
 
 [Artigo 28.º — Expressão da avaliação](artigo-0028.md)
 
@@ -88,7 +88,9 @@
 
 [Artigo 32.º — Parâmetros de avaliação](artigo-0032.md)
 
-[Artigo 33.º — Avaliação intercalar](artigo-0033.md)
+[Artigo 33.º — Avaliação](artigo-0033.md)
+
+[Artigo 33.º-A — Monitorização intercalar](artigo-0033-a.md)
 
 [Artigo 34.º — Expressão da avaliação final](artigo-0034.md)
 
@@ -96,7 +98,7 @@
 
 [Artigo 36.º — Efeitos](artigo-0036.md)
 
-[Artigo 37.º — Remissão](artigo-0037.md)
+[Artigo 37.º — Processo de avaliação](artigo-0037.md)
 
 ## Título IV — Subsistema de avaliação do desempenho dos trabalhadores da administração pública regional (SIADAP-RAM 3)
 
@@ -133,6 +135,8 @@
 [Artigo 49.º — Efeitos](artigo-0049.md)
 
 [Artigo 50.º — Menção de inadequado](artigo-0050.md)
+
+[Artigo 50.º-A — Potencial de desenvolvimento dos trabalhadores](artigo-0050-a.md)
 
 ### Capítulo II — Intervenientes no processo de avaliação
 
@@ -182,7 +186,7 @@
 
 ## Título V — Suporte do sistema de avaliação do desempenho e acções de controlo
 
-[Artigo 72.º — Gestão e acompanhamento do SIADAP-RAM 2 e do SIADAP-RAM 3](artigo-0072.md)
+[Artigo 72.º — Gestão e acompanhamento](artigo-0072.md)
 
 [Artigo 73.º — Acções de controlo](artigo-0073.md)
 
@@ -196,6 +200,8 @@
 
 [Artigo 75.º — Extensão do âmbito de aplicação](artigo-0075.md)
 
+[Artigo 75.º-A — Avaliação com base nas competências](artigo-0075-a.md)
+
 [Artigo 76.º — Critérios de desempate](artigo-0076.md)
 
 [Artigo 77.º — Avaliações anteriores e conversão de resultados](artigo-0077.md)
@@ -205,3 +211,5 @@
 [Artigo 79.º — Revogação](artigo-0079.md)
 
 [Artigo 80.º — Entrada em vigor](artigo-0080.md)
+
+[Assinatura](assinatura.md)
