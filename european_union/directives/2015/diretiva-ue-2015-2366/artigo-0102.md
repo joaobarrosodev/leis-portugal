@@ -1,0 +1,5 @@
+###### Artigo 102.º — Procedimentos de RAL
+
+1. Os Estados-Membros asseguram que sejam criados procedimentos adequados, independentes, imparciais, transparentes e eficazes de RAL para a resolução de litígios entre utilizadores e prestadores de serviços de pagamento que digam respeito aos direitos e às obrigações decorrentes dos títulos III e IV da presente diretiva, de acordo com o direito nacional e da União aplicáveis nos termos da Diretiva 2013/11/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/4f1c6ee8-bdb3-4e55-a477-0bb9379bf566.0017.02/DOC_2#E0008)), recorrendo, sempre que adequado, aos organismos competentes existentes. [**►C1**](http://publications.europa.eu/resource/celex/32015L2366R%2805%29) Os Estados-Membros asseguram que os procedimentos de RAL sejam aplicáveis aos prestadores de serviços de pagamento.**◄**
+
+2. Os Estados-Membros exigem que os organismos a que se refere o n.º 1 do presente artigo cooperem eficazmente na resolução dos litígios transfronteiriços que digam respeito aos direitos e às obrigações decorrentes dos títulos III e IV.

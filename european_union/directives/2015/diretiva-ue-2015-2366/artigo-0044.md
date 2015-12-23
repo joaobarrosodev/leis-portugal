@@ -1,0 +1,7 @@
+###### Artigo 44.º — Informações gerais prévias
+
+1. Os Estados-Membros exigem que, antes de o utilizador de serviços de pagamento ficar vinculado por um contrato ou proposta de serviço de pagamento de caráter isolado, o prestador de serviços de pagamento ponha à disposição do utilizador de serviços de pagamento, de forma facilmente acessível, as informações e condições especificadas no artigo 45.º, respeitantes aos seus próprios serviços. A pedido do utilizador de serviços de pagamento, o prestador de serviços de pagamento disponibiliza as referidas informações e condições em suporte papel ou em qualquer outro suporte duradouro. Essas informações e condições são enunciadas em termos facilmente compreensíveis e de forma clara e inteligível, numa língua oficial do Estado-Membro em que o serviço de pagamento é oferecido ou em qualquer outra língua acordada entre as partes.
+
+2. Se o contrato de serviço de pagamento de caráter isolado tiver sido celebrado, a pedido do utilizador de serviços de pagamento, através de um meio de comunicação à distância que não permita ao prestador de serviços de pagamento respeitar o disposto no n.º 1, este último cumpre as obrigações estabelecidas nesse número imediatamente após a execução da operação de pagamento.
+
+3. As obrigações estabelecidas no n.º 1 do presente artigo podem também ser cumpridas mediante a entrega de uma cópia do projeto de contrato de serviço de pagamento de caráter isolado ou do projeto de ordem de pagamento que inclua as informações e condições especificadas no artigo 45.º.

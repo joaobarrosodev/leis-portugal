@@ -1,0 +1,5 @@
+###### Artigo 27.º — Resolução de diferendos entre as autoridades competentes de diferentes Estados-Membros
+
+1. Caso uma autoridade competente de um Estado-Membro considere que a cooperação transfronteiriça com as autoridades competentes de outro Estado-Membro sobre uma determinada matéria, a que se referem os artigos 26.º, 28.º, 29.º, 30.º ou 31.º da presente diretiva, não cumpre as condições aplicáveis neles definidas, pode remeter a questão à EBA e solicitar a sua assistência nos termos do artigo 19.º do Regulamento (UE) n.º 1093/2010.
+
+2. Caso seja requerida a assistência da EBA, em virtude do n.º 1 do presente artigo, a EBA toma sem demoras indevidas uma decisão ao abrigo do artigo 19.º, n.º 3, do Regulamento (UE) n.º 1093/2010. A EBA pode igualmente dar assistência às autoridades competentes na procura de um acordo por sua própria iniciativa, nos termos do artigo 19.º, n.º 1, segundo parágrafo, desse regulamento. Em ambos os casos, as autoridades competentes envolvidas suspendem as suas decisões até ser tomada uma resolução nos termos do artigo 19.º desse regulamento.
