@@ -1,0 +1,3 @@
+###### Artigo 6.º — Verificação a posteriori da nulidade de uma marca ou da sua extinção
+
+Quando a antiguidade de uma marca nacional ou de uma marca registada ao abrigo de acordos internacionais que produzem efeitos no Estado-Membro, a qual tenha sido objeto de renúncia ou cujo registo tenha sido extinto, for invocada para uma marca da UE, a nulidade da marca ou a sua extinção que constituem a base para reivindicar a antiguidade podem ser verificadas *a posteriori*, desde que a nulidade ou extinção pudessem ter sido declaradas no momento em que a marca foi objeto de renúncia ou em que o registo foi extinto. Neste caso, a antiguidade cessa de produzir efeitos.

@@ -1,0 +1,3 @@
+###### Artigo 17.º — Não uso como defesa em processos de infração
+
+O titular de uma marca só pode proibir a utilização de um sinal na medida em que os seus direitos não sejam suscetíveis de extinção, nos termos do artigo 19.º, na data em que o processo de infração for instaurado. Se o demandado o solicitar, o titular da marca fornece a prova de que, durante o período de cinco anos anterior à instauração da ação, a marca foi objeto de uso sério na aceção do artigo 16.º relativamente a produtos ou serviços para os quais foi registada, e que o titular invoca como justificação para a ação, ou de que existem motivos que justifiquem a falta de uso, desde que o procedimento de registo da marca tenha sido completado há pelo menos cinco anos na data da instauração da ação.
