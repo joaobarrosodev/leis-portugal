@@ -1,0 +1,3 @@
+###### Artigo 20.º — Acesso indireto aos dados por parte das autoridades
+
+A ESMA pode celebrar acordos de cooperação com as autoridades relevantes dos países terceiros que necessitem de cumprir as respetivas responsabilidades e mandatos em matéria de troca recíproca de informações sobre OFVM disponibilizadas à ESMA por repositórios de transações da União nos termos do artigo 12.º, n.º 2, e de dados relativos a OFVM recolhidos e mantidos por autoridades de países terceiros, desde que existam garantias de sigilo profissional, nomeadamente no que se refere à proteção dos segredos comerciais partilhados pelas autoridades com terceiros.
