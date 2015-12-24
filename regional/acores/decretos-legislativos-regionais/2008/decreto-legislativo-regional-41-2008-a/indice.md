@@ -80,11 +80,13 @@
 
 [Artigo 28.º — Periodicidade](artigo-0028.md)
 
-### Capítulo II — Avaliação do desempenho dos dirigentes superiores
+### Capítulo II — Dirigentes superiores
 
-[Artigo 29.º — Parâmetros de avaliação](artigo-0029.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 26/2015/A - Diário da República n.º 250/2015, Série I de 2015-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281), em vigor a partir de 2015-12-24, produz efeitos a partir de 2015-01-01
 
-[Artigo 30.º — Avaliação intercalar](artigo-0030.md)
+[Artigo 29.º — Carta de missão](artigo-0029.md)
+
+[Artigo 30.º — Articulação com SIADAPRA 1](artigo-0030.md)
 
 [Artigo 31.º — Expressão da avaliação](artigo-0031.md)
 
@@ -96,7 +98,9 @@
 
 [Artigo 34.º — Parâmetros de avaliação](artigo-0034.md)
 
-[Artigo 35.º — Avaliação intercalar](artigo-0035.md)
+[Artigo 35.º — Avaliação](artigo-0035.md)
+
+[Artigo 35.º-A — Monitorização intercalar](artigo-0035-a.md)
 
 [Artigo 36.º — Expressão da avaliação final](artigo-0036.md)
 
@@ -106,7 +110,7 @@
 
 [Artigo 39.º — Processo de avaliação](artigo-0039.md)
 
-[Artigo 40.º — Cargos de direcção específica](artigo-0040.md)
+[Artigo 40.º — Cargos de direção específica e coordenadores](artigo-0040.md)
 
 ## Título IV — Subsistema de avaliação do desempenho dos trabalhadores da administração pública regional dos Açores (SIADAPRA 3)
 
@@ -194,7 +198,7 @@
 
 ## Título V — Sistema de informação de suporte à gestão de desempenho e acções de controlo
 
-[Artigo 76.º — Gestão e acompanhamento do SIADAPRA 2 e do SIADAPRA 3](artigo-0076.md)
+[Artigo 76.º — Gestão e acompanhamento do SIADAPRA 3](artigo-0076.md)
 
 [Artigo 77.º — Publicitação de resultados](artigo-0077.md)
 

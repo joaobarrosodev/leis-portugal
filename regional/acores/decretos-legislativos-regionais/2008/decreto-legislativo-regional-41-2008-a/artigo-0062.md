@@ -14,4 +14,6 @@ d) A definição de orientações que permitam assegurar o cumprimento das perce
 
 3 - Na fase de planeamento estabelecem-se as articulações necessárias na aplicação dos vários subsistemas que constituem o SIADAPRA, nomeadamente visando o alinhamento dos objectivos do serviço, dos dirigentes e demais trabalhadores.
 
-4 - A fase de planeamento deve decorrer no último trimestre de cada ano civil.
+4 - A fase de planeamento deve decorrer no último trimestre do ano anterior ao início do ciclo avaliativo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 26/2015/A - Diário da República n.º 250/2015, Série I de 2015-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281), em vigor a partir de 2015-12-24, produz efeitos a partir de 2015-01-01

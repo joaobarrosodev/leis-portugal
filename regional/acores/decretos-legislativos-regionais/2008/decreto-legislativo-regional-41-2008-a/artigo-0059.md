@@ -6,9 +6,9 @@
 
 3 - Caso se justifique, dada a natureza e dimensão dos serviços, podem ser constituídas várias comissões paritárias, mediante despacho do membro do Governo Regional, em que os representantes da administração correspondem a um membro do conselho coordenador da avaliação e aos dirigentes máximos daqueles serviços e os representantes dos trabalhadores eleitos pelos universos de trabalhadores que correspondam à competência daqueles serviços.
 
-4 - Os vogais representantes da administração são designados em número de quatro, pelo período de dois anos, sendo dois efectivos, um dos quais orienta os trabalhos da comissão, e dois suplentes.
+4 - Os vogais representantes da administração são designados em número de quatro, pelo período de quatro anos, sendo dois efetivos, um dos quais orienta os trabalhos da comissão, e dois suplentes.
 
-5 - Os vogais representantes dos trabalhadores são eleitos, pelo período de dois anos, em número de seis, sendo dois efectivos e quatro suplentes, através de escrutínio secreto pelos trabalhadores que constituem o universo de trabalhadores de todo o serviço ou de parte dele, nos termos do n.º 3.
+5 - Os vogais representantes dos trabalhadores são eleitos, pelo período de quatro anos, em número de seis, sendo dois efetivos e quatro suplentes, através de escrutínio secreto pelos trabalhadores que constituem o universo de trabalhadores de todo o serviço ou de parte dele, nos termos do n.º 3.
 
 6 - O processo de eleição dos vogais representantes dos trabalhadores deve decorrer em Dezembro e é organizado nos termos de despacho do membro do Governo que é publicitado no portal do Governo Regional, do qual devem constar, entre outros, os seguintes pontos:
 
@@ -33,3 +33,5 @@ f) Dispensa dos membros das mesas do exercício dos seus deveres funcionais no d
 10 - Nos casos do número anterior, os vogais designados ou eleitos para preenchimento das vagas completam o mandato daqueles que substituem, passando a integrar a comissão até ao termo do período de funcionamento desta.
 
 11 - Nas situações previstas no n.º 9, a impossibilidade comprovada de repetição dos procedimentos referidos não é impeditiva do prosseguimento do processo de avaliação, entendendo-se como irrelevantes quaisquer pedidos de apreciação pela comissão paritária.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 26/2015/A - Diário da República n.º 250/2015, Série I de 2015-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281), em vigor a partir de 2015-12-24, produz efeitos a partir de 2015-01-01

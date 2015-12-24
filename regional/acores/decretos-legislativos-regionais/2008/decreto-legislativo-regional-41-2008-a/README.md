@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-08-27 | Decreto Legislativo Regional n.º 41/2008/A |
 | 2009-10-15 | Decreto Legislativo Regional n.º 17/2009/A |
 | 2010-11-19 | Decreto Legislativo Regional n.º 33/2010/A |
+| 2015-12-24 | Decreto Legislativo Regional n.º 26/2015/A |

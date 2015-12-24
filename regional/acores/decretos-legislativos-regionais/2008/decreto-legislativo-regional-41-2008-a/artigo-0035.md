@@ -1,8 +1,8 @@
-###### Artigo 35.º — Avaliação intercalar
+###### Artigo 35.º — Avaliação
 
-1 - A avaliação anual intercalar prevista no n.º 2 do artigo 28.º fundamenta-se na avaliação dos parâmetros referidos no artigo anterior, através de indicadores de medida previamente estabelecidos.
+1 - Para efeitos do disposto no artigo anterior, os dirigentes intermédios, no início da sua comissão de serviço e no quadro das suas competências legais, negoceiam com o respetivo avaliador a definição dos objetivos, quantificados e calendarizados, a atingir no decurso do exercício de funções, bem como os indicadores de desempenho aplicáveis à avaliação dos resultados.
 
-2 - O parâmetro relativo a «Resultados» assenta nos objectivos, em número não inferior a três, anualmente negociados com o dirigente, prevalecendo, em caso de discordância, a posição do superior hierárquico.
+2 - O parâmetro relativo a «Resultados» assenta nos objetivos, em número não inferior a três, negociados com o dirigente, prevalecendo, em caso de discordância, a posição do superior hierárquico.
 
 3 - Os resultados obtidos em cada objectivo são valorados através de uma escala de três níveis nos seguintes termos:
 
@@ -37,3 +37,5 @@ c) «Competência não demonstrada ou inexistente», a que corresponde uma pontu
 12 - As pontuações finais dos parâmetros e a avaliação final são expressas até às centésimas e, quando possível, milésimas.
 
 13 - Por despacho do membro do Governo responsável pela Administração Pública, devidamente fundamentado, podem ser fixadas ponderações diferentes das previstas no n.º 10 em função das especificidades dos cargos ou das atribuições dos serviços.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 26/2015/A - Diário da República n.º 250/2015, Série I de 2015-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281), em vigor a partir de 2015-12-24, produz efeitos a partir de 2015-01-01

@@ -11,3 +11,5 @@
 5 - A diferenciação a que se refere o número anterior incide sobre o número de dirigentes superiores do departamento sujeitos ao regime de avaliação previsto no presente capítulo.
 
 6 - Em cada departamento, compete ao respectivo membro do Governo assegurar a harmonização dos processos de avaliação, visando garantir o respeito pela diferenciação fixada nos termos do n.º 4.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 26/2015/A - Diário da República n.º 250/2015, Série I de 2015-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281), em vigor a partir de 2015-12-24, produz efeitos a partir de 2015-01-01
