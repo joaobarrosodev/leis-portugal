@@ -1,0 +1,3 @@
+###### Artigo 233.º — Meios de produção de substituição
+
+A franquia total de direitos de importação é concedida aos meios de produção de substituição que sejam temporariamente colocados à disposição de um cliente por um fornecedor ou reparador enquanto se aguarda a entrega ou reparação de mercadorias similares.
