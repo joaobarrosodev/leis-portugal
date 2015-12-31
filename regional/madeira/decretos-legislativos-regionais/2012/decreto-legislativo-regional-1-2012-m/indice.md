@@ -11,3 +11,5 @@
 [Artigo 4.º — Norma interpretativa](artigo-0004.md)
 
 [Artigo 5.º — Entrada em vigor e produção de efeitos](artigo-0005.md)
+
+[Assinatura](assinatura.md)
