@@ -600,6 +600,58 @@
 
 [Artigo 259.º — Suspensão da vigência do Decreto-Lei n.º 208/2012, de 7 de setembro](artigo-0259.md)
 
+[Artigo 259.º-A — Aumento do capital social do BANIF - Banco Internacional do Funchal, S. A.](artigo-0259-a.md)
+
 [Artigo 260.º — Norma revogatória](artigo-0260.md)
 
 [Artigo 261.º — Entrada em vigor](artigo-0261.md)
+
+[Assinatura](assinatura.md)
+
+## MAPAS
+
+[Mapa de alterações e transferências orçamentais — (a que se refere o artigo 15.º)](mapa-de-alteracoes-e-transferencias-orcamentais/anexo.md)
+
+[Mapa de transferências para áreas metropolitanas e associações de municípios — (Mapa a que se refere o artigo 95.º)](mapa-de-transferencias-para-areas-metropolitanas-e-associaco/anexo.md)
+
+[MAPA I — Receitas dos serviços integrados, por classificação económica](mapa-i/anexo.md)
+
+[MAPA II — Despesas dos serviços integrados, por classificação orgânica, especificadas por capítulos](mapa-ii/anexo.md)
+
+[MAPA III — Despesas dos serviços integrados por classificação funcional](mapa-iii/anexo.md)
+
+[MAPA IV — Despesas dos serviços integrados, por classificação económica](mapa-iv/anexo.md)
+
+[MAPA V — Receitas dos serviços e fundos autónomos, por classificação orgânica, com especificação das receitas globais de cada serviço e fundo](mapa-v/anexo.md)
+
+[MAPA VI — Receitas dos serviços e fundos autónomos, por classificação económica](mapa-vi/anexo.md)
+
+[MAPA VII — Despesas dos serviços e fundos autónomos, por classificação orgânica, com especificação das despesas globais de cada serviço e fundo](mapa-vii/anexo.md)
+
+[MAPA VIII — Despesas dos serviços e fundos autónomos por classificação funcional](mapa-viii/anexo.md)
+
+[MAPA IX — Despesas dos serviços e fundos autónomos, por classificação económica](mapa-ix/anexo.md)
+
+[MAPA X — Receitas da Segurança Social por Classificação Económica](mapa-x/anexo.md)
+
+[MAPA XI — Despesas da Segurança Social por classificação funcional](mapa-xi/anexo.md)
+
+[MAPA XII — Despesas da Segurança Social por Classificação Económica](mapa-xii/anexo.md)
+
+[MAPA XIII — Receitas de cada Subsistema da Segurança Social por Classificação Económica](mapa-xiii/anexo.md)
+
+[MAPA XIV — Despesa de cada Subsistema da Segurança Social por Classificação Económica](mapa-xiv/anexo.md)
+
+[MAPA XV — Despesas correspondentes a Programas](mapa-xv/anexo.md)
+
+[MAPA XVI — Repartição regionalizada dos programas e medidas](mapa-xvi/anexo.md)
+
+[MAPA XVII — Responsabilidades contratuais plurianuais dos serviços integrados e dos serviços e fundos autónomos, agrupadas por ministérios](mapa-xvii/anexo.md)
+
+[MAPA XVIII — Transferência para as Regiões Autónomas](mapa-xviii/anexo.md)
+
+[MAPA XIX — Transferência para os municípios](mapa-xix/anexo.md)
+
+[MAPA XX — Transferência para as freguesias](mapa-xx/anexo.md)
+
+[MAPA XXI — Receitas tributárias cessantes dos serviços integrados](mapa-xxi/anexo.md)

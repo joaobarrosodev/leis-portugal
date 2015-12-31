@@ -8,8 +8,12 @@
 
 4 - Pode o Estado conceder garantias, em 2015, a favor do Fundo de Contragarantia Mútuo para cobertura de responsabilidades por este assumidas a favor de empresas, sempre que tal contribua para o reforço da sua competitividade e da sua capitalização, até ao limite máximo de (euro) 127 000 000, o qual acresce ao limite fixado no n.º 1.
 
-5 - O limite máximo para a concessão de garantias por outras pessoas coletivas de direito público, em 2015, é fixado, em termos de fluxos líquidos anuais, em (euro) 110 000 000.
+5 - O limite máximo para a concessão de garantias por outras pessoas coletivas de direito público, em 2015, é fixado, em termos de fluxos líquidos anuais, em (euro) 860 000 000.
 
 6 - No ano de 2015, pode o IGFSS, I. P., conceder garantias a favor do sistema financeiro, para cobertura de responsabilidades assumidas no âmbito da cooperação técnica e financeira pelas instituições particulares de solidariedade social, sempre que tal contribua para o reforço da função de solidariedade destas instituições, até ao limite máximo de (euro) 100 000 000, e havendo, em caso disso, lugar a ressarcimento no âmbito dos acordos de cooperação.
 
 7 - O Governo remete trimestralmente à Assembleia da República a listagem dos projetos beneficiários de garantias ao abrigo dos n.os 1 e 5, a qual deve igualmente incluir a respetiva caracterização física e financeira individual, bem como a discriminação de todos os apoios e benefícios que lhes forem prestados pelo Estado, para além das garantias concedidas ao abrigo do presente artigo.
+
+8 - O Estado pode conceder garantias, em 2015, a favor do Fundo de Resolução para cobertura de responsabilidades por este assumidas no âmbito da aplicação ou do reforço de uma medida de resolução nos termos do artigo 153.º-J do Regime Geral das Instituições de Crédito e Sociedades Financeiras, na sua atual redação, dentro do limite fixado no n.º 1 do artigo 127.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 159-E/2015 - Diário da República n.º 254/2015, 2º Suplemento, Série I de 2015-12-30](https://diariodarepublica.pt/dr/detalhe/lei/159-e-2015-73000151), em vigor a partir de 2015-12-31
