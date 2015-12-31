@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Estatutos do Serviço de Saúde da Região Autónoma da Madeira, E. P. E.
 
 ### Capítulo I — Disposições gerais
