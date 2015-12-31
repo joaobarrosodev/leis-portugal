@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Taxas gerais de imposto
 
-1 - A tabela de taxas do imposto aplicável aos sujeitos passivos de IRS residentes na Região Autónoma da Madeira, em substituição da tabela de taxas gerais previstas no artigo 68º do CIRS, é a seguinte:
+1 - A tabela de taxas do imposto aplicável aos sujeitos passivos de IRS residentes na Região Autónoma da Madeira, em substituição da tabela de taxas gerais previstas no artigo 68.º do CIRS, é a seguinte:
 
 (ver documento original)
 
@@ -9,6 +9,8 @@
 3 - A tabela de taxas prevista no n.º 1 é aplicável aos rendimentos obtidos pelos sujeitos passivos de IRS residentes na Região Autónoma da Madeira referidos na alínea a) do artigo 12.º da Lei n.º 13/98, de 24 de Fevereiro.
 
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 17/2015/M - Diário da República n.º 254/2015, Série I de 2015-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2015-72991305), em vigor a partir de 2015-12-31, produz efeitos a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto Legislativo Regional n.º 42/2012/M - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/42-2012-189511), em vigor a partir de 2013-01-01
 
