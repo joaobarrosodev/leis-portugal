@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Sede](artigo-0002.md)
 
-[Artigo 3.º — Estrutura orgânica](artigo-0003.md)
+[Artigo 3.º — Estrutura e funcionamento](artigo-0003.md)
 
 [Artigo 4.º — Competências do director, conselho de parceiros, gabinete de apoio jurídico e secretaria](artigo-0004.md)
 
