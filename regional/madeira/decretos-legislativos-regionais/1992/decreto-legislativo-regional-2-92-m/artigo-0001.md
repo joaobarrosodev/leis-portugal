@@ -1,5 +1,9 @@
 ###### Artigo 1.º
 
-Aos trabalhadores em funções públicas da Junta de Freguesia de Porto Santo é atribuído um subsídio de 15 % sobre a respetiva remuneração base.
+Aos trabalhadores em funções públicas da administração regional e local, com vínculo de nomeação ou de contrato, a exercer funções na ilha do Porto Santo, é atribuído um subsídio de insularidade no valor de 30 % da respetiva remuneração base.
+
+> Nota: [Artigo 56.º, Decreto Legislativo Regional n.º 17/2015/M - Diário da República n.º 254/2015, Série I de 2015-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2015-72991305) 1. A reposição do subsídio de insularidade para a nova percentagem fixada no presente artigo, é determinada em função da remuneração que releva para a atribuição do referido subsídio, nos diplomas que aprovarem o Orçamento da Região Autónoma da Madeira. 2. Durante o ano de 2016 o subsídio é reposto, com referência à remuneração que releva para a sua atribuição, nos seguintes termos: a) 15 % para os trabalhadores com remuneração igual ou inferior a (euro) 750; b) 12,5 % para os trabalhadores com remuneração superior a (euro) 750 e igual ou inferior a (euro) 920; c) 10 % para os trabalhadores com remuneração superior a (euro) 920 e igual ou inferior a (euro) 1 400; d) 7,5 % para os trabalhadores com remuneração superior a (euro) 1 400 e igual ou inferior a (euro) 1 900; e) 5 % para os trabalhadores com remuneração superior a (euro) 1 900 e igual ou inferior a (euro) 2 800.
+
+> Alterado pelo/a Artigo 56.º do/a [Decreto Legislativo Regional n.º 17/2015/M - Diário da República n.º 254/2015, Série I de 2015-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2015-72991305), em vigor a partir de 2015-12-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 1/2012/M - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2012-553469), em vigor a partir de 2012-03-16, produz efeitos a partir de 2012-02-01
