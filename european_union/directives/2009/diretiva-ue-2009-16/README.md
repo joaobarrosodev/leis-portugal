@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-17 | leis-portugal (ato por identificar) |
 | 2013-08-20 | DIRETIVA 2013/38/UE |
 | 2015-07-01 | REGULAMENTO (UE) 2015/757 |
+| 2015-12-31 | REGULAMENTO (UE) N. o 1257/2013 |

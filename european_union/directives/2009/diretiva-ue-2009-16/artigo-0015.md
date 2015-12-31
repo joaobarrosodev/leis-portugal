@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros garantem que os seus inspectores sigam os procedimentos e orientações especificados no anexo VI.
 
-2. No que diz respeito aos controlos de segurança, os Estados-Membros aplicam os procedimentos pertinentes estabelecidos no anexo VI da presente directiva a todos os navios referidos nos n.^os^ 1, 2 e 3 do artigo 3.º do Regulamento (CE) n.º 725/2004 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/7c70255f-bf7b-4889-9a0c-82a771bcb7f2.0015.02/DOC_1#E0011)) que façam escala nos seus portos e ancoradouros, salvo se arvorarem a bandeira do Estado do porto de inspecção.
+2. No que diz respeito aos controlos de segurança, os Estados-Membros aplicam os procedimentos pertinentes estabelecidos no anexo VI da presente directiva a todos os navios referidos nos n.^os^ 1, 2 e 3 do artigo 3.º do Regulamento (CE) n.º 725/2004 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/fdbf44a7-b9a4-48bf-a089-00a7c9cf140b.0015.03/DOC_1#E0011)) que façam escala nos seus portos e ancoradouros, salvo se arvorarem a bandeira do Estado do porto de inspecção.
 
 3. As disposições do artigo 14.º da presente directiva relativas às inspecções alargadas aplicam-se aos *ferries ro-ro* e às embarcações de passageiros de alta velocidade na acepção das alíneas a) e b) do artigo 2.º da Directiva 1999/35/CE.
 
