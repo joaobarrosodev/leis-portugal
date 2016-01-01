@@ -2,13 +2,13 @@
 
 1. Fica excluído de participar num procedimento de contratação pública o candidato ou proponente que tenha sido condenado por decisão final transitada em julgado de que a entidade adjudicante tenha conhecimento, com fundamento num ou mais dos motivos a seguir enunciados:
 
-a) Participação em actividades de uma organização criminosa, tal como definida no n.º 1 do artigo 2.º da Acção Comum 98/773/JAI do Conselho ([^21^](http://publications.europa.eu/resource/cellar/01382211-8625-43f6-af48-628be423ea91.0018.02/DOC_1#E0021));
+a) Participação em actividades de uma organização criminosa, tal como definida no n.º 1 do artigo 2.º da Acção Comum 98/773/JAI do Conselho ([^21^](http://publications.europa.eu/resource/cellar/420a1350-a3df-45dc-b9bd-fdebb685c39c.0015.02/DOC_1#E0021));
 
-b) Corrupção, na acepção do artigo 3.º do Acto do Conselho de 26 de Maio de 1997 ([^22^](http://publications.europa.eu/resource/cellar/01382211-8625-43f6-af48-628be423ea91.0018.02/DOC_1#E0022)) e do n.º 1 do artigo 3.º da Acção Comum 98/742/JAI do Conselho ([^23^](http://publications.europa.eu/resource/cellar/01382211-8625-43f6-af48-628be423ea91.0018.02/DOC_1#E0023));
+b) Corrupção, na acepção do artigo 3.º do Acto do Conselho de 26 de Maio de 1997 ([^22^](http://publications.europa.eu/resource/cellar/420a1350-a3df-45dc-b9bd-fdebb685c39c.0015.02/DOC_1#E0022)) e do n.º 1 do artigo 3.º da Acção Comum 98/742/JAI do Conselho ([^23^](http://publications.europa.eu/resource/cellar/420a1350-a3df-45dc-b9bd-fdebb685c39c.0015.02/DOC_1#E0023));
 
-c) Fraude, na acepção do artigo 1.º da Convenção relativa à Protecção dos Interesses Financeiros das Comunidades Europeias ([^24^](http://publications.europa.eu/resource/cellar/01382211-8625-43f6-af48-628be423ea91.0018.02/DOC_1#E0024));
+c) Fraude, na acepção do artigo 1.º da Convenção relativa à Protecção dos Interesses Financeiros das Comunidades Europeias ([^24^](http://publications.europa.eu/resource/cellar/420a1350-a3df-45dc-b9bd-fdebb685c39c.0015.02/DOC_1#E0024));
 
-d) Branqueamento de capitais, na acepção do artigo 1.º da Directiva 91/308/CEE do Conselho, de 10 de Junho de 1991, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ([^25^](http://publications.europa.eu/resource/cellar/01382211-8625-43f6-af48-628be423ea91.0018.02/DOC_1#E0025)).
+d) Branqueamento de capitais, na acepção do artigo 1.º da Directiva 91/308/CEE do Conselho, de 10 de Junho de 1991, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ([^25^](http://publications.europa.eu/resource/cellar/420a1350-a3df-45dc-b9bd-fdebb685c39c.0015.02/DOC_1#E0025)).
 
 Em conformidade com a sua legislação nacional e na observância do direito comunitário, os Estados-Membros especificarão as condições de aplicação do presente número.
 

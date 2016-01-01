@@ -2,12 +2,12 @@
 
 A presente directiva aplica-se à adjudicação:
 
-a) Dos contratos subsidiados directamente em mais de 50% pelas entidades adjudicantes e cujo valor estimado, sem IVA, seja igual ou superior a [**►M14**](http://publications.europa.eu/resource/celex/32013R1336) 5 186 000 EUR**◄**, quando esses contratos:
+a) Dos contratos subsidiados directamente em mais de 50% pelas entidades adjudicantes e cujo valor estimado, sem IVA, seja igual ou superior a [**►M15**](http://publications.europa.eu/resource/celex/32015R2342) 5 225 000 EUR**◄**, quando esses contratos:
 
 — digam respeito às actividades de engenharia civil na acepção do anexo I,
 
 — incidam em obras de construção de hospitais, de instalações desportivas, recreativas e de ocupação de tempos livres, de estabelecimentos de ensino e de edifícios para uso administrativo;
 
-b) Dos contratos de serviços subsidiados directamente em mais de 50% pelas entidades adjudicantes e cujo valor estimado, sem IVA, seja igual ou superior a [**►M14**](http://publications.europa.eu/resource/celex/32013R1336) 207 000 EUR**◄**, quando esses contratos estejam em ligação com um contrato de empreitada de obras na acepção da alínea a).
+b) Dos contratos de serviços subsidiados directamente em mais de 50% pelas entidades adjudicantes e cujo valor estimado, sem IVA, seja igual ou superior a [**►M15**](http://publications.europa.eu/resource/celex/32015R2342) 209 000 EUR**◄**, quando esses contratos estejam em ligação com um contrato de empreitada de obras na acepção da alínea a).
 
 Os Estados-Membros tomarão as medidas necessárias para assegurar que as entidades adjudicantes que concedem estes subsídios façam respeitar a presente directiva, caso esses contratos sejam celebrados por outra(s) entidade(s), ou respeitem a presente directiva, se celebrarem esses contratos em nome e por conta dessas entidades.
