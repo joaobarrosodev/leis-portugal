@@ -10,4 +10,6 @@
 
 5 - A dívida de prémio pode ainda ser extinta por compensação com crédito reconhecido, exigível e líquido até ao montante a compensar, mediante declaração de uma das partes à outra, desde que se verifiquem os demais requisitos da compensação.
 
-6 - Nos seguros de pessoas, é lícito às partes convencionar outros meios e modalidades de pagamento do prémio, desde que respeitem as disposições legais e regulamentares em vigor.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01

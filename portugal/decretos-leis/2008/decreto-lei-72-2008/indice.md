@@ -118,7 +118,7 @@
 
 [Artigo 37.º — Texto da apólice](anexo/artigo-0037.md)
 
-[Artigo 38.º — Apólice nominativa, à ordem e ao portador](anexo/artigo-0038.md)
+[Artigo 38.º — Apólice nominativa ou à ordem](anexo/artigo-0038.md)
 
 ### Capítulo III — Vigência do contrato
 

@@ -1,6 +1,6 @@
 ###### Artigo 158.º — Apólice
 
-Além do disposto no artigo 37.º, a apólice do seguro de transporte deve precisar:
+1 - Além do disposto no artigo 37.º, a apólice do seguro de transporte deve precisar:
 
 a) O modo de transporte utilizado e a sua natureza pública ou particular;
 
@@ -11,3 +11,7 @@ c) A data da recepção da coisa e a data esperada da sua entrega;
 d) Sendo caso disso, a identificação do transportador ou transportadores ou, em alternativa, a entidade a quem caiba a sua determinação;
 
 e) Os locais onde devam ser recebidas e entregues as coisas seguras.
+
+2 - Em derrogação do disposto no n.º 1 do artigo 38.º, a apólice pode ser ao portador transferindo nesse caso os direitos contratuais do portador que seja tomador do seguro ou segurado, salvo convenção em contrário.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-04-16 | Decreto-Lei n.º 72/2008 |
 | 2009-01-01 | Declaração de Rectificação n.º 39/2008 e mais 1 ato |
+| 2016-01-01 | Lei n.º 147/2015 |

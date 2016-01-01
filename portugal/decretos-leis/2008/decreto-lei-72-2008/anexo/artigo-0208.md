@@ -6,13 +6,13 @@ a) A identificação das partes;
 
 b) O capital garantido e os respectivos valores de resgate nas datas aniversárias do contrato;
 
-c) As prestações a satisfazer pelo subscritor ou portador do título;
+c) As prestações a satisfazer pelo subscritor do título;
 
 d) Os encargos, sua forma de incidência e o momento em que são cobrados;
 
 e) A indicação de que o contrato confere ou não confere o direito à participação nos resultados e, no primeiro caso, de qual a forma de cálculo e de distribuição desses resultados;
 
-f) A indicação de que o subscritor ou portador do título pode requerer, a qualquer momento, as seguintes informações:
+f) A indicação de que o subscritor do título pode requerer, a qualquer momento, as seguintes informações:
 
 i) Em contratos de prestação única com participação nos resultados, o valor da participação nos resultados distribuída até ao momento referido no pedido de informação;
 
@@ -32,7 +32,7 @@ m) A lei aplicável ao contrato e as condições de arbitragem.
 
 2 - Sem prejuízo do disposto no número anterior, os contratos de capitalização expressos em unidades de conta devem incluir as cláusulas estabelecidas no n.º 3 do artigo 206.º
 
-3 - Tratando-se de títulos ao portador, as condições gerais ou especiais do contrato devem prever a obrigatoriedade de o seu legítimo detentor, em caso de extravio, avisar imediatamente o segurador.
+3 - (Revogado).
 
 4 - Nas condições particulares, os títulos devem referir:
 
@@ -53,5 +53,7 @@ g) O subscritor ou o detentor, no caso de títulos nominativos.
 5 - As condições gerais e especiais dos contratos de capitalização devem ser identificadas no título emitido no momento da celebração de cada contrato.
 
 6 - O título a que se refere o número anterior pode revestir a forma escritural, nos termos regulamentados pelas autoridades de supervisão competentes.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 32-A/2008 - Diário da República n.º 113/2008, Suplemento n.º 2, Série I de 2008-06-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2008-551641), em vigor a partir de 2009-01-01
