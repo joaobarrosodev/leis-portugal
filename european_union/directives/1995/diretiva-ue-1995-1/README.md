@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-03-08 | Directiva 95/1/CE do Parlamento Europeu e do Conselho, de 2 de Fevereiro de 1995 |
+| 2016-01-01 | leis-portugal (ato por identificar) |
