@@ -22,7 +22,7 @@ i) Nos museus, colecções visitáveis e locais onde se guardem bens culturais c
 
 j) Nas salas e recintos de espectáculos e noutros locais destinados à difusão das artes e do espectáculo, incluindo as antecâmaras, acessos e áreas contíguas;
 
-l) Nos recintos de diversão e recintos destinados a espectáculos de natureza não artística;
+l) l) Nos recintos de diversão, nos casinos, bingos, salas de jogo e outro tipo de recintos destinados a espetáculos de natureza não artística;
 
 m) Nas zonas fechadas das instalações desportivas;
 
@@ -50,6 +50,10 @@ z) Nas cabinas telefónicas fechadas;
 
 aa) Nos recintos fechados das redes de levantamento automático de dinheiro;
 
-ab) Em qualquer outro lugar onde, por determinação da gerência ou de outra legislação aplicável, designadamente em matéria de prevenção de riscos ocupacionais, se proíba fumar.
+bb)Em qualquer outro lugar onde, por determinação da gerência, da administração ou de outra legislação aplicável, designadamente em matéria de prevenção de riscos ocupacionais, se proíba fumar.
 
 2 - É ainda proibido fumar nos veículos afectos aos transportes públicos urbanos, suburbanos e interurbanos de passageiros, bem como nos transportes rodoviários, ferroviários, aéreos, marítimos e fluviais, nos serviços expressos, turísticos e de aluguer, nos táxis, ambulâncias, veículos de transporte de doentes e teleféricos.
+
+3 - O disposto nos números anteriores é aplicável à utilização de cigarros eletrónicos com nicotina, ou seja, produtos que podem ser utilizados para consumir vapor por meio de boquilha, e que contenham nicotina ou qualquer componente desse produto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

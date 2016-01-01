@@ -11,3 +11,7 @@ b) Tais bens ou serviços tenham sido introduzidos no mercado português previam
 c) O método de uso de tais nomes e marcas seja claramente distinto do dos nomes e marcas de produtos do tabaco.
 
 3 - É proibido o fabrico e a comercialização de jogos, brinquedos, jogos de vídeo, alimentos ou guloseimas com a forma de produtos do tabaco, ou com logótipos de marcas de tabaco.
+
+4 - O disposto no presente artigo é aplicável aos produtos à base de plantas para fumar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

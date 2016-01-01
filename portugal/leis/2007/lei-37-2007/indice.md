@@ -20,29 +20,73 @@
 
 [Artigo 7.º — Responsabilidade](artigo-0007.md)
 
-### Capítulo III — Composição e medição das substâncias contidas nos cigarros comercializados
+### Capítulo III — Ingredientes e emissões
 
-[Artigo 8.º — Teores máximos de alcatrão, nicotina e monóxido de carbono dos cigarros](artigo-0008.md)
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
+
+[Artigo 8.º — Níveis máximos de emissão de alcatrão, nicotina, monóxido de carbono e outras substâncias](artigo-0008.md)
 
 [Artigo 9.º — Métodos de medição](artigo-0009.md)
 
-[Artigo 10.º — Outras informações relativas ao produto](artigo-0010.md)
+[Artigo 9.º-A — Comunicação de ingredientes e emissões](artigo-0009-a.md)
 
-### Capítulo IV — Rotulagem e embalagem dos maços de cigarros
+[Artigo 10.º — Lista prioritária de aditivos e obrigações reforçadas de comunicação](artigo-0010.md)
 
-[Artigo 11.º — Rotulagem](artigo-0011.md)
+[Artigo 10.º-A — Regulamentação dos ingredientes](artigo-0010-a.md)
 
-[Artigo 12.º — Embalagem](artigo-0012.md)
+### Capítulo IV — Rotulagem e embalagem
 
-[Artigo 13.º — Denominações do produto](artigo-0013.md)
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
 
-[Artigo 14.º — Tabacos destinados ao uso oral](artigo-0014.md)
+[Artigo 11.º — Disposições gerais](artigo-0011.md)
 
-### Capítulo V — Venda de produtos do tabaco
+[Artigo 11.º-A — Advertências gerais e mensagens informativas nos produtos do tabaco para fumar](artigo-0011-a.md)
 
-[Artigo 15.º — Proibição de venda de produtos do tabaco](artigo-0015.md)
+[Artigo 11.º-B — Advertências de saúde combinadas para produtos do tabaco para fumar, incluindo cigarros, tabaco de enrolar e tabaco para cachimbo de água](artigo-0011-b.md)
 
-### Capítulo VI — Publicidade, promoção e patrocínio de tabaco e de produtos do tabaco
+[Artigo 11.º-C — Rotulagem dos produtos do tabaco para fumar, com exceção dos cigarros, do tabaco de enrolar e do tabaco para cachimbo de água](artigo-0011-c.md)
+
+[Artigo 11.º-D — Rotulagem de produtos do tabaco sem combustão](artigo-0011-d.md)
+
+[Artigo 12.º — Aparência e conteúdo das embalagens individuais](artigo-0012.md)
+
+[Artigo 13.º — Apresentação do produto](artigo-0013.md)
+
+[Artigo 13.º-A — Rastreabilidade](artigo-0013-a.md)
+
+[Artigo 13.º-B — Elemento de segurança](artigo-0013-b.md)
+
+### Capítulo V — Venda de produtos do tabaco, de produtos à base de plantas para fumar e de cigarros eletrónicos
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
+
+[Artigo 14.º — Tabaco para uso oral](artigo-0014.md)
+
+[Artigo 14.º-A — Comércio à distância transfronteiriço](artigo-0014-a.md)
+
+[Artigo 14.º-B — Notificação de novos produtos do tabaco](artigo-0014-b.md)
+
+### Capítulo VI — Cigarros eletrónicos e produtos à base de plantas para fumar
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
+
+[Artigo 14.º-C — Cigarros eletrónicos e recargas](artigo-0014-c.md)
+
+[Artigo 14.º-D — Ingredientes e rotulagem dos cigarros eletrónicos e recargas](artigo-0014-d.md)
+
+[Artigo 14.º-E — Publicidade e patrocínio dos cigarros eletrónicos e recargas](artigo-0014-e.md)
+
+[Artigo 14.º-F — Comunicações relativas a cigarros eletrónicos e recargas](artigo-0014-f.md)
+
+[Artigo 14.º-G — Produtos à base de plantas para fumar](artigo-0014-g.md)
+
+[Artigo 14.º-H — Comunicação dos ingredientes de produtos à base de plantas para fumar](artigo-0014-h.md)
+
+[Artigo 15.º — Proibição de venda de produtos do tabaco, de produtos à base de plantas para fumar e de cigarros eletrónicos](artigo-0015.md)
+
+### Capítulo VII — Publicidade, promoção e patrocínio de tabaco e de produtos do tabaco
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
 
 [Artigo 16.º — Publicidade e promoção](artigo-0016.md)
 
@@ -50,7 +94,9 @@
 
 [Artigo 18.º — Patrocínio](artigo-0018.md)
 
-### Capítulo VII — Medidas de prevenção e controlo do tabagismo
+### Capítulo VIII — Medidas de prevenção e controlo do tabagismo
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
 
 [Artigo 19.º — Campanhas de informação, de prevenção ou de promoção de vendas](artigo-0019.md)
 
@@ -64,7 +110,9 @@
 
 [Artigo 24.º — Estudo estatístico](artigo-0024.md)
 
-### Capítulo VIII — Regime sancionatório
+### Capítulo IX — Regime sancionatório
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
 
 [Artigo 25.º — Contra-ordenações](artigo-0025.md)
 
@@ -74,13 +122,19 @@
 
 [Artigo 28.º — Fiscalização e tramitação processual](artigo-0028.md)
 
-### Capítulo IX — Disposições transitórias e finais
+### Capítulo x — Disposições transitórias e finais
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
 
 [Artigo 29.º — Regiões Autónomas](artigo-0029.md)
+
+[Artigo 29.º-A — Prestação de informações](artigo-0029-a.md)
 
 [Artigo 30.º — Norma revogatória](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
 

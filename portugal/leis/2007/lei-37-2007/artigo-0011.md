@@ -1,39 +1,25 @@
-###### Artigo 11.º — Rotulagem
+###### Artigo 11.º — Disposições gerais
 
-1 - Os teores de alcatrão, nicotina e monóxido de carbono dos cigarros medidos em conformidade com o artigo 9.º devem ser impressos numa face lateral dos maços, em língua portuguesa, de forma a abrangerem pelo menos 10 % da superfície correspondente, ou, noutras embalagens de cigarros, de forma igualmente visível.
+1 - Cada embalagem individual de produtos do tabaco e cada embalagem exterior deve apresentar as advertências de saúde previstas no presente capítulo, em língua portuguesa, que devem cobrir toda a superfície da embalagem individual ou embalagem exterior que lhe está reservada, não podendo ser comentadas, parafraseadas ou referidas.
 
-2 - Todas as unidades de embalagem dos produtos do tabaco devem apresentar as seguintes advertências:
+2 - As advertências de saúde numa embalagem individual e em qualquer embalagem exterior devem ser impressas de modo inamovível, indelével e perfeitamente visível.
 
-a) Advertências gerais:
+3 - As advertências de saúde numa embalagem individual e em qualquer embalagem exterior não podem ser parcial ou integralmente dissimuladas ou separadas por estampilhas especiais, marcas de preço, elementos de segurança, invólucros, bolsas, carteiras, caixas ou outros elementos quando os produtos do tabaco são comercializados, nem podem dissimular ou separar, de forma alguma, estampilhas especiais, marcas de preço, marcas de localização e seguimento ou elementos de segurança nas embalagens individuais.
 
-«Fumar mata»;
+4 - Nas embalagens individuais de produtos do tabaco que não sejam cigarros e tabaco de enrolar em bolsas, as advertências de saúde podem ser afixadas por meio de autocolantes, desde que estes sejam inamovíveis.
 
-«Fumar prejudica gravemente a sua saúde e a dos que o rodeiam»;
+5 - As advertências de saúde devem permanecer intactas quando a embalagem individual for aberta, com exceção dos maços com aba macia articulada, caso em que a advertência de saúde pode ser dividida quando a embalagem for aberta, mas apenas de um modo que assegure a integridade gráfica e a visibilidade do texto, fotografias e informações de ajuda a deixar de fumar.
 
-b) Uma advertência complementar escolhida da lista constante do anexo II da presente lei e que dela faz parte integrante.
+6 - As dimensões das advertências de saúde previstas nos artigos 11.º-A, 11.º-B e 11.º-C são calculadas em relação à superfície em questão quando a embalagem está fechada.
 
-3 - Cada uma das advertências gerais e complementares deve aparecer regularmente, pelo que a sua aposição deve ser alternada.
+7 - As advertências de saúde são rodeadas de uma moldura negra com 1 mm de largura dentro da superfície reservada a essas advertências.
 
-4 - A advertência geral deve ser impressa na face mais visível das unidades de embalagem e as advertências complementares na outra face destas unidades, devendo estas advertências constar, obrigatoriamente, das unidades de embalagem e de qualquer embalagem exterior utilizada na venda a retalho do produto, excluindo as sobre embalagens transparentes.
+8 - Às imagens de embalagens individuais e de qualquer embalagem exterior para efeitos publicitários são aplicáveis as regras do presente capítulo.
 
-5 - As advertências gerais previstas na alínea a) do n.º 2 devem cobrir pelo menos 30 % da área externa da superfície correspondente da unidade de embalagem do tabaco em que é impressa.
+9 - (Revogado).
 
-6 - A advertência complementar exigida na alínea b) do n.º 2 deve cobrir pelo menos 40 % da área externa da superfície correspondente da unidade de embalagem de tabaco em que é impressa.
+10 - (Revogado).
 
-7 - A superfície das advertências a que se refere o presente artigo, no caso das unidades de embalagens destinadas aos produtos que não os cigarros cuja face mais visível exceda 75 cm2, deve ser de, pelo menos, 22,5 cm2 para cada face.
+11 - (Revogado).
 
-8 - O texto das advertências gerais, das advertências complementares e das indicações dos teores deve ser:
-
-a) Impresso em língua portuguesa e em minúsculas, com excepção da primeira letra da mensagem e das exigências gramaticais;
-
-b) Impresso em corpo negro «Helvética» sobre fundo branco, de modo a ocupar o maior espaço possível da superfície reservada para o texto em questão;
-
-c) Centrado na área em que o texto deve ser impresso, paralelamente ao bordo superior da embalagem;
-
-d) Rodeado de uma moldura negra com 4 mm de largura, que não interfira com o texto da advertência ou da informação prestada.
-
-9 - No caso de produtos do tabaco que não os cigarros, as advertências mencionadas no presente artigo podem ser apostas por meio de autocolantes, desde que estes sejam inamovíveis.
-
-10 - É proibida a impressão dos textos especificados neste artigo nos selos fiscais das unidades de embalagem e em local susceptível de ser danificado pela abertura dessas embalagens, devendo ser impresso de modo inamovível, indelével, não dissimulado, velado ou separado por outras indicações ou imagens.
-
-11 - Para além das exigências previstas nos números anteriores, deve ainda constar em cada unidade de embalagem o respectivo número de lote ou equivalente, de modo a permitir identificar o local e o momento de produção.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

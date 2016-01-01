@@ -1,8 +1,8 @@
-###### Artigo 15.º — Proibição de venda de produtos do tabaco
+###### Artigo 15.º — Proibição de venda de produtos do tabaco, de produtos à base de plantas para fumar e de cigarros eletrónicos
 
-1 - É proibida a venda de produtos do tabaco:
+1 - É proibida a venda de produtos do tabaco, de produtos à base de plantas para fumar e de cigarros eletrónicos:
 
-a) Nos locais a que se referem as alíneas a), d), e), f), g), h) e r) do n.º 1 do artigo 4.º e nas instalações referidas na alínea m) do mesmo artigo;
+a) Nos locais a que se referem as alíneas a), d), e), f), g), h), i), r), v), aa) e bb) do n.º 1 do artigo 4.º e nas instalações referidas na alínea m) do mesmo artigo;
 
 b) Através de máquinas de venda automática, sempre que estas não reúnam cumulativamente os seguintes requisitos:
 
@@ -10,12 +10,16 @@ i) Estejam munidas de um dispositivo electrónico ou outro sistema bloqueador qu
 
 ii) Estejam localizadas no interior do estabelecimento comercial, de forma a serem visualizadas pelo responsável do estabelecimento, não podendo ser colocadas nas respectivas zonas de acesso, escadas ou zonas similares e nos corredores de centros comerciais e grandes superfícies comerciais;
 
-c) A menores com idade inferior a 18 anos, a comprovar, quando necessário, por qualquer documento identificativo com fotografia;
+c) A menores com idade inferior a 18 anos, a comprovar através da exibição de documento identificativo com fotografia;
 
-d) Através de meios de televenda.
+d) Através de todas as técnicas de venda à distância, designadamente de meios de televenda e Internet.
 
-2 - A proibição referida na alínea c) do número anterior deve constar de aviso impresso em caracteres facilmente legíveis, sobre fundo contrastante, e afixado de forma visível nos locais de venda dos produtos do tabaco.
+2 - A proibição referida na alínea c) do número anterior deve constar de aviso impresso em caracteres facilmente legíveis, sobre fundo contrastante, e afixado de forma visível nos locais de venda dos produtos do tabaco, de produtos à base de plantas para fumar e de cigarros eletrónicos.
+
+2 - A proibição referida na alínea c) do número anterior deve constar de aviso impresso em caracteres facilmente legíveis, sobre fundo contrastante, e afixado de forma visível nos locais de venda dos produtos do tabaco, de produtos à base de plantas para fumar e de cigarros eletrónicos.
 
 3 - É proibida a comercialização de embalagens promocionais ou a preço reduzido.
 
-4 - Por portaria conjunta dos Ministros das Finanças e da Saúde, poderá ser proibida a venda de produtos do tabaco a preço inferior a um preço mínimo de referência.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

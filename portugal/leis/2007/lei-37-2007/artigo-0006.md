@@ -8,4 +8,6 @@
 
 4 - O dístico referido no n.º 1 deve ainda conter o montante da coima máxima aplicável aos fumadores que violem a proibição de fumar.
 
-5 - Nos casos previstos nos n.os 6, 7 e 8 do artigo anterior, os dísticos devem ser afixados de forma a serem visí veis a partir do exterior dos estabelecimentos.
+5 - Os dísticos devem ser afixados ou colados de forma a serem dificilmente amovíveis e devem ser visíveis a partir do exterior dos estabelecimentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

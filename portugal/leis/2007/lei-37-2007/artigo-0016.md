@@ -8,7 +8,7 @@
 
 4 - A publicidade na imprensa e noutros meios de comunicação impressos só é permitida em publicações destinadas exclusivamente aos profissionais do comércio do tabaco ou em publicações impressas e editadas em países terceiros, desde que não se destinem principalmente ao mercado comunitário.
 
-5 - É proibida a distribuição gratuita ou a venda promocional de produtos do tabaco ou de quaisquer bens de consumo, que visem, ou tenham por efeito directo ou indirecto, a promoção desses produtos do tabaco.
+5 - É proibida a distribuição gratuita ou a venda promocional de produtos do tabaco ou de quaisquer bens de consumo, que visem, ou tenham por efeito direto ou indireto, a promoção desses produtos do tabaco ou do seu consumo.
 
 6 - É proibida a distribuição de brindes, atribuição de prémios ou a realização de concursos, ainda que exclusivamente destinados a fumadores, por parte de empresas directa ou indirectamente relacionadas com o fabrico, a distribuição ou a venda de produtos do tabaco.
 
@@ -17,3 +17,9 @@
 8 - É proibida a introdução de cupões ou outros elementos estranhos nas embalagens e sobre embalagens de produtos do tabaco, ou entre estas e aquelas, para além do próprio produto do tabaco e respectiva rotulagem.
 
 9 - É proibida a promoção de vendas e a introdução no consumo de embalagens miniatura de marcas já comercializadas ou a comercializar.
+
+10 - É proibida a comunicação comercial audiovisual, prevista na Lei n.º 27/2007, de 30 de julho, alterada pelas Leis n.os 8/2011, de 11 de abril, e 40/2014, de 9 de julho, a produtos do tabaco.
+
+11 - O disposto no presente artigo é aplicável aos produtos à base de plantas para fumar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

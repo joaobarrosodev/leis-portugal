@@ -5,3 +5,7 @@
 2 - É proibido o patrocínio de eventos ou actividades por empresas do sector do tabaco que envolvam ou se realizem em vários Estados membros ou que tenham quaisquer outros efeitos transfronteiriços.
 
 3 - É proibida a distribuição gratuita ou a preços promocionais de produtos do tabaco, no contexto do patrocínio referido no número anterior, que vise ou tenha por efeito directo ou indirecto a promoção desses produtos.
+
+4 - O disposto no presente artigo é aplicável aos produtos à base de plantas para fumar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
