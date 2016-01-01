@@ -4,7 +4,7 @@
 
 O relatório deve dividir-se do seguinte modo:
 
-a) Uma parte geral, na qual são indicados, nomeadamente, os seguintes elementos: i) beneficiário selecionado para o controlo no local, ii) pessoas presentes, iii) se a visita foi anunciada ao beneficiário e, em caso afirmativo, o período decorrido entre o anúncio e a inspeção propriamente dita;
+a) Uma parte geral, na qual são indicados, nomeadamente, os seguintes elementos:
 
 i) beneficiário selecionado para o controlo no local,
 
@@ -12,7 +12,7 @@ ii) pessoas presentes,
 
 iii) se a visita foi anunciada ao beneficiário e, em caso afirmativo, o período decorrido entre o anúncio e a inspeção propriamente dita;
 
-b) Uma parte que indique separadamente os controlos efetuados relativamente a cada um dos atos e normas, e que contenha, nomeadamente, as seguintes informações: i) requisitos e normas a que o controlo no local disse respeito, ii) natureza e extensão dos controlos efetuados, iii) conclusões, iv) atos e normas relativamente aos quais foram detetados casos de incumprimento;
+b) Uma parte que indique separadamente os controlos efetuados relativamente a cada um dos atos e normas, e que contenha, nomeadamente, as seguintes informações:
 
 i) requisitos e normas a que o controlo no local disse respeito,
 

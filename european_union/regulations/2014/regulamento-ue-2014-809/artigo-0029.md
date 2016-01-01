@@ -2,7 +2,7 @@
 
 1. Se for caso disso, os controlos administrativos devem incluir controlos cruzados dos seguintes aspetos:
 
-a) Direitos ao pagamento e parcelas declarados, a fim de evitar a concessão múltipla da mesma ajuda ou do mesmo apoio a título do mesmo ano civil ou campanha, e prevenir a cumulação indevida de ajudas concedidas a título de regimes de ajuda «superfícies» enunciados no anexo I do Regulamento (UE) n.º 1307/2013 e no anexo VI do Regulamento (CE) n.º 73/2009 do Conselho [([^16])](http://publications.europa.eu/resource/cellar/13f68550-1879-11e4-933d-01aa75ed71a1.0018.03/DOC_1#ntr16-L_2014227PT.01006901-E0016), e medidas de apoio «superfícies» definidas no artigo 2.º, n.º 21, segundo parágrafo, do Regulamento Delegado (UE) n.º 640/2014;
+a) Direitos ao pagamento e parcelas declarados, a fim de evitar a concessão múltipla da mesma ajuda ou do mesmo apoio a título do mesmo ano civil ou campanha, e prevenir a cumulação indevida de ajudas concedidas a título de regimes de ajuda «superfícies» enunciados no anexo I do Regulamento (UE) n.º 1307/2013 e no anexo VI do Regulamento (CE) n.º 73/2009 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/8d93b3d1-87b9-42be-8cb4-6e81888cb0c3.0015.02/DOC_1#E0016)), e medidas de apoio «superfícies» definidas no artigo 2.º, n.º 21, segundo parágrafo, do Regulamento Delegado (UE) n.º 640/2014;
 
 b) Direitos ao pagamento, para verificar a sua existência e a elegibilidade para a ajuda;
 

@@ -23,3 +23,7 @@ b) A medição da superfície e a verificação dos critérios de superfícies d
 c) As obrigações suplementares impostas pelo Estado-Membro aos beneficiários ou grupos de beneficiários, se for caso disso;
 
 d) As obrigações individuais de ecologização a respeitar pelos beneficiários que participam na aplicação coletiva.
+
+4. Em relação aos coletivos selecionados em conformidade com o artigo 32.º, n.º 2-A, alínea a), as verificações no local abrangem a medição da superfície, a verificação dos critérios de elegibilidade e outras obrigações da superfície declarada no pedido coletivo.
+
+No que respeita aos compromissos selecionados em conformidade com o artigo 32.º, n.º 2-A, alínea b), a verificação no local deve abranger a verificação dos compromissos notificados.

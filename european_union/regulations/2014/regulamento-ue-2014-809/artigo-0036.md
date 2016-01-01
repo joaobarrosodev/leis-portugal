@@ -4,9 +4,11 @@
 
 2. Em derrogação ao disposto na artigo 30.º, alíneas a), b) e f), e no que diz respeito ao regime de pagamento de base, regime de pagamento único por superfície, pagamento redistributivo e regime relativo aos pequenos agricultores, os Estados-Membros podem decidir reduzir para 3% o nível mínimo de controlos no local por regime a efetuar anualmente.
 
-O primeiro parágrafo só é aplicável se existir um sistema de intersecção geográfica de todos os pedidos de ajuda com o sistema de identificação das parcelas agrícolas, em conformidade com o artigo 17.º, n.º 2, e se forem realizados controlos cruzados a todos os pedidos de ajuda, a fim de evitar a duplicação de pedidos para a mesma superfície durante o ano anterior à aplicação desse parágrafo.
+O primeiro parágrafo só se aplica se existir um sistema de intersecção geográfica de todos os pedidos de ajuda com o sistema de identificação das parcelas agrícolas, em conformidade com o artigo 17.º, n.º 2, que cubra todos os beneficiários.
 
-No que diz respeito aos exercícios de 2015 e 2016, a taxa de erro da amostra aleatória controlada no local não pode exceder 2% nos dois exercícios financeiros anteriores. A taxa de erro deve ser certificada pelo Estado-Membro, em conformidade com a metodologia estabelecida ao nível da União.
+No que diz respeito ao exercício de 2015, a taxa de erro da amostra aleatória controlada no local não pode exceder 2 % nos dois exercícios financeiros anteriores. A taxa de erro deve ser certificada pelo Estado-Membro, em conformidade com a metodologia estabelecida ao nível da União.
+
+No que diz respeito ao exercício de 2016, a taxa de erro da amostra aleatória controlada no local não pode exceder 2 % no exercício financeiro anterior. A taxa de erro deve ser certificada pelo Estado-Membro, em conformidade com a nova metodologia estabelecida ao nível da União, tendo em conta o artigo 7.º, n.º 4, do Regulamento de Execução (UE) n.º 908/2014 da Comissão ([^20^](http://publications.europa.eu/resource/cellar/8d93b3d1-87b9-42be-8cb4-6e81888cb0c3.0015.02/DOC_1#E0020)).
 
 3. Em derrogação ao disposto no artigo 30.º, alíneas a), b) e f), e no que diz respeito ao regime de pagamento de base, regime de pagamento único por superfície, pagamento redistributivo e regime relativo aos pequenos agricultores, os Estados-Membros podem decidir reduzir a amostra de controlo para a amostra selecionada em conformidade com o artigo 34.º, n.º 2, alínea a), primeiro parágrafo, se forem realizados os controlos baseados nas ortoimagens utilizadas na atualização do sistema de identificação das parcelas agrícolas a que se refere o artigo 70.º do Regulamento (UE) n.º 1306/2013.
 
@@ -20,13 +22,13 @@ A qualidade do sistema de identificação das parcelas agrícolas, apreciada em 
 
 A decisão referida no primeiro parágrafo pode ser tomada ao nível nacional ou regional. Para efeitos do presente parágrafo, uma região é constituída por toda a superfície coberta por um ou mais sistemas autónomos de identificação das parcelas agrícolas.
 
-Aplica-se, *mutatis mutandis*, o n.º 2, terceiro parágrafo.
+Aplica-se, *mutatis mutandis*, o n.º 2, terceiro e quarto parágrafos.
 
 4. Em derrogação ao artigo 32.º, n.º 1, os Estados-Membros podem decidir reduzir o nível mínimo de controlos no local efetuados por ano para 3% dos beneficiários que apresentem pedidos no âmbito das medidas de desenvolvimento rural no âmbito do sistema integrado.
 
-No entanto, o primeiro parágrafo não se aplica aos beneficiários que incluam práticas equivalentes, a que se refere o artigo 43.º, n.º 3, do Regulamento (UE) n.º 1307/2013.
+No entanto, o primeiro parágrafo não se aplica aos beneficiários que incluam práticas equivalentes, a que se refere o artigo 43.º, n.º 3, do Regulamento (UE) n.º 1307/2013, nem aos coletivos e compromissos selecionados em conformidade com o artigo 32.º, n.º 2-A, do presente regulamento.
 
-5. Os n.^os^ 2, 3 e 4 só se aplicam se estiverem reunidas as condições gerais para reduzir o nível mínimo de controlos no local estabelecido pela Comissão em conformidade com o artigo 62.º, n.º 2, alínea b), do Regulamento (UE) n.º 1306/2013. Se uma dessas condições ou as condições estabelecidas nos n.^os^ 2 ou 3 do presente artigo deixarem de estar reunidas, os Estados-Membros devem revogar imediatamente a sua decisão de reduzir o nível mínimo de controlos no local, passando a aplicar-se aos regimes de ajudas ou medidas de apoio em causa, a partir do exercício seguinte, o nível mínimo de controlos no local estabelecido no artigo 30.º, alíneas a), b) e f), e/ou no artigo 32.º.
+5. [**►M1**](http://publications.europa.eu/resource/celex/32015R2333) Os n.^os^ 2, 3 e 4 só se aplicam se estiverem reunidas as condições gerais para reduzir o nível mínimo de verificações no local estabelecido no artigo 41.º do Regulamento de Execução (UE) n.º 908/2014.**◄** Se uma dessas condições ou as condições estabelecidas nos n.^os^ 2 ou 3 do presente artigo deixarem de estar reunidas, os Estados-Membros devem revogar imediatamente a sua decisão de reduzir o nível mínimo de controlos no local, passando a aplicar-se aos regimes de ajudas ou medidas de apoio em causa, a partir do exercício seguinte, o nível mínimo de controlos no local estabelecido no artigo 30.º, alíneas a), b) e f), e/ou no artigo 32.º.
 
 6. Em derrogação ao disposto no artigo 30.º, alínea g), se um Estado-Membro introduzir um regime de autorização prévia para o cultivo do cânhamo, o nível mínimo de controlos no local poderá ser reduzido para 20% das superfícies declaradas para a produção de cânhamo, em conformidade com o disposto no artigo 32.º, n.º 6.º, do Regulamento (UE) n.º 1307/2013.
 

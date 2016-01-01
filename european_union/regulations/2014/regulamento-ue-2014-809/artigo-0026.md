@@ -4,6 +4,8 @@
 
 2. Para efeitos das medidas de desenvolvimento rural no âmbito do sistema integrado, as verificações no local devem ser repartidas ao longo do ano, em função de uma análise dos riscos associados aos diversos compromissos a título de cada medida.
 
+Estas verificações no local dos compromissos notificados em conformidade com o artigo 14.º-A, n.º 5, devem ser efetuadas dentro de prazos que assegurem uma verificação eficaz do compromisso notificado.
+
 3. As verificações no local devem verificar o cumprimento de todos os critérios de elegibilidade, compromissos e a outras obrigações dos regimes de ajuda ou medidas de apoio para os quais um beneficiário tenha sido selecionado em conformidade com o artigo 34.º.
 
 A duração das verificações no local deve limitar-se ao período mínimo estritamente necessário.
