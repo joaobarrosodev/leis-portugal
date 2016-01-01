@@ -12,13 +12,11 @@ Tendo em conta a proposta da Comissão Europeia,
 
 Após transmissão do projeto de ato legislativo aos parlamentos nacionais,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr1-L_2014094PT.01024301-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité das Regiões [([^2])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr2-L_2014094PT.01024301-E0002),
+Tendo em conta o parecer do Comité das Regiões ([^2^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0002)),
 
-Deliberando de acordo com o processo legislativo ordinário [([^3])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr3-L_2014094PT.01024301-E0003),
-
-Considerando o seguinte:
+Deliberando de acordo com o processo legislativo ordinário ([^3^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0003)),
 
 (1) À luz dos resultados do documento de trabalho dos serviços da Comissão, de 27 de junho de 2011, intitulado «Avaliação de impacto e da eficácia da legislação da UE no domínio dos contratos públicos», afigura-se adequado continuar a dispor de regras para os contratos celebrados pelas entidades que operam nos setores da água, da eletricidade, dos transportes e dos serviços postais, uma vez que as autoridades nacionais continuam a poder influenciar o comportamento dessas entidades, nomeadamente por via da participação no seu capital e da representação nos seus órgãos administrativos, de direção ou de supervisão. Outra razão para continuar a regulamentar a contratação pública nestes setores é a natureza fechada dos mercados onde as entidades nesses setores realizam as operações, devido aos direitos especiais ou exclusivos concedidos pelos Estados-Membros para a oferta, a disponibilização ou a exploração de redes para prestação desses serviços.
 
@@ -26,11 +24,11 @@ Considerando o seguinte:
 
 (3) No que respeita aos contratos de valor inferior aos limiares que desencadeiam a aplicação das disposições da União em matéria de coordenação, convém recordar a jurisprudência do Tribunal de Justiça da União Europeia relativa à aplicação correta das regras e princípios do TFUE.
 
-(4) Os contratos públicos desempenham um papel fundamental na Estratégia Europa 2020, estabelecida na comunicação da Comissão de 3 de março de 2010, intitulada «Europa 2020, estratégia para um crescimento inteligente, sustentável e inclusivo» (a seguir designada «Estratégia Europa 2020 para um crescimento inteligente, sustentável e inclusivo») como um dos instrumentos de mercado a utilizar para garantir um crescimento inteligente, sustentável e inclusivo, assegurando simultaneamente a utilização mais eficiente dos fundos públicos. Para o efeito, as regras de contratação pública, adotadas nos termos da Diretiva 2004/17/CE do Parlamento Europeu e do Conselho [([^4])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr4-L_2014094PT.01024301-E0004) e da Diretiva 2004/18/CE do Parlamento Europeu e do Conselho [([^5])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr5-L_2014094PT.01024301-E0005) deverão ser revistas e modernizadas a fim de aumentar a eficiência da despesa pública, em particular facilitando a participação das pequenas e médias empresas (PME) na contratação pública, e de permitir que os adquirentes utilizem melhor os contratos públicos para apoiar objetivos sociais comuns. É igualmente necessário clarificar noções e conceitos básicos, de modo a garantir uma melhor segurança jurídica e incorporar alguns aspetos da jurisprudência do Tribunal de Justiça da União Europeia neste domínio.
+(4) Os contratos públicos desempenham um papel fundamental na Estratégia Europa 2020, estabelecida na comunicação da Comissão de 3 de março de 2010, intitulada «Europa 2020, estratégia para um crescimento inteligente, sustentável e inclusivo» (a seguir designada «Estratégia Europa 2020 para um crescimento inteligente, sustentável e inclusivo») como um dos instrumentos de mercado a utilizar para garantir um crescimento inteligente, sustentável e inclusivo, assegurando simultaneamente a utilização mais eficiente dos fundos públicos. Para o efeito, as regras de contratação pública, adotadas nos termos da Diretiva 2004/17/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0004)) e da Diretiva 2004/18/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0005)) deverão ser revistas e modernizadas a fim de aumentar a eficiência da despesa pública, em particular facilitando a participação das pequenas e médias empresas (PME) na contratação pública, e de permitir que os adquirentes utilizem melhor os contratos públicos para apoiar objetivos sociais comuns. É igualmente necessário clarificar noções e conceitos básicos, de modo a garantir uma melhor segurança jurídica e incorporar alguns aspetos da jurisprudência do Tribunal de Justiça da União Europeia neste domínio.
 
-(5) A aplicação da presente diretiva deverá ter em consideração a Convenção das Nações Unidas sobre os Direitos das Pessoas com Deficiência [([^6])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr6-L_2014094PT.01024301-E0006), nomeadamente no que se refere à escolha dos meios de comunicação, às especificações técnicas, aos critérios de adjudicação e às condições de execução dos contratos.
+(5) A aplicação da presente diretiva deverá ter em consideração a Convenção das Nações Unidas sobre os Direitos das Pessoas com Deficiência ([^6^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0006)), nomeadamente no que se refere à escolha dos meios de comunicação, às especificações técnicas, aos critérios de adjudicação e às condições de execução dos contratos.
 
-(6) Afigura-se adequado que a noção de contrato público seja tão próxima quanto possível da aplicada nos termos da Diretiva 2014/24/UE do Parlamento Europeu e do Conselho [([^7])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr7-L_2014094PT.01024301-E0007), tendo em devida conta as especificidades dos setores abrangidos pela presente diretiva.
+(6) Afigura-se adequado que a noção de contrato público seja tão próxima quanto possível da aplicada nos termos da Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0007)), tendo em devida conta as especificidades dos setores abrangidos pela presente diretiva.
 
 (7) Recorde-se que nada na presente diretiva obriga os Estados-Membros a confiar a terceiros, mediante contrato, ou a externalizar a prestação de serviços que pretendam eles próprios prestar ou organizar por meios diferentes da contratação pública na aceção da presente diretiva. A prestação de serviços com base em disposições legislativas ou regulamentares, ou em contratos de trabalho, não deverá ser abrangida. Nalguns Estados-Membros, este pode ser o caso, por exemplo, da prestação de determinados serviços à comunidade, nomeadamente o abastecimento de água potável.
 
@@ -48,7 +46,7 @@ Considerando o seguinte:
 
 (14) No caso dos contratos mistos que podem ser separados, as entidades adjudicantes têm sempre a faculdade de adjudicar contratos separados para as partes separadas do contrato misto, devendo nesse caso as disposições aplicáveis a cada parte separada ser determinadas exclusivamente em função das características desse contrato específico. Por outro lado, quando as entidades adjudicantes optarem por incluir no contrato outros elementos, seja qual for o seu valor e o regime jurídico a que de outra forma os elementos aditados teriam ficado sujeitos, o princípio fundamental deverá ser o de que, nos casos em que um contrato deva ser adjudicado nos termos do disposto na presente diretiva, se for adjudicado separadamente, a presente diretiva deverá continuar a aplicar-se à totalidade do contrato misto.
 
-(15) Todavia, deverão ser previstas disposições especiais aplicáveis a contratos mistos que envolvam aspetos de defesa ou de segurança, ou partes não abrangidas pelo âmbito de aplicação do TFUE. Nesses casos, a não aplicação da presente diretiva deverá ser possível se a adjudicação de um contrato único se justificar por razões objetivas e a decisão de adjudicar um contrato único não for tomada com o objetivo de excluir contratos da aplicação da presente diretiva ou da Diretiva 2009/81/CE do Parlamento Europeu e do Conselho [([^8])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr8-L_2014094PT.01024301-E0008). Deverá ser clarificado que as entidades adjudicantes não deverão ser impedidas de optar por aplicar a presente diretiva, e não a Diretiva 2009/81/CE, a determinados contratos mistos.
+(15) Todavia, deverão ser previstas disposições especiais aplicáveis a contratos mistos que envolvam aspetos de defesa ou de segurança, ou partes não abrangidas pelo âmbito de aplicação do TFUE. Nesses casos, a não aplicação da presente diretiva deverá ser possível se a adjudicação de um contrato único se justificar por razões objetivas e a decisão de adjudicar um contrato único não for tomada com o objetivo de excluir contratos da aplicação da presente diretiva ou da Diretiva 2009/81/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0008)). Deverá ser clarificado que as entidades adjudicantes não deverão ser impedidas de optar por aplicar a presente diretiva, e não a Diretiva 2009/81/CE, a determinados contratos mistos.
 
 (16) Além disso, poderão ser adjudicados contratos para satisfazer as necessidades de determinadas atividades que possam estar sujeitas a regimes jurídicos diferentes. Convém clarificar que o regime jurídico aplicável aos contratos únicos, destinados a cobrir várias atividades, deve obedecer às regras aplicáveis à atividade que é o objeto principal do contrato. A determinação da atividade que é o objeto principal do contrato pode assentar numa análise dos requisitos a satisfazer pelo contrato específico, a levar a cabo pela entidade adjudicante para estimar o valor do contrato e elaborar os documentos do concurso. Nalguns casos, como a aquisição de uma única peça de equipamento para realizar atividades relativamente às quais não se dispõe de informação que permita efetuar uma estimativa das respetivas taxas de utilização, pode ser objetivamente impossível determinar a atividade que é o objeto principal do contrato. É, por conseguinte, necessário estabelecer as regras aplicáveis nestes casos.
 
@@ -58,11 +56,11 @@ Considerando o seguinte:
 
 (19) Para assegurar a efetiva abertura do mercado e o justo equilíbrio na aplicação das regras da contratação pública nos setores da água, da energia, dos transportes e dos serviços postais, as entidades em causa deverão ser identificadas de uma forma diferente da simples referência ao seu estatuto jurídico. É, por conseguinte, necessário assegurar que não seja posta em causa a igualdade de tratamento das entidades adjudicantes que operam nos setores público e privado. É igualmente conveniente garantir, nos termos do disposto no artigo 345.o do TFUE, que não seja prejudicado o regime aplicável à propriedade nos Estados-Membros.
 
-(20) A noção de direitos especiais ou exclusivos é fundamental para a definição do âmbito de aplicação da presente diretiva, uma vez que as entidades que não sejam autoridades adjudicantes nem empresas públicas na aceção da presente diretiva apenas serão abrangidas pelas suas disposições se exercerem uma das atividades cobertas, na base desses direitos. Por conseguinte, é conveniente tornar claro que os direitos concedidos por meio de um processo baseado em critérios objetivos, nomeadamente nos termos da legislação da União, e em que tenha sido garantida a publicidade adequada, não constituem direitos especiais ou exclusivos para efeitos da presente diretiva. Essa legislação inclui a Diretiva 2009/73/CE do Parlamento Europeu e do Conselho [([^9])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr9-L_2014094PT.01024301-E0009), a Diretiva 2009/72/CE do Parlamento Europeu e do Conselho [([^10])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr10-L_2014094PT.01024301-E0010), a Diretiva 97/67/CE do Parlamento Europeu e do Conselho [([^11])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr11-L_2014094PT.01024301-E0011), a Diretiva 94/22/CE do Parlamento Europeu e do Conselho [([^12])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr12-L_2014094PT.01024301-E0012) e o Regulamento (CE) n.o 1370/2007 do Parlamento Europeu e do Conselho [([^13])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr13-L_2014094PT.01024301-E0013). Importa clarificar também que essa lista de legislação não é exaustiva e que os direitos seja sob que forma for, incluindo através de atos de concessão, que tenham sido concedidos por meio de outros procedimentos baseados em critérios objetivos e em que tenha sido garantida a publicidade adequada, não constituem direitos especiais ou exclusivos para efeitos da presente diretiva ratione personae. O conceito de direitos exclusivos deverá igualmente servir para determinar se se justifica o recurso ao procedimento por negociação sem abertura prévia de concurso porque as obras, bens ou serviços podem ser fornecidos apenas por um determinado operador económico devido à proteção de certos direitos exclusivos. Todavia, tendo presente a diferente ratio legis em que assentam estas disposições, deverá ser clarificado que o conceito de direitos exclusivos não tem de ter forçosamente a mesma aceção nos dois contextos. Importa, pois, clarificar que uma entidade, que tenha obtido o direito exclusivo de prestar determinado serviço numa determinada área geográfica na sequência de um procedimento baseado em critérios objetivos que obedeceu a regras adequadas de transparência, não seria, se fosse um organismo privado, ela própria uma entidade adjudicante, sendo, não obstante, a única entidade capaz de prestar o serviço em causa nessa área.
+(20) A noção de direitos especiais ou exclusivos é fundamental para a definição do âmbito de aplicação da presente diretiva, uma vez que as entidades que não sejam autoridades adjudicantes nem empresas públicas na aceção da presente diretiva apenas serão abrangidas pelas suas disposições se exercerem uma das atividades cobertas, na base desses direitos. Por conseguinte, é conveniente tornar claro que os direitos concedidos por meio de um processo baseado em critérios objetivos, nomeadamente nos termos da legislação da União, e em que tenha sido garantida a publicidade adequada, não constituem direitos especiais ou exclusivos para efeitos da presente diretiva. Essa legislação inclui a Diretiva 2009/73/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0009)), a Diretiva 2009/72/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0010)), a Diretiva 97/67/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0011)), a Diretiva 94/22/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0012)) e o Regulamento (CE) n.o 1370/2007 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0013)). Importa clarificar também que essa lista de legislação não é exaustiva e que os direitos seja sob que forma for, incluindo através de atos de concessão, que tenham sido concedidos por meio de outros procedimentos baseados em critérios objetivos e em que tenha sido garantida a publicidade adequada, não constituem direitos especiais ou exclusivos para efeitos da presente diretiva ratione personae. O conceito de direitos exclusivos deverá igualmente servir para determinar se se justifica o recurso ao procedimento por negociação sem abertura prévia de concurso porque as obras, bens ou serviços podem ser fornecidos apenas por um determinado operador económico devido à proteção de certos direitos exclusivos. Todavia, tendo presente a diferente ratio legis em que assentam estas disposições, deverá ser clarificado que o conceito de direitos exclusivos não tem de ter forçosamente a mesma aceção nos dois contextos. Importa, pois, clarificar que uma entidade, que tenha obtido o direito exclusivo de prestar determinado serviço numa determinada área geográfica na sequência de um procedimento baseado em critérios objetivos que obedeceu a regras adequadas de transparência, não seria, se fosse um organismo privado, ela própria uma entidade adjudicante, sendo, não obstante, a única entidade capaz de prestar o serviço em causa nessa área.
 
 (21) Determinadas entidades exercem a sua atividade nos domínios da produção, transporte e distribuição tanto de calor como de frio. Pode existir alguma incerteza quanto às regras aplicáveis às atividades relacionadas com o aquecimento e a refrigeração, respetivamente. Importa, pois, clarificar que as autoridades adjudicantes, as empresas públicas e as empresas privadas que exerçam a sua atividade no setor do aquecimento ficam sujeitas à presente diretiva, contudo, no caso das empresas privadas, na condição suplementar de operarem com base em direitos especiais ou exclusivos. Por outro lado, as autoridades adjudicantes que operem no setor da refrigeração ficam sujeitas às regras da Diretiva 2014/24/UE, ao passo que as empresas públicas e as empresas privadas, independentemente de estas últimas operarem ou não com base em direitos especiais ou exclusivos, não ficam sujeitas às regras de contratação pública. Por último, importa clarificar que os contratos adjudicados para a execução de contratos tanto de aquecimento como de refrigeração deverão ser analisadas no quadro das disposições relativas aos contratos para a execução de diversas atividades a fim de determinar as eventuais regras de contratação que regem a sua adjudicação.
 
-(22) Antes de se prever qualquer alteração do âmbito de aplicação da presente diretiva e da Diretiva 2014/24/UE relativas a este setor, há que analisar a situação do setor da refrigeração a fim de obter informação suficiente, nomeadamente no que diz respeito à situação concorrencial, ao grau de contratação transfronteiras e aos pontos de vista das partes interessadas. Atendendo a que a aplicação da Diretiva 2014/23/UE do Parlamento Europeu e do Conselho [([^14])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr14-L_2014094PT.01024301-E0014) a este setor poderá ter um impacto significativo em termos de abertura do mercado, essa análise deverá ser efetuada aquando da avaliação da referida Diretiva 2014/23/UE.
+(22) Antes de se prever qualquer alteração do âmbito de aplicação da presente diretiva e da Diretiva 2014/24/UE relativas a este setor, há que analisar a situação do setor da refrigeração a fim de obter informação suficiente, nomeadamente no que diz respeito à situação concorrencial, ao grau de contratação transfronteiras e aos pontos de vista das partes interessadas. Atendendo a que a aplicação da Diretiva 2014/23/UE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0014)) a este setor poderá ter um impacto significativo em termos de abertura do mercado, essa análise deverá ser efetuada aquando da avaliação da referida Diretiva 2014/23/UE.
 
 (23) Sem pretender de modo algum alargar o âmbito da presente diretiva, deverá ser clarificado que a produção e venda grossista e retalhista de eletricidade são abrangidas sempre que a presente diretiva se refere ao abastecimento de eletricidade.
 
@@ -72,7 +70,7 @@ Considerando o seguinte:
 
 (26) As autoridades adjudicantes deverão recorrer a todos os meios possíveis de que disponham na legislação nacional a fim de evitar distorções nos procedimentos de contratação pública provocadas por conflitos de interesses. Tal poderá incluir procedimentos destinados a identificar, prevenir e solucionar os conflitos de interesses.
 
-(27) A Decisão 94/800/CE do Conselho [([^15])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr15-L_2014094PT.01024301-E0015) aprovou, nomeadamente, o Acordo sobre Contratos Públicos da Organização Mundial do Comércio, (a seguir designado «GPA»). O objetivo do GPA é estabelecer um quadro multilateral de direitos e obrigações equilibrados em matéria de contratos públicos, com vista à liberalização e expansão do comércio mundial. No caso dos contratos abrangidos pelos Anexos 3, 4 e 5 e pelas Notas Gerais do Apêndice I da União Europeia ao GPA, bem como por outros acordos internacionais pertinentes a que a União está vinculada, as entidades adjudicantes deverão cumprir as suas obrigações no âmbito desses acordos, aplicando a presente diretiva aos operadores económicos de países terceiros que sejam signatários desses acordos.
+(27) A Decisão 94/800/CE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0015)) aprovou, nomeadamente, o Acordo sobre Contratos Públicos da Organização Mundial do Comércio, (a seguir designado «GPA»). O objetivo do GPA é estabelecer um quadro multilateral de direitos e obrigações equilibrados em matéria de contratos públicos, com vista à liberalização e expansão do comércio mundial. No caso dos contratos abrangidos pelos Anexos 3, 4 e 5 e pelas Notas Gerais do Apêndice I da União Europeia ao GPA, bem como por outros acordos internacionais pertinentes a que a União está vinculada, as entidades adjudicantes deverão cumprir as suas obrigações no âmbito desses acordos, aplicando a presente diretiva aos operadores económicos de países terceiros que sejam signatários desses acordos.
 
 (28) O GPA aplica-se a contratos de valor superior a determinados limiares, definidos no próprio GPA e expressos em direitos de saque especiais. Os limiares fixados pela presente diretiva deverão ser alinhados para corresponderem aos equivalentes em euros dos limiares do GPA. Importa igualmente prever a revisão periódica dos limiares expressos em euros, a fim de os adaptar, por meio de uma simples operação matemática, a eventuais variações do valor do euro em relação a esses direitos de saque especial. Além destas adaptações matemáticas periódicas, deverá ser ponderado o aumento dos limiares estabelecidos no GPA durante a próxima ronda de negociações do mesmo. Para evitar uma multiplicação dos limiares é conveniente, além disso, sem prejuízo dos compromissos internacionais assumidos pela União, continuar a aplicar os mesmos limiares a todas as entidades adjudicantes, independentemente do setor de atividade.
 
@@ -88,7 +86,7 @@ Considerando o seguinte:
 
 (34) É conveniente especificar que a noção de instrumentos financeiros referida na presente diretiva é utilizada na mesma aceção que na restante legislação relativa ao mercado interno e que, atendendo à recente criação do Fundo Europeu de Estabilidade Financeira e do Instrumento de Estabilidade Financeira, deverá ficar estipulado que as operações conduzidas com esse Fundo e com esse Instrumento deverão ser excluídas do âmbito de aplicação da presente diretiva. Por último, deverá ser clarificado que os empréstimos, quer estejam ou não relacionados com a emissão de valores mobiliários ou outros instrumentos financeiros ou outras operações, deverão ficar excluídos do âmbito de aplicação da presente diretiva.
 
-(35) Recorde-se que o artigo 5.o, n.o 1, do Regulamento (CE) n.o 1370/2007 do Parlamento Europeu e do Conselho [([^16])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr16-L_2014094PT.01024301-E0016), prevê expressamente que as Diretivas 2004/17/CE e 2004/18/CE são, respetivamente, aplicáveis contratos de prestação de serviços e aos contratos públicos de prestação de serviços de transporte público de passageiros por autocarro ou elétrico, ao passo que o Regulamento (CE) n.o 1370/2007 se aplica à concessão de serviços de transporte público de passageiros por autocarro ou elétrico. Além disso, importa recordar que esse regulamento continua a aplicar-se aos contratos públicos de prestação de serviços, bem como à concessão de serviços de transporte público de passageiros por caminho de ferro ou metropolitano. Para clarificar as relações entre a presente diretiva e o Regulamento (CE) n.o 1370/2007, deverá ser previsto expressamente que as disposições da presente diretiva não deverão aplicar-se aos contratos para a prestação de serviços de transporte público de passageiros por caminho de ferro ou metropolitano, cuja adjudicação deverá continuar a reger-se pelas disposições desse regulamento. Na medida em que o Regulamento (CE) n.o 1370/2007 permite que as legislações nacionais se afastem das regras estabelecidas nesse regulamento, os Estados-Membros deverão poder continuar a prever, na sua legislação nacional, que os contratos de prestação de serviços relativos a serviços de transporte público de passageiros por caminho de ferro ou metropolitano têm de ser adjudicados por um procedimento de adjudicação conforme com as suas regras gerais de contratação pública.
+(35) Recorde-se que o artigo 5.o, n.o 1, do Regulamento (CE) n.o 1370/2007 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0016)), prevê expressamente que as Diretivas 2004/17/CE e 2004/18/CE são, respetivamente, aplicáveis contratos de prestação de serviços e aos contratos públicos de prestação de serviços de transporte público de passageiros por autocarro ou elétrico, ao passo que o Regulamento (CE) n.o 1370/2007 se aplica à concessão de serviços de transporte público de passageiros por autocarro ou elétrico. Além disso, importa recordar que esse regulamento continua a aplicar-se aos contratos públicos de prestação de serviços, bem como à concessão de serviços de transporte público de passageiros por caminho de ferro ou metropolitano. Para clarificar as relações entre a presente diretiva e o Regulamento (CE) n.o 1370/2007, deverá ser previsto expressamente que as disposições da presente diretiva não deverão aplicar-se aos contratos para a prestação de serviços de transporte público de passageiros por caminho de ferro ou metropolitano, cuja adjudicação deverá continuar a reger-se pelas disposições desse regulamento. Na medida em que o Regulamento (CE) n.o 1370/2007 permite que as legislações nacionais se afastem das regras estabelecidas nesse regulamento, os Estados-Membros deverão poder continuar a prever, na sua legislação nacional, que os contratos de prestação de serviços relativos a serviços de transporte público de passageiros por caminho de ferro ou metropolitano têm de ser adjudicados por um procedimento de adjudicação conforme com as suas regras gerais de contratação pública.
 
 (36) A presente diretiva não deverá aplicar-se a determinados serviços de urgência, se forem prestados por organizações ou associações sem fins lucrativos, já que a natureza particular dessas organizações seria difícil de preservar se os prestadores de serviços tivessem que ser escolhidos segundo os procedimentos previstos na presente diretiva. No entanto, a exclusão não deverá ser alargada para além do estritamente necessário. Deverá, por conseguinte, ficar expressamente estabelecido que os serviços de ambulância de transporte de doentes não poderão ficar excluídos. Neste contexto, é ainda necessário clarificar que o Grupo CPV 601, «Serviços de transporte terrestre», não abrange os serviços de ambulância, constantes da classe CPV 8514. Por conseguinte, deverá ser especificado que os serviços que estão abrangidos pelo código CPV 85143000-3 constituídos exclusivamente por serviços de ambulância de transporte de doentes deverão ser abrangidos pelo regime especial aplicável ao setor social e a outros serviços específicos (a seguir designado «regime simplificado»). Consequentemente, os contratos mistos de prestação de serviços de ambulância em geral também ficarão sujeitos ao regime simplificado se o valor dos serviços de ambulância de transporte de doentes for superior ao valor de outros serviços de ambulância.
 
@@ -100,7 +98,7 @@ Considerando o seguinte:
 
 (40) É também necessário clarificar a relação entre as disposições sobre a cooperação entre autoridades públicas e as disposições sobre a adjudicação de contratos a empresas associadas ou no contexto de empresas comuns.
 
-(41) Dever-se-á considerar que as empresas são associadas quando exista uma influência dominante direta ou indireta entre a entidade contratante e a empresa em causa ou quando ambas estejam sujeitas à influência dominante de outra empresa; neste contexto, a participação privada, em si mesma, não deverá ser relevante. Deverá ser tão fácil quanto possível verificar se uma empresa está associada ou não a uma dada entidade adjudicante. Por conseguinte, e uma vez que a eventual existência de tal influência dominante direta ou indireta já terá de ser verificada para efeitos de decidir se as contas anuais das empresas e entidades em causa deverão ser consolidadas, dever-se-á considerar que as empresas são associadas sempre que as suas contas anuais sejam consolidadas. No entanto, as regras da União em matéria de contas consolidadas não são aplicáveis num certo número de casos, por exemplo em razão da dimensão das empresas em causa ou do facto de não estarem preenchidas certas condições relacionadas com a sua forma jurídica. Nesses casos, caso a Diretiva 2013/34/UE do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr17-L_2014094PT.01024301-E0017) não seja aplicável, será necessário analisar se uma influência dominante direta ou indireta existe tendo em conta a propriedade, na participação financeira ou nas regras que regem tais empresas.
+(41) Dever-se-á considerar que as empresas são associadas quando exista uma influência dominante direta ou indireta entre a entidade contratante e a empresa em causa ou quando ambas estejam sujeitas à influência dominante de outra empresa; neste contexto, a participação privada, em si mesma, não deverá ser relevante. Deverá ser tão fácil quanto possível verificar se uma empresa está associada ou não a uma dada entidade adjudicante. Por conseguinte, e uma vez que a eventual existência de tal influência dominante direta ou indireta já terá de ser verificada para efeitos de decidir se as contas anuais das empresas e entidades em causa deverão ser consolidadas, dever-se-á considerar que as empresas são associadas sempre que as suas contas anuais sejam consolidadas. No entanto, as regras da União em matéria de contas consolidadas não são aplicáveis num certo número de casos, por exemplo em razão da dimensão das empresas em causa ou do facto de não estarem preenchidas certas condições relacionadas com a sua forma jurídica. Nesses casos, caso a Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0017)) não seja aplicável, será necessário analisar se uma influência dominante direta ou indireta existe tendo em conta a propriedade, na participação financeira ou nas regras que regem tais empresas.
 
 (42) Deverá ser encorajado o cofinanciamento de programas de investigação e desenvolvimento (I&D) por fontes industriais. Por conseguinte, há que clarificar que a presente diretiva só se aplica na ausência de cofinanciamento e sempre que o resultado das atividades de I&D reverta a favor da entidade adjudicante em causa. Tal não deverá excluir a possibilidade de o prestador de serviços que efetuou essas atividades publicar um relatório sobre as mesmas, desde que a entidade adjudicante conserve o direito exclusivo de utilizar os resultados da I&D no exercício da sua própria atividade. No entanto, a aplicação da presente diretiva não deverá ser impedida por qualquer partilha fictícia dos resultados da I&D nem por qualquer participação simbólica na remuneração do prestador do serviço.
 
@@ -112,7 +110,7 @@ Considerando o seguinte:
 
 (46) Considera-se que a implementação e a aplicação da legislação da União adequada para promover a abertura de um determinado setor, ou de parte deste, constituem motivos suficientes para assumir que existe livre acesso ao mercado em questão. Essa legislação adequada deverá ser identificada num anexo, que poderá ser atualizado pela Comissão. Quando proceder a esta atualização desse anexo, a Comissão deverá, em especial, ter em conta a possível adoção de medidas que levem à efetiva abertura à concorrência de setores diferentes daqueles cuja legislação já é referida nesse anexo, como o dos transportes ferroviários nacionais de passageiros.
 
-(47) Caso não se possa inferir o livre acesso a um mercado específico com base na aplicação da legislação adequada da União, deverá ser demonstrado que esse acesso é livre, de direito e de facto. Quando um Estado-Membro alarga a aplicação de um ato jurídico da União e abre determinado setor à concorrência em situações que não são abrangidas por esse ato jurídico, por exemplo aplicando a Diretiva 94/22/CE ao setor do carvão ou a Diretiva 2012/34/UE do Parlamento Europeu e do Conselho [([^18])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr18-L_2014094PT.01024301-E0018) ao serviço de passageiros a nível nacional, este facto deverá entrar em linha de conta na análise para determinar se o acesso ao setor em causa é livre.
+(47) Caso não se possa inferir o livre acesso a um mercado específico com base na aplicação da legislação adequada da União, deverá ser demonstrado que esse acesso é livre, de direito e de facto. Quando um Estado-Membro alarga a aplicação de um ato jurídico da União e abre determinado setor à concorrência em situações que não são abrangidas por esse ato jurídico, por exemplo aplicando a Diretiva 94/22/CE ao setor do carvão ou a Diretiva 2012/34/UE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0018)) ao serviço de passageiros a nível nacional, este facto deverá entrar em linha de conta na análise para determinar se o acesso ao setor em causa é livre.
 
 (48) As autoridades independentes nacionais, como os reguladores setoriais ou as autoridades da concorrência, possuem de um modo geral conhecimentos e informação especializados que são pertinentes para avaliar se determinada atividade ou partes da mesma estão diretamente expostas à concorrência em mercados de acesso não limitado. Os pedidos de isenção deverão, por conseguinte, ser acompanhados ou integrar uma posição recente sobre a situação da concorrência no setor em causa, adotada por uma autoridade nacional independente com competência no domínio de atividade em causa. Na falta de uma posição fundamentada e justificada, adotada por uma autoridade nacional independente com competência no domínio de atividade em causa, será necessário mais tempo para avaliar um pedido de isenção. Por conseguinte, deverão ser alterados em conformidade os prazos de que a Comissão dispõe para avaliar esses pedidos.
 
@@ -122,7 +120,7 @@ Considerando o seguinte:
 
 (51) O emprego e o trabalho contribuem para a inserção na sociedade e são elementos essenciais para garantir a igualdade de oportunidades para todos. Neste contexto, as entidades cujo objetivo principal seja a integração social e profissional podem desempenhar um papel significativo. O mesmo é válido para outras empresas sociais cujo objetivo principal é apoiar a integração ou reintegração social e profissional das pessoas com deficiência e pessoas desfavorecidas, tais como desempregados, membros de minorias desfavorecidas ou grupos socialmente marginalizados. Contudo, essas entidades ou empresas podem não estar aptas a obter contratos em condições de concorrência normais. Por conseguinte, é conveniente prever que os Estados-Membros possam reservar a participação em processos de adjudicação de contratos ou certos lotes dos mesmos a essas entidades ou empresas ou reservar-lhes a execução dos contratos no âmbito de programas de emprego protegido.
 
-(52) Tendo em vista a integração adequada dos requisitos ambientais, sociais e laborais nos procedimentos de contratação pública, é particularmente importante que os Estados-Membros e as entidades adjudicantes tomem as medidas necessárias para assegurar o cumprimento das obrigações em matéria de direito ambiental, social e laboral aplicáveis no local onde as obras são executadas ou os serviços prestados, obrigações essas que decorrem de leis, regulamentos, decretos e decisões tanto a nível nacional como da União, bem como de convenções coletivas, desde que tais regras e a aplicação das mesmas sejam conformes com o direito da União. De igual modo, as obrigações decorrentes de acordos internacionais ratificados por todos os Estados-Membros, constantes do Anexo XIV, deverão ser aplicáveis durante a execução dos contratos. Todavia, tal não deverá de forma alguma obstar à aplicação de condições de trabalho que sejam mais favoráveis para os trabalhadores. As medidas pertinentes deverão ser aplicadas em conformidade com os princípios básicos do direito da União, tendo nomeadamente em vista assegurar a igualdade de tratamento. Essas medidas pertinentes deverão ser aplicadas em conformidade com a Diretiva 96/71/CE do Parlamento Europeu e do Conselho [([^19])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr19-L_2014094PT.01024301-E0019), e de forma a assegurar a igualdade de tratamento e a não discriminar, direta ou indiretamente, os operadores económicos e os trabalhadores de outros Estados-Membros.
+(52) Tendo em vista a integração adequada dos requisitos ambientais, sociais e laborais nos procedimentos de contratação pública, é particularmente importante que os Estados-Membros e as entidades adjudicantes tomem as medidas necessárias para assegurar o cumprimento das obrigações em matéria de direito ambiental, social e laboral aplicáveis no local onde as obras são executadas ou os serviços prestados, obrigações essas que decorrem de leis, regulamentos, decretos e decisões tanto a nível nacional como da União, bem como de convenções coletivas, desde que tais regras e a aplicação das mesmas sejam conformes com o direito da União. De igual modo, as obrigações decorrentes de acordos internacionais ratificados por todos os Estados-Membros, constantes do Anexo XIV, deverão ser aplicáveis durante a execução dos contratos. Todavia, tal não deverá de forma alguma obstar à aplicação de condições de trabalho que sejam mais favoráveis para os trabalhadores. As medidas pertinentes deverão ser aplicadas em conformidade com os princípios básicos do direito da União, tendo nomeadamente em vista assegurar a igualdade de tratamento. Essas medidas pertinentes deverão ser aplicadas em conformidade com a Diretiva 96/71/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0019)), e de forma a assegurar a igualdade de tratamento e a não discriminar, direta ou indiretamente, os operadores económicos e os trabalhadores de outros Estados-Membros.
 
 (53) Os serviços deverão ser considerados como prestados no local em que são executados os desempenhos característicos. Quando prestados à distância, como os prestados por centros de atendimento, esses serviços serão considerados como prestados no local onde são executados, independentemente dos locais e Estados-Membros a que os serviços se destinem.
 
@@ -152,7 +150,7 @@ Considerando o seguinte:
 
 (66) As diferenças dos formatos ou processos técnicos e das normas de transmissão de mensagens podem criar obstáculos à interoperabilidade, não só a nível de cada Estado-Membro, mas também – e em especial – entre os Estados-Membros. Por exemplo, para poderem participar num concurso em que é permitida ou exigida a utilização de catálogos eletrónicos – formato para a apresentação e organização das informações que é comum a todos os proponentes participantes e que se presta ao tratamento eletrónico –, os operadores económicos seriam obrigados, na ausência de normalização, a adaptarem os seus catálogos a cada concurso, o que implicaria fornecerem informações muito semelhantes em formatos diferentes, em função do caderno de encargos das entidades adjudicantes em causa. A normalização dos formatos de catálogo terá, pois, a vantagem de melhorar o nível de interoperabilidade e de aumentar a eficiência, reduzindo igualmente o esforço exigido aos operadores económicos.
 
-(67) Ao considerar se é necessário garantir ou reforçar a interoperabilidade entre diferentes formatos ou processos técnicos e normas de transmissão de mensagens, impondo para tanto a utilização de normas obrigatórias específicas e, em caso afirmativo, quais as normas a impor, a Comissão deverá ter na máxima conta os pareceres das partes interessadas. Deverá igualmente analisar até que ponto determinada norma já foi utilizada na prática pelos operadores económicos e entidades adjudicantes, avaliando o grau de satisfação com o respetivo funcionamento. Antes de recorrer a qualquer norma obrigatória, a Comissão deverá também analisar cuidadosamente os possíveis custos inerentes, sobretudo em termos de adaptação às soluções de contratação pública eletrónica existentes, incluindo infraestruturas, processos ou software. As normas em causa que não tenham sido desenvolvidas por uma organização internacional, europeia ou nacional de normalização devem satisfazer os requisitos aplicáveis às normas TIC, nos termos do Regulamento (UE) n.o 1025/2012 do Parlamento Europeu e do Conselho [([^20])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr20-L_2014094PT.01024301-E0020).
+(67) Ao considerar se é necessário garantir ou reforçar a interoperabilidade entre diferentes formatos ou processos técnicos e normas de transmissão de mensagens, impondo para tanto a utilização de normas obrigatórias específicas e, em caso afirmativo, quais as normas a impor, a Comissão deverá ter na máxima conta os pareceres das partes interessadas. Deverá igualmente analisar até que ponto determinada norma já foi utilizada na prática pelos operadores económicos e entidades adjudicantes, avaliando o grau de satisfação com o respetivo funcionamento. Antes de recorrer a qualquer norma obrigatória, a Comissão deverá também analisar cuidadosamente os possíveis custos inerentes, sobretudo em termos de adaptação às soluções de contratação pública eletrónica existentes, incluindo infraestruturas, processos ou software. As normas em causa que não tenham sido desenvolvidas por uma organização internacional, europeia ou nacional de normalização devem satisfazer os requisitos aplicáveis às normas TIC, nos termos do Regulamento (UE) n.o 1025/2012 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0020)).
 
 (68) Antes de especificar o nível de segurança requerido para a utilização de meios eletrónicos de comunicação nas diferentes fases do procedimento de adjudicação, os Estados-Membros e as entidades adjudicantes deverão avaliar a proporcionalidade entre, por um lado, as exigências destinadas a garantir a identificação correta e fiável dos remetentes da comunicação em causa, bem como a integridade do seu conteúdo e, por outro lado, o risco de surgirem problemas, por exemplo em situações em que as mensagens sejam enviadas por um remetente diferente do indicado. Em todo o caso, tal significará que o nível de segurança requerido, por exemplo para uma mensagem de correio eletrónico destinada a solicitar a confirmação do endereço exato onde se realizará uma reunião de informação, não terá de ser o mesmo que o estabelecido para a proposta que constitui uma oferta vinculativa para o operador económico. Do mesmo modo, da avaliação da proporcionalidade poderá resultar a exigência de níveis de segurança mais baixos aquando da reapresentação de catálogos eletrónicos ou da apresentação de propostas no contexto de miniconcursos no âmbito de um acordo-quadro ou do acesso aos documentos do concurso.
 
@@ -182,7 +180,7 @@ Considerando o seguinte:
 
 (81) Os meios de comunicação eletrónicos são particularmente adequados para apoiar práticas e instrumentos de aquisição centralizados, uma vez que permitem reutilizar e tratar automaticamente os dados e minimizar os custos de informação e transação. Por conseguinte, a utilização desses meios deverá, numa primeira fase, passar a ser obrigatória para as centrais de compras, facilitando-se paralelamente a convergência de práticas em toda a União. Deverá seguir-se a obrigação geral de utilizar os meios de comunicação eletrónicos, em todos os procedimentos de contratação, após um período transitório de 30 meses.
 
-(82) A adjudicação conjunta de contratos por entidades adjudicantes de mais de um Estado-Membro enfrenta atualmente dificuldades jurídicas específicas devido a conflitos entre as legislações nacionais. Embora a Diretiva 2004/17/CE tenha permitido implicitamente a contratação pública conjunta transfronteiras, as entidades adjudicantes continuam a ser confrontadas com grandes problemas de ordem prática e jurídica que dificultam a aquisição por intermédio de centrais de compras noutros Estados-Membros ou a adjudicação conjunta de contratos. Esses problemas deverão ser resolvidos, para que as entidades adjudicantes possam retirar o máximo benefício do potencial do mercado interno em termos de economias de escala e de partilha dos riscos e benefícios, nomeadamente para projetos inovadores que impliquem um nível de risco superior ao que pode ser razoavelmente suportado por uma única entidade adjudicante. Por esse motivo, deverão ser estabelecidas novas regras em matéria de contratação conjunta transfronteiras, de modo a facilitar a cooperação entre as entidades adjudicantes e a reforçar os benefícios do mercado interno, criando oportunidades de negócio transfronteiras para fornecedores e prestadores de serviços. Essas regras deverão determinar as condições aplicáveis à utilização transfronteiras de centrais de compras e designar a legislação aplicável em matéria de contratos públicos, nomeadamente a legislação aplicável em matéria de vias de recurso, nos casos de procedimentos conjuntos transfronteiras, completando as regras de conflitos de leis previstas no Regulamento (CE) n.o 593/2008 do Parlamento Europeu e do Conselho [([^21])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr21-L_2014094PT.01024301-E0021). As entidades adjudicantes dos diferentes Estados-Membros deverão poder ainda criar entidades jurídicas comuns ao abrigo do direito nacional ou da União. Este tipo de contratação conjunta deverá ser objeto de regras específicas. No entanto, as entidades adjudicantes não deverão fazer uso das possibilidades de contratação conjunta transfronteiriças com o objetivo de contornar a aplicação das regras de direito público obrigatórias de acordo com o direito da União, que lhes são aplicáveis no Estado-Membro em que se encontram situadas. Essas regras podem incluir, por exemplo, disposições sobre a transparência e o acesso aos documentos ou requisitos específicos em matéria de rastreabilidade de fornecimentos sensíveis.
+(82) A adjudicação conjunta de contratos por entidades adjudicantes de mais de um Estado-Membro enfrenta atualmente dificuldades jurídicas específicas devido a conflitos entre as legislações nacionais. Embora a Diretiva 2004/17/CE tenha permitido implicitamente a contratação pública conjunta transfronteiras, as entidades adjudicantes continuam a ser confrontadas com grandes problemas de ordem prática e jurídica que dificultam a aquisição por intermédio de centrais de compras noutros Estados-Membros ou a adjudicação conjunta de contratos. Esses problemas deverão ser resolvidos, para que as entidades adjudicantes possam retirar o máximo benefício do potencial do mercado interno em termos de economias de escala e de partilha dos riscos e benefícios, nomeadamente para projetos inovadores que impliquem um nível de risco superior ao que pode ser razoavelmente suportado por uma única entidade adjudicante. Por esse motivo, deverão ser estabelecidas novas regras em matéria de contratação conjunta transfronteiras, de modo a facilitar a cooperação entre as entidades adjudicantes e a reforçar os benefícios do mercado interno, criando oportunidades de negócio transfronteiras para fornecedores e prestadores de serviços. Essas regras deverão determinar as condições aplicáveis à utilização transfronteiras de centrais de compras e designar a legislação aplicável em matéria de contratos públicos, nomeadamente a legislação aplicável em matéria de vias de recurso, nos casos de procedimentos conjuntos transfronteiras, completando as regras de conflitos de leis previstas no Regulamento (CE) n.o 593/2008 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0021)). As entidades adjudicantes dos diferentes Estados-Membros deverão poder ainda criar entidades jurídicas comuns ao abrigo do direito nacional ou da União. Este tipo de contratação conjunta deverá ser objeto de regras específicas. No entanto, as entidades adjudicantes não deverão fazer uso das possibilidades de contratação conjunta transfronteiriças com o objetivo de contornar a aplicação das regras de direito público obrigatórias de acordo com o direito da União, que lhes são aplicáveis no Estado-Membro em que se encontram situadas. Essas regras podem incluir, por exemplo, disposições sobre a transparência e o acesso aos documentos ou requisitos específicos em matéria de rastreabilidade de fornecimentos sensíveis.
 
 (83) As especificações técnicas definidas pelos adquirentes devem permitir a abertura dos contratos públicos à concorrência, bem como a consecução dos objetivos de sustentabilidade. Para o efeito, deverá possibilitar-se a apresentação de propostas que reflitam a diversidade das soluções técnicas, das normas e das especificações técnicas existentes no mercado, nomeadamente das definidas com base em critérios de desempenho ligados ao ciclo de vida e à sustentabilidade do processo de produção das obras, fornecimentos e serviços. Consequentemente, as especificações técnicas deverão ser elaboradas de forma a evitar uma redução artificial da concorrência através de requisitos que favoreçam um operador económico específico ao refletirem as principais características dos fornecimentos, serviços ou obras que este habitualmente oferece. A elaboração das especificações técnicas em termos de requisitos funcionais e de desempenho permite geralmente que esse objetivo seja alcançado da melhor forma possível. Os requisitos funcionais e de desempenho, que são também meios adequados para favorecer a inovação no âmbito da contratação pública, deverão ser aplicados o mais amplamente possível. Sempre que seja feita referência a uma norma europeia ou, na falta desta, a uma norma nacional, as entidades adjudicantes deverão ter em conta as propostas que se baseiam noutros dispositivos equivalentes, desde que satisfaçam os requisitos por elas impostos e se equivalham em termos de segurança. Deverá caber ao operador económico apresentar a prova de equivalência em relação ao rótulo solicitado. Para comprovar a equivalência, deverá ser possível requerer aos proponentes que apresentem provas verificadas por terceiros. Todavia, também deverão ser admitidos outros meios de prova adequados, como um ficheiro técnico do fabricante, se o operador económico em causa não tiver acesso aos referidos certificados ou relatórios de ensaios, nem qualquer possibilidade de os obter dentro dos prazos estabelecidos, desde que o operador económico prove que as obras, fornecimentos ou serviços preenchem os requisitos e critérios estabelecidos nas especificações técnicas, nos critérios de adjudicação ou nas condições de execução do contrato.
 
@@ -200,11 +198,11 @@ Considerando o seguinte:
 
 (90) Deverá ser especificado que a necessidade de assegurar que os operadores económicos disponham de tempo suficiente para elaborar propostas pertinentes pode implicar que os prazos inicialmente estabelecidos tenham de ser prorrogados. Tal poderá ocorrer, nomeadamente, se os documentos do concurso sofrerem alterações significativas. Convém também especificar que, nesse caso, se deverá considerar que tais alterações significativas abrangem as alterações, em especial das especificações técnicas, que implicam a necessidade de mais tempo para que os operadores económicos as possam compreender a fim de reagirem de forma adequada. Convém, no entanto, clarificar que tais alterações não deverão ser tão substanciais que, a terem feito parte do procedimento inicial, teriam permitido a admissão de candidatos que não os inicialmente selecionados ou teriam atraído mais participantes ao procedimento de contratação. Tal poderá ocorrer, em particular, no caso de as alterações tornarem o contrato ou o acordo-quadro materialmente diferente do inicialmente estabelecido nos documentos do concurso.
 
-(91) Deverá ser especificado que a informação relativa a certas decisões tomadas durante um procedimento de contratação, incluindo a decisão de não adjudicar um contrato ou de não celebrar um acordo-quadro, deverá ser enviada pelas entidades adjudicantes, sem que os candidatos ou proponentes tenham de solicitar essa informação. Deverá igualmente recordar-se que a Diretiva 92/13/CEE do Conselho [([^22])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr22-L_2014094PT.01024301-E0022) determina que as entidades adjudicantes devem, mais uma vez sem que os candidatos ou proponentes tenham de o solicitar, fornecer aos candidatos e proponentes em causa uma exposição sintética dos motivos relevantes para algumas das decisões centrais tomadas no decurso de um procedimento de contratação. Por último, deverá ser especificado que os candidatos e proponentes deverão poder solicitar informações mais pormenorizadas sobre essas razões, que as entidades adjudicantes deverão ser obrigadas a dar, exceto quando haja motivos graves que a tal se oponham. Esses motivos deverão ser estabelecidos na presente diretiva. Para assegurar a transparência necessária no contexto dos procedimentos de contratação que envolvam negociações e diálogo com os proponentes, os concorrentes que tiverem apresentado uma proposta admissível deverão igualmente poder solicitar, salvo se fundamentos graves justifiquem o contrário, dentro dos mesmos limites, informações sobre a execução e o andamento do processo.
+(91) Deverá ser especificado que a informação relativa a certas decisões tomadas durante um procedimento de contratação, incluindo a decisão de não adjudicar um contrato ou de não celebrar um acordo-quadro, deverá ser enviada pelas entidades adjudicantes, sem que os candidatos ou proponentes tenham de solicitar essa informação. Deverá igualmente recordar-se que a Diretiva 92/13/CEE do Conselho ([^22^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0022)) determina que as entidades adjudicantes devem, mais uma vez sem que os candidatos ou proponentes tenham de o solicitar, fornecer aos candidatos e proponentes em causa uma exposição sintética dos motivos relevantes para algumas das decisões centrais tomadas no decurso de um procedimento de contratação. Por último, deverá ser especificado que os candidatos e proponentes deverão poder solicitar informações mais pormenorizadas sobre essas razões, que as entidades adjudicantes deverão ser obrigadas a dar, exceto quando haja motivos graves que a tal se oponham. Esses motivos deverão ser estabelecidos na presente diretiva. Para assegurar a transparência necessária no contexto dos procedimentos de contratação que envolvam negociações e diálogo com os proponentes, os concorrentes que tiverem apresentado uma proposta admissível deverão igualmente poder solicitar, salvo se fundamentos graves justifiquem o contrário, dentro dos mesmos limites, informações sobre a execução e o andamento do processo.
 
 (92) Na medida em que sejam compatíveis com a necessidade de garantir o cumprimento do objetivo das boas práticas comerciais, permitindo ao mesmo tempo a máxima flexibilidade, haverá que prever a aplicação da Diretiva 2014/24/UE, no que diz respeito aos requisitos em matéria de capacidade económica e financeira e de provas documentais. Prevê-se, por conseguinte, que as entidades adjudicantes possam aplicar os critérios de seleção estabelecidos nessa Diretiva e que, caso o façam, sejam obrigadas a aplicar as disposições relativas, nomeadamente, a limites máximos para preencher os requisitos em matéria de volume de negócios e de utilização do Documento Europeu Único de Contratação Pública.
 
-(93) As entidades adjudicantes deverão poder exigir a adoção de medidas ou de sistemas de gestão ambiental durante a execução de um contrato. Os sistemas de gestão ambiental, quer estejam ou não registados nos termos de instrumentos da União como o Regulamento (CE) n.o 1221/2009 do Parlamento Europeu e do Conselho [([^23])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr23-L_2014094PT.01024301-E0023), poderão atestar a habilitação técnica do operador económico para a execução do contrato. A descrição das medidas aplicadas pelo operador económico para garantir o mesmo nível de proteção do ambiente deverá ser aceite como meio de prova alternativo aos sistemas de gestão ambiental registados quando esse operador não tiver acesso a sistemas de gestão ambiental registados ou não tiver a possibilidade de o obter dentro dos prazos estabelecidos.
+(93) As entidades adjudicantes deverão poder exigir a adoção de medidas ou de sistemas de gestão ambiental durante a execução de um contrato. Os sistemas de gestão ambiental, quer estejam ou não registados nos termos de instrumentos da União como o Regulamento (CE) n.o 1221/2009 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0023)), poderão atestar a habilitação técnica do operador económico para a execução do contrato. A descrição das medidas aplicadas pelo operador económico para garantir o mesmo nível de proteção do ambiente deverá ser aceite como meio de prova alternativo aos sistemas de gestão ambiental registados quando esse operador não tiver acesso a sistemas de gestão ambiental registados ou não tiver a possibilidade de o obter dentro dos prazos estabelecidos.
 
 (94) Dada a importância do conceito de «critérios de adjudicação» para o regime instituído pela presente diretiva, importa que as disposições pertinentes sejam apresentadas da forma mais simples e racionalizada possível. Este objetivo pode ser atingido utilizando a expressão «proposta economicamente mais vantajosa» como conceito primordial, já que todas as propostas vencedoras deverão, em última análise, ser escolhidas consoante o que a entidade adjudicante considera ser a melhor solução, em termos económicos, de entre as apresentadas. A fim de evitar qualquer confusão com o critério de adjudicação atualmente conhecido como a «proposta economicamente mais vantajosa» nas Diretivas 2004/17/CE e 2004/18/CE, deverá utilizar-se uma terminologia diferente para abranger esse conceito, a saber, a «melhor relação qualidade/preço». Consequentemente, o mesmo deverá ser interpretado em conformidade com a jurisprudência referente a cada uma dessas diretivas, a não ser que haja uma solução clara e materialmente diferente na presente diretiva.
 
@@ -218,7 +216,7 @@ Considerando o seguinte:
 
 (99) Sempre que a qualidade do pessoal empregado seja relevante para o nível de desempenho do contrato, as entidades adjudicantes deverão também poder utilizar como critério de adjudicação a organização, as qualificações e a experiência do pessoal encarregado da execução do contrato em questão, pois estas características podem afetar a qualidade da execução do contrato e, consequentemente, o valor económico da proposta. Tal poderá ser o caso, por exemplo, dos contratos de serviços de natureza intelectual, como a consultoria ou os serviços de arquitetura. As entidades adjudicantes que recorram a esta possibilidade deverão assegurar, através dos meios adequados previstos nos contratos, que o pessoal encarregado da execução do contrato cumpra efetivamente as normas de qualidade especificadas e só possa ser substituído com o consentimento da entidade adjudicante, que verificará se a substituição do pessoal proporciona um nível de qualidade equivalente.
 
-(100) É extremamente importante tirar o máximo proveito do potencial dos contratos públicos para cumprir os objetivos da Estratégia Europa 2020 para um crescimento inteligente, sustentável e inclusivo. Neste contexto, deverá lembrar-se que os contratos públicos são fundamentais para mobilizar a inovação, o que é de grande importância para o crescimento futuro da Europa. Tendo em conta as grandes diferenças entre os setores específicos e entre os mercados, não seria contudo adequado definir requisitos gerais obrigatórios para os contratos públicos em matéria ambiental, social e de inovação. O sistema legislativo da União já estabeleceu requisitos obrigatórios para a contratação pública tendentes a alcançar objetivos específicos nos setores dos veículos de transporte rodoviário (Diretiva 2009/33/CE do Parlamento Europeu e do Conselho [([^24])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr24-L_2014094PT.01024301-E0024)) e do equipamento de escritório [Regulamento (CE) n.o 106/2008 do Parlamento Europeu e do Conselho [([^25])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr25-L_2014094PT.01024301-E0025)]. Além disso, a definição de metodologias comuns para o cálculo dos custos do ciclo de vida tem progredido significativamente. Afigura-se, portanto, adequado continuar nesse caminho, deixando que a legislação setorial específica defina objetivos e metas obrigatórios em função das políticas e condições do setor em causa, e promover o desenvolvimento e a adoção de abordagens europeias para determinar os custos ao longo do ciclo de vida como incentivo adicional à utilização dos contratos públicos para apoiar o desenvolvimento sustentável.
+(100) É extremamente importante tirar o máximo proveito do potencial dos contratos públicos para cumprir os objetivos da Estratégia Europa 2020 para um crescimento inteligente, sustentável e inclusivo. Neste contexto, deverá lembrar-se que os contratos públicos são fundamentais para mobilizar a inovação, o que é de grande importância para o crescimento futuro da Europa. Tendo em conta as grandes diferenças entre os setores específicos e entre os mercados, não seria contudo adequado definir requisitos gerais obrigatórios para os contratos públicos em matéria ambiental, social e de inovação. O sistema legislativo da União já estabeleceu requisitos obrigatórios para a contratação pública tendentes a alcançar objetivos específicos nos setores dos veículos de transporte rodoviário (Diretiva 2009/33/CE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0024))) e do equipamento de escritório [Regulamento (CE) n.o 106/2008 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0025))]. Além disso, a definição de metodologias comuns para o cálculo dos custos do ciclo de vida tem progredido significativamente. Afigura-se, portanto, adequado continuar nesse caminho, deixando que a legislação setorial específica defina objetivos e metas obrigatórios em função das políticas e condições do setor em causa, e promover o desenvolvimento e a adoção de abordagens europeias para determinar os custos ao longo do ciclo de vida como incentivo adicional à utilização dos contratos públicos para apoiar o desenvolvimento sustentável.
 
 (101) Estas medidas setoriais deverão ser complementadas por uma adaptação das Diretivas 2004/17/CE e 2004/18/CE que confira poderes às entidades adjudicantes para prosseguirem os objetivos da estratégia Europa 2020 para um crescimento inteligente, sustentável e inclusivo nos seus planos de aquisição. Por conseguinte, deverá ser esclarecido que, exceto se a avaliação for efetuada apenas com base no preço, as entidades adjudicantes podem determinar a proposta economicamente mais vantajosa e o preço mais baixo utilizando uma abordagem assente no cálculo dos custos do ciclo de vida. O conceito de cálculo dos custos do ciclo de vida inclui todos os custos ao longo do ciclo de vida das obras, fornecimentos ou serviços. Tal implica tanto os custos internos, por exemplo os que dizem respeito à investigação a efetuar, ao desenvolvimento, à produção, ao transporte, à utilização, à manutenção e à eliminação no fim de vida, como os custos imputáveis a externalidades ambientais, como a poluição causada pela extração de matérias-primas utilizadas no produto ou causada pelo próprio produto ou pelo seu fabrico, desde que possam ser quantificados monetariamente e controlados. Os métodos que as entidades adjudicantes utilizam para avaliar os custos imputados a externalidades ambientais deverão ser estabelecidos previamente de forma objetiva e não discriminatória e ficar acessíveis a todas as partes interessadas. Estes métodos poderão ser estabelecidos a nível nacional, regional ou local, mas deverão, a fim de evitar distorções de concorrência devidas a metodologias específicas, conservar um caráter geral no sentido de que não deverão ser especificamente concebidos para determinado procedimento de contratação pública. Deverão ser desenvolvidas metodologias comuns a nível da União para o cálculo dos custos do ciclo de vida de determinadas categorias de fornecimentos ou serviços. Sempre que sejam desenvolvidas metodologias comuns deste tipo, a sua utilização deverá ser tornada obrigatória. Além disso, deverá ser estudada a viabilidade de criar uma metodologia comum para o cálculo dos custos sociais do ciclo de vida, tendo em conta metodologias já existentes como as orientações para a análise, em termos sociais, do ciclo de vida dos produtos (Guidelines for Social Life Cycle Assessment of Products) adotadas no âmbito do Programa das Nações Unidas para o Ambiente.
 
@@ -242,7 +240,7 @@ Considerando o seguinte:
 
 (111) Tendo em conta os debates em curso relativos às disposições horizontais que regem as relações com países terceiros no contexto da contratação pública, convém manter por um período transitório o statu quo do regime atualmente aplicável aos setores especiais nos termos dos artigos 58.o e 59.o da Diretiva 2004/17/CE. Por conseguinte, estas disposições devem manter-se inalteradas, nomeadamente a disposição relativa à adoção de atos de execução sempre que as empresas da União tenham dificuldades em avaliar os mercados de países terceiros. Nessas circunstâncias, estes atos de execução deverão continuar a ser adotados pelo Conselho.
 
-(112) Importa recordar que o Regulamento (CEE, Euratom) n.o 1182/71 do Conselho [([^26])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr26-L_2014094PT.01024301-E0026) aplica-se ao cálculo dos prazos previstos na presente diretiva.
+(112) Importa recordar que o Regulamento (CEE, Euratom) n.o 1182/71 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0026)) aplica-se ao cálculo dos prazos previstos na presente diretiva.
 
 (113) É necessário clarificar as condições em que as modificações de um contrato durante a sua execução exigem um novo procedimento de contratação, tendo em conta a jurisprudência pertinente do Tribunal de Justiça da União Europeia. É exigido um novo procedimento de contratação em caso de alterações materiais ao contrato inicial, em particular ao âmbito de aplicação e ao conteúdo dos direitos e obrigações mútuos das partes, incluindo a distribuição de direitos de propriedade intelectual. Essas alterações demonstram a intenção das partes de renegociar termos ou condições essenciais desse contrato. Isso verifica-se, em particular, nos casos em que as condições alteradas poderiam ter tido influência no resultado do procedimento, se tivessem sido inicialmente contempladas. As modificações do contrato que resultem numa pequena alteração do valor do contrato até determinado valor deverão ser sempre possíveis sem necessidade de iniciar um novo procedimento de contratação. Para o efeito, e a fim de garantir a segurança jurídica, a presente diretiva deverá prever limiares «de minimis» abaixo dos quais não é necessário um novo procedimento de contratação. As modificações do contrato acima desses limiares deverão ser possíveis sem necessidade de iniciar um novo procedimento de contratação, na medida em que cumpram as condições aplicáveis previstas na presente diretiva.
 
@@ -268,7 +266,7 @@ Considerando o seguinte:
 
 (124) A fim de assegurar a continuidade dos serviços públicos, a presente diretiva deverá permitir que a participação nos procedimentos de contratação de determinados serviços nas áreas da saúde e serviços sociais e culturais possa ficar reservada às organizações baseadas na participação ou envolvimento ativo dos trabalhadores na administração, e que as organizações existentes, como as cooperativas, participem na prestação desses serviços aos utilizadores finais. Esta disposição aplica-se exclusivamente a determinados serviços de saúde, serviços sociais e serviços conexos, determinados serviços de educação e formação, bibliotecas, arquivos, museus e outros serviços culturais, serviços desportivos e serviços ao domicílio, e não tem por objetivo contemplar qualquer das exclusões previstas na presente diretiva. Esses serviços deverão ficar apenas sujeitos ao regime simplificado.
 
-(125) É conveniente identificar esses serviços por referência às posições específicas do Vocabulário Comum para os Contratos Públicos (CPV) adotado pelo Regulamento (CE) n.o 2195/2002 do Parlamento Europeu e do Conselho [([^27])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr27-L_2014094PT.01024301-E0027), que constitui uma nomenclatura estruturada hierarquicamente, dividida em divisões, grupos, classes, categorias e subcategorias. A fim de evitar a insegurança jurídica, deverá ficar esclarecido que a referência a uma divisão não constitui implicitamente uma referência às subdivisões subordinadas. Para abranger as subdivisões deverão ser mencionadas explicitamente todas as posições relevantes, se for caso disso através da série de códigos correspondentes.
+(125) É conveniente identificar esses serviços por referência às posições específicas do Vocabulário Comum para os Contratos Públicos (CPV) adotado pelo Regulamento (CE) n.o 2195/2002 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0027)), que constitui uma nomenclatura estruturada hierarquicamente, dividida em divisões, grupos, classes, categorias e subcategorias. A fim de evitar a insegurança jurídica, deverá ficar esclarecido que a referência a uma divisão não constitui implicitamente uma referência às subdivisões subordinadas. Para abranger as subdivisões deverão ser mencionadas explicitamente todas as posições relevantes, se for caso disso através da série de códigos correspondentes.
 
 (126) Tradicionalmente, os concursos de conceção são utilizados sobretudo nos domínios do ordenamento do território, do planeamento urbano, da arquitetura e da engenharia civil, ou do processamento de dados. Importa, todavia, recordar que estes instrumentos flexíveis podem igualmente ser utilizados para outros fins e que poderá também ser estipulado que os subsequentes contratos de serviços sejam adjudicados ao vencedor ou a um dos vencedores do concurso de conceção mediante um procedimento por negociação sem publicação prévia de anúncio.
 
@@ -286,13 +284,13 @@ Considerando o seguinte:
 
 (133) No interesse da simplificação administrativa e a fim de reduzir a carga administrativa dos Estados-Membros, a Comissão deverá verificar periodicamente se a qualidade e a exaustividade das informações contidas nos anúncios publicados no contexto de procedimentos de contratação pública são suficientes para que a Comissão possa extrair a informação estatística que de outra forma teria de ser transmitida pelos Estados-Membros.
 
-(134) É necessária uma cooperação administrativa eficaz para o intercâmbio das informações necessárias à condução de procedimentos de adjudicação em situações transfronteiras, nomeadamente no que diz respeito à verificação dos critérios de exclusão e dos critérios de seleção e à aplicação de normas ambientais e de qualidade. O Sistema de Informação do Mercado Interno (IMI), criado pelo Regulamento (UE) n.o 1024/2012 do Parlamento Europeu e do Conselho [([^28])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr28-L_2014094PT.01024301-E0028), poderá ser um meio eletrónico útil para facilitar e reforçar a cooperação administrativa e gerir o intercâmbio de informações graças a procedimentos simples e unificados, suscetíveis de superar as barreiras linguísticas. Por conseguinte, deverá ser lançado um projeto-piloto para testar a oportunidade de alargar o IMI ao intercâmbio de informações ao abrigo da presente diretiva.
+(134) É necessária uma cooperação administrativa eficaz para o intercâmbio das informações necessárias à condução de procedimentos de adjudicação em situações transfronteiras, nomeadamente no que diz respeito à verificação dos critérios de exclusão e dos critérios de seleção e à aplicação de normas ambientais e de qualidade. O Sistema de Informação do Mercado Interno (IMI), criado pelo Regulamento (UE) n.o 1024/2012 do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0028)), poderá ser um meio eletrónico útil para facilitar e reforçar a cooperação administrativa e gerir o intercâmbio de informações graças a procedimentos simples e unificados, suscetíveis de superar as barreiras linguísticas. Por conseguinte, deverá ser lançado um projeto-piloto para testar a oportunidade de alargar o IMI ao intercâmbio de informações ao abrigo da presente diretiva.
 
 (135) Tendo em vista a adaptação ao rápido desenvolvimento técnico, económico e regulamentar, o poder de adotar atos nos termos do artigo 290.o do TFUE, deverá ser delegado na Comissão no que diz respeito a alguns elementos não essenciais da presente diretiva. Com efeito, dada a necessidade de cumprir acordos internacionais, devem ser conferidas à Comissão competências para modificar as regras técnicas dos métodos de cálculo relativos aos limiares, bem como para rever periodicamente os próprios limiares; as referências à nomenclatura CPV podem sofrer alterações regulamentares a nível da União e será necessário refletir essas alterações no texto da presente diretiva; as modalidades e características técnicas dos dispositivos de receção eletrónica deverão acompanhar a evolução tecnológica; é igualmente necessário conferir poderes à Comissão para tornar obrigatórias as normas técnicas em matéria de comunicação eletrónica, a fim de assegurar a interoperabilidade técnica dos formatos, procedimentos e transmissão de mensagens no âmbito de procedimentos de contratação pública com recurso a meios de comunicação eletrónicos, tendo em conta a evolução tecnológica; devem ainda ser conferidos poderes à Comissão para adaptar a lista dos atos legislativos da União que instituem metodologias comuns para o cálculo dos custos do ciclo de vida; a lista das convenções internacionais no domínio social e ambiental, assim como a lista da legislação da União, cuja execução cria uma presunção de livre acesso a um dado mercado, bem como o Anexo II, que estabelece a lista dos atos jurídicos a ter em conta na avaliação da existência de direitos especiais ou exclusivos, deverão ser rapidamente adaptadas, de modo a incorporar as medidas tomadas num plano setorial. Para satisfazer essa necessidade, a Comissão deverá estar habilitada a atualizar essas listas. É particularmente importante que a Comissão proceda às devidas consultas durante os trabalhos preparatórios, inclusive a nível de peritos. A Comissão, quando preparar e redigir atos delegados, deverá assegurar a transmissão simultânea, atempada e adequada dos documentos relevantes ao Parlamento Europeu e ao Conselho.
 
 (136) Na aplicação da presente diretiva, a Comissão deverá consultar os grupos de peritos competentes em matéria de contratação pública eletrónica, assegurando uma composição equilibrada das principais partes interessadas.
 
-(137) A fim de assegurar condições uniformes para a execução da presente diretiva, assim como para o procedimento de transmissão e publicação de dados referidos no Anexo IX e os procedimentos de elaboração e transmissão de anúncios, para a elaboração dos formulários-tipo para publicação de anúncios, deverão ser atribuídas competências de execução à Comissão. Essas competências deverão ser exercidas em conformidade com o Regulamento (UE) n.o 182/2011 do Parlamento Europeu e do Conselho [([^29])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr29-L_2014094PT.01024301-E0029).
+(137) A fim de assegurar condições uniformes para a execução da presente diretiva, assim como para o procedimento de transmissão e publicação de dados referidos no Anexo IX e os procedimentos de elaboração e transmissão de anúncios, para a elaboração dos formulários-tipo para publicação de anúncios, deverão ser atribuídas competências de execução à Comissão. Essas competências deverão ser exercidas em conformidade com o Regulamento (UE) n.o 182/2011 do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0029)).
 
 (138) O procedimento consultivo deverá ser utilizado para adotar atos de execução no que diz respeito aos formulários-tipo dos avisos de publicação, que não tenham quaisquer impactos, quer do ponto de vista financeiro, quer na natureza e no âmbito das obrigações decorrentes da presente diretiva. Pelo contrário, esses atos caracterizam-se pela sua finalidade meramente administrativa e por servirem para facilitar a aplicação das regras definidas pela presente diretiva. Além disso, é conveniente adotar as decisões para determinar se uma dada atividade está diretamente exposta à concorrência em mercados de livre acesso em condições que garantam condições de aplicação uniforme dessa disposição. Por conseguinte, devem ser conferidas competências de execução à Comissão também no que respeita às disposições pormenorizadas de aplicação do procedimento previsto no artigo 35.o para determinar a aplicabilidade do artigo 34.o e dos próprios atos de execução. Essas competências devem ser exercidas em conformidade com o Regulamento (UE) n.o 182/2011. Para adoção desses atos de execução, deverá recorrer-se ao procedimento consultivo.
 
@@ -306,482 +304,165 @@ Considerando o seguinte:
 
 ADOTARAM A PRESENTE DIRETIVA:
 
-| TÍTULO I: | ÂMBITO DE APLICAÇÃO, DEFINIÇÕES E PRINCÍPIOS GERAIS |  |
-| --- | --- | --- |
-
-| CAPÍTULO I: | Objeto e definições |  |
-| --- | --- | --- |
-
-| Artigo 1.o: | Objeto e âmbito de aplicação |  |
-| --- | --- | --- |
-
-| Artigo 2.o: | Definições |  |
-| --- | --- | --- |
-
-| Artigo 3.o: | Autoridades adjudicantes |  |
-| --- | --- | --- |
-
-| Artigo 4.o: | Entidades adjudicantes |  |
-| --- | --- | --- |
-
-| Artigo 5.o: | Contratos mistos que abrangem várias atividades |  |
-| --- | --- | --- |
-
-| Artigo 6.o: | Contratos que abrangem várias atividades |  |
-| --- | --- | --- |
-
-| CAPÍTULO II: | Atividades |  |
-| --- | --- | --- |
-
-| Artigo 7.º: | Disposições comuns |  |
-| --- | --- | --- |
-
-| Artigo 8.o: | Gás e calor |  |
-| --- | --- | --- |
-
-| Artigo 9.o: | Eletricidade |  |
-| --- | --- | --- |
-
-| Artigo 10.o: | Água |  |
-| --- | --- | --- |
-
-| Artigo 11.o: | Serviços de transporte |  |
-| --- | --- | --- |
-
-| Artigo 12.o: | Portos e aeroportos |  |
-| --- | --- | --- |
-
-| Artigo 13.o: | Serviços postais |  |
-| --- | --- | --- |
-
-| Artigo 14.o: | Extração de petróleo e gás e prospeção ou extração de carvão ou de outros combustíveis sólidos |  |
-| --- | --- | --- |
-
-| CAPÍTULO III: | Âmbito de aplicação material |  |
-| --- | --- | --- |
-
-| SECÇÃO 1: | LIMIARES |  |
-| --- | --- | --- |
-
-| Artigo 15.o: | Montantes limiares |  |
-| --- | --- | --- |
-
-| Artigo 16.o: | Métodos de cálculo do valor estimado do contrato |  |
-| --- | --- | --- |
-
-| Artigo 17.o: | Revisão dos limiares |  |
-| --- | --- | --- |
-
-| SECÇÃO 2: | CONTRATOS EXCLUÍDOS E CONCURSOS DE CONCEÇÃO: Disposições especiais aplicáveis a contratos que envolvam aspetos de defesa e de segurança |  |
-| --- | --- | --- |
-
-| Subsecção 1: | Exclusões aplicáveis a todas as entidades adjudicantes e exclusões especiais para os setores da água e da energia |  |
-| --- | --- | --- |
-
-| Artigo 18.o: | Contratos adjudicados para fins de revenda ou de locação a terceiros |  |
-| --- | --- | --- |
-
-| Artigo 19.o: | Contratos e concursos de conceção adjudicados ou organizados para outros fins que não o exercício de uma atividade abrangida ou para exercício dessa atividade num país terceiro |  |
-| --- | --- | --- |
-
-| Artigo 20.o: | Contratos adjudicados e concursos para trabalhos de conceção organizados ao abrigo de regras internacionais |  |
-| --- | --- | --- |
-
-| Artigo 21.o: | Exclusões específicas para os contratos de serviços |  |
-| --- | --- | --- |
-
-| Artigo 22.o: | Contratos de serviços adjudicados com base num direito exclusivo |  |
-| --- | --- | --- |
-
-| Artigo 23.o: | Contratos celebrados por certas entidades adjudicantes para aquisição de água e para fornecimento de energia ou de combustíveis destinados à produção de energia |  |
-| --- | --- | --- |
-
-| Subsecção 2: | Procedimentos de contratação que envolvem aspetos de defesa e de segurança |  |
-| --- | --- | --- |
-
-| Artigo 24.o: | Defesa e segurança |  |
-| --- | --- | --- |
-
-| Artigo 25.o: | Procedimentos de contratação mistos que abrangem várias atividades e envolvem aspetos de defesa ou de segurança |  |
-| --- | --- | --- |
-
-| Artigo 26.o: | Procedimentos de contratação que abrangem várias atividades e envolvem aspetos de defesa ou de segurança |  |
-| --- | --- | --- |
-
-| Artigo 27.o: | Contratos e concursos de conceção que envolvem aspetos de defesa ou de segurança e cuja adjudicação ou organização se reja por regras internacionais |  |
-| --- | --- | --- |
-
-| Subsecção 3: | Relações especiais (cooperação, empresas associadas e empresas comuns) |  |
-| --- | --- | --- |
-
-| Artigo 28.o: | Contratos entre autoridades adjudicantes |  |
-| --- | --- | --- |
-
-| Artigo 29.o: | Contratos adjudicados a uma empresa associada |  |
-| --- | --- | --- |
-
-| Artigo 30.o: | Contratos adjudicados a uma empresa comum ou a uma entidade adjudicante que integre uma empresa comum |  |
-| --- | --- | --- |
-
-| Artigo 31.o: | Comunicação de informações |  |
-| --- | --- | --- |
-
-| Subsecção 4: | Situações específicas |  |
-| --- | --- | --- |
-
-| Artigo 32.o: | Serviços de investigação e desenvolvimento |  |
-| --- | --- | --- |
-
-| Artigo 33.o: | Contratos sujeitos a regimes especiais |  |
-| --- | --- | --- |
-
-| Subsecção 5: | Atividades diretamente expostas à concorrência e disposições processuais aplicáveis |  |
-| --- | --- | --- |
-
-| Artigo 34.o: | Atividades diretamente expostas à concorrência |  |
-| --- | --- | --- |
-
-| Artigo 35.o: | Procedimento para determinar a aplicação do artigo 34.o |  |
-| --- | --- | --- |
-
-| CAPÍTULO IV: | Princípios gerais |  |
-| --- | --- | --- |
-
-| Artigo 36.o: | Princípios da contratação |  |
-| --- | --- | --- |
-
-| Artigo 37.o: | Operadores económicos |  |
-| --- | --- | --- |
-
-| Artigo 38.o: | Contratos reservados |  |
-| --- | --- | --- |
-
-| Artigo 39.o: | Confidencialidade |  |
-| --- | --- | --- |
-
-| Artigo 40.o: | Regras aplicáveis à comunicação |  |
-| --- | --- | --- |
-
-| Artigo 41.o: | Nomenclaturas |  |
-| --- | --- | --- |
-
-| Artigo 42.o: | Conflitos de interesses |  |
-| --- | --- | --- |
-
-| TÍTULO II: | DISPOSIÇÕES APLICÁVEIS AOS CONTRATOS |  |
-| --- | --- | --- |
-
-| CAPÍTULO I: | Procedimentos |  |
-| --- | --- | --- |
-
-| Artigo 43.o: | Condições relativas ao GPA |  |
-| --- | --- | --- |
-
-| Artigo 44.o: | Escolha dos procedimentos |  |
-| --- | --- | --- |
-
-| Artigo 45.o: | Concurso público |  |
-| --- | --- | --- |
-
-| Artigo 46.o: | Concurso limitado |  |
-| --- | --- | --- |
-
-| Artigo 47.o: | Procedimento por negociação com abertura prévia de concurso |  |
-| --- | --- | --- |
-
-| Artigo 48.o: | Diálogo concorrencial |  |
-| --- | --- | --- |
-
-| Artigo 49.o: | Parcerias para a inovação |  |
-| --- | --- | --- |
-
-| Artigo 50.o: | Utilização de um procedimento por negociação sem abertura prévia de concurso |  |
-| --- | --- | --- |
-
-| CAPÍTULO II: | Técnicas e instrumentos para a contratação pública eletrónica e agregada |  |
-| --- | --- | --- |
-
-| Artigo 51.o: | Acordos-quadro |  |
-| --- | --- | --- |
-
-| Artigo 52.o: | Sistemas de aquisição dinâmicos |  |
-| --- | --- | --- |
-
-| Artigo 53.o: | Leilões eletrónicos |  |
-| --- | --- | --- |
-
-| Artigo 54.o: | Catálogos eletrónicos |  |
-| --- | --- | --- |
-
-| Artigo 55.o: | Atividades de compras centralizadas e centrais de compras |  |
-| --- | --- | --- |
-
-| Artigo 56.o: | Iniciativas conjuntas de aquisição ocasionais |  |
-| --- | --- | --- |
-
-| Artigo 57.o: | Contratos que envolvem entidades adjudicantes de vários Estados-Membros |  |
-| --- | --- | --- |
-
-| CAPÍTULO III: | Condução do procedimento |  |
-| --- | --- | --- |
-
-| SECÇÃO 1: | PREPARAÇÃO |  |
-| --- | --- | --- |
-
-| Artigo 58.o: | Consulta preliminar ao mercado |  |
-| --- | --- | --- |
-
-| Artigo 59.o: | Associação prévia de candidatos ou proponentes |  |
-| --- | --- | --- |
-
-| Artigo 60.o: | Especificações técnicas |  |
-| --- | --- | --- |
-
-| Artigo 61.o: | Rótulos |  |
-| --- | --- | --- |
-
-| Artigo 62.o: | Relatórios de ensaio, certificação e outros meios de prova |  |
-| --- | --- | --- |
-
-| Artigo 63.o: | Comunicação das especificações técnicas |  |
-| --- | --- | --- |
-
-| Artigo 64.o: | Variantes |  |
-| --- | --- | --- |
-
-| Artigo 65.o: | Divisão dos contratos em lotes |  |
-| --- | --- | --- |
-
-| Artigo 66.o: | Fixação de prazos |  |
-| --- | --- | --- |
-
-| SECÇÃO 2: | PUBLICAÇÃO E TRANSPARÊNCIA |  |
-| --- | --- | --- |
-
-| Artigo 67.o: | Anúncios periódicos indicativos |  |
-| --- | --- | --- |
-
-| Artigo 68.o: | Anúncios relativos à existência de um sistema de qualificação |  |
-| --- | --- | --- |
-
-| Artigo 69.o: | Anúncios de concurso |  |
-| --- | --- | --- |
-
-| Artigo 70.o: | Anúncios de adjudicação de contratos |  |
-| --- | --- | --- |
-
-| Artigo 71.o: | Redação e modalidades de publicação dos anúncios |  |
-| --- | --- | --- |
-
-| Artigo 72.o: | Publicação a nível nacional |  |
-| --- | --- | --- |
-
-| Artigo 73.o: | Disponibilidade eletrónica da documentação relativa ao concurso |  |
-| --- | --- | --- |
-
-| Artigo 74.o: | Convites a candidatos |  |
-| --- | --- | --- |
-
-| Artigo 75.o: | Informação aos requerentes de qualificação, aos candidatos e aos proponentes |  |
-| --- | --- | --- |
-
-| SECÇÃO 3: | SELEÇÃO DOS PARTICIPANTES E ADJUDICAÇÃO DOS CONTRATOS |  |
-| --- | --- | --- |
-
-| Artigo 76.o: | Princípios gerais |  |
-| --- | --- | --- |
-
-| Subsecção 1: | Qualificação e seleção qualitativa |  |
-| --- | --- | --- |
-
-| Artigo 77.o: | Sistemas de qualificação |  |
-| --- | --- | --- |
-
-| Artigo 78.o: | Critérios de seleção qualitativa |  |
-| --- | --- | --- |
-
-| Artigo 79.o: | Recurso às capacidades de outras entidades |  |
-| --- | --- | --- |
-
-| Artigo 80.o: | Utilização dos motivos de exclusão e dos critérios de seleção previstos na Diretiva 2014/24/UE |  |
-| --- | --- | --- |
-
-| Artigo 81.o: | Normas de garantia de qualidade e normas de gestão ambiental |  |
-| --- | --- | --- |
-
-| Subsecção 2: | Adjudicação do contrato |  |
-| --- | --- | --- |
-
-| Artigo 82.o: | Critérios de adjudicação |  |
-| --- | --- | --- |
-
-| Artigo 83.o: | Cálculo dos custos do ciclo de vida |  |
-| --- | --- | --- |
-
-| Artigo 84.o: | Propostas anormalmente baixas |  |
-| --- | --- | --- |
-
-| SECÇÃO 4: | PROPOSTAS QUE ENGLOBAM PRODUTOS ORIGINÁRIOS DE PAÍSES TERCEIROS E RELAÇÕES COM ESSES PAÍSES |  |
-| --- | --- | --- |
-
-| Artigo 85.o: | Propostas que englobam produtos originários de países terceiros |  |
-| --- | --- | --- |
-
-| Artigo 86.o: | Relações com os países terceiros em matéria de contratos de empreitada de obras, de fornecimento e de serviços |  |
-| --- | --- | --- |
-
-| CAPÍTULO IV: | Execução dos contratos |  |
-| --- | --- | --- |
-
-| Artigo 87.o: | Condições de execução dos contratos |  |
-| --- | --- | --- |
-
-| Artigo 88.o: | Subcontratação |  |
-| --- | --- | --- |
-
-| Artigo 89.o: | Modificação de contratos durante o seu período de vigência |  |
-| --- | --- | --- |
-
-| Artigo 90.o: | Rescisão de contratos |  |
-| --- | --- | --- |
-
-| TÍTULO III: | REGIMES DE CONTRATAÇÃO ESPECIAIS |  |
-| --- | --- | --- |
-
-| CAPÍTULO I: | Serviços sociais e outros serviços específicos |  |
-| --- | --- | --- |
-
-| Artigo 91.o: | Adjudicação de contratos para serviços sociais e outros serviços específicos |  |
-| --- | --- | --- |
-
-| Artigo 92.o: | Publicação dos anúncios |  |
-| --- | --- | --- |
-
-| Artigo 93.o: | Princípios de adjudicação dos contratos |  |
-| --- | --- | --- |
-
-| Artigo 94.o: | Contratos reservados para determinados serviços |  |
-| --- | --- | --- |
-
-| CAPÍTULO II: | Regras aplicáveis aos concursos de conceção |  |
-| --- | --- | --- |
-
-| Artigo 95.o: | Âmbito de aplicação |  |
-| --- | --- | --- |
-
-| Artigo 96.o: | Anúncios |  |
-| --- | --- | --- |
-
-| Artigo 97.o: | Regras relativas à organização dos concursos de conceção, à seleção dos participantes e do júri |  |
-| --- | --- | --- |
-
-| Artigo 98.o: | Decisões do júri |  |
-| --- | --- | --- |
-
-| TÍTULO IV: | GOVERNAÇÃO |  |
-| --- | --- | --- |
-
-| Artigo 99.o: | Execução |  |
-| --- | --- | --- |
-
-| Artigo 100.o: | Relatórios individuais sobre procedimentos de adjudicação de contratos |  |
-| --- | --- | --- |
-
-| Artigo 101.o: | Relatório nacional e informações estatísticas |  |
-| --- | --- | --- |
-
-| Artigo 102.o: | Cooperação administrativa |  |
-| --- | --- | --- |
-
-| TÍTULO V: | PODERES DELEGADOS, COMPETÊNCIAS DE EXECUÇÃO E DISPOSIÇÕES FINAIS |  |
-| --- | --- | --- |
-
-| Artigo 103.o: | Exercício da delegação |  |
-| --- | --- | --- |
-
-| Artigo 104.o: | Procedimento de urgência |  |
-| --- | --- | --- |
-
-| Artigo 105.o: | Procedimento de comité |  |
-| --- | --- | --- |
-
-| Artigo 106.o: | Transposição e disposições transitórias |  |
-| --- | --- | --- |
-
-| Artigo 107.o: | Revogação |  |
-| --- | --- | --- |
-
-| Artigo 108.o: | Revisão |  |
-| --- | --- | --- |
-
-| Artigo 109.o: | Entrada em vigor |  |
-| --- | --- | --- |
-
-| Artigo 110.o: | Destinatários |  |
-| --- | --- | --- |
-
-| ANEXO I: | LISTA DAS ATIVIDADES CONFORME ESTABELECIDO NO ARTIGO 2, N.o 2, ALÍNEA A) |  |
-| --- | --- | --- |
-
-| ANEXO II: | Lista dos atos jurídicos da União referida no artigo 4.o, n.o 3 |  |
-| --- | --- | --- |
-
-| ANEXO III: | Lista dos atos jurídicos da União referida no artigo 34.o, n.o 3 |  |
-| --- | --- | --- |
-
-| ANEXO IV: | Prazos para a adoção dos atos de execução a que se refere o artigo 35.o |  |
-| --- | --- | --- |
-
-| ANEXO V: | Requisitos para os instrumentos e dispositivos de receção eletrónica de propostas, de pedidos de participação, de pedidos de qualificação ou de planos e projetos no âmbito dos concursos |  |
-| --- | --- | --- |
-
-| ANEXO VI, Parte A: | Informações a incluir nos anúncios periódicos indicativos (conforme referido no artigo 67.o) |  |
-| --- | --- | --- |
-
-| ANEXO VI, Parte B: | Informações a incluir nos avisos de publicação, no perfil de adquirente, de um anúncio periódico indicativo não utilizado como meio de abertura de concurso (conforme referido no artigo 67.o, n.o 1) |  |
-| --- | --- | --- |
-
-| ANEXO VII: | Informações a incluir no caderno de encargos em caso de leilãoeletrónico (artigo 53.o, n.o 4) |  |
-| --- | --- | --- |
-
-| ANEXO VIII: | Definição de determinadas especificações técnicas |  |
-| --- | --- | --- |
-
-| ANEXO IX: | Características relativas à publicação |  |
-| --- | --- | --- |
-
-| ANEXO X: | Informações a incluir nos anúncios relativos à existência de um sistema de qualificação (conforme referido no artigo 44.o, n.o 4, alínea b), e no artigo 68.o) |  |
-| --- | --- | --- |
-
-| ANEXO XI: | Informações a incluir nos anúncios de concurso (conforme referido no artigo 69.o) |  |
-| --- | --- | --- |
-
-| ANEXO XII: | Informações a incluir no anúncio de adjudicação de contrato (conforme referido no artigo 70.o) |  |
-| --- | --- | --- |
-
-| ANEXO XIII: | Teor dos convites para apresentação de propostas, para participação no diálogo, para negociação ou para confirmação de interesse previstos no artigo 74.o |  |
-| --- | --- | --- |
-
-| ANEXO XIV: | LISTA DAS CONVENÇÕES INTERNACIONAIS EM MATÉRIA SOCIAL E AMBIENTAL REFERIDAS NO ARTIGO 36.o, N.o 2 |  |
-| --- | --- | --- |
-
-| ANEXO XV: | Lista dos atos jurídicos da União referida no artigo 83.o, n.o 3 |  |
-| --- | --- | --- |
-
-| ANEXO XVI: | Informações a incluir nos anúncios de modificação de um contrato durante o seu período de vigência (conforme referido no artigo 89.o, n.o 1) |  |
-| --- | --- | --- |
-
-| ANEXO XVII: | Serviços referidos no artigo 91.o |  |
-| --- | --- | --- |
-
-| ANEXO XVIII: | Informações a incluir nos anúncios relativos aos contratos de serviços sociais e outros serviços específicos (conforme referido no artigo 92.o) |  |
-| --- | --- | --- |
-
-| ANEXO XIX: | Informações a incluir nos anúncios de concursos de conceção (conforme referido no artigo 96.o, n.o 1) |  |
-| --- | --- | --- |
-
-| ANEXO XX: | Informações a incluir nos resultados dos anúncios de concurso de conceção (conforme referido no artigo 96.o, n.o 1) |  |
-| --- | --- | --- |
-
-| ANEXO XXI: | Tabela de correspondência |  |
-| --- | --- | --- |
+| TÍTULO I: | ÂMBITO DE APLICAÇÃO, DEFINIÇÕES E PRINCÍPIOS GERAIS |
+| --- | --- |
+| CAPÍTULO I: | Objeto e definições |
+| Artigo 1.o: | Objeto e âmbito de aplicação |
+| Artigo 2.o: | Definições |
+| Artigo 3.o: | Autoridades adjudicantes |
+| Artigo 4.o: | Entidades adjudicantes |
+| Artigo 5.o: | Contratos mistos que abrangem várias atividades |
+| Artigo 6.o: | Contratos que abrangem várias atividades |
+| CAPÍTULO II: | Atividades |
+| Artigo 7.º: | Disposições comuns |
+| Artigo 8.o: | Gás e calor |
+| Artigo 9.o: | Eletricidade |
+| Artigo 10.o: | Água |
+| Artigo 11.o: | Serviços de transporte |
+| Artigo 12.o: | Portos e aeroportos |
+| Artigo 13.o: | Serviços postais |
+| Artigo 14.o: | Extração de petróleo e gás e prospeção ou extração de carvão ou de outros combustíveis sólidos |
+| CAPÍTULO III: | Âmbito de aplicação material |
+| SECÇÃO 1: | LIMIARES |
+| Artigo 15.o: | Montantes limiares |
+| Artigo 16.o: | Métodos de cálculo do valor estimado do contrato |
+| Artigo 17.o: | Revisão dos limiares |
+| SECÇÃO 2: | CONTRATOS EXCLUÍDOS E CONCURSOS DE CONCEÇÃO: Disposições especiais aplicáveis a contratos que envolvam aspetos de defesa e de segurança |
+| Subsecção 1: | Exclusões aplicáveis a todas as entidades adjudicantes e exclusões especiais para os setores da água e da energia |
+| Artigo 18.o: | Contratos adjudicados para fins de revenda ou de locação a terceiros |
+| Artigo 19.o: | Contratos e concursos de conceção adjudicados ou organizados para outros fins que não o exercício de uma atividade abrangida ou para exercício dessa atividade num país terceiro |
+| Artigo 20.o: | Contratos adjudicados e concursos para trabalhos de conceção organizados ao abrigo de regras internacionais |
+| Artigo 21.o: | Exclusões específicas para os contratos de serviços |
+| Artigo 22.o: | Contratos de serviços adjudicados com base num direito exclusivo |
+| Artigo 23.o: | Contratos celebrados por certas entidades adjudicantes para aquisição de água e para fornecimento de energia ou de combustíveis destinados à produção de energia |
+| Subsecção 2: | Procedimentos de contratação que envolvem aspetos de defesa e de segurança |
+| Artigo 24.o: | Defesa e segurança |
+| Artigo 25.o: | Procedimentos de contratação mistos que abrangem várias atividades e envolvem aspetos de defesa ou de segurança |
+| Artigo 26.o: | Procedimentos de contratação que abrangem várias atividades e envolvem aspetos de defesa ou de segurança |
+| Artigo 27.o: | Contratos e concursos de conceção que envolvem aspetos de defesa ou de segurança e cuja adjudicação ou organização se reja por regras internacionais |
+| Subsecção 3: | Relações especiais (cooperação, empresas associadas e empresas comuns) |
+| Artigo 28.o: | Contratos entre autoridades adjudicantes |
+| Artigo 29.o: | Contratos adjudicados a uma empresa associada |
+| Artigo 30.o: | Contratos adjudicados a uma empresa comum ou a uma entidade adjudicante que integre uma empresa comum |
+| Artigo 31.o: | Comunicação de informações |
+| Subsecção 4: | Situações específicas |
+| Artigo 32.o: | Serviços de investigação e desenvolvimento |
+| Artigo 33.o: | Contratos sujeitos a regimes especiais |
+| Subsecção 5: | Atividades diretamente expostas à concorrência e disposições processuais aplicáveis |
+| Artigo 34.o: | Atividades diretamente expostas à concorrência |
+| Artigo 35.o: | Procedimento para determinar a aplicação do artigo 34.o |
+| CAPÍTULO IV: | Princípios gerais |
+| Artigo 36.o: | Princípios da contratação |
+| Artigo 37.o: | Operadores económicos |
+| Artigo 38.o: | Contratos reservados |
+| Artigo 39.o: | Confidencialidade |
+| Artigo 40.o: | Regras aplicáveis à comunicação |
+| Artigo 41.o: | Nomenclaturas |
+| Artigo 42.o: | Conflitos de interesses |
+| TÍTULO II: | DISPOSIÇÕES APLICÁVEIS AOS CONTRATOS |
+| CAPÍTULO I: | Procedimentos |
+| Artigo 43.o: | Condições relativas ao GPA |
+| Artigo 44.o: | Escolha dos procedimentos |
+| Artigo 45.o: | Concurso público |
+| Artigo 46.o: | Concurso limitado |
+| Artigo 47.o: | Procedimento por negociação com abertura prévia de concurso |
+| Artigo 48.o: | Diálogo concorrencial |
+| Artigo 49.o: | Parcerias para a inovação |
+| Artigo 50.o: | Utilização de um procedimento por negociação sem abertura prévia de concurso |
+| CAPÍTULO II: | Técnicas e instrumentos para a contratação pública eletrónica e agregada |
+| Artigo 51.o: | Acordos-quadro |
+| Artigo 52.o: | Sistemas de aquisição dinâmicos |
+| Artigo 53.o: | Leilões eletrónicos |
+| Artigo 54.o: | Catálogos eletrónicos |
+| Artigo 55.o: | Atividades de compras centralizadas e centrais de compras |
+| Artigo 56.o: | Iniciativas conjuntas de aquisição ocasionais |
+| Artigo 57.o: | Contratos que envolvem entidades adjudicantes de vários Estados-Membros |
+| CAPÍTULO III: | Condução do procedimento |
+| SECÇÃO 1: | PREPARAÇÃO |
+| Artigo 58.o: | Consulta preliminar ao mercado |
+| Artigo 59.o: | Associação prévia de candidatos ou proponentes |
+| Artigo 60.o: | Especificações técnicas |
+| Artigo 61.o: | Rótulos |
+| Artigo 62.o: | Relatórios de ensaio, certificação e outros meios de prova |
+| Artigo 63.o: | Comunicação das especificações técnicas |
+| Artigo 64.o: | Variantes |
+| Artigo 65.o: | Divisão dos contratos em lotes |
+| Artigo 66.o: | Fixação de prazos |
+| SECÇÃO 2: | PUBLICAÇÃO E TRANSPARÊNCIA |
+| Artigo 67.o: | Anúncios periódicos indicativos |
+| Artigo 68.o: | Anúncios relativos à existência de um sistema de qualificação |
+| Artigo 69.o: | Anúncios de concurso |
+| Artigo 70.o: | Anúncios de adjudicação de contratos |
+| Artigo 71.o: | Redação e modalidades de publicação dos anúncios |
+| Artigo 72.o: | Publicação a nível nacional |
+| Artigo 73.o: | Disponibilidade eletrónica da documentação relativa ao concurso |
+| Artigo 74.o: | Convites a candidatos |
+| Artigo 75.o: | Informação aos requerentes de qualificação, aos candidatos e aos proponentes |
+| SECÇÃO 3: | SELEÇÃO DOS PARTICIPANTES E ADJUDICAÇÃO DOS CONTRATOS |
+| Artigo 76.o: | Princípios gerais |
+| Subsecção 1: | Qualificação e seleção qualitativa |
+| Artigo 77.o: | Sistemas de qualificação |
+| Artigo 78.o: | Critérios de seleção qualitativa |
+| Artigo 79.o: | Recurso às capacidades de outras entidades |
+| Artigo 80.o: | Utilização dos motivos de exclusão e dos critérios de seleção previstos na Diretiva 2014/24/UE |
+| Artigo 81.o: | Normas de garantia de qualidade e normas de gestão ambiental |
+| Subsecção 2: | Adjudicação do contrato |
+| Artigo 82.o: | Critérios de adjudicação |
+| Artigo 83.o: | Cálculo dos custos do ciclo de vida |
+| Artigo 84.o: | Propostas anormalmente baixas |
+| SECÇÃO 4: | PROPOSTAS QUE ENGLOBAM PRODUTOS ORIGINÁRIOS DE PAÍSES TERCEIROS E RELAÇÕES COM ESSES PAÍSES |
+| Artigo 85.o: | Propostas que englobam produtos originários de países terceiros |
+| Artigo 86.o: | Relações com os países terceiros em matéria de contratos de empreitada de obras, de fornecimento e de serviços |
+| CAPÍTULO IV: | Execução dos contratos |
+| Artigo 87.o: | Condições de execução dos contratos |
+| Artigo 88.o: | Subcontratação |
+| Artigo 89.o: | Modificação de contratos durante o seu período de vigência |
+| Artigo 90.o: | Rescisão de contratos |
+| TÍTULO III: | REGIMES DE CONTRATAÇÃO ESPECIAIS |
+| CAPÍTULO I: | Serviços sociais e outros serviços específicos |
+| Artigo 91.o: | Adjudicação de contratos para serviços sociais e outros serviços específicos |
+| Artigo 92.o: | Publicação dos anúncios |
+| Artigo 93.o: | Princípios de adjudicação dos contratos |
+| Artigo 94.o: | Contratos reservados para determinados serviços |
+| CAPÍTULO II: | Regras aplicáveis aos concursos de conceção |
+| Artigo 95.o: | Âmbito de aplicação |
+| Artigo 96.o: | Anúncios |
+| Artigo 97.o: | Regras relativas à organização dos concursos de conceção, à seleção dos participantes e do júri |
+| Artigo 98.o: | Decisões do júri |
+| TÍTULO IV: | GOVERNAÇÃO |
+| Artigo 99.o: | Execução |
+| Artigo 100.o: | Relatórios individuais sobre procedimentos de adjudicação de contratos |
+| Artigo 101.o: | Relatório nacional e informações estatísticas |
+| Artigo 102.o: | Cooperação administrativa |
+| TÍTULO V: | PODERES DELEGADOS, COMPETÊNCIAS DE EXECUÇÃO E DISPOSIÇÕES FINAIS |
+| Artigo 103.o: | Exercício da delegação |
+| Artigo 104.o: | Procedimento de urgência |
+| Artigo 105.o: | Procedimento de comité |
+| Artigo 106.o: | Transposição e disposições transitórias |
+| Artigo 107.o: | Revogação |
+| Artigo 108.o: | Revisão |
+| Artigo 109.o: | Entrada em vigor |
+| Artigo 110.o: | Destinatários |
+| ANEXOS |  |
+| ANEXO I: | LISTA DAS ATIVIDADES CONFORME ESTABELECIDO NO ARTIGO 2, N.o 2, ALÍNEA A) |
+| ANEXO II: | Lista dos atos jurídicos da União referida no artigo 4.o, n.o 3 |
+| ANEXO III: | Lista dos atos jurídicos da União referida no artigo 34.o, n.o 3 |
+| ANEXO IV: | Prazos para a adoção dos atos de execução a que se refere o artigo 35.o |
+| ANEXO V: | Requisitos para os instrumentos e dispositivos de receção eletrónica de propostas, de pedidos de participação, de pedidos de qualificação ou de planos e projetos no âmbito dos concursos |
+| ANEXO VI, Parte A: | Informações a incluir nos anúncios periódicos indicativos (conforme referido no artigo 67.o) |
+| ANEXO VI, Parte B: | Informações a incluir nos avisos de publicação, no perfil de adquirente, de um anúncio periódico indicativo não utilizado como meio de abertura de concurso (conforme referido no artigo 67.o, n.o 1) |
+| ANEXO VII: | Informações a incluir no caderno de encargos em caso de leilãoeletrónico (artigo 53.o, n.o 4) |
+| ANEXO VIII: | Definição de determinadas especificações técnicas |
+| ANEXO IX: | Características relativas à publicação |
+| ANEXO X: | Informações a incluir nos anúncios relativos à existência de um sistema de qualificação (conforme referido no artigo 44.o, n.o 4, alínea b), e no artigo 68.o) |
+| ANEXO XI: | Informações a incluir nos anúncios de concurso (conforme referido no artigo 69.o) |
+| ANEXO XII: | Informações a incluir no anúncio de adjudicação de contrato (conforme referido no artigo 70.o) |
+| ANEXO XIII: | Teor dos convites para apresentação de propostas, para participação no diálogo, para negociação ou para confirmação de interesse previstos no artigo 74.o |
+| ANEXO XIV: | LISTA DAS CONVENÇÕES INTERNACIONAIS EM MATÉRIA SOCIAL E AMBIENTAL REFERIDAS NO ARTIGO 36.o, N.o 2 |
+| ANEXO XV: | Lista dos atos jurídicos da União referida no artigo 83.o, n.o 3 |
+| ANEXO XVI: | Informações a incluir nos anúncios de modificação de um contrato durante o seu período de vigência (conforme referido no artigo 89.o, n.o 1) |
+| ANEXO XVII: | Serviços referidos no artigo 91.o |
+| ANEXO XVIII: | Informações a incluir nos anúncios relativos aos contratos de serviços sociais e outros serviços específicos (conforme referido no artigo 92.o) |
+| ANEXO XIX: | Informações a incluir nos anúncios de concursos de conceção (conforme referido no artigo 96.o, n.o 1) |
+| ANEXO XX: | Informações a incluir nos resultados dos anúncios de concurso de conceção (conforme referido no artigo 96.o, n.o 1) |
+| ANEXO XXI: | Tabela de correspondência |

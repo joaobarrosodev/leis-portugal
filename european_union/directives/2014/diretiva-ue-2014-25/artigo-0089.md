@@ -4,19 +4,19 @@
 
 a) Se as modificações, independentemente do seu valor monetário, estiverem previstas nos documentos iniciais do concurso em cláusulas de revisão (podendo incluir cláusulas de revisão dos preços) ou opção claras, precisas e inequívocas. Essas cláusulas devem indicar o âmbito e a natureza das eventuais modificações ou opções, bem como as condições em que podem ser aplicadas. Não podem prever modificações ou opções que alterem a natureza global do contrato ou do acordo-quadro;
 
-b) Se houver necessidade de obras, serviços ou fornecimentos complementares por parte do adjudicatário original, independentemente do seu valor, que não tenham sido incluídos no contrato inicial, caso a mudança de adjudicatário: i) não possa ser efetuada por razões económicas ou técnicas, como requisitos de permutabilidade ou interoperabilidade com equipamento, software, serviços ou instalações existentes, adquiridos ao abrigo do contrato inicial, e ii) seja altamente inconveniente ou provoque uma duplicação substancial dos custos para a entidade adjudicante;
+b) Se houver necessidade de obras, serviços ou fornecimentos complementares por parte do adjudicatário original, independentemente do seu valor, que não tenham sido incluídos no contrato inicial, caso a mudança de adjudicatário:
 
 i) não possa ser efetuada por razões económicas ou técnicas, como requisitos de permutabilidade ou interoperabilidade com equipamento, software, serviços ou instalações existentes, adquiridos ao abrigo do contrato inicial, e
 
 ii) seja altamente inconveniente ou provoque uma duplicação substancial dos custos para a entidade adjudicante;
 
-c) Se se verificarem todas as seguintes condições: i) a necessidade de modificação decorre de circunstâncias que uma entidade adjudicante diligente não poderia prever, ii) a modificação não altera a natureza global do contrato;
+c) Se se verificarem todas as seguintes condições:
 
 i) a necessidade de modificação decorre de circunstâncias que uma entidade adjudicante diligente não poderia prever,
 
 ii) a modificação não altera a natureza global do contrato;
 
-d) Se o adjudicatário ao qual a entidade adjudicante atribuiu inicialmente o contrato for substituído por um novo adjudicatário, por um dos seguintes motivos: i) uma cláusula de revisão ou opção inequívoca, em conformidade com a alínea a), ii) transmissão universal ou parcial da posição do adjudicatário inicial, na sequência de operações de reestruturação, incluindo OPA, fusão e aquisição, ou de uma insolvência, para outro operador económico que satisfaça os critérios em matéria de seleção qualitativa inicialmente estabelecidos, desde que daí não advenham outras modificações substanciais ao contrato e que a operação não se destine a contornar a aplicação da presente diretiva, ou iii) assunção pela própria entidade adjudicante das obrigações do adjudicatário principal para com os seus subcontratantes, se tal possibilidade estiver prevista na legislação nacional em conformidade com o artigo 88.o;
+d) Se o adjudicatário ao qual a entidade adjudicante atribuiu inicialmente o contrato for substituído por um novo adjudicatário, por um dos seguintes motivos:
 
 i) uma cláusula de revisão ou opção inequívoca, em conformidade com a alínea a),
 

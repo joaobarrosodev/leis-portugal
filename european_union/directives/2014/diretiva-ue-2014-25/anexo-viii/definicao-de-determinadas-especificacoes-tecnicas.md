@@ -1,0 +1,19 @@
+### DEFINIÇÃO DE DETERMINADAS ESPECIFICAÇÕES TÉCNICAS
+
+Para efeitos do disposto na presente diretiva,
+
+1) «Especificação técnica»: a) no caso de contratos de fornecimentos ou de serviços, uma especificação constante de um documento que define as características exigidas a um produto ou a um serviço, tais como os níveis de qualidade, os níveis de desempenho ambiental e climático, a conceção na perspetiva de todas as utilizações (incluindo as acessibilidades para as pessoas com deficiência) e a avaliação da conformidade, desempenho, utilização do produto, segurança ou dimensões, incluindo as prescrições aplicáveis ao produto no que se refere ao nome sob o qual é vendido, terminologia, símbolos, ensaios e métodos de ensaio, embalagem, marcação e rotulagem, instruções de utilização, procedimentos e métodos de produção em qualquer fase do ciclo de vida do produto ou serviço e procedimentos de avaliação da conformidade; b) no caso dos contratos de empreitada de obras, a totalidade das prescrições técnicas constantes, nomeadamente, da documentação relativa ao concurso, que definem as características exigidas ao material, produto ou fornecimento e que permitem caracterizá-los de modo a que correspondam à utilização a que a entidade adjudicante os destina. Essas características incluem os níveis de desempenho ambiental e climático, a conceção na perspetiva de todas as utilizações (incluindo as acessibilidades para as pessoas com deficiência) e a avaliação da conformidade, adequação para utilização, segurança ou dimensões, incluindo os procedimentos a nível de garantia de qualidade, terminologia, símbolos, ensaios e métodos de ensaio, embalagem, marcação e rotulagem, instruções de utilização, bem como os processos e métodos de produção, em qualquer fase do ciclo de vida das obras. Estas características incluem ainda as regras relacionadas com a conceção e os custos, as condições de ensaio, de controlo e de receção das obras, bem como os métodos e técnicas de construção e todas as outras condições técnicas que a entidade adjudicante possa exigir, por meio de regulamentação geral ou específica, no que respeita às obras acabadas e aos materiais ou elementos que integram essas obras;
+
+2) «Norma»: uma especificação técnica aprovada por um organismo de normalização reconhecido para aplicação repetida ou continuada, cuja observância não é obrigatória e que se enquadra no âmbito de uma das seguintes categorias: a) «norma internacional»: uma norma adotada por um organismo internacional de normalização e acessível ao público em geral; b) norma europeia: uma norma adotada por uma organização europeia de normalização e acessível ao público em geral; c) norma nacional: uma norma adotada por uma organização nacional de normalização e acessível ao público em geral;
+
+a) «norma internacional»: uma norma adotada por um organismo internacional de normalização e acessível ao público em geral;
+
+b) norma europeia: uma norma adotada por uma organização europeia de normalização e acessível ao público em geral;
+
+c) norma nacional: uma norma adotada por uma organização nacional de normalização e acessível ao público em geral;
+
+3) «Avaliação Técnica Europeia»: a avaliação documentada do desempenho de um produto de construção, em relação às suas características essenciais, em conformidade com o respetivo documento de avaliação europeu, conforme definido no artigo 2.º, ponto 12 do Regulamento (UE) n.º 305/2011 do Parlamento Europeu e do Conselho ([^48^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0049));
+
+4) «Especificação técnica comum»: uma especificação técnica no domínio das TIC estabelecida de acordo com os artigos 13.º e 14.º do Regulamento (UE) n.º 1025/2012;
+
+5) «Referencial técnico»: qualquer produto elaborado por organismos europeus de normalização, que não as normas europeias, em conformidade com procedimentos adaptados à evolução das necessidades do mercado.

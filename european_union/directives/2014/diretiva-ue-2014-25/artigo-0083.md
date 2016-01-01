@@ -2,7 +2,7 @@
 
 1. O cálculo dos custos do ciclo de vida abrange partes ou a totalidade dos custos relevantes a seguir indicados ao longo do ciclo de vida de um produto, serviço ou obra:
 
-a) Custos suportados pela entidade adjudicante ou outros utilizadores, nomeadamente: i) custos relacionados com a aquisição, ii) custos de utilização, tais como consumo de energia e de outros recursos, iii) custos de manutenção, iv) custos de fim de vida útil, tais como os custos de recolha e reciclagem;
+a) Custos suportados pela entidade adjudicante ou outros utilizadores, nomeadamente:
 
 i) custos relacionados com a aquisição,
 

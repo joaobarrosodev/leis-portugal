@@ -4,7 +4,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 1) «Contratos de fornecimento, de obras e de serviços», contratos a título oneroso, celebrados por escrito entre uma ou várias das entidades adjudicantes e um ou mais operadores económicos e que têm por objeto a execução de obras, o fornecimento de produtos ou a prestação de serviços;
 
-2) «Contratos de empreitada de obras», contratos com um dos seguintes objetos: a) A execução ou a conceção e a execução de obras relacionadas com uma das atividades na aceção do Anexo I; b) A execução ou a conceção e execução conjuntas de uma obra; c) A realização, por qualquer meio, de uma obra que satisfaça as necessidades especificadas pela autoridade adjudicante que exerce uma influência decisiva sobre o tipo ou sobre a conceção da obra;
+2) «Contratos de empreitada de obras», contratos com um dos seguintes objetos:
 
 a) A execução ou a conceção e a execução de obras relacionadas com uma das atividades na aceção do Anexo I;
 
@@ -26,13 +26,13 @@ c) A realização, por qualquer meio, de uma obra que satisfaça as necessidades
 
 9) «Documento do concurso», qualquer documento produzido ou referido pela entidade adjudicante para descrever ou determinar elementos do concurso ou do processo, incluindo o anúncio de concurso, o anúncio periódico indicativo ou os anúncios relativos à existência de um sistema de qualificação, quando utilizados como meios de abertura de concurso, as especificações técnicas, a memória descritiva, as condições contratuais propostas, os formulários para a apresentação de documentos pelos candidatos e proponentes, as informações sobre as obrigações geralmente aplicáveis e os eventuais documentos complementares;
 
-10) «Atividades de compras centralizadas», atividades realizadas a título permanente de uma das seguintes formas: a) A aquisição de produtos e/ou serviços destinados a entidades adjudicantes; b) A adjudicação de contratos ou a celebração de acordos-quadro para obras, fornecimento de bens ou prestação de serviços destinados a entidades adjudicantes;
+10) «Atividades de compras centralizadas», atividades realizadas a título permanente de uma das seguintes formas:
 
 a) A aquisição de produtos e/ou serviços destinados a entidades adjudicantes;
 
 b) A adjudicação de contratos ou a celebração de acordos-quadro para obras, fornecimento de bens ou prestação de serviços destinados a entidades adjudicantes;
 
-11) «Atividades de aquisição auxiliares», atividades que consistem na prestação de apoio às atividades de aquisição, nomeadamente de uma das seguintes formas: a) Infraestruturas técnicas que permitem às entidades adjudicantes adjudicar contratos públicos ou celebrar acordos-quadro para obras, fornecimento de bens ou prestação de serviços; b) Aconselhamento sobre a aplicação ou o estabelecimento de procedimentos de contratação; c) Preparação e gestão de procedimentos de contratação em nome e por conta da entidade adjudicante em causa;
+11) «Atividades de aquisição auxiliares», atividades que consistem na prestação de apoio às atividades de aquisição, nomeadamente de uma das seguintes formas:
 
 a) Infraestruturas técnicas que permitem às entidades adjudicantes adjudicar contratos públicos ou celebrar acordos-quadro para obras, fornecimento de bens ou prestação de serviços;
 
@@ -40,7 +40,7 @@ b) Aconselhamento sobre a aplicação ou o estabelecimento de procedimentos de c
 
 c) Preparação e gestão de procedimentos de contratação em nome e por conta da entidade adjudicante em causa;
 
-12) «Central de compras», uma entidade adjudicante na aceção do artigo 4.o, n.o 1, da presente diretiva ou uma autoridade adjudicante na aceção do artigo 2.o, n.o 1, ponto 1, da Diretiva 2014/24/UE, que realiza atividades de compras centralizadas e, eventualmente, atividades de aquisição auxiliares. A contratação pública efetuada por uma central de compras com vista a realizar atividades de aquisição centralizadas e considerada como contratação para efeitos de uma atividade na aceção dos artigos 8.o e 14.o. O artigo 18.o não se aplica à contratação pública efetuada por uma central de compras com visa a realizar atividades de aquisição centralizadas;
+12) «Central de compras», uma entidade adjudicante na aceção do artigo 4.o, n.o 1, da presente diretiva ou uma autoridade adjudicante na aceção do artigo 2.o, n.o 1, ponto 1, da Diretiva 2014/24/UE, que realiza atividades de compras centralizadas e, eventualmente, atividades de aquisição auxiliares.
 
 13) «Prestador de serviços no domínio da contratação pública», um organismo público ou privado que oferece atividades de aquisição auxiliares no mercado;
 

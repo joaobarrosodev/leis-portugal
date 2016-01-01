@@ -2,7 +2,7 @@
 
 1. Para efeitos da presente diretiva, «autoridades adjudicantes» são as autoridades estatais, locais ou regionais, os organismos de direito público, as associações constituídas por uma ou várias dessas autoridades ou um ou mais desses organismos de direito público.
 
-2. «Autoridades regionais» são todas as autoridades das unidades administrativas enumeradas de modo não exaustivo nos níveis NUTS 1 e 2, conforme referido no Regulamento (CE) n.o 1059/2003 do Parlamento Europeu e do Conselho [([^30])](http://publications.europa.eu/resource/cellar/3c100e84-b654-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr30-L_2014094PT.01024301-E0030).
+2. «Autoridades regionais» são todas as autoridades das unidades administrativas enumeradas de modo não exaustivo nos níveis NUTS 1 e 2, conforme referido no Regulamento (CE) n.o 1059/2003 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0030)).
 
 3. «Autoridades locais» são todas as autoridades das unidades administrativas abrangidas pelo nível NUTS 3 e das unidades administrativas mais pequenas, nos termos do Regulamento (CE) n.o 1059/2003.
 
