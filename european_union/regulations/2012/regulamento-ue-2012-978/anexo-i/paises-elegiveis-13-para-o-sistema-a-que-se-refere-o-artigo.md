@@ -1,4 +1,4 @@
-### Países elegíveis ([^13^](http://publications.europa.eu/resource/cellar/d02ad8d5-697a-4ca7-b6cd-cc77063b282e.0014.02/DOC_6#E0013))para o sistema a que se refere o artigo 3.º
+### Países elegíveis ([^13^](http://publications.europa.eu/resource/cellar/02d377eb-3a8d-4533-89fe-f8bed809a976.0015.02/DOC_1#E0013))para o sistema a que se refere o artigo 3.º
 
 | Coluna A | : | Código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -155,7 +155,7 @@
 | VN | Vietname |
 | VU | Vanuatu |
 | WS | Samoa |
-| XK | Kosovo [(^1^)](http://publications.europa.eu/resource/cellar/d02ad8d5-697a-4ca7-b6cd-cc77063b282e.0014.02/DOC_6#E0014) |
+| XK | Kosovo [(^1^)](http://publications.europa.eu/resource/cellar/02d377eb-3a8d-4533-89fe-f8bed809a976.0015.02/DOC_1#E0014) |
 | XS | Sérvia |
 | YE | Iémen |
 | ZA | África do Sul |

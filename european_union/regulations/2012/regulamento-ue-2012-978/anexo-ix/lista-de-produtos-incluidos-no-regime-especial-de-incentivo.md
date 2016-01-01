@@ -47,7 +47,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0409 00 00 | Mel natural |  |  |  |
 | 0410 00 00 | Produtos comestíveis de origem animal, não especificados nem compreendidos em outras posições |  |  |  |
 | 05 | 0511 99 39 | Esponjas naturais de origem animal, outras que não em bruto |  |  |
-| S-1b | 03 | Chapter 3 [(^1^)](http://publications.europa.eu/resource/cellar/d02ad8d5-697a-4ca7-b6cd-cc77063b282e.0014.02/DOC_6#E0019) | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |
+| S-1b | 03 | Chapter 3 [(^1^)](http://publications.europa.eu/resource/cellar/02d377eb-3a8d-4533-89fe-f8bed809a976.0015.02/DOC_1#E0019) | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |
 | S-2a | 06 | Capítulo 6 | Plantas vivas e produtos de floricultura; bolbos (bulbos), raízes e semelhantes; flores, cortadas para ramos ou para ornamentação |  |
 | S-2b | 07 | 0701 | Batatas, frescas ou refrigeradas |  |
 | 0703 10 | Cebolas e chalotas, frescas ou refrigeradas |  |  |  |
@@ -191,7 +191,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 1605 | Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas |  |  |  |
 | S-4b | 17 | 1702 50 00 | Frutose quimicamente pura |  |
 | 1702 90 10 | Maltose quimicamente pura |  |  |  |
-| 1704 [(^2^)](http://publications.europa.eu/resource/cellar/d02ad8d5-697a-4ca7-b6cd-cc77063b282e.0014.02/DOC_6#E0020) | Produtos de confeitaria sem cacau (incluindo o chocolate branco) |  |  |  |
+| 1704 [(^2^)](http://publications.europa.eu/resource/cellar/02d377eb-3a8d-4533-89fe-f8bed809a976.0015.02/DOC_1#E0020) | Produtos de confeitaria sem cacau (incluindo o chocolate branco) |  |  |  |
 | 18 | Capítulo 18 | Cacau e suas preparações |  |  |
 | 19 | Capítulo 19 | Preparações à base de cereais, farinhas, amidos, féculas ou leite; produtos de pastelaria |  |  |
 | 20 | Capítulo 20 | Preparações de produtos hortícolas, de frutas ou de outras partes de plantas |  |  |

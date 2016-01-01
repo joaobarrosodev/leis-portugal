@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-02-28 | REGULAMENTO DELEGADO (UE) N. o 154/2013 e mais 3 atos |
 | 2014-10-01 | REGULAMENTO DELEGADO (UE) N. o 1016/2014 |
 | 2015-01-01 | REGULAMENTO DELEGADO (UE) N. o 1015/2014 e mais 3 atos |
+| 2016-01-01 | leis-portugal (ato por identificar) |
