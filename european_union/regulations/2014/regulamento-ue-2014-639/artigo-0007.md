@@ -4,4 +4,4 @@ Para efeitos do artigo 4.º, n.º 1, alínea h), do Regulamento (UE) n.º 1307/2
 
 a) As práticas de pastoreio de caráter tradicional que são comuns nas zonas de pastagem;
 
-b) As práticas importantes para a conservação dos habitats constantes da lista do anexo I da Diretiva 92/43/CEE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/9825d64d-09ad-410c-bea6-5b0e37db4903.0015.02/DOC_1#E0017)) e dos biótopos e habitats abrangidos pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/9825d64d-09ad-410c-bea6-5b0e37db4903.0015.02/DOC_1#E0018)).
+b) As práticas importantes para a conservação dos habitats constantes da lista do anexo I da Diretiva 92/43/CEE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#E0017)) e dos biótopos e habitats abrangidos pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#E0018)).

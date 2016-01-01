@@ -1,4 +1,4 @@
-### Fatores de conversão e de ponderação a que se refere o artigo 46.º, n.º 3 ([^28^](http://publications.europa.eu/resource/cellar/9825d64d-09ad-410c-bea6-5b0e37db4903.0015.02/DOC_1#E0028))
+### Fatores de conversão e de ponderação a que se refere o artigo 46.º, n.º 3 ([^28^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#E0028))
 
 | Elementos | Fator de conversão (m/árvore em m^2^) | Fator de ponderação | Superfície de interesse ecológico (se forem aplicados ambos os fatores) |  |  |
 | --- | --- | --- | --- | --- | --- |

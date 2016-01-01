@@ -10,11 +10,9 @@ As informações a comunicar incluem os seguintes elementos:
 
 a) A região ou o setor visado;
 
-b) Os tipos específicos de agricultura e/ou os setores agrícolas específicos escolhidos, bem como uma descrição das dificuldades que enfrentam;
+b) Os tipos específicos de agricultura e/ou os setores agrícolas específicos escolhidos, bem como uma descrição das dificuldades que enfrentam e, sempre que aplicável, os critérios fixados pelos Estados-Membros para definir as regiões a que se refere o artigo 52.º, n.º 1, do presente regulamento;
 
 c) A correspondente importância económica, social ou ambiental;
-
-d) Os critérios fixados para efeitos da definição dos setores e produções visados a que se refere o artigo 52.º, n.º 2, do Regulamento (UE) n.º 1307/2013;
 
 e) Eventuais aplicações da derrogação admitida no artigo 52.º, n.º 4, do Regulamento (UE) n.º 1307/2013;
 
@@ -22,7 +20,9 @@ f) A sua duração;
 
 g) As condições de elegibilidade aplicáveis;
 
-h) Uma estimativa do montante do apoio por unidade, calculado em conformidade com o artigo 53.º, n.º 2, segundo parágrafo, do presente regulamento;
+ga) Os critérios aplicados no estabelecimento de cada montante por unidade modulado em conformidade com o terceiro parágrafo do artigo 53.º, n.º 2, do presente regulamento, para os Estados-Membros que apliquem essa disposição;
+
+h) Uma estimativa dos montantes do apoio por unidade, calculada em conformidade com o artigo 53.º, n.º 2, segundo e terceiro parágrafos, do presente regulamento;
 
 i) O montante fixado para financiamento;
 
