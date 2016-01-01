@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-05-21 | REGULAMENTO (UE) 2015/704 DA COMISSÃO de 30 de abril de 2015 |
 | 2015-07-31 | REGULAMENTO (UE) 2015/1125 e mais 1 ato |
 | 2015-11-18 | REGULAMENTO (UE) 2015/1933 e mais 1 ato |
+| 2016-01-01 | REGULAMENTO (UE) 2015/1005 e mais 1 ato |
