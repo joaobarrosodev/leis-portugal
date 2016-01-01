@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-08-08 | Directiva 87/402/CEE do Conselho de 25 de Junho de 1987 |
+| 2016-01-01 | leis-portugal (ato por identificar) |

@@ -1,3 +1,0 @@
-###### Artigo 3
-
-Os Estados-membros atribuirão ao construtor de um tractor ou ao fabricante de um dispositivo de protecção em caso de capotagem, ou aos respectivos mandatários, uma marca de homologação CEE em conformidade com o modelo estabelecido no Anexo VII para cada tipo de dispositivo de protecção em caso de capotagem e sua fixação ao tractor que homologuem for força do arti- go 2 Os Estados-membros tomarão todas as disposições necessárias para impedir a utilização de marcas que possam criar confusões entre os dispositivos cujo tipo tenha sido homologado por força do artigo 2 e outros dispositivos.
