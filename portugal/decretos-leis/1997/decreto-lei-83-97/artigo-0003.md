@@ -9,3 +9,5 @@ b) Organizar e manter actual o Registo Central Vitícola, instituído pelo artig
 c) Garantir o cumprimento das normas disciplinadoras do plantio e da cultura da vinha;
 
 d) Propor o valor das taxas a que se refere o artigo 6.º
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 176/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2015-70095702), em vigor a partir de 2016-01-01

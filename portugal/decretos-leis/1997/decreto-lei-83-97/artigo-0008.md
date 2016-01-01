@@ -12,4 +12,6 @@
 
 6 - Para os pedidos de replantação que se encontrem pendentes, bem como para os de renovação de licenças emitidas, mantêm-se os direitos entretanto constituídos.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 176/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2015-70095702), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 423/99 - Diário da República n.º 246/1999, Série I-A de 1999-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/423-1999-667355), em vigor a partir de 1999-10-26
