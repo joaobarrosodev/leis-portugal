@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-01-13 | Decreto Legislativo Regional n.º 3/2012/A |
+| 2016-01-01 | Decreto Legislativo Regional n.º 27/2015/A |
