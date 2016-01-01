@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-01-30 | Directiva 2009/144/CE do Parlamento Europeu e do Conselho, de 30 de Novembro de 2009 |
+| 2016-01-01 | leis-portugal (ato por identificar) |
