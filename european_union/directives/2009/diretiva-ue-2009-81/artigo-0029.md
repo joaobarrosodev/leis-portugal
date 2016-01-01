@@ -4,23 +4,23 @@
 
 2. Para efeitos de celebração de um acordo-quadro, as autoridades/entidades adjudicantes seguirão as normas processuais referidas na presente directiva em todas as fases até à adjudicação dos contratos baseados nesse acordo-quadro. A escolha das partes no acordo-quadro é feita mediante a aplicação dos critérios de adjudicação estabelecidos nos termos do artigo 47.º.
 
-2. Os contratos baseados num acordo-quadro serão adjudicados segundo os procedimentos previstos nos n.^os^ 3 e 4. Esses procedimentos só são aplicáveis entre as autoridades/entidades adjudicantes e os operadores económicos que sejam parte no acordo-quadro desde o início.
+Os contratos baseados num acordo-quadro serão adjudicados segundo os procedimentos previstos nos n.^os^ 3 e 4. Esses procedimentos só são aplicáveis entre as autoridades/entidades adjudicantes e os operadores económicos que sejam parte no acordo-quadro desde o início.
 
-2. Aquando da adjudicação de contratos baseados num acordo-quadro, as partes não podem, em caso algum, introduzir alterações substanciais nos termos fixados no acordo-quadro, designadamente no caso a que se refere o n.º 3.
+Aquando da adjudicação de contratos baseados num acordo-quadro, as partes não podem, em caso algum, introduzir alterações substanciais nos termos fixados no acordo-quadro, designadamente no caso a que se refere o n.º 3.
 
-2. A vigência de um acordo quadro não pode ser superior a sete anos, salvo em circunstâncias excepcionais, determinadas tendo em conta a duração de vida prevista dos objectos, instalações ou sistemas entregues, bem como as dificuldades técnicas que pode causar uma mudança de fornecedor.
+A vigência de um acordo quadro não pode ser superior a sete anos, salvo em circunstâncias excepcionais, determinadas tendo em conta a duração de vida prevista dos objectos, instalações ou sistemas entregues, bem como as dificuldades técnicas que pode causar uma mudança de fornecedor.
 
-2. Em tais casos, as autoridades/entidades adjudicantes justificam adequadamente essas circunstâncias excepcionais no anúncio referido no n.º 3 do artigo 30.º.
+Em tais casos, as autoridades/entidades adjudicantes justificam adequadamente essas circunstâncias excepcionais no anúncio referido no n.º 3 do artigo 30.º.
 
-2. As autoridades/entidades adjudicantes não podem recorrer a acordos-quadro de forma abusiva ou de modo a impedir, restringir ou falsear a concorrência.
+As autoridades/entidades adjudicantes não podem recorrer a acordos-quadro de forma abusiva ou de modo a impedir, restringir ou falsear a concorrência.
 
 3. Quando um acordo-quadro é celebrado com um único operador económico, os contratos baseados nesse acordo-quadro devem ser adjudicados nos limites dos termos fixados no acordo-quadro.
 
-3. Para a adjudicação desses contratos, as autoridades/entidades adjudicantes podem consultar por escrito o operador que é parte no acordo-quadro, pedindo-lhe que complete, se necessário, a sua proposta.
+Para a adjudicação desses contratos, as autoridades/entidades adjudicantes podem consultar por escrito o operador que é parte no acordo-quadro, pedindo-lhe que complete, se necessário, a sua proposta.
 
 4. Quando um acordo-quadro é celebrado com vários operadores económicos, o seu número deve ser, no mínimo, de três, desde que exista um número suficiente de operadores económicos que cumpram os critérios de selecção e/ou de propostas admissíveis que satisfaçam os critérios de adjudicação.
 
-4. A atribuição dos contratos baseados em acordos-quadro celebrados com vários operadores económicos pode ser feita:
+A atribuição dos contratos baseados em acordos-quadro celebrados com vários operadores económicos pode ser feita:
 
 — quer nos termos estipulados no acordo-quadro, sem reabertura de concurso,
 

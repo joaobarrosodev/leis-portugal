@@ -14,4 +14,4 @@ a) Os números de referência à nomenclatura CPV indicados nos anexos I e II, n
 
 b) As modalidades e características técnicas dos dispositivos de recepção electrónica referidas nas alíneas a), f) e g) do anexo VIII.
 
-2. Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 4 do artigo 67.º.
+Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 4 do artigo 67.º.

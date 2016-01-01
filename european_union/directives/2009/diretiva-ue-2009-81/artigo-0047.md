@@ -8,6 +8,6 @@ b) Ou unicamente o preço mais baixo.
 
 2. Sem prejuízo do disposto no terceiro parágrafo, no caso previsto na alínea a) do n.º 1, a autoridade/entidade adjudicante especificará, nos documentos do concurso (anúncios de concurso, caderno de encargos, nas memórias descritivas ou nos documentos complementares), a ponderação relativa que atribui a cada um dos critérios escolhidos para determinar a proposta economicamente mais vantajosa.
 
-2. A ponderação pode ser expressa por um intervalo de variação com uma abertura máxima adequada.
+A ponderação pode ser expressa por um intervalo de variação com uma abertura máxima adequada.
 
-2. Sempre que, no entender da autoridade/entidade adjudicante, a ponderação não for possível por razões demonstráveis, a autoridade/entidade adjudicante indicará, nos documentos do concurso (anúncios de concurso, caderno de encargos, nas memórias descritivas ou nos documentos complementares), a ordem decrescente de importância dos critérios.
+Sempre que, no entender da autoridade/entidade adjudicante, a ponderação não for possível por razões demonstráveis, a autoridade/entidade adjudicante indicará, nos documentos do concurso (anúncios de concurso, caderno de encargos, nas memórias descritivas ou nos documentos complementares), a ordem decrescente de importância dos critérios.

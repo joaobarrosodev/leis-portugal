@@ -2,7 +2,7 @@
 
 1. O cálculo do valor estimado de um contrato baseia-se no montante total a pagar, sem IVA, estimado pela autoridade/entidade adjudicante. Este cálculo deve ter em consideração o montante total estimado, incluindo eventuais opções e eventuais renovações do contrato.
 
-1. Sempre que a autoridade/entidade adjudicante preveja prémios ou pagamentos a candidatos ou proponentes, tomá-los-á em consideração ao calcular o valor estimado do contrato.
+Sempre que a autoridade/entidade adjudicante preveja prémios ou pagamentos a candidatos ou proponentes, tomá-los-á em consideração ao calcular o valor estimado do contrato.
 
 2. Esta estimativa deve ser válida no momento do envio do anúncio de concurso, tal como previsto no n.º 2 do artigo 32.º ou, nos casos em que não se exija esse anúncio, no momento em que a autoridade/entidade adjudicante der início ao processo de adjudicação do contrato.
 
@@ -26,7 +26,7 @@ a) Quer no valor total real dos contratos adicionais do mesmo tipo, adjudicados 
 
 b) Quer no valor total estimado dos contratos adicionais adjudicados durante os doze meses seguintes à primeira entrega, ou durante o exercício, caso este tenha duração superior a doze meses.
 
-7. O método de cálculo do valor estimado de um contrato não pode ser escolhido com o intuito de o excluir do âmbito de aplicação da presente directiva.
+O método de cálculo do valor estimado de um contrato não pode ser escolhido com o intuito de o excluir do âmbito de aplicação da presente directiva.
 
 8. No tocante aos contratos de serviços, o valor a tomar como base para o cálculo do valor estimado do contrato é, consoante o caso, o seguinte:
 

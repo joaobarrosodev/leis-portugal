@@ -15,11 +15,11 @@
 | 11 | Serviços de telecomunicações | De 64200000-8 a 64228200-2, 72318000-7, e de 72700000-7 a 72720000-3 |
 | 12 | Serviços financeiros: serviços de seguros | De 66500000-5 a 66720000-3 |
 | 13 | Serviços informáticos e afins | De 50310000-1 a 50324200-4, de 72000000-5 a 72920000-5 (excepto 72318000-7 e de 72700000-7 a 72720000-3), 79342410-4, 9342410-4 |
-| 14 | Serviços de investigação e desenvolvimento [(^1^)](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#E0029) e testes de avaliação | De 73000000-2 a 73436000-7 |
+| 14 | Serviços de investigação e desenvolvimento [(^1^)](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#E0029) e testes de avaliação | De 73000000-2 a 73436000-7 |
 | 15 | Serviços de contabilidade, de auditoria e de escrituração | De 79210000-9 a 79212500-8 |
-| 16 | Serviços de consultoria em gestão [(^2^)](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#E0030) e afins | De 73200000-4 a 73220000-0, de 79400000-8 a 79421200-3 e 79342000-3, 79342100-4, 79342300-6, 79342320-2, 79342321-9, 79910000-6, 79991000-7 e 98362000-8 |
+| 16 | Serviços de consultoria em gestão [(^2^)](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#E0030) e afins | De 73200000-4 a 73220000-0, de 79400000-8 a 79421200-3 e 79342000-3, 79342100-4, 79342300-6, 79342320-2, 79342321-9, 79910000-6, 79991000-7 e 98362000-8 |
 | 17 | Serviços de arquitectura; serviços de engenharia e serviços de engenharia integrados; serviços de planeamento urbano e de engenharia paisagística; serviços afins de consultoria científica e técnica; serviços técnicos de ensaio e de análise | De 71000000-8 a 71900000-7 (excepto 71550000-8) e 79994000-8 |
 | 18 | Serviços de limpeza de edifícios e serviços de gestão de propriedades | De 70300000-4 a 70340000-6 e de 90900000-6 a 90924000-0 |
 | 19 | Serviços de arruamentos e de recolha de lixo: serviços de saneamento e afins | De 90400000-1 a 90743200-9 (excepto 90712200-3), de 90910000-9 a 90920000-2 e 50190000-3, 50229000-6, 50243000-0 |
 | 20 | Serviços de treino e de simulação nos domínios da defesa e da segurança | 80330000-6, 80600000-0, 80610000-3, 80620000-6, 80630000-9, 80640000-2, 80650000-5, 80660000-8 |
-| (^1^) Excepto os serviços de investigação e desenvolvimento referidos na alínea j) do artigo 13.º. (^2^) Com exclusão dos serviços de arbitragem e conciliação. |  |  |
+| (^1^)Excepto os serviços de investigação e desenvolvimento referidos na alínea j) do artigo 13.º. (^2^)Com exclusão dos serviços de arbitragem e conciliação. |  |  |

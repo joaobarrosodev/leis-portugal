@@ -12,13 +12,13 @@ c) Nos casos a que se refere o segundo parágrafo da alínea c) do artigo 58.º,
 
 3. Os Estados-Membros podem estabelecer que a instância de recurso independente da autoridade/entidade adjudicante não possa considerar um contrato desprovido de efeitos, ainda que este tenha sido adjudicado ilegalmente pelos motivos mencionados no n.º 1, se a instância de recurso constatar, depois de analisados todos os aspectos relevantes, a existência de razões imperiosas relativas a interesses gerais de defesa e/ou segurança que exijam a manutenção da eficácia do contrato.
 
-3. O interesse económico na manutenção dos efeitos do contrato só pode ser considerado razão imperiosa de interesse geral na acepção do n.º 1, se a privação de efeitos acarretar consequências desproporcionadas.
+O interesse económico na manutenção dos efeitos do contrato só pode ser considerado razão imperiosa de interesse geral na acepção do n.º 1, se a privação de efeitos acarretar consequências desproporcionadas.
 
-3. Não obstante, o interesse económico directamente relacionado com o contrato em questão não deve constituir razão imperiosa de interesse geral na acepção do n.º 1. O interesse económico directamente relacionado com o contrato inclui, nomeadamente, os custos decorrentes do atraso na execução do contrato, os custos decorrentes do lançamento de um novo procedimento de adjudicação, os custos decorrentes da mudança de operador económico que executa o contrato e os custos das obrigações legais resultantes da não produção de efeitos.
+Não obstante, o interesse económico directamente relacionado com o contrato em questão não deve constituir razão imperiosa de interesse geral na acepção do n.º 1. O interesse económico directamente relacionado com o contrato inclui, nomeadamente, os custos decorrentes do atraso na execução do contrato, os custos decorrentes do lançamento de um novo procedimento de adjudicação, os custos decorrentes da mudança de operador económico que executa o contrato e os custos das obrigações legais resultantes da não produção de efeitos.
 
-3. Em qualquer caso, um contrato pode ser considerado como não produzindo efeitos, se as consequências desta não produção de efeitos comprometerem seriamente a própria existência de um programa mais amplo de defesa ou segurança que seja essencial para os interesses de segurança de um Estado-Membro.
+Em qualquer caso, um contrato pode ser considerado como não produzindo efeitos, se as consequências desta não produção de efeitos comprometerem seriamente a própria existência de um programa mais amplo de defesa ou segurança que seja essencial para os interesses de segurança de um Estado-Membro.
 
-3. Em todos os casos acima expostos, os Estados-Membros devem, em vez disso, prever a aplicação de sanções alternativas, na acepção do n.º 2 do artigo 61.º.
+Em todos os casos acima expostos, os Estados-Membros devem, em vez disso, prever a aplicação de sanções alternativas, na acepção do n.º 2 do artigo 61.º.
 
 4. Os Estados-Membros devem estabelecer que a alínea a) do n.º 1 do presente artigo não é aplicável, quando:
 

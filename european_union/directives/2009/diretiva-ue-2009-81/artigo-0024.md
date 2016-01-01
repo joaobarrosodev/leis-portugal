@@ -4,4 +4,4 @@
 
 2. A autoridade/entidade adjudicante que fornecer as informações referidas no n.º 1 deve solicitar aos adjudicatários que indiquem ter tomado em consideração, ao elaborarem as respectivas propostas, as obrigações relativas às disposições em matéria de protecção e condições de trabalho em vigor no local em que a prestação deverá ser realizada.
 
-2. O primeiro parágrafo não prejudica a aplicação do disposto no artigo 49.º relativamente à verificação das propostas anormalmente baixas.
+O primeiro parágrafo não prejudica a aplicação do disposto no artigo 49.º relativamente à verificação das propostas anormalmente baixas.

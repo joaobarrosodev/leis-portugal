@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-01 | M1 e mais 1 ato |
 | 2013-07-01 | Diretiva 2013/16/UE do Conselho de 13 de maio de 2013 |
 | 2014-01-01 | Regulamento (UE) n. o 1336/2013 |
+| 2016-01-01 | REGULAMENTO (UE) 2015/2340 |

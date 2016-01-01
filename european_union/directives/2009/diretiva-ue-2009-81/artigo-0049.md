@@ -2,7 +2,7 @@
 
 1. Se, para um determinado contrato, houver propostas que se revelem anormalmente baixas em relação à prestação em causa, antes de as poder rejeitar, a autoridade/entidade adjudicante solicitará por escrito os esclarecimentos que considere oportunos sobre os elementos constitutivos da proposta.
 
-1. Estes esclarecimentos referir-se-ão, designadamente:
+Estes esclarecimentos referir-se-ão, designadamente:
 
 a) À economia do processo de construção, do processo de fabrico dos produtos ou da prestação dos serviços;
 

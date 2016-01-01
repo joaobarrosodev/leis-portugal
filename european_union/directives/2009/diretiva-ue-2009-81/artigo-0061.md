@@ -8,6 +8,6 @@
 
 — a redução da duração do contrato.
 
-2. Os Estados-Membros podem conferir à instância de recurso amplos poderes discricionários para lhe permitir ter em conta todos os factores relevantes, incluindo a gravidade da violação, o comportamento da autoridade/entidade adjudicante e, nos casos a que se refere o n.º 2 do artigo 60.º, a parte do contrato que continua a produzir efeitos.
+Os Estados-Membros podem conferir à instância de recurso amplos poderes discricionários para lhe permitir ter em conta todos os factores relevantes, incluindo a gravidade da violação, o comportamento da autoridade/entidade adjudicante e, nos casos a que se refere o n.º 2 do artigo 60.º, a parte do contrato que continua a produzir efeitos.
 
-2. A concessão de indemnizações não constitui uma sanção adequada para fins do presente número.
+A concessão de indemnizações não constitui uma sanção adequada para fins do presente número.

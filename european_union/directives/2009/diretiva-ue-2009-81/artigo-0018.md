@@ -32,13 +32,13 @@ d) Seja por referência às especificações a que se refere a alínea a) para d
 
 4. Sempre que as autoridades/entidades adjudicantes recorrerem à possibilidade de remeter para as especificações mencionadas na alínea a) do n.º 3, não poderão rejeitar uma proposta com o fundamento de que os produtos e serviços dela constantes não estão em conformidade com as suas especificações técnicas de referência, se o proponente demonstrar na sua proposta, por qualquer meio adequado e suficiente para a autoridade/entidade adjudicante, que as soluções apresentadas satisfazem de modo equivalente aos requisitos definidos nas especificações técnicas.
 
-4. Um meio adequado pode ser um dossier técnico do fabricante ou um relatório de ensaio de um organismo aprovado.
+Um meio adequado pode ser um dossier técnico do fabricante ou um relatório de ensaio de um organismo aprovado.
 
 5. Sempre que as autoridades/entidades adjudicantes recorrerem à possibilidade prevista no n.º 3 de estabelecer normas em termos de desempenho ou de requisitos funcionais, não poderão rejeitar uma proposta de obras, produtos ou serviços que esteja em conformidade com uma norma nacional que transponha uma norma europeia, com uma homologação técnica europeia, com uma especificação técnica comum, com uma norma internacional ou com um referencial técnico estabelecido por um organismo europeu de normalização, se estas especificações corresponderem ao desempenho ou cumprirem os requisitos funcionais impostos pelas autoridades/entidades adjudicantes.
 
-5. Cabe ao proponente demonstrar na sua proposta, por qualquer meio adequado e suficiente para a autoridade/entidade adjudicante, que a obra, o produto ou o serviço conforme com a norma corresponde ao desempenho ou cumpre os requisitos funcionais da autoridade/entidade adjudicante.
+Cabe ao proponente demonstrar na sua proposta, por qualquer meio adequado e suficiente para a autoridade/entidade adjudicante, que a obra, o produto ou o serviço conforme com a norma corresponde ao desempenho ou cumpre os requisitos funcionais da autoridade/entidade adjudicante.
 
-5. Um dossier técnico do fabricante ou um relatório de ensaio de uma entidade reconhecida pode constituir um meio adequado.
+Um dossier técnico do fabricante ou um relatório de ensaio de uma entidade reconhecida pode constituir um meio adequado.
 
 6. Sempre que as autoridades/entidades adjudicantes impuserem características ambientais em termos de desempenho ou de requisitos funcionais, tal como previstas na alínea b) do n.º 3, podem utilizar as especificações pormenorizadas ou, em caso de necessidade, partes destas, tal como definidas pelos rótulos ecológicos europeus, (pluri)nacionais ou quaisquer outros, desde que:
 
@@ -50,10 +50,10 @@ d) Seja por referência às especificações a que se refere a alínea a) para d
 
 — e os rótulos ecológicos sejam acessíveis a todas as partes interessadas.
 
-6. As autoridades/entidades adjudicantes podem indicar que se presume que os produtos ou serviços munidos do rótulo ecológico satisfazem as especificações técnicas definidas no caderno de encargos; as autoridades/entidades adjudicantes devem aceitar qualquer outro meio de prova adequado, como um dossier técnico do fabricante ou um relatório de ensaio de um organismo aprovado.
+As autoridades/entidades adjudicantes podem indicar que se presume que os produtos ou serviços munidos do rótulo ecológico satisfazem as especificações técnicas definidas no caderno de encargos; as autoridades/entidades adjudicantes devem aceitar qualquer outro meio de prova adequado, como um dossier técnico do fabricante ou um relatório de ensaio de um organismo aprovado.
 
 7. «Organismos reconhecidos», na acepção do presente artigo, são os laboratórios de ensaio ou de calibragem e os organismos de inspecção e de certificação conformes com as normas europeias aplicáveis.
 
-7. As autoridades/entidades adjudicantes aceitarão certificados de organismos reconhecidos estabelecidos noutros Estados-Membros.
+As autoridades/entidades adjudicantes aceitarão certificados de organismos reconhecidos estabelecidos noutros Estados-Membros.
 
 8. A menos que o objecto do contrato o justifique, as especificações técnicas não podem fazer referência a um fabricante ou proveniência determinados, a um processo específico, a marcas comerciais, patentes ou tipos, nem a uma origem ou produção determinada que tenha por efeito favorecer ou eliminar determinados operadores económicos ou determinados produtos. Tal referência será autorizada, a título excepcional, no caso de não ser possível uma descrição suficientemente precisa e inteligível do objecto do contrato nos termos dos n.^os^ 3 e 4; essa referência deve ser acompanhada da menção «ou equivalente».

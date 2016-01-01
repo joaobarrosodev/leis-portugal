@@ -4,4 +4,4 @@
 
 2. Para efeitos do n.º 1, não são consideradas terceiros as empresas que se tenham agrupado para obter o contrato, nem as empresas a elas associadas.
 
-2. O proponente deve incluir a lista exaustiva dessas empresas na sua proposta. Essa lista deverá ser actualizada em função das posteriores alterações dos vínculos existentes entre as empresas.
+O proponente deve incluir a lista exaustiva dessas empresas na sua proposta. Essa lista deverá ser actualizada em função das posteriores alterações dos vínculos existentes entre as empresas.

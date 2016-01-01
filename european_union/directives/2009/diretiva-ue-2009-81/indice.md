@@ -290,7 +290,7 @@
 
 ## ANEXO VII
 
-### REGISTOS ([^29^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#E0032))
+### REGISTOS ([^29^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#E0032))
 
 ### PARTE A
 
@@ -310,60 +310,60 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0001)) JO C 100 de 30.4.2009, p. 114.
+> ([^1^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0001)) JO C 100 de 30.4.2009, p. 114.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 14 de Janeiro de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 7 de Julho de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 14 de Janeiro de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 7 de Julho de 2009.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0003)) JO C 280 E de 18.11.2006, p. 463.
+> ([^3^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0003)) JO C 280 E de 18.11.2006, p. 463.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0004)) Decisão que estabelece a lista de produtos (armas, munições e material de guerra) a que se aplica o disposto na alínea b) do n.º 1 do artigo 223.º — actual alínea b) do n.º 1 do artigo 296.º — do Tratado (doc. 255/58). Cota da acta de 15 de Abril de 1958: doc. 368/58.
+> ([^4^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0004)) Decisão que estabelece a lista de produtos (armas, munições e material de guerra) a que se aplica o disposto na alínea b) do n.º 1 do artigo 223.º — actual alínea b) do n.º 1 do artigo 296.º — do Tratado (doc. 255/58). Cota da acta de 15 de Abril de 1958: doc. 368/58.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0005)) JO L 134 de 30.4.2004, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0005)) JO L 134 de 30.4.2004, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0006)) JO L 134 de 30.4.2004, p. 114.
+> ([^6^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0006)) JO L 134 de 30.4.2004, p. 114.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0007)) JO L 340 de 16.12.2002, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0007)) JO L 340 de 16.12.2002, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0008)) JO L 317 de 3.12.2001, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0008)) JO L 317 de 3.12.2001, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0009)) JO L 101 de 11.4.2001, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0009)) JO L 101 de 11.4.2001, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0010)) JO L 18 de 21.1.1997, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0010)) JO L 18 de 21.1.1997, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0011)) JO L 13 de 19.1.2000, p. 12.
+> ([^11^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0011)) JO L 13 de 19.1.2000, p. 12.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0012)) JO L 178 de 17.7.2000, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0012)) JO L 178 de 17.7.2000, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0013)) JO L 303 de 2.12.2000, p. 16.
+> ([^13^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0013)) JO L 303 de 2.12.2000, p. 16.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0014)) JO L 39 de 14.2.1976, p. 40.
+> ([^14^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0014)) JO L 39 de 14.2.1976, p. 40.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0015)) Directiva 89/665/CEE do Conselho, de 21 de Dezembro de 1989, que coordena as disposições legislativas, regulamentares e administrativas relativas à aplicação dos processos de recurso em matéria de adjudicação dos contratos de direito público de obras de fornecimentos (JO L 395 de 30.12.1989, p. 33).
+> ([^15^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0015)) Directiva 89/665/CEE do Conselho, de 21 de Dezembro de 1989, que coordena as disposições legislativas, regulamentares e administrativas relativas à aplicação dos processos de recurso em matéria de adjudicação dos contratos de direito público de obras de fornecimentos (JO L 395 de 30.12.1989, p. 33).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0016)) Directiva 92/13/CEE do Conselho, de 25 de Fevereiro de 1992, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação das regras comunitárias em matéria de procedimentos de celebração de contratos de direito público pelas entidades que operam nos sectores da água, da energia, dos transportes e das telecomunicações (JO L 76 de 23.3.1992, p. 14).
+> ([^16^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0016)) Directiva 92/13/CEE do Conselho, de 25 de Fevereiro de 1992, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação das regras comunitárias em matéria de procedimentos de celebração de contratos de direito público pelas entidades que operam nos sectores da água, da energia, dos transportes e das telecomunicações (JO L 76 de 23.3.1992, p. 14).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0017)) Directiva 2007/66/CE do Parlamento Europeu e do Conselho, de 11 de Dezembro de 2007, que altera as Directivas 89/665/CEE e 92/13/CEE do Conselho no que diz respeito à melhoria da eficácia do recurso em matéria de adjudicação de contratos públicos (JO L 335 de 20.12.2007, p. 31).
+> ([^17^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0017)) Directiva 2007/66/CE do Parlamento Europeu e do Conselho, de 11 de Dezembro de 2007, que altera as Directivas 89/665/CEE e 92/13/CEE do Conselho no que diz respeito à melhoria da eficácia do recurso em matéria de adjudicação de contratos públicos (JO L 335 de 20.12.2007, p. 31).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0018)) JO L 184 de 17.7.1999, p. 23.
+> ([^18^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0018)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0019)) JO C 321 de 31.12.2003, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0019)) JO C 321 de 31.12.2003, p. 1.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0020)) 98/733/JAI: Acção Comum de 21 de Dezembro de 1998 adoptada pelo Conselho com base no artigo K.3 do Tratado da União Europeia, relativa à incriminação da participação numa organização criminosa nos Estados-Membros da União Europeia (JO L 351 de 29.12.1998, p. 1).
+> ([^20^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0020)) 98/733/JAI: Acção Comum de 21 de Dezembro de 1998 adoptada pelo Conselho com base no artigo K.3 do Tratado da União Europeia, relativa à incriminação da participação numa organização criminosa nos Estados-Membros da União Europeia (JO L 351 de 29.12.1998, p. 1).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0021)) Acto do Conselho de 26 de Maio de 1997 que estabelece, com base no n.º 2, alínea c), do artigo K.3 do Tratado da União Europeia, a Convenção relativa à luta contra a corrupção em que estejam implicados funcionários das Comunidades Europeias ou dos Estados-Membros da União Europeia (JO C 195 de 25.6.1997, p. 1).
+> ([^21^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0021)) Acto do Conselho de 26 de Maio de 1997 que estabelece, com base no n.º 2, alínea c), do artigo K.3 do Tratado da União Europeia, a Convenção relativa à luta contra a corrupção em que estejam implicados funcionários das Comunidades Europeias ou dos Estados-Membros da União Europeia (JO C 195 de 25.6.1997, p. 1).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0022)) Decisão-quadro 2003/568/JAI, do Conselho, de 22 de Julho de 2003, relativa ao combate à corrupção no sector privado (JO L 192 de 31.7.2003, p. 54).
+> ([^22^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0022)) Decisão-quadro 2003/568/JAI, do Conselho, de 22 de Julho de 2003, relativa ao combate à corrupção no sector privado (JO L 192 de 31.7.2003, p. 54).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0023)) JO C 316 de 27.11.1995, p. 49).
+> ([^23^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0023)) JO C 316 de 27.11.1995, p. 49).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0024)) Decisão-Quadro 2002/475/JAI do Conselho, de 13 de Junho de 2002, relativa à luta contra o terrorismo (JO L 164 de 22.6.2002, p. 3).
+> ([^24^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0024)) Decisão-Quadro 2002/475/JAI do Conselho, de 13 de Junho de 2002, relativa à luta contra o terrorismo (JO L 164 de 22.6.2002, p. 3).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0025)) Directiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
+> ([^25^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0025)) Directiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0026)) JO L 185 de 16.8.1971, p. 15.
+> ([^26^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0026)) JO L 185 de 16.8.1971, p. 15.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0027)) JO L 217 de 20.8.2009, p. 76.»
+> ([^27^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0027)) JO L 217 de 20.8.2009, p. 76.»
 
-> ([^28^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0028)) JO L 217 de 20.8.2009, p. 76.»
+> ([^28^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0028)) JO L 217 de 20.8.2009, p. 76.»
 
-> ([^29^](http://publications.europa.eu/resource/cellar/3f07e0e2-1a51-4c78-86ce-55149f624c26.0018.02/DOC_1#src.E0032)) Para efeitos do disposto no artigo 40.º, entende-se por «registos» os que figuram no presente anexo e os que os substituírem no caso de serem introduzidas modificações a nível nacional. O presente anexo tem carácter meramente indicativo e não afecta a compatibilidade destes registos com a legislação comunitária relativa à liberdade de estabelecimento e à liberdade de prestação de serviços.
+> ([^29^](http://publications.europa.eu/resource/cellar/e2406701-b500-4126-9ed6-19ae9873bc96.0015.02/DOC_1#src.E0032)) Para efeitos do disposto no artigo 40.º, entende-se por «registos» os que figuram no presente anexo e os que os substituírem no caso de serem introduzidas modificações a nível nacional. O presente anexo tem carácter meramente indicativo e não afecta a compatibilidade destes registos com a legislação comunitária relativa à liberdade de estabelecimento e à liberdade de prestação de serviços.
