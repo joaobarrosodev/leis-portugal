@@ -1,37 +1,51 @@
-###### Artigo 159.º — Resultado da avaliação
+###### Artigo 159.º
 
-1. É elaborada uma ata da avaliação e classificação das propostas e pedidos de participação declarados conformes, que é datada e assinada por todos os membros da comissão de avaliação.
+Resultados da avaliação e decisão de adjudicação
 
-Essa ata pode ser assinada num sistema eletrónico que assegure uma identificação suficiente do signatário.
+(artigo 113.º, n.º 1, do Regulamento Financeiro)
 
-Caso a comissão de avaliação não seja responsável pela verificação dos proponentes com base nos critérios de exclusão e seleção, a ata deve ser igualmente assinada pelas pessoas incumbidas dessa responsabilidade pelo gestor orçamental competente. Esta ata é conservada para efeitos de referência posterior.
+1. Os resultados da avaliação consistem num relatório de avaliação que contém a proposta de adjudicação do contrato. O relatório de avaliação é datado e assinado pela pessoa ou pessoas que efetuaram a avaliação ou pelos membros da comissão de avaliação. Esse relatório pode ser assinado num sistema eletrónico que assegure uma identificação suficiente do signatário.
 
-2. A ata referida no n.º 1 deve incluir pelo menos:
+Caso a comissão de avaliação não seja responsável pela verificação das propostas com base nos critérios de exclusão e seleção, o relatório de avaliação é igualmente assinado pelas pessoas a quem o gestor orçamental competente incumbiu dessa responsabilidade.
 
-a) O nome e o endereço da entidade adjudicante, bem como o objeto e o valor do contrato, do contrato-quadro ou do sistema de aquisição dinâmico;
+2. O relatório de avaliação inclui os seguintes elementos:
 
-b) O nome dos candidatos ou proponentes excluídos e os motivos dessa exclusão;
+a) o nome e o endereço da entidade adjudicante e o objeto e o valor do contrato, ou o objeto e o valor máximo do contrato-quadro;
 
-c) O nome dos candidatos ou proponentes selecionados para exame e os motivos subjacentes à sua escolha;
+b) os nomes dos candidatos ou proponentes excluídos e os motivos dessa exclusão, por referência a uma situação prevista no artigo 107.º do Regulamento Financeiro ou aos critérios de seleção;
 
-d) Os motivos de rejeição das propostas consideradas anormalmente baixas;
+c) as referências às propostas excluídas e os motivos dessa exclusão, por referência a um dos seguintes fundamentos:
 
-e) O nome dos candidatos ou do contratante propostos e a justificação desta escolha, bem como, se for conhecida, a parte do contrato ou do contrato-quadro que o adjudicatário tenciona subcontratar a terceiros.
+i) não-conformidade com os requisitos mínimos nos termos do artigo 110.º, n.º 1, alínea a), do Regulamento Financeiro,
 
-3. A entidade adjudicante toma em seguida a sua decisão, especificando pelo menos:
+ii) não observância dos níveis mínimos de qualidade estabelecidos no artigo 149.º, n.º 3, do presente regulamento,
 
-a) O nome e o endereço da entidade adjudicante, o objeto e o valor do contrato, ou o objeto e o valor máximo do contrato-quadro ou do sistema de aquisição dinâmico;
+iii) propostas consideradas anormalmente baixas nos termos do artigo 151.º do presente regulamento;
 
-b) O nome dos candidatos ou proponentes excluídos e os motivos dessa exclusão;
+d) os nomes dos candidatos ou proponentes selecionados e a justificação dessa seleção;
 
-c) O nome dos candidatos ou proponentes selecionados para exame e os motivos subjacentes à sua escolha;
+e) os nomes dos proponentes que serão classificados com as pontuações obtidas e as respetivas justificações;
 
-d) Os motivos de rejeição das propostas consideradas anormalmente baixas;
+f) os nomes dos candidatos ou do adjudicatário e a justificação dessa escolha;
 
-e) O nome dos candidatos ou contratante selecionados e a justificação desta escolha à luz dos critérios de seleção e adjudicação previamente anunciados, bem como, se for conhecida, a parte do contrato ou do contrato-quadro que o contratante tenciona subcontratar a terceiros;
+g) se for conhecida, a parte do contrato ou do contrato-quadro que o contratante proposto tenciona subcontratar a terceiros.
 
-f) No que se refere aos procedimentos por negociação e ao diálogo concorrencial, as circunstâncias referidas nos artigos 132.º, 134.º, 135.º, 266.º, 268.º, 270.º e 271.º que justifiquem o recurso aos mesmos;
+3. A entidade adjudicante toma em seguida a sua decisão, apresentando um dos seguintes elementos:
 
-g) Se for caso disso, as razões pelas quais a entidade adjudicante renunciou à celebração de um contrato.
+a) uma aprovação do relatório de avaliação, contendo todas as informações enumeradas no n.º 2 e complementada com os seguintes dados:
 
-Na eventualidade de um procedimento de adjudicação de um contrato lançado numa base interinstitucional, a decisão referida no primeiro parágrafo é tomada pela entidade adjudicante responsável pelo procedimento de adjudicação.
+i) o nome do adjudicatário e a justificação desta escolha, por referência aos critérios de seleção e de adjudicação previamente anunciados, incluindo, se for caso disso, as razões por que a recomendação constante do relatório de avaliação não foi seguida,
+
+ii) no caso de um procedimento por negociação sem publicação prévia de anúncio de concurso, procedimento concorrencial com negociação ou diálogo concorrencial, as circunstâncias referidas nos artigos 134.º, 135.º e 266.º que justificam o recurso aos mesmos;
+
+b) se for caso disso, as razões pelas quais a entidade adjudicante decidiu não celebrar o contrato.
+
+4. O gestor orçamental pode agregar o conteúdo do relatório de avaliação e a decisão de adjudicação num documento único e assiná-lo em qualquer dos seguintes casos:
+
+a) nos procedimentos com valor inferior aos limiares fixados no artigo 118.º, n.º 1, do Regulamento Financeiro, quando só tiver sido recebida uma proposta;
+
+b) aquando da reabertura do concurso no âmbito de um contrato-quadro, quando não tiver sido designada uma comissão de avaliação;
+
+c) no casos previstos no artigo 134.º, n.º 1, alíneas c), e), f), subalíneas i) e iii) e alínea h), quando não tiver sido designada uma comissão de avaliação.
+
+5. Na eventualidade de um procedimento de contratação lançado numa base interinstitucional, a decisão referida no n.º 3 é tomada pela entidade adjudicante responsável pelo procedimento de contratação.

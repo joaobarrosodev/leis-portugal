@@ -1,4 +1,8 @@
-###### Artigo 259.º — Fundos fiduciários da União para as ações externas
+###### Artigo 259.º
+
+Fundos fiduciários da União para as ações externas
+
+(Artigo 187.º do Regulamento Financeiro)
 
 As contribuições de outros doadores são tidas em conta quando recebidas na conta bancária específica do fundo fiduciário e relativamente ao montante em euros resultante da conversão aquando da sua receção nessa conta.
 

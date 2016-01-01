@@ -1,4 +1,8 @@
-###### Artigo 49.º — Controlos ex ante e ex post
+###### Artigo 49.º
+
+*Controlos* ex ante *e* ex post
+
+*(Artigo 66.º, n.^os^ 5 e 6, do Regulamento Financeiro)*
 
 1. Por início de uma operação, deve entender-se o conjunto das operações que são normalmente efetuadas pelos agentes referidos no artigo 46.º e que assumem uma natureza preparatória para a adoção dos atos de execução orçamental por parte dos gestores orçamentais competentes.
 

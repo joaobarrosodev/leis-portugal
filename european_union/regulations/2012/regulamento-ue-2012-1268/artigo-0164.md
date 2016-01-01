@@ -1,11 +1,19 @@
-###### Artigo 164.º — Garantia de boa execução
+###### Artigo 164.º
 
-1. No intuito de assegurar a plena execução das obras, fornecimentos ou serviços e quando a receção definitiva em conformidade com as condições do contrato não puder ter lugar no momento do pagamento final, o gestor orçamental pode exigir uma garantia de boa execução numa base casuística e sob reserva de uma análise de risco preliminar.
+Garantias associadas a pré-financiamentos
 
-2. Uma garantia pode ser constituída progressivamente, por retenção sobre pagamentos efetuados, num montante equivalente a 10 % do valor total do contrato.
+(artigo 115.º do Regulamento Financeiro)
 
-Esta garantia pode ser substituída por uma retenção sobre o pagamento final, no intuito de constituir uma garantia até à receção definitiva dos serviços, fornecimentos ou obras. O montante é determinado pelo gestor orçamental e deve ser proporcional aos riscos identificados no quadro da execução do contrato, tendo em conta o seu objeto, bem como as condições comerciais normalmente aplicáveis ao setor.
+1. Uma vez determinada a necessidade de um pré-financiamento pela entidade adjudicante, esta avalia os riscos associados aos pagamentos de pré-financiamentos, antes de lançar o procedimento de contratação, atendendo nomeadamente aos seguintes critérios:
 
-As condições inerentes a essa garantia são indicadas nos documentos dos convites à apresentação de propostas.
+a) valor estimado do contrato;
 
-3. Após a receção definitiva das obras, dos serviços ou dos fornecimentos, as garantias serão liberadas nas condições definidas no contrato.
+b) objeto prosseguido;
+
+c) vigência do contrato e ritmo dos trabalhos;
+
+d) estrutura do mercado.
+
+2. Não é exigida qualquer garantia no que se refere aos contratos de valor reduzido referidos no artigo 137.º, n.º 1.
+
+A garantia é liberada progressivamente em paralelo com os apuramentos de pré-financiamento, em dedução dos pagamentos intermédios ou do saldo efetuados a favor do contratante, nas condições definidas no contrato.

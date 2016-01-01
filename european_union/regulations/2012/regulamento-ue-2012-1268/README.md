@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-12-31 | Regulamento Delegado (UE) n. ° 1268/2012 da Comissão, de 29 de outubro de 2012 |
+| 2016-01-01 | REGULAMENTO DELEGADO (UE) 2015/2462 |

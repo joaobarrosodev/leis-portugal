@@ -1,4 +1,8 @@
-###### Artigo 108.º — Menções obrigatórias e transmissão das ordens de pagamento ao contabilista
+###### Artigo 108.º
+
+Menções obrigatórias e transmissão das ordens de pagamento ao contabilista
+
+(Artigo 89.º do Regulamento Financeiro)
 
 1. A ordem de pagamento deve mencionar:
 

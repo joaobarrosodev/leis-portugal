@@ -1,4 +1,8 @@
-###### Artigo 83.º — Juros de mora
+###### Artigo 83.º
+
+Juros de mora
+
+(Artigo 78.º do Regulamento Financeiro)
 
 1. Sem prejuízo das disposições específicas decorrentes da aplicação da legislação setorial, qualquer crédito não reembolsado no prazo referido no artigo 80.º, n.º 3, alínea b), produz juros calculados em conformidade com os n.^os^ 2 e 3 do presente artigo.
 

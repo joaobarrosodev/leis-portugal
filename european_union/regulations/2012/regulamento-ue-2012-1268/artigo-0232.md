@@ -1,4 +1,8 @@
-###### Artigo 232.º — Notas às demonstrações financeiras
+###### Artigo 232.º
+
+Notas às demonstrações financeiras
+
+(Artigo 145.º do Regulamento Financeiro)
 
 As notas referidas no artigo 145.º do Regulamento Financeiro fazem parte integrante das demonstrações financeiras. Dessas notas devem constar, pelo menos, as seguintes informações:
 

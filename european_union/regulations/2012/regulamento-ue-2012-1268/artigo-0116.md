@@ -1,4 +1,8 @@
-###### Artigo 116.º — Programa de trabalho
+###### Artigo 116.º
+
+Programa de trabalho
+
+(Artigo 99.º do Regulamento Financeiro)
 
 1. O auditor interno adota o seu programa de trabalho e submete-o à instituição.
 

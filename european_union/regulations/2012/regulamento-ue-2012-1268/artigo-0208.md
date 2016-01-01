@@ -1,4 +1,8 @@
-###### Artigo 208.º — Suspensão e redução do montante de subvenções
+###### Artigo 208.º
+
+Suspensão e redução do montante de subvenções
+
+(Artigo 135.º do Regulamento Financeiro)
 
 1. A execução da convenção ou decisão de subvenção, a participação de um beneficiário na sua execução ou os pagamentos podem ser suspensos, a fim de verificar se ocorreram efetivamente alegados erros ou irregularidades substanciais, fraudes ou o incumprimento de obrigações. Caso não se confirmem, a execução é retomada logo que possível.
 

@@ -1,9 +1,7 @@
-###### Artigo 263.º — Publicidade e não-discriminação
+###### Artigo 263.º
 
-1. A Comissão toma medidas específicas para assegurar, em igualdade de condições, uma participação tão alargada quanto possível nos concursos para a adjudicação de contratos financiados pela União. Para o efeito, vela nomeadamente por:
+Provas relativas ao acesso aos contratos públicos
 
-a) Assegurar, de forma adequada, a publicação, dentro de prazos satisfatórios, dos anúncios de informação prévia, de concurso e de adjudicação;
+(artigo 191.º do Regulamento Financeiro)
 
-b) Eliminar qualquer prática discriminatória ou especificação técnica suscetível de entravar uma participação alargada, em igualdade de condições, de todas as pessoas singulares e coletivas referidas no artigo 182.º do Regulamento Financeiro.
-
-2. O disposto no artigo 265.º, n.º 5, no artigo 267.º, n.º 3, e no artigo 269.º, n.º 4, não prejudica o recurso à adjudicação em linha.
+Os documentos do concurso exigem aos candidatos ou proponentes que indiquem o Estado em que estão efetivamente estabelecidos e que apresentem para o efeito os elementos de prova normalmente aceitáveis ao abrigo da lei desse Estado.

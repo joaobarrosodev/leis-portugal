@@ -1,4 +1,8 @@
-###### Artigo 237.º — Livros contabilísticos
+###### Artigo 237.º
+
+Livros contabilísticos
+
+(Artigo 154.º do Regulamento Financeiro)
 
 Cada instituição e cada um dos organismos referidos no artigo 141.º do Regulamento Financeiro deve possuir um diário, um razão geral e, pelo menos, razões auxiliares para os devedores, credores e imobilizações, salvo se tal não se justificar por considerações relacionadas com os custos/benefícios.
 

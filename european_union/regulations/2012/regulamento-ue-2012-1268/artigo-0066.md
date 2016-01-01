@@ -1,4 +1,8 @@
-###### Artigo 66.º — Condições de recurso aos fundos para adiantamentos
+###### Artigo 66.º
+
+Condições de recurso aos fundos para adiantamentos
+
+(Artigo 70.º do Regulamento Financeiro)
 
 1. Quando as operações de pagamento por via orçamental forem materialmente impossíveis ou pouco eficientes em razão, nomeadamente, do reduzido valor dos montantes a pagar, podem ser criados fundos para adiamentos para assegurar o pagamento destas despesas.
 

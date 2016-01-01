@@ -1,4 +1,8 @@
-###### Artigo 214.º — Avaliação
+###### Artigo 214.º
+
+Avaliação
+
+(Artigo 138.º, n.º 3, do Regulamento Financeiro)
 
 1. Para a avaliação das realizações, o gestor orçamental competente deve nomear um grupo composto, no mínimo, por três peritos, que podem ser peritos externos ou pessoas que representam, pelo menos, duas entidades orgânicas das instituições ou organismos referidos nos artigos 62.º e 208.º do Regulamento Financeiro, sem relação hierárquica entre si, salvo nas representações ou nos organismos locais referidos no artigo 72.º do presente regulamento e nos organismos delegados previstos nos artigos 62.º e 208.º do Regulamento Financeiro, na ausência de entidades distintas.
 

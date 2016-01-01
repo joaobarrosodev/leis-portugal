@@ -1,5 +1,7 @@
-###### Artigo 166.º — Suspensão em razão de erros ou irregularidades
+###### Artigo 166.º
 
-1. A eventual suspensão do contrato prevista no artigo 116.º do Regulamento Financeiro tem por objeto verificar se foram efetivamente cometidos erros ou irregularidades substanciais ou fraudes presumidas. Caso não se confirmem, a execução do contrato é retomada na sequência desta verificação.
+Suspensão em razão de erros substanciais ou irregularidades
 
-2. Constitui um erro ou irregularidade substancial qualquer violação de uma disposição contratual ou regulamentar resultante de um ato ou uma omissão, que tem ou pode ter por efeito prejudicar o orçamento da União.
+(artigo 116.º, n.º 3, do Regulamento Financeiro)
+
+Se, após a suspensão da execução do contrato nos termos do artigo 116.º, n.º 3, do Regulamento Financeiro, não se confirmarem os alegados erros substanciais ou irregularidades ou fraudes, a execução do contrato é retomada logo que possível.

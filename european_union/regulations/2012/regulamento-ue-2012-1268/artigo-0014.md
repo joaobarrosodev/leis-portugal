@@ -1,4 +1,8 @@
-###### Artigo 14.º — Regras relativas ao cálculo das percentagens de transferências da Comissão
+###### Artigo 14.º
+
+Regras relativas ao cálculo das percentagens de transferências da Comissão
+
+(Artigo 26.º do Regulamento Financeiro)
 
 1. O cálculo das percentagens referidas no artigo 26.º, n.º 1, do Regulamento Financeiro é efetuado no momento do pedido de transferência e tem em conta as dotações inscritas no orçamento, incluindo os orçamentos retificativos.
 

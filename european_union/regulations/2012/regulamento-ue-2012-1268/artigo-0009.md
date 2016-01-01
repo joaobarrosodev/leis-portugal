@@ -1,10 +1,14 @@
-###### Artigo 9.º — Receitas afetadas que resultam da participação dos países da EFTA em certos programas da União
+###### Artigo 9.º
+
+Receitas afetadas que resultam da participação dos países da EFTA em certos programas da União
+
+(Artigo 21.º, n.º 2, alínea e), do Regulamento Financeiro)
 
 1. A estrutura de acolhimento orçamental das participações dos Estados-Membros da Associação Europeia de Comércio Livre (a seguir designados «Estados da EFTA») em determinados programas da União é a seguinte:
 
 a) É aberta, no mapa das receitas, uma rubrica «*pro memoria*» destinada à inscrição do montante global, para o exercício em causa, da contribuição dos Estados da EFTA;
 
-b) No mapa das despesas: i) nas observações sobre cada rubrica relativa às atividades da União em que participam os Estados da EFTA, o montante previsto da participação será acompanhado da indicação «para informação», ii) um anexo, que constitui parte integrante do orçamento, integra todas as rubricas relativas às atividades da União em que participam os Estados da EFTA.
+b) No mapa das despesas:
 
 i) nas observações sobre cada rubrica relativa às atividades da União em que participam os Estados da EFTA, o montante previsto da participação será acompanhado da indicação «para informação»,
 

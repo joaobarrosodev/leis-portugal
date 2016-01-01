@@ -1,19 +1,45 @@
-###### Artigo 135.º — Recurso ao procedimento por negociação com publicação prévia de um anúncio de concurso
+###### Artigo 135.º
 
-1. As entidades adjudicantes podem recorrer a um procedimento por negociação, após publicação de um anúncio de concurso, independentemente do montante estimado do contrato, nos seguintes casos:
+Recurso ao procedimento concorrencial com negociação ou ao diálogo concorrencial
 
-a) Em presença de propostas irregulares ou inaceitáveis, designadamente face aos critérios de seleção ou de adjudicação, apresentadas no âmbito de um concurso público ou limitado ou de um diálogo concorrencial anteriormente encerrado, desde que as condições iniciais do contrato, tal como fixadas no convite à apresentação de propostas a que se refere o artigo 138.º, não sejam substancialmente alteradas, sem prejuízo da aplicação do n.º 2 do presente artigo;
+(artigo 104.º, n.º 5, do Regulamento Financeiro)
 
-b) A título excecional, quando se trate de obras, produtos ou serviços que, pela sua natureza ou condicionalismos, não permitam a fixação prévia e global dos preços por parte do proponente;
+1. Quando a entidade adjudicante recorre ao procedimento concorrencial com negociação ou ao diálogo concorrencial, segue as modalidades de negociação estabelecidas no artigo 104.º, n.º 4, do Regulamento Financeiro e no artigo 128.º, n.º 5, do presente regulamento. A entidade adjudicante pode utilizar esses procedimentos independentemente do valor estimado do contrato nos seguintes casos:
 
-c) Nos casos em que a natureza dos serviços a prestar, nomeadamente na área dos serviços financeiros ou de prestações intelectuais, seja de molde a impossibilitar a definição do caderno de encargos de forma suficientemente precisa para permitir a adjudicação do contrato com base na melhor proposta, em conformidade com as disposições que regem os concursos públicos ou limitados;
+a) quando apenas tiverem sido apresentadas propostas irregulares ou inaceitáveis na aceção dos n.^os^ 2 e 3 em resposta a um concurso aberto ou limitado após encerramento deste procedimento, desde que os documentos originais do concurso não sejam substancialmente alterados; a obrigação de publicação de anúncio de concurso pode ser derrogada nas condições estabelecidas no n.º 4;
 
-d) No que se refere a contratos de empreitada de obras, quando as obras realizadas têm apenas como finalidade a investigação, a experimentação ou o desenvolvimento e não o objetivo de assegurar a rendibilidade ou a recuperação dos custos de investigação e de desenvolvimento;
+b) relativamente a obras, fornecimentos ou serviços que satisfaçam um ou mais dos seguintes critérios:
 
-e) No que se refere aos contratos de serviços inventariados no anexo II B da Diretiva 2004/18/CE, sem prejuízo do disposto no artigo 134.º, n.º 1, alíneas i) e j), do presente regulamento e no n.º 2;
+i) quando as necessidades da entidade adjudicante não podem ser satisfeitas sem a adaptação de soluções facilmente disponíveis,
 
-f) No que se refere a serviços de investigação e desenvolvimento, com exceção daqueles cujos resultados se destinem exclusivamente à entidade adjudicante para utilização no exercício da sua própria atividade, desde que a prestação do serviço seja inteiramente remunerada pela referida entidade;
+ii) as obras, fornecimentos ou serviços incluem a conceção ou soluções inovadoras,
 
-g) No que se refere a contratos de serviços que tenham por objeto a aquisição, desenvolvimento, produção ou coprodução de programas destinados a emissão por parte de organismos de radiodifusão e contratos de tempos de antena.
+iii) o contrato não pode ser adjudicado sem negociações prévias devido a circunstâncias específicas relacionadas com a natureza, complexidade ou a montagem jurídica e financeira do contrato ou devido a riscos associados ao objeto do contrato,
 
-2. Nos casos referidos no n.º 1, alínea a), as entidades adjudicantes podem não publicar um anúncio de concurso se incluírem no procedimento por negociação todos os proponentes e apenas os proponentes que satisfaçam os critérios de seleção que, no procedimento anterior, tenham apresentado propostas que correspondam aos requisitos formais do procedimento de adjudicação de contratos.
+iv) as especificações técnicas não podem ser definidas com precisão suficiente pela entidade adjudicante por referência a uma norma, conforme estabelecido no artigo 139.º, n.º 3;
+
+c) para contratos de concessão;
+
+d) para os contratos de serviços referidos no anexo XIV da Diretiva 2014/24/UE;
+
+e) para serviços de investigação e desenvolvimento que não os abrangidos pelos códigos do CPV 73000000-2 a 73120000-9, 73300000-5, 73420000-2 e 73430000-5, exceto aqueles cujos resultados se destinem exclusivamente à entidade adjudicante para utilização no exercício da sua própria atividade ou exceto se a prestação do serviço for inteiramente remunerada pela referida autoridade;
+
+f) para os contratos de serviços para a aquisição, desenvolvimento, produção ou coprodução de materiais de programas destinados a serviços de comunicação social audiovisuais ou radiofónicos, conforme definido na Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0016)) ou contratos de tempo de antena ou de fornecimento de programas.
+
+2. Uma proposta é considerada irregular em qualquer dos seguintes casos:
+
+a) quando não cumpre os requisitos mínimos especificados nos documentos do concurso;
+
+b) quando não satisfaz os requisitos de apresentação estabelecidos no artigo 111.º, n.º 4, do Regulamento Financeiro;
+
+c) quando o proponente é excluído ao abrigo do artigo 107.º, n.º 1, alíneas b) ou c), do Regulamento Financeiro;
+
+d) quando a entidade adjudicante tiver declarado a proposta anormalmente baixa.
+
+3. Uma proposta é considerada inaceitável em qualquer dos seguintes casos:
+
+a) quando o preço da proposta excede o orçamento máximo da entidade adjudicante, conforme determinado e documentado antes do lançamento do concurso;
+
+b) quando a proposta não cumpre os níveis mínimos de qualidade previstos nos critérios de adjudicação.
+
+4. Nos casos referidos no n.º 1, alínea a), a entidade adjudicante não é obrigada a publicar um anúncio de concurso se no procedimento concorrencial com negociação incluir todos os proponentes que cumpriram os critérios de exclusão e seleção, com exceção dos que apresentaram uma proposta declarada anormalmente baixa.

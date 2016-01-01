@@ -1,4 +1,8 @@
-###### Artigo 91.º — Renúncia à cobrança de créditos apurados
+###### Artigo 91.º
+
+Renúncia à cobrança de créditos apurados
+
+(Artigo 80.º do Regulamento Financeiro)
 
 1. O gestor orçamental competente só pode renunciar à cobrança, total ou parcial, de um crédito apurado nos casos seguintes:
 

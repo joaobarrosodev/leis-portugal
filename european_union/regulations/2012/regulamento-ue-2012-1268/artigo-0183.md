@@ -1,4 +1,8 @@
-###### Artigo 183.º — Princípio do cofinanciamento
+###### Artigo 183.º
+
+Princípio do cofinanciamento
+
+(Artigo 125.º, n.º 3, do Regulamento Financeiro)
 
 1. Ao abrigo do princípio do cofinanciamento, os recursos necessários para a realização da ação ou do programa de trabalho não são inteiramente fornecidos através da contribuição da União.
 

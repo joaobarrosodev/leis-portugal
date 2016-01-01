@@ -1,4 +1,8 @@
-###### Artigo 181.º — Modalidades das subvenções
+###### Artigo 181.º
+
+Modalidades das subvenções
+
+(Artigo 123.º do Regulamento Financeiro)
 
 1. As subvenções que assumem a forma prevista no artigo 123.º, n.º 1, alínea a), do Regulamento Financeiro são calculadas com base nos custos elegíveis efetivamente incorridos pelo beneficiário, objeto de uma estimativa orçamental prévia a apresentar com a proposta e incluídos na convenção ou decisão de subvenção.
 

@@ -1,4 +1,8 @@
-###### Artigo 226.º — Tratamento das contribuições dos Fundos QEC
+###### Artigo 226.º
+
+Tratamento das contribuições dos Fundos QEC
+
+(Artigo 140.º do Regulamento Financeiro)
 
 1. São mantidos registos separados para as contribuições dos Fundos QEC a favor dos instrumentos financeiros criados nos termos do Título VIII do Regulamento Financeiro e apoiados pelos Fundos QEC, em aplicação da regulamentação setorial específica.
 

@@ -1,4 +1,8 @@
-###### Artigo 211.º — Programa de trabalho
+###### Artigo 211.º
+
+Programa de trabalho
+
+(Artigo 138.º, n.º 2, do Regulamento Financeiro)
 
 1. Cada gestor orçamental competente elabora um programa de trabalho anual ou plurianual para os prémios. O programa de trabalho é adotado pela instituição e publicado no sítio Internet desta instituição logo que possível e, o mais tardar, até 31 de março do ano de execução.
 

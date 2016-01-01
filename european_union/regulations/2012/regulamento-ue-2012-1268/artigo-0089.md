@@ -1,4 +1,8 @@
-###### Artigo 89.º — Prorrogação do prazo de pagamento
+###### Artigo 89.º
+
+Prorrogação do prazo de pagamento
+
+(Artigo 80.º do Regulamento Financeiro)
 
 O contabilista, em articulação com o gestor orçamental competente, só pode conceder prazos suplementares de pagamento mediante pedido por escrito devidamente fundamentado do devedor e na dupla condição de:
 

@@ -1,4 +1,8 @@
-###### Artigo 225.º — Acompanhamento dos instrumentos financeiros
+###### Artigo 225.º
+
+Acompanhamento dos instrumentos financeiros
+
+(Artigo 140.º do Regulamento Financeiro)
 
 1. No intuito de garantir o acompanhamento harmonizado dos instrumentos financeiros referidos no artigo 140.º, n.º 12, do Regulamento Financeiro, o gestor orçamental competente institui um sistema de acompanhamento a fim de obter uma garantia razoável de que os fundos da União são utilizados em conformidade com o disposto no artigo 32.º, n.º 2, do Regulamento Financeiro.
 

@@ -1,4 +1,8 @@
-###### Artigo 243.º — Validação do registo
+###### Artigo 243.º
+
+Validação do registo
+
+(Artigo 154.º do Regulamento Financeiro)
 
 1. O caráter definitivo dos registos no diário e nos razões auxiliares é assegurado por um procedimento de validação, que proíbe qualquer modificação ou supressão desse registo.
 

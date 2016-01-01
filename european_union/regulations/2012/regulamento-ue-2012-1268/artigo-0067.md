@@ -1,4 +1,8 @@
-###### Artigo 67.º — Condições que regem a criação de fundos e os pagamentos
+###### Artigo 67.º
+
+Condições que regem a criação de fundos e os pagamentos
+
+(Artigo 70.º do Regulamento Financeiro)
 
 1. A decisão de criação de um fundo para adiantamentos e de designação de um gestor de um fundo para adiantamentos, assim como a decisão de alteração das condições de funcionamento de um fundo para adiantamentos, estabelecem nomeadamente:
 

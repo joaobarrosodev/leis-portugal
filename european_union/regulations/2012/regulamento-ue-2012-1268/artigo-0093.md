@@ -1,4 +1,8 @@
-###### Artigo 93.º — Regras aplicáveis aos prazos de prescrição
+###### Artigo 93.º
+
+Regras aplicáveis aos prazos de prescrição
+
+(Artigo 81.º do Regulamento Financeiro)
 
 1. O prazo de prescrição dos créditos da União sobre terceiros começa a correr na data em que termina o prazo comunicado ao devedor na nota de débito, conforme previsto no artigo 80.º, n.º 3, alínea b).
 

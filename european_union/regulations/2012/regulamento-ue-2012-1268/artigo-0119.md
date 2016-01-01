@@ -1,4 +1,8 @@
-###### Artigo 119.º — Responsabilidade do auditor interno
+###### Artigo 119.º
+
+Responsabilidade do auditor interno
+
+(Artigo 100.º do Regulamento Financeiro)
 
 A responsabilidade do auditor interno, enquanto funcionário ou agente sujeito ao Estatuto, só pode ser posta em causa pela própria instituição e nas condições estabelecidas no presente artigo.
 

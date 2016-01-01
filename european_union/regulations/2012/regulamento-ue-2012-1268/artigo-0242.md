@@ -1,4 +1,8 @@
-###### Artigo 242.º — Registo no diário
+###### Artigo 242.º
+
+Registo no diário
+
+(Artigo 154.º do Regulamento Financeiro)
 
 As operações contabilísticas são registadas no diário, segundo um dos métodos, não mutuamente exclusivos, em seguida indicados:
 

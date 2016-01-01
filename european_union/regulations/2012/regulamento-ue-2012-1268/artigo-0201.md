@@ -1,4 +1,8 @@
-###### Artigo 201.º — Critérios de elegibilidade
+###### Artigo 201.º
+
+Critérios de elegibilidade
+
+(Artigo 131.º do Regulamento Financeiro)
 
 1. Os critérios de elegibilidade são publicados no convite à apresentação de propostas.
 

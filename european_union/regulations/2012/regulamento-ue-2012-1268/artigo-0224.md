@@ -1,4 +1,8 @@
-###### Artigo 224.º — Avaliação ex ante dos instrumentos financeiros
+###### Artigo 224.º
+
+*Avaliação* ex ante *dos instrumentos financeiros*
+
+(Artigo 140.º do Regulamento Financeiro)
 
 1. Os instrumentos financeiros baseiam-se em avaliações *ex ante* que identificam as insuficiências ou as deficiências do mercado, ou uma situação de investimento insatisfatório, e avaliam as necessidades de investimento, à luz dos objetivos estratégicos prosseguidos.
 

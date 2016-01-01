@@ -1,4 +1,8 @@
-###### Artigo 206.º — Garantia de pré-financiamento
+###### Artigo 206.º
+
+Garantia de pré-financiamento
+
+(Artigo 134.º do Regulamento Financeiro)
 
 1. A fim de limitar os riscos financeiros ligados aos pagamentos de pré-financiamentos, o gestor orçamental competente pode, em função de uma análise dos riscos, exigir que o beneficiário apresente previamente uma garantia, até ao montante do pré-financiamento, salvo no caso de subvenções de valor reduzido, ou fracionar o pagamento em várias prestações.
 

@@ -1,4 +1,8 @@
-###### Artigo 40.º — Conteúdo do acordo que confia tarefas de execução orçamental a entidades e pessoas
+###### Artigo 40.º
+
+Conteúdo do acordo que confia tarefas de execução orçamental a entidades e pessoas
+
+(artigos 60.º, n.º 3, e 61.º, n.º 3, do Regulamento Financeiro)
 
 Os acordos de delegação devem incluir disposições pormenorizadas que garantam a proteção dos interesses financeiros da União e a transparência das operações efetuadas. Devem conter, pelo menos, o seguinte:
 
@@ -12,16 +16,20 @@ d) As disposições em matéria de prestação de contas à Comissão sobre a ex
 
 e) A data até à qual devem ser assinados os diferentes contratos e acordos de delegação, que deve ser compatível com a natureza das tarefas confiadas;
 
-f) As regras de exclusão que permitem à entidade ou pessoa excluir as entidades que se encontram numa das situações referidas no artigo 106.º, n.º 1, alíneas a), b) e e), e no artigo 107.º, alíneas a) e b), do Regulamento Financeiro, de participar em procedimentos de adjudicação de contratos, de concessão de subvenções ou prémios ou de beneficiar da adjudicação de contratos ou da concessão de subvenções ou prémios;
+f) As regras que permitem à entidade ou pessoa excluir os operadores económicos que se encontram numa das situações referidas no artigo 106.º, n.º 1, alíneas d), e f), e no artigo 107.º, alínea b), do Regulamento Financeiro, de participar em procedimentos de contratação, de concessão de subvenções ou prémios ou de beneficiar da adjudicação de contratos ou da concessão de subvenções ou prémios e as regras que permitem à entidade ou pessoa impor uma sanção financeira a esses operadores económicos;
 
 g) As modalidades dos controlos por parte da Comissão, bem como as disposições que conferem à Comissão, ao OLAF e ao Tribunal de Contas o acesso às informações necessárias para o exercício das suas funções, bem como competências para realizar auditorias e inquéritos, incluindo controlos no local;
 
-h) Disposições que prevejam: i) o compromisso de a entidade responsável pela execução informar de imediato a Comissão de qualquer caso de fraude registado na gestão dos fundos da União e as medidas tomadas, ii) a designação de um ponto de contacto com as competências necessárias para cooperar diretamente com o OLAF, a fim de facilitar as atividades operacionais deste;
+h) Disposições que prevejam:
 
-i) o compromisso de a entidade responsável pela execução informar de imediato a Comissão de qualquer caso de fraude registado na gestão dos fundos da União e as medidas tomadas,
+i) o compromisso de a entidade responsável pela execução informar de imediato a Comissão de qualquer caso de fraude ou irregularidade referido no artigo 106.º, n.º 1, alíneas d) e f), do Regulamento Financeiro que ocorra na gestão dos fundos da União e as medidas tomadas,
 
 ii) a designação de um ponto de contacto com as competências necessárias para cooperar diretamente com o OLAF, a fim de facilitar as atividades operacionais deste;
 
 i) As condições de utilização de contas bancárias e dos juros gerados, conforme previsto no artigo 8.º, n.º 4, do Regulamento Financeiro;
 
 j) As disposições que garantam a visibilidade da ação da União, em particular face às demais atividades do organismo.
+
+No caso do primeiro parágrafo, alínea f), para efeitos do artigo 106.º, n.º 5, do Regulamento Financeiro, um país terceiro é considerado em situação de omissão quando, entre outros, a respetiva legislação nacional não permite excluir um operador económico de todos os procedimentos de adjudicação financiados pela UE na aceção do artigo 106.º do Regulamento Financeiro. Os acordos de delegação especificam os casos em que um país terceiro é considerado em situação de omissão.
+
+Para efeitos do primeiro parágrafo, alíneas h) e i), no caso de países terceiros e organizações internacionais, estas disposições especificam os casos em que o país terceiro e a organização internacional devem prevenir, detetar, corrigir e notificar as irregularidades e a fraude nos termos do artigo 60.º, n.º 3, do Regulamento Financeiro.

@@ -1,4 +1,8 @@
-###### Artigo 178.º — Parcerias
+###### Artigo 178.º
+
+Parcerias
+
+(Artigo 121.º do Regulamento Financeiro)
 
 1. As subvenções para ações e de funcionamento específicas podem inserir-se numa parceria-quadro.
 

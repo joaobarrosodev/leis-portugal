@@ -1,4 +1,8 @@
-###### Artigo 7.º — Estrutura de acolhimento das receitas afetadas e abertura das dotações correspondentes
+###### Artigo 7.º
+
+Estrutura de acolhimento das receitas afetadas e abertura das dotações correspondentes
+
+(Artigo 21.º do Regulamento Financeiro)
 
 1. Sem prejuízo do disposto nos artigos 9.º e 10.º, a estrutura de acolhimento orçamental das receitas afetadas inclui:
 

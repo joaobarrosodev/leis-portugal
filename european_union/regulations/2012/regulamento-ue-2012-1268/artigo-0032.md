@@ -1,6 +1,10 @@
-###### Artigo 32.º — Atos suscetíveis de constituir um conflito de interesses e procedimento a seguir
+###### Artigo 32.º
 
-1. Os atos suscetíveis de serem afetados por um conflito de interesses, na aceção do artigo 57.º, n.º 2, do Regulamento Financeiro, podem nomeadamente assumir uma das seguintes formas, sem prejuízo da sua classificação enquanto atividades ilegais nos termos do artigo 141.º:
+Atos suscetíveis de constituir um conflito de interesses e procedimento a seguir
+
+(Artigo 57.º do Regulamento Financeiro)
+
+1. [**►M1**](http://publications.europa.eu/resource/celex/32015R2462) Os atos suscetíveis de serem afetados por um conflito de interesses, na aceção do artigo 57.º, n.º 2, do Regulamento Financeiro, podem, nomeadamente, assumir uma das seguintes formas, sem prejuízo da sua classificação enquanto atividades ilegais nos termos do artigo 106.º, n.º 1, alínea d), do Regulamento Financeiro:**◄**
 
 a) Concessão a si próprio ou a outrem de vantagens diretas ou indiretas indevidas;
 

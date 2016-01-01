@@ -1,4 +1,8 @@
-###### Artigo 203.º — Critérios de atribuição
+###### Artigo 203.º
+
+Critérios de atribuição
+
+(Artigo 132.º, n.º 2, do Regulamento Financeiro)
 
 1. Os critérios de atribuição são publicados no convite à apresentação de propostas.
 

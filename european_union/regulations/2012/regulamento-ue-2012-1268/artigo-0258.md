@@ -1,4 +1,8 @@
-###### Artigo 258.º — Recurso ao apoio orçamental
+###### Artigo 258.º
+
+Recurso ao apoio orçamental
+
+(Artigo 186.º do Regulamento Financeiro)
 
 1. Quando previsto nos atos de base relevantes, a Comissão pode recorrer ao apoio orçamental geral ou setorial num país terceiro se estiverem reunidas as seguintes condições:
 

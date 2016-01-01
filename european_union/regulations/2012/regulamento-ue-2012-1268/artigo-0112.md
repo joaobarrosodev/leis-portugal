@@ -1,4 +1,8 @@
-###### Artigo 112.º — Descrição dos sistemas informáticos
+###### Artigo 112.º
+
+Descrição dos sistemas informáticos
+
+(Artigo 93.º do Regulamento Financeiro)
 
 Sempre que, para o tratamento de operações de execução orçamental, forem utilizados sistemas e subsistemas informáticos, é necessária uma descrição exaustiva e atualizada de cada sistema ou subsistema.
 

@@ -1,4 +1,8 @@
-###### Artigo 114.º — Nomeação do auditor interno
+###### Artigo 114.º
+
+Nomeação do auditor interno
+
+(Artigo 98.º do Regulamento Financeiro)
 
 1. Cada instituição nomeia o seu auditor interno segundo modalidades adaptadas às suas características e necessidades próprias. A instituição informa o Parlamento Europeu e Conselho da nomeação do auditor interno.
 

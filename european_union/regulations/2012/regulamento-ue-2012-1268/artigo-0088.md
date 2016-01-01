@@ -1,4 +1,8 @@
-###### Artigo 88.º — Procedimento de cobrança na ausência de pagamento voluntário
+###### Artigo 88.º
+
+Procedimento de cobrança na ausência de pagamento voluntário
+
+(Artigos 79.º e 80.º Regulamento Financeiro)
 
 1. Sem prejuízo do disposto no artigo 87.º, se, no final do prazo referido no artigo 80.º, n.º 3, alínea b), e especificado na nota de débito, a cobrança integral não tiver tido lugar, o contabilista informa deste facto o gestor orçamental competente e inicia de imediato o processo de cobrança, por qualquer via de direito, incluindo, se necessário, através de execução de qualquer garantia constituída previamente.
 

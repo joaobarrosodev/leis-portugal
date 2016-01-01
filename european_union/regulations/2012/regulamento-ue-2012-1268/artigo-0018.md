@@ -1,4 +1,8 @@
-###### Artigo 18.º — Avaliação
+###### Artigo 18.º
+
+Avaliação
+
+(Artigo 30.º do Regulamento Financeiro)
 
 1. Qualquer proposta de programa ou de atividade da qual decorram despesas orçamentais será objeto de uma avaliação *ex ante* que abordará:
 

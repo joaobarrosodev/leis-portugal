@@ -1,4 +1,8 @@
-###### Artigo 111.º — Prazos de pagamento e juros de mora
+###### Artigo 111.º
+
+Prazos de pagamento e juros de mora
+
+(Artigo 92.º do Regulamento Financeiro)
 
 1. O prazo para efetuar pagamentos deve ser entendido como incluindo operações de liquidação, de emissão de ordens de pagamento e de pagamento das despesas.
 

@@ -1,4 +1,8 @@
-###### Artigo 55.º — Cessação de funções do contabilista
+###### Artigo 55.º
+
+Cessação de funções do contabilista
+
+(Artigo 68.º do Regulamento Financeiro)
 
 1. No caso de cessação das funções do contabilista, é elaborado um balancete das contas, com a maior brevidade possível.
 

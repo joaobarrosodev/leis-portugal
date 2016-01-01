@@ -1,4 +1,8 @@
-###### Artigo 210.º — Apoio financeiro a terceiros
+###### Artigo 210.º
+
+Apoio financeiro a terceiros
+
+(Artigo 137.º do Regulamento Financeiro)
 
 Desde que os objetivos ou resultados a atingir sejam definidos de forma suficientemente pormenorizada nas condições enunciadas no artigo 137.º, n.º 1, do Regulamento Financeiro, considera-se que a margem de discricionariedade está apenas esgotada no caso de a decisão ou acordo de subvenção especificar igualmente o seguinte:
 

@@ -1,14 +1,18 @@
-###### Artigo 245.º — Conteúdo e movimentação da contabilidade orçamental
+###### Artigo 245.º
+
+Conteúdo e movimentação da contabilidade orçamental
+
+(Artigo 156.º do Regulamento Financeiro)
 
 1. A contabilidade orçamental regista, para cada subdivisão do orçamento:
 
-a) No que diz respeito às despesas: i) as dotações aprovadas no orçamento inicial, as dotações inscritas em orçamentos retificativos, as dotações transitadas, as dotações criadas na sequência do recebimento de receitas afetadas, as dotações resultantes de transferências e o montante total das dotações assim disponibilizadas, ii) as autorizações e os pagamentos do exercício;
+a) No que diz respeito às despesas:
 
 i) as dotações aprovadas no orçamento inicial, as dotações inscritas em orçamentos retificativos, as dotações transitadas, as dotações criadas na sequência do recebimento de receitas afetadas, as dotações resultantes de transferências e o montante total das dotações assim disponibilizadas,
 
 ii) as autorizações e os pagamentos do exercício;
 
-b) No que diz respeito às receitas: i) as previsões inscritas no orçamento inicial, as previsões inscritas nos orçamentos retificativos, as receitas afetadas e o montante total das previsões assim avaliadas, ii) os direitos apurados e as cobranças do exercício;
+b) No que diz respeito às receitas:
 
 i) as previsões inscritas no orçamento inicial, as previsões inscritas nos orçamentos retificativos, as receitas afetadas e o montante total das previsões assim avaliadas,
 

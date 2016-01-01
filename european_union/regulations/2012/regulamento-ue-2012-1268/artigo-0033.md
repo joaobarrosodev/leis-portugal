@@ -1,4 +1,8 @@
-###### Artigo 33.º — Modalidades de gestão
+###### Artigo 33.º
+
+Modalidades de gestão
+
+(Artigo 58.º do Regulamento Financeiro)
 
 O sistema contabilístico da Comissão identifica as modalidades de gestão e, no âmbito de cada uma delas, o tipo de entidade ou pessoas referidos no artigo 58.º, n.º 1, alínea c), do Regulamento Financeiro, a quem são confiadas tarefas de execução orçamental.
 

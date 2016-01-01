@@ -1,4 +1,8 @@
-###### Artigo 90.º — Cobrança de multas ou outras sanções
+###### Artigo 90.º
+
+Cobrança de multas ou outras sanções
+
+(Artigos 80.º e 83.º do Regulamento Financeiro)
 
 1. Sempre que for instaurada uma ação junto do Tribunal de Justiça da União Europeia contra uma decisão da Comissão que aplique uma multa ou outra sanção nos termos do TFUE ou do Tratado Euratom e até ao momento em que tenham sido esgotados todos os recursos legais, o devedor deposita provisoriamente os montantes em questão na conta bancária designada pelo contabilista ou presta uma garantia financeira aceitável para o contabilista. A garantia solicitada é independente da obrigação de pagamento da multa, sanção pecuniária ou outra sanção e é executória à primeira interpelação. Essa garantia cobre o crédito, tanto no que diz respeito ao capital como aos juros devidos nos termos do artigo 83.º, n.º 4.
 

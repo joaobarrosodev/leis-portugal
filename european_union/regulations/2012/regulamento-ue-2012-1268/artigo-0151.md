@@ -1,13 +1,27 @@
-###### Artigo 151.º — Propostas anormalmente baixas
+###### Artigo 151.º
 
-1. Se, em relação a um determinado contrato, houver propostas que se revelem anormalmente baixas, antes de as rejeitar exclusivamente com base neste motivo, a entidade adjudicante solicita por escrito os esclarecimentos que entender necessários sobre os elementos constitutivos da proposta e verifica esses elementos, uma vez devidamente ouvidas as partes, tendo em conta as justificações fornecidas. Estes esclarecimentos podem dizer respeito, nomeadamente, à observância das disposições relativas à proteção e às condições de trabalho em vigor no local em que a prestação deve ser realizada.
+Propostas anormalmente baixas
 
-A entidade adjudicante pode, nomeadamente, tomar em consideração justificações relacionadas com:
+(artigo 110.º, n.º 5, do Regulamento Financeiro)
 
-a) A lógica económica do processo de fabrico dos produtos, da prestação dos serviços ou do processo de construção;
+1. Se, em relação a um determinado contrato, o preço ou custo constante na proposta se afigurar anormalmente baixo, a entidade adjudicante solicita por escrito os esclarecimentos que entender necessários sobre os elementos constitutivos do preço ou custo e concede ao proponente a oportunidade de apresentar as suas observações.
 
-b) As soluções técnicas escolhidas ou as condições excecionalmente favoráveis de que o proponente dispõe;
+A entidade adjudicante pode, nomeadamente, tomar em consideração observações relacionadas com:
 
-c) A originalidade da proposta do proponente.
+a) os dados económicos do processo de fabrico, da prestação dos serviços ou do método de construção;
 
-2. Se a entidade adjudicante constatar que uma proposta é anormalmente baixa devido à obtenção de um auxílio estatal, só pode rejeitar essa proposta exclusivamente com base neste motivo se o proponente não estiver em condições de demonstrar, dentro de um prazo razoável fixado por essa entidade, que esse auxílio foi concedido de forma definitiva e em conformidade com os procedimentos e decisões estabelecidos na legislação da União em matéria de auxílios estatais.
+b) as soluções técnicas escolhidas ou as condições excecionalmente favoráveis de que o proponente dispõe;
+
+c) a originalidade da proposta;
+
+d) o cumprimento, pelo proponente, das obrigações aplicáveis em matéria de direito ambiental, social e laboral;
+
+e) o cumprimento, pelos subcontratantes, das obrigações aplicáveis em matéria de direito ambiental, social e laboral;
+
+f) a possibilidade de obtenção de um auxílio estatal pelo proponente nos termos das regras aplicáveis.
+
+2. A entidade adjudicante só pode excluir a proposta quando os meios de prova fornecidos não permitirem explicar satisfatoriamente os baixos preços ou custos propostos.
+
+A entidade adjudicante excluirá a proposta caso determine que esta é anormalmente baixa por não cumprir as obrigações aplicáveis em matéria de direito ambiental, social e laboral.
+
+3. Caso a entidade adjudicante verifique que uma proposta é anormalmente baixa por o proponente ter obtido um auxílio estatal, só pode excluir a proposta unicamente com esse fundamento se o proponente não puder provar, num prazo suficiente fixado pela entidade adjudicante, que o auxílio em questão foi compatível com o mercado interno na aceção do artigo 107.º do TFUE.

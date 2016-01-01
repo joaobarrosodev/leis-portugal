@@ -1,4 +1,8 @@
-###### Artigo 86.º — Formalidades da cobrança
+###### Artigo 86.º
+
+Formalidades da cobrança
+
+(Artigo 80.º do Regulamento Financeiro)
 
 1. A cobrança dos créditos implica o registo, pelo contabilista, na contabilidade e a informação desse facto ao gestor orçamental competente.
 

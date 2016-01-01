@@ -1,10 +1,14 @@
-###### Artigo 94.º — Decisão de financiamento
+###### Artigo 94.º
+
+Decisão de financiamento
+
+(Artigo 84.º do Regulamento Financeiro)
 
 1. A decisão de financiamento determina os elementos essenciais de uma ação que implique uma despesa a cargo do orçamento.
 
 2. A decisão de financiamento deve, nomeadamente, indicar o seguinte:
 
-a) No caso das subvenções: i) a referência ao ato de base e à rubrica orçamental, ii) as prioridades do ano, os objetivos a preencher e os resultados previstos com as dotações autorizadas para o exercício, iii) os critérios essenciais de elegibilidade, seleção e concessão a utilizar para a seleção das propostas, iv) a taxa máxima possível de cofinanciamento e, se forem previstas diferentes taxas, os critérios a seguir para cada taxa, v) o calendário e o montante indicativo do convite à apresentação de propostas;
+a) No caso das subvenções:
 
 i) a referência ao ato de base e à rubrica orçamental,
 
@@ -16,7 +20,7 @@ iv) a taxa máxima possível de cofinanciamento e, se forem previstas diferentes
 
 v) o calendário e o montante indicativo do convite à apresentação de propostas;
 
-b) No caso dos contratos públicos: i) a dotação orçamental global reservada para os contratos públicos durante o ano, ii) o número indicativo e o tipo de contratos previstos e, se possível, o respetivo objeto em termos genéricos, iii) o calendário indicativo para o lançamento dos procedimentos de adjudicação dos contratos;
+b) No caso dos contratos públicos:
 
 i) a dotação orçamental global reservada para os contratos públicos durante o ano,
 
@@ -24,7 +28,7 @@ ii) o número indicativo e o tipo de contratos previstos e, se possível, o resp
 
 iii) o calendário indicativo para o lançamento dos procedimentos de adjudicação dos contratos;
 
-c) No caso dos fundos fiduciários a que se refere o artigo 187.º do Regulamento Financeiro: i) a referência ao ato de base e à rubrica orçamental, ii) as dotações reservadas para o fundo fiduciário para o ano em causa, juntamente com os montantes programados em relação ao seu período de vigência, iii) os objetivos do fundo fiduciário e a sua duração, iv) as regras de governação do fundo fiduciário, v) a possibilidade de confiar tarefas de execução orçamental às entidades ou pessoas referidas no artigo 187.º, n.º 2, do Regulamento Financeiro;
+c) No caso dos fundos fiduciários a que se refere o artigo 187.º do Regulamento Financeiro:
 
 i) a referência ao ato de base e à rubrica orçamental,
 
@@ -36,7 +40,7 @@ iv) as regras de governação do fundo fiduciário,
 
 v) a possibilidade de confiar tarefas de execução orçamental às entidades ou pessoas referidas no artigo 187.º, n.º 2, do Regulamento Financeiro;
 
-d) No caso dos prémios: i) a referência ao ato de base e à rubrica orçamental, ii) os objetivos a preencher e os resultados previstos, iii) as condições essenciais em matéria de participação e critérios de concessão, iv) o calendário do concurso e o montante do prémio ou prémios;
+d) No caso dos prémios:
 
 i) a referência ao ato de base e à rubrica orçamental,
 
@@ -46,7 +50,7 @@ iii) as condições essenciais em matéria de participação e critérios de con
 
 iv) o calendário do concurso e o montante do prémio ou prémios;
 
-e) No caso dos instrumentos financeiros: i) a referência ao ato de base e à rubrica orçamental, ii) os objetivos a preencher e os resultados previstos, iii) o montante atribuído ao instrumento financeiro, iv) o calendário indicativo da sua execução.
+e) No caso dos instrumentos financeiros:
 
 i) a referência ao ato de base e à rubrica orçamental,
 

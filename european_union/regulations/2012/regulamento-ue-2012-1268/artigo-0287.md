@@ -1,4 +1,8 @@
-###### Artigo 287.º — Peritos externos remunerados
+###### Artigo 287.º
+
+Peritos externos remunerados
+
+(Artigo 204.º do Regulamento Financeiro)
 
 1. Quando os valores forem inferiores aos limiares previstos no artigo 170.º, n.º 1, podem ser selecionados peritos externos remunerados, segundo o procedimento estabelecido no n.º 2.
 
@@ -8,7 +12,7 @@ O convite à manifestação de interesse deve incluir uma descrição das tarefa
 
 Uma lista de peritos é elaborada na sequência do convite à manifestação de interesse. É válida por um período máximo de cinco anos a contar da data da sua publicação ou durante a vigência de um programa plurianual relacionado com as tarefas a executar.
 
-3. Qualquer pessoa singular interessada pode apresentar a sua candidatura a qualquer momento durante o prazo de validade desta lista, exceto nos últimos três meses desse período. Os peritos externos remunerados não são selecionados para executar as tarefas referidas no artigo 204.º do Regulamento Financeiro, caso se encontrem numa das situações de exclusão visadas pelos artigos 106.º e 107.º do Regulamento Financeiro.
+3. Qualquer pessoa singular interessada pode apresentar a sua candidatura em qualquer momento do prazo de validade do convite à manifestação de interesse, com exceção dos três últimos meses desse período.
 
 4. Todos os contactos com os peritos selecionados, incluindo a celebração de contratos e respetivas alterações, podem ser assegurados através de sistemas de contacto eletrónico criados pela instituição.
 

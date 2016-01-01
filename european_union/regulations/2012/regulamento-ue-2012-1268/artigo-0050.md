@@ -1,4 +1,8 @@
-###### Artigo 50.º — Código de normas profissionais
+###### Artigo 50.º
+
+Código de normas profissionais
+
+(Artigo 66.º, n.º 7, e artigo 73.º, n.º 5, do Regulamento Financeiro)
 
 1. Os agentes designados pelo gestor orçamental competente com vista a verificar as operações financeiras devem ser escolhidos em função dos seus conhecimentos, aptidões e competências específicos, sancionados por títulos ou por uma experiência profissional adequada ou na sequência de um programa de formação apropriado.
 

@@ -1,4 +1,8 @@
-###### Artigo 37.º — Disposições específicas em matéria de gestão partilhada com os Estados-Membros – medidas para promover as melhores práticas
+###### Artigo 37.º
+
+Disposições específicas em matéria de gestão partilhada com os Estados-Membros – medidas para promover as melhores práticas
+
+(artigo 59.º do Regulamento Financeiro)
 
 A Comissão elabora um registo dos organismos responsáveis por atividades de gestão, certificação e auditoria no âmbito da regulamentação setorial específica.
 

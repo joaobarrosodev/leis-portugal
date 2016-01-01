@@ -1,4 +1,8 @@
-###### Artigo 255.º — Tipologia das ações
+###### Artigo 255.º
+
+Tipologia das ações
+
+(Artigo 181.º do Regulamento Financeiro)
 
 1. As ações diretas são executadas nas instalações do Centro Comum de Investigação (a seguir designado «CCI») e, em princípio, integralmente financiadas pelo orçamento. O plano de atividades consiste em:
 

@@ -1,4 +1,8 @@
-###### Artigo 80.º — Procedimento
+###### Artigo 80.º
+
+Procedimento
+
+(Artigo 78.º do Regulamento Financeiro)
 
 1. O apuramento de um crédito pelo gestor orçamental é o reconhecimento de um direito da União relativamente a um devedor e o estabelecimento de um título que exige ao mesmo o pagamento da sua dívida.
 

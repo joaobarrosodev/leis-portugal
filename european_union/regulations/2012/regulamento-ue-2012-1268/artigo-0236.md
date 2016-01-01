@@ -1,4 +1,8 @@
-###### Artigo 236.º — Sistemas informáticos
+###### Artigo 236.º
+
+Sistemas informáticos
+
+(Artigo 151.º do Regulamento Financeiro)
 
 1. A contabilidade é elaborada através de uma aplicação informática integrada.
 

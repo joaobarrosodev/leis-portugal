@@ -1,4 +1,8 @@
-###### Artigo 196.º — Conteúdo dos pedidos de subvenção
+###### Artigo 196.º
+
+Conteúdo dos pedidos de subvenção
+
+(Artigo 131.º do Regulamento Financeiro)
 
 1. Os pedidos são apresentados com base no formulário elaborado de acordo com as regras comuns previstas no artigo 192.º, alínea a), e disponibilizado para o efeito pelos gestores orçamentais competentes, e em conformidade com os critérios definidos no ato de base e no convite à apresentação de propostas.
 

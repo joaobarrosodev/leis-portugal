@@ -1,4 +1,8 @@
-###### Artigo 56.º — Validação dos sistemas contabilísticos e de inventários
+###### Artigo 56.º
+
+Validação dos sistemas contabilísticos e de inventários
+
+(Artigo 68.º do Regulamento Financeiro)
 
 O gestor orçamental competente informa o contabilista de todas as evoluções ou alterações importantes dos sistemas de gestão financeira, dos sistemas de inventário ou dos sistemas de avaliação dos elementos do ativo e do passivo, na condição de tais sistemas fornecerem dados à contabilidade da instituição ou quando tiver de justificar os dados desta, de modo que o contabilista possa verificar a conformidade com os critérios de validação.
 

@@ -1,4 +1,8 @@
-###### Artigo 283.º — Disposições gerais
+###### Artigo 283.º
+
+Disposições gerais
+
+(Artigo 201.º do Regulamento Financeiro)
 
 As dotações administrativas cobertas pelo presente título são definidas no artigo 41.º do Regulamento Financeiro.
 

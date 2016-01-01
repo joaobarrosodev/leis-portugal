@@ -1,15 +1,41 @@
-###### Artigo 149.º — Modalidades e critérios de adjudicação
+###### Artigo 149.º
 
-1. Sem prejuízo do artigo 107.º do Regulamento Financeiro, os contratos podem ser adjudicados de acordo com as duas modalidades seguintes:
+Critérios de adjudicação
 
-a) No âmbito do procedimento automático, o contrato é adjudicado ao proponente que apresentar a proposta de preço mais baixo entre as propostas regulares e conformes;
+(artigo 110.º, n.º 3, do Regulamento Financeiro)
 
-b) Adjudicação à proposta economicamente mais vantajosa.
+1. Os critérios de qualidade podem incluir elementos como o valor técnico, características estéticas e funcionais, acessibilidade, conceção para todos os utilizadores, características sociais, ambientais e inovadoras, processo de produção, prestação e negociação e qualquer outro processo específico em qualquer fase do respetivo ciclo de vida, organização do pessoal encarregado da execução do contrato, serviço e assistência técnica pós-venda ou condições de entrega, como a data de entrega, processo de entrega e prazo de entrega ou de execução.
 
-2. Para determinar a proposta economicamente mais vantajosa, a entidade adjudicante deve ter em conta o preço proposto e outros critérios de qualidade à luz do objeto do contrato como a valia técnica, as características estéticas e funcionais, as características ambientais, o custo de utilização, a rendibilidade, o prazo de execução ou entrega, o serviço pós-venda e a assistência técnica. A entidade adjudicante pode fixar níveis mínimos de qualidade. As propostas cujos níveis de qualidade sejam inferiores a esses níveis mínimos são rejeitadas.
+2. A entidade adjudicante especifica nos documentos do concurso a ponderação relativa que atribui a cada um dos critérios escolhidos para determinar a proposta economicamente mais vantajosa, exceto quando utilizar o método do preço mais baixo. Essas ponderações podem ser expressas na forma de um intervalo, com uma variação máxima adequada.
 
-3. A entidade adjudicante precisa, no anúncio de concurso, no caderno de encargos ou na memória descritiva, a ponderação relativa que atribui a cada critério escolhido para determinar a proposta economicamente mais vantajosa. A referida ponderação pode ser expressa por meio de um intervalo cujo desvio máximo deve ser adequado.
+A ponderação relativa do critério preço ou custo relativamente aos restantes critérios não deverá neutralizar o critério preço ou custo.
 
-A ponderação relativa do critério preço relativamente aos restantes critérios não deve neutralizar o critério preço na seleção do adjudicatário do contrato, sem prejuízo das tabelas fixadas pela instituição para a remuneração de determinados serviços, tais como os prestados por peritos avaliadores.
+Se a ponderação não for possível por razões objetivas, a entidade adjudicante indica os critérios por ordem decrescente de importância.
 
-Se, em casos excecionais, a ponderação não for tecnicamente possível, nomeadamente devido à natureza do objeto do contrato, a entidade adjudicante precisa apenas, por ordem decrescente, a importância relativa dos critérios.
+3. A entidade adjudicante pode fixar níveis mínimos de qualidade. As propostas cujos níveis de qualidade sejam inferiores a esses níveis mínimos são excluídas.
+
+4. O cálculo dos custos do ciclo de vida abrange partes ou a totalidade dos custos pertinentes a seguir indicados ao longo do ciclo de vida das obras, fornecimentos ou serviços:
+
+a) custos suportados pela entidade adjudicante ou outros utilizadores, nomeadamente:
+
+i) custos relacionados com a aquisição,
+
+ii) custos de utilização, tais como consumo de energia e de outros recursos,
+
+iii) custos de manutenção,
+
+iv) custos de fim de vida, tais como custos de recolha e reciclagem;
+
+b) custos imputados a externalidades ambientais ligadas às obras, fornecimentos ou serviços durante o seu ciclo de vida, desde que seja possível determinar e confirmar o seu valor monetário.
+
+5. Caso a entidade adjudicante avalie os custos com base numa abordagem assente no cálculo dos custos do ciclo de vida, deve incluir nos documentos do concurso os dados que os proponentes devem apresentar e a metodologia que utilizará para determinar os custos do ciclo de vida com base nesses dados.
+
+A metodologia utilizada para avaliar os custos imputados a externalidades ambientais deve obedecer às seguintes condições:
+
+a) basear-se em critérios objetivamente verificáveis e não discriminatórios;
+
+b) ser acessível a todas as partes interessadas;
+
+c) ser possível aos operadores económicos fornecer os dados necessários mediante um esforço razoável.
+
+Se for caso disso, a entidade adjudicante utiliza a metodologia comum obrigatória para o cálculo dos custos do ciclo de vida prevista no anexo XIII da Diretiva 2014/24/UE.

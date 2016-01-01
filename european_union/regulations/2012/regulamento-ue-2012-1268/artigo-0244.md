@@ -1,4 +1,8 @@
-###### Artigo 244.º — Conciliação das contas
+###### Artigo 244.º
+
+Conciliação das contas
+
+(Artigo 154.º do Regulamento Financeiro)
 
 1. Os saldos das contas do balancete geral devem ser conciliados periodicamente e, pelo menos, aquando do encerramento anual, com os dados dos sistemas de gestão utilizados pelos gestores orçamentais para a gestão dos elementos patrimoniais e para a alimentação diária do sistema contabilístico.
 

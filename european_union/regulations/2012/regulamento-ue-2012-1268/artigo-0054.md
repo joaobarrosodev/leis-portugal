@@ -1,4 +1,8 @@
-###### Artigo 54.º — Nomeação do contabilista
+###### Artigo 54.º
+
+Nomeação do contabilista
+
+(Artigo 68.º do Regulamento Financeiro)
 
 1. O contabilista é nomeado por cada instituição de entre os funcionários sujeitos ao Estatuto dos Funcionários da União Europeia.
 

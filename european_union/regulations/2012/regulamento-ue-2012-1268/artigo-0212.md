@@ -1,14 +1,18 @@
-###### Artigo 212.º — Regras dos concursos para trabalhos de conceção
+###### Artigo 212.º
+
+Regras dos concursos para trabalhos de conceção
+
+(Artigo 138.º, n.º 2, do Regulamento Financeiro)
 
 1. As regras dos concursos para trabalhos de conceção estabelecem o seguinte:
 
-a) As condições de participação, que devem pelo menos: i) precisar os critérios de elegibilidade, ii) precisar as modalidades e a data-limite para a inscrição dos participantes, caso necessário, e para a apresentação das realizações, nas condições definidas no n.º 2, iii) prever a exclusão dos participantes que se encontram numa das situações referidas no artigo 106.º, n.º 1, e nos artigos 107.º, 108.º e 109.º do Regulamento Financeiro, iv) prever a responsabilidade exclusiva dos participantes na eventualidade de quaisquer alegações relativamente às atividades realizadas no âmbito do concurso, v) prever a aceitação pelos vencedores de controlos e auditorias pela Comissão, pelo OLAF e pelo Tribunal de Contas, bem como das obrigações em matéria de publicidade previstas nas regras do concurso para trabalhos de conceção, vi) indicar que o direito da União é a lei aplicável ao concurso, completado, caso necessário, pelo direito nacional conforme precisado nas regras do concurso para trabalhos de conceção, vii) precisar o tribunal competente ou o tribunal arbitral em caso de contencioso, viii) indicar que os participantes que sejam culpados de falsas declarações ou que tenham cometido irregularidades ou fraudes podem ser objeto de sanções financeiras e/ou administrativas nas condições previstas no artigo 145.º, proporcionalmente ao montante dos prémios em causa;
+a) as condições de participação, que devem pelo menos:
 
 i) precisar os critérios de elegibilidade,
 
 ii) precisar as modalidades e a data-limite para a inscrição dos participantes, caso necessário, e para a apresentação das realizações, nas condições definidas no n.º 2,
 
-iii) prever a exclusão dos participantes que se encontram numa das situações referidas no artigo 106.º, n.º 1, e nos artigos 107.º, 108.º e 109.º do Regulamento Financeiro,
+iii) prever a exclusão dos participantes que se encontram numa das situações referidas no artigo 106.º, n.º 1, e no artigo 107.º do Regulamento Financeiro,
 
 iv) prever a responsabilidade exclusiva dos participantes na eventualidade de quaisquer alegações relativamente às atividades realizadas no âmbito do concurso,
 
@@ -18,13 +22,13 @@ vi) indicar que o direito da União é a lei aplicável ao concurso, completado,
 
 vii) precisar o tribunal competente ou o tribunal arbitral em caso de contencioso,
 
-viii) indicar que os participantes que sejam culpados de falsas declarações ou que tenham cometido irregularidades ou fraudes podem ser objeto de sanções financeiras e/ou administrativas nas condições previstas no artigo 145.º, proporcionalmente ao montante dos prémios em causa;
+viii) indicar que os participantes podem ser objeto de sanções financeiras e de decisões de exclusão nos termos do artigo 106.º do Regulamento Financeiro;
 
-b) Os critérios de atribuição, que devem ser permitir avaliar a qualidade das realizações apresentadas à luz dos objetivos a alcançar e dos resultados esperados, bem como determinar de forma objetiva os eventuais vencedores com base nessas realizações;
+b) os critérios de adjudicação, que devem permitir avaliar a qualidade das realizações apresentadas à luz dos objetivos a alcançar e dos resultados esperados, bem como determinar de forma objetiva os eventuais vencedores com base nessas realizações;
 
-c) O montante do prémio ou prémios;
+c) o montante do prémio ou prémios;
 
-d) As modalidades de pagamento dos prémios aos vencedores após a sua atribuição.
+d) as modalidades de pagamento dos prémios aos vencedores após a sua adjudicação.
 
 Para efeitos do primeiro parágrafo, alínea a), subalínea i), os beneficiários das subvenções da União são elegíveis, salvo indicação em contrário nas regras do concurso para trabalhos de conceção.
 

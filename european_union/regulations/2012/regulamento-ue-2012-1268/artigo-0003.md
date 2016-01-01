@@ -1,4 +1,8 @@
-###### Artigo 3.º — Dotações do exercício
+###### Artigo 3.º
+
+Dotações do exercício
+
+(Artigo 11.º, n.º 3, do Regulamento Financeiro)
 
 As dotações de autorização e de pagamento autorizadas para o exercício são constituídas pelo seguinte:
 

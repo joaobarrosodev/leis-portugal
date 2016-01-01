@@ -1,4 +1,8 @@
-###### Artigo 17.º — Justificação dos pedidos de transferências a partir da Reserva para Ajudas de Emergência
+###### Artigo 17.º
+
+Justificação dos pedidos de transferências a partir da Reserva para Ajudas de Emergência
+
+(Artigo 29.º do Regulamento Financeiro)
 
 As propostas de transferências destinadas a permitir a utilização da Reserva para Ajudas de Emergência, a que se refere o artigo 29.º do Regulamento Financeiro, são acompanhadas das justificações adequadas e pormenorizadas, das quais constam:
 

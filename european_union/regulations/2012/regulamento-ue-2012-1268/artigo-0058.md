@@ -1,4 +1,8 @@
-###### Artigo 58.º — Gestão das contas bancárias
+###### Artigo 58.º
+
+Gestão das contas bancárias
+
+(Artigo 68.º do Regulamento Financeiro)
 
 1. O contabilista pode, para as necessidades da gestão de tesouraria, abrir ou fazer abrir contas em nome da instituição junto dos organismos financeiros ou bancos centrais nacionais. Em casos devidamente justificados, pode abrir contas em outras divisas que não o euro.
 

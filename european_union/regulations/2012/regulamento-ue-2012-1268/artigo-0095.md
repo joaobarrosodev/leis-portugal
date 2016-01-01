@@ -1,4 +1,8 @@
-###### Artigo 95.º — Autorizações globais e provisionais
+###### Artigo 95.º
+
+Autorizações globais e provisionais
+
+(Artigo 85.º do Regulamento Financeiro)
 
 1. A autorização orçamental global será acionada quer através da celebração de uma convenção de financiamento — a qual, ela própria, deve prever a conclusão ulterior de um ou vários compromissos jurídicos — quer através da assunção de um ou vários compromissos jurídicos.
 

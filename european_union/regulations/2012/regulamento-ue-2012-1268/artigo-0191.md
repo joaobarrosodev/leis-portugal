@@ -1,6 +1,10 @@
-###### Artigo 191.º — Publicidade ex post
+###### Artigo 191.º
 
-1. As informações sobre as subvenções concedidas no decurso de um exercício são publicadas, em conformidade com o artigo 21.°.
+*Publicidade* ex post
+
+*(Artigo 128.º do Regulamento Financeiro)*
+
+1. As informações sobre as subvenções concedidas no decurso de um exercício são publicadas, em conformidade com o artigo 21.º.
 
 2. Após a publicação nos termos do n.º 1 e mediante pedido do Parlamento Europeu e do Conselho, a Comissão transmite-lhes um relatório sobre o seguinte:
 

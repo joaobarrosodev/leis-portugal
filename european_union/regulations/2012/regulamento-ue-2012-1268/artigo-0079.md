@@ -1,4 +1,8 @@
-###### Artigo 79.º — Previsão de créditos
+###### Artigo 79.º
+
+Previsão de créditos
+
+(Artigo 77.º do Regulamento Financeiro)
 
 1. As previsões de créditos mencionam a natureza e a imputação orçamental da receita bem como, na medida do possível, a designação do devedor e a estimativa do seu montante.
 

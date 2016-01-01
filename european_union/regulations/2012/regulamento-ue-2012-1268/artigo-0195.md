@@ -1,4 +1,8 @@
-###### Artigo 195.º — Apresentação dos pedidos de subvenção
+###### Artigo 195.º
+
+Apresentação dos pedidos de subvenção
+
+(Artigo 131.º do Regulamento Financeiro)
 
 1. As disposições relativas à apresentação de pedidos de subvenção são definidas pelo gestor orçamental competente, que pode escolher o método de apresentação. Os pedidos de subvenção podem ser apresentados por escrito ou por via eletrónica.
 
@@ -16,7 +20,7 @@ d) Garantia da proteção dos dados pessoais em conformidade com os requisitos d
 
 Para efeitos do terceiro parágrafo, alínea c), o gestor orçamental competente só examina o conteúdo das candidaturas findo o prazo previsto para a sua apresentação.
 
-O gestor orçamental competente pode exigir que as propostas apresentadas por via eletrónica sejam acompanhadas de uma assinatura eletrónica tecnicamente avançada, na aceção da Diretiva 1999/93/CE do Parlamento Europeu e do Conselho [([^19])](http://publications.europa.eu/resource/cellar/66e40078-7684-4405-a2df-ba82a581f0ad.0012.03/DOC_1#ntr19-L_2012362PT.01000101-E0019).
+O gestor orçamental competente pode exigir que as propostas apresentadas por via eletrónica sejam acompanhadas de uma assinatura eletrónica tecnicamente avançada, na aceção da Diretiva 1999/93/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0019)).
 
 2. Sempre que o gestor orçamental competente autoriza a apresentação das candidaturas por via eletrónica, os instrumentos utilizados, bem como as suas especificações técnicas, devem assumir uma natureza não discriminatória, estar disponíveis em geral e ser compatíveis com as tecnologias de informação e comunicação geralmente utilizadas. As informações relativas às especificações necessárias para a apresentação dos pedidos, incluindo a cifragem, são colocadas à disposição dos requerentes.
 

@@ -1,4 +1,8 @@
-###### Artigo 177.º — Organismos que prosseguem um fim de interesse geral da União
+###### Artigo 177.º
+
+Organismos que prosseguem um fim de interesse geral da União
+
+(Artigo 121.º do Regulamento Financeiro)
 
 Um organismo que prossegue um fim de interesse geral da União é:
 

@@ -1,4 +1,8 @@
-###### Artigo 99.º — Registo dos compromissos jurídicos individuais
+###### Artigo 99.º
+
+Registo dos compromissos jurídicos individuais
+
+(Artigo 86.º do Regulamento Financeiro)
 
 No caso de uma autorização orçamental global seguida de um ou vários compromissos jurídicos individuais, o gestor orçamental competente regista na contabilidade central os montantes deste ou destes compromissos jurídicos individuais sucessivos.
 

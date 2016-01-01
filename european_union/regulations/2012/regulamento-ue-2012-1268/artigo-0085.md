@@ -1,4 +1,8 @@
-###### Artigo 85.º — Decisão executória em benefício de outras instituições
+###### Artigo 85.º
+
+Decisão executória em benefício de outras instituições
+
+(Artigo 79.º, n.º 2, do Regulamento Financeiro)
 
 1. As circunstâncias excecionais a que se refere o artigo 79.º, n.º 2, do Regulamento Financeiro encontram-se reunidas quando a instituição em causa tiver esgotado a possibilidade de ser efetuado um pagamento voluntário e de se proceder à cobrança por compensação do montante em dívida nos termos previstos no artigo 80.º, n.º 1, do Regulamento Financeiro, representando o montante em dívida um valor avultado.
 

@@ -1,4 +1,8 @@
-###### Artigo 45.º — Direitos e obrigações dos intervenientes financeiros
+###### Artigo 45.º
+
+Direitos e obrigações dos intervenientes financeiros
+
+(Artigo 64.º do Regulamento Financeiro)
 
 1. Cada instituição coloca à disposição de cada interveniente financeiro os recursos necessários ao cumprimento da sua missão, bem como uma carta de missão na qual são descritas pormenorizadamente as suas funções, direitos e obrigações.
 

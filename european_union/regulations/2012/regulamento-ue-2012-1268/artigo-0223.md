@@ -1,4 +1,8 @@
-###### Artigo 223.º — Efeito de alavanca
+###### Artigo 223.º
+
+Efeito de alavanca
+
+(Artigo 140.º do Regulamento Financeiro)
 
 1. Os instrumentos financeiros destinam-se a ter um efeito de alavanca em relação à contribuição da União, mediante a mobilização de um investimento global que exceda o montante desta contribuição.
 

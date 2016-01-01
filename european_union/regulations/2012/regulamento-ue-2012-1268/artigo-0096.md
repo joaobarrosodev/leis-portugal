@@ -1,4 +1,8 @@
-###### Artigo 96.º — Adoção da autorização global
+###### Artigo 96.º
+
+Adoção da autorização global
+
+(Artigo 85.º do Regulamento Financeiro)
 
 1. A autorização global é adotada com base numa decisão de financiamento.
 

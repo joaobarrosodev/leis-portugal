@@ -1,4 +1,8 @@
-###### Artigo 253.º — Procedimento de cessão de ativos tangíveis
+###### Artigo 253.º
+
+Procedimento de cessão de ativos tangíveis
+
+(Artigo 157.º do Regulamento Financeiro)
 
 A cessão, a título oneroso ou gratuito, o abate, a locação e o desaparecimento por perda, roubo ou qualquer outra causa de ativos inventariados, incluindo edifícios, conduz à elaboração de uma declaração ou auto por parte do gestor orçamental.
 

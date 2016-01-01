@@ -1,4 +1,8 @@
-###### Artigo 69.º — Alimentação dos fundos para adiantamentos
+###### Artigo 69.º
+
+Alimentação dos fundos para adiantamentos
+
+(Artigo 70.º do Regulamento Financeiro)
 
 1. O contabilista realiza os pagamentos destinados a provisionar os fundos para adiantamentos e assegura o seu acompanhamento financeiro, tanto a nível da abertura de contas bancárias e da delegação de assinaturas, como dos controlos *in loco* e na contabilidade centralizada. O contabilista provisiona os fundos para adiantamentos. Os adiantamentos são depositados na conta bancária aberta em nome do fundo para adiantamentos.
 

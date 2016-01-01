@@ -1,4 +1,8 @@
-###### Artigo 284.º — Garantias locativas
+###### Artigo 284.º
+
+Garantias locativas
+
+(Artigo 201.º do Regulamento Financeiro)
 
 As garantias locativas oferecidas pelas instituições assumem a forma de uma garantia bancária ou depósito numa conta bancária bloqueada em nome dessas instituições e do senhorio, garantia essa constituída em euros, salvo em casos devidamente justificados.
 

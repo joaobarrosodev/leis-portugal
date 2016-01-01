@@ -1,4 +1,8 @@
-###### Artigo 109.º — Tipos de pagamento
+###### Artigo 109.º
+
+Tipos de pagamento
+
+(Artigo 90.º do Regulamento Financeiro)
 
 1. O pré-financiamento constitui um fundo de tesouraria, podendo ser fracionado em vários pagamentos, em conformidade com o princípio da boa gestão financeira.
 

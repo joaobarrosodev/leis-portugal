@@ -1,9 +1,21 @@
-###### Artigo 153.º — Prazos de acesso aos documentos dos convites à apresentação de propostas
+###### Artigo 153.º
 
-1. Na medida em que tiverem sido solicitados em tempo útil, antes do termo do prazo de apresentação das propostas, os cadernos de encargos ou memórias descritivas do procedimento previsto no artigo 132.º e os documentos complementares são enviados a todos os operadores económicos que tiverem solicitado o caderno de encargos ou manifestado interesse em participar no diálogo ou em apresentar uma proposta, nos cinco dias úteis subsequentes à receção do pedido, sem prejuízo do disposto no n.º 4. As entidades adjudicantes não são obrigadas a responder aos pedidos de transmissão apresentados num prazo inferior a cinco dias úteis antes da data-limite de apresentação das propostas.
+Acesso aos documentos do concurso e prazo para apresentação de informações complementares
 
-2. Na medida em que tiverem sido solicitadas em tempo útil, antes da data-limite de apresentação das propostas, as informações complementares sobre os cadernos de encargos ou memórias descritivas ou documentos complementares são comunicadas simultaneamente a todos os operadores económicos que tiverem solicitado o caderno de encargos ou manifestado interesse em participar no diálogo ou em apresentar uma proposta, o mais rapidamente possível e, o mais tardar, até 6 dias de calendário antes do termo do prazo fixado para a receção das propostas ou, relativamente a pedidos de informações recebidos num prazo inferior a oito dias de calendário em relação à data-limite fixada para a receção das propostas, logo que possível após o pedido. As entidades adjudicantes não são obrigadas a responder aos pedidos de informações complementares apresentados num prazo inferior a cinco dias úteis antes da data-limite para a apresentação das propostas.
+(artigo 111.º, n.º 1, do Regulamento Financeiro)
 
-3. Sempre que, por qualquer razão, os cadernos de encargos, documentos ou informações complementares não possam ser fornecidos nos prazos fixados nos n.^os^ 1 e 2, ou sempre que as propostas só possam ser apresentadas após visita do local ou após consulta *in loco* dos documentos em anexo ao caderno de encargos, os prazos de receção das propostas previstos no artigo 152.º serão alargados, a fim de permitir a todos os operadores económicos tomar conhecimento de todas as informações necessárias à elaboração das propostas. Este alargamento do prazo será objeto de publicidade adequada segundo as modalidades previstas nos artigos 123.º a 126.º.
+1. A entidade adjudicante deve oferecer acesso direto, a título gratuito e por via eletrónica aos documentos do concurso a partir da data de publicação do anúncio do concurso ou, no caso de procedimentos sem publicação de anúncio de concurso ou previstos no artigo 136.º, a partir da data de envio do convite à apresentação de propostas.
 
-4. Não se aplica o disposto no presente artigo, n.º 1 se, no âmbito de um concurso público, incluindo os sistemas de aquisição dinâmicos referidos no artigo 131.º, for facultado o acesso aberto, direto e integral por via eletrónica à totalidade dos documentos dos convites à apresentação de propostas e documentos complementares. O anúncio de concurso referido no artigo 123.º, n.º 3, menciona nesse caso o endereço do sítio Internet no qual podem ser consultados os referidos documentos.
+Quando tal se justifique, a entidade adjudicante pode transmitir os documentos do concurso por outros meios que especifique, caso o acesso direto por via eletrónica não seja possível por motivos de ordem técnica ou se os documentos do concurso contiverem informações de caráter confidencial. Nestas situações, aplica-se o disposto no artigo 152.º, n.º 1, terceiro parágrafo, salvo em casos urgentes, conforme previsto no artigo 154.º, n.º 1.
+
+A entidade adjudicante pode impor aos operadores económicos requisitos destinados a proteger as informações de natureza confidencial constantes nos documentos do concurso. Estes requisitos são por esta anunciados, bem como a forma como pode ser obtido o acesso aos documentos do concurso em causa.
+
+2. A entidade adjudicante fornece as informações suplementares relacionadas com os documentos do concurso simultaneamente e por escrito a todos os operadores económicos interessados o mais rapidamente possível.
+
+A entidade adjudicante não é obrigada a responder aos pedidos de informações complementares apresentados num prazo inferior a seis dias úteis antes da data-limite para a receção das propostas.
+
+3. A entidade adjudicante prorroga o prazo para receção das propostas se:
+
+a) não tiver fornecido informações complementares pelo menos seis dias antes da data-limite para a receção das propostas, apesar de solicitadas pelo operador económico em tempo útil;
+
+b) efetuar alterações significativas aos documentos do concurso.

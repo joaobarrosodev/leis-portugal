@@ -1,4 +1,8 @@
-###### Artigo 189.º — Conteúdo dos convites à apresentação de propostas
+###### Artigo 189.º
+
+Conteúdo dos convites à apresentação de propostas
+
+(Artigo 128.º do Regulamento Financeiro)
 
 1. Os convites à apresentação de propostas especificam:
 

@@ -1,4 +1,8 @@
-###### Artigo 278.º — Serviços e organismos europeus e criação de serviços e organismos complementares
+###### Artigo 278.º
+
+Serviços e organismos europeus e criação de serviços e organismos complementares
+
+(Artigo 195.º do Regulamento Financeiro)
 
 Os serviços ou organismos a que se refere o artigo 195.º do Regulamento Financeiro são os seguintes:
 

@@ -1,4 +1,8 @@
-###### Artigo 216.º — Seleção das entidades incumbidas da execução de instrumentos financeiros no quadro da gestão indireta
+###### Artigo 216.º
+
+Seleção das entidades incumbidas da execução de instrumentos financeiros no quadro da gestão indireta
+
+(Artigo 139.º do Regulamento Financeiro)
 
 1. Para a execução dos instrumentos financeiros no quadro da gestão indireta, a Comissão obtém a prova de que a entidade encarregada dessa execução preenche as condições enumeradas no artigo 60.º, n.º 2, do Regulamento Financeiro. Uma vez obtida a prova, esta continua a ser válida para qualquer futura execução de instrumentos financeiros pela entidade competente, salvo se tiverem sido introduzidas alterações substanciais nos sistemas, regras e procedimentos desta entidade que sejam abrangidas pelas referidas condições.
 

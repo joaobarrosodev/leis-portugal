@@ -1,4 +1,8 @@
-###### Artigo 63.º — Ficheiros de entidades jurídicas
+###### Artigo 63.º
+
+Ficheiros de entidades jurídicas
+
+(Artigo 68.º do Regulamento Financeiro)
 
 1. O contabilista só pode efetuar pagamentos por transferência se as referências bancárias do beneficiário do pagamento e as informações que confirmam a sua identidade, ou quaisquer alterações das mesmas, tiverem sido previamente inscritas num ficheiro comum por instituição.
 

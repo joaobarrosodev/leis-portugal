@@ -1,4 +1,8 @@
-###### Artigo 117.º — Relatórios do auditor interno
+###### Artigo 117.º
+
+Relatórios do auditor interno
+
+(Artigo 99.º do Regulamento Financeiro)
 
 1. O auditor interno submete à instituição o relatório anual de auditoria previsto no artigo 99.º, n.º 3, do Regulamento Financeiro, indicando o número e o tipo de auditorias internas efetuadas, as principais recomendações formuladas e o seguimento dado a essas recomendações.
 

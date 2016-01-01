@@ -1,4 +1,8 @@
-###### Artigo 21.º — Publicação de informações relativas aos montantes e aos beneficiários dos fundos da União concedidos
+###### Artigo 21.º
+
+Publicação de informações relativas aos montantes e aos beneficiários dos fundos da União concedidos
+
+(Artigo 35.º do Regulamento Financeiro)
 
 1. As informações sobre os beneficiários dos fundos da União concedidos no âmbito da gestão direta são publicadas num sítio Internet das instituições da União, até 30 de junho do ano seguinte ao exercício no qual os fundos foram atribuídos.
 

@@ -1,4 +1,8 @@
-###### Artigo 107.º — Controlo dos pagamentos por parte do gestor orçamental
+###### Artigo 107.º
+
+Controlo dos pagamentos por parte do gestor orçamental
+
+(Artigo 89.º do Regulamento Financeiro)
 
 Aquando da emissão da ordem de pagamento, o gestor orçamental competente assegura-se do seguinte:
 

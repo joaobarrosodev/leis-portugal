@@ -1,8 +1,12 @@
-###### Artigo 233.º — Contas de resultados da execução orçamental
+###### Artigo 233.º
+
+Contas de resultados da execução orçamental
+
+(Artigo 146.º do Regulamento Financeiro)
 
 1. As contas de resultados da execução orçamental incluem:
 
-a) Informações sobre as receitas, nomeadamente: i) a evolução das previsões do orçamento em termos de receitas, ii) a execução do orçamento em termos de receitas, iii) a evolução dos créditos apurados;
+a) Informações sobre as receitas, nomeadamente:
 
 i) a evolução das previsões do orçamento em termos de receitas,
 

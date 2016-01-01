@@ -1,4 +1,8 @@
-###### Artigo 97.º — Unicidade das assinaturas
+###### Artigo 97.º
+
+Unicidade das assinaturas
+
+(Artigo 85.º do Regulamento Financeiro)
 
 1. A regra da unicidade do signatário da autorização orçamental e do compromisso jurídico que lhe corresponde pode não ser aplicada unicamente nos seguintes casos:
 

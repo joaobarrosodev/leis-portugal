@@ -1,4 +1,8 @@
-###### Artigo 98.º — Despesas administrativas cobertas por autorizações provisionais
+###### Artigo 98.º
+
+Despesas administrativas cobertas por autorizações provisionais
+
+(Artigo 85.º do Regulamento Financeiro)
 
 Consideram-se despesas correntes de natureza administrativa, suscetíveis de darem origem a autorizações provisionais, nomeadamente:
 

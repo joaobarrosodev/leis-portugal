@@ -1,4 +1,8 @@
-###### Artigo 220.º — Instrumentos financeiros executados no quadro da gestão direta
+###### Artigo 220.º
+
+Instrumentos financeiros executados no quadro da gestão direta
+
+(Artigo 139.º do Regulamento Financeiro)
 
 1. Em casos excecionais, os instrumentos financeiros podem ser executados no quadro da gestão direta, nos termos do artigo 139.º, n.º 4, do Regulamento Financeiro, com base numa das seguintes modalidades:
 

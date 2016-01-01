@@ -1,7 +1,9 @@
-###### Artigo 133.º — Procedimento de adjudicação conjunto
+###### Artigo 133.º
 
-No caso de um procedimento de adjudicação conjunto entre uma instituição e uma entidade adjudicante de um ou mais Estados-Membros, Estados da EFTA ou países candidatos à União, aplicam-se as disposições processuais aplicáveis à instituição.
+Procedimentos interinstitucionais
 
-Sempre que a parte do valor total estimado do contrato que diga respeito ou seja gerida pela entidade adjudicante de um Estado-Membro for igual ou superior a 50 %, ou em casos devidamente justificados, a instituição pode decidir pela aplicação das disposições processuais aplicáveis à entidade adjudicante do Estado-Membro, desde que essas disposições possam ser consideradas equivalentes às da instituição.
+(artigo 104.º-A, n.º 1, do Regulamento Financeiro)
 
-A instituição e a entidade adjudicante dos Estados-Membros, Estados da EFTA ou países candidatos à União envolvidas num procedimento de adjudicação conjunto convencionam, em especial, as modalidades práticas da avaliação das candidaturas ou propostas, da adjudicação do contrato, a lei aplicável ao contrato e a jurisdição competente em caso de contencioso.
+No caso de um procedimento interinstitucional, uma entidade adjudicante gere o procedimento e o subsequente contrato direto ou contrato-quadro, agindo em seu próprio nome e em nome das outras entidades adjudicantes em causa.
+
+O anúncio do concurso indica as entidades adjudicantes referidas no artigo 104.º-A, n.º 1, do Regulamento Financeiro que estão envolvidas no procedimento de contratação, a instituição responsável pelo procedimento e o volume global dos contratos para todas essas entidades adjudicantes.

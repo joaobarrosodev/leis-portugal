@@ -1,4 +1,8 @@
-###### Artigo 174.º — Convenção e decisão de concessão de subvenções
+###### Artigo 174.º
+
+Convenção e decisão de concessão de subvenções
+
+(Artigo 121.º, n.º 1, do Regulamento Financeiro)
 
 1. As subvenções são concedidas por uma decisão ou por uma convenção escrita.
 

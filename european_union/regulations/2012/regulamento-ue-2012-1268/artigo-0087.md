@@ -1,4 +1,8 @@
-###### Artigo 87.º — Cobrança por compensação
+###### Artigo 87.º
+
+Cobrança por compensação
+
+(Artigo 80.º do Regulamento Financeiro)
 
 1. Se o devedor for titular, face à União, de um crédito certo, tal como definido no artigo 81.º, alínea a), líquido e exigível e que tenha por objeto um montante apurado por uma ordem de pagamento, o contabilista procede, decorrido o prazo referido no artigo 80.º, n.º 3, alínea b), à cobrança por compensação do crédito apurado.
 

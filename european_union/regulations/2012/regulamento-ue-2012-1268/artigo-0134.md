@@ -1,41 +1,63 @@
-###### Artigo 134.º — Recurso ao procedimento por negociação sem publicação prévia de um anúncio de concurso
+###### Artigo 134.º
 
-1. As entidades adjudicantes podem recorrer a um procedimento por negociação, sem publicação prévia de anúncio de concurso, independentemente do montante estimado do contrato, nos seguintes casos:
+Recurso ao procedimento por negociação sem publicação prévia de um anúncio de concurso
 
-a) Quando não tiver sido apresentado qualquer proposta, qualquer proposta adequada ou qualquer pedido de participação em resposta a um concurso público ou limitado, após encerramento do procedimento inicial, desde que as condições iniciais do contrato, tal como fixadas na documentação do concurso a que se refere o artigo 138.º, não sejam substancialmente alteradas;
+(artigo 104.º, n.º 5, do Regulamento Financeiro)
 
-b) Quando por motivos técnicos, artísticos ou atinentes à proteção de direitos de exclusividade, o contrato apenas possa ser executado por um determinado operador económico;
+1. Quando a entidade adjudicante recorre ao procedimento por negociação sem publicação prévia de anúncio de concurso, segue as modalidades de negociação estabelecidas no artigo 104.º, n.º 4, do Regulamento Financeiro e no artigo 128.º, n.º 5, do presente regulamento.
 
-c) Na medida do estritamente necessário, quando por força de urgência imperiosa, decorrente de acontecimentos imprevisíveis e não imputáveis à entidade adjudicante, não for compatível com os prazos exigidos pelos outros procedimentos e previstos nos artigos 152.º, 153.º e 154.º;
+A entidade adjudicante pode utilizar o procedimento por negociação, independentemente do valor estimado do contrato, nos seguintes casos:
 
-d) Quando um contrato de serviços venha na sequência de um concurso para trabalhos de conceção e deva, de acordo com as regras aplicáveis, ser adjudicado ao vencedor ou a um dos vencedores desse concurso; neste último caso, todos os vencedores deverão ser convidados a participar nas negociações;
+a) quando não forem apresentadas quaisquer propostas, ou propostas adequadas, ou quaisquer pedidos de participação, ou pedidos adequados de participação, conforme previsto no n.º 2, em resposta a um concurso aberto ou limitado, após o encerramento deste procedimento, desde que os documentos originais do concurso não sejam substancialmente alterados;
 
-e) Relativamente a serviços ou obras complementares, que não constem do projeto inicialmente adjudicado nem do contrato inicial e que se tenham tornado necessários, na sequência de circunstâncias imprevistas, para a execução do serviço ou da obra, sem prejuízos das condições referidas no n.º 2;
+b) quando as obras, fornecimentos ou serviços só puderem ser fornecidos por um único operador económico nas condições previstas no n.º 3 e por uma das seguintes razões:
 
-f) Relativamente a obras ou serviços novos que consistam na repetição de obras ou serviços similares confiados ao adjudicatário do primeiro contrato celebrado pela mesma entidade adjudicante, desde que essas obras ou esses serviços estejam em conformidade com um projeto de base e que esse projeto tenha sido objeto de um primeiro contrato, adjudicado no quadro de um concurso público ou limitado, sem prejuízo das condições referidas no n.º 3;
+i) o objetivo do concurso é a criação ou a aquisição de uma obra de arte ou de um espetáculo artístico únicos,
 
-g) No caso de contratos de fornecimento: i) quando se trate de entregas complementares destinadas quer à renovação parcial de fornecimentos ou de instalações de uso corrente, quer à ampliação de fornecimentos ou instalações existentes, desde que a mudança de fornecedor obrigasse a entidade adjudicante a adquirir equipamento com características técnicas diferentes, originando uma incompatibilidade ou dificuldades técnicas desproporcionadas de utilização e manutenção; a vigência desses contratos não pode exceder três anos, ii) quando se trate de produtos fabricados apenas para fins de investigação, experimentação, estudo ou desenvolvimento, com exclusão dos testes de viabilidade comercial e produção em grande escala, destinada a amortizar os custos de investigação e desenvolvimento, iii) relativamente a fornecimentos cotados e adquiridos num mercado de matérias-primas, iv) relativamente a compras em condições especialmente vantajosas, quer junto de um fornecedor que cesse definitivamente as suas atividades comerciais, quer junto de liquidatários de uma falência, de uma concordata judicial ou de um processo da mesma natureza segundo o direito nacional;
+ii) não existe concorrência por razões técnicas,
 
-i) quando se trate de entregas complementares destinadas quer à renovação parcial de fornecimentos ou de instalações de uso corrente, quer à ampliação de fornecimentos ou instalações existentes, desde que a mudança de fornecedor obrigasse a entidade adjudicante a adquirir equipamento com características técnicas diferentes, originando uma incompatibilidade ou dificuldades técnicas desproporcionadas de utilização e manutenção; a vigência desses contratos não pode exceder três anos,
+iii) é necessário assegurar a proteção de direitos exclusivos, incluindo os direitos de propriedade intelectual;
 
-ii) quando se trate de produtos fabricados apenas para fins de investigação, experimentação, estudo ou desenvolvimento, com exclusão dos testes de viabilidade comercial e produção em grande escala, destinada a amortizar os custos de investigação e desenvolvimento,
+c) na medida do estritamente necessário, quando, por motivo de urgência imperiosa resultante de acontecimentos imprevisíveis, não possam ser cumpridos os prazos fixados nos artigos 152.º, 154.º e 275.º e quando a razão dessa urgência imperiosa não seja imputável à entidade adjudicante;
 
-iii) relativamente a fornecimentos cotados e adquiridos num mercado de matérias-primas,
+d) quando um contrato de serviços decorra de um concurso de conceção e deva ser adjudicado ao vencedor ou a um dos vencedores; neste último caso, todos os vencedores devem ser convidados a participar nas negociações;
 
-iv) relativamente a compras em condições especialmente vantajosas, quer junto de um fornecedor que cesse definitivamente as suas atividades comerciais, quer junto de liquidatários de uma falência, de uma concordata judicial ou de um processo da mesma natureza segundo o direito nacional;
+e) relativamente a obras ou serviços novos que consistam na repetição de serviços ou obras similares confiados ao operador económico com o qual a mesma entidade adjudicante tenha celebrado um contrato inicial, desde que esses serviços ou essas obras estejam estão em conformidade com um projeto de base para o qual tenha sido celebrado o contrato inicial após a publicação de um anúncio de contrato, sem prejuízo das condições referidas no n.º 4;
 
-h) No caso de contratos relativos a imóveis, após prospeção do mercado local;
+f) no caso de contratos de fornecimento:
 
-i) No caso de contratos de serviços jurídicos segundo a nomenclatura CPV, desde que estes contratos sejam objeto de uma publicidade adequada;
+i) quando se trate de entregas complementares destinadas à substituição parcial de fornecimentos ou instalações ou à ampliação de fornecimentos ou instalações existentes, nos casos em que a mudança de fornecedor obrigaria a entidade adjudicante a adquirir fornecimentos com características técnicas diferentes, originando incompatibilidades ou dificuldades técnicas desproporcionadas de utilização e manutenção; quando as instituições adjudicam contratos por sua própria conta, a duração desses contratos não pode ser superior a três anos,
 
-j) Relativamente aos contratos declarados secretos pela instituição ou pelas autoridades por ela delegadas ou relativamente aos contratos cuja execução deve ser acompanhada de medidas especiais de segurança, nos termos das disposições administrativas em vigor, ou quando o exigir a proteção dos interesses essenciais da União.
+ii) quando os produtos em causa forem fabricados apenas para fins de investigação, experimentação, estudo ou desenvolvimento; exclui-se, no entanto, a produção em quantidade destinada a garantir a viabilidade comercial do produto ou a amortizar os custos de investigação e desenvolvimento,
 
-2. No caso dos serviços e obras complementares a que se refere o n.º 1, alínea e), as entidades adjudicantes podem recorrer ao processo por negociação sem publicação prévia de um anúncio de concurso, na condição de o contrato ser adjudicado ao contratante que o executa num dos casos a seguir referidos:
+iii) quando se trate de fornecimentos cotados e adquiridos num mercado de matérias-primas,
 
-a) Quando esses contratos complementares não possam ser técnica ou economicamente separados do objeto do contrato principal, sem importantes inconvenientes para a entidade adjudicante;
+iv) quando se trate da aquisição de produtos em condições especialmente vantajosas, seja a operadores económicos que cessem definitivamente a sua atividade comercial, seja a liquidatários num procedimento de falência ou no âmbito de um acordo com credores ou procedimento da mesma natureza previsto na legislação nacional;
 
-b) Quando esses serviços ou obras, embora possam ser separados da execução do contrato inicial, sejam absolutamente necessários à sua conclusão.
+g) no caso de contratos relativos a imóveis, após prospeção do mercado local;
 
-O valor cumulado dos contratos complementares não deve exceder 50 % do montante do contrato inicial.
+h) no caso de contratos relativos a uma das seguintes situações:
 
-3. Nos casos referidos no presente artigo, n.º 1, alínea f), a possibilidade de recurso a um procedimento por negociação deve ser indicada aquando do procedimento relativo à primeira operação, devendo o montante total estimado para a prossecução dos serviços ou obras ser tomado em consideração para efeitos do cálculo dos limiares referidos no artigo 170.º, n.º 1. O recurso a esse procedimento apenas será possível durante a execução do primeiro contrato e, no máximo, durante o triénio subsequente à sua assinatura.
+i) representação jurídica por um advogado na aceção do artigo 1.º da Diretiva 77/249/CEE ([^13^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0013)) do Conselho em processos de arbitragem, conciliação ou judiciais,
+
+ii) no aconselhamento jurídico prestado em preparação de qualquer dos processos acima referidos ou quando haja indícios concretos e uma grande probabilidade de a questão à qual o aconselhamento diz respeito se tornar o objeto desses processos, desde que o aconselhamento seja prestado por um advogado, na aceção do artigo 1.º da Diretiva 77/249/CEE,
+
+iii) em serviços de arbitragem e de conciliação,
+
+iv) em serviços de certificação e autenticação de documentos que devam ser prestados por notários;
+
+i) no caso dos contratos que sejam declarados secretos, ou cuja execução deva ser acompanhada de medidas especiais de segurança, nos termos das disposições administrativas em vigor, ou quando a proteção dos interesses essenciais da União assim o exigir, desde que os interesses essenciais em causa não possam ser assegurados por outras medidas; estas medidas podem consistir em requisitos de proteção do carácter confidencial das informações que a entidade adjudicante disponibiliza no procedimento de contratação;
+
+j) no caso de serviços financeiros ligados à emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros, na aceção da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0014)), bem como no caso de serviços prestados por bancos centrais e de operações realizadas com o Fundo Europeu de Estabilidade Financeira e com o Mecanismo Europeu de Estabilidade;
+
+k) no caso de empréstimos, relacionados ou não com a emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros;
+
+l) no caso da aquisição de redes públicas de comunicações e serviços de comunicações eletrónicas, na aceção da Diretiva 2002/21/CE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0015));
+
+m) serviços prestados por uma organização internacional, quando esta não puder participar em procedimentos concorrenciais nos termos dos seus estatutos ou ato de estabelecimento.
+
+2. Uma proposta é considerada inadequada quando não está relacionada com o objeto do contrato e um pedido de participação é considerado inadequado quando o operador económico está numa situação de exclusão à luz do artigo 106.º, n.º 1, do Regulamento Financeiro ou não satisfaz os critérios de seleção.
+
+3. As exceções previstas no n.º 1, alínea b), subalíneas ii) e iii) só se aplicam quando não exista alternativa ou substituto razoável e quando a inexistência de concorrência não resulte de uma restrição artificial dos parâmetros na definição do concurso.
+
+4. Nos casos referidos no n.º 1, alínea e), o projeto de base deve indicar a amplitude dos eventuais novos serviços ou obras e as condições em que serão adjudicados. A possibilidade de recurso a este procedimento por negociação deve ser indicada aquando da abertura do concurso para o primeiro projeto, devendo o montante total estimado dos serviços ou obras subsequentes ser tomado em consideração na aplicação dos limiares referidos no artigo 118.º, n.º 1, do Regulamento Financeiro, ou nos artigos 265.º, n.º 1, alínea a), 267.º, n.º 1, alínea a), ou 269.º, n.º 1, alínea a), do presente regulamento, no domínio das ações externas. Quando as instituições adjudicam contratos por sua própria conta, este procedimento só pode ser utilizado durante a execução do contrato inicial e o mais tardar durante os três anos subsequentes à sua assinatura.

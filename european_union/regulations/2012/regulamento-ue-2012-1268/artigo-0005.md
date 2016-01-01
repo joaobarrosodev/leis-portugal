@@ -1,4 +1,8 @@
-###### Artigo 5.º — Taxa de conversão entre o euro e as outras moedas
+###### Artigo 5.º
+
+Taxa de conversão entre o euro e as outras moedas
+
+(Artigo 19.º do Regulamento Financeiro)
 
 1. Sem prejuízo das disposições específicas que decorrem da aplicação de regulamentações de âmbito setorial, a conversão será efetuada pelo gestor orçamental competente com recurso à taxa de câmbio diária do euro publicada na série C do *Jornal Oficial da União Europeia*.
 

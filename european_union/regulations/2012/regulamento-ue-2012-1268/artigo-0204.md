@@ -1,4 +1,8 @@
-###### Artigo 204.º — Avaliação dos pedidos e concessão
+###### Artigo 204.º
+
+Avaliação dos pedidos e concessão
+
+(Artigo 133.º do Regulamento Financeiro)
 
 1. O gestor orçamental competente nomeia uma comissão de avaliação das propostas, salvo decisão em contrário da Comissão no âmbito de um programa setorial específico.
 

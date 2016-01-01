@@ -1,55 +1,73 @@
-###### Artigo 138.º — Documentos dos convites à apresentação de propostas
+###### Artigo 138.º
 
-1. Os documentos dos convites à apresentação de propostas devem incluir, no mínimo:
+Documentos do concurso
 
-a) O convite à apresentação de propostas ou à negociação ou à participação num diálogo no âmbito do procedimento referido no artigo 132.º;
+(artigo 105.º, n.º 2, do Regulamento Financeiro)
 
-b) O caderno de encargos ou, no caso do diálogo concorrencial referido no artigo 132.º, um documento descritivo das necessidades e exigências da entidade adjudicante, ou ainda a menção do endereço Internet em que esse caderno de encargos ou documento possam ser consultados;
+1. Os documentos do concurso devem incluir os seguintes elementos:
 
-c) O projeto de contrato baseado no modelo de contrato.
+a) se for caso disso, o anúncio de concurso ou outra medida em matéria de publicidade em conformidade com o disposto nos artigos 123.º a 126.º;
 
-O disposto no primeiro parágrafo, alínea c), não é aplicável aos casos em que, devido a circunstâncias excecionais e devidamente justificadas, o modelo de contrato não pode ser utilizado.
+b) o convite à apresentação de propostas;
 
-Os documentos do convite à apresentação de propostas incluirão uma referência às medidas em matéria de publicidade adotadas em conformidade com os artigos 123.º a 126.º.
+c) o caderno de encargos ou a memória descritiva no caso de um diálogo concorrencial; estes devem incluir as especificações técnicas e os critérios aplicáveis;
 
-2. O convite à apresentação de propostas ou à negociação ou à participação num diálogo deve pelo menos:
+d) o projeto de contrato baseado no modelo de contrato.
 
-a) Precisar as modalidades de entrega e apresentação das propostas, nomeadamente a data e hora limites, o eventual requisito de preencher um formulário-tipo de resposta, os documentos a incluir, incluindo os elementos comprovativos da capacidade financeira, económica, técnica e profissional referidos no artigo 146.º se não forem especificados no anúncio de concurso, bem como o endereço para o qual devem ser enviadas as propostas;
+O disposto no primeiro parágrafo, alínea d), não é aplicável aos casos em que, devido a circunstâncias excecionais e devidamente justificadas, o modelo de contrato não pode ser utilizado.
 
-b) Indicar que a apresentação de uma proposta pressupõe a aceitação do correspondente caderno de encargos referido no n.º 1 e que esta proposta vincula o proponente durante a execução do contrato, caso o mesmo lhe venha a ser adjudicado;
+2. O convite à apresentação de propostas deve incluir seguintes elementos:
 
-c) Precisar o prazo de validade das propostas durante o qual o proponente está vinculado a todas as condições da sua proposta;
+a) precisar as regras que regem a apresentação de propostas, incluindo, nomeadamente, as condições para assegurar a respetiva confidencialidade até à abertura, a data e hora limites e o endereço para o qual devem ser enviadas ou entregues ou o endereço na Internet, no caso de propostas apresentadas por via eletrónica;
 
-d) Proibir quaisquer contactos entre a entidade adjudicante e o candidato durante o procedimento, salvo a título excecional, nas condições previstas no artigo 160.º, e precisar as condições de visita, sempre que seja prevista uma visita no local;
+b) indicar que a apresentação de uma proposta pressupõe a aceitação dos termos e condições estabelecidos nos documentos do concurso e que esta proposta vincula o proponente durante a execução do contrato, caso o mesmo lhe venha a ser adjudicado;
 
-e) No caso do diálogo concorrencial, indicar a data fixada e o endereço para o início da fase de consulta.
+c) precisar o prazo de validade das propostas durante o qual o proponente está vinculado a todas as condições da sua proposta;
 
-3. O caderno de encargos deve, no mínimo:
+d) proibir quaisquer contactos entre a entidade adjudicante e o proponente durante o procedimento, salvo a título excecional, nas condições previstas no artigo 160.º, e precisar as condições de visita, sempre que seja prevista uma visita no local;
 
-a) Especificar os critérios de seleção e exclusão aplicáveis ao contrato, salvo no quadro de um diálogo concorrencial, de um concurso limitado ou de um procedimento por negociação com publicação prévia de um anúncio, tal como referido no artigo 135.º; nestes casos, os critérios são indicados exclusivamente no anúncio de concurso ou no convite à manifestação de interesse;
+e) precisar os meios de prova de observância do prazo fixado para a receção das propostas;
 
-b) Precisar os critérios de adjudicação de um contrato e a sua ponderação relativa ou, se for caso disso, a ordem decrescente de importância destes critérios se não constar do anúncio de concurso;
+f) indicar que a apresentação de uma proposta pressupõe a aceitação da receção da notificação do resultado do concurso por via eletrónica.
 
-c) As especificações técnicas a que se refere o artigo 139.º;
+3. O caderno de encargos deve conter os seguintes elementos:
 
-d) Indicar as exigências mínimas que as variantes devem respeitar, no âmbito dos procedimentos de adjudicação à proposta economicamente mais vantajosa, a que se refere o artigo 149.º, n.º 2, se a entidade adjudicante tiver precisado no anúncio de concurso que as variantes são autorizadas;
+a) os critérios de exclusão e de seleção;
 
-e) Indicar que é aplicável o Protocolo relativo aos Privilégios e Imunidades da União Europeia ou, caso pertinente, a Convenção de Viena sobre Relações Diplomáticas ou a Convenção de Viena sobre Relações Consulares;
+b) os critérios de adjudicação e a respetiva ponderação relativa ou, se a ponderação não for possível por razões objetivas, a ordem decrescente de importância destes critérios, que é igualmente aplicável às variantes, caso sejam autorizadas no anúncio de concurso;
 
-f) Precisar as modalidades de prova de acesso aos contratos, nas condições previstas no artigo 172.º;
+c) as especificações técnicas referidas no artigo 139.º;
 
-g) Indicar, no âmbito dos sistemas de aquisição dinâmicos referidos no artigo 131.º, a natureza das compras previstas, bem como todas as informações necessárias sobre o sistema de aquisição, o equipamento eletrónico utilizado e as modalidades e especificações técnicas de conexão.
+d) se forem autorizadas variantes, os requisitos mínimos que estas devem respeitar;
 
-4. O modelo do contrato deve nomeadamente:
+e) informar se é aplicável o Protocolo relativo aos Privilégios e Imunidades da União Europeia ou, caso pertinente, a Convenção de Viena sobre Relações Diplomáticas ou a Convenção de Viena sobre Relações Consulares;
 
-a) Especificar a indemnização contratual em caso de não-cumprimento das suas cláusulas;
+f) as modalidades de prova de acesso aos contratos públicos, nas condições previstas nos artigos 172.º e 263.º;
 
-b) Especificar as indicações que devem constar das faturas ou dos respetivos documentos comprovativos, em conformidade com o disposto no artigo 102.º;
+g) no caso de um sistema de aquisição dinâmico ou de catálogos eletrónicos, o equipamento eletrónico utilizado e as modalidades e especificações técnicas de conexão necessárias.
 
-c) Indicar que, quando as instituições são a entidade adjudicante, o direito da União é a lei aplicável ao contrato, completado, caso necessário, pelo direito nacional especificado no contrato;
+4. O projeto de contrato deve:
 
-d) Especificar a jurisdição competente em caso de contencioso.
+a) especificar a indemnização contratual em caso de não cumprimento das suas cláusulas;
 
-Para efeitos do presente número, primeiro parágrafo, alínea c), no caso dos contratos referidos no artigo 121.º, n.º 1, o projeto de contrato pode remeter exclusivamente para o direito nacional.
+b) especificar as indicações que devem constar das faturas e dos respetivos documentos comprovativos, em conformidade com o disposto no artigo 102.º;
 
-5. As entidades adjudicantes podem exigir informações sobre a parte do contrato que o proponente tenciona subcontratar a terceiros, bem como sobre a identidade dos subcontratantes. Para além das informações referidas no artigo 143.º, a entidade adjudicante pode igualmente solicitar ao candidato ou proponente quaisquer informações sobre a capacidade financeira, económica, técnica e profissional do subcontratante previsto, conforme o disposto nos artigos 146.º, 147.º e 148.º, em especial quando a subcontratação representar uma parte significativa do contrato.
+c) indicar que, quando as instituições adjudicam contratos por sua própria conta, o direito da União é a lei aplicável ao contrato, completado, caso necessário, pelo direito nacional ou, se necessário relativamente aos contratos referidos no artigo 121.º, n.º 1, exclusivamente o direito nacional;
+
+d) especificar a jurisdição competente em caso de contencioso;
+
+e) especificar que o contratante deve cumprir as obrigações aplicáveis em matéria ambiental, social e laboral estabelecidas pelo direito da União, pela legislação nacional, por convenções coletivas ou pelas disposições de direito internacional em matéria ambiental, social e laboral constantes do anexo X da Diretiva 2014/24/UE;
+
+f) especificar se é exigida a transmissão de direitos de propriedade intelectual;
+
+g) indicar que o preço indicado na proposta é firme e não suscetível de revisão ou estipular as condições ou fórmulas de revisão de preços durante o período de vigência do contrato.
+
+Para efeitos da alínea g) do primeiro parágrafo, se o contrato previr uma revisão dos preços, a entidade adjudicante tem designadamente em conta:
+
+i) o objeto do concurso e a conjuntura económica em que é realizado,
+
+ii) o tipo de contrato e tarefas e a respetiva duração,
+
+iii) os seus interesses financeiros.
+
+As alíneas c) e d) do primeiro parágrafo podem ser derrogadas no que diz respeito a contratos celebrados nos termos do artigo 134.º, n,º 1, alínea m).

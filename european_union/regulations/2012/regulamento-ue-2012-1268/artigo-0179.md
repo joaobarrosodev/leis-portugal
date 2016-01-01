@@ -1,4 +1,8 @@
-###### Artigo 179.º — Sistemas de intercâmbio eletrónico
+###### Artigo 179.º
+
+Sistemas de intercâmbio eletrónico
+
+(Artigo 121.º, n.º 1, do Regulamento Financeiro)
 
 1. Todos os intercâmbios com os beneficiários, incluindo a celebração de convenções de subvenção, a notificação das decisões de subvenção e quaisquer alterações nela introduzidas, podem ser assegurados através de sistemas de intercâmbio eletrónico criados pela Comissão.
 

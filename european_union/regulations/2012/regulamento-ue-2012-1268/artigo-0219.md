@@ -1,4 +1,8 @@
-###### Artigo 219.º — Regras específicas aplicáveis às contas fiduciárias no quadro da gestão indireta
+###### Artigo 219.º
+
+Regras específicas aplicáveis às contas fiduciárias no quadro da gestão indireta
+
+(Artigo 139.º do Regulamento Financeiro)
 
 1. As entidades encarregadas da execução dos instrumentos financeiros podem abrir contas fiduciárias, na aceção do artigo 68.º, n.º 7 do Regulamento Financeiro, em seu nome e exclusivamente por conta da Comissão. Essas entidades enviam os mapas contabilísticos correspondentes ao serviço competente da Comissão.
 

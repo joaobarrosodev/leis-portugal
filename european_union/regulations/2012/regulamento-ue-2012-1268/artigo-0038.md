@@ -1,4 +1,8 @@
-###### Artigo 38.º — Equivalência de sistemas, regras e procedimentos no âmbito da gestão indireta
+###### Artigo 38.º
+
+Equivalência de sistemas, regras e procedimentos no âmbito da gestão indireta
+
+(Artigo 60.º do Regulamento Financeiro)
 
 1. A Comissão pode aceitar que as regras e os procedimentos em matéria de contratos públicos sejam equivalentes aos seus, se estiverem preenchidas as seguintes condições:
 

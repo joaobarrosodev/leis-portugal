@@ -1,4 +1,8 @@
-###### Artigo 48.º — Conservação dos documentos comprovativos pelos gestores orçamentais
+###### Artigo 48.º
+
+Conservação dos documentos comprovativos pelos gestores orçamentais
+
+(Artigo 66.º, n.º 2, do Regulamento Financeiro)
 
 O gestor orçamental cria sistemas em suporte de papel ou eletrónicos para a conservação dos documentos comprovativos originais relativos e decorrentes da execução orçamental ou das medidas de execução orçamental. Estes sistemas devem prever o seguinte:
 

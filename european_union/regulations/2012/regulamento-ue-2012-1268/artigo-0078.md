@@ -1,4 +1,8 @@
-###### Artigo 78.º — Regime aplicável aos recursos próprios
+###### Artigo 78.º
+
+Regime aplicável aos recursos próprios
+
+(Artigo 76.º do Regulamento Financeiro)
 
 O gestor orçamental estabelece um calendário previsional da colocação à disposição da Comissão dos recursos próprios definidos na decisão relativa ao sistema de recursos próprios da União.
 

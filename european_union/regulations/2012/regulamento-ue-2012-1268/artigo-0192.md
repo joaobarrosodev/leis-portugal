@@ -1,4 +1,8 @@
-###### Artigo 192.º — Informações aos requerentes
+###### Artigo 192.º
+
+Informações aos requerentes
+
+(Artigo 128.º do Regulamento Financeiro)
 
 A Comissão presta informações e conselhos aos requerentes através dos seguintes meios:
 

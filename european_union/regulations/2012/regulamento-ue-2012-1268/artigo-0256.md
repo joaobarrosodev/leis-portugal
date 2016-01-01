@@ -1,4 +1,8 @@
-###### Artigo 256.º — Regras adicionais aplicáveis ao CCI
+###### Artigo 256.º
+
+*Regras adicionais aplicáveis ao CCI*
+
+(Artigo 183.º do Regulamento Financeiro)
 
 1. As atividades de natureza concorrencial efetuadas pelo CCI consistem em:
 

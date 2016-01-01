@@ -1,4 +1,8 @@
-###### Artigo 81.º — Apuramento de créditos
+###### Artigo 81.º
+
+Apuramento de créditos
+
+(Artigo 78.º do Regulamento Financeiro)
 
 Para efeitos de apuramento de um crédito, o gestor orçamental assegura-se:
 

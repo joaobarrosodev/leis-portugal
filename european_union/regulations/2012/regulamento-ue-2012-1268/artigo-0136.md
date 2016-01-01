@@ -1,27 +1,27 @@
-###### Artigo 136.º — Procedimento com convite à manifestação de interesse
+###### Artigo 136.º
 
-1. Relativamente aos contratos cujo valor não ultrapasse o referido no artigo 170.º, n.º 1, e sem prejuízo do disposto nos artigos 134.º e 135.º, as entidades adjudicantes podem recorrer a um convite à manifestação de interesse com vista a:
+Procedimento com convite à manifestação de interesse
 
-a) Pré-selecionar os candidatos que serão convidados a apresentar uma proposta aquando de futuros concursos limitados;
+(artigo 104.º, n.º 5, do Regulamento Financeiro)
 
-b) Constituir uma lista de fornecedores que serão convidados a apresentar pedidos de participação ou propostas.
+1. Para os contratos de valor inferior aos limiares referidos no artigo 118.º, n.º 1, do Regulamento Financeiro, ou no artigo 265.º, n.º 1, alínea b), do presente regulamento e sem prejuízo do disposto nos artigos 134.º e 135.º do presente regulamento, a entidade adjudicante pode recorrer a um convite à manifestação de interesse com vista a:
 
-2. A lista elaborada na sequência de um convite à manifestação de interesse é válida durante o prazo a seguir referido:
+a) pré-selecionar os candidatos que serão convidados a apresentar uma proposta aquando de futuros concursos limitados;
 
-a) No máximo, três anos a contar da data de envio ao Serviço das Publicações do anúncio a que se refere o artigo 124.º, n.º 1, alínea a), no caso referido no n.º 1, alínea a);
+b) constituir uma lista de fornecedores que serão convidados a apresentar pedidos de participação ou propostas.
 
-b) No máximo, cinco anos a contar da data de envio ao Serviço das Publicações do anúncio a que se refere o artigo 124.º, n.º 1, alínea a), no caso da lista de fornecedores referido no n.º 1, alínea b).
+2. A lista elaborada na sequência de um convite à manifestação de interesse é válida por um prazo não superior a quatro anos a contar da data de publicação do anúncio previsto no artigo 124.º, n.º 1.
 
 A lista a que se refere o primeiro parágrafo pode incluir sublistas.
 
-Qualquer interessado pode apresentar a sua candidatura em qualquer momento do prazo de validade da lista, com exceção dos três últimos meses desse período.
+Qualquer operador económico interessado pode manifestar interesse em qualquer momento do prazo de validade da lista, com exceção dos três últimos meses desse período.
 
 3. Aquando da adjudicação de um contrato, a entidade adjudicante convidará todos os candidatos ou fornecedores inscritos na lista ou sublista pertinente a:
 
-a) Apresentar uma proposta no caso referido no n.º 1, alínea a);
+a) apresentar uma proposta no caso referido no n.º 1, alínea a);
 
-b) Apresentar, no caso da lista a que se refere o n.º 1, alínea b), o seguinte: i) propostas, incluindo documentos relativos aos critérios de exclusão e de seleção, ou ii) documentos relativos aos critérios de exclusão e de seleção e, numa segunda etapa, propostas que preencham os referidos critérios.
+b) apresentar, no caso da lista a que se refere o n.º 1, alínea b), o seguinte:
 
-i) propostas, incluindo documentos relativos aos critérios de exclusão e de seleção, ou
+i) propostas, incluindo documentos relativos aos critérios de exclusão e de seleção,
 
 ii) documentos relativos aos critérios de exclusão e de seleção e, numa segunda etapa, propostas que preencham os referidos critérios.

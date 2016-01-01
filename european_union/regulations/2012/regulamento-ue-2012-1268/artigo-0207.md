@@ -1,4 +1,8 @@
-###### Artigo 207.º — Justificação dos pedidos de pagamento
+###### Artigo 207.º
+
+Justificação dos pedidos de pagamento
+
+(Artigo 135.º do Regulamento Financeiro)
 
 1. O pré-financiamento de cada subvenção pode ser fracionado em vários pagamentos, de acordo com o princípio da boa gestão financeira.
 

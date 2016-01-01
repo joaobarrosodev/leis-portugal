@@ -1,3 +1,9 @@
-###### Artigo 197.º — Prova de inexistência de motivos de exclusão dos requerentes
+###### Artigo 197.º
 
-Os requerentes atestam solenemente que não se encontram numa das situações enumeradas no artigo 106.º, n.º 1, e no artigo 107.º do Regulamento Financeiro, salvo nos casos previstos no artigo 131.º, n.º 4, alíneas a) e b), do Regulamento Financeiro. O gestor orçamental competente pode, em função de uma análise do risco, solicitar que os requerentes selecionados apresentem os elementos de prova previstos no artigo 143.º. A pedido do gestor orçamental competente, os candidatos selecionados apresentam esses elementos de prova, salvo impossibilidade material reconhecida pelo gestor orçamental competente ou se estes elementos já tiverem sido apresentados no âmbito de outros procedimentos de concessão de subvenções ou de adjudicação de contratos, desde que a data de emissão dos documentos não exceda um ano e estes se mantenham válidos.
+Prova de inexistência de motivos de exclusão dos requerentes
+
+(artigo 131.º do Regulamento Financeiro)
+
+O gestor orçamental competente pode, em função de uma análise do risco, solicitar que os requerentes selecionados apresentem os elementos de prova previstos no artigo 141.º, n.º 3, sem prejuízo do artigo 141.º, n.º 4.
+
+A pedido do gestor orçamental competente, os requerentes selecionados apresentam os elementos de prova referidos no artigo 141.º, n.º 3, sem prejuízo do artigo 141.º, n.º 4, salvo impossibilidade material reconhecida pelo gestor orçamental competente.

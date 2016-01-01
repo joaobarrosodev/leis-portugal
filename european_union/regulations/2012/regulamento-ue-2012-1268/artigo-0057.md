@@ -1,4 +1,8 @@
-###### Artigo 57.º — Gestão da tesouraria
+###### Artigo 57.º
+
+Gestão da tesouraria
+
+(Artigo 68.º do Regulamento Financeiro)
 
 1. O contabilista vela por que a sua instituição disponha de fundos suficientes para cobrir as necessidades de tesouraria decorrentes da execução orçamental.
 

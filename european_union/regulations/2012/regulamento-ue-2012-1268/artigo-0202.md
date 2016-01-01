@@ -1,4 +1,8 @@
-###### Artigo 202.º — Critérios de seleção
+###### Artigo 202.º
+
+Critérios de seleção
+
+(Artigo 132.º, n.º 1, do Regulamento Financeiro)
 
 1. Os critérios de seleção são publicados no convite à apresentação de propostas e devem permitir avaliar a capacidade financeira e operacional do requerente para levar a bom termo a ação ou programa de trabalho proposto.
 

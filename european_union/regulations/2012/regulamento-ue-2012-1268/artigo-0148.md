@@ -1,45 +1,43 @@
-###### Artigo 148.º — Capacidade técnica e profissional
+###### Artigo 148.º
 
-1. A capacidade técnica e profissional dos operadores económicos é avaliada e verificada em conformidade com o disposto nos n.^os^ 2 e 3. No caso de procedimentos de adjudicação de contratos públicos que incidam sobre fornecimentos que exigem trabalhos de colocação ou instalação, a prestação de serviços e/ou a execução de obras, esta capacidade será avaliada em função, nomeadamente, do saber-fazer, eficácia, experiência e fiabilidade.
+Capacidade técnica e profissional
 
-2. A capacidade técnica e profissional dos operadores económicos pode ser comprovada, consoante a natureza, quantidade ou importância e finalidade dos fornecimentos, serviços ou obras a realizar, com base num ou mais dos seguintes documentos:
+(artigo 110.º, n.º 2, do Regulamento Financeiro)
 
-a) Indicação das habilitações académicas e profissionais do prestador de serviços ou do empreiteiro e/ou quadros da empresa e, em especial, do responsável ou dos responsáveis pela prestação dos serviços ou execução das obras;
+1. A entidade adjudicante verifica se os candidatos ou proponentes cumprem os critérios de seleção mínimos relativos à capacidade técnica e profissional nos termos dos n.^os^ 2 a 5.
 
-b) Uma lista do seguinte: i) principais serviços prestados e fornecimentos de bens efetuados nos últimos três anos, com indicação do montante, data e destinatário, público ou privado, ii) obras executadas nos últimos cinco anos, com indicação do montante, data e local;
+2. A entidade adjudicante define, nos documentos do concurso, os elementos de prova que um operador económico deve apresentar para demonstrar a sua capacidade técnica e profissional. Pode solicitar um ou mais dos seguintes documentos:
 
-i) principais serviços prestados e fornecimentos de bens efetuados nos últimos três anos, com indicação do montante, data e destinatário, público ou privado,
+a) no caso de obras, de fornecimentos que impliquem operações de montagem ou instalação ou de serviços, os certificados de habilitações literárias e qualificações profissionais, competências, experiência e conhecimentos das pessoas responsáveis pela execução;
 
-ii) obras executadas nos últimos cinco anos, com indicação do montante, data e local;
+b) uma lista dos seguintes elementos:
 
-c) Uma descrição do equipamento técnico, ferramentas, equipamento e material utilizado pela empresa com vista à execução do contrato de prestação de serviços ou de execução de obras;
+i) principais serviços prestados e fornecimentos de bens efetuados nos últimos três anos, com indicação do montante, data e clientes, públicos ou privados, acompanhada, mediante pedido, de declarações emitidas pelos clientes,
 
-d) Uma descrição do equipamento técnico e das medidas adotadas para garantir a qualidade dos fornecimentos e serviços, bem como dos meios de estudo e investigação da empresa;
+ii) obras executadas nos últimos cinco anos, acompanhada de certificados de boa execução relativos às obras mais importantes;
 
-e) Uma indicação dos técnicos ou dos organismos técnicos, diretamente integrados ou não na empresa, em especial dos responsáveis pelo controlo de qualidade;
+c) uma declaração do equipamento industrial e técnico, ferramentas, material, ou instalações de que o operador económico disporá para a execução de um contrato de serviços ou obras;
 
-f) No que diz respeito aos fornecimentos: as amostras, descrições e/ou fotografias autênticas e/ou os certificados emitidos por institutos ou serviços oficiais responsáveis pelo controlo de qualidade, de competência reconhecida, e que atestem a conformidade dos produtos com as especificações ou normas em vigor;
+d) uma descrição do equipamento técnico e dos meios de que o operador económico disporá para garantir a qualidade e uma descrição dos meios de estudo e de investigação disponíveis;
 
-g) Uma declaração sobre o número médio anual de trabalhadores, bem como a importância dos quadros do prestador de serviços ou do empreiteiro durante os últimos três anos;
+e) uma referência dos técnicos ou dos serviços técnicos de que o operador técnico disporá, integrados ou não no operador económico, nomeadamente dos responsáveis pelo controlo da qualidade;
 
-h) Uma indicação da parte do contrato que o prestador de serviços tenciona eventualmente subcontratar;
+f) no que se refere aos fornecimentos: as amostras, descrições ou fotografias autênticas ou os certificados emitidos por institutos ou serviços oficiais responsáveis pelo controlo de qualidade, de competência reconhecida, que atestem a conformidade dos produtos, claramente identificados por referência a especificações ou normas técnicas;
 
-i) Relativamente aos contratos públicos de obras e de serviços e unicamente quando tal se justifique, a indicação das medidas de gestão ambiental que o operador económico pode vir a aplicar no âmbito da execução do contrato.
+g) no que se refere a obras ou serviços, uma declaração em que se indique o efetivo médio anual, bem como a parte do efetivo constituída por quadros do operador económico durante os últimos três anos;
 
-Sempre que o destinatário dos serviços e fornecimentos referidos no parágrafo anterior, alínea b), subalínea i), tenha sido uma entidade adjudicante, a comprovação deve consistir na apresentação de certificados emitidos ou autenticados pela autoridade competente.
+h) indicação dos sistemas de gestão e seguimento da cadeia de abastecimento que o operador económico poderá aplicar aquando da execução do contrato;
 
-Para efeitos do primeiro parágrafo, alínea b), subalínea ii), a lista das obras mais importantes é acompanhada de certificados de boa execução, que devem indicar se foram realizadas de forma profissional e integralmente concluídas.
+i) indicação das medidas de gestão ambiental que o operador económico poderá aplicar aquando da execução do contrato.
 
-3. Se os serviços a prestar ou os produtos a fornecer forem complexos ou se, a título excecional, se destinarem a um fim específico, a capacidade técnica e profissional pode ser comprovada por um controlo efetuado pela entidade adjudicante ou, em seu nome, por um organismo oficial competente do país em que o fornecedor ou o prestador esteja estabelecido, sob reserva do acordo desse organismo. Este controlo incide sobre a capacidade técnica e a capacidade de produção dos fornecedores e, caso necessário, sobre os meios de estudo e de investigação de que dispõem, bem como sobre as medidas que adotaram para controlar a qualidade.
+Para efeitos do primeiro parágrafo, alínea b), subalínea i), quando necessário para assegurar um nível adequado de concorrência, a entidade adjudicante pode indicar que serão tidas em conta provas de fornecimentos ou de serviços pertinentes entregues ou prestados há mais de três anos.
 
-4. Caso exijam a apresentação de certificados emitidos por organismos independentes, que atestem que o operador económico respeita determinadas normas de garantia de qualidade, as entidades adjudicantes reportam-se aos sistemas de garantia de qualidade baseados no conjunto de normas europeias pertinentes na matéria, certificados pelos organismos acreditados. Todavia, as entidades adjudicantes podem igualmente aceitar outras provas de medidas de garantia da qualidade equivalentes apresentadas pelos operadores económicos que não tenham acesso aos referidos certificados nem qualquer possibilidade de os obter dentro dos prazos estabelecidos.
+Para efeitos do primeiro parágrafo, alínea b), subalínea ii), quando necessário para assegurar um nível adequado de concorrência, a entidade adjudicante pode indicar que serão tidos em conta os elementos de prova de obras pertinentes realizadas há mais de cinco anos.
 
-5. Caso as entidades adjudicantes exijam a apresentação de certificados emitidos por organismos independentes que atestem que o operador económico respeita determinados sistemas ou normas de gestão ambiental, devem reportar-se ao sistema de ecogestão e auditoria da União Europeia (EMAS), ou a outros sistemas reconhecidos em conformidade com o artigo 45.º do Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho [([^18])](http://publications.europa.eu/resource/cellar/66e40078-7684-4405-a2df-ba82a581f0ad.0012.03/DOC_1#ntr18-L_2012362PT.01000101-E0018) ou a outras normas de gestão ambiental baseadas em normas europeias ou internacionais pertinentes de organismos acreditados. As entidades adjudicantes devem reconhecer certificados equivalentes emitidos por organismos estabelecidos noutros Estados-Membros. Aceitam igualmente outras provas de medidas de gestão ambiental equivalentes, apresentadas pelos operadores económicos.
+3. Se os fornecimentos ou serviços forem complexos ou se, a título excecional, se destinarem a um fim específico, a capacidade técnica e profissional pode ser comprovada através de um controlo efetuado pela entidade adjudicante ou, em seu nome, por um organismo oficial competente do país onde o operador económico estiver estabelecido, sob reserva do acordo desse organismo. Este controlo incidirá sobre a capacidade técnica e a capacidade de produção do fornecedor e, caso necessário, sobre os meios de estudo e de investigação de que dispõe, bem como sobre as medidas que adotou para controlar a qualidade.
 
-6. Qualquer operador económico pode, caso necessário e no que se refere a um contrato específico, recorrer a competências de outras entidades, independentemente da natureza jurídica do vínculo que tenham entre si. Neste caso, deve provar à entidade adjudicante que dispõe dos meios necessários para a execução do contrato, apresentando, por exemplo, um compromisso destas entidades quanto à disponibilização desses meios.
+4. Caso a entidade adjudicante exija a apresentação de certificados emitidos por organismos independentes que atestem o cumprimento de determinadas normas de garantia de qualidade pelo operador económico, nomeadamente de acessibilidade para pessoas com deficiência, deve remeter para sistemas de garantia de qualidade baseados em séries de normas europeias pertinentes e certificadas por organismos acreditados. A entidade adjudicante deve igualmente aceitar outras provas de medidas de garantia de qualidade equivalentes apresentadas por um operador económico que não tenha comprovadamente acesso aos referidos certificados nem possibilidade de os obter dentro dos prazos estabelecidos, por razões que não lhe sejam imputáveis e desde que o operador económico prove que as medidas de garantia de qualidade propostas obedecem às normas de garantia de qualidade exigidas.
 
-Nas mesmas condições, um agrupamento de operadores económicos, a que se refere o artigo 121.º, n.º 5, pode recorrer às capacidades dos participantes no agrupamento ou de outras entidades.
+5. Caso a entidade adjudicante exija a apresentação de certificados emitidos por organismos independentes que atestem que o operador económico respeita determinados sistemas ou normas de gestão ambiental, devem reportar-se ao sistema de ecogestão e auditoria da União (EMAS) ou a outros sistemas de gestão ambiental reconhecidos em conformidade com o artigo 45.º do Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0018)) ou a outras normas de gestão ambiental baseadas em normas europeias ou internacionais pertinentes de organismos acreditados. Se o operador económico não tiver comprovadamente acesso aos referidos certificados nem possibilidade de os obter dentro dos prazos estabelecidos por razões que não lhe sejam imputáveis, a entidade adjudicante deve aceitar outros meios de prova de medidas de gestão ambiental, desde que o operador económico prove que essas medidas são equivalentes às exigidas no âmbito do sistema de gestão ambiental aplicável ou que são normalizadas.
 
-7. No caso dos contratos de obras, dos contratos de serviços e de operações de montagem e instalação no quadro de um contrato de fornecimento, as entidades adjudicantes podem exigir que determinadas tarefas críticas sejam executadas pelo próprio proponente ou, se a proposta for apresentada por um agrupamento de operadores económicos na aceção do artigo 121.º, n.º 6, por um participante no agrupamento.
-
-8. As entidades adjudicantes podem concluir que os operadores económicos não asseguram um nível de qualidade adequado na execução do contrato, quando determinam que os operadores económicos se encontram numa situação de conflito de interesses que pode afetar negativamente essa execução.
+6. Uma entidade adjudicante pode concluir que um operador económico não possui a capacidade profissional exigida para assegurar um nível de qualidade adequado de execução do contrato caso tenha determinado que o operador económico em questão se encontra numa situação de conflito de interesses suscetível de afetar negativamente a sua execução.

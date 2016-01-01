@@ -1,4 +1,8 @@
-###### Artigo 84.º — Emissão das ordens de cobrança
+###### Artigo 84.º
+
+Emissão das ordens de cobrança
+
+(Artigo 79.º do Regulamento Financeiro)
 
 1. A ordem de cobrança deve mencionar:
 

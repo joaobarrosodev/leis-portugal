@@ -1,4 +1,8 @@
-###### Artigo 227.º — Relatório sobre a gestão orçamental e financeira do exercício
+###### Artigo 227.º
+
+Relatório sobre a gestão orçamental e financeira do exercício
+
+(Artigo 142.º do Regulamento Financeiro)
 
 O relatório sobre a gestão orçamental e financeira do exercício inclui uma exposição fiel sobre a:
 

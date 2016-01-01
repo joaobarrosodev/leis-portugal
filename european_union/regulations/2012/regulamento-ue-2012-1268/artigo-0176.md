@@ -1,4 +1,8 @@
-###### Artigo 176.º — Ações suscetíveis de beneficiar de subvenção
+###### Artigo 176.º
+
+Ações suscetíveis de beneficiar de subvenção
+
+(Artigo 121.º do Regulamento Financeiro)
 
 Uma ação suscetível de ser subvencionada na aceção do artigo 121.º do Regulamento Financeiro deve ser claramente definida.
 

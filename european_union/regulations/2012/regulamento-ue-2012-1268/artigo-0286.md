@@ -1,4 +1,8 @@
-###### Artigo 286.º — Operações imobiliárias
+###### Artigo 286.º
+
+Operações imobiliárias
+
+(Artigo 203.º do Regulamento Financeiro)
 
 1. As despesas referidas no artigo 203.º, n.º 3, alínea a), do Regulamento Financeiro incluem os custos relacionados com o equipamento do imóvel, mas não englobam os encargos.
 

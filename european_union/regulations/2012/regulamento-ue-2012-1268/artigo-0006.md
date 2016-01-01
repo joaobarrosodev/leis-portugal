@@ -1,4 +1,8 @@
-###### Artigo 6.º — Taxa a utilizar para efeitos de conversão entre o euro e outras moedas
+###### Artigo 6.º
+
+Taxa a utilizar para efeitos de conversão entre o euro e outras moedas
+
+(Artigo 19.º do Regulamento Financeiro)
 
 1. Sem prejuízo das disposições específicas decorrentes da aplicação de regulamentações de âmbito setorial ou de contratos públicos específicos, convenções ou decisões de subvenção e convenções de financiamento, a taxa a utilizar para efeitos de conversão entre o euro e outras moedas é, nos casos em que a conversão for efetuada pelo gestor orçamental competente, a aplicável no dia da emissão, pelo serviço emitente, da ordem de pagamento ou de cobrança.
 

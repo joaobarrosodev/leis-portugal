@@ -1,4 +1,8 @@
-###### Artigo 103.º — Menção «Visto; a pagar» no âmbito de subvenções, em matéria de pagamentos intermédios e de saldos
+###### Artigo 103.º
+
+Menção «Visto; a pagar» no âmbito de subvenções, em matéria de pagamentos intermédios e de saldos
+
+(Artigo 88.º do Regulamento Financeiro)
 
 No que se refere aos pagamentos intermédios e de saldos correspondentes a subvenções, a menção «Visto; a pagar» certifica que:
 

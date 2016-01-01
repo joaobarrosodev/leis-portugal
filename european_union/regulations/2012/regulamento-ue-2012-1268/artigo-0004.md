@@ -1,4 +1,8 @@
-###### Artigo 4.º — Anulação e transição de dotações
+###### Artigo 4.º
+
+Anulação e transição de dotações
+
+(Artigo 13.º, n.º 2, do Regulamento Financeiro)
 
 1. As dotações de autorização e as dotações não diferenciadas relativas a projetos imobiliários referidas no artigo 13.º, n.º 2, alínea a), do Regulamento Financeiro só podem transitar para o exercício seguinte se não tiver sido possível conceder a autorização até 31 de dezembro do exercício, por razões alheias ao gestor orçamental e desde que as etapas preparatórias estejam suficientemente avançadas para que seja razoável estimar que a autorização pode ser concedida até 31 de março do ano seguinte ou até 31 de dezembro no que se refere a projetos imobiliários.
 

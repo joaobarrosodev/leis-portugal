@@ -1,19 +1,29 @@
-###### Artigo 147.º — Capacidade económica e financeira
+###### Artigo 147.º
 
-1. A capacidade financeira e económica pode, nomeadamente, ser comprovada por um ou mais dos seguintes documentos:
+Capacidade económica e financeira
 
-a) Declarações bancárias adequadas ou, caso necessário, prova da subscrição de um seguro de riscos profissionais;
+(artigo 110.º, n.º 2, do Regulamento Financeiro)
 
-b) Demonstrações financeiras dos três últimos exercícios encerrados, no máximo;
+1. A fim de assegurar que os operadores económicos dispõem da capacidade económica e financeira necessárias para executar o contrato, a entidade adjudicante pode exigir, nomeadamente, que:
 
-c) Uma declaração relativa ao volume de negócios global e volume de negócios relativo às obras, fornecimentos ou serviços a que se refere o contrato, realizado durante os três últimos exercícios disponíveis, no máximo.
+a) os operadores económicos tenham um determinado volume de negócios anual mínimo, designadamente no domínio abrangido pelo contrato;
 
-2. A entidade adjudicante pode dispensar os candidatos ou proponentes da obrigação de apresentar as provas documentais referidas no n.º 1, se as referidas provas já lhe tiverem sido apresentadas no âmbito de outro procedimento de adjudicação de contratos e continuarem a cumprir o disposto no n.º 1.
+b) os operadores económicos forneçam informações sobre as suas contas anuais que apresentem o rácio entre ativos e passivos;
 
-Se, por uma razão excecional que a entidade adjudicante considere justificada, o proponente ou candidato não puder apresentar as referências por ela solicitadas, pode provar a sua capacidade económica e financeira por qualquer outro meio que a entidade adjudicante considere adequado.
+c) os operadores apresentem um nível adequado de seguro contra riscos profissionais.
 
-3. Qualquer operador económico pode, caso necessário e no que se refere a um contrato específico, recorrer a competências de outras entidades, independentemente da natureza jurídica do vínculo que tenham entre si. Neste caso, deve provar à entidade adjudicante que dispõe dos meios necessários para a execução do contrato, apresentando, por exemplo, um compromisso dessas entidades quanto à disponibilização desses meios.
+Para efeitos da alínea a) do primeiro parágrafo, o volume de negócios anual mínimo não pode exceder o dobro do valor estimado do contrato, salvo em casos devidamente justificados associados à natureza da aquisição, a explicar pela entidade adjudicante nos documentos do concurso.
 
-A entidade adjudicante pode exigir que o operador económico e as entidades referidas no primeiro parágrafo sejam solidariamente responsáveis pela execução do contrato.
+Para efeitos da alínea b) do primeiro parágrafo, a entidade adjudicante explica os métodos e critérios relativos a estes rácios nos documentos do concurso.
 
-Nas mesmas condições, um agrupamento de operadores económicos, a que se refere o artigo 121.º, n.º 5, pode recorrer às capacidades dos participantes no agrupamento ou de outras entidades.
+2. No caso dos sistemas de aquisição dinâmicos, o volume de negócios anual máximo é calculado com base na dimensão máxima prevista dos contratos específicos a adjudicar no âmbito desse sistema.
+
+3. A entidade adjudicante define, nos documentos do concurso, os elementos de prova que um operador económico deve apresentar para demonstrar a sua capacidade económica e financeira. Pode solicitar, nomeadamente, um ou mais dos seguintes documentos:
+
+a) declarações bancárias adequadas ou, se necessário, prova de que se encontra seguro contra riscos profissionais;
+
+b) demonstrações financeiras ou extratos das mesmas respeitantes a um período igual ou inferior aos últimos três exercícios encerrados;
+
+c) uma declaração relativa ao volume de negócios global do operador económico e, eventualmente, ao volume de negócios no domínio de atividades objeto do contrato, respeitante, no máximo, aos últimos três exercícios disponíveis.
+
+Se, por motivo fundamentado, o operador económico não puder apresentar as referências solicitadas pela entidade adjudicante, poderá provar a sua capacidade económica e financeira através de qualquer outro documento que a entidade adjudicante considere adequado.

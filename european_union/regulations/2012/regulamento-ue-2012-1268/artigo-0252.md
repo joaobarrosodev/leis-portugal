@@ -1,4 +1,8 @@
-###### Artigo 252.º — Procedimento de venda de ativos tangíveis
+###### Artigo 252.º
+
+Procedimento de venda de ativos tangíveis
+
+(Artigo 157.º do Regulamento Financeiro)
 
 1. As vendas de ativos tangíveis são objeto de uma publicidade local adequada, quando o seu valor de compra unitário for igual ou superior a 8 100 EUR. O período compreendido entre a data de publicação do último anúncio e a conclusão do contrato de venda deve ser, no mínimo, de 14 dias de calendário.
 

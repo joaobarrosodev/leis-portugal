@@ -1,4 +1,8 @@
-###### Artigo 64.º — Conservação dos documentos comprovativos pelo contabilista
+###### Artigo 64.º
+
+Conservação dos documentos comprovativos pelo contabilista
+
+(Artigo 68.º do Regulamento Financeiro)
 
 Os documentos comprovativos relativos à contabilidade e à elaboração das contas referidas no artigo 141.º do Regulamento Financeiro devem ser conservados durante um período de cinco anos a contar da data de quitação do Parlamento Europeu relativamente ao exercício orçamental a que se referem.
 

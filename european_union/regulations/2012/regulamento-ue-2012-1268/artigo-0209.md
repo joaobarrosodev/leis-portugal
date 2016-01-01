@@ -1,4 +1,8 @@
-###### Artigo 209.º — Contratos de execução
+###### Artigo 209.º
+
+Contratos de execução
+
+(Artigo 137.º do Regulamento Financeiro)
 
 1. Sem prejuízo da aplicação da Diretiva 2004/18/CE, sempre que a execução da ação ou do programa de trabalho exija a adjudicação de um contrato, o beneficiário adjudicá-lo-á à proposta economicamente mais vantajosa ou, consoante o caso, à proposta de preço mais baixo, evitando simultaneamente qualquer conflito de interesses.
 

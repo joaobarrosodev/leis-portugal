@@ -1,4 +1,8 @@
-###### Artigo 31.º — Competências específicas da Comissão em conformidade com os Tratados
+###### Artigo 31.º
+
+Competências específicas da Comissão em conformidade com os Tratados
+
+(Artigo 54.º, n.º 2, alínea d), do Regulamento Financeiro)
 
 1. Os artigos do Tratado sobre o Funcionamento da União Europeia (a seguir designado «TFUE»), que conferem diretamente à Comissão competências específicas são os seguintes:
 

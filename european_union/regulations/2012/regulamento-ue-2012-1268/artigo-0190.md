@@ -1,4 +1,8 @@
-###### Artigo 190.º — Derrogações em matéria de convites à apresentação de propostas
+###### Artigo 190.º
+
+Derrogações em matéria de convites à apresentação de propostas
+
+(Artigo 128.º do Regulamento Financeiro)
 
 1. Podem ser concedidas subvenções sem convite à apresentação de propostas exclusivamente nos seguintes casos:
 

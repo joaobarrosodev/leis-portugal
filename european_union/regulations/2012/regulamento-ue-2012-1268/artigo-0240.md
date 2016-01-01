@@ -1,4 +1,8 @@
-###### Artigo 240.º — Lançamentos contabilísticos
+###### Artigo 240.º
+
+Lançamentos contabilísticos
+
+(Artigo 154.º do Regulamento Financeiro)
 
 1. Os lançamentos são elaborados segundo o método dito «das partidas dobradas», por força do qual qualquer movimento ou variação registado na contabilidade é representado por um lançamento que estabelece uma equivalência entre o que é levado a débito e o que é levado a crédito das diferentes contas afetadas por este registo.
 

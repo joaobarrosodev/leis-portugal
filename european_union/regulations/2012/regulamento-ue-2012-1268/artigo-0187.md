@@ -1,4 +1,8 @@
-###### Artigo 187.º — Custos elegíveis
+###### Artigo 187.º
+
+Custos elegíveis
+
+(Artigo 126.º, n.º 3, alínea c), do Regulamento Financeiro)
 
 O IVA é considerado como não recuperável nos termos da legislação nacional em matéria de IVA, se ao abrigo dessa legislação nacional for imputável a uma das seguintes atividades:
 

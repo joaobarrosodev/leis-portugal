@@ -1,9 +1,11 @@
-###### Artigo 137.º — Contratos de reduzido valor
+###### Artigo 137.º
 
-1. Os contratos de valor reduzido e inferior a 60 000 EUR podem ser objeto de um procedimento por negociação, sem publicação prévia de um anúncio de concurso, com consulta de três candidatos, no mínimo.
+Contratos de valor reduzido
 
-Se, após consulta dos candidatos, a entidade adjudicante receber apenas uma proposta que seja administrativa e tecnicamente válida, o contrato pode ser adjudicado desde que os critérios de adjudicação sejam preenchidos.
+(Artigo 104.º, n.º 1, do Regulamento Financeiro)
 
-2. Os contratos de valor muito reduzido e inferior a 15 000 EUR podem ser adjudicados com base numa só proposta, na sequência de um procedimento por negociação sem publicação prévia de um anúncio de concurso.
+1. Um contrato de valor reduzido e não superior a 60 000 euros pode ser adjudicado através de um procedimento por negociação, de acordo com as modalidades de negociação definidas no artigo 104.º, n.º 4, do Regulamento Financeiro e no artigo 128.º, n.º 5, do presente regulamento. Aplica-se a estes procedimentos o disposto no artigo 124.º, n.º 1, e no artigo 128.º, n.^os^ 2 e 4 do presente regulamento. Apenas podem apresentar uma proposta inicial os candidatos que tenham sido convidados simultaneamente e por escrito pela entidade adjudicante.
 
-3. Os pagamentos efetuados relativamente a despesas que não excedam 1 000 EUR podem ter lugar mediante simples reembolso de fatura, sem que seja necessária a aceitação prévia de uma proposta.
+2. Um contrato de valor muito reduzido e não superior a 15 000 euros pode ser adjudicado através de um procedimento por negociação, de acordo com as modalidades de negociação definidas no artigo 104.º, n.º 4, do Regulamento Financeiro e no artigo 128.º, n.º 5, do presente regulamento. Aplica-se a estes procedimentos o disposto no artigo 128.º, n.º 3, do presente regulamento. Apenas podem apresentar uma proposta inicial os candidatos que tenham sido convidados simultaneamente e por escrito pela entidade adjudicante.
+
+3. Os pagamentos efetuados relativamente a despesas de montante não superior a 1 000 euros podem ter lugar mediante simples reembolso de fatura, sem que seja necessária a aceitação prévia de uma proposta.

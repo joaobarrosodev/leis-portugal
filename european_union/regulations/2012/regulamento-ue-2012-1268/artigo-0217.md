@@ -1,4 +1,8 @@
-###### Artigo 217.º — Conteúdo do acordo de delegação com as entidades encarregadas da execução de instrumentos financeiros no quadro da gestão indireta
+###### Artigo 217.º
+
+Conteúdo do acordo de delegação com as entidades encarregadas da execução de instrumentos financeiros no quadro da gestão indireta
+
+(Artigo 139.º do Regulamento Financeiro)
 
 Para além dos requisitos enumerados no artigo 40.º, um acordo de delegação com as entidades encarregadas da execução dos instrumentos financeiros inclui disposições adequadas para assegurar a observância dos princípios e das condições enunciados no artigo 140.º do Regulamento Financeiro. Os acordos de delegação devem nomeadamente incluir:
 

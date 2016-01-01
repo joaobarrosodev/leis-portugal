@@ -1,4 +1,8 @@
-###### Artigo 180.º — Conteúdo das convenções e decisões de subvenção
+###### Artigo 180.º
+
+Conteúdo das convenções e decisões de subvenção
+
+(Artigo 122.º do Regulamento Financeiro)
 
 1. A convenção de subvenção determina, nomeadamente:
 
@@ -6,13 +10,13 @@ a) O seu objeto;
 
 b) O seu beneficiário;
 
-c) A sua duração, a saber: i) a data da sua entrada em vigor, ii) a data de início e a duração da ação ou do exercício objeto da subvenção;
+c) A sua duração, a saber:
 
 i) a data da sua entrada em vigor,
 
 ii) a data de início e a duração da ação ou do exercício objeto da subvenção;
 
-d) O montante máximo do financiamento da União expresso em euros e a forma assumida pela subvenção, completado, consoante o caso, pelo seguinte: i) montante total estimado dos custos elegíveis da ação ou do programa de trabalho e a taxa de financiamento dos custos elegíveis, ii) custo unitário, montante único ou taxa fixa referidos no artigo 123.º, alíneas b), c) e d), do Regulamento Financeiro, caso existente, iii) conjugação dos elementos previstos na presente alínea, subalíneas i) e ii);
+d) O montante máximo do financiamento da União expresso em euros e a forma assumida pela subvenção, completado, consoante o caso, pelo seguinte:
 
 i) montante total estimado dos custos elegíveis da ação ou do programa de trabalho e a taxa de financiamento dos custos elegíveis,
 
@@ -28,7 +32,7 @@ g) A estimativa do orçamento global da ação ou programa de trabalho;
 
 h) Nos casos em que a execução da ação requer a adjudicação de contratos, os princípios enunciados no artigo 209.º ou as regras em matéria de adjudicação de contratos que o beneficiário deve respeitar;
 
-i) As responsabilidades do beneficiário, nomeadamente: i) em matéria de boa gestão financeira e apresentação de relatórios de atividades e financeiros; torna-se igualmente necessária a apresentação dos referidos relatórios no caso da eventual definição de objetivos intermédios, ii) no âmbito das convenções entre a Comissão e vários beneficiários, as eventuais obrigações específicas do coordenador e dos demais beneficiários face ao coordenador, bem como a responsabilidade financeira dos beneficiários no que respeita a montantes devidos à Comissão;
+i) As responsabilidades do beneficiário, nomeadamente:
 
 i) em matéria de boa gestão financeira e apresentação de relatórios de atividades e financeiros; torna-se igualmente necessária a apresentação dos referidos relatórios no caso da eventual definição de objetivos intermédios,
 

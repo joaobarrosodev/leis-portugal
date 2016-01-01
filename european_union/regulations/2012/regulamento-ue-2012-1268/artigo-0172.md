@@ -1,3 +1,7 @@
-###### Artigo 172.º — Provas em matéria de acesso aos contratos
+###### Artigo 172.º
 
-Os cadernos de encargos exigem aos proponentes que indiquem o Estado em que têm a sua sede ou em que se encontram domiciliados e que apresentem para o efeito os elementos de prova normalmente aceitáveis ao abrigo da sua legislação nacional.
+Provas relativas ao acesso aos contratos públicos
+
+(artigo 119.º do Regulamento Financeiro)
+
+Os documentos do concurso exigem aos candidatos ou proponentes que indiquem o Estado em que estão estabelecidos e que apresentem para o efeito os elementos de prova normalmente aceitáveis ao abrigo sua legislação desse Estado.
