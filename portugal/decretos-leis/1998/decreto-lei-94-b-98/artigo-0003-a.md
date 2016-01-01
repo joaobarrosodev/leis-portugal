@@ -38,4 +38,6 @@ c) As acções detidas por entidades de custódia, actuando nessa qualidade, des
 
 d) As participações de intermediário financeiro actuando como criador de mercado que atinjam ou ultrapassem 5 % dos direitos de voto correspondentes ao capital social, desde que aquele não intervenha na gestão da instituição participada, nem o influencie a adquirir essas acções ou a apoiar o seu preço.
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27

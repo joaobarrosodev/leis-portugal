@@ -21,3 +21,5 @@ d) Os encargos da empresa, incluindo as comissões.
 6 - O princípio do cálculo individual mencionado no número anterior não obsta à constituição de provisões suplementares para os riscos gerais que não sejam individualizados.
 
 7 - Sempre que o valor de resgate de um contrato esteja garantido, o montante das provisões matemáticas para esse contrato deve ser sempre, pelo menos, igual ao valor garantido nesse momento.
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01

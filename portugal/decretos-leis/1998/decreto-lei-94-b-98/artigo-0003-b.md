@@ -32,4 +32,6 @@ b) Consideram-se instruções indirectas as que, em geral ou particular, indepen
 
 9 - A emissão da notificação prevista no n.º 7 pelo Instituto de Seguros de Portugal é precedida de consulta prévia à Comissão do Mercado de Valores Mobiliários sempre que se refira a direitos de voto inerentes a acções de sociedades abertas ou detidas por organismos de investimento colectivo, ou ainda integradas em carteiras de instrumentos financeiros, no âmbito de contrato de gestão de carteiras.
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27

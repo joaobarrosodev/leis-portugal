@@ -12,4 +12,6 @@ b) Sendo bens imóveis, só poderão ser onerados ou alienados com expressa auto
 
 4 - Os activos localizados em Portugal pertencentes a empresas de seguros com sede no território de outros Estados membros podem ser restringidos ou vedados, nos termos previstos nos números anteriores, desde que as autoridades competentes do Estado membro de origem o solicitem ao Instituto de Seguros de Portugal, indicando quais os que deverão ser objecto de tais medidas.
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

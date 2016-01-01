@@ -8,4 +8,6 @@
 
 4 - Independentemente do trânsito em julgado, as decisões judiciais relativas ao crime de prática ilícita de actos ou operações de seguros, de resseguros ou de gestão de fundos de pensões são divulgadas pelo Instituto de Seguros de Portugal nos termos dos n.os 1 e 2.
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20

@@ -21,3 +21,5 @@ g) Encerramento e selagem de estabelecimentos.
 3 - Verificando-se que, com as providências de recuperação e saneamento adoptadas, não é possível recuperar a empresa, será revogada a autorização para o exercício da respectiva actividade, nos termos do artigo 20.º
 
 4 - No decurso do saneamento, o Instituto de Seguros de Portugal poderá a todo o tempo convocar a assembleia geral dos accionistas e nela intervir com apresentação de propostas.
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01

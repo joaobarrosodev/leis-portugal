@@ -104,6 +104,8 @@ e) Mediante autorização prévia do Instituto de Seguros de Portugal, as mais-v
 
 11 - Para efeitos da determinação da margem de solvência disponível das sucursais com sede fora do território da União Europeia devem ser deduzidos aos elementos referidos no número anterior os montantes mencionados nas alíneas b) a g) do n.º 4 e no n.º 5, aplicando-se igualmente o disposto nos n.os 6 a 9.
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15

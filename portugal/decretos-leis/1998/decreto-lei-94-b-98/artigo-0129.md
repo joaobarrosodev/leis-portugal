@@ -9,3 +9,5 @@
 4 - Das decisões referidas nos números anteriores cabe, no prazo de 30 dias, recurso para o Ministro das Finanças, cuja decisão admite recurso contencioso, nos termos gerais.
 
 5 - O Instituto de Seguros de Portugal pode, no exercício das suas atribuições, impor o uso de cláusulas ou apólices uniformes para os ramos ou modalidades de seguros obrigatórios.
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01

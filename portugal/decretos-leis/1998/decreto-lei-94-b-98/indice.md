@@ -4,6 +4,8 @@
 
 ## Título I — Disposições gerais
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 1.º — Âmbito do diploma](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -22,11 +24,17 @@
 
 ## Título II — Condições de acesso à actividade seguradora e resseguradora
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 ### Capítulo I — Do estabelecimento
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 7.º — Entidades que podem exercer a actividade seguradora ou resseguradora](artigo-0007.md)
 
@@ -39,6 +47,8 @@
 [Artigo 10.º-A — Registo no Instituto de Seguros de Portugal](artigo-0010-a.md)
 
 #### Secção II — Sociedades anónimas de seguros
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 11.º — Constituição, denominação e legislação aplicável](artigo-0011.md)
 
@@ -64,11 +74,15 @@
 
 #### Secção III — Mútuas de seguros
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 22.º — Constituição, forma, objecto e legislação aplicável](artigo-0022.md)
 
 [Artigo 23.º — Normas aplicáveis](artigo-0023.md)
 
 #### Secção IV — Estabelecimento no território de outros Estados membros de sucursais de empresas de seguros com sede em Portugal
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -86,6 +100,8 @@
 
 #### Secção V — Estabelecimento em Portugal de sucursais de empresas de seguros com sede no território de outros Estados membros
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 30.º — Comunicação](artigo-0030.md)
@@ -97,6 +113,8 @@
 [Artigo 33.º — Contribuição obrigatória](artigo-0033.md)
 
 #### Secção VI — Estabelecimento em Portugal de sucursais de empresas de seguros com sede fora do território da União Europeia
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -118,6 +136,8 @@
 
 #### Secção VII — Capital e reservas
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 40.º — Capitais mínimos](artigo-0040.md)
 
 [Artigo 41.º — Acções](artigo-0041.md)
@@ -125,6 +145,8 @@
 [Artigo 42.º — Reserva legal](artigo-0042.md)
 
 #### Secção VIII — Controlo dos detentores de participações qualificadas em empresas de seguros
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 43.º — Comunicação prévia](artigo-0043.md)
 
@@ -146,11 +168,15 @@
 
 #### Secção IX — Administração e fiscalização
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 51.º — Composição dos órgãos sociais](artigo-0051.md)
 
 [Artigo 51.º-A — Acumulação de cargos](artigo-0051-a.md)
 
 #### Secção X — Disposições diversas
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 52.º — Alteração dos estatutos de empresas de seguros](artigo-0052.md)
 
@@ -168,6 +194,8 @@
 
 #### Secção XI — Condições de acesso de empresas de resseguros
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 58.º-A — Estabelecimento de empresas de resseguros](artigo-0058-a.md)
@@ -182,7 +210,11 @@
 
 ### Capítulo II — Da livre prestação de serviços
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 #### Secção I — Livre prestação de serviços no território de outros Estados membros por empresas de seguros com sede em Portugal
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -200,6 +232,8 @@
 
 #### Secção II — Livre prestação de serviços em Portugal por empresas de seguros com sede no território de outros Estados membros
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 65.º — Contribuição obrigatória](artigo-0065.md)
@@ -210,15 +244,21 @@
 
 #### Secção III — Livre prestação de serviços no território de outros Estados membros por empresas de resseguros com sede em Portugal
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 67.º-A — Notificação de livre prestação de serviços por empresas de resseguros](artigo-0067-a.md)
 
 ## Título III — Condições de exercício da actividade seguradora e resseguradora
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 ### Capítulo I — Garantias prudenciais das empresas de seguros
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -226,13 +266,19 @@
 
 #### Secção I — Garantias financeiras
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
 
 [Artigo 68.º — Disposição geral](artigo-0068.md)
 
 #### Secção II — Provisões técnicas
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 ##### Subsecção I — Caracterização e descrição
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 69.º — Caracterização](artigo-0069.md)
 
@@ -256,6 +302,8 @@
 
 ##### Subsecção II — Método de cálculo
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 78.º — Cálculo das provisões técnicas](artigo-0078.md)
 
 [Artigo 79.º — Cálculo da provisão para prémios não adquiridos](artigo-0079.md)
@@ -265,6 +313,8 @@
 [Artigo 80.º — Cálculo da provisão para sinistros](artigo-0080.md)
 
 ##### Subsecção III — Princípios específicos do ramo «Vida»
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 81.º — Métodos de cálculo](artigo-0081.md)
 
@@ -282,6 +332,8 @@
 
 ##### Subsecção IV — Representação e caucionamento
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 88.º — Representação das provisões técnicas](artigo-0088.md)
 
 [Artigo 89.º — Valorimetria dos activos](artigo-0089.md)
@@ -293,6 +345,8 @@
 [Artigo 92.º — Caucionamento das provisões técnicas](artigo-0092.md)
 
 #### Secção III — Margem de solvência
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 93.º — Empresas de seguros com sede em Portugal](artigo-0093.md)
 
@@ -314,6 +368,8 @@
 
 #### Secção IV — Fundo de garantia
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 102.º — Valores mínimos](artigo-0102.md)
 
 [Artigo 103.º — Elementos constitutivos do fundo de garantia](artigo-0103.md)
@@ -321,6 +377,8 @@
 [Artigo 104.º — Caucionamento do fundo de garantia](artigo-0104.md)
 
 #### Secção V — Fiscalização das garantias financeiras
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 105.º — Empresas de seguros com sede em Portugal](artigo-0105.md)
 
@@ -333,6 +391,8 @@
 [Artigo 108.º — Benefícios a sucursais de empresas de seguros com sede fora da União Europeia](artigo-0108.md)
 
 #### Secção VI — Insuficiência de garantias financeiras
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 108.º-A — Risco de insuficiência](artigo-0108-a.md)
 
@@ -364,6 +424,8 @@
 
 ##### Subsecção I — Dimensão transfronteiras
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2003 - Diário da República n.º 100/2003, Série I-A de 2003-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2003-571437), em vigor a partir de 2003-05-05, produz efeitos a partir de 2003-04-20
 
 [Artigo 120.º-B — Âmbito](artigo-0120-b.md)
@@ -386,6 +448,8 @@
 
 ##### Subsecção II — Sucursais em Portugal de empresas de seguros com sede fora do território da União Europeia
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2003 - Diário da República n.º 100/2003, Série I-A de 2003-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2003-571437), em vigor a partir de 2003-05-05, produz efeitos a partir de 2003-04-20
@@ -397,6 +461,8 @@
 [Artigo 122.º — Aplicação de sanções](artigo-0122.md)
 
 #### Secção VII — Sistema de governo
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -413,6 +479,8 @@
 [Artigo 122.º-E — Códigos de conduta](artigo-0122-e.md)
 
 ### Capítulo II — Garantias prudenciais das empresas de resseguros
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -436,9 +504,13 @@
 
 ### Capítulo III — Ramos de seguros, supervisão de contratos e tarifas e conduta de mercado
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 #### Secção I — Ramos de seguros
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -456,6 +528,8 @@
 
 #### Secção II — Supervisão de contratos e tarifas
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 129.º — Supervisão de seguros obrigatórios](artigo-0129.md)
@@ -465,6 +539,8 @@
 [Artigo 131.º — Registo de apólices](artigo-0131.md)
 
 #### Secção III — Conduta de mercado
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -482,7 +558,11 @@
 
 ### Capítulo IV — Co-seguro
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
 
@@ -508,6 +588,8 @@
 
 #### Secção II — Co-seguro comunitário
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 141.º — Co-seguro comunitário](artigo-0141.md)
 
 [Artigo 142.º — Requisitos](artigo-0142.md)
@@ -524,7 +606,11 @@
 
 ### Capítulo V — Transferências de carteira
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 #### Secção I — Transferência de carteira de seguros
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -548,13 +634,19 @@
 
 #### Secção II — Transferência de carteira de resseguros
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 155.º-A — Transferências de carteira de resseguros](artigo-0155-a.md)
 
 ### Capítulo VI — Supervisão
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 156.º — Supervisão pelo Instituto de Seguros de Portugal](artigo-0156.md)
 
@@ -566,6 +658,8 @@
 
 #### Secção I-A — Da supervisão complementar em especial
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
 
 [Artigo 157.º-C — Acesso à informação relevante para a supervisão complementar](artigo-0157-c.md)
@@ -573,6 +667,8 @@
 [Artigo 157.º-D — Cooperação internacional para o exercício da supervisão complementar](artigo-0157-d.md)
 
 #### Secção II — Sigilo profissional
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 158.º — Sigilo profissional](artigo-0158.md)
 
@@ -586,6 +682,8 @@
 
 #### Secção III — Empresas de seguros com sede em Portugal
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 163.º — Comunicação do montante dos prémios](artigo-0163.md)
 
 [Artigo 164.º — Grupos de ramos](artigo-0164.md)
@@ -593,6 +691,8 @@
 [Artigo 165.º — Mediação](artigo-0165.md)
 
 #### Secção IV — Empresas de seguros ou de resseguros com sede no território de outros Estados membros
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -611,6 +711,8 @@
 [Artigo 172.º — Recurso](artigo-0172.md)
 
 #### Secção V — Supervisão complementar de empresas de seguros ou de resseguros com sede em Portugal
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
@@ -636,6 +738,8 @@
 
 ### Capítulo VII — Regime fiscal
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 173.º — Regime fiscal](artigo-0173.md)
 
 [Artigo 174.º — Cobrança](artigo-0174.md)
@@ -643,6 +747,8 @@
 [Artigo 175.º — Representante fiscal](artigo-0175.md)
 
 ### Capítulo VIII — Concorrência
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
 
@@ -652,7 +758,11 @@
 
 ## Título IV — Disposições aplicáveis ao contrato de seguro
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 ### Capítulo I — Ramos «Não Vida»
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
 
@@ -666,7 +776,11 @@
 
 ### Capítulo II — Ramo «Vida»
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 #### Secção I — Transparência
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
 
@@ -680,6 +794,8 @@
 
 #### Secção II — Direito de renúncia
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
 
 > Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
@@ -692,6 +808,8 @@
 
 #### Secção III — Seguros e operações do ramo «Vida» em moeda estrangeira
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
 
 > Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
@@ -703,6 +821,8 @@
 [Artigo 187.º — Princípio da congruência](artigo-0187.md)
 
 ### Capítulo III — Lei aplicável ao contrato
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 > Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
 
@@ -721,6 +841,8 @@
 [Artigo 193.º-A — Língua dos documentos contratuais](artigo-0193-a.md)
 
 ## Título V — Endividamento
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 194.º — Princípio](artigo-0194.md)
 
@@ -746,7 +868,11 @@
 
 ## Título VI — Sanções
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 ### Capítulo I — Ilícito penal
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 202.º — Prática ilícita de actos ou operações de seguros, de resseguros ou de gestão de fundos de pensões](artigo-0202.md)
 
@@ -754,7 +880,11 @@
 
 ### Capítulo II — Contra-ordenações
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 204.º — Definições](artigo-0204.md)
 
@@ -774,6 +904,8 @@
 
 #### Secção II — Ilícitos em especial
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 212.º — Contra-ordenações simples](artigo-0212.md)
 
 [Artigo 213.º — Contra-ordenações graves](artigo-0213.md)
@@ -787,6 +919,8 @@
 [Artigo 216.º — Sanções acessórias](artigo-0216.md)
 
 #### Secção III — Processo
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 217.º — Competência](artigo-0217.md)
 
@@ -820,6 +954,8 @@
 
 #### Secção IV — Impugnação judicial
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 230.º — Impugnação judicial](artigo-0230.md)
 
 [Artigo 231.º — Tribunal competente](artigo-0231.md)
@@ -830,11 +966,15 @@
 
 #### Secção V — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 [Artigo 234.º — Direito subsidiário](artigo-0234.md)
 
 [Artigo 235.º — Disposições transitórias](artigo-0235.md)
 
 ## Título VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
 
 [Artigo 236.º — Comunicação à Comissão Europeia](artigo-0236.md)
 

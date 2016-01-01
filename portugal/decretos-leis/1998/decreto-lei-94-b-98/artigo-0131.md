@@ -19,3 +19,5 @@ a) Nome e idade da pessoa cuja vida se segura;
 b) Prazo do contrato.
 
 4 - O disposto nos números anteriores é aplicável, com as devidas adaptações, às operações de capitalização.
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01

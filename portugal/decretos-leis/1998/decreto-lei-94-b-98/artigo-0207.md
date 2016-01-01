@@ -21,3 +21,5 @@ b) Benefício, ou intenção de o obter, do próprio, do cônjuge, de parente ou
 4 - A atenuação decorrente da reparação do dano ou da redução do perigo, quando realizadas pelo ente colectivo, comunica-se a todos os agentes individuais, ainda que não tenham pessoalmente contribuído para elas.
 
 5 - A coima deve, sempre que possível, exceder o benefício económico que o agente ou a pessoa que fosse seu propósito beneficiar tenham retirado da prática da infracção.
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01

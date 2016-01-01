@@ -22,4 +22,6 @@ e) A informação sobre as consequências respectivas da aceitação e da recusa
 
 6 - Se o arguido recusar a aplicação da sanção nos termos notificados ou não se pronunciar no prazo estabelecido, ou se, tendo sido aplicada uma coima, esta não tiver sido paga no prazo devido, ou ainda se requerer qualquer diligência complementar ou não adoptar o comportamento devido, a notificação feita nos termos do n.º 3 fica sem efeito e o processo de contra-ordenação continua sob a forma comum, cabendo ao Instituto de Seguros de Portugal realizar as demais diligências instrutórias e deduzir acusação, sem que esta seja limitada pelo conteúdo da referida notificação.
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20

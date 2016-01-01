@@ -14,4 +14,6 @@
 
 7 - Não obsta à responsabilidade dos agentes individuais que representem outrem a circunstância de a ilicitude ou o grau de ilicitude depender de certas qualidades ou relações especiais do agente e estas só se verificarem na pessoa do representado, ou de requerer que o agente pratique o acto no seu próprio interesse, tendo o representante actuado no interesse do representado.
 
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2016-01-01
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, 1º Suplemento, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), em vigor a partir de 2008-11-08, produz efeitos a partir de 2008-10-12
