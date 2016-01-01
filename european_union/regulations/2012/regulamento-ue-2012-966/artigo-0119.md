@@ -1,7 +1,5 @@
-###### Artigo 119.º — Regras de participação nos convites à apresentação de propostas
+###### Artigo 119.º — Regras relativas ao acesso aos contratos públicos
 
-1. Podem participar nos convites à apresentação de propostas, em igualdade de condições, todas as pessoas singulares e coletivas abrangidas pelo âmbito de aplicação dos Tratados e todas as pessoas singulares e coletivas de países terceiros que tenham celebrado com a União acordos especiais no domínio da contratação pública, nas condições previstas por esses acordos.
+Podem participar nos procedimentos de contratação pública, em igualdade de condições, todas as pessoas singulares e coletivas abrangidas pelo âmbito de aplicação dos Tratados e todas as pessoas singulares e coletivas estabelecidas em países terceiros que tenham celebrado com a União acordos especiais no domínio da contratação pública, nas condições previstas por esses acordos. A participação está igualmente aberta a organizações internacionais.
 
-A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito às regras de execução aplicáveis à prova a prestar em relação ao acesso aos contratos.
-
-2. O OLAF exerce as competências conferidas à Comissão pelo Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades ([^18^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0018)), para efetuar inspeções e verificações no local nos Estados Membros e, em conformidade com os acordos de cooperação e de assistência mútua em vigor, nos países terceiros e nas instalações de organizações internacionais.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito ao estabelecimento de regras pormenorizadas relativas às provas a apresentar para ter acesso aos contratos públicos.

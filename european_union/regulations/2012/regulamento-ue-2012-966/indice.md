@@ -372,7 +372,7 @@
 
 ## TÍTULO V
 
-### CONTRATATAÇÃO PÚBLICA
+### CONTRATAÇÃO PÚBLICA E CONTRATOS DE CONCESSÃO
 
 ## CAPÍTULO 1
 
@@ -382,7 +382,7 @@
 
 ### Âmbito de aplicação e princípios de adjudicação
 
-[Artigo 101.º — Definição de contratos públicos](artigo-0101.md)
+[Artigo 101.º — Definições para efeitos do presente título](artigo-0101.md)
 
 [Artigo 102.º — Princípios aplicáveis aos contratos públicos](artigo-0102.md)
 
@@ -390,33 +390,37 @@
 
 ### Publicação
 
-[Artigo 103.º — Publicação dos contratos públicos](artigo-0103.md)
+[Artigo 103.º — Medidas de publicidade](artigo-0103.md)
 
 ## Secção 3
 
 ### Procedimentos para a formação de contratos públicos
 
-[Artigo 104.º — Procedimentos para a formação de contratos públicos](artigo-0104.md)
+[Artigo 104.º — Procedimentos de contratação pública](artigo-0104.md)
 
-[Artigo 105.º — Conteúdo dos documentos dos convites à apresentação de propostas](artigo-0105.md)
+[Artigo 104.º-A — Procedimentos interinstitucionais e conjuntos de contratação](artigo-0104-a.md)
 
-[Artigo 106.º — Critérios de exclusão da participação em procedimentos para a formação de contratos públicos](artigo-0106.md)
+[Artigo 105.º — Preparação de um procedimento de contratação](artigo-0105.md)
 
-[Artigo 107.º — Critérios de exclusão da adjudicação](artigo-0107.md)
+[Artigo 105.º-A — Proteção dos interesses financeiros da União através da deteção de riscos e da aplicação de sanções administrativas](artigo-0105-a.md)
 
-[Artigo 108.º — Base de dados central sobre as exclusões](artigo-0108.md)
+[Artigo 106.º — Critérios de exclusão e sanções administrativas](artigo-0106.md)
 
-[Artigo 109.º — Sanções administrativas e financeiras](artigo-0109.md)
+[Artigo 107.º — Rejeição de um procedimento específico de contratação](artigo-0107.md)
 
-[Artigo 110.º — Critérios de adjudicação dos contratos públicos](artigo-0110.md)
+[Artigo 108.º — Sistema de deteção precoce e de exclusão](artigo-0108.md)
 
-[Artigo 111.º — Apresentação das propostas](artigo-0111.md)
+[Artigo 110.º — Adjudicação de contratos](artigo-0110.md)
 
-[Artigo 112.º — Princípios da igualdade de tratamento e da transparência](artigo-0112.md)
+[Artigo 111.º — Apresentação, comunicação eletrónica e avaliação](artigo-0111.md)
 
-[Artigo 113.º — Decisão de adjudicação](artigo-0113.md)
+[Artigo 112.º — Contactos durante o procedimento de contratação pública](artigo-0112.md)
 
-[Artigo 114.º — Anulação do procedimento para a formação de contratos públicos](artigo-0114.md)
+[Artigo 113.º — Decisão de adjudicação e informação aos candidatos ou aos proponentes](artigo-0113.md)
+
+[Artigo 114.º — Anulação do procedimento de contratação pública](artigo-0114.md)
+
+[Artigo 114.º-A — Execução e alteração do contrato](artigo-0114-a.md)
 
 ## Secção 4
 
@@ -424,7 +428,7 @@
 
 [Artigo 115.º — Garantias](artigo-0115.md)
 
-[Artigo 116.º — Erros, irregularidades e fraude no procedimento](artigo-0116.md)
+[Artigo 116.º — Erros substanciais, irregularidades ou fraudes](artigo-0116.md)
 
 ## CAPÍTULO 2
 
@@ -432,11 +436,11 @@
 
 [Artigo 117.º — Entidade adjudicante](artigo-0117.md)
 
-[Artigo 118.º — Limiares aplicáveis](artigo-0118.md)
+[Artigo 118.º — Limiares aplicáveis e período de reflexão](artigo-0118.md)
 
-[Artigo 119.º — Regras de participação nos convites à apresentação de propostas](artigo-0119.md)
+[Artigo 119.º — Regras relativas ao acesso aos contratos públicos](artigo-0119.md)
 
-[Artigo 120.º — Regras de contratação pública da Organização Mundial do Comércio](artigo-0120.md)
+[Artigo 120.º — Normas de contratação pública da Organização Mundial do Comércio](artigo-0120.md)
 
 ## TÍTULO VI
 
@@ -604,7 +608,7 @@
 
 [Artigo 165.º — Procedimento de quitação](artigo-0165.md)
 
-[Artigo 166.º — Medidas de seguimento](artigo-0166.md)
+[Artigo 166.º — Medidas de acompanhamento](artigo-0166.md)
 
 [Artigo 167.º — Disposições específicas relativas ao SEAE](artigo-0167.md)
 
@@ -700,7 +704,7 @@
 
 [Artigo 190.º — Contratação pública para as ações externas](artigo-0190.md)
 
-[Artigo 191.º — Regras de participação em convites à apresentação de propostas](artigo-0191.md)
+[Artigo 191.º — Normas relativas ao acesso aos contratos públicos](artigo-0191.md)
 
 ## CAPÍTULO 4
 
@@ -782,66 +786,84 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0001)) JO C 145 de 3.6.2010, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0001)) JO C 145 de 3.6.2010, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 23 de outubro de 2012 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 25 de outubro de 2012
+> ([^2^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 23 de outubro de 2012 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 25 de outubro de 2012
 
-> ([^3^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0003)) JO L 248 de 16.9.2002, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0003)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0004)) JO L 357 de 31.12.2002, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0004)) JO L 357 de 31.12.2002, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0005)) JO L 124 de 20.5.2003, p. 36.
+> ([^5^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0005)) JO L 124 de 20.5.2003, p. 36.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0006)) JO L 161 de 26.6.1999, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0006)) JO L 161 de 26.6.1999, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0007)) JO L 8 de 12.1.2001, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0007)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0008)) JO C 215 de 21.7.2011, p. 13.
+> ([^8^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0008)) JO C 215 de 21.7.2011, p. 13.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0009)) JO L 56 de 4.3.1968, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0009)) JO L 56 de 4.3.1968, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0010)) JO L 124 de 8.6.1971, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0010)) JO L 124 de 8.6.1971, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0011)) JO L 281 de 23.11.1995, p. 31.
+> ([^11^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0011)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0012)) JO L 130 de 31.5.2000, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0012)) JO L 130 de 31.5.2000, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0013)) JO L 209 de 2.8.1997, p. 6.
+> ([^13^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0013)) JO L 209 de 2.8.1997, p. 6.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0014)) JO L 201 de 3.8.2010, p. 30.
+> ([^14^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0014)) JO L 201 de 3.8.2010, p. 30.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0015)) JO L 163 de 23. 6. 2007, p. 17.
+> ([^15^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0015)) JO L 163 de 23. 6. 2007, p. 17.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0016)) JO L 11 de 16.1.2003, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0016)) JO L 11 de 16.1.2003, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0017)) JO L 134 de 30.4.2004, p. 114.
+> ([^17^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0017)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE (JO L 94 de 28.3.2014, p. 65).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0018)) JO L 292 de 15.11.1996, p. 2.
+> ([^18^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0018)) JO C 316 de 27.11.1995, p. 48.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0019)) JO L 209 de 11.8.2005, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0019)) JO C 195 de 25.6.1997, p. 1.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0020)) JO L 297 de 15.11.2003, p. 1.
+> ([^20^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0020)) Decisão-Quadro 2003/568/JAI do Conselho, de 22 de julho de 2003, relativa ao combate à corrupção no setor privado (JO L 192 de 31.7.2003, p. 54).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0021)) JO L 347 de 11.12.2006, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0021)) Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008, relativa à luta contra a criminalidade organizada (JO L 300 de 11.11.2008, p. 42).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0022)) JO L 55 de 28.2.2011, p. 13.
+> ([^22^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0022)) Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0023)) JO L 136 de 31.5.1999, p. 1.
+> ([^23^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0023)) Decisão-Quadro 2002/475/JAI do Conselho, de 13 de junho de 2002, relativa à luta contra o terrorismo (JO L 164 de 22.6.2002, p. 3).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0024)) JO L 30 de 31.1.2009, p. 16.
+> ([^24^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0024)) Diretiva 2011/36/UE do Parlamento Europeu e do Conselho, de 5 de abril de 2011, relativa à prevenção e luta contra o tráfico de seres humanos e à proteção das vítimas, e que substitui a Decisão-Quadro 2002/629/JAI do Conselho (JO L 101 de 15.4.2011, p. 1).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0025)) JO L 277 de 21.10.2005, p. 1.
+> ([^25^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0025)) Regulamento (CE, Euratom) n.º 2988/95 do Conselho, de 18 de dezembro de 1995, relativo à proteção dos interesses financeiros das Comunidades Europeias (JO L 312 de 23.12.1995, p. 1).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0026)) JO L 210 de 31.7.2006, p. 1.
+> ([^26^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0026)) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho (JO L 248 de 18.9.2013, p. 1).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0027)) JO L 210 de 31.7.2006, p. 12.
+> ([^27^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0027)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).
 
-> ([^28^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0028)) JO L 210 de 31.7.2006, p. 25.
+> ([^28^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0028)) JO L 209 de 11.8.2005, p. 1.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0029)) JO L 210 de 31.7.2006, p. 79.
+> ([^29^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0029)) JO L 297 de 15.11.2003, p. 1.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0030)) JO L 223 de 15.8.2006, p. 1.
+> ([^30^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0030)) JO L 347 de 11.12.2006, p. 1.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0031)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (JO L 347 de 20.12.2013, p. 320).
+> ([^31^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0031)) JO L 55 de 28.2.2011, p. 13.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#src.E0032)) Regulamento (UE) n.º 1316/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que cria o Mecanismo Interligar a Europa, altera o Regulamento (UE) n.º 913/2010 e revoga os Regulamentos (CE) n.º 680/2007 e (CE) n.º 67/2010 (JO L 348 de 20.12.2013, p. 129).
+> ([^32^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0032)) JO L 136 de 31.5.1999, p. 1.
+
+> ([^33^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0033)) JO L 30 de 31.1.2009, p. 16.
+
+> ([^34^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0034)) JO L 277 de 21.10.2005, p. 1.
+
+> ([^35^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0035)) JO L 210 de 31.7.2006, p. 1.
+
+> ([^36^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0036)) JO L 210 de 31.7.2006, p. 12.
+
+> ([^37^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0037)) JO L 210 de 31.7.2006, p. 25.
+
+> ([^38^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0038)) JO L 210 de 31.7.2006, p. 79.
+
+> ([^39^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0039)) JO L 223 de 15.8.2006, p. 1.
+
+> ([^40^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0040)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (JO L 347 de 20.12.2013, p. 320).
+
+> ([^41^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#src.E0041)) Regulamento (UE) n.º 1316/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que cria o Mecanismo Interligar a Europa, altera o Regulamento (UE) n.º 913/2010 e revoga os Regulamentos (CE) n.º 680/2007 e (CE) n.º 67/2010 (JO L 348 de 20.12.2013, p. 129).

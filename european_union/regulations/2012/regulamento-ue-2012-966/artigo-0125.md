@@ -6,7 +6,7 @@
 
 3. Sem prejuízo das disposições especiais constantes da parte II, título IV, as subvenções incluem o cofinanciamento.
 
-Salvo especificação em contrário no presente regulamento, as regras que regem o estatuto e o financiamento dos partidos políticos a nível europeu encontram-se estabelecidas no Regulamento (CE) n.º 2004/2003 do Parlamento europeu e do Conselho, de 4 de novembro de 2003, relativo ao estatuto e ao financiamento dos partidos políticos a nível europeu ([^20^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0020)).
+Salvo especificação em contrário no presente regulamento, as regras que regem o estatuto e o financiamento dos partidos políticos a nível europeu encontram-se estabelecidas no Regulamento (CE) n.º 2004/2003 do Parlamento europeu e do Conselho, de 4 de novembro de 2003, relativo ao estatuto e ao financiamento dos partidos políticos a nível europeu ([^29^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0029)).
 
 4. As subvenções não têm por objeto nem por efeito a obtenção de um lucro no âmbito da ação ou do programa de trabalho do beneficiário (princípio da inexistência de fins lucrativos).
 

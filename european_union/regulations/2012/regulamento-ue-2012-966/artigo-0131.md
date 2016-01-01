@@ -18,14 +18,8 @@ Para esse efeito, o requerente apresenta uma declaração solene e, salvo no cas
 
 A verificação da capacidade financeira não se aplica às pessoas singulares que beneficiem de bolsas, às pessoas singulares mais necessitadas que recebem apoio direto, aos organismos públicos ou às organizações internacionais. O gestor orçamental competente pode, em função da sua avaliação dos riscos, conceder dispensas à obrigação de verificar a capacidade operacional dos organismos públicos e das organizações internacionais.
 
-4. O artigo 106.º, n.º 1.º, e os artigos 107.º, 108.º e 109.º aplicam-se igualmente aos requerentes de subvenções. Os requerentes devem comprovar que não se encontram numa das situações referidas nesses artigos. Contudo, o gestor orçamental competente não exige essa comprovação se:
+4. O artigo 105.º-A, o artigo 106.º, n.ºs 1 a 4, 6 e 7, com exceção da alínea b) do primeiro parágrafo e do segundo parágrafo desse número, n.ºs 8, 9, 11 e 13 a 17, e o artigo 108.º são aplicáveis aos requerentes de subvenções e aos beneficiários. O artigo 107.º aplica-se aos requerentes. Os requerentes declaram se se encontram em alguma das situações referidas no artigo 106.º, n.º 1, ou no artigo 107.º e, se aplicável, se tomaram medidas corretivas como as referidas no artigo 106.º, n.º 7, alínea a).
 
-a) As subvenções forem de valor reduzido;
+Ao proceder à devida verificação dos procedimentos de concessão de subvenções em curso e dos acordos celebrados, em conformidade com o artigo 108.º, n.º 4, o gestor orçamental deve certificar-se de que foi dada ao requerente ou ao beneficiário oportunidade de apresentar as suas observações antes de adotar qualquer medida que afete negativamente os seus direitos.
 
-b) A comprovação tiver sido apresentada recentemente no quadro de outro procedimento de concessão.
-
-5. O gestor orçamental competente pode aplicar sanções administrativas e financeiras efetivas, proporcionadas e dissuasivas aos requerentes nos termos do artigo 109.º.
-
-Essas sanções podem ser igualmente aplicadas aos beneficiários que, no momento da apresentação do pedido ou durante a execução da subvenção, tenham apresentado declarações falsas ao fornecerem as informações exigidas pelo gestor orçamental competente ou não tenham fornecido essas informações.
-
-6. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito às regras de execução aplicáveis à apresentação dos pedidos de subvenção, à prova de não exclusão, aos requerentes sem personalidade jurídica, às pessoas coletivas que constituem um único requerente, às sanções financeiras e administrativas, aos critérios de elegibilidade e às subvenções de valor reduzido.
+6. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito às regras pormenorizadas relativas às modalidades de apresentação dos pedidos de subvenção, às provas de que não existem motivos de exclusão, aos requerentes sem personalidade jurídica, às pessoas coletivas que constituem um único requerente, aos critérios de elegibilidade e às subvenções de valor reduzido.

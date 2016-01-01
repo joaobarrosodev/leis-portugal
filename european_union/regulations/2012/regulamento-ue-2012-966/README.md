@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2012-10-26 | Regulamento (UE, Euratom) n. ° 966/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012 |
 | 2014-06-18 | REGULAMENTO (UE, Euratom) N. o 547/2014 |
+| 2016-01-01 | REGULAMENTO (UE, EURATOM) 2015/1929 |

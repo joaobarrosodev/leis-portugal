@@ -6,7 +6,7 @@
 
 Os concursos para prémios com um valor unitário igual ou superior a 1 000 000 EUR só podem ser publicados se estiverem previstos nas demonstrações financeiras ou em qualquer outro documento relevante referido no artigo 38.º, n.º 3, alínea e).
 
-As regras do concurso estabelecem, no mínimo, as condições de participação, incluindo os critérios de exclusão previstos no artigo 106.º, n.º 1, e nos artigos 107.º, 108.º e 109.º, os critérios de atribuição, o montante do prémio e as modalidades de pagamento.
+As regras do concurso estabelecem, no mínimo, as condições de participação, incluindo os critérios de exclusão, os critérios de adjudicação, o montante do prémio e as modalidades de pagamento. O artigo 105.º-A, o artigo 106.º, n.^os^ 1 a 4, 6 e 7, com exceção da alínea b) do primeiro parágrafo e do segundo parágrafo desse número, n.^os^ 8, 9, 11 e 13 a 17, e o artigo 108.º são aplicáveis aos participantes e aos vencedores do concurso. O artigo 107.º aplica-se aos participantes.
 
 Os prémios não podem ser atribuídos diretamente sem concurso e são objeto de publicação anual nos termos do artigo 35.º, n.ºs 2 e 3.
 

@@ -8,6 +8,6 @@ Para esse efeito, a Comissão examina as anulações de autorizações ocorridas
 
 3. As dotações cuja autorização tenha sido anulada são reconstituídas nos seguintes casos:
 
-a) Dotações cuja autorização seja anulada de um programa ao abrigo das modalidades de execução da reserva de desempenho previstas no artigo 20.º do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0031));
+a) Dotações cuja autorização seja anulada de um programa ao abrigo das modalidades de execução da reserva de desempenho previstas no artigo 20.º do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho ([^40^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0040));
 
 b) Dotações cuja autorização seja anulada de um programa consagrado a um instrumento financeiro específico a favor das PME na sequência da cessação da participação de um Estado-Membro no instrumento financeiro em causa, como referido no artigo 39.º, n.º 2, sétimo parágrafo, do Regulamento (UE) n.º 1303/2013.

@@ -84,7 +84,7 @@ f) As despesas administrativas decorrentes de comissões de gestão e de outros 
 
 6. A Comissão junta igualmente ao projeto de orçamento outros documentos de trabalho que considere úteis para fundamentar os seus pedidos orçamentais.
 
-7. Nos termos do artigo 8.º, n.º 5, da Decisão 2010/427/UE do Conselho, de 26 de julho de 2010, que estabelece a organização e o funcionamento do Serviço Europeu para a Ação Externa ([^14^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0014)), e a fim de garantir a transparência orçamental no domínio da ação externa da União, a Comissão transmite ao Parlamento Europeu e ao Conselho, juntamente com o projeto de orçamento, um documento de trabalho no qual apresenta circunstanciadamente:
+7. Nos termos do artigo 8.º, n.º 5, da Decisão 2010/427/UE do Conselho, de 26 de julho de 2010, que estabelece a organização e o funcionamento do Serviço Europeu para a Ação Externa ([^14^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0014)), e a fim de garantir a transparência orçamental no domínio da ação externa da União, a Comissão transmite ao Parlamento Europeu e ao Conselho, juntamente com o projeto de orçamento, um documento de trabalho no qual apresenta circunstanciadamente:
 
 a) Todas as despesas administrativas e operacionais relacionadas com a ação externa da União, incluindo as missões da Política Externa e de Segurança Comum (PESC) e da Política Comum de Segurança e Defesa, financiadas pelo orçamento;
 

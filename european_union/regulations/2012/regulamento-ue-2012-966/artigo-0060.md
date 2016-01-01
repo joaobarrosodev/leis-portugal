@@ -16,7 +16,7 @@ b) Utilizam um sistema de contabilidadeque forneça informações rigorosas, com
 
 c) Submetem-se a uma auditoria externa independente, realizada em conformidade com as normas de auditoria aceites internacionalmente por um serviço de auditoria funcionalmente independente da entidade ou pessoa em causa;
 
-d) Aplicam regras e procedimentos adequados para a concessão de financiamentos a partir dos fundos da União através de subvenções, de contratos públicos e de instrumentos financeiros;
+d) Aplicam regras e procedimentos adequados para a concessão de financiamentos a partir dos fundos da União através de contratos públicos, de subvenções, de prémios e de instrumentos financeiros, incluindo as obrigações previstas no artigo 108.º, n.º 12;
 
 e) Asseguram a publicação *ex post* de informações sobre os destinatários nos termos do artigo 35.º, n.º 2;
 
@@ -24,7 +24,7 @@ f) Asseguram um nível razoável de proteção dos dados pessoais, nos termos da
 
 As pessoas às quais são confiadas tarefas de execução orçamental nos termos do artigo 58.º, n.º 1, alínea c), subalínea viii), adotam as suas regras financeiras com o acordo prévio da Comissão. Essas pessoas preenchem os requisitos estabelecidos nas alíneas a) a e) do presente número o mais tardar seis meses após o início do seu mandato. Nos casos em que, no termo desse prazo, cumpram esses requisitos apenas parcialmente, a Comissão toma medidas corretivas apropriadas para assegurar a supervisão e o apoio à execução das tarefas que lhes foram confiadas.
 
-3. As entidades e pessoas às quais são confiadas tarefas de execução orçamental nos termos do artigo 58.º, n.º 1, alínea c), previnem, detetam e corrigem irregularidades e fraudes no âmbito da realização das tarefas relacionadas com a execução do orçamento. Para esse efeito, procedem, de acordo com o princípio da proporcionalidade, a controlos *ex ante* e *ex post*, incluindo, se for caso disso, verificações no local de amostras de operações representativas e/ou baseadas no risco, a fim de assegurar que as ações financiadas pelo orçamento sejam efetivamente realizadas e corretamente executadas. Recuperam igualmente os montantes indevidamente pagos e, se necessário, instauram ações judiciais para esse efeito.
+3. As entidades e pessoas às quais são confiadas tarefas de execução orçamental nos termos do artigo 58.º, n.º 1, alínea c), previnem, detetam, corrigem e notificam a Comissão de irregularidades e fraudes no âmbito da realização das tarefas relacionadas com a execução do orçamento. Para esse efeito, procedem, de acordo com o princípio da proporcionalidade, a controlos ex ante e ex post, incluindo, se for caso disso, verificações no local de amostras de operações representativas e/ou baseadas no risco, a fim de assegurar que as ações financiadas pelo orçamento sejam efetivamente realizadas e corretamente executadas. Recuperam igualmente os montantes indevidamente pagos, proíbem o acesso a fundos da União ou impõem sanções financeiras e, se necessário, instauram ações judiciais para esse efeito.
 
 4. A Comissão pode suspender os pagamentos às entidades e pessoas às quais são confiadas tarefas de execução orçamental nos termos do 58.º, n.º 1, alínea c), nomeadamente em caso de deteção de erros sistémicos que ponham em causa a fiabilidade dos sistemas de controlo interno da entidade ou da pessoa envolvida ou a legalidade e regularidade das operações subjacentes.
 
@@ -62,6 +62,6 @@ b) Aplica os procedimentos adequados para a fiscalização e aprovação das con
 
 c) Exclui das despesas de financiamento da União os desembolsos efetuados em infração das regras aplicáveis.
 
-7. Os n.ºs 5 e 6 não se aplicam à contribuição da União para as entidades que são objeto de um procedimento de quitação distinto nos termos do artigo 208.º.
+7. Os n.^os^ 5 e 6 não se aplicam à contribuição da União para as entidades que são objeto de um procedimento de quitação distinto nos termos dos artigos 208.º e 209.º.
 
-8. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito às regras de execução aplicáveis à gestão indireta, incluindo o estabelecimento das condições de gestão indireta segundo as quais os sistemas, regras e procedimentos das entidades e das pessoas são equivalentes aos da Comissão, às declarações de gestão e às declarações de conformidade, aos procedimentos de fiscalização e aprovação das contas e à exclusão do financiamento da União dos desembolsos efetuados em infração das regras aplicáveis.
+8. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito às regras de execução aplicáveis à gestão indireta, incluindo a determinação das condições de gestão indireta para que os sistemas, regras e procedimentos das entidades e das pessoas sejam considerados equivalentes aos da Comissão, no que diz respeito às declarações anuais de fiabilidade da gestão e às declarações de conformidade, aos procedimentos de fiscalização e aprovação das contas, à obrigação de notificar a Comissão sobre fraudes e irregularidades detetadas, à exclusão do financiamento da União dos desembolsos efetuados em infração às regras aplicáveis e no que diz respeito à aplicação de sanções financeiras.

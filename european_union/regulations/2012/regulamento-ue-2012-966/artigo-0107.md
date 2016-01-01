@@ -1,11 +1,13 @@
-###### Artigo 107.º — Critérios de exclusão da adjudicação
+###### Artigo 107.º — Rejeição de um procedimento específico de contratação
 
-1. São excluídos da adjudicação de um contrato os candidatos ou proponentes que, durante o procedimento para a formação do referido contrato:
+1. A entidade adjudicante não adjudica um contrato, no âmbito de um procedimento específico de contratação, a um operador económico que:
 
-a) Se encontrem em situação de conflito de interesses;
+a) Se encontre numa situação de exclusão estabelecida nos termos do artigo 106.º;
 
-b) Sejam culpados de declarações falsas no que respeita às informações exigidas pela entidade adjudicante para a sua participação no procedimento para a formação do contrato, ou não tenham fornecido essas informações;
+b) Tenha apresentado declarações falsas no que diz respeito às informações exigidas para participar no procedimento ou não tenha fornecido essas informações;
 
-c) Se encontrem numa das situações de exclusão desse procedimento para a formação do contrato referidas no artigo 106.º, n.º 1.
+c) Tenha anteriormente estado envolvido na preparação dos documentos do concurso, sempre que tal implique uma distorção da concorrência que não possa ser sanada de outro modo.
 
-2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito às regras de execução aplicáveis aos critérios de exclusão durante os procedimentos para a formação de contratos públicos e à determinação das provas que podem ser consideradas suficientes para demonstrar que não existe uma situação de exclusão. Além disso, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito à duração da exclusão.
+2. Antes de tomar a decisão de rejeitar um operador económico no âmbito de um procedimento específico de contratação, a entidade adjudicante dá ao operador económico a possibilidade de apresentar as suas observações, a menos que a rejeição tenha sido justificada, em conformidade com o n.º 1, alínea a), por uma decisão de exclusão tomada em relação ao operador económico, na sequência do exame das suas observações.
+
+3. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 210.º, no que diz respeito ao estabelecimento de regras pormenorizadas relativas às medidas destinadas a evitar distorções da concorrência e à declaração e elementos comprovativos de que um operador económico não se encontra em nenhuma das situações referidas no n.º 1 do presente artigo.

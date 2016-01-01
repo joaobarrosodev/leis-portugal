@@ -6,7 +6,7 @@
 
 3. As dotações não autorizadas, relacionadas com as medidas referidas no artigo 3.º, n.º 1, do Regulamento (CE) n.º 1290/2005, só podem ser objeto de transição para o exercício seguinte.
 
-Essa transição não pode exceder, dentro do limite de 2 % das dotações iniciais, o montante do ajustamento dos pagamentos diretos referido no artigo 11.º do Regulamento (CE) n.º 73/2009 do Conselho, de 19 de janeiro de 2009, que estabelece regras comuns para os regimes de apoio direto aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores ([^24^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0024)), aplicado durante o exercício anterior.
+Essa transição não pode exceder, dentro do limite de 2 % das dotações iniciais, o montante do ajustamento dos pagamentos diretos referido no artigo 11.º do Regulamento (CE) n.º 73/2009 do Conselho, de 19 de janeiro de 2009, que estabelece regras comuns para os regimes de apoio direto aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores ([^33^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0033)), aplicado durante o exercício anterior.
 
 As dotações que tenham sido objeto de transição são afetadas exclusivamente às rubricas orçamentais que cobrem as ações referidas no artigo 3.º, n.º 1, alínea c), do Regulamento (CE) n.º 1290/2005.
 

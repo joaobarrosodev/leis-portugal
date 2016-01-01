@@ -146,33 +146,35 @@ relativo às disposições financeiras aplicáveis ao orçamento geral da União
 | Artigo 98.º | Nomeação do auditor interno |
 | Artigo 99.º | Poderes e funções do auditor interno |
 | Artigo 100.º | Independência do auditor interno |
-| TÍTULO V | CONTRATAÇÃO PÚBLICA |
+| TÍTULO V | CONTRATAÇÃO PÚBLICA E CONTRATOS DE CONCESSÃO |
 | **Capítulo 1** | **Disposições gerais** |
 | Secção 1 | Âmbito de aplicação e princípios de adjudicação |
-| Artigo 101.º | Definição de contratos públicos |
+| Artigo 101.º | Definições para efeitos do presente título |
 | Artigo 102.º | Princípios aplicáveis aos contratos públicos |
 | Secção 2 | Publicação |
-| Artigo 103.º | Publicação dos contratos públicos |
-| Secção 3 | Procedimentos para a formação de contratos públicos |
-| Artigo 104.º | Procedimentos para a formação de contratos públicos |
-| Artigo 105.º | Conteúdo dos documentos dos convites à apresentação de propostas |
-| Artigo 106.º | Critérios de exclusão da participação em procedimentos para a formação de contratos públicos |
-| Artigo 107.º | Critérios de exclusão da adjudicação |
-| Artigo 108.º | Base de dados central sobre as exclusões |
-| Artigo 109.º | Sanções administrativas e financeiras |
-| Artigo 110.º | Critérios de adjudicação dos contratos públicos |
-| Artigo 111.º | Apresentação de propostas |
-| Artigo 112.º | Princípios da igualdade de tratamento e da transparência |
-| Artigo 113.º | Decisão de adjudicação |
-| Artigo 114.º | Anulação do procedimento para a formação dos contratos públicos |
+| Artigo 103.º | Medidas de publicidade |
+| Secção 3 | Medidas de publicidade |
+| Artigo 104.º | Procedimentos de contratação pública |
+| Artigo 104.º-A | Procedimentos interinstitucionais e conjuntos de contratação |
+| Artigo 105.º | Preparação de um procedimento de contratação |
+| Artigo 105.º-A | Proteção dos interesses financeiros da União através da deteção de riscos e da aplicação de sanções administrativas |
+| Artigo 106.º | Critérios de exclusão e sanções administrativas |
+| Artigo 107.º | Rejeição de um procedimento específico de contratação |
+| Artigo 108.º | Sistema de deteção precoce e de exclusão |
+| Artigo 110.º | Adjudicação de contratos |
+| Artigo 111.º | Apresentação, comunicação eletrónica e avaliação |
+| Artigo 112.º | Contactos durante o procedimento de contratação pública |
+| Artigo 113.º | Decisão de adjudicação e informação aos candidatos ou aos proponentes |
+| Artigo 114.º | Anulação do procedimento de contratação pública |
+| Artigo 114.º-A | Execução e alteração do contrato |
 | Secção 4 | Garantias e medidas corretivas |
 | Artigo 115.º | Garantias |
-| Artigo 116.º | Erros, irregularidades e fraude no procedimento |
+| Artigo 116.º | Erros substanciais, irregularidades ou fraudes |
 | **Capítulo 2** | **Disposições aplicáveis aos contratos adjudicados pelas instituições por conta própria** |
 | Artigo 117.º | Entidade adjudicante |
-| Artigo 118.º | Limiares aplicáveis |
-| Artigo 119.º | Regras de participação nos convites à apresentação de propostas |
-| Artigo 120.º | Regras de contratação pública da Organização Mundial do Comércio |
+| Artigo 118.º | Limiares aplicáveis e período de reflexão |
+| Artigo 119.º | Regras relativas ao acesso aos contratos públicos |
+| Artigo 120.º | Normas de contratação pública da Organização Mundial do Comércio |
 | TÍTULO VI | SUBVENÇÕES |
 | **Capítulo 1** | **Âmbito e forma das subvenções** |
 | Artigo 121.º | Âmbito das subvenções |
@@ -237,7 +239,7 @@ relativo às disposições financeiras aplicáveis ao orçamento geral da União
 | **Capítulo 2** | **Quitação** |
 | Artigo 164.º | Calendário do procedimento de quitação |
 | Artigo 165.º | Procedimento de quitação |
-| Artigo 166.º | Medidas de seguimento |
+| Artigo 166.º | Medidas de acompanhamento |
 | Artigo 167.º | Disposições específicas relativas ao SEAE |
 | **PARTE II** | **DISPOSIÇÕES ESPECIAIS** |
 | TÍTULO I | FUNDO EUROPEU AGRÍCOLA DE GARANTIA |
@@ -274,7 +276,7 @@ relativo às disposições financeiras aplicáveis ao orçamento geral da União
 | Artigo 189.º | Acordos de financiamento para a execução das ações externas |
 | **Capítulo 3** | **Contratação pública** |
 | Artigo 190.º | Contratação pública para as ações externas |
-| Artigo 191.º | Regras de participação em convites à apresentação de propostas |
+| Artigo 191.º | Normas relativas ao acesso aos contratos públicos |
 | **Capítulo 4** | **Subvenções** |
 | Artigo 192.º | Financiamento integral das ações externas |
 | Artigo 193.º | Regras aplicáveis às subvenções de ações externas |
@@ -317,11 +319,11 @@ Tendo em conta a proposta da Comissão Europeia,
 
 Após transmissão do projeto de ato legislativo aos parlamentos nacionais,
 
-Tendo em conta o parecer do Tribunal de Contas ([^1^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0001)),
+Tendo em conta o parecer do Tribunal de Contas ([^1^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0001)),
 
-Deliberando de acordo com o processo legislativo ordinário ([^2^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0002)),
+Deliberando de acordo com o processo legislativo ordinário ([^2^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0002)),
 
-(1) O Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^3^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0003)), foi substancialmente alterado em diversas ocasiões. Uma vez que devem ser introduzidas novas alterações, nomeadamente para ter em conta a entrada em vigor do Tratado de Lisboa, o Regulamento (CE, Euratom) n.º 1605/2002 deverá ser revogado e substituído, por razões de clareza, pelo presente regulamento.
+(1) O Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^3^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0003)), foi substancialmente alterado em diversas ocasiões. Uma vez que devem ser introduzidas novas alterações, nomeadamente para ter em conta a entrada em vigor do Tratado de Lisboa, o Regulamento (CE, Euratom) n.º 1605/2002 deverá ser revogado e substituído, por razões de clareza, pelo presente regulamento.
 
 (2) O Regulamento (CE, Euratom) n.º 1605/2002 estabeleceu os princípios orçamentais e as regras financeiras que regem a elaboração e a execução do orçamento geral da União (o "orçamento"), asseguram o rigor e a eficácia da gestão, o controlo e a proteção dos interesses financeiros da União, bem como uma maior transparência, a respeitar em todos os atos jurídicos e por todas as instituições. Os princípios fundamentais, o quadro conceptual e a estrutura do referido regulamento, bem como as regras de base da gestão orçamental e financeira, deverão ser mantidos. As exceções a esses princípios fundamentais deverão ser revistas e simplificadas na medida do possível, tendo em conta a sua relevância ao longo do tempo, o seu valor acrescentado para o orçamento e os encargos que impõem às partes interessadas. É necessário manter e reforçar os elementos fundamentais das regras financeiras: o papel dos agentes financeiros, a integração dos controlos dos serviços operacionais, os auditores internos, a orçamentação por atividades, a modernização das regras e princípios contabilísticos e os princípios de base para as subvenções.
 
@@ -329,7 +331,7 @@ Deliberando de acordo com o processo legislativo ordinário ([^2^](http://public
 
 (4) Tendo em conta a experiência e a prática, deverão ser incluídas regras no presente regulamento para acompanhar a evolução das exigências da execução do orçamento, tais como o cofinanciamento com outros doadores, para aumentar a eficácia da ajuda externa, para facilitar a utilização de instrumentos financeiros específicos, incluindo os acordados com o Banco Europeu de Investimento (BEI), e para facilitar a execução orçamental através de parcerias público-privadas (PPP).
 
-(5) O Regulamento (CE, Euratom) n.º 1605/2002 limitava-se a enunciar os grandes princípios orçamentais e as regras financeiras de base conformes com os Tratados, enquanto as disposições de aplicação foram estabelecidas no Regulamento (CE, Euratom) n.º 2342/2002 da Comissão, de 23 de dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^4^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0004)), a fim de assegurar uma melhor hierarquização das normas e de melhorar a legibilidade do Regulamento (CE, Euratom) n.º 1605/2002. Nos termos do artigo 290.º do TFUE, um ato legislativo pode delegar na Comissão o poder de adotar atos não legislativos apenas para complementar ou alterar certos elementos não essenciais desse ato legislativo. Em consequência, certas disposições do Regulamento (CE, Euratom) n.º 2342/2002 deverão ser integradas no presente regulamento.
+(5) O Regulamento (CE, Euratom) n.º 1605/2002 limitava-se a enunciar os grandes princípios orçamentais e as regras financeiras de base conformes com os Tratados, enquanto as disposições de aplicação foram estabelecidas no Regulamento (CE, Euratom) n.º 2342/2002 da Comissão, de 23 de dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^4^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0004)), a fim de assegurar uma melhor hierarquização das normas e de melhorar a legibilidade do Regulamento (CE, Euratom) n.º 1605/2002. Nos termos do artigo 290.º do TFUE, um ato legislativo pode delegar na Comissão o poder de adotar atos não legislativos apenas para complementar ou alterar certos elementos não essenciais desse ato legislativo. Em consequência, certas disposições do Regulamento (CE, Euratom) n.º 2342/2002 deverão ser integradas no presente regulamento.
 
 (6) A cooperação policial e judicial em matéria penal tornou-se parte integrante de outras políticas e ações internas da União. As disposições financeiras específicas aplicáveis a este domínio de ação deixam assim de se justificar e não deverão, por conseguinte, ser incluídas no presente regulamento.
 
@@ -403,7 +405,7 @@ Deliberando de acordo com o processo legislativo ordinário ([^2^](http://public
 
 (41) A experiência adquirida com a utilização de montantes fixos ou com o financiamento a taxas fixas revelou que essas formas de financiamento simplificaram significativamente os procedimentos administrativos e reduziram substancialmente o risco de erro. Além disso, comprovou-se que o financiamento baseado nos resultados é adequado para determinados tipos de ações. Neste contexto, as condições de utilização de formas simplificadas de subvenções determinadas com base em montantes fixos, em custos unitários e em taxas fixas deverão ser mais flexíveis. Mais concretamente, os montantes determinados pela aplicação de uma abordagem beneficiário a beneficiário deverão ser permitidos, inclusive nos casos em que sejam declarados pelo beneficiário de acordo com as práticas habituais em matéria de contabilidade de custos, a fim de aliviar os ónus administrativos e os custos suportados pelo beneficiário especificamente para efeitos de prestação de informação financeira à União.
 
-(42) A fim de eliminar os obstáculos à participação nos programas de subvenção da União de pessoas com os conhecimentos especializados necessários mas cuja remuneração não assume a forma de um salário, como acontece, nomeadamente, com as pessoas que trabalham no âmbito de pequenas estruturas, as regras de concessão de subvenções deverão ter em conta os sistemas de remuneração específicos aplicados pelas pequenas e médias empresas (PME), nos termos da Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^5^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0005)).
+(42) A fim de eliminar os obstáculos à participação nos programas de subvenção da União de pessoas com os conhecimentos especializados necessários mas cuja remuneração não assume a forma de um salário, como acontece, nomeadamente, com as pessoas que trabalham no âmbito de pequenas estruturas, as regras de concessão de subvenções deverão ter em conta os sistemas de remuneração específicos aplicados pelas pequenas e médias empresas (PME), nos termos da Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^5^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0005)).
 
 (43) Os princípios da inexistência de fins lucrativos e do cofinanciamento deverão ser adaptados em função da experiência, da prática e de interpretações e formas de aplicação divergentes, o que dá origem a erros e, ocasionalmente, provoca efeitos contraproducentes. Mais concretamente, a definição de lucro deverá centrar-se nos custos elegíveis e nas receitas que os financiam especificamente, a fim de simplificar a apresentação de relatórios pelos beneficiários e de os encorajar a diversificarem as suas fontes de financiamento. Além disso, a Comissão não deverá presumir que os outros doadores não recuperarão os excedentes gerados pelas suas próprias contribuições e, por conseguinte, só deverá recuperar uma percentagem de lucro proporcional às subvenções que concedeu. Por último, o princípio da degressividade não se revelou um instrumento eficaz para limitar o risco de dependência dos beneficiários de subvenções de funcionamento de fundos da União. Além disso, a aplicabilidade do princípio da degressividade sofreu uma redução considerável na sequência da necessária introdução de exceções numa série de atos básicos e no caso de formas simplificadas de subvenções. Tendo em conta estes inconvenientes, o requisito de degressividade aplicável às subvenções de funcionamento deverá ser suprimido.
 
@@ -447,7 +449,7 @@ Deliberando de acordo com o processo legislativo ordinário ([^2^](http://public
 
 (63) No que diz respeito às informações que devem ser apresentadas pela Comissão no contexto do processo de quitação, a Comissão deverá nomeadamente transmitir ao Parlamento Europeu e ao Conselho um relatório de avaliação das finanças da União nos termos do artigo 318.º do TFUE.
 
-(64) No que diz respeito às disposições específicas do presente regulamento relativas aos fundos estruturais, aos fundos de coesão, ao Fundo Europeu das Pescas, ao Fundo Europeu Agrícola de Desenvolvimento Rural e aos fundos do espaço de liberdade, segurança e justiça geridos em regime de gestão partilhada, é conveniente manter o reembolso dos pré-financiamentos e a reconstituição de dotações nas condições previstas na Declaração da Comissão anexa ao Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de junho de 1999, que estabelece disposições gerais sobre os fundos estruturais ([^6^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0006)). Além disso, a título de derrogação à regra de transição, a Comissão deverá ser autorizada a transitar dotações para autorizações disponíveis no final do exercício, resultantes de reembolsos de pré-financiamentos, até ao encerramento do programa, e a utilizar essas dotações para autorizações quando já não estiverem disponíveis outras dotações para autorizações.
+(64) No que diz respeito às disposições específicas do presente regulamento relativas aos fundos estruturais, aos fundos de coesão, ao Fundo Europeu das Pescas, ao Fundo Europeu Agrícola de Desenvolvimento Rural e aos fundos do espaço de liberdade, segurança e justiça geridos em regime de gestão partilhada, é conveniente manter o reembolso dos pré-financiamentos e a reconstituição de dotações nas condições previstas na Declaração da Comissão anexa ao Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de junho de 1999, que estabelece disposições gerais sobre os fundos estruturais ([^6^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0006)). Além disso, a título de derrogação à regra de transição, a Comissão deverá ser autorizada a transitar dotações para autorizações disponíveis no final do exercício, resultantes de reembolsos de pré-financiamentos, até ao encerramento do programa, e a utilizar essas dotações para autorizações quando já não estiverem disponíveis outras dotações para autorizações.
 
 (65) É necessário clarificar a participação do Centro Comum de Investigação (CCI) nos procedimentos para a formação de contratos públicos e de concessão de subvenções. Além disso, a fim de executar eficazmente as atividades associadas, as receitas decorrentes da participação nesses procedimentos deverão ser consideradas, a título excecional, como receitas afetadas externas.
 
@@ -475,6 +477,6 @@ Deliberando de acordo com o processo legislativo ordinário ([^2^](http://public
 
 (77) O presente regulamento deverá entrar em vigor no dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia*, a fim de permitir a adoção atempada dos atos delegados ao abrigo do presente regulamento. A entrada em vigor atempada do presente regulamento é necessária para a aplicação das regras constantes dos atos delegados a partir de 1 de janeiro de 2013, a fim de evitar as dificuldades associadas a uma modificação das regras financeiras durante o exercício orçamental.
 
-(78) A Autoridade Europeia para a Proteção de Dados foi consultada nos termos do artigo 28.º, n.º 2, do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados ([^7^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0007)), e emitiu parecer em 15 de Abril de 2011 ([^8^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0008)),
+(78) A Autoridade Europeia para a Proteção de Dados foi consultada nos termos do artigo 28.º, n.º 2, do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados ([^7^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0007)), e emitiu parecer em 15 de Abril de 2011 ([^8^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0008)),
 
 ADOTARAM O PRESENTE REGULAMENTO:

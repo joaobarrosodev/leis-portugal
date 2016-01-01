@@ -26,7 +26,7 @@ e) As despesas efetuadas em regime de gestão partilhada e de gestão indireta n
 
 f) Os pagamentos efetuados às agências de execução referidas no artigo 62.º ao abrigo do ato de base constitutivo de cada agência;
 
-g) As despesas inerentes aos mercados das pescas referidas no artigo 3.º, n.º 2, alínea f), do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de junho de 2005, relativo ao financiamento da política agrícola comum ([^19^](http://publications.europa.eu/resource/cellar/12486f39-c145-45d3-8d09-7afd05474017.0016.02/DOC_1#E0019));
+g) As despesas inerentes aos mercados das pescas referidas no artigo 3.º, n.º 2, alínea f), do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de junho de 2005, relativo ao financiamento da política agrícola comum ([^28^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0028));
 
 h) O reembolso de despesas de viagem e estadia suportadas por pessoas convidadas ou mandatadas pelas instituições, ou outros subsídios eventualmente pagos a essas pessoas;
 

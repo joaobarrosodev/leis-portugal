@@ -34,8 +34,10 @@ b) Os recursos afetados às atividades descritas no relatório foram utilizados 
 
 c) Os procedimentos de controlo aplicados oferecem as garantias necessárias quanto à legalidade e à regularidade das operações subjacentes.
 
-O relatório de atividades indica os resultados das operações, confrontando-os com os objetivos que lhes foram atribuídos, a descrição dos riscos associados a essas operações, a utilização dos recursos postos à sua disposição e a eficiência e eficácia dos sistemas de controlo interno, incluindo uma avaliação global dos custos e benefícios dos controlos.
+O relatório de atividades indica os resultados das operações, tomando como referência os objetivos definidos, os riscos associados a essas operações, a utilização dos recursos disponibilizados e a eficiência e eficácia dos sistemas de controlo interno, incluindo uma avaliação global dos custos e benefícios dos controlos. O relatório inclui também informações sobre o desempenho global dessas operações, bem como uma avaliação da medida em que as despesas operacionais autorizadas contribuíram para alcançar os objetivos estratégicos e geraram valor acrescentado da União.
 
 Até 15 de junho de cada ano, a Comissão transmite ao Parlamento Europeu e ao Conselho um resumo dos relatórios anuais de atividades do ano anterior. Os relatórios anuais de atividades de cada gestor orçamental delegado são igualmente postos à disposição do Parlamento Europeu e do Conselho.
+
+Os relatórios anuais de atividades dos gestores orçamentais e, se for caso disso, dos gestores orçamentais por delegação das instituições, dos órgãos, dos organismos e das agências são publicados no sítio Internet da respetiva instituição, órgão, organismo ou agência de uma forma facilmente acessível até 1 de julho de cada ano referentes ao ano anterior, sem prejuízo de considerações em matéria de segurança e de confidencialidade devidamente justificadas.
 
 10. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito às regras de execução aplicáveis aos controlos *ex ante* e *ex post*, à conservação da documentação comprovativa, ao código de conduta profissional, à omissão de intervenção do gestor orçamental, à transmissão de informações ao contabilista e aos relatórios sobre procedimentos por negociação.

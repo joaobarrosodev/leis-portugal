@@ -20,7 +20,7 @@ No que respeita às atividades referidas no primeiro parágrafo, alínea c), as 
 
 3. A utilização das dotações é apresentada numa contabilidade analítica da conta de resultados da execução orçamental para cada categoria de ações à qual se refere; é dissociada das receitas provenientes de financiamentos por terceiros, públicos ou privados, bem como das receitas provenientes de outros serviços prestados a terceiros pela Comissão.
 
-4. Aquando da participação em procedimentos para a formação de contratos públicos ou de concessão de subvenções nos termos do n.º 1 do presente artigo, o CCI não está sujeito às condições estabelecidas no artigo 106.º, no artigo 107.º, n.º 1, alíneas b) e c), nos artigos 108.º e 109.º e no artigo 131.º, n.ºs 4 e 5, no que se refere às disposições relativas à exclusão e às sanções aplicáveis relativamente à contratação pública e às subvenções.
+4. Aquando da participação em procedimentos de contratação pública ou de concessão de subvenções nos termos do n.º 1 do presente artigo, o Centro Comum de Investigação não está sujeito às condições estabelecidas no artigo 105.º-A, no artigo 106.º, no artigo 107.º, n.º 1, alíneas a) e b), no artigo 108.º e no artigo 131.º, n.º 4, no que se refere às disposições relativas à exclusão e às sanções aplicáveis à contratação pública e às subvenções.
 
 Presume-se igualmente que o CCI satisfaz os requisitos em matéria de capacidade económica e financeira.
 
