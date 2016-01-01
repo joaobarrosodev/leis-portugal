@@ -1,15 +1,5 @@
 ###### Artigo 25.º — Alteração ao [Decreto Legislativo Regional n.º 3/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2012-544588), de 13 de janeiro
 
-O artigo 24.º do [Decreto Legislativo Regional n.º 3/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2012-544588), de 13 de janeiro, passa a ter a seguinte redação:
+(Revogado.)
 
-«Artigo 24.º
-
-[...]
-
-1 - (...)
-
-2 - (...)
-
-3 - (...)
-
-4 - O disposto nos números anteriores aplica-se, com as devidas adaptações, aos contratos de subempreitada de obras públicas.»
+> Revogado pelo/a [Decreto Legislativo Regional n.º 27/2015/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2015-72970526), publicado em 2015-12-29, com efeitos a partir de 2016-01-01.
