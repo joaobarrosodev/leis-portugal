@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - O disposto no presente decreto-lei aplica-se aos actos e operações referidos no n.º 3 do artigo anterior que se encontrem previstos nas seguintes convenções internacionais, bem como nos respectivos protocolos e emendas, e nos códigos conexos com carácter vinculativo, na sua versão actualizada:
+1 - O disposto no presente decreto-lei aplica-se aos atos e operações referidos no n.º 3 do artigo anterior que se encontrem previstos nas seguintes convenções internacionais, bem como nos respetivos protocolos e emendas, e nos códigos conexos com caráter vinculativo, com exceção dos parágrafos 16.1, 18.1 e 19 da parte 2 do Código de Aplicação dos Instrumentos da OMI (Código III) e dos parágrafos 1.1, 1.3, 3.9.3.1, 3.9.3.2 e 3.9.3.3 da parte 2 do Código da OMI para as Organizações Reconhecidas (Código RO), na sua versão atualizada:
 
 a) Convenção Internacional para a Salvaguarda da Vida Humana no Mar de 1974, de 1 Novembro de 1974 (SOLAS 74), com excepção do capítulo xi-2 do respectivo anexo;
 
@@ -19,3 +19,5 @@ b) Na Directiva n.º [98/18/CE](https://data.europa.eu/eli/dir/1998/18/oj?locale
 c) No Regulamento (CE) n.º [782/2003](https://data.europa.eu/eli/reg/2003/782/oj?locale=pt), do Parlamento Europeu e do Conselho, de 14 de Abril de 2003, relativo à proibição dos compostos organoestânicos nos navios;
 
 d) No Regulamento (CE) n.º [336/2006](https://data.europa.eu/eli/reg/2006/336/oj?locale=pt), do Parlamento Europeu e do Conselho, de 15 de Fevereiro de 2006, relativo à aplicação do Código Internacional de Gestão da Segurança na Comunidade e que revoga o Regulamento (CE) n.º [3051/95](https://data.europa.eu/eli/reg/1995/3051/oj?locale=pt), do Conselho, de 8 de Dezembro de 1995.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 161/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2015-69982740), publicado em 2015-08-11.
