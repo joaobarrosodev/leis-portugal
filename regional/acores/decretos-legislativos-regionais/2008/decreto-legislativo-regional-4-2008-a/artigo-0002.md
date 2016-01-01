@@ -4,4 +4,8 @@
 
 2 - Para efeitos do disposto no número anterior, são contabilizados os rendimentos da pessoa que viva com o beneficiário em união de facto, ainda que não tenha optado pelo regime da tributação dos sujeitos passivos casados e não separados judicialmente de pessoas e bens.
 
+3- Os pensionistas doentes, portadores de Alzheimer e Machado-Joseph beneficiam do disposto no n.º 1 do presente artigo, independentemente da sua idade.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 2/2013/A - Diário da República n.º 78/2013, Série I de 2013-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2013-260390), em vigor a partir de 2013-01-01
+
 > Alterado pelo/a Artigo 34.º do/a [Decreto Legislativo Regional n.º 3/2012/A - Diário da República n.º 10/2012, Série I de 2012-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2012-544588), em vigor a partir de 2012-01-01
