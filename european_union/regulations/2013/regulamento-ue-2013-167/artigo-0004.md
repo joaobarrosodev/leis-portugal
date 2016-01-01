@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, aplicam-se as seguintes categorias de veículos:
 
-1) «Categoria T», abrange todos os tratores com rodas; cada categoria de tratores com rodas descrita nos pontos 2 a 8 é complementada, no final, pela letra «a» ou «b», em função da velocidade para a qual o trator foi concebido: a) «a» para os tratores com rodas concebidos para uma velocidade inferior ou igual a 40 km/h, b) «b» para os tratores com rodas concebidos para uma velocidade superior a 40 km/h;
+1) «Categoria T», abrange todos os tratores com rodas; cada categoria de tratores com rodas descrita nos pontos 2 a 8 é complementada, no final, pela letra «a» ou «b», em função da velocidade para a qual o trator foi concebido:
 
 a) «a» para os tratores com rodas concebidos para uma velocidade inferior ou igual a 40 km/h,
 
@@ -24,7 +24,7 @@ b) «b» para os tratores com rodas concebidos para uma velocidade superior a 40
 
 9) «Categoria C», abrange tratores de lagartas, cujo movimento seja assegurado por lagartas ou por uma combinação de rodas e lagartas, com subcategorias definidas por analogia com a categoria T;
 
-10) «Categoria R», abrange reboques; cada categoria de reboque descrita nos pontos 11 a 14, é complementada, no final, pela letra «a» ou «b», em função da velocidade para a qual o reboque foi concebido: a) «a» para os reboques concebidos para uma velocidade inferior ou igual a 40 km/h, b) «b» para os reboques concebidos para uma velocidade superior a 40 km/h;
+10) «Categoria R», abrange reboques; cada categoria de reboque descrita nos pontos 11 a 14, é complementada, no final, pela letra «a» ou «b», em função da velocidade para a qual o reboque foi concebido:
 
 a) «a» para os reboques concebidos para uma velocidade inferior ou igual a 40 km/h,
 
@@ -38,7 +38,7 @@ b) «b» para os reboques concebidos para uma velocidade superior a 40 km/h;
 
 14) «Categoria R4», abrange reboques cuja soma das massas tecnicamente admissíveis por eixo é superior a 21 000 kg;
 
-15) «Categoria S», abrange equipamento rebocado intermutável. Cada categoria de equipamento rebocado intermutável é complementada, no final, pela letra «a» ou «b», em função da velocidade para a qual foi concebidos: a) «a» para os equipamentos rebocados intermutáveis concebidos para uma velocidade inferior ou igual a 40 km/h, b) «b» para os equipamentos rebocados intermutáveis concebidos para uma velocidade superior a 40 km/h;
+15) «Categoria S», abrange equipamento rebocado intermutável.
 
 a) «a» para os equipamentos rebocados intermutáveis concebidos para uma velocidade inferior ou igual a 40 km/h,
 

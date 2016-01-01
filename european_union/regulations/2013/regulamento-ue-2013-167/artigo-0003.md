@@ -96,7 +96,7 @@ Para efeitos do disposto no presente regulamento e nos atos enumerados no Anexo 
 
 47) «Disponibilização no mercado», qualquer fornecimento de um veículo, sistema, componente, unidade técnica, peça ou equipamento para distribuição ou utilização no mercado no âmbito de uma atividade comercial, a título oneroso ou gratuito;
 
-48) «Modelo de veículo», um grupo de veículos, incluindo variantes e versões da mesma categoria que não diferem entre si pelo menos no que diz respeito aos seguintes aspetos essenciais: — categoria, — fabricante, — designação do modelo indicada pelo fabricante, — características essenciais de fabrico e de projeto, — quadro com trave central/quadro com longarinas/quadro articulado (diferenças evidentes e fundamentais), — para a categoria T: eixos (número) ou, para a categoria C: eixos/vias (número), — no caso de veículos fabricados em várias fases, o fabricante e o modelo do veículo da fase anterior;
+48) «Modelo de veículo», um grupo de veículos, incluindo variantes e versões da mesma categoria que não diferem entre si pelo menos no que diz respeito aos seguintes aspetos essenciais:
 
 — categoria,
 
@@ -112,9 +112,9 @@ Para efeitos do disposto no presente regulamento e nos atos enumerados no Anexo 
 
 — no caso de veículos fabricados em várias fases, o fabricante e o modelo do veículo da fase anterior;
 
-49) «Variante», veículos do mesmo modelo, que não diferem entre si pelo menos no que diz respeito aos seguintes aspetos: a) Para os tratores: — conceito estrutural da carroçaria ou tipo de carroçaria, — data de conclusão, — motor (combustão interna/elétrico/híbrido/elétrico-híbrido), — princípio de funcionamento, — número e disposição dos cilindros, — diferenças de potência não superiores a 30 % (sendo a potência mais elevada 1,3 vezes superior à potência mais baixa), — diferenças de cilindrada não superiores a 20 % (sendo o valor mais elevado 1,2 vezes superior ao valor mais baixo), — eixos motores (número, posição e interconexão), — eixos direcionais (número e posição), — massa máxima com carga não diferente em mais de 10 %, — transmissão (tipo), — dispositivo de proteção contra a capotagem, — eixos travados (número); b) Para reboques ou equipamentos rebocados intermutáveis: — eixos direcionais (número, localização, interconexão), — massa máxima com carga não diferente em mais de 10 %, — eixos travados (número);
+49) «Variante», veículos do mesmo modelo, que não diferem entre si pelo menos no que diz respeito aos seguintes aspetos:
 
-a) Para os tratores: — conceito estrutural da carroçaria ou tipo de carroçaria, — data de conclusão, — motor (combustão interna/elétrico/híbrido/elétrico-híbrido), — princípio de funcionamento, — número e disposição dos cilindros, — diferenças de potência não superiores a 30 % (sendo a potência mais elevada 1,3 vezes superior à potência mais baixa), — diferenças de cilindrada não superiores a 20 % (sendo o valor mais elevado 1,2 vezes superior ao valor mais baixo), — eixos motores (número, posição e interconexão), — eixos direcionais (número e posição), — massa máxima com carga não diferente em mais de 10 %, — transmissão (tipo), — dispositivo de proteção contra a capotagem, — eixos travados (número);
+a) Para os tratores:
 
 — conceito estrutural da carroçaria ou tipo de carroçaria,
 
@@ -142,7 +142,7 @@ a) Para os tratores: — conceito estrutural da carroçaria ou tipo de carroçar
 
 — eixos travados (número);
 
-b) Para reboques ou equipamentos rebocados intermutáveis: — eixos direcionais (número, localização, interconexão), — massa máxima com carga não diferente em mais de 10 %, — eixos travados (número);
+b) Para reboques ou equipamentos rebocados intermutáveis:
 
 — eixos direcionais (número, localização, interconexão),
 
@@ -152,7 +152,7 @@ b) Para reboques ou equipamentos rebocados intermutáveis: — eixos direcionais
 
 50) «Veículo híbrido», um veículo a motor equipado com, pelo menos, dois conversores de energia diferentes e dois sistemas diferentes de armazenagem de energia (no veículo) para assegurar a sua propulsão;
 
-51) «Veículo híbrido-elétrico», um veículo que, para efeitos da propulsão mecânica, extrai energia de ambas as seguintes fontes de energia/potência armazenada a bordo do veículo: a) um combustível consumível, b) bateria, condensador, volante de inércia/gerador ou outro dispositivo de armazenagem de energia/potência elétrica. Esta definição inclui também os veículos que extraem energia de um combustível consumível exclusivamente para recarregar o dispositivo de armazenagem de energia/potência elétrica;
+51) «Veículo híbrido-elétrico», um veículo que, para efeitos da propulsão mecânica, extrai energia de ambas as seguintes fontes de energia/potência armazenada a bordo do veículo:
 
 a) um combustível consumível,
 

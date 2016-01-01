@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-03-02 | Regulamento (UE) n. ° 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013 |
+| 2016-01-01 | REGULAMENTO DELEGADO (UE) N. o 1322/2014 |
