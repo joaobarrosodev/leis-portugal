@@ -18,7 +18,7 @@ b) Envio às entidades gestoras de mercados regulamentados, de sistemas de negoc
 
 c) Falta de envio, total ou parcial, de documentos ou de informações às entidades gestoras de mercados regulamentados;
 
-d) Publicação ou divulgação de informação não acompanhada de relatório ou parecer elaborados por auditor registado na CMVM ou a omissão de declaração de que a informação não foi sujeita a auditoria, quando a lei o exija;
+d) Publicação ou divulgação de informação não acompanhada de relatório ou parecer elaborados por auditor ou a omissão de declaração de que a informação não foi sujeita a auditoria, quando a lei o exija;
 
 e) A violação dos regimes da informação que contenha recomendações de investimento e dos conflitos de interesses com aquela relacionados.
 
@@ -33,6 +33,8 @@ b) Aprovação pela CMVM, quando exigida;
 c) Referência ao prospecto;
 
 d) Divulgação prévia de prospecto preliminar, em caso de recolha de intenções de investimento.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 148/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 

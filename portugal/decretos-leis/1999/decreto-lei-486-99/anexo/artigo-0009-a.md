@@ -20,4 +20,6 @@ c) Justificar a emissão de reservas, escusa de opinião, opinião adversa ou im
 
 7 - Os auditores e entidades de auditoria de países terceiros registados na CMVM ficam sujeitos aos deveres aplicáveis aos auditores, podendo o seu registo ser cancelado ou suspenso nos termos referidos no número anterior.
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 148/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676), em vigor a partir de 2016-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 88/2014 - Diário da República n.º 109/2014, Série I de 2014-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2014-25345922), em vigor a partir de 2014-06-11, produz efeitos a partir de 2014-06-11
