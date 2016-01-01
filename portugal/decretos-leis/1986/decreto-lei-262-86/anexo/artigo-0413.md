@@ -10,11 +10,11 @@ b) A um conselho fiscal e a um revisor oficial de contas ou uma sociedade de rev
 
 a) É obrigatória em relação a sociedades que sejam emitentes de valores mobiliários admitidos à negociação em mercado regulamentado e a sociedades que, não sendo totalmente dominadas por outra sociedade, que adopte este modelo, durante dois anos consecutivos, ultrapassem dois dos seguintes limites:
 
-i) Total do balanço - (euro) 100000000;
+i) Total do balanço: (euro) 20 000 000;
 
-ii) Total das vendas líquidas e outros proveitos (euro) 150000000;
+ii) Volume de negócios líquido: (euro) 40 000 000;
 
-iii) Número de trabalhadores empregados em média durante o exercício - 150;
+iii) Número médio de empregados durante o período: 250;
 
 b) É facultativa, nos restantes casos.
 
@@ -25,6 +25,8 @@ b) É facultativa, nos restantes casos.
 5 - Sendo três os membros efectivos do conselho fiscal, deve existir um ou dois suplentes, havendo sempre dois suplentes quando o número de membros for superior.
 
 6 - O fiscal único rege-se pelas disposições legais respeitantes ao revisor oficial de contas e subsidiariamente, na parte aplicável, pelo disposto quanto ao conselho fiscal e aos seus membros.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 148/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
