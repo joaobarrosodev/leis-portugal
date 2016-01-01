@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-07 | Regulamento (CE) n. o 504/2008 da Comissão, de 6 de Junho de 2008 |
+| 2016-01-01 | leis-portugal (ato por identificar) |
