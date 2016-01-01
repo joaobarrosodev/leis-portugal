@@ -110,12 +110,10 @@
 
 [Artigo 43.º](artigo-0043.md)
 
-## ANEXO — [(ver documento original)](https://files.diariodarepublica.pt/1s/2014/01/02000/0070300739.pdf)
+[Artigo 44.º — Defesa e promoção da identidade açoriana](artigo-0044.md)
 
-[Artigo 44.º — Defesa e promoção da identidade açoriana](anexo/artigo-0044.md)
+[Artigo 45.º — Alteração ao Decreto Legislativo Regional n.º 20/2002/A, de 28 de maio](artigo-0045.md)
 
-[Artigo 45.º — Alteração ao Decreto Legislativo Regional n.º 20/2002/A, de 28 de maio](anexo/artigo-0045.md)
+[Artigo 46.º — Execução orçamental](artigo-0046.md)
 
-[Artigo 46.º — Execução orçamental](anexo/artigo-0046.md)
-
-[Artigo 47.º — Entrada em vigor](anexo/artigo-0047.md)
+[Artigo 47.º — Entrada em vigor](artigo-0047.md)
