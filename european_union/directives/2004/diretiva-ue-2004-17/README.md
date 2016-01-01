@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-01 | REGULAMENTO (UE) N. o 1251/2011 |
 | 2013-07-01 | DIRETIVA 2013/16/UE DO CONSELHO de 13 de maio de 2013 |
 | 2014-01-01 | REGULAMENTO (UE) N. o 1336/2013 |
+| 2016-01-01 | REGULAMENTO (UE) 2015/2341 |

@@ -2,7 +2,7 @@
 
 Os dispositivos de recepção electrónica de propostas, de pedidos de participação, de pedidos de qualificação e de planos e projectos devem, através de meios técnicos e procedimentos adequados, garantir, pelo menos, que:
 
-a) As assinaturas electrónicas relativas às propostas, aos pedidos de participação, aos pedidos de qualificação e às transmissões de planos e projectos obedeçam às disposições nacionais adoptadas em aplicação da Directiva 1999/93/CE ([^42^](http://publications.europa.eu/resource/cellar/e7a878eb-e24c-4357-848f-e0eb62d6572d.0018.03/DOC_1#E0051));
+a) As assinaturas electrónicas relativas às propostas, aos pedidos de participação, aos pedidos de qualificação e às transmissões de planos e projectos obedeçam às disposições nacionais adoptadas em aplicação da Directiva 1999/93/CE ([^42^](http://publications.europa.eu/resource/cellar/6fe10f0c-00c2-4255-bfc3-c470fbddde41.0015.02/DOC_1#E0051));
 
 b) A hora e data precisas da recepção das propostas, dos pedidos de participação, dos pedidos de qualificação e dos planos e projectos possam ser determinadas com precisão;
 
