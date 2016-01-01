@@ -1,27 +1,9 @@
-de 22 de Abril de 2005
+> 02005L0030 — PT — 01.01.2016 — 002.001
 
-que altera, adaptando-as ao progresso técnico, as Directivas 97/24/CE e 2002/24/CE do Parlamento Europeu e do Conselho relativas à homologação dos veículos a motor de duas ou três rodas
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-(Texto relevante para efeitos do EEE)
+[►B](http://publications.europa.eu/resource/celex/32005L0030) [DIRECTIVA 2005/30/CE DA COMISSÃO](http://publications.europa.eu/resource/celex/32005L0030) [de 22 de Abril de 2005](http://publications.europa.eu/resource/celex/32005L0030) [que altera, adaptando-as ao progresso técnico, as Directivas 97/24/CE e 2002/24/CE do Parlamento Europeu e do Conselho relativas à homologação dos veículos a motor de duas ou três rodas](http://publications.europa.eu/resource/celex/32005L0030) [(Texto relevante para efeitos do EEE)](http://publications.europa.eu/resource/celex/32005L0030) (JO L 106, 27.4.2005, p.17)
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta a Directiva 97/24/CE do Parlamento Europeu e do Conselho, de 17 de Junho de 1997, relativa a determinados elementos ou características dos veículos a motor de duas ou três rodas [([^1])](http://publications.europa.eu/resource/cellar/d23cef72-e6f9-4cfa-a326-ffadad7a9935.0016.03/DOC_1#ntr1-L_2005106PT.01001701-E0001), nomeadamente o artigo 7.º,
-
-Tendo em conta a Directiva 2002/24/CE do Parlamento Europeu e do Conselho, de 18 de Março de 2002, relativa à homologação dos veículos a motor de duas ou três rodas e que revoga a Directiva 92/61/CEE do Conselho [([^2])](http://publications.europa.eu/resource/cellar/d23cef72-e6f9-4cfa-a326-ffadad7a9935.0016.03/DOC_1#ntr2-L_2005106PT.01001701-E0002), nomeadamente o artigo 17.º,
-
-Considerando o seguinte:
-
-(1) A Directiva 97/24/CE é uma das directivas específicas no âmbito do procedimento de homologação CE estabelecido pela Directiva 2002/24/CE.
-
-(2) Há que definir as modalidades técnicas para a homologação, enquanto unidades técnicas separadas, dos catalisadores de substituição para garantir um desempenho adequado em matéria de emissões. Há que adoptar medidas referentes à marcação dos catalisadores de substituição e das suas embalagens para apoiar a aplicação dessas modalidades técnicas nos Estados-Membros.
-
-(3) Deve ser actualizado o código de homologação de Estado-Membro de Malta e Chipre no anexo V da Directiva 2002/24/CE.
-
-(4) As Directivas 97/24/CE e 2002/24/CE devem ser alteradas em conformidade.
-
-(5) As medidas da presente directiva estão em conformidade com o parecer do Comité para a Adaptação ao Progresso Técnico,
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Regulamento (UE) n.o 168/2013 do Parlamento Europeu e do Conselho de 15 de janeiro de 2013](http://publications.europa.eu/resource/celex/32013R0168) — L 60 — 52 — 2.3.2013
