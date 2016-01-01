@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-07-30 | Directiva 2009/60/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009 |
 | 2010-09-29 | DIRECTIVA 2010/62/UE |
+| 2016-01-01 | leis-portugal (ato por identificar) |
