@@ -4,7 +4,7 @@
 
 a) A oferta de serviços de alojamento turístico sem título válido;
 
-b) O incumprimento, pelo alojamento local, dos requisitos mínimos previstos no n.º 1, do registo previsto no n.º 2 e das regras de identificação estabelecidas pelo n.º 3, todos do artigo 4.º;
+b) O incumprimento dos requisitos mínimos de segurança e higiene previstos no n.º 1, do registo previsto no n.º 2 e das regras de identificação estabelecidas no n.º 3, todos do artigo 4.º;
 
 c) O incumprimento da ocupação máxima dos quartos, prevista no n.º 3 do artigo 7.º, bem como das normas, a estabelecer na portaria referida no n.º 2 do artigo 5.º, em matéria de identificação, segurança no acesso, insonorização e vãos para o exterior das unidades de alojamento;
 
@@ -57,3 +57,5 @@ x) As faltas grosseiras ou reiteradas no atendimento dos clientes ou na apresent
 4 - As contraordenações previstas nas alíneas b), c), e), f), h), j), l), s) e t) do n.º 1 são punidas com coima de (euro) 500 a (euro) 2500, no caso de pessoa singular, e de (euro) 5000 a (euro) 25 000, no caso de pessoa coletiva.
 
 5 - As contraordenações previstas nas alíneas a), d), g), o), p) e r) do n.º 1 são punidas com coima de (euro) 2500 a (euro) 3700, no caso de pessoa singular, e de (euro) 25 000 a (euro) 44 500, no caso de pessoa coletiva.
+
+> Alterado pelo/a Artigo 43.º do/a [Decreto Legislativo Regional n.º 1/2016/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2016-73070297), publicado em 2016-01-08.
