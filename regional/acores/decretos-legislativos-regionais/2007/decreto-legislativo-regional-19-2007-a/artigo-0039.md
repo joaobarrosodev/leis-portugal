@@ -1,3 +1,3 @@
-###### Artigo 39.º — Regulamentação
+###### Artigo 39.º — Proibição de acumulação de incentivos
 
-Os regulamentos dos diversos subsistemas do SIDER são aprovados por decreto regulamentar regional, no prazo de 60 dias a partir da entrada em vigor do presente diploma.
+Os incentivos previstos no presente diploma não são cumuláveis com quaisquer outros da mesma natureza.

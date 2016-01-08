@@ -2,9 +2,9 @@
 
 Não são elegíveis as despesas com:
 
-a) Aquisição de terrenos, com excepção do disposto na alínea a) do n.º 1 do artigo 5.º;
+a) Aquisição de terrenos, com excepção do disposto na subalínea i) da alínea a) do n.º 1 do artigo anterior;
 
-b) Aquisição de imóveis, com excepção do disposto na alínea b) do n.º 1 do artigo 5.º;
+b) Aquisição de edifícios, com excepção do disposto na subalínea ii) da alínea a) do n.º 1 do artigo anterior;
 
 c) Aquisição de bens em estado de uso, à excepção das situações previstas nos regulamentos dos diversos subsistemas;
 
@@ -18,8 +18,10 @@ g) Juros durante a construção;
 
 h) Trabalhos para a própria empresa;
 
-i) Custos internos da empresa;
+i) Publicidade corrente;
 
-j) Bens que se destinem unicamente a substituição ou reposição, com a excepção dos referidos nos projectos previstos no n.º 3 do artigo 27.º;
+j) Despesas de funcionamento da empresa;
 
-l) Todas as rubricas de investimento que não apresentem suficiente justificação ou relevante importância para o desenvolvimento do projecto.
+l) Bens que se destinem unicamente a substituição ou reposição, com excepção dos referidos nos projectos previstos no n.º 3 do artigo 29.º;
+
+m) Todas as rubricas de investimento que não apresentem suficiente justificação ou relevante importância para o desenvolvimento do projecto.

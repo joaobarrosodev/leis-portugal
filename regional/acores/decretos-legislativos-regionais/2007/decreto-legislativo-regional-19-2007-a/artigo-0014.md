@@ -1,9 +1,13 @@
-###### Artigo 14.º — Pagamento do incentivo
+###### Artigo 14.º — Rescisão do contrato
 
-1 - Os pagamentos dos incentivos são efectuados por transferência bancária para a conta bancária do promotor indicada no contrato de concessão de incentivos.
+1 - O contrato de concessão de incentivos pode ser rescindido, por despacho do membro do Governo Regional com competência em matéria de economia, em representação da Região, com os seguintes fundamentos:
 
-2 - Os promotores, após assinatura do contrato de concessão de incentivos, devem enviar ao organismo responsável pelo acompanhamento da execução do projecto até quatro pedidos de pagamento, cujo valor mínimo terá de corresponder a 15 % do investimento elegível do projecto.
+a) Não cumprimento, por facto imputável ao promotor, dos objectivos e obrigações estabelecidos no contrato, incluindo os prazos relativos ao início da realização do investimento e sua conclusão;
 
-3 - O departamento do Governo Regional com competência em matéria de economia, em colaboração, conforme os casos, com outros departamentos do Governo, promove a verificação física dos projectos para efeitos de pagamento final do incentivo.
+b) Não cumprimento, por facto imputável ao promotor, das respectivas obrigações legais e fiscais;
 
-4 - O valor do investimento correspondente ao último pedido de pagamento, que deve ser apresentado no prazo máximo de 90 dias úteis a partir da data de conclusão do projecto, não pode ser inferior a 20 % do investimento elegível do projecto.
+c) Prestação de informações falsas sobre a situação do promotor ou viciação de dados fornecidos na apresentação, apreciação e acompanhamento dos investimentos.
+
+2 - A rescisão do contrato implica a restituição dos incentivos concedidos, sendo o promotor obrigado a repor as importâncias recebidas no prazo de 90 dias úteis a contar da data do recibo de notificação, acrescidas de juros calculados à taxa indicada no contrato de concessão de incentivos.
+
+3 - Quando a resolução se verificar pelo motivo referido na alínea c) do n.º 1, o promotor não pode apresentar candidaturas a quaisquer apoios pelo período de cinco anos.

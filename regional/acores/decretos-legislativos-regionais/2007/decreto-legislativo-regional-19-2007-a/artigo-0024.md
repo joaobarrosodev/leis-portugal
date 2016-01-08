@@ -1,23 +1,15 @@
-###### Artigo 24.º — Critérios de selecção
+###### Artigo 24.º — Âmbito
 
-1 - Os projectos são pontuados tendo por base designadamente os seguintes critérios:
+São susceptíveis de apoio, no âmbito do Desenvolvimento do Turismo:
 
-a) Autonomia financeira da empresa;
+a) Projectos com investimento igual ou superior a (euro) 15 000, que se desenvolvam nas seguintes áreas, classificadas de acordo com a Classificação Portuguesa de Actividades Económicas (CAE - Rev. 3), revista pelo Decreto-Lei n.º 381/2007, de 14 de Novembro:
 
-b) Rentabilidade económica da empresa;
+i) Alojamento - divisão 55 da CAE;
 
-c) Produtividade do projecto;
+ii) Aluguer de veículos automóveis - classe 7711 da CAE;
 
-d) Contributo do projecto para a consolidação financeira;
+iii) Actividades Termais - subclasse 86905 da CAE;
 
-e) Contributo do projecto para a inovação e diversificação da oferta;
+iv) Animação turística - actividades incluídas no Decreto-Lei n.º 108/2009, de 15 de Maio, desde que sejam reconhecidas de interesse para o desenvolvimento e consolidação da oferta turística regional pela direcção regional com competência em matéria de turismo;
 
-f) Contributo do projecto para a competitividade;
-
-g) Contributo do projecto para a reconversão estrutural;
-
-h) Contributo do projecto para a reconversão funcional.
-
-2 - A metodologia de cálculo dos critérios mencionados no número anterior é definida no regulamento deste subsistema.
-
-3 - Os projectos são considerados elegíveis se obtiverem uma pontuação final igual ou superior a 50 pontos.
+b) Projectos com despesas iguais ou superiores a (euro) 5000 que visem a realização de acções e eventos de animação e promoção turísticas cujo interesse seja previamente reconhecido pela direcção regional com competência em matéria de turismo.

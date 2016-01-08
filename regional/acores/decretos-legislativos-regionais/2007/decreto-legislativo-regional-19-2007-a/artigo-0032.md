@@ -1,15 +1,17 @@
-###### Artigo 32.º — Âmbito
+###### Artigo 32.º — Natureza e montante do incentivo
 
-1 - São susceptíveis de apoio, no âmbito do Desenvolvimento da Qualidade e Inovação, projectos vocacionados para estimular a qualidade e inovação nas empresas, com despesas de investimento em capital fixo iguais ou superiores a (euro) 15 000 e iguais ou inferiores a (euro) 200 000, nas seguintes áreas, classificados de acordo com a Classificação Portuguesa de Actividades Económicas (CAE-Rev. 2.1), revista pelo Decreto-Lei n.º 197/2003, de 27 de Agosto:
+1 - O incentivo a conceder às despesas elegíveis reveste a forma de subsídio não reembolsável e reembolsável sem juros, de acordo com a seguinte metodologia:
 
-a) Indústria - divisões 10 a 37 da CAE;
+a) Nos projectos a que se referem as alíneas b), d), e) e f) do n.º 1 do artigo 29.º, subsídio não reembolsável com uma taxa base de 30 % para as ilhas de São Miguel e Terceira, 35 % para as ilhas de Faial e Pico e 40 % para as restantes ilhas, e subsídio reembolsável com uma taxa de comparticipação de 25 %;
 
-b) Construção - divisão 45 da CAE;
+b) Nos projectos a que se referem as alíneas a), c), g), h), i), j), l), m) e n) do n.º 1 do artigo 29.º, subsídio não reembolsável com uma taxa base de 35 % para as ilhas de São Miguel e Terceira, 40 % para as ilhas de Faial e Pico e 45 % para as restantes ilhas, e subsídio reembolsável com uma taxa de comparticipação de 25 %.
 
-c) Comércio - divisões 50 a 52 da CAE;
+2 - Às taxas de incentivo não reembolsável referidas no número anterior podem ser acrescidas majorações, a definir na regulamentação deste subsistema, relativas à certificação da qualidade, eficiência energética, mais-valia ambiental, transformação e valorização de recursos endógenos, criação de emprego com habilitação adequada e localização do projecto.
 
-d) Turismo - divisão 55 da CAE, à excepção da classe 5551, grupos 633 e 711 e classe 9304 da CAE, e actividades incluídas no Decreto-Lei n.º 204/2000, de 1 de Setembro, desde que sejam reconhecidas de interesse para o desenvolvimento e consolidação da ofert-a turística regional pela direcção regional com competência em matéria de turismo;
+3 - Para além do disposto no número anterior, pode ser acrescida uma majoração, relativa a projectos que obtenham a classificação de projectos de interesse regional (PIR), de acordo com critérios a definir em regulamentação específica.
 
-e) Serviços - divisões 72, 73 e 74 da CAE.
+4 - O prazo de financiamento do incentivo reembolsável é de 10 anos, dos quais os 3 primeiros são de carência de capital, contados a partir da data do primeiro pagamento do incentivo, sendo de 12 anos, dos quais os 4 primeiros são de carência de capital, para projectos com despesas elegíveis iguais ou superiores a (euro) 4 000 000.
 
-2 - Mediante proposta do organismo gestor, devidamente fundamentada, em função do carácter inovador e da importância para o desenvolvimento da Região, pode o Governo Regional, por decreto regulamentar regional, considerar objecto de apoio outras actividades.
+5 - Pode ser atribuído um prémio, correspondente à transformação de 35 % do incentivo reembolsável em incentivo não reembolsável, na sequência da avaliação do desempenho do projecto, de acordo com critérios estabelecidos no regulamento deste subsistema.
+
+6 - O valor máximo do apoio a conceder é de (euro) 4 000 000, sob a forma de subsídio não reembolsável, e (euro) 4 000 000, sob a forma de subsídio reembolsável, por projecto, à excepção dos projectos classificados como PIR, cujo limite por cada componente de incentivo não pode ultrapassar (euro) 5 000 000.

@@ -1,3 +1,3 @@
-###### Artigo 10.º — Concessão de incentivos
+###### Artigo 10.º — Avocação
 
-Os incentivos são concedidos mediante despacho do membro do Governo Regional com competência em matéria de economia ou por resolução do Conselho do Governo, de acordo com as competências para autorização de despesas.
+O departamento do Governo em matéria de economia pode, por razões de celeridade ou urgência na análise de projectos, avocar projectos previstos no n.º 1 do artigo anterior.

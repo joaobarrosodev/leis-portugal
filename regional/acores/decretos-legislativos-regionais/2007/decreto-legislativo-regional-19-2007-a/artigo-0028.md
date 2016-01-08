@@ -1,5 +1,3 @@
-###### Artigo 28.º — Promotores
+###### Artigo 28.º — Entidades gestoras
 
-1 - Podem beneficiar dos incentivos previstos no Desenvolvimento Estratégico empresários em nome individual, estabelecimentos individuais de responsabilidade limitada, sociedades comerciais, cooperativas, agrupamentos complementares de empresas, associações sem fins lucrativos de reconhecido interesse público e fundações.
-
-2 - Não podem ser promotores, directa ou indirectamente, as instituições particulares de solidariedade social ou misericórdias.
+As entidades responsáveis pela gestão do Desenvolvimento do Turismo são a direcção regional com competência em matéria de apoio ao investimento, para os projectos a que se refere a alínea a) do artigo 24.º, e a direcção regional com competência em matéria de turismo, para os projectos a que se refere a alínea b) do artigo 24.º, e a comissão de selecção.

@@ -1,3 +1,3 @@
-###### Artigo 33.º — Promotores
+###### Artigo 33.º — Entidades gestoras
 
-Podem beneficiar dos incentivos previstos no Desenvolvimento da Qualidade e Inovação empresários em nome individual, estabelecimentos individuais de responsabilidade limitada, sociedades comerciais, cooperativas e agrupamentos complementares de empresas.
+As entidades responsáveis pela gestão do Desenvolvimento Estratégico são a direcção regional com competência em matéria de apoio ao investimento e a comissão de selecção.

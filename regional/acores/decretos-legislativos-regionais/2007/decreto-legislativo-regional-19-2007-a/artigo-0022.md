@@ -1,17 +1,19 @@
-###### Artigo 22.º — Âmbito
+###### Artigo 22.º — Natureza e montante do incentivo
 
-1 - São susceptíveis de apoio, no âmbito do Desenvolvimento do Turismo:
+1 - O incentivo a conceder às despesas elegíveis para os projectos a que se refere a alínea a) do artigo 19.º reveste a forma de subsídio não reembolsável e reembolsável sem juros, de acordo com os seguintes escalões de investimento:
 
-a) Projectos de investimento com despesas em capital fixo iguais ou superiores a (euro) 15 000, que se desenvolvam nas seguintes áreas, classificadas de acordo com a Classificação Portuguesa de Actividades Económicas (CAE-Rev. 2.1), revista pelo Decreto-Lei n.º 197/2003, de 27 de Agosto:
+a) Até (euro) 200 000, subsídio não reembolsável, com uma taxa base de 40 % para as ilhas de São Miguel e Terceira, 45 % para as ilhas de Faial e Pico e 50 % para as restantes ilhas;
 
-i) Alojamento e restauração - divisão 55 da CAE, à excepção da classe 5551;
+b) Superior a (euro) 200 000 e inferior ou igual a (euro) 500 000, subsídio não reembolsável, com uma taxa base de 20 % para as ilhas de São Miguel e Terceira, 25 % para as ilhas de Faial e Pico e 30 % para as restantes ilhas, e subsídio reembolsável, com uma taxa de comparticipação de 25 %;
 
-ii) Serviços - grupos 633 e 711 e classe 9304 da CAE;
+c) Superior a (euro) 500 000, subsídio não reembolsável, com uma taxa base de 15 %, para as ilhas de São Miguel e Terceira, 20 % para as ilhas de Faial e Pico e 25 % para as restantes ilhas, e subsídio reembolsável, com uma taxa de comparticipação de 25 %.
 
-iii) Animação turística - actividades incluídas no Decreto-Lei n.º 204/2000, de 1 de Setembro, desde que sejam reconhecidas de interesse para o desenvolvimento e consolidação da oferta turística regional pela direcção regional com competência em matéria de turismo;
+2 - Às taxas de incentivo não reembolsável referidas no número anterior podem ser acrescidas majorações, a definir na regulamentação deste subsistema, relativas à certificação da qualidade, eficiência energética, mais-valia ambiental, criação de emprego com habilitação adequada, localização do projecto, transformação e valorização de recursos endógenos, incremento da capacidade exportadora e, no caso dos projectos que se desenvolvam nas áreas de actividade inseridas nas divisões 56 e 79 da CAE, desde que reconhecidos de interesse para o turismo.
 
-b) Projectos de investimento, com despesas em capital fixo iguais ou superiores a (euro) 15 000 e iguais ou inferiores a (euro) 60 000, destinados à promoção da segurança e qualidade alimentar dos estabelecimentos de restauração e bebidas existentes há mais de três anos, inseridos nos grupos 553 e 554 da Classificação Portuguesa das Actividades Económicas (CAE-Rev.2.1), revista pelo Decreto-Lei n.º 197/2003, de 27 de Agosto;
+3 - O prazo de financiamento do incentivo reembolsável é de 10 anos, dos quais os 3 primeiros são de carência de capital, contados a partir da data do primeiro pagamento do incentivo, sendo de 12 anos, dos quais os 4 primeiros são de carência de capital, para projectos com despesas elegíveis iguais ou superiores a (euro) 4 000 000.
 
-c) Projectos com despesas iguais ou superiores a (euro) 5000 que visem a realização de acções e eventos de animação e promoção turísticas cujo interesse seja previamente reconhecido pela direcção regional com competência em matéria de turismo.
+4 - O incentivo a conceder às despesas elegíveis para os projectos a que se refere a alínea b) do artigo 19.º reveste a forma de subsídio não reembolsável, com uma taxa de comparticipação de 50 % para as ilhas de São Miguel e Terceira, 55 % para as ilhas de Faial e Pico e de 60 % para as restantes ilhas.
 
-2 - Mediante proposta do organismo gestor, devidamente fundamentada, em função do carácter inovador e da importância para o desenvolvimento estratégico da Região, pode o Governo Regional, através de decreto regulamentar regional, considerar objecto de apoio outras actividades.
+5 - O incentivo a conceder às despesas elegíveis para os projectos da alínea c) do artigo 19.º reveste a forma de subsídio não reembolsável, sendo a taxa de comparticipação de 55 % para as ilhas de São Miguel e Terceira, 60 % para as ilhas de Faial e Pico e 65 % para as restantes ilhas.
+
+6 - O valor máximo do apoio a conceder é de (euro) 2 000 000, sob a forma de subsídio não reembolsável, e (euro) 2 000 000, sob a forma de subsídio reembolsável, por projecto.

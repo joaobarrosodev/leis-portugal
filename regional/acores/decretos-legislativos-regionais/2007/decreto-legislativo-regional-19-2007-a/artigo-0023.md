@@ -1,3 +1,9 @@
-###### Artigo 23.º — Promotores
+###### Artigo 23.º — Entidades gestoras
 
-Podem beneficiar dos incentivos previstos no Desenvolvimento do Turismo empresários em nome individual, estabelecimentos individuais de responsabilidade limitada, sociedades comerciais, cooperativas e agrupamentos complementares de empresas.
+Na gestão do Desenvolvimento Local intervêm:
+
+a) Organismos avaliadores - direcção regional com competência em matéria de apoio ao investimento ou Câmara do Comércio e Indústria dos Açores, através das suas associadas;
+
+b) Organismo coordenador - direcção regional com competência em matéria de apoio ao investimento;
+
+c) Organismo de selecção - comissão de selecção.

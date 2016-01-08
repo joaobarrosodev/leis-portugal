@@ -1,29 +1,29 @@
-###### Artigo 17.º — Âmbito
+###### Artigo 17.º — Obrigações dos promotores
 
-1 - São susceptíveis de apoio, no âmbito do Desenvolvimento Local:
+Os promotores ficam sujeitos às seguintes obrigações:
 
-a) Projectos vocacionados essencialmente para a satisfação do mercado local com despesas de investimento em capital fixo iguais ou superiores a (euro) 15 000, nas seguintes áreas, classificadas de acordo com a Classificação Portuguesa de Actividades Económicas (CAE-Rev.2.1), revista pelo Decreto-Lei n.º 197/2003, de 27 de Agosto:
+a) Executar o projecto nos termos e prazos fixados no contrato;
 
-i) Indústria - divisões 10 a 37 da CAE;
+b) Cumprir as obrigações legais, designadamente as fiscais;
 
-ii) Construção - divisão 45 da CAE;
+c) Entregar, nos prazos estabelecidos, todos os elementos que lhe forem solicitados pelas entidades com competência para o acompanhamento, controlo e fiscalização;
 
-iii) Comércio - divisões 50 a 52 da CAE, com excepção da classe 5231;
+d) Permitir às entidades com competência para o acompanhamento, controlo e fiscalização o acesso aos locais de realização do investimento;
 
-iv) Alojamento e restauração - actividades incluídas nas classes 5551 e 5552, direccionadas exclusivamente para a satisfação das necessidades das unidades de ensino e ou unidades de saúde;
+e) Comunicar ao organismo avaliador qualquer alteração ou ocorrência que ponha em causa os pressupostos relativos à aprovação do projecto;
 
-v) Serviços - divisões 72, 73 e 90 e as actividades incluídas nas classes 7430, 9211, 9301, 9302 e nas subclasses 63122, 74820, 74860, 85321, 85322 e 85323 da CAE;
+f) Manter as condições legais necessárias ao exercício da respectiva actividade, nomeadamente quanto à sua situação em matéria de licenciamento;
 
-b) Projectos de investimento, com despesas em capital fixo iguais ou superiores a (euro) 15 000 e iguais ou inferiores a (euro) 60 000, destinadas à promoção da segurança e qualidade alimentar dos estabelecimentos do comércio e indústria do ramo alimentar, existentes há mais de três anos;
+g) Afectar o projecto à actividade e à localização geográfica durante um período mínimo de cinco anos ou até ao final do prazo de reembolso do incentivo, se este for superior, contado a partir da data de conclusão do projecto, considerando-se esta a data da factura correspondente à última despesa do projecto;
 
-c) Projectos de urbanismo comercial, com despesas iguais ou superiores a (euro) 15 000, que visem a modernização das empresas, a qualificação e a promoção do espaço público envolvente ao comércio, em áreas limitadas dos centros urbanos das vilas e cidades e que se desenvolvam em três fases:
+h) Manter a situação regularizada perante as entidades pagadoras do incentivo;
 
-i) Apresentação do estudo prévio, da responsabilidade conjunta da estrutura associativa e da câmara municipal, do qual devem constar a proposta de definição da área de intervenção e os elementos necessários à sua avaliação;
+i) Manter a contabilidade organizada;
 
-ii) Apresentação do estudo global, da responsabilidade da estrutura associativa, que deverá ser realizado por uma equipa devidamente qualificada para o efeito e seleccionada através de concurso;
+j) Manter devidamente organizado em dossier todos os documentos susceptíveis de comprovar as informações e declarações prestadas no âmbito do projecto e de fundamentar as opções de investimento apresentadas, bem como todos os documentos comprovativos da realização das despesas de investimento, o qual poderá ser consultado a qualquer momento pelos organismos intervenientes no processo de análise, acompanhamento e fiscalização dos projectos, devendo este dossier ser mantido pelo prazo de três anos contado a partir do encerramento do PROCONVERGENCIA, de acordo com o disposto no artigo 90.º do Regulamento (CE) n.º [1083/2006](http://data.europa.eu/eli/reg/2006/1083/oj?locale=pt), do Conselho, de 11 de Julho, publicado no Jornal Oficial da União Europeia, n.º L 210, de 31 de Julho de 2006;
 
-iii) Apresentação de candidaturas dos promotores, designadamente empresas, estrutura associativa e câmara municipal, após a apresentação pública do estudo global.
+l) Manter, em matéria de recursos humanos, as obrigações estabelecidas no contrato de concessão de incentivos;
 
-2 - No âmbito da subclasse 85321, apenas são consideradas as creches e jardins-de-infância.
+m) Publicitar os apoios recebidos nos termos regulamentares;
 
-3 - Mediante proposta do organismo gestor, devidamente fundamentada, em função do carácter inovador e da importância estratégica para o desenvolvimento da Região, pode o Governo Regional, por decreto regulamentar regional, considerar objecto de apoio outras actividades.
+n) Não alienar ou onerar, a qualquer título, o empreendimento ou equipamento a que respeita o projecto nem ceder ou cessar a sua exploração ou utilização sem autorização do membro do Governo Regional com competência em matéria de economia.

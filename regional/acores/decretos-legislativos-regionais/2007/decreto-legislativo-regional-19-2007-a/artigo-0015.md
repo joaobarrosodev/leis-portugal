@@ -1,29 +1,9 @@
-###### Artigo 15.º — Obrigações dos promotores
+###### Artigo 15.º — Pagamento do incentivo
 
-Os promotores ficam sujeitos às seguintes obrigações:
+1 - Os pagamentos dos incentivos são efectuados por transferência bancária para a conta bancária do promotor indicada no contrato de concessão de incentivos.
 
-a) Executar o projecto nos termos e prazos fixados no contrato;
+2 - Os promotores, após assinatura do contrato de concessão de incentivos, devem enviar, exclusivamente, pela Internet, em formulário eletrónico disponível no Portal do Governo, até 10 pedidos de pagamento, cujo valor mínimo terá de corresponder a 5 % do investimento elegível do projeto.
 
-b) Cumprir as obrigações legais, designadamente as fiscais;
+3 - O departamento do Governo Regional com competência em matéria de economia, em colaboração, conforme os casos, com outros departamentos do Governo, promove a verificação física dos projectos para efeitos de pagamento final do incentivo.
 
-c) Entregar, nos prazos estabelecidos, todos os elementos que lhe forem solicitados pelas entidades com competência para o acompanhamento, controlo e fiscalização;
-
-d) Permitir às entidades com competência para o acompanhamento, controlo e fiscalização o acesso aos locais de realização do investimento;
-
-e) Comunicar ao organismo avaliador qualquer alteração ou ocorrência que ponha em causa os pressupostos relativos à aprovação do projecto;
-
-f) Manter as condições legais necessárias ao exercício da respectiva actividade, nomeadamente quanto à sua situação em matéria de licenciamento;
-
-g) Afectar o projecto à actividade e à localização geográfica durante um período mínimo de cinco anos ou até ao final do prazo de reembolso do incentivo, se este for superior, contado a partir da data de conclusão do projecto, considerando-se esta a data da factura correspondente à última despesa do projecto;
-
-h) Manter a situação regularizada perante as entidades pagadoras do incentivo;
-
-i) Manter a contabilidade organizada;
-
-j) Manter o processo devidamente organizado, com todos os documentos susceptíveis de comprovar as informações e declarações;
-
-l) Manter, em matéria de recursos humanos, as obrigações estabelecidas no contrato de concessão de incentivos;
-
-m) Publicitar os apoios recebidos nos termos regulamentares;
-
-n) Não alienar ou onerar, a qualquer título, o empreendimento ou equipamento a que respeita o projecto nem ceder ou cessar a sua exploração ou utilização sem autorização do membro do Governo Regional com competência em matéria de economia.
+4 - O valor do investimento correspondente ao último pedido de pagamento, que deve ser apresentado no prazo máximo de trinta dias úteis a partir da data de conclusão do projeto, não pode ser inferior a 10 % do investimento elegível do projeto.

@@ -1,11 +1,25 @@
-###### Artigo 21.º — Entidades gestoras
+###### Artigo 21.º — Critérios de selecção
 
-Na gestão do Desenvolvimento Local intervêm:
+1 - Os projectos são pontuados tendo por base designadamente os seguintes critérios:
 
-a) Organismos receptores - departamento do Governo Regional com competência em matéria de economia ou Câmara do Comércio e Indústria dos Açores, através das suas associadas;
+a) Autonomia financeira da empresa;
 
-b) Organismos avaliadores - direcção regional com competência em matéria de apoio à coesão económica ou Câmara do Comércio e Indústria dos Açores, através das suas associadas;
+b) Rentabilidade económica da empresa;
 
-c) Organismo coordenador - direcção regional com competência em matéria de apoio à coesão económica;
+c) Produtividade do projecto;
 
-d) Organismo de selecção - comissão de selecção.
+d) Contributo do projecto para a consolidação financeira;
+
+e) Contributo do projecto para a inovação e diversificação da oferta;
+
+f) Contributo do projecto para a competitividade;
+
+g) Contributo do projecto para reconversão estrutural;
+
+h) Contributo do projecto para a reconversão funcional;
+
+i) Contributo do projecto para a sustentabilidade económica, ambiental e social.
+
+2 - A metodologia de cálculo dos critérios mencionados no número anterior é definida no regulamento deste subsistema.
+
+3 - Os projectos são considerados elegíveis se obtiverem uma pontuação final igual ou superior a 50 pontos.
