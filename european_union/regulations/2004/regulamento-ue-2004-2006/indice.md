@@ -70,30 +70,16 @@
 
 ## ANEXO
 
-[Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º (^10^)](anexo/lista-das-directivas-e-regulamentos-referidos-na-alinea-a-do.md)
+[Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º (^2^)](anexo/lista-das-directivas-e-regulamentos-referidos-na-alinea-a-do.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0001)) JO C 108 de 30.4.2004, p. 86.
+> ([^1^](http://publications.europa.eu/resource/cellar/185a305c-ff0b-45db-8a5d-2d3de8e0a6e4.0015.03/DOC_2#src.E0001)) JO L 166 de 11.6.1998, p. 51. Directiva com a última redacção que lhe foi dada pela Directiva 2002/65/CE (JO L 271 de 9.10.2002, p. 16).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 7 de Outubro de 2004.
+> ([^2^](http://publications.europa.eu/resource/cellar/185a305c-ff0b-45db-8a5d-2d3de8e0a6e4.0015.03/DOC_2#src.E0002)) [**►M6**](http://publications.europa.eu/resource/celex/32011R0954) As directivas citadas nos pontos 6, 8 e 13 contêm disposições específicas.**◄**
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0003)) JO C 224 de 1.8.1996, p. 3.
+> ([^3^](http://publications.europa.eu/resource/cellar/185a305c-ff0b-45db-8a5d-2d3de8e0a6e4.0015.03/DOC_2#src.E0003)) Diretiva (UE) 2015/2302 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa às viagens organizadas e aos serviços de viagem conexos, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2011/83/UE do Parlamento Europeu e do Conselho e revoga a Diretiva 90/314/CEE do Conselho (JO L 326 de 11.12.2015, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0004)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/185a305c-ff0b-45db-8a5d-2d3de8e0a6e4.0015.03/DOC_2#src.E0004)) JO L 334, 17.12.2010, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0005)) JO L 8 de 12.1.2001, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0006)) JO L 5 de 9.1.2004, p. 1. Decisão alterada dada pela Decisão n.º 786/2004/CE (JO L 138 de 30.4.2004, p. 7).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0008)) JO C 364 de 18.12.2000, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0009)) JO L 166 de 11.6.1998, p. 51. Directiva com a última redacção que lhe foi dada pela Directiva 2002/65/CE (JO L 271 de 9.10.2002, p. 16).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0010)) [**►M6**](http://publications.europa.eu/resource/celex/32011R0954) As directivas citadas nos pontos 6, 8 e 13 contêm disposições específicas.**◄**
-
-> ([^11^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0011)) JO L 334, 17.12.2010, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#src.E0012)) JO L 55 de 28.2.2011, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/185a305c-ff0b-45db-8a5d-2d3de8e0a6e4.0015.03/DOC_2#src.E0005)) JO L 55 de 28.2.2011, p. 1.

@@ -1,4 +1,4 @@
-### Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º ([^10^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#E0010))
+### Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º ([^2^](http://publications.europa.eu/resource/cellar/185a305c-ff0b-45db-8a5d-2d3de8e0a6e4.0015.03/DOC_2#E0002))
 
 1. Directiva 2006/114/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa à publicidade enganosa e comparativa (JO L 376 de 27.12.2006, p. 21): artigos 1.º, 2.º, alínea c), 4.º, 5.º, 6.º, 7.º, 8.º.
 
@@ -8,7 +8,7 @@
 
 4. Directiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de Março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Directiva Serviços de Comunicação Social Audiovisual) (JO L 95 de 15.4.2010, p. 1): artigos 9.º, 10.º, 11.º e 19.º a 26.º.
 
-5. Directiva 90/314/CEE do Conselho, de 13 de Junho de 1990, relativa às viagens organizadas, férias organizadas e circuitos organizados (JO L 158 de 23.6.1990, p. 59).
+5. Diretiva (UE) 2015/2302 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/185a305c-ff0b-45db-8a5d-2d3de8e0a6e4.0015.03/DOC_2#E0003)).
 
 6. Directiva 93/13/CEE do Conselho, de 5 de Abril de 1993, relativa às cláusulas abusivas nos contratos celebrados com os consumidores (JO L 95 de 21.4.1993, p. 29).
 
@@ -32,10 +32,12 @@
 
 17. Directiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de Julho de 2002, relativa ao tratamento de dados pessoais e à protecção da privacidade no sector das comunicações electrónicas (Directiva «Privacidade e Comunicações Electrónicas»): artigo 13.º (JO L 201 de 31.7.2002, p. 37).
 
-18. Regulamento (UE) n.º 1177/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, respeitante aos direitos dos passageiros do transporte marítimo e por vias navegáveis interiores ([^11^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#E0011)).
+18. Regulamento (UE) n.º 1177/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, respeitante aos direitos dos passageiros do transporte marítimo e por vias navegáveis interiores ([^4^](http://publications.europa.eu/resource/cellar/185a305c-ff0b-45db-8a5d-2d3de8e0a6e4.0015.03/DOC_2#E0004)).
 
-19. Regulamento (UE) n.º 181/2011 do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 2011, respeitante aos direitos dos passageiros no transporte de autocarro ([^12^](http://publications.europa.eu/resource/cellar/7a2488d0-fc1b-4921-a03e-427dd2690933.0018.03/DOC_1#E0012)).
+19. Regulamento (UE) n.º 181/2011 do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 2011, respeitante aos direitos dos passageiros no transporte de autocarro ([^5^](http://publications.europa.eu/resource/cellar/185a305c-ff0b-45db-8a5d-2d3de8e0a6e4.0015.03/DOC_2#E0005)).
 
 20. Diretiva 2013/11/UE do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativa à resolução alternativa de litígios de consumo (JO L de 165 18.6.2013, p. 63): artigo 13.º.
+
+21. Regulamento (UE) n.º 524/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução de litígios de consumo em linha (Regulamento RLL) (JO L de 165 de 18.6.2013, p. 1): Artigo 14.º.
 
 ---
