@@ -6,7 +6,7 @@
 
 a) O âmbito de aplicação da presente directiva em relação à protecção dos interesses colectivos das pessoas que exerçam uma actividade comercial, industrial, artesanal ou uma profissão liberal;
 
-b) O âmbito de aplicação da presente directiva, determinado em relação às directivas enumeradas no anexo I;
+b) O âmbito de aplicação da presente directiva, determinado em relação [**►M2**](http://publications.europa.eu/resource/celex/32013R0524) aos actos da União enumerados no anexo I**◄**;
 
 c) Se a consulta prévia prevista no artigo 5.º contribuiu para a protecção efectiva dos consumidores.
 

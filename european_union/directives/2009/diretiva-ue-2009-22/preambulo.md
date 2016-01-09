@@ -12,11 +12,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/ee8b05f6-e289-44a8-8b26-86aa8b8d0c76.0015.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#E0002)),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/ee8b05f6-e289-44a8-8b26-86aa8b8d0c76.0015.03/DOC_1#E0002)),
 
-(1) A Directiva 98/27/CE do Parlamento Europeu e do Conselho, de 19 de Maio de 1998, relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores ([^3^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#E0003)), foi por diversas vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#E0004)). Por razões de clareza e racionalidade, deverá proceder-se à codificação da referida directiva.
+(1) A Directiva 98/27/CE do Parlamento Europeu e do Conselho, de 19 de Maio de 1998, relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores ([^3^](http://publications.europa.eu/resource/cellar/ee8b05f6-e289-44a8-8b26-86aa8b8d0c76.0015.03/DOC_1#E0003)), foi por diversas vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/ee8b05f6-e289-44a8-8b26-86aa8b8d0c76.0015.03/DOC_1#E0004)). Por razões de clareza e racionalidade, deverá proceder-se à codificação da referida directiva.
 
 (2) Certas directivas, referidas no anexo I da presente directiva, estabelecem normas de protecção dos interesses dos consumidores.
 

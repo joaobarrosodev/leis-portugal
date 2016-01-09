@@ -1,8 +1,8 @@
-### LISTA DAS DIRECTIVAS REFERIDAS NO ARTIGO 1.º ([^5^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#E0005))
+### [►M2](http://publications.europa.eu/resource/celex/32013R0524) LISTA DOS ATOS DA UNIÃO◄ REFERIDAS NO ARTIGO 1.º ([^5^](http://publications.europa.eu/resource/cellar/ee8b05f6-e289-44a8-8b26-86aa8b8d0c76.0015.03/DOC_1#E0005))
 
 1. Directiva 85/577/CEE do Conselho, de 20 de Dezembro de 1985, relativa à protecção dos consumidores no caso de contratos negociados fora dos estabelecimentos comerciais (JO L 372 de 31.12.1985, p. 31).
 
-2. Directiva 87/102/CEE do Conselho, de 22 de Dezembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros relativas ao crédito ao consumo (JO L 42 de 12.2.1987, p. 48) ([^6^](http://publications.europa.eu/resource/cellar/f25b4bcf-b93c-4f99-b861-90a6e9e0a2cb.0018.03/DOC_1#E0006)).
+2. Directiva 87/102/CEE do Conselho, de 22 de Dezembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros relativas ao crédito ao consumo (JO L 42 de 12.2.1987, p. 48) ([^6^](http://publications.europa.eu/resource/cellar/ee8b05f6-e289-44a8-8b26-86aa8b8d0c76.0015.03/DOC_1#E0006)).
 
 3. Directiva 89/552/CEE do Conselho, de 3 de Outubro 1989, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros relativas ao exercício de actividades de radiodifusão televisiva: artigos 10.º a 21.º (JO L 298 de 17.10.1989, p. 23).
 
@@ -27,3 +27,5 @@
 13. Directiva 2008/122/CE do Parlamento Europeu e do Conselho, de 14 de Janeiro de 2009, sobre a protecção do consumidor relativamente a determinados aspectos dos contratos de utilização periódica de bens, de aquisição de produtos de férias de longa duração, de revenda e de troca (JO L 33 de 3.2.2009, p. 10).
 
 14. Diretiva 2013/11/UE do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativa à resolução alternativa de litígios de consumo (JO L de 165 18.6.2013, p. 63): artigo 13.º.
+
+15. Regulamento (UE) n.º 524/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução de litígios de consumo em linha (Regulamento RLL) (JO L de 165 de 18.6.2013, p. 1): Artigo 14.º.
