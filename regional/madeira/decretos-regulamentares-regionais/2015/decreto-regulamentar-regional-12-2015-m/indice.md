@@ -34,4 +34,6 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Mapa de cargos dirigentes](anexo-i/anexo.md)
