@@ -232,102 +232,36 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0001)) JO C 13 de 20.1.2010, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0001)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que revoga o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0002)) Parecer de 22 de Janeiro de 2010 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0002)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0003)) Posição do Parlamento Europeu de 22 de Setembro de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 17 de Novembro de 2010.
+> ([^3^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0003)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (JO L 173 de 12.6.2014, p. 149).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0004)) JO C 40 de 7.2.2001, p. 453.
+> ([^4^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0004)) Regulamento (UE) 2015/847 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativo às informações que acompanham as transferências de fundos e que revoga o Regulamento (CE) n.º 1781/2006 (JO L 141 de 5.6.2015, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0005)) JO C 25 E de 29.1.2004, p. 394.
+> ([^5^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0005)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera a Diretiva 2002/65/CE, 2009/110/CE, 2013/36/UE e do Regulamento (UE) n.º 1093/2010 e revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p 35.).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0006)) JO C 175 E de 10.7.2008, p. 392.
+> ([^6^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0006)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0007)) JO C 8 E de 14.1.2010, p. 26.
+> ([^7^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0007)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0008)) JO C 9 E de 15.1.2010, p. 48.
+> ([^8^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0008)) Ver página 48 do presente Jornal Oficial.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0009)) JO C 184 E de 8.7.2010, p. 214.
+> ([^9^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0009)) Ver página 84 do presente Jornal Oficial.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0010)) JO C 184 E de 8.7.2010, p. 292.
+> ([^10^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0010)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (OJ L 173 de 12.6.2014, p. 149).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0011)) Ver página 1 do presente Jornal Oficial.
+> ([^11^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0011)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho,de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/CE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (OJ L 173 de 12.6.2014, p. 190).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0012)) JO L 25 de 29.1.2009, p. 23.
+> ([^12^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0012)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformespara a resolução de instituições de crédito e de certas empresas de investimentono quadro de um Mecanismo Único de Resoluçãoe de um Fundo Único de Resolução bancáriae que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0013)) JO L 25 de 29.1.2009, p. 28.
+> ([^13^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0013)) JO L 56 de 4.3.1968, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0014)) JO L 25 de 29.1.2009, p. 18.
+> ([^14^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0014)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0015)) Colect. 2006 página I-03771, ponto 44.
+> ([^15^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0015)) JO L 357 de 31.12.2002, p. 72.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0016)) JO L 177 de 30.6.2006, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0016)) JO L 317 de 3.12.2001, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0017)) JO L 177 de 30.6.2006, p. 201.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0018)) JO L 135 de 31.5.1994, p. 5.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0019)) JO L 35 de 11.2.2003, p. 1.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0020)) JO L 330 de 5.12.1998, p. 1.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0021)) JO L 345 de 8.12.2006, p. 1.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0022)) JO L 267 de 10.10.2009, p. 7.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0023)) JO L 309 de 25.11.2005, p. 15.
-
-> ([^24^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0024)) JO L 271 de 9.10.2002, p. 16.
-
-> ([^25^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0025)) JO L 319 de 5.12.2007, p. 1.
-
-> ([^26^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0026)) JO L 84 de 26.3.1997, p. 22.
-
-> ([^27^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0027)) Directiva 2007/44/CE do Parlamento Europeu e do Conselho, de 5 de Setembro de 2007, que altera a Directiva 92/49/CEE do Conselho e as Directivas 2002/83/CE, 2004/39/CE, 2005/68/CE e 2006/48/CE no que se refere a normas processuais e critérios para a avaliação prudencial das aquisições e dos aumentos de participações em entidades do sector financeiro (JO L 247 de 21.9.2007, p. 1).
-
-> ([^28^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0028)) JO L 87 de 31.3.2009, p. 164.
-
-> ([^29^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0029)) JO L 318 de 27.11.1998, p. 8.
-
-> ([^30^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0030)) JO C 139 de 14.6.2006, p. 1.
-
-> ([^31^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0031)) JO L 136 de 31.5.1999, p. 1.
-
-> ([^32^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0032)) JO L 136 de 31.5.1999, p. 15.
-
-> ([^33^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0033)) JO L 56 de 4.3.1968, p. 1.
-
-> ([^34^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0034)) JO L 281 de 23.11.1995, p. 31.
-
-> ([^35^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0035)) JO L 8 de 12.1.2001, p. 1.
-
-> ([^36^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0036)) JO L 145 de 31.5.2001, p. 43.
-
-> ([^37^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0037)) JO L 253 de 25.9.2009, p. 8.
-
-> ([^38^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0038)) JO L 176 de 27.6.2013, p. 1.
-
-> ([^39^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0039)) JO L 176 de 27.6.2013, p. 338.
-
-> ([^40^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0040)) Regulamento (UE) n.º 1024/2013 do Conselho de 15 de outubro de 2013 que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287, 29.10.2013, p. 63).
-
-> ([^41^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0041)) Ver página 48 do presente Jornal Oficial.
-
-> ([^42^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0042)) Ver página 84 do presente Jornal Oficial.
-
-> ([^43^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0043)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (OJ L 173 de 12.6.2014, p. 149).
-
-> ([^44^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0044)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho,de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/CE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (OJ L 173 de 12.6.2014, p. 190).
-
-> ([^45^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0045)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformespara a resolução de instituições de crédito e de certas empresas de investimentono quadro de um Mecanismo Único de Resoluçãoe de um Fundo Único de Resolução bancáriae que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1).
-
-> ([^46^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0046)) JO L 56 de 4.3.1968, p. 1.
-
-> ([^47^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0047)) JO L 248 de 16.9.2002, p. 1.
-
-> ([^48^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0048)) JO L 357 de 31.12.2002, p. 72.
-
-> ([^49^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0049)) JO L 317 de 3.12.2001, p. 1.
-
-> ([^50^](http://publications.europa.eu/resource/cellar/5f23b01d-5b19-4a32-9e78-ddbc8fa3077c.0015.02/DOC_1#src.E0050)) JO 17 de 6.10.1958, p. 385.
+> ([^17^](http://publications.europa.eu/resource/cellar/49c55440-8901-4c89-873f-1dbc9a9977f7.0015.03/DOC_1#src.E0017)) JO 17 de 6.10.1958, p. 385.
