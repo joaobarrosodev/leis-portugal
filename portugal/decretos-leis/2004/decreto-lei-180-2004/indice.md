@@ -92,6 +92,6 @@
 
 [Anexo II — Prescrições aplicáveis aos equipamentos de bordo](anexo-ii/anexo.md)
 
-[Anexo III — Mensagens electrónicas e SafeSeaNet](anexo-iii/anexo.md)
+[Anexo III — Mensagens eletrónicas e sistema de intercâmbio de informações marítimas da União (SAFESEANET)](anexo-iii/anexo.md)
 
 [Anexo IV](anexo-iv/anexo.md)
