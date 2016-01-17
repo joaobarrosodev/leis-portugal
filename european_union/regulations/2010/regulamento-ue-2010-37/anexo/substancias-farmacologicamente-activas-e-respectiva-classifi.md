@@ -775,6 +775,9 @@
 | Silicato de magnésio e alumínio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Silybum marianum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
 | *Sinapis nigrae semen* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M59](http://publications.europa.eu/resource/celex/32015R2062) |  |  |  |  |  |  |
+| Sisapronil | Sisapronil | Bovinos, caprinos | 100 μg/kg 2 000 μg/kg 200 μg/kg 100 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes ativos contra os ectoparasitas |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Solidago virgaurea* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
 | Somatossalme | NÃO SE APLICA | Salmões | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Strychni semen* | NÃO SE APLICA | Bovinos, ovinos, caprinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para administração por via oral em doses que não excedam o equivalente a 0,1 mg de estricnina/kg de peso corporal | NENHUMA ENTRADA |
