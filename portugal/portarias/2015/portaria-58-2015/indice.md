@@ -56,4 +56,6 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Montantes dos apoios a atribuir à «Manutenção e recuperação de galerias ripícolas»](anexo/anexo.md)
