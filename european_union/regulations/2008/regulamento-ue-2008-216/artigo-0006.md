@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Requisitos essenciais de protecção ambiental
 
-1. Os produtos, peças e equipamentos devem obedecer aos requisitos de proteção ambiental constantes das alterações 10 (volume I) e 7 (volume II) do anexo 16 da Convenção de Chicago, conforme aplicável em 17 de novembro de 2011, com exceção dos seus apêndices.
+1. Os produtos, peças e equipamentos devem obedecer aos requisitos de proteção ambiental constantes da alteração 11-B do volume I e da alteração 8 do volume II do anexo 16 da Convenção de Chicago, conforme aplicável em 1 de janeiro de 2015, exceto no que se refere aos apêndices do anexo 16.
 
 2. As medidas que têm por objecto alterar elementos não essenciais dos requisitos a que se refere o n.º 1 para os harmonizar com as emendas subsequentes da Convenção de Chicago e respectivos anexos, que entrem em vigor após a aprovação do presente regulamento tornando-se aplicáveis em todos os Estados-Membros, na medida em que essas adaptações não ampliem o âmbito de aplicação do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 5 do artigo 65.º
 

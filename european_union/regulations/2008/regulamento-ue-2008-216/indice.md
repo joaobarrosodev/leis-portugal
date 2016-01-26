@@ -362,44 +362,44 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0001)) JO C 185 de 8.8.2006, p. 106.
+> ([^1^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0001)) JO C 185 de 8.8.2006, p. 106.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0002)) Parecer do Parlamento Europeu de 14 de Março de 2007 (JO C 301 E de 13.12.2007, p. 103), posição comum do Conselho de 15 de Outubro de 2007 (JO C 277 E de 20.11.2007, p. 8) e posição do Parlamento Europeu de 12 de Dezembro de 2007. Decisão do Conselho de 31 de Janeiro de 2008.
+> ([^2^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 14 de Março de 2007 (JO C 301 E de 13.12.2007, p. 103), posição comum do Conselho de 15 de Outubro de 2007 (JO C 277 E de 20.11.2007, p. 8) e posição do Parlamento Europeu de 12 de Dezembro de 2007. Decisão do Conselho de 31 de Janeiro de 2008.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0003)) Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho, de 14 de Dezembro de 2005, relativo ao estabelecimento de uma lista comunitária das transportadoras aéreas que são objecto de uma proibição de operação na Comunidade e à informação dos passageiros do transporte aéreo sobre a identidade da transportadora aérea operadora (JO L 344 de 27.12.2005, p. 15).
+> ([^3^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0003)) Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho, de 14 de Dezembro de 2005, relativo ao estabelecimento de uma lista comunitária das transportadoras aéreas que são objecto de uma proibição de operação na Comunidade e à informação dos passageiros do transporte aéreo sobre a identidade da transportadora aérea operadora (JO L 344 de 27.12.2005, p. 15).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0004)) JO L 240 de 7.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 334/2007 (JO L 88 de 29.3.2007, p. 39).
+> ([^4^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0004)) JO L 240 de 7.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 334/2007 (JO L 88 de 29.3.2007, p. 39).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0005)) JO L 373 de 31.12.1991, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 8/2008 da Comissão (JO L 10 de 12.1.2008, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0005)) JO L 373 de 31.12.1991, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 8/2008 da Comissão (JO L 10 de 12.1.2008, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0006)) JO L 373 de 31.12.1991, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0006)) JO L 373 de 31.12.1991, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0007)) JO L 143 de 30.4.2004, p. 76. Directiva alterada pelo Regulamento (CE) n.º 2111/2005.
+> ([^7^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0007)) JO L 143 de 30.4.2004, p. 76. Directiva alterada pelo Regulamento (CE) n.º 2111/2005.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0008)) JO L 145 de 31.5.2001, p. 43.
+> ([^8^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0008)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0009)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^9^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0010)) JO L 96 de 31.3.2004, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0010)) JO L 96 de 31.3.2004, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0011)) JO L 96 de 31.3.2004, p. 20.
+> ([^11^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0011)) JO L 96 de 31.3.2004, p. 20.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0012)) JO L 377 de 27.12.2006, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0012)) JO L 377 de 27.12.2006, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0013)) JO L 96 de 31.3.2004, p. 10.
+> ([^13^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0013)) JO L 96 de 31.3.2004, p. 10.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0014)) JO L 96 de 31.3.2004, p. 26.
+> ([^14^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0014)) JO L 96 de 31.3.2004, p. 26.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0015)) JO L 114 de 27.4.2006, p. 22.
+> ([^15^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0015)) JO L 114 de 27.4.2006, p. 22.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0016)) JO L 335 de 21.12.2005, p. 13.
+> ([^16^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0016)) JO L 335 de 21.12.2005, p. 13.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0017)) JO L 8 de 12.1.2001, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0017)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0018)) JO L 248 de 16.9.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
+> ([^18^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0018)) JO L 248 de 16.9.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0019)) JO L 136 de 31.5.1999, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0019)) JO L 136 de 31.5.1999, p. 1.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0020)) JO L 136 de 31.5.1999, p. 15.
+> ([^20^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0020)) JO L 136 de 31.5.1999, p. 15.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/a4db7f44-c8f7-4cd9-996b-68c130649359.0018.03/DOC_2#src.E0021)) JO L 357 de 31.12.2002, p. 72.
+> ([^21^](http://publications.europa.eu/resource/cellar/698b19b6-a2e0-4d71-a413-5f90fdc2140a.0015.02/DOC_1#src.E0021)) JO L 357 de 31.12.2002, p. 72.

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-08-20 | REGULAMENTO (CE) N. o 690/2009 |
 | 2009-12-14 | REGULAMENTO (CE) N. o 1108/2009 |
 | 2013-01-29 | REGULAMENTO (UE) N. o 6/2013 DA COMISSÃO de 8 de janeiro de 2013 |
+| 2016-01-26 | REGULAMENTO (UE) 2016/4 DA COMISSÃO de 5 de janeiro de 2016 |
