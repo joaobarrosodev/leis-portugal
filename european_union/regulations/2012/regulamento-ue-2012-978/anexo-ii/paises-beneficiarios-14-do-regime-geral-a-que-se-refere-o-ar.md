@@ -1,4 +1,4 @@
-### Países beneficiários ([^14^](http://publications.europa.eu/resource/cellar/02d377eb-3a8d-4533-89fe-f8bed809a976.0015.02/DOC_1#E0015))do regime geral a que se refere o artigo 1.º, n.º 2, alínea a)
+### Países beneficiários ([^14^](http://publications.europa.eu/resource/cellar/7cda03eb-5ffb-4ea1-89d4-7d7877ebd480.0015.02/DOC_1#E0015))do regime geral a que se refere o artigo 1.º, n.º 2, alínea a)
 
 | Coluna A | : | código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -107,7 +107,7 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | TD | Chade |
 | TG | Togo |
-| TH | Tailândia [(^1^)](http://publications.europa.eu/resource/cellar/02d377eb-3a8d-4533-89fe-f8bed809a976.0015.02/DOC_1#E0016) |
+| TH | Tailândia [(^1^)](http://publications.europa.eu/resource/cellar/7cda03eb-5ffb-4ea1-89d4-7d7877ebd480.0015.02/DOC_1#E0016) |
 | TJ | Tajiquistão |
 | TL | Timor Leste |
 | [▼M5](http://publications.europa.eu/resource/celex/32014R1015) ————— |  |
