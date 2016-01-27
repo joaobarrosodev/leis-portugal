@@ -15,3 +15,5 @@ Dado que é premente acautelar os direitos dos credores, sob pena de se prejudic
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 12/2016 - Diário da República n.º 15/2016, Série I de 2016-01-22](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/12-2016-73268682), em vigor a partir de 2016-01-27

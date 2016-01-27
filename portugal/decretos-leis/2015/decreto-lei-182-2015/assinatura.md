@@ -1,0 +1,13 @@
+Visto e aprovado em Conselho de Ministros de 16 de julho de 2015. - Pedro Passos Coelho - Maria Luís Casanova Morgado Dias de Albuquerque - Maria de Assunção Oliveira Cristas Machado da Graça.
+
+Promulgado em 22 de agosto de 2015.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendado em 25 de agosto de 2015.
+
+Pelo Primeiro-Ministro, Paulo Sacadura Cabral Portas, Vice-Primeiro-Ministro.
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 12/2016 - Diário da República n.º 15/2016, Série I de 2016-01-22](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/12-2016-73268682), em vigor a partir de 2016-01-27

@@ -15,3 +15,5 @@
 7 - O saldo remanescente após o pagamento de todo o passivo reconhecido é entregue à associação de direito privado que sucedeu à extinta Casa do Douto com natureza de associação pública, nos termos previstos no n.º 4 do artigo 17.º do Decreto-Lei n.º 152/2014, de 15 de outubro.
 
 8 - Com a aprovação final das contas cessam as funções e as responsabilidades do administrador.
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 12/2016 - Diário da República n.º 15/2016, Série I de 2016-01-22](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/12-2016-73268682), em vigor a partir de 2016-01-27
