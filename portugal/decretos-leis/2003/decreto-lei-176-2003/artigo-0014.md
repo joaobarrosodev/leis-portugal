@@ -14,7 +14,7 @@
 
 3 - O valor anual dos rendimentos a considerar para efeitos do número anterior corresponde a 14 vezes o valor do IAS.
 
-4 - O montante do abono de família para crianças e jovens inseridos em agregados familiares monoparentais é majorado em 20 %.
+4 - O montante do abono de família para crianças e jovens inseridos em agregados familiares monoparentais é majorado em 35 %.
 
 5 - Nos primeiros 12 meses de vida, o montante do abono de família para crianças e jovens é majorado nos termos a fixar em portaria.
 
@@ -23,6 +23,8 @@
 7 - Após apresentação da prova anual, sempre que haja modificação dos rendimentos ou da composição do agregado familiar que determine a alteração dos rendimentos de referência, o escalão de rendimentos de que depende a modulação dos montantes do abono de família para crianças e jovens pode ser reavaliado, em termos a definir em diploma próprio.
 
 8 - Os efeitos decorrentes da reavaliação, prevista no número anterior, produzem-se a partir do mês seguinte àquele em que ocorreram os factos determinantes da alteração do escalão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2016 - Diário da República n.º 3/2016, Série I de 2016-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2016-73017524), em vigor a partir de 2016-02-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 
