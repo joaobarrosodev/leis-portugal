@@ -2,7 +2,7 @@
 
 Esta lista inclui os produtos químicos passíveis de notificação PIC. Não inclui produtos químicos já sujeitos ao procedimento PIC, que constam da parte 3 do presente anexo.
 
-| Produto químico | N.º CAS | N.º Einecs | Código NC | Categoria [(^1^)](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0030) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0031) |
+| Produto químico | N.º CAS | N.º Einecs | [**►M2**](http://publications.europa.eu/resource/celex/32015R2229) Código NC [(^5^)](http://publications.europa.eu/resource/cellar/87c7d5d9-f192-40d7-a93e-570edd5df630.0015.02/DOC_1#E0035) **◄** | Categoria [(^1^)](http://publications.europa.eu/resource/cellar/87c7d5d9-f192-40d7-a93e-570edd5df630.0015.02/DOC_1#E0031) | Limitação de utilização [(^2^)](http://publications.europa.eu/resource/cellar/87c7d5d9-f192-40d7-a93e-570edd5df630.0015.02/DOC_1#E0032) |
 | --- | --- | --- | --- | --- | --- |
 | 1,3-Dicloropropeno | 542-75-6 | 208-826-5 | 2903 29 00 | p | b |
 | 2-Naftilamina (naftalen-2-amina) e respetivos sais | 91-59-8, 553-00-4, 612-52-2 e outros | 202-080-4, 209-030-0, 210-313-6 e outros | 2921 45 00 | i | b |
@@ -60,6 +60,9 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
 | Etoxiquina | 91-53-2 | 202-075-7 | 2933 49 90 | p | b |
 | Fenarimol | 60168-88-9 | 262-095-7 | 2933 59 95 | p | b |
+| [▼M2](http://publications.europa.eu/resource/celex/32015R2229) |  |  |  |  |  |
+| Óxido de fenebutaestanho | 13356-08-6 | 236-407-7 | ex 2931 90 80 | p | b |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |  |  |  |
 | Fenitrotião | 122-14-5 | 204-524-2 | 2920 19 00 | p | sr |
 | Fentião | 55-38-9 | 200-231-9 | 2930 90 85 | p | sr |
 | Acetato de fentina | 900-95-8 | 212-984-0 | 2931 00 95 | p | b |
@@ -67,9 +70,9 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Flurprimidol | 56425-91-3 | n.d. | 2933 59 95 | p | b |
 | Guazatina | 108173-90-6 115044-19-4 | 236-855-3 | 3808 99 90 | p | b |
 | Ácido indolilacético | 87-51-4 | 201-748-2 | 2933 99 80 | p | b |
-| Metamidofos [(^3^)](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0032) | 10265-92-6 | 233-606-0 | 2930 50 00 | p | b |
+| Metamidofos [(^3^)](http://publications.europa.eu/resource/cellar/87c7d5d9-f192-40d7-a93e-570edd5df630.0015.02/DOC_1#E0033) | 10265-92-6 | 233-606-0 | 2930 50 00 | p | b |
 | Brometo de metilo | 74-83-9 | 200-813-2 | 2903 39 11 | p | b |
-| Paratião-metilo [(^(#)^)](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0033) | 298-00-0 | 206-050-1 | 2920 11 00 | p | b |
+| Paratião-metilo [(^(#)^)](http://publications.europa.eu/resource/cellar/87c7d5d9-f192-40d7-a93e-570edd5df630.0015.02/DOC_1#E0034) | 298-00-0 | 206-050-1 | 2920 11 00 | p | b |
 | Monometildibromodifenilmetano; Denominação comercial: DBBT | 99688-47-8 | 401-210-1 | 2903 69 90 | i | b |
 | Monometildiclorodifenilmetano; Denominação comercial: Ugilec 121 ou Ugilec 21 | — | 400-140-6 | 2903 69 90 | i | b |
 | Monometiltetraclorodifenilmetano; Denominação comercial: Ugilec 141 | 76253-60-6 | 278-404-3 | 2903 69 90 | i | b |
@@ -112,4 +115,4 @@ Esta lista inclui os produtos químicos passíveis de notificação PIC. Não in
 | Trifluralina | 1582-09-8 | 216-428-8 | 2921 43 00 | p | b |
 | Compostos triorganoestânicos, exceto compostos de tributilestanho | — | — | 2931 00 95 e outros | p | sr |
 | Vinclozolina | 50471-44-8 | 256-599-6 | 2934 99 90 | p | b |
-| (^1^)Categoria: p – pesticidas; i – produto químico industrial. (^2^)Limitações da utilização: sr – restrição severa, b – proibição (aplicável à categoria ou categorias em causa).N.º CAS = Número de registo do Chemical Abstracts Service. (^3^)Esta entrada não afeta a entrada do Anexo I, parte 3, relativa às formulações líquidas solúveis da substância com teor do ingrediente ativo superior a 600 g/l. (^#^) Produtos químicos sujeitos, ou parcialmente sujeitos, ao procedimento internacional PIC. |  |  |  |  |  |
+| (^1^)Categoria: p – pesticidas; i – produto químico industrial. (^2^)Limitações da utilização: sr – restrição severa, b – proibição (aplicável à categoria ou categorias em causa).N.º CAS = Número de registo do Chemical Abstracts Service. (^3^)Esta entrada não afeta a entrada do Anexo I, parte 3, relativa às formulações líquidas solúveis da substância com teor do ingrediente ativo superior a 600 g/l. (^#^) Produtos químicos sujeitos, ou parcialmente sujeitos, ao procedimento internacional PIC. (^5^)A indicação «ex» antes de um código significa que, além dos produtos químicos referidos na coluna «Produto químico», há outros que também podem ser abrangidos. |  |  |  |  |  |

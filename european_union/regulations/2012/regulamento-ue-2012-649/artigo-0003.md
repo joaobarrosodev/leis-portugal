@@ -16,11 +16,11 @@ b) Produtos químicos industriais;
 
 5) «Pesticida», um produto químico de uma das subcategorias seguintes:
 
-a) Pesticidas utilizados enquanto produtos fitofarmacêuticos abrangidos pelo Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado ([^18^](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0018));
+a) Pesticidas utilizados enquanto produtos fitofarmacêuticos abrangidos pelo Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado ([^18^](http://publications.europa.eu/resource/cellar/87c7d5d9-f192-40d7-a93e-570edd5df630.0015.02/DOC_1#E0018));
 
 b) Outros pesticidas, tais como:
 
-i) produtos biocidas abrangidos pela Diretiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^19^](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0019)), e
+i) produtos biocidas abrangidos pela Diretiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^19^](http://publications.europa.eu/resource/cellar/87c7d5d9-f192-40d7-a93e-570edd5df630.0015.02/DOC_1#E0019)), e
 
 ii) desinfetantes, inseticidas e parasiticidas abrangidos pelas Diretivas 2001/82/CE e 2001/83/CE;
 
@@ -54,7 +54,7 @@ b) Um produto químico cuja aprovação tenha sido recusada, que a indústria te
 
 14) «Formulação pesticida extremamente perigosa», um produto químico formulado para ser utilizado como pesticida que, nas condições de utilização, produza efeitos graves na saúde ou no ambiente, observáveis a curto prazo na sequência de uma exposição ou de exposições múltiplas;
 
-15) «Território aduaneiro da União», o território definido no artigo 3.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^20^](http://publications.europa.eu/resource/cellar/cf21ef82-9619-4145-af79-f2d70fbbbaeb.0014.02/DOC_2#E0020)).
+15) «Território aduaneiro da União», o território definido no artigo 3.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^20^](http://publications.europa.eu/resource/cellar/87c7d5d9-f192-40d7-a93e-570edd5df630.0015.02/DOC_1#E0020)).
 
 16) «Exportação»:
 
