@@ -40,23 +40,19 @@ b) Fosfato dicálcico e fosfato tricálcico de origem animal;
 
 c) Proteínas hidrolisadas derivadas de couros e peles de ruminantes.
 
-1. Há que proibir a exportação de proteínas animais transformadas provenientes de ruminantes, bem como de produtos que contenham estas proteínas.
+1. É proibida a exportação de proteínas animais transformadas provenientes de ruminantes, bem como de produtos que contenham estas proteínas.
 
-2. A exportação de proteínas animais transformadas provenientes de não ruminantes e de produtos que contenham essas proteínas só é autorizada se forem respeitadas as seguintes condições:
+2. A exportação de proteínas animais transformadas provenientes de não ruminantes, ou de alimentos compostos para animais que contenham essas proteínas, é sujeita ao cumprimento das seguintes condições:
 
-a) Destinam-se a utilizações não proibidas nos termos do artigo 7.º e do presente anexo;
+a) As proteínas animais transformadas provenientes de não ruminantes devem provir de unidades de transformação que se dediquem exclusivamente à transformação de subprodutos animais de origem não ruminante provenientes de matadouros e instalações de desmancha referidos no capítulo IV, secção D, alínea a), ou de unidades de transformação autorizadas enumeradas nas listas acessíveis ao público referidas no capítulo V, secção A, alínea d);
 
-b) Foi celebrado, antes da exportação, um acordo escrito entre a autoridade competente do Estado-Membro de exportação ou a Comissão e a autoridade competente do país terceiro importador, acordo esse que inclui o compromisso, por parte do país terceiro importador, de respeitar a utilização prevista e de não reexportar as proteínas animais transformadas, ou os produtos que as contenham, para utilizações proibidas nos termos do artigo 7.º e do presente anexo.
+b) Os alimentos compostos para animais que contêm proteínas animais transformadas provenientes de não ruminantes devem provir de estabelecimentos autorizados enumerados nas listas acessíveis ao público referidas no capítulo V, secção A, alínea e), e devem ser embalados e rotulados em conformidade com a legislação da União.
 
-3. Os acordos escritos celebrados em conformidade com o ponto 2, alínea b), *supra* devem ser apresentados no quadro do Comité Permanente da Cadeia Alimentar e da Saúde Animal.
+3. As condições estabelecidas no n.º 2 não são aplicáveis a:
 
-4. Os pontos 2 e 3 não se aplicam à exportação do seguinte:
+a) Alimentos para animais de companhia que contêm proteínas animais transformadas provenientes de não ruminantes e que foram transformados em estabelecimentos de alimentos para animais de companhia aprovados em conformidade com o artigo 24.º do Regulamento (CE) n.º 1069/2009 e que são embalados e rotulados em conformidade com a legislação da União;
 
-a) Farinha de peixe e alimentos compostos para animais que contenham farinha de peixe;
-
-b) Alimentos compostos para animais destinados a animais de aquicultura;
-
-c) Alimentos para animais de companhia.
+b) Farinha de peixe e alimentos compostos para animais que não contêm outras proteínas animais transformadas além da farinha de peixe.
 
 1. Os controlos oficiais realizados pela autoridade competente a fim de verificar o cumprimento das regras estabelecidas no presente anexo devem incluir inspeções e colheita de amostras para análise de proteínas animais transformadas e de alimentos para animais, em conformidade com os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo de alimentos para animais estabelecido no anexo VI do Regulamento (CE) n.º 152/2009.
 

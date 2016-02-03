@@ -6,13 +6,13 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, a alínea b) do n.º 4, do seu artigo 152.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/3e8232d8-2b30-405d-afe5-e19ea4af3c4d.0015.02/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/ac22aecd-7ba5-447d-b7da-3e39dbc8c4b6.0015.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/3e8232d8-2b30-405d-afe5-e19ea4af3c4d.0015.02/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/ac22aecd-7ba5-447d-b7da-3e39dbc8c4b6.0015.02/DOC_1#E0002)),
 
 Após consulta do Comité das Regiões,
 
-Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/3e8232d8-2b30-405d-afe5-e19ea4af3c4d.0015.02/DOC_1#E0003)),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/ac22aecd-7ba5-447d-b7da-3e39dbc8c4b6.0015.02/DOC_1#E0003)),
 
 (1) Sabe-se há já muitos anos que várias encefalopatias espongiformes transmissíveis (EET) distintas ocorrem separadamente no ser humano e nos animais. A encefalopatia espongiforme bovina (EEB) foi inicialmente identificada nos bovinos, em 1986 e nos anos seguintes verificou-se a sua ocorrência noutras espécies animais. Em 1996 foi descrita uma nova variante da doença de Creutzfeldt-Jakob (nv-DCJ) e continuam a acumular-se provas da semelhança do agente da EEB com o do responsável pela nova variante de Creutzfeldt-Jakob.
 
@@ -30,7 +30,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (8) Os Estados-Membros devem criar programas de formação das pessoas envolvidas na prevenção e controlo das EET, bem como de veterinários, exploradores agrícolas e pessoas que se dedicam ao transporte, comercialização e abate de animais de criação.
 
-(8-A) Deverá ser permitida a alimentação de não ruminantes com certas proteínas animais transformadas provenientes de não ruminantes, tendo em conta a proibição da reciclagem intra-espécies, conforme estabelecido no Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002, que estabelece regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano ([^4^](http://publications.europa.eu/resource/cellar/3e8232d8-2b30-405d-afe5-e19ea4af3c4d.0015.02/DOC_1#E0004)), e os aspectos de controlo relacionados sobretudo com a diferenciação das proteínas animais específicas de determinadas espécies, conforme estabelecido na Comunicação relativa ao Roteiro das EET, aprovada pela Comissão em 15 de Julho de 2005.
+(8-A) Deverá ser permitida a alimentação de não ruminantes com certas proteínas animais transformadas provenientes de não ruminantes, tendo em conta a proibição da reciclagem intra-espécies, conforme estabelecido no Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002, que estabelece regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano ([^4^](http://publications.europa.eu/resource/cellar/ac22aecd-7ba5-447d-b7da-3e39dbc8c4b6.0015.02/DOC_1#E0004)), e os aspectos de controlo relacionados sobretudo com a diferenciação das proteínas animais específicas de determinadas espécies, conforme estabelecido na Comunicação relativa ao Roteiro das EET, aprovada pela Comissão em 15 de Julho de 2005.
 
 (9) Os Estados-Membros devem levar a cabo programas anuais de vigilância da EEB e do tremor epizoótico, e comunicar à Comissão e aos restantes Estados-Membros os resultados de tais programas, bem como a emergência de qualquer outra EET.
 
@@ -38,7 +38,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (11) Devem ser tomadas medidas para evitar a transmissão de EET ao ser humano e aos animais através da proibição da alimentação de determinadas categorias de animais com certos tipos de proteínas animais e da proibição de utilização de certos materiais provenientes de ruminantes nos alimentos para consumo humano. Tais proibições devem ser proporcionais aos riscos envolvidos.
 
-(11-A) Na sua Resolução de 28 de Outubro de 2004 ([^5^](http://publications.europa.eu/resource/cellar/3e8232d8-2b30-405d-afe5-e19ea4af3c4d.0015.02/DOC_1#E0005)), o Parlamento Europeu manifestou a sua apreensão relativamente à alimentação de ruminantes com proteínas animais, uma vez que estas não fazem parte da alimentação natural dos animais adultos. Na sequência das crises da EEB e da epizootia de febre aftosa, é cada vez mais aceite que a melhor maneira de assegurar a saúde humana e animal consiste em criar e alimentar animais de um modo respeitador das particularidades de cada espécie. À luz do princípio da precaução e no respeito da alimentação natural e das condições de vida dos ruminantes, é por conseguinte necessário manter a proibição de alimentar ruminantes com proteínas animais de formas não consonantes com a sua alimentação natural.
+(11-A) Na sua Resolução de 28 de Outubro de 2004 ([^5^](http://publications.europa.eu/resource/cellar/ac22aecd-7ba5-447d-b7da-3e39dbc8c4b6.0015.02/DOC_1#E0005)), o Parlamento Europeu manifestou a sua apreensão relativamente à alimentação de ruminantes com proteínas animais, uma vez que estas não fazem parte da alimentação natural dos animais adultos. Na sequência das crises da EEB e da epizootia de febre aftosa, é cada vez mais aceite que a melhor maneira de assegurar a saúde humana e animal consiste em criar e alimentar animais de um modo respeitador das particularidades de cada espécie. À luz do princípio da precaução e no respeito da alimentação natural e das condições de vida dos ruminantes, é por conseguinte necessário manter a proibição de alimentar ruminantes com proteínas animais de formas não consonantes com a sua alimentação natural.
 
 (11-B) A carne separada mecanicamente é obtida removendo a carne dos ossos de tal forma que as fibras musculares são destruídas ou alteradas. Pode conter partes dos ossos e do periósteo (tecido ósseo). A carne separada mecanicamente não é, pois, comparável à carne normal. Consequentemente, a sua utilização para consumo humano deverá ser reexaminada.
 
@@ -62,7 +62,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (21) Há que prever as medidas transitórias necessárias, nomeadamente, à regulamentação da utilização das matérias de risco especificadas no contexto do presente regulamento.
 
-(22) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/3e8232d8-2b30-405d-afe5-e19ea4af3c4d.0015.02/DOC_1#E0006)).
+(22) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/ac22aecd-7ba5-447d-b7da-3e39dbc8c4b6.0015.02/DOC_1#E0006)).
 
 (23) Para a execução do presente regulamento, devem ser estabelecidos processos que prevejam a cooperação estreita e eficaz entre a Comissão e os Estados-Membros, no âmbito do Comité Veterinário Permanente, do Comité Permanente dos Alimentos para Animais e do Comité Permanente dos Géneros Alimentícios.
 

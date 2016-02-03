@@ -42,3 +42,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-01-01 | REGULAMENTO (UE) N. o 1148/2014 |
 | 2015-05-27 | REGULAMENTO (UE) 2015/728 DA COMISSÃO de 6 de maio de 2015 |
 | 2015-08-05 | REGULAMENTO (UE) 2015/1162 |
+| 2016-02-03 | REGULAMENTO (UE) 2016/27 |
