@@ -8,4 +8,4 @@ Se for necessário corrigir uma declaração, deve essa declaração ser anulada
 
 Se aceitar a anulação de uma declaração, o Centro de Vigilância da Pesca do Estado-Membro de pavilhão deve comunicar o facto ao Secretário da NEAFC.
 
-2. Os Estados-Membros asseguram que as declarações e as informações transmitidas ao Secretário da NEAFC respeitam os formatos de troca de dados e sistemas de comunicação de dados determinados nos termos do artigo 16.º do Regulamento de Execução (UE) n.º 433/2012 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#E0010)).
+2. Os Estados-Membros asseguram que as declarações e as informações transmitidas ao Secretário da NEAFC respeitam os formatos de troca de dados e sistemas de comunicação de dados determinados nos termos do artigo 16.º do Regulamento de Execução (UE) n.º 433/2012 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#E0010)).

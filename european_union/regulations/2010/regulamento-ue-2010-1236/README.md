@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-12-31 | Regulamento (UE) n. ° 1236/2010 do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2010 |
 | 2012-07-08 | REGULAMENTO DELEGADO (UE) N. o 603/2012 |
 | 2015-08-07 | REGULAMENTO DELEGADO (UE) 2015/1341 |
+| 2016-02-05 | REGULAMENTO (UE) 2016/96 |

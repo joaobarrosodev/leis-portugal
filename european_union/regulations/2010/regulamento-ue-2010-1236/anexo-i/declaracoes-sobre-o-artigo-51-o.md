@@ -5,5 +5,3 @@
 «O Conselho e o Parlamento acordam em que a inclusão de disposições do regime de controlo da NEAFC no presente regulamento enquanto elemento não essencial, agora enumeradas no artigo 51.º, não implica necessariamente que tais disposições venham a ser automaticamente consideradas pelos legisladores como sendo de carácter não essencial em futuros regulamentos.»
 
 «O Parlamento Europeu, o Conselho e a Comissão declaram que as disposições do presente regulamento não prejudicam qualquer posição futura das instituições no que se refere à aplicação do artigo 290.º do TFUE ou de actos legislativos específicos que contenham tais disposições».
-
----

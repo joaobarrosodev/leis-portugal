@@ -58,7 +58,7 @@
 
 ## CAPÍTULO IV
 
-### CONTROLO PELO ESTADO DO PORTO DOS NAVIOS DE PESCA QUE ARVORAM PAVILHÃO DE OUTRA PARTE CONTRATANTE
+### CONTROLO PELO ESTADO DO PORTO DO PESCADO CAPTURADO POR NAVIOS DE PESCA QUE ARVORAM PAVILHÃO DE OUTRA PARTE CONTRATANTE
 
 [Artigo 22.º — Âmbito de aplicação](artigo-0022.md)
 
@@ -66,7 +66,9 @@
 
 [Artigo 24.º — Comunicação prévia de entrada no porto](artigo-0024.md)
 
-[Artigo 25.º — Autorização de desembarque ou transbordo](artigo-0025.md)
+[Artigo 25.º](artigo-0025.md)
+
+[Autorização de desembarque ou transbordo e de outras utilizações do porto](autorizacao-de-desembarque-ou-transbordo-e-de-outras-utiliza.md)
 
 [Artigo 26.º — Inspecções no porto](artigo-0026.md)
 
@@ -136,32 +138,40 @@
 
 [Artigo 53.º — Entrada em vigor](artigo-0053.md)
 
-[ANEXO](anexo/anexo.md)
+[ANEXO I](anexo-i/anexo.md)
 
 ## Apêndice
 
-[Declarações sobre o artigo 51.º](anexo/declaracoes-sobre-o-artigo-51-o.md)
+[Declarações sobre o artigo 51.º](anexo-i/declaracoes-sobre-o-artigo-51-o.md)
+
+## ANEXO II
+
+[ORIENTAÇÕES GERAIS PARA A GESTÃO DO RISCO EM RELAÇÃO AO CONTROLO PELO ESTADO DO PORTO](anexo-ii/orientacoes-gerais-para-a-gestao-do-risco-em-relacao-ao-cont.md)
+
+## ANEXO III
+
+[PROCEDIMENTOS DE INSPEÇÃO DO ESTADO-MEMBRO DO PORTO](anexo-iii/procedimentos-de-inspecao-do-estado-membro-do-porto.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0001)) Parecer de 17 de Março de 2010 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0001)) Parecer de 17 de Março de 2010 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 19 de Outubro de 2010 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 29 de Novembro de 2010.
+> ([^2^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 19 de Outubro de 2010 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 29 de Novembro de 2010.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0003)) JO L 227 de 12.8.1981, p. 21.
+> ([^3^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0003)) JO L 227 de 12.8.1981, p. 21.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0004)) JO L 22 de 26.1.2009, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0004)) JO L 22 de 26.1.2009, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0005)) JO L 343 de 22.12.2009, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0005)) JO L 343 de 22.12.2009, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0007)) JO L 337 de 30.12.1999, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0007)) JO L 337 de 30.12.1999, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0008)) JO L 56 de 2.3.2005, p. 8.
+> ([^8^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0008)) JO L 56 de 2.3.2005, p. 8.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0009)) JO L 261 de 20.10.1993, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0009)) JO L 261 de 20.10.1993, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0010)) Regulamento de Execução (UE) n.º 433/2012 da Comissão, de 23 de maio de 2012, que estabelece regras de execução do Regulamento (UE) n.º 1236/2010 que estabelece um regime de controlo e coerção aplicável na área da Convenção sobre a Futura Cooperação Multilateral nas Pescas do Atlântico Nordeste (JO L 136 de 25.5.2012, p. 41)
+> ([^10^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0010)) Regulamento de Execução (UE) n.º 433/2012 da Comissão, de 23 de maio de 2012, que estabelece regras de execução do Regulamento (UE) n.º 1236/2010 que estabelece um regime de controlo e coerção aplicável na área da Convenção sobre a Futura Cooperação Multilateral nas Pescas do Atlântico Nordeste (JO L 136 de 25.5.2012, p. 41)
 
-> ([^11^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#src.E0011)) JO L 286 de 29.10.2008, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#src.E0011)) Regulamento (CE) n.º 1005/2008 do Conselho, de 29 de setembro de 2008, que estabelece um regime comunitário para prevenir, impedir e eliminar a pesca ilegal, não declarada e não regulamentada, que altera os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1936/2001 e (CE) n.º 601/2004, e que revoga os Regulamentos (CE) n.º 1093/94 e (CE) n.º 1447/1999 (JO L 286 de 29.10.2008, p. 1).

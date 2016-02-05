@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Registo das capturas
 
-1. Além dos dados indicados no artigo 6.º do Regulamento (CEE) n.º 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controlo aplicável à política comum das pescas ([^9^](http://publications.europa.eu/resource/cellar/30d6f955-e4e7-44ab-8d73-9ad149edef16.0015.02/DOC_1#E0009)), os capitães de navios de pesca da União registam num diário de pesca brochado e paginado, ou em formato electrónico, os seguintes elementos:
+1. Além dos dados indicados no artigo 6.º do Regulamento (CEE) n.º 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controlo aplicável à política comum das pescas ([^9^](http://publications.europa.eu/resource/cellar/7ce30f6b-6278-4ab5-8535-8a59046f90d4.0015.02/DOC_1#E0009)), os capitães de navios de pesca da União registam num diário de pesca brochado e paginado, ou em formato electrónico, os seguintes elementos:
 
 a) Cada entrada e saída da área de regulamentação;
 

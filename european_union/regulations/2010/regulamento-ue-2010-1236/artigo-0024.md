@@ -1,10 +1,10 @@
 ###### Artigo 24.º — Comunicação prévia de entrada no porto
 
-1. Nos termos do artigo 6.º do Regulamento (CE) n.º 1005/2008, os capitães de todos os navios de pesca que transportem pescado referido no artigo 22.º do presente regulamento, ou os seus representantes, que pretendam fazer escala num porto para desembarcar ou transbordar pescado, notificam as autoridades competentes do Estado-Membro do porto que tencionam utilizar pelo menos três dias úteis antes da data prevista de chegada.
+1. Nos termos do artigo 6.º do Regulamento (CE) n.º 1005/2008, o capitão de um navio de pesca que transporte pescado referido no artigo 22.º do presente regulamento que pretenda fazer escala num porto, ou o seu representante, notifica as autoridades competentes do Estado-Membro do porto que tenciona utilizar pelo menos três dias úteis antes da data prevista de chegada.
 
-Contudo, os Estados-Membros podem prever um prazo de comunicação diferente, atendendo, nomeadamente, à distância entre os pesqueiros e os seus portos. Nesse caso, os Estados-Membros informam sem demora a Comissão ou o organismo por ela designado, bem como o Secretário da NEAFC.
+Os Estados-Membros podem, contudo, prever um prazo de comunicação diferente, atendendo, nomeadamente, ao tipo de transformação do pescado capturado ou à distância entre os pesqueiros e os seus portos. Nesse caso, os Estados-Membros informam sem demora a Comissão ou o organismo por ela designado, bem como o Secretário da NEAFC.
 
-2. Os capitães ou os seus representantes podem anular uma comunicação prévia através de comunicação às autoridades competentes do porto que pretendem utilizar pelo menos 24 horas antes da hora prevista de chegada a esse porto. A comunicação deve ser acompanhada de uma cópia da comunicação original, barrada com o termo «ANULADA».
+2. O remetente pode anular a comunicação prévia a que se refere o n.º 1 através de comunicação às autoridades competentes do porto que o capitão pretendia utilizar pelo menos 24 horas antes da hora prevista de chegada a esse porto.
 
 Contudo, os Estados-Membros podem prever um prazo diferente para a comunicação da anulação. Nesse caso, os Estados-Membros informam sem demora a Comissão ou o organismo por ela designado, bem como o Secretário da NEAFC.
 
