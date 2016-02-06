@@ -10,11 +10,11 @@
 
 a) São considerados os dados que se seguem nos cursos/concursos de ingresso nos QP ou de transição para categoria superior e de promoção, calculando-se a média ponderada até às centésimas numa escala de 10 a 20 valores, desprezando os valores superiores a 20:
 
-(ver quadro no documento original)
+(ver documento original)
 
 b) Os cursos de qualificação somam à média ponderada, conforme a alínea a) supra, os valores abaixo indicados:
 
-i) CCEM/CTEM/CEM no IAEM ou no estrangeiro - na promoção a coronel, 1 valor;
+i) Curso Estado-Maior (CEM) ou Curso Estado-Maior Conjunto (CEM-C) no Instituto Universitário Militar ou no estrangeiro, uma única vez e um só curso - na promoção a tenente-coronel ou na promoção a coronel, 1 valor;
 
 ii) Outros cursos de qualificação, estabelecidos por despacho do CEME, de acordo com o disposto no EMFAR, sendo apenas considerado um no posto ou conjunto de postos que precedem cada promoção por escolha - 0,3 valores não acumuláveis com o valor referido na alínea anterior;
 
@@ -32,7 +32,7 @@ d) No caso de se verificar a existência de militares que não possuam classific
 
 a) Todas as FAI (periódicas ou extraordinárias) têm o mesmo valor;
 
-b) As FAI dos postos de sargento-ajudante, capitão e tenente-coronel são consideradas com coeficiente 2, enquanto as dos demais postos têm o coeficiente 1;
+b) As FAI dos postos de primeiro-sargento, sargento-ajudante, capitão e tenente-coronel são consideradas com coeficiente 2, enquanto as dos demais postos têm o coeficiente 1;
 
 c) O cálculo da média ponderada de cada FAI, instituída por este Regulamento, obedece ao disposto no n.º 11 do artigo 16.º, sendo o resultado multiplicado por 4 e convertido numa escala de 4 a 20 valores;
 
@@ -42,11 +42,15 @@ e) Para a promoção por escolha é considerada a média das médias ponderadas 
 
 i) Para a promoção a coronel - as de major e tenente-coronel;
 
-ii) Para a promoção a major - as de alferes, tenente e capitão;
+ii) Para a promoção a tenente-coronel - as de major;
 
-iii) Para a promoção a sargento-mor - as de sargento-chefe;
+iii) Para a promoção a major - as de alferes, tenente e capitão;
 
-iv) Para a promoção a sargento-chefe - as de segundo-sargento, primeiro-sargento e sargento-ajudante;
+iv) Para a promoção a sargento-mor - as de sargento-chefe;
+
+v) Para a promoção a sargento-chefe - as de segundo-sargento, primeiro-sargento e sargento-ajudante;
+
+vi) Para a promoção a sargento-ajudante - as de segundo-sargento e primeiro-sargento;
 
 f) Quando, ao abrigo deste Regulamento, o militar não tiver qualquer FAI no espaço de tempo a que se refere a avaliação periódica, é levada em linha de conta a média das médias ponderadas do antecedente;
 
@@ -88,17 +92,23 @@ a) Na promoção a coronel:
 
 (ver quadro no documento original)
 
-b) Na promoção a major:
+b) Na promoção a tenente-coronel:
 
 (ver quadro no documento original)
 
-c) Na promoção a sargento-mor:
+c) Na promoção a major:
 
 (ver quadro no documento original)
 
-d) Na promoção a sargento-chefe:
+d) Na promoção a sargento-mor:
 
 (ver quadro no documento original)
+
+e) Na promoção a sargento-chefe:
+
+(ver quadro no documento original)
+
+f) Na promoção a sargento-ajudante:
 
 9 - As FAMME, elaboradas segundo a metodologia atrás referida, são disponibilizadas para consulta dos militares que nesse ano são sujeitos a apreciação para a promoção por escolha, num prazo não superior a 15 dias, por forma que estes as possam conferir e, se for caso disso, comunicar eventuais incorrecções. Na ausência de qualquer comunicação, no prazo acima referido, considera-se como tacitamente aceite o teor das FAMME.
 
@@ -119,3 +129,5 @@ iii) No grupo intermédio, os restantes militares, ficando posicionados imediata
 d) No grupo superior um militar ultrapassa os militares de maior antiguidade se a média da respectiva FAMME for superior, no mínimo em 0,3 valores, à do militar ou militares que o precedem.
 
 11 - Elaboradas as listas a que se refere o número anterior, são enviadas aos CASE com vista à elaboração das listas de promoção por escolha e das propostas de preterição dos militares que considerem não satisfazer, neste âmbito, as condições gerais de promoção, após o que são devolvidos ao órgão de administração e direcção de pessoal do Exército.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 12/2016 - Diário da República n.º 21/2016, Série I de 2016-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/12-2016-73372028), em vigor a partir de 2016-02-06, produz efeitos a partir de 2016-01-01

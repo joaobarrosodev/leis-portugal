@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## ANEXO — REGULAMENTO DE AVALIAÇÃO DO MÉRITO DOS MILITARES DO EXÉRCITO
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)

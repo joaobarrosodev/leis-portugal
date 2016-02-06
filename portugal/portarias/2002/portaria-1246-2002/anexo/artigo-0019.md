@@ -6,9 +6,9 @@ a) Implementar o sistema e completá-lo, visando o conveniente processamento, ex
 
 b) Centralizar, analisar e processar todas as FB e FAI e produzir as FAMME;
 
-c) Promover as acções que permitam a consulta das FAMME aos militares que em cada ano são sujeitos a apreciação para a promoção por escolha, nos termos do n.º 6 do artigo 18.º;
+c) Promover as acções que permitam a consulta das FAMME aos militares que em cada ano são sujeitos a apreciação para a promoção por escolha,nos termos do n.º 9 do artigo 18.º;
 
-d) Produzir as listas conforme a metodologia referida no n.º 7 do artigo 18.º;
+d) Produzir as listas conforme a metodologia referida no n.º 10 do artigo 18.º;
 
 e) Diligenciar no sentido de esclarecer as razões que, após um conjunto de avaliações sobre um dado militar, motivaram uma avaliação nitidamente divergente, seja favorável ou desfavorável;
 
@@ -21,3 +21,5 @@ h) Explorar os resultados do SAMME nos domínios do aperfeiçoamento dos subsist
 i) Elaborar, com oportunidade, as propostas tidas por convenientes à melhoria do SAMME e da gestão do pessoal;
 
 j) Proceder ao envio das FAI respeitantes aos militares que prestam serviço fora da estrutura das Forças Armadas, com a antecedência devida de acordo com as datas estabelecidas para a avaliação periódica de cada posto, a fim de as mesmas serem preenchidas de acordo com as instruções estabelecidas no presente Regulamento.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 31-E/2002 - Diário da República n.º 252/2002, 2º Suplemento, Série I-B de 2002-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/31-e-2002-441124), em vigor a partir de 2002-09-12

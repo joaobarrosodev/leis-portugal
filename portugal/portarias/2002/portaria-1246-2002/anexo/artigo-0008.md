@@ -20,4 +20,6 @@ b) De licença ilimitada;
 
 c) Em comissão especial;
 
-d) Na inactividade temporária.
+d) Em inactividade temporária.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 31-E/2002 - Diário da República n.º 252/2002, 2º Suplemento, Série I-B de 2002-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/31-e-2002-441124), em vigor a partir de 2002-09-12
