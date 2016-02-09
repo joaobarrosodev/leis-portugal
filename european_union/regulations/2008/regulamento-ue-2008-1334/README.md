@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-05-15 | REGULAMENTO (UE) 2015/648 DA COMISSÃO de 24 de abril de 2015 |
 | 2015-07-29 | REGULAMENTO (UE) 2015/1102 DA COMISSÃO de 8 de julho de 2015 |
 | 2015-10-03 | REGULAMENTO (UE) 2015/1760 |
+| 2016-02-09 | REGULAMENTO (UE) 2016/54 e mais 1 ato |

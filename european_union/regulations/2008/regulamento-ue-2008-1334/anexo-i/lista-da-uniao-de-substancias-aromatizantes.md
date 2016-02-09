@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/d93152d4-123d-4a75-9b81-0f5b7bafd529.0015.02/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/d8419156-9a5b-4767-b58e-46a5fe81ed0d.0015.02/DOC_1#E0022) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/d93152d4-123d-4a75-9b81-0f5b7bafd529.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/d8419156-9a5b-4767-b58e-46a5fe81ed0d.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -763,7 +763,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 07.036 | alfa-Isometilionona | 127-51-5 | 404 | 169 |  |  | 2 | CMPAA |
 | 07.038 | 4-Metoxiacetofenona | 100-06-1 | 810 | 570 |  |  |  | AESA |
 | 07.040 | 1-Fenilpropan-1-ona | 93-55-0 | 824 | 599 |  |  |  | AESA |
-| 07.041 | beta-Isometilionona | 79-89-0 |  | 650 |  |  | 2 | AESA |
+| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| 07.041 | beta-Isometilionona | 79-89-0 |  | 650 | Mistura de isómeros E/Z [50-70 % (E) e 30-50 % (Z)] |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.042 | 4-Isopropilacetofenona | 645-13-6 | 808 | 651 |  |  |  | AESA |
 | 07.044 | Pent-3-en-2-ona | 625-33-2 | 1124 | 666 |  |  | 1 | AESA |
 | 07.045 | 2,2,6-Trimetilciclo-hexanona | 2408-37-9 | 1108 | 686 |  |  |  | AESA |
@@ -815,9 +817,13 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 07.096 | Hexan-3-ona | 589-38-8 | 281 | 11097 |  |  |  | CMPAA |
 | 07.097 | 3-(Hidroximetil)octan-2-ona | 59191-78-5 | 1839 | 11113 | No mínimo 90 %; componente secundário: 7 % de 3-metileno-2-octanona |  |  | AESA |
 | 07.098 | 3-Metilciclo-hex-2-en-1-ona | 1193-18-6 | 1107 | 11134 |  |  |  | AESA |
-| 07.099 | 6-Metil-hepta-3,5-dien-2-ona | 1604-28-0 | 1134 | 11143 |  |  | 1 | AESA |
+| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| 07.099 | 6-Metil-hepta-3,5-dien-2-ona | 1604-28-0 | 1134 | 11143 | Mistura de estereoisómeros E/Z: 60-90 % (E) |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.100 | 5-Metil-hex-5-en-2-ona | 3240-09-3 | 1119 | 11150 |  |  |  | AESA |
-| 07.101 | 4-Metilpent-3-en-2-ona | 141-79-7 | 1131 | 11853 |  |  | 1 | AESA |
+| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| 07.101 | 4-Metilpent-3-en-2-ona | 141-79-7 | 1131 | 11853 |  |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.102 | Pent-1-en-3-ona | 1629-58-9 | 1147 | 11179 |  |  | 1 | AESA |
 | 07.103 | Tridecan-2-ona | 593-08-8 | 298 | 11194 |  |  |  | CMPAA |
 | 07.104 | Hept-2-en-4-ona | 4643-25-8 | 1126 | 11093 |  |  | 1 | AESA |
@@ -916,7 +922,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 07.214 | alfa-Metilnaftilcetona | 941-98-0 |  |  |  |  |  | AESA |
 | 07.215 | D-Cânfora | 464-49-3 | 1395 | 140 |  | Na categoria 1 – não mais de 16 mg/kg Nas categorias 2 e 8 – não mais de 50 mg/kg Na categoria 3 – não mais de 20 mg/kg Nas categorias 5, 6, 7, 12 e 15 – não mais de 100 mg/kg Na categoria 14.1 – não mais de 50 mg/l Na categoria 14.2 – não mais de 50 mg/l (exceto em *Schwedenbitter*: não mais de 850 mg/l) |  | AESA |
 | 07.219 | trans-3-Metil-2-(2-pentenil)-2-ciclopenten-1-ona | 6261-18-3 |  |  |  |  | 2 | AESA |
-| 07.224 | trans-1-(2,6,6-Trimetil-1-ciclo-hexen-1-il)but-2-en-1-ona | 23726-91-2 |  |  | No mínimo 90 %; componentes secundários: 2-4 % de alfa-damascona e 2-4 % de delta-damascona |  | 2 | AESA |
+| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| 07.224 | trans-1-(2,6,6-Trimetil-1-ciclo-hexen-1-il)but-2-en-1-ona | 23726-91-2 |  |  | No mínimo 90 %; componentes secundários: 2-4 % de alfa-damascona e 2-4 % de delta-damascona |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.225 | cis-1-(2,6,6-Trimetil-2-ciclo-hexen-1-il)but-2-en-1-ona | 23726-94-5 |  |  | No mínimo 92 %; componente secundário: 4 % do isómero *trans* |  | 2 | AESA |
 | 07.226 | trans-1-(2,6,6-Trimetil-2-ciclo-hexen-1-il)but-2-en-1-ona | 24720-09-0 |  |  |  |  | 2 | AESA |
 | 07.231 | alfa-Damascenona | 35044-63-4 |  |  |  |  | 2 | AESA |
@@ -2686,7 +2694,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.125 | (2S,5R)-N-[4-(2-Amino-2-oxoetil)fenil]-5-metil-2-(propan-2-il)ciclo-hexanocarboxamida | 1119711-29-3 |  |  |  |  | 1 | AESA |
-| 16.126 | 3-[(4-Amino-2,2-dioxido-1H-2,1,3-benzotiadiazin-5-il)oxi]-2,2-dimetil-N-propilpropanamida | 1093200-92-0 |  |  |  |  | 1 | AESA |
+| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| 16.126 | 3-[(4-Amino-2,2-dioxido-1H-2,1,3-benzotiadiazin-5-il)oxi]-2,2-dimetil-N-propilpropanamida | 1093200-92-0 | 2082 |  |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 3 mg/kg. Na categoria 3 — não mais de 5 mg/kg. Na categoria 5 — não mais de 15 mg/kg. Na categoria 5,3 — não mais de 30 mg/kg. Na categoria 5.4 — não mais de 10 mg/kg. Na categoria 6,3 — não mais de 15 mg/kg. Na categoria 7 — não mais de 10 mg/kg. Na categoria 12 — não mais de 10 mg/kg. Na categoria 14,1 — não mais de 5 mg/kg. Na categoria 16, excluindo os produtos abrangidos pelas categorias 1, 3 e 4 — não mais de 5 mg/kg. |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 17.001 | beta-Alanina | 107-95-9 | 1418 |  |  |  |  | AESA |
 | 17.002 | L-Alanina | 56-41-7 |  | 11729 |  |  |  | AESA |
 | 17.003 | L-Arginina | 74-79-3 | 1438 | 11890 |  |  |  | AESA |
@@ -2719,3 +2729,6 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 17.035 | Ácido 4-aminobutírico | 56-12-2 | 1771 |  |  |  |  | AESA |
 | 17.036 | S-Alil-L-cisteína | 21593-77-1 | 1710 |  |  |  |  | AESA |
 | 17.037 | L-Metionilglicina | 14486-03-4 |  |  |  |  | 1 | AESA |
+| [▼M9](http://publications.europa.eu/resource/celex/32016R0054) |  |  |  |  |  |  |  |  |
+| 17.038 | Gama-glutamil-valil-glicina | 338837-70-6 |  | 2123 | 5-oxo-L-prolil-L-valil-glicina (PCA-Val-Gly) e L-alfa-glutamil-L-valil-glicina menos de 0,7 %, L-gama-glutamil-L-valil-L-valil-glicina menos de 2,0 %, Tolueno não detetável (l.d. 10 | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 50 mg/kg Nas categorias 2 e 5 — não mais de 60 mg/kg Na categoria 6.3, cereais para pequeno-almoço — não mais de 160 mg/kg Na categoria 7.2 — não mais de 60 mg/kg Na categoria 8 — não mais de 45 mg/kg Na categoria 12 — não mais de 160 mg/kg Na categoria 14.1 — não mais de 15 mg/kg Na categoria 15 — não mais de 160 mg/kg |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
