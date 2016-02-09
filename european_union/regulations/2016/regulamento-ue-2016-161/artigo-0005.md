@@ -1,0 +1,13 @@
+###### Artigo 5.º — Suporte do identificador único
+
+1. Os fabricantes devem codificar o identificador único num código de barras bidimensional.
+
+2. O código de barras deve ser uma matriz de dados legível por máquina e ter capacidade de deteção e correção de erros equivalente ou superior às da matriz de dados ECC200. Presume-se que os códigos de barras conformes com a norma da Organização Internacional de Normalização/Comissão Eletrotécnica Internacional (ISO/IEC) 16022:2006 cumprem os requisitos estabelecidos no presente número.
+
+3. Os fabricantes devem imprimir o código de barras na embalagem numa superfície lisa, uniforme e pouco refletora.
+
+4. Quando registada numa matriz de dados, a estrutura do identificador único deve seguir uma sintaxe e uma semântica de dados normalizadas e internacionalmente reconhecidas («sistema de codificação») que permitam a identificação e a descodificação exatas de cada elemento informativo de que o identificador único é composto, utilizando equipamentos de leitura ótica comuns. O sistema de codificação deve incluir identificadores de dados ou identificadores de aplicações ou outras sequências de carateres que identifiquem o início e o fim da sequência de cada elemento informativo individual do identificador único e definam a informação contida nesses elementos informativos. Considera-se que os identificadores únicos com um sistema de codificação em conformidade com a norma ISO/IEC 15418:2009 cumprem os requisitos estabelecidos no presente número.
+
+5. Quando registado numa matriz de dados como elemento informativo de um identificador único, o código do produto deve seguir um sistema de codificação e começar com carateres específicos do sistema de codificação utilizado. Deve igualmente conter carateres ou sequências de carateres que identifiquem o produto como medicamento. O código resultante deve ter menos de 50 carateres e ser único a nível mundial. Presume-se que os códigos dos produtos que estejam em conformidade com a norma ISO/IEC 15459-3:2014 e ISO/IEC 15459-4:2014 cumprem os requisitos estabelecidos no presente número.
+
+6. Se necessário, podem ser utilizados sistemas de codificação diferentes dentro do mesmo identificador único desde que a descodificação do identificador único não seja obstruída. Nesse caso, o identificador único deve conter carateres normalizados que permitam a identificação do início e do fim do identificador único, bem como o início e o fim de cada sistema de codificação. Quando contenham vários sistemas de codificação, presume-se que os identificadores únicos em conformidade com a norma ISO/IEC 15434:2006 cumprem os requisitos estabelecidos no presente número.

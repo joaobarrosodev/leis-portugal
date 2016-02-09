@@ -1,0 +1,3 @@
+###### Artigo 29.º — Obrigações em caso de impossibilidade de verificar a autenticidade do identificador único e de o desativar
+
+Sem prejuízo do disposto no artigo 25.º, n.º 1, quando problemas técnicos impeçam as pessoas autorizadas ou habilitadas a fornecer medicamentos ao público de verificar a autenticidade de um identificador único e de o desativar no momento em que o medicamento com esse identificador único é fornecido ao público, as pessoas autorizadas ou habilitadas a fornecer medicamentos ao público devem registar o identificador único e, assim que os problemas técnicos estejam resolvidos, devem verificar a sua autenticidade e desativá-lo.

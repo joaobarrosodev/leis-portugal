@@ -1,0 +1,3 @@
+###### Artigo 17.º — Identificador único equivalente
+
+Ao colocar um identificador único equivalente para efeitos de cumprimento do disposto no artigo 47.º-A, n.º 1, alínea b), da Diretiva 2001/83/CE, o fabricante deve verificar se a estrutura e composição do identificador único colocado na embalagem cumpre, no que diz respeito ao código do produto e ao número de nacional reembolso ou outro número nacional que identifique o medicamento, os requisitos do Estado-Membro em que o medicamento se destina a ser colocado no mercado, de modo a que o identificador único possa ser verificado em termos de autenticidade e desativado.

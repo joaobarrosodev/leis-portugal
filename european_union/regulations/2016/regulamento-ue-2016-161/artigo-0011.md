@@ -1,0 +1,3 @@
+###### Artigo 11.º — Verificação da autenticidade do identificador único
+
+Ao verificar a autenticidade de um identificador único, os fabricantes, os grossistas e as pessoas autorizadas ou habilitadas a fornecer medicamentos ao público devem verificar o identificador único comparando-o com os identificadores únicos armazenados no sistema de repositórios referido no artigo 31.º. Um identificador único deve ser considerado autêntico quando o sistema de repositórios contiver um identificador único ativo com o código do produto e o número de série idênticos aos do identificador único objeto de verificação.

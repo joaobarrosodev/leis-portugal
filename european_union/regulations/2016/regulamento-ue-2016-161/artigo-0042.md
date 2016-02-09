@@ -1,0 +1,3 @@
+###### Artigo 42.º — Remoção de identificadores únicos do sistema de repositórios
+
+O titular da autorização de introdução no mercado, ou, no caso de medicamentos importados ou distribuídos em paralelo e dotados de um identificador único equivalente para efeitos de conformidade com o artigo 47.º-A da Diretiva 2001/83/CE, a pessoa responsável pela colocação desses medicamentos no mercado, não pode carregar identificadores únicos no sistema de repositórios antes de remover do sistema, quando presentes, indentificadores únicos mais antigos com o mesmo código do produto e número de série dos identificadores únicos a carregar.
