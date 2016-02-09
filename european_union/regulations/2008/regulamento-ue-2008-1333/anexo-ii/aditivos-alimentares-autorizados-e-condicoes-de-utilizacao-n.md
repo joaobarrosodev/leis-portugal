@@ -410,6 +410,9 @@
 | E 321 | Butil-hidroxitolueno (BHT) | 100 |  | Unicamente gorduras para fritura |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente matérias gordas para barrar |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 100 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 115.º e no anexo XV do Regulamento (CE) n.º 1234/2007, com um teor de matéria gorda igual ou inferior a 41 % |  |
+| [▼M59](http://publications.europa.eu/resource/celex/32016R0056) |  |  |  |  |  |
+| E 392 | Extratos de alecrim | 100 | (41) (46) | Unicamente matérias gordas para barrar com menos de 80 % de matérias gordas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 405 | Alginato de propilenoglicol | 3 000 |  |  |  |
 | E 432-436 | Polissorbatos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
@@ -428,6 +431,10 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
+| [▼M59](http://publications.europa.eu/resource/celex/32016R0056) |  |  |  |  |  |
+| (41): Expresso em relação à matéria gorda |  |  |  |  |  |
+| (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **02.3** | **Óleos vegetais para pulverização em utilizações culinárias** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 30 000 | (1) (4) | Unicamente emulsões aquosas em *spray* para revestimento de formas de padaria |  |

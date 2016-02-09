@@ -6,7 +6,7 @@
 | E 420 E 421 E 953 E 965 E 966 E 967 E 968 | Sorbitol Manitol Isomalte Maltitol Lactitol Xilitol Eritritol | Todos os aromas | *quantum satis* para fins que não a edulcoração, não se usam como intensificadores de sabor |
 | E 200 – E 203 E 210 E 211 E 212 E 213 | Ácido sórbico – sorbatos (quadro 2 da parte 6) Ácido benzóico Benzoato de sódio Benzoato de potássio Benzoato de cálcio | Todos os aromas | 1 500 mg/kg (estremes ou em combinação, expresso em ácido livre) em aromas |
 | E 310 E 311 E 312 E 319 E 320 | Galato de propilo Galato de octilo Galato de dodecilo *terc*-Butil-hidroquinona (TBHQ) Butil-hidroxianisole (BHA) | Óleos essenciais | 1 000 mg/kg (galatos, TBHQ e BHA, estremes ou em combinação) em óleos essenciais |
-| Aromas que não óleos essenciais | 100 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0068) (galatos, estremes ou em combinação) 200 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0068) (TBHQ e BHA, estremes ou em combinação) em aromas |  |  |
+| Aromas que não óleos essenciais | 100 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0068) (galatos, estremes ou em combinação) 200 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0068) (TBHQ e BHA, estremes ou em combinação) em aromas |  |  |
 | E 338 – E 452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos (quadro 6 da parte 6) | Todos os aromas | 40 000 mg/kg (estremes ou em combinação, expresso em P2O5) em aromas |
 | E 392 | Extractos de [**►C3**](http://publications.europa.eu/resource/celex/32011R1130R%2802%29) alecrim**◄** | Todos os aromas | 1 000 mg/kg (expresso como a soma de carnosol e de ácido carnósico) em aromas |
 | E 416 | Goma *karaya* | Todos os aromas | 50 000 mg/kg em aromas |
@@ -22,7 +22,7 @@
 | Emulsões de óleos aromatizantes utilizadas na categoria 15: Aperitivos e salgadinhos prontos a comer | 440 mg/kg no género alimentício final |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
 | E 425 | *Konjac* | Todos os aromas | *quantum satis* |
-| E 432 – E 436 | Polissorbatos (quadro 4 da parte 6) | Todos os aromas, com excepção dos aromas à base de soluções aquosas de fumo e à base de oleorresinas de especiarias [(^2^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0069) | 10 000 mg/kg em aromas |
+| E 432 – E 436 | Polissorbatos (quadro 4 da parte 6) | Todos os aromas, com excepção dos aromas à base de soluções aquosas de fumo e à base de oleorresinas de especiarias [(^2^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0069) | 10 000 mg/kg em aromas |
 | Géneros alimentícios que contenham aromas à base de soluções aquosas de fumo e aromas à base de oleorresinas de especiarias | 1 000 mg/kg no género alimentício final |  |  |
 | E 459 | Beta-ciclodextrina | Aromas encapsulados em: |  |
 | — chás aromatizados e bebidas instantâneas em pó aromatizadas | 500 mg/l no género alimentício final |  |  |

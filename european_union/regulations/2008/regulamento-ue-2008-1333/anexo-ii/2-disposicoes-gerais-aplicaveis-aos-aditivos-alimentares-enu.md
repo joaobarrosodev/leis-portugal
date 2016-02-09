@@ -20,17 +20,17 @@
 | --- | --- |
 | 1 | Géneros alimentícios não transformados, como definidos no artigo 3.º do Regulamento (CE) n.º 1333/2008, excluindo preparados de carne, tal como definidos no Regulamento (CE) n.º 853/2004 |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
-| 2 | Mel, tal como definido na Directiva 2001/110/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0034) |
+| 2 | Mel, tal como definido na Directiva 2001/110/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0034) |
 | 3 | Óleos e gorduras não emulsionados de origem animal ou vegetal |
 | 4 | Manteiga |
 | 5 | Leite pasteurizado e esterilizado (incluindo o leite UHT) não aromatizado e natas inteiras pasteurizadas não aromatizadas (excepto natas com teor reduzido de matéria gorda) |
 | 6 | Produtos lácteos fermentados, não aromatizados, não tratados termicamente após a fermentação |
 | 7 | Leitelho não aromatizado (excepto leitelho esterilizado) |
-| 8 | Águas minerais naturais, tal como definidas na Directiva 2009/54/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0035), águas de nascente e todas as outras águas engarrafadas ou embaladas |
+| 8 | Águas minerais naturais, tal como definidas na Directiva 2009/54/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0035), águas de nascente e todas as outras águas engarrafadas ou embaladas |
 | 9 | Café (salvo o café aromatizado de preparação instantânea) e extractos de café |
 | 10 | Chá em folhas não aromatizado |
-| 11 | Açúcares, tal como definidos na Directiva 2001/111/CE do Conselho [(^3^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0036) |
-| 12 | Massas alimentícias secas, com excepção das massas alimentícias isentas de glúten e/ou destinadas a dietas hipoproteicas, em conformidade com a Directiva 2009/39/CE do Parlamento Europeu e do Conselho [(^4^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0037) |
+| 11 | Açúcares, tal como definidos na Directiva 2001/111/CE do Conselho [(^3^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0036) |
+| 12 | Massas alimentícias secas, com excepção das massas alimentícias isentas de glúten e/ou destinadas a dietas hipoproteicas, em conformidade com a Directiva 2009/39/CE do Parlamento Europeu e do Conselho [(^4^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0037) |
 | (^1^)JO L 10 de 12.1.2002, p. 47. (^2^)JO L 164 de 26.6.2009, p. 45. (^3^)JO L 10 de 12.1.2002, p. 53. (^4^)JO L 124 de 20.5.2009, p. 21. |  |
 
 | 1 | Géneros alimentícios não transformados, como definidos no artigo 3.º do Regulamento (CE) n.º 1333/2008 |
@@ -39,7 +39,7 @@
 | 3 | Leite, gordo, meio-gordo e magro, pasteurizado ou esterilizado (incluindo esterilização UHT) (não aromatizado) |
 | 4 | Leite achocolatado |
 | 5 | Leite fermentado (não aromatizado) |
-| 6 | Leites conservados, tal como referidos na Directiva 2001/114/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0038) (não aromatizados) |
+| 6 | Leites conservados, tal como referidos na Directiva 2001/114/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0038) (não aromatizados) |
 | 7 | Leitelho (não aromatizado) |
 | 8 | Natas e natas em pó (não aromatizadas) |
 | 9 | Óleos e gorduras de origem animal ou vegetal |
@@ -52,16 +52,16 @@
 | 16 | Açúcares, incluindo todos os mono e dissacáridos |
 | 17 | Concentrado de tomate e conservas de tomate em lata ou em frasco |
 | 18 | Molhos à base de tomate |
-| 19 | Sumos e néctares de frutos, tal como referidos na Directiva 2001/112/CE do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0039) e sumos e néctares de produtos hortícolas |
+| 19 | Sumos e néctares de frutos, tal como referidos na Directiva 2001/112/CE do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0039) e sumos e néctares de produtos hortícolas |
 | 20 | Frutas, produtos hortícolas (incluindo batatas) e cogumelos – em lata, em frasco ou secos; frutas, produtos hortícolas (incluindo batatas) e cogumelos, transformados |
-| 21 | Doces extra, geleias extra e creme de castanha, tal como referidos na Directiva 2001/113/CE do Conselho [(^3^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0040); *crème de pruneaux* |
+| 21 | Doces extra, geleias extra e creme de castanha, tal como referidos na Directiva 2001/113/CE do Conselho [(^3^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0040); *crème de pruneaux* |
 | 22 | Peixe, moluscos e crustáceos, carne, aves de capoeira e carne de caça, bem como as suas preparações, mas não incluindo refeições preparadas que contenham esses ingredientes |
-| 23 | Produtos de cacau e componentes de chocolate em produtos de chocolate, tal como referidos na Directiva 2000/36/CE do Parlamento Europeu e do Conselho [(^4^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0041) |
+| 23 | Produtos de cacau e componentes de chocolate em produtos de chocolate, tal como referidos na Directiva 2000/36/CE do Parlamento Europeu e do Conselho [(^4^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0041) |
 | 24 | Café torrado, chá, infusões de plantas e de frutos, chicória; extractos de chá, de infusões de plantas e de frutos e de chicória; preparações à base de chá, plantas, frutos e cereais para infusões, bem como misturas e misturas instantâneas destes produtos |
 | 25 | Sal, sucedâneos de sal, especiarias e respectivas misturas |
-| 26 | Vinho e outros produtos abrangidos pelo Regulamento (CE) n.º 1234/2007 do Conselho [(^5^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0042), tal como enumerados no seu anexo I, parte XII |
-| 27 | Bebidas espirituosas definidas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho [(^6^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0043), aguardente de (seguida do nome do fruto) obtida por maceração e destilação e *London gin* (anexo II do mesmo regulamento, categorias 16 e 22, respectivamente) *Sambuca, Maraschino, Marrasquino* ou *Maraskino* e *Mistrà*, tal como definidos no anexo II do Regulamento (CE) n.º 110/2008, categorias 38, 39 e 43, respectivamente |
-| 28 | *Sangría, Clarea* e *Zurra*, tal como referidas no Regulamento (CEE) n.º 1601/91 do Conselho [(^7^)](http://publications.europa.eu/resource/cellar/e9e5e413-ddf6-4af4-a57f-9166008d3372.0015.02/DOC_1#E0044) |
+| 26 | Vinho e outros produtos abrangidos pelo Regulamento (CE) n.º 1234/2007 do Conselho [(^5^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0042), tal como enumerados no seu anexo I, parte XII |
+| 27 | Bebidas espirituosas definidas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho [(^6^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0043), aguardente de (seguida do nome do fruto) obtida por maceração e destilação e *London gin* (anexo II do mesmo regulamento, categorias 16 e 22, respectivamente) *Sambuca, Maraschino, Marrasquino* ou *Maraskino* e *Mistrà*, tal como definidos no anexo II do Regulamento (CE) n.º 110/2008, categorias 38, 39 e 43, respectivamente |
+| 28 | *Sangría, Clarea* e *Zurra*, tal como referidas no Regulamento (CEE) n.º 1601/91 do Conselho [(^7^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0044) |
 | 29 | Vinagre de vinho abrangido pelo Regulamento (CE) n.º 1234/2007, tal como enumerado no seu anexo I, parte XII |
 | 30 | Alimentos para lactentes e crianças jovens, tal como referidos na Directiva 2009/39/CE, incluindo alimentos destinados a fins medicinais específicos para lactentes e crianças jovens |
 | 31 | Mel, tal como definido na Directiva 2001/110/CE |
