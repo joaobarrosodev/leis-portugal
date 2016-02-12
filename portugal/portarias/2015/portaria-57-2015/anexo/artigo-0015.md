@@ -16,7 +16,11 @@ ii) Sem predominância de vegetação arbustiva;
 
 iii) Com predominância de vegetação arbustiva em prática local, inseridas em zonas de baldio.
 
-3 - São ainda elegíveis para efeitos de RPB ao longo do período do compromisso do agricultor, as parcelas de superfícies florestadas ao abrigo das medidas relativas à florestação de terras agrícolas do Regulamento (CE) n.º 1257/1999, do Conselho de 17 de maio, do Regulamento (CE) n.º 1698/2005, do Conselho de 20 de setembro ou do Regulamento (UE) n.º 1305/2013, do Parlamento Europeu e do Conselho de 17 de dezembro, desde que essas superfícies pudessem permitir a utilização de direitos ao abrigo do RPU em 2008.
+3 - São ainda elegíveis para efeitos de RPB:
+
+a) As subparcelas exploradas em regime de talhadia de curta rotação;
+
+b) Ao longo do período de compromisso, as parcelas de superfícies florestadas ao abrigo das medidas relativas à florestação de terras agrícolas previstas no Regulamento (CE) n.º 1257/1999, do Conselho, de 17 de maio, no Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de setembro, ou no Regulamento (UE) n.º 1305/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro, desde que essas superfícies pudessem permitir a utilização de direitos ao abrigo do RPU em 2008.
 
 4 - As subparcelas agrícolas com a ocupação cultural prevista nos números 2 e 3 são elegíveis para efeitos do RPB, na área máxima elegível determinada no iSIP.
 
@@ -29,3 +33,5 @@ iii) Com predominância de vegetação arbustiva em prática local, inseridas em
 8 - Sempre que sejam realizadas atividades não agrícolas nas subparcelas referidas no n.º 2, a duração máxima dessas atividades está limitada a 30 dias, devendo ser comunicada ao IFAP, I. P., com uma antecedência mínima de 10 dias úteis.
 
 9 - A comunicação ao IFAP, I. P., referida no número anterior deve incluir a identificação das subparcelas onde essas atividades serão desenvolvidas, a data de início, a duração e a finalidade das mesmas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 24-B/2016 - Diário da República n.º 29/2016, 1º Suplemento, Série I de 2016-02-11](https://diariodarepublica.pt/dr/detalhe/portaria/24-b-2016-73576686), em vigor a partir de 2016-02-12, produz efeitos a partir de 2016-01-01

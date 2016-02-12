@@ -10,10 +10,12 @@
 
 5 - Caso o beneficiário seja uma pessoa coletiva, o efetivo e duradouro controlo da pessoa coletiva, em termos de decisões relativas à gestão, benefícios e riscos financeiros deve ser exercido por jovem agricultor no primeiro ano do pedido do pagamento para os jovens agricultores.
 
-6 - Para efeitos de primeira instalação na exploração, é considerada a data mais antiga das seguintes situações:
+6 - Para efeitos de primeira instalação na exploração, é considerada a mais antiga das seguintes datas:
 
-a) Apresentação do primeiro PU;
+a) De apresentação do primeiro PU;
 
-b) Data da decisão de aprovação do projeto.
+b) Da decisão de aprovação do projeto relativo às medidas e ações constantes do anexo IV da presente portaria, da qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 24-B/2016 - Diário da República n.º 29/2016, 1º Suplemento, Série I de 2016-02-11](https://diariodarepublica.pt/dr/detalhe/portaria/24-b-2016-73576686), em vigor a partir de 2016-02-12, produz efeitos a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 409/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/portaria/409-2015-71100901), em vigor a partir de 2015-11-26, produz efeitos a partir de 2015-02-28

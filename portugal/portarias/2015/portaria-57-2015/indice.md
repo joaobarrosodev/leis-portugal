@@ -12,7 +12,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo](anexo/anexo.md)
+## Anexo — Regulamento de aplicação do regime de pagamento base, pagamento por práticas agrícolas benéficas para o clima e para o ambiente, pagamento para os jovens agricultores, pagamento específico para o algodão e regime da pequena agricultura
 
 ### Capítulo I — Objeto e definições
 
@@ -100,10 +100,10 @@
 
 [Artigo 35.º — Disposição transitória](anexo/artigo-0035.md)
 
-[Anexo I — (a que se refere o n.º 1 do artigo 4.º)](anexo-i/anexo.md)
+[Anexo I — Lista negativa das atividades económicas (CAE Rev.3) para efeitos de definição de agricultor ativo](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 2 do artigo 15.º)](anexo-ii/anexo.md)
 
-[Anexo III — (a que se refere o n.º 7 do artigo 15.º)](anexo-iii/anexo.md)
+[Anexo III — Tabela de conversão em cabeças normais (CN)](anexo-iii/anexo.md)
 
-[Anexo IV — (a que se referem o n.º 2 do artigo 12.º e o n.º 1 do artigo 27.º)](anexo-iv/anexo.md)
+[Anexo IV — (a que se refere o n.º 6 do artigo 26.º)](anexo-iv/anexo.md)
