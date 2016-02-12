@@ -14,9 +14,9 @@ Nestes termos:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da Inovação, em cumprimento do estabelecido nos n.os1 e 2 artigo 64.º da Lei n.º 67-A/2007, de 31 de Dezembro, e nos n.os 1 e 8 do artigo 73.º do Código dos Impostos Especiais sobre o Consumo, aprovado pelo Decreto-Lei n.º 566/99, de 22 de Dezembro, o seguinte:
 
-1.º A taxa do imposto sobre os produtos petrolíferos e energéticos (ISP) aplicável à gasolina com teor de chumbo igual ou inferior a 0,013 g por litro, classificada pelos códigos NC 2710 11 41 a 2710 11 49, é de (euro) 518,95 por 1000 l.
+1.º (Revogado.)
 
-2.º A taxa do ISP aplicável ao gasóleo, classificado pelos códigos NC 2710 19 41 a 2710 19 49, é de (euro) 278,41 por 1000 l.
+2.º (Revogado.)
 
 3.º (Revogado.)
 
@@ -25,5 +25,3 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da In
 5.º A presente portaria produz efeitos a partir de 1 de Janeiro de 2008, salvo no que respeita ao disposto no n.º 3.º, bem como à revogação da Portaria n.º 211/2007, de 22 de Fevereiro, a que se refere a parte final do n.º 4.º, que apenas produzem efeitos no dia seguinte ao da sua publicação.
 
 Em 2 de Janeiro de 2008.
-
-> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 653/2010 - Diário da República n.º 155/2010, Série I de 2010-08-11](https://diariodarepublica.pt/dr/detalhe/portaria/653-2010-343081), em vigor a partir de 2010-09-01
