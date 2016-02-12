@@ -180,7 +180,45 @@
 
 [LMR anteriormente definidos nos termos das Directivas 86/362/CEE, 86/363/CEE e 90/642/CEE, referidos no n.º 1 do artigo 21.º](anexo-ii/lmr-anteriormente-definidos-nos-termos-das-directivas-86-362.md)
 
-[Notas](anexo-ii/notas.md)
+## Notas
+
+> 2,4-DB-código 1000000 exceto 1040000: soma de 2,4-DB e respetivos conjugados, expressa em 2,4-DB
+
+> Carbendazime — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
+
+> **Captana (R)**: A definição de resíduo para efeitos de controlo do cumprimento para os seguintes códigos é «a soma de captana e folpete»: 0130000; 0152000; 0153010; 0153030; 0154030; 0154040; 0231010; 0260010; 0260020;
+
+> Clordano — código 1000000: soma dos isómeros cis e trans e do oxiclordano, expressa em clordano
+
+> Clorprofame — código 0211000: clorprofame
+
+> Clorprofame — código 1000000: clorprofame e ácido 4’-hidroxicloroprofame-O-sulfónico (4-HSA), expressos em clorprofame
+
+> Clofentezina — códigos 0500000 e 1000000: soma de todos os compostos que contenham a fracção 2-clorobenzoílo, expressa em clofentezina
+
+> (+): Dimetoate — código 0140020: O limite máximo de resíduos foi definido temporariamente na pendência da conclusão da revisão ao abrigo do artigo 12.º, n.º 2
+
+> (+): Fenamifos — código 0233010: O limite máximo de resíduos foi definido temporariamente na pendência da conclusão da revisão ao abrigo do artigo 12.º, n.º 2
+
+> Fenepropimorfe — código 1000000: fenepropimorfe forma ácido carboxílico (BF 421-2), expresso em fenepropimorfe
+
+> **Folpete (R)**: A definição de resíduo para efeitos de controlo do cumprimento para os seguintes códigos é «a soma de captana e folpete»: 0130000; 0152000; 0153010; 0153030; 0154030; 0154040; 0231010; 0260010; 0260020;
+
+> Metabolito 490M1 = ácido 2-metoxi-imino-2-[2-(o-toliloximetil)fenil]acético. Metabolito 490M9 = ácido 2-[2-(4-hidroxi-2-metilfenoximetil)fenil]-2-metoxi-iminoacético
+
+> Lambda-cialotrina - código 1000000 exceto 1040000: lambda-cialotrina, incluindo outras misturas de isómeros constituintes (soma dos isómeros)
+
+> Milbemectina — código 0500000: milbemectina
+
+> Miclobutanil — código 1000000: alfa-(3-hidroxibutil)-alfa-(4-clorofenil)-1H-1,2,4- triazole-1-propanonitrilo (RH9090), expresso em miclobutanil
+
+> Espiroxamina — código 1000000: ácido carboxílico da espiroxamina, expresso em espiroxamina
+
+> Fenemedifame — código 1000000: fenemedifame (N-(3-hidroxifenil)carbamato de metilo) (MHPC), expresso em fenemedifame
+
+> Tiabendazol — código 1000000: soma do tiabendazol e do 5-hidroxitiabendazol
+
+> Tiofanato-metilo — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
 
 ## ANEXO III
 
@@ -196,7 +234,7 @@
 
 ## ANEXO IV
 
-[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
+[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º ►M82 (^43^)◄](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
 
 ## ANEXO V
 
