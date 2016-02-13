@@ -62,6 +62,8 @@
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Sectores ou produtos](anexo-i/anexo.md)
 
 [Anexo II — Produções vegetais](anexo-ii/anexo.md)

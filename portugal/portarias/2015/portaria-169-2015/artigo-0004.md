@@ -39,3 +39,9 @@ a) As regras contabilísticas e orçamentais necessárias para o funcionamento d
 b) As modalidades de adoção e alteração do plano de normalização referido no n.º 4 do artigo 3.º;
 
 c) As regras de admissão de membros produtores e não produtores.
+
+6 - As disposições referidas nos n.os 1, 3 e alíneas a) e b) do n.º 5 podem constar de regulamento interno aprovado em assembleia geral.
+
+7 - Para efeitos do disposto no n.º 2 do artigo 3.º, o estatuto das entidades referidas no n.º 1 desse artigo, deve prever, quando aplicável, a existência de regulamento interno a aprovar em assembleia geral de sócios ou associados, em deliberações tomadas pela maioria qualificada, fixada no estatuto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 25/2016 - Diário da República n.º 30/2016, Série I de 2016-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/25-2016-73566367), em vigor a partir de 2016-02-13

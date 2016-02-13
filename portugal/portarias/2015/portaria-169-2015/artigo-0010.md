@@ -10,7 +10,7 @@ b) Dos custos de transporte internos, se a distância entre os pontos de recolha
 
 3 - Para efeitos do disposto nos anexos II, III, IV e V à presente portaria, no que respeita ao VPC, a organização ou o agrupamento de produtores reconhecida ou para a qual é solicitado o reconhecimento, pode requerer a utilização dos seguintes métodos de cálculo:
 
-a) Multiplicação por três do valor da respetiva produção, quando pelo menos metade deste valor comercializado é obtido através de modo de produção biológico (MPB), modo de produção integrada (PRODI), denominação de origem protegida (DOP), indicação geográfica protegida (IGP), especialidade tradicional garantida (ETG), ou ainda nas organizações que comercializem produtos provenientes de sistemas reconhecidos de gestão florestal sustentável, devendo as organizações ou agrupamentos de produtores identificar os organismos de controlo responsáveis pela certificação dos produtos em questão;
+a) Multiplicação por três do valor da respetiva produção, quando pelo menos metade deste valor comercializado é obtido através de modo de produção biológico (MPB), modo de produção integrada (PRODI), denominação de origem protegida (DOP), indicação geográfica protegida (IGP), especialidade tradicional garantida (ETG), ou ainda nas organizações que comercializem produtos provenientes de sistemas reconhecidos de gestão florestal sustentável;
 
 b) Multiplicação por três do valor da respetiva produção, no caso de produções animais previstas nos anexos III e V à presente portaria, com exceção dos produtos apícolas e carne de coelho, sempre que o plano de normalização da produção, previsto na alínea b) do n.º 3 e no n.º 4 do artigo 3.º defina o regime extensivo para todas as fases da produção;
 
@@ -27,3 +27,7 @@ c) Multiplicação por dois do valor da respetiva produção, quando o número d
 8 - No caso das frutas e produtos hortícolas, o disposto no presente artigo aplica-se sem prejuízo da aplicação do artigo 50.º do Regulamento de execução (UE) n.º 543/2011 da Comissão, de 7 de junho.
 
 9 - Para efeitos de atribuição de reconhecimento, caso a atividade da organização ou agrupamento de produtores requerente se tenha iniciado há menos de um ano, ou alguns dos seus membros produtores tenham comercializado a sua produção diretamente ou por via de outra entidade que não a organização ou agrupamento, a verificação do VPC previsto na alínea c) do n.º 3 do artigo 3.º, no n.º 2 do artigo 6.º e no n.º 3 do artigo 7.º, pode ser efetuada com base no valor da produção comercializável calculado nos termos previstos no artigo 11.º da presente portaria.
+
+10 - Para efeitos do disposto na alínea a) do n.º 3, as organizações ou agrupamentos de produtores devem identificar os organismos de controlo responsáveis pela certificação dos produtos em questão, bem como deter um sistema de contabilidade nos termos da alínea a) do n.º 1 do artigo 14.º que permita, além do aí exigido, a separação por produção certificada e produção não certificada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 25/2016 - Diário da República n.º 30/2016, Série I de 2016-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/25-2016-73566367), em vigor a partir de 2016-02-13
