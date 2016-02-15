@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Disposição transitória](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DE NOTIFICAÇÃO OBRIGATÓRIA DE DOENÇAS TRANSMISSÍVEIS E OUTROS RISCOS EM SAÚDE PÚBLICA
 
 [Artigo 1.º — Objeto e âmbito](anexo/artigo-0001.md)
