@@ -18,7 +18,7 @@ iv) que os operadores de redes de transporte designam um ponto de contacto encar
 
 b) No n.º 10, a alínea a) passa a ter a seguinte redação:
 
-«a) Basear-se nos planos de investimento nacionais, tendo em conta os planos de investimento regionais referidos no artigo 12.º, n.º 1, e, se for caso disso, os aspetos relativos à União do planeamento das redes que figuram no Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo relativo às orientações para as infraestruturas energéticas transeuropeias ([^25^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#E0025)); ser submetido a uma análise custo-benefício de acordo com a metodologia estabelecida tal como previsto no artigo 11.º do referido regulamento;
+«a) Basear-se nos planos de investimento nacionais, tendo em conta os planos de investimento regionais referidos no artigo 12.º, n.º 1, e, se for caso disso, os aspetos relativos à União do planeamento das redes que figuram no Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo relativo às orientações para as infraestruturas energéticas transeuropeias ([^25^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#E0025)); ser submetido a uma análise custo-benefício de acordo com a metodologia estabelecida tal como previsto no artigo 11.º do referido regulamento;
 
 2) O artigo 11.º passa a ter a seguinte redação:
 
@@ -32,4 +32,4 @@ Essas orientações devem ser adotadas pelo procedimento de exame referido no ar
 
 4) No artigo 23.º, é inserido o seguinte número:
 
-«3. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([^26^](http://publications.europa.eu/resource/cellar/c3454cc8-05d1-11e4-831f-01aa75ed71a1.0014.03/DOC_1#E0026)).
+«3. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([^26^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#E0026)).

@@ -1,0 +1,11 @@
+### 1) Agregados de projetos de interesse comum
+
+Alguns projetos de interesse comum fazem parte de um agregado devido à sua natureza: projetos interdependentes, projetos potencialmente concorrentes ou projetos concorrentes. Estabeleceram-se os seguintes tipos de agregado de projetos de interesse comum:
+
+— Define-se **agregado de projetos de interesse comum interdependentes** como «agregado X que inclui os seguintes projetos de interesse comum:». Trata-se de um agregado constituído para identificar os projetos de interesse comum necessários para resolver um determinado estrangulamento transfronteiriço, cuja execução conjunta cria sinergias. Neste caso, há que executar todos os projetos em causa para obter os benefícios ao nível da União;
+
+— Define-se **agregado de projetos de interesse comum potencialmente concorrentes** como «agregado X que inclui um ou mais dos seguintes projetos de interesse comum:». Trata-se de um agregado que reflete incertezas quanto à extensão transfronteiriça do estrangulamento. Neste caso, não têm de ser executados todos os projetos de interesse comum que constituem o agregado. Fica ao critério do mercado se são executados todos, vários ou apenas um dos projetos, sob reserva dos necessários planeamento, licenciamento e autorizações regulamentares. A necessidade de cada projeto é reavaliada num processo ulterior de identificação de projetos de interesse comum, nomeadamente em termos de necessidades de capacidade; e
+
+— Define-se **agregado de projetos de interesse comum concorrentes** como «agregado X que inclui um dos seguintes projetos de interesse comum:». Trata-se de um agregado dedicado à resolução do mesmo estrangulamento. No entanto, a extensão do estrangulamento é conhecida com maior certeza do que no caso dos agregados de projetos de interesse comum potencialmente concorrentes, pelo que apenas um dos projetos tem de ser executado. Fica ao critério do mercado qual dos projetos é executado, sob reserva dos necessários planeamento, licenciamento e autorizações regulamentares. Se for caso disso, a necessidade de cada projeto é reavaliada num processo ulterior de identificação de projetos de interesse comum.
+
+Todos os projetos de interesse comum estão sujeitos aos mesmos direitos e obrigações previstos no Regulamento (UE) n.º 347/2013.

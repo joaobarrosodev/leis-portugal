@@ -1,0 +1,3 @@
+### 2) Tratamento das subestações e das estações de compressão
+
+As subestações, as estações de conversão elétrica ponto com ponto e as estações de compressão de gás são consideradas partes de projetos de interesse comum se estiverem geograficamente localizadas nas linhas de transporte. As subestações, as estações de conversão ponto com ponto e as estações de compressão são consideradas projetos de interesse comum autónomos e explicitamente enumeradas na lista da União se não estiverem geograficamente localizadas nas linhas de transporte. Todas estão sujeitas aos direitos e obrigações previstos no Regulamento (UE) n.º 347/2013.
