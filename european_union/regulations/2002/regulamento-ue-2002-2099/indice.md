@@ -26,72 +26,88 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0001)) JO C 365 E, 19.12.2000, p. 276.
+> ([^1^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0001)) JO C 365 E, 19.12.2000, p. 276.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0002)) JO C 139 de 11.5.2001, p. 21.
+> ([^2^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0002)) JO C 139 de 11.5.2001, p. 21.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0003)) JO C 253 de 12.9.2001, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0003)) JO C 253 de 12.9.2001, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 13 de Fevereiro de 2001 (JO C 276 de 1.10.2001, p. 42), posição comum do Conselho de 27 de Maio de 2002 (JO C 170 E de 16.7.2002, p. 37) e decisão do Parlamento Europeu de 24 de Setembro de 2002 (ainda não publicada no Jornal Oficial).
+> ([^4^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 13 de Fevereiro de 2001 (JO C 276 de 1.10.2001, p. 42), posição comum do Conselho de 27 de Maio de 2002 (JO C 170 E de 16.7.2002, p. 37) e decisão do Parlamento Europeu de 24 de Setembro de 2002 (ainda não publicada no Jornal Oficial).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0005)) JO L 247 de 5.10.1993, p. 19. Directiva com a última redacção dada pela Directiva 98/74/CE (JO L 276 de 13.10.1998, p. 7).
+> ([^5^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0005)) JO L 247 de 5.10.1993, p. 19. Directiva com a última redacção dada pela Directiva 98/74/CE (JO L 276 de 13.10.1998, p. 7).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0006)) JO L 197 de 18.7.1987, p. 33.
+> ([^6^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0006)) JO L 197 de 18.7.1987, p. 33.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0007)) JO C 271 de 7.10.1993, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0007)) JO C 271 de 7.10.1993, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0009)) JO L 68 de 15.3.1991, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0009)) JO L 68 de 15.3.1991, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0010)) JO L 319 de 12.12.1994, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0010)) JO L 319 de 12.12.1994, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0011)) JO L 320 de 30.12.1995, p. 14. Regulamento alterado pelo Regulamento (CE) n.º 179/98 da Comissão (JO L 19 de 24.1.1998, p. 35).
+> ([^11^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0011)) JO L 320 de 30.12.1995, p. 14. Regulamento alterado pelo Regulamento (CE) n.º 179/98 da Comissão (JO L 19 de 24.1.1998, p. 35).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0012)) JO L 64 de 7.3.2002, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0012)) JO L 64 de 7.3.2002, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0013)) JO L 319 de 12.12.1994, p. 20. Directiva com a última redacção dada pela Directiva 2001/105/CE do Parlamento Europeu e do Conselho (JO L 19 de 22.1.2002, p. 9).
+> ([^13^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0013)) JO L 319 de 12.12.1994, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0014)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção dada pela Directiva 2001/106/CE do Parlamento Europeu e do Conselho (JO L 19 de 22.1.2002, p. 17).
+> ([^14^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0014)) JO L 46 de 17.2.1997, p. 25.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0015)) JO L 46 de 17.2.1997, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2002/75/CE (JO L 254 de 23.9.2002, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0015)) JO L 34 de 9.2.1998, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0016)) JO L 34 de 9.2.1998, p. 1. Directiva alterada pela Directiva 2002/35/CE da Comissão (JO L 112 de 27.4.2002, p. 21).
+> ([^16^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0016)) JO L 188 de 2.7.1998, p. 35.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0017)) JO L 144 de 15.5.1998, p. 1. Directiva alterada pela Directiva 2002/25/CE da Comissão (JO L 98 de 15.4.2002, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0017)) JO L 121 de 11.5.1999, p. 13.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0018)) JO L 188 de 2.7.1998, p. 35.
+> ([^18^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0018)) JO L 138 de 1.6.1999, p. 1.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0019)) JO L 138 de 1.6.1999, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0019)) JO L 332 de 28.12.2000, p. 81.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0020)) JO L 332 de 28.12.2000, p. 81.
+> ([^20^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0020)) JO L 13 de 16.1.2002, p. 9.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0021)) JO L 136 de 18.5.2001, p. 17.
+> ([^21^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0021)) JO L 208 de 5.8.2002, p. 10.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0022)) JO L 13 de 16.1.2002, p. 9.
+> ([^22^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0022)) JO L 115 de 9.5.2003, p. 1.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0023)) JO L 67 de 9.3.2002, p. 31.
+> ([^23^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0023)) JO L 123 de 17.5.2003, p. 22.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0024)) JO L 208 de 5.8.2002, p. 10.
+> ([^24^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0024)) JO L 138 de 30.4.2004, p. 19.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0025)) JO L 115 de 9.5.2003, p. 1.
+> ([^25^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0025)) JO L 255 de 30.9.2005, p. 11.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0026)) JO L 123 de 17.5.2003, p. 22.
+> ([^26^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0026)) JO L 64 de 4.3.2006, p. 1.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0027)) JO L 138 de 30.4.2004, p. 19.
+> ([^27^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0027)) JO L 323 de 3.12.2008, p. 33.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0028)) JO L 255 de 30.9.2005, p. 11.
+> ([^28^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0028)) JO L 131 de 28.5.2009, p. 47.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0029)) JO L 64 de 4.3.2006, p. 1.
+> ([^29^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0029)) JO L 131 de 28.5.2009, p. 57.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0030)) JO L 324 de 29.11.2002, p. 1.
+> ([^30^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0030)) JO L 131 de 28.5.2009, p. 114.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0031)) JO L 184 de 17.7.1999, p. 23.».
+> ([^31^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0031)) JO L 131 de 28.5.2009, p. 132.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0032)) JO L 324 de 29.11.2002, p. 1.».
+> ([^32^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0032)) JO L 131 de 28.5.2009, p. 11.
 
-> ([^33^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0033)) JO L 184 de 17.7.1999, p. 23.».
+> ([^33^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0033)) JO L 131 de 28.5.2009, p. 24.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0034)) JO L 324 de 29.11.2002, p. 1.».
+> ([^34^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0034)) JO L 163 de 25.6.2009, p. 1.
 
-> ([^35^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#src.E0035)) JO L 184 de 17.7.1999, p. 23.».
+> ([^35^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0035)) JO L 172 de 30.6.2012, p. 3.
+
+> ([^36^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0036)) JO L 214 de 19.7.2014, p. 12.
+
+> ([^37^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0037)) JO L 257 de 28.8.2014, p. 146.
+
+> ([^38^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0038)) JO L 324 de 29.11.2002, p. 1.
+
+> ([^39^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0039)) JO L 184 de 17.7.1999, p. 23.».
+
+> ([^40^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0040)) JO L 324 de 29.11.2002, p. 1.».
+
+> ([^41^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0041)) JO L 184 de 17.7.1999, p. 23.».
+
+> ([^42^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0042)) JO L 324 de 29.11.2002, p. 1.».
+
+> ([^43^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#src.E0043)) JO L 184 de 17.7.1999, p. 23.».

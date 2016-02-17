@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-02-01 | REGULAMENTO (CE) N. o 415/2004 e mais 1 ato |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
 | 2012-07-20 | REGULAMENTO (UE) N. o 530/2012 |
+| 2016-02-17 | REGULAMENTO (UE) 2016/103 |

@@ -8,9 +8,9 @@ O Regulamento (CEE) n.º 613/91 é alterado do seguinte modo:
 
 2. Os artigos 6.º e 7.º passam a ter a seguinte redacção:
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) instituído pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, que estabelece o Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) ([^30^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#E0030)).
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) instituído pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, que estabelece o Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) ([^38^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#E0038)).
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^31^](http://publications.europa.eu/resource/cellar/54864702-d586-44ea-8218-2ee26dba4a07.0018.03/DOC_1#E0031)), tendo-se em conta o disposto no seu artigo 8.º
+2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^39^](http://publications.europa.eu/resource/cellar/67902561-2553-4ba1-b647-34d68cd46a38.0015.02/DOC_1#E0039)), tendo-se em conta o disposto no seu artigo 8.º
 
 O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é fixado em dois meses.
 
