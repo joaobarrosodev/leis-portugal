@@ -94,7 +94,7 @@ b) Exercer as suas atribuições, por um período de 5 anos, não prorrogável.
 
 2 - (Revogado.)
 
-3 - O período que estiver a decorrer nos termos da alínea b) do n.º 1 mantém-se, para além do termo que lhe corresponda, até à celebração do contrato de adjudicação do procedimento concursal que estiver em curso, ao abrigo do n.º 1 do artigo 8.º, não podendo esta extensão exceder seis meses contados do termo do referido período, prorrogáveis por uma vez, pela DGEG.
+3 - O período que estiver a decorrer nos termos da alínea b) do n.º 1 mantém-se, para além do termo que lhe corresponda, até à celebração do contrato de adjudicação do procedimento concursal que estiver em curso, ao abrigo do n.º 1 do artigo 8.º, não podendo esta extensão exceder seis meses contados do termo do referido período, prorrogáveis pela DGEG.
 
 Artigo 8.º
 
@@ -203,6 +203,8 @@ Artigo 17.º
 Disposição final
 
 (Revogado)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 27-B/2016 - Diário da República n.º 32/2016, 1º Suplemento, Série I de 2016-02-16](https://diariodarepublica.pt/dr/detalhe/portaria/27-b-2016-73609926), em vigor a partir de 2016-02-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2015 - Diário da República n.º 193/2015, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/325-2015-70427489), em vigor a partir de 2015-10-05
 
