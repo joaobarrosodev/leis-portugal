@@ -36,3 +36,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-11-03 | REGULAMENTO DE EXECUÇÃO (UE) 2015/1491 e mais 1 ato |
 | 2015-12-09 | REGULAMENTO DE EXECUÇÃO (UE) 2015/1820 |
 | 2016-01-17 | REGULAMENTO DE EXECUÇÃO (UE) 2015/2062 |
+| 2016-02-22 | REGULAMENTO DE EXECUÇÃO (UE) 2016/129 |

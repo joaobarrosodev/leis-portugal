@@ -365,6 +365,8 @@
 | Extracto de absinto | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Extracto de cardamomo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Extracto de piretro | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
+| [▼M60](http://publications.europa.eu/resource/celex/32016R0129) |  |  |  |  |  |  |
+| Extrato semissólido purificado de *Humulus lupulus* L. contendo aproximadamente 48 % de ácidos beta (sob a forma de sais de potássio) | NÃO SE APLICA | Abelhas | LMR não exigido | Mel | NENHUMA ENTRADA | Agentes antiparasitários/Agentes ativos contra os ectoparasitas |
 | [▼M15](http://publications.europa.eu/resource/celex/32012R0202) |  |  |  |  |  |  |
 | Fator estimulador de colónias de granulócitos bovinos peguilados | Não se aplica | Bovinos | LMR não exigido | Não se aplica | NENHUMA ENTRADA | Imunomodulador biológico |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
