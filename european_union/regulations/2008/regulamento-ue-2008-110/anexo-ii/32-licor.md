@@ -10,7 +10,7 @@ i) Com um teor mínimo de açúcar, expresso em açúcar invertido, de:
 
 — 100 gramas por litro, em todos os outros casos;
 
-ii) Obtida por aromatização de álcool etílico de origem agrícola, ou de um destilado de origem agrícola, ou de uma ou mais bebidas espirituosas, ou de uma mistura dessas bebidas, edulcorada, à qual são adicionados produtos de origem agrícola ou géneros alimentícios tais como a nata, o leite ou outros produtos lácteos, frutos, vinho ou vinho aromatizado, tal como definido no Regulamento (CEE) n.º 1601/91 do Conselho, de 10 de Junho de 1991, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas ([^22^](http://publications.europa.eu/resource/cellar/08779893-13b9-4664-84cb-551de2fc93c6.0015.02/DOC_1#E0022));
+ii) obtida utilizando álcool etílico de origem agrícola, ou um destilado de origem agrícola, ou uma ou mais bebidas espirituosas, ou uma mistura dessas bebidas, edulcorada e à qual se adicionaram um ou mais aromatizantes, produtos de origem agrícola ou géneros alimentícios.
 
 b) O título alcoométrico volúmico mínimo dos licores é de 15 %;
 

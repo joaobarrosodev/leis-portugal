@@ -18,7 +18,7 @@
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 2. *Whisky/Whiskey* |  |  |
 |  | *Scotch Whisky* | Reino Unido (Escócia) |
-|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/08779893-13b9-4664-84cb-551de2fc93c6.0015.02/DOC_1#E0023) | Irlanda |
+|  | *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/338d3dc0-a120-4ecf-9bbf-d8b32c96bcf8.0015.02/DOC_1#E0022) | Irlanda |
 |  | *Whisky español* | Espanha |
 |  | *Whisky breton/Whisky de Bretagne* | França |
 |  | *Whisky alsacien/Whisky d'Alsace* | França |
@@ -218,7 +218,7 @@
 |  | Hrvatska stara šljivovica | Croácia |
 |  | Slavonska šljivovica | Croácia |
 | [▼M3](http://publications.europa.eu/resource/celex/32013R1065) |  |  |
-|  | *Pisco* [(^4^)](http://publications.europa.eu/resource/cellar/08779893-13b9-4664-84cb-551de2fc93c6.0015.02/DOC_1#E0026) | Peru |
+|  | *Pisco* [(^4^)](http://publications.europa.eu/resource/cellar/338d3dc0-a120-4ecf-9bbf-d8b32c96bcf8.0015.02/DOC_1#E0025) | Peru |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 10. Aguardentes de sidra e de perada |  |  |
 |  | *Calvados* | França |
@@ -232,7 +232,7 @@
 |  | *Aguardiente de sidra de Asturias* | Espanha |
 |  | *Eau-de-vie de poiré du Maine* | França |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
-|  | *Somerset Cider Brandy* [(^2^)](http://publications.europa.eu/resource/cellar/08779893-13b9-4664-84cb-551de2fc93c6.0015.02/DOC_1#E0024) | Reino Unido |
+|  | *Somerset Cider Brandy* [(^2^)](http://publications.europa.eu/resource/cellar/338d3dc0-a120-4ecf-9bbf-d8b32c96bcf8.0015.02/DOC_1#E0023) | Reino Unido |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 15. Vodka |  |  |
 |  | *Svensk Vodka/Swedish Vodka* | Suécia |
@@ -301,7 +301,7 @@
 | 31. Vodka Aromatizado |  |  |
 |  | Vodka à base de ervas da planície da Podláquia do Norte aromatizado com um extrato de «erva de bisonte»/*Wódka ziołowa z Niziny Północnopodlaskiej aromatyzowana ekstraktem z trawy żubrowej* | Polónia |
 | [▼M5](http://publications.europa.eu/resource/celex/32014R0098) |  |  |
-|  | *Polska Wódka*/*Polish Vodka* [(^5^)](http://publications.europa.eu/resource/cellar/08779893-13b9-4664-84cb-551de2fc93c6.0015.02/DOC_1#E0027) *Originali lietuviška degtinė*/*Original Lithuanian vodka* [(^5^)](http://publications.europa.eu/resource/cellar/08779893-13b9-4664-84cb-551de2fc93c6.0015.02/DOC_1#E0027) | Polónia Lituânia |
+|  | *Polska Wódka*/*Polish Vodka* [(^5^)](http://publications.europa.eu/resource/cellar/338d3dc0-a120-4ecf-9bbf-d8b32c96bcf8.0015.02/DOC_1#E0026) *Originali lietuviška degtinė*/*Original Lithuanian vodka* [(^5^)](http://publications.europa.eu/resource/cellar/338d3dc0-a120-4ecf-9bbf-d8b32c96bcf8.0015.02/DOC_1#E0026) | Polónia Lituânia |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 | 32. Licor |  |  |
 |  | *Berliner Kümmel* | Alemanha |
@@ -310,7 +310,7 @@
 |  | *Chiemseer Klosterlikör* | Alemanha |
 |  | *Bayerischer Kräuterlikör* | Alemanha |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0164) |  |  |
-|  | *Irish Cream* [(^3^)](http://publications.europa.eu/resource/cellar/08779893-13b9-4664-84cb-551de2fc93c6.0015.02/DOC_1#E0025) | Irlanda |
+|  | *Irish Cream* [(^3^)](http://publications.europa.eu/resource/cellar/338d3dc0-a120-4ecf-9bbf-d8b32c96bcf8.0015.02/DOC_1#E0024) | Irlanda |
 | [▼B](http://publications.europa.eu/resource/celex/32008R0110) |  |  |
 |  | *Palo de Mallorca* | Espanha |
 |  | *Ginjinha portuguesa* | Portugal |
