@@ -10,13 +10,13 @@
 
 5 - A informação referida no número anterior é prestada através do envio de carta ou de correio eletrónico, neste caso, para os consumidores que tenham aderido a esta forma de comunicação, podendo ainda ser efetuada em simultâneo com o envio da fatura.
 
-6 - Os prestadores dos serviços públicos essenciais abrangidos pelo presente decreto-lei, incluindo as autarquias locais prestadoras destes serviços, devem divulgar, de forma ampla e até ao termo do prazo referido no n.º 1 do artigo 6.º-C, as listas dos consumidores a quem a caução ainda não foi restituída, da qual consta apenas o nome completo do consumidor e o número do contrato de fornecimento, nomeadamente através da:
+6 - Os prestadores dos serviços públicos essenciais abrangidos pelo presente decreto-lei, incluindo as autarquias locais prestadoras destes serviços, devem divulgar, de forma ampla, desde a data da entrada em vigor do presente diploma e até ao termo do prazo referido no n.º 8, as listas dos consumidores a quem a caução ainda não foi restituída, da qual consta apenas o nome completo do consumidor e o número do contrato de fornecimento, nomeadamente através da:
 
 a) Afixação, de forma visível, nas suas instalações de atendimento ao público; e
 
 b) Publicitação nos respetivos sítios da Internet.
 
-7 - Os prestadores dos serviços públicos essenciais abrangidos pelo presente decreto-lei, incluindo as autarquias locais prestadoras destes serviços, devem emitir, quando solicitado pelos consumidores, declaração comprovativa do direito à restituição da respetiva caução, da qual constem:
+7 - Os prestadores dos serviços públicos essenciais abrangidos pelo presente decreto-lei, incluindo as autarquias locais prestadoras destes serviços, devem emitir, quando solicitado pelos consumidores, declaração comprovativa do direito à restituição da respetiva caução, até ao dia 8 de julho de 2016, da qual constem:
 
 a) A identificação do titular do contrato;
 
@@ -27,6 +27,10 @@ c) O número do contrato;
 d) A morada de fornecimento;
 
 e) O valor da caução prestada.
+
+8 - Para efeitos do disposto no número anterior, os consumidores devem solicitar aos prestadores dos serviços públicos essenciais abrangidos pelo presente decreto-lei, incluindo as autarquias locais prestadoras destes serviços, a emissão da declaração comprovativa do direito à restituição da respetiva caução até ao dia 30 de junho de 2016.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2016 - Diário da República n.º 36/2016, Série I de 2016-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2016-73650547), em vigor a partir de 2016-02-23, produz efeitos a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2015 - Diário da República n.º 3/2015, Série I de 2015-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2015-66041393), em vigor a partir de 2015-01-16
 
