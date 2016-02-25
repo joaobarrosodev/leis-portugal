@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Subsidiariedade e acumulação](artigo-0007.md)
 
+[Artigo 7.º-A — Candidaturas](artigo-0007-a.md)
+
 [Artigo 8.º — Administração do FUNDOPESCA](artigo-0008.md)
 
 [Artigo 9.º — Mandato e despesas de deslocação](artigo-0009.md)
@@ -35,3 +37,5 @@
 [Artigo 16.º — Revogação](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
