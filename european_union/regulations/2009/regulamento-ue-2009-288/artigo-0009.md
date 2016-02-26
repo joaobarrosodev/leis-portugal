@@ -1,3 +1,0 @@
-###### Artigo 9.º — Suspensão e revogação da aprovação
-
-Se se constatar que um requerente da ajuda deixou de satisfazer as condições estabelecidas nos artigos 6.º, 7.º e 8.º ou qualquer outra obrigação decorrente do presente regulamento, a aprovação é suspensa por um período de um a doze meses ou é revogada, consoante a gravidade da irregularidade. Estas medidas não são tomadas em casos de força maior ou se o Estado-Membro constatar que a irregularidade não foi cometida deliberadamente ou por negligência ou que a mesma foi pouco importante. Em caso de revogação da aprovação, esta última pode ser restabelecida, a pedido do interessado, depois de decorrido um período mínimo de doze meses.
