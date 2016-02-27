@@ -12,7 +12,7 @@ Para efeitos da verificação da conformidade com os requisitos, as autoridades 
 
 — nos restantes casos, os métodos descritos nos seguintes documentos:
 
-| Parâmetro medido | Organização [(^1^)](http://publications.europa.eu/resource/cellar/9e3b6f17-e316-4026-91ba-0c7957c2ea84.0018.03/DOC_1#E0006) | Referência | Título |
+| Parâmetro medido | Organização [(^1^)](http://publications.europa.eu/resource/cellar/c06da18b-0ad3-4e66-baa7-c8db918a5d1b.0014.02/DOC_1#E0006) | Referência | Título |
 | --- | --- | --- | --- |
 | Teor de mercúrio das lâmpadas | Comissão Europeia | Decisão 2002/747/CE (Anexo) | Decisão 2002/747/EC da Comissão, de 9 de Setembro de 2002, que estabelece os critérios ecológicos revistos para atribuição do rótulo ecológico comunitário às lâmpadas eléctricas e altera a Decisão 1999/568/CE |
 | Eficácia luminosa | Cenelec | EN 50285:1999 | *Energy efficiency of electric lamps for household use - Measurement methods* (Eficiência energética das lâmpadas eléctricas para uso doméstico – Métodos de medição) |

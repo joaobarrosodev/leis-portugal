@@ -8,7 +8,29 @@ Para efeitos do presente regulamento, são aplicáveis as definições da Direct
 
 3. «Lâmpada doméstica», uma lâmpada que se destina à iluminação das divisões de uma residência; não estão incluídas as lâmpadas destinadas a fins especiais;
 
-4. «Lâmpada destinada a fins especiais», uma lâmpada que não se destina à iluminação das divisões de uma residência devido aos seus parâmetros técnicos ou pelo facto de a informação que acompanha o produto indicar que o mesmo não se destina à iluminação das divisões de uma residência;
+4. «Lâmpada destinada a fins especiais», uma lâmpada que, embora utilize as tecnologias abrangidas pelo presente regulamento, se destina a aplicações especiais devido aos seus parâmetros técnicos, descritos na documentação técnica. As aplicações especiais são as que exigem parâmetros técnicos não necessários para efeitos de iluminação de locais ou objetos comuns em circunstâncias comuns. São dos seguintes tipos:
+
+a) Aplicações em que a finalidade primária da luz não é a iluminação, nomeadamente:
+
+i) emissão de luz como agente em processos químicos ou biológicos (designadamente polimerização, luz ultravioleta para fins terapêuticos/de secagem/de endurecimento, terapia fotodinâmica, horticultura, cuidados com animais de estimação, produtos anti-insetos);
+
+ii) captação e projeção de imagens (designadamente aparelhos de luz-relâmpago (flashes) para fotografia e vídeo, fotocopiadoras, videoprojetores);
+
+iii) aquecimento (lâmpadas de infravermelhos);
+
+iv) sinalização (designadamente lâmpadas para controlo do tráfego ou para aeródromos);
+
+b) Aplicações de iluminação, caso:
+
+i) a distribuição espetral da luz se destine a alterar a aparência do local ou do objeto iluminado, para além de o tornar visível (designadamente iluminação de produtos alimentares expostos ou lâmpadas coloridas, como definido no anexo I, ponto 1), com exceção das variações da correspondente temperatura de cor; ou
+
+ii) a distribuição espetral da luz esteja ajustada às necessidades específicas de determinados equipamentos técnicos, para além de tornar o local ou o objeto visível para os seres humanos (designadamente iluminação de estúdio, iluminação para efeitos em espetáculos, iluminação de teatro); ou
+
+iii) o local ou o objeto iluminado exija proteção especial contra os efeitos negativos da fonte de luz (designadamente iluminação com filtragem específica para pacientes fotossensíveis ou exposições fotossensíveis em museus); ou
+
+iv) a iluminação seja necessária apenas para situações de emergência (designadamente luminárias para iluminação de emergência ou dispositivos de comando para iluminação de emergência); ou
+
+v) os produtos de iluminação tenham de resistir a condições físicas extremas (designadamente vibrações ou temperaturas inferiores a – 20 °C ou superiores a 50 °C).
 
 5. «Lâmpada direccional», uma lâmpada em que pelo menos 80 % da luz emitida está concentrada num ângulo sólido de π sr (correspondente a um cone com um ângulo de 120°);
 
@@ -18,7 +40,7 @@ Para efeitos do presente regulamento, são aplicáveis as definições da Direct
 
 8. «Lâmpada de incandescência», uma lâmpada de filamento na qual o filamento funciona no interior de uma ampola sob vácuo ou cheia de um gás inerte;
 
-9. «Lâmpada halogénea de tungsténio», uma lâmpada de filamento de tungsténio rodeado por um gás que contém halogéneos ou compostos halogenados. As lâmpadas halogéneas de tungsténio são fornecidas com ou sem uma fonte de alimentação integrada;
+9. «Lâmpada halogénea de tungsténio», uma lâmpada de filamento de tungsténio rodeado por um gás que contém halogéneos ou compostos halogenados dentro de uma ampola de quartzo ou vidro duro, a qual pode ser montada num invólucro secundário. Pode ser fornecida com uma fonte de alimentação integrada;
 
 10. «Lâmpada de descarga», uma lâmpada na qual a luz é directa ou indirectamente produzida por uma descarga eléctrica através de um gás, de um vapor metálico ou de uma mistura de diversos gases e vapores;
 
@@ -36,6 +58,8 @@ Para efeitos do presente regulamento, são aplicáveis as definições da Direct
 
 17. «Díodo emissor de luz» ou «LED», um dispositivo electrónico de estado sólido que inclui uma junção p-n, emitindo radiação óptica quando excitado por uma corrente eléctrica;
 
-18. «Lâmpada LED», uma lâmpada que incorpora um ou vários LED.
+18. «Lâmpada LED», uma lâmpada que incorpora um ou vários LED;
+
+19. «Lâmpada de incandescência para sinalização de tráfego», uma lâmpada de incandescência com tensão nominal superior a 60 V e taxa de avarias inferior a 2 % durante as primeiras 1 000 horas de funcionamento.
 
 Para efeitos dos anexos II a IV, são igualmente aplicáveis as definições que constam do anexo I.

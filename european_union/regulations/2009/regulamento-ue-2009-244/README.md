@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-03-24 | Regulamento (CE) n. o 244/2009 da Comissão, de 18 de Março de 2009 |
 | 2009-09-01 | REGULAMENTO (CE) N. o 859/2009 |
+| 2016-02-27 | REGULAMENTO (UE) 2015/1428 |

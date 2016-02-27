@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Requisitos de concepção ecológica](artigo-0003.md)
+[Artigo 3.º — Requisitos de conceção ecológica](artigo-0003.md)
 
 [Artigo 4.º — Avaliação da conformidade](artigo-0004.md)
 
@@ -52,12 +52,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9e3b6f17-e316-4026-91ba-0c7957c2ea84.0018.03/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
+> ([^1^](http://publications.europa.eu/resource/cellar/c06da18b-0ad3-4e66-baa7-c8db918a5d1b.0014.02/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9e3b6f17-e316-4026-91ba-0c7957c2ea84.0018.03/DOC_1#src.E0002)) JO L 37 de 13.2.2003, p. 19.
+> ([^2^](http://publications.europa.eu/resource/cellar/c06da18b-0ad3-4e66-baa7-c8db918a5d1b.0014.02/DOC_1#src.E0002)) JO L 37 de 13.2.2003, p. 19.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9e3b6f17-e316-4026-91ba-0c7957c2ea84.0018.03/DOC_1#src.E0003)) JO L 37 de 13.2.2003, p. 24.
+> ([^3^](http://publications.europa.eu/resource/cellar/c06da18b-0ad3-4e66-baa7-c8db918a5d1b.0014.02/DOC_1#src.E0003)) JO L 37 de 13.2.2003, p. 24.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9e3b6f17-e316-4026-91ba-0c7957c2ea84.0018.03/DOC_1#src.E0004)) JO L 71 de 10.3.1998, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/c06da18b-0ad3-4e66-baa7-c8db918a5d1b.0014.02/DOC_1#src.E0004)) JO L 71 de 10.3.1998, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9e3b6f17-e316-4026-91ba-0c7957c2ea84.0018.03/DOC_1#src.E0005)) JO L 242 de 10.9.2002, p. 44.
+> ([^5^](http://publications.europa.eu/resource/cellar/c06da18b-0ad3-4e66-baa7-c8db918a5d1b.0014.02/DOC_1#src.E0005)) JO L 242 de 10.9.2002, p. 44.

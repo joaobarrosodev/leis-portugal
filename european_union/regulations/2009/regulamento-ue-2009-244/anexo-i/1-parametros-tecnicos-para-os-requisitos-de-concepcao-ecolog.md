@@ -28,4 +28,4 @@ l) «Factor de potência», o rácio entre o valor absoluto da potência activa 
 
 m) «Luminância», a quantidade de luz por unidade de superfície aparente emitida ou reflectida por uma determinada zona contida num determinado ângulo sólido (unidade: cd/m^2^);
 
-n) «Teor de mercúrio da lâmpada», o mercúrio contido na lâmpada, medido em conformidade com o anexo da Decisão 2002/747/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/9e3b6f17-e316-4026-91ba-0c7957c2ea84.0018.03/DOC_1#E0005)).
+n) «Teor de mercúrio da lâmpada», o mercúrio contido na lâmpada, medido em conformidade com o anexo da Decisão 2002/747/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/c06da18b-0ad3-4e66-baa7-c8db918a5d1b.0014.02/DOC_1#E0005)).
