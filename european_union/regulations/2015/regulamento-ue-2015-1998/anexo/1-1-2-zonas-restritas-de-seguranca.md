@@ -1,0 +1,7 @@
+### 1.1.2. Zonas restritas de segurança
+
+1.1.2.1. As zonas restritas de segurança devem incluir, no mínimo: a) Uma área do aeroporto à qual têm acesso os passageiros rastreados que partem desse aeroporto; e b) Uma área do aeroporto pela qual pode passar, ou na qual pode ser mantida, a bagagem de porão rastreada que parte do aeroporto, a não ser que se trate de bagagem securizada; e c) Uma área do aeroporto destinada ao estacionamento das aeronaves que aguardam embarque ou carregamento.
+
+1.1.2.2. Uma área do aeroporto deve ser considerada como zona restrita de segurança, pelo menos enquanto estiverem a decorrer as atividades referidas no ponto 1.1.2.1. Ao definir uma zona restrita de segurança, todas as áreas suscetíveis de terem sido contaminadas devem ser submetidas a uma verificação de segurança imediatamente antes de a zona ser definida, a fim de assegurar, de forma razoável, que esta não contém artigos proibidos. Esta disposição considera-se cumprida nas aeronaves submetidas a uma verificação de segurança.
+
+1.1.2.3. Sempre que pessoas não autorizadas possam ter tido acesso a zonas restritas de segurança, todas as áreas suscetíveis de terem sido contaminadas devem ser submetidas, logo que possível, a uma verificação de segurança, a fim de assegurar, de forma razoável, que não contêm artigos proibidos. Esta disposição considera-se cumprida nas aeronaves submetidas a uma verificação de segurança.

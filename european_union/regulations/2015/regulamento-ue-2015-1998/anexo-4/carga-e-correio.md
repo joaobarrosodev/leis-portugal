@@ -1,0 +1,9 @@
+#### CARGA E CORREIO
+
+No que respeita à carga e ao correio, os países terceiros enumerados a seguir foram reconhecidos por aplicarem normas de segurança equivalentes às normas de base comuns em matéria de segurança da aviação civil:
+
+Se dispuser de informações que indiquem que as normas de segurança aplicadas pelo país terceiro ou por outro país ou território em causa, com um impacto significativo nos níveis globais de segurança da aviação da União, deixaram de ser equivalentes às normas de base comuns da União, a Comissão deve notificar sem demora as autoridades competentes dos Estados-Membros.
+
+Se dispuser de informações sobre ações, incluindo medidas compensatórias, que confirmem o restabelecimento da equivalência das normas de segurança pertinentes aplicadas pelo país terceiro ou por outro país ou território em causa, a Comissão deve notificar sem demora as autoridades competentes dos Estados-Membros.
+
+Ainda não foram adotadas disposições.

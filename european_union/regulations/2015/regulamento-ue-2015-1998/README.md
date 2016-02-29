@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-11-14 | Regulamento de Execução (UE) 2015/1998 da Comissão, de 5 de novembro de 2015 |
+| 2016-02-29 | REGULAMENTO DE EXECUÇÃO (UE) 2015/2426 |

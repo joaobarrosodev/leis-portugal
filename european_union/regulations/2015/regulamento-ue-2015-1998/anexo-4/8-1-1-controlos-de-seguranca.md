@@ -1,0 +1,7 @@
+### 8.1.1. Controlos de segurança — disposições gerais
+
+8.1.1.1. As provisões de bordo devem ser rastreadas antes de serem levadas para uma zona restrita de segurança, exceto se: a) Tiverem sido submetidas aos controlos de segurança necessários por uma transportadora aérea que as entrega à sua própria aeronave e tiverem sido protegidas contra interferências não autorizadas desde o momento em que estes controlos foram efetuados até à entrega na aeronave; ou b) Tiverem sido submetidas aos controlos de segurança necessários por um fornecedor reconhecido e protegidas contra interferências não autorizadas desde o momento em que estes controlos foram efetuados até à chegada à zona restrita de segurança ou, se aplicável, até à entrega à transportadora aérea ou a outro fornecedor reconhecido; ou c) Tiverem sido submetidas aos controlos de segurança necessários por um fornecedor conhecido e protegidas contra interferências não autorizadas desde o momento em que estes controlos foram efetuados até à entrega à transportadora aérea ou ao fornecedor reconhecido.
+
+8.1.1.2. Se existirem razões para suspeitar que foram manipuladas ou não foram protegidas contra interferências não autorizadas desde o momento em que foram efetuados os controlos de segurança, as provisões de bordo submetidas a tais controlos devem ser rastreadas antes de poderem entrar nas zonas restritas de segurança.
+
+8.1.1.3. Os controlos de segurança das provisões de bordo devem ser ainda sujeitos às disposições adicionais estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.

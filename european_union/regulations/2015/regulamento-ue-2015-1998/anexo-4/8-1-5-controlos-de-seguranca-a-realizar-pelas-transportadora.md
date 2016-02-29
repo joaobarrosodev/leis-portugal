@@ -1,0 +1,7 @@
+### 8.1.5. Controlos de segurança a realizar pelas transportadoras aéreas, pelos fornecedores reconhecidos e pelos fornecedores conhecidos
+
+8.1.5.1. As transportadoras aéreas, os fornecedores reconhecidos e os fornecedores conhecidos de provisões de bordo devem: a) Designar um responsável pela segurança na empresa; e b) Assegurar que as pessoas com acesso às provisões de bordo recebem formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7, antes de terem acesso a essas provisões; e c) Impedir o acesso não autorizado às suas instalações e às provisões de bordo; e d) Assegurar, de forma razoável, que as provisões de bordo não ocultam artigos proibidos; e e) Aplicar selos invioláveis em todos os veículos e/ou contentores que transportam provisões de bordo, ou protegê-los fisicamente. O disposto na alínea e) não é aplicável durante o transporte no lado ar.
+
+8.1.5.2. Se um fornecedor conhecido recorrer a outra empresa que não seja um fornecedor conhecido da transportadora aérea ou um fornecedor reconhecido para o transporte de provisões, o fornecedor conhecido deve garantir a realização de todos os controlos de segurança referidos no ponto 8.1.5.1.
+
+8.1.5.3. Os controlos de segurança a realizar pelas transportadoras aéreas e pelos fornecedores reconhecidos devem ser ainda sujeitos às disposições adicionais estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.

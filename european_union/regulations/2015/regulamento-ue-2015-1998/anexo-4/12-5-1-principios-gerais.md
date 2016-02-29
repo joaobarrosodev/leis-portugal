@@ -1,0 +1,11 @@
+### 12.5.1. Princípios gerais
+
+12.5.1.1. O sistema de projeção de imagens de ameaça (PIA) deve ser capaz de projetar combinações de imagens de ameaça (CTI) ou imagens de ameaça fictícias (FTI). As CTI são imagens de raios X de peças de bagagem ou outras remessas que contêm artigos que representam uma ameaça. As FTI são imagens de raios X de artigos que representam uma ameaça e que são projetadas nas imagens de raios X de peças de bagagem ou outras remessas sujeitas a rastreio. Os artigos que representam uma ameaça devem aparecer na imagem de raios X das peças de bagagem e das outras remessas distribuídos de forma uniforme e não numa posição fixa. Deve ser possível definir a percentagem de CTI e FTI a projetar. Caso sejam utilizadas CTI: a) O conceito de operação deve assegurar que o operador responsável pelo rastreio não consegue ver as peças de bagagem ou outras remessas introduzidas no equipamento de raios X ou SDE nem determinar se uma CTI é ou pode ser projetada; e b) O sistema PIA e as dimensões do arquivo devem oferecer garantias razoáveis de que o operador responsável pelo rastreio não é novamente exposto à mesma CTI num período de 12 meses. Caso o sistema de projeção de CTI seja utilizado em combinação com SDE exclusivamente usado para o rastreio de bagagem de porão, o requisito constante da alínea b) apenas é aplicável a partir de 1 de janeiro de 2019.
+
+12.5.1.2. O sistema PIA não deve prejudicar o desempenho nem o normal funcionamento do equipamento de raios X ou SDE. Não deve ser dada nenhuma indicação ao operador responsável pelo rastreio de que foi ou está prestes a ser projetada uma CTI ou uma FTI, até surgir uma mensagem de acordo com o ponto 12.5.2.2.
+
+12.5.1.3. Os meios de gestão do sistema PIA devem ser protegidos e de acesso exclusivo a pessoas autorizadas.
+
+12.5.1.4. Deve ser nomeado um administrador responsável pela gestão da configuração do sistema PIA.
+
+12.5.1.5. A autoridade competente deve realizar controlos regulares da correta implementação dos sistemas PIA, bem como garantir a sua correta configuração, incluindo a projeção realista e pertinente de CTI e FTI, quando utilizadas, a sua conformidade com os requisitos e a atualização das bibliotecas de imagens.

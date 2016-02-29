@@ -1,0 +1,15 @@
+#### APÊNDICE 4-C
+
+Sem prejuízo das normas de segurança aplicáveis, os passageiros não estão autorizados a transportar para as zonas restritas de segurança nem a bordo de uma aeronave os seguintes artigos:
+
+a) *Pistolas, armas de fogo e outros dispositivos que disparam projéteis* — dispositivos que podem ou aparentam poder ser utilizados para causar ferimentos graves através do disparo de um projétil, incluindo: — armas de fogo de qualquer tipo, tais como pistolas, revólveres, espingardas, caçadeiras, — armas de brinquedo, réplicas e imitações de armas de fogo que podem ser confundidas com armas verdadeiras, — componentes de armas de fogo, excluindo miras telescópicas, — armas de pressão de ar e de CO2, tais como pistolas, carabinas, espingardas e armas de zagalotes, — pistolas de sinais e pistolas de alarme, — bestas, arcos e flechas, — armas de caça submarina, — fundas e fisgas;
+
+b) *Dispositivos neutralizantes* — dispositivos destinados especificamente a atordoar ou a imobilizar, incluindo: — dispositivos de eletrochoque, tais como pistolas elétricas paralisantes, armas de dardos elétricos (*tasers*) e bastões elétricos, — dispositivos para atordoar e abater animais, — químicos, gases e aerossóis neutralizantes ou incapacitantes, tais como *mace*, gás pimenta, gás lacrimogéneo, gás ácido e aerossóis repelentes de animais;
+
+c) *Objetos pontiagudos ou cortantes* — objetos que, devido à sua ponta afiada ou às suas arestas cortantes, podem ser utilizados para causar ferimentos graves, incluindo: — objetos concebidos para cortar, tais como machados, machadinhas e cutelos, — *piolets* e picadores de gelo, — lâminas de barbear, — facas tipo x-ato, — facas com lâminas de comprimento superior a 6 cm, — tesouras com lâminas de comprimento superior a 6 cm medido a partir do eixo, — equipamento de artes marciais pontiagudo ou cortante, — espadas e sabres;
+
+d) *Ferramentas de trabalho* — ferramentas que podem ser utilizadas para causar ferimentos graves ou para ameaçar a segurança da aeronave, incluindo: — pés-de-cabra, — berbequins e pontas de broca, incluindo berbequins elétricos portáteis sem fios, — ferramentas com uma lâmina ou haste de comprimento superior a 6 cm que podem ser utilizadas como arma, tais como chaves de fendas e cinzéis, — serras, incluindo serras elétricas portáteis sem fios, — maçaricos, — pistolas de cavilhas e pistolas de pregos;
+
+e) *Instrumentos contundentes* — objetos que podem causar ferimentos graves se utilizados para agredir alguém fisicamente, incluindo: — tacos de basebol e softebol, — tacos e bastões, tais como matracas, mocas, cassetetes, — equipamento de artes marciais;
+
+f) *Explosivos e substâncias e engenhos incendiários* — explosivos e substâncias e engenhos incendiários que podem ou aparentam poder ser utilizados para causar ferimentos graves ou para ameaçar a segurança da aeronave, incluindo: — munições, — cartuchos explosivos, — detonadores e espoletas, — réplicas ou imitações de engenhos explosivos, — minas, granadas e outros explosivos militares, — fogo de artifício e outros artigos pirotécnicos, — geradores de fumo, — dinamite, pólvora e explosivos plásticos.

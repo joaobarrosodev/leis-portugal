@@ -1,0 +1,5 @@
+### 9.1.4. Controlos de segurança a realizar pelos fornecedores conhecidos ou pelos operadores aeroportuários
+
+9.1.4.1. Um fornecedor conhecido de provisões do aeroporto ou um operador aeroportuário que entrega provisões na zona restrita de segurança deve: a) Designar um responsável pela segurança na empresa; e b) Assegurar que as pessoas com acesso às provisões do aeroporto recebem formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7, antes de terem acesso a essas provisões; e c) Impedir o acesso não autorizado às suas instalações e às provisões do aeroporto; e d) Assegurar, de forma razoável, que não são ocultados artigos proibidos nas provisões do aeroporto; e e) Aplicar selos invioláveis em todos os veículos e/ou contentores que transportam provisões do aeroporto, ou protegê-los fisicamente. O disposto na alínea e) não é aplicável durante o transporte no lado ar.
+
+9.1.4.2. Se recorrer a outra empresa que não seja um fornecedor conhecido do operador aeroportuário para o transporte de provisões do aeroporto, o fornecedor conhecido deve garantir a realização de todos os controlos de segurança referidos neste ponto.

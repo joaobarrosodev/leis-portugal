@@ -1,0 +1,17 @@
+### 1.3.1. Rastreio das pessoas que não sejam passageiros e dos objetos que transportam
+
+1.3.1.1. O rastreio das pessoas que não sejam passageiros deve ser efetuado por um dos seguintes meios: a) Revista manual; b) Pórticos de deteção de metais (PDM); c) Cães detetores de explosivos; d) Detetores de vestígios de explosivos (DVE); e) Scâneres de segurança que não utilizam radiações ionizantes; f) Detetores de vestígios de explosivos (DVE) em combinação com detetores manuais de metais (DMM).
+
+1.3.1.2. Os pontos 4.1.1.3 a 4.1.1.6 e 4.1.1.10 a 4.1.1.11 são aplicáveis ao rastreio de pessoas que não sejam passageiros.
+
+1.3.1.3. Os cães detetores de explosivos e os DVE só podem ser utilizados como meios complementares de rastreio de pessoas que não sejam passageiros ou de forma aleatória, em alternância com revistas manuais, PDM ou scâneres de segurança.
+
+1.3.1.4. O rastreio dos objetos transportados por pessoas que não sejam passageiros deve ser efetuado por um dos seguintes meios: a) Revista manual; b) Equipamento de raios X; c) Sistemas de deteção de explosivos (SDE); d) Cães detetores de explosivos; e) Detetores de vestígios de explosivos (DVE).
+
+1.3.1.5. Os pontos 4.1.2.4 a 4.1.2.7 e 4.1.2.11 são aplicáveis ao rastreio dos objetos transportados por pessoas que não sejam passageiros.
+
+1.3.1.6. Os cães detetores de explosivos e os DVE só podem ser utilizados como meios complementares de rastreio de objetos transportados por pessoas que não sejam passageiros ou de forma aleatória, em alternância com revistas manuais, equipamento de raios X ou SDE.
+
+1.3.1.7. Se as pessoas que não são passageiros e os objetos que transportam tiverem de ser submetidos a um rastreio de forma aleatória e contínua, a frequência deste deve ser determinada pela autoridade competente com base numa avaliação dos riscos.
+
+1.3.1.8. O rastreio das pessoas que não sejam passageiros e dos objetos que transportam deve ser ainda sujeito às disposições adicionais estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
