@@ -1,0 +1,89 @@
+###### Artigo 2.º — Alteração ao Código do Imposto sobre o Rendimento das Pessoas Coletivas
+
+Os artigos 14.º e 51.º do Código do Imposto sobre o Rendimento das Pessoas Coletivas, aprovado pelo [Decreto-Lei n.º 442-B/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-b-1988-519003), de 30 de novembro, passam a ter a seguinte redação:
+
+«Artigo 14.º
+
+[...]
+
+1 - ...
+
+2 - ...
+
+3 - ...
+
+4 - ...
+
+5 - ...
+
+6 - ...
+
+7 - ...
+
+8 - ...
+
+9 - ...
+
+10 - ...
+
+11 - ...
+
+12 - ...
+
+13 - ...
+
+14 - ...
+
+15 - ...
+
+16 - ...
+
+17 - O disposto nos n.os 3, 6 e 8 não é aplicável aos lucros e reservas distribuídos quando exista uma construção ou série de construções que, tendo sido realizada com a finalidade principal ou uma das finalidades principais de obter uma vantagem fiscal que fruste o objeto e finalidade de eliminar a dupla tributação sobre tais rendimentos, não seja considerada genuína, tendo em conta todos os factos e circunstâncias relevantes.
+
+18 - Para efeitos do número anterior, considera-se que uma construção ou série de construções não é genuína na medida em que não seja realizada por razões económicas válidas e não reflita substância económica.
+
+Artigo 51.º
+
+[...]
+
+1 - ...
+
+2 - ...
+
+3 - ...
+
+4 - ...
+
+5 - ...
+
+6 - ...
+
+7 - ...
+
+8 - ...
+
+9 - ...
+
+10 - ...
+
+11 - (Revogado.)
+
+12 - (Revogado.)
+
+13 - O disposto no n.º 1 não é aplicável aos lucros e reservas distribuídos quando exista uma construção ou série de construções que, tendo sido realizada com a finalidade principal ou uma das finalidades principais de obter uma vantagem fiscal que fruste o objeto e finalidade de eliminar a dupla tributação sobre tais rendimentos, não seja considerada genuína, tendo em conta todos os factos e circunstâncias relevantes.
+
+14 - Para efeitos do número anterior, considera-se que uma construção ou série de construções não é genuína na medida em que não seja realizada por razões económicas válidas e não reflita substância económica.»
+
+Aprovada em 29 de janeiro de 2016.
+
+O Presidente da Assembleia da República, Eduardo Ferro Rodrigues.
+
+Promulgada em 18 de fevereiro de 2016.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendada em 24 de fevereiro de 2016.
+
+O Primeiro-Ministro, António Luís Santos da Costa.

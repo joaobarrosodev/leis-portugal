@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente lei altera o Código do Imposto sobre o Rendimento das Pessoas Coletivas, aprovado pelo [Decreto-Lei n.º 442-B/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-b-1988-519003), de 30 de novembro, transpondo a Diretiva [2015/121/UE](https://data.europa.eu/eli/dir/2015/121/oj?locale=pt), do Conselho, de 27 de janeiro de 2015, que altera a Diretiva [2011/96/UE](https://data.europa.eu/eli/dir/2011/96/oj?locale=pt), do Conselho, de 30 de novembro de 2011, relativa ao regime fiscal comum aplicável às sociedades-mãe e sociedades afiliadas de Estados membros diferentes.
