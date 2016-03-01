@@ -6,11 +6,15 @@
 
 a) Pelo requerente, 100 % do valor do rendimento social de inserção;
 
-b) Por cada indivíduo maior, 50 % do valor do rendimento social de inserção;
+b) Por cada indivíduo maior, 70 % do valor do rendimento social de inserção;
 
-c) Por cada indivíduo menor, 30 % do valor do rendimento social de inserção.
+c) Por cada indivíduo menor, 50 % do valor do rendimento social de inserção.
 
 3 - Para efeitos do número anterior, são considerados maiores os menores que preencham as condições de titularidade previstas no n.º 2 do artigo 4.º, assim como os seus cônjuges ou os menores que com eles vivam em união de facto.
+
+> Nota: [Artigo 4.º, Decreto-Lei n.º 1/2016 - Diário da República n.º 3/2016, Série I de 2016-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2016-73017523) 1. As alterações introduzidas ao presente artigo aplicam-se às prestações de rendimento social de inserção em curso e aos requerimentos que estejam dependentes de decisão por parte dos serviços competentes. 2. A partir de 1 de março de 2016, será feita a reavaliação extraordinária e imediata da condição de recursos e proceder-se-á ao recálculo da prestação em todos os processos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1/2016 - Diário da República n.º 3/2016, Série I de 2016-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2016-73017523), em vigor a partir de 2016-03-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 
