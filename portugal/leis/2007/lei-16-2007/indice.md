@@ -17,3 +17,5 @@
 [Artigo 7.º — Revogação](artigo-0007.md)
 
 [Artigo 8.º — Regulamentação](artigo-0008.md)
+
+[Assinatura](assinatura.md)
