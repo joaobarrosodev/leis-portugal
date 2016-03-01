@@ -1,6 +1,6 @@
 ###### Artigo 389.º — (Tramitação)
 
-1 - O Ministério Público pode substituir a apresentação da acusação pela leitura do auto de notícia da autoridade que tiver procedido à detenção, exceto em caso de crime punível com pena de prisão cujo limite máximo seja superior a 5 anos, ou em caso de concurso de infrações cujo limite máximo seja superior a 5 anos de prisão, situação em que deverá apresentar acusação.
+1 - O Ministério Público pode substituir a apresentação da acusação pela leitura do auto de notícia da autoridade que tiver procedido à detenção.
 
 2 - Caso seja insuficiente, a factualidade constante do auto de notícia pode ser completada por despacho do Ministério Público proferido antes da apresentação a julgamento, sendo tal despacho igualmente lido em audiência.
 
@@ -11,6 +11,8 @@
 5 - A apresentação da acusação e da contestação substituem as exposições introdutórias referidas no artigo 339.º
 
 6 - Finda a produção de prova, a palavra é concedida por uma só vez, ao Ministério Público, aos representantes dos assistentes e das partes civis e ao defensor pelo prazo máximo de 30 minutos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2016 - Diário da República n.º 39/2016, Série I de 2016-02-25](https://diariodarepublica.pt/dr/detalhe/lei/1-2016-73716679), em vigor a partir de 2016-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 

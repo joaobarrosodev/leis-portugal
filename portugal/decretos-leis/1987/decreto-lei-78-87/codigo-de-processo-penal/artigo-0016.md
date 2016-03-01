@@ -8,11 +8,13 @@ a) Previstos no capítulo II do título V do livro II do Código Penal; ou
 
 b) Cuja pena máxima, abstractamente aplicável, seja igual ou inferior a cinco anos de prisão.
 
-c) Que devam ser julgados em processo sumário.
+c) (Revogado.)
 
 3 - Compete ainda ao tribunal singular julgar os processos por crimes previstos no artigo 14.º, n.º 2, alínea b), mesmo em caso de concurso de infracções, quando o Ministério Público, na acusação, ou, em requerimento, quando seja superveniente o conhecimento do concurso, entender que não deve ser aplicada, em concreto, pena de prisão superior a cinco anos.
 
 4 - No caso previsto no número anterior, o tribunal não pode aplicar pena de prisão superior a cinco anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2016 - Diário da República n.º 39/2016, Série I de 2016-02-25](https://diariodarepublica.pt/dr/detalhe/lei/1-2016-73716679), em vigor a partir de 2016-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 

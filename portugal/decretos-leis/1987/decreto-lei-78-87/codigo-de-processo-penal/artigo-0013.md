@@ -6,13 +6,11 @@
 
 3 - O requerimento do Ministério Público e o do assistente devem ter lugar no prazo para dedução da acusação, conjuntamente com esta, e o do arguido, no prazo do requerimento para abertura de instrução. Havendo instrução, o requerimento do arguido e o do assistente que não deduziu acusação devem ter lugar no prazo de oito dias a contar da notificação da pronúncia.
 
-4 - Nos casos em que o processo devesse seguir a forma sumária, o requerimento para a intervenção de júri é apresentado:
-
-a) Pelo Ministério Público e pelo arguido desde que tenham exercido o direito consagrado nos n.os 2 e 3 do artigo 382.º, até ao início da audiência;
-
-b) Pelo assistente no início da audiência.
+4 - (Revogado.)
 
 5 - O requerimento de intervenção do júri é irretractável.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2016 - Diário da República n.º 39/2016, Série I de 2016-02-25](https://diariodarepublica.pt/dr/detalhe/lei/1-2016-73716679), em vigor a partir de 2016-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 

@@ -1,12 +1,14 @@
 ###### Artigo 381.º — (Quando tem lugar)
 
-1 - São julgados em processo sumário os detidos em flagrante delito, nos termos dos artigos 255.º e 256.º:
+1 - São julgados em processo sumário os detidos em flagrante delito, nos termos dos artigos 255.º e 256.º, por crime punível com pena de prisão cujo limite máximo não seja superior a 5 anos, mesmo em caso de concurso de infrações:
 
 a) Quando à detenção tiver procedido qualquer autoridade judiciária ou entidade policial; ou
 
 b) Quando a detenção tiver sido efetuada por outra pessoa e, num prazo que não exceda duas horas, o detido tenha sido entregue a uma autoridade judiciária ou entidade policial, tendo esta redigido auto sumário da entrega.
 
-2 - O disposto no número anterior não se aplica aos detidos em flagrante delito por crime a que corresponda a alínea m) do artigo 1.º ou por crime previsto no título iii e no capítulo i do título v do livro ii do Código Penal e na Lei Penal Relativa às Violações do Direito Internacional Humanitário.
+2 - São ainda julgados em processo sumário, nos termos do número anterior, os detidos em flagrante delito por crime punível com pena de prisão de limite máximo superior a 5 anos, mesmo em caso de concurso de infrações, quando o Ministério Público, na acusação, entender que não deve ser aplicada, em concreto, pena de prisão superior a 5 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2016 - Diário da República n.º 39/2016, Série I de 2016-02-25](https://diariodarepublica.pt/dr/detalhe/lei/1-2016-73716679), em vigor a partir de 2016-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 

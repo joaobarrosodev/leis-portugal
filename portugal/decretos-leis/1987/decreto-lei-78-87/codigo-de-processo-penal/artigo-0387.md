@@ -22,11 +22,13 @@ c) Até ao limite de 20 dias após a detenção, sempre que o arguido tiver requ
 
 8 - Os exames, relatórios periciais e documentos que se destinem a instruir processo sumário revestem, para as entidades a quem são requisitados, carácter urgente, devendo o Ministério Público ou juiz requisitá-las ou insistir pelo seu envio, consoante os casos, com essa menção.
 
-9 - Em caso de crime punível com pena de prisão cujo limite máximo não seja superior a 5 anos, ou em caso de concurso de infrações cujo limite máximo não seja superior a 5 anos de prisão, toda a prova deve ser produzida no prazo máximo de 60 dias a contar da data da detenção, podendo, excecionalmente, por razões devidamente fundamentadas, designadamente por falta de algum exame ou relatório pericial, ser produzida no prazo máximo de 90 dias a contar da data da detenção.
+9 - (Revogado.)
 
-10 - Em caso de crime punível com pena de prisão cujo limite máximo seja superior a 5 anos, ou em caso de concurso de infrações cujo limite máximo seja superior a 5 anos de prisão, os prazos a que alude o número anterior elevam-se para 90 e 120 dias, respetivamente.
+10 - (Revogado.)
 
 > Nota: [Lei Orgânica n.º 2/2004 - Diário da República n.º 111/2004, Série I-A de 2004-05-12](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2004-264283) Determinada a suspensão, no período de 1 de junho a 11 de julho de 2004, da vigência das normas constantes dos n.os 2 a 4 do artigo 387.º do Código de Processo Penal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2016 - Diário da República n.º 39/2016, Série I de 2016-02-25](https://diariodarepublica.pt/dr/detalhe/lei/1-2016-73716679), em vigor a partir de 2016-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
