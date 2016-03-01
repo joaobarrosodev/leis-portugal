@@ -28,4 +28,6 @@ l) Posição dos membros do agregado familiar dos candidatos, e por outros famil
 
 3 - O candidato a padrinho não pode, igualmente, estar inibido do exercício das responsabilidades parentais nem ter o seu exercício limitado nos termos do artigo 1918.º do Código Civil.
 
-4 - Para efeitos da ponderação a que se refere o n.º 1, é, ainda, aplicável à habilitação dos padrinhos, com as necessárias adaptações, o disposto no artigo 3.º da Lei n.º 9/2010, de 31 de Março, e no artigo 7.º da Lei n.º 7/2001, de 11 de Maio.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 2/2016 - Diário da República n.º 41/2016, Série I de 2016-02-29](https://diariodarepublica.pt/dr/detalhe/lei/2-2016-73740375), em vigor a partir de 2016-03-01
