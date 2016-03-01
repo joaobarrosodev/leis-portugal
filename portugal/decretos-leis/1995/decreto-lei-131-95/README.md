@@ -34,3 +34,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-09-02 | Lei n.º 23/2013 |
 | 2015-08-17 | Lei n.º 90/2015 |
 | 2015-11-01 | Decreto-Lei n.º 201/2015 |
+| 2016-03-01 | Lei n.º 2/2016 |

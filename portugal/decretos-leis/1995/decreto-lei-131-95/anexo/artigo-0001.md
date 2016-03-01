@@ -36,6 +36,10 @@ q) Os que determinem a modificação ou extinção de qualquer dos factos indica
 
 2 - Os factos respeitantes a estrangeiros só estão sujeitos a registo obrigatório quando ocorram em território português.
 
+3 - Quando os sujeitos da relação jurídica de filiação, adoção ou apadrinhamento civil estejam casados ou unidos de facto com pessoa do mesmo sexo, os assentos, averbamentos ou novos assentos de nascimento no registo civil são efetuados de forma idêntica à prevista nas leis em vigor para casais de sexo diferente.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 2/2016 - Diário da República n.º 41/2016, Série I de 2016-02-29](https://diariodarepublica.pt/dr/detalhe/lei/2-2016-73740375), em vigor a partir de 2016-03-01
+
 > Alterado pelo/a Artigo 29.º do/a [Lei n.º 103/2009 - Diário da República n.º 177/2009, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/lei/103-2009-489737), em vigor a partir de 2010-10-28
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 53/2004 - Diário da República n.º 66/2004, Série I-A de 2004-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), em vigor a partir de 2004-09-14
