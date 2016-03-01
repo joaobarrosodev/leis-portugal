@@ -11,3 +11,5 @@
 [Artigo 4.º — Norma revogatória](artigo-0004.md)
 
 [Artigo 5.º — Disposição final](artigo-0005.md)
+
+[Assinatura](assinatura.md)
