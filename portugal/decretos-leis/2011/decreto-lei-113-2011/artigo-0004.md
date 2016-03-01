@@ -30,11 +30,11 @@ m) Os jovens integrados em qualquer das respostas sociais de acolhimento por dec
 
 n) Os requerentes de asilo e refugiados e respetivos cônjuges ou equiparados e descendentes diretos.
 
-2 - A isenção prevista na alínea a) do número anterior não se aplica à concretização da interrupção de gravidez na situação prevista na alínea e) do n.º 1 do artigo 142.º do Código Penal, aprovado pelo Decreto-Lei n.º 400/82, de 23 de setembro, na redação que lhe foi conferida pela Lei n.º 16/2007, de 17 de abril.
+2 - A prova dos factos referidos no n.º 1 faz-se por documento emitido pelos serviços oficiais competentes.
 
-3 - A prova dos factos referidos no n.º 1 faz-se por documento emitido pelos serviços oficiais competentes.
+3 - Para os efeitos previstos no número anterior, os termos e as condições da apresentação do documento são definidos pelo conselho diretivo da Administração Central do Sistema de Saúde, I.P.
 
-4 - Para os efeitos previstos no número anterior, os termos e as condições da apresentação do documento são definidos pelo conselho diretivo da Administração Central do Sistema de Saúde, I.P.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 3/2016 - Diário da República n.º 41/2016, Série I de 2016-02-29](https://diariodarepublica.pt/dr/detalhe/lei/3-2016-73740376), em vigor a partir de 2016-03-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 134/2015 - Diário da República n.º 174/2015, Série I de 2015-09-07](https://diariodarepublica.pt/dr/detalhe/lei/134-2015-70196961), em vigor a partir de 2015-10-01
 
