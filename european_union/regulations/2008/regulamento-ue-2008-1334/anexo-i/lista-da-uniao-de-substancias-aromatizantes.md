@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/d8419156-9a5b-4767-b58e-46a5fe81ed0d.0015.02/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/f89a2904-188d-4ec1-b41a-08d04a03d7ad.0015.02/DOC_1#E0022) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/d8419156-9a5b-4767-b58e-46a5fe81ed0d.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/f89a2904-188d-4ec1-b41a-08d04a03d7ad.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -300,7 +300,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.211 | Undeca-1,5-dien-3-ol | 56722-23-7 |  |  |  |  |  | EFSA |
 | [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.213 | Álcool vanilílico | 498-00-0 | 886 | 690 |  |  |  | AESA |
-| 02.214 | Vetiverol | 89-88-3 | 1866 | 10321 |  |  | 2 | AESA |
+| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.216 | 12-beta-Santalen-14-ol | 77-42-9 |  | 74 |  |  | 2 | AESA |
 | 02.217 | 12-alfa-Santalen-14-ol | 115-71-9 |  | 74 |  |  | 2 | AESA |
 | 02.219 | 2,6-Dimetil-2-heptanol | 13254-34-7 |  |  |  |  |  | AESA |
@@ -1792,7 +1793,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.818 | Acetato de 3,7,11-trimetildodeca-2,6,10-trienilo | 29548-30-9 | 1831 |  |  |  |  | AESA |
 | 09.819 | Acetato de 3,5,5-trimetil-hexilo | 58430-94-7 |  |  |  |  |  | AESA |
 | 09.820 | Acetato de undecilo | 1731-81-3 |  | 10906 |  |  |  | AESA |
-| 09.821 | Acetato de vetiverilo | 117-98-6 | 1867 | 11887 |  |  | 2 | AESA |
+| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.822 | Acetato de isopropenilo | 108-22-5 | 1835 |  |  |  |  | AESA |
 | 09.824 | 2-Acetilbutirato de etilo | 607-97-6 |  |  |  |  |  | AESA |
 | 09.825 | Benzoato de pentilo | 2049-96-9 |  | 2307 |  |  |  | AESA |
@@ -2169,7 +2171,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 12.259 | 1-Mercapto-p-mentan-3-ona | 29725-66-4 | 1673 |  | No mínimo 89 %; componentes secundários: 8-9 % de piperitona e 1-2 % de alfa-terpineol |  | 2 | AESA |
 | 12.264 | 4,2-Tiopentanona | 92585-08-5 | 1670 |  |  |  |  | AESA |
 | 12.265 | (E)-2-Metil-1-metiltio-2-buteno | 89534-74-7 | 1683 |  |  |  |  | AESA |
-| 12.266 | 2-Mercaptopropionato de metilo | 53907-46-3 |  |  |  |  |  | AESA |
+| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.267 | 2-Mercaptopropionato de propilo | 19788-50-2 | 1667 |  |  |  |  | AESA |
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
@@ -2437,7 +2440,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 14.071 | Nicotinato de metilo | 93-60-7 | 1320 |  |  |  |  | AESA |
 | 14.072 | 2-(3-Fenilpropil)piridina | 2110-18-1 | 1321 |  |  |  |  | AESA |
 | 14.077 | 2-Etil-(3,5 ou 6)-metoxipirazina (85 %) e 2-metil-(3,5 ou 6)-metoxipirazina (13 %) | 2-Et-3-MeO: 25680-58-4, 2-Et-5-MeO: 68039-50-9, 2-Et-6-MeO: 67845-38-9, 2-Me-3-MeO: 2847-30-5, 2-Me-5-MeO: 2882-22-6, 2-Me-6-MeO: 2882-21-5 | 789 | 11329 |  |  |  | AESA |
-| 14.079 | 2-Acetil-1,4,5,6-tetra-hidropiridina | 27300-27-2 |  |  |  |  | 2 | AESA |
+| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.080 | 2-Acetil-1-pirrolina | 99583-29-6 | 1604 |  |  |  |  | AESA |
 | 14.081 | 5-Acetil-2,3-dimetilpirazina | 54300-10-6 |  |  |  |  |  | AESA |
 | 14.082 | 2-Acetil-3-metilpirazina | 23787-80-6 | 950 | 11296 |  |  |  | AESA |
@@ -2508,7 +2512,7 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.164 | 2-Propilpiridina | 622-39-9 | 1322 |  |  |  |  | AESA |
 | 14.167 | 1-Pirrolina | 5724-81-2 | 1603 |  |  |  |  | AESA |
-| 14.168 | 2-Propionil-1-pirrolina 1 % em triglicéridos de óleos vegetais | 133447-37-7 | 1605 |  |  |  | 2 | AESA |
+| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.170 | 5-Etil-2,3-dimetilpirazina | 15707-34-3 |  |  |  |  |  | AESA |
