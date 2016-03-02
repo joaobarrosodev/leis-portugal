@@ -6,11 +6,11 @@
 
 3 - O máximo de desembarque anual fixado para a frota portuguesa é repartido pelos grupos de embarcações que capturam sardinha com arte de cerco, nos seguintes termos:
 
-a) 97 % para o grupo constituído pelas embarcações cujos armadores ou proprietários sejam membros das organizações de produtores (OP) reconhecidas para a espécie sardinha;
+a) 98,5 %, para o grupo constituído pelas embarcações cujos armadores ou proprietários sejam membros das organizações de produtores (OP) reconhecidas para a espécie sardinha;
 
-b) 1,5 % para o grupo constituído pelas embarcações cujos armadores ou proprietários não sejam membros das OP reconhecidas para a espécie sardinha.
+b) 1,5 %, para o grupo constituído pelas embarcações cujos armadores ou proprietários não sejam membros das OP reconhecidas para a espécie sardinha.
 
-c) 1,5 % para constituição de uma reserva nacional.
+c) (Revogada.)
 
 4 - Para as embarcações cujos armadores ou proprietários não sejam membros de uma OP, são fixados os seguintes limites máximos de desembarques de sardinha por dia:
 
@@ -23,6 +23,8 @@ b) 1,5 t para embarcações com comprimento de fora a fora inferior ou igual a 1
 6 - As competências referidas nos n.os 1 e 5 podem ser delegadas, nos termos gerais, no director-geral das Pescas e Aquicultura.
 
 7 - [revogado]..
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 34-A/2016 - Diário da República n.º 41/2016, 1º Suplemento, Série I de 2016-02-29](https://diariodarepublica.pt/dr/detalhe/portaria/34-a-2016-73752569), em vigor a partir de 2016-03-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 173-A/2015 - Diário da República n.º 110/2015, 2º Suplemento, Série I de 2015-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/173-a-2015-67444555), em vigor a partir de 2015-06-09, produz efeitos a partir de 2015-06-01
 
