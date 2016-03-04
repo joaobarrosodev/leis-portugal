@@ -2,7 +2,7 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1.º — Concessão de serviço público](artigo-0001.md)
+[Artigo 1.º — Concessão de Serviço Público](artigo-0001.md)
 
 [Artigo 2.º — Criação da Concessionária de Estradas VIAEXPRESSO da Madeira, S. A.](artigo-0002.md)
 
