@@ -82,6 +82,8 @@ b) Em caso de existência de relações especiais, nos termos do disposto no n.�
 
 16 - Estão ainda isentos de IRC os pagamentos de juros e royalties entre uma sociedade residente em território português, ou um estabelecimento estável aí localizado, e uma sociedade residente na Confederação Suíça, ou um estabelecimento estável aí localizado, nos termos e condições referidos no artigo 15.º do Acordo entre a Comunidade Europeia e a Confederação Suíça, que prevê medidas equivalentes às previstas na Diretiva n.º <a href="eurlex.asp?ano=2003&id=303L0048" title="Link para Directiva da Comunidade Europeia">2003/48/CE</a>, do Conselho, de 3 de junho, relativa à tributação dos rendimentos da poupança sob a forma de juros, sempre que estejam verificados os requisitos e condições previstos nos n.os 13 a 15, com as necessárias adaptações.
 
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2016 - Diário da República n.º 41/2016, Série I de 2016-02-29](https://diariodarepublica.pt/dr/detalhe/lei/5-2016-73740378), em vigor a partir de 2016-03-05
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05
 
 > Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

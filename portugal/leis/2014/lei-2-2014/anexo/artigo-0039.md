@@ -8,7 +8,7 @@ b) As que se destinem a fazer face a encargos com garantias a clientes previstas
 
 c) As provisões técnicas constituídas obrigatoriamente, por força de normas emanadas pelo Instituto de Seguros de Portugal, de caráter genérico e abstrato, pelas empresas de seguros sujeitas à sua supervisão e pelas sucursais em Portugal de empresas seguradoras com sede em outro Estado membro da União Europeia;
 
-d) As que, constituídas pelas empresas pertencentes ao setor das indústrias extrativas ou de tratamento e eliminação de resíduos, se destinem a fazer face aos encargos com a reparação dos danos de caráter ambiental dos locais afetos à exploração, sempre que tal seja obrigatório e após a cessação desta, nos termos da legislação aplicável.
+d) As constituídas com o objetivo de fazer face aos encargos com a reparação dos danos de caráter ambiental dos locais afetos à exploração, sempre que tal seja obrigatório nos termos da legislação aplicável e após a cessação desta.
 
 2 - A determinação das provisões referidas no número anterior deve ter por base as condições existentes no final do período de tributação.
 
@@ -19,3 +19,5 @@ d) As que, constituídas pelas empresas pertencentes ao setor das indústrias ex
 5 - O montante anual da provisão para garantias a clientes a que refere a alínea b) do n.º 1 é determinado pela aplicação às vendas e prestações de serviços sujeitas a garantia efetuadas no período de tributação de uma percentagem que não pode ser superior à que resulta da proporção entre a soma dos encargos derivados de garantias a clientes efetivamente suportados nos últimos três períodos de tributação e a soma das vendas e prestações de serviços sujeitas a garantia efetuadas nos mesmos períodos.
 
 6 - O montante anual acumulado das provisões técnicas, referidas na alínea c) do n.º 1, não deve ultrapassar os valores mínimos que resultem da aplicação das normas emanadas da entidade de supervisão.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05, produz efeitos a partir de 2015-01-01
