@@ -38,7 +38,7 @@ Os artigos 14.º e 51.º do Código do Imposto sobre o Rendimento das Pessoas Co
 
 16 - ...
 
-17 - O disposto nos n.os 3, 6 e 8 não é aplicável aos lucros e reservas distribuídos quando exista uma construção ou série de construções que, tendo sido realizada com a finalidade principal ou uma das finalidades principais de obter uma vantagem fiscal que fruste o objeto e finalidade de eliminar a dupla tributação sobre tais rendimentos, não seja considerada genuína, tendo em conta todos os factos e circunstâncias relevantes.
+17 - O disposto nos n.os 3, 6 e 8 não é aplicável aos lucros e reservas distribuídos quando exista uma construção ou série de construções que, tendo sido realizada com a finalidade principal ou uma das finalidades principais de obter uma vantagem fiscal que frustre o objeto e finalidade de eliminar a dupla tributação sobre tais rendimentos, não seja considerada genuína, tendo em conta todos os factos e circunstâncias relevantes.
 
 18 - Para efeitos do número anterior, considera-se que uma construção ou série de construções não é genuína na medida em que não seja realizada por razões económicas válidas e não reflita substância económica.
 
@@ -70,9 +70,11 @@ Artigo 51.º
 
 12 - (Revogado.)
 
-13 - O disposto no n.º 1 não é aplicável aos lucros e reservas distribuídos quando exista uma construção ou série de construções que, tendo sido realizada com a finalidade principal ou uma das finalidades principais de obter uma vantagem fiscal que fruste o objeto e finalidade de eliminar a dupla tributação sobre tais rendimentos, não seja considerada genuína, tendo em conta todos os factos e circunstâncias relevantes.
+13 - O disposto no n.º 1 não é aplicável aos lucros e reservas distribuídos quando exista uma construção ou série de construções que, tendo sido realizada com a finalidade principal ou uma das finalidades principais de obter uma vantagem fiscal que frustre o objeto e finalidade de eliminar a dupla tributação sobre tais rendimentos, não seja considerada genuína, tendo em conta todos os factos e circunstâncias relevantes.
 
 14 - Para efeitos do número anterior, considera-se que uma construção ou série de construções não é genuína na medida em que não seja realizada por razões económicas válidas e não reflita substância económica.»
+
+> Alterado pelo/a [Declaração de Retificação n.º 4/2016](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2016-74185615), publicado em 2016-04-19.
 
 Aprovada em 29 de janeiro de 2016.
 
