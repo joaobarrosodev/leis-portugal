@@ -20,27 +20,21 @@ d) Caracterização das funções;
 
 e) Requisitos de admissão e critérios de seleção.
 
-6 - São critérios objetivos de seleção, a seguir obrigatoriamente, para os grupos de recrutamento previstos no Decreto-Lei n.º 27/2006, de 10 de fevereiro:
+6 - São critérios objetivos de seleção, a seguir obrigatoriamente, para os grupos de recrutamento previstos no Decreto-Lei n.º 27/2006, de 10 de fevereiro, e no Decreto-Lei n.º 176/2014, de 12 de dezembro:
 
-a) A graduação profissional nos termos do n.º 1 do artigo 11.º, com a ponderação de 50 %;
+a) A graduação profissional nos termos do n.º 1 do artigo 11.º;
 
-b) A avaliação curricular, seguindo o modelo de currículo definido pela escola, tendo como referência o modelo europeu;
+b) [Revogada];
 
-c) Para efeitos de desempate é utilizada a entrevista ou outro critério que a escola considere pertinente, nos termos da lei.
+c) Para efeitos de desempate é utilizado o previsto no n.º 2 do artigo 12.º
 
-7 - A avaliação do currículo deve ter em conta, pelo menos, os seguintes aspetos:
+7 - [Revogado].
 
-a) Avaliação de desempenho;
+8 - [Revogado].
 
-b) Experiência profissional considerando, designadamente a dinamização de projetos pedagógicos, níveis lecionados e funções desempenhadas;
+9 - [Revogado].
 
-c) Habilitações e formação complementar;
-
-8 - Na avaliação curricular a ponderação de cada critério deve constar na aplicação eletrónica, para conhecimento dos candidatos.
-
-9 - Os candidatos são primeiro ordenados de acordo com o critério da alínea a), sendo a lista divulgada na página eletrónica do agrupamento de escolas ou escola não agrupada.
-
-10 - Esgotada a possibilidade de colocação de docentes profissionalizados, pode a escola, a título excecional, selecionar docentes com habilitação própria, seguindo os critérios de seleção identificados nos n.os 6 a 9, substituindo na alínea a) do n.º 6 a graduação profissional pela classificação académica acrescida de 0,5 pontos por cada ano escolar completo, arredondada às milésimas, nos termos da subalínea iii) da alínea b) do n.º 1 do artigo 11.º
+10 - Esgotada a possibilidade de colocação de docentes profissionalizados, pode a escola, a título excecional, selecionar docentes com habilitação própria, seguindo os critérios de seleção identificados no n.º 6, substituindo a graduação profissional pela classificação académica, acrescida de 0,5 pontos por cada ano escolar completo, arredondada às milésimas, nos termos da subalínea iii) da alínea b) do n.º 1 do artigo 11.º
 
 11 - São critérios objetivos de seleção, a seguir obrigatoriamente, para os técnicos especializados:
 
@@ -65,5 +59,7 @@ c) Número de anos de experiência profissional na área, com uma ponderação d
 18 - A apresentação é realizada no agrupamento de escolas ou escola não agrupada até ao segundo dia útil seguinte ao da comunicação da colocação.
 
 19 - O não cumprimento dos prazos referidos nos números anteriores determina a anulação da colocação e a aplicação do disposto na alínea c) do artigo 18.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9/2016 - Diário da República n.º 46/2016, Série I de 2016-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2016-73788169), em vigor a partir de 2016-03-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

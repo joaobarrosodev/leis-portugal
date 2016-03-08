@@ -4,11 +4,11 @@
 
 2 - Para efeitos do número anterior, consideram-se necessidades temporárias:
 
-a) As que subsistam ao procedimento da reserva de recrutamento, após 31 de dezembro;
+a) [Revogada];
 
 b) Os horários inferiores a oito horas letivas, desde que não sejam utilizados para completamento;
 
-c) As que resultem de horários não ocupados na reserva de recrutamento e na bolsa da contratação de escola;
+c) As que resultem de horários não ocupados na reserva de recrutamento;
 
 d) As resultantes de duas não aceitações, referentes ao mesmo horário, nas colocações da reserva de recrutamento.
 
@@ -19,5 +19,7 @@ d) As resultantes de duas não aceitações, referentes ao mesmo horário, nas c
 5 - (Revogado).
 
 6 - O presente procedimento é aplicável às escolas portuguesas no estrangeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9/2016 - Diário da República n.º 46/2016, Série I de 2016-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2016-73788169), em vigor a partir de 2016-03-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

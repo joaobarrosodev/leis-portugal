@@ -6,7 +6,7 @@
 
 3 - No âmbito da reserva de recrutamento, os docentes referidos na alínea a) do n.º 1 do artigo 28.º podem ser colocados em horários completos e incompletos, de duração igual ou inferior a um ano escolar, até ao final do correspondente ano letivo.
 
-4 - A colocação de candidatos à contratação através do procedimento previsto neste artigo termina em 31 de dezembro.
+4 - A colocação de candidatos à contratação através do procedimento previsto neste artigo realiza-se até ao final do ano letivo.
 
 5 - Os candidatos referidos nos n.os 3 e 4 cuja colocação caduque regressam à reserva de recrutamento para efeitos de nova colocação.
 
@@ -23,5 +23,7 @@
 11 - Na ausência de aceitação ou apresentação considera-se a colocação sem efeito, aplicando-se o disposto no artigo 18.º, com as necessárias adaptações.
 
 12 - Da colocação pode ser interposto recurso hierárquico, elaborado em formulário eletrónico, sem efeito suspensivo, a apresentar no prazo de cinco dias úteis ao membro do Governo competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9/2016 - Diário da República n.º 46/2016, Série I de 2016-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2016-73788169), em vigor a partir de 2016-03-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26

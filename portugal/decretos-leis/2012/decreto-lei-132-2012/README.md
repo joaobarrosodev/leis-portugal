@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-10-23 | Decreto-Lei n.º 146/2013 |
 | 2013-12-01 | Lei n.º 80/2013 |
 | 2014-05-26 | Declaração de Retificação n.º 36/2014 e mais 1 ato |
+| 2016-03-08 | Decreto-Lei n.º 9/2016 |

@@ -20,7 +20,7 @@ c) São igualmente ordenados na 2.ª prioridade os docentes de estabelecimentos 
 
 d) 3.ª prioridade - indivíduos qualificados profissionalmente para o grupo de recrutamento a que se candidatam.
 
-4 - O disposto na alínea a) do número anterior é aplicado aos docentes que tenham exercido ou exerçam funções em:
+4 -O disposto na alínea b) do número anterior é aplicado aos docentes que tenham exercido ou exerçam funções em:
 
 a) Estabelecimentos integrados na rede pública do Ministério da Educação e Ciência;
 
@@ -31,5 +31,7 @@ c) Estabelecimentos do ensino superior público;
 d) Estabelecimentos ou instituições de ensino dependentes ou sob a tutela de outros ministérios que tenham protocolo com o Ministério da Educação e Ciência;
 
 e) Estabelecimentos do ensino português no estrangeiro, incluindo ainda o exercício de funções docentes como agentes da cooperação portuguesa nos termos do correspondente estatuto jurídico.
+
+> Retificado pelo/a [Declaração de Retificação n.º 36/2014 - Diário da República n.º 139/2014, Série I de 2014-07-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2014-55021024), em vigor a partir de 2014-05-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121), em vigor a partir de 2014-05-26
