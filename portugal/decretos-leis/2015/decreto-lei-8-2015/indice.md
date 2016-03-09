@@ -11,3 +11,5 @@
 [Artigo 4.º — Disposição transitória](artigo-0004.md)
 
 [Artigo 5.º — Produção de efeitos](artigo-0005.md)
+
+[Assinatura](assinatura.md)

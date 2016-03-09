@@ -1,3 +1,5 @@
 ###### Artigo 4.º — Disposição transitória
 
-Durante o ano de 2015, o reconhecimento do direito à antecipação da idade normal de acesso à pensão de velhice, nos termos previstos no n.º 2 do artigo 21.º do Decreto-Lei n.º 187/2007, de 10 de maio, alterado pela Lei n.º 64-A/2008, de 31 de dezembro, e pelo Decreto-Lei n.º 167-E/2013, de 31 de dezembro, depende de o beneficiário ter idade igual ou superior a 60 anos e 40 ou mais anos civis de registo de remunerações relevantes para cálculo da pensão.
+Até à revisão do regime de flexibilização da idade de pensão de velhice por antecipação, o reconhecimento do direito à antecipação da idade normal de acesso à pensão de velhice, nos termos do n.º 2 do artigo 21.º do Decreto-Lei n.º 187/2007, de 10 de maio, alterado pela Lei n.º 64-A/2008, de 31 de dezembro, e pelos Decretos-Leis n.os 167-E/2013, de 31 de dezembro, e 8/2015, de 14 de janeiro, depende de o beneficiário ter idade igual ou superior a 60 anos e 40 ou mais anos civis com registo de remunerações relevantes para o cálculo da pensão.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2016 - Diário da República n.º 47/2016, Série I de 2016-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2016-73803671), em vigor a partir de 2016-03-09
