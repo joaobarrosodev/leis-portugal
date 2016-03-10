@@ -86,7 +86,7 @@
 
 #### Secção III — Conselho de administração
 
-[Artigo 9.º — Composição do conselho de administração](anexo/artigo-0009.md)
+[Artigo 9.º — Composição conjunta do conselho de administração](anexo/artigo-0009.md)
 
 [Artigo 10.º — Competência do conselho de administração](anexo/artigo-0010.md)
 
