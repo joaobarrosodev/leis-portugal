@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objecto
 
-O presente diploma adapta à Região Autónoma da Madeira o Decreto-Lei n.º 241/2007, de 21 de Junho, alterado pela Lei n.º 48/2009, de 4 de Agosto, que define o regime jurídico aplicável aos bombeiros portugueses.
+O presente diploma adapta à Região Autónoma da Madeira o Decreto-Lei n.º 241/2007, de 21 de junho, alterado pela Lei n.º 48/2009, de 4 de agosto, e pelo Decreto-Lei n.º 249/2012, de 21 de novembro, que define o regime jurídico aplicável aos bombeiros portugueses.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2016/M - Diário da República n.º 49/2016, Série I de 2016-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2016-73841183), em vigor a partir de 2016-03-11

@@ -8,8 +8,10 @@
 
 [Artigo 3.º — Adaptações orgânicas](artigo-0003.md)
 
-[Artigo 4.º — Faltas para o exercício de actividade operacional](artigo-0004.md)
+[Artigo 4.º — Regulamentação](artigo-0004.md)
 
 [Artigo 5.º — Mobilidade](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Assinatura](assinatura.md)
