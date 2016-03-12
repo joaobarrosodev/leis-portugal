@@ -14,7 +14,11 @@ d) Corpos privativos de bombeiros.
 
 a) São criados, detidos e mantidos na dependência directa de uma câmara municipal;
 
-b) São exclusivamente integrados por elementos profissionais.
+b) São exclusivamente integrados por elementos profissionais.;
+
+c) Poderão deter uma estrutura que compreenda a existência de companhias e secções, ou pelo menos uma destas unidades estruturais;
+
+d) Por opção dos municípios a que pertencem e verificado o cumprimento dos requisitos legais aplicáveis, poderão ser designados bombeiros sapadores.
 
 3 - Os corpos de bombeiros mistos têm as seguintes características:
 
@@ -34,7 +38,7 @@ c) Podem dispor de uma unidade profissional mínima a definir por regulamento do
 
 d) Estão organizados de acordo com o modelo próprio, definido pela respectiva associação humanitária de bombeiros, nos termos de regulamento aprovado pelo SRPC, IP-RAM.
 
-5 - Os corpos de bombeiros profissionais, mistos e voluntários integram o Sistema Regional de Protecção Civil, através das entidades que os detêm e mantêm, filiadas na Federação dos Bombeiros da Região Autónoma da Madeira.
+5 - Os corpos de bombeiros profissionais, mistos e voluntários, integram o dispositivo de resposta operacional do Sistema Regional de Proteção Civil e, através das entidades que os detêm e mantêm, estão filiados na Federação dos Bombeiros da Região Autónoma da Madeira.
 
 6 - Os corpos privativos de bombeiros têm as características seguintes:
 
@@ -47,3 +51,5 @@ c) Organizam-se segundo um modelo adequado às suas missões e objectivos, nos t
 d) Têm uma área de actuação definida dentro dos limites da propriedade da entidade ou entidades à qual pertencem, podendo actuar fora dessa área por requisição do presidente de câmara do respectivo município ou do SRPC, IP-RAM, quando fora do município, e neste caso esta entidade suporta os encargos inerentes;
 
 e) A sua criação e manutenção constituem encargo das entidades a que pertencem, não sendo abrangidas por apoios do SRPC, IP-RAM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2016/M - Diário da República n.º 50/2016, Série I de 2016-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2016-73841235), em vigor a partir de 2016-03-12

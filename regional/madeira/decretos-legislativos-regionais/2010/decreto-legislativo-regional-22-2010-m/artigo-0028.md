@@ -4,4 +4,6 @@
 
 2 - Compete ao SRPC, IP-RAM, em articulação com a ANPC, promover a integração dos bombeiros da RAM na plataforma do recenseamento nacional dos bombeiros portugueses.
 
-3 - Os corpos de bombeiros, através da sua entidade detentora e com base nos elementos fornecidos pelo comandante, devem manter permanentemente actualizada, por via informática, a informação sobre os seus quadros de comando, activo, auxiliar e especialistas, de reserva e de honra, na plataforma do recenseamento nacional dos bombeiros portugueses, destinada aos bombeiros da Região Autónoma da Madeira.
+3 - Os corpos de bombeiros, através da sua entidade detentora e com base nos elementos fornecidos pelo comandante, devem manter permanentemente atualizada, por via informática, a informação sobre os seus quadros de comando, ativo, de reserva e de honra, na plataforma do recenseamento nacional dos bombeiros portugueses, destinada aos bombeiros da Região Autónoma da Madeira.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2016/M - Diário da República n.º 50/2016, Série I de 2016-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2016-73841235), em vigor a partir de 2016-03-12

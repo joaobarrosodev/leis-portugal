@@ -36,15 +36,15 @@
 
 [Artigo 11.º — Situação no quadro](artigo-0011.md)
 
-[Artigo 12.º — Quadro de comando](artigo-0012.md)
+[Artigo 12.º — Quadro de comando nos corpos de bombeiros voluntários ou mistos](artigo-0012.md)
 
-[Artigo 13.º — Quadro activo](artigo-0013.md)
+[Artigo 13.º — Quadro ativo nos corpos de bombeiros voluntários ou mistos](artigo-0013.md)
 
 [Artigo 14.º — Quadro de especialistas e de auxiliares](artigo-0014.md)
 
-[Artigo 15.º — Quadro de reserva](artigo-0015.md)
+[Artigo 15.º — Quadro de reserva nos corpos de bombeiros voluntários ou mistos](artigo-0015.md)
 
-[Artigo 16.º — Quadro de honra](artigo-0016.md)
+[Artigo 16.º — Quadro de honra nos corpos de bombeiros voluntários ou mistos](artigo-0016.md)
 
 #### Secção II — Actividade operacional
 
@@ -58,9 +58,13 @@
 
 [Artigo 21.º — Actividade conjunta](artigo-0021.md)
 
+[Artigo 21.º-A — Agrupamentos](artigo-0021-a.md)
+
 [Artigo 22.º — Forças conjuntas](artigo-0022.md)
 
 [Artigo 23.º — Unidades de intervenção para missões específicas](artigo-0023.md)
+
+[Artigo 23.º-A — Dispositivo operacional dos corpos de bombeiros](artigo-0023-a.md)
 
 ### Capítulo IV — Instrução e formação
 
@@ -91,3 +95,5 @@
 [Artigo 33.º — Direito subsidiário](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)

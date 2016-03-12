@@ -23,3 +23,5 @@ d) As equiparações às categorias do quadro activo não conferem aos equiparad
 4 - Aos estagiários é permitido, sob orientação e direcção dos elementos do quadro de comando e de acordo com programas previamente estabelecidos, desempenhar funções e executar tarefas a que se refere o artigo 3.º
 
 5 - Os elementos deste quadro são incluídos em apólice especial de seguros de acidentes pessoais.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2016/M - Diário da República n.º 50/2016, Série I de 2016-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2016-73841235), em vigor a partir de 2016-03-12

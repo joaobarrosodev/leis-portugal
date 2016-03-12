@@ -19,3 +19,5 @@ g) Simulacro ou exercício - a actividade de treino e simulação de ocorrência
 h) Socorro - a actividade de carácter de emergência, de socorro às populações desenvolvida em caso de incêndios, inundações, desabamentos e, de um modo geral, em caso de acidentes de socorro a náufragos, de buscas subaquáticas e de urgência pré-hospitalar;
 
 i) A participação em acções de fiscalização no âmbito da actividade de segurança contra incêndios em edifícios, de acordo com o definido na alínea e) do artigo 3.º
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2016/M - Diário da República n.º 50/2016, Série I de 2016-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2016-73841235), em vigor a partir de 2016-03-12

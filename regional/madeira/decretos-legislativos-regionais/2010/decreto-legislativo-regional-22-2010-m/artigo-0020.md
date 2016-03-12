@@ -7,3 +7,5 @@
 3 - Os elementos abrangidos pelo estipulado no número anterior poderão voltar ao activo, desde que seja cumprido o estipulado no n.º 1, nos termos do n.º 2 do artigo 15.º
 
 4 - Compete ao comandante do corpo de bombeiros assegurar o registo tempestivo do serviço operacional na plataforma do recenseamento nacional dos bombeiros portugueses destinada aos bombeiros da RAM, bem como a sua inclusão no processo individual dos bombeiros.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2016/M - Diário da República n.º 50/2016, Série I de 2016-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2016-73841235), em vigor a partir de 2016-03-12
