@@ -14,7 +14,11 @@ e) «Danos ambientais» os:
 
 i) «Danos causados às espécies e habitats naturais protegidos» quaisquer danos com efeitos significativos adversos para a consecução ou a manutenção do estado de conservação favorável desses habitats ou espécies, cuja avaliação tem que ter por base o estado inicial, nos termos dos critérios constantes no anexo iv ao presente decreto-lei, do qual faz parte integrante, com excepção dos efeitos adversos previamente identificados que resultem de um acto de um operador expressamente autorizado pelas autoridades competentes, nos termos da legislação aplicável;
 
-ii) «Danos causados à água» quaisquer danos que afectem adversa e significativamente, nos termos da legislação aplicável, o estado ecológico ou o estado químico das águas de superfície, o potencial ecológico ou o estado químico das massas de água artificiais ou fortemente modificadas, ou o estado quantitativo ou o estado químico das águas subterrâneas;
+ii) 'Danos causados à água' quaisquer danos que afetem adversa e significativamente:
+
+- O estado ecológico ou o estado químico das águas de superfície, o potencial ecológico ou o estado químico das massas de água artificiais ou fortemente modificadas, ou o estado quantitativo ou o estado químico das águas subterrâneas, nos termos da Lei da Água aprovada pela Lei n.º 58/2005, de 29 de dezembro, na sua redação atual;
+
+- 'O estado ambiental das águas marinhas', conforme a definição constante do Decreto-Lei n.º 108/2010, de 13 de outubro, alterado pelos Decretos-Leis n.os 201/2012, de 27 de agosto, e 136/2013, de 7 de outubro, na medida em que os aspetos do estado ambiental do meio marinho não estejam já cobertos pela Lei da Água ou legislação complementar;
 
 iii) «Danos causados ao solo» qualquer contaminação do solo que crie um risco significativo para a saúde humana devido à introdução, directa ou indirecta, no solo ou à sua superfície, de substâncias, preparações, organismos ou microrganismos;
 
@@ -55,5 +59,7 @@ a) Os dados relativos à dinâmica populacional da espécie em causa indiquem qu
 b) A área natural da espécie não se esteja a reduzir e não seja provável que se venha a reduzir num futuro previsível;
 
 c) Exista, e continue provavelmente a existir, um habitat suficientemente amplo para manter as suas populações a longo prazo.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 13/2016 - Diário da República n.º 48/2016, Série I de 2016-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2016-73807560), em vigor a partir de 2016-03-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 245/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2009-490409), em vigor a partir de 2009-09-23
