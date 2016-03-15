@@ -46,6 +46,8 @@
 
 [Artigo 14.º — Competência de planeamento, construção e reparação](artigo-0014.md)
 
+[Artigo 14.º-A — Novas vias](artigo-0014-a.md)
+
 [Artigo 15.º — Desclassificação de estradas regionais](artigo-0015.md)
 
 [Artigo 16.º — Norma revogatória](artigo-0016.md)
