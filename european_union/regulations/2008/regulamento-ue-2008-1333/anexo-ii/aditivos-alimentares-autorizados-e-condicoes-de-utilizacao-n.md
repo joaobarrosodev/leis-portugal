@@ -2688,8 +2688,9 @@
 | (62): A quantidade total de E 104 e os corantes do grupo III não deve exceder o máximo para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (70): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 120 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M60](http://publications.europa.eu/resource/celex/32016R0263) |  |  |  |  |  |
+| **12.3** | **Vinagres e ácido acético diluído (diluído com água a 4-30 %, em volume)** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **12.3** | **Vinagres** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 170 | (3) | Unicamente vinagre de fermentação |  |

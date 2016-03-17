@@ -108,7 +108,9 @@
 | 12.2 | Plantas aromáticas, especiarias e temperos |
 | 12.2.1 | Plantas aromáticas e especiarias |
 | 12.2.2 | Temperos e condimentos |
-| 12.3 | Vinagres |
+| [▼M60](http://publications.europa.eu/resource/celex/32016R0263) |  |
+| 12.3 | Vinagres e ácido acético diluído (diluído com água a 4-30 %, em volume) |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | 12.4 | Mostarda |
 | 12.5 | Sopas e caldos |
 | 12.6 | Molhos |
@@ -117,16 +119,16 @@
 | 12.9 | Produtos proteicos, excepto os produtos abrangidos pela categoria 1.8 |
 | **13.** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Directiva 2009/39/CE** |
 | 13.1 | Alimentos destinados a lactentes e crianças jovens |
-| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0058) |
+| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/bc3d27a5-17a3-4a5d-bdd9-b8f4dcff18d6.0015.02/DOC_1#E0058) |
 | 13.1.2 | Fórmulas de transição, tal como definidas na Directiva 2006/141/CE |
-| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0059) |
+| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/bc3d27a5-17a3-4a5d-bdd9-b8f4dcff18d6.0015.02/DOC_1#E0059) |
 | 13.1.4 | Outros alimentos destinados a crianças jovens |
-| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0060), e fórmulas especiais para lactentes |
+| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/bc3d27a5-17a3-4a5d-bdd9-b8f4dcff18d6.0015.02/DOC_1#E0060), e fórmulas especiais para lactentes |
 | 13.1.5.1 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes |
 | 13.1.5.2 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE |
 | 13.2 | Alimentos dietéticos destinados a fins medicinais específicos, tal como definidos na Directiva 1999/21/CE (excepto os produtos da categoria 13.1.5) |
 | 13.3 | Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele) |
-| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0061) |
+| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/bc3d27a5-17a3-4a5d-bdd9-b8f4dcff18d6.0015.02/DOC_1#E0061) |
 | **14.** | **Bebidas** |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.1.1 | Água, incluindo águas minerais naturais, tal como definidas na Directiva 2009/54/CE, águas de nascente e todas as outras águas engarrafadas ou embaladas |
@@ -152,7 +154,7 @@
 | 15.1 | Aperitivos à base de batata, cereais, farinha ou amido |
 | 15.2 | Frutos de casca rija transformados |
 | **16.** | **Sobremesas, excepto produtos abrangidos pelas categorias 1, 3 e 4** |
-| **17.** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE do Parlamento Europeu e do Conselho** [(^5^)](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0062), **excepto suplementos alimentares destinados a lactentes e crianças jovens** |
+| **17.** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE do Parlamento Europeu e do Conselho** [(^5^)](http://publications.europa.eu/resource/cellar/bc3d27a5-17a3-4a5d-bdd9-b8f4dcff18d6.0015.02/DOC_1#E0062), **excepto suplementos alimentares destinados a lactentes e crianças jovens** |
 | 17.1 | Suplementos alimentares que se apresentam em forma sólida, incluindo cápsulas, comprimidos e formas semelhantes, excepto as formas para mastigar |
 | 17.2 | Suplementos alimentares que se apresentam em forma líquida |
 | 17.3 | Suplementos alimentares que se apresentam em forma de xarope ou para mastigar |

@@ -6,6 +6,6 @@ Para o efeito, o presente regulamento prevê:
 
 a) Listas comunitárias de aditivos alimentares autorizados, constantes dos anexos II e III;
 
-b) Condições de utilização de aditivos alimentares nos géneros alimentícios, incluindo em aditivos alimentares e em enzimas alimentares abrangidas pelo Regulamento (CE) n.º 1332/2008 [sobre enzimas alimentares], e em aromas alimentares abrangidos pelo Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^28^](http://publications.europa.eu/resource/cellar/8946af61-9369-4425-8de0-d76d4a19cd39.0015.02/DOC_1#E0028));
+b) Condições de utilização de aditivos alimentares nos géneros alimentícios, incluindo em aditivos alimentares e em enzimas alimentares abrangidas pelo Regulamento (CE) n.º 1332/2008 [sobre enzimas alimentares], e em aromas alimentares abrangidos pelo Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^28^](http://publications.europa.eu/resource/cellar/bc3d27a5-17a3-4a5d-bdd9-b8f4dcff18d6.0015.02/DOC_1#E0028));
 
 c) Normas relativas à rotulagem dos aditivos alimentares comercializados como tais.
