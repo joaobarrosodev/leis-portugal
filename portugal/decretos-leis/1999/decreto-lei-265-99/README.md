@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-12-01 | Decreto-Lei n.º 309-A/2000 |
 | 2013-02-01 | Decreto-Lei n.º 13/2013 |
 | 2016-01-01 | Decreto-Lei n.º 246/2015 |
+| 2016-03-18 | Lei n.º 6/2016 |
