@@ -1,0 +1,3 @@
+###### Artigo 4.º — Direitos fundamentais
+
+Os Estados-Membros aplicam o presente regulamento agindo no estrito cumprimento do direito aplicável da União, designadamente a Carta dos Direitos Fundamentais da União Europeia (a seguir designada por «Carta»), do direito internacional aplicável, designadamente a Convenção de Genebra sobre o Estatuto dos Refugiados, de 28 de julho de 1951 (a seguir designada por «Convenção de Genebra»), das obrigações em matéria de acesso à proteção internacional, em particular o princípio de não repulsão, e dos direitos fundamentais. Em conformidade com os princípios gerais do direito da União, as decisões ao abrigo do presente regulamento devem ser tomadas caso a caso.

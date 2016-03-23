@@ -1,0 +1,9 @@
+###### Artigo 25.º — Quadro geral para a reintrodução temporária do controlo nas fronteiras internas
+
+1. Em caso de ameaça grave à ordem pública ou à segurança interna de um Estado-Membro no espaço sem controlos nas fronteiras internas, esse Estado-Membro pode reintroduzir, a título excecional, o controlo em todas ou algumas partes específicas das suas fronteiras internas, por um período limitado não superior a 30 dias, ou pelo período de duração previsível da ameaça grave se a duração desta exceder 30 dias. O alcance e a duração da reintrodução temporária do controlo nas fronteiras internas não devem exceder o estritamente necessário para dar resposta à ameaça grave.
+
+2. O controlo nas fronteiras internas só pode ser reintroduzido em último recurso e de acordo com os artigos 27.º, 28.º e 29.º. Os critérios enumerados, respetivamente, nos artigos 26.º e 30.º devem ser tidos em conta caso seja prevista uma decisão sobre a reintrodução do controlo nas fronteiras internas ao abrigo, respetivamente, dos artigos 27.º, 28.º ou 29.º.
+
+3. Se a ameaça grave à ordem pública ou à segurança interna no Estado-Membro em causa persistir para além do período previsto no n.º 1 do presente artigo, esse Estado-Membro pode prolongar o controlo nas suas fronteiras internas, no respeito pelos critérios a que se refere o artigo 26 e de acordo com o artigo 27.º, com base nas mesmas razões que as previstas no n.º 1 do presente artigo e, tendo em conta eventuais novos elementos, por períodos renováveis não superiores a 30 dias.
+
+4. A duração total da reintrodução do controlo nas fronteiras internas, incluindo quaisquer prorrogações previstas no n.º 3 do presente artigo, não pode exceder seis meses. Em circunstâncias excecionais, como referido no artigo 29.º, esse período total pode ser prorrogado pelo prazo máximo de dois anos nos termos do n.º 1 desse artigo.
