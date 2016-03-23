@@ -1,7 +1,5 @@
-###### Artigo 163.º — Comité e procedimento de adopção dos regulamentos de execução
+###### Artigo 163.º — Procedimento de Comité
 
-1. A Comissão é assistida pelo Comité para as questões relativas às taxas, às regras de execução e ao procedimento das Câmaras de Recurso do Instituto de Harmonização do Mercado Interno (Marcas, Desenhos e Modelos).
+1. A Comissão é assistida pelo comité para as questões relativas às regras de execução. Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/21a89507-fa6e-4c82-a6fe-6fb286cce978.0015.03/DOC_2#E0018)).
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE.
-
-O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
+2. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.

@@ -6,8 +6,10 @@ a) Examinadores;
 
 b) Divisões de Oposição;
 
-c) Divisão Jurídica e de Administração de Marcas;
+c) Um serviço incumbido da manutenção do Registo;
 
 d) Divisões de Anulação;
 
-e) Câmaras de Recurso.
+e) Câmaras de Recurso;
+
+f) Qualquer outra unidade ou pessoa nomeada para o efeito pelo diretor-executivo.

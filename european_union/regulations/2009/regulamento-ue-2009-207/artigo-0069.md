@@ -1,3 +1,3 @@
 ###### Artigo 69.º — Observações de terceiros
 
-Para além dos casos referidos no artigo 40.º, qualquer pessoa ou agrupamento referido nesse artigo pode apresentar ao Instituto observações escritas fundamentadas acerca dos motivos de recusa do pedido de marca comunitária colectiva nos termos do artigo 68.º.
+Caso sejam apresentadas observações escritas ao Instituto sobre uma marca coletiva da UE nos termos do artigo 40.º, essas observações podem ser igualmente fundamentadas nos motivos específicos pelos quais o pedido de marca coletiva da UE deverá ser recusado nos termos do artigo 68.º.

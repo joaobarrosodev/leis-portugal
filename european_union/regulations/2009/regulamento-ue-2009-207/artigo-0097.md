@@ -8,8 +8,8 @@
 
 4. Sem prejuízo do disposto nos n.^os^ 1 a 3 do presente artigo:
 
-a) É aplicável o artigo 23.º do Regulamento (CE) n.º 44/2001 se as partes acordarem que é competente um outro tribunal de marcas comunitárias;
+a) É aplicável o artigo 23.º do Regulamento (CE) n.º 44/2001 se as partes acordarem que é competente um outro [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) tribunal de marcas da UE**◄**;
 
-b) É aplicável o artigo 24.º do Regulamento (CE) n.º 44/2001 se o réu comparecer perante outro tribunal de marcas comunitárias.
+b) É aplicável o artigo 24.º do Regulamento (CE) n.º 44/2001 se o réu comparecer perante outro [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) tribunal de marcas da UE**◄**.
 
-5. Os processos resultantes das acções e pedidos referidos no artigo 96.º, com excepção das acções declarativas de não contrafacção de uma marca comunitária, podem ser igualmente intentados nos tribunais dos Estados-Membros em cujo território a contrafacção tenha sido cometida, ou esteja em vias de ser cometida, ou em cujo território tenha sido cometido um acto referido no n.º 3, segundo período, do artigo 9.º.
+5. Os processos resultantes das acções e pedidos referidos no artigo 96.º, com excepção das acções declarativas de não contrafacção de uma [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄**, podem ser igualmente intentados nos tribunais dos Estados-Membros em cujo território a contrafacção tenha sido cometida, ou esteja em vias de ser cometida, ou em cujo território tenha sido cometido um acto referido no n.º 3, segundo período, do artigo 9.º.

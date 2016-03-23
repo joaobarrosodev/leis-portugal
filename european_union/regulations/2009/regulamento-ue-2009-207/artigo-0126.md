@@ -1,11 +1,5 @@
-###### Artigo 126.º — Instituição e competência
+###### Artigo 126.º — Presidente do Conselho de Administração
 
-1. É criado no Instituto um Conselho de Administração. Sem prejuízo das competências atribuídas ao Comité Orçamental na secção V (Orçamento e Controlo Financeiro), o Conselho de Administração possui as competências a seguir definidas:
+1. O Conselho de Administração elege de entre os seus membros um presidente e um vice-presidente. O vice-presidente substitui, por inerência de funções, o presidente em caso de impedimento deste.
 
-2. O Conselho de Administração elabora as listas de candidatos previstas no artigo 125.º.
-
-3. O Conselho de Administração aconselha o presidente em matérias da competência do Instituto.
-
-4. O Conselho de Administração é consultado antes da adopção das directivas relativas à análise feita no Instituto, bem como nos outros casos previstos no presente regulamento.
-
-5. O Conselho de Administração pode apresentar pareceres e pedir informações ao presidente e à Comissão, se o considerar necessário.
+2. A duração do mandato do presidente e do vice-presidente é de quatro anos. Este mandato é renovável uma vez. No entanto, se perderem a qualidade de membros do Conselho de Administração em qualquer momento do seu mandato, este último cessa automaticamente na mesma data.

@@ -1,6 +1,4 @@
-###### Artigo 7.º
-
-Motivos absolutos de recusa
+###### Artigo 7.º — Motivos absolutos de recusa
 
 1. Será recusado o registo:
 
@@ -14,11 +12,11 @@ d) De marcas constituídas exclusivamente por sinais ou indicações que se tenh
 
 e) De sinais exclusivamente compostos:
 
-i) pela forma imposta pela própria natureza do produto,
+i) pela forma ou por outra característica imposta pela própria natureza dos produtos;
 
-ii) pela forma do produto necessária para obter um resultado técnico,
+ii) pela forma ou por outra característica dos produtos necessária para obter um resultado técnico;
 
-iii) pela forma que confere um valor substancial ao produto;
+iii) por uma forma ou por outra característica que confira um valor substancial aos produtos;
 
 f) De marcas contrárias à ordem pública ou aos bons costumes;
 
@@ -28,10 +26,14 @@ h) De marcas que, na falta de autorização das entidades competentes, devam ser
 
 i) De marcas que incluam emblemas, insígnias ou escudos que não os abrangidos pelo artigo 6.º *ter* da Convenção de Paris e que apresentem um interesse público particular, a não ser que as entidades competentes tenham autorizado o respectivo registo;
 
-j) De marcas de vinhos que contenham ou consistam em indicações geográficas que identifiquem vinhos, ou de marcas de bebidas espirituosas que contenham ou consistam em indicações geográficas que identifiquem bebidas espirituosas, em relação a vinhos ou bebidas espirituosas que não tenham essa origem;
+j) De marcas excluídas do Registo, em conformidade com a legislação da União ou com o direito nacional, ou com acordos internacionais em que a União ou o Estado-Membro em causa é Parte, que prevejam a proteção das denominações de origem e das indicações geográficas;
 
-k) De marcas que contenham ou que sejam compostas por uma denominação de origem ou por uma indicação geográfica registada nos termos do Regulamento (CE) n.º 510/2006 do Conselho, de 20 de Março de 2006, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios ([^6^](http://publications.europa.eu/resource/cellar/bd3e0bcf-e766-4159-a193-a91e9a1de566.0018.03/DOC_1#E0006)), quando corresponderem a uma das situações referidas no artigo 13.º do referido regulamento e disserem respeito ao mesmo tipo de produtos, desde que o pedido de registo da marca seja apresentado posteriormente à data de depósito do pedido de registo da denominação de origem ou da indicação geográfica na Comissão.
+k) De marcas excluídas do Registo em conformidade com a legislação da União ou com acordos internacionais em que a União é Parte, que prevejam a proteção das menções tradicionais do vinho;
 
-2. O n.º 1 é aplicável mesmo que os motivos de recusa apenas existam numa parte da Comunidade.
+l) De marcas excluídas do Registo em conformidade com a legislação da União ou com acordos internacionais em que a União é Parte, que prevejam a proteção das especialidades tradicionais garantidas;
+
+m) De marcas registadas que consistam, ou reproduzam nos seus elementos essenciais, na denominação de uma variedade vegetal anterior registada em conformidade com a legislação da União ou com o direito nacional, ou com acordos internacionais em que a União ou o Estado-Membro em causa é Parte, que prevejam a proteção dos direitos das variedades vegetais, e que estejam relacionadas com variedades vegetais da mesma espécie ou de uma espécie estreitamente relacionada.
+
+2. O n.º 1 é aplicável mesmo que os motivos de recusa apenas existam numa parte da [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) União**◄**.
 
 3. As alíneas b), c) e d) do n.º 1 não são aplicáveis se, na sequência da utilização da marca, esta tiver adquirido um carácter distintivo para os produtos ou serviços para os quais foi pedido o registo.

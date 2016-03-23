@@ -17,3 +17,13 @@ b) Durante os períodos previstos no regulamento de execução.
 6. Todos os requerimentos e pedidos efectuados e todas as taxas pagas em relação ao pedido inicial antes da data de recepção da declaração de divisão por parte do Instituto são considerados apresentados ou pagos também em relação ao pedido ou pedidos divisionários. As taxas devidamente pagas em relação ao pedido inicial antes da data de recepção da declaração de divisão não são reembolsáveis.
 
 7. O pedido divisionário conserva a data de depósito e qualquer data de prioridade e de antiguidade do pedido inicial.
+
+9. A Comissão adota atos de execução que especifiquem:
+
+a) Os pormenores que uma declaração de divisão do pedido feita nos termos do n.º 1 deve conter;
+
+b) Os pormenores sobre a forma como se processa uma declaração de divisão de um pedido, de modo a assegurar que seja criado um processo separado, incluindo um novo número de pedido, para o pedido divisionário;
+
+c) Os pormenores que a publicação do pedido divisionário nos termos do n.º 8 deve conter.
+
+Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 163.º, n.º 2.

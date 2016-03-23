@@ -1,7 +1,7 @@
-###### Artigo 133.º — Divisão Jurídica e de Administração de Marcas
+###### Artigo 133.º — Serviço incumbido da manutenção do Registo
 
-1. A Divisão Jurídica e de Administração de Marcas é competente para as decisões exigidas pelo presente regulamento que não se situem no âmbito da competência de um examinador, de uma Divisão de Oposição ou de uma Divisão de Anulação. Esta divisão é competente, em especial, para tomar decisões respeitantes às indicações a incluir no Registo de Marcas Comunitárias.
+1. O serviço incumbido da manutenção do Registo é responsável pela tomada de decisões relativas às inscrições no Registo.
 
-2. Esta divisão é igualmente competente para manter a lista de mandatários autorizados referida no artigo 93.º.
+2. O serviço igualmente responsável por manter a lista de mandatários autorizados referida no artigo 93.º, n.º 2.
 
-3. As decisões da divisão são tomadas por um membro.
+3. As decisões do serviço são tomadas por um único membro.

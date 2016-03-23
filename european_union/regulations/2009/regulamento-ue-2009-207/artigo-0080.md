@@ -4,4 +4,4 @@
 
 2. O cancelamento de inscrição ou a revogação da decisão a que se refere o n.º 1 serão promovidos, oficiosamente ou por iniciativa de uma das partes no processo, pela instância que efectuou a inscrição ou proferiu a decisão. Proceder-se-á ao cancelamento ou à revogação no prazo de seis meses a contar da data da inscrição no registo ou da adopção da decisão, depois de ouvidas as partes no processo e os eventuais titulares de direitos da marca comunitária em questão que estejam inscritos no registo.
 
-3. O disposto no presente artigo não prejudica a faculdade de as partes interporem recurso nos termos dos artigos 58.º e 65.º, nem a possibilidade de, nas formas e condições estabelecidas pelo regulamento de execução, serem corrigidos os erros linguísticos ou de transcrição e os erros manifestos nas decisões do Instituto, bem como os erros imputáveis ao Instituto no registo da marca e na publicação desse registo.
+3. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 163.º-A, que especifiquem o procedimento de revogação de decisões ou de cancelamento de inscrições no Registo.

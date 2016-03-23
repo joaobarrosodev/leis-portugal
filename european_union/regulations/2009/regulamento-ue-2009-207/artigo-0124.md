@@ -1,19 +1,33 @@
-###### Artigo 124.º — Competências do presidente
+###### Artigo 124.º — Funções do Conselho de Administração
 
-1. A direcção do Instituto é assegurada por um presidente.
+1. Sem prejuízo das funções atribuídas ao Comité Orçamental na secção 5, o Conselho de Administração exerce as seguintes funções:
 
-2. Para o efeito, o presidente tem, nomeadamente, as competências seguintes:
+a) Com base num projeto apresentado pelo diretor-executivo nos termos do artigo 128.º, n.º 4, alínea c), adota o programa de trabalho anual do Instituto para o ano seguinte, tendo em conta o parecer da Comissão, e transmite-o ao Parlamento Europeu, ao Conselho e à Comissão;
 
-a) Toma todas as medidas úteis, nomeadamente através da adopção de instruções administrativas internas e da publicação de comunicações, com vista a assegurar o funcionamento do Instituto;
+b) Com base num projeto apresentado pelo diretor-executivo nos termos do artigo 128.º, n.º 4, alínea e), e tendo em conta o parecer da Comissão, adota o programa estratégico plurianual do Instituto, incluindo a estratégia deste em matéria de cooperação internacional, na sequência de uma troca de opiniões entre o diretor-executivo e a comissão competente do Parlamento Europeu, e transmite-o ao Parlamento Europeu, ao Conselho e à Comissão;
 
-b) Pode apresentar à Comissão quaisquer projectos de alteração do presente regulamento, do regulamento de execução, do regulamento processual das Câmaras de Recurso e do regulamento relativo às taxas, bem como de qualquer outra regulamentação relativa à marca comunitária, depois de ouvir o Conselho de Administração e, no que diz respeito ao regulamento relativo às taxas e às disposições orçamentais do presente regulamento, o Comité Orçamental;
+c) Com base num projeto apresentado pelo diretor-executivo nos termos do artigo 128.º, n.º 4, alínea g), adota o relatório anual e transmite-o ao Parlamento Europeu, ao Conselho, à Comissão e ao Tribunal de Contas;
 
-c) Elabora a previsão das receitas e despesas do Instituto e executa o orçamento;
+d) Com base num projeto apresentado pelo diretor-executivo nos termos do artigo 128.º, n.º 4, alínea h), adota o plano plurianual da política de pessoal;
 
-d) Apresenta anualmente um relatório das actividades à Comissão, ao Parlamento Europeu e ao Conselho de Administração;
+e) Exerce as competências que lhe são conferidas nos termos do artigo 123.º-C, n.º 2;
 
-e) Exerce, em relação ao pessoal, os poderes previstos no n.º 2 do artigo 116.º;
+f) Exerce as competências que lhe são conferidas nos termos do artigo 139.º, n.º 5;
 
-f) Pode delegar os seus poderes.
+g) Adota regras sobre a prevenção e a gestão dos conflitos de interesses no Instituto;
 
-3. O presidente é assistido por um ou mais vice-presidentes. Em caso de ausência ou de impedimento do presidente, o vice-presidente ou um dos vice-presidentes assume as suas funções, de acordo com o procedimento fixado pelo Conselho de Administração.
+i) Adota as regras de execução adequadas do Estatuto dos Funcionários e do Regime Aplicável aos Outros Agentes da União Europeia, nos termos do artigo 110.º do Estatuto dos Funcionários;
+
+j) Elabora a lista de candidatos prevista no artigo 129.º, n.º 2;
+
+k) Assegura o acompanhamento adequado das conclusões e recomendações decorrentes dos relatórios de auditoria interna ou externa e das avaliações a que se refere o artigo 165.º-A, bem como dos inquéritos do Organismo Europeu de Luta Antifraude (OLAF);
+
+l) É consultado antes da adoção das orientações relativas ao exame realizado no Instituto e nos outros casos previstos no presente regulamento;
+
+m) Apresenta pareceres e pedidos de informação ao diretor-executivo e à Comissão, se o considerar necessário.
+
+2. O Conselho de Administração adota, nos termos do artigo 110.º do Estatuto dos Funcionários e do artigo 142.º do Regime Aplicável aos Outros Agentes, uma decisão com base no artigo 2.º, n.º 1, do Estatuto dos Funcionários e no artigo 6.º do Regime Aplicável aos Outros Agentes, que delega os poderes da autoridade investida do poder de nomeação no diretor-executivo e define as condições em que essa delegação de poderes pode ser suspensa.
+
+O diretor-executivo está autorizado a subdelegar os referidos poderes.
+
+Se circunstâncias excecionais assim o exigirem, o Conselho de Administração pode suspender temporariamente, mediante decisão, a delegação de poderes da autoridade investida do poder de nomeação no diretor-executivo e os poderes subdelegados por este último, e exercê-los ele próprio ou delegá-los num dos seus membros ou num membro do pessoal que não seja o diretor-executivo.

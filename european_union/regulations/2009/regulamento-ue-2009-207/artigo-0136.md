@@ -1,25 +1,29 @@
 ###### Artigo 136.º — Independência dos membros das Câmaras de Recurso
 
-1. O presidente das Câmaras de Recurso e o presidente de cada câmara são nomeados por um período de cinco anos segundo o procedimento previsto no artigo 125.º para a nomeação do presidente do Instituto. Só poderão ser destituídos das suas funções durante o período de exercício do cargo por motivos graves e se o Tribunal de Justiça, chamado a deliberar pela instituição que os tiver nomeado, tomar uma decisão nesse sentido. O mandato do presidente das Câmaras de Recurso e do presidente de cada câmara pode ser renovado por períodos adicionais de cinco anos ou até à respectiva idade de reforma, se esta for atingida durante o novo mandato.
+1. O presidente das Câmaras de Recurso e o presidente de cada câmara são nomeados por um período de cinco anos, segundo o procedimento previsto no artigo 129.º para a nomeação do diretor-executivo. Só podem ser destituídos das suas funções durante o período de exercício do cargo por motivos graves e se o Tribunal de Justiça, chamado a deliberar pela instituição que os tiver nomeado, tomar uma decisão nesse sentido.
 
-O presidente das Câmaras de Recurso tem, entre outros, poderes de gestão e de organização, que consistem, nomeadamente, em:
+2. O mandato do presidente das Câmaras de Recurso pode ser prorrogado uma vez por um período adicional de cinco anos ou até à respetiva idade de reforma, se esta for atingida durante o novo mandato, após uma prévia avaliação positiva do seu desempenho pelo Conselho de Administração.
 
-a) Presidir à instância das Câmaras de Recurso encarregada de definir as regras e a organização do trabalho das câmaras, a qual está prevista no regulamento processual das câmaras referido no n.º 3 do artigo 162.º;
+3. O mandato dos presidentes das câmaras pode ser prorrogado por períodos adicionais de cinco anos ou até à idade de reforma, se esta for atingida durante o novo mandato, após uma avaliação prévia positiva do seu desempenho pelo Conselho de Administração e consulta do presidente das Câmaras de Recurso.
 
-b) Garantir a execução das decisões dessa instância;
+4. O presidente das Câmaras de Recurso desempenha as seguintes funções de gestão e de organização:
 
-c) Atribuir os processos às câmaras com base em critérios objectivos estabelecidos pela instância das Câmaras de Recurso;
+a) Preside ao *Praesidium* das Câmaras de Recurso (o «*Praesidium*»), incumbido de definir as regras e a organização do trabalho das câmaras;
 
-d) Comunicar ao presidente do Instituto as necessidades das câmaras em termos de despesas, tendo em vista a elaboração da correspondente previsão de despesa.
+b) Garante a execução das decisões do *Praesidium*;
 
-O presidente das Câmaras de Recurso preside à câmara alargada.
+c) Atribui os processos a cada uma das câmaras com base em critérios objetivos estabelecidos pelo *Praesidium*;
 
-Os demais pormenores serão estabelecidos no regulamento processual das câmaras referido no n.º 3 do artigo 162.º.
+d) Comunica ao diretor-executivo as necessidades das câmaras em termos de despesas, tendo em vista a elaboração da previsão de despesas.
 
-2. Os membros das Câmaras de Recurso são nomeados pelo Conselho de Administração por um período de cinco anos. O seu mandato pode ser renovado por períodos adicionais de cinco anos ou até à respectiva idade de reforma, caso esta seja atingida durante o novo mandato.
+O presidente das Câmaras de Recurso preside à Grande Câmara.
 
-3. Os membros das Câmaras de Recurso só podem ser destituídos das suas funções por motivos graves e se o Tribunal de Justiça, chamado a deliberar pelo Conselho de Administração, que agirá com base numa proposta do presidente das Câmaras de Recurso depois de consultar o presidente da câmara a que pertence o membro em questão, tomar uma decisão nesse sentido.
+5. Os membros das Câmaras de Recurso são nomeados pelo Conselho de Administração por um período de cinco anos. O seu mandato pode ser prorrogado por períodos adicionais de cinco anos ou até à idade de reforma, se esta for atingida durante o novo mandato, após uma avaliação prévia positiva do seu desempenho pelo Conselho de Administração e consulta do presidente das Câmaras de Recurso.
 
-4. O presidente e os membros das Câmaras de Recurso, bem como o presidente de cada câmara são independentes. Nas suas decisões, não estão vinculados a qualquer instrução.
+6. Os membros das Câmaras de Recurso só podem ser destituídos das suas funções por motivos graves e se o Tribunal de Justiça, chamado a deliberar pelo Conselho de Administração, com base numa recomendação do presidente das Câmaras de Recurso, depois de consultar o presidente da câmara a que pertence o membro em questão, tomar uma decisão nesse sentido.
 
-5. O presidente e os membros das Câmaras de Recurso, bem como o presidente de cada câmara não podem ser examinadores nem membros das Divisões de Oposição, da Divisão Jurídica e de Administração de Marcas, ou das Divisões de Anulação.
+7. O presidente das Câmaras de Recurso, bem como o presidente e os membros de cada câmara, são independentes. Nas suas decisões, não estão vinculados a quaisquer instruções.
+
+8. As decisões tomadas pela Grande Câmara sobre recursos ou pareceres relativos a questões de direito que lhe tenham sido submetidos pelo diretor-executivo nos termos do artigo 135.º são vinculativas em relação às instâncias decisórias do Instituto referidas no artigo 130.º.
+
+9. O presidente das Câmaras de Recurso, bem como o presidente e os membros de cada câmara, não podem ser examinadores nem membros das Divisões de Oposição, do serviço incumbido do Registo ou das Divisões de Anulação.

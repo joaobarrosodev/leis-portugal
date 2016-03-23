@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Direito de prioridade
 
-1. Quem tiver depositado regularmente um pedido de marca num ou para um dos Estados partes na Convenção de Paris ou no acordo que cria a Organização Mundial do Comércio, ou quem representar essa pessoa, gozará, para efectuar o depósito de um pedido de marca comunitária para a mesma marca e para produtos ou serviços idênticos ou contidos naqueles para os quais tenha sido depositado o pedido, de um direito de prioridade durante um prazo de seis meses a contar da data de depósito do primeiro pedido.
+1. Quem tiver depositado regularmente um pedido de marca num ou para um dos Estados partes na Convenção de Paris ou no acordo que cria a Organização Mundial do Comércio, ou quem representar essa pessoa, gozará, para efectuar o depósito de um pedido de [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄** para a mesma marca e para produtos ou serviços idênticos ou contidos naqueles para os quais tenha sido depositado o pedido, de um direito de prioridade durante um prazo de seis meses a contar da data de depósito do primeiro pedido.
 
 2. É reconhecido como dando origem ao direito de prioridade qualquer depósito que tenha valor de depósito nacional regular por força da legislação nacional do Estado em que foi efectuado ou de acordos bilaterais ou multilaterais.
 

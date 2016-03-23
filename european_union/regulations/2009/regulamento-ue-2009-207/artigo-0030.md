@@ -1,3 +1,3 @@
 ###### Artigo 30.º — Reivindicação da prioridade
 
-O requerente que queira prevalecer-se da prioridade de um depósito anterior será obrigado a apresentar uma declaração de prioridade e uma cópia do pedido anterior. Se a língua do pedido anterior não for uma das línguas do Instituto, o requerente deverá apresentar uma tradução do pedido anterior numa dessas línguas.
+2. A Comissão adota atos de execução que especifiquem o tipo de documentação a depositar para reivindicar a prioridade de um pedido anterior em conformidade com o n.º 1 do presente artigo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 163.º, n.º 2.

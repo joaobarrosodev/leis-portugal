@@ -1,7 +1,11 @@
 ###### Artigo 89.º — Publicações periódicas
 
-O Instituto publicará periodicamente:
+4. A Comissão adota atos de execução que especifiquem:
 
-a) Um *Boletim de marcas comunitárias*, contendo as inscrições feitas no Registo de Marcas Comunitárias e todas as outras indicações cuja publicação seja determinada pelo presente regulamento ou pelo regulamento de execução;
+a) A data que deve ser considerada como a data de publicação no Boletim de Marcas da UE;
 
-b) Um *Jornal Oficial do Instituto*, contendo as comunicações e as informações de ordem geral emanadas do presidente do Instituto, e quaisquer outras informações relativas ao presente regulamento e à sua execução.
+b) O modo de publicar as inscrições relativas ao registo de uma marca que não contenha alterações relativamente à publicação do pedido;
+
+c) Os formulários através dos quais as edições do Jornal Oficial do Instituto podem ser disponibilizadas ao público.
+
+Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 163.º, n.º 2.

@@ -4,4 +4,4 @@
 
 2. Se a Câmara de Recurso remeter o processo à instância que tomou a decisão contestada a fim de lhe ser dado seguimento, esta instância fica vinculada à fundamentação e ao dispositivo da decisão da Câmara de Recurso, desde que os factos da causa sejam os mesmos.
 
-3. As decisões da Câmara de Recurso só produzem efeitos a partir do termo do prazo referido no n.º 5 do artigo 65.º ou, se tiver sido apresentado um recurso no Tribunal de Justiça, durante esse período a partir da rejeição deste último.
+3. As decisões da Câmara de Recurso só produzem efeitos a partir do termo do prazo referido no artigo 65.º, n.º 5, ou, se tiver sido interposta uma ação perante o Tribunal Geral dentro desse prazo, a partir da data de rejeição dessa ação ou de qualquer recurso interposto no Tribunal de Justiça contra a decisão do Tribunal Geral.
