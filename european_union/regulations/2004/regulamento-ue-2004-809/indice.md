@@ -92,18 +92,6 @@
 
 ### PUBLICAÇÃO E DIVULGAÇÃO DOS ANÚNCIOS PUBLICITÁRIOS
 
-[Artigo 29.º — Publicação sob forma electrónica](artigo-0029.md)
-
-[Artigo 30.º — Publicação nos jornais](artigo-0030.md)
-
-[Artigo 31.º — Publicação da aviso](artigo-0031.md)
-
-[Artigo 32.º — Lista dos prospectos aprovados](artigo-0032.md)
-
-[Artigo 33.º — Publicação das condições definitivas do prospecto de base](artigo-0033.md)
-
-[Artigo 34.º — Divulgação dos anúncios publicitários](artigo-0034.md)
-
 ## CAPÍTULO VI
 
 ### DISPOSIÇÕES TRANSITÓRIAS E FINAIS
@@ -942,7 +930,7 @@
 
 ## ANEXO XXVI
 
-### Modelo proporcionado de requisitos mínimos de divulgação para o documento de registo de títulos de dívida e de instrumentos derivados para as PME e empresas com reduzida capitalização bolsista (< 100 000 EUR) ([^9^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#E0010))
+### Modelo proporcionado de requisitos mínimos de divulgação para o documento de registo de títulos de dívida e de instrumentos derivados para as PME e empresas com reduzida capitalização bolsista (< 100 000 EUR) ([^9^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#E0010))
 
 ### 1. RESPONSÁVEIS
 
@@ -990,7 +978,7 @@
 
 ## ANEXO XXVII
 
-### Modelo proporcionado de requisitos mínimos de divulgação para o documento de registo de títulos de dívida e de instrumentos derivados para as PME e empresas com reduzida capitalização bolsista (≥ 100 000 EUR) ([^10^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#E0011))
+### Modelo proporcionado de requisitos mínimos de divulgação para o documento de registo de títulos de dívida e de instrumentos derivados para as PME e empresas com reduzida capitalização bolsista (≥ 100 000 EUR) ([^10^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#E0011))
 
 ### 1. RESPONSÁVEIS
 
@@ -1032,7 +1020,7 @@
 
 ## ANEXO XXVIII
 
-### Modelo proporcionado de requisitos mínimos de divulgação para os certificados de depósito emitidos sobre ações para as PME e empresas com reduzida capitalização bolsista ([^11^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#E0012))
+### Modelo proporcionado de requisitos mínimos de divulgação para os certificados de depósito emitidos sobre ações para as PME e empresas com reduzida capitalização bolsista ([^11^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#E0012))
 
 [1. RESPONSÁVEIS](anexo-xxviii/1-responsaveis.md)
 
@@ -1132,7 +1120,7 @@
 
 ### Modelo proporcionado de requisitos mínimos de divulgação para as emissões por instituições de crédito referidas no artigo 1.º, n.º 2, alínea j), da Diretiva 2003/71/CE
 
-### Requisitos mínimos de divulgação para as emissões por instituições de crédito referidas no artigo 1.º, n.º 2, alínea j), da Diretiva 2003/71/CE ([^12^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#E0013))
+### Requisitos mínimos de divulgação para as emissões por instituições de crédito referidas no artigo 1.º, n.º 2, alínea j), da Diretiva 2003/71/CE ([^12^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#E0013))
 
 ### 1. RESPONSÁVEIS
 
@@ -1176,26 +1164,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0001)) JO L 345 de 31.12.2003, p. 64.
+> ([^1^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0001)) JO L 345 de 31.12.2003, p. 64.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0002)) O Carmevm foi criado pela Decisão 2001/527/CE da Comissão (JO L 191 de 13.7.2001, p. 43).
+> ([^2^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0002)) O Carmevm foi criado pela Decisão 2001/527/CE da Comissão (JO L 191 de 13.7.2001, p. 43).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0003)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacçaõ que lhe foi dada pela Directiva 2003/71/CE.
+> ([^3^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0003)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacçaõ que lhe foi dada pela Directiva 2003/71/CE.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0004)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^4^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0004)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0005)) JO L 243 de 11.9.2002, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0005)) JO L 243 de 11.9.2002, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0006)) JO L 96 de 12.4.2003, p. 16.
+> ([^6^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0006)) JO L 96 de 12.4.2003, p. 16.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0007)) JO L 26 de 31.1.1977, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0007)) JO L 26 de 31.1.1977, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0008)) JO L 145 de 30.4.2004, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0008)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0010)) Sub-rubricas constantes do anexo IV do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 13 (Informações Financeiras).
+> ([^9^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0010)) Sub-rubricas constantes do anexo IV do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 13 (Informações Financeiras).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0011)) Sub-rubricas constantes do anexo IX do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 11 (Informações Financeiras).
+> ([^10^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0011)) Sub-rubricas constantes do anexo IX do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 11 (Informações Financeiras).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0012)) Para os pontos 26 a 32, sub-rubricas constantes do anexo X do Regulamento (CE) n.º 809/2004.
+> ([^11^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0012)) Para os pontos 26 a 32, sub-rubricas constantes do anexo X do Regulamento (CE) n.º 809/2004.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#src.E0013)) Sub-rubricas constantes do anexo XI do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 11.1 (Historial financeiro).
+> ([^12^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#src.E0013)) Sub-rubricas constantes do anexo XI do Regulamento (CE) n.º 809/2004, com exceção da alteração no ponto 11.1 (Historial financeiro).

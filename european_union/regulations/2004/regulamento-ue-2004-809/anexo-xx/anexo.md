@@ -112,7 +112,7 @@
 | 4.1.11. | i) Indicar a data de vencimento dos instrumentos derivados. | CAT. C |
 | ii) Indicar a data de exercício ou a data final de referência. | CAT. C |  |
 | 4.1.12. | Fornecer uma descrição do procedimento de liquidação dos instrumentos derivados. | CAT. B |
-| 4.1.13. | i) Descrever a forma como será paga qualquer remuneração dos instrumentos derivados [(^1^)](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#E0009) | CAT. B |
+| 4.1.13. | i) Descrever a forma como será paga qualquer remuneração dos instrumentos derivados [(^1^)](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#E0009) | CAT. B |
 | ii) Data de pagamento ou de entrega. | CAT. C |  |
 | iii) Forma de cálculo. | CAT. B |  |
 | 4.1.14. | Relativamente ao país de registo do emitente e ao(s) país(es) em que a oferta é lançada ou em que é pretendida a admissão à negociação: — fornecer informações quanto aos impostos sobre o rendimento dos títulos retidos na fonte, — indicação sobre a eventual assunção pelo emitente da responsabilidade de retenção fiscal na fonte. | CAT. A |

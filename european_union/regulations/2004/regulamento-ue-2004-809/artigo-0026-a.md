@@ -1,6 +1,6 @@
 ###### Artigo 26.º-A — Modelo proporcionado para as emissões de direitos
 
-1. Os modelos proporcionados definidos nos anexos XXIII e XXIV são aplicáveis às emissões de direitos, desde que o emitente possua ações da mesma categoria já admitidas à negociação num mercado regulamentado ou num MTF, tal como definido no artigo 4.º, n.º 1, ponto 15, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/56b6896e-0e9f-4514-861b-947257c1b04a.0015.02/DOC_1#E0008)).
+1. Os modelos proporcionados definidos nos anexos XXIII e XXIV são aplicáveis às emissões de direitos, desde que o emitente possua ações da mesma categoria já admitidas à negociação num mercado regulamentado ou num MTF, tal como definido no artigo 4.º, n.º 1, ponto 15, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/db229817-897a-4834-85ef-1b9273f3b3c7.0015.02/DOC_1#E0008)).
 
 2. Os emitentes com ações da mesma categoria já admitidas à negociação num MTF só podem utilizar os modelos estabelecido nos anexos XXIII e XXIV quando as regras desse MTF incluírem os seguintes requisitos:
 
