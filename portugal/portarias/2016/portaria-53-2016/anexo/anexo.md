@@ -1,0 +1,3 @@
+## Anexo — (a que se refere o artigo 1.º)
+
+REGULAMENTO DO REGIME DE APOIO AOS PLANOS DE PRODUÇÃO E DE COMERCIALIZAÇÃO
