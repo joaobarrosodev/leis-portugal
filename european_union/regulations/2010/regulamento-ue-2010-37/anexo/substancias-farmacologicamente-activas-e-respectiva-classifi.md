@@ -433,9 +433,9 @@
 | Bovinos | 20 μg/kg | Tecido adiposo | Não utilizar em animais produtores de leite para consumo humano |  |  |  |
 | 200 μg/kg | Fígado |  |  |  |  |  |
 | 100 μg/kg | Rim |  |  |  |  |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32016R0305) |  |  |  |  |  |  |
+| Gentamicina | Soma de gentamicina C1, gentamicina C1a, gentamicina C2 e gentamicina C2a | Todas as espécies de mamíferos destinadas à produção de alimentos e peixes de barbatana | 50 μg/kg 50 μg/kg 200 μg/kg 750 μg/kg 100 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». No tocante aos suínos, tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-infecciosos/antibióticos |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
-| Gentamicina | Soma de gentamicina C1, gentamicina C1a, gentamicina C2 e gentamicina C2a | Bovinos, suínos | 50 μg/kg 50 μg/kg 200 μg/kg 750 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/antibióticos |
-| Bovinos | 100 μg/kg | Leite |  |  |  |  |
 | *Gentianae radix*, extractos padronizados e respectivas preparações | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Ginkgo biloba* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por mil | NENHUMA ENTRADA |
 | *Ginseng* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
@@ -722,16 +722,10 @@
 | Quatresina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso como conservante em concentração máxima até 0,5 % | NENHUMA ENTRADA |
 | *Quercus cortex* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Quimotripsina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M39](http://publications.europa.eu/resource/celex/32014R0681) |  |  |  |  |  |  |
-| Rafoxanida | Rafoxanida | Bovinos | 30 μg/kg | Músculo | NENHUMA ENTRADA | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
-| 30 μg/kg | Tecido adiposo |  |  |  |  |  |
-| 10 μg/kg | Fígado |  |  |  |  |  |
-| 40 μg/kg | Rim |  |  |  |  |  |
-| Ovinos | 100 μg/kg | Músculo |  |  |  |  |
-| 250 μg/kg | Tecido adiposo |  |  |  |  |  |
-| 150 μg/kg | Fígado |  |  |  |  |  |
-| 150 μg/kg | Rim |  |  |  |  |  |
-| Bovinos, ovinos | 10 μg/kg | Leite | O LMR provisório expira em 31 de dezembro de 2015 |  |  |  |
+| [▼M63](http://publications.europa.eu/resource/celex/32016R0576) |  |  |  |  |  |  |
+| Rafoxanida | Rafoxanida | Bovinos | 30 μg/kg 30 μg/kg 10 μg/kg 40 μg/kg | Músculo Tecido adiposo Fígado Rim | NENHUMA ENTRADA | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
+| Ovinos | 100 μg/kg 250 μg/kg 150 μg/kg 150 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
+| Bovinos, ovinos | 10 μg/kg | Leite | O LMR provisório expira em 31 de dezembro de 2017 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Rhei radix*, extractos padronizados e respectivas preparações | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Ribonucleato de manganês | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso oral | NENHUMA ENTRADA |
@@ -839,10 +833,14 @@
 | Tilmicosina | Tilmicosina | Aves de capoeira | 75 μg/kg 75 μg/kg 1 000 μg/kg 250 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano | Agentes anti-infecciosos/antibióticos |
 | Todas as outras espécies destinadas à produção de alimentos | 50 μg/kg 50 μg/kg 1 000 μg/kg 1 000 μg/kg 50 μg/kg | Músculo Pele e tecido adiposo Fígado Rim Leite |  |  |  |  |
 | Tilosina | Tilosina A | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 100 μg/kg 100 μg/kg 100 μg/kg 50 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-infecciosos/antibióticos |
-| [▼M57](http://publications.europa.eu/resource/celex/32015R1492) |  |  |  |  |  |  |
-| Tilvalosina | Tilvalosina | Suínos | 50 μg/kg 50 μg/kg 50 μg/kg 50 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | NENHUMA ENTRADA | Agentes anti-infecciosos/Antibióticos |
-| Aves de capoeira | 200 μg/kg | Ovos |  |  |  |  |
-| Soma de tilvalosina e de 3-0-acetiltilosina | Aves de capoeira | 50 μg/kg 50 μg/kg | Pele e tecido adiposo Fígado |  |  |  |
+| [▼M62](http://publications.europa.eu/resource/celex/32016R0312) |  |  |  |  |  |  |
+| Tilvalosina | Soma de tilvalosina e de 3-O-acetiltilosina | Suínos | 50 μg/kg | Músculo | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
+| 50 μg/kg | Pele e tecido adiposo |  |  |  |  |  |
+| 50 μg/kg | Fígado |  |  |  |  |  |
+| 50 μg/kg | Rim |  |  |  |  |  |
+| Aves de capoeira | 50 μg/kg | Pele e tecido adiposo |  |  |  |  |
+| 50 μg/kg | Fígado |  |  |  |  |  |
+| Tilvalosina | Aves de capoeira | 200 μg/kg | Ovos |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Timerfonato | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso como conservante em vacinas multidose numa concentração que não ultrapasse 0,02 % | NENHUMA ENTRADA |
 | Timidina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
