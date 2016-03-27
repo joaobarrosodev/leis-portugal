@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-09-05 | Decreto Regulamentar Regional n.º 21/87/M |
 | 1995-12-20 | Decreto Regulamentar Regional n.º 23/95/M |
 | 2004-03-10 | Decreto Regulamentar Regional n.º 6/2004/M |
+| 2016-03-27 | Decreto Regulamentar Regional n.º 10/2016/M |

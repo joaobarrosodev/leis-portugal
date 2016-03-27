@@ -10,9 +10,13 @@
 
 ## Anexo I — Regulamento das Actividades Industriais, Comerciais e de Serviços Integradas no Âmbito Institucional da Zona Franca da Madeira.
 
+## I - Administração e concessão da Zona Franca da Madeira
+
 [Artigo 1.º — Objecto](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Administração e exploração](anexo-i/artigo-0002.md)
+
+## II - Das licenças
 
 [Artigo 3.º — Natureza das licenças](anexo-i/artigo-0003.md)
 
@@ -42,6 +46,8 @@
 
 [Artigo 16.º — Revogação](anexo-i/artigo-0016.md)
 
+## III - Do processo de licenciamento Actividades industriais
+
 [Artigo 17.º — Forma e elementos do pedido](anexo-i/artigo-0017.md)
 
 [Artigo 18.º — Forma e elementos do pedido](anexo-i/artigo-0018.md)
@@ -51,6 +57,8 @@
 [Artigo 20.º — Sucursal](anexo-i/artigo-0020.md)
 
 [Artigo 21.º — Domicílio particular](anexo-i/artigo-0021.md)
+
+## IV - Do exercício das actividades
 
 [Artigo 22.º — Reclamações dos utentes](anexo-i/artigo-0022.md)
 
@@ -70,11 +78,17 @@
 
 [Artigo 30.º — Caução](anexo-i/artigo-0030.md)
 
+## V - Do cadastro dos utentes
+
 [Artigo 31.º — Registo](anexo-i/artigo-0031.md)
+
+## VI - Da fiscalização
 
 [Artigo 32.º — Competência](anexo-i/artigo-0032.md)
 
 [Artigo 33.º — Penalidades](anexo-i/artigo-0033.md)
+
+## VII - Disposições finais
 
 [Artigo 34.º — Diferendos](anexo-i/artigo-0034.md)
 
