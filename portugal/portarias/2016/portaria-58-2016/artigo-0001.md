@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria aprova o Regulamento do Regime de Apoio ao Desenvolvimento de Novos Mercados, Campanhas Promocionais e Outras Medidas de Comercialização, ao abrigo da Prioridade da União Europeia estabelecida na alínea a) do n.º 5 do artigo 6.º do Regulamento (UE) n.º 508/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e com enquadramento nas medidas previstas nas alíneas b) a e) e g) do n.º 1 e do n.º 2 do artigo 68.º do mesmo diploma, em anexo à presente portaria, da qual faz parte integrante.
