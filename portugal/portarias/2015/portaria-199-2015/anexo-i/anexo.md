@@ -4,7 +4,7 @@
 
 1 - Despesas elegíveis - despesas de investimento relativas à reconstituição e ou reposição de:
 
-1.1 - Ativos fixos tangíveis, incluindo edifícios agrícolas, máquinas e equipamentos agrícolas, estufas e outras infraestruturas dentro da exploração;
+1.1 - Ativos fixos tangíveis, incluindo, infraestruturas coletivas de apoio à atividade agrícola, edifícios agrícolas, máquinas e equipamentos agrícolas, estufas e outras infraestruturas dentro da exploração;
 
 1.2 - Ativos biológicos, incluindo a reposição de efetivos animais e plantações plurianuais.
 
@@ -21,3 +21,5 @@
 Limites às elegibilidades
 
 3 - As contribuições em espécie constituem despesas elegíveis desde que se refiram ao fornecimento de equipamento ou de trabalho voluntário não remunerado, até ao limite do autofinanciamento.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 56/2016 - Diário da República n.º 60/2016, Série I de 2016-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/56-2016-73973890)

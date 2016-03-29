@@ -10,4 +10,6 @@ c) «Exploração agrícola», o conjunto de parcelas ou animais utilizados para
 
 d) «Fenómeno climático adverso», as condições climáticas que podem ser equiparadas a catástrofes naturais, como a geada, as tempestades, o granizo, o gelo, chuvas fortes ou seca severa;
 
-e) «Potencial agrícola», os ativos fixos tangíveis e os ativos biológicos.
+e) «Potencial produtivo», os ativos fixos tangíveis, incluindo infraestruturas coletivas de apoio à atividade agrícola, e os ativos biológicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 56/2016 - Diário da República n.º 60/2016, Série I de 2016-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/56-2016-73973890), em vigor a partir de 2016-03-29

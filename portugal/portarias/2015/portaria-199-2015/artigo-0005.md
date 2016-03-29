@@ -14,6 +14,8 @@ e) Não terem sido condenados em processo-crime por factos que envolvem disponib
 
 f) Deterem um sistema de contabilidade organizada ou simplificada nos termos da legislação em vigor;
 
-g) Serem titulares da exploração agrícola e terem efetuado o respetivo registo no Sistema de Identificação Parcelar.
+g) Serem titulares da exploração agrícola e terem efetuado o respetivo registo no Sistema de Identificação Parcelar ou serem responsáveis pela gestão de infraestruturas coletivas de apoio à atividade agrícola.
 
 2 - A condição prevista na alínea c) do número anterior pode ser aferida até à data de apresentação do primeiro pedido de pagamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 56/2016 - Diário da República n.º 60/2016, Série I de 2016-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/56-2016-73973890), em vigor a partir de 2016-03-29
