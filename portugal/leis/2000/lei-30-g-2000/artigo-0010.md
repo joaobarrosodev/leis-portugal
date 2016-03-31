@@ -146,9 +146,17 @@ Conta poupança-emigrantes e outras
 
 3 - É revogado o artigo 3.º do Decreto-Lei n.º 269/94, de 25 de Outubro.
 
-4 - A nova redacção do artigo 33.º do Estatuto dos Benefícios Fiscais é apenas aplicável às partes sociais e outros valores mobiliários adquiridos após a data de entrada em vigor da presente lei.
+4 - A nova redacção do actual artigo 26.º do Estatuto dos Benefícios Fiscais é, no tocante às normas antiabuso introduzidas pela presente lei constantes das alíneas b), c) e d) do respectivo n.º 2, apenas aplicável às partes sociais e outros valores mobiliários adquiridos após a data de entrada em vigor da mesma, sendo isentas de IRS as mais-valias de partes sociais e outros valores mobiliários adquiridos anteriormente a 1 de Janeiro de 2001, com excepção das que sejam realizadas por:
 
-5 - Para as operações contratadas em data anterior à da entrada em vigor da presente lei, a prova da qualidade de não residente a que se refere o n.º 16 do artigo 41.º do Estatuto dos Benefícios Fiscais é, durante o exercício de 2001, a que se estipula no n.º 14 daquele artigo, na redacção que lhe foi dada pelo Decreto-Lei n.º 307/95, de 20 de Novembro.
+a) Pessoas singulares não residentes e sem estabelecimento estável em território português que sejam residentes de Estados ou territórios constantes de lista aprovada por portaria do Ministro das Finanças;
+
+b) Transmissão onerosa de participações qualificadas;
+
+c) Transmissão onerosa de partes sociais em sociedades residentes em território português cujo activo seja constituído, em mais de 50%, por bens imobiliários aí situados ou que, sendo sociedades gestoras ou detentoras de participações sociais, se encontrem em relação de domínio, tal como esta é definida no artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, a título de dominantes, com sociedades dominadas, igualmente residentes em território português, cujo activo seja constituído, em mais de 50%, por bens imobiliários aí situados.
+
+> Alterado pelo/a [Lei n.º 109-B/2001](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), publicado em 2001-12-27.
+
+5 - Para as operações contratadas em data anterior à da entrada em vigor da presente lei, a prova da qualidade de não residente a que se refere o n.º 14 do artigo 41.º do Estatuto dos Benefícios Fiscais é, durante o exercício de 2001, a que se estipula naquele número, na redacção que lhe foi dada pelo Decreto-Lei n.º 307/95, de 20 de Novembro.
 
 6 - É revogado o n.º 31.º do artigo 11.º do Código do Imposto Municipal de Sisa e do Imposto sobre as Sucessões e Doações.
 
