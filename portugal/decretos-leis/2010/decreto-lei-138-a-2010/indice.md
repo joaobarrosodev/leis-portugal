@@ -20,7 +20,7 @@
 
 [Artigo 5.º — Condições de atribuição](artigo-0005.md)
 
-[Artigo 6.º — Pedido](artigo-0006.md)
+[Artigo 6.º — Processamento](artigo-0006.md)
 
 [Artigo 7.º — Aplicação](artigo-0007.md)
 
