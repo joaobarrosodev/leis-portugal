@@ -1,0 +1,3 @@
+###### Artigo 210.º — Concessão, pelos Estados-Membros, de derrogações relativas à certificação sanitária nacional
+
+Em derrogação dos requisitos de certificação sanitária previstos nos artigos 208.º e 209.º, os Estados-Membros podem conceder derrogações para a circulação nos seus territórios de determinadas remessas de animais aquáticos sem um certificado sanitário, desde que disponham de um sistema alternativo para garantir que as remessas desses animais são rastreáveis e que tais remessas cumprem os requisitos de saúde animal para essa circulação previstos nas secções 1 a 4 (artigos 191.º a 207.º).

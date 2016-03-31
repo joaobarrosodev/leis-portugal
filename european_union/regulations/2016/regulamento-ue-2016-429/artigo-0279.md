@@ -1,0 +1,5 @@
+###### Artigo 279.º — Operadores e estabelecimentos existentes
+
+1. Os estabelecimentos e operadores registados ou aprovados nos termos da Diretiva 64/432/CEE, da Diretiva 88/407/CEE, da Diretiva 89/556/CEE, da Diretiva 90/429/CEE, da Diretiva 91/68/CEE, da Diretiva 92/65/CEE, do Regulamento (CE) n.º 1760/2000, do Regulamento (CE) n.º 21/2004, da Diretiva 2006/88/CE, da Diretiva 2008/71/CE, da Diretiva 2009/156/CE ou da Diretiva 2009/158/CE, antes da data de aplicação do presente regulamento, são considerados registados ou aprovados, conforme exigido, de acordo com o presente regulamento e estão pois sujeitos às obrigações aplicáveis por ele previstas.
+
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 264.º no que diz respeito às regras necessárias para assegurar uma transição harmoniosa das regras em vigor antes do presente regulamento, referidas no n.º 1 do presente artigo, em particular para proteger os direitos adquiridos e as expectativas legítimas das pessoas singulares e coletivas envolvidas.

@@ -1,0 +1,3 @@
+###### Artigo 199.º — Medidas dos Estados-Membros relativas à libertação de animais aquáticos na natureza
+
+Os Estados-Membros podem exigir que os animais aquáticos só possam ser libertados na natureza se forem originários de um Estado-Membro ou uma zona ou um compartimento de um Estado-Membro que tenha sido declarado indemne de doença nos termos do artigo 36.º, n.º 1, ou do artigo 37.º, n.º 1, no que diz respeito a uma ou mais das doenças listadas referidas no artigo 9.º, n.º 1, alíneas b) e c), relativamente às quais a espécie de animais aquáticos a deslocar é uma espécie listada, independentemente do estatuto sanitário da área em que esses animais aquáticos devam ser libertados.

@@ -1,0 +1,5 @@
+###### Artigo 198.º — Derrogações pelos Estados-Membros relativas à obrigação dos operadores em matéria de circulação de animais de aquicultura entre Estados-Membros, zonas ou compartimentos sujeitos a um programa de erradicação
+
+Em derrogação do artigo 197.º, n.^os^ 1 e 2, os Estados-Membros podem autorizar os operadores a deslocar animais de aquicultura para uma zona ou um compartimento em relação aos quais tenha sido estabelecido um programa de erradicação nos termos do artigo 31.º, n.^os^ 1 e 2, no que diz respeito às doenças listadas referidas no artigo 9.º, n.º 1, alíneas b) e c), a partir de outra zona ou compartimento em relação aos quais também tenha sido estabelecido um programa de erradicação para as mesmas doenças listadas, desde que essa circulação não comprometa o estatuto sanitário do Estado-Membro, da zona ou do compartimento de destino.
+
+Se a circulação tiver como destino outro Estado-Membro, a autoridade competente só a pode autorizar se as autoridades competentes do Estado-Membro de destino e, se for caso disso, dos Estados-Membros de passagem, tiverem dado o seu acordo.

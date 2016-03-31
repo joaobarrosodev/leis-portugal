@@ -1,0 +1,5 @@
+###### Artigo 53.º — Obrigações dos operadores e outras pessoas singulares e coletivas em causa relevantes
+
+1. Em caso de suspeita de uma doença listada referida no artigo 9.º, n.º 1, alínea a), em animais detidos, além de cumprir a obrigação de notificação estabelecida no artigo 18.º, n.º 1, e na pendência de eventuais medidas de controlo de doenças tomadas pela autoridade competente nos termos do artigo 54.º, n.º 1, e do artigo 55.º, n.º 1, os Estados-Membros tomam medidas para assegurar que os operadores e outras pessoas singulares e coletivas em causa relevantes tomam as medidas adequadas de controlo de doenças previstas no artigo 55.º, n.º 1, alíneas c), d) e e), para impedir a propagação dessa doença listada a partir dos animais, estabelecimentos e locais afetados sob sua responsabilidade a outros animais não afetados ou aos seres humanos.
+
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 264.º no que diz respeito às regras pormenorizadas para complementar as medidas de controlo de doença previstas no n.º 1 do presente artigo.
