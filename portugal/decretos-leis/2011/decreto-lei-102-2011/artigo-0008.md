@@ -9,3 +9,5 @@
 4 - A ERSE emite anualmente uma notificação de conformidade da informação constante nos relatórios de auditoria enviados pelas empresas comercializadoras de energia com a informação disponibilizada pelos operadores das redes de distribuição, mencionada no número anterior.
 
 5 - Para efeitos do presente artigo e por razões de harmonização, a ERSE definirá os termos e as condições das auditorias a realizar.
+
+> Revogado pelo/a Artigo 215.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31

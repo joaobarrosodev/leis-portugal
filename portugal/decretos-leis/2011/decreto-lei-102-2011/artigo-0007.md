@@ -7,3 +7,5 @@
 3 - O Estado, através do Instituto de Gestão Financeira da Segurança Social, I. P., transfere o montante correspondente ao ASECE relativo ao trimestre em causa para os operadores das redes de distribuição, até ao final do segundo mês de cada trimestre.
 
 4 - Os operadores das redes de distribuição transferem em cinco dias úteis os montantes recebidos do Estado, nos termos do número anterior, para os comercializadores de electricidade e de gás natural mencionados no n.º 1.
+
+> Revogado pelo/a Artigo 215.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
