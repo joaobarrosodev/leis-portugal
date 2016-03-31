@@ -230,6 +230,8 @@
 
 [Artigo 92.º — Taxas](anexo/artigo-0092.md)
 
+[Artigo 92.º-A — Adicionamento sobre as emissões de CO(índice 2)](anexo/artigo-0092-a.md)
+
 [Artigo 93.º — Taxas reduzidas](anexo/artigo-0093.md)
 
 [Artigo 94.º — Taxas na Região Autónoma dos Açores](anexo/artigo-0094.md)

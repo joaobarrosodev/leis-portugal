@@ -12,7 +12,11 @@ d) (Revogada.)
 
 e) Tabaco para cachimbo de água - 50 %.
 
-2 - O imposto resultante da aplicação do número anterior não pode ser inferior a (euro) 60 por milheiro de charutos ou cigarrilhas.
+2 - O imposto resultante da aplicação do número anterior não pode ser inferior a:
+
+a) Charutos - (euro) 400 por milheiro;
+
+b) Cigarrilhas - (euro) 60 por milheiro.
 
 3 -  (Revogado.)
 
@@ -23,6 +27,8 @@ e) Tabaco para cachimbo de água - 50 %.
 6 - (Revogado.)
 
 7 -  (Revogado.)
+
+> Alterado pelo/a Artigo 157.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

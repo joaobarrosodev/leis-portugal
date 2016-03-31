@@ -2,7 +2,7 @@
 
 1 - A introdução no consumo de tabaco manufaturado está sujeita a regras de condicionamento aplicáveis no período que medeia entre o dia 1 de setembro e o dia 31 de dezembro de cada ano civil.
 
-2 - Durante o período referido no número anterior, as introduções no consumo de tabaco manufaturado efetuadas mensalmente, por cada operador económico, não podem exceder os limites quantitativos, decorrentes da aplicação de um fator de majoração de 10 % à quantidade média mensal do tabaco manufaturado introduzido no consumo ao longo dos 12 meses imediatamente anteriores.
+2 - Durante o período referido no número anterior, as introduções no consumo de tabaco manufaturado efetuadas mensalmente, por cada operador económico, não podem exceder os limites quantitativos, decorrentes da aplicação de um fator de majoração, definido por portaria do membro do Governo com a tutela da área das finanças, à quantidade média mensal do tabaco manufaturado introduzido no consumo ao longo dos 12 meses imediatamente anteriores.
 
 3 - Para efeitos do disposto no número anterior, o cálculo da média mensal tem por base a quantidade total das introduções no consumo de tabaco manufaturado não isento, efetuadas entre o dia 1 de setembro do ano anterior e o dia 31 de agosto do ano subsequente.
 
@@ -25,6 +25,8 @@ b) No caso das cigarrilhas, de acordo com o previsto no n.º 2 do artigo 104.º;
 c) No caso do tabaco de corte fino destinado a cigarros de enrolar e dos restantes tabacos de fumar, de acordo com o previsto no n.º 5 do artigo 104.º-A.
 
 10 - As regras de condicionamento previstas no presente artigo não são aplicáveis aos charutos, ao tabaco para cachimbo de água, ao rapé, ao tabaco de mascar, ao tabaco aquecido e ao líquido contendo nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos.
+
+> Alterado pelo/a Artigo 157.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
