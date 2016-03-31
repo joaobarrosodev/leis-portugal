@@ -42,6 +42,12 @@ c) Previsão das disponibilidades orçamentais necessárias, nos termos da Lei n
 
 14 - O disposto na alínea a) do n.º 1 não é aplicável às empresas locais que exercem, a título principal, as atividades de ensino e formação profissional.
 
+15 - O disposto nas alíneas a) e b) do n.º 1 não é aplicável às empresas locais que exercem, a título principal, as atividades de gestão de equipamentos e prestação de serviços na área da cultura.
+
+16 - Relativamente às entidades a que se refere o n.º 3 do artigo 58.º, a contagem do decurso dos três anos a que se referem as alíneas a) a d) do n.º 1 só se inicia com a entrada em vigor da Lei n.º 69/2015, de 16 de julho, para todos os efeitos constantes da presente lei.
+
+> Alterado pelo/a Artigo 190.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17
 
 > Alterado pelo/a Artigo 51.º do/a [Lei n.º 53/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/53-2014-56346573), em vigor a partir de 2014-08-26
