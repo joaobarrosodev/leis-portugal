@@ -20,19 +20,19 @@ c) Que constem de outros documentos, no caso de prestações de serviços e tran
 
 3 - Os n.os 2 a 8 do artigo 78.º-B são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo.
 
-4 - Não obstante o disposto na alínea a) do n.º 1, o limite da dedução à coleta aí previsto é elevado para os seguintes montantes:
+4 - Não obstante o disposto na alínea a) do n.º 1, o limite da dedução à coleta aí previsto é elevado para os seguintes montantes, sendo o rendimento coletável, no caso de tributação conjunta, o que resultar da aplicação do divisor previsto no artigo 69.º:
 
-a) Para contribuintes que depois de aplicado os divisores previstos no artigo 69.º tenham um rendimento coletável inferior a (euro) 7 000, um montante de (euro) 800;
+a) Para contribuintes que tenham um rendimento coletável inferior a (euro) 7 035, um montante de (euro) 800;
 
-b) Para contribuintes que depois de aplicado os divisores previstos no artigo 69.º tenham um rendimento coletável superior a (euro) 7.000 e inferior a (euro) 30.000, o limite resultante da aplicação da seguinte fórmula:
+b) Para contribuintes que tenham um rendimento coletável superior a (euro) 7 035 e inferior a (euro) 30.000, o limite resultante da aplicação da seguinte fórmula:
 
 (ver documento original)
 
-5 - Não obstante o disposto nas alíneas b) a d) do n.º 1, os limites das deduções à coleta aí previstos são elevados para os seguintes montantes:
+5 - Não obstante o disposto nas alíneas b) a d) do n.º 1, os limites das deduções à coleta aí previstos são elevados para os seguintes montantes, sendo o rendimento coletável, no caso de tributação conjunta, o que resultar da aplicação do divisor previsto no artigo 69.º:
 
-a) Para contribuintes que depois de aplicado os divisores previstos no artigo 69.º tenham um rendimento coletável inferior a (euro) 7 000, um montante de (euro) 450;
+a) Para contribuintes que tenham um rendimento coletável inferior a (euro) 7 035, um montante de (euro) 450;
 
-b) Para contribuintes que depois de aplicado os divisores previstos no artigo 69.º tenham um rendimento coletável superior a (euro) 7 000 e inferior a (euro) 30 000, o limite resultante da aplicação da seguinte fórmula:
+b) Para contribuintes que tenham um rendimento coletável superior a (euro) 7 035 e inferior a (euro) 30 000, o limite resultante da aplicação da seguinte fórmula:
 
 (ver documento original)
 
@@ -42,4 +42,4 @@ b) Para contribuintes que depois de aplicado os divisores previstos no artigo 69
 
 8 - Caso os encargos com imóveis tenham sido realizadas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, neste último caso desde que exista intercâmbio de informações em matéria fiscal, pode o sujeito passivo comunicá-los através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte.
 
-> Nota: [Artigo 3.º, Lei n.º 36/2024 - Diário da República n.º 152/2024, Série I de 2024-08-07](https://diariodarepublica.pt/dr/detalhe/lei/36-2024-875716580) O aumento da dedução prevista na alínea a) do n.º 1 e nas alíneas a) e b) do n.º 4 do presente artigo, na redação introduzida pela presente alteração, é concretizado progressivamente, nos seguintes termos: a) 50 % em 2025; b) 75 % em 2026; c) 100 % em 2027.
+> Alterado pelo/a Artigo 129.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31

@@ -1,6 +1,6 @@
 ###### Artigo 87.º — Dedução relativa às pessoas com deficiência
 
-1 - São dedutíveis à coleta por cada sujeito passivo com deficiência uma importância correspondente a quatro vezes o valor do IAS e por cada dependente com deficiência, bem como, por cada ascendente com deficiência que esteja nas condições da alínea e) do n.º 1 do artigo 79.º, uma importância igual a 1,5 vezes o valor do IAS.
+1 - São dedutíveis à coleta por cada sujeito passivo com deficiência uma importância correspondente a quatro vezes o valor do IAS e por cada dependente com deficiência, bem como por cada ascendente com deficiência que esteja nas condições da alínea b) do n.º 1 do artigo 78.º-A, uma importância igual a 2,5 vezes o valor do IAS.
 
 2 - São ainda dedutíveis à coleta 30 % da totalidade das despesas efetuadas com a educação e a reabilitação do sujeito passivo ou dependentes com deficiência, bem como 25 % da totalidade dos prémios de seguros de vida ou contribuições pagas a associações mutualistas que garantam exclusivamente os riscos de morte, invalidez ou reforma por velhice.
 
@@ -15,3 +15,5 @@
 7 - Por cada sujeito passivo com deficiência das Forças Armadas abrangido pelo Decreto-Lei n.º 43/76, de 20 de janeiro, e pelo Decreto-Lei n.º 314/90, de 13 de outubro, que beneficie da dedução prevista no n.º 1 é, ainda, dedutível à coleta uma importância igual ao valor do IAS.
 
 8 - As deduções previstas nos n.os 1, 6 e 7 são cumulativas.
+
+> Alterado pelo/a Artigo 129.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31

@@ -24,8 +24,10 @@ b) Que tenham sido objeto de comunicação nos termos dos n.os 5 e 8.
 
 7 - Os n.os 2 a 8 do artigo 78.º-B são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo.
 
-8 - Caso as despesas de educação e formação tenham sido realizadas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, neste último caso desde que exista intercâmbio de informações em matéria fiscal, pode o sujeito passivo comunicá-las através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte.
+8 - Caso as despesas de educação e formação tenham sido realizadas fora do território português, pode o sujeito passivo comunicá-las através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte, sendo ainda de observar o disposto no artigo 128.º
 
 9 - Nas atividades previstas na alínea a) do n.º 1 consideram-se abrangidas as atividades equivalentes previstas na tabela a que se refere o artigo 151.º
+
+> Alterado pelo/a Artigo 129.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/67-2015-69727378), em vigor a partir de 2015-07-11, produz efeitos a partir de 2015-01-01

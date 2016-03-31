@@ -8,12 +8,22 @@ b) Secção G, classe 45402 - Manutenção e reparação de motociclos, de suas 
 
 c) Secção I - Alojamento, restauração e similares;
 
-d) Secção S, classe 9602 - Atividades de salões de cabeleireiro e institutos de beleza.
+d) Secção S, classe 9602 - Atividades de salões de cabeleireiro e institutos de beleza;
 
-2 - O valor do incentivo, calculado nos termos do presente artigo, pode ser atribuído à mesma igreja ou comunidade religiosa radicada em Portugal, à mesma pessoa coletiva de utilidade pública de fins de beneficência, de assistência ou humanitários, ou à mesma instituição particular de solidariedade social, constante da lista oficial de instituições, escolhida pelo sujeito passivo para receber a consignação de quota do IRS prevista na Lei da Liberdade Religiosa, aprovada pela Lei n.º 16/2001, de 22 de junho.
+e) Secção M, classe 75000 - atividades veterinárias.
+
+2 - O valor do incentivo, calculado nos termos do presente artigo, pode ser atribuído:
+
+a) À mesma igreja ou comunidade religiosa radicada em Portugal, à mesma pessoa coletiva de utilidade pública de fins de beneficência, de assistência ou humanitários ou à mesma instituição particular de solidariedade social constante da lista oficial de instituições, escolhida pelo sujeito passivo para receber a consignação de quota do IRS prevista na Lei da Liberdade Religiosa, aprovada pela Lei n.º 16/2001, de 22 de junho;
+
+b) À mesma organização não-governamental de ambiente e à mesma pessoa coletiva de utilidade pública de fins ambientais constante da lista oficial de instituições, escolhida pelo sujeito passivo para receber a consignação de quota do IRS prevista nos n.os 5 e 7 do artigo 14.º da Lei n.º 35/98, de 18 de julho, que define o estatuto das organizações não-governamentais de ambiente, alterada pela Lei n.º 82-D/2014, de 31 de dezembro;
+
+c) À mesma pessoa coletiva de utilidade pública que desenvolva atividades de natureza e interesse cultural, constante da lista oficial de instituições, escolhida pelo sujeito passivo para receber a consignação de quota do IRS prevista no artigo 152.º deste Código.
 
 3 - Os n.os 2 a 8 do artigo 78.º-B são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo.
 
 4 - Nas atividades previstas no n.º 1 consideram-se abrangidas as atividades equivalentes previstas na tabela a que se refere o artigo 151.º.
+
+> Alterado pelo/a Artigo 129.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/67-2015-69727378), em vigor a partir de 2015-07-11, produz efeitos a partir de 2015-01-01

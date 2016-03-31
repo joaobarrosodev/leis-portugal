@@ -272,7 +272,7 @@
 
 [Artigo 76.º — Procedimentos e formas de liquidação](anexo/artigo-0076.md)
 
-[Artigo 77.º — Prazo para liquidação](anexo/artigo-0077.md)
+[Artigo 77.º — Prazo e fundamentação da liquidação](anexo/artigo-0077.md)
 
 [Artigo 78.º — Deduções à coleta](anexo/artigo-0078.md)
 
@@ -416,7 +416,7 @@
 
 [Artigo 125.º — Registo ou depósito de valores mobiliários](anexo/artigo-0125.md)
 
-[Artigo 126.º — Entidades emitentes e utilizadoras dos vales de refeição](anexo/artigo-0126.md)
+[Artigo 126.º — Entidades emitentes e utilizadoras de títulos de compensação extrassalarial](anexo/artigo-0126.md)
 
 [Artigo 127.º — Comunicação de encargos](anexo/artigo-0127.md)
 
@@ -475,3 +475,5 @@
 [Artigo 150.º — Registo dos sujeitos passivos](anexo/artigo-0150.md)
 
 [Artigo 151.º — Classificação das atividades](anexo/artigo-0151.md)
+
+[Artigo 152.º — Consignação a favor de instituições culturais com estatuto de utilidade pública](anexo/artigo-0152.md)
