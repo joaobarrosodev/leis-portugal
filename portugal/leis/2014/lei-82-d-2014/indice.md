@@ -134,6 +134,8 @@
 
 [Artigo 53.º — Norma revogatória](artigo-0053.md)
 
-[Artigo 54.º — Vigência do incentivo fiscal ao abate](artigo-0054.md)
+[Artigo 54.º — Vigência do incentivo fiscal ao abate de veículos em fim de vida](artigo-0054.md)
 
 [Artigo 55.º — Entrada em vigor e produção de efeitos](artigo-0055.md)
+
+[Assinatura](assinatura.md)

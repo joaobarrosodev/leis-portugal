@@ -2,9 +2,9 @@
 
 1 - É criado um regime excecional de incentivo fiscal à destruição de automóveis ligeiros em fim de vida, traduzido na redução do ISV até à sua concorrência, quando aplicável, ou na atribuição de um subsídio, no montante de:
 
-a) (euro) 4500, devido pela introdução no consumo de um veículo elétrico novo sem matrícula;
+a) (euro) 2250, devido pela introdução no consumo de um veículo elétrico novo sem matrícula;
 
-b) Redução de ISV até (euro) 3250, devido pela introdução no consumo de um veículo híbrido plug-in novo sem matrícula;
+b) Redução de ISV até (euro) 1125, devido pela introdução no consumo de um veículo híbrido plug-in novo sem matrícula;
 
 c) (euro) 1000, devido pela introdução no consumo de um veículo quadriciclo pesado elétrico novo sem matrícula.
 
@@ -29,3 +29,5 @@ d) Sejam entregues para destruição nos centros e nas condições legalmente pr
 7 - Só podem beneficiar do incentivo referido no n.º 1 os contribuintes que, no momento da introdução no consumo apresentem as suas obrigações tributárias em sede de imposto sobre veículos e de imposto único de circulação integralmente regularizadas relativamente a todos os veículos de sua propriedade e que possuam a sua situação tributária regularizada.
 
 8 - O subsídio previsto nas alíneas a) e c) do n.º 1 é suportado pelo orçamento do Fundo Português de Carbono, como medida tendente à redução de emissões de gases com efeito de estufa.
+
+> Alterado pelo/a Artigo 160.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31

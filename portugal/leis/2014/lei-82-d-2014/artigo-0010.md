@@ -16,9 +16,9 @@ a partir de fontes renováveis
 
 4 - Na situação abrangida pelo número anterior, se o pedido for apresentado para além do prazo referido, o benefício inicia-se a partir do ano imediato, inclusive, ao da sua apresentação.
 
-5 - A redução de taxa prevista no n.º 1 vigora enquanto a afetação à produção de energia a partir de fontes renováveis se mantiver, ficando o sujeito passivo obrigado a comunicar ao serviço de finanças da área do prédio, no prazo de 30 dias contados do facto relevante, o termo dessa afetação.
+5 - A redução de taxa prevista no n.º 1 é aplicável enquanto a afetação à produção de energia a partir de fontes renováveis se mantiver, ficando o sujeito passivo obrigado a comunicar ao serviço de finanças da área do prédio, no prazo de 30 dias contados do facto relevante, o termo dessa afetação.
 
-6 - O benefício previsto no presente artigo vigora pelo período de cinco anos.
+6 - O benefício previsto no presente artigo é aplicável pelo período de cinco anos.
 
 Artigo 44.º-B
 
@@ -44,7 +44,7 @@ c) Quando o prédio aproveite águas residuais tratadas ou águas pluviais, nos 
 
 6 - Nas situações abrangidas pelo número anterior, se o pedido for apresentado para além do prazo referido, o benefício inicia-se a partir do ano imediato, inclusive, ao da sua apresentação.
 
-7 - Os benefícios previstos no presente artigo vigoram pelo período de cinco anos.
+7 - Os benefícios previstos no presente artigo são aplicáveis pelo período de cinco anos.
 
 Artigo 59.º-A
 
@@ -115,3 +115,5 @@ b) Pela soma do número de anos ou fração a que respeitem os gastos imputados 
 a) O seu lucro tributável não seja determinado por métodos indiretos;
 
 b) A respetiva produção silvícola ou florestal esteja submetida a um plano de gestão florestal elaborado, aprovado e executado nos termos do Decreto-Lei n.º 16/2009, de 14 de janeiro, alterado pelos Decretos-Leis n.os 114/2010, de 22 de outubro, e 27/2014, de 18 de fevereiro.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 6/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2015-66619889), em vigor a partir de 2015-01-01

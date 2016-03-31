@@ -72,9 +72,9 @@ TGR EG = 30 % do valor base de TGR definido no n.º 2 por cada tonelada de resí
 
 a) A avaliação intercalar nos anos 2016 e 2018 incide sobre as metas A - metas de retomas de recolha seletiva de embalagens e B - metas para deposição de RUB de aterro, de acordo com o seguinte:
 
-i) Em caso de desvio ao cumprimento das metas, a TGR-NR é calculada nos seguintes termos e sujeita a um fator de aumento progressivo:
+i) Em caso de desvio ao cumprimento das metas, a TGR -NR é calculada nos seguintes termos e sujeita a um fator de aumento progressivo:
 
-TGR-NR (A, B) = a x TGR x (A) + a x TGR x (delta) (B)
+TGR -NR (A, B) = a x TGR x (delta) (A) + a x TGR x (delta) (B)
 
 em que:
 
@@ -139,3 +139,5 @@ b) Às despesas com o financiamento de atividades da ANR, da IGAMAOT ou das enti
 19 - Na recuperação de resíduos valorizáveis de aterro, que obedece às normas definidas no Decreto-Lei n.º 183/2009, de 10 de agosto, alterado pelos Decretos-Leis n.os 84/2011, de 20 de junho, e 88/2013, de 9 de julho, deduz-se ao valor da TGR definida no n.º 2 o valor correspondente ao peso desses resíduos, até ao máximo do montante de TGR devida pelo sujeito passivo.
 
 20 - O disposto no n.º 1 do artigo 60.º não é aplicável às taxas previstas nos n.os 2, 10 e 11, até ao ano de 2025.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 6/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2015-66619889), em vigor a partir de 2015-01-01

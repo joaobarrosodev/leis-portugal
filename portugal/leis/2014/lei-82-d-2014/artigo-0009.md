@@ -58,7 +58,7 @@ d) ...
 
 7 - ...
 
-8 - Nos restantes casos previstos neste artigo, a isenção é reconhecida pelo chefe do serviço de finanças da área da situação do prédio, em requerimento devidamente documentado, que deve ser apresentado pelos sujeitos passivos da área da situação do prédio, no prazo de 60 dias contados da verificação do facto determinante da isenção ou, quando aplicável, da entrada em vigor da isenção.
+8 - Nos restantes casos previstos neste artigo, a isenção é reconhecida pelo chefe do serviço de finanças da área da situação do prédio, em requerimento devidamente documentado, que deve ser apresentado pelos sujeitos passivos no serviço de finanças da área da situação do prédio, no prazo de 60 dias contados da verificação do facto determinante da isenção ou, quando aplicável, da entrada em vigor da isenção.
 
 9 - ...
 
@@ -85,3 +85,5 @@ Artigo 45.º
 6 - ...
 
 7 - ...»
+
+> Retificado pelo/a [Declaração de Retificação n.º 6/2015 - Diário da República n.º 41/2015, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2015-66619889), em vigor a partir de 2015-01-01
