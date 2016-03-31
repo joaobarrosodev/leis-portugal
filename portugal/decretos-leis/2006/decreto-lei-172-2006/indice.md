@@ -154,11 +154,11 @@
 
 [Artigo 33.º-U — Consequência da avaliação de incidências ambientais](artigo-0033-u.md)
 
+[Artigo 33.º-V — Taxas](artigo-0033-v.md)
+
 #### Secção V — Acesso às redes
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
-
-[Artigo 33.º-V — Taxas](artigo-0033-v.md)
 
 [Artigo 33.º-W — Acesso e funcionamento das redes](artigo-0033-w.md)
 
