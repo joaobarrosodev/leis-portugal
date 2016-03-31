@@ -6,9 +6,17 @@
 
 3 - Sem prejuízo do disposto no número seguinte, a interrupção tem lugar uma única vez, com o facto que se verificar em primeiro lugar.
 
-4 - O prazo de prescrição legal suspende-se em virtude de pagamento de prestações legalmente autorizadas, ou enquanto não houver decisão definitiva ou passada em julgado, que puser termo ao processo, nos casos de reclamação, impugnação, recurso ou oposição, quando determinem a suspensão da cobrança da dívida.
+4 - O prazo de prescrição legal suspende-se:
+
+a) Em virtude de pagamento de prestações legalmente autorizados;
+
+b) Enquanto não houver decisão definitiva ou transitada em julgado, que ponha termo ao processo, nos casos de reclamação, impugnação, recurso ou oposição, quando determinem a suspensão da cobrança da dívida;
+
+c) Desde a instauração até ao trânsito em julgado da ação de impugnação pauliana intentada pelo Ministério Público.
 
 5 - O prazo de prescrição legal suspende-se, ainda, desde a instauração de inquérito criminal até ao arquivamento ou trânsito em julgado da sentença.
+
+> Alterado pelo/a Artigo 173.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 220.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

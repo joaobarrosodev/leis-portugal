@@ -16,4 +16,12 @@ d) As sociedades integradas em grupos abrangidos pelo regime especial de tributa
 
 e) As sociedades não abrangidas por qualquer das alíneas anteriores que sejam consideradas relevantes atendendo à sua relação jurídica ou económica com as sociedades abrangidas por essas alíneas.
 
+f) As pessoas singulares com rendimentos superiores a montante a definir;
+
+g) As pessoas singulares que detenham, direta ou indiretamente, ou sejam beneficiárias efetivas de património, incluindo bens e direitos, de valor superior a montante a definir;
+
+h) As pessoas singulares, bem como as sociedades e outras entidades, que não sendo abrangidas por qualquer das alíneas anteriores sejam consideradas relevantes, atendendo à sua relação jurídica ou económica com os sujeitos passivos abrangidos por essas alíneas.
+
+> Alterado pelo/a Artigo 173.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
+
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 6/2013 - Diário da República n.º 12/2013, Série I de 2013-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2013-256471), produz efeitos a partir de 2012-01-01

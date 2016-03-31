@@ -2,7 +2,7 @@
 
 1 - O direito de liquidar os tributos caduca se a liquidação não for validamente notificada ao contribuinte no prazo de quatro anos, quando a lei não fixar outro.
 
-2 - Nos casos de erro evidenciado na declaração do sujeito passivo ou de utilização de métodos indirectos por motivo da aplicação à situação tributária do sujeito passivo dos indicadores objectivos da actividade previstos na presente lei, o prazo de caducidade referido no número anterior é de três anos.
+2 - No caso de erro evidenciado na declaração do sujeito passivo o prazo de caducidade referido no número anterior é de três anos.
 
 3 - Em caso de ter sido efetuada qualquer dedução ou crédito de imposto, o prazo de caducidade é o do exercício desse direito.
 
@@ -17,6 +17,8 @@
 a) País, território ou região sujeito a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças, que devendo ser declarados à administração tributária o não sejam; ou
 
 b) Contas de depósito ou de títulos abertas em instituições financeiras não residentes em Estados membros da União Europeia, ou em sucursais localizadas fora da União Europeia de instituições financeiras residentes, cuja existência e identificação não seja mencionada pelos sujeitos passivos do IRS na correspondente declaração de rendimentos do ano em que ocorram os factos tributários.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 82-E/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 213.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
