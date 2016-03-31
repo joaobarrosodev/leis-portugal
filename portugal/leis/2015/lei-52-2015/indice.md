@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regime Jurídico do Serviço Público de Transporte de Passageiros](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
