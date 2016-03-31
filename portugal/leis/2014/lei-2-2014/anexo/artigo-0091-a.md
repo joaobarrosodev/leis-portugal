@@ -10,9 +10,9 @@ b) Fração do IRC, calculado antes da dedução prevista no presente artigo, co
 
 3 - A dedução prevista no n.º 1 é apenas aplicável ao imposto sobre o rendimento pago no estrangeiro por entidades nas quais o sujeito passivo de IRC com sede ou direção efetiva em território português:
 
-a) Detenha direta ou indiretamente, nos termos do n.º 6 do artigo 69.º; uma participação não inferior a 5 % do capital social ou dos direitos de voto; e
+a) Detenha direta ou indiretamente, nos termos do n.º 6 do artigo 69.º, uma participação não inferior a 10 % do capital social ou dos direitos de voto; e
 
-b) Desde que essa participação tenha permanecido na sua titularidade, de modo ininterrupto, durante os 24 meses anteriores à distribuição, ou seja mantida durante o tempo necessário para completar aquele período.
+b) Desde que essa participação tenha permanecido na sua titularidade, de modo ininterrupto, durante o ano anterior à distribuição ou seja mantida durante o tempo necessário para completar aquele período.
 
 4 - A dedução prevista no presente artigo não é aplicável ao imposto sobre o rendimento pago no estrangeiro por entidades com residência ou domicílio em país, território ou região sujeito a um regime fiscal claramente mais favorável constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças, ou por entidades detidas indiretamente pelo sujeito passivo de IRC com sede ou direção efetiva em território português através daquelas.
 
@@ -21,5 +21,7 @@ b) Desde que essa participação tenha permanecido na sua titularidade, de modo 
 6 - As declarações e documentos referidos no número anterior devem integrar o processo de documentação fiscal a que se refere o artigo 130.º
 
 7 - A opção mencionada no n.º 1 é exercida na declaração periódica de rendimentos.
+
+> Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

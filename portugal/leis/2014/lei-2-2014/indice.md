@@ -192,7 +192,7 @@
 
 [Artigo 51.º-B — Prova dos requisitos de aplicação do regime de eliminação da dupla tributação económica de lucros e reservas distribuídos](anexo/artigo-0051-b.md)
 
-[Artigo 51.º-C — Mais-valias e menos-valias realizadas com a transmissão onerosa de partes sociais](anexo/artigo-0051-c.md)
+[Artigo 51.º-C — Mais-valias e menos-valias realizadas com a transmissão de instrumentos de capital próprio](anexo/artigo-0051-c.md)
 
 [Artigo 51.º-D — Estabelecimento estável](anexo/artigo-0051-d.md)
 
@@ -397,6 +397,8 @@
 [Artigo 120.º — Declaração periódica de rendimentos](anexo/artigo-0120.md)
 
 [Artigo 121.º — Declaração anual de informação contabilística e fiscal](anexo/artigo-0121.md)
+
+[Artigo 121.º-A — Informação financeira e fiscal de grupos multinacionais](anexo/artigo-0121-a.md)
 
 [Artigo 122.º — Declaração de substituição](anexo/artigo-0122.md)
 

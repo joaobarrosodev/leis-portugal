@@ -10,7 +10,7 @@ b) As operações devem ser registadas cronologicamente, sem emendas ou rasuras,
 
 3 - Não são permitidos atrasos na execução da contabilidade superiores a 90 dias, contados do último dia do mês a que as operações respeitam.
 
-4 - Os livros, registos contabilísticos e respetivos documentos de suporte devem ser conservados em boa ordem durante o prazo de 12 anos.
+4 - Os livros, registos contabilísticos e respetivos documentos de suporte devem ser conservados em boa ordem durante o prazo de 10 anos.
 
 5 - Quando a contabilidade for estabelecida por meios informáticos, a obrigação de conservação referida no número anterior é extensiva à documentação relativa à análise, programação e execução dos tratamentos informáticos.
 
@@ -21,3 +21,5 @@ b) As operações devem ser registadas cronologicamente, sem emendas ou rasuras,
 8 - As entidades referidas no n.º 1 que organizem a sua contabilidade com recurso a meios informáticos devem dispor de capacidade de exportação de ficheiros nos termos e formatos a definir por portaria do membro do Governo responsável pela área das finanças.
 
 9 - Os programas e equipamentos informáticos de faturação dependem da prévia certificação pela Autoridade Tributária e Aduaneira, sendo de utilização obrigatória, nos termos a definir por portaria do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31

@@ -6,7 +6,7 @@ a) Juros e quaisquer outros rendimentos de capitais, com exceção de lucros e r
 
 b) Juros ou quaisquer acréscimos de crédito pecuniário, resultantes da dilação do respetivo vencimento ou de mora no seu pagamento, quando aqueles créditos sejam consequência de vendas ou prestações de serviços de pessoas coletivas ou outras entidades sujeitas, em relação aos mesmos, a IRC, embora dele isentas;
 
-c) Lucros e reservas distribuídos a que seja aplicável o regime estabelecido no n.º 1 do artigo 51.º, desde que a participação no capital tenha permanecido na titularidade da mesma entidade, de modo ininterrupto, durante os 24 meses anteriores à data da sua colocação à disposição;
+c) Lucros e reservas distribuídos a que seja aplicável o regime estabelecido no n.º 1 do artigo 51.º, desde que a participação no capital tenha permanecido na titularidade da mesma entidade, de modo ininterrupto, durante o ano anterior à data da sua colocação à disposição;
 
 d) Rendimentos referidos nas alíneas b) e g) do n.º 1 do artigo 94.º, quando obtidos por pessoas coletivas ou outras entidades sujeitas, relativamente aos mesmos, a IRC, embora dele isentas;
 
@@ -23,5 +23,7 @@ h) Juros e outros rendimentos resultantes de contratos de suprimento, de papel c
 3 - Quando não seja efetuada a prova a que se refere o número anterior, fica o substituto tributário obrigado a entregar a totalidade do imposto que deveria ter sido deduzido nos termos da lei.
 
 4 - Sem prejuízo da responsabilidade contraordenacional, a responsabilidade estabelecida no número anterior pode ser afastada sempre que o substituto tributário comprove a verificação dos pressupostos para a dispensa total ou parcial de retenção.
+
+> Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

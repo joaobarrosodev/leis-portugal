@@ -1,6 +1,6 @@
 ###### Artigo 52.º — Dedução de prejuízos fiscais
 
-1 - Sem prejuízo do disposto no número seguinte, os prejuízos fiscais apurados em determinado período de tributação, nos termos das disposições anteriores, são deduzidos aos lucros tributáveis, havendo-os, de um ou mais dos 12 períodos de tributação posteriores.
+1 - Sem prejuízo do disposto no número seguinte, os prejuízos fiscais apurados em determinado período de tributação, nos termos das disposições anteriores, são deduzidos aos lucros tributáveis, havendo-os, de um ou mais dos cinco períodos de tributação posteriores, à exceção dos sujeitos passivos que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial ou industrial e que estejam abrangidos pelo Decreto-Lei n.º 372/2007, de 6 de novembro, os quais podem fazê-lo em um ou mais dos doze períodos de tributação posteriores.
 
 2 - A dedução a efetuar em cada um dos períodos de tributação não pode exceder o montante correspondente a 70 % do respetivo lucro tributável, não ficando, porém, prejudicada a dedução da parte desses prejuízos que não tenham sido deduzidos, nas mesmas condições e até ao final do respetivo período de dedução.
 
@@ -39,5 +39,7 @@ e) Quando o adquirente seja trabalhador ou membro dos órgãos sociais da socied
 14 - Sempre que estejam em causa prejuízos fiscais relativos ao período imediatamente anterior ao da ocorrência de alguma das alterações previstas no n.º 8 e esta ocorra antes do termo do prazo de entrega da respetiva declaração de rendimentos, o requerimento referido no n.º 12 pode ser apresentado no prazo de 30 dias contados do termo do prazo de entrega dessa declaração.
 
 15 - Para efeitos do n.º 1, devem ser deduzidos em 1.º lugar os prejuízos fiscais apurados há mais tempo.
+
+> Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

@@ -50,7 +50,15 @@ b) Os gastos ou encargos relativos a bónus e outras remunerações variáveis p
 
 18 - No caso de viaturas ligeiras de passageiros movidas a GPL ou GNV, as taxas referidas nas alíneas a), b) e c) do n.º 3 são, respetivamente, de 7,5 %, 15 % e 27,5 %.
 
+19 - No caso de se verificar o incumprimento de qualquer das condições previstas na parte final da alínea b) do n.º 13, o montante correspondente à tributação autónoma que deveria ter sido liquidada é adicionado ao valor do IRC liquidado relativo ao período de tributação em que se verifique aquele incumprimento.
+
+20 - Para efeitos do disposto no n.º 14, quando seja aplicável o regime especial de tributação dos grupos de sociedades estabelecido no artigo 69.º, é considerado o prejuízo fiscal apurado nos termos do artigo 70.º
+
+21 - A liquidação das tributações autónomas em IRC é efetuada nos termos previstos no artigo 89.º e tem por base os valores e as taxas que resultem do disposto nos números anteriores, não sendo efetuadas quaisquer deduções ao montante global apurado.
+
 > Nota: [Artigo 5.º, Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083) O disposto no n.º 3 do artigo 88.º, com a redação dada pela presente lei, aplica-se aos períodos de tributação que se iniciem em ou após 1 de janeiro de 2015.
+
+> Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05, produz efeitos a partir de 2015-01-01
 

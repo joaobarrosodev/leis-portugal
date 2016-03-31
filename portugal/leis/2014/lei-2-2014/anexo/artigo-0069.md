@@ -82,6 +82,10 @@ c) Ao final do período de tributação anterior ao da verificação de qualquer
 
 14 - Para efeitos da contagem dos prazos previstos na alínea b) do n.º 3, bem como do previsto na alínea c) do n.º 4, nos casos em que a participação tiver sido adquirida no âmbito de processo de fusão, cisão ou entrada de ativos, considera-se o período durante o qual a participação tiver permanecido na titularidade das sociedades fundidas, cindidas ou da sociedade contribuidora, respetivamente.
 
+15 - A renúncia à taxa referida na alínea d) do n.º 4 deve ser mantida por um período mínimo de três anos.
+
+> Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05
 
 > Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

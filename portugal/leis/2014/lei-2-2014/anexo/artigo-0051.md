@@ -2,13 +2,13 @@
 
 1 - Os lucros e reservas distribuídos a sujeitos passivos de IRC com sede ou direção efetiva em território português não concorrem para a determinação do lucro tributável, desde que se verifiquem cumulativamente os seguintes requisitos:
 
-a) O sujeito passivo detenha direta ou direta e indiretamente, nos termos do n.º 6 do artigo 69.º, uma participação não inferior a 5 % do capital social ou dos direitos de voto da entidade que distribui os lucros ou reservas;
+a) O sujeito passivo detenha direta ou direta e indiretamente, nos termos do n.º 6 do artigo 69.º, uma participação não inferior a 10 % do capital social ou dos direitos de voto da entidade que distribui os lucros ou reservas;
 
-b) A participação referida no número anterior tenha sido detida, de modo ininterrupto, durante os 24 meses anteriores à distribuição ou, se detida há menos tempo, seja mantida durante o tempo necessário para completar aquele período;
+b) A participação referida no número anterior tenha sido detida, de modo ininterrupto, durante o ano anterior à distribuição ou, se detida há menos tempo, seja mantida durante o tempo necessário para completar aquele período;
 
 c) O sujeito passivo não seja abrangido pelo regime da transparência fiscal previsto no artigo 6.º;
 
-d) A entidade que distribui os lucros ou reservas esteja sujeita e não isenta de IRC, do imposto referido no artigo 7.º, de um imposto referido no artigo 2.º da Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0096" title="Link para Directiva da Comunidade Europeia">2011/96/UE</`�, do Conselho, de 30 de novembro, ou de um imposto de natureza idêntica ou similar ao IRC e a taxa legal aplicável à entidade não seja inferior a 60 % da taxa do IRC prevista no n.º 1 do artigo 87.º;
+d) A entidade que distribui os lucros ou reservas esteja sujeita e não isenta de IRC, do imposto referido no artigo 7.º, de um imposto referido no artigo 2.º da Diretiva n.º 2011/96/UE, do Conselho, de 30 de novembro, ou de um imposto de natureza idêntica ou similar ao IRC e a taxa legal aplicável à entidade não seja inferior a 60 % da taxa do IRC prevista no n.º 1 do artigo 87.º;
 
 e) A entidade que distribui os lucros ou reservas não tenha residência ou domicílio em país, território ou região sujeito a um regime fiscal claramente mais favorável constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças.
 
@@ -20,7 +20,7 @@ e) A entidade que distribui os lucros ou reservas não tenha residência ou domi
 
 5 - O disposto nos n.os 1 e 2 é ainda aplicável ao reembolso efetuado aos sócios em consequência da amortização de participações sociais sem redução de capital.
 
-6 - O disposto nos n.os 1 e 2 é aplicável, independentemente da percentagem de participação e do prazo em que esta tenha permanecido na sua titularidade, aos rendimentos de participações sociais em que tenham sido aplicadas as reservas técnicas das sociedades de seguros e das mútuas de seguros e, bem assim, aos rendimentos das seguintes sociedades:
+6 - O disposto nos n.os 1 e 2 é aplicável, independentemente da percentagem de participação e do prazo em que esta tenha permanecido na sua titularidade, à parte dos rendimentos de participações sociais que, estando afetas às provisões técnicas das sociedades de seguros e das mútuas de seguros, não sejam, direta ou indiretamente, imputáveis aos tomadores de seguros e, bem assim, aos rendimentos das seguintes sociedades:
 
 a) Sociedades de desenvolvimento regional;
 
@@ -47,6 +47,8 @@ b) Não obstante o disposto no n.º 2, sejam distribuídos por entidades não su
 13 - O disposto no n.º 1 não é aplicável aos lucros e reservas distribuídos quando exista uma construção ou série de construções que, tendo sido realizada com a finalidade principal ou uma das finalidades principais de obter uma vantagem fiscal que fruste o objeto e finalidade de eliminar a dupla tributação sobre tais rendimentos, não seja considerada genuína, tendo em conta todos os factos e circunstâncias relevantes.
 
 14 - Para efeitos do número anterior, considera-se que uma construção ou série de construções não é genuína na medida em que não seja realizada por razões económicas válidas e não reflita substância económica.
+
+> Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2016 - Diário da República n.º 41/2016, Série I de 2016-02-29](https://diariodarepublica.pt/dr/detalhe/lei/5-2016-73740378), em vigor a partir de 2016-03-05
 

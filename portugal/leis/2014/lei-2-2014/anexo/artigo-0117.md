@@ -20,10 +20,12 @@ c) Declaração anual de informação contabilística e fiscal, nos termos do ar
 
 7 - (Revogado.)
 
-8 - A obrigação referida na alínea b) do n.º 1 também não abrange as entidades não residentes que apenas aufiram, em território português, rendimentos isentos.
+8 - A obrigação referida na alínea b) do n.º 1 também não abrange as entidades não residentes sem estabelecimento estável em território português e que neste território apenas aufiram rendimentos isentos ou sujeitos a retenção na fonte a título definitivo.
 
 9 - A não tributação em IRC das entidades abrangidas pelo regime de transparência fiscal nos termos do artigo 6.º não as desobriga de apresentação ou envio das declarações referidas no n.º 1.
 
 10 - Relativamente às sociedades ou outras entidades em liquidação, as obrigações declarativas que ocorram posteriormente à dissolução são da responsabilidade dos respetivos liquidatários ou do administrador da falência.
+
+> Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

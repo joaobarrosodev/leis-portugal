@@ -16,4 +16,6 @@ d) Os fundos de capitalização e os rendimentos de capitais administrados pelas
 
 4 - O Estado, atuando através do Instituto de Gestão da Tesouraria e do Crédito Público, está isento de IRC no que respeita a rendimentos de capitais decorrentes de operações de swap e de operações cambiais a prazo, tal como são definidos para efeitos de IRS.
 
+> Reposto em Vigor pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31.
+
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 162/2014 - Diário da República n.º 211/2014, Série I de 2014-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2014-58683382), em vigor a partir de 1992-11-05
