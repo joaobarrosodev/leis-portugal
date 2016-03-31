@@ -64,6 +64,12 @@
 
 [Artigo 25.º — Registo e resumo estatístico das reservas](artigo-0025.md)
 
+### Capítulo VI-A — Regime fiscal
+
+> Aditado pelo/a Artigo 138.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
+
+[Artigo 25.º-A — Regime fiscal](artigo-0025-a.md)
+
 ### Capítulo VII — Regime sancionatório
 
 [Artigo 26.º — Contraordenações](artigo-0026.md)
