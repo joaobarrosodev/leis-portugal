@@ -14,6 +14,10 @@
 
 7 - Além das coisas que obrigatoriamente são depositadas em instituição de crédito competente, poderão também ser ali guardadas outras, desde que isso se mostre conveniente.
 
+8 - O executado pode solicitar à instituição detentora do depósito penhorado que proceda ao depósito das quantias e valores penhorados à ordem do órgão de execução fiscal.
+
+> Alterado pelo/a Artigo 175.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
+
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 41.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01

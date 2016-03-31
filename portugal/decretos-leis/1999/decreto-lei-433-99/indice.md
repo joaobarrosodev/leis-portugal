@@ -584,6 +584,8 @@
 
 [Artigo 199.º — Garantias](anexo/artigo-0199.md)
 
+[Artigo 199.º-A — Avaliação da garantia](anexo/artigo-0199-a.md)
+
 [Artigo 200.º — Consequências da falta de pagamento](anexo/artigo-0200.md)
 
 #### Secção V — Da dação em pagamento
@@ -648,7 +650,7 @@
 
 [Artigo 226.º — Formalidades de penhora de títulos de crédito emitidas por entidades públicas](anexo/artigo-0226.md)
 
-[Artigo 227.º — Formalidades da penhora de quaisquer abonos ou vencimentos](anexo/artigo-0227.md)
+[Artigo 227.º — Formalidades da penhora de quaisquer abonos, salários ou vencimentos](anexo/artigo-0227.md)
 
 [Artigo 228.º — Penhora de rendimentos periódicos](anexo/artigo-0228.md)
 

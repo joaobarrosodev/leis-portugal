@@ -14,7 +14,7 @@ c) Quando houver necessidade de proceder à venda de bens;
 
 d) Quando o órgão de execução fiscal a considerar mais eficaz para a cobrança da dívida.
 
-4 - As citações referidas no presente artigo podem ser efetuadas por transmissão eletrónica de dados, que equivalem, consoante os casos, à remessa por via postal simples ou registada ou por via postal registada com aviso de receção, valendo como citação pessoal.
+4 - As citações referidas no presente artigo podem ser efetuadas por transmissão eletrónica de dados, valendo como citação pessoal.
 
 5 - As citações efectuadas nos termos do número anterior consideram-se feitas no momento em que o destinatário aceda à caixa postal electrónica.
 
@@ -23,6 +23,8 @@ d) Quando o órgão de execução fiscal a considerar mais eficaz para a cobran�
 7 - A presunção do número anterior só pode ser ilidida pelo citado quando, por facto que não lhe seja imputável, a citação ocorrer em data posterior à presumida e nos casos em que se comprove que o contribuinte comunicou a alteração daquela nos termos do artigo 43.º
 
 8 - As citações efectuadas por transmissão electrónica de dados são sempre autenticadas com a assinatura electrónica avançada certificada nos termos previstos pelo Sistema de Certificação Electrónica do Estado - Infra-Estrutura de Chaves Públicas, da entidade competente.
+
+> Alterado pelo/a Artigo 175.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
