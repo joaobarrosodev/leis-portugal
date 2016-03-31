@@ -192,4 +192,6 @@
 
 [Anexo II — Tabela Geral do Imposto do Selo](anexo-ii/anexo.md)
 
+[Artigo 70.º-A — Desincentivo ao crédito ao consumo](anexo-i/artigo-0070-a.md)
+
 [Anexo III — Tabela Geral do Imposto do Selo](anexo-iii/anexo.md)

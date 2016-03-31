@@ -36,6 +36,10 @@ f) Os direitos de propriedade industrial, direitos de autor e direitos conexos r
 
 7 - Nas situações previstas na verba n.º 29 da Tabela Geral, o imposto é devido sempre que os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário sejam constituídos e operem de acordo com a legislação nacional.
 
+8 - Nas operações previstas na verba 21 da Tabela Geral, o imposto é devido sempre que o primeiro adquirente ou o primeiro alienante sejam domiciliados em território nacional, considerando-se domicílio a sede, filial, sucursal ou estabelecimento estável que intervenham na realização das operações.
+
+> Alterado pelo/a Artigo 152.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 7/2015 - Diário da República n.º 8/2015, Série I de 2015-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328), produz efeitos a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 55-A/2012 - Diário da República n.º 209/2012, 1º Suplemento, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2012-146237), em vigor a partir de 2012-10-30

@@ -164,6 +164,8 @@
 
 17.3.4 - Outras comissões e contraprestações por serviços financeiros ... 4%
 
+17.3.4 - Outras comissões e contraprestações por serviços financeiros, incluindo as taxas relativas a operações de pagamento baseadas em cartões - 4 %.».
+
 18 - Precatórios ou mandados para levantamento e entrega de dinheiro ou valores existentes - sobre a importância a levantar ou a entregar ... 0,5%
 
 19 - Publicidade:
@@ -206,9 +208,11 @@
 
 25 - Vales de correio e telegráficos, com excepção dos chamados «de serviço» - por cada um ... 10$00
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28
+> Alterado pelo/a Artigo 152.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 67/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2015-67098360), em vigor a partir de 2015-06-28
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28
 
 > Alterado pelo/a Artigo 206.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
