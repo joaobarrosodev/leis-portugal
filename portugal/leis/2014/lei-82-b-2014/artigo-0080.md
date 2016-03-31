@@ -21,3 +21,5 @@ b) Fica limitada à diferença entre o valor de referência de (euro) 2000 e o r
 8 - O recebimento de subvenções em violação do disposto nos números anteriores implica a obrigatoriedade de reposição das quantias indevidamente recebidas, as quais são deduzidas no quantitativo das subvenções a abonar posteriormente nesse ano, se às mesmas houver lugar.
 
 9 - O disposto nos números anteriores abrange todas as subvenções mensais vitalícias e respetivas subvenções de sobrevivência, independentemente do cargo político considerado na sua atribuição, com a única exceção das previstas na Lei n.º 26/84, de 31 de julho, alterada pelas Leis n.os 102/88, de 25 de agosto, e 28/2008, de 3 de julho.
+
+> Declarada Inconstitucionalidade pelo/a [Acórdão do Tribunal Constitucional n.º 3/2016 - Diário da República n.º 22/2016, Série I de 2016-02-02](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/3-2016-73399497), produz efeitos a partir de 2016-01-13

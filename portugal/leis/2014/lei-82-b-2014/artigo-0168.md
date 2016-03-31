@@ -110,8 +110,10 @@ Consignação
 
 1 - A receita obtida com a contribuição é consignada ao Serviço Nacional de Saúde, gerido pela ACSS, I. P., constituindo sua receita própria.
 
-2 - Os encargos de liquidação e cobrança incorridos pela Autoridade Tributária e Aduaneira são compensados através da retenção de uma percentagem de 3 % do produto da contribuição, a qual constitui receita própria.
+2 - A receita referida no número anterior é transferida do orçamento do subsector Estado para a ACSS, I. P.
 
-3 - Em função da adesão ao acordo a que se refere o artigo 5.º é ainda determinada uma compensação adicional à Autoridade Tributária e Aduaneira mediante protocolo com a ACSS, I. P.»
+3 - Os encargos de liquidação e cobrança incorridos pela Autoridade Tributária e Aduaneira são compensados através da retenção de uma percentagem de 3 % do produto da contribuição, a qual constitui receita própria.
 
-> Nota: [Artigo 273.º, Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042) Mantém em vigor a contribuição extraordinária sobre a indústria farmacêutica, cujo regime é aprovado pelo presente artigo.
+4 - Em função da adesão ao acordo a que se refere o artigo 5.º é ainda determinada uma compensação adicional à Autoridade Tributária e Aduaneira mediante protocolo com a ACSS, I. P.»
+
+> Alterado pelo/a Artigo 197.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
