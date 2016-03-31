@@ -50,7 +50,7 @@ VM = corresponde, no caso dos sistemas integrados, ao valor mínimo a pagar de a
 
 i) (euro) 25 000 para rendimentos superiores a (euro) 15 000 000;
 
-ii) (euro) 15 000 para rendimentos entre (euro) 1 000 000 e (euro) 15 000 000;
+ii) (euro) 15 000 para rendimentos entre (euro) 500 000 e (euro) 15 000 000;
 
 iii) (euro) 8 000 para rendimentos inferiores a (euro) 500 000;
 
@@ -64,7 +64,7 @@ TGR EG = 30 % do valor base de TGR definido no n.º 2 por cada tonelada de resí
 
 11 - As entidades responsáveis pelos sistemas de gestão de resíduos urbanos multimunicipais ou intermunicipais estão sujeitas a uma taxa de gestão de resíduos adicional e não repercutível (TGR-NR) junto dos clientes, calculada em função do desvio às metas para o ano 2020 constantes no Plano Estratégico de Gestão de Resíduos Urbanos (PERSU 2020) e às metas intercalares que vierem a ser definidas neste âmbito para os anos 2016 e 2018:
 
-a) A avaliação intercalar nos anos 2016 e 2018 incide sobre as metas A - metas de retomas de recolha seletiva de embalagens e B - metas para deposição de RUB de aterro, de acordo com o seguinte:
+a) A avaliação intercalar nos anos de 2016 e 2018 incide sobre as metas A - metas de retomas de recolha seletiva e B - metas de deposição de RUB em aterro, de acordo com o seguinte:
 
 i) Em caso de desvio ao cumprimento das metas, a TGR-NR é calculada nos seguintes termos e sujeita a um fator de aumento progressivo:
 
@@ -132,7 +132,9 @@ b) Às despesas com o financiamento de atividades da ANR, da IGAMAOT ou das enti
 
 19 - Na recuperação de resíduos valorizáveis de aterro, que obedece às normas definidas no Decreto-Lei n.º 183/2009, de 10 de agosto, alterado pelos Decretos-Leis n.os 84/2011, de 20 de junho, e 88/2013, de 9 de julho, deduz-se ao valor da TGR definida no n.º 2 o valor correspondente ao peso desses resíduos, até ao máximo do montante de TGR devida pelo sujeito passivo.
 
-20 - O disposto no n.º 1 do artigo 60.º não é aplicável às taxas previstas nos n.os 2, 10 e 11, até ao ano de 2025.
+20 - O disposto no n.º 1 do artigo 60.º não é aplicável às taxas previstas nos n.os 2, 10 e 11, até ao ano de 2020.
+
+> Alterado pelo/a Artigo 203.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 16.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05
 
