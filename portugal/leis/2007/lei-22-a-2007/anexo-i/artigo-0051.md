@@ -2,7 +2,7 @@
 
 1 - Estão isentos do imposto:
 
-a) Os veículos adquiridos para funções operacionais pela Autoridade Nacional de Protecção Civil, bem como os veículos para serviço de incêndio adquiridos pelas associações de bombeiros, incluindo os municipais;
+a) Os veículos identificados pelo Despacho n.º 3974/2013, de 15 de março, com as classes L, M ou S, adquiridos para funções operacionais pela Autoridade Nacional de Proteção Civil ou pelas associações humanitárias ou câmaras municipais para o conjunto das missões de proteção, socorro, assistência, apoio e combate aos incêndios atribuídas aos seus corpos de bombeiros;
 
 b) Os veículos adquiridos em estado novo, destinados às forças militares, militarizadas e de segurança, incluindo as polícias municipais, quando afectos exclusivamente ao exercício de funções de autoridade, considerando-se como tais as funções de vigilância, patrulhamento, policiamento, apoio ao serviço de inspecção e investigação e fiscalização de pessoas e bens;
 
@@ -25,6 +25,8 @@ d) Declaração emitida pelo serviço competente do município ou freguesia acom
 e) Declaração emitida pelo Instituto da Conservação da Natureza e das Florestas, I. P. da qual constem as características técnicas dos veículos, no caso referido na alínea e) do número anterior.
 
 3 - Os veículos referidos nas alíneas a), d) e e) do n.º 1 devem ostentar dizeres identificadores da entidade beneficiária, inscritos de forma permanente nas partes laterais e posterior, em dimensão não inferior à da matrícula, considerando-se de outro modo haver introdução ilegal no consumo.
+
+> Alterado pelo/a Artigo 159.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 211.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

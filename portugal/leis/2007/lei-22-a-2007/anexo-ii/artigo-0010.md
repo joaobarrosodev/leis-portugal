@@ -4,9 +4,11 @@
 
 (ver documento original)
 
-2 - Na determinação do valor total do IUC, devem multiplicar-se à colecta obtida a partir da tabela prevista no número anterior os seguintes coeficientes, em função do ano de aquisição do veículo:
+2 - Na determinação do valor total do IUC, devem multiplicar-se à coleta obtida a partir da tabela prevista no número anterior os seguintes coeficientes, em função do ano de matrícula do veículo em território nacional:
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 168.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 201.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

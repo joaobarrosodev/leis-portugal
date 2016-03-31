@@ -18,11 +18,13 @@ f) Motociclos, triciclos e quadriciclos, tal como estes veículos são definidos
 
 a) Veículos não motorizados, bem como os veí-culos exclusivamente eléctricos ou movidos a energias renováveis não combustíveis;
 
-b) Ambulâncias, considerando-se como tais os automóveis destinados ao transporte de pessoas doentes ou feridas dotados de equipamentos especiais para tal fim;
+b) Ambulâncias, considerando-se como tais os automóveis destinados ao transporte de pessoas doentes ou feridas dotados de equipamentos especiais para tal fim, bem como os veículos dedicados ao transporte de doentes, nos termos regulamentados.
 
 c) Automóveis ligeiros de mercadorias, de caixa aberta, sem caixa ou de caixa fechada que não apresentem cabina integrada na carroçaria, com peso bruto de 3500 kg, sem tração às quatro rodas;
 
 d) (Revogada.)
+
+> Alterado pelo/a Artigo 159.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 212.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
