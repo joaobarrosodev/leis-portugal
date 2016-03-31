@@ -10,11 +10,11 @@ c) Os utentes com grau de incapacidade igual ou superior a 60%;
 
 d) Os utentes em situação de insuficiência económica, bem como os dependentes do respectivo agregado familiar, nos termos do artigo 6.º;
 
-e) Os dadores benévolos de sangue, nas prestações em cuidados de saúde primários;
+e) Os dadores benévolos de sangue;
 
-f) Os dadores vivos de células, tecidos e órgãos, nas prestações em cuidados de saúde primários;
+f) Os dadores vivos de células, tecidos e órgãos;
 
-g) Os bombeiros, nas prestações em cuidados de saúde primários e, quando necessários em razão do exercício da sua actividade, em cuidados de saúde hospitalares;
+g) Os bombeiros;
 
 h) Os doentes transplantados;
 
@@ -33,6 +33,8 @@ n) Os requerentes de asilo e refugiados e respetivos cônjuges ou equiparados e 
 2 - A prova dos factos referidos no n.º 1 faz-se por documento emitido pelos serviços oficiais competentes.
 
 3 - Para os efeitos previstos no número anterior, os termos e as condições da apresentação do documento são definidos pelo conselho diretivo da Administração Central do Sistema de Saúde, I.P.
+
+> Alterado pelo/a Artigo 205.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 3/2016 - Diário da República n.º 41/2016, Série I de 2016-02-29](https://diariodarepublica.pt/dr/detalhe/lei/3-2016-73740376), em vigor a partir de 2016-03-01
 
