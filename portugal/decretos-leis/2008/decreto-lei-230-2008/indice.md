@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Rendas devidas ao concedente da actividade de distribuição de electricidade em baixa tensão](artigo-0001.md)
+[Artigo 1.º — Pagamento devido pela atividade de distribuição de eletricidade em baixa tensão](artigo-0001.md)
 
 [Artigo 2.º — Cálculo da renda anual](artigo-0002.md)
 
@@ -17,6 +17,8 @@
 [Artigo 7.º — Norma revogatória](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
 
