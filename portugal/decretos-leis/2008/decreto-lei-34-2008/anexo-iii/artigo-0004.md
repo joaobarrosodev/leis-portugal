@@ -46,6 +46,8 @@ v) O Instituto de Gestão Financeira da Segurança Social, nas ações em que te
 
 x) Os compartes, os órgãos dos baldios e o Ministério Público, nos litígios que, direta ou indiretamente, tenham por objeto terrenos baldios.
 
+z) As pessoas a quem tenha sido atribuído o estatuto de vítimas de crime de violência doméstica, nos termos do disposto no artigo 14.º da Lei n.º 112/2009, de 16 de setembro, alterada pelas Leis n.os 19/2013, de 21 de fevereiro, 82-B/2014, de 31 de dezembro, e 129/2015, de 3 de setembro, quando intervenham no respetivo processo penal em qualquer das qualidades referidas nos artigos 67.º-A a 84.º do Código de Processo Penal.
+
 2 - Ficam também isentos:
 
 a) Os processos que devam correr no Tribunal Constitucional, salvo as excepções previstas no artigo 84.º da lei do Tribunal Constitucional, bem como os incidentes nestes suscitados;
@@ -75,6 +77,8 @@ g) (Revogada.)
 > Nota: [Artigo 10.º, Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820) A alteração ao presente artigo, é aplicável aos processos iniciados a partir da 2 de outubro de 2014 e aos processos pendentes nessa data.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 31 de agosto de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31.
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820), em vigor a partir de 2014-10-02.
 
