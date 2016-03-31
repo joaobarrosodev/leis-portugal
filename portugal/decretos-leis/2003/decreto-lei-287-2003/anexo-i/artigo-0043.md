@@ -42,8 +42,10 @@ m) Considera-se que é deficiente o estado de conservação quando os elementos 
 
 n) Considera-se haver localização e operacionalidade relativas quando o prédio ou parte do prédio se situa em local que influencia positiva ou negativamente o respectivo valor de mercado ou quando o mesmo é beneficiado ou prejudicado por características de proximidade, envolvência e funcionalidade, considerando-se para esse efeito, designadamente, a existência de telheiros, terraços e a orientação da construção;
 
-o) Considera-se haver utilização de técnicas ambientalmente sustentáveis, activas ou passivas, quando o prédio utiliza energia proveniente de fontes renováveis, ou aproveita águas residuais tratadas ou águas pluviais, ou ainda quando foi construído utilizando sistemas solares passivos.
+o) (Revogada.)
 
 3 - As directrizes para definição da qualidade de construção, localização excepcional, estado deficiente de conservação e localização e operacionalidade relativas são estabelecidas pela CNAPU com base em critérios dotados de objectividade e, sempre que possível, com base em fundamentos técnico-científicos adequados.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05, produz efeitos a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 77.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01, produz efeitos a partir de 2007-07-01

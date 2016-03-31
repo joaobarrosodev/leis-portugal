@@ -21,3 +21,9 @@ Cq = coeficiente de qualidade e conforto;
 Cv = coeficiente de vetustez.
 
 2 - O valor patrimonial tributário dos prédios urbanos apurado é arredondado para a dezena de euros imediatamente superior.
+
+3 - Os prédios comerciais, industriais ou para serviços, para cuja avaliação se revele desadequada a expressão prevista no n.º 1, são avaliados nos termos do n.º 2 do artigo 46.º
+
+4 - A definição das tipologias de prédios aos quais é aplicável o disposto no numero anterior é feita por portaria do membro do Governo responsável pela área das finanças, sob proposta da Comissão Nacional de Avaliação de Prédios Urbanos.
+
+> Alterado pelo/a Artigo 161.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31

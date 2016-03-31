@@ -24,6 +24,10 @@ j) As aquisições de prédios rústicos que se destinem à primeira instalaçã
 
 l) As aquisições por museus, bibliotecas, escolas, entidades públicas empresariais responsáveis pela rede pública de escolas, institutos e associações de ensino ou educação, de cultura científica, literária ou artística e de caridade, assistência ou beneficência, quanto aos bens destinados, directa ou indirectamente, à realização dos seus fins estatutários.
 
+m) Os fundos de investimento imobiliário cujas unidades de participação sejam integralmente detidas pelas entidades referidas na alínea a).
+
+> Alterado pelo/a Artigo 167.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
+
 > Alterado pelo/a Artigo 116.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 97.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

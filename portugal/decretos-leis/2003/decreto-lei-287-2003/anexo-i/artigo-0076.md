@@ -6,7 +6,7 @@
 
 3 - Não obstante o disposto no número anterior, desde que o valor patrimonial tributário, determinado nos termos dos artigos 38.º e seguintes, se apresente distorcido relativamente ao valor normal de mercado, a comissão efetua a avaliação em causa e fixa novo valor patrimonial tributário que releva apenas para efeitos de IRS, IRC e IMT, devidamente fundamentada, de acordo com as regras constantes do n.º 2 do artigo 46.º, quando se trate de edificações, ou por aplicação do método comparativo dos valores de mercado no caso dos terrenos para construção e dos terrenos previstos no n.º 3 do mesmo artigo.
 
-4 - Pelo pedido da segunda avaliação é devida pelo requerente uma taxa inicial, a fixar entre 7,5 e 30 unidades de conta, tendo em conta a complexidade da matéria.
+4 - Pelo pedido de segunda avaliação a que se refere o número anterior é devida pelo requerente uma taxa inicial, a fixar entre 7,5 e 30 unidades de conta, tendo em conta a complexidade da matéria.
 
 5 - Para efeitos dos números anteriores, o valor patrimonial tributário considera-se distorcido quando é superior em mais de 15 % do valor normal de mercado, ou quando o prédio apresenta características valorativas que o diferenciam do padrão normal para a zona, designadamente a sumptuosidade, as áreas invulgares e a arquitectura, e o valor patrimonial tributário é inferior em mais de 15 % do valor normal de mercado.
 
@@ -33,6 +33,8 @@ c) Na falta de comparência do vogal nomeado pela câmara municipal, o chefe de 
 13 - No caso dos prédios em compropriedade, sempre que haja mais do que um pedido de segunda avaliação, devem os comproprietários nomear um só representante para integrar a comissão referida no n.º 2, aplicando-se igualmente esta regra em caso de transmissões sucessivas no decurso de uma avaliação, quando exista mais do que um alienante ou adquirente a reclamar.
 
 14 - A remuneração do vogal é da responsabilidade da câmara municipal e do sujeito passivo no caso do seu representante.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05, produz efeitos a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 215.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

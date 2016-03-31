@@ -134,6 +134,8 @@
 
 [Artigo 11.º — Entidades públicas isentas](anexo-i/artigo-0011.md)
 
+[Artigo 11.º-A — Prédios de reduzido valor patrimonial de sujeitos passivos de baixos rendimentos](anexo-i/artigo-0011-a.md)
+
 ### Capítulo III — Matrizes prediais
 
 [Artigo 12.º — Conceito de matrizes prediais](anexo-i/artigo-0012.md)
@@ -400,6 +402,8 @@
 
 [Artigo 112.º — Taxas](anexo-i/artigo-0112.md)
 
+[Artigo 112.º-A — Prédios de sujeitos passivos com dependentes a cargo](anexo-i/artigo-0112-a.md)
+
 ### Capítulo XI — Liquidação
 
 [Artigo 113.º — Competência e prazo da liquidação](anexo-i/artigo-0113.md)
@@ -463,6 +467,8 @@
 [Artigo 138.º — Actualização periódica](anexo-i/artigo-0138.md)
 
 [Artigo 139.º — Comunicação às câmaras municipais dos resultados da avaliação directa dos prédios urbanos](anexo-i/artigo-0139.md)
+
+[Artigo 140.º — Regime de salvaguarda de prédios urbanos](anexo-i/artigo-0140.md)
 
 [Anexo II — Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis](anexo-ii/anexo.md)
 

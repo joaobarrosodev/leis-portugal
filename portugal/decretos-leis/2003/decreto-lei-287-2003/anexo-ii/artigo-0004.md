@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Incidência subjectiva
 
-O IMT é devido pelas pessoas, singulares ou colectivas, para quem se transmitam os bens imóveis, sem prejuízo das seguintes regras:
+O IMT é devido pelos adquirentes dos bens imóveis, sem prejuízo das seguintes regras:
 
 a) Nas divisões e partilhas, o imposto é devido pelo adquirente dos bens imóveis cujo valor exceda o da sua quota nesses bens;
 
@@ -15,5 +15,7 @@ e) Nas situações previstas nas alíneas a) e b) do n.º 3 do artigo 2.º, o im
 f) Nas situações previstas nas alíneas c) e d) do n.º 3 do artigo 2.º, o imposto é devido pelo procurador ou por quem tiver sido substabelecido, não lhe sendo aplicável qualquer isenção ou redução de taxa, sem prejuízo do disposto no n.º 3 do artigo 22.º;
 
 g) Na situação prevista na alínea e) do n.º 3 do artigo 2.º, o imposto é devido pelo contraente originário, não lhe sendo aplicável qualquer isenção, excluindo-se, porém, a incidência se o mesmo declarar no prazo de 30 dias a contar da cessão da posição contratual ou do ajuste de revenda que não houve lugar ao pagamento ou recebimento de qualquer quantia, para além da que constava como sinal ou princípio de pagamento no contrato promessa, demonstrando-o através de documentos idóneos ou concedendo autorização à administração fiscal para aceder à sua informação bancária.
+
+> Alterado pelo/a Artigo 167.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 97.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

@@ -8,7 +8,7 @@ a) No caso a que se refere a alínea b) do artigo 6.º, de documento emitido pel
 
 b) Nos casos a que se referem as alíneas d), e) e f) do artigo 6.º, de documento comprovativo da qualidade do adquirente e de certidão ou cópia autenticada da deliberação sobre a aquisição onerosa dos bens, da qual conste expressa e concretamente o destino destes;
 
-c) No caso a que se refere a alínea g) do artigo 6.º, de documento emitido pelo serviço competente do Ministério da Cultura;
+c) No caso a que se refere a alínea g) do artigo 6.º, de documento emitido pelas entidades competentes;
 
 d) Nos casos a que se referem as alíneas h), i) e l) do artigo 6.º, de documento comprovativo da qualidade do adquirente e certidão ou cópia autenticada da deliberação sobre a aquisição onerosa dos bens, da qual conste expressa e concretamente o destino destes;
 
@@ -69,6 +69,8 @@ b) As estabelecidas em legislação extravagante ao presente código, cuja compe
 11 - A emissão da declaração de isenção a que se refere o número anterior compete ao serviço de finanças onde for apresentada a declaração referida no n.º 1 do artigo 19.º
 
 12 - Se a isenção a que se refere o n.º 10 não vier a ser objecto de reconhecimento, ao imposto devido são acrescidos juros compensatórios, nos termos do artigo 35.º da lei geral tributária, pelo prazo máximo de 180 dias.
+
+> Alterado pelo/a Artigo 167.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 212.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

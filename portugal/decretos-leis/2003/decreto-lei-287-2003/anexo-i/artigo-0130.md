@@ -4,7 +4,7 @@
 
 2 - Sem prejuízo do disposto no número anterior, os pedidos sobre a existência de imóveis efectuados por qualquer entidade devem ser dirigidos ao serviço de finanças do domicílio fiscal do sujeito passivo.
 
-3 - Os sujeitos passivos referidos no n.º 1 podem, a todo o tempo, reclamar de qualquer incorrecção nas inscrições matriciais, nomeadamente com base nos seguintes fundamentos:
+3 - O sujeito passivo, a câmara municipal e a junta de freguesia podem, a todo o tempo, reclamar de qualquer incorreção nas inscrições matriciais, nomeadamente com base nos seguintes fundamentos:
 
 a) Valor patrimonial tributário considerado desactualizado;
 
@@ -43,6 +43,8 @@ n) Erro na determinação das áreas de prédios rústicos ou urbanos, desde que
 8 - Os efeitos das reclamações, bem como o das correcções promovidas pelo chefe do serviço de finanças competente, efectuadas com qualquer dos fundamentos previstos neste artigo, só se produzem na liquidação respeitante ao ano em que for apresentado o pedido ou promovida a rectificação.
 
 9 - O valor patrimonial tributário resultante da avaliação geral de prédios só pode ser objeto de alteração com o fundamento previsto na alínea a) do n.º 3 por meio de avaliação, a partir do terceiro ano seguinte ao da sua entrada em vigor para efeitos do imposto municipal sobre imóveis.
+
+> Alterado pelo/a Artigo 161.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 203.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
