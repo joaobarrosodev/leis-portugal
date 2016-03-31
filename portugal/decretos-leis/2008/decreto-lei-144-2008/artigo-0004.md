@@ -6,9 +6,11 @@
 
 3 - Quando o pessoal não docente seja em número inferior ao resultante do rácio definido em portaria conjunta dos membros do Governo responsáveis pelas áreas da educação, da Administração Pública e da administração local, são transferidas para os municípios as dotações correspondentes ao pagamento das remunerações do pessoal não docente necessário para cumprir aquele indicador.
 
-4 - Em 2015, as transferências de recursos para pagamento das despesas a que se refere o presente artigo são atualizadas nos termos equivalentes à variação prevista para as remunerações da função pública.
+4 - Em 2016, as transferências de recursos para pagamento das despesas a que se refere o presente artigo são atualizadas nos termos equivalentes à variação prevista para as remunerações da função pública.
 
-5 - A partir de 2016, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no Fundo Social Municipal (FSM) e atualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+5 - A partir de 2017, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no Fundo Social Municipal (FSM) e atualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+
+> Alterado pelo/a Artigo 189.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

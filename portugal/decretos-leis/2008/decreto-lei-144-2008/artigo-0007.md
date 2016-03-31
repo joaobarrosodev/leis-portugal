@@ -4,9 +4,11 @@
 
 2 - São transferidas para os municípios as dotações inscritas no orçamento do Ministério da Educação para pagamento das despesas a que se refere o número anterior.
 
-3 - Em 2015, as transferências de recursos para pagamento das despesas a que se refere o presente artigo são atualizadas nos termos equivalentes à inflação prevista.
+3 - Em 2016, as transferências de recursos para pagamento das despesas a que se refere o presente artigo não são atualizadas.
 
-4 - A partir de 2016, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e atualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+4 - A partir de 2017, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e atualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+
+> Alterado pelo/a Artigo 189.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
