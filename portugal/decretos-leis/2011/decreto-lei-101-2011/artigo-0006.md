@@ -1,15 +1,17 @@
-###### Artigo 6.º — Pedido
+###### Artigo 6.º — Processamento
 
-1 - Os clientes finais economicamente vulneráveis que pretendam beneficiar da tarifa social devem requerer a sua aplicação junto dos comercializadores de gás natural que com eles tenham celebrado um contrato de fornecimento de gás natural.
+1 - A Direção-Geral de Energia e Geologia promove, junto das instituições de segurança social competentes, a identificação dos clientes finais que beneficiam da tarifa social, nos termos de protocolo a definir pelos membros do Governo responsáveis pelas áreas da segurança social e da energia.
 
-2 - Para efeitos de aplicação da tarifa social, o comercializador de gás natural:
+2 - Para efeitos do disposto no número anterior, devem os comercializadores de gás natural remeter para a Direção-Geral de Energia e Geologia a informação necessária à identificação dos titulares de contratos de fornecimento de gás natural.
 
-a) Confirma, por solicitação do beneficiário, junto das instituições de segurança social competentes, que o cliente é beneficiário de alguma das prestações sociais previstas no n.º 2 do artigo 2.º; e
+3 - O tratamento de dados pessoais previsto nos números anteriores carece de parecer prévio da Comissão Nacional de Proteção de Dados.
 
-b) Verifica as condições de atribuição referidas no artigo 5.º
+4 - Identificados os potenciais beneficiários, é remetida informação individual a cada beneficiário com a advertência de que, querendo, deve opor-se à atribuição da tarifa social no prazo de 30 dias, sob pena de a mesma ser automaticamente atribuída.
 
-3 - A manutenção da tarifa social depende da confirmação periódica da condição de cliente final economicamente vulnerável, nos termos do número anterior.
+5 - A manutenção da tarifa social depende da confirmação, por parte da Direção-Geral de Energia e Geologia, em setembro de cada ano, da condição de cliente final economicamente vulnerável, nos termos do artigo 2.º
 
-4 - Os procedimentos, os modelos e as demais condições necessárias à atribuição, aplicação e manutenção da tarifa social são os estabelecidos na Portaria n.º 1334/2010, de 31 de Dezembro, aplicáveis, com as devidas alterações, às situações e aos agentes abrangidos pelo âmbito de aplicação do presente diploma.
+6 - Sem prejuízo do disposto nos números anteriores, pode o beneficiário requerer junto das instituições de segurança social competentes um comprovativo da sua condição de beneficiário de uma das prestações previstas no n.º 2 do artigo 2.º e apresentá-lo junto do comercializador de gás natural.
 
-5 - Para efeitos de aplicação do presente decreto-lei, presume-se atribuída a condição de cliente final economicamente vulnerável a todos os clientes que demonstrem já ter obtido condição equivalente no âmbito do sector eléctrico.
+7 - O beneficiário que deixe de reunir os requisitos de atribuição da tarifa social deve comunicá-lo às instituições de segurança social competentes no prazo de 30 dias.
+
+> Alterado pelo/a Artigo 200.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31, produz efeitos a partir de 2016-07-01

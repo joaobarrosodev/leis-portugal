@@ -18,7 +18,7 @@
 
 [Artigo 5.º — Condições de atribuição](artigo-0005.md)
 
-[Artigo 6.º — Pedido](artigo-0006.md)
+[Artigo 6.º — Processamento](artigo-0006.md)
 
 [Artigo 7.º — Aplicação da tarifa social](artigo-0007.md)
 
@@ -31,3 +31,5 @@
 [Artigo 10.º — Avaliação do regime da tarifa social](artigo-0010.md)
 
 [Artigo 11.º — Produção de efeitos](artigo-0011.md)
+
+[Assinatura](assinatura.md)
