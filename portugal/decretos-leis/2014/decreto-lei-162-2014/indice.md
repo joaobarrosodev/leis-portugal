@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Norma revogatória](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
 ### Capítulo I — Objeto
@@ -77,6 +79,8 @@
 [Artigo 22.º — Âmbito de aplicação e definições](anexo/artigo-0022.md)
 
 [Artigo 23.º — Benefícios fiscais](anexo/artigo-0023.md)
+
+[Artigo 23.º-A — Benefícios fiscais municipais](anexo/artigo-0023-a.md)
 
 [Artigo 24.º — Exclusividade dos benefícios fiscais](anexo/artigo-0024.md)
 

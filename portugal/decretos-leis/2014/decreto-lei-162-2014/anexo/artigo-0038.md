@@ -14,4 +14,6 @@ b) Taxa incremental - 50 % do acréscimo das despesas realizadas naquele períod
 
 5 - Para efeitos do disposto nos números anteriores, quando no ano de início de fruição do benefício ocorrer mudança do período de tributação, deve ser considerado o período anual que se inicie naquele ano.
 
-6 - Aos sujeitos passivos que se reorganizem, em resultado de atos de concentração tal como definidos no artigo 73.º do Código do IRC.
+6 - Aos sujeitos passivos que se reorganizem, em resultado de atos de concentração tal como definidos no artigo 73.º do Código do IRC, aplica-se o disposto no n.º 3 do artigo 15.º do Estatuto dos Benefícios Fiscais.
+
+> Retificado pelo/a [Declaração de Retificação n.º 49/2014 - Diário da República n.º 232/2014, Série I de 2014-12-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/49-2014-59231564)

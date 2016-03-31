@@ -12,11 +12,11 @@ iii) Viaturas ligeiras ou mistas;
 
 iv) Outro material de transporte no valor que ultrapasse 20 % do total das aplicações relevantes;
 
-viii) Mobiliário e artigos de conforto ou decoração, salvo equipamento hoteleiro afeto a exploração turística;
+v) Mobiliário e artigos de conforto ou decoração, salvo equipamento hoteleiro afeto a exploração turística;
 
-v) Equipamentos sociais;
+vi) Equipamentos sociais;
 
-vi) Outros bens de investimento que não sejam afetos à exploração da empresa, salvo equipamentos produtivos destinados à utilização, para fins económicos, dos resíduos resultantes do processo de transformação produtiva ou de consumo em Portugal, desde que de reconhecido interesse industrial e ambiental;
+vii) Outros bens de investimento que não sejam afetos à exploração da empresa, salvo equipamentos produtivos destinados à utilização, para fins económicos, dos resíduos resultantes do processo de transformação produtiva ou de consumo em Portugal, desde que de reconhecido interesse industrial e ambiental;
 
 b) Ativos intangíveis, constituídos por despesas com transferência de tecnologia, nomeadamente através da aquisição de direitos de patentes, licenças, «know-how» ou conhecimentos técnicos não protegidos por patente.
 
@@ -31,3 +31,5 @@ b) Ativos intangíveis, constituídos por despesas com transferência de tecnolo
 6 - São elegíveis os adiantamentos relacionados com o projeto, até ao valor de 50 % do custo de cada aquisição, desde que realizados há menos de um antes da data de candidatura a benefícios fiscais.
 
 7 - São elegíveis as despesas relativas aos estudos diretamente relacionados com o projeto de investimento, contabilizadas como ativo intangível, desde que realizados há menos de um ano antes da data de candidatura a benefícios fiscais.
+
+> Retificado pelo/a [Declaração de Retificação n.º 49/2014 - Diário da República n.º 232/2014, Série I de 2014-12-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/49-2014-59231564)
