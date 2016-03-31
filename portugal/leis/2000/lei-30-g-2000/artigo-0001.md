@@ -604,7 +604,7 @@ a) Com base na aplicação das regras decorrentes do regime simplificado;
 
 b) Com base na contabilidade.
 
-2 - Ficam abrangidos pelo regime simplificado os sujeitos passivos que, não tendo optado pelo regime de contabilidade organizada no período de tributação imediatamente anterior, não tenham atingido valor superior a qualquer dos seguintes limites:
+2 - Ficam abrangidos pelo regime simplificado os sujeitos passivos que, não tendo optado pelo regime de contabilidade organizada, no período de tributação imediatamente anterior não tenham atingido, na sua actividade, valor superior a qualquer dos seguintes limites:
 
 a) Volume de vendas: 30000000$00;
 
@@ -1273,3 +1273,5 @@ Classificação das actividades
 As actividades exercidas pelos sujeitos passivos do IRS serão classificadas, para efeitos deste imposto, de acordo com a Classificação das Actividades Económicas Portuguesas por Ramos de Actividade (CAE), do Instituto Nacional de Estatística, ou de acordo com os códigos mencionados em tabela de actividades aprovada por portaria do Ministro das Finanças.»
 
 2 - São revogados os artigos 5.º, 12.º, 24.º, 26.º, 27.º, 28.º, 29.º, 37.º, 49.º, 53.º, 65.º, 80.º-B, 110.º, 111.º e 112.º do Código do IRS, aprovado pelo Decreto-Lei n.º 442-A/88, de 30 de Novembro.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 8/2001](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2001-390238), publicado em 2001-03-13.
