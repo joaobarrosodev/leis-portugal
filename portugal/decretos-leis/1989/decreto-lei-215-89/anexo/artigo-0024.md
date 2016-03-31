@@ -22,9 +22,13 @@ b) As entidades não residentes detidas, directa ou indirectamente, em mais de 2
 
 9 - As entidades gestoras dos fundos de investimento referidos no n.º 1 são obrigadas a publicar o valor do rendimento distribuído, o valor do imposto retido aos titulares das unidades de participação, bem como a dedução que lhes corresponder, para efeitos do disposto no n.º 6.
 
-10 - Caso os requisitos referidos no n.º 1 deixem de verificar-se, cessa a aplicação do regime previsto no presente artigo, passando a aplicar-se o regime previsto no artigo 22.º, devendo os rendimentos dos fundos de investimento referidos no n.º 1 que, à data, não tenham ainda sido pagos ou colocados à disposição dos respetivos titulares, ser tributados nos termos previstos no artigo 22.º-A, acrescendo os juros compensatórios correspondentes.
+10 - Caso os requisitos referidos no n.º 1 deixem de verificar-se, cessa nessa data a aplicação do regime previsto no presente artigo, passando a aplicar-se aos fundos de investimento referidos no n.º 1 o regime previsto no artigo 22.º, considerando-se, para este efeito, como um período de tributação, o período decorrido entre a data de cessação e o final do ano civil em que esta ocorreu.
 
-11 - As entidades gestoras dos fundos de investimento referidos no n.º 1 são solidariamente responsáveis pelas dívidas de imposto dos fundos cuja gestão lhes caiba.
+11 - Cessando a aplicação do regime previsto no presente artigo nos termos do número anterior, os rendimentos de unidades de participação nos fundos de investimento referidos no n.º 1 que sejam pagos ou colocados à disposição dos participantes após a data daquela cessação, bem como as mais-valias realizadas após essa data que resultem da transmissão onerosa, resgate ou liquidação dessas unidades de participação, são tributados nos termos previstos no artigo 22.º-A.
+
+12 - As entidades gestoras dos fundos de investimento referidos no n.º 1 são solidariamente responsáveis pelas dívidas de imposto dos fundos cuja gestão lhes caiba.
+
+> Alterado pelo/a Artigo 170.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2015 - Diário da República n.º 8/2015, Série I de 2015-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328), em vigor a partir de 2015-01-18, produz efeitos a partir de 2015-07-01
 

@@ -10,6 +10,10 @@ b) As confederações e associações patronais e sindicais.
 
 3 - Ficam isentos de IRC os rendimentos obtidos por associações de pais derivados da exploração de cantinas escolares.
 
+4 - Sem prejuízo do disposto no número anterior, ficam ainda isentos de IRC os rendimentos obtidos por associações de pais, exceto no que respeita a rendimentos de capitais tal como são definidos para efeitos de IRS, desde que a totalidade dos seus rendimentos brutos sujeitos e não isentos não exceda o montante de (euro) 7500.
+
+> Alterado pelo/a Artigo 170.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08

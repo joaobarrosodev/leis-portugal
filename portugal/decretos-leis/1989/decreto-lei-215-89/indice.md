@@ -134,6 +134,12 @@
 
 [Artigo 32.º-A — Sociedades de capital de risco (SCR) e investidores de capital de risco (ICR)](anexo/artigo-0032-a.md)
 
+[Artigo 32.º-B — Regime fiscal dos empréstimos externos](anexo/artigo-0032-b.md)
+
+[Artigo 32.º-C — Operações de reporte com instituições financeiras não residentes](anexo/artigo-0032-c.md)
+
+[Artigo 32.º-D — Operações de reporte](anexo/artigo-0032-d.md)
+
 ### Capítulo IV — Benefícios fiscais às zonas francas
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
@@ -163,6 +169,8 @@
 [Artigo 39.º-A — Trabalhadores deslocados no estrangeiro](anexo/artigo-0039-a.md)
 
 [Artigo 40.º — Empreiteiros e arrematantes de obras e trabalhos das infra-estruturas comuns NATO](anexo/artigo-0040.md)
+
+[Artigo 40.º-A — Regime especial de tributação de valores mobiliários representativos de dívida emitida por entidades não residentes](anexo/artigo-0040-a.md)
 
 ### Capítulo VI — Benefícios fiscais à capitalização das empresas
 
