@@ -18,7 +18,9 @@ Regime transitório da categoria B
 
 2 - O disposto no n.º 7) da alínea c) do n.º 3 e no n.º 6 do artigo 2.º do Código do IRS tem natureza interpretativa.
 
-3 - Aos contratos de seguro celebrados até à data da entrada em vigor da presente lei continua a aplicar-se o disposto no n.º 3 do artigo 6.º do Código do IRS, na redacção anterior, relativamente aos prémios pagos até essa mesma data e às entregas periódicas inicialmente contratadas pagas em data posterior, não podendo o prazo inicialmente estabelecido ser prorrogado.
+3 - Aos contratos celebrados até à data da entrada em vigor da presente lei continua a aplicar-se o disposto no n.º 3 do artigo 6.º do Código do IRS, na redacção anterior, relativamente às entregas pagas até essa mesma data e às entregas periódicas inicialmente contratadas pagas em data posterior, não podendo o prazo inicialmente previsto ser prorrogado.
+
+> Alterado pelo/a [Lei n.º 109-B/2001](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), publicado em 2001-12-27.
 
 4 - O disposto no n.º 2 do artigo 95.º do Código do IRS, com a redacção anterior, é aplicável ao cálculo dos pagamentos por conta que tenham por base rendimentos respeitantes a períodos de tributação anteriores à data de entrada em vigor da presente lei.
 
@@ -32,7 +34,9 @@ Regime transitório da categoria B
 
 iniciando-se a secção VI pelo artigo 9.º-A.
 
-7 - É revogado o artigo 2.º do Decreto-Lei n.º 25/98, de 10 de Fevereiro.
+7 - É revogado o artigo 2.º do Decreto-Lei n.º 25/98, de 10 de Fevereiro, mantendo-se o regime anterior quanto às prestações devidas a título de pré-reforma, estabelecida de acordo com o Decreto-Lei n.º 261/91, de 25 de Julho, e que tenham sido contratadas e o respectivo pagamento sido iniciado até 31 de Dezembro de 2000.
+
+> Alterado pelo/a [Lei n.º 85/2001](https://diariodarepublica.pt/dr/detalhe/lei/85-2001-522865), publicado em 2001-08-04.
 
 8 - Para aplicação do n.º 2 do artigo 31.º, no exercício de 2001, consideram-se os montantes aí referidos que tenham sido apurados relativamente ao ano 2000 para as categorias B, C e D.
 

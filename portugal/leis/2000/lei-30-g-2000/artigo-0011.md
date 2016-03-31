@@ -42,12 +42,12 @@ c) Mantenham na empresa durante um período mínimo de três anos os bens object
 
 d) Não sejam devedores ao Estado ou à segurança social de quaisquer impostos ou contribuições, salvo se, sendo-o, tiverem o pagamento dos seus débitos devidamente assegurado.
 
-10 - Não se verifica a inobservância do disposto na alínea b) do número anterior quando os bens objecto do investimento sejam transmitidos para outra empresa, em virtude de operações de fusão, cisão ou entrada de activos a que seja aplicável o disposto nos artigos 62.º e seguintes do Código do IRC.
+10 - Não se verifica a inobservância do disposto na alínea c) do número anterior quando os bens objecto do investimento sejam transmitidos para outra empresa, em virtude de operações de fusão, cisão ou entrada de activos a que seja aplicável o disposto nos artigos 62.º e seguintes do Código do IRC.
 
-11 - No caso de incumprimento do disposto na alínea b) do n.º 9, é adicionado ao IRC relativo ao exercício em que o sujeito passivo alienou os bens objecto do investimento o IRC que deixou de ser liquidado por virtude do crédito fiscal por investimento, acrescido dos juros compensatórios correspondentes.
+11 - No caso de incumprimento do disposto na alínea c) do n.º 9, é adicionado ao IRC relativo ao exercício em que o sujeito passivo alienou os bens objecto do investimento o IRC que deixou de ser liquidado por virtude do crédito fiscal por investimento, acrescido dos juros compensatórios correspondentes.
 
 12 - A dedução deve ser justificada na declaração anual de informação contabilística e fiscal referente ao exercício de 2001, indicando os bens objecto de investimento, o seu custo, a data da entrada em funcionamento, o cálculo do investimento adicional relevante e outros elementos considerados pertinentes.
 
-13 - A declaração mencionada no número anterior deve ser acompanhada de documento comprovativo de que se encontra preenchida a condição referida na alínea c) do n.º 9, com referência ao mês que precede o da entrega da declaração.
+13 - A declaração mencionada no número anterior deve ser acompanhada de documento comprovativo de que se encontra preenchida a condição referida na alínea d) do n.º 9, com referência ao mês que precede o da entrega da declaração.
 
 14 - A contabilidade das empresas deve dar expressão ao imposto que deixe de ser pago em resultado da dedução, mediante menção do valor correspondente no anexo ao balanço e à demonstração de resultados relativa ao exercício em que se efectua a dedução.

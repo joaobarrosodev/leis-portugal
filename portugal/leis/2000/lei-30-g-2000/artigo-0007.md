@@ -10,9 +10,11 @@ a) Os grupos de sociedades a que foi concedida autorização para aplicação do
 
 2) Passar a aplicar o regime especial de tributação dos grupos a partir do período de tributação que se inicie no ano de 2001, não obstante não serem verificados alguns dos requisitos exigidos às sociedades do grupo na nova redacção do artigo 59.º do Código do IRC, devendo a sociedade dominante incorporar no lucro tributável do grupo os resultados internos que tenham sido eliminados durante a vigência do anterior regime à medida que forem sendo considerados realizados pelo grupo, tendo como limite temporal o exercício da caducidade da autorização, excepto quando a sociedade dominante optar pela renovação do regime de acordo com as regras em vigor, situação em que aos resultados internos ainda pendentes de incorporação no lucro tributável pode continuar a ser concedido o tratamento que vinha sendo adoptado, podendo ser deduzidos ao lucro tributável do grupo os prejuízos fiscais consolidados apurados em exercícios anteriores;
 
-b) Nos casos em que a opção dos grupos de sociedades for a prevista no n.º 2) da alínea anterior, a sociedade dominante deve incluir no processo de documentação fiscal a que se refere o artigo 104.º do Código do IRC, documentos comprovativos do apuramento dos resultados internos eliminados durante o período de aplicação do regime de tributação do lucro consolidado, a indicação dos exercícios a que se reportam e a identificação das sociedades que intervieram nas operações que os originaram, abrangendo tanto os que, em cada exercício, são considerados realizados pelo grupo e incluídos no lucro tributável como aqueles cuja tributação continua diferida.
+b) (Revogada.)
 
-3 - É revogado o n.º 31.º do artigo 11.º e o n.º 7.º do artigo 16.º do Código do Imposto Municipal de Sisa e do Imposto sobre Sucessões e Doações, deixando de beneficiar da isenção de imposto municipal de sisa as transmissões anteriores à entrada em vigor da presente lei logo que as sociedades deixem de estar abrangidas, nos três exercícios seguintes ao da transmissão, pelo regime da tributação pelo lucro consolidado ou pelo regime especial de tributação dos lucros de sociedades.
+> Alterado pelo/a [Lei n.º 7-A/2016](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), publicado em 2016-03-30.
+
+3 - É revogado o n.º 31.º do artigo 11.º e o n.º 7.º do artigo 16.º do Código do Imposto Municipal de Sisa e do Imposto sobre Sucessões e Doações, deixando de beneficiar da isenção de imposto municipal de sisa as transmissões anteriores à entrada em vigor da presente lei logo que as sociedades deixem de estar abrangidas, nos três exercícios seguintes ao da transmissão, pelo regime da tributação pelo lucro consolidado ou pelo regime especial de tributação dos grupos de sociedades.
 
 4 - O § 1.º do artigo 182.º do Código do Imposto Municipal de Sisa e do Imposto sobre Sucessões e Doações passa a ter a seguinte redacção:
 
@@ -22,7 +24,7 @@ b) Nos casos em que a opção dos grupos de sociedades for a prevista no n.º 2)
 
 «A concessão da licença referida no n.º 1 pressupõe, no caso de sucursal ou agência de instituição de crédito ou sociedade financeira, a prévia classificação em sucursal financeira exterior ou em sucursal financeira internacional, consoante aquela exclua ou não do âmbito da sua actividade as operações com residentes e restantes entidades referidas na alínea c) do n.º 1 do artigo 41.º do Estatuto dos Benefícios Fiscais nos termos e condições aí enunciados.»
 
-6 - O disposto na alínea d) do n.º 1 do artigo 33.º do Código do IRC aplica-se às provisões constituídas a partir da entrada em vigor desta lei, sendo ainda aceites como encargo dedutível nos exercícios de 2001 e 2002, 50% do valor das variações positivas das provisões para riscos gerais de crédito que não ultrapassem o montante imposto genérica e abstractamente pelo Banco de Portugal para as instituições que se encontrem sujeitas à sua supervisão.
+6 - O disposto na alínea d) do n.º 1 do artigo 33.º do Código do IRC, na redacção agora introduzida aplica-se às provisões constituídas a partir da entrada em vigor desta lei, sendo ainda aceites como encargo dedutível nos exercícios de 2001 e 2002, 50% do valor das variações positivas das provisões para riscos gerais de crédito que não ultrapassem o montante imposto genérica e abstractamente pelo Banco de Portugal para as instituições que se encontrem sujeitas à sua supervisão.
 
 7 - O disposto na nova redacção do artigo 44.º do Código do IRC aplica-se nos períodos de tributação iniciados a partir de 1 de Janeiro de 2001 sem prejuízo do seguinte:
 
@@ -32,9 +34,11 @@ b) A parte da diferença positiva entre as mais-valias e as menos-valias relativ
 
 c) Relativamente às mais-valias e menos-valias realizadas nos períodos de tributação iniciados em 2001, aplica-se o regime do artigo 44.º do Código do IRC quando o reinvestimento a que se refere o n.º 1 deste artigo se verifique até ao fim do terceiro período de tributação seguinte ao da realização.
 
-8 - A nova redacção do artigo 74.º-A do Código do IRC aplica-se aos pagamentos especiais por conta respeitantes aos períodos de tributação iniciados a partir de 1 de Janeiro de 2001, continuando a aplicar-se o disposto na redacção anterior aos pagamentos especiais por conta respeitantes a períodos de tributação iniciados antes daquela data.
+8 - A nova redacção do artigo 87.º do Código do IRC aplica-se aos pagamentos especiais por conta respeitantes aos períodos de tributação iniciados a partir de 1 de Janeiro de 2001.
 
-9 - Os pagamentos especiais por conta relativos aos períodos de tributação de 1998, 1999 e 2000, que não tenham sido recuperados nos termos da redacção anterior dos n.os 1 e 2 do artigo 74.º-A do Código do IRC, podem ainda ser deduzidos, nos termos do n.º 1 daquele artigo, até ao quarto exercício seguinte àquele a que digam respeito.
+9 - Os pagamentos especiais por conta relativos aos períodos de tributação de 1999 e 2000 que, à data da entrada em vigor da presente lei, não tenham sido deduzidos ou reembolsados ao abrigo da redacção anterior dos n.os 1 e 2 do artigo 87.º do Código do IRC, respectivamente, são ainda dedutíveis, nos termos do n.º 1 daquele artigo, até ao quarto exercício seguinte àquele a que digam respeito, sem prejuízo de, relativamente à parte que ainda assim não possa ser deduzida, poder ser solicitado o reembolso nos termos da redacção inicial do n.º 2 daquela disposição, com as necessárias adaptações.
+
+> Alterado pelo/a [Lei n.º 85/2001](https://diariodarepublica.pt/dr/detalhe/lei/85-2001-522865), publicado em 2001-08-04.
 
 10 - A remissão constante do artigo 7.º, n.º 2, do Decreto-Lei n.º 495/88, de 30 de Dezembro, que estabelece o regime fiscal aplicável às mais-valias e menos-valias obtidas pelas sociedades gestoras de participações sociais, mediante a venda ou troca das quotas ou acções de que sejam titulares e que constituam imobilizações financeiras, considera-se efectuada para o artigo 44.º do Código do IRC, com a redacção em vigor no momento da realização das mais-valias e menos-valias.
 

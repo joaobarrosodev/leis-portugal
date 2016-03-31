@@ -82,7 +82,7 @@ Fundamentação e eficácia
 
 2 - ...
 
-3 - Em caso de existência de operações ou séries de operações sobre bens, direitos ou serviços, ou de operações financeiras, efectuadas entre um sujeito passivo de imposto sobre o rendimento e qualquer outra entidade, sujeita ou não a imposto sobre o rendimento, com a qual aquele esteja em relações especiais, e sempre que haja incumprimento de qualquer obrigação estatuída na lei para essa situação, a determinação da matéria tributável corrigida dos efeitos das relações especiais deve observar os seguintes requisitos:
+3 - Em caso de existência de operações ou séries de operações sobre bens, direitos ou serviços, ou de operações financeiras, efectuadas entre um sujeito passivo de imposto sobre o rendimento e qualquer outra entidade, sujeita ou não a imposto sobre o rendimento, com a qual aquele esteja em situação de relações especiais, e sempre que haja incumprimento de qualquer obrigação estatuída na lei para essa situação, a fundamentação da determinação da matéria tributável corrigida dos efeitos das relações especiais deve observar os seguintes requisitos:
 
 a) Descrição das relações especiais;
 
@@ -126,7 +126,7 @@ b) ...
 
 c) ...
 
-d) Existência de manifesta discrepância entre o valor declarado e o valor de mercado de bens ou serviços, bem como de factos concretamente identificados através dos quais seja patenteada uma capacidade contributiva significativamente menor do que a declarada.
+d) Existência de manifesta discrepância entre o valor declarado e o valor de mercado de bens ou serviços, bem como de factos concretamente identificados através dos quais seja patenteada uma capacidade contributiva significativamente maior do que a declarada.
 
 Artigo 90.º
 
@@ -210,9 +210,9 @@ b) Quando o contribuinte usufrua de benefícios fiscais ou de regimes fiscais pr
 
 2 - A administração tributária tem o poder de aceder a todos os documentos bancários, excepto as informações prestadas para justificar o recurso ao crédito, nas situações de recusa de exibição daqueles documentos ou de autorização para a sua consulta:
 
-a) Quando se verificar a impossibilidade de comprovação e quantificação directa e exacta da matéria tributável, nos termos do artigo 88.º da Lei Geral Tributária, e, em geral, quando estejam verificados os pressupostos para o recurso a uma avaliação indirecta;
+a) Quando se verificar a impossibilidade de comprovação e quantificação directa e exacta da matéria tributável, nos termos do artigo 88.º, e, em geral, quando estejam verificados os pressupostos para o recurso a uma avaliação indirecta;
 
-b) Quando os rendimentos declarados em sede de IRS se afastarem significativamente, para menos, sem razão justificada, dos padrões de rendimento que razoavelmente possam permitir as manifestações de riqueza evidenciadas pelo sujeito passivo, nos termos do artigo 89.º-A da Lei Geral Tributária;
+b) Quando os rendimentos declarados em sede de IRS se afastarem significativamente, para menos, sem razão justificada, dos padrões de rendimento que razoavelmente possam permitir as manifestações de riqueza evidenciadas pelo sujeito passivo, nos termos do artigo 89.º-A;
 
 c) Quando existam indícios da prática de crime doloso em matéria tributária, designadamente nos casos de utilização de facturas falsas, e, em geral, nas situações em que existam factos concretamente identificados gravemente indiciadores da falta de veracidade do declarado;
 
