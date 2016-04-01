@@ -306,6 +306,8 @@
 
 [CAPÍTULO V: ROTULAGEM](anexo-iii/capitulo-v-rotulagem-2.md)
 
+[SECÇÃO XVI: SULFATO DE CONDROITINA, ÁCIDO HIALURÓNICO, OUTROS PRODUTOS CARTILAGINOSOS HIDROLISADOS, QUITOSANO, GLUCOSAMINA, COALHO, ICTIOCOLA E AMINOÁCIDOS ALTAMENTE REFINADOS](anexo-iii/seccao-xvi-sulfato-de-condroitina-acido-hialuronico-outros-p.md)
+
 ## APÊNDICE AO ANEXO III
 
 [MODELO DO DOCUMENTO QUE ACOMPANHARÁ AS MATÉRIAS-PRIMAS DESTINADAS À PRODUÇÃO DE GELATINA OU COLAGÉNIO DESTINADOS AO CONSUMO HUMANO](anexo-iii/modelo-do-documento-que-acompanhara-as-materias-primas-desti.md)
@@ -320,72 +322,74 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0001)) JO C 365 E de 19.12.2000, p. 58.
+> ([^1^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0001)) JO C 365 E de 19.12.2000, p. 58.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0002)) JO C 155 de 29.5.2001, p. 39.
+> ([^2^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0002)) JO C 155 de 29.5.2001, p. 39.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 15 de Maio de 2002 (JO C 180 E de 31.7.2003, p. 288), posição comum do Conselho de 27 de Outubro de 2003 (JO C 48 E de 24.2.2004, p. 23), posição do Parlamento Europeu de 30 de Março de 2004 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 16 de Abril de 2004.
+> ([^3^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 15 de Maio de 2002 (JO C 180 E de 31.7.2003, p. 288), posição comum do Conselho de 27 de Outubro de 2003 (JO C 48 E de 24.2.2004, p. 23), posição do Parlamento Europeu de 30 de Março de 2004 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 16 de Abril de 2004.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0004)) Ver página 3 do presente Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0004)) Ver página 3 do presente Jornal Oficial.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0005)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1). Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
+> ([^5^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0005)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1). Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0006)) JO L 371 de 31.12.1994, p. 36.
+> ([^6^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0006)) JO L 371 de 31.12.1994, p. 36.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0007)) JO L 53 de 9.3.1995, p. 31.
+> ([^7^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0007)) JO L 53 de 9.3.1995, p. 31.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0008)) JO L 105 de 9.5.1995, p. 40.
+> ([^8^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0008)) JO L 105 de 9.5.1995, p. 40.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0009)) JO L 105 de 9.5.1995, p. 44.
+> ([^9^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0009)) JO L 105 de 9.5.1995, p. 44.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0010)) JO L 109 de 16.5.1995, p. 44.
+> ([^10^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0010)) JO L 109 de 16.5.1995, p. 44.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0011)) JO L 243 de 11.10.1995, p. 21.
+> ([^11^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0011)) JO L 243 de 11.10.1995, p. 21.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0012)) JO L 243 de 11.10.1995, p. 25.
+> ([^12^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0012)) JO L 243 de 11.10.1995, p. 25.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0013)) JO L 243 de 11.10.1995, p. 29.
+> ([^13^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0013)) JO L 243 de 11.10.1995, p. 29.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0014)) JO L 325 de 12.12.2003, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0014)) JO L 325 de 12.12.2003, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0015)) JO L 157 de 30.4.2004.
+> ([^15^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0015)) JO L 157 de 30.4.2004.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0016)) JO L 168 de 2.7.1994, p. 34.
+> ([^16^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0016)) JO L 168 de 2.7.1994, p. 34.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0017)) Directiva 92/118/CEE do Conselho, de 17 de Dezembro de 1992, que define as condições sanitárias e de polícia sanitária que regem o comércio e as importações na Comunidade de produtos não sujeitos, no que respeita às referidas condições, às regulamentações comunitárias específicas referidas no capítulo I do anexo A da Directiva 89/662/CEE e, no que respeita aos agentes patogénicos, da Directiva 90/425/CEE (JO L 62 de 15.3.1993, p. 49). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 445/2004 da Comissão (JO L 72 de 11.3.2004, p. 60).
+> ([^17^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0017)) Directiva 92/118/CEE do Conselho, de 17 de Dezembro de 1992, que define as condições sanitárias e de polícia sanitária que regem o comércio e as importações na Comunidade de produtos não sujeitos, no que respeita às referidas condições, às regulamentações comunitárias específicas referidas no capítulo I do anexo A da Directiva 89/662/CEE e, no que respeita aos agentes patogénicos, da Directiva 90/425/CEE (JO L 62 de 15.3.1993, p. 49). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 445/2004 da Comissão (JO L 72 de 11.3.2004, p. 60).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0018)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^18^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0018)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0019)) Ver página 83 do presente Jornal Oficial.
+> ([^19^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0019)) Ver página 83 do presente Jornal Oficial.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0020)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.1.1998, p. 9). Directiva alterada pelo Acto de Adesão de 2003.
+> ([^20^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0020)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.1.1998, p. 9). Directiva alterada pelo Acto de Adesão de 2003.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0021)) Directiva 2002/99/CE do Conselho, de 16 de Dezembro de 2002, que estabelece regras de polícia sanitária aplicáveis à produção, transformação, distribuição e introdução de produtos de origem animal destinados ao consumo humano (JO L 18 de 23.1.2003, p. 11).
+> ([^21^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0021)) Directiva 2002/99/CE do Conselho, de 16 de Dezembro de 2002, que estabelece regras de polícia sanitária aplicáveis à produção, transformação, distribuição e introdução de produtos de origem animal destinados ao consumo humano (JO L 18 de 23.1.2003, p. 11).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0022)) Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos (JO L 125 de 23.5.1996, p. 10). Directiva alterada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^22^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0022)) Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos (JO L 125 de 23.5.1996, p. 10). Directiva alterada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0023)) JO L 299 de 16.11.2007, p. 1.
+> ([^23^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0023)) JO L 299 de 16.11.2007, p. 1.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0024)) JO L 338 de 22.12.2005, p. 60.
+> ([^24^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0024)) JO L 338 de 22.12.2005, p. 60.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0025)) JO L 175 de 14.6.2014, p. 16.
+> ([^25^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0025)) JO L 175 de 14.6.2014, p. 16.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0026)) Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios (JO L 109 de 6.5.2000, p. 29). Directiva com a última redacção que lhe foi dada pela Directiva 2003/89/CE (JO L 308 de 25.11.2003, p. 15).
+> ([^26^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0026)) Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios (JO L 109 de 6.5.2000, p. 29). Directiva com a última redacção que lhe foi dada pela Directiva 2003/89/CE (JO L 308 de 25.11.2003, p. 15).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0027)) JO L 223 de 15.8.2006, p. 1.
+> ([^27^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0027)) JO L 223 de 15.8.2006, p. 1.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0028)) JO L 338 de 22.12.2005, p. 27.
+> ([^28^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0028)) JO L 338 de 22.12.2005, p. 27.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0029)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO 121 de 29.7.1964, p. 1977/64 (edição especial portuguesa: capítulo 3, fascículo 1, p. 77). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 21/2004 (JO L 5 de 9.1.2004, p. 8).
+> ([^29^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0029)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO 121 de 29.7.1964, p. 1977/64 (edição especial portuguesa: capítulo 3, fascículo 1, p. 77). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 21/2004 (JO L 5 de 9.1.2004, p. 8).
 
-> ([^30^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0030)) Directiva 91/68/CEE do Conselho, de 28 de Janeiro de 1991, relativa às condições de polícia sanitária que regem as trocas comerciais intracomunitárias de ovinos e caprinos (JO L 46 de 19.2.1991, p. 19). Directiva com a última redacção que lhe foi dada pela Decisão 2005/932/CE da Comissão (JO L 340 de 23.12.2005, p. 68).
+> ([^30^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0030)) Directiva 91/68/CEE do Conselho, de 28 de Janeiro de 1991, relativa às condições de polícia sanitária que regem as trocas comerciais intracomunitárias de ovinos e caprinos (JO L 46 de 19.2.1991, p. 19). Directiva com a última redacção que lhe foi dada pela Decisão 2005/932/CE da Comissão (JO L 340 de 23.12.2005, p. 68).
 
-> ([^31^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0031)) JO L 123 de 24.4.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/50/CE da Comissão (JO L 142 de 30.5.2006, p. 6).
+> ([^31^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0031)) JO L 123 de 24.4.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/50/CE da Comissão (JO L 142 de 30.5.2006, p. 6).
 
-> ([^32^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0036)) Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal (JO L 224 de 18.8.1990, p. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1231/2006 da Comissão (JO L 225 de 17.8.2006, p. 3).
+> ([^32^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0036)) Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal (JO L 224 de 18.8.1990, p. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1231/2006 da Comissão (JO L 225 de 17.8.2006, p. 3).
 
-> ([^33^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0039)) JO L 147 de 31.5.2001, p. 1.
+> ([^33^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0039)) JO L 147 de 31.5.2001, p. 1.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0040)) Apenas se for diferente do estabelecimento de origem.
+> ([^34^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0040)) Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aditivos alimentares (JO L 354 de 31.12.2008, p. 16).
 
-> ([^35^](http://publications.europa.eu/resource/cellar/693bcf48-416f-4e44-971c-abb480e313d8.0014.02/DOC_1#src.E0041)) Apenas se for diferente do estabelecimento de destino.
+> ([^35^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0041)) Apenas se for diferente do estabelecimento de origem.
+
+> ([^36^](http://publications.europa.eu/resource/cellar/5a468744-4443-4873-bb4b-6503dc57116e.0014.02/DOC_1#src.E0042)) Apenas se for diferente do estabelecimento de destino.

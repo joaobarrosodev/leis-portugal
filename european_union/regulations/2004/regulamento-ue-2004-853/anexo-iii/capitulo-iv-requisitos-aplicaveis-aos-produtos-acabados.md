@@ -1,6 +1,6 @@
-#### CAPÍTULO IV: REQUISITOS APLICÁVEIS AOS PRODUTOS ACABADOS
+### CAPÍTULO IV: REQUISITOS APLICÁVEIS AOS PRODUTOS ACABADOS
 
-Os operadores das empresas do sector alimentar devem assegurar que a gelatina satisfaça os limites aplicáveis aos resíduos estabelecidos no seguinte quadro:
+Os operadores das empresas do setor alimentar devem assegurar que a gelatina satisfaz os limites aplicáveis aos resíduos estabelecidos no seguinte quadro:
 
 Resíduo Limite
 
@@ -18,6 +18,6 @@ Cu 30 ppm
 
 Zn 50 ppm
 
-SO2 (Farmacopeia Europeia 2005) 50 ppm
+SO2 (*Farmacopeia Europeia*, última edição) 50 ppm
 
-H2O2 (Farmacopeia Europeia 2005) 10 ppm
+H2O2 (*Farmacopeia Europeia*, última edição) 10 ppm
