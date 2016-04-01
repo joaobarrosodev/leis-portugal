@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-04-01 | REGULAMENTO (UE) N. o 220/2013 |
 | 2014-04-01 | REGULAMENTO (UE) N. o 272/2014 |
 | 2015-04-01 | REGULAMENTO (UE) 2015/490 DA COMISSÃO de 23 de março de 2015 |
+| 2016-04-01 | REGULAMENTO (UE) 2016/461 DA COMISSÃO de 30 de março de 2016 |
