@@ -21,3 +21,5 @@ Quanto à aplicação do ponto 3.10.4, não é necessário que este perigo const
 1.3.4.2. Em contrapartida, o fornecedor deve fornecer as informações aos utilizadores ou distribuidores a jusante, através da FDS.
 
 Os explosivos, referidos no ponto 2.1, colocados no mercado com o objectivo de produzir um efeito explosivo ou pirotécnico devem ser rotulados e embalados em conformidade com os requisitos aplicáveis unicamente a explosivos.
+
+As substâncias ou misturas classificadas como corrosivas para os metais, mas não corrosivas para a pele e/ou para os olhos, que se encontrem em estado acabado, conforme embaladas para utilização pelos consumidores, não exigem no rótulo o pictograma de perigo GHS05.

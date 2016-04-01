@@ -14,7 +14,7 @@ c) Seja um peróxido orgânico, segundo os critérios enunciados em 2.15;
 
 d) Tenha um calor de decomposição inferior a 300 J/g; ou
 
-e) A sua temperatura de decomposição auto-acelerada (TDAA) seja superior a 75 ºC para um pacote de 50 kg ([^31^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0040)).
+e) A sua temperatura de decomposição auto-acelerada (TDAA) seja superior a 75 ºC para um pacote de 50 kg ([^31^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0041)).
 
 2.8.2.2. As misturas de substâncias comburentes que preencham os critérios de classificação como substâncias comburentes e contenham 5 % ou mais de substâncias combustíveis orgânicas e não preencham os critérios enunciados nas alíneas a), c), d) ou e) do ponto 2.8.2.1 estarão sujeitas ao procedimento de classificação das substâncias auto-reactivas.
 
@@ -40,7 +40,7 @@ f) Qualquer substância ou mistura auto-reactiva que, nos ensaios em laboratóri
 
 g) Qualquer substância ou mistura auto-reactiva que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e não reaja ao aquecimento em ambiente fechado nem manifeste nenhuma potência explosiva, desde que seja termicamente estável (TDAA entre 60 ºC e 75 ºC para um pacote de 50 kg), e, no caso de misturas líquidas, seja utilizado para dessensibilização um diluente com um ponto de ebulição não inferior a 150 ºC deve definir-se como substância auto-reactiva do TIPO G. Se a mistura não for termicamente estável ou se for utilizado para dessensibilização um diluente com um ponto de ebulição inferior a 150 ºC, a mistura deve definir-se como substância auto-reactiva do TIPO F.
 
-É necessário submeter as substâncias auto-reactivas a um controlo da temperatura, caso a sua TDAA seja inferior ou igual a 55 ºC. Os métodos de ensaio para a determinação da TDAA, bem como da derivação das temperaturas de controlo e de emergência, são apresentados no ponto 28 da Parte II das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios. O ensaio seleccionado deve ser realizado de molde a ser representativo do pacote, tanto em termos de tamanho como de material.
+É necessário submeter as substâncias auto-reactivas a um controlo da temperatura, caso a sua TDAA seja inferior ou igual a 55 ºC. Os métodos de ensaio para a determinação da TDAA, bem como da derivação das temperaturas de controlo e de emergência, são apresentados no ponto 28 da Parte II das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios. O ensaio seleccionado deve ser realizado de molde a ser representativo do pacote, tanto em termos de tamanho como de material.
 
 Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 2.8.1.
 
@@ -56,10 +56,10 @@ Os elementos do rótulo devem ser utilizados para substâncias ou misturas que p
 
 Não são atribuídos elementos de comunicação dos perigos às substâncias do Tipo G, mas as suas propriedades respeitantes a outras classes de perigo serão tidas em conta.
 
-2.8.4.1. As propriedades das substâncias ou misturas auto-reactivas que são decisivas para a sua classificação devem ser determinadas experimentalmente. A classificação de uma substância ou mistura auto-reactiva deve ser realizada de acordo com as séries de ensaios A a H, descritas na Parte II das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios. O procedimento de classificação encontra-se descrito na Figura 2.8.1.
+2.8.4.1. As propriedades das substâncias ou misturas auto-reactivas que são decisivas para a sua classificação devem ser determinadas experimentalmente. A classificação de uma substância ou mistura auto-reactiva deve ser realizada de acordo com as séries de ensaios A a H, descritas na Parte II das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios. O procedimento de classificação encontra-se descrito na Figura 2.8.1.
 
 2.8.4.2. Não é necessário recorrer aos procedimentos de classificação aplicáveis às substâncias e misturas auto-reactivas, se:
 
-a) Não existirem na molécula grupos químicos associados a propriedades explosivas ou auto-reactivas; nos Quadros A6.1 e A6.2 do Apêndice 6 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios, figuram exemplos desses grupos; ou
+a) Não existirem na molécula grupos químicos associados a propriedades explosivas ou auto-reactivas; nos Quadros A6.1 e A6.2 do Apêndice 6 das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios, figuram exemplos desses grupos; ou
 
-b) Para uma única substância orgânica ou uma mistura homogénea de substâncias orgânicas, a TDAA estimada para um pacote de 50 kg for superior a 75 ºC ou se a energia de decomposição exotérmica for inferior a 300 J/g. A temperatura inicial e a energia de decomposição podem ser estimadas com uma técnica calorimétrica adequada (ver Parte II, ponto 20.3.3.3 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios).
+b) Para uma única substância orgânica ou uma mistura homogénea de substâncias orgânicas, a TDAA estimada para um pacote de 50 kg for superior a 75 ºC ou se a energia de decomposição exotérmica for inferior a 300 J/g. A temperatura inicial e a energia de decomposição podem ser estimadas com uma técnica calorimétrica adequada (ver Parte II, ponto 20.3.3.3 das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios).

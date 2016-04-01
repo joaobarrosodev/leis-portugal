@@ -70,9 +70,10 @@ b) Ensaios de genotoxicidade:
 
 3.5.3.1.1 A mistura deve ser classificada como mutagéneo quando pelo menos um ingrediente estiver classificado como mutagéneo da categoria 1A, da categoria 1B ou da categoria 2 e estiver presente a um nível de concentração genérico igual ou superior ao apresentado no Quadro 3.5.2, respectivamente, para a categoria 1A, a categoria 1B e a categoria 2.
 
-|  | Limites de concentração que obrigam à classificação da mistura como: |  |  |
+| Ingrediente classificado como: | Limites de concentração que obrigam à classificação da mistura como: |  |  |
 | --- | --- | --- | --- |
-| Ingrediente classificado como: | Mutagéneo da categoria 1A | Mutagéneo da categoria 1B | Mutagéneo da categoria 2 |
+| Mutagéneo da categoria 1 | Mutagéneo da categoria 2 |  |  |
+| Categoria 1A | Categoria 1B |  |  |
 | Mutagéneo da categoria 1A | ≥ 0,1 % | — | — |
 | Mutagéneo da categoria 1B | — | ≥ 0,1 % | — |
 | Mutagéneo da categoria 2 | — | — | ≥ 1,0 % |
@@ -85,12 +86,12 @@ Os limites de concentração constantes do quadro aplicam-se a sólidos e líqui
 
 3.5.4.1. Os elementos do rótulo devem ser utilizados de acordo com o Quadro 3.5.3 para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo.
 
-| Classificação | Categoria 1A ou categoria 1B | Categoria 2 |
+| Classificação | Categoria 1 (Categoria 1A, 1B) | Categoria 2 |
 | --- | --- | --- |
 | Pictogramas GHS |  |  |
 | Palavra-sinal | Perigo | Atenção |
 | Advertência de perigo | H340: Pode provocar anomalias genéticas (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) | H341: Suspeito de provocar anomalias genéticas (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) |
-| Recomendação de prudência — Prevenção | P201 P202 P281 | P201 P202 P281 |
+| Recomendação de prudência — Prevenção | P201 P202 P280 | P201 P202 P280 |
 | Recomendação de prudência — Resposta | P308 + P313 | P308 + P313 |
 | Recomendação de prudência — Armazenamento | P405 | P405 |
 | Recomendação de prudência — Eliminação | P501 | P501 |

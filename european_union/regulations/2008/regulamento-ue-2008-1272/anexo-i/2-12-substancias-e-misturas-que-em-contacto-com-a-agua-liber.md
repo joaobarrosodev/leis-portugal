@@ -2,7 +2,7 @@
 
 As *substâncias ou misturas que, em contacto com a água, libertam gases inflamáveis* são substâncias ou misturas sólidas ou líquidas que, por interacção com a água, se podem inflamar espontaneamente ou libertar gases em quantidades perigosas.
 
-2.12.2.1. As substâncias ou misturas que, em contacto com a água, libertam gases inflamáveis devem ser classificadas numa das três categorias para esta classe, recorrendo-se ao ensaio N.5, incluído no ponto 33.4.1.4 da Parte III das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios, de acordo com o Quadro 2.12.1.
+2.12.2.1. As substâncias ou misturas que, em contacto com a água, libertam gases inflamáveis devem ser classificadas numa das três categorias para esta classe, recorrendo-se ao ensaio N.5, incluído no ponto 33.4.1.4 da Parte III das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios, de acordo com o Quadro 2.12.1.
 
 Categoria Critérios
 

@@ -1,6 +1,10 @@
-###### Artigo 35.º — Embalagem
+###### Artigo 35.º
 
-1. As embalagens que contenham substâncias ou misturas perigosas devem preencher os seguintes requisitos:
+Embalagem
+
+1.
+
+As embalagens que contenham substâncias ou misturas perigosas devem preencher os seguintes requisitos:
 
 a) As embalagens devem ser concebidas e fabricadas de modo a impedir perdas de conteúdo, excepto nos casos em que estejam previstos outros dispositivos de segurança mais específicos;
 
@@ -10,10 +14,14 @@ c) Todas as partes das embalagens e dos fechos devem ser sólidas e resistentes 
 
 d) As embalagens dotadas de sistemas de fecho para aberturas repetidas devem ser concebidas de modo a poder voltar a ser fechadas repetidamente sem perdas de conteúdo.
 
-2. As embalagens que contenham substâncias ou misturas perigosas fornecidas ao grande público não devem assumir formas ou *design* passíveis de atrair as crianças ou de suscitar a sua curiosidade activa, ou de induzir o consumidor em erro, nem assumir uma apresentação ou um *design* semelhantes aos utilizados para géneros alimentícios, alimentos para animais, medicamentos ou produtos cosméticos e que possam induzir o consumidor em erro.
+2.
+
+As embalagens que contenham substâncias ou misturas perigosas fornecidas ao grande público não devem assumir formas ou *design* passíveis de atrair as crianças ou de suscitar a sua curiosidade activa, ou de induzir o consumidor em erro, nem assumir uma apresentação ou um *design* semelhantes aos utilizados para géneros alimentícios, alimentos para animais, medicamentos ou produtos cosméticos e que possam induzir o consumidor em erro.
 
 As embalagens que contenham substâncias ou misturas que preencham os requisitos fixados no ponto 3.1.1 do anexo II devem dispor de um sistema de fecho de segurança para as crianças, em conformidade com o disposto nos pontos 3.1.2, 3.1.3 e 3.1.4.2 do anexo II.
 
 As embalagens que contenham substâncias ou misturas que preencham os requisitos fixados no ponto 3.2.1 do anexo II devem dispor de um aviso táctil de perigo, em conformidade com o disposto no ponto 3.2.2 do anexo II.
+
+Quando um detergente líquido para a roupa destinado aos consumidores, como definido no artigo 2.º, n.º 1, alínea a), do Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0028)), é apresentado em embalagens solúveis de utilização única, deve estar em conformidade com os requisitos adicionais do ponto 3.3 do anexo II.
 
 3. Considera-se que as embalagens de substâncias e misturas satisfazem os requisitos enunciados nas alíneas a), b) e c) do n.º 1 se obedecerem aos requisitos previstos nas regras aplicáveis ao transporte aéreo, marítimo, rodoviário, ferroviário ou fluvial de mercadorias perigosas.

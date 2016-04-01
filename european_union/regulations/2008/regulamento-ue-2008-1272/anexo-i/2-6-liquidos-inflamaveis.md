@@ -8,7 +8,7 @@ Os *líquidos inflamáveis* são líquidos com um ponto de inflamação não sup
 | --- | --- |
 | 1 | Ponto de inflamação < 23 ºC e ponto de ebulição inicial ≤ 35 ºC |
 | 2 | Ponto de inflamação < 23 ºC e ponto de ebulição inicial > 35 ºC |
-| 3 | Ponto de inflamação ≥ 23 ºC e ≤ 60 ºC [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0036) |
+| 3 | Ponto de inflamação ≥ 23 ºC e ≤ 60 ºC [()](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0037) |
 | (^1^) Para efeitos do presente regulamento, pode considerar-se que os gasóleos, óleos diesel e petróleos para aquecimento doméstico com pontos de inflamação entre *≥* 55 ºC e ≤ 75 ºC pertencem à categoria 3. |  |
 
 Os aerossóis não devem ser classificados como líquidos inflamáveis; ver ponto 2.3.
@@ -27,7 +27,7 @@ Os elementos do rótulo devem ser utilizados para substâncias ou misturas que p
 
 2.6.4.1. Para a classificação dos líquidos inflamáveis, são necessários dados relativos ao ponto de inflamação e ao ponto de inflamação inicial. Esses dados podem ser determinados por ensaios, calculados ou obtidos na literatura especializada. Caso não existam dados, deve proceder-se a ensaios para a determinação do ponto de inflamação e do ponto de ebulição inicial. Para a determinação do ponto de inflamação, é aplicado um método de ensaio em cadinho fechado.
 
-2.6.4.2. [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) No caso de misturas ([^29^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0037)) que contenham líquidos inflamáveis conhecidos em concentrações definidas, embora possam conter componentes não voláteis, como polímeros e aditivos, não é necessário determinar o ponto de inflamação de forma experimental se o ponto de inflamação da mistura, calculado segundo o método indicado em 2.6.4.3, for, pelo menos, 5 °C ([^30^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0038)) superior ao critério de classificação relevante (23 °C e 60 °C, respectivamente) e desde que:**◄**
+2.6.4.2. [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) No caso de misturas ([^29^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0038)) que contenham líquidos inflamáveis conhecidos em concentrações definidas, embora possam conter componentes não voláteis, como polímeros e aditivos, não é necessário determinar o ponto de inflamação de forma experimental se o ponto de inflamação da mistura, calculado segundo o método indicado em 2.6.4.3, for, pelo menos, 5 °C ([^30^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0039)) superior ao critério de classificação relevante (23 °C e 60 °C, respectivamente) e desde que:**◄**
 
 a) Se conheça com exactidão a composição da mistura (se o material tiver uma gama especificada de composição, deve seleccionar-se para avaliação a composição com o ponto de inflamação mais baixo);
 
@@ -62,5 +62,5 @@ d) A fase líquida seja homogénea.
 | --- | --- |
 | EN ISO 3924 alterada Produtos petrolíferos — Determinação da distribuição do intervalo de ebulição — Método de cromatografia gasosa |  |
 | EN ISO 4626 alterada Líquidos orgânicos voláteis — Determinação do intervalo de ebulição de solventes orgânicos usados como matérias-primas |  |
-| Regulamento (CE) n.º 440/2008 [(^1^)](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0039) | Método A.2 tal como descrito na parte A do anexo do Regulamento (CE) n.º 440/2008 |
+| Regulamento (CE) n.º 440/2008 [(^1^)](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0040) | Método A.2 tal como descrito na parte A do anexo do Regulamento (CE) n.º 440/2008 |
 | (^1^) JO L 142 de 31.5.2008, p. 1. |  |

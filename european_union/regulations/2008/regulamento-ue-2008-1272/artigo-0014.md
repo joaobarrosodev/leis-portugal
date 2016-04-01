@@ -18,6 +18,4 @@ Não é necessário classificar em função das suas propriedades explosivas, co
 
 a) Nenhuma das substâncias contidas na mistura apresenta nenhuma dessas propriedades e, com base nas informações à disposição do fornecedor, é pouco provável que a mistura apresente esses tipos de perigo;
 
-b) Em caso de alteração da composição de uma mistura, existem provas científicas que indicam que a avaliação das informações relativas à mistura não implicaria a alteração da classificação;
-
-c) No caso de ser colocada no mercado sob a forma de embalagem aerossol, a mistura satisfaz o disposto no n.º 1-A do artigo 8.º da Directiva 75/324/CEE do Conselho, de 20 de Maio de 1975, relativa à aproximação das legislações dos Estados-Membros respeitantes às embalagens aerossóis ([^27^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0027)).
+b) Em caso de alteração da composição de uma mistura, existem provas científicas que indicam que a avaliação das informações relativas à mistura não implicaria a alteração da classificação.

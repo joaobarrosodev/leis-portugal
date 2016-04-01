@@ -8,9 +8,9 @@ O Regulamento (CE) n.º 1907/2006 é alterado do seguinte modo a partir da entra
 
 a) A alínea b) é substituída pelo seguinte texto:
 
-«b) Limites de concentração específicos fixados na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^*3^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0031));
+«b) Limites de concentração específicos fixados na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^*3^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0032));
 
-b-A) No caso das substâncias classificadas como perigosas para o ambiente aquático, e se tiver sido fixado um factor multiplicador (a seguir designado “factor-M”) na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008, valor-limite constante do quadro 1.1 do anexo I desse regulamento, ajustado pelo método de cálculo previsto no ponto 4.1 do anexo I desse regulamento;
+b-A) No caso das substâncias classificadas como perigosas para o ambiente aquático, e se tiver sido fixado um factor multiplicador (a seguir designado «factor-M») na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008, valor-limite constante do quadro 1.1 do anexo I desse regulamento, ajustado pelo método de cálculo previsto no ponto 4.1 do anexo I desse regulamento;
 
 b) A alínea e) é substituída pelo seguinte texto:
 

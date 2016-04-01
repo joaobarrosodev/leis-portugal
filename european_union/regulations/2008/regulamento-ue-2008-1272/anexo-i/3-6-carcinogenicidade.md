@@ -9,9 +9,9 @@
 | CATEGORIA 1: | Cancerígenos para o ser humano supostos ou conhecidos Para efeitos de carcinogenicidade, uma substância é classificada na categoria 1 com base em dados epidemiológicos e/ou animais. A classificação de uma substância pode distinguir-se ainda como: |
 | Categoria 1A: | categoria 1A, sabe-se que a substância é potencialmente cancerígena para o ser humano; sobretudo com base em provas obtidas com seres humanos, ou como |
 | Categoria 1B: | categoria 1B, supõe-se que a substância é potencialmente cancerígena para o ser humano; sobretudo com base em provas obtidas com animais. |
-|  | A classificação nas categorias 1A e 1B baseia-se na suficiência das provas e em considerações suplementares (ver 3.6.2.2). Essas provas podem provir de: — estudos com seres humanos que estabelecem uma relação causal entre a exposição humana a uma substância e o desenvolvimento de cancro (cancerígeno conhecido para o ser humano); ou — de experiências com animais relativamente às quais existem provas suficientes [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0048) para demonstrar a carcinogenicidade para os animais (cancerígeno suposto para o ser humano). |
+|  | A classificação nas categorias 1A e 1B baseia-se na suficiência das provas e em considerações suplementares (ver 3.6.2.2). Essas provas podem provir de: — estudos com seres humanos que estabelecem uma relação causal entre a exposição humana a uma substância e o desenvolvimento de cancro (cancerígeno conhecido para o ser humano); ou — de experiências com animais relativamente às quais existem provas suficientes [()](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0049) para demonstrar a carcinogenicidade para os animais (cancerígeno suposto para o ser humano). |
 |  | Também os pareceres científicos, emitidos numa base casuística, podem garantir uma decisão de suposta carcinogenicidade para o ser humano a partir de estudos que demonstrem provas limitadas de carcinogenicidade em seres humanos, juntamente com provas limitadas de carcinogenicidade em animais submetidos a experiências. |
-| CATEGORIA 2: | Agentes suspeitos de serem cancerígenos para o ser humano A classificação de uma substância na categoria 2 faz-se com base em provas obtidas em estudos com seres humanos e/ou animais, mas que não são suficientemente convincentes para colocar a substância nas categorias 1A ou 1B, apoiando-se na suficiência das provas e em considerações suplementares (ver 3.6.2.2). Essas provas podem provir de provas limitadas de carcinogenicidade em estudos com seres humanos [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0048) ou de provas limitadas de carcinogenicidade em estudos com animais. |
+| CATEGORIA 2: | Agentes suspeitos de serem cancerígenos para o ser humano A classificação de uma substância na categoria 2 faz-se com base em provas obtidas em estudos com seres humanos e/ou animais, mas que não são suficientemente convincentes para colocar a substância nas categorias 1A ou 1B, apoiando-se na suficiência das provas e em considerações suplementares (ver 3.6.2.2). Essas provas podem provir de provas limitadas de carcinogenicidade em estudos com seres humanos [()](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0049) ou de provas limitadas de carcinogenicidade em estudos com animais. |
 | (^1^) *Nota*: ver 3.6.2.2.4. |  |
 
 3.6.2.2.1. A classificação como cancerígeno faz-se com base em provas obtidas com estudos fiáveis e aceitáveis, destinando-se a ser usada para substâncias que tenham propriedades intrínsecas capazes de provocar cancro. As avaliações basear-se-ão em todos os dados existentes, estudos publicados e revistos por pares e dados suplementares aceitáveis.
@@ -70,10 +70,11 @@ k) Mecanismo de acção e sua importância para os seres humanos, como a citotox
 
 | Ingrediente classificado como: | Limites de concentração genéricos que obrigam à classificação da mistura como: |  |  |
 | --- | --- | --- | --- |
-| Cancerígeno da categoria 1A | Cancerígeno da categoria 1B | Cancerígeno da categoria 2 |  |
+| Cancerígeno da categoria 1 | Cancerígeno da categoria 2 |  |  |
+| Categoria 1A | Categoria 1B |  |  |
 | Cancerígeno da categoria 1A | ≥ 0,1 % | — | — |
-| Cancerígeno da categoria 1B | — | ≥ 0,1 % | — |
-| Cancerígeno da categoria 2 | — | — | ≥ 1,0 % [Nota 1] |
+| **Cancerígeno da categoria 1B** | — | ≥ 0,1 % | — |
+| **Cancerígeno da categoria 2** | — | — | ≥ 1,0 % [Nota 1] |
 
 Os limites de concentração constantes do quadro aplicam-se a sólidos e líquidos (unidades p/p) e a gases (unidades v/v).
 
@@ -85,12 +86,12 @@ Se um cancerígeno da categoria 2 estiver presente na mistura, enquanto ingredie
 
 3.6.4.1. Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 3.6.3.
 
-| Classificação | Categoria 1A ou categoria 1B | Categoria 2 |
+| Classificação | Categoria 1 (Categoria 1A, 1B) | Categoria 2 |
 | --- | --- | --- |
 | Pictogramas GHS |  |  |
 | Palavra-sinal | Perigo | Atenção |
 | Advertência de perigo | H350: Pode provocar cancro (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) | H351: Suspeito de provocar cancro (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) |
-| Recomendação de prudência — Prevenção | P201 P202 P281 | P201 P202 P281 |
+| Recomendação de prudência — Prevenção | P201 P202 P280 | P201 P202 P280 |
 | Recomendação de prudência — Resposta | P308 + P313 | P308 + P313 |
 | Recomendação de prudência — Armazenamento | P405 | P405 |
 | Recomendação de prudência — Eliminação | P501 | P501 |

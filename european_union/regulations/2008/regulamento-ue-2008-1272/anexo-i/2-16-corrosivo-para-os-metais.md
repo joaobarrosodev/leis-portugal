@@ -2,7 +2,7 @@
 
 As *substâncias ou misturas que são corrosivas para os metais* são substâncias ou misturas que, por acção química, irão danificar materialmente, ou inclusivamente destruir, os metais.
 
-2.16.2.1. As substâncias ou misturas que são corrosivas para os metais são classificadas numa só categoria desta classe, recorrendo-se ao ensaio incluído no ponto 37.4 da Parte III das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios, de acordo com o Quadro 2.16.1:
+2.16.2.1. As substâncias ou misturas que são corrosivas para os metais são classificadas numa só categoria desta classe, recorrendo-se ao ensaio incluído no ponto 37.4 da Parte III das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios, de acordo com o Quadro 2.16.1:
 
 Categoria Critérios
 
@@ -28,7 +28,9 @@ Recomendação de prudência — Armazenamento P406
 
 Recomendação de prudência — Eliminação
 
-2.16.4.1. A taxa de corrosão pode ser medida de acordo com o método de ensaio mencionado no ponto 37.4 da Parte III das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios. A amostra a utilizar no ensaio deve ser dos seguintes materiais:
+Sempre que uma substância ou mistura for classificada como corrosiva para os metais, mas não corrosiva para a pele e/ou olhos, devem ser utilizadas as disposições em matéria de rotulagem estabelecidas no ponto 1.3.6.
+
+2.16.4.1. A taxa de corrosão pode ser medida de acordo com o método de ensaio mencionado no ponto 37.4 da Parte III das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios. A amostra a utilizar no ensaio deve ser dos seguintes materiais:
 
 a) Para efeitos de ensaio em aço, os tipos de aço:
 

@@ -2,7 +2,7 @@
 
 As entradas da Parte 3 estão organizadas em função do número atómico do elemento mais característico das propriedades de cada substância. Dada a sua diversidade, os compostos orgânicos estão organizados por classes. O número de índice de cada substância é uma sequência numérica do tipo: ABC-RST-VW-Y. ABC corresponde ao número atómico do elemento mais característico ou do grupo orgânico mais característico da molécula. RST é o número de ordem da substância na série ABC. VW dá conta da forma na qual a substância é produzida ou colocada no mercado. Y é o algarismo de controlo, calculado segundo o método ISBN. Este número é indicado na coluna intitulada «Número de índice».
 
-O número CE, ou seja EINECS, ELINCS ou de «ex-polímeros», é o número oficial da substância na União Europeia. O número EINECS figura no inventário europeu das substâncias químicas existentes no mercado [(EINECS ([^40^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0057))]. O número ELINCS figura na lista europeia das substâncias químicas notificadas (alterada) (EUR 22543 EN, Serviço das Publicações Oficiais das Comunidades Europeias, 2006, ISSN 1018-5593). O número de «ex-polímero» figura na lista de «ex-polímeros» (documento do Serviço das Publicações Oficiais das Comunidades Europeias, 1997, ISBN 92-827-8995-0). O número CE decorre de um sistema de sete algarismos do tipo XXX-XXX-X, que se inicia em 200-001-8 (EINECS), em 400-010-9 (ELINCS) e em 500-001-0 («ex-polímeros»). Este número é indicado na coluna intitulada «Número CE».
+O número CE, ou seja EINECS, ELINCS ou de «ex-polímeros», é o número oficial da substância na União Europeia. O número EINECS figura no inventário europeu das substâncias químicas existentes no mercado [(EINECS ([^40^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0058))]. O número ELINCS figura na lista europeia das substâncias químicas notificadas (alterada) (EUR 22543 EN, Serviço das Publicações Oficiais das Comunidades Europeias, 2006, ISSN 1018-5593). O número de «ex-polímero» figura na lista de «ex-polímeros» (documento do Serviço das Publicações Oficiais das Comunidades Europeias, 1997, ISBN 92-827-8995-0). O número CE decorre de um sistema de sete algarismos do tipo XXX-XXX-X, que se inicia em 200-001-8 (EINECS), em 400-010-9 (ELINCS) e em 500-001-0 («ex-polímeros»). Este número é indicado na coluna intitulada «Número CE».
 
 Como complemento da identificação da entrada, também é incluído o número do *Chemical Abstracts Service* (CAS). Note-se que o número EINECS abrange as formas anidra e hidratada das substâncias, sendo frequente que existam números CAS diferentes para cada uma destas formas. Em todos os casos, o número CAS incluído é o correspondente à forma anidra, pelo que este número nem sempre identifica a entrada tão rigorosamente como o número EINECS. Este número é indicado na coluna intitulada «Número CAS».
 
@@ -35,10 +35,12 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Classe de perigo | Código das classes e categorias de perigo |
 | --- | --- |
 | Explosivo | Unst. Expl. Expl. 1.1 Expl. 1.2 Expl. 1.3 Expl. 1.4 Expl. 1.5 Expl. 1.6 |
-| Gás inflamável | Flam. Gas 1 Flam. Gas 2 |
-| Aerossol inflamável | Flam. Aerosol 1 Flam. Aerosol 2 |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0487) |  |
+| Gás inflamável | Flam. Gas 1 Flam. Gas 2 Chem. Unst. Gas A Chem. Unst. Gas B |
+| Aerossol | Aerosol 1 Aerosol 2 Aerosol 3 |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 | Gás comburente | Ox. Gas 1 |
-| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0058) |
+| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0059) |
 | Líquido inflamável | Flam. Liq. 1 Flam. Liq. 2 Flam. Liq. 3 |
 | Sólido inflamável | Flam. Sol. 1 Flam. Sol. 2 |
 | Substância ou mistura auto-reactiva | Self-react. A Self-react. B Self-react. CD Self-react. EF Self-react. G |
@@ -66,7 +68,7 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Perigoso para a camada de ozono | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Ozone 1**◄** |
 | (^*1^) Ver Nota U no ponto 1.1.3. [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 
-Indicam-se os códigos das advertências de perigo, tal como constam do Anexo III, atribuídas nos termos da alínea b) do artigo 13.º. Adicionalmente, para determinadas advertências de perigo, são aditadas letras ao código de três algarismos. São usados os seguintes códigos adicionais:
+Indicam-se as advertências de perigo, tal como constam do anexo III, atribuídas nos termos do artigo 13.º, alínea b). Adicionalmente, para determinadas advertências de perigo, são aditadas letras ao código de três algarismos para maior diferenciação. São usados os seguintes códigos adicionais:
 
 H350i Pode causar cancro por inalação.
 

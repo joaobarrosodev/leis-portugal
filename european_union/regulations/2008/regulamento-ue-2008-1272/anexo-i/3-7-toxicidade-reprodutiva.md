@@ -84,17 +84,15 @@ CATEGORIA 2 Agente suspeito de ser tóxico reprodutivo para o ser humano As subs
 
 3.7.3.1.2. Classificar-se-á a mistura em função dos efeitos sobre a lactação ou através dela quando pelo menos um ingrediente tiver sido classificado em função desses efeitos e estiver presente a um nível igual ou superior ao limite de concentração genérico adequado, conforme apresentado no Quadro 3.7.2, para a categoria suplementar para efeitos sobre a lactação ou através dela.
 
-| Ingrediente classificado como: | Limites de concentração genéricos que obrigam à classificação da mistura como: |  |  |  |
+| Ingrediente classificado como: | Limites de concentração genéricos que obrigam à seguinte classificação da mistura: |  |  |  |
 | --- | --- | --- | --- | --- |
-| Tóxico para a reprodução da categoria 1A | Tóxico para a reprodução da categoria 1B | Tóxico para a reprodução da categoria 2 | Categoria suplementar para efeitos sobre a lactação ou através dela |  |
+| Tóxico para a reprodução da categoria 1 | Tóxico para a reprodução da categoria 2 | Categoria suplementar para efeitos sobre a lactação ou através dela |  |  |
+| Categoria 1A | Categoria 1B |  |  |  |
 | Tóxico para a reprodução da categoria 1A | ≥ 0,3 % [Nota 1] |  |  |  |
 | Tóxico para a reprodução da categoria 1B |  | ≥ 0,3 % [Nota 1] |  |  |
-| Tóxico para a reprodução da categoria 2 |  |  | ≥ 0,3 % [Nota 1] |  |
+| Tóxico para a reprodução da categoria 2 |  |  | ≥ 3,0 % [Nota 1] |  |
 | Categoria suplementar para efeitos sobre a lactação ou através dela |  |  |  | ≥ 0,3 % [Nota 1] |
-
-Os limites de concentração constantes do quadro aplicam-se a sólidos e líquidos (unidades p/p) e a gases (unidades v/v).
-
-Se estiver presente na mistura um tóxico para a reprodução da categoria 1 ou da categoria 2 ou uma substância classificada pelos seus efeitos sobre a lactação ou através dela, enquanto ingrediente, numa concentração superior a 0,1 %, será disponibilizada, a pedido, uma FDS.
+| *Nota:* Os limites de concentração constantes do Quadro 3.7.2 aplicam-se a sólidos e líquidos (unidades p/p) e a gases (unidades v/v). *Nota 1:* Se estiver presente na mistura um tóxico para a reprodução da categoria 1 ou da categoria 2 ou uma substância classificada pelos seus efeitos sobre a lactação ou através dela, enquanto ingrediente, numa concentração igual ou superior a 0,1 %, será disponibilizada, a pedido, uma FDS. |  |  |  |  |
 
 3.7.3.2.1. A classificação de misturas deve basear-se nos dados de ensaios disponíveis relativos aos ingredientes individuais da mistura, sendo utilizados limites de concentração para os ingredientes da mistura. Numa base caso-a-caso, podem utilizar-se na classificação dados de ensaios sobre misturas, quando a avaliação baseada nos componentes individuais não tiver podido estabelecer efeitos demonstrativos. Nesses casos, deve demonstrar-se que os resultados dos ensaios respeitantes à mistura como um todo são concludentes, tendo em conta a dose e outros factores, tais como duração, observações, sensibilidade e análise estatística dos sistemas de ensaio da reprodução. Deverá conservar-se a documentação adequada de apoio, que será disponibilizada, a pedido, para efeitos de revisão.
 
@@ -102,12 +100,12 @@ Se estiver presente na mistura um tóxico para a reprodução da categoria 1 ou 
 
 3.7.4.1. Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo, de acordo com o Quadro 3.7.3.
 
-| Classificação | Categoria 1A ou categoria 1B | Categoria 2 | Categoria suplementar para efeitos sobre a lactação ou através dela |
+| Classificação | Categoria 1 (Categoria 1A, 1B) | Categoria 2 | Categoria suplementar para efeitos sobre a lactação ou através dela |
 | --- | --- | --- | --- |
 | Pictogramas GHS |  |  | Sem pictograma |
 | Palavra-sinal | Perigo | Atenção | Sem palavra-sinal |
-| Advertência de perigo | H360: Pode afectar a fertilidade ou o nascituro (indicar o efeito específico se este for conhecido) (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) | H361: Suspeito de afectar a fertilidade ou o nascituro (indicar o efeito específico se este for conhecido) (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) | H362: Pode ser nocivo para as crianças alimentadas com leite materno. |
-| Recomendação de prudência — Prevenção | P201 P202 P281 | P201 P202 P281 | P201 P260 P263 P264 P270 |
+| Advertência de perigo | H360: Pode afetar a fertilidade ou o nascituro (indicar o efeito específico se este for conhecido) (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) | H361: Suspeito de afetar a fertilidade ou o nascituro (indicar o efeito específico se este for conhecido) (indicar a via de exposição se existirem provas concludentes de que o perigo não decorre de nenhuma outra via de exposição) | H362: Pode causar danos nas crianças alimentadas com leite materno |
+| Recomendação de prudência — Prevenção | P201 P202 P280 | P201 P202 P280 | P201 P260 P263 P264 P270 |
 | Recomendação de prudência — Resposta | P308 + P313 | P308 + P313 | P308 + P313 |
 | Recomendação de prudência — Armazenamento | P405 | P405 |  |
 | Recomendação de prudência — Eliminação | P501 | P501 |  |

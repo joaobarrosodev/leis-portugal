@@ -4,7 +4,7 @@
 
 2.11.1.2. O auto-aquecimento de uma substância ou mistura é um processo em que a reacção gradual da substância ou da mistura com oxigénio (presente no ar) gera calor. Se a taxa de produção de calor for superior à taxa de libertação de calor, a temperatura da substância ou da mistura sofre um aumento e, após um tempo de indução, pode conduzir à auto-inflamação e combustão.
 
-2.11.2.1. As substâncias ou misturas devem ser classificadas como substâncias ou misturas susceptíveis de auto-aquecimento desta classe, se, nos ensaios realizados de acordo com o método de ensaio incluído no ponto 33.3.1.6 da Parte III das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios:
+2.11.2.1. As substâncias ou misturas devem ser classificadas como substâncias ou misturas susceptíveis de auto-aquecimento desta classe, se, nos ensaios realizados de acordo com o método de ensaio incluído no ponto 33.3.1.6 da Parte III das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios:
 
 a) Se obtiver um resultado positivo com uma amostra de 25 mm^3^ a 140 ºC;
 
@@ -14,7 +14,7 @@ c) Se obtiver um resultado positivo num ensaio com uma amostra de 100 mm^3^ a 14
 
 d) Se obtiver um resultado positivo num ensaio com uma amostra de 100 mm^3^ a 140 ºC e se obtiver um resultado positivo num ensaio com uma amostra de 100 mm^3^ a 100 ºC.
 
-2.11.2.2. As substâncias ou misturas susceptíveis de auto-aquecimento devem ser classificadas numa das duas categorias desta classe se, num ensaio realizado de acordo com o método de ensaio N.4, constante do ponto 33.3.1.6 da Parte III das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios, o resultado preencher os critérios enumerados no Quadro 2.11.1.
+2.11.2.2. As substâncias ou misturas susceptíveis de auto-aquecimento devem ser classificadas numa das duas categorias desta classe se, num ensaio realizado de acordo com o método de ensaio N.4, constante do ponto 33.3.1.6 da Parte III das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios, o resultado preencher os critérios enumerados no Quadro 2.11.1.
 
 Categoria Critérios
 

@@ -51,17 +51,17 @@ e) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone ne
 
 f) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e reaja pouco ou nada ao aquecimento em ambiente fechado e só manifeste uma potência explosiva fraca ou nula deve definir-se como peróxido orgânico do TIPO F;
 
-g) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e não reaja ao aquecimento em ambiente fechado, nem manifeste nenhuma potência explosiva, desde que seja termicamente estável, isto é, a TDAA seja de, pelo menos, 60 ºC para um pacote de 50 kg ([^32^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0041)), e, no caso de misturas líquidas, seja utilizado para dessensibilização um diluente com um ponto de ebulição não inferior a 150 ºC deve definir-se como peróxido orgânico do TIPO G. Se o peróxido orgânico não for termicamente estável ou se for utilizado para dessensibilização um diluente com um ponto de ebulição inferior a 150 ºC, o peróxido orgânico deve definir-se como peróxido orgânico do TIPO F.
+g) Qualquer peróxido orgânico que, nos ensaios em laboratório, não detone no estado de cavitação, não deflagre e não reaja ao aquecimento em ambiente fechado, nem manifeste nenhuma potência explosiva, desde que seja termicamente estável, isto é, a TDAA seja de, pelo menos, 60 ºC para um pacote de 50 kg ([^32^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0042)), e, no caso de misturas líquidas, seja utilizado para dessensibilização um diluente com um ponto de ebulição não inferior a 150 ºC deve definir-se como peróxido orgânico do TIPO G. Se o peróxido orgânico não for termicamente estável ou se for utilizado para dessensibilização um diluente com um ponto de ebulição inferior a 150 ºC, o peróxido orgânico deve definir-se como peróxido orgânico do TIPO F.
 
 Não é necessário submeter ao controlo de temperatura os peróxidos orgânicos seguintes:
 
 a) Peróxidos orgânicos dos Tipos B e C com uma TDAA ≤ 50 ºC;
 
-b) Peróxidos orgânicos do tipo D que manifestem uma reacção média durante o aquecimento em ambiente fechado ([^33^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0042)) e com uma TDAA ≤ 50 ºC ou que manifestem uma reacção reduzida ou nula durante o aquecimento em ambiente fechado com uma Tdaa ≤ 45 ºC; e
+b) Peróxidos orgânicos do tipo D que manifestem uma reacção média durante o aquecimento em ambiente fechado ([^33^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0043)) e com uma TDAA ≤ 50 ºC ou que manifestem uma reacção reduzida ou nula durante o aquecimento em ambiente fechado com uma Tdaa ≤ 45 ºC; e
 
 c) Peróxidos orgânicos dos tipos E e F com uma TDAA ≤ 45 ºC.
 
-Os métodos de ensaio para a determinação da Tdaa, bem como da derivação das temperaturas de controlo e de emergência, são apresentados no ponto 28 da Parte II das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios. O ensaio seleccionado deve ser realizado de molde a ser representativo do pacote, tanto em termos de tamanho como de material.
+Os métodos de ensaio para a determinação da Tdaa, bem como da derivação das temperaturas de controlo e de emergência, são apresentados no ponto 28 da Parte II das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios. O ensaio seleccionado deve ser realizado de molde a ser representativo do pacote, tanto em termos de tamanho como de material.
 
 Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 2.15.1.
 
@@ -77,6 +77,6 @@ Os elementos do rótulo devem ser utilizados para substâncias ou misturas que p
 
 Não são atribuídos elementos de comunicação dos perigos às substâncias do Tipo G, mas as suas propriedades respeitantes a outras classes de perigo serão tidas em conta.
 
-2.15.4.1. Por definição, os peróxidos orgânicos são classificados com base na sua estrutura química e no teor de oxigénio e de peróxido de hidrogénio disponíveis na mistura (ver 2.15.2.1). As propriedades dos peróxidos orgânicos necessárias para a sua classificação devem ser determinadas experimentalmente. A classificação dos peróxidos orgânicos deve ser realizada de acordo com as séries de ensaios A a H, descritas na Parte II das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios. O procedimento de classificação encontra-se descrito na Figura 2.15.1.
+2.15.4.1. Por definição, os peróxidos orgânicos são classificados com base na sua estrutura química e no teor de oxigénio e de peróxido de hidrogénio disponíveis na mistura (ver 2.15.2.1). As propriedades dos peróxidos orgânicos necessárias para a sua classificação devem ser determinadas experimentalmente. A classificação dos peróxidos orgânicos deve ser realizada de acordo com as séries de ensaios A a H, descritas na Parte II das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios. O procedimento de classificação encontra-se descrito na Figura 2.15.1.
 
 2.15.4.2. As misturas de peróxidos orgânicos já classificados podem ser classificadas no mesmo tipo de peróxido orgânico que o do componente mais perigoso. Todavia, visto que dois componentes estáveis podem dar origem a uma mistura termicamente menos estável, deve ser determinada a TDAA da mistura.

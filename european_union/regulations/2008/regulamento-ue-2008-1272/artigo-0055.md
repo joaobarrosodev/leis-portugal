@@ -10,7 +10,7 @@ A Directiva 67/548/CEE é alterada do seguinte modo:
 
 a) O n.º 3 passa a ter a seguinte redacção:
 
-«3. Se uma entrada que inclua a classificação e a rotulagem harmonizadas relativas a uma substância tiver sido incluída na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^*1^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0029)), essa substância será classificada de acordo com essa entrada, não se aplicando o disposto nos n.^os^ 1 e 2 às categorias de perigo abrangidas por essa entrada.
+«3. Se uma entrada que inclua a classificação e a rotulagem harmonizadas relativas a uma substância tiver sido incluída na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^*1^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0030)), essa substância será classificada de acordo com essa entrada, não se aplicando o disposto nos n.^os^ 1 e 2 às categorias de perigo abrangidas por essa entrada.
 
 b) É suprimido o n.º 4;
 

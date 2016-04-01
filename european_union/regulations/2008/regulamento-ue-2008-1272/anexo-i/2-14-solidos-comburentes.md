@@ -2,7 +2,7 @@
 
 Os *sólidos comburentes* são substâncias ou misturas sólidas que, não sendo elas próprias necessariamente combustíveis, podem em geral, ao ceder oxigénio, provocar ou favorecer a combustão de outras matérias.
 
-2.14.2.1. Os sólidos comburentes devem ser classificados numa das três categorias desta classe, recorrendo-se ao ensaio O.1, incluído no ponto 34.4.1 da Parte III das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios,, de acordo com o Quadro 2.14.1.
+2.14.2.1. Os sólidos comburentes devem ser classificados numa das três categorias desta classe, recorrendo-se ao ensaio O.1, incluído no ponto 34.4.1 da Parte III das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios,, de acordo com o Quadro 2.14.1.
 
 Categoria Critérios
 

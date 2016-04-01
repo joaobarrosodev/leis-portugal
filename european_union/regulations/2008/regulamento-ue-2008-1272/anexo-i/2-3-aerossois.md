@@ -1,0 +1,42 @@
+#### 2.3. Aerossóis
+
+Os aerossóis, ou seja, os geradores de aerossóis são recipientes não recarregáveis de metal, vidro ou plástico, que contêm um gás comprimido, liquefeito ou dissolvido, sob pressão, com ou sem líquido, pasta ou pó, equipados com um dispositivo de escape que permite a expulsão do seu conteúdo sob a forma de partículas sólidas ou líquidas em suspensão num gás, sob a forma de espuma, pasta ou pó, ou no estado líquido ou gasoso.
+
+2.3.2.1. Os aerossóis devem ser considerados como inflamáveis para efeitos de classificação, em conformidade com o ponto 2.3.2.2, se contiverem qualquer componente classificado como inflamável de acordo com os critérios seguintes, enunciados na presente parte:
+
+— líquidos com um ponto de inflamação de ≤ 93 °C, o que inclui os líquidos inflamáveis em conformidade com o ponto 2.6;
+
+— gases inflamáveis (ver ponto 2.2);
+
+— sólidos inflamáveis (ver ponto 2.7).
+
+Os componentes inflamáveis não abrangem substâncias nem misturas pirofóricas, suscetíveis de autoaquecimento ou reativas à água, porque os aerossóis nunca incluem esses componentes.
+
+Os aerossóis não são abrangidos cumulativamente pelo âmbito de aplicação dos pontos 2.2 (gases inflamáveis), 2.5 (gases sob pressão), 2.6 (líquidos inflamáveis) e 2.7 (sólidos inflamáveis). Em função do seu conteúdo, os aerossóis podem, no entanto, ser abrangidos pelo âmbito de aplicação de outras classes de perigo, incluindo os respetivos elementos de rotulagem.
+
+2.3.2.2. Um aerossol deve ser classificado numa das três categorias para esta classe, com base nos seus componentes, calor de combustão e, se for o caso, nos resultados do ensaio de espuma (para os aerossóis de espuma), do ensaio da distância de ignição e do ensaio em ambiente fechado (para os aerossóis de pulverização), em conformidade com as Figuras 2.3.1a) a 2.3.1c) do presente anexo e com os pontos 31.4, 31.5 e 31.6 da parte III das RTMP da ONU, Manual de Ensaios e Critérios. Os aerossóis que não preenchem os critérios de inclusão na categoria 1 ou na categoria 2 devem ser classificados na categoria 3.
+
+Os aerossóis que contenham mais de 1 % de componentes inflamáveis ou com um calor de combustão de pelo menos 20 kJ/g, que não sejam submetidos aos procedimentos de classificação de inflamabilidade do presente ponto, devem ser classificados como aerossóis da categoria 1.
+
+Devem utilizar-se elementos do rótulo para as substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo, de acordo com o quadro 2.3.1.
+
+| Classificação | Categoria 1 | Categoria 2 | Categoria 3 |
+| --- | --- | --- | --- |
+| Pictogramas GHS |  |  | Sem pictograma |
+| Palavra-sinal | Perigo | Atenção | Atenção |
+| Advertência de perigo | H222: Aerossol extremamente inflamável H229: Recipiente sob pressão: risco de explosão sob a ação do calor | H223: Aerossol inflamável H229: Recipiente sob pressão: risco de explosão sob a ação do calor | H229: Recipiente sob pressão: risco de explosão sob a ação do calor |
+| Recomendação de prudência — Prevenção | P210 P211 P251 | P210 P211 P251 | P210 P251 |
+| Recomendação de prudência — Resposta |  |  |  |
+| Recomendação de prudência — Armazenamento | P410 + P412 | P410 + P412 | P410 + P412 |
+| Recomendação de prudência — Eliminação |  |  |  |
+
+2.3.4.1. O calor de combustão (ΔHc), em quilojoules por grama (kJ/g), é o produto do calor teórico de combustão (ΔHcomb) e da eficiência de combustão, habitualmente inferior a 1,0 (uma eficiência de combustão típica é 0,95 ou 95 %.).
+
+| ΔΗc | = | calor de combustão (kJ/g); |
+| --- | --- | --- |
+
+| wi % | = | fração mássica do componente i no produto; |
+| --- | --- | --- |
+
+| ΔΗc(i) | = | calor de combustão específico (kJ/g) do componente i no produto. |
+| --- | --- | --- |

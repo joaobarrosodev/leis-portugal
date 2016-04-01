@@ -2,11 +2,11 @@
 
 2.7.1.1. Os sólidos inflamáveis são matérias sólidas que entram facilmente em combustão ou que se podem inflamar pelo atrito.
 
-2.7.2.1. As substâncias ou misturas em pó, granuladas ou pastosas (excepto pós de metais e pós de ligas metálicas — ver 2.7.2.2) devem ser classificadas como sólidos que entram rapidamente em combustão, se a duração de combustão de um ou mais ensaios, realizados de acordo com o método de ensaio descrito em 33.2.1 da Parte III das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios, for inferior a 45 segundos ou se a velocidade de combustão for superior a 2,2 mm/s.
+2.7.2.1. As substâncias ou misturas em pó, granuladas ou pastosas (excepto pós de metais e pós de ligas metálicas — ver 2.7.2.2) devem ser classificadas como sólidos que entram rapidamente em combustão, se a duração de combustão de um ou mais ensaios, realizados de acordo com o método de ensaio descrito em 33.2.1 da Parte III das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios, for inferior a 45 segundos ou se a velocidade de combustão for superior a 2,2 mm/s.
 
 2.7.2.2. Os pós de metais ou de ligas metálicas devem ser classificados como sólidos inflamáveis sempre que haja possibilidade de se inflamarem e que a reacção se propague a todo o comprimento da amostra em 10 minutos ou menos.
 
-2.7.2.3. Um sólido inflamável deve ser classificado numa das duas categorias desta classe, utilizando-se para tal o Método N.1 descrito em 33.2.1 das Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas, Manual de Ensaios e Critérios, em conformidade com o Quadro 2.7.1.
+2.7.2.3. Um sólido inflamável deve ser classificado numa das duas categorias desta classe, utilizando-se para tal o Método N.1 descrito em 33.2.1 das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios, em conformidade com o Quadro 2.7.1.
 
 Categoria Critérios
 

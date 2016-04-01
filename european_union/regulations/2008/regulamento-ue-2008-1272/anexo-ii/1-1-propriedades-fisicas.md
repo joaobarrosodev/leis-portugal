@@ -2,8 +2,6 @@
 
 Para substâncias e misturas explosivas, tal com referidas no ponto 2.1 da Parte 2 do Anexo I, que são colocadas no mercado humidificadas com água ou álcoois ou diluídas com outras substâncias, a fim de eliminar as suas propriedades explosivas.
 
-Para substâncias e misturas instáveis à temperatura ambiente; por exemplo, o acetileno.
-
 Para substâncias e misturas que reajam violentamente com a água, tais como o cloreto de acetilo, os metais alcalinos e o tetracloreto de titânio.
 
 Para substâncias e misturas que, não estando classificadas como inflamáveis, podem formar misturas vapor-ar explosivas/inflamáveis. No caso das substâncias podem ser os hidrocarbonetos halogenados e, no caso das misturas, pode ser devido a componentes voláteis inflamáveis ou à perda de componentes voláteis não inflamáveis.

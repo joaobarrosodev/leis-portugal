@@ -45,11 +45,11 @@ ii) Para as substâncias para as quais não tenha sido fixado um factor-M para a
 | Toxicidade aguda: |  |
 | — Categorias 1-3 | 0,1 % |
 | — Categoria 4 | 1 % |
-| Corrosão/irritação cutânea | 1 % [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0032) |
-| Lesões oculares graves/irritação ocular | 1 % [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0033) |
+| Corrosão/irritação cutânea | 1 % [()](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0033) |
+| Lesões oculares graves/irritação ocular | 1 % [()](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0034) |
 | Perigoso para o ambiente aquático |  |
-| — Toxicidade aguda da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0034) |
-| — Toxicidade crónica da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0034) |
+| — Toxicidade aguda da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0035) |
+| — Toxicidade crónica da categoria 1 | 0,1 % [()](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0035) |
 | — Toxicidade crónica das categorias 2-4 | 1 % |
 | (^1^) Ou < 1 % quando necessário, ver ponto 3.2.3.3.1. (^2^) Ou < 1 % quando necessário, ver ponto 3.3.3.3.1. (^3^) Ou < 0,1 % quando necessário, ver ponto 4.1.3.1. |  |
 
@@ -57,7 +57,7 @@ Os valores-limite genéricos são percentagens em peso, excepto no caso de mistu
 
 Se a própria mistura não tiver sido submetida a ensaios para determinação das suas propriedades perigosas, mas se existirem dados suficientes acerca de misturas semelhantes submetidas a ensaios e de substâncias perigosas individuais constituintes da mistura para caracterizar correctamente os perigos da mistura, esses dados devem ser usados em conformidade com os princípios de extrapolação referidos no n.º 4 do artigo 9.º para cada classe de perigo incluída nas Partes 3 e 4 do presente anexo, sob reserva de quaisquer disposições específicas aplicáveis às misturas incluídas em cada classe de perigo.
 
-[**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Se uma mistura submetida a ensaio**◄** for diluída com uma substância (diluente) classificada numa categoria de perigo equivalente ou inferior ao ingrediente original menos perigoso e se não for de esperar que afecte a classificação de perigo de outros ingredientes, aplicar-se-á uma das seguintes alternativas:
+[**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Se uma mistura submetida a ensaio **◄**for diluída com uma substância (diluente) classificada numa categoria de perigo equivalente ou inferior ao ingrediente original menos perigoso e se não for de esperar que afecte a classificação de perigo de outros ingredientes, aplicar-se-á uma das seguintes alternativas:
 
 — a nova mistura será classificada como equivalente à mistura original,
 

@@ -53,7 +53,7 @@ Categoria 2: Irritante 1) Valor médio entre ≥ 2,3 e ≤ 4,0 para eritemas/esc
 
 3.2.3.3.4.3. Uma mistura que contenha ingredientes corrosivos ou irritantes cutâneos e que não possa ser classificada com base na abordagem da aditividade (Quadro 3.2.3), devido às características químicas que tornam impraticável esta abordagem, será classificada como corrosivo cutâneo nas categorias 1A, 1B ou 1C, se contiver ≥ 1 % de um ingrediente classificado, respectivamente, nas categorias 1A, 1B ou 1C, ou na categoria 2, se contiver ≥ 3 % de um ingrediente irritante. A classificação de misturas com ingredientes aos quais não se aplique a abordagem mencionada no Quadro 3.2.3 é resumida no Quadro 3.2.4.
 
-3.2.3.3.5. Alguns dados fiáveis podem mostrar que o perigo de um ingrediente em termos de irritação/corrosão cutâneas não é evidente, quando presente a um nível superior aos limites de concentração genéricos mencionados nos Quadros 3.2.3 e 3.2.4. Nestes casos, a mistura deve ser classificada de acordo com esses dados (ver também os artigos 10.º e 11.º). Noutras ocasiões, quando se espera que o perigo de um ingrediente em termos de irritação/corrosão cutâneas não seja evidente, quando presente a um nível superior aos limites de concentração genéricos mencionados nos Quadros 3.2.3 e 3.2.4, deve considerar-se a possibilidade de submeter a mistura a ensaios. Nesses casos, aplicar-se-á a estratégia faseada de ponderação da suficiência da prova, conforme descrito em 3.2.2.5.
+3.2.3.3.5. Alguns dados fiáveis podem mostrar que o perigo de um ingrediente em termos de irritação/corrosão cutâneas não é evidente, quando presente a um nível equivalente ou superior aos limites de concentração genéricos mencionados nos Quadros 3.2.3 e 3.2.4. e no ponto 3.2.3.3.6. Nestes casos, a mistura deve ser classificada de acordo com esses dados (ver também os artigos 10.º e 11.º). Noutras ocasiões, quando se espera que o perigo de um ingrediente em termos de irritação/corrosão cutâneas não seja evidente, quando presente a um nível equivalente ou superior aos limites de concentração genéricos mencionados nos Quadros 3.2.3 e 3.2.4, deve considerar-se a possibilidade de submeter a mistura a ensaios. Nesses casos, aplicar-se-á a estratégia faseada de ponderação da suficiência da prova, conforme estabelecido em 3.2.2.5.
 
 3.2.3.3.6. Se houver dados que revelem que um ou mais ingredientes são irritantes ou corrosivos a uma concentração < 1 % (corrosivo) ou < 3 % (irritante), a mistura deverá ser classificada em conformidade.
 
@@ -78,10 +78,10 @@ A soma de todos os ingredientes de uma mistura classificados, respectivamente, c
 
 | Classificação | Categorias 1 A/1 B/1 C | Categoria 2 |
 | --- | --- | --- |
-| Pictogramas GHS |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) **◄** |
+| Pictogramas GHS |  |  |
 | Palavra-sinal | Perigo | Atenção |
 | Advertência de perigo | H314: Provoca queimaduras na pele e lesões oculares graves | H315: Provoca irritação cutânea |
 | Recomendação de prudência — Prevenção | P260 P264 P280 | P264 P280 |
-| Recomendação de prudência — Resposta | P301 + P330 + P331 P303 + P361 + P353 P363 P304 + P340 P310 P321 P305 + P351 + P338 | P302 + P352 PP321 P332 + P313 P362 |
+| Recomendação de prudência — Resposta | P301 + P330 + P331 P303 + P361 + P353 P363 P304 + P340 P310 P321 P305 + P351 + P338 | P302 + P352 P321 P332 + P313 P362 + P364 |
 | Recomendação de prudência — Armazenamento | P405 |  |
 | Recomendação de prudência — Eliminação | P501 |  |

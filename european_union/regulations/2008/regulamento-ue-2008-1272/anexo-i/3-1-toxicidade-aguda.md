@@ -18,7 +18,7 @@
 | Ver: | Nota a) Nota b) |  |  |  |
 | Cutânea (mg/kg de peso corporal) | ATE ≤ 50 | 50 < ATE ≤ 200 | 200 < ATE ≤ 1 000 | 1 000 < ATE ≤ 2 000 |
 | Ver: | Nota a) Nota b) |  |  |  |
-| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0043)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
+| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0044)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
 | Ver: | Nota a) Nota b) Nota c) |  |  |  |
 | Vapor (mg/l) | ATE ≤ 0,5 | 0,5 < ATE ≤ 2,0 | 2,0 < ATE ≤ 10,0 | 10,0 < ATE ≤ 20,0 |
 | Ver: | Nota a) Nota b) Nota c) Nota d) |  |  |  |
@@ -38,7 +38,7 @@ b) A estimativa da toxicidade aguda (ATE) para a classificação de uma substân
 
 — o valor de conversão adequado, extraído do quadro 3.1.2, que se relaciona com uma categoria de classificação.
 
-c) Os limites de concentração genéricos para a toxicidade por via inalatória, constantes do quadro, baseiam-se em exposições de ensaio de 4 horas. A conversão dos dados de toxicidade por via inalatória existentes que tiverem sido obtidos após uma exposição de 1 hora pode ser efectuada dividindo-se por um factor de 2, para gás e vapor, e por um factor de 4, para poeiras e névoa.
+c) Os intervalos das estimativas da toxicidade aguda (ATE) para a toxicidade por via inalatória, constantes do quadro, baseiam-se em exposições de ensaio de 4 horas. A conversão dos dados de toxicidade por via inalatória existentes que tiverem sido obtidos após uma exposição de 1 hora pode ser efetuada dividindo-se por um fator de 2, para gás e vapor, e por um fator de 4, para poeiras e névoa.
 
 d) Em relação a algumas substâncias, a atmosfera de ensaio não será apenas um vapor, mas consistirá numa mistura de fases líquida e de vapor. Em relação a outras substâncias, a atmosfera de ensaio pode consistir num vapor próximo da fase gasosa. Nestes últimos casos, a classificação basear-se-á em ppmV, do seguinte modo: categoria 1 (100 ppmV), categoria 2 (500 ppmV), categoria 3 (2 500 ppmV), categoria 4 (20 000 ppmV).
 
@@ -104,7 +104,7 @@ em que:
 
 3.1.3.6.2.1 Quando não existir uma ATE para um dado ingrediente da mistura, mas estiverem disponíveis informações, como as enumeradas abaixo, que permitam obter um valor de conversão derivado conforme estabelecido, nomeadamente, no Quadro 3.1.2, deve aplicar-se a fórmula indicada no ponto 3.1.3.6.1.
 
-a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^34^](http://publications.europa.eu/resource/cellar/70bed1a0-acd3-4e52-8b09-463b958e8462.0018.03/DOC_2#E0044)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
+a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^34^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0045)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
 
 b) Avaliar os dados da exposição humana que indiquem efeitos tóxicos mas não forneçam dados sobre a dose letal;
 
@@ -112,9 +112,9 @@ c) Avaliar os dados de outros ensaios/testes de toxicidade disponíveis acerca d
 
 d) Avaliar os dados de substâncias estreitamente análogas, utilizando relações de estrutura/actividade.
 
-3.1.3.6.2.2. Caso se utilize na mistura, a uma concentração de no mínimo 1 %, um componente para o qual não existam nenhumas informações úteis para efeitos da classificação, conclui-se que à mistura não pode ser atribuída uma estimativa de toxicidade aguda definitiva. Nesta situação, a mistura será classificada unicamente com base nos componentes conhecidos, acrescentando-se, no rótulo e na FDS a frase suplementar: «× por cento da mistura consiste em componente(s) de toxicidade desconhecida».
+3.1.3.6.2.2. Caso se utilize na mistura, a uma concentração ≥ 1 %, um componente para o qual não existam nenhumas informações úteis para efeitos da classificação, conclui-se que à mistura não pode ser atribuída uma estimativa de toxicidade aguda definitiva. Nesta situação, a mistura deve ser classificada unicamente com base nos componentes conhecidos, acrescentando-se, no rótulo e na FDS a frase suplementar: «× por cento da mistura consiste em componente(s) de toxicidade aguda desconhecida», tendo em conta as disposições estabelecidas no ponto 3.1.4.2.
 
-3.1.3.6.2.3. Se a concentração total do ou dos ingredientes cuja toxicidade aguda se desconheça for ≤ 10 %, utilizar-se-á a fórmula apresentada no ponto 3.1.3.6.1. Se a concentração total do ou dos ingredientes cuja toxicidade aguda se desconheça for > 10 %, corrigir-se-á a fórmula apresentada no ponto 3.1.3.6.1, a fim de a adaptar à percentagem total do ou dos ingredientes desconhecidos, do seguinte modo:
+3.1.3.6.2.3. Se a concentração total do ou dos ingredientes pertinentes cuja toxicidade aguda se desconheça for ≤ 10 %, deve utilizar-se a fórmula apresentada no ponto 3.1.3.6.1. Se a concentração total do ou dos ingredientes pertinentes cuja toxicidade aguda se desconheça for > 10 %, deve corrigir-se a fórmula apresentada no ponto 3.1.3.6.1, a fim de a adaptar à percentagem total do ou dos ingredientes desconhecidos, do seguinte modo:
 
 | Vias de exposição | Categoria de classificação ou estimativa da gama de toxicidades agudas obtida experimentalmente | Conversão para a estimativa da toxicidade aguda num ponto determinado (*ver Nota 1*) |
 | --- | --- | --- |
@@ -130,17 +130,17 @@ Estes valores foram concebidos para serem utilizados no cálculo da ATE para efe
 
 | Classificação | Categoria 1 | Categoria 2 | Categoria 3 | Categoria 4 |
 | --- | --- | --- | --- | --- |
-| Pictogramas GHS |  |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) **◄** |
+| Pictogramas GHS |  |  |  |  |
 | Palavra-sinal | Perigo | Perigo | Perigo | Atenção |
 | Advertência de perigo: — Via oral | H300: Mortal por ingestão | H300: Mortal por ingestão | H301: Tóxico por ingestão | H302: Nocivo por ingestão |
 | — Via cutânea | H310: Mortal em contacto com a pele | H310: Mortal em contacto com a pele | H311: Tóxico em contacto com a pele | H312: Nocivo em contacto com a pele |
-| — Via inalatória — (ver *Nota* 1) | H330: Mortal por inalação | H330: Mortal por inalação | H331: Tóxico por inalação | H332: Nocivo por inalação |
+| — Via inalatória (ver Nota 1) | H330: Mortal por inalação | H330: Mortal por inalação | H331: Tóxico por inalação | H332: Nocivo por inalação |
 | Recomendação de prudência — Prevenção (oral) | P264 P270 | P264 P270 | P264 P270 | P264 P270 |
 | Recomendação de prudência — Resposta (oral) | P301 + P310 P321 P330 | P301 + P310 P321 P330 | P301 + P310 P321 P330 | P301 + P312 P330 |
 | Recomendação de prudência — Armazenamento (oral) | P405 | P405 | P405 |  |
 | Recomendação de prudência — Eliminação (oral) | P501 | P501 | P501 | P501 |
 | Recomendação de prudência Prevenção (cutânea) | P262 P264 P270 P280 | P262 P264 P270 P280 | P280 | P280 |
-| Recomendação de prudência — Resposta (cutânea) | P302 + P350 P310 P322 P361 P363 | P302 + P350 P310 P322 P361 P363 | P302 + P352 P312 P322 P361 P363 | P302 + P352 P312 P322 P363 |
+| Recomendação de prudência — Resposta (cutânea) | P302 + P352 P310 P321 P361 + P364 | P302 + P352 P310 P321 P361 + P364 | P302 + P352 P312 P321 P361 + P364 | P302 + P352 P312 P321 P362 + P364 |
 | Recomendação de prudência — Armazenamento (cutânea) | P405 | P405 | P405 |  |
 | Recomendação de prudência — Eliminação (cutânea) | P501 | P501 | P501 | P501 |
 | Recomendação de prudência — Prevenção (inalação) | P260 P271 P284 | P260 P271 P284 | P261 P271 | P261 P271 |
@@ -151,3 +151,5 @@ Estes valores foram concebidos para serem utilizados no cálculo da ATE para efe
 Se, para além da classificação da toxicidade por via inalatória, existirem dados que indiquem que o mecanismo de toxicidade é a corrosividade, a substância ou mistura deve também ser rotulada como EUH071: *«corrosiva para as vias respiratórias»* — ver conselhos em 3.1.2.3.3. Para além do pictograma próprio da toxicidade aguda, pode adicionar-se um pictograma da corrosividade (utilizado para a corrosividade cutânea e ocular), juntamente com a advertência «corrosivo para as vias respiratórias».
 
 Caso se utilize numa mistura um ingrediente para o qual não existam informações utilizáveis, com uma concentração de, no mínimo, 1 %, a mistura deverá ser rotulada com a seguinte frase suplementar «*x por cento da mistura consiste em ingrediente(s) de toxicidade desconhecida»* — ver conselho em 3.1.3.6.2.2.
+
+3.1.4.2 As advertências de perigo de toxicidade aguda diferenciam o perigo com base na via de exposição. A comunicação da classificação da toxicidade aguda deveria refletir igualmente esta diferenciação. Se uma substância ou mistura for classificada em mais do que uma via de exposição, então todas as classificações pertinentes devem ser comunicadas na ficha de dados de segurança especificada no anexo II do Regulamento (CE) N.º 1907/2006, assim como os elementos pertinentes de comunicação dos perigos incluídos no rótulo, tal como definido no ponto 3.1.3.2. Se a menção «x por cento da mistura consiste em ingrediente(s) de toxicidade aguda desconhecida» for comunicada, tal como estabelecido no ponto 3.1.3.6.2.2, então, nas informações prestadas na ficha de dados de segurança também pode ser diferenciada com base na via de exposição. Por exemplo, «x por cento da mistura consiste em ingrediente(s) de toxicidade oral aguda desconhecida» e «x por cento da mistura consiste em ingrediente(s) de toxicidade cutânea aguda desconhecida.»

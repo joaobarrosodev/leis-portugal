@@ -1,4 +1,4 @@
-### 3. Part 3: supplemental label elements/information on certain [►M2](http://publications.europa.eu/resource/celex/32011R0286) —————◄ mixtures
+### 3. Part 3: supplemental label elements/information on certain [►M2](http://publications.europa.eu/resource/celex/32011R0286) —————◄mixtures
 
 | EUH 201/ 201A | Língua |  |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** | EN | Contains lead. Should not be used on surfaces liable to be chewed or sucked by children. Warning! Contains lead. |
 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** | FR | Contient du plomb. Ne pas utiliser sur les objets susceptibles d’être mâchés ou sucés par des enfants. Attention! Contient du plomb. |
 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** | GA | Luaidhe ann. Níor chóir a úsáid ar dhromchlaí a d'fhéadfadh a bheith á gcogaint nó á sú ag leanaí. Rabhadh! Luaidhe ann. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Sadrži olovo. Ne smije se koristiti na površinama koje mogu žvakati ili sisati djeca. Upozorenje! Sadrži olovo. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** | IT | Contiene piombo. Non utilizzare su oggetti che possono essere masticati o succhiati dai bambini. Attenzione! Contiene piombo. |
@@ -41,7 +41,7 @@
 |  | EN | Cyanoacrylate. Danger. Bonds skin and eyes in seconds. Keep out of the reach of children. |
 |  | FR | Cyanoacrylate. Danger. Colle à la peau et aux yeux en quelques secondes. À conserver hors de portée des enfants. |
 |  | GA | Cianaicrioláit. Contúirt. Nascann craiceann agus súile laistigh de shoicindí. Coimeád as aimsiú leanaí. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Cianoakrilat. Opasnost. Trenutno lijepi kožu i oči. Čuvati izvan dohvata djece. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Cianoacrilato. Pericolo. Incolla la pelle e gli occhi in pochi secondi. Tenere fuori dalla portata dei bambini. |
@@ -70,7 +70,7 @@
 |  | EN | Contains chromium (VI). May produce an allergic reaction. |
 |  | FR | Contient du chrome (VI). Peut produire une réaction allergique. |
 |  | GA | Cróimiam (VI) ann. D’fhéadfadh sé a bheith ina chúis le frithghníomh ailléirgeach. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Sadrži krom (VI). Može izazvati alergijsku reakciju. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Contiene cromo (VI). Può provocare una reazione allergica. |
@@ -99,7 +99,7 @@
 |  | EN | Contains isocyanates. May produce an allergic reaction. |
 |  | FR | Contient des isocyanates. Peut produire une réaction allergique. |
 |  | GA | Isicianaítí ann. D’fhéadfadh sé a bheith ina chúis le frithghníomh ailléirgeach. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Sadrži izocianate. Može izazvati alergijsku reakciju. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Contiene isocianati. Può provocare una reazione allergica. |
@@ -128,7 +128,7 @@
 |  | EN | Contains epoxy constituents. May produce an allergic reaction. |
 |  | FR | Contient des composés époxydiques. Peut produire une réaction allergique. |
 |  | GA | Comhábhair eapocsacha ann. D’fhéadfadh sé a bheith ina chúis le frithghníomh ailléirgeach. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Sadrži epoksidne sastojke. Može izazvati alergijsku reakciju. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Contiene componenti epossidici. Può provocare una reazione allergica. |
@@ -157,7 +157,7 @@
 |  | EN | Warning! Do not use together with other products. May release dangerous gases (chlorine). |
 |  | FR | Attention! Ne pas utiliser en combinaison avec d’autres produits. Peut libérer des gaz dangereux (chlore). |
 |  | GA | Rabhadh! Ná húsáid in éineacht le táirgí eile. D’fhéadfadh sé go scaoilfí gáis chontúirteacha (clóirín). |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Upozorenje! Ne koristiti s drugim proizvodima. Mogu se osloboditi opasni plinovi (klor). |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Attenzione! Non utilizzare in combinazione con altri prodotti. Possono liberarsi gas pericolosi (cloro). |
@@ -186,7 +186,7 @@
 |  | EN | Warning! Contains cadmium. Dangerous fumes are formed during use. See information supplied by the manufacturer. Comply with the safety instructions. |
 |  | FR | Attention! Contient du cadmium. Des fumées dangereuses se développent pendant l’utilisation. Voir les informations fournies par le fabricant. Respectez les consignes de sécurité. |
 |  | GA | Rabhadh! Caidmiam ann. Cruthaítear múch chontúirteach le linn a úsáide. Féach an fhaisnéis atá curtha ar fáil ag an monaróir. Cloígh leis na treoracha sábháilteachta. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Upozorenje! Sadrži kadmij. Tijekom uporabe stvara se opasni dim. Vidi podatke dostavljene od proizvođača. Postupati prema uputama o mjerama sigurnosti. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Attenzione! Contiene cadmio. Durante l'uso si sviluppano fumi pericolosi. Leggere le informazioni fornite dal fabbricante. Rispettare le disposizioni di sicurezza. |
@@ -215,7 +215,7 @@
 |  | EN | Contains <name of sensitising substance>. May produce an allergic reaction. |
 |  | FR | Contient <nom de la substance sensibilisante>. Peut produire une réaction allergique. |
 |  | GA | <Ainm na substainte íograithe> ann. D’fhéadfadh sé a bheith ina chúis le frithghníomh ailléirgeach. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Sadrži <naziv tvari koja dovodi do preosjetljivosti>. Može izazvati alergijsku reakciju. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Contiene <denominazione della sostanza sensibilizzante>. Può provocare una reazione allergica. |
@@ -244,7 +244,7 @@
 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** | EN | Can become highly flammable in use. Can become flammable in use. |
 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** | FR | Peut devenir facilement inflammable en cours d’utilisation. Peut devenir inflammable en cours d’utilisation. |
 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** | GA | D’fhéadfadh sé éirí an-inadhainte agus é á úsáid. D’fhéadfadh sé éirí inadhainte agus é á úsáid. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Pri uporabi može postati lako zapaljivo. Pri uporabi može postati zapaljivo. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** | IT | Può diventare facilmente infiammabile durante l'uso. Può diventare infiammabile durante l'uso. |
@@ -273,7 +273,7 @@
 |  | EN | Safety data sheet available on request. |
 |  | FR | Fiche de données de sécurité disponible sur demande. |
 |  | GA | Bileog sonraí sábháilteachta ar fáil arna iarraidh sin. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Sigurnosnotehnički list dostupan na zahtjev. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Scheda dati di sicurezza disponibile su richiesta. |
@@ -302,7 +302,7 @@
 |  | EN | To avoid risks to human health and the environment, comply with the instructions for use. |
 |  | FR | Respectez les instructions d’utilisation pour éviter les risques pour la santé humaine et l’environnement. |
 |  | GA | Chun priacail do shláinte an duine agus don chomhshaol a sheachaint, cloígh leis na treoracha maidir le húsáid. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Da bi se izbjegli rizici za zdravlje ljudi i okoliš, treba se pridržavati uputa za uporabu. |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Per evitare rischi per la salute umana e per l'ambiente, seguire le istruzioni per l'uso. |

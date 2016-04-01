@@ -1,4 +1,6 @@
-###### Artigo 23.º — Derrogações dos requisitos de rotulagem em casos especiais
+###### Artigo 23.º
+
+Derrogações dos requisitos de rotulagem em casos especiais
 
 As disposições específicas sobre rotulagem fixadas no ponto 1.3 do anexo I aplicam-se aos seguintes elementos:
 
@@ -10,4 +12,6 @@ c) Aerossóis e recipientes dotados de sistemas de pulverização selados e cont
 
 d) Metais maciços, ligas, misturas com polímeros e misturas com elastómeros;
 
-e) Explosivos, referidos no ponto 2.1 do anexo I, colocados no mercado com o objectivo de produzir um efeito explosivo ou pirotécnico.
+e) Explosivos, referidos no ponto 2.1 do anexo I, colocados no mercado com o objectivo de produzir um efeito explosivo ou pirotécnico;
+
+f) Substâncias ou misturas classificadas como corrosivas para os metais, mas não corrosivas para a pele e/ou olhos.

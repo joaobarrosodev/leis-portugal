@@ -100,30 +100,21 @@ Os códigos usados são os que foram apresentados no Quadro 1.1 e no ponto 1.1.2
 | R53 |  | Aquatic Chronic 4 | H413 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 | N; R59 |  | Ozone | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) H420**◄** |  |
-| Nota 1 Para estas classes, é possível usar as classificações mínimas recomendadas, tal como definido no ponto 1.2.1.1 do Anexo VI. Podem estar disponíveis dados ou outras informações que indiquem que é apropriada a reclassificação numa categoria mais rigorosa. Nota 2 Recomenda-se classificar na categoria 1B embora, em determinados casos, fosse também possível aplicar a classificação 1C. O recurso aos dados originais pode não permitir a distinção entre as categorias 1B ou 1C, uma vez que, segundo o Regulamento (CE) n.º 440/2008, o período de exposição teve normalmente até quatro horas de duração. Todavia, de futuro, quando os dados derivarem de ensaios efectuados segundo uma abordagem sequencial, tal como previsto no Regulamento (CE) n.º 440/2008, deve considerar-se a categoria 1C. Nota 3 Se estiver provado, de forma conclusiva, que nenhuma outra via de exposição pode causar o perigo, a via de exposição poderia, de futuro, ser incluída na advertência de perigo. Nota 4 As advertências de perigo H360 e H361 indicam um receio geral relativamente a ambas as propriedades ligadas à reprodução, os efeitos sobre a fertilidade e sobre o desenvolvimento; «Pode afectar a fertilidade ou o nascituro»/«Suspeito de afectar a fertilidade ou o nascituro». De acordo com os critérios de classificação (Anexo I, ponto 3.7), a advertência de perigo geral pode ser substituída pela advertência que indica apenas a propriedade preocupante, caso se prove que os efeitos quer sobre a fertilidade quer sobre o desenvolvimento não são relevantes. |  |  |  |  |
+| Nota 1 Para estas classes, é possível usar as classificações mínimas recomendadas, tal como definido no ponto 1.2.1.1 do Anexo VI. Podem estar disponíveis dados ou outras informações que indiquem que é apropriada a reclassificação numa categoria mais rigorosa. Nota 2 Recomenda-se classificar na categoria 1B embora, em determinados casos, fosse também possível aplicar a classificação 1C. O recurso aos dados originais pode não permitir a distinção entre as categorias 1B ou 1C, uma vez que, segundo o Regulamento (CE) n.º 440/2008, o período de exposição teve normalmente até quatro horas de duração. Todavia, de futuro, quando os dados derivarem de ensaios efectuados segundo uma abordagem sequencial, tal como previsto no Regulamento (CE) n.º 440/2008, deve considerar-se a categoria 1C. Nota 3 Se estiver provado, de forma conclusiva, que nenhuma outra via de exposição pode causar o perigo, a via de exposição poderia, de futuro, ser incluída na advertência de perigo. [▼M4](http://publications.europa.eu/resource/celex/32013R0487) *Nota 4:* As advertências de perigo H360 e H361 indicam um receio geral de efeitos sobre a fertilidade e/ou o desenvolvimento: «Pode afetar a fertilidade ou o nascituro»/«Suspeito de afetar a fertilidade ou o nascituro». De acordo com os critérios, a advertência de perigo geral pode ser substituída pela advertência que indica o efeito específico relativamente ao qual existe o receio, em conformidade com o anexo VI, ponto 1.1.2.1.2. Sempre que não for referida outra subdivisão, tal deve-se ao facto de haver provas da não existência de tal efeito, ou a dados inconclusivos ou à ausência de dados, pelo que as injunções estabelecidas no artigo 4.º, n.º 3, se aplicam a essa subdivisão. [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 
-Directiva 67/548/CEE Presente regulamento
-
-R1 EUH001
-
-R6 EUH006
-
-R14 EUH014
-
-R18 EUH018
-
-R19 EUH019
-
-R44 EUH044
-
-R29 EUH029
-
-R31 EUH031
-
-R32 EUH032
-
-R66 EUH066
-
-R39-41 EUH070
+| Directiva 67/548/CEE | Presente regulamento |
+| --- | --- |
+| R1 | EUH001 |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0487) ————— |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
+| R14 | EUH014 |
+| R18 | EUH018 |
+| R19 | EUH019 |
+| R44 | EUH044 |
+| R29 | EUH029 |
+| R31 | EUH031 |
+| R32 | EUH032 |
+| R66 | EUH066 |
+| R39-41 | EUH070 |
 
 ---

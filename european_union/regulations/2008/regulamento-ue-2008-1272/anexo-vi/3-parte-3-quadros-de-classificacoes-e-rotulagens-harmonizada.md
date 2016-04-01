@@ -27,7 +27,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 005-004-00-6 | trialkylboranes, solid | — | — | Pyr. Sol. 1 Skin Corr. 1B | H250 H314 | GHS02 GHS05 Dgr | H250 H314 |  |  | A |
 | 005-004-01-3 | trialkylboranes, liquid | — | — | Pyr. Liq. 1 Skin Corr. 1B | H250 H314 | GHS02 GHS05 Dgr | H250 H314 |  |  | A |
 | 005-005-00-1 | trimethyl borate | 204-468-9 | 121-43-7 | Flam. Liq. 3 Acute Tox. 4 * | H226 H312 | GHS02 GHS07 Wng | H226 H312 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 005-006-00-7 | dibutyltin hydrogen borate | 401-040-5 | 75113-37-0 | Repr. 1B Muta. 2 STOT RE 1 Acute Tox. 4 * Acute Tox. 4 * Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H360FD H341 H372** H312 H302 H318 H317 H400 H410 | GHS05 GHS08 GHS07 GHS09 Dgr | H360FD H341 H372** H312 H302 H318 H317 H410 |  |  |  |
 | 005-007-00-2 | boric acid; [1] boric acid; [2] | 233-139-2 [1] 234-343-4 [2] | 10043-35-3 [1] 11113-50-1 [2] | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  | Repr. 1B; H360FD: C ≥ 5,5 % |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
@@ -46,13 +46,13 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 005-014-00-0 | 4-formylphenylboronic acid | 438-670-5 | 87199-17-5 | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
 | 005-015-00-6 | 1-chloromethyl-4-fluoro-1,4-diazoniabicyclo[2.2.2]octane bis(tetrafluoroborate) | 414-380-4 | 140681-55-6 | Acute Tox. 4 * Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 3 | H302 H318 H317 H412 | GHS05 GHS07 Dgr | H302 H318 H317 H412 |  |  |  |
 | 005-016-00-1 | tetrabutylammonium butyl tris-(4-*tert*-butylphenyl)borate | 431-370-5 | — | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 005-017-00-7 | sodium perborate; [1] sodium peroxometaborate; [2] sodium peroxoborate; [containing < 0,1 % (w/w) of particles with an aerodynamic diameter of below 50 μm] | 239-172-9 [1] 231-556-4 [2] | 15120-21-5 [1] 7632-04-4 [2] | Ox. Sol. 2 Repr. 1B Acute Tox. 4 * STOT SE 3 Eye Dam. 1 | H272 H360Df H302 H335 H318 | GHS03 GHS05 GHS08 GHS07 Dgr | H272 H360Df H302 H335 H318 |  | Repr. 1B; H360Df: C ≥ 9 % Repr. 1B; H360D: 6,5 % ≤ C < 9 % Eye Dam. 1; H318: C ≥ 22 % Eye Irrit. 2; H319: 14 % ≤ C < 22 % |  |
 | 005-017-01-4 | sodium perborate; [1] sodium peroxometaborate; [2] sodium peroxoborate; [containing ≥ 0,1 % (w/w) of particles with an aerodynamic diameter of below 50 μm] | 239-172-9 [1] 231-556-4 [2] | 15120-21-5 [1] 7632-04-4 [2] | Ox. Sol. 2 Repr. 1B Acute Tox. 3 * Acute Tox. 4 * STOT SE 3 Eye Dam. 1 | H272 H360Df H331 H302 H335 H318 | GHS03 GHS06 GHS05 GHS08 Dgr | H272 H360Df H331 H302 H335 H318 |  | Repr. 1B; H360Df: C ≥ 9 % Repr. 1B; H360D: 6,5 % ≤ C < 9 % Eye Dam. 1; H318: C ≥ 22 % Eye Irrit. 2; H319: 14 % ≤ C < 22 % |  |
 | 005-018-00-2 | perboric acid (H3BO2(O2)), monosodium salt trihydrate; [1] perboric acid, sodium salt, tetrahydrate; [2] perboric acid (HBO(O2)), sodium salt, tetrahydrate [3] sodium peroxoborate hexahydrate; [containing < 0,1 % (w/w) of particles with an aerodynamic diameter of below 50 μm] | 239-172-9 [1] 234-390-0 [2] 231-556-4 [3] | 13517-20-9 [1] 37244-98-7 [2] 10486-00-7 [3] | Repr. 1B STOT SE 3 Eye Dam. 1 | H360Df H335 H318 | GHS05 GHS08 GHS07 Dgr | H360Df H335 H318 |  | Repr. 1B; H360Df: C ≥ 14 % Repr. 1B; H360D: 10 % ≤ C < 14 % Eye Dam. 1; H318: C ≥ 36 % Eye Irrit. 2; H319: 22 % ≤ C < 36 % |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 005-018-01-X | perboric acid (H3BO2(O2)), monosodium salt, trihydrate; [1] perboric acid, sodium salt, tetrahydrate; [2] perboric acid (HBO(O2)), sodium salt, tetrahydrate; [3] sodium peroxoborate hexahydrate; [containing ≥ 0,1 % (w/w) of particles with an aerodynamic diameter of below 50 μm] | 239-172-9 [1] 234-390-0 [2] 231-556-4 [3] | 13517-20-9 [1] 37244-98-7 [2] 10486-00-7 [3] | Repr. 1B Acute Tox. 4 * STOT SE 3 Eye Dam. 1 | H360Df H332 H335 H318 | GHS05 GHS08 GHS07 Dgr | H360Df H332 H335 H318 |  | Repr. 1B; H360 Df: C ≥ 14 % Repr. 1B; H360D: 10 % ≤ C < 14 % Eye Dam. 1; H318: C ≥ 36 % Eye Irrit. 2; H319: 22 % ≤ C < 36 % |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 005-019-00-8 | perboric acid, sodium salt; [1] perboric acid, sodium salt, monohydrate; [2] perboric acid (HBO(O2)), sodium salt, monohydrate; [3] sodium peroxoborate; [containing < 0,1 % (w/w) of particles with an aerodynamic diameter of below 50 μm] | 234-390-0 [1] 234-390-0 [2] 231-556-4 [3] | 11138-47-9 [1] 12040-72-1 [2] 10332-33-9 [3] | Ox. Sol. 3 Repr. 1B Acute Tox. 4 * STOT SE 3 Eye Dam. 1 | H272 H360Df H302 H335 H318 | GHS03 GHS05 GHS08 GHS07 Dgr | H272 H360Df H302 H335 H318 |  | Repr. 1B; H360Df: C ≥ 9 % Repr. 1B; H360D: 6,5 % ≤ C < 9 % Eye Dam. 1; H318: C ≥ 22 % Eye Irrit. 2; H319: 14 % ≤ C < 22 % |  |
 | 005-019-01-5 | perboric acid, sodium salt; [1] perboric acid, sodium salt, monohydrate; [2] perboric acid (HBO(O2)), sodium salt, monohydrate [3] sodium peroxoborate; [containing ≥ 0,1 % (w/w) of particles with an aerodynamic diameter of below 50 μm] | 234-390-0 [1] 234-390-0 [2] 231-556-4 [3] | 11138-47-9 [1] 12040-72-1 [2] 10332-33-9 [3] | Ox. Sol. 3 Repr. 1B Acute Tox. 3 * Acute Tox. 4 * STOT SE 3 Eye Dam. 1 | H272 H360Df H331 H302 H335 H318 | GHS03 GHS06 GHS05 GHS08 Dgr | H272 H360Df H331 H302 H335 H318 |  | Repr. 1B; H360Df: C ≥ 9 % Repr. 1B; H360D: 6,5 % ≤ C < 9 % Eye Dam. 1; H318: C ≥ 22 % Eye Irrit. 2; H319: 14 % ≤ C < 22 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
@@ -75,7 +75,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 006-012-00-2 | ziram (ISO); zinc bis dimethyldithiocarbamate | 205-288-3 | 137-30-4 | Acute Tox. 2 * Acute Tox. 4 * STOT RE 2 * STOT SE 3 Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H330 H302 H373 ^**^ H335 H318 H317 H400 H410 | GHS06 GHS08 GHS05 GHS09 Dgr | H330 H302 H373 ^**^ H335 H318 H317 H410 |  | M=100 |  |
 | 006-013-00-8 | metam-sodium (ISO); sodium methyldithiocarbamate | 205-293-0 | 137-42-8 | Acute Tox. 4 * Skin Corr. 1B Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H302 H314 H317 H400 H410 | GHS05 GHS07 GHS09 Dgr | H302 H314 H317 H410 | EUH031 |  |  |
 | 006-014-00-3 | nabam (ISO); disodium ethylenebis(*N, N*'-dithiocarbamate) | 205-547-0 | 142-59-6 | Acute Tox. 4 * STOT SE 3 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H302 H335 H317 H410 | GHS07 GHS09 Wng | H302 H335 H317 H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 006-015-00-9 | diuron (ISO); 3-(3,4-dichlorophenyl)-1,1-dimethylurea | 206-354-4 | 330-54-1 | Carc. 2 Acute Tox. 4 * STOT RE 2 * Aquatic Acute 1 Aquatic Chronic 1 | H351 H302 H373** H400 H410 | GHS08 GHS07 GHS09 Wng | H351 H302 H373** H410 |  | M = 10 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 006-016-00-4 | propoxur (ISO); 2-isopropyloxyphenyl *N*-methylcarbamate; 2-isopropoxyphenyl methylcarbamate | 204-043-8 | 114-26-1 | Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H301 H400 H410 | GHS06 GHS09 Dgr | H301 H410 |  |  |  |
@@ -152,8 +152,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 006-084-00-5 | carbosulfan (ISO); 2,3-dihydro-2,2-dimethyl-7-benzofuryl [(dibutylamino)thio]methylcarbamate | 259-565-9 | 55285-14-8 | Acute Tox. 2 * Acute Tox. 3 * Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H330 H301 H317 H400 H410 | GHS06 GHS09 Dgr | H330 H301 H317 H410 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 006-085-00-0 | fenobucarb (ISO); 2-butylphenyl methylcarbamate | 223-188-8 | 3766-81-2 | Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H302 H400 H410 | GHS07 GHS09 Wng | H302 H410 |  |  |  |
-| 006-086-00-6 | ethyl [2-(4-phenoxyphenoxy)ethyl]carbamate; fenoxycarb | 276-696-7 | 72490-01-8 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 006-086-00-6 | fenoxycarb (ISO); ethyl [2-(4-phenoxyphenoxy)ethyl]carbamate | 276-696-7 | 72490-01-8 | Carc. 2 Aquatic Acute 1 Aquatic Chronic 1 | H351 H400 H410 | GHS08 GHS09 Wng | H351 H410 |  | M = 1 M = 10 000 |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 006-087-00-1 | furathiocarb (ISO); 2,3-dihydro-2,2-dimethyl-7-benzofuryl 2,4-dimethyl-6-oxa-5-oxo-3-thia-2,4-diazadecanoate | 265-974-3 | 65907-30-4 | Acute Tox. 2 * Acute Tox. 3 * STOT RE 2 * Eye Irrit. 2 Skin Irrit. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H330 H301 H373** H319 H315 H317 H400 H410 | GHS06 GHS08 GHS09 Dgr | H330 H301 H373** H319 H315 H317 H410 |  | M = 100 |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 006-088-00-7 | benfuracarb (ISO); ethyl *N*-[2,3-dihydro-2,2-dimethylbenzofuran-7-yloxycarbonyl(methyl)aminothio]-*N*-isopropyl- β-alaninate | — | 82560-54-1 | Repr. 2 Acute Tox. 3 * Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H361f*** H331 H302 H400 H410 | GHS06 GHS08 GHS09 Dgr | H361f*** H331 H302 H410 |  |  |  |
@@ -168,7 +169,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 006-095-00-5 | fosetyl-aluminium (ISO); aluminium triethyl triphosphonate | 254-320-2 | 39148-24-8 | Eye Dam. 1 | H318 | GHS05 Dgr | H318 |  |  |  |
 | 006-096-00-0 | chlorpropham (ISO); isopropyl 3-chlorocarbanilate | 202-925-7 | 101-21-3 | Carc. 2 STOT RE 2 * Aquatic Chronic 2 | H351 H373** H411 | GHS08 GHS09 Wng | H351 H373** H411 |  |  |  |
 | 006-097-00-6 | 1-phenyl-3-(*p*-toluenesulfonyl)urea | 424-620-1 | 13909-63-2 | Acute Tox. 4 * STOT RE 2 * Aquatic Chronic 3 | H302 H373** H412 | GHS08 GHS07 Wng | H302 H373** H412 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 006-098-00-1 | *tert*-butyl (1*R*,5*S*)-3-azabicyclo[3.1.0]hex-6-ylcarbamate | 429-170-8 | 134575-17-0 | Acute Tox. 4 * STOT RE 2 * Eye Dam. 1 Skin Sens. 1 | H302 H373** H318 H317 | GHS05 GHS08 GHS07 Dgr | H302 H373** H318 H317 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 006-099-00-7 | *N*-(*p*-toluenesulfonyl)-*N*'-(3-(*p*-toluenesulfonyloxy)phenyl)urea; 3-({[(4-methylphenyl)sulfonyl]carbamoyl}amino)phenyl 4-methylbenzenesulfonate | 432-520-2 | 232938-43-1 | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
@@ -184,7 +185,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 007-003-00-6 | chlormequat chloride (ISO); 2-chloroethyltrimethylammonium chloride | 213-666-4 | 999-81-5 | Acute Tox. 4 * Acute Tox. 4 * | H312 H302 | GHS07 Wng | H312 H302 |  |  |  |
 | 007-004-00-1 | nitric acid … % | 231-714-2 | 7697-37-2 | Ox. Liq. 3 Skin Corr. 1A | H272 H314 | GHS03 GHS05 Dgr | H272 H314 |  | Skin Corr. 1A; H314: C ≥ 20 % Skin Corr. 1B; H314: 5 % ≤ C < 20 % Ox. Liq. 3; H272: C ≥ 65 % | B |
 | 007-006-00-2 | ethyl nitrite | 203-722-6 | 109-95-5 | Flam. Gas 1 Press. Gas Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * | H220 H332 H312 H302 | GHS02 GHS04 GHS07 Dgr | H220 H332 H312 H302 |  |  | U |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 007-007-00-8 | ethyl nitrate | 210-903-3 | 625-58-1 | Unst. Expl. | H200 | GHS01 Dgr | H200 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 007-008-00-3 | hydrazine | 206-114-9 | 302-01-2 | Flam. Liq. 3 Carc. 1B Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Skin Corr. 1B Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H226 H350 H331 H311 H301 H314 H317 H400 H410 | GHS02 GHS06 GHS08 GHS05 GHS09 Dgr | H226 H350 H331 H311 H301 H314 H317 H410 |  | Skin Corr. 1B; H314: C ≥ 10 % Skin Irrit. 2; H315: 3 % ≤ C < 10 % Eye Irrit. 2; H319: 3 % ≤ C < 10 % |  |
@@ -199,7 +200,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 007-017-00-2 | isobutyl nitrite | 208-819-7 | 542-56-3 | Flam. Liq. 2 Carc. 1B Muta. 2 Acute Tox. 4 * Acute Tox. 4 * | H225 H350 H341 H332 H302 | GHS02 GHS08 GHS07 Dgr | H225 H350 H341 H332 H302 |  |  |  |
 | 007-018-00-8 | *sec*-butyl nitrite | 213-104-8 | 924-43-6 | Flam. Liq. 2 Acute Tox. 4 * Acute Tox. 4 * | H225 H332 H302 | GHS02 GHS07 Dgr | H225 H332 H302 |  |  |  |
 | 007-019-00-3 | *tert*-butyl nitrite | 208-757-0 | 540-80-7 | Flam. Liq. 2 Acute Tox. 4 * Acute Tox. 4 * | H225 H332 H302 | GHS02 GHS07 Dgr | H225 H332 H302 |  |  |  |
-| 007-020-00-9 | pentyl nitrite; [1] ’amyl nitrite’, mixed isomers [2] | 207-332-7 [1] 203-770-8 [2] | 463-04-7 [1] 110-46-3 [2] | Flam. Liq. 2 Acute Tox. 4 * Acute Tox. 4 * | H225 H332 H302 | GHS02 GHS07 Dgr | H225 H332 H302 |  |  |  |
+| 007-020-00-9 | pentyl nitrite; [1] ‘amyl nitrite’, mixed isomers [2] | 207-332-7 [1] 203-770-8 [2] | 463-04-7 [1] 110-46-3 [2] | Flam. Liq. 2 Acute Tox. 4 * Acute Tox. 4 * | H225 H332 H302 | GHS02 GHS07 Dgr | H225 H332 H302 |  |  |  |
 | 007-021-00-4 | hydrazobenzene; 2-diphenylhydrazine | 204-563-5 | 122-66-7 | Carc. 1B Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H350 H302 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350 H302 H410 |  |  |  |
 | 007-022-00-X | hydrazine bis(3-carboxy-4-hydroxybenzensulfonate) | 405-030-1 | — | Carc. 1B Acute Tox. 4 * Skin Corr. 1B Skin Sens. 1 Aquatic Chronic 3 | H350 H302 H314 H317 H412 | GHS08 GHS05 GHS07 Dgr | H350 H302 H314 H317 H412 |  |  |  |
 | 007-023-00-5 | sodium 5-bis(3-(4-di-tert-pentylphenoxy)propylcarbamoyl)benzenesulfonate | 405-510-0 | — | Skin Irrit. 2 Skin Sens. 1 | H315 H317 | GHS07 Wng | H315 H317 |  |  |  |
@@ -305,7 +306,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 014-039-00-6 | (2,3-dimethylbut-2-yl)-trimethoxysilane | 439-360-2 | 142877-45-0 | Skin Irrit. 2 Eye Dam. 1 Aquatic Chronic 3 | H315 H318 H412 | GHS05 Dgr | H315 H318 H412 |  |  |  |
 | 014-041-00-7 | *N,N*-bis(trimethylsilyl)aminopropylmethyldiethoxysilane | 445-890-5 | 201290-01-9 | Acute Tox. 4 * Skin Sens. 1 | H302 H317 | GHS07 Wng | H302 H317 |  |  |  |
 | 014-042-00-2 | reaction mass of: *O*,*O*',*O*'',*O*'''-silanetetrayl tetrakis(4-methyl-2-pentanone oxime) (3 stereoisomers) | 423-010-0 | — | Eye Dam. 1 | H318 | GHS05 Dgr | H318 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 014-043-00-8 | reaction product of amorphous silica (50-85 %), butyl (1-methylpropyl) magnesium (3-15 %), tetraethyl orthosilicate (5-15 %) and titanium tetrachloride (5-20 %) | 432-200-2 | — | STOT SE 3 Skin Irrit. 2 Eye Dam. 1 Aquatic Chronic 3 | H335 H315 H318 H412 | GHS05 GHS07 Dgr | H335 H315 H318 H412 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 014-044-00-3 | 3-[(4'-acetoxy-3'-methoxyphenyl) propyl]trimethoxysilane | 433-050-0 | — | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
@@ -315,8 +316,18 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-002-00-7 | red phosphorus | 231-768-7 | 7723-14-0 | Flam. Sol. 1 Aquatic Chronic 3 | H228 H412 | GHS02 Dgr | H228 H412 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 015-003-00-2 | calcium phosphide; tricalcium diphosphide | 215-142-0 | 1305-99-3 | Water-react. 1 Acute Tox. 2 * Aquatic Acute 1 | H260 H300 H400 | GHS02 GHS06 GHS09 Dgr | H260 H300 H400 | EUH029 | M=100 |  |
-| 015-004-00-8 | aluminium phosphide | 244-088-0 | 20859-73-8 | Water-react. 1 Acute Tox. 2 * Aquatic Acute 1 | H260 H300 H400 | GHS02 GHS06 GHS09 Dgr | H260 H300 H400 | EUH029 EUH032 | M=100 |  |
-| 015-005-00-3 | magnesium phosphide; trimagnesium diphosphide | 235-023-7 | 12057-74-8 | Water-react. 1 Acute Tox. 2 * Aquatic Acute 1 | H260 H300 H400 | GHS02 GHS06 GHS09 Dgr | H260 H300 H400 | EUH029 | M=100 |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 015-004-00-8 | aluminium phosphide | 244-088-0 | 20859-73-8 | Water-react. 1 | H260 | GHS02 | H260 | EUH029 | M = 100 |  |
+| Acute Tox. 2 | H300 | GHS06 | H300 | EUH032 |  |  |  |  |  |  |
+| Acute Tox. 3 | H311 | GHS09 | H311 |  |  |  |  |  |  |  |
+| Acute Tox. 1 | H330 | Dgr | H330 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  | H400 |  |  |  |  |  |  |  |
+| 015-005-00-3 | magnesium phosphide; trimagnesium diphosphide | 235-023-7 | 12057-74-8 | Water-react. 1 | H260 | GHS02 | H260 | EUH029 | M = 100 |  |
+| Acute Tox. 2 | H300 | GHS06 | H300 | EUH032 |  |  |  |  |  |  |
+| Acute Tox. 3 | H311 | GHS09 | H311 |  |  |  |  |  |  |  |
+| Acute Tox. 1 | H330 | Dgr | H330 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  | H400 |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 015-006-00-9 | trizinc diphosphide; zinc phosphide | 215-244-5 | 1314-84-7 | Water-react. 1 Acute Tox. 2 * Aquatic Acute 1 Aquatic Chronic 1 | H260 H300 H400 H410 | GHS02 GHS06 GHS09 Dgr | H260 H300 H410 | EUH029 EUH032 | M=100 | T |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 015-007-00-4 | phosphorus trichloride | 231-749-3 | 7719-12-2 | Acute Tox. 2 * Acute Tox. 2 * STOT RE 2 * Skin Corr. 1A | H330 H300 H373 ^**^ H314 | GHS06 GHS08 GHS05 Dgr | H330 H300 H373 ^**^ H314 | EUH014 EUH029 |  |  |
@@ -439,7 +450,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-112-00-5 | thionazin (ISO); *O*,*O*-diethyl *O*-pyrazin-2-yl phosphorothioate; | 206-049-6 | 297-97-2 | Acute Tox. 1 Acute Tox. 2 * | H310 H300 | GHS06 Dgr | H310 H300 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 015-113-00-0 | tolclofos-methyl (ISO); *O*-(2,6-dichloro-*p*-tolyl)-*O*,*O*-dimethyl thiophosphate | 260-515-3 | 57018-04-9 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 015-114-00-6 | chlormephos (ISO); *S*-chloromethyl *O*,*O*-diethyl phosphorodithioate | 246-538-1 | 24934-91-6 | Acute Tox. 1 Acute Tox. 2 * Aquatic Acute 1 Aquatic Chronic 1 | H310 H300 H400 H410 | GHS06 GHS09 Dgr | H310 H300 H410 |  | M = 10 |  |
 | 015-115-00-1 | chlorthiophos (ISO); [isomeric reaction mass in which O-2,5-dichlorophenyl-4-methylthiophenyl O,O-diethyl phosphorothioate predominates] | 244-663-6 | 21923-23-9 | Acute Tox. 2 * Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H300 H311 H400 H410 | GHS06 GHS09 Dgr | H300 H311 H410 |  | M = 1000 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
@@ -450,7 +461,14 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-120-00-9 | ditalimfos (ISO); *O*,*O*-diethyl phthalimidophosphonothioate | 225-875-8 | 5131-24-8 | Skin Irrit. 2 Skin Sens. 1 | H315 H317 | GHS07 Wng | H315 H317 |  |  |  |
 | 015-121-00-4 | edifenphos (ISO); *O*-ethyl *S*,*S*-diphenyl phosphorodithioate | 241-178-1 | 17109-49-8 | Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 4 * Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H331 H301 H312 H317 H400 H410 | GHS06 GHS09 Dgr | H331 H301 H312 H317 H410 |  |  |  |
 | 015-122-00-X | etrimfos (ISO); *O*-6-ethoxy-2-ethylpyrimidin-4-yl *O*,*O*-dimethylphosphorothioate | 253-855-9 | 38260-54-7 | Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H302 H400 H410 | GHS07 GHS09 Wng | H302 H410 |  | M=10 |  |
-| 015-123-00-5 | fenamiphos (ISO); ethyl-4-methylthio-*m*-tolyl isopropyl phosphoramidate | 244-848-1 | 22224-92-6 | Acute Tox. 2 * Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H300 H311 H400 H410 | GHS06 GHS09 Dgr | H300 H311 H410 |  | M=100 |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 015-123-00-5 | fenamiphos (ISO); ethyl-4-methylthio-*m*-tolyl isopropyl phosphoramidate | 244-848-1 | 22224-92-6 | Acute Tox. 2 | H300 | GHS06 | H300 |  | M = 100 M = 100 |  |
+| Acute Tox. 2 | H310 | GHS09 | H310 |  |  |  |  |  |  |  |
+| Acute Tox. 2 | H330 | Dgr | H330 |  |  |  |  |  |  |  |
+| Eye Irrit. 2 | H319 |  | H319 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 015-124-00-0 | fosthietan (ISO); diethyl 3-dithietan-2-ylidenephosphoramidate | 244-437-7 | 21548-32-3 | Acute Tox. 1 Acute Tox. 2 * | H310 H300 | GHS06 Dgr | H310 H300 |  |  |  |
 | 015-125-00-6 | glyphosine (ISO); *N*,*N*-bis(phosphonomethyl)glycine | 219-468-4 | 2439-99-8 | Eye Dam. 1 | H318 | GHS05 Dgr | H318 |  |  |  |
 | 015-126-00-1 | heptenophos (ISO); 7-chlorobicyclo(3.2.0)hepta-6-dien-6-yl dimethyl phosphate | 245-737-0 | 23560-59-0 | Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H301 H400 H410 | GHS06 GHS09 Dgr | H301 H410 |  | M=100 |  |
@@ -483,7 +501,8 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-151-00-8 | tris(isopropyl/*tert*-butylphenyl) phosphate | 405-010-2 | — | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
 | 015-152-00-3 | dioxabenzofos (ISO); 2-methoxy-4*H*-2-benzodioxaphosphorin 2-sulphide | 223-292-3 | 3811-49-2 | Acute Tox. 3 * Acute Tox. 3 * STOT SE 1 Aquatic Chronic 2 | H311 H301 H370 ^**^ H411 | GHS06 GHS08 GHS09 Dgr | H311 H301 H370 ^**^ H411 |  |  |  |
 | 015-153-00-9 | isazofos (ISO); *O*-(5-chloro-1-isopropyl-4-triazol-3-yl) *O*,*O*-diethyl phosphorothioate | 255-863-8 | 42509-80-8 | Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 3 * STOT RE 2 * Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H330 H311 H301 H373 ^**^ H317 H400 H410 | GHS06 GHS08 GHS09 Dgr | H330 H311 H301 H373 ^**^ H317 H410 |  |  |  |
-| 015-154-00-4 | 2-chloroethylphosphonic acid; ethephon | 240-718-3 | 16672-87-0 | Acute Tox. 4 * Acute Tox. 4 * Skin Corr. 1B Aquatic Chronic 3 | H332 H312 H314 H412 | GHS05 GHS07 Dgr | H332 H312 H314 H412 |  | STOT SE 3; H335: C ≥ 5 % |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 015-154-00-4 | ethephon; 2-chloroethylphosphonic acid | 240-718-3 | 16672-87-0 | Acute Tox. 3 Acute Tox. 4 Acute Tox. 4 Skin Corr. 1C Aquatic Chronic 2 | H311 H332 H302 H314 H411 | GHS06 GHS05 GHS09 Dgr | H311 H332 H302 H314 H411 | EUH071 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 015-155-00-X | glufosinate ammonium (ISO); ammonium 2-amino-4-(hydroxymethylphosphinyl)butyrate | 278-636-5 | 77182-82-2 | Repr. 1B Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * STOT RE 2 * | H360Fd H332 H312 H302 H373** | GHS08 GHS07 Dgr | H360Fd H332 H312 H302 H373** |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
@@ -513,7 +532,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-179-00-0 | UVCB condensation product of: tetrakis-hydroxymethylphosphonium chloride, urea and distilled hydrogenated C16-18 tallow alkylamine | 422-720-8 | 166242-53-1 | Carc. 2 Acute Tox. 4 * STOT RE 2 * Skin Corr. 1B Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H351 H302 H373 ^**^ H314 H317 H400 H410 | GHS08 GHS05 GHS07 GHS09 Dgr | H351 H302 H373 ^**^ H314 H317 H410 |  |  |  |
 | 015-180-00-6 | [*R*-(*R**,*S**)]-[[2-methyl-1-(1-oxopropoxy)propoxy]-(4-phenylbutyl)phosphinyl] acetic acid, (-)-cinchonidine (1:1) salt | 415-820-8 | 137590-32-0 | Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 3 | H318 H317 H412 | GHS05 GHS07 Dgr | H318 H317 H412 |  |  |  |
 | 015-181-00-1 | phosphine | 232-260-8 | 7803-51-2 | Flam. Gas 1 Press. Gas Acute Tox. 2 * Skin Corr. 1B Aquatic Acute 1 | H220 H330 H314 H400 | GHS02 GHS04 GHS06 GHS05 GHS09 Dgr | H220 H330 H314 H400 |  |  | U |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 015-182-00-7 | tetrapropan-2-yl (dichloromethanediyl)bis(phosphonate) | 430-630-5 | 10596-22-2 | Acute Tox. 4 * Eye Irrit. 2 Skin Sens. 1 | H302 H319 H317 | GHS07 Wng | H302 H319 H317 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 015-183-00-2 | (1-hydroxydodecylidene)diphosphonic acid | 425-230-2 | 16610-63-2 | Skin Corr. 1B Aquatic Acute 1 Aquatic Chronic 1 | H314 H400 H410 | GHS05 GHS09 Dgr | H314 H410 |  |  |  |
@@ -521,14 +540,15 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-184-00-8 | Salts of glyphosate, with the exception of those specified elsewhere in this Annex | — | — | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  | A |
 | 015-186-00-9 | chlorpyrifos-methyl (ISO) *O, O*-dimethyl *O*-6-trichloro-2-pyridyl phosphorothioate | 227-011-5 | 5598-13-0 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  | M=10000 |  |
 | 015-187-00-4 | reaction mass of: tetrasodium(((2-hydroxyethyl)imino)bis(methylene))bisphosphonate, *N*-oxide; trisodium ((tetrahydro-2-hydroxy-4*H*-2-oxazaphosphorin-4-yl)-methyl)phosphonate, *N*-oxide, *P*-oxide | 417-540-1 | — | Eye Dam. 1 Aquatic Chronic 2 | H318 H411 | GHS05 GHS09 Dgr | H318 H411 |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
-| 015-188-00-X | (1-methylethylidene)di-4,1-phenylenetetraphenyl diphosphate | 425-220-8 | 5945-33-5 | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) ————— |  |  |  |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 015-189-00-5 | phenyl bis(6-trimethylbenzoyl)-phosphine oxide | 423-340-5 | 162881-26-7 | Skin Sens. 1 Aquatic Chronic 4 | H317 H413 | GHS07 Wng | H317 H413 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 015-190-00-0 | bis(2,4-dicumylphenyl) neopentyl diphosphite; 3,9-bis[2,4-bis(1-methyl-1-phenylethyl)phenoxy]-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5]undecane | 421-920-2 | 154862-43-8 | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
 | 015-191-00-6 | dodecyldiphenyl phosphate | 431-760-5 | 27460-02-2 | Skin Irrit. 2 Aquatic Chronic 3 | H315 H412 | GHS07 Wng | H315 H412 |  |  |  |
-| 015-192-00-1 | tetrakis(2,6-dimethylphenyl)-*m*-phenylene biphosphate | 432-770-2 | 139189-30-3 | Skin Sens. 1 Aquatic Chronic 4 | H317 H413 | GHS07 Wng | H317 H413 |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 015-192-00-1 | tetrakis(2,6-dimethylphenyl)-*m*-phenylene biphosphate | 432-770-2 | 139189-30-3 | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 015-193-00-7 | triphenyl(phenylmethyl)phosphonium 1,1,2,2,3,3,4,4,4-nonafluoro-*N*-methyl-1-butanesulfonamide (1:1) | 442-960-7 | 332350-93-3 | Acute Tox. 3 * Eye Dam. 1 Aquatic Acute 1 Aquatic Chronic 1 | H301 H318 H400 H410 | GHS05 GHS06 GHS09 Dgr | H301 H318 H410 |  |  |  |
 | 015-194-00-2 | tetrabutyl-phosphonium nonafluoro-butane-1-sulfonate | 444-440-5 | 220689-12-3 | Acute Tox. 4 * Aquatic Chronic 3 | H302 H412 | GHS07 Wng | H302 H412 |  |  |  |
 | 015-195-00-8 | reaction mass of: potassium *o*-toluenephosphonate; potassium *m*-toluenephosphonate; potassium *p*-toluenephosphonate | 433-860-4 | — | Eye Irrit. 2 Skin Sens. 1 Aquatic Chronic 3 | H319 H317 H412 | GHS07 Wng | H319 H317 H412 |  |  |  |
@@ -637,7 +657,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 016-089-00-4 | reaction mass of esters of 5',6',7'-hexahydroxy-3',3'-tetramethyl-1'-spirobiindan and 2-diazo-2-dihydro-1-oxo-5-sulfonaphthalene | 413-840-1 | — | Self-react. C ^****^ Aquatic Chronic 4 | H242 H413 | GHS02 Dgr | H242 H413 |  |  |  |
 | 016-090-00-X | 4-methyl-*N*-(methylsulfonyl)benzenesulfonamide | 415-040-8 | 14653-91-9 | Acute Tox. 4 * STOT SE 3 Eye Dam. 1 | H302 H335 H318 | GHS05 GHS07 Dgr | H302 H335 H318 |  |  |  |
 | 016-091-00-5 | C12-14—*tert*-alkyl ammonium 1-amino-10-dihydro-10-dioxo-4-(6-trimethylanilino)-anthracen-2-sulfonate | 414-110-5 | — | Eye Dam. 1 Aquatic Acute 1 Aquatic Chronic 1 | H318 H400 H410 | GHS05 GHS09 Dgr | H318 H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 016-092-00-0 | reaction mass of: 4,7-bis(mercaptomethyl)-3,6,9-trithia-1,11-undecanedithiol; 4,8-bis(mercaptomethyl)-3,6,9-trithia-1,11-undecanedithiol; 5,7-bis(mercaptomethyl)-3,6,9-trithia-1,11-undecanedithiol | 427-050-1 | — | Repr. 2 Skin Irrit. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H361f H315 H317 H400 H410 | GHS08 GHS07 GHS09 Wng | H361f H315 H317 H410 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 016-093-00-6 | reaction mass of: 4-(7-hydroxy-4-trimethyl-2-chromanyl)resorcinol-4-yl-tris(6-diazo-6-dihydro-5-oxonaphthalen-1-sulfonate); 4-(7-hydroxy-4-trimethyl-2-chromanyl)resorcinolbis(6-diazo-6-dihydro-5-oxonaphthalen-1-sulfonate) (2:1) | 414-770-4 | 140698-96-0 | Self-react. C^****^ Carc. 2 | H242 H351 | GHS02 GHS08 Dgr | H242 H351 |  |  |  |
@@ -648,7 +668,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 016-096-00-2 | thifensulfuron-methyl (ISO); methyl 3-(4-methoxy-6-methyl-5-triazin-2-ylcarbamoylsulfamoyl)thiophene-2-carboxylate | — | 79277-27-3 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 016-097-00-8 | 1-amino-2-methyl-2-propanethiol hydrochloride | 434-480-1 | 32047-53-3 | Acute Tox. 4 * Skin Corr. 1B Skin Sens. 1 Aquatic Chronic 3 | H302 H314 H317 H412 | GHS05 GHS07 Dgr | H302 H314 H317 H412 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 017-001-00-7 | chlorine | 231-959-5 | 7782-50-5 | Ox. Gas 1 Press. Gas Acute Tox. 3 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Aquatic Acute 1 | H270 H331 H319 H335 H315 H400 | GHS03 GHS04 GHS06 GHS09 Dgr | H270 H331 H319 H335 H315 H400 |  | M = 100 | U |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 017-002-00-2 | hydrogen chloride | 231-595-7 | 7647-01-0 | Press. Gas Acute Tox. 3 * Skin Corr. 1A | H331 H314 | GHS04 GHS06 GHS05 Dgr | H331 H314 |  |  | U5 |
@@ -664,7 +684,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 017-010-00-6 | sodium perchlorate | 231-511-9 | 7601-89-0 | Ox. Sol. 1 Acute Tox. 4 * | H271 H302 | GHS03 GHS07 Dgr | H271 H302 |  |  |  |
 | 017-011-00-1 | sodium hypochlorite, solution... % Cl active | 231-668-3 | 7681-52-9 | Skin Corr. 1B Aquatic Acute 1 | H314 H400 | GHS05 GHS09 Dgr | H314 H400 | EUH031 | EUH031: C ≥ 5 % | B |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 017-012-00-7 | calcium hypochlorite | 231-908-7 | 7778-54-3 | Ox. Sol. 2 Acute Tox. 4 * Skin Corr. 1B Aquatic Acute 1 | H272 H302 H314 H400 | GHS03 GHS05 GHS07 GHS09 Dgr | H272 H302 H314 H400 | EUH031 | Skin Corr. 1B; H314: C ≥ 5 % Skin Irrit. 2; H315: 1 % ≤ C < 5 % Eye Dam. 1; H318: 3 % ≤ C < 5 % Eye Irrit. 2; H319: 0,5 % ≤ C < 3 % M = 10 | T |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 017-013-00-2 | calcium chloride | 233-140-8 | 10043-52-4 | Eye Irrit. 2 | H319 | GHS07 Wng | H319 |  |  |  |
@@ -678,7 +698,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 017-021-00-6 | behenamidopropyl-dimethyl-(dihydroxypropyl) ammonium chloride | 423-420-1 | 136920-10-0 | Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H318 H317 H400 H410 | GHS05 GHS07 GHS09 Dgr | H318 H317 H410 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 017-023-00-7 | [phosphinyldynetris(oxy)] tris[3-aminopropyl-2-hydroxy-*N*,*N*-dimethyl-*N*-(C6-18)-alkyl] trichlorides | 425-520-9 | 197179-61-6 | Eye Dam. 1 Aquatic Acute 1 Aquatic Chronic 1 | H318 H400 H410 | GHS05 GHS09 Dgr | H318 H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 017-026-00-3 | chlorine dioxide | 233-162-8 | 10049-04-4 | Press. Gas Ox. Gas 1 Acute Tox. 2 * Skin Corr. 1B Aquatic Acute 1 | H270 H330 H314 H400 | GHS04 GHS03 GHS06 GHS05 GHS09 Dgr | H270 H330 H314 H400 |  | M = 10 | 5 |
 | 017-026-01-0 | chlorine dioxide … % | 233-162-8 | 10049-04-4 | Acute Tox. 3 * Skin Corr. 1B Aquatic Acute 1 | H301 H314 H400 | GHS06 GHS05 GHS09 Dgr | H301 H314 H400 |  | Skin Corr. 1B; H314: C ≥ 5 % Skin Irrit. 2; H315: 1 % ≤ C < 5 % Eye Dam. 1; H318: 3 % ≤ C < 5 % Eye Irrit. 2; H319: 0,3 % ≤ C < 3 % STOT SE 3; H335: C ≥ 3 % M = 10 | B |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
@@ -690,7 +710,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 022-001-00-5 | titanium tetrachloride | 231-441-9 | 7550-45-0 | Skin Corr. 1B | H314 | GHS05 Dgr | H314 | EUH014 |  |  |
 | 022-002-00-0 | titanium(4+) oxalate | 403-260-7 | — | Eye Dam. 1 | H318 | GHS05 Dgr | H318 |  |  |  |
 | 022-003-00-6 | bis(η^5^-cyclopentadienyl)-bis(6-difluoro-3-[pyrrol-1-yl]-phenyl)titanium | 412-000-1 | 125051-32-3 | Flam. Sol. 1 Repr. 2 STOT RE 2 * Aquatic Chronic 2 | H228 H361f ^***^ H373 ^**^ H411 | GHS02 GHS08 GHS09 Dgr | H228 H361f ^***^ H373 ^**^ H411 |  |  | T |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 022-004-00-1 | potassium titanium oxide (K2Ti6O13) | 432-240-0 | 12056-51-8 | Carc. 2 | H351 | GHS08 Wng | H351 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 022-005-00-7 | [*N*-(1,1-dimethylethyl)-1,1-dimethyl-1-[(1,2,3,4,5-η)-2,3,4,5-tetramethyl-2,4-cyclopentadien-1-yl]silanaminato(2-)-κ*N*][(1,2,3,4-η)-1,3-pentadiene]-titanium | 419-840-8 | 169104-71-6 | Flam. Sol. 1**** Skin Corr. 1B Skin Sens. 1 Aquatic Chronic 4 | H228 H314 H317 H413 | GHS02 GHS05 GHS07 Dgr | H228 H314 H317 H413 |  |  |  |
@@ -699,7 +719,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 024-001-00-0 | chromium (VI) trioxide | 215-607-8 | 1333-82-0 | Ox. Sol. 1 Carc. 1A Muta. 1B Repr. 2 Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 3 * STOT RE 1 Skin Corr. 1A Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H271 H350 H340 H361f ^***^ H330 H311 H301 H372 ^**^ H314 H334 H317 H400 H410 | GHS03 GHS06 GHS08 GHS05 GHS09 Dgr | H271 H350 H340 H361f ^***^ H330 H311 H301 H372 ^**^ H314 H334 H317 H410 |  | STOT SE 3; H335: C ≥ 1 % |  |
 | 024-002-00-6 | potassium dichromate | 231-906-6 | 7778-50-9 | Ox. Sol. 2 Carc. 1B Muta. 1B Repr. 1B Acute Tox. 2 * Acute Tox. 3 * STOT RE 1 Acute Tox. 4 * Skin Corr. 1B Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H272 H350 H340 H360FD H330 H301 H372 ^**^ H312 H314 H334 H317 H400 H410 | GHS03 GHS06 GHS08 GHS05 GHS09 Dgr | H272 H350 H340 H360FD H330 H301 H372 ^**^ H312 H314 H334 H317 H410 |  | STOT SE 3; H335: C ≥ 5 % | 3 |
 | 024-003-00-1 | ammonium dichromate | 232-143-1 | 7789-09-5 | Ox. Sol. 2 ^****^ Carc. 1B Muta. 1B Repr. 1B Acute Tox. 2 * Acute Tox. 3 * STOT RE 1 Acute Tox. 4 * Skin Corr. 1B Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H272 H350 H340 H360FD H330 H301 H372 ^**^ H312 H314 H334 H317 H400 H410 | GHS03 GHS06 GHS08 GHS05 GHS09 Dgr | H272 H350 H340 H360FD H330 H301 H372 ^**^ H312 H314 H334 H317 H410 |  | STOT SE 3; H335: C ≥ 5 % Resp. Sens.; H334: C ≥ 2 % Skin Sens.; H317: C ≥ 2 % | G3 |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 024-004-00-7 | sodium dichromate | 234-190-3 | 10588-01-9 | Ox. Sol. 2 Carc. 1B Muta. 1B Repr. 1B Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 4 * STOT RE 1 Skin Corr. 1B Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H272 H350 H340 H360FD H330 H301 H312 H372** H314 H334 H317 H400 H410 | GHS03 GHS06 GHS05 GHS08 GHS09 Dgr | H272 H350 H340 H360FD H330 H301 H312 H372** H314 H334 H317 H410 |  | Resp. Sens. 1; H334: C ≥ 0,2 % Skin Sens. 1; H317: C ≥ 0,2 % STOT SE 3; H335: C ≥ 5 % | 3 |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) ————— |  |  |  |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
@@ -740,12 +760,12 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 027-003-00-X | cobalt sulfide | 215-273-3 | 1317-42-6 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  | M=10 |  |
 | 027-004-00-5 | cobalt dichloride | 231-589-4 | 7646-79-9 | Carc. 1B Muta. 2 Repr. 1B Acute Tox. 4 * Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360F*** H302 H334 H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H341 H360F*** H302 H334 H317 H410 |  | Carc. 1B; H350i: C ≥ 0,01 % M=10 | 1 |
 | 027-005-00-0 | cobalt sulfate | 233-334-2 | 10124-43-3 | Carc. 1B Muta. 2 Repr. 1B Acute Tox. 4 * Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360F*** H302 H334 H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H341 H360F*** H302 H334 H317 H410 |  | Carc. 1B; H350i: C ≥ 0,01 % M=10 | 1 |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 027-006-00-6 | cobalt di(acetate) | 200-755-8 | 71-48-7 | Carc. 1B Muta. 2 Repr. 1B Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360F*** H334 H317 H400 H410 | GHS08 GHS09 Dgr | H350i H341 H360F*** H334 H317 H410 |  | Carc. 1B; H350i: C ≥ 0,01 % M = 10 | 1 |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 027-007-00-1 | zinc hexacyanocobaltate(III), tertiary butyl alcohol/polypropylene glycol complex | 425-240-7 | — | Eye Dam. 1 Aquatic Chronic 2 | H318 H411 | GHS05 GHS09 Dgr | H318 H411 |  |  |  |
 | 027-008-00-7 | complex of cobalt(III)-bis(*N*-phenyl-4-(5-ethylsulfonyl-2-hydroxyphenylazo)-3-hydroxynaphthylamide), hydrated (n H2O, 2 < n < 3) | 427-390-9 | — | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 027-009-00-2 | cobalt dinitrate | 233-402-1 | 10141-05-6 | Carc. 1B Muta. 2 Repr. 1B Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360F*** H334 H317 H400 H410 | GHS08 GHS09 Dgr | H350i H341 H360F*** H334 H317 H410 |  | Carc. 1B; H350i: C ≥ 0,01 % M = 10 | 1 |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 027-010-00-8 | cobalt carbonate | 208-169-4 | 513-79-1 | Carc. 1B Muta. 2 Repr. 1B Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360F*** H334 H317 H400 H410 | GHS08 GHS09 Dgr | H350i H341 H360F*** H334 H317 H410 |  | Carc. 1B; H350i: C ≥ 0,01 % M=10 | 1 |
@@ -762,11 +782,11 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 028-006-00-9 | nickel (II) sulfide; [1] nickel sulfide; [2] millerite [3] | 240-841-2 [1] 234-349-7 [2] - [3] | 16812-54-7 [1] 11113-75-0 [2] 1314-04-1 [3] | Carc. 1A Muta. 2 STOT RE 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H372** H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H341 H372** H317 H410 |  |  |  |
 | 028-007-00-4 | trinickel disulfide; nickel subsulfide; [1] heazlewoodite [2] | 234-829-6 [1] - [2] | 12035-72-2 [1] 12035-71-1 [2] | Carc. 1A Muta. 2 STOT RE 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H372** H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H341 H372** H317 H410 |  |  |  |
 | 028-008-00-X | nickel dihydroxide; [1] nickel hydroxide [2] | 235-008-5 [1] 234-348-1 [2] | 12054-48-7 [1] 11113-74-9 [2] | Carc. 1A Repr. 1B Muta. 2 STOT RE 1 Acute Tox. 4 * Acute Tox. 4 * Skin Irrit. 2 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H360D*** H341 H372** H332 H302 H315 H334 H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H360D*** H341 H372** H332 H302 H315 H334 H317 H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 028-009-00-5 | nickel sulfate | 232-104-9 | 7786-81-4 | Carc. 1A Muta. 2 Repr. 1B STOT RE 1 Acute Tox. 4 * Acute Tox. 4 * Skin Irrit. 2 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360D*** H372** H332 H302 H315 H334 H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H341 H360D*** H372** H332 H302 H315 H334 H317 H410 |  | STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,1 % ≤ C < 1 % Skin Irrit. 2; H315: C ≥ 20 % Skin Sens. 1; H317: C ≥ 0,01 % M = 1 |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 028-010-00-0 | nickel carbonate; basic nickel carbonate; carbonic acid, nickel (2+) salt; [1] carbonic acid, nickel salt; [2] [μ-[carbonato(2-)-*O*:*O*']] dihydroxy trinickel; [3] [carbonato(2-)] tetrahydroxytrinickel [4] | 222-068-2 [1] 240-408-8 [2] 265-748-4 [3] 235-715-9 [4] | 3333-67-3 [1] 16337-84-1 [2] 65405-96-1 [3] 12607-70-4 [4] | Carc. 1A Muta. 2 Repr. 1B STOT RE 1 Acute Tox. 4 * Acute Tox. 4 * Skin Irrit. 2 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360D*** H372** H332 H302 H315 H334 H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H341 H360D*** H372** H332 H302 H315 H334 H317 H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 028-011-00-6 | nickel dichloride | 231-743-0 | 7718-54-9 | Carc. 1A Muta. 2 Repr. 1B Acute Tox. 3 * Acute Tox. 3 * STOT RE 1 Skin Irrit. 2 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360D*** H331 H301 H372** H315 H334 H317 H400 H410 | GHS06 GHS08 GHS09 Dgr | H350i H341 H360D*** H331 H301 H372** H315 H334 H317 H410 |  | STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,1 % < C < 1 % Skin Irrit. 2; H315: C ≥ 20 % Skin Sens. 1; H317: C ≥ 0,01 % M = 1 |  |
 | 028-012-00-1 | nickel dinitrate; [1] nitric acid, nickel salt [2] | 236-068-5 [1] 238-076-4 [2] | 13138-45-9 [1] 14216-75-2 [2] | Ox. Sol. 2 Carc. 1A Muta. 2 Repr. 1B STOT RE 1 Acute Tox. 4 * Acute Tox. 4 * Skin Irrit. 2 Eye Dam. 1 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H272 H350i H341 H360D*** H372** H332 H302 H315 H318 H334 H317 H400 H410 | GHS03 GHS05 GHS08 GHS07 GHS09 Dgr | H272 H350i H341 H360D*** H372** H332 H302 H315 H318 H334 H317 H410 |  | STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,1 % < C < 1 % Skin Irrit. 2; H315: C ≥ 20 % Skin Sens. 1; H317: C ≥ 0,01 % M = 1 |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
@@ -778,7 +798,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 028-018-00-4 | nickel bis(sulfamidate); nickel sulfamate | 237-396-1 | 13770-89-3 | Carc. 1A Muta. 2 Repr. 1B STOT RE 1 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360D*** H372** H334 H317 H400 H410 | GHS08 GHS09 Dgr | H350i H341 H360D*** H372** H334 H317 H410 |  | STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,1 % ≤ C < 1 % Skin Sens. 1; H317: C ≥ 0,01 % M=1 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 028-019-00-X | nickel bis(tetrafluoroborate) | 238-753-4 | 14708-14-6 | Carc. 1A Muta. 2 Repr. 1B STOT RE 1 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360D*** H372** H334 H317 H400 H410 | GHS08 GHS09 Dgr | H350i H341 H360D*** H372** H334 H317 H410 |  | STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,1 % ≤ C < 1 % Skin Sens. 1; H317: C ≥ 0,01 % M=1 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 028-021-00-0 | nickel diformate; [1] formic acid, nickel salt; [2] formic acid, copper nickel salt [3] | 222-101-0 [1] 239-946-6 [2] 268-755-0 [3] | 3349-06-2 [1] 15843-02-4 [2] 68134-59-8 [3] | Carc. 1A Muta. 2 Repr. 1B STOT RE 1 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360D*** H372** H334 H317 H400 H410 | GHS08 GHS09 Dgr | H350i H341 H360D*** H372** H334 H317 H410 |  | STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,1 % ≤ C < 1 % Skin Sens. 1; H317: C ≥ 0,01 % M=1 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 028-022-00-6 | nickel di(acetate); [1] nickel acetate [2] | 206-761-7 [1] 239-086-1 [2] | 373-02-4 [1] 14998-37-9 [2] | Carc. 1A Muta. 2 Repr. 1B STOT RE 1 Acute Tox. 4 * Acute Tox. 4 * Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360D*** H372** H332 H302 H334 H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H341 H360D*** H372** H332 H302 H334 H317 H410 |  | STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,1 % ≤ C < 1 % Skin Sens. 1; H317: C ≥ 0,01 % M = 1 |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 028-024-00-7 | nickel dibenzoate | 209-046-8 | 553-71-9 | Carc. 1A Muta. 2 Repr. 1B STOT RE 1 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360D*** H372** H334 H317 H400 H410 | GHS08 GHS09 Dgr | H350i H341 H360D*** H372** H334 H317 H410 |  | STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,1 % ≤ C < 1 % Skin Sens. 1; H317: C ≥ 0,01 % M=1 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
@@ -809,7 +829,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 028-049-00-3 | nickel selenide | 215-216-2 | 1314-05-2 | Carc. 1A STOT RE 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H372** H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H372** H317 H410 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 028-050-00-9 | silicic acid, lead nickel salt | — | 68130-19-8 | Carc. 1A Repr. 1A STOT RE 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H360Df H372** H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H360Df H372** H317 H410 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 028-051-00-4 | nickel diarsenide; [1] nickel arsenide [2] | 235-103-1 [1] 248-169-1 [2] | 12068-61-0 [1] 27016-75-7 [2] | Carc. 1A STOT RE 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H372** H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H350i H372** H317 H410 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 028-052-00-X | nickel barium titanium primrose priderite; C.I. Pigment Yellow 157; C.I. 77900 | 271-853-6 | 68610-24-2 | Carc. 1A STOT RE 1 Skin Sens. 1 | H350i H372** H317 | GHS08 GHS07 Dgr | H350i H372** H317 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 028-053-00-5 | nickel dichlorate; [1] nickel dibromate; [2] ethyl hydrogen sulfate, nickel(II) salt [3] | 267-897-0 [1] 238-596-1 [2] 275-897-7 [3] | 67952-43-6 [1] 14550-87-9 [2] 71720-48-4 [3] | Carc. 1A Muta. 2 Repr. 1B STOT RE 1 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H350i H341 H360D*** H372** H334 H317 H400 H410 | GHS08 GHS09 Dgr | H350i H341 H360D*** H372** H334 H317 H410 |  | STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,1 % ≤ C < 1 % Skin Sens. 1; H317: C ≥ 0,01 %1 M=1 | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
@@ -849,12 +869,15 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 030-010-00-0 | 2-dodec-1-enylbutanedioic acid, 4-methyl ester zinc salt | 430-740-3 | — | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 030-011-00-6 | trizinc bis(orthophosphate) | 231-944-3 | 7779-90-0 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
-| 030-012-00-1 | aluminium-magnesium-zinc-carbonate-hydroxide | 423-570-6 | 169314-88-9 | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 030-012-00-1 | aluminium-magnesium-zinc-carbonate-hydroxide | 423-570-6 | 169314-88-9 | Aquatic Chronic 4 | H413 |  | H413 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 030-013-00-7 | zinc oxide | 215-222-5 | 1314-13-2 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 030-015-00-8 | tetrazinc(2+)bis(hexacyanocobalt(3+))diacetate | 440-060-9 | — | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 031-001-00-4 | gallium arsenide | 215-114-8 | 1303-00-0 | Carc. 1B | H350 | GHS08 | H350 |  |  |  |
+| STOT RE 1 | H372 (sistemas respiratório e hematopoiético) | Dgr | H372 (sistemas respiratório e hematopoiético) |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 033-001-00-X | arsenic | 231-148-6 | 7440-38-2 | Acute Tox. 3 * Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H331 H301 H400 H410 | GHS06 GHS09 Dgr | H331 H301 H410 |  |  |  |
 | 033-002-00-5 | arsenic compounds, with the exception of those specified elsewhere in this Annex | — | — | Acute Tox. 3 * Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H331 H301 H400 H410 | GHS06 GHS09 Dgr | H331 H301 H410 |  | * | A1 |
@@ -913,7 +936,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 050-005-00-7 | trimethyltin compounds, with the exception of those specified elsewhere in this Annex | — | — | Acute Tox. 2 * Acute Tox. 1 Acute Tox. 2 * Aquatic Acute 1 Aquatic Chronic 1 | H330 H310 H300 H400 H410 | GHS06 GHS09 Dgr | H330 H310 H300 H410 |  | * | A1 |
 | 050-006-00-2 | triethyltin compounds, with the exception of those specified elsewhere in this Annex | — | — | Acute Tox. 2 * Acute Tox. 1 Acute Tox. 2 * Aquatic Acute 1 Aquatic Chronic 1 | H330 H310 H300 H400 H410 | GHS06 GHS09 Dgr | H330 H310 H300 H410 |  | * | A1 |
 | 050-007-00-8 | tripropyltin compounds, with the exception of those specified elsewhere in this Annex | — | — | Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H331 H311 H301 H400 H410 | GHS06 GHS09 Dgr | H331 H311 H301 H410 |  | * | A1 |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 050-008-00-3 | tributyltin compounds, with the exception of those specified elsewhere in this Annex | — | — | Acute Tox. 3 * Acute Tox. 4 * STOT RE 1 Eye Irrit. 2 Skin Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H301 H312 H372** H319 H315 H400 H410 | GHS06 GHS08 GHS09 Dgr | H301 H312 H372** H319 H315 H410 |  | * STOT RE 1; H372: C ≥ 1 % STOT RE 2; H373: 0,25 % ≤ C < 1 % Skin Irrit. 2; H315: C ≥ 1 % Eye Irrit. 2; H319: C ≥ 1 % M = 10 | A 1 |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 050-009-00-9 | fluorotripentylstannane; [1] hexapentyldistannoxane [2] | 243-546-7 [1] 247-143-7 [2] | 20153-49-5 [1] 25637-27-8 [2] | Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H332 H312 H302 H400 H410 | GHS07 GHS09 Wng | H332 H312 H302 H410 |  | * | 1 |
@@ -934,6 +957,13 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 050-022-00-X | dibutyltin dichloride; (DBTC) | 211-670-0 | 683-18-1 | Muta. 2 Repr. 1B Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 4 * STOT RE 1 Skin Corr. 1B Aquatic Acute 1 Aquatic Chronic 1 | H341 H360FD H330 H301 H312 H372** H314 H400 H410 | GHS06 GHS05 GHS08 GHS09 Dgr | H341 H360FD H330 H301 H312 H372** H314 H410 |  | Skin Corr. 1B; H314: C ≥ 5 % Skin Irrit. 2; H315: 0,01 % ≤ C < 5 % Eye Dam. 1; H318: 3 % ≤ C < 5 % Eye Irrit. 2; H319: 0,01 % ≤ C < 3 % M=10 |  |
 | 050-023-00-5 | reaction mass of: bis[(2-ethyl-1-oxohexyl)oxy]dioctyl stannane; bis[((2-ethyl-1-oxohexyl)oxy)dioctylstannyl]oxide; bis(1-phenyl-1,3-decanedionyl)dioctyl stannane; ((2-ethyl-1-oxohexyl)oxy)-(1-phenyl-1,3-decanedionyl)dioctyl stannane | 422-920-5 | — | STOT RE 2 * Aquatic Acute 1 Aquatic Chronic 1 | H373** H400 H410 | GHS08 GHS09 Wng | H373** H410 |  | M=10 |  |
 | 050-024-00-0 | reaction mass of: tri-*p*-tolyltin hydroxide; hexa-*p*-tolyl-distannoxane | 432-230-6 | — | STOT RE 1 Acute Tox. 4 * Skin Irrit. 2 Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H372** H302 H315 H318 H317 H400 H410 | GHS05 GHS08 GHS07 GHS09 Dgr | H372** H302 H315 H318 H317 H410 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 050-025-00-6 | trichloromethylstannane | 213-608-8 | 993-16-8 | Repr. 2 | H361d | GHS08 Wng | H361d |  |  |  |
+| 050-026-00-1 | 2-ethylhexyl 10-ethyl-4-[[2-[(2-ethylhexyl)oxy]-2-oxoethyl]thio]-4-methyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate | 260-828-5 | 57583-34-3 | Repr. 2 | H361d | GHS08 Wng | H361d |  |  |  |
+| 050-027-00-7 | 2-ethylhexyl 10-ethyl-4,4-dioctyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate | 239-622-4 | 15571-58-1 | Repr. 1B | H360D | GHS08 Dgr | H360D |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 050-028-00-2 | 2-ethylhexyl 10-ethyl-4,4-dimethyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate | 260-829-0 | 57583-35-4 | Repr. 2 Acute Tox. 4 STOT RE 1 Skin Sens. 1A | H361d H302 H372 (sistema nervoso, sistema imunitário) H317 | GHS08 GHS07 Dgr | H361d H302 H372 (sistema nervoso, sistema imunitário) H317 |  |  |  |
+| 050-029-00-8 | dimethyltin dichloride | 212-039-2 | 753-73-1 | Repr. 2 Acute Tox. 2 Acute Tox. 3 Acute Tox. 3 STOT RE 1 Skin Corr. 1B | H361d H330 H301 H311 H372 (sistema nervoso, sistema imunitário) H314 | GHS08 GHS06 GHS05 Dgr | H361d H330 H301 H311 H372 (sistema nervoso, sistema imunitário) H314 | EUH071 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 051-001-00-8 | antimony trichloride | 233-047-2 | 10025-91-9 | Skin Corr. 1B Aquatic Chronic 2 | H314 H411 | GHS05 GHS09 Dgr | H314 H411 |  | STOT SE 3; H335: C ≥ 5 % |  |
 | 051-002-00-3 | antimony pentachloride | 231-601-8 | 7647-18-9 | Skin Corr. 1B Aquatic Chronic 2 | H314 H411 | GHS05 GHS09 Dgr | H314 H411 |  | STOT SE 3; H335: C ≥ 5 % |  |
@@ -945,7 +975,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 053-001-00-3 | iodine | 231-442-4 | 7553-56-2 | Acute Tox. 4 * Acute Tox. 4 * Aquatic Acute 1 | H332 H312 H400 | GHS07 GHS09 Wng | H332 H312 H400 |  |  |  |
 | 053-002-00-9 | hydrogen iodide | 233-109-9 | 10034-85-2 | Press. Gas Skin Corr. 1A | H314 | GHS04 GHS05 Dgr | H314 |  | Skin Corr. 1A; H314: C ≥ 10 % Skin Corr. 1B; H314: 2 % ≤ C < 10 % Skin Irrit. 2; H315: 02 % ≤ C < 2 % Eye Irrit. 2; H319: 02 % ≤ C < 2 % STOT SE 3; H335: C ≥ 02 % | U5 |
 | 053-002-01-6 | hydriodic acid... % | — | — | Skin Corr. 1B | H314 | GHS05 Dgr |  |  | Skin Corr. 1B; H314: C ≥ 25 % Skin Irrit. 2; H315: 10 % ≤ C < 25 % Eye Irrit. 2; H319: 10 % ≤ C < 25 % | B |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 053-003-00-4 | iodoxybenzene | — | 696-33-3 | Expl. **** | **** | **** | **** |  |  |  |
 | 053-004-00-X | calcium iodoxybenzoate | — | — | Expl. **** | **** | **** | **** |  |  | C |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
@@ -1035,7 +1065,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 601-012-00-4 | but-1-ene; [1] butene, mixed-1-and-2-isomers; [2] 2-methylpropene; [3] (*Z*)-but-2-ene; [4] (*E*)-but-2-ene [5] | 203-449-2 [1] 203-452-9 [2] 204-066-3 [3] 209-673-7 [4] 210-855-3 [5] | 106-98-9 [1] 107-01-7 [2] 115-11-7 [3] 590-18-1 [4] 624-64-6 [5] | Flam. Gas 1 Press. Gas | H220 | GHS02 GHS04 Dgr | H220 |  |  | C U |
 | 601-013-00-X | 3-butadiene; buta-3-diene | 203-450-8 | 106-99-0 | Flam. Gas 1 Press. Gas Carc. 1A Muta. 1B | H220 H350 H340 | GHS02 GHS04 GHS08 Dgr | H220 H350 H340 |  |  | D U |
 | 601-014-00-5 | isoprene (stabilised) 2-methyl-3-butadiene | 201-143-3 | 78-79-5 | Flam. Liq. 1 Carc. 1B Muta. 2 Aquatic Chronic 3 | H224 H350 H341 H412 | GHS02 GHS08 Dgr | H224 H350 H341 H412 |  |  | D |
-| 601-015-00-0 | acetylene; ethyne | 200-816-9 | 74-86-2 | Flam. Gas 1 Press. Gas | H220 | GHS02 GHS04 Dgr | H220 | EUH006 |  | U |
+| 601-015-00-0 | acetylene; ethyne | 200-816-9 | 74-86-2 | Flam. Gas 1 Press. Gas | H220 | GHS02 GHS04 Dgr | H220 | [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) —**◄** |  | U |
 | 601-016-00-6 | cyclopropane | 200-847-8 | 75-19-4 | Flam. Gas 1 Press. Gas | H220 | GHS02 GHS04 Dgr | H220 |  |  | U |
 | 601-017-00-1 | cyclohexane | 203-806-2 | 110-82-7 | Flam. Liq. 2 Asp. Tox. 1 Skin Irrit. 2 STOT SE 3 Aquatic Acute 1 Aquatic Chronic 1 | H225 H304 H315 H336 H400 H410 | GHS02 GHS08 GHS07 GHS09 Dgr | H225 H304 H315 H336 H410 |  |  |  |
 | 601-018-00-7 | methylcyclohexane | 203-624-3 | 108-87-2 | Flam. Liq. 2 Asp. Tox. 1 Skin Irrit. 2 STOT SE 3 Aquatic Chronic 2 | H225 H304 H315 H336 H411 | GHS02 GHS08 GHS07 GHS09 Dgr | H225 H304 H315 H336 H411 |  |  |  |
@@ -1043,10 +1073,14 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 601-020-00-8 | benzene | 200-753-7 | 71-43-2 | Flam. Liq. 2 Carc. 1A Muta. 1B STOT RE 1 Asp. Tox. 1 Eye Irrit. 2 Skin Irrit. 2 | H225 H350 H340 H372 ^**^ H304 H319 H315 | GHS02 GHS08 GHS07 Dgr | H225 H350 H340 H372 ^**^ H304 H319 H315 |  |  | E |
 | 601-021-00-3 | toluene | 203-625-9 | 108-88-3 | Flam. Liq. 2 Repr. 2 Asp. Tox. 1 STOT RE 2 * Skin Irrit. 2 STOT SE 3 | H225 H361d ^***^ H304 H373 ^**^ H315 H336 | GHS02 GHS08 GHS07 Dgr | H225 H361d ^***^ H304 H373 ^**^ H315 H336 |  |  |  |
 | 601-022-00-9 | *o*-xylene; [1] *p*-xylene; [2] *m*-xylene; [3] xylene [4] | 202-422-2 [1] 203-396-5 [2] 203-576-3 [3] 215-535-7 [4] | 95-47-6 [1] 106-42-3 [2] 108-38-3 [3] 1330-20-7 [4] | Flam. Liq. 3 Acute Tox. 4 * Acute Tox. 4 * Skin Irrit. 2 | H226 H332 H312 H315 | GHS02 GHS07 Wng | H226 H332 H312 H315 |  | * | C |
-| 601-023-00-4 | ethylbenzene | 202-849-4 | 100-41-4 | Flam. Liq. 2 Acute Tox. 4 * | H225 H332 | GHS02 GHS07 Dgr | H225 H332 |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 601-023-00-4 | ethylbenzene | 202-849-4 | 100-41-4 | Flam. Liq. 2 Acute Tox. 4* STOT RE 2 Asp. Tox. 1 | H225 H332 H373 (órgãos auditivos) H304 | GHS02 GHS07 GHS08 Dgr | H225 H332 H373 (órgãos auditivos) H304 |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 601-024-00-X | cumene; [1] propylbenzene [2] | 202-704-5 [1] 203-132-9 [2] | 98-82-8 [1] 103-65-1 [2] | Flam. Liq. 3 Asp. Tox. 1 STOT SE 3 Aquatic Chronic 2 | H226 H304 H335 H411 | GHS02 GHS08 GHS07 GHS09 Dgr | H226 H304 H335 H411 |  |  | C |
 | 601-025-00-5 | mesitylene; 5-trimethylbenzene | 203-604-4 | 108-67-8 | Flam. Liq. 3 STOT SE 3 Aquatic Chronic 2 | H226 H335 H411 | GHS02 GHS07 GHS09 Wng | H226 H335 H411 |  | STOT SE 3; H335: C ≥ 25 % |  |
-| 601-026-00-0 | styrene | 202-851-5 | 100-42-5 | Flam. Liq. 3 Acute Tox. 4 * Eye Irrit. 2 Skin Irrit. 2 | H226 H332 H319 H315 | GHS02 GHS07 Wng | H226 H332 H319 H315 |  | * | D |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 601-026-00-0 | styrene | 202-851-5 | 100-42-5 | Flam. Liq. 3 Repr. 2 Acute Tox. 4* STOT RE 1 Skin Irrit. 2 Eye Irrit. 2 | H226 H361d H332 H372 (órgãos auditivos) H315 H319 | GHS02 GHS08 GHS07 Dgr | H226 H361d H332 H372 (órgãos auditivos) H315 H319 |  | * | D |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 601-027-00-6 | 2-phenylpropene; α-methylstyrene | 202-705-0 | 98-83-9 | Flam. Liq. 3 Eye Irrit. 2 STOT SE 3 Aquatic Chronic 2 | H226 H319 H335 H411 | GHS02 GHS07 GHS09 Wng | H226 H319 H335 H411 |  | STOT SE 3; H335: C ≥ 25 % |  |
 | 601-028-00-1 | 2-methylstyrene; 2-vinyltoluene | 210-256-7 | 611-15-4 | Acute Tox. 4 * Aquatic Chronic 2 | H332 H411 | GHS07 GHS09 Wng | H332 H411 |  |  |  |
 | 601-029-00-7 | dipentene; limonene; [1] (*R*)-*p*-mentha-8-diene; d-limonene; [2] (*S*)-*p*-mentha-8-diene; l-limonene; [3] *trans*-1-methyl-4-(1-methylvinyl)cyclohexene; [4] (±)-1-methyl-4-(1-methylvinyl)cyclohexene [5] | 205-341-0 [1] 227-813-5 [2] 227-815-6 [3] 229-977-3 [4] 231-732-0 [5] | 138-86-3 [1] 5989-27-5 [2] 5989-54-8 [3] 6876-12-6 [4] 7705-14-8 [5] | Flam. Liq. 3 Skin Irrit. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H226 H315 H317 H400 H410 | GHS02 GHS07 GHS09 Wng | H226 H315 H317 H410 |  |  | C |
@@ -1114,6 +1148,14 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 601-084-00-7 | reaction mass of: 5-endo-butyl-bicyclo[2.2.1]hept-2-ene; 5-exo-butyl-bicyclo[2.2.1]hept-2-ene (80:20) | 435-180-3 | — | Asp. Tox. 1 Skin Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H304 H315 H400 H410 | GHS08 GHS07 GHS09 Dgr | H304 H315 H410 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 601-085-00-2 | isopentane; 2-methylbutane | 201-142-8 | 78-78-4 | Flam. Liq. 1 Asp. Tox. 1 STOT SE 3 Aquatic Chronic 2 | H224 H304 H336 H411 | GHS02 GHS08 GHS07 GHS09 Dgr | H224 H304 H336 H411 | EUH066 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 601-087-00-3 | 2,4,4-trimethylpentene | 246-690-9 | 25167-70-8 | Flam. Liq. 2 | H225 | GHS02 | H225 |  |  | D |
+| Asp. Tox. 1 | H304 | GHS07 | H304 |  |  |  |  |  |  |  |
+| STOT SE 3 | H336 | GHS08 Dgr | H336 |  |  |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 601-088-00-9 | 4-vinylcyclohexene | 202-848-9 | 100-40-3 | Carc. 2 | H351 | GHS08 Wng | H351 |  |  |  |
+| 601-089-00-4 | muscalure; cis-tricos-9-ene | 248-505-7 | 27519-02-4 | Skin Sens. 1B | H317 | GHS07 Wng | H317 |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 602-001-00-7 | chloromethane; methyl chloride | 200-817-4 | 74-87-3 | Flam. Gas 1 Press. Gas Carc. 2 STOT RE 2 * | H220 H351 H373 ^**^ | GHS02 GHS04 GHS08 Dgr | H220 H351 H373 ^**^ |  |  | U |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |  |  |  |  |  |  |  |  |
 | 602-002-00-2 | bromomethane; methylbromide | 200-813-2 | 74-83-9 | Press. Gas Muta. 2 Acute Tox. 3 * Acute Tox. 3 * STOT RE 2 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Aquatic Acute 1 Ozone 1 | H341 H331 H301 H373 ** H319 H335 H315 H400 H420 | GHS04 GHS06 GHS08 GHS09 Dgr | H341 H331 H301 H373 ** H319 H335 H315 H400 H420 |  |  | U |
@@ -1121,7 +1163,14 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 602-003-00-8 | dibromomethane | 200-824-2 | 74-95-3 | Acute Tox. 4 * Aquatic Chronic 3 | H332 H412 | GHS07 Wng | H332 H412 |  | * |  |
 | 602-004-00-3 | dichloromethane; methylene chloride | 200-838-9 | 75-09-2 | Carc. 2 | H351 | GHS08 Wng | H351 |  |  |  |
 | 602-005-00-9 | methyl iodide; iodomethane | 200-819-5 | 74-88-4 | Carc. 2 Acute Tox. 4 * Acute Tox. 3 * Acute Tox. 3 * STOT SE 3 Skin Irrit. 2 | H351 H312 H331 H301 H335 H315 | GHS06 GHS08 Dgr | H351 H312 H331 H301 H335 H315 |  |  |  |
-| 602-006-00-4 | trichloromethane; chloroform | 200-663-8 | 67-66-3 | Carc. 2 Acute Tox. 4 * STOT RE 2 * STOT RE 2 * Skin Irrit. 2 | H351 H302 H373 ^**^ H373 ^**^ H315 | GHS07 GHS08 Wng | H351 H302 H373 ^**^ H373 ^**^ H315 |  | * STOT RE 2; H373: C ≥ 5 % |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 602-006-00-4 | chloroform; trichloromethane | 200-663-8 | 67-66-3 | Carc. 2 | H351 | GHS06 | H351 |  |  |  |
+| Repr. 2 | H361d | GHS08 | H361d |  |  |  |  |  |  |  |
+| Acute Tox. 3 | H331 | Dgr | H331 |  |  |  |  |  |  |  |
+| Acute Tox. 4 | H302 |  | H302 |  |  |  |  |  |  |  |
+| STOT RE 1 | H372 |  | H372 |  |  |  |  |  |  |  |
+| Eye Irrit. 2 | H319 |  | H319 |  |  |  |  |  |  |  |
+| Skin Irrit. 2 | H315 |  | H315 |  |  |  |  |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 602-007-00-X | bromoform; tribromomethane | 200-854-6 | 75-25-2 | Acute Tox. 3 * Acute Tox. 4 * Eye Irrit. 2 Skin Irrit. 2 Aquatic Chronic 2 | H331 H302 H319 H315 H411 | GHS06 GHS09 Dgr | H331 H302 H319 H315 H411 |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |  |  |  |  |  |  |  |  |
@@ -1277,7 +1326,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 603-020-00-3 | ethyl methyl ether | — | 540-67-0 | Flam. Gas 1 Press. Gas | H220 | GHS02 GHS04 Dgr | H220 |  |  | U |
 | 603-021-00-9 | methyl vinyl ether | 203-475-4 | 107-25-5 | Flam. Gas 1 Press. Gas | H220 | GHS02 GHS04 Dgr | H220 |  |  | D U |
 | 603-022-00-4 | diethyl ether; ether | 200-467-2 | 60-29-7 | Flam. Liq. 1 Acute Tox. 4 * STOT SE 3 | H224 H302 H336 | GHS02 GHS07 Dgr | H224 H302 H336 | EUH019 EUH066 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 603-023-00-X | ethylene oxide; oxirane | 200-849-9 | 75-21-8 | Press. Gas Flam. Gas 1 Carc. 1B Muta. 1B Acute Tox. 3 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 | H220 H350 H340 H331 H319 H335 H315 | GHS02 GHS04 GHS06 GHS08 Dgr | H220 H350 H340 H331 H319 H335 H315 |  |  | U |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 603-024-00-5 | 4-dioxane | 204-661-8 | 123-91-1 | Flam. Liq. 2 Carc. 2 Eye Irrit. 2 STOT SE 3 | H225 H351 H319 H335 | GHS02 GHS08 GHS07 Dgr | H225 H351 H319 H335 | EUH019 EUH066 |  | D |
@@ -1331,7 +1380,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 603-058-00-0 | 3-propylene oxide | 207-964-3 | 503-30-0 | Flam. Liq. 2 Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * | H225 H332 H312 H302 | GHS02 GHS07 Dgr | H225 H332 H312 H302 |  |  |  |
 | 603-059-00-6 | hexan-1-ol | 203-852-3 | 111-27-3 | Acute Tox. 4 * | H302 | GHS07 Wng | H302 |  |  |  |
 | 603-060-00-1 | 2'-bioxirane; 2:4-diepoxybutane | 215-979-1 | 1464-53-5 | Carc. 1B Muta. 1B Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 3 * Skin Corr. 1B | H350 H340 H330 H311 H301 H314 | GHS06 GHS08 GHS05 Dgr | H350 H340 H330 H311 H301 H314 |  |  |  |
-| 603-061-00-7 | tetrahydro-2-furylmethanol; tetrahydrofurfuryl alcohol | 202-625-6 | 97-99-4 | Eye Irrit. 2 | H319 | GHS07 Wng | H319 |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 603-061-00-7 | tetrahydro-2-furylmethanol; tetrahydrofurfuryl alcohol | 202-625-6 | 97-99-4 | Repr. 1B Eye Irrit. 2 | H360Df H319 | GHS08 GHS07 Dgr | H360Df H319 |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 603-062-00-2 | tetrahydrofuran-5-diyldimethanol | 203-239-0 | 104-80-3 | Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 | H319 H335 H315 | GHS07 Wng | H319 H335 H315 |  | STOT SE 3; H335: C ≥ 10 % |  |
 | 603-063-00-8 | 3-epoxypropan-1-ol; glycidol; oxiranemethanol | 209-128-3 | 556-52-5 | Carc. 1B Muta. 2 Repr. 1B Acute Tox. 3 * Acute Tox. 4 * Acute Tox. 4 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 | H350 H341 H360F ^***^ H331 H312 H302 H319 H335 H315 | GHS06 GHS08 Dgr | H350 H341 H360F ^***^ H331 H312 H302 H319 H335 H315 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
@@ -1373,7 +1424,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 603-094-00-7 | 3-bis(3-epoxypropoxy)-2-dimethylpropane | 241-536-7 | 17557-23-2 | Skin Irrit. 2 Skin Sens. 1 | H315 H317 | GHS07 Wng | H315 H317 |  |  |  |
 | 603-095-00-2 | 2-(propyloxy)ethanol; EGPE | 220-548-6 | 2807-30-9 | Acute Tox. 4 * Eye Irrit. 2 | H312 H319 | GHS07 Wng | H312 H319 |  |  |  |
 | 603-096-00-8 | 2-(2-butoxyethoxy)ethanol; diethylene glycol monobutyl ether | 203-961-6 | 112-34-5 | Eye Irrit. 2 | H319 | GHS07 Wng | H319 |  |  |  |
-| 603-097-00-3 | 1',1''-nitrilotripropan-2-ol; triisopropanolamine | 204-528-4 | 122-20-3 | Eye Irrit. 2 Aquatic Chronic 3 | H319 H412 | GHS07 Wng | H319 H412 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 603-097-00-3 | 1,1’,1»-nitrilotripropan-2-ol; triisopropanolamine | 204-528-4 | 122-20-3 | Eye Irrit. 2 | H319 | GHS07 Wng | H319 |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 603-098-00-9 | 2-phenoxyethanol | 204-589-7 | 122-99-6 | Acute Tox. 4 * Eye Irrit. 2 | H302 H319 | GHS07 Wng | H302 H319 |  |  |  |
 | 603-099-00-4 | 3-(*N*-methyl-*N*-(4-methylamino-3-nitrophenyl)amino)propane-2-diol hydrochloride | 403-440-5 | 93633-79-5 | Acute Tox. 4 * Aquatic Chronic 3 | H302 H412 | GHS07 Wng | H302 H412 |  |  |  |
 | 603-100-00-8 | 2-dimethoxypropane | 404-630-0 | 7778-85-0 | Flam. Liq. 2 | H225 | GHS02 Dgr | H225 | EUH019 |  |  |
@@ -1482,7 +1535,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 603-192-00-X | (*E*,*E*)-3,7,11-trimethyldodeca-1,4,6,10-tetraen-3-ol | 423-240-1 | 125474-34-2 | Skin Irrit. 2 Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H315 H318 H317 H400 H410 | GHS05 GHS07 GHS09 Dgr | H315 H318 H317 H410 |  |  |  |
 | 603-193-00-5 | disodium 9,10-anthracenedioxide | 426-030-8 | 46492-07-3 | Skin Corr. 1A | H314 | GHS05 Dgr | H314 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 603-194-00-0 | 2-(2-aminoethylamino)ethanol; (AEEA) | 203-867-5 | 111-41-1 | Repr. 1B Skin Corr. 1B Skin Sens. 1 | H360Df H314 H317 | GHS05 GHS08 GHS07 Dgr | H360Df H314 H317 |  | STOT SE 3; H335: C ≥ 5 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 603-195-00-6 | 2-[4-(4-methoxyphenyl)-6-phenyl-5-triazin-2-yl]-phenol | 430-810-3 | 154825-62-4 | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
@@ -1556,7 +1609,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 604-027-00-4 | 2-methyl-5-(3-tetramethylbutyl)hydroquinone | 400-530-6 | — | Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 2 | H318 H317 H411 | GHS05 GHS07 GHS09 Dgr | H318 H317 H411 |  |  |  |
 | 604-028-00-X | 4-amino-3-fluorophenol | 402-230-0 | 399-95-1 | Carc. 1B Acute Tox. 4 * Skin Sens. 1 Aquatic Chronic 2 | H350 H302 H317 H411 | GHS08 GHS07 GHS09 Dgr | H350 H302 H317 H411 |  |  |  |
 | 604-029-00-5 | 1-naphtol | 201-969-4 | 90-15-3 | Acute Tox. 4 * Acute Tox. 4 * STOT SE 3 Skin Irrit. 2 Eye Dam. 1 | H312 H302 H335 H315 H318 | GHS05 GHS07 Dgr | H312 H302 H335 H315 H318 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 604-030-00-0 | bisphenol A; 4,4’-isopropylidenediphenol | 201-245-8 | 80-05-7 | Repr. 2 STOT SE 3 Eye Dam. 1 Skin Sens. 1 | H361f*** H335 H318 H317 | GHS05 GHS08 GHS07 Dgr | H361f*** H335 H318 H317 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 604-031-00-6 | guaiacol | 201-964-7 | 90-05-1 | Acute Tox. 4 * Eye Irrit. 2 Skin Irrit. 2 | H302 H319 H315 | GHS07 Wng | H302 H319 H315 |  |  |  |
@@ -1606,11 +1659,11 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 604-073-00-5 | (*E*)-3-[1-[4-[2-(dimethylamino)ethoxy]phenyl]-2-phenylbut-1-enyl]phenol | 428-010-4 | 82413-20-5 | Carc. 2 Repr. 1B Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H351 H360F*** H317 H400 H410 | GHS08 GHS07 GHS09 Dgr | H351 H360F*** H317 H410 |  |  |  |
 | 604-074-00-0 | tetrabromobisphenol-A; 2,2',6,6'-tetrabromo-4,4'-isopropylidenediphenol | 201-236-9 | 79-94-7 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
 | 604-075-00-6 | 4-(1,1,3,3-tetramethylbutyl)phenol; 4-*tert*-octylphenol | 205-426-2 | 140-66-9 | Skin Irrit. 2 Eye Dam. 1 Aquatic Acute 1 Aquatic Chronic 1 | H315 H318 H400 H410 | GHS05 GHS09 Dgr | H315 H318 H410 |  | M=10 |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 604-076-00-1 | phenolphthalein | 201-004-7 | 77-09-8 | Carc. 1B Muta. 2 Repr. 2 | H350 H341 H361f*** | GHS08 Dgr | H350 H341 H361f*** |  | Carc. 1B; H350: C ≥ 1 % |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 604-077-00-7 | 2-benzotriazol-2-yl-4-methyl-6-(2-methylallyl)phenol | 419-750-9 | 98809-58-6 | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 604-079-00-8 | 4,4'-(1,3-phenylene-bis(1-methylethylidene))bis-phenol | 428-970-4 | 13595-25-0 | Repr. 2 Skin Sens. 1 Aquatic Chronic 2 | H361f*** H317 H411 | GHS08 GHS07 GHS09 Wng | H361f*** H317 H411 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 604-080-00-3 | 4-fluoro-3-trifluoromethylphenol | 432-560-0 | 61721-07-1 | Acute Tox. 4 * Skin Corr. 1A Skin Sens. 1 Aquatic Chronic 2 | H332 H314 H317 H411 | GHS05 GHS07 GHS09 Dgr | H332 H314 H317 H411 |  |  |  |
@@ -1620,18 +1673,24 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 604-084-00-5 | 1-ethoxy-2,3-difluorobenzene | 441-000-4 | 121219-07-6 | Acute Tox. 4 * Aquatic Chronic 3 | H302 H412 | GHS07 Wng | H302 H412 |  |  |  |
 | 604-087-00-1 | reaction mass of: 1,2-naphthoquinonediazide-5-sulfonylchloride (or sulfonic acid)monoester with 4,4'-(1-(4-(1-(4-hydroxyphenyl)-1-methylethyl)phenyl)ethylidene)bisphenol; 1,2-naphthoquinonediazide-5-sulfonylchloride (or sulfonic acid)diester with 4,4'-(1-(4-(1-(4-hydroxyphenyl)-1-methylethyl)phenyl)ethylidene)bisphenol; 1,2-naphthoquinonediazide-5-sulfonylchloride (or sulfonic acid)triester with 4,4'-(1-(4-(1-(4-hydroxyphenyl)-1-methylethyl)phenyl)ethylidene)bisphenol | 433-640-8 | — | Pyr. Sol. 1 Aquatic Chronic 4 | H250 H413 | GHS02 Dgr | H250 H413 | EUH044 |  |  |
 | 604-089-00-2 | 2-methyl-5-*tert*-butylthiophenol | 444-970-7 | — | Flam. Liq. 3 Repr. 2 STOT RE 2 * Asp. Tox. 1 Eye Irrit. 2 Skin Irrit. 2 Skin Sens. 1 STOT SE 3 Aquatic Acute 1 Aquatic Chronic 1 | H226 H361d*** H373** H304 H319 H315 H317 H336 H400 H410 | GHS02 GHS08 GHS07 GHS09 Dgr | H226 H361d*** H373** H304 H319 H315 H317 H336 H410 |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 604-090-00-8 | 4-*tert*-butylphenol | 202-679-0 | 98-54-4 | Repr. 2 Skin Irrit. 2 Eye Dam. 1 | H361f H315 H318 | GHS08 GHS05 Dgr | H361f H315 H318 |  |  |  |
+| 604-091-00-3 | etofenprox (ISO); 2-(4-ethoxyphenyl)-2-methylpropyl 3-phenoxybenzyl ether | 407-980-2 | 80844-07-1 | Lact. Aquatic Acute 1 Aquatic Chronic 1 | H362 H400 H410 | GHS09 Wng | H362 H410 |  | M = 100 M = 1 000 |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 605-001-00-5 | formaldehyde …% | 200-001-8 | 50-00-0 | Carc. 1B Muta. 2 Acute Tox. 3* Acute Tox. 3* Acute Tox. 3* Skin Corr. 1B Skin Sens. 1 | H350 H341 H301 H311 H331 H314 H317 | GHS08 GHS06 GHS05 Dgr | H350 H341 H301 H311 H331 H314 H317 |  | * Skin Corr. 1B; H314: C ≥ 25 % Skin Irrit. 2; H315: 5 % ≤ C < 25 % Eye Irrit. 2; H319: 5 % ≤ C < 25 % STOT SE 3; H335: C ≥ 5 % Skin Sens. 1; H317: C ≥ 0,2 % | B, D |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
-| 605-001-00-5 | formaldehyde...% | 200-001-8 | 50-00-0 | Carc. 2 Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Skin Corr. 1B Skin Sens. 1 | H351 H331 H311 H301 H314 H317 | GHS06 GHS08 GHS05 Dgr | H351 H331 H311 H301 H314 H317 |  | * Skin Corr. 1B; H314: C ≥25 % Skin Irrit. 2; H315: 5 % ≤ C < 25 % Eye Irrit. 2; H319: 5 % ≤ C < 25 % STOT SE 3; H335: C ≥ 5 % Skin Sens. 1; H317: C ≥ 2 % | B D |
 | 605-002-00-0 | 5-trioxan; trioxymethylene | 203-812-5 | 110-88-3 | Flam. Sol. 1 Repr. 2 STOT SE 3 | H228 H361d ^***^ H335 | GHS02 GHS08 GHS07 Dgr | H228 H361d ^***^ H335 |  |  | T |
 | 605-003-00-6 | acetaldehyde; ethanal | 200-836-8 | 75-07-0 | Flam. Liq. 1 Carc. 2 Eye Irrit. 2 STOT SE 3 | H224 H351 H319 H335 | GHS02 GHS08 GHS07 Dgr | H224 H351 H319 H335 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 605-004-00-1 | 2,4,6-trimethyl-1,3,5-trioxane; paraldehyde | 204-639-8 | 123-63-7 | Flam. Liq. 3 | H226 | GHS02 Wng | H226 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 605-005-00-7 | 2,4,6,8-tetramethyl-1,3,5,7-tetraoxacyclooctane; metaldehyde | 203-600-2 | 108-62-3 | Flam. Sol. 2 Acute Tox. 4 * | H228 H302 | GHS02 GHS07 Wng | H228 H302 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 605-006-00-2 | butyraldehyde | 204-646-6 | 123-72-8 | Flam. Liq. 2 | H225 | GHS02 Dgr | H225 |  |  |  |
 | 605-007-00-8 | 1-dimethoxyethane; dimethyl acetal | 208-589-8 | 534-15-6 | Flam. Liq. 2 | H225 | GHS02 Dgr | H225 |  |  |  |
-| 605-008-00-3 | acrylaldehyde; acrolein; prop-2-enal | 203-453-4 | 107-02-8 | Flam. Liq. 2 Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 3 * Skin Corr. 1B Aquatic Acute 1 | H225 H330 H311 H301 H314 H400 | GHS02 GHS06 GHS05 GHS09 Dgr | H225 H330 H311 H301 H314 H400 |  |  | D |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 605-008-00-3 | acrolein; prop-2-enal; acrylaldehyde | 203-453-4 | 107-02-8 | Flam. Liq. 2 Acute Tox. 1 Acute Tox. 2 Acute Tox. 3 Skin Corr. 1B Aquatic Acute 1 Aquatic Chronic 1 | H225 H330 H300 H311 H314 H400 H410 | GHS02 GHS06 GHS05 GHS09 Dgr | H225 H330 H300 H311 H314 H410 | EUH071 | Skin Corr. 1 B; H314: C ≥ 0,1 % M = 100 M = 1 | D |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 605-009-00-9 | crotonaldehyde; 2-butenal; [1] (*E*)-2-butenal; (*E*)-crotonaldehyde [2] | 224-030-0 [1] 204-647-1 [2] | 4170-30-3 [1] 123-73-9 [2] | Flam. Liq. 2 Muta. 2 Acute Tox. 2 * Acute Tox. 3 * Acute Tox. 3 * STOT RE 2 * STOT SE 3 Skin Irrit. 2 Eye Dam. 1 Aquatic Acute 1 | H225 H341 H330 H311 H301 H373 ^**^ H335 H315 H318 H400 | GHS02 GHS06 GHS08 GHS05 GHS09 Dgr | H225 H341 H330 H311 H301 H373 ^**^ H335 H315 H318 H400 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 605-010-00-4 | 2-furaldehyde | 202-627-7 | 98-01-1 | Carc. 2 Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 4 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 | H351 H331 H301 H312 H319 H335 H315 | GHS06 GHS08 Dgr | H351 H331 H301 H312 H319 H335 H315 |  |  |  |
@@ -1787,13 +1846,13 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 606-106-00-9 | 1-(4-(*trans*-4-butylcyclohexyl)phenyl)ethanone | 427-320-7 | 83626-30-6 | Skin Sens. 1 Aquatic Chronic 4 | H317 H413 | GHS07 Wng | H317 H413 |  |  |  |
 | 606-107-00-4 | 8-azaspiro[4.5]decane-7,9-dione | 427-770-4 | 1075-89-4 | Acute Tox. 3 * Aquatic Chronic 2 | H301 H411 | GHS06 GHS09 Dgr | H301 H411 |  |  |  |
 | 606-108-00-X | 1,1,1,2,2,4,5,5,5-nonafluoro-4-(trifluoromethyl)-3-pentanone | 436-710-6 | 756-13-8 | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 606-109-00-5 | 2-(4-methyl-3-pentenyl)anthraquinone | 428-320-1 | 71308-16-2 | Acute Tox. 4 * Skin Sens. 1 Aquatic Chronic 4 | H302 H317 H413 | GHS07 Wng | H302 H317 H413 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 606-110-00-0 | 5-ethoxy-5*H*-furan-2-one | 428-330-4 | 2833-30-9 | Skin Corr. 1B Acute Tox. 4 * Acute Tox. 4 * STOT RE 2 * Skin Sens. 1 | H314 H312 H302 H373** H317 | GHS05 GHS08 GHS07 Dgr | H314 H312 H302 H373** H317 |  |  |  |
 | 606-111-00-6 | 5-amino-6-methyl-1,3-dihydrobenzoimidazol-2-one | 428-410-9 | 67014-36-2 | Acute Tox. 4 * Skin Sens. 1 Aquatic Chronic 2 | H302 H317 H411 | GHS07 GHS09 Wng | H302 H317 H411 |  |  |  |
 | 606-112-00-1 | (4a*R**,8a*R**)-4a,5,9,10,11,12-hexahydro-3-methoxy-11-methyl-6*H*-benzofuro[3a,3,2-ef][2]benzazepin-6-one | 428-690-2 | 1668-86-6 | Acute Tox. 4 * Eye Irrit. 2 Aquatic Chronic 3 | H302 H319 H412 | GHS07 Wng | H302 H319 H412 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 606-113-00-7 | 1-[4-(4-benzoylphenylsulfanyl)phenyl]-2-methyl-2-(4-methylphenylsulfonyl)propan-1-one | 429-040-0 | 272460-97-6 | Eye Dam. 1 Aquatic Chronic 4 | H318 H413 | GHS05 Dgr | H318 H413 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 606-114-00-2 | 4,4',5,5',6,6',7,7'-octachloro-(2,2')biisoindolyl-1,1',3,3'-tetraone | 429-150-9 | 67887-47-2 | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
@@ -1827,6 +1886,15 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 606-143-00-0 | abamectin (combination of avermectin B1a and avermectin B1b) (ISO) [1] | _ [1] | 71751-41-2 [1] | Repr. 2 Acute Tox. 2 Acute Tox. 1 STOT RE 1 Aquatic Acute 1 Aquatic Chronic 1 | H361d H300 H330 H372 (nervous system) H400 H410 | GHS06 GHS08 GHS09 Dgr | H361d H300 H330 H372 (nervous system) H410 |  | STOT RE 1; H372: C ≥ 5 % STOT RE 2; H373: 0,5 % ≤ C < 5 % M = 10 000 |  |
 | avermectin B1a (purity ≥ 80 %); [2] | 265-610-3 [2] | 65195-55-3 [2] |  |  |  |  |  |  |  |  |
 | 606-144-00-6 | acequinocyl (ISO); 3-dodecyl-1,4-dioxo-1,4-dihydronaphthalen-2-yl acetate | — | 57960-19-7 | Skin Sens. 1 STOT SE 1 STOT RE 2 Aquatic Acute 1 Aquatic Chronic 1 | H317 H370 (lung) (inhalation) H373 (blood system) H400 H410 | GHS07 GHS08 GHS09 Dgr | H317 H370 (lung) (inhalation) H373 (blood system) H410 |  | M = 1 000 |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 606-145-00-1 | sulcotrione (ISO); 2-[2-chloro-4-(methylsulfonyl)benzoyl]cyclohexane-1,3-dione |  | 99105-77-8 | Repr. 2 | H361d | GHS08 | H361d |  | M = 1 M = 10 |  |
+| STOT RE 2 | H373 (rins) | GHS07 | H373 (rins) |  |  |  |  |  |  |  |
+| Skin Sens. 1A | H317 | GHS09 | H317 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 | Wng |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 606-146-00-7 | tralkoxydim (ISO); 2-(N-ethoxypropanimidoyl)-3-hydroxy-5-mesitylcyclohex-2-en-1-one | — | 87820-88-0 | Carc. 2 Acute Tox. 4 Aquatic Chronic 2 | H351 H302 H411 | GHS08 GHS07 GHS09 Wng | H351 H302 H411 |  |  |  |
+| 606-147-00-2 | cycloxydim (ISO); 2-(N-ethoxybutanimidoyl)-3-hydroxy-5-(tetrahydro-2*H*-thiopyran-3-yl)cyclohex-2-en-1-one | 405-230-9 | 101205-02-1 | Repr. 2 | H361d | GHS08 Wng | H361d |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 607-001-00-0 | formic acid... % | 200-579-1 | 64-18-6 | Skin Corr. 1A | H314 | GHS05 Dgr | H314 |  | Skin Corr. 1A; H314: C ≥ 90 % Skin Corr. 1B; H314: 10 % ≤ C < 90 % Skin Irrit. 2; H315: 2 % ≤ C < 10 % Eye Irrit. 2; H319: 2 % ≤ C < 10 % | B |
 | 607-002-00-6 | acetic acid... % | 200-580-7 | 64-19-7 | Flam. Liq. 3 Skin Corr. 1A | H226 H314 | GHS02 GHS05 Dgr | H226 H314 |  | Skin Corr. 1A; H314: C ≥ 90 % Skin Corr. 1B; H314: 25 % ≤ C < 90 % Skin Irrit. 2; H315: 10 % ≤ C < 25 % Eye Irrit. 2; H319: 10 % ≤ C < 25 % | B |
@@ -1856,7 +1924,12 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-020-00-4 | ethyl chloroformate | 208-778-5 | 541-41-3 | Flam. Liq. 2 Acute Tox. 2 * Acute Tox. 4 * Skin Corr. 1B | H225 H330 H302 H314 | GHS02 GHS06 GHS05 Dgr | H225 H330 H302 H314 |  |  |  |
 | 607-021-00-X | methyl acetate | 201-185-2 | 79-20-9 | Flam. Liq. 2 Eye Irrit. 2 STOT SE 3 | H225 H319 H336 | GHS02 GHS07 Dgr | H225 H319 H336 | EUH066 |  |  |
 | 607-022-00-5 | ethyl acetate | 205-500-4 | 141-78-6 | Flam. Liq. 2 Eye Irrit. 2 STOT SE 3 | H225 H319 H336 | GHS02 GHS07 Dgr | H225 H319 H336 | EUH066 |  |  |
-| 607-023-00-0 | vinyl acetate | 203-545-4 | 108-05-4 | Flam. Liq. 2 | H225 | GHS02 Dgr | H225 |  |  | D |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 607-023-00-0 | vinyl acetate | 203-545-4 | 108-05-4 | Flam. Liq. 2 | H225 | GHS02 | H225 |  |  | D |
+| Carc. 2 | H351 | GHS08 | H351 |  |  |  |  |  |  |  |
+| Acute Tox. 4 | H332 | GHS07 | H332 |  |  |  |  |  |  |  |
+| STOT SE 3 | H335 | Dgr | H335 |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 607-024-00-6 | propyl acetate; [1] isopropyl acetate [2] | 203-686-1 [1] 203-561-1 [2] | 109-60-4 [1] 108-21-4 [2] | Flam. Liq. 2 Eye Irrit. 2 STOT SE 3 | H225 H319 H336 | GHS02 GHS07 Dgr | H225 H319 H336 | EUH066 |  | C |
 | 607-025-00-1 | *n*-butyl acetate | 204-658-1 | 123-86-4 | Flam. Liq. 3 STOT SE 3 | H226 H336 | GHS02 GHS07 Wng | H226 H336 | EUH066 |  |  |
 | 607-026-00-7 | *sec*-butyl acetate; [1] isobutyl acetate; [2] *tert*-butyl acetate [3] | 203-300-1 [1] 203-745-1 [2] 208-760-7 [3] | 105-46-4 [1] 110-19-0 [2] 540-88-5 [3] | Flam. Liq. 2 | H225 | GHS02 Dgr | H225 | EUH066 |  | C |
@@ -2025,7 +2098,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-174-00-2 | reaction mass of dodecyl 3-(2,2,4,4-tetramethyl-21-oxo-7-oxa-3,20-diazadispiro(5,1,11,2)henicosan-20-yl)propionate and tetradecyl 3-(2,2,4,4-tetramethyl-21-oxo-7-oxa-3,20-diazadispiro(5,1,11,2)henicosan-20-yl)propionate | 400-580-9 | — | Skin Irrit. 2 Aquatic Chronic 2 | H315 H411 | GHS07 GHS09 Wng | H315 H411 |  |  |  |
 | 607-175-00-8 | methyl 2-(2-nitrobenzylidene)acetoacetate | 400-650-9 | 39562-27-1 | Skin Sens. 1 Aquatic Chronic 2 | H317 H411 | GHS07 GHS09 Wng | H317 H411 |  |  |  |
 | 607-176-00-3 | reaction mass of α-3-(3-(2*H*-benzotriazol-2-yl)-5-*tert*-butyl-4-hydroxyphenyl)propionyl-ω-hydroxypoly(oxyethylene) and α-3-(3-(2*H*-benzotriazol-2-yl)-5-*tert*-butyl-4-hydroxyphenyl)propionyl-ω-3-(3-(2*H*-benzotriazol-2-yl)-5-*tert*-butyl-4-hydroxyphenyl)propionyloxypoly(oxyethylene) | 400-830-7 | — | Skin Sens. 1 Aquatic Chronic 2 | H317 H411 | GHS07 GHS09 Wng | H317 H411 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 607-177-00-9 | tribenuron-methyl (ISO); methyl 2-[N-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-N-methylcarbamoylsulfamoyl]benzoate | 401-190-1 | 101200-48-0 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  | M = 100 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 607-178-00-4 | methyl α-((4,6-dimethoxypyrimidin-2-yl)ureidosulphonyl)-*o*-toluate | 401-340-6 | 83055-99-6 | Skin Sens. 1 Aquatic Chronic 2 | H317 H411 | GHS07 GHS09 Wng | H317 H411 |  |  |  |
@@ -2102,7 +2175,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-242-00-1 | tetrachlorophthalic anhydride | 204-171-4 | 117-08-8 | Eye Dam. 1 Resp. Sens. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H318 H334 H317 H400 H410 | GHS08 GHS05 GHS09 Dgr | H318 H334 H317 H410 |  |  |  |
 | 607-243-00-7 | sodium 3,6-dichloro-*o*-anisate; [1] 3,6-dichloro-*o*-anisic acid, compound with 2,2'-iminodiethanol (1:1); [2] 3,6-dichloro-*o*-anisic acid, compound with 2-aminoethanol (1:1) [3] | 217-846-3 [1] 246-590-5 [2] 258-527-9 [3] | 1982-69-0 [1] 25059-78-3 [2] 53404-28-7 [3] | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
 | 607-244-00-2 | isooctyl acrylate | 249-707-8 | 29590-42-9 | Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H319 H335 H315 H400 H410 | GHS07 GHS09 Wng | H319 H335 H315 H410 |  | STOT SE 3; H335: C ≥ 10 % |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 607-245-00-8 | tert-butyl acrylate | 216-768-7 | 1663-39-4 | Flam. Liq. 2 Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * STOT SE 3 Skin Irrit. 2 Skin Sens. 1 Aquatic Chronic 2 | H225 H332 H312 H302 H335 H315 H317 H411 | GHS02 GHS07 GHS09 Dgr | H225 H332 H312 H302 H335 H315 H317 H411 |  |  | D |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 607-246-00-3 | allyl methacrylate; 2-methyl-2-propenoic acid 2-propenyl ester | 202-473-0 | 96-05-9 | Flam. Liq. 3 Acute Tox. 3 * Acute Tox. 4 * Acute Tox. 4 * Aquatic Acute 1 | H226 H331 H312 H302 H400 | GHS02 GHS06 GHS09 Dgr | H226 H331 H312 H302 H400 |  |  |  |
@@ -2384,7 +2457,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-501-00-9 | reaction mass of: triphenylthiophosphate and tertiary butylated phenyl derivatives | 421-820-9 | 192268-65-8 | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
 | 607-502-00-4 | (*N*-benzyl-*N*,*N*,*N*-tributyl)ammonium 4-dodecylbenzenesulfonate | 422-200-0 | 178277-55-9 | Skin Corr. 1B Acute Tox. 4 * Aquatic Chronic 2 | H314 H302 H411 | GHS05 GHS07 GHS09 Dgr | H314 H302 H411 |  |  |  |
 | 607-503-00-X | 2,4,6-tri-*n*-propyl-2,4,6-trioxo-1,3,5,2,4,6-trioxatriphosphorinane | 422-210-5 | 68957-94-8 | Skin Corr. 1B | H314 | GHS05 Dgr | H314 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 607-504-00-5 | diammonium 1-hydroxy-2-(4-(4-carboxyphenylazo)-2,5-dimethoxyphenylazo)-7-amino-3-naphthalenesulfonate | 422-670-7 | — | Repr. 2 Acute Tox. 3 * STOT RE 2 * Aquatic Acute 1 Aquatic Chronic 1 | H361f H301 H373** H400 H410 | GHS06 GHS08 GHS09 Dgr | H361f H301 H373** H410 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 607-505-00-0 | pentasodium 7-(4-(4-(5-amino-4-sulfonato-2-(4-((2-(sulfonato-ethoxy)sulfonyl)phenylazo)phenylamino)-6-chloro-1,3,5-triazin-2-yl)amino-2-ureidophenylazo)naphtalene-1,3,6-trisulfonate | 422-930-1 |  | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
@@ -2404,7 +2477,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-515-00-5 | reaction mass of: disodium hexyldiphenyl ether disulphonate; disodium dihexyldiphenyl ether disulphonate | 429-650-7 | 147732-60-3 | Eye Irrit. 2 Aquatic Chronic 2 | H319 H411 | GHS07 GHS09 Wng | H319 H411 |  |  |  |
 | 607-516-00-0 | *N*,*N*'-bis(trifluoroacetyl)-*S*,*S*'-bis-L-homocysteine | 429-670-6 | 105996-54-1 | Eye Dam. 1 Skin Sens. 1 | H318 H317 | GHS05 GHS07 Dgr | H318 H317 |  |  |  |
 | 607-517-00-6 | (*S*)-α-(acetylthio)benzenepropanoic acid | 430-300-0 | 76932-17-7 | Acute Tox. 4 * Eye Dam. 1 Skin Sens. 1 | H302 H318 H317 | GHS05 GHS07 Dgr | H302 H318 H317 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 607-518-00-1 | 3-oxoandrost-4-ene-17-β-carboxylic acid | 414-990-0 | 302-97-6 | Repr. 2 Aquatic Chronic 4 | H361f H413 | GHS08 Wng | H361f H413 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 607-519-00-7 | poly-[((4-((4-ethyl-ethylene)amino)phenyl)-((4-(ethyl-(2-oxyethylene)amino)phenyl)methinyl)cyclohexa-2,5-dienylidene)-*N*-ethyl-*N*-(2-hydroxyethyl)ammonium acetate] | 427-280-0 | 176429-27-9 | STOT SE 3 Skin Irrit. 2 Eye Dam. 1 Aquatic Acute 1 Aquatic Chronic 1 | H335 H315 H318 H400 H410 | GHS05 GHS07 GHS09 Dgr | H335 H315 H318 H410 |  |  |  |
@@ -2436,12 +2509,12 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-544-00-3 | ethyl 6,8-difluoro-1-(formylmethylamino)-1,4-dihydro-7-(4-methyl)piperazin-1-yl)-4-oxo-quinoline-3-carboxylate | 427-490-2 | 158585-86-5 | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
 | 607-545-00-9 | 1,2-dimethyl-3-(1-methylethenyl)cyclopentyl acetate | 424-070-0 | 94346-09-5 | Skin Irrit. 2 Aquatic Chronic 2 | H315 H411 | GHS07 GHS09 Wng | H315 H411 |  |  |  |
 | 607-546-00-4 | reaction mass of: methyl {[5-acetylamino-4-(2-chloro-4-nitrophenylazo)phenyl]methoxycarbonylmethylamino}acetate; methyl {[5-acetylamino-4-(2-chloro-4-nitrophenylazo)phenyl]ethoxycarbonylmethylamino}acetate | 424-290-7 | 188070-47-5 | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 607-547-00-X | 18-methylnonadecyl 2,2-dimethylpropanoate | 424-370-1 | 125496-22-2 | Skin Irrit. 2 Skin Sens. 1 Aquatic Chronic 4 | H315 H317 H413 | GHS07 Wng | H315 H317 H413 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 607-548-00-5 | 1-(2,4-dichlorophenyl)-2-(1*H*-imidazol-1-yl)ethanone methanesulfonate | 431-010-7 | 154486-26-7 | Acute Tox. 4 * Eye Dam. 1 Aquatic Chronic 2 | H302 H318 H411 | GHS05 GHS07 GHS09 Dgr | H302 H318 H411 |  |  |  |
 | 607-549-00-0 | methyl (*E*)-2((3-(1,3-benzodioxol-5-yl)-2-methyl-1-propenyl)amino)benzoate | 424-430-7 | 125778-19-0 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 607-550-00-6 | 2-amino-4-bromo-5-chlorobenzoic acid | 424-700-4 | — | Eye Dam. 1 Aquatic Chronic 3 | H318 H412 | GHS05 Dgr | H318 H412 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 607-551-00-1 | tetrabutylammonium 2-amino-6-iodopurinate | 424-710-9 | 156126-48-6 | Acute Tox. 4 * Acute Tox. 4 * STOT RE 2 * Skin Irrit. 2 Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 2 | H312 H302 H373** H315 H318 H317 H411 | GHS05 GHS08 GHS07 GHS09 Dgr | H312 H302 H373** H315 H318 H317 H411 |  |  |  |
@@ -2484,7 +2557,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-588-00-3 | reaction mass of: 2-ethylhexyl 2,3,4,5-tetrabromobenzoate; bis(2-ethylhexyl) 3,4,5,6-tetrabromophthalate | 428-050-2 | — | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  |  |  |
 | 607-589-00-9 | tetrakis(1,2,2,6,6-pentamethyl-4-piperidyl)-1,2,3,4-butanetetracarboxylate | 428-070-1 | 91788-83-9 | STOT RE 1 Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H372** H302 H400 H410 | GHS08 GHS07 GHS09 Dgr | H372** H302 H410 |  |  |  |
 | 607-590-00-4 | hexadecyl 3-[2-(5,5-dimethyl-2,4-dioxo-1,3-oxazolidin-3-yl)-4,4-dimethyl-3-oxovaleramido]-4-isopropoxybenzoate | 428-140-1 | 210706-50-6 | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 607-591-00-X | reaction mass of: trisodium 5-(4-fluoro-6-morpholin-4-yl-1,3,5-triazin-2-ylamino)-4-hydroxy-3-(4-(2-sulfooxyethanesulfonyl)phenylazo)naphthalene-2,7-disulfonate; disodium 3-(4-ethenesulfonylphenylazo)-5-(4-fluoro-6-morpholin-4-yl-1,3,5-triazin-2-ylamino)-4-hydroxynaphthalene-2,7-disulfonate | 428-400-4 | — | Eye Dam. 1 | H318 | GHS05 Dgr | H318 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 607-592-00-5 | di(C9-11-alkyl) cyclohexane-1,4-dicarboxylate | 428-870-0 | — | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
@@ -2508,7 +2581,13 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-610-00-1 | trisodium 4-hydroxy-6-(sulfonatomethylamino)-5-(2-(2-sulfatoethylsulfonyl)phenylazo)naphthalene-2-sulfonate | 430-280-3 | — | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
 | 607-611-00-7 | methyl 3-amino-2,2,3-trimethylbutyrate | 431-720-7 | 90886-53-6 | Skin Corr. 1B Acute Tox. 4 * Aquatic Chronic 3 | H314 H302 H412 | GHS05 GHS07 Dgr | H314 H302 H412 |  |  |  |
 | 607-612-00-2 | reaction mass of: 3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-1-octanesulfonic acid; ammonium 3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-1-octanesulfonate | 432-190-1 | 182176-52-9 | Acute Tox. 4 * STOT RE 2 * Eye Dam. 1 | H302 H373** H318 | GHS05 GHS08 GHS07 Dgr | H302 H373** H318 |  |  |  |
-| 607-613-00-8 | reaction mass of: succinic acid; monopersuccinic acid; dipersuccinic acid; monomethyl ester of succinic acid; monomethyl ester of persuccinic acid; dimethyl succinate; glutaric acid; monoperglutaric acid; diperglutaric acid; monomethyl ester of glutaric acid; monomethyl ester of perglutaric acid; dimethyl glutarate; adipic acid; monoperadipic acid; diperadipic acid; monomethyl ester of adipic acid; monomethyl ester of peradipic acid; dimethyl adipate; hydrogen peroxide; methanol; water | 432-790-1 | — | Muta. 2 Skin Corr. 1B Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * | H341 H314 H332 H312 H302 | GHS05 GHS08 GHS07 Dgr | H341 H314 H332 H312 H302 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 607-613-00-8 | reaction mass of: succinic acid monopersuccinic acid dipersuccinic acid monomethyl ester of succinic acid monomethyl ester of persuccinic acid dimethyl succinate glutaric acid monoperglutaric acid diperglutaric acid monomethyl ester of glutaric acid monomethyl ester of perglutaric acid dimethyl glutarate adipic acid monoperadipic acid diperadipic acid monomethyl ester of adipic acid monomethyl ester of peradipic acid dimethyl adipate hydrogen peroxide methanol water | 432-790-1 |  | Acute Tox. 4* | H332 | GHS07 | H332 |  |  |  |
+| Acute Tox. 4* | H312 | GHS05 | H312 |  |  |  |  |  |  |  |
+| Acute Tox. 4* | H302 | GHS08 | H302 |  |  |  |  |  |  |  |
+| Skin Corr. 1B | H314 | Dgr | H314 |  |  |  |  |  |  |  |
+| STOT SE 2 | H371 (olhos) |  | H371 (olhos) |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 607-614-00-3 | 2-(10-oxo-10*H*-9-oxa-10-phosphaphenanthren-10-ylmethyl)succinic acid | 426-480-5 | 63562-33-4 | Skin Sens. 1 Aquatic Chronic 3 | H317 H412 | GHS07 Wng | H317 H412 |  |  |  |
 | 607-615-00-9 | reaction product of thioglycerol and mercaptoacetic acid consisting mainly of 3-mercapto-1,2-bismercaptoacetoxypropane and oligomers of this substance | 431-120-5 | — | Acute Tox. 3 * Acute Tox. 4 * Eye Irrit. 2 Skin Sens. 1 | H331 H302 H319 H317 | GHS06 Dgr | H331 H302 H319 H317 |  |  |  |
 | 607-616-00-4 | 2,4-dichloro-5-fluorobenzoylchloride | 428-390-1 | 86393-34-2 | STOT SE 3 Skin Irrit. 2 Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 3 | H335 H315 H318 H317 H412 | GHS05 GHS07 Dgr | H335 H315 H318 H317 H412 |  |  |  |
@@ -2592,6 +2671,39 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-697-00-6 | *tert*-butyl propionate | — | 20487-40-5 | Flam. Liq. 2 | H225 | GHS02 Dgr | H225 |  |  | C |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R0618) |  |  |  |  |  |  |  |  |  |  |
 | 607-698-00-1 | 4-*tert*-butylbenzoic acid | 202-696-3 | 98-73-7 | Repr. 1B STOT RE 1 Acute Tox. 4 | H360F H372 H302 | GHS07 GHS08 Dgr | H360F H372 H302 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 607-699-00-7 | bifenthrin (ISO); (2-methylbiphenyl-3-yl)methyl *rel*-(1*R*,3*R*)-3-[(1*Z*)-2-chloro-3,3,3-trifluoroprop-1-en-1-yl]-2,2-dimethylcyclopropanecarboxylate |  | 82657-04-3 | Carc. 2 | H351 | GHS06 | H351 |  | M = 10 000 M = 100 000 |  |
+| Acute Tox. 3 | H331 | GHS08 | H331 |  |  |  |  |  |  |  |
+| Acute Tox. 2 | H300 | GHS09 | H300 |  |  |  |  |  |  |  |
+| STOT RE 1 | H372 (sistema nervoso) | Dgr | H372 (sistema nervoso) |  |  |  |  |  |  |  |
+| Skin Sens. 1B | H317 |  | H317 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| 607-700-00-0 | indoxacarb (ISO); methyl (4a*S*)-7-chloro-2-{(methoxycarbonyl)[4-(trifluoromethoxy)phenyl]carbamoyl}-2,5-dihydroindeno[1,2-*e*][1,3,4]oxadiazine-4a(3*H*)-carboxylate [1] |  | 173584-44-6 [1] | Acute Tox. 3 | H301 | GHS06 | H301 |  | M = 1 M = 1 |  |
+| Acute Tox. 4 | H332 | GHS08 | H332 |  |  |  |  |  |  |  |
+| STOT RE 1 | H372 (sangue, sistema nervoso, coração) | GHS09 | H372 (sangue, sistema nervoso, coração) |  |  |  |  |  |  |  |
+| Skin Sens. 1B | H317 | Dgr | H317 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| reaction mass of (S)- Indoxacarb and (R)- Indoxacarb 75:25; methyl 7-chloro-2-{(methoxycarbonyl)[4-(trifluoromethoxy)phenyl]carbamoyl}-2,5-dihydroindeno[1,2-*e*][1,3,4]oxadiazine-4a(3*H*)-carboxylate [2] | 144171-61-9 [2] |  |  |  |  |  |  |  |  |  |
+| 607-702-00-1 | dihexyl phthalate | 201-559-5 | 84-75-3 | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  |  |
+| 607-703-00-7 | ammoniumpentadeca- fluorooctanoate | 223-320-4 | 3825-26-1 | Carc. 2 | H351 | GHS08 | H351 |  |  |  |
+| Repr. 1B | H360D | GHS07 | H360D |  |  |  |  |  |  |  |
+| Lact. | H362 | GHS05 | H362 |  |  |  |  |  |  |  |
+| Acute Tox. 4 | H332 | Dgr | H332 |  |  |  |  |  |  |  |
+| Acute Tox. 4 | H302 |  | H302 |  |  |  |  |  |  |  |
+| STOT RE 1 | H372 (fígado) |  | H372 (fígado) |  |  |  |  |  |  |  |
+| Eye Dam.1 | H318 |  | H318 |  |  |  |  |  |  |  |
+| 607-704-00-2 | perfluorooctanoic acid | 206-397-9 | 335-67-1 | Carc. 2 | H351 | GHS08 | H351 |  |  |  |
+| Repr. 1B | H360D | GHS07 | H360D |  |  |  |  |  |  |  |
+| Lact. | H362 | GHS05 | H362 |  |  |  |  |  |  |  |
+| Acute Tox. 4 | H332 | Dgr | H332 |  |  |  |  |  |  |  |
+| Acute Tox. 4 | H302 |  | H302 |  |  |  |  |  |  |  |
+| STOT RE 1 | H372 (fígado) |  | H372 (fígado) |  |  |  |  |  |  |  |
+| Eye Dam. 1 | H318 |  | H318 |  |  |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 607-705-00-8 | benzoic acid | 200-618-2 | 65-85-0 | STOT RE 1 Skin Irrit. 2 Eye Dam. 1 | H372 (pulmões) (inalação) H315 H318 | GHS08 GHS05 Dgr | H372 (pulmões) (inalação) H315 H318 |  |  |  |
+| 607-706-00-3 | methyl 2,5-dichlorobenzoate | 220-815-7 | 2905-69-3 | Acute Tox. 4 STOT SE 3 Aquatic Chronic 2 | H302 H336 H411 | GHS07 GHS09 Wng | H302 H336 H411 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 608-001-00-3 | acetonitrile; cyanomethane | 200-835-2 | 75-05-8 | Flam. Liq. 2 Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * Eye Irrit. 2 | H225 H332 H312 H302 H319 | GHS02 GHS07 Dgr | H225 H332 H312 H302 H319 |  |  |  |
 | 608-002-00-9 | trichloroacetonitrile | 208-885-7 | 545-06-2 | Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Aquatic Chronic 2 | H331 H311 H301 H411 | GHS06 GHS09 Dgr | H331 H311 H301 H411 |  |  |  |
@@ -2605,7 +2717,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 608-008-00-1 | chloroacetonitrile | 203-467-0 | 107-14-2 | Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Aquatic Chronic 2 | H331 H311 H301 H411 | GHS06 GHS09 Dgr | H331 H311 H301 H411 |  |  |  |
 | 608-009-00-7 | malononitrile | 203-703-2 | 109-77-3 | Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H331 H311 H301 H400 H410 | GHS06 GHS09 Dgr | H331 H311 H301 H410 |  |  |  |
 | 608-010-00-2 | methacrylonitrile; 2-methyl-2-propene nitrile | 204-817-5 | 126-98-7 | Flam. Liq. 2 Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * Skin Sens. 1 | H225 H331 H311 H301 H317 | GHS02 GHS06 Dgr | H225 H331 H311 H301 H317 |  | * Skin Sens. 1; H317: C ≥ 0,2 % | D |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 608-011-00-8 | oxalonitrile; cyanogen | 207-306-5 | 460-19-5 | Press. Gas Flam. Gas 1 Acute Tox. 3 * Aquatic Acute 1 Aquatic Chronic 1 | H220 H331 H400 H410 | GHS02 GHS04 GHS06 GHS09 Dgr | H220 H331 H410 |  |  | U |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 608-012-00-3 | benzonitrile | 202-855-7 | 100-47-0 | Acute Tox. 4 * Acute Tox. 4 * | H312 H302 | GHS07 Wng | H312 H302 |  |  |  |
@@ -2663,9 +2775,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 608-054-00-2 | (*R*,*S*)-4-(4-dimethylamino-1-(4-fluorophenyl)-1-hydroxybutyl)-3-(hydroxymethyl)benzonitrile hemisulfate | 430-790-6 | — | Acute Tox. 4 * Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 2 | H302 H318 H317 H411 | GHS05 GHS07 GHS09 Dgr | H302 H318 H317 H411 |  |  |  |
 | 608-055-00-8 | fipronil (ISO); 5-amino-1-[2,6-dichloro-4-(trifluoromethyl)phenyl]-4-[(trifluoromethyl)sulfinyl]-1*H*-pyrazole-3-carbonitrile | — | 120068-37-3 | Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * STOT RE 1 Aquatic Acute 1 Aquatic Chronic 1 | H331 H311 H301 H372** H400 H410 | GHS06 GHS08 GHS09 Dgr | H331 H311 H301 H372** H410 |  | M=10 |  |
 | 608-056-00-3 | *N*-methyl-*N*-cyanomethylmorpholiniummethylsulfate | 429-340-1 | — | Acute Tox. 4 * Eye Dam. 1 | H302 H318 | GHS05 GHS07 Dgr | H302 H318 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 608-057-00-9 | 4-(cyanomethyl)-4-methylmorpholin-4-ium hydrogen sulfate | 431-200-1 | 208538-34-5 | Acute Tox. 4 * Eye Dam. 1 Skin Sens. 1 | H302 H318 H317 | GHS05 GHS07 Dgr | H302 H318 H317 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 608-058-00-4 | esfenvalerate (ISO); (S)-α-cyano-3-phenoxybenzyl-(S)-2-(4-chlorophenyl)-3-methylbutyrate | — | 66230-04-4 | Acute Tox. 3 * Acute Tox. 3 * Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H331 H301 H317 H400 H410 | GHS06 GHS09 Dgr | H331 H301 H317 H410 |  | M = 10000 |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 608-059-00-X | 5-amino-1-(2,6-dichloro-4-(trifluoromethyl)phenyl)-1*H*-pyrazole-3-carbonitrile | 421-240-6 | 120068-79-3 | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
@@ -2678,7 +2790,15 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 608-066-00-8 | salts of ioxynil with the exception of those specified elsewhere in this Annex | — | — | Repr. 2 Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 4 * STOT RE 2 * Eye Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H361d ^***^ H331 H301 H312 H373 ^**^ H319 H400 H410 | GHS06 GHS08 GHS09 Dgr | H361d ^***^ H331 H301 H312 H373 ^**^ H319 H410 |  | M=10 | A |
 | 609-001-00-6 | 1-nitropropane | 203-544-9 | 108-03-2 | Flam. Liq. 3 Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * | H226 H332 H312 H302 | GHS02 GHS07 Wng | H226 H332 H312 H302 |  | * |  |
 | 609-002-00-1 | 2-nitropropane | 201-209-1 | 79-46-9 | Flam. Liq. 3 Carc. 1B Acute Tox. 4 * Acute Tox. 4 * | H226 H350 H332 H302 | GHS02 GHS08 GHS07 Dgr | H226 H350 H332 H302 |  |  |  |
-| 609-003-00-7 | nitrobenzene | 202-716-0 | 98-95-3 | Carc. 2 Repr. 2 Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * STOT RE 1 Aquatic Chronic 2 | H351 H361f ^***^ H331 H311 H301 H372 ^**^ H411 | GHS06 GHS08 GHS09 Dgr | H351 H361f ^***^ H331 H311 H301 H372 ^**^ H411 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 609-003-00-7 | nitrobenzene | 202-716-0 | 98-95-3 | Carc. 2. | H351 | GHS06 | H351 |  |  |  |
+| Repr. 1B | H360F | GHS08 | H360F |  |  |  |  |  |  |  |
+| Acute Tox. 3 | H301 | Dgr | H301 |  |  |  |  |  |  |  |
+| Acute Tox. 3 | H331 |  | H331 |  |  |  |  |  |  |  |
+| Acute Tox. 3 | H311 |  | H311 |  |  |  |  |  |  |  |
+| STOT RE 1 | H372 (sangue) |  | H372 (sangue) |  |  |  |  |  |  |  |
+| Aquatic Chronic 3 | H412 |  | H412 |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 609-004-00-2 | dinitrobenzene; [1] 1,4-dinitrobenzene; [2] 1,3-dinitrobenzene; [3] 1,2-dinitrobenzene [4] | 246-673-6 [1] 202-833-7 [2] 202-776-8 [3] 208-431-8 [4] | 25154-54-5 [1] 100-25-4 [2] 99-65-0 [3] 528-29-0 [4] | Acute Tox. 2 * Acute Tox. 1 Acute Tox. 2 * STOT RE 2 * Aquatic Acute 1 Aquatic Chronic 1 | H330 H310 H300 H373 ^**^ H400 H410 | GHS06 GHS08 GHS09 Dgr | H330 H310 H300 H373 ^**^ H410 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 609-005-00-8 | 1,3,5-trinitrobenzene | 202-752-7 | 99-35-4 | Expl. 1.1 Acute Tox. 2 * Acute Tox. 1 Acute Tox. 2 * STOT RE 2 Aquatic Acute 1 Aquatic Chronic 1 | H201 H330 H310 H300 H373** H400 H410 | GHS01 GHS06 GHS08 GHS09 Dgr | H201 H330 H310 H300 H373** H410 |  |  |  |
@@ -2760,7 +2880,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 609-070-00-2 | 1,4-dichloro-2-(1,1,2,3,3,3-hexafluoropropoxy)-5-nitrobenzene | 415-580-4 | 130841-23-5 | Acute Tox. 4 * Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H302 H317 H400 H410 | GHS07 GHS09 Wng | H302 H317 H410 |  |  |  |
 | 609-071-00-8 | reaction mass of: 2-methylsulfanyl-4,6-bis-(2-hydroxy-4-methoxy-phenyl)-1,3,5-triazine; 2-(4,6-bis-methylsulfanyl-1,3,5-triazin-2-yl)-5-methoxy-phenol | 423-520-3 | 156137-33-6 | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 609-072-00-3 | 4-mesyl-2-nitrotoluene | 430-550-0 | 1671-49-4 | Repr. 2 Acute Tox. 4 * Skin Sens. 1 Aquatic Chronic 3 | H361f*** H302 H317 H412 | GHS08 GHS07 Wng | H361f*** H302 H317 H412 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 609-073-00-9 | lithium potassium sodium *N*,*N*''-bis{6-[7-[4-(4-chloro-1,3,5-triazin-2-yl)amino-4-(2-ureidophenylazo)]naphthalene-1,3,6-trisulfonato]}-*N*'-(2-aminoethyl)piperazine | 427-850-9 | — | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
@@ -2802,7 +2922,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 611-025-00-7 | disodium 4-amino-3-[[4'-[(2,4-diaminophenyl)azo][1,1'-biphenyl]-4-yl]azo]-5-hydroxy-6-(phenylazo)naphtalene-2,7-disulphonate; C.I. Direct Black 38 | 217-710-3 | 1937-37-7 | Carc. 1B Repr. 2 | H350 H361d ^***^ | GHS08 Dgr | H350 H361d ^***^ |  |  |  |
 | 611-026-00-2 | tetrasodium 3,3'-[[1,1'-biphenyl]-4,4'-diylbis(azo)]bis[5-amino-4-hydroxynaphthalene-2,7-disulphonate]; C.I. Direct Blue 6 | 220-012-1 | 2602-46-2 | Carc. 1B Repr. 2 | H350 H361d ^***^ | GHS08 Dgr | H350 H361d ^***^ |  |  |  |
 | 611-027-00-8 | disodium 3,3'-[[1,1'-biphenyl]-4,4'-diylbis(azo)]bis(4-aminonaphthalene-1-sulphonate); C.I. Direct Red 28 | 209-358-4 | 573-58-0 | Carc. 1B Repr. 2 | H350 H361d ^***^ | GHS08 Dgr | H350 H361d ^***^ |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 611-028-00-3 | *C*,*C*'-azodi(formamide) | 204-650-8 | 123-77-3 | Resp. Sens. 1 | H334 | GHS08 Dgr | H334 |  |  | G |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 611-029-00-9 | *o*-dianisidine based azo dyes; 4,4'-diarylazo-3,3'-dimethoxybiphenyl dyes with the exception of those mentioned elsewhere in this Annex | — | — | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  | A [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
@@ -2953,7 +3073,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 611-161-00-7 | trisodium [1,2'-(2-(8-amino-3,5-disulfonatonaphthalene)azo)-(4'-nitrobenzene)diolato-*O,O,N*][(*Z*)-2,2-((phenylcarbamoylprop-1'-enyl)azo)-5-sulfamoylbenzene)diolato-*O,O,N*]chromate(III) | 423-100-1 | — | Eye Dam. 1 | H318 | GHS05 Dgr | H318 |  |  |  |
 | 611-162-00-2 | 2,4-bis(((2-(dimethylammonio)ethyloxy)carbonyl)phen-2-ylazo)benzene-1,3-diolbis(methanesulfonate) | 429-600-4 | — | Acute Tox. 4 * Eye Dam. 1 Aquatic Chronic 2 | H302 H318 H411 | GHS05 GHS07 GHS09 Dgr | H302 H318 H411 |  |  |  |
 | 611-163-00-8 | 2,4-bis(((2-(dimethylammonio)ethyloxy)carbonyl)phen-2-ylazo)benzene-1,3-diol sulfate | 429-610-9 | — | Acute Tox. 4 * Eye Dam. 1 Aquatic Chronic 2 | H302 H318 H411 | GHS05 GHS07 GHS09 Dgr | H302 H318 H411 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 611-164-00-3 | reaction mass of: 2,2’-dimethyl-2,2’-azobutanenitrile; 2-methylpentanenitrile-2-azo-2’-(2’-methylpropanenitrile); 2,2’-dimethyl-2,2’-azoheptanenitrile; 2-methylheptanenitrile-2-azo-2’-(2’-methylpropanenitrile); 2-methylheptanenitrile-2-azo-2’-(2’-methylbutanenitrile) | 429-710-2 | — | Self-react. D Acute Tox. 4 * Aquatic Chronic 2 | H242 H302 H411 | GHS02 GHS07 GHS09 Dgr | H242 H302 H411 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 611-165-00-9 | reaction mass of: tetrasodium 4-amino-6-(5-(2,6-difluoropyrimidin-4-ylamino)-2-sulfonatophenylazo)-5-hydroxy-3-(4-(sulfatoethylsulfonyl)phenylazo)naphthalene-2,7-disulfonate; tetrasodium 4-amino-6-(5-(4,6-difluoropyrimidin-2-ylamino)-2-sulfonatophenylazo)-5-hydroxy-3-(4-(2-sulfatoethylsulfonyl)phenylazo)naphthalene-2,7-disulfonate | 431-830-5 | — | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
@@ -3114,7 +3234,12 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 612-117-00-X | C12-14—*tert*-alkylamine, methylphosphonic acid salt | 404-750-3 | 119415-07-5 | Acute Tox. 4 * Skin Corr. 1B Aquatic Chronic 2 | H302 H314 H411 | GHS05 GHS07 GHS09 Dgr | H302 H314 H411 |  |  |  |
 | 612-118-00-5 | A reaction mass of: (1,3-dioxo-2*H*-benz(de)isoquinolin-2-ylpropyl)hexadecyldimethylammonium 4-toluenesulfonate; (1,3-dioxo-2*H*-benz(de)isoquinolin-2-ylpropyl)hexadecyldimethylammonium bromide | 405-080-4 | — | Eye Dam. 1 Aquatic Acute 1 Aquatic Chronic 1 | H318 H400 H410 | GHS05 GHS09 Dgr | H318 H410 |  |  |  |
 | 612-119-00-0 | benzyldimethyloctadecylammonium 3-nitrobenzenesulfonate | 405-330-2 | — | Skin Irrit. 2 Eye Dam. 1 Aquatic Acute 1 Aquatic Chronic 1 | H315 H318 H400 H410 | GHS05 GHS09 Dgr | H315 H318 H410 |  |  |  |
-| 612-120-00-6 | aclonifen (ISO); 2-chloro-6-nitro-3-phenoxyaniline | 277-704-1 | 74070-46-5 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 612-120-00-6 | aclonifen (ISO); 2-chloro-6-nitro-3-phenoxyaniline | 277-704-1 | 74070-46-5 | Carc. 2 | H351 | GHS08 | H351 |  | M = 100 M = 10 |  |
+| Skin Sens. 1A | H317 | GHS07 | H317 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 | GHS09 |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 | Wng | H410 |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 612-121-00-1 | amines, polyethylenepoly-; HEPA | 268-626-9 | 68131-73-7 | Acute Tox. 4 * Acute Tox. 4 * Skin Corr. 1B Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H312 H302 H314 H317 H400 H410 | GHS05 GHS07 GHS09 Dgr | H312 H302 H314 H317 H410 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 612-122-00-7 | hydroxylamine … % [> 55 % in aqueous solution] | 232-259-2 | 7803-49-8 | Unst. Expl. Met. Corr. 1 Carc. 2 Acute Tox. 4 * Acute Tox. 4 * STOT RE 2 * STOT SE 3 Skin Irrit. 2 Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 | H200 H290 H351 H312 H302 H373** H335 H315 H318 H317 H400 | GHS01 GHS05 GHS08 GHS07 GHS09 Dgr | H200 H290 H351 H312 H302 H373** H335 H315 H318 H317 H400 |  |  | B |
@@ -3242,7 +3367,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 612-230-00-4 | *N*,*N*-bis(cocoyl-2-oxypropyl)-*N*,*N*-dibutylammonium bromide | 431-530-4 | — | Skin Corr. 1A Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H314 H317 H400 H410 | GHS05 GHS07 GHS09 Dgr | H314 H317 H410 |  |  |  |
 | 612-231-00-X | 3-((C12-18)-acylamino)-*N*-(2-((2-hydroxyethyl)amino)-2-oxoethyl)-*N*,*N*-dimethyl-1-propanaminium chloride | 427-370-1 | 164288-56-6 | Eye Dam. 1 Aquatic Acute 1 Aquatic Chronic 1 | H318 H400 H410 | GHS05 GHS09 Dgr | H318 H410 |  |  |  |
 | 612-232-00-5 | reaction mass of: triisopropanolamine salt of 1-amino-4-(3-propionamidoanilino)anthraquinone-2-sulfonic acid; triisopropanolamine salt of 1-amino-4-[3,4-dimethyl-5-(2-hydroxyethylaminosulfonyl)anilino]anthraquinone-2-sulfonic acid | 430-410-9 | 186148-38-9 | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 612-237-00-2 | hydroxylammonium hydrogensulfate; hydroxylamine sulfate(1:1); [1] hydroxylamine phosphate; [2] hydroxylamine dihydrogenphosphate; [3] hydroxylamine 4-methylbenzenesulfonate [4] | 233-154-4 [1] 244-077-0 [2] 242-818-2 [3] 258-872-5 [4] | 10046-00-1 [1] 20845-01-6 [2] 19098-16-9 [3] 53933-48-5 [4] | Expl. 1.1 Carc. 2 Acute Tox. 4 * Acute Tox. 4 * STOT RE 2 * Eye Irrit. 2 Skin Irrit. 2 Skin Sens. 1 Aquatic Acute 1 | H201 H351 H312 H302 H373** H319 H315 H317 H400 | GHS01 GHS08 GHS07 GHS09 Dgr | H201 H351 H312 H302 H373** H319 H315 H317 H400 |  |  | T |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 612-238-00-8 | (3-chloro-2-hydroxypropyl) trimethylammonium chloride … % | 222-048-3 | 3327-22-8 | Carc. 2 Aquatic Chronic 3 | H351 H412 | GHS08 Wng | H351 H412 |  |  | B |
@@ -3285,6 +3410,41 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 612-280-00-7 | 3-amino-9-ethyl carbazole; 9-ethylcarbazol-3-ylamine | 205-057-7 | 132-32-1 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R0618) |  |  |  |  |  |  |  |  |  |  |
 | 612-281-00-2 | leucomalachite green; N,N,N',N'-tetramethyl-4,4'-benzylidenedianiline | 204-961-9 | 129-73-7 | Carc. 2 Muta. 2 | H351 H341 | GHS08 Wng | H351 H341 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 612-282-00-8 | octadecylamine | 204-695-3 | 124-30-1 | Asp. Tox. 1 | H304 | GHS05 | H304 |  | M = 10 M = 10 |  |
+| STOT RE 2 | H373 (trato gastrointestinal, fígado, sistema imunitário) | GHS08 | H373 (trato gastrointestinal, fígado, sistema imunitário) |  |  |  |  |  |  |  |
+| Skin Irrit. 2 | H315 | GHS09 | H315 |  |  |  |  |  |  |  |
+| Eye Dam. 1 | H318 | Dgr | H318 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| 612-283-00-3 | (Z)-octadec-9-enylamine | 204-015-5 | 112-90-3 | Acute Tox. 4 | H302 | GHS05 | H302 |  | M = 10 M = 10 |  |
+| Asp Tox. 1 | H304 | GHS07 | H304 |  |  |  |  |  |  |  |
+| STOT SE 3 | H335 | GHS08 | H335 |  |  |  |  |  |  |  |
+| STOT RE 2 | H373 (trato gastrointestinal, fígado, sistema imunitário) | GHS09 | H373 (trato gastrointestinal, fígado, sistema imunitário) |  |  |  |  |  |  |  |
+| Skin Corr. 1B | H314 | Dgr | H314 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| 612-284-00-9 | amines, hydrogenated tallow alkyl | 262-976-6 | 61788-45-2 | Asp Tox. 1 | H304 | GHS08 | H304 |  | M = 10 M = 10 |  |
+| STOT RE 2 | H373 (trato gastrointestinal, fígado, sistema imunitário) | GHS05 | H373 (trato gastrointestinal, fígado, sistema imunitário) |  |  |  |  |  |  |  |
+| Skin Irrit. 2 | H315 | GHS09 | H315 |  |  |  |  |  |  |  |
+| Eye Dam. 1 | H318 | Dgr | H318 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| 612-285-00-4 | amines, coco alkyl | 262-977-1 | 61788-46-3 | Acute Tox. 4 | H302 | GHS05 | H302 |  | M = 10 M = 10 |  |
+| Asp. Tox. 1 | H304 | GHS07 | H304 |  |  |  |  |  |  |  |
+| STOT SE 3 | H335 | GHS08 | H335 |  |  |  |  |  |  |  |
+| STOT RE 2 | H373 (trato gastrointestinal, fígado, sistema imunitário) | GHS09 | H373 (trato gastrointestinal, fígado, sistema imunitário) |  |  |  |  |  |  |  |
+| Skin Corr. 1B | H314 | Dgr | H314 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| 612-286-00-X | amines, tallow alkyl | 263-125-1 | 61790-33-8 | Acute Tox. 4 | H302 | GHS05 | H302 |  | M = 10 M = 10 |  |
+| Asp. Tox. 1 | H304 | GHS07 | H304 |  |  |  |  |  |  |  |
+| STOT RE 2 | H373 (trato gastrointestinal, fígado, sistema imunitário) | GHS08 | H373 (trato gastrointestinal, fígado, sistema imunitário) |  |  |  |  |  |  |  |
+| Skin Corr. 1B | H314 | GHS09 | H314 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 | Dgr |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 612-287-00-5 | fluazinam (ISO); 3-chloro-N-[3-chloro-2,6-dinitro-4-(trifluoromethyl)phenyl]-5-(trifluoromethyl)pyridin-2-amine | — | 79622-59-6 | Repr. 2 Acute Tox. 4 Eye Dam. 1 Skin Sens. 1A Aquatic Acute 1 Aquatic Chronic 1 | H361d H332 H318 H317 H400 H410 | GHS08 GHS07 GHS05 GHS09 Dgr | H361d H332 H318 H317 H410 |  | M = 10 M = 10 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 613-001-00-1 | ethyleneimine; aziridine | 205-793-9 | 151-56-4 | Flam. Liq. 2 Carc. 1B Muta. 1B Acute Tox. 2 * Acute Tox. 1 Acute Tox. 2 * Skin Corr. 1B Aquatic Chronic 2 | H225 H350 H340 H330 H310 H300 H314 H411 | GHS02 GHS06 GHS08 GHS05 GHS09 Dgr | H225 H350 H340 H330 H310 H300 H314 H411 |  |  | D |
 | 613-002-00-7 | pyridine | 203-809-9 | 110-86-1 | Flam. Liq. 2 Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * | H225 H332 H312 H302 | GHS02 GHS07 Dgr | H225 H332 H312 H302 |  | * |  |
@@ -3295,7 +3455,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-007-00-4 | desmetryne (ISO); 6-isopropylamino-2-methylamino-4-methylthio-1,3,5-triazine | 213-800-1 | 1014-69-3 | Acute Tox. 4 * Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H312 H302 H400 H410 | GHS07 GHS09 Wng | H312 H302 H410 |  |  |  |
 | 613-008-00-X | dazomet (ISO); tetrahydro-3,5-dimethyl-1,3,5-thiadiazine-2-thione | 208-576-7 | 533-74-4 | Acute Tox. 4 * Eye Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H302 H319 H400 H410 | GHS07 GHS09 Wng | H302 H319 H410 |  |  |  |
 | 613-009-00-5 | 2,4,6-trichloro-1,3,5-triazine; cyanuric chloride | 203-614-9 | 108-77-0 | Acute Tox. 2 * Acute Tox. 4 * Skin Corr. 1B Skin Sens. 1 | H330 H302 H314 H317 | GHS06 GHS05 Dgr | H330 H302 H314 H317 | EUH014 | STOT SE 3; H335: C ≥ 5 % |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 613-010-00-0 | ametryn (ISO); *N*-ethyl-*N*'-isopropyl-6-(methylthio)-1,3,5-triazine-2,4-diamine | 212-634-7 | 834-12-8 | Acute Tox. 4 * Aquatic Acute 1 Aquatic Chronic 1 | H302 H400 H410 | GHS07 GHS09 Wng | H302 H410 |  | M = 100 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 613-011-00-6 | amitrole (ISO); 1,2,4-triazol-3-ylamine | 200-521-5 | 61-82-5 | Repr. 2 STOT RE 2 * Aquatic Chronic 2 | H361d ^***^ H373 ^**^ H411 | GHS08 GHS09 Wng | H361d ^***^ H373 ^**^ H411 |  |  |  |
@@ -3420,7 +3580,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-117-00-2 | diniconazole (ISO); (*E*)-β-[(2,4-dichlorophenyl)methylene]-α-(1,1-dimethylethyl)-1*H*—1,2,4-triazol-1-ethanol; (*E*)-(*RS*)-1-(2,4-dichlorophenyl)-4,4-dimethyl-2-(1*H*—1,2,4-triazol-1-yl)pent-1-en-3-ol | — | 76714-88-0 | Acute Tox. 4 (*) Aquatic Acute 1 Aquatic Chronic 1 | H302 H400 H410 | GHS07 GHS09 Wng | H302 H410 |  |  |  |
 | 613-118-00-8 | flubenzimine (ISO); *N*-[3-phenyl-4,5-bis[(trifluoromethyl)imino]thiazolidin-2-ylidene]aniline | 253-703-1 | 37893-02-0 | Eye Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H319 H400 H410 | GHS07 GHS09 Wng | H319 H410 |  |  |  |
 | 613-119-00-3 | (benzothiazol-2-ylthio)methyl thiocyanate; TCMTB | 244-445-0 | 21564-17-0 | Acute Tox. 2 (*) Acute Tox. 4 (*) Eye Irrit. 2 Skin Irrit. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H330 H302 H319 H315 H317 H400 H410 | GHS06 GHS09 Dgr | H330 H302 H319 H315 H317 H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 613-120-00-9 | bioresmethrin (ISO); (5-benzyl-3-furyl)methyl (1*R*)-2,2-dimethyl-3-(2-methylprop-1-en-1-yl)cyclopropanecarboxylate | 249-014-0 | 28434-01-7 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  | M = 1000 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 613-121-00-4 | chlorsulfuron (ISO); 2-chloro-*N*-[[(4-methoxy-6-methyl-1,3,5-triazin-2-yl)amino]carbonyl]benzenesulphonamide | 265-268-5 | 64902-72-3 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
@@ -3440,7 +3600,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-136-00-6 | *N*-cyclohexylbenzothiazole-2-sulphenamide | 202-411-2 | 95-33-0 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  |  |  |
 | 613-137-00-1 | methabenzthiazuron (ISO); 1-(1,3-benzothiazol-2-yl)1,3-dimethylurea | 242-505-0 | 18691-97-9 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
 | 613-138-00-7 | quinoxyfen (ISO); 5,7-dichloro-4-(4-fluorophenoxy)quinoline | — | 124495-18-7 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 613-139-00-2 | metsulfuron-methyl (ISO); methyl 2-{[(4-methoxy-6-methyl-1,3,5-triazin-2-yl)carbamoyl]sulfamoyl}benzoate | — | 74223-64-6 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  | M = 1000 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 613-140-00-8 | cycloheximide (ISO); 4-{(2*R*)-2-[(1*S*,3*S*,5*S*)-3,5-dimethyl-2-oxocyclohexyl]-2-hydroxyethyl}piperidine-2,6-dione | 200-636-0 | 66-81-9 | Muta. 2 Repr. 1B Acute Tox. 2 (*) Aquatic Chronic 2 | H341 H360D (***) H300 H411 | GHS06 GHS08 GHS09 Dgr | H341 H360D (***) H300 H411 |  |  |  |
@@ -3464,7 +3624,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-158-00-6 | 2,3-dichloro-5-trifluoromethyl-pyridine | 410-340-5 | 69045-84-7 | Acute Tox. 4 (*) Acute Tox. 4 (*) Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 2 | H332 H302 H318 H317 H411 | GHS05 GHS07 GHS09 Dgr | H332 H302 H318 H317 H411 |  |  |  |
 | 613-159-00-1 | fenazaquin (ISO); 4-[2-[4-(1,1-dimethylethyl)phenyl]-ethoxy]quinazoline | 410-580-0 | 120928-09-8 | Acute Tox. 3 (*) Acute Tox. 4 (*) Aquatic Acute 1 Aquatic Chronic 1 | H301 H332 H400 H410 | GHS06 GHS09 Dgr | H301 H332 H410 |  |  |  |
 | 613-160-00-7 | (1*S*)-2-methyl-2,5-diazobicyclo[2.2.1]heptane dihydrobromide | 411-000-9 | 125224-62-6 | Skin Sens. 1 | H317 | GHS07 Wng | H317 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 613-161-00-2 | (2,4-diaminopteridin-6-yl)methanol hydrobromide | 430-620-0 | 76145-91-0 | STOT RE 2 * Skin Sens. 1 Aquatic Chronic 3 | H373** H317 H412 | GHS08 GHS07 Wng | H373** H317 H412 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 613-162-00-8 | (6*R*-*trans*)-1-((7-ammonio-2-carboxylato-8-oxo-5-thia-1-azabicyclo-[4.2.0]oct-2-en-3-yl)methyl)pyridinium iodide | 423-260-0 | 100988-63-4 | Muta. 2 Skin Sens. 1 Aquatic Chronic 2 | H341 H317 H411 | GHS08 GHS07 GHS09 Wng | H341 H317 H411 |  |  |  |
@@ -3485,8 +3645,11 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-173-00-8 | fluquinconazole (ISO); 3-(2,4-dichlorophenyl)-6-fluoro-2-(1*H*—1,2,4-triazol-1-yl)quinazolin-4-(3*H*)-one | 411-960-9 | 136426-54-5 | Acute Tox. 3 (*) Acute Tox. 3 (*) STOT RE 1 Acute Tox. 4 (*) Skin Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H331 H301 H372 (**) H312 H315 H400 H410 | GHS06 GHS08 GHS09 Dgr | H331 H301 H372 (**) H312 H315 H410 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 613-174-00-3 | tetraconazole (ISO); (±) 2-(2,4-dichlorophenyl)-3-(1*H*-1,2,4-triazol-1-yl)propyl-1,1,2,2-tetrafluoroethylether | 407-760-6 | 112281-77-3 | Acute Tox. 4 * Acute Tox. 4 * Aquatic Chronic 2 | H332 H302 H411 | GHS07 GHS09 Wng | H332 H302 H411 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 613-175-00-9 | epoxiconazole (ISO); (2RS,3SR)-3-(2-chlorophenyl)-2-(4-fluorophenyl)-[( 1*H*-1,2,4-triazol-1-yl)methyl]oxirane | 406-850-2 | 133855-98-8 | Carc. 2 | H351 | GHS08 | H351 |  |  |  |
+| Repr. 1B | H360Df | GHS09 | H360Df |  |  |  |  |  |  |  |
+| Aquatic Chronic 2 | H411 | Dgr | H411 |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
-| 613-175-00-9 | epoxiconazole(ISO); (2*RS*,3*SR*)-3-(2-chlorophenyl)-2-(4-fluorophenyl)-[(1*H*—1,2,4-triazol-1-yl)methyl]oxirane | 406-850-2 | 133855-98-8 | Carc. 2 Repr. 2 Aquatic Chronic 2 | H351 H361fd H411 | GHS08 GHS09 Wng | H351 H361fd H411 |  |  |  |
 | 613-176-00-4 | 2-methyl-2-azabicyclo[2.2.1]heptane | 404-810-9 | 4524-95-2 | Flam. Liq. 3 Acute Tox. 4 (*) Acute Tox. 4 (*) STOT RE 2 (*) Skin Corr. 1B | H226 H312 H302 H373 (**) H314 | GHS02 GHS08 GHS05 GHS07 Dgr | H226 H312 H302 H373 (**) H314 |  |  |  |
 | 613-177-00-X | 8-amino-7-methylquinoline | 412-760-4 | 5470-82-6 | Acute Tox. 4 (*) Acute Tox. 4 (*) Skin Sens. 1 Aquatic Chronic 2 | H312 H302 H317 H411 | GHS07 GHS09 Wng | H312 H302 H317 H411 |  |  |  |
 | 613-178-00-5 | 4-ethyl-2-methyl-2-isopentyl-1,3-oxazolidine | 410-470-2 | 137796-06-6 | Skin Corr. 1B Skin Sens. 1 | H314 H317 | GHS05 GHS07 Dgr | H314 H317 |  | STOT SE 3; H335: C ≥ 5 % |  |
@@ -3522,7 +3685,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-202-00-4 | pymetrozine (ISO); (*E*)-4,5-dihydro-6-methyl-4-(3-pyridylmethyleneamino)-1,2,4-triazin-3(2*H*)-one | — | 123312-89-0 | Carc. 2 Aquatic Chronic 3 | H351 H412 | GHS08 Wng | H351 H412 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 613-203-00-X | pyraflufen-ethyl (ISO); 2-chloro-5-(4-chloro-5-difluoromethoxy-1-methylpyrazol-3-yl)-4-fluorophenoxyacetic acid ethyl ester; [1] pyraflufen (ISO); 2-chloro-5-(4-chloro-5-difluoromethoxy-1-methylpyrazol-3-yl)-4-fluorophenoxyacetic acid [2] | - [1] - [2] | 129630-19-9 [1] 129630-17-7 [2] | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  | M=1000 |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 613-204-00-5 | oxadiargyl (ISO); 3-[2,4-dichloro-5-(2-propynyloxy)phenyl]-5-(1,1-dimethylethyl)-1,3,4-oxadiazol-2(3H)-one | 254-637-6 | 39807-15-3 | Repr. 2 STOT RE 2 * Aquatic Acute 1 Aquatic Chronic 1 | H361d*** H373** H400 H410 | GHS08 GHS09 Wng | H361d*** H373** H410 |  | M = 1000 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 613-205-00-0 | propiconazole(ISO); (±) 1-[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2-ylmethyl]-1*H*—1,2,4-triazole | 262-104-4 | 60207-90-1 | Acute Tox. 4 (*) Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H302 H317 H400 H410 | GHS07 GHS09 Wng | H302 H317 H410 |  |  |  |
@@ -3595,7 +3758,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-272-00-6 | pyraclostrobin (ISO); methyl *N*-{2-[1-(4-chlorophenyl)-1*H*-pyrazol-3-yloxymethyl]phenyl}(*N*-methoxy)carbamate | — | — | Acute Tox. 3 * Skin Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1 | H331 H315 H400 H410 | GHS06 GHS09 Dgr | H331 H315 H410 |  | M=100 |  |
 | 613-273-00-1 | tetrahydro-3-methyl-5-((2-phenylthio)thiazol-5-ylmethyl)-[4*H*]-1,3,5-oxadiazinan-4-ylidene-*N*-nitroamine | 427-600-9 | 192439-46-6 | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
 | 613-274-00-7 | 2,6-dichloro-1-fluoropyridiniumtetrafluoroborate | 427-400-1 | 140623-89-8 | Skin Corr. 1B Acute Tox. 4 * Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H314 H302 H317 H400 H410 | GHS05 GHS07 GHS09 Dgr | H314 H302 H317 H410 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 613-275-00-2 | 3-(2-chloroethyl)-6,7,8,9-tetra-hydro-2-methyl-4H-pyrido[1,2-a] pyrimidin-4-one monohydrochloride | 424-530-0 | 93076-03-0 | Acute Tox. 3 * STOT SE 2 STOT RE 2 * Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 2 | H301 H371** H373** H318 H317 H411 | GHS06 GHS05 GHS08 GHS09 Dgr | H301 H371** H373** H318 H317 H411 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 613-276-00-8 | 1-(2-chlorophenyl)-1,2-dihydro-5*H*-tetrazol-5-one | 426-110-2 | 98377-35-6 | Skin Sens. 1 Aquatic Chronic 3 | H317 H412 | GHS07 Wng | H317 H412 |  |  |  |
@@ -3640,6 +3803,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-314-00-3 | 4-decyloxazolidin-2-one; 4-decyl-1,3-oxazolidin-2-one | 443-770-7 | 7693-82-5 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
 | 613-315-00-9 | tetrapotassium 4-[5-[3-carboxylato-4,5-dihydro-5-oxo-1-(4-sulfonatophenyl)pyrazol-4-ylidene]-3-(piperidinocarbonyl)penta-1,3-dienylidene]-5-hydroxy-1-(4-sulfonatophenyl)pyrazole-3-carboxylate | 430-390-1 | — | Acute Tox. 4 * Aquatic Chronic 3 | H332 H412 | GHS07 Wng | H332 H412 |  |  |  |
 | 613-316-00-4 | trimethylopropane tri(3-aziridinylpropanoate); (TAZ) | 257-765-0 | 52234-82-9 | Muta. 2 Eye Dam. 1 Skin Sens. 1 | H341 H318 H317 | GHS05 GHS08 GHS07 Dgr | H341 H318 H317 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 613-317-00-X | penconazole (ISO); 1-[2-(2,4-dichlorophenyl)pentyl]-1H-1,2,4-triazole | 266-275-6 | 66246-88-6 | Repr. 2 Acute Tox. 4 Aquatic Acute 1 Aquatic Chronic 1 | H361d H302 H400 H410 | GHS08 GHS07 GHS09 Wng | H361d H302 H410 |  | M = 1 M = 1 |  |
+| 613-318-00-5 | fenpyrazamine (ISO); S-allyl 5-amino-2-isopropyl-4-(2-methylphenyl)-3-oxo-2,3-dihydro-1H-pyrazole-1-carbothioate | — | 473798-59-3 | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 614-001-00-4 | nicotine (ISO); 3-(*N*-methyl-2-pyrrolidinyl)pyridine | 200-193-3 | 54-11-5 | Acute Tox. 1 Acute Tox. 3 (*) Aquatic Chronic 2 | H310 H301 H411 | GHS06 GHS09 Dgr | H310 H301 H411 |  |  |  |
 | 614-002-00-X | salts of nicotine | — | — | Acute Tox. 2 (*) Acute Tox. 1 Acute Tox. 2 (*) Aquatic Chronic 2 | H330 H310 H300 H411 | GHS06 GHS09 Dgr | H330 H310 H300 H411 |  |  | A |
@@ -3761,7 +3927,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 616-032-00-9 | diflufenican (ISO); *N*-(2,4-difluorophenyl)-2-[3-(trifluoromethyl)phenoxy]-3-pyridinecarboxamide | — | 83164-33-4 | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
 | 616-033-00-4 | cyprofuram (ISO); *N*-(3-chlorophenyl)-*N*-(tetrahydro-2-oxo-3-furyl)cyclopropanecarboxamide | 274-050-9 | 69581-33-5 | Acute Tox. 3 (*) Acute Tox. 4 (*) Aquatic Acute 1 Aquatic Chronic 1 | H301 H312 H400 H410 | GHS06 GHS09 Dgr | H301 H312 H410 |  |  |  |
 | 616-034-00-X | pyracarbolid; (ISO); 3,4-dihydro-6-methyl-2*H*-pyran-5-carboxanilide | 246-419-4 | 24691-76-7 | Aquatic Chronic 3 | H412 | — | H412 |  |  |  |
-| 616-035-00-5 | cymoxanil (ISO); 2-cyano-*N*-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide | 261-043-0 | 57966-95-7 | Acute Tox. 4 (*) Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H302 H317 H400 H410 | GHS07 GHS09 Wng | H302 H317 H410 |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 616-035-00-5 | cymoxanil (ISO); 2-cyano-*N*-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide | 261-043-0 | 57966-95-7 | Repr. 2 Acute Tox. 4 STOT RE 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H361fd H302 H373 (sangue, timo) H317 H400 H410 | GHS08 GHS07 GHS09 Wng | H361fd H302 H373 (sangue, timo) H317 H410 |  | M = 1 M = 1 |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 616-036-00-0 | 2-chloracetamide | 201-174-2 | 79-07-2 | Repr. 2 Acute Tox. 3 (*) Skin Sens. 1 | H361f (***) H301 H317 | GHS06 GHS08 Dgr | H361f (***) H301 H317 |  | Skin Sens. 1; H317: C ≥ 0,1 % |  |
 | 616-037-00-6 | acetochlor (ISO); 2-chloro-*N*-(ethoxymethyl)-*N*-(2-ethyl-6-methylphenyl)acetamide | 251-899-3 | 34256-82-1 | Acute Tox. 4 (*) STOT SE 3 Skin Irrit. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H332 H335 H315 H317 H400 H410 | GHS07 GHS09 Wng | H332 H335 H315 H317 H410 |  |  |  |
 | 616-038-00-1 | (4-aminophenyl)-*N*-methylmethylensulfonamide hydrochloride | 406-010-5 | 88918-84-7 | Eye Dam. 1 Skin Sens. 1 Aquatic Chronic 2 | H318 H317 H411 | GHS05 GHS07 GHS09 Dgr | H318 H317 H411 |  |  |  |
@@ -3895,7 +4063,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 616-154-00-2 | 3,4-dichloro-*N*-[5-chloro-4-[2-[4-(hexadecyloxy)phenylsulfonyl]butyramido]-2-hydroxyphenyl]benzamide | 431-110-0 | — | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
 | 616-155-00-8 | *N*,*N*,*N*',*N*'-tetracyclohexyl-1,3-benzenedicarboxamide | 431-040-0 | 104560-40-9 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
 | 616-156-00-3 | 6-(2-chloro-6-cyano-4-nitrophenylazo)-4-methoxy-3-[*N*-(methoxycarbonylmethyl)-*N*-(1-methoxycarbonylethyl)amino]acetanilide | 430-500-8 | 204277-61-2 | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 616-157-00-9 | 3-amino-4-hydroxy-*N*-(3-isopropoxypropyl)benzenesulfonamide hydrochloride | 427-780-9 | 114565-70-7 | Acute Tox. 4 * Eye Dam. 1 Aquatic Acute 1 Aquatic Chronic 1 | H302 H318 H400 H410 | GHS05 GHS07 GHS09 Dgr | H302 H318 H410 |  |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 616-158-00-4 | *N*-[4-cyano-3-trifluoromethylphenyl]methacrylamide | 427-880-2 | 90357-53-2 | STOT RE 2 * Aquatic Chronic 2 | H373** H411 | GHS08 GHS09 Wng | H373** H411 |  |  |  |
@@ -3934,13 +4102,40 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 616-196-00-1 | disodium salt of 1-hydroxy-4-(β-(4-(1-hydroxy-3,6-disulfo-8-acetylamino-2-naphthylazo)phenoxy)ethoxy)-*N*-dodecyl-2-naphthamide | 419-990-4 | — | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
 | 616-197-00-7 | reaction mass of: potassium *N*-[3-(dimethyloxidoamino)propyl]-1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctane sulfonamidate; *N*-[3-(dimethyloxidoamino)propyl]-1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctane sulfonamide | 422-500-1 | — | STOT RE 2 * | H373** | GHS08 Wng | H373** |  |  |  |
 | 616-198-00-2 | 1,3-bis[12-hydroxy-octadecamide-*N*-methylene]-benzene | 423-300-7 | — | Skin Sens. 1 Aquatic Chronic 4 | H317 H413 | GHS07 Wng | H317 H413 |  |  |  |
-| 616-200-00-1 | reaction mass of: *N,N*'-ethane-1,2-diylbis(hexanamide); 12-hydroxy-*N*-[2-[(1-oxyhexyl)amino]ethyl]octadecanamide; *N,N*'-ethane-1,2-diylbis(12-hydroxyoctadecanamide) | 432-430-3 | — | Skin Sens. 1 Aquatic Chronic 4 | H317 H413 | GHS07 Wng | H317 H413 |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 616-200-00-1 | reaction mass of N,N’-ethane-1,2-diylbis(hexanamide) and 12-hydroxy-N-[2-[(1-oxyhexyl)amino]ethyl]octadecanamide and N,N’-ethane-1,2-diylbis(12-hydroxyoctadecan amide) | 432-430-3 |  | Aquatic Chronic 4 | H413 |  | H413 |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 616-201-00-7 | 12-hydroxyoctadecanoic acid, reaction products with 1,3-benzenedimethanamine and hexamethylenediamine | 432-840-2 | 220926-97-6 | Acute Tox. 4 * Aquatic Chronic 4 | H332 H413 | GHS07 Wng | H332 H413 |  |  |  |
 | 616-202-00-2 | reaction mass of: 2,2'-[(3,3'-dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[*N*-(2,4-dimethylphenyl)]-3-oxo-butanamide; 2-[[3,3'-dichloro-4'-[[1[[(2,4-dimethylphenyl)amino]carbonyl]-2-oxopropyl]azo][1,1'-biphenyl]-4-yl]azo]-*N*-(2-methylphenyl)-3-oxo-butanamide; 2-[[3,3'-dichloro-4'-[[1[[(2,4-dimethylphenyl)amino]carbonyl]-2-oxopropyl]azo][1,1'-biphenyl]-4-yl]azo]-*N*-(2-carboxylphenyl)-3-oxo-butanamide | 434-330-5 | — | Carc. 2 Skin Sens. 1 Aquatic Chronic 4 | H351 H317 H413 | GHS08 GHS07 Wng | H351 H317 H413 |  |  |  |
 | 616-203-00-8 | reaction mass of: *N*-[5-[bis-(2-methoxyethyl)amino]-2-(2-butyl-4,6-dicyano-1,3-dioxo-2,3-dihydro-1*H*-isoindol-5-yl-azo)phenyl]acetamide; *N*-[2-(2-butyl-4,6-dicyano-1,3-dioxo-2,3-dihydro-1*H*-isoindol-5-ylazo)5-diethylaminophenyl]acetamide | 442-280-0 | — | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
 | 616-204-00-3 | *N,N*''-(methylenedi-4,1-phenylene)bis[*N*'-octylurea] | 451-060-3 | 122886-55-9 | Aquatic Chronic 4 | H413 | — | H413 |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R0618) |  |  |  |  |  |  |  |  |  |  |
 | 616-205-00-9 | Metazachlor (ISO); 2-chloro-N-(2,6-dimethylphenyl)-N-(1H-pyrazol-1-ylmethyl)acetamide | 266-583-0 | 67129-08-2 | Skin Sens. 1B Carc. 2 Aquatic Acute 1 Aquatic Chronic 1 | H317 H351 H400 H410 | GHS07 GHS08 GHS09 Wng | H317 H351 H410 |  | M = 100 M = 100 |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 616-206-00-4 | flufenoxuron (ISO); 1-(4-(2-cloro-α,α,α-p-trifluorotolyloxy)-2-fluorophenyl)-3-(2,6-difluorobenzolyl)urea | 417-680-3 | 101463-69-8 | Lact. | H362 | GHS09 | H362 |  | M = 10 000 M = 10 000 |  |
+| Aquatic Acute 1 | H400 | Wng |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| 616-207-00-X | polyhexamethylene biguanide hydrochloride |  | 27083-27-8 or 32289-58-0 | Carc. 2 | H351 | GHS05 | H351 |  | M = 10 M = 10 |  |
+| Acute Tox. 4 | H302 | GHS07 | H302 |  |  |  |  |  |  |  |
+| STOT RE 1 | H372 (trato respiratório) (inalação) | GHS08 | H372 (trato respiratório) (inalação) |  |  |  |  |  |  |  |
+| Eye Dam. 1 | H318 | GHS09 | H318 |  |  |  |  |  |  |  |
+| Skin Sens. 1B | H317 | Dgr | H317 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| 616-208-00-5 | N-ethyl-2-pyrrolidone; 1-ethylpyrrolidin-2-one | 220-250-6 | 2687-91-4 | Repr. 1B | H360D | GHS08 Dgr | H360D |  |  |  |
+| 616-209-00-0 | amidosulfuron (ISO); 3-(4,6-dimethoxypyrimidin-2-yl)-1-((N-methyl-N-methylsulfonylamino)sulfonyl)urea | 407-380-0 | 120923-37-7 | Aquatic Acute 1 | H400 | GHS09 |  |  | M = 100 M = 100 |  |
+| Aquatic Chronic 1 | H410 | Wng | H410 |  |  |  |  |  |  |  |
+| 616-210-00-6 | tebufenpyrad (ISO); N-(4-tertbutylbenzyl)- 4-chloro-3-ethyl-1-methyl-1Hpyrazole-5- carboxamide |  | 119168-77-3 | Acute Tox. 3 | H301 | GHS06 | H301 |  | M = 10 M = 10 |  |
+| Acute Tox. 4 | H332 | GHS08 | H332 |  |  |  |  |  |  |  |
+| STOT RE 2 | H373 (trato gastrointetsinal) (via oral) | GHS09 | H373 (trato gastrointetsinal) (via oral) |  |  |  |  |  |  |  |
+| Skin Sens. 1B | H317 | Dgr | H317 |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| 616-211-00-1 | proquinazid (ISO); 6-iodo-2-propoxy-3-propylquinazolin-4(3H)-one |  | 189278-12-4 | Carc. 2 | H351 | GHS08 | H351 |  | M = 1 M = 10 |  |
+| Aquatic Acute 1 | H400 | GHS09 |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 | Wng | H410 |  |  |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |  |  |  |
+| 616-212-00-7 | 3-iodo-2-propynyl butylcarbamate; 3-iodoprop-2-yn-1-yl butylcarbamate | 259-627-5 | 55406-53-6 | Acute Tox. 3 Acute Tox. 4 STOT RE 1 Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H331 H302 H372 (laringe) H318 H317 H400 H410 | GHS06 GHS08 GHS05 GHS09 Dgr | H331 H302 H372 (laringe) H318 H317 H410 |  | M = 10 M = 1 |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R0618) |  |  |  |  |  |  |  |  |  |  |
 | 617-001-00-2 | di-*tert*-butyl peroxide | 203-733-6 | 110-05-4 | Org. Perox. E Flam. Liq. 2 Muta. 2 | H242 H225 H341 | GHS02 GHS08 Dgr | H242 H225 H341 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
@@ -3949,7 +4144,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 617-004-00-9 | 1,2,3,4-tetrahydro-1-naphthyl hydroperoxide | 212-230-0 | 771-29-9 | Org. Perox. D Acute Tox. 4 (*) Skin Corr. 1B Aquatic Acute 1 Aquatic Chronic 1 | H242 H302 H314 H400 H410 | GHS02 GHS05 GHS07 GHS09 Dgr | H242 H302 H314 H410 |  | STOT SE 3; H335: C ≥ 5 % |  |
 | 617-006-00-X | bis(α, α-dimethylbenzyl) peroxide | 201-279-3 | 80-43-3 | Org. Perox. F Eye Irrit. 2 Skin Irrit. 2 Aquatic Chronic 2 | H242 H319 H315 H411 | GHS02 GHS07 GHS09 Wng | H242 H319 H315 H411 |  |  |  |
 | 617-007-00-5 | *tert*-butyl α, α-dimethylbenzyl peroxide | 222-389-8 | 3457-61-2 | Org. Perox. E Skin Irrit. 2 Aquatic Chronic 2 | H242 H315 H411 | GHS02 GHS07 GHS09 Wng | H242 H315 H411 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 617-008-00-0 | dibenzoyl peroxide; benzoyl peroxide | 202-327-6 | 94-36-0 | Org. Perox. B Eye Irrit. 2 Skin Sens. 1 | H241 H319 H317 | GHS01 GHS02 GHS07 Dgr | H241 H319 H317 |  |  |  |
 | 617-010-00-1 | 1-hydroperoxycyclohexyl 1-hydroxycyclohexyl peroxide; [1] 1,1’-dioxybiscyclohexan-1-ol; [2] cyclohexylidene hydroperoxide; [3] cyclohexanone, peroxide [4] | 201-091-1 [1] 219-306-2 [2] 220-279-4 [3] 235-527-7 [4] | 78-18-2 [1] 2407-94-5 [2] 2699-11-8 [3] 12262-58-7 [4] | Org. Perox. A Skin Corr. 1B Acute Tox. 4 * | H240 H314 H302 | GHS01 GHS05 GHS07 Dgr | H240 H314 H302 |  | STOT SE 3; H335: C ≥ 5 % | C |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
@@ -4044,7 +4239,13 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 648-052-00-9 | Paraffin waxes (coal), brown-coal high-temp. tar, carbon-treated; Coal Tar Extract; [A complet combination of hydrocarbons obtained by the treatment of lignite carbonization tar with activated carbon for removal of trace constituents and impurities. It consists predominantly of saturated straight and branched chain hydrocarbons having carbon numbers predominantly greater than C12.] | 308-296-6 | 97926-76-6 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
 | 648-053-00-4 | Paraffin waxes (coal), brown-coal high-temp tar, clay-treated; Coal Tar Extract; [A complex combination of hydrocarbons obtained by the treatment of lignite carbonization tar with bentonite for removal of trace constituents and impurities. It consists predominantly of saturated straight and branched chain hydrocarbons having carbon numbers predominantly greater than C12.] | 308-297-1 | 97926-77-7 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
 | 648-054-00-X | Pitch; Pitch | 263-072-4 | 61789-60-4 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
-| 648-055-00-5 | Pitch, coal tar, high-temp.; Pitch; [The residue from the distillation of high temperature coal tar. A black solid with an approximate softening point from 30oC to 180oC (86oF to 356oF). Composed primarily of a complex mixture of three or more membered condensed ring aromatic hydrocarbons.] | 266-028-2 | 65996-93-2 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 648-055-00-5 | Pitch, coal tar, high-temp.; [The residue from the distillation of high temperature coal tar. A black solid with an approximate softening point from 30 °C to 180 °C (86 °F to 356 °F). Composed primarily of a complex mixture of three or more membered condensed ring aromatic hydrocarbons.] | 266-028-2 | 65996-93-2 | Carc. 1A | H350 | GHS08 | H350 |  | M = 1000 M = 1000 |  |
+| Muta. 1B | H340 | GHS09 | H340 |  |  |  |  |  |  |  |
+| Repr. 1B | H360FD | Dgr | H360FD |  |  |  |  |  |  |  |
+| Aquatic Acute 1 | H400 |  |  |  |  |  |  |  |  |  |
+| Aquatic Chronic 1 | H410 |  | H410 |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 648-056-00-0 | Pitch, coal tar, high-temp., heat-treated; Pitch; [The heat treated residue from the distillation of high temperature coal tar. A black solid with an approximate softening point from 80oC to 180oC (176oF to 356oF). Composed primarily of a complex mixture of three or more membered condensed ring aromatic hydrocarbons.] | 310-162-7 | 121575-60-8 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
 | 648-057-00-6 | Pitch, coal tar, high-temp., secondary; Pitch Redistillate; [The residue obtained during the distillation of high boiling fractions from bituminous coal high temperature tar and/or pitch coke oil, with a softening point of 140oC to 170oC (284oF to 392oF) according to DIN 52025. Composed primarily of tri- and polynuclear aromatic compounds which also contain heteroatoms.] | 302-650-3 | 94114-13-3 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
 | 648-058-00-1 | Residues (coal tar), pitch distn.; Pitch Redistillate; [Residue from the fractional distillation of pitch distillate boiling in the range of approximately 400oC to 470oC (752oF to 846oF). Composed primarily of polynuclear aromatic hydrocarbons, and heterocyclic compounds.] | 295-507-9 | 92061-94-4 | Carc. 1B | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
@@ -4219,7 +4420,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 649-059-00-X | Distillates (petroleum), chemically neutralized light paraffinic; Unrefined or mildly refined baseoil; [A complex combination of hydrocarbons produced by a treating process to remove acidic materials. It consists of hydrocarbons having carbon numbers predominantly in the range of C15 through C30 and produces a finished oil with a viscosity less than 100 SUS at 100oF (19cSt at 40oC).] | 265-128-3 | 64742-28-5 | Carc. 1A | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 649-060-00-5 | Distillates (petroleum), chemically neutralized heavy naphthenic; Unrefined or mildly refined baseoil; [A complex combination of hydrocarbons produced by a treating process to remove acidic materials. It consists of hydrocarbons having carbon numbers predominantly in the range of C20 through C50 and produces a finished oil with a viscosity of at least 100 SUS at 100oF (19cSt at 40oC). It contains relatively few normal paraffins.] | 265-135-1 | 64742-34-3 | Carc. 1A | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 649-061-00-0 | Distillates (petroleum), chemically neutralized light naphthenic; Unrefined or mildly refined baseoil; [A complex combination of hydrocarbons produced by a treating process to remove acidic materials. It consists of hydrocarbons having carbon numbers predominantly in the range of C15 through C30 and produces a finished oil with a viscosity of less than 100 SUS a 100oF (19cSt at 40oC). It contains relatively few normal paraffins.] | 265-136-7 | 64742-35-4 | Carc. 1A | H350 | GHS08 Dgr | H350 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 649-062-00-6 | Gases (petroleum), catalytic cracked naphtha depropanizer overhead, C3-rich acid-free; Petroleum gas; [A complex combination of hydrocarbons obtained from fractionation of catalytic cracked hydrocarbons and treated to remove acidic impurities. It consists of hydrocarbons having carbon numbers in the range of C2 through C4, predominantly C3.] | 270-755-0 | 68477-73-6 | Press. Gas Flam. Gas 1 Carc. 1A Muta. 1B | H220 H350 H340 | GHS04 GHS02 GHS08 Dgr | H220 H350 H340 |  |  | K U |
 | 649-063-00-1 | Gases (petroleum), catalytic cracker; Petroleum gas; [A complex combination of hydrocarbons produced by the distillation of the products from a catalytic cracking process. It consists predominantly of aliphatic hydrocarbons having carbon numbers predominantly in the range of C1 through C6.] | 270-756-6 | 68477-74-7 | Press. Gas Flam. Gas 1 Carc. 1A Muta. 1B | H220 H350 H340 | GHS04 GHS02 GHS08 Dgr | H220 H350 H340 |  |  | K U |
 | 649-064-00-7 | Gases (petroleum), catalytic cracker, C1-5-rich; Petroleum gas; [A complex combination of hydrocarbons produced by the distillation of products from a catalytic cracking process. It consists of aliphatic hydrocarbons having carbon numbers in the range of C1 through C6, predominantly C1 through C5.] | 270-757-1 | 68477-75-8 | Press. Gas Flam. Gas 1 Carc. 1A Muta. 1B | H220 H350 H340 | GHS04 GHS02 GHS08 Dgr | H220 H350 H340 |  |  | K U |
@@ -4336,7 +4537,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 649-175-00-0 | Foots oil (petroleum), acid-treated; Foots oil; [A complex combination of hydrocarbons obtained by treatment of Foot's oil with sulfuric acid. It consists predominantly of branched-chain hydrocarbons with carbon numbers predominantly in the range of C20 through C50.] | 300-225-7 | 93924-31-3 | Flam. Gas 1 Press. Gas Carc. 1B | H220 H350 H340 | GHS02 GHS04 GHS08 Dgr | H220 H350 H340 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** K U |
 | 649-176-00-6 | Foots oil (petroleum), clay-treated; Foots oil; [A complex combination of hydrocarbons obtained by treatment of Foot's oil with natural or modified clay in either a contacting or percolation process to remove the trace amounts of polar compounds and impurities present. It consists predominantly of branched chain hydrocarbons with carbon numbers predominantly in the range of C20 through C50.] | 300-226-2 | 93924-32-4 | Flam. Gas 1 Press. Gas Carc. 1B | H220 H350 H340 | GHS02 GHS04 GHS08 Dgr | H220 H350 H340 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** K U |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 649-177-00-1 | Gases (petroleum), C3-4; Petroleum gas; [A complex combination of hydrocarbons produced by distillation of products from the cracking of crude oil. It consists of hydrocarbons having carbon numbers in the range of C3 through C4, predominantly of propane and propylene, and boiling in the range of approximately – 51 °C to – 1 °C (– 60 °F to 30 °F.)] | 268-629-5 | 68131-75-9 | Press. Gas Flam. Gas 1 Carc. 1A Muta. 1B | H220 H350 H340 | GHS04 GHS02 GHS08 Dgr | H220 H350 H340 |  |  | K U |
 | 649-178-00-7 | Tail gas (petroleum), catalytic cracked distillate and catalytic cracked naphtha fractionation absorber; Petroleum gas; [The complex combination of hydrocarbons from the distillation of the products from catalytic cracked distillates and catalytic cracked naphtha. It consists predominantly of hydrocarbons having carbon numbers in the range of C1 through C4.] | 269-617-2 | 68307-98-2 | Press. Gas Flam. Gas 1 Carc. 1A Muta. 1B | H220 H350 H340 | GHS04 GHS02 GHS08 Dgr | H220 H350 H340 |  |  | K U |
 | 649-179-00-2 | Tail gas (petroleum), catalytic polymn. naphtha fractionation stabilizer; Petroleum gas; [A complex combination of hydrocarbons from the fractionation stabilization products from polymerization of naphtha. It consists predominantly of hydrocarbons having carbon numbers in the range of C1 through C4.] | 269-618-8 | 68307-99-3 | Press. Gas Flam. Gas 1 Carc. 1A Muta. 1B | H220 H350 H340 | GHS04 GHS02 GHS08 Dgr | H220 H350 H340 |  |  | K U |
@@ -4493,7 +4694,12 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 649-327-00-6 | Naphtha (petroleum), hydrotreated heavy; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by treating a petroleum fraction with hydrogen in the presence of a catalyst. It consists of hydrocarbons having carbon numbers predominantly in the range of C6 through C13 and boiling in the range of approximately 65 °C to 230 °C (149 °F to 446 °F).] | 265-150-3 | 64742-48-9 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-328-00-1 | Naphtha (petroleum), hydrotreated light; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by treating a petroleum fraction with hydrogen in the presence of a catalyst. It consists of hydrocarbons having carbon numbers predominantly in the range of C4 through C11 and boiling in the range of approximately minus 20 °C to 190 °C (– 4 °F to 374 °F).] | 265-151-9 | 64742-49-0 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-329-00-7 | Naphtha (petroleum), hydrodesulfurized light; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained from a catalytic hydrodesulfurization process. It consists of hydrocarbons having carbon numbers predominantly in the range of C4 through C11 and boiling in the range of approximately – 20 °C to 190 °C (– 4 °F to 374 °F).] | 265-178-6 | 64742-73-0 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
-| 649-330-00-2 | Naphtha (petroleum), hydrodesulfurized heavy; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained from a catalytic hydrodesulfurization process. It consists of hydrocarbons having carbon numbers predominantly in the range of C7 through C12 and boiling in the range of approximately 90 °C to 230 °C (194 °F to 446 °F).] | 265-185-4 | 64742-82-1 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 649-330-00-2 | naphtha (petroleum), hydrodesulphurized heavy; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained from a catalytic hydrodesulfurization process. It consists of hydrocarbons having carbon numbers predominantly in the range of C7 through C12 and boiling in the range of approximately 90 °C to 230 °C (194 °F to 446 °F).] | 265-185-4 | 64742-82-1 | Carc. 1B | H350 | GHS08 | H350 |  |  | P |
+| Muta. 1B | H340 | Dgr | H340 |  |  |  |  |  |  |  |
+| STOT RE 1 | H372 (sistema nervoso central) |  | H372 (sistema nervoso central) |  |  |  |  |  |  |  |
+| Asp. Tox. 1 | H304 |  | H304 |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 649-331-00-8 | Distillates (petroleum), hydrotreated middle, intermediate boiling; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by the distillation of products from a middle distillate hydrotreating process. It consists of hydrocarbons having carbon numbers predominantly in the range of C5 through C10 and boiling in the range of approximately 127 °C to 188 °C (262 °F to 370 °F).] | 270-092-7 | 68410-96-8 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-332-00-3 | Distillates (petroleum), light distillate hydrotreating process, low-boiling; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by the distillation of products from the light distillate hydrotreating process. It consists of hydrocarbons having carbon numbers predominantly in the range of C6 through C9 and boiling in the range of approximately 3 °C to 194 °C (37 °F to 382 °F).] | 270-093-2 | 68410-97-9 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-333-00-9 | Distillates (petroleum), hydrotreated heavy naphtha, deisohexanizer overheads; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by distillation of the products from a heavy naphtha hydrotreating process. It consists of hydrocarbons having carbon numbers predominantly in the range of C3 through C6 and boiling in the range of approximately – 49 °C to 68 °C (– 57 °F to 155 °F).] | 270-094-8 | 68410-98-0 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
@@ -4508,7 +4714,12 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 649-342-00-8 | Naphtha (petroleum), light steam-cracked, hydrogenated; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons produced from the separation and subsequent hydrogenation of the products of a steam-cracking process to produce ethylene. It consists predominantly of saturated and unsaturated paraffins, cyclic paraffins and cyclic aromatic hydrocarbons having carbon numbers predominantly in the range of C4 through C10 and boiling in the range of approximately 50 °C to 200 °C (122 °F to 392 °F). The proportion of benzene hydrocarbons may vary up to 30 wt. % and the stream may also contain small amounts of sulfur and oxygenated compounds.] | 296-942-7 | 93165-55-0 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-343-00-3 | Hydrocarbons, C6-11, hydrotreated, dearomatized; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained as solvents which have been subjected to hydrotreatment in order to convert aromatics to naphthenes by catalytic hydrogenation.] | 297-852-0 | 93763-33-8 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-344-00-9 | Hydrocarbons, C9-12, hydrotreated, dearomatized; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained as solvents which have been subjected to hydrotreatment in order to convert aromatics to naphthenes by catalytic hydrogenation.] | 297-853-6 | 93763-34-9 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
-| 649-345-00-4 | Stoddard solvent; Low boiling point naphtha - unspecified; [A colorless, refined petroleum distillate that is free from rancid or objectionable odors and that boils in a range of approximately 148,8 °C to 204,4 °C. (300 °F to 400 °F).] | 232-489-3 | 8052-41-3 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 649-345-00-4 | stoddard solvent; Low boiling point naphtha — unspecified; [A colourless, refined petroleum distillate that is free from rancid or objectionable odours and that boils in a range of approximately 148,8 °C to 204,4 °C (300 °F to 400 °F).] | 232-489-3 | 8052-41-3 | Carc. 1B | H350 | GHS08 | H350 |  |  | P |
+| Muta. 1B | H340 | Dgr | H340 |  |  |  |  |  |  |  |
+| STOT RE 1 | H372 (sistema nervoso central) |  | H372 (sistema nervoso central) |  |  |  |  |  |  |  |
+| Asp. Tox. 1 | H304 |  | H304 |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 649-346-00-X | Natural gas condensates (petroleum); Low boiling point naphtha - unspecified; [A complex combination of hydrocarbons separated as a liquid from natural gas in a surface separator by retrograde condensation. It consists mainly of hydrocarbons having carbon numbers predominantly in the range of C2 to C20. It is a liquid at atmospheric temperature and pressure.] | 265-047-3 | 64741-47-5 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-347-00-5 | Natural gas (petroleum), raw liq. mix; Low boiling point naphtha - unspecified; [A complex combination of hydrocarbons separated as a liquid from natural gas in a gas recycling plant by processes such as refrigeration or absorption. It consists mainly of saturated aliphatic hydrocarbons having carbon numbers in the range of C2 through C8.] | 265-048-9 | 64741-48-6 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-348-00-0 | Naphtha (petroleum), light hydrocracked; Low boiling naphtha - unspecified; [A complex combination of hydrocarbons from distillation of the products from a hydrocracking process. It consists predominantly of saturated hydrocarbons having carbon numbers predominantly in the range of C4 through C10, and boiling in the range of approximately – 20 °C to 180 °C (– 4 °F to 356 °F).] | 265-071-4 | 64741-69-1 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
@@ -4527,7 +4738,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 649-361-00-1 | Distillates (petroleum), steam-cracked, C5-10 fraction, mixed with light steam-cracked petroleum naphtha C5 fraction; Low boiling point naphtha - unspecified | 270-738-8 | 68477-55-4 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-362-00-7 | Extracts (petroleum), cold-acid, C4-6; Low boiling point naphtha - unspecified; [A complex combination of organic compounds produced by cold acid unit extraction of saturated and unsaturated aliphatic hydrocarbons usually ranging in carbon numbers from C3 through C6, predominantly pentanes and amylenes. It consists predominantly of saturated and unsaturated hydrocarbons having carbon numbers in the range of C4 through C6, predominantly C5.] | 270-741-4 | 68477-61-2 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-363-00-2 | Distillates (petroleum), depentanizer overheads; Low boiling point naphtha - unspecified; [A complex combination of hydrocarbons obtained from a catalytic cracked gas stream. It consists of aliphatic hydrocarbons having carbon numbers predominantly in the range of C4 through C6.] | 270-771-8 | 68477-89-4 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |  |  |  |
 | 649-364-00-8 | Residues (petroleum), butane splitter bottoms; Low boiling point naphtha - unspecified; [A complex residuum from the distillation of butane stream. It consists of aliphatic hydrocarbons having carbon numbers predominantly in the range of C4 through C6.] | 270-791-7 | 68478-12-6 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | P |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |  |  |  |
 | 649-365-00-3 | Residual oils (petroleum), deisobutanizer tower; Low boiling point naphtha - unspecified; [A complex residuum from the atmospheric distillation of the butane-butylene stream. It consists of aliphatic hydrocarbons having carbon numbers predominantly in the range of C4 through C6.] | 270-795-9 | 68478-16-0 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
@@ -4571,7 +4782,10 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 649-403-00-9 | Aromatic hydrocarbons, C8-10; Low boiling point naphtha - unspecified | 292-695-4 | 90989-39-2 | Carc. 1B Muta. 1B Asp. Tox. 1 | H350 H340 H304 | GHS08 Dgr | H350 H340 H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 649-404-00-4 | Kerosine (petroleum); Straight run kerosine; [A complex combination of hydrocarbons produced by the distillation of crude oil. It consists of hydrocarbons having carbon numbers predominantly in the range of C9 through C16 and boiling in the range of approximately 150ºC to 290ºC (320ºF to 554ºF).] | 232-366-4 | 8008-20-6 | Asp. Tox. 1 | H304 | GHS08 Dgr | H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
-| 649-405-00-X | Solvent naphtha (petroleum), medium aliph.; Straight run kerosine; [A complex combination of hydrocarbons obtained from the distillation of crude oil or natural gasoline. It consists predominantly of saturated hydrocarbons having carbon numbers predominantly in the range of C9 through C12 and boiling in the range of approximately 140ºC to 220ºC (284ºF to 428ºF).] | 265-191-7 | 64742-88-7 | Asp. Tox. 1 | H304 | GHS08 Dgr | H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |  |  |  |
+| 649-405-00-X | solvent naphtha (petroleum), medium aliph.; Straight run kerosine; [A complex combination of hydrocarbons obtained from the distillation of crude oil or natural gasoline. It consists predominantly of saturated hydrocarbons having carbon numbers predominantly in the range of C9 through C12 and boiling in the range of approximately 140 °C to 220 °C (284 °F to 428 °F).] | 265-191-7 | 64742-88-7 | STOT RE 1 | H372 (sistema nervoso central) | GHS08 | H372 (sistema nervoso central) |  |  |  |
+| Asp. Tox. 1 | H304 | Dgr | H304 |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
 | 649-406-00-5 | Solvent naphtha (petroleum) heavy aliph.; Straight run kerosine; [A complex combination of hydrocarbons obtained from the distillation of crude oil or natural gasoline. It consists predominantly of saturated hydrocarbons having carbon numbers predominantly in the range of C11 through C16 and boiling in the range of approximately 190ºC to 290ºC (374ºF to 554ºF).] | 265-200-4 | 64742-96-7 | Asp. Tox. 1 | H304 | GHS08 Dgr | H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 649-407-00-0 | Kerosine (petroleum), straight-run wide-cut; Straight run kerosine; [A complex combination of hydrocarbons obtained as a wide cut hydrocarbon fuel cut from atmospheric distillation and boiling in the range of approximately 70ºC to 220ºC (158ºF to 428ºF).] | 295-418-5 | 92045-37-9 | Asp. Tox. 1 | H304 | GHS08 Dgr | H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 649-408-00-6 | Distillates (petroleum), steam-cracked; Cracked kerosine; [A complex combination of hydrocarbons obtained by the distillation of the products from a steam cracking process. It consists predominantly of unsaturated hydrocarbons having carbon numbers predominantly in the range of C7 through C16 and boiling in the range of approximately 90ºC to 290ºC (190ºF to 554ºF).] | 265-194-3 | 64742-91-2 | Asp. Tox. 1 | H304 | GHS08 Dgr | H304 |  |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
@@ -4774,7 +4988,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 005-005-00-1 | trimethyl borate | 204-468-9 | 121-43-7 | R10 Xn; R21 | Xn R: 10-21 S: (2-)23-25 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 005-006-00-7 | dibutyltin hydrogen borate | 401-040-5 | 75113-37-0 | Muta. Cat. 3; R68 Repr. Cat. 2; R60-61 T; R48/25 Xn; R21/22 Xi; R41 R43 N; R50-53 | T; N R: 60-61-21/22-41-43-48/25-68-50/53 S: 53-45-60-61 |  | E |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 005-007-00-2 | boric acid; [1] boric acid [2] | 233-139-2 [1] 234-343-4 [2] | 10043-35-3 [1] 11113-50-1 [2] | Repr. Cat. 2; R60-61 | T R: 60-61 S: 53-45 | Repr. Cat. 2; R60-61: C ≥ 5,5 % |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 005-008-00-8 | diboron trioxide; boric oxide | 215-125-8 | 1303-86-2 | Repr. Cat. 2; R60-61 | T R: 60-61 S: 53-45 | Repr. Cat. 2; R60-61: C ≥ 3,1 % |  |
@@ -4893,7 +5107,8 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 006-084-00-5 | carbosulfan (ISO); 2,3-dihydro-2,2-dimethyl-7-benzofuryl [(dibutylamino)thio]methylcarbamate | 259-565-9 | 55285-14-8 | T+; R26 T; R25 R43 N; R50-53 | T+; N R: 25-26-43-50/53 S: (1/2-)28-36/37-38-45-63-60-61 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 006-085-00-0 | fenobucarb (ISO); 2-butylphenyl methylcarbamate; | 223-188-8 | 3766-81-2 | Xn; R22 N; R50-53 | Xn; N R: 22-50/53 S: (2-)60-61 |  |  |
-| 006-086-00-6 | ethyl [2-(4-phenoxyphenoxy)ethyl]carbamate; fenoxycarb | 276-696-7 | 72490-01-8 | N; R50-53 | N R: 50/53 S: 60-61 |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 006-086-00-6 | fenoxycarb (ISO); ethyl [2-(4-phenoxyphenoxy)ethyl]carbamate | 276-696-7 | 72490-01-8 | Carc. Cat. 3; R40 N; R50-53 | Xn; N R: 40-50/53 S: (2-)22-36/37-60-61 | N; R50-53: C ≥ 25 % N; R51-53: 2,5 % ≤ C < 25 % R52-53: 0,25 % ≤ C < 2,5 % |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 006-087-00-1 | furathiocarb (ISO); 2,3-dihydro-2,2-dimethyl-7-benzofuryl 2,4-dimethyl-6-oxa-5-oxo-3-thia-2,4-diazadecanoate | 265-974-3 | 65907-30-4 | T+; R26 T; R25 Xn; R48/22 Xi; R36/38 R43 N; R50-53 | T+; N R: 25-26-36/38-43-48/22-50/53 S: (1/2-)28-36/37-38-45-60-61 | N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 % ≤ C < 0,025 % |  |
 | 006-088-00-7 | benfuracarb (ISO); ethyl *N*-[2,3-dihydro-2,2-dimethylbenzofuran-7-yloxycarbonyl(methyl)aminothio]-*N*-isopropyl- β-alaninate | — | 82560-54-1 | Repr. Cat. 3; R62 T; R23 Xn; R22 N; R50-53 | T; N R: 22-23-62-50/53 S: (1/2-)36/37-45-60-61 |  |  |
@@ -4937,7 +5152,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 007-017-00-2 | isobutyl nitrite | 208-819-7 | 542-56-3 | F; R11 Carc. Cat. 2; R45 Muta. Cat. 3; R68 Xn; R20/22 | F; T R: 11-20/22-45-68 S: 53-45 |  | E |
 | 007-018-00-8 | *sec*-butyl nitrite | 213-104-8 | 924-43-6 | F; R11 Xn; R20/22 | F; Xn R: 11-20/22 S: (2-)16-24-46 |  |  |
 | 007-019-00-3 | *tert*-butyl nitrite | 208-757-0 | 540-80-7 | F; R11 Xn; R20/22 | F; Xn R: 11-20/22 S: (2-)16-24-46 |  |  |
-| 007-020-00-9 | pentyl nitrite; [1] ’amyl nitrite’, mixed isomers [2] | 207-332-7 [1] 203-770-8 [2] | 463-04-7 [1] 110-46-3 [2] | F; R11 Xn; R20/22 | F; Xn R: 11-20/22 S: (2-)16-24-46 |  |  |
+| 007-020-00-9 | pentyl nitrite; [1] ‘amyl nitrite’, mixed isomers [2] | 207-332-7 [1] 203-770-8 [2] | 463-04-7 [1] 110-46-3 [2] | F; R11 Xn; R20/22 | F; Xn R: 11-20/22 S: (2-)16-24-46 |  |  |
 | 007-021-00-4 | hydrazobenzene; 1,2-diphenylhydrazine | 204-563-5 | 122-66-7 | Carc. Cat. 2; R45 Xn; R22 N; R50-53 | T; N R: 45-22-50/53 S: 53-45-60-61 |  | E |
 | 007-022-00-X | hydrazine bis(3-carboxy-4-hydroxybenzensulfonate) | 405-030-1 | — | Carc. Cat. 2; R45 Xn; R22 C; R34 R43 R52-53 | T R: 45-22-34-43-52/53 S: 53-45-61 |  | E |
 | 007-023-00-5 | sodium 3,5-bis(3-(2,4-di-tert-pentylphenoxy)propylcarbamoyl)benzenesulfonate | 405-510-0 | — | Xi; R38 R43 | Xi R: 38-43 S: (2-)24-37 |  |  |
@@ -5051,8 +5266,10 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-002-00-7 | red phosphorus | 231-768-7 | 7723-14-0 | F; R11 R16 R52-53 | F R: 11-16-52/53 S: (2-)7-43-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 015-003-00-2 | calcium phosphide; tricalcium diphosphide | 215-142-0 | 1305-99-3 | F; R15 T+; R28 R29 N; R50 | F; T+; N R: 15/29-28-50 S: (1/2-)22-28-36/37-43-45-61 | N; R50: C ≥ 0,25 % |  |
-| 015-004-00-8 | aluminium phosphide | 244-088-0 | 20859-73-8 | F; R15 T+; R28 R29 R32 N; R50 | F; T+; N R: 15/29-28-32-50 S: (1/2-)3/9/14-28-30-36/37-43-45-61 | N; R50: C ≥ 0,25 % |  |
-| 015-005-00-3 | magnesium phosphide; trimagnesium diphosphide | 235-023-7 | 12057-74-8 | F; R15 T+; R28 R29 N; R50 | F; T+; N R: 15/29-28-50 S: (1/2-)22-28-43-45-61 | N; R50: C ≥ 0,25 % |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 015-004-00-8 | aluminium phosphide | 244-088-0 | 20859-73-8 | F; R15/29 T+; R26/28 Xn; R21 R32 N; R50 | F; T+; N R: 15/29-21- 26/28-32-50 S: (1/2-)3/9/14/49-8-22-30-36/37-43-45-60-61 | N; R50: C ≥ 0,25 % |  |
+| 015-005-00-3 | magnesium phosphide; trimagnesium diphosphide | 235-023-7 | 12057-74-8 | F; R15/29 T+; R26/28 Xn; R21 R32 N; R50 | F; T+; N R: 15/29-21-26/28-32-50 S: (1/2-)3/9/14/49-8-22-30-36/37-43-45-60-61 | N; R50: C ≥ 0,25 % |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 015-006-00-9 | trizinc diphosphide; zinc phosphide | 215-244-5 | 1314-84-7 | F; R15 T+; R28 R29 R32 N; R50-53 | F; T+; N R: 15/29-28-32-50/53 S: (1/2-)28-30-36/37-43-45-60-61 | N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 % ≤ C < 0,025 % | T |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 015-007-00-4 | phosphorus trichloride | 231-749-3 | 7719-12-2 | R14 T+; R26/28 Xn; R48/20 C; R35 R29 | T+; C R: 14-26/28-35-48/20 S: (1/2-)7/8-26-36/37/39-45 |  |  |
@@ -5186,7 +5403,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-120-00-9 | ditalimfos (ISO); *O*,*O*-diethyl phthalimidophosphonothioate; | 225-875-8 | 5131-24-8 | Xi; R38 R43 | Xi R: 38-43 S: (2-)36/37 |  |  |
 | 015-121-00-4 | edifenphos (ISO); *O*-ethyl *S*,*S*-diphenyl phosphorodithioate | 241-178-1 | 17109-49-8 | T; R23/25 Xn; R21 R43 N; R50-53 | T; N R: 21-23/25-43-50/53 S: (1/2-)36/37-45-60-61 |  |  |
 | 015-122-00-X | etrimfos (ISO); *O*-6-ethoxy-2-ethylpyrimidin-4-yl *O*,*O*-dimethylphosphorothioate; | 253-855-9 | 38260-54-7 | Xn; R22 N; R50-53 | Xn; N R: 22-50/53 S: (2-)60-61 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
-| 015-123-00-5 | fenamiphos (ISO); ethyl-4-methylthio-*m*-tolyl isopropyl phosphoramidate | 244-848-1 | 22224-92-6 | T+; R28 T; R24 N; R50-53 | T+; N R: 24-28-50/53 S: (1/2-)23-28-36/37-45-60-61 | N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 % ≤ C < 0,025 % |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 015-123-00-5 | fenamiphos (ISO); ethyl-4-methylthio-m-tolyl isopropyl phosphoramidate | 244-848-1 | 22224-92-6 | T+; R26/28 T; R24 Xi; R36 N; R50-53 | T+; N R: 24-26/28-36-50/53 S: (1/2-)23-26-28-35-36/37-45-60-61 | N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 % ≤ C < 0,025 % |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 015-124-00-0 | fosthietan (ISO); diethyl 1,3-dithietan-2-ylidenephosphoramidate; | 244-437-7 | 21548-32-3 | T+; R27/28 | T+ R: 27/28 S: (1/2-)36/37-45 |  |  |
 | 015-125-00-6 | glyphosine (ISO); *N*,*N*-bis(phosphonomethyl)glycine | 219-468-4 | 2439-99-8 | Xi; R41 | Xi R: 41 S: (2-)26 |  |  |
 | 015-126-00-1 | heptenophos (ISO); 7-chlorobicyclo(3.2.0)hepta-2,6-dien-6-yl dimethyl phosphate | 245-737-0 | 23560-59-0 | T; R25 N; R50-53 | T; N R: 25-50/53 S: (1/2-)23-28-37-45-60-61 | N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 % ≤ C < 0,025 % |  |
@@ -5219,7 +5438,8 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-151-00-8 | tris(isopropyl/*tert*-butylphenyl) phosphate | 405-010-2 | — | N; R51-53 | N R: 51/53 S: 61 |  |  |
 | 015-152-00-3 | dioxabenzofos (ISO); 2-methoxy-4*H*-1,3,2-benzodioxaphosphorin 2-sulphide; | 223-292-3 | 3811-49-2 | T; R24/25-39/25 N; R51-53 | T; N R: 24/25-39/25-51/53 S: (1/2-)36/37-38-45-61 |  |  |
 | 015-153-00-9 | isazofos (ISO); *O*-(5-chloro-1-isopropyl-1,2,4-triazol-3-yl) *O*,*O*-diethyl phosphorothioate; | 255-863-8 | 42509-80-8 | T+; R26 T; R24/25 Xn; R48/20 R43 N; R50-53 | T+; N R: 24/25-26-43-48/20-50/53 S: (1/2-)28-36/37-38-45-59-61 |  |  |
-| 015-154-00-4 | 2-chloroethylphosphonic acid; ethephon | 240-718-3 | 16672-87-0 | Xn; R20/21 C; R34 R52-53 | C R: 20/21-34-52/53 S: (1/2-)26-28-36/37/39-45-61 | C; R34: C ≥ 10 % Xi; R36/37/38: 5 % ≤ C < 10 % |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 015-154-00-4 | ethephon; 2-chloroethylphosphonic acid | 240-718-3 | 16672-87-0 | C; R34 Xn; R20/21/22 N; R51-53 | C; N R: 20/21/22-34-51/53 S: (1/2-)26-36/37/39-45-61 | Xi; R37: 5 % ≤ C < 10 % |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 015-155-00-X | glufosinate ammonium (ISO); ammonium 2-amino-4-(hydroxymethylphosphinyl)butyrate | 278-636-5 | 77182-82-2 | Repr. Cat. 2; R60 Repr. Cat. 3; R63 Xn; R20/21/22-48/20/22 | T R: 60-20/21/22-48/20/22-63 S: 53-45 |  | E |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
@@ -5249,7 +5469,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-179-00-0 | UVCB condensation product of: tetrakis-hydroxymethylphosphonium chloride, urea and distilled hydrogenated C16-18 tallow alkylamine | 422-720-8 | 166242-53-1 | Carc. Cat. 3; R40 Xn; R22-48/22 C; R34 R43 N; R50-53 | C; N R: 22-34-40-43-48/22-50/53 S: (1/2-)26-36/37/39-45-60-61 |  |  |
 | 015-180-00-6 | [*R*-(*R**,*S**)]-[[2-methyl-1-(1-oxopropoxy)propoxy]-(4-phenylbutyl)phosphinyl] acetic acid, (-)-cinchonidine (1:1) salt | 415-820-8 | 137590-32-0 | Xi; R41 R43 R52-53 | Xi R: 41-43-52/53 S: (2-)24-26-37/39-61 |  |  |
 | 015-181-00-1 | phosphine | 232-260-8 | 7803-51-2 | F+; R12 R17 T+; R26 C; R34 N; R50 | F+; T+; N R: 12-17-26-34-50 S: (1/2-)28-36/37-45-61-63 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 015-182-00-7 | tetrapropan-2-yl (dichloromethanediyl)bis(phosphonate) | 430-630-5 | 10596-22-2 | Xn; R22 Xi; R36 R43 | Xn R: 22-36-43 S: (2-)24-26-37 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 015-183-00-2 | (1-hydroxydodecylidene)diphosphonic acid | 425-230-2 | 16610-63-2 | C; R34 N; R50-53 | C; N R: 34-50/53 S: (1/2-)26-36/37/39-45-60-61 |  |  |
@@ -5257,14 +5477,15 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 015-184-00-8 | Salts of glyphosate, with the exception of those specified elsewhere in this Annex | — | — | N; R51-53 | N R: 51/53 S: 61 |  | A |
 | 015-186-00-9 | chlorpyrifos-methyl (ISO), *O, O*-dimethyl *O*-3,5,6-trichloro-2-pyridyl phosphorothioate | 227-011-5 | 5598-13-0 | R43 N; R50-53 | Xi; N R: 43-50/53 S: (2-)36/37-60-61 | N; R50-53: C ≥ 0,0025 % N; R51-53: 0,00025 % ≤ C < 0,0025 % R52-53: 0,000025 % ≤ C < 0,00025 % |  |
 | 015-187-00-4 | reaction mass of: tetrasodium(((2-hydroxyethyl)imino)bis(methylene))bisphosphonate, *N*-oxide; trisodium ((tetrahydro-2-hydroxy-4*H*-1,4,2-oxazaphosphorin-4-yl)-methyl)phosphonate, *N*-oxide, *P*-oxide | 417-540-1 | — | Xi; R41 N; R51-53 | Xi; N R: 41-51/53 S: (2-)26-39-61 |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
-| 015-188-00-X | (1-methylethylidene)di-4,1-phenylenetetraphenyl diphosphate | 425-220-8 | 5945-33-5 | R53 | R: 53 S: 61 |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) ————— |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 015-189-00-5 | phenyl bis(2,4,6-trimethylbenzoyl)-phosphine oxide | 423-340-5 | 162881-26-7 | R43 R53 | Xi R: 43-53 S: (2-)22-24-37-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 015-190-00-0 | bis(2,4-dicumylphenyl) neopentyl diphosphite; 3,9-bis[2,4-bis(1-methyl-1-phenylethyl)phenoxy]-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5]undecane | 421-920-2 | 154862-43-8 | R53 | R: 53 S: 61 |  |  |
 | 015-191-00-6 | dodecyldiphenyl phosphate | 431-760-5 | 27460-02-2 | Xi; R38 R52-53 | Xi R: 38-52/53 S: (2-)37-61 |  |  |
-| 015-192-00-1 | tetrakis(2,6-dimethylphenyl)-*m*-phenylene biphosphate | 432-770-2 | 139189-30-3 | R43 R53 | Xi R: 43-53 S: (2-)24-37-61 |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 015-192-00-1 | tetrakis(2,6-dimethylphenyl)-*m*-phenylene biphosphate | 432-770-2 | 139189-30-3 | R43 | Xi R: 43 S: (2-)24-37 |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 015-193-00-7 | triphenyl(phenylmethyl)phosphonium 1,1,2,2,3,3,4,4,4-nonafluoro-*N*-methyl-1-butanesulfonamide (1:1) | 442-960-7 | 332350-93-3 | T; R25 Xi; R41 N; R50-53 | T; N R: 25-41-50/53 S: (1/2-)26-39-45-60-61 |  |  |
 | 015-194-00-2 | tetrabutyl-phosphonium nonafluoro-butane-1-sulfonate | 444-440-5 | 220689-12-3 | Xn; R22 R52-53 | Xn R: 22-52/53 S: (2-)61 |  |  |
 | 015-195-00-8 | reaction mass of: potassium *o*-toluenephosphonate; potassium *m*-toluenephosphonate; potassium *p*-toluenephosphonate | 433-860-4 | — | Xi; R36 R43 R52-53 | Xi R: 36-43-52/53 S: (2-)24-26-37-61 |  |  |
@@ -5384,7 +5605,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 016-096-00-2 | thifensulfuron-methyl (ISO); methyl 3-(4-methoxy-6-methyl-1,3,5-triazin-2-ylcarbamoylsulfamoyl)thiophene-2-carboxylate | — | 79277-27-3 | N; R50-53 | N R: 50/53 S: 60-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 016-097-00-8 | 1-amino-2-methyl-2-propanethiol hydrochloride | 434-480-1 | 32047-53-3 | Xn; R22 C; R34 R43 R52-53 | C R: 22-34-43-52/53 S: (1/2-)22-26-36/37/39-45-61 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 017-001-00-7 | chlorine | 231-959-5 | 7782-50-5 | O; R8 T; R23 Xi; R36/37/38 N; R50 | O; T; N R: 8-23-36/37/38-50 S: (1/2-)9-45-61 | N; R50: C ≥ 0,25 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 017-002-00-2 | hydrogen chloride | 231-595-7 | 7647-01-0 | T; R23 C; R35 | T; C R: 23-35 S: (1/2-)9-26-36/37/39-45 |  | 5 |
@@ -5416,7 +5637,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 017-021-00-6 | behenamidopropyl-dimethyl-(dihydroxypropyl) ammonium chloride | 423-420-1 | 136920-10-0 | Xi; R41 R43 N; R50-53 | Xi; N R: 41-43-50/53 S: (2-)26-36/37/39-60-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 017-023-00-7 | [phosphinyldynetris(oxy)] tris[3-aminopropyl-2-hydroxy-*N*,*N*-dimethyl-*N*-(C6-18)-alkyl] trichlorides | 425-520-9 | 197179-61-6 | Xi; R41 N; R50-53 | Xi; N R: 41-50/53 S: (2-)26-39-60-61 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 017-026-00-3 | chlorine dioxide | 233-162-8 | 10049-04-4 | O; R8 R6 T+; R26 C; R34 N; R50 | O; T+; N R: 6-8-26-34-50 S: (1/2-)23-26-28-36/37/39-38-45-61 | N; R50: C ≥ 2,5 % | 5 |
 | 017-026-01-0 | chlorine dioxide … % | 233-162-8 | 10049-04-4 | T; R25 C; R34 N; R50 | T; N R: 25-34-50 S: (1/2-)23-26-28-36/37/39-45-61 | C; R34: C ≥ 10 % Xi; R37/38: 3 % ≤ C < 10 % Xi; R36: 0,3 % ≤ C < 10 % N; R50: C ≥ 2,5 % | B |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
@@ -5436,7 +5657,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 024-001-00-0 | chromium (VI) trioxide | 215-607-8 | 1333-82-0 | O; R9 Carc. Cat. 1; R45 Muta. Cat. 2; R46 Repr. Cat. 3; R62 T+; R26 T; R24/25-48/23 C; R35 R42/43 N; R50-53 | O; T+; N R: 45-46-9-24/25-26-35-42/43-48/23-62-50/53 S: 53-45-60-61 | C: R35: C ≥ 10 % C; R34: 5 % ≤ C < 10 % Xi; R36/37/38: 1 % ≤ C < 5 % | E |
 | 024-002-00-6 | potassium dichromate | 231-906-6 | 7778-50-9 | O; R8 Carc. Cat. 2; R45 Muta. Cat. 2; R46 Repr. Cat. 2; R60-61 T+; R26 T; R25-48/23 Xn; R21 C; R34 R42/43 N; R50-53 | T+; N; O R: 45-46-60-61-8-21-25-26-34-42/43-48/23-50/53 S: 53-45-60-61 | C; R34: C ≥ 10 %: Xi; R36/37/38: 5 % ≤ C < 10 % | E3 |
 | 024-003-00-1 | ammonium dichromate | 232-143-1 | 7789-09-5 | E; R2 O; R8 Carc. Cat. 2; R45 Muta. Cat. 2; R46 Repr. Cat. 2; R60-61 T+; R26 T; R25-48/23 Xn; R21 C; R34 R42/43 N; R50-53 | E; T+; N R: 45-46-60-61-2-8-21-25-26-34-42/43-48/23-50/53 S: 53-45-60-61 | C; R34: C ≥ 10 % Xi; R36/37/38: 5 % ≤ C < 10 % R42/43: C ≥ 0,2 % | E3 |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 024-004-00-7 | sodium dichromate | 234-190-3 | 10588-01-9 | O; R8 Carc. Cat. 2; R45 Muta. Cat. 2; R46 Repr. Cat. 2; R60-61 T+; R26 T; R25-48/23 Xn; R21 C; R34 R42/43 N; R50-53 | O; T+; N R: 45-46-60-61-8-21-25-26-34-42/43-48/23-50/53 S: 53-45-60-61 | C; R34: C ≥ 10 % Xi; R36/37/38: 5 % ≤ C < 10 % R42/43: C ≥ 0,2 % | E 3 |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) ————— |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
@@ -5477,12 +5698,12 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 027-003-00-X | cobalt sulfide | 215-273-3 | 1317-42-6 | R43 N; R50-53 | Xi; N R: 43-50/53 S: (2-)24-37-60-61 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
 | 027-004-00-5 | cobalt dichloride | 231-589-4 | 7646-79-9 | Carc. Cat. 2; R49 Muta. Cat. 3; R68 Repr. Cat. 2; R60 Xn; R22 R42/43 N; R50-53 | T; N R: 49-60-22-42/43-68-50/53 S: 53-45-60-61 | Carc. Cat. 2; R49: C ≥ 0,01 % N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % | E1 |
 | 027-005-00-0 | cobalt sulfate | 233-334-2 | 10124-43-3 | Carc. Cat. 2; R49 Muta. Cat. 3; R68 Repr. Cat. 2; R60 Xn; R22 R42/43 N; R50-53 | T; N R: 49-60-22-42/43-68-50/53 S: 53-45-60-61 | Carc. Cat. 2; R49: C ≥ 0,01 % N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % | E1 |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 027-006-00-6 | cobalt di(acetate) | 200-755-8 | 71-48-7 | Carc. Cat. 2; R49 Muta. Cat. 3; R68 Repr. Cat. 2; R60 R42/43 N; R50-53 | T; N R: 49-60-42/43-68-50/53 S: 53-45-60-61 | Carc. Cat. 2; R49: C ≥ 0,01 % N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % | 1 |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 027-007-00-1 | zinc hexacyanocobaltate(III), tertiary butyl alcohol/polypropylene glycol complex | 425-240-7 | — | Xi; R41 N; R51-53 | Xi; N R: 41-51/53 S: (2-)22-26-39-61 |  |  |
 | 027-008-00-7 | complex of cobalt(III)-bis(*N*-phenyl-4-(5-ethylsulfonyl-2-hydroxyphenylazo)-3-hydroxynaphthylamide), hydrated (n H2O, 2<n<3) | 427-390-9 | — | R43 | Xi R: 43 S: (2-)24-37 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 027-009-00-2 | cobalt dinitrate | 233-402-1 | 10141-05-6 | Carc. Cat. 2; R49 Muta. Cat. 3; R68 Repr. Cat. 2; R60 R42/43 N; R50-53 | T; N R: 49-60-42/43-68-50/53 S: 53-45-60-61 | Carc. Cat. 2; R49: C ≥ 0,01 % N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % | 1 |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 027-010-00-8 | cobalt carbonate | 208-169-4 | 513-79-1 | Carc. Cat. 2; R49 Muta. Cat. 3; R68 Repr. Cat. 2; R60 R42/43 N; R50-53 | T; N R: 49-60-42/43-68-50/53 S: 53-45-60-61 | Carc. Cat. 2; R49: C ≥ 0,01 % N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % | 1 |
@@ -5579,12 +5800,14 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 030-010-00-0 | 2-dodec-1-enylbutanedioic acid, 4-methyl ester zinc salt | 430-740-3 | — | N; R51-53 | N R: 51/53 S: 61 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 030-011-00-6 | trizinc bis(orthophosphate) | 231-944-3 | 7779-90-0 | N; R50-53 | N R: 50/53 S: 60-61 |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
-| 030-012-00-1 | aluminium-magnesium-zinc-carbonate-hydroxide | 423-570-6 | 169314-88-9 | R52-53 | R: 52/53 S: 61 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 030-012-00-1 | aluminium-magnesium-zinc-carbonate-hydroxide | 423-570-6 | 169314-88-9 | R53 | R: 53 S: 61 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 030-013-00-7 | zinc oxide | 215-222-5 | 1314-13-2 | N; R50-53 | N R: 50/53 S: 60-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 030-015-00-8 | tetrazinc(2+)bis(hexacyanocobalt(3+))diacetate | 440-060-9 | — | N; R51-53 | N R: 51/53 S: 61 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 031-001-00-4 | gallium arsenide | 215-114-8 | 1303-00-0 | Carc. Cat. 2; R45 T; R48/23 | T R: 45-48/23 S: 45-53 |  | E |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 033-001-00-X | arsenic | 231-148-6 | 7440-38-2 | T; R23/25 N; R50-53 | T; N R: 23/25-50/53 S: (1/2-)20/21-28-45-60-61 |  |  |
 | 033-002-00-5 | arsenic compounds, with the exception of those specified elsewhere in this Annex | — | — | T; R23/25 N; R50-53 | T; N R: 23/25-50/53 S: (1/2-)20/21-28-45-60-61 | T; R23/25: C ≥ 0,2 % Xn; R20/22: 0,1 % ≤ C < 0,2 % | A1 |
@@ -5664,6 +5887,13 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 050-022-00-X | dibutyltin dichloride; (DBTC) | 211-670-0 | 683-18-1 | Mut. Cat. 3; R68 Repr. Cat. 2; R60-61 T+; R26 T; R25-48/25 C; R34 Xn; R21 N; R50-53 | T+; C; N R: 60-61-21-25-26-34-48/25-68-50/53 S: 53-45-60-61 | C; R34: C ≥ 10 % Xi; R36/38: 0,01 % ≤ C < 10 % N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % | E |
 | 050-023-00-5 | reaction mass of: bis[(2-ethyl-1-oxohexyl)oxy]dioctyl stannane; bis[((2-ethyl-1-oxohexyl)oxy)dioctylstannyl]oxide; bis(1-phenyl-1,3-decanedionyl)dioctyl stannane; ((2-ethyl-1-oxohexyl)oxy)-(1-phenyl-1,3-decanedionyl)dioctyl stannane | 422-920-5 | — | Xn; R48/22 N; R50-53 | Xn; N R: 48/22-50/53 S: (2-)23-36-60-61 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
 | 050-024-00-0 | reaction mass of: tri-*p*-tolyltin hydroxide; hexa-*p*-tolyl-distannoxane | 432-230-6 | — | T; R48/25 Xn; R22 Xi; R38-41 R43 N; R50-53 | T; N R: 22-38-41-43-48/25-50/53 S: (1/2-)22-26-36/37/39-45-60-61 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 050-025-00-6 | trichloromethylstannane | 213-608-8 | 993-16-8 | Repr. Cat. 3; R63 | Xn R: 63 S: (2-)22-36/37 |  |  |
+| 050-026-00-1 | 2-ethylhexyl 10-ethyl-4-[[2-[(2-ethylhexyl)oxy]-2-oxoethyl]thio]-4-methyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate | 260-828-5 | 57583-34-3 | Repr. Cat. 3; R63 | Xn R: 63 S: (2-)22-36/37 |  |  |
+| 050-027-00-7 | 2-ethylhexyl 10-ethyl-4,4-dioctyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate | 239-622-4 | 15571-58-1 | Repr. Cat. 2; R61 | T R: 61 S: 45-53 |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 050-028-00-2 | 2-ethylhexyl 10-ethyl-4,4-dimethyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate | 260-829-0 | 57583-35-4 | Repr. Cat. 3; R63 T; R48/25 Xn; R22 R43 | T R: 22-43-48/25-63 S: (1/2-)36/37-45 |  |  |
+| 050-029-00-8 | dimethyltin dichloride | 212-039-2 | 753-73-1 | Repr. Cat. 3; R63 T+; R26 T; R24/25-48/25 C; R34 | T+ R: 24/25-26-34-48/25-63 S: (1/2-)26-28-36/37/39-45-63 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 051-001-00-8 | antimony trichloride | 233-047-2 | 10025-91-9 | C; R34 N; R51-53 | C; N R: 34-51/53 S: (1/2-)26-45-61 | C; R34: C ≥ 10 % Xi; R36/37/38: 5 % ≤ C < 10 % |  |
 | 051-002-00-3 | antimony pentachloride | 231-601-8 | 7647-18-9 | C; R34 N; R51-53 | C; N R: 34-51/53 S: (1/2-)26-45-61 | C; R34: C ≥ 10 % Xi; R36/37/38: 5 % ≤ C < 10 % |  |
@@ -5771,10 +6001,14 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 601-020-00-8 | benzene | 200-753-7 | 71-43-2 | F; R11 Carc. Cat. 1; R45 Muta. Cat. 2; R46 T; R48/23/24/25 Xn; R65 Xi; R36/38 | F; T R: 45-46-11-36/38-48/23/24/25-65 S: 53-45 |  | E |
 | 601-021-00-3 | toluene | 203-625-9 | 108-88-3 | F; R11 Repr. Cat. 3; R63 Xn; R48/20-65 Xi; R38 R67 | F; Xn R: 11-38-48/20-63-65-67 S: (2-)36/37-46-62 |  |  |
 | 601-022-00-9 | *o*-xylene; [1] *p*-xylene; [2] *m*-xylene; [3] xylene [4] | 202-422-2 [1] 203-396-5 [2] 203-576-3 [3] 215-535-7 [4] | 95-47-6 [1] 106-42-3 [2] 108-38-3 [3] 1330-20-7 [4] | R10 Xn; R20/21 Xi; R38 | Xn R: 10-20/21-38 S: (2-)25 | Xn; R20/21: C ≥ 12,5 % | C |
-| 601-023-00-4 | ethylbenzene | 202-849-4 | 100-41-4 | F; R11 Xn; R20 | F; Xn R: 11-20 S: (2-)16-24/25-29 |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 601-023-00-4 | ethylbenzene | 202-849-4 | 100-41-4 | F; R11 Xn; R20-48/20-65 | F; Xn R: 11-20-48/20-65 S: (2-)16-24/25-29-62 |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 601-024-00-X | cumene; [1] propylbenzene [2] | 202-704-5 [1] 203-132-9 [2] | 98-82-8 [1] 103-65-1 [2] | R10 Xn; R65 Xi; R37 N; R51-53 | Xn; N R: 10-37-51/53-65 S: (2-)24-37-61-62 |  | C |
 | 601-025-00-5 | mesitylene; 1,3,5-trimethylbenzene | 203-604-4 | 108-67-8 | R10 Xi; R37 N; R51-53 | Xi; N R: 10-37-51/53 S: (2-)61 | Xi; R37: C ≥ 25 % |  |
-| 601-026-00-0 | styrene | 202-851-5 | 100-42-5 | R10 Xn; R20 Xi; R36/38 | Xn R: 10-20-36/38 S: (2-)23 | Xn; R20: C ≥ 12,5 % Xi; R36/38: C ≥ 12,5 % | D |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 601-026-00-0 | styrene | 202-851-5 | 100-42-5 | Repr. Cat. 3; R63 Xn; R20-48/20 Xi; R36/38 R10 | Xn R: 10-20-36/38-48/20-63 S: (2-)23-36/37-46 | Xn; R20: C ≥ 12,5 % Xi; R36/38: C ≥ 12,5 % | D |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 601-027-00-6 | 2-phenylpropene; α-methylstyrene | 202-705-0 | 98-83-9 | R10 Xi; R36/37 N; R51-53 | Xi; N R: 10-36/37-51/53 S: (2-)61 | Xi; R36/37: C ≥ 25 % |  |
 | 601-028-00-1 | 2-methylstyrene; 2-vinyltoluene | 210-256-7 | 611-15-4 | Xn; R20 N; R51-53 | Xn; N R: 20-51/53 S: (2-)24-61 |  |  |
 | 601-029-00-7 | dipentene; limonene; [1] (*R*)-*p*-mentha-1,8-diene; d-limonene; [2] (*S*)-*p*-mentha-1,8-diene; l-limonene; [3] *trans*-1-methyl-4-(1-methylvinyl)cyclohexene; [4] (±)-1-methyl-4-(1-methylvinyl)cyclohexene [5] | 205-341-0 [1] 227-813-5 [2] 227-815-6 [3] 229-977-3 [4] 231-732-0 [5] | 138-86-3 [1] 5989-27-5 [2] 5989-54-8 [3] 6876-12-6 [4] 7705-14-8 [5] | R10 Xi; R38 R43 N; R50-53 | Xi; N R: 10-38-43-50/53 S: (2-)24-37-60-61 |  | C |
@@ -5840,13 +6074,19 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 601-082-00-6 | reaction mass of: endo-2-methyl-exo-3-methyl-exo-2-[(exo-3-methylbicyclo[2.2.1]hept-exo-2-yl)methyl]bicyclo[2.2.1]heptane; exo-2-methyl-exo-3-methyl-endo-2-[(endo-3-methylbicyclo[2.2.1]hept-exo-2-yl)methyl]bicyclo[2.2.1]heptane | 434-420-4 | — | Xi; R38-41 N; R50-53 | Xi; N R: 38-41-50/53 S: (2-)23-26-37/39-57-60-61 |  |  |
 | 601-083-00-1 | 5-endo-hexyl-bicyclo[2.2.1]hept-2-ene | 435-000-3 | 22094-83-3 | Xn; R65 Xi; R38 R53 | Xn R: 38-65-53 S: (2-)37-62-61 |  |  |
 | 601-084-00-7 | reaction mass of: 5-endo-butyl-bicyclo[2.2.1]hept-2-ene; 5-exo-butyl-bicyclo[2.2.1]hept-2-ene (80:20) | 435-180-3 | — | Xn; R65 Xi; R38 N; R50-53 | Xn; N R: 38-65-50/53 S: (2-)37-62-60-61 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 601-087-00-3 | 2,4,4-trimethylpentene | 246-690-9 | 25167-70-8 | F; R11 Xn; R65 R67 | F; Xn R: 11-65-67 S: 9-16-33-62 |  | D |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 601-088-00-9 | 4-vinylcyclohexene | 202-848-9 | 100-40-3 | Carc. Cat. 3; R40 | Xn R: 40 S: (2-)36/37 |  |  |
+| 601-089-00-4 | muscalure; cis-tricos-9-ene | 248-505-7 | 27519-02-4 | R43 | Xi R: 43 S: (2-)24-37 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 602-001-00-7 | chloromethane; methyl chloride | 200-817-4 | 74-87-3 | F+; R12 Carc. Cat. 3; R40 Xn; R48/20 | F+; Xn R: 12-40-48/20 S: (2-)9-16-33 |  |  |
 | 602-002-00-2 | bromomethane; methylbromide | 200-813-2 | 74-83-9 | Muta. Cat. 3; R68 T; R23/25 Xn; R48/20 Xi; R36/37/38 N; R50 N; R59 | T; N R: 23/25-36/37/38-48/20-50-59-68 S: (1/2-)15-27-36/39-38-45-59-61 |  |  |
 | 602-003-00-8 | dibromomethane | 200-824-2 | 74-95-3 | Xn; R20 R52-53 | Xn R: 20-52/53 S: (2-)24-61 | Xn; R20: C ≥ 12,5 % |  |
 | 602-004-00-3 | dichloromethane; methylene chloride | 200-838-9 | 75-09-2 | Carc. Cat. 3; R40 | Xn R: 40 S: (2-)23-24/25-36/37 |  |  |
 | 602-005-00-9 | methyl iodide; iodomethane | 200-819-5 | 74-88-4 | Carc. Cat. 3; R40 Xn; R21 T; R23/25 Xi; R37/38 | T R: 21-23/25-37/38-40 S: (1/2-)36/37-38-45 |  |  |
-| 602-006-00-4 | trichloromethane; chloroform | 200-663-8 | 67-66-3 | Xn; R22-48/20/22 Xi; R38 Carc. Cat. 3; R40 | Xn R: 22-38-40-48/20/22 S: (2-)36/37 | Xn; R22: C ≥ 5 % Xn; R48/20/22: C ≥ 5 % |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 602-006-00-4 | chloroform; trichloromethane | 200-663-8 | 67-66-3 | Carc. Cat. 3; R40 Repr. Cat. 3; R63 Xn; R20/22-48/20 Xi; R36/38 | Xn R: 20/22-36/38-40-48/20-63 S: (2-)36/37 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 602-007-00-X | bromoform; tribromomethane | 200-854-6 | 75-25-2 | T; R23 Xn; R22 Xi; R36/38 N; R51-53 | T; N R: 22-23-36/38-51/53 S: (1/2-)28-45-63-61 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
@@ -6048,7 +6288,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 603-058-00-0 | 1,3-propylene oxide | 207-964-3 | 503-30-0 | F; R11 Xn; R20/21/22 | F; Xn R: 11-20/21/22 S: (2-)9-16-26-29 |  |  |
 | 603-059-00-6 | hexan-1-ol | 203-852-3 | 111-27-3 | Xn; R22 | Xn R: 22 S: (2-)24/25 |  |  |
 | 603-060-00-1 | 2,2'-bioxirane; 1,2:3,4-diepoxybutane | 215-979-1 | 1464-53-5 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 T+; R26 T; R24/25 C; R34 | T+ R: 45-46-24/25-26-34 S: 53-45 |  | E |
-| 603-061-00-7 | tetrahydro-2-furylmethanol; tetrahydrofurfuryl alcohol | 202-625-6 | 97-99-4 | Xi; R36 | Xi R: 36 S: (2-)39 | Xi; R36: C ≥ 10 % |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 603-061-00-7 | tetrahydro-2-furylmethanol; tetrahydrofurfuryl alcohol | 202-625-6 | 97-99-4 | Repr. Cat. 2; R61 Repr. Cat. 3; R62 Xi; R36 | T R: 36-61-62 S: 45-53 | Xi; R36: C ≥ 10 % |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 603-062-00-2 | tetrahydrofuran-2,5-diyldimethanol | 203-239-0 | 104-80-3 | Xi; R36/37/38 | Xi R: 36/37/38 S: (2-)39 | Xi; R36/37/38: C ≥ 10 % |  |
 | 603-063-00-8 | 2,3-epoxypropan-1-ol; glycidol; oxiranemethanol | 209-128-3 | 556-52-5 | Carc. Cat. 2; R45 Muta. Cat. 3; R68 Repr. Cat. 2; R60 T; R23 Xn; R21/22 Xi; R36/37/38 | T R: 45-60-21/22-23-36/37/38-68 S: 53-45 |  | E |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
@@ -6090,7 +6332,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 603-094-00-7 | 1,3-bis(2,3-epoxypropoxy)-2,2-dimethylpropane | 241-536-7 | 17557-23-2 | Xi; R38 R43 | Xi R: 38-43 S: (2-)24-37 |  |  |
 | 603-095-00-2 | 2-(propyloxy)ethanol; EGPE | 220-548-6 | 2807-30-9 | Xn; R21 Xi; R36 | Xn R: 21-36 S: (2-)26-36/37-46 |  |  |
 | 603-096-00-8 | 2-(2-butoxyethoxy)ethanol; diethylene glycol monobutyl ether | 203-961-6 | 112-34-5 | Xi; R36 | Xi R: 36 S: (2-)24-26 |  |  |
-| 603-097-00-3 | 1,1',1''-nitrilotripropan-2-ol; triisopropanolamine | 204-528-4 | 122-20-3 | Xi; R36 R52-53 | Xi R: 36-52/53 S: (2-)26-61 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 603-097-00-3 | 1,1′,1′′-nitrilotripropan-2-ol; triisopropanolamine | 204-528-4 | 122-20-3 | Xi; R36 | Xi R: 36 S: (2-)26 |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 603-098-00-9 | 2-phenoxyethanol | 204-589-7 | 122-99-6 | Xn; R22 Xi; R36 | Xn R: 22-36 S: (2-)26 |  |  |
 | 603-099-00-4 | 3-(*N*-methyl-*N*-(4-methylamino-3-nitrophenyl)amino)propane-1,2-diol hydrochloride | 403-440-5 | 93633-79-5 | Xn; R22 R52-53 | Xn R: 22-52/53 S: (2-)61 |  |  |
 | 603-100-00-8 | 1,2-dimethoxypropane | 404-630-0 | 7778-85-0 | F; R11-19 | F R: 11-19 S: (2-)9-16-24/25-33 |  |  |
@@ -6332,8 +6576,12 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 604-084-00-5 | 1-ethoxy-2,3-difluorobenzene | 441-000-4 | 121219-07-6 | Xn; R22 R52-53 | Xn R: 22-52/53 S: (2-)23-61 |  |  |
 | 604-087-00-1 | reaction mass of: 1,2-naphthoquinonediazide-5-sulfonylchloride (or sulfonic acid)monoester with 4,4'-(1-(4-(1-(4-hydroxyphenyl)-1-methylethyl)phenyl)ethylidene)bisphenol; 1,2-naphthoquinonediazide-5-sulfonylchloride (or sulfonic acid)diester with 4,4'-(1-(4-(1-(4-hydroxyphenyl)-1-methylethyl)phenyl)ethylidene)bisphenol; 1,2-naphthoquinonediazide-5-sulfonylchloride (or sulfonic acid)triester with 4,4'-(1-(4-(1-(4-hydroxyphenyl)-1-methylethyl)phenyl)ethylidene)bisphenol | 433-640-8 | — | F; R17 R44 R53 | F R: 17-44-53 S: (2-)15-22-61 |  |  |
 | 604-089-00-2 | 2-methyl-5-*tert*-butylthiophenol | 444-970-7 | — | R10 Repr. Cat.3; R63 Xn; R48/20/22-65 Xi; R36/38 R43 R67 N; R50-53 | Xn; N R: 10-36/38-43-48/20/22-63-65-67-50/53 S: (2-)26-36/37-62-60-61 |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 604-090-00-8 | 4-*tert*-butylphenol | 202-679-0 | 98-54-4 | Repr. Cat. 3; R62 Xi; R38-41 | Xn R: 38-41-62 S: (2-)26-36/37/39-46 |  |  |
+| 604-091-00-3 | etofenprox (ISO); 2-(4-ethoxyphenyl)-2-methylpropyl 3-phenoxybenzyl ether | 407-980-2 | 80844-07-1 | R64 N; R50-53 | N R: 50/53-64 S: 60-61 | N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 % ≤ C < 0,025 % |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 605-001-00-5 | formaldehyde …% | 200-001-8 | 50-00-0 | Carc. Cat. 2; R45 Muta. Cat. 3; R68 T; R23/24/25 C; R34 R43 | T R: 23/24/25-34-43-45-68 S: 45-53 | T; R23/24/25: C ≥ 25 % Xn; R20/21/22: 5 % ≤ C < 25 % C; R34: C ≥ 25 % Xi; R36/37/38: 5 % ≤ C < 25 % R43: C ≥ 0,2 % | B, D |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
-| 605-001-00-5 | formaldehyde...% | 200-001-8 | 50-00-0 | Carc. Cat. 3; R40 T; R23/24/25 C; R34 R43 | T R: 23/24/25-34-40-43 S: (1/2-)26-36/37/39-45-51 | T; R23/24/25: C ≥25 % Xn; R20/21/22: 5 % ≤ C < 25 % C; R34: C ≥25 % Xi; R36/37/38: 5 % ≤ C < 25 % R43: C ≥ 0,2 % | B D |
 | 605-002-00-0 | 1,3,5-trioxan; trioxymethylene | 203-812-5 | 110-88-3 | F; R11 Repr. Cat. 3; R63 Xi; R37 | F; Xn R: 11-37-63 S: (2-)36/37-46 |  |  |
 | 605-003-00-6 | acetaldehyde; ethanal | 200-836-8 | 75-07-0 | F+; R12 Carc. Cat. 3; R40 Xi; R36/37 | F+; Xn R: 12-36/37-40 S: (2-)16-33-36/37 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
@@ -6342,7 +6590,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 605-006-00-2 | butyraldehyde | 204-646-6 | 123-72-8 | F; R11 | F R: 11 S: (2-)9-29-33 |  |  |
 | 605-007-00-8 | 1,1-dimethoxyethane; dimethyl acetal | 208-589-8 | 534-15-6 | F; R11 | F R: 11 S: (2-)9-16-33 |  |  |
-| 605-008-00-3 | acrylaldehyde; acrolein; prop-2-enal | 203-453-4 | 107-02-8 | F; R11 T+; R26 T; R24/25 C; R34 N; R50 | F; T+; N R: 11-24/25-26-34-50 S: 23-26-28-36/37/39-45-61 |  | D |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 605-008-00-3 | acrolein; prop-2-enal; acrylaldehyde | 203-453-4 | 107-02-8 | F; R11 T+; R26/28 T; R24 C; R34 N; R50 | F; T+; N R: 11-24-26/28-34-50 S: (1/2-)23-26-28-36/37/39-45-61 | C; R34: C ≥ 0,1 % N; R50: C ≥ 0,25 % | D |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 605-009-00-9 | crotonaldehyde; 2-butenal; [1] (*E*)-2-butenal; (*E*)-crotonaldehyde [2] | 224-030-0 [1] 204-647-1 [2] | 4170-30-3 [1] 123-73-9 [2] | F; R11 Muta. Cat. 3; R68 T+; R26 T; R24/25 Xn; R48/22 Xi; R37/38-41 N; R50 | F; T+; N R: 11-24/25-26-37/38-41-48/22-50-68 S: (1/2-)26-28-36/37/39-45-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 605-010-00-4 | 2-furaldehyde | 202-627-7 | 98-01-1 | Carc. Cat. 3; R40 T; R23/25 Xn; R21 Xi; R36/37/38 | T R: 21-23/25-36/37/38-40 S: (1/2-)26-36/37-45 |  |  |
@@ -6525,7 +6775,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 606-135-00-7 | cyclohexadecanone | 438-930-8 | 2550-52-9 | R53 | R: 53 S: 61 |  |  |
 | 606-136-00-2 | (3*S*,6*R*,9*S*,12*R*,15*S*,18*R*,21*S*,24*R*)-6,18-dibenzyl-3,9,15,21-tetraisobutyl-4,10,12,16,22,24-hexamethyl-1,7,13,19-tetraoxa-4,10,16,22-tetraazacyclo-tetracosane-2,5,8,11,14,17,20,23-octaone | 444-350-6 | 133413-70-4 | Xi; R36 R53 | Xi R: 36-53 S: (2-)26-61 |  |  |
 | 606-137-00-8 | *trans*-7,7'-dimethyl-(4*H*,4*H*')-(2,2')bi[benzo[1,4]thiazinylidene]-3,3'-dione | 444-750-0 | 211387-26-7 | R53 | R: 53 S: 22-61 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 606-138-00-3 | (2-butyl-5-nitrobenzofuran-3-yl)[4-(3-dibutylaminopropoxy)phenyl]methanone | 444-800-1 | 141645-23-0 | R10 Xn; R22-48/22 Xi; R38-41 R43 N; R50-53 | Xn; N R: 10-22-38-41-43-48/22-50/53 S: (2-)23-26-36/37/39-60-61 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 606-139-00-9 | (*S*)-4-(3,4-dichlorophenyl)-3,4-dihydro-2*H*-naphthalen-1-one | 444-830-5 | 124379-29-9 | R53 | R: 53 S: 61 |  |  |
@@ -6536,10 +6786,15 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 606-143-00-0 | abamectin (combination of avermectin B1a and avermectin B1b) (ISO) [1] | _ [1] | 71751-41-2 [1] | Repr. Cat. 3; R63 T+; R26/28 T; R48/23/25 N; R50-53 | T+; N R: 63-26/28-48/23/25-50/53 S: 28-36/37-45-60-61 | T; R48/23: C ≥ 5% Xn; R48/20: 0,5% ≤ C <5% N; R50-53: C ≥ 0,0025% N; R51-53: 0,00025% ≤ C<0,0025% R52-53: 0,000025% ≤ C<0,00025% |  |
 | avermectin B1a (purity ≥80%); [2] | 265-610-3 [2] | 65195-55-3 [2] |  |  |  |  |  |
 | 606-144-00-6 | acequinocyl (ISO); 3-dodecyl-1,4-dioxo-1,4-dihydronaphthalen-2-yl acetate | — | 57960-19-7 | T; R39/23 Xi; R43 N; R50-53 | T; N R: 39/23-43-50/53, S: (2-)24-37-38-60-61 | N; R50-53: C ≥ 0,025% N; R51-53: 0,0025% ≤ C < 0,025% R52-53: 0,00025% ≤ C < 0,0025% |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 606-145-00-1 | sulcotrione (ISO); 2-[2-chloro-4-(methylsulfonyl)benzoyl]cyclohexane-1,3-dione |  | 99105-77-8 | Repr. Cat. 3; R63 Xn; R48/22 R43 N; R50-53 | Xn; N R: 43-48/22-63-50/53 S: (2-)22-36/37-60-61 | N; R50-53: C ≥ 25 % N; R51-53: 2,5 % ≤ C < 25 % R52-53: 0,25 % ≤ C< 2,5 % R43: C ≥ 0,1 % |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 606-146-00-7 | tralkoxydim (ISO); 2-(N-ethoxypropanimidoyl)-3-hydroxy-5-mesitylcyclohex-2-en-1-one | — | 87820-88-0 | Carc. Cat. 3; R40 Xn; R22 N; R51-53 | Xn; N R: 22-40-51/53 S: (2-)36/37-60-61 |  |  |
+| 606-147-00-2 | cycloxydim (ISO); 2-(N-ethoxybutanimidoyl)-3-hydroxy-5-(tetrahydro-2H-thiopyran-3-yl)cyclohex-2-en-1-one | 405-230-9 | 101205-02-1 | F; R11 Repr. Cat. 3; R63 | F; Xn R: 11-63 S: (2-)16-36/37-46 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 607-001-00-0 | formic acid... % | 200-579-1 | 64-18-6 | C; R35 | C R: 35 S: (1/2-)23-26-45 | C; R35: C ≥ 90 % C; R34: 10 % ≤ C < 90 % Xi; R36/38: 2 % ≤ C < 10 % | B |
 | 607-002-00-6 | acetic acid... % | 200-580-7 | 64-19-7 | R10 C; R35 | C R: 10-35 S: (1/2-)23-26-45 | C; R35: C ≥ 90 % C; R34: 25 % ≤ C < 90 % Xi; R36/38: 10 % ≤ C < 25 % | B |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 607-003-00-1 | chloroacetic acid | 201-178-4 | 79-11-8 | T; R23/24/25 C; R34 N; R50 | T; N R: 23/24/25-34-50 S: (1/2-)26-36/37/39-45-61-63 | C; R34: C ≥ 10 % Xn; R36/37/38: 5 % ≤ C < 10 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 607-004-00-7 | TCA (ISO); trichloroacetic acid | 200-927-2 | 76-03-9 | C; R35 N; R50-53 | C; N R: 35-50/53 S: (1/2-)26-36/37/39-45-60-61 | C; R35: C ≥ 10 % C; R34: 5 % ≤ C < 10 % Xi; R36/37/38: 1 % ≤ C < 5 % |  |
@@ -6565,7 +6820,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-020-00-4 | ethyl chloroformate | 208-778-5 | 541-41-3 | F; R11 T+; R26 Xn; R22 C; R34 | F; T+ R: 11-22-26-34 S: (1/2-)9-16-26-28-33-36/37/39-45 |  |  |
 | 607-021-00-X | methyl acetate | 201-185-2 | 79-20-9 | F; R11 Xi; R36 R66 R67 | F; Xi R: 11-36-66-67 S: (2-)16-26-29-33 |  |  |
 | 607-022-00-5 | ethyl acetate | 205-500-4 | 141-78-6 | F; R11 Xi; R36 R66 R67 | F; Xi R: 11-36-66-67 S: (2-)16-26-33 |  |  |
-| 607-023-00-0 | vinyl acetate | 203-545-4 | 108-05-4 | F; R11 | F R: 11 S: (2-)16-23-29-33 |  | D |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 607-023-00-0 | vinyl acetate | 203-545-4 | 108-05-4 | F; R11 Carc. Cat. 3; R40 Xn; R20 Xi; R37 | F; Xn R: 11-20-37-40 S: 9-16-33-36/37 |  | D |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 607-024-00-6 | propyl acetate; [1] isopropyl acetate [2] | 203-686-1 [1] 203-561-1 [2] | 109-60-4 [1] 108-21-4 [2] | F; R11 Xi; R36 R66 R67 | F; Xi R: 11-36-66-67 S: (2-)16-26-29-33 |  | C |
 | 607-025-00-1 | *n*-butyl acetate | 204-658-1 | 123-86-4 | R10 R66 R67 | R: 10-66-67 S: (2-)25 |  |  |
 | 607-026-00-7 | *sec*-butyl acetate; [1] isobutyl acetate; [2] *tert*-butyl acetate [3] | 203-300-1 [1] 203-745-1 [2] 208-760-7 [3] | 105-46-4 [1] 110-19-0 [2] 540-88-5 [3] | F; R11 R66 | F R: 11-66 S: (2-)16-23-25-29-33 |  | C |
@@ -6733,7 +6990,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-174-00-2 | reaction mass of dodecyl 3-(2,2,4,4-tetramethyl-21-oxo-7-oxa-3,20-diazadispiro(5,1,11,2)henicosan-20-yl)propionate and tetradecyl 3-(2,2,4,4-tetramethyl-21-oxo-7-oxa-3,20-diazadispiro(5,1,11,2)henicosan-20-yl)propionate | 400-580-9 | — | Xi; R38 N; R51-53 | Xi; N R: 38-51/53 S: (2-)28-61 |  |  |
 | 607-175-00-8 | methyl 2-(2-nitrobenzylidene)acetoacetate | 400-650-9 | 39562-27-1 | R43 N; R51-53 | Xi; N R: 43-51/53 S: (2-)24-37-61 |  |  |
 | 607-176-00-3 | reaction mass of α-3-(3-(2*H*-benzotriazol-2-yl)-5-*tert*-butyl-4-hydroxyphenyl)propionyl-ω-hydroxypoly(oxyethylene) and α-3-(3-(2*H*-benzotriazol-2-yl)-5-*tert*-butyl-4-hydroxyphenyl)propionyl-ω-3-(3-(2*H*-benzotriazol-2-yl)-5-*tert*-butyl-4-hydroxyphenyl)propionyloxypoly(oxyethylene) | 400-830-7 | — | R43 N; R51-53 | Xi; N R: 43-51/53 S: (2-)36/37-61 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 607-177-00-9 | tribenuron-methyl (ISO) methyl 2-[N-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-N-methylcarbamoylsulfamoyl]benzoate | 401-190-1 | 101200-48-0 | R43 N; R50-53 | Xi; N R: 43-50/53 S: (2-)24-37-46-60-61 | N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 % ≤ C < 0,025 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 607-178-00-4 | methyl α-((4,6-dimethoxypyrimidin-2-yl)ureidosulphonyl)-*o*-toluate | 401-340-6 | 83055-99-6 | R43 N; R51-53 | Xi; N R: 43-51/53 S: (2-)24-37-61 |  |  |
@@ -7209,7 +7466,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-610-00-1 | trisodium 4-hydroxy-6-(sulfonatomethylamino)-5-(2-(2-sulfatoethylsulfonyl)phenylazo)naphthalene-2-sulfonate | 430-280-3 | — | R43 | Xi R: 43 S: (2-)22-24-37 |  |  |
 | 607-611-00-7 | methyl 3-amino-2,2,3-trimethylbutyrate | 431-720-7 | 90886-53-6 | C; R34 Xn; R22 R52-53 | C R: 22-34-52/53 S: (1/2-)23-26-36/37/39-45-61 |  |  |
 | 607-612-00-2 | reaction mass of: 3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-1-octanesulfonic acid; ammonium 3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-1-octanesulfonate | 432-190-1 | 182176-52-9 | Xn; R22-48/22 Xi; R41 | Xn R: 22-41-48/22 S: (2-)26-36/37/39 |  |  |
-| 607-613-00-8 | reaction mass of: succinic acid; monopersuccinic acid; dipersuccinic acid; monomethyl ester of succinic acid; monomethyl ester of persuccinic acid; dimethyl succinate; glutaric acid; monoperglutaric acid; diperglutaric acid; monomethyl ester of glutaric acid; monomethyl ester of perglutaric acid; dimethyl glutarate; adipic acid; monoperadipic acid; diperadipic acid; monomethyl ester of adipic acid; monomethyl ester of peradipic acid; dimethyl adipate; hydrogen peroxide; methanol; water | 432-790-1 | — | Muta. Cat. 3; R68 C; R34 Xn; R20/21/22 | C R: 20/21/22-34-68 S: (1/2-)26-28-36/37/39-45 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 607-613-00-8 | reaction mass of: succinic acid monopersuccinic acid dipersuccinic acid monomethyl ester of succinic acid monomethyl ester of persuccinic acid dimethyl succinate glutaric acid monoperglutaric acid diperglutaric acid monomethyl ester of glutaric acid monomethyl ester of perglutaric acid dimethyl glutarate adipic acid monoperadipic acid diperadipic acid monomethyl ester of adipic acid monomethyl ester of peradipic acid dimethyl adipate hydrogen peroxide methanol water | 432-790-1 |  | C; R34 Xn; R20/21/22-68/20/21/22 | C R: 20/21/22-34-68/20/21/22 S: (1/2-)26-28-36/37/39-45 |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 607-614-00-3 | 2-(10-oxo-10*H*-9-oxa-10-phosphaphenanthren-10-ylmethyl)succinic acid | 426-480-5 | 63562-33-4 | R43 R52-53 | Xi R: 43-52/53 S: (2-)24-37-61 |  |  |
 | 607-615-00-9 | reaction product of thioglycerol and mercaptoacetic acid consisting mainly of 3-mercapto-1,2-bismercaptoacetoxypropane and oligomers of this substance | 431-120-5 | — | T; R23 Xn; R22 Xi; R36 R43 | T R: 22-23-36-43 S: (1/2-)24-26-37-45 |  |  |
 | 607-616-00-4 | 2,4-dichloro-5-fluorobenzoylchloride | 428-390-1 | 86393-34-2 | Xi; R37/38-41 R43 R52-53 | Xi R: 37/38-41-43-52/53 S: (2-)24-26-37/39-61 |  |  |
@@ -7290,6 +7549,16 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 607-694-00-X | ethyl 5,5-diphenyl-2-isoxazoline-3-carboxylate | 443-870-0 | 163520-33-0 | Xn; R22 R43 N; R50-53 | Xn; N R: 22-43-50/53 S: (2-)22-36/37-60-61 |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R0618) |  |  |  |  |  |  |  |
 | 607-698-00-1 | 4-*tert*-butylbenzoic acid | 202-696-3 | 98-73-7 | Repr. Cat. 2; R60 T; R48/23/24/25 Xn; R22 | T R: 60-22-48/23/24/25 S: 53-45 |  | E |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 607-699-00-7 | bifenthrin (ISO); (2-methylbiphenyl-3-yl)methyl *rel*-(1*R*,3*R*)-3-[(1*Z*)-2-chloro-3,3,3-trifluoroprop-1-en-1-yl]-2,2-dimethylcyclopropanecarboxylate |  | 82657-04-3 | Carc. Cat 3; R40 T; R23/25 Xn; R48/22 R43 N; R50-53 | T; N R: 23/25-40-43-48/22-50/53 S: (1/2-)23-24-36/37-38- 45-60-61 | N; R50-53: C ≥ 0,0025 % N; R51-53: 0,00025 % ≤ C< 0,0025 % R52-53: 0,000025 % ≤ C < 0,00025 % |  |
+| 607-700-00-0 | indoxacarb (ISO); methyl (4a*S*)-7-chloro-2-{(methoxycarbonyl)[4-(trifluoromethoxy)phenyl]carbamoyl}-2,5-dihydroindeno[1,2-*e*][1,3,4]oxadiazine-4a(3*H*)-carboxylate |  | 173584-44-6 | T; R25-48/25 Xn; R20 R43 N; R50-53 | T; N R: 20-25-43-48/25-50/53 S: (1/2-)24-37-45-60-61 | N; R50-53: C ≥ 25 % N; R51-53: 2,5 % ≤ C < 25 % R52-53: 0,25 % ≤ C < 2,5 % |  |
+| 607-701-00-6 | reaction mass of (S)- Indoxacarb and (R)- Indoxacarb 75:25; methyl 7-chloro-2-{(methoxycarbonyl)[4-(trifluoromethoxy)phenyl]carbamoyl}-2,5-dihydroindeno[1,2-*e*][1,3,4]oxadiazine-4a(3*H*)-carboxylate |  | 144171-61-9 | T; R48/25 Xn; R20/22 R43 N; R50-53 | T; N R: 20/22-43-48/25-50/53 S: (1/2-)24-37-45-60-61 | N; R50-53: C ≥ 25 % N; R51-53: 2,5 % ≤ C < 25 % R52-53: 0,25 % ≤ C < 2,5 % |  |
+| 607-702-00-1 | dihexyl phthalate | 201-559-5 | 84-75-3 | Repr. Cat. 2; R60-61 | T R: 60-61 S: 45-53 |  |  |
+| 607-703-00-7 | ammoniumpentade- cafluorooctanoate | 223-320-4 | 3825-26-1 | Carc. Cat. 3; R40 Repr. Cat. 2; R61 R64 T; R48/23 Xn; R20/22-48/21/22 Xi; R41 | T R: 61-20/22-40-41- 48/23-48/21/22-64 S: 45-53 |  |  |
+| 607-704-00-2 | perfluorooctanoic acid | 206-397-9 | 335-67-1 | Carc. Cat. 3; R40 Repr. Cat. 2; R61 R64 T; R48/23 Xn; R20/22-48/21/22 Xi; R41 | T R: 61-20/22-40-41-48/23-48/21/22-64 S: 45-53 |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 607-705-00-8 | benzoic acid | 200-618-2 | 65-85-0 | T; R48/23 Xi; R38-41 | T R: 38-41-48/23 S: (1/2-)26-39-45-63 |  |  |
+| 607-706-00-3 | methyl 2,5-dichlorobenzoate | 220-815-7 | 2905-69-3 | Xn; R22 N; R51-53 | Xn; N R: 22-51/53 S: (2-) 46-61 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 608-001-00-3 | acetonitrile; cyanomethane | 200-835-2 | 75-05-8 | F; R11 Xn; R20/21/22 Xi; R36 | F; Xn R: 11-20/21/22-36 S: (2-)16-36/37 |  |  |
 | 608-002-00-9 | trichloroacetonitrile | 208-885-7 | 545-06-2 | T; R23/24/25 N; R51-53 | T; N R: 23/24/25-51/53 S: (1/2-)45-61 |  |  |
@@ -7361,9 +7630,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 608-054-00-2 | (*R*,*S*)-4-(4-dimethylamino-1-(4-fluorophenyl)-1-hydroxybutyl)-3-(hydroxymethyl)benzonitrile hemisulfate | 430-790-6 | — | Xn; R22 Xi; R41 R43 N; R51-53 | Xn; N R: 22-41-43-51/53 S: (2-)22-26-36/37/39-61 |  |  |
 | 608-055-00-8 | fipronil (ISO); 5-amino-1-[2,6-dichloro-4-(trifluoromethyl)phenyl]-4-[(trifluoromethyl)sulfinyl]-1*H*-pyrazole-3-carbonitrile | — | 120068-37-3 | T; R23/24/25-48/25 N; R50-53 | T; N R: 23/24/25-48/25-50/53 S: (1/2-)28-36/37-45-60-61 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
 | 608-056-00-3 | *N*-methyl-*N*-cyanomethylmorpholiniummethylsulfate | 429-340-1 | — | Xn; R22 Xi; R41 | Xn R: 22-41 S: (2-)22-26-39 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 608-057-00-9 | 4-(cyanomethyl)-4-methylmorpholin-4-ium hydrogen sulfate | 431-200-1 | 208538-34-5 | Xn; R22 Xi; R41 R43 | Xn R: 22-41-43 S: (2-)22-24-26-37/39 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 608-058-00-4 | esfenvalerate (ISO); (*S*)-α-cyano-3-phenoxybenzyl-(*S*)-2-(4-chlorophenyl)-3-methylbutyrate | — | 66230-04-4 | T; R23/25 R43 N; R50-53 | T; N R: 23/25-43-50/53 S: (1/2-)24-36/37/39-45-60-61 | N; R50-53: C ≥ 0,0025 % N; R51-53: 0,00025 % ≤ C < 0,0025 % R52-53: 0,000025 % ≤ C < 0,00025 % |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 608-059-00-X | 5-amino-1-(2,6-dichloro-4-(trifluoromethyl)phenyl)-1*H*-pyrazole-3-carbonitrile | 421-240-6 | 120068-79-3 | N; R51-53 | N R: 51/53 S: 22-61 |  |  |
@@ -7376,7 +7645,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 608-066-00-8 | salts of ioxynil with the exception of those specified elsewhere in this Annex | — | — | Repr. Cat. 3; R63 T; R23/25 Xn; R21-48/22 Xi; R36 N; R50-53 | T; N R: 21-23/25-36-48/22-63-50/53 S: (1/2-)36/37-45-63-60-61 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % | A |
 | 609-001-00-6 | 1-nitropropane | 203-544-9 | 108-03-2 | R10 Xn; R20/21/22 | Xn R: 10-20/21/22 S: (2-)9 | Xn; R20/21/22: C ≥ 5 % |  |
 | 609-002-00-1 | 2-nitropropane | 201-209-1 | 79-46-9 | R10 Carc. Cat. 2; R45 Xn; R20/22 | T R: 45-10-20/22 S: 53-45 |  | E |
-| 609-003-00-7 | nitrobenzene | 202-716-0 | 98-95-3 | Carc. Cat. 3; R40 Repr. Cat. 3; R62 T; R23/24/25-48/23/24 N; R51-53 | T; N R: 23/24/25-40-48/23/24-51/53-62 S: (1/2-)28-36/37-45-61 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 609-003-00-7 | nitrobenzene | 202-716-0 | 98-95-3 | Carc. Cat. 3; R40 Repr. Cat. 2; R60 T; R23/24/25-48/23/24/25 R52-53 | T R: 23/24/25-48/23/24/25-40-60-52/53 S: 45-53 |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 609-004-00-2 | dinitrobenzene; [1] 1,4-dinitrobenzene; [2] 1,3-dinitrobenzene; [3] 1,2-dinitrobenzene [4] | 246-673-6 [1] 202-833-7 [2] 202-776-8 [3] 208-431-8 [4] | 25154-54-5 [1] 100-25-4 [2] 99-65-0 [3] 528-29-0 [4] | T+; R26/27/28 R33 N; R50-53 | T+; N R: 26/27/28-33-50/53 S: (1/2-)28-36/37-45-60-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 609-005-00-8 | 1,3,5-trinitrobenzene | 202-752-7 | 99-35-4 | E; R3 T+; R26/27/28 R33 N; R50-53 | E; T+; N R: 3-26/27/28-33-50/53 S: (1/2-)28-36/37-45-60-61 |  |  |
@@ -7721,7 +7992,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 612-047-00-X | benzylamine | 202-854-1 | 100-46-9 | Xn; R21/22 C; R34 | C R: 21/22-34 S: (1/2-)26-36/37/39-45 |  |  |
 | 612-048-00-5 | dipropylamine | 205-565-9 | 142-84-7 | F; R11 Xn; R20/21/22 C; R35 | F; C R: 11-20/21/22-35 S: (1/2-)16-26-36/37/39-45 | C; R35: C ≥ 10 % C; R34: 5 % ≤ C < 10 % Xi; R36/37/38: 1 % ≤ C < 5 % |  |
 | 612-049-00-0 | di-*n*-butylamine; [1] di-*sec*-butylamine [2] | 203-921-8 [1] 210-937-9 [2] | 111-92-2 [1] 626-23-3 [2] | R10 Xn; R20/21/22 | Xn R: 10-20/21/22 S: (2-) |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 612-050-00-6 | cyclohexylamine | 203-629-0 | 108-91-8 | R10 Repr. Cat. 3; R62 Xn; R21/22 C; R34 | C R: 10-21/22-34-62 S: (1/2-)26-36/37/39-45 | C; R34: C ≥ 10 % Xi; R36/38: 2 % ≤ C < 10 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 612-051-00-1 | 4,4'-diaminodiphenylmethane; 4,4'-methylenedianiline | 202-974-4 | 101-77-9 | Carc. Cat. 2; R45 Muta. Cat. 3; R68 T; R39/23/24/25 Xn; R48/20/21/22 R43 N; R51-53 | T; N R: 45-39/23/24/25-43-48/20/21/22-68-51/53 S: 53-45-61 |  | E |
@@ -7807,7 +8078,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 612-117-00-X | C12-14-*tert*-alkylamine, methylphosphonic acid salt | 404-750-3 | 119415-07-5 | Xn; R22 C; R34 N; R51-53 | C; N R: 22-34-51/53 S: (1/2-)26-28-36/37/39-45-61 |  |  |
 | 612-118-00-5 | A reaction mass of: (1,3-dioxo-2*H*-benz(de)isoquinolin-2-ylpropyl)hexadecyldimethylammonium 4-toluenesulfonate; (1,3-dioxo-2*H*-benz(de)isoquinolin-2-ylpropyl)hexadecyldimethylammonium bromide | 405-080-4 | — | Xi; R41 N; R50-53 | X; N R: 41-50/53 S: (2-)22-26-39-60-61 |  |  |
 | 612-119-00-0 | benzyldimethyloctadecylammonium 3-nitrobenzenesulfonate | 405-330-2 | — | Xi; R38-41 N; R50-53 | Xi; N R: 38-41-50/53 S: (2-)26-37/39-60-61 |  |  |
-| 612-120-00-6 | aclonifen (ISO); 2-chloro-6-nitro-3-phenoxyaniline | 277-704-1 | 74070-46-5 | N; R50-53 | N R: 50/53 S: 60-61 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 612-120-00-6 | aclonifen (ISO); 2-chloro-6-nitro-3-phenoxyaniline | 277-704-1 | 74070-46-5 | Carc. Cat. 3; R40 R43 N; R50-53 | Xn; N R: 40-43-50/53 S: (2-)36/37-60-61 | R43: C ≥ 0,1 % N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 % ≤ C < 0,025 % |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 612-121-00-1 | amines, polyethylenepoly-; HEPA | 268-626-9 | 68131-73-7 | Xn; R21/22 C; R34 R43 N; R50-53 | C; N R: 21/22-34-43-50/53 S: (1/2-)26-36/37/39-45-60-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 612-122-00-7 | hydroxylamine … % [> 55 % in aqueous solution] | 232-259-2 | 7803-49-8 | E; R2 Carc. Cat. 3; R40 Xn; R21/22-48/22 Xi; R37/38-41 R43 N; R50 | E; Xn; N R: 2-21/22-37/38-40-41-43-48/22-50 S: (2-)26-36/37/39-61 |  | B |
@@ -7976,6 +8249,14 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 612-280-00-7 | 3-amino-9-ethyl carbazole; 9-ethylcarbazol-3-ylamine | 205-057-7 | 132-32-1 | Carc. Cat. 2; R45 | T R: 45 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R0618) |  |  |  |  |  |  |  |
 | 612-281-00-2 | leucomalachite green N,N,N',N'-tetramethyl-4,4'-benzylidenedianiline | 204-961-9 | 129-73-7 | Carc. Cat. 3; R40 Muta. Cat. 3; R68 | Xn R: 40-68 S: (2-)36/37 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 612-282-00-8 | octadecylamine | 204-695-3 | 124-30-1 | Xn; R48/22-65 Xi; R38-41 N; R50-53 | Xn; N R: 38-41-48/22-65-50/53 S: (2-)26-36/37/39-60-61-62 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
+| 612-283-00-3 | (Z)-octadec-9-enylamine | 204-015-5 | 112-90-3 | Xn; R22-48/22-65 C; R34 N; R50-53 | C; N R: 22-34-48/22-65-50/53 S: (1/2-)23-26-36/37/39-45-60-61-62 | C; R34: C ≥ 10 % Xi; R36/37/38: 5 % ≤ C < 10 % N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
+| 612-284-00-9 | amines, hydrogenated tallow alkyl | 262-976-6 | 61788-45-2 | Xn; R48/22-65 Xi; R38-41 N; R50-53 | Xn; N R: 38-41-48/22-65-50/53 S: (2-)26-36/37/39-60-61-62 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
+| 612-285-00-4 | amines, coco alkyl | 262-977-1 | 61788-46-3 | Xn; R22-48/22-65 C; R35 N; R50-53 | C; N R: 22-35-48/22-65-50/53 S: (1/2-)23-26-36/37/39-45-60-61-62 | C; R35: C ≥ 10 % C; R34: 5 % ≤ C < 10 % Xi; R36/37/38: 1 % ≤ C < 5 % N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
+| 612-286-00-X | amines, tallow alkyl | 263-125-1 | 61790-33-8 | Xn; R22-48/22-65 C; R35 N; 50-53 | C; N R: 22-35-48/22-65-50/53 S: (1/2-)26-36/37/39-45-60-61-62 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 612-287-00-5 | fluazinam (ISO); 3-chloro-N-[3-chloro-2,6-dinitro-4-(trifluoromethyl)phenyl]-5-(trifluoromethyl)pyridin-2-amine | — | 79622-59-6 | Repr. Cat. 3; R63 Xn; R20 Xi; R41 R43 N; R50-53 | Xn; N R: 20-41-43-50/53-63 S: (2-)26-36/37/39-46-60-61 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 613-001-00-1 | ethyleneimine; aziridine | 205-793-9 | 151-56-4 | F; R11 Carc. Cat. 2; R45 Muta. Cat. 2; R46 T+; R26/27/28 C; R34 N; R51-53 | F; T+; N R: 45-46-11-26/27/28-34-51/53 S: 53-45-61 |  | D E |
 | 613-002-00-7 | pyridine | 203-809-9 | 110-86-1 | F; R11 Xn; R20/21/22 | F; Xn R: 11-20/21/22 S: (2-)26-28 | Xn; R20/21/22: C ≥ 5 % |  |
@@ -7986,7 +8267,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-007-00-4 | desmetryne (ISO); 6-isopropylamino-2-methylamino-4-methylthio-1,3,5-triazine | 213-800-1 | 1014-69-3 | Xn; R21/22 N; R50-53 | Xn; N R: 21/22-50/53 S: (2-)36/37-60-61 |  |  |
 | 613-008-00-X | dazomet (ISO); tetrahydro-3,5-dimethyl-1,3,5-thiadiazine-2-thione | 208-576-7 | 533-74-4 | Xn; R22 Xi; R36 N; R50-53 | Xn; N R: 22-36-50/53 S: (2-)15-22-24-60-61 |  |  |
 | 613-009-00-5 | 2,4,6-trichloro-1,3,5-triazine; cyanuric chloride | 203-614-9 | 108-77-0 | R14 T+; R26 Xn; R22 C; R34 R43 | T+; R: 14-22-26-34-43 S: (1/2-)26-28-36/37/39-45-46-63 | C; R34: C ≥ 10 % Xi; R36/37/38: 5 % ≤ C < 10 % |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 613-010-00-0 | ametryn (ISO); *N*-ethyl-*N*′-isopropyl-6-(methylthio)-1,3,5-triazine-2,4-diamine | 212-634-7 | 834-12-8 | Xn; R22 N; R50-53 | Xn; N R: 22-50/53 S: (2-)36-60-61 | N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 % ≤ C < 0,025 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 613-011-00-6 | amitrole (ISO); 1,2,4-triazol-3-ylamine | 200-521-5 | 61-82-5 | Repr. Cat. 3; R63 Xn; R48/22 N; R51-53 | Xn; N R: 48/22-63-51/53 S: (2-)13-36/37-61 |  |  |
@@ -8111,7 +8392,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-117-00-2 | diniconazole (ISO); (*E*)-β-[(2,4-dichlorophenyl)methylene]-α-(1,1-dimethylethyl)-1*H*-1,2,4-triazol-1-ethanol; (*E*)-(*RS*)-1-(2,4-dichlorophenyl)-4,4-dimethyl-2-(1*H*-1,2,4-triazol-1-yl)pent-1-en-3-ol | — | 76714-88-0 | Xn; R22 N; R50-53 | Xn; N R: 22-50/53 S: (2-)60-61 |  |  |
 | 613-118-00-8 | flubenzimine (ISO); *N*-[3-phenyl-4,5-bis[(trifluoromethyl)imino]thiazolidin-2-ylidene]aniline; | 253-703-1 | 37893-02-0 | Xi; R36 N; R50-53 | Xi; N R: 36-50/53 S: (2-)26-60-61 |  |  |
 | 613-119-00-3 | (benzothiazol-2-ylthio)methyl thiocyanate; TCMTB | 244-445-0 | 21564-17-0 | T+; R26 Xn; R22 Xi; R36/38 R43 N; R50-53 | T+; N R: 22-26-36/38-43-50/53 S: (1/2-)28-36/37-38-45-60-61 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 613-120-00-9 | bioresmethrin (ISO); (5-benzyl-3-furyl)methyl (1*R*)-2,2-dimethyl-3-(2-methylprop-1-en-1-yl)cyclopropanecarboxylate | 249-014-0 | 28434-01-7 | N; R50-53 | N R: 50/53 S: 60-61 | N; R50-53: C ≥ 0,025 % N; R51-53: 0,0025 % ≤ C < 0,025 % R52-53: 0,00025 % ≤ C < 0,0025 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 613-121-00-4 | chlorsulfuron (ISO); 2-chloro-*N*-[[(4-methoxy-6-methyl-1,3,5-triazin-2-yl)amino]carbonyl]benzenesulphonamide; | 265-268-5 | 64902-72-3 | N; R50-53 | N R: 50/53 S: 60-61 |  |  |
@@ -8131,7 +8412,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-136-00-6 | *N*-cyclohexylbenzothiazole-2-sulphenamide | 202-411-2 | 95-33-0 | R43 N; R50-53 | Xi; N R: 43-50/53 S: (2-)24-37-60-61 |  |  |
 | 613-137-00-1 | methabenzthiazuron (ISO); 1-(1,3-benzothiazol-2-yl)1,3-dimethylurea | 242-505-0 | 18691-97-9 | N; R50-53 | N R: 50/53 S: 60-61 |  |  |
 | 613-138-00-7 | quinoxyfen (ISO); 5,7-dichloro-4-(4-fluorophenoxy)quinoline | — | 124495-18-7 | R43 N; R50-53 | Xi; N R: 43-50/53 S: (2-)24-37-46-60-61 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 613-139-00-2 | metsulfuron-methyl (ISO); methyl 2-{[(4-methoxy-6-methyl-1,3,5-triazin-2-yl)carbamoyl]sulfamoyl}benzoate | — | 74223-64-6 | N; R50-53 | N R: 50/53 S: 60-61 | N; R50-53: C ≥ 0,025 % N; R51-53: 0,0025 % ≤ C < 0,025 % R52-53: 0,00025 % ≤ C < 0,0025 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 613-140-00-8 | cycloheximide (ISO); 4-{(2*R*)-2-[(1*S*,3*S*,5*S*)-3,5-dimethyl-2-oxocyclohexyl]-2-hydroxyethyl}piperidine-2,6-dione | 200-636-0 | 66-81-9 | Muta. Cat. 3; R68 Repr. Cat. 2; R61 T+; R28 N; R51-53 | T+; N R: 61-28-51/53-68 S: 53-45-61 |  | E |
@@ -8155,7 +8436,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-158-00-6 | 2,3-dichloro-5-trifluoromethyl-pyridine | 410-340-5 | 69045-84-7 | Xn; R20/22 Xi; R41 R43 N; R51-53 | Xn; N R: 20/22-41-43-51/53 S: (2-)24-26-37/39-61 |  |  |
 | 613-159-00-1 | fenazaquin (ISO); 4-[2-[4-(1,1-dimethylethyl)phenyl]-ethoxy]quinazoline | 410-580-0 | 120928-09-8 | T; R25 Xn; R20 N; R50-53 | T; N R: 20-25-50/53 S: (1/2-)37-45-60-61 |  |  |
 | 613-160-00-7 | (1*S*)-2-methyl-2,5-diazobicyclo[2.2.1]heptane dihydrobromide | 411-000-9 | 125224-62-6 | R43 | Xi R: 43 S: (2-)24-37 |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 613-161-00-2 | (2,4-diaminopteridin-6-yl)methanol hydrobromide | 430-620-0 | 76145-91-0 | Xn; R48/22 R43 R52-53 | Xn R: 43-48/22-52/53 S: (2-)22-36/37-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 613-162-00-8 | (6*R*-*trans*)-1-((7-ammonio-2-carboxylato-8-oxo-5-thia-1-azabicyclo-[4.2.0]oct-2-en-3-yl)methyl)pyridinium iodide | 423-260-0 | 100988-63-4 | Muta. Cat. 3; R68 R43 N; R51-53 | Xn; N R: 43-68-51/53 S: (2-)36/37-61 |  |  |
@@ -8176,8 +8457,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-173-00-8 | fluquinconazole (ISO); 3-(2,4-dichlorophenyl)-6-fluoro-2-(1*H*-1,2,4-triazol-1-yl)quinazolin-4-(3*H*)-one | 411-960-9 | 136426-54-5 | T; R23/25-48/25 Xn; R21 Xi; R38 N; R50-53 | T; N R: 21-23/25-38-48/25-50/53 S: (1/2-)36/37/39-38-45-60-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 613-174-00-3 | tetraconazole (ISO); (±) 2-(2,4-dichlorophenyl)-3-(1*H*-1,2,4-triazol-1-yl)propyl-1,1,2,2-tetrafluoroethylether | 407-760-6 | 112281-77-3 | Xn; R20/22 N; R51-53 | Xn; N R: 20/22-51/53 S: (2-)36-61 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 613-175-00-9 | epoxiconazole (ISO); (2RS,3SR)-3-(2-chlorophenyl)-2-(4-fluorophenyl)-[(1H-1,2,4-triazol-1-yl)methyl]oxirane | 406-850-2 | 133855-98-8 | Carc. Cat. 3; R40 Repr. Cat. 2; R61 Repr. Cat. 3; R62 N; R51-53 | T; N R: 61-40-62-51/53 S: 45-53-61 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
-| 613-175-00-9 | epoxiconazole (ISO); (2*RS*,3*SR*)-3-(2-chlorophenyl)-2-(4-fluorophenyl)-[(1*H*-1,2,4-triazol-1-yl)methyl]oxirane | 406-850-2 | 133855-98-8 | Carc. Cat. 3; R40 Repr. Cat. 3; R62 Repr. Cat. 3; R63 N; R51-53 | Xn; N R: 40-62-63-51/53 S: (2-)36/37-46-61 |  |  |
 | 613-176-00-4 | 2-methyl-2-azabicyclo[2.2.1]heptane | 404-810-9 | 4524-95-2 | R10 Xn; R21/22-48/20 C; R34 | C R: 10-21/22-34-48/20 S: (1/2-)16-26-36/37/39-45 |  |  |
 | 613-177-00-X | 8-amino-7-methylquinoline | 412-760-4 | 5470-82-6 | Xn; R21/22 R43 N; R51-53 | Xn; N R: 21/22-43-51/53 S: (2-)36/37-61 |  |  |
 | 613-178-00-5 | 4-ethyl-2-methyl-2-isopentyl-1,3-oxazolidine | 410-470-2 | 137796-06-6 | C; R34 R43 | C R: 34-43 S: (1/2-)7/8-26-36/37/39-45 | C; R34: C ≥ 10 % Xi; R36/37/38: 5 % ≤ C < 10 % |  |
@@ -8213,7 +8495,7 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-202-00-4 | pymetrozine (ISO); (*E*)-4,5-dihydro-6-methyl-4-(3-pyridylmethyleneamino)-1,2,4-triazin-3(2*H*)-one | — | 123312-89-0 | Carc. Cat. 3; R40 R52-53 | Xn R: 40-52/53 S: (2-)36/37-61 |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 613-203-00-X | pyraflufen-ethyl (ISO); 2-chloro-5-(4-chloro-5-difluoromethoxy-1-methylpyrazol-3-yl)-4-fluorophenoxyacetic acid ethyl ester; [1] pyraflufen (ISO); 2-chloro-5-(4-chloro-5-difluoromethoxy-1-methylpyrazol-3-yl)-4-fluorophenoxyacetic acid [2] | - [1] - [2] | 129630-19-9 [1] 129630-17-7 [2] | N; R50-53 | N R: 50/53 S: 60-61 | N; R50-53: C ≥ 0,025 % N; R51-53: 0,0025 % ≤ C < 0,025 % R52-53: 0,00025 % ≤ C < 0,0025 % |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32013R0758) |  |  |  |  |  |  |  |
 | 613-204-00-5 | oxadiargyl (ISO); 3-[2,4-dichloro-5-(2-propynyloxy)phenyl]-5-(1,1-dimethylethyl)-1,3,4-oxadiazol-2(3H)-one; | 254-637-6 | 39807-15-3 | Repr. Cat. 3; R63 Xn; R48/22 N; R50-53 | Xn; N R: 48/22-63-50/53 S: (2-)36/37-46-60-61 | N; R50-53: C ≥ 0,025 % N; R51-53: 0,0025 % ≤ C < 0,025 % R52-53: 0,00025 % ≤ C < 0,0025 % |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 613-205-00-0 | propiconazole (ISO); (±)-1-[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2-ylmethyl]-1*H*-1,2,4-triazole | 262-104-4 | 60207-90-1 | Xn; R22 R43 N; R50-53 | Xn; N R: 22-43-50/53 S: (2-)36/37-46-60-61 |  |  |
@@ -8329,6 +8611,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 613-314-00-3 | 4-decyloxazolidin-2-one; 4-decyl-1,3-oxazolidin-2-one | 443-770-7 | 7693-82-5 | N; R50-53 | N R: 50/53 S: 22-24-60-61 |  |  |
 | 613-315-00-9 | tetrapotassium 4-[5-[3-carboxylato-4,5-dihydro-5-oxo-1-(4-sulfonatophenyl)pyrazol-4-ylidene]-3-(piperidinocarbonyl)penta-1,3-dienylidene]-5-hydroxy-1-(4-sulfonatophenyl)pyrazole-3-carboxylate | 430-390-1 | — | Xn; R20 R52-53 | Xn R: 20-52/53 S: (2-)25-61 |  |  |
 | 613-316-00-4 | trimethylopropane tri(3-aziridinylpropanoate); (TAZ) | 257-765-0 | 52234-82-9 | Muta. Cat. 3; R68 Xi; R41 R43 | Xn R: 41-43-68 S: 26-36/37/39-42 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 613-317-00-X | penconazole (ISO); 1-[2-(2,4-dichlorophenyl)pentyl]-1H-1,2,4-triazole | 266-275-6 | 66246-88-6 | Repr. Cat. 3; R63 Xn; R22 N; R50-53 | Xn; N R: 22-50/53-63 S: (2-) 36/37-46-60-61 | N; R50-53: C ≥ 25 % N; R51-53: 2,5 % ≤ C < 25 % R52-53: 0,25 % ≤ C < 2,5 % |  |
+| 613-318-00-5 | fenpyrazamine (ISO); S-allyl 5-amino-2-isopropyl-4-(2-methylphenyl)-3-oxo-2,3-dihydro-1H-pyrazole-1-carbothioate | — | 473798-59-3 | N; R51-53 | N R: 51/53 S: 60-61 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 614-001-00-4 | nicotine (ISO); 3-(*N*-methyl-2-pyrrolidinyl)pyridine | 200-193-3 | 54-11-5 | T+; R27 T; R25 N; R51-53 | T+; N R: 25-27-51/53 S: (1/2-)36/37-45-61 |  |  |
 | 614-002-00-X | salts of nicotine | — | — | T+; R26/27/28 N; R51-53 | T+; N R: 26/27/28-51/53 S: (1/2-)13-28-45-61 |  | A |
@@ -8450,7 +8735,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 616-032-00-9 | diflufenican (ISO); *N*-(2,4-difluorophenyl)-2-[3-(trifluoromethyl)phenoxy]-3-pyridinecarboxamide | — | 83164-33-4 | R52-53 | R: 52/53 S: 61 |  |  |
 | 616-033-00-4 | cyprofuram (ISO); *N*-(3-chlorophenyl)-*N*-(tetrahydro-2-oxo-3-furyl)cyclopropanecarboxamide | 274-050-9 | 69581-33-5 | T; R25 Xn; R21 N; R50-53 | T; N R: 21-25-50/53 S: (1/2-)36/37-60-61 |  |  |
 | 616-034-00-X | pyracarbolid (ISO); 3,4-dihydro-6-methyl-2*H*-pyran-5-carboxanilide | 246-419-4 | 24691-76-7 | R52-53 | R: 52/53 S: 61 |  |  |
-| 616-035-00-5 | cymoxanil (ISO); 2-cyano-*N*-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide | 261-043-0 | 57966-95-7 | Xn; R22 R43 N; R50-53 | Xn; N R: 22-43-50/53 S: (2-)36/37-60-61 |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 616-035-00-5 | cymoxanil (ISO); 2-cyano-*N*-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide | 261-043-0 | 57966-95-7 | Repr. Cat. 3; R62-63 Xn; R22-48/22 R43 N; R50-53 | Xn; N R: 22-43-48/22-62-63-50/53 S: (2-)36/37-46-60-61 | N; R50-53: C ≥ 25 % N; R51-53: 2,5 % ≤ C < 25 % R52-53: 0,25 % ≤ C < 2,5 % |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 616-036-00-0 | 2-chloracetamide | 201-174-2 | 79-07-2 | Repr. Cat. 3; R62 T; R25 R43 | T R: 25-43-62 S: (1/2-)22-36/37-45 | R43: C ≥ 0,1 % |  |
 | 616-037-00-6 | acetochlor (ISO); 2-chloro-*N*-(ethoxymethyl)-*N*-(2-ethyl-6-methylphenyl)acetamide | 251-899-3 | 34256-82-1 | Xn; R20 Xi; R37/38 R43 N; R50-53 | Xn; N R: 20-37/38-43-50/53 S: (2-)36/37-60-61 |  |  |
 | 616-038-00-1 | (4-aminophenyl)-*N*-methylmethylensulfonamide hydrochloride | 406-010-5 | 88918-84-7 | Xi; R41 R43 N; R51-53 | Xi; N R: 41-43-51/53 S: (2-)24-26-37/39-61 |  |  |
@@ -8621,13 +8908,24 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 616-196-00-1 | disodium salt of 1-hydroxy-4-(β-(4-(1-hydroxy-3,6-disulfo-8-acetylamino-2-naphthylazo)phenoxy)ethoxy)-*N*-dodecyl-2-naphthamide | 419-990-4 | — | N; R50-53 | N R: 50/53 S: 60-61 |  |  |
 | 616-197-00-7 | reaction mass of: potassium *N*-[3-(dimethyloxidoamino)propyl]-1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctane sulfonamidate; *N*-[3-(dimethyloxidoamino)propyl]-1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctane sulfonamide | 422-500-1 | — | Xn; R48/22 | Xn R: 48/22 S: (2-)22-36 |  |  |
 | 616-198-00-2 | 1,3-bis[12-hydroxy-octadecamide-*N*-methylene]-benzene | 423-300-7 | — | R43 R53 | Xi R: 43-53 S: (2-)24-37-61 |  |  |
-| 616-200-00-1 | reaction mass of: *N,N*'-ethane-1,2-diylbis(hexanamide); 12-hydroxy-*N*-[2-[(1-oxyhexyl)amino]ethyl]octadecanamide; *N,N*'-ethane-1,2-diylbis(12-hydroxyoctadecanamide) | 432-430-3 | — | R43 R53 | Xi R: 43-53 S: (2-)24-37-61 |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 616-200-00-1 | reaction mass of N,N’-ethane-1,2-diylbis(hexanamide) and 12-hydroxy-N-[2-[(1-oxyhexyl)amino]ethyl]octadecanamide and N,N’-ethane-1,2-diylbis(12-hydroxyoctadecan amide) | 432-430-3 |  | R53 | R: 53 S: 61 |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 616-201-00-7 | 12-hydroxyoctadecanoic acid, reaction products with 1,3-benzenedimethanamine and hexamethylenediamine | 432-840-2 | 220926-97-6 | Xn; R20 R53 | Xn R: 20-53 S: (2-)22-61 |  |  |
 | 616-202-00-2 | reaction mass of: 2,2'-[(3,3'-dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[*N*-(2,4-dimethylphenyl)]-3-oxo-butanamide; 2-[[3,3'-dichloro-4'-[[1[[(2,4-dimethylphenyl)amino]carbonyl]-2-oxopropyl]azo][1,1'-biphenyl]-4-yl]azo]-*N*-(2-methylphenyl)-3-oxo-butanamide; 2-[[3,3'-dichloro-4'-[[1[[(2,4-dimethylphenyl)amino]carbonyl]-2-oxopropyl]azo][1,1'-biphenyl]-4-yl]azo]-*N*-(2-carboxylphenyl)-3-oxo-butanamide | 434-330-5 | — | Carc. Cat. 3; R40 R43 R53 | Xn R: 40-43-53 S: (2-)36/37-61 |  |  |
 | 616-203-00-8 | reaction mass of: *N*-[5-[bis-(2-methoxyethyl)amino]-2-(2-butyl-4,6-dicyano-1,3-dioxo-2,3-dihydro-1*H*-isoindol-5-yl-azo)phenyl]acetamide; *N*-[2-(2-butyl-4,6-dicyano-1,3-dioxo-2,3-dihydro-1*H*-isoindol-5-ylazo)5-diethylaminophenyl]acetamide | 442-280-0 | — | R53 | R: 53 S: 61 |  |  |
 | 616-204-00-3 | *N,N*''-(methylenedi-4,1-phenylene)bis[*N*'-octylurea] | 451-060-3 | 122886-55-9 | R53 | R: 53 S: 61 |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R0618) |  |  |  |  |  |  |  |
 | 616-205-00-9 | Metazachlor (ISO); 2-chloro-N-(2,6-dimethylphenyl)-N-(1H-pyrazol-1-ylmethyl)acetamide | 266-583-0 | 67129-08-2 | R43 Carc. Cat. 3; R40 N; R50-53 | Xn; N R: 40-43-50/53 S: (2-)36-37-60-61 | N; R50-53: C ≥ 0,25% N; R51-53: 0,025% ≤ C < 0,25% R52-53: 0,0025% ≤ C < 0,025% |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 616-206-00-4 | flufenoxuron (ISO); 1-(4-(2-cloro-α,α,α-p-trifluorotolyloxy)-2-fluorophenyl)-3-(2,6-difluorobenzolyl)urea | 417-680-3 | 101463-69-8 | R64 R33 N; R50-53 | N R: 33-64-50/53 S: (2-)22-36/37-46-60-61 | N; R50-53 C ≥ 0,0025 % N; R51-53 0,00025 % ≤ C < 0,0025 % R52-53 0,000025 % ≤ C < 0,00025 % |  |
+| 616-207-00-X | polyhexamethylene biguanide hydrochloride |  | 27083-27-8 or 32289-58-0 | Carc. Cat 3; R40 Xn; R22 T; R48/23 Xi; R41 R43 N; R50-53 | T; N R: 22-40-41-43-48/23-50/53 S: (1/2-)22-36/37/39-45-60-61 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 R52-53: 0,025 % ≤ C < 0,25 % |  |
+| 616-208-00-5 | N-ethyl-2-pyrrolidone; 1-ethylpyrrolidin-2-one | 220-250-6 | 2687-91-4 | Repr. Cat. 2; R61 | T R: 61 S: 45-53 |  |  |
+| 616-209-00-0 | amidosulfuron (ISO); 3-(4,6-dimethoxypyrimidin-2-yl)-1-((N-methyl-N-methylsulfonylamino)sulfonyl)urea | 407-380-0 | 120923-37-7 | N; R50-53 | N R: 50/53 S: 60-61 | N; R50-53: C ≥ 0,25 % N; R51-53: 0,025 % ≤ C < 0,25 % R52-53: 0,0025 %≤ C < 0,025 % |  |
+| 616-210-00-6 | tebufenpyrad (ISO); N-(4-tertbutylbenzyl)-4-chloro-3-ethyl-1-methyl-1Hpyrazole-5- carboxamide |  | 119168-77-3 | Xn; R20/22 R43 N; R50-53 | Xn; N R: 20/22-43-50/53 S: (2-)24-37-46-60-61 | N; R50-53: C ≥ 2,5 % N; R51-53: 0,25 % ≤ C < 2,5 % R52-53: 0,025 % ≤ C < 0,25 % |  |
+| 616-211-00-1 | proquinazid (ISO); 6-iodo-2-propoxy-3-propylquinazolin-4(3H)-one |  | 189278-12-4 | Carc. Cat. 3; R40 N; R50-53 | Xn; N R: 40-50/53 S: (2-)36/37-46-60-61 |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |  |  |  |  |  |
+| 616-212-00-7 | 3-iodo-2-propynyl butylcarbamate; 3-iodoprop-2-yn-1-yl butylcarbamate | 259-627-5 | 55406-53-6 | T; R23-48/23 Xn; R22 Xi; R41 R43 N; R50 | T; N R: 22-23-41-43-48/23-50 S: (1/2-)24-26-37/39-45-63 | N; R50: C ≥ 2,5 % |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R0618) |  |  |  |  |  |  |  |
 | 617-001-00-2 | di-*tert*-butyl peroxide | 203-733-6 | 110-05-4 | O; R7 F; R11 Muta. Cat. 3, R68 | O; F; Xn R: 7-11-68 S: (2-)3/7-14-16-23-36/37/39 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
@@ -8730,7 +9028,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 648-052-00-9 | Paraffin waxes (coal), brown-coal high-temp. tar, carbon-treated; Coal Tar Extract; [A complet combination of hydrocarbons obtained by the treatment of lignite carbonization tar with activated carbon for removal of trace constituents and impurities. It consists predominantly of saturated straight and branched chain hydrocarbons having carbon numbers predominantly greater than C12.] | 308-296-6 | 97926-76-6 | Carc. Cat. 2; R45 | T R: 45 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
 | 648-053-00-4 | Paraffin waxes (coal), brown-coal high-temp tar, clay-treated; Coal Tar Extract; [A complex combination of hydrocarbons obtained by the treatment of lignite carbonization tar with bentonite for removal of trace constituents and impurities. It consists predominantly of saturated straight and branched chain hydrocarbons having carbon numbers predominantly greater than C12.] | 308-297-1 | 97926-77-7 | Carc. Cat. 2; R45 | T R: 45 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
 | 648-054-00-X | Pitch; Pitch | 263-072-4 | 61789-60-4 | Carc. Cat. 2; R45 | T R: 45 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
-| 648-055-00-5 | Pitch, coal tar, high-temp.; Pitch; [The residue from the distillation of high temperature coal tar. A black solid with an approximate softening point from 30ºC to 180ºC (86ºF to 356ºF). Composed primarily of a complex mixture of three or more membered condensed ring aromatic hydrocarbons.] | 266-028-2 | 65996-93-2 | Carc. Cat. 2; R45 | T R: 45 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 648-055-00-5 | Pitch, coal tar, high-temp.; [The residue from the distillation of high temperature coal tar. A black solid with an approximate softening point from 30 °C to 180 °C (86 °F to 356 °F). Composed primarily of a complex mixture of three or more membered condensed ring aromatic hydrocarbons.] | 266-028-2 | 65996-93-2 | Carc. Cat. 1; R45 Muta. Cat. 2; R46 Repr. Cat. 2; R60-61 N; R50-53 | T; N R: 45-46-60-61-50/53 S: 45-53-60-61 | N; R50-53: C ≥ 0,025 % N; R51-53: 0,0025 % ≤ C < 0,025 % R52-53: 0,00025 % ≤ C < 0,0025 % |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 648-056-00-0 | Pitch, coal tar, high-temp., heat-treated; Pitch; [The heat treated residue from the distillation of high temperature coal tar. A black solid with an approximate softening point from 80ºC to 180ºC (176ºF to 356ºF). Composed primarily of a complex mixture of three or more membered condensed ring aromatic hydrocarbons.] | 310-162-7 | 121575-60-8 | Carc. Cat. 2; R45 | T R: 45 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
 | 648-057-00-6 | Pitch, coal tar, high-temp., secondary; Pitch Redistillate; [The residue obtained during the distillation of high boiling fractions from bituminous coal high temperature tar and/or pitch coke oil, with a softening point of 140ºC to 170ºC (284ºF to 392ºF) according to DIN 52025. Composed primarily of tri- and polynuclear aromatic compounds which also contain heteroatoms.] | 302-650-3 | 94114-13-3 | Carc. Cat. 2; R45 | T R: 45 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
 | 648-058-00-1 | Residues (coal tar), pitch distn.; Pitch Redistillate; [Residue from the fractional distillation of pitch distillate boiling in the range of approximately 400ºC to 470ºC (752ºF to 846ºF). Composed primarily of polynuclear aromatic hydrocarbons, and heterocyclic compounds.] | 295-507-9 | 92061-94-4 | Carc. Cat. 2; R45 | T R: 45 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** M |
@@ -9179,7 +9479,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 649-327-00-6 | Naphtha (petroleum), hydrotreated heavy; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by treating a petroleum fraction with hydrogen in the presence of a catalyst. It consists of hydrocarbons having carbon numbers predominantly in the range of C6 through C13 and boiling in the range of approximately 65 °C to 230 °C (149 °F to 446 °F).] | 265-150-3 | 64742-48-9 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-328-00-1 | Naphtha (petroleum), hydrotreated light; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by treating a petroleum fraction with hydrogen in the presence of a catalyst. It consists of hydrocarbons having carbon numbers predominantly in the range of C4 through C11 and boiling in the range of approximately minus 20 °C to 190 °C (– 4 °F to 374 °F).] | 265-151-9 | 64742-49-0 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-329-00-7 | Naphtha (petroleum), hydrodesulfurized light; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained from a catalytic hydrodesulfurization process. It consists of hydrocarbons having carbon numbers predominantly in the range of C4 through C11 and boiling in the range of approximately – 20 °C to 190 °C (– 4 °F to 374 °F).] | 265-178-6 | 64742-73-0 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
-| 649-330-00-2 | Naphtha (petroleum), hydrodesulfurized heavy; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained from a catalytic hydrodesulfurization process. It consists of hydrocarbons having carbon numbers predominantly in the range of C7 through C12 and boiling in the range of approximately 90 °C to 230 °C (194 °F to 446 °F).] | 265-185-4 | 64742-82-1 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 649-330-00-2 | naphtha (petroleum), hydrodesulphurized heavy; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained from a catalytic hydrodesulfurization process. It consists of hydrocarbons having carbon numbers predominantly in the range of C7 through C12 and boiling in the range of approximately 90 °C to 230 °C (194 °F to 446 °F).] | 265-185-4 | 64742-82-1 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R48/20-65 | T R: 45-46-48/20-65 S: 45-53 |  | P |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 649-331-00-8 | Distillates (petroleum), hydrotreated middle, intermediate boiling; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by the distillation of products from a middle distillate hydrotreating process. It consists of hydrocarbons having carbon numbers predominantly in the range of C5 through C10 and boiling in the range of approximately 127 °C to 188 °C (262 °F to 370 °F).] | 270-092-7 | 68410-96-8 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-332-00-3 | Distillates (petroleum), light distillate hydrotreating process, low-boiling; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by the distillation of products from the light distillate hydrotreating process. It consists of hydrocarbons having carbon numbers predominantly in the range of C6 through C9 and boiling in the range of approximately 3 °C to 194 °C (37 °F to 382 °F).] | 270-093-2 | 68410-97-9 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-333-00-9 | Distillates (petroleum), hydrotreated heavy naphtha, deisohexanizer overheads; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained by distillation of the products from a heavy naphtha hydrotreating process. It consists of hydrocarbons having carbon numbers predominantly in the range of C3 through C6 and boiling in the range of approximately – 49 °C to 68 °C (– 57 °F to 155 °F).] | 270-094-8 | 68410-98-0 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
@@ -9194,7 +9496,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 649-342-00-8 | Naphtha (petroleum), light steam-cracked, hydrogenated; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons produced from the separation and subsequent hydrogenation of the products of a steam-cracking process to produce ethylene. It consists predominantly of saturated and unsaturated paraffins, cyclic paraffins and cyclic aromatic hydrocarbons having carbon numbers predominantly in the range of C4 through C10 and boiling in the range of approximately 50 °C to 200 °C (122 °F to 392 °F). The proportion of benzene hydrocarbons may vary up to 30 wt. % and the stream may also contain small amounts of sulfur and oxygenated compounds.] | 296-942-7 | 93165-55-0 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-343-00-3 | Hydrocarbons, C6-11, hydrotreated, dearomatized; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained as solvents which have been subjected to hydrotreatment in order to convert aromatics to naphthenes by catalytic hydrogenation.] | 297-852-0 | 93763-33-8 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-344-00-9 | Hydrocarbons, C9-12, hydrotreated, dearomatized; Low boiling point hydrogen treated naphtha; [A complex combination of hydrocarbons obtained as solvents which have been subjected to hydrotreatment in order to convert aromatics to naphthenes by catalytic hydrogenation.] | 297-853-6 | 93763-34-9 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
-| 649-345-00-4 | Stoddard solvent; Low boiling point naphtha - unspecified; [A colorless, refined petroleum distillate that is free from rancid or objectionable odors and that boils in a range of approximately 148,8 °C to 204,4 °C. (300 °F to 400 °F).] | 232-489-3 | 8052-41-3 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 649-345-00-4 | stoddard solvent; Low boiling point naphtha — unspecified; [A colourless, refined petroleum distillate that is free from rancid or objectionable odours and that boils in a range of approximately 148,8 °C to 204,4 °C (300 °F to 400 °F).] | 232-489-3 | 8052-41-3 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R48/20-65 | T R: 45-46-48/20-65 S: 45-53 |  | P |
+| [▼M1](http://publications.europa.eu/resource/celex/32009R0790) |  |  |  |  |  |  |  |
 | 649-346-00-X | Natural gas condensates (petroleum); Low boiling point naphtha - unspecified; [A complex combination of hydrocarbons separated as a liquid from natural gas in a surface separator by retrograde condensation. It consists mainly of hydrocarbons having carbon numbers predominantly in the range of C2 to C20. It is a liquid at atmospheric temperature and pressure.] | 265-047-3 | 64741-47-5 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-347-00-5 | Natural gas (petroleum), raw liq. mix; Low boiling point naphtha - unspecified; [A complex combination of hydrocarbons separated as a liquid from natural gas in a gas recycling plant by processes such as refrigeration or absorption. It consists mainly of saturated aliphatic hydrocarbons having carbon numbers in the range of C2 through C8.] | 265-048-9 | 64741-48-6 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | 649-348-00-0 | Naphtha (petroleum), light hydrocracked; Low boiling naphtha - unspecified; [A complex combination of hydrocarbons from distillation of the products from a hydrocracking process. It consists predominantly of saturated hydrocarbons having carbon numbers predominantly in the range of C4 through C10, and boiling in the range of approximately – 20 °C to 180 °C (– 4 °F to 356 °F).] | 265-071-4 | 64741-69-1 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
@@ -9255,7 +9559,9 @@ Quadro 3.2: Lista de classificações e rotulagens harmonizadas de substâncias 
 | 649-403-00-9 | Aromatic hydrocarbons, C8-10; Low boiling point naphtha - unspecified | 292-695-4 | 90989-39-2 | Carc. Cat. 2; R45 Muta. Cat. 2; R46 Xn; R65 | T R: 45-46-65 S: 53-45 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** P |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 649-404-00-4 | Kerosine (petroleum); Straight run kerosine; [A complex combination of hydrocarbons produced by the distillation of crude oil. It consists of hydrocarbons having carbon numbers predominantly in the range of C9 through C16 and boiling in the range of approximately 150ºC to 290ºC (320ºF to 554ºF).] | 232-366-4 | 8008-20-6 | Xn; R65 | Xn R: 65 S: (2-)23-24-62 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
-| 649-405-00-X | Solvent naphtha (petroleum), medium aliph.; Straight run kerosine; [A complex combination of hydrocarbons obtained from the distillation of crude oil or natural gasoline. It consists predominantly of saturated hydrocarbons having carbon numbers predominantly in the range of C9 through C12 and boiling in the range of approximately 140ºC to 220ºC (284ºF to 428ºF).] | 265-191-7 | 64742-88-7 | Xn; R65 | Xn R: 65 S: (2-)23-24-62 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
+| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |  |  |  |
+| 649-405-00-X | solvent naphtha (petroleum), medium aliph.; Straight run kerosine; [A complex combination of hydrocarbons obtained from the distillation of crude oil or natural gasoline. It consists predominantly of saturated hydrocarbons having carbon numbers predominantly in the range of C9 through C12 and boiling in the range of approximately 140 °C to 220 °C (284 °F to 428 °F).] | 265-191-7 | 64742-88-7 | Xn; R48/20-65 | Xn R: 48/20-65 S: (2-)23-24-62 |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |
 | 649-406-00-5 | Solvent naphtha (petroleum) heavy aliph.; Straight run kerosine; [A complex combination of hydrocarbons obtained from the distillation of crude oil or natural gasoline. It consists predominantly of saturated hydrocarbons having carbon numbers predominantly in the range of C11 through C16 and boiling in the range of approximately 190ºC to 290ºC (374ºF to 554ºF).] | 265-200-4 | 64742-96-7 | Xn; R65 | Xn R: 65 S: (2-)23-24-62 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 649-407-00-0 | Kerosine (petroleum), straight-run wide-cut; Straight run kerosine; [A complex combination of hydrocarbons obtained as a wide cut hydrocarbon fuel cut from atmospheric distillation and boiling in the range of approximately 70ºC to 220ºC (158ºF to 428ºF).] | 295-418-5 | 92045-37-9 | Xn; R65 | Xn R: 65 S: (2-)23-24-62 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |
 | 649-408-00-6 | Distillates (petroleum), steam-cracked; Cracked kerosine; [A complex combination of hydrocarbons obtained by the distillation of the products from a steam cracking process. It consists predominantly of unsaturated hydrocarbons having carbon numbers predominantly in the range of C7 through C16 and boiling in the range of approximately 90ºC to 290ºC (190ºF to 554ºF).] | 265-194-3 | 64742-91-2 | Xn; R65 | Xn R: 65 S: (2-)23-24-62 |  | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) —**◄** |

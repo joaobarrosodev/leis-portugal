@@ -14,7 +14,7 @@ Relativamente a determinadas classes de perigo, STOT, por exemplo, a via de expo
 
 Estas advertências de perigo estão assinaladas com a referência ^**^ no Quadro 3.1.
 
-As advertências de perigo H360 e H361 indicam um receio geral de efeitos sobre a fertilidade e o desenvolvimento: «Pode afectar a fertilidade ou o nascituro»/«Suspeito de afectar a fertilidade ou o nascituro». De acordo com os critérios, a advertência de perigo geral pode ser substituída pela advertência que indica apenas a propriedade preocupante, caso se prove que os efeitos quer sobre a fertilidade quer sobre o desenvolvimento não são relevantes.
+As advertências de perigo H360 e H361 indicam um receio geral de efeitos sobre a fertilidade e/ou o desenvolvimento: «Pode afetar a fertilidade ou o nascituro»/«Suspeito de afetar a fertilidade ou o nascituro». De acordo com os critérios, a advertência de perigo geral pode ser substituída pela advertência que indica o efeito específico relativamente ao qual existe o receio, em conformidade com o ponto 1.1.2.1.2. Sempre que não for referida outra subdivisão, tal deve-se ao facto de haver provas da não existência de tal efeito, ou a dados inconclusivos ou à ausência de dados, pelo que as injunções estabelecidas no artigo 4.º, n.º 3, se aplicam a essa subdivisão.
 
 A fim de não perder as informações das classificações harmonizadas dos efeitos sobre a fertilidade e o desenvolvimento ao abrigo da Directiva 67/548/CEE, as classificações foram convertidas apenas para os efeitos classificados nos termos dessa directiva.
 
