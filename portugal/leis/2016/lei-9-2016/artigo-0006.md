@@ -1,0 +1,3 @@
+###### Artigo 6.º — Montantes do abono de família
+
+Os montantes dos abonos previstos nas alíneas a) e b) do n.º 1 do artigo 3.º do Decreto-Lei n.º 176/2003, de 2 de agosto, que institui o abono de família para crianças e jovens e define a proteção na eventualidade de encargos familiares no âmbito do subsistema de proteção familiar, alterado pelos Decretos-Leis n.os 41/2006, de 21 de fevereiro, 87/2008, de 28 de maio, 245/2008, de 18 de dezembro, 201/2009, de 16 de setembro, pela Lei n.º 110/2009, de 16 de setembro, pelos Decretos-Leis n.os 70/2010, de 16 de junho, 77/2010, de 24 de junho, 116/2012, de 22 de outubro, pela Lei n.º 55-A/2010, de 31 de dezembro, e pelos Decretos-Leis n.os 133/2012, de 27 de junho, e 2/2016, de 6 de junho, são majorados em 25 %.
