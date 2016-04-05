@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor e produção de efeitos](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DO SORTEIO «FATURA DA SORTE»
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
@@ -33,6 +35,8 @@
 [Artigo 8.º — Júri do concurso](anexo/artigo-0008.md)
 
 [Artigo 9.º — Prémios](anexo/artigo-0009.md)
+
+[Artigo 9.º-A — Valor dos prémios](anexo/artigo-0009-a.md)
 
 [Artigo 10.º — Entrega dos prémios](anexo/artigo-0010.md)
 
