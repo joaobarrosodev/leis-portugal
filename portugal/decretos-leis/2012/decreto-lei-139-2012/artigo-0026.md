@@ -1,16 +1,16 @@
-###### Artigo 26.º — Avaliação sumativa
+###### Artigo 26.º — Escala de avaliação
 
-1 - A avaliação sumativa no ensino básico geral e nos cursos de ensino artístico especializado do ensino básico traduz-se na formulação de um juízo global sobre a aprendizagem realizada pelos alunos, tendo como objetivos a classificação e a certificação e inclui:
+1 - No 1.º ciclo do ensino básico, a informação resultante da avaliação sumativa materializa-se na atribuição de uma menção qualitativa acompanhada de uma apreciação descritiva em todas as áreas curriculares.
 
-a) A avaliação sumativa interna realiza-se no final de cada período letivo, é da responsabilidade dos professores e dos órgãos de gestão pedagógica da escola e pode recorrer a informação dada por provas externas que o Instituto de Avaliação Educativa, I. P., organize ou promova com recurso a outras entidades;
+2 - Nos 2.º e 3.º ciclos, a informação resultante da avaliação sumativa materializa-se numa escala numérica de 1 a 5, em todas as disciplinas.
 
-b) A avaliação sumativa externa, da responsabilidade dos serviços ou entidades do Ministério da Educação e Ciência designados para o efeito, que compreende a realização de provas finais nos 4.º, 6.º e 9.º anos de escolaridade, as quais incidem, respetivamente, sobre os conteúdos dos 1.º, 2.º e 3.º ciclos nas disciplinas de Português, Matemática e na disciplina de PLNM.
+3 - (Revogado).
 
-2 - No 1.º ciclo do ensino básico, a informação resultante da avaliação sumativa interna materializa-se de forma descritiva em todas as áreas curriculares, com exceção das disciplinas de Português, de Matemática e de Inglês no 4.º ano de escolaridade, a qual se expressa numa escala de 1 a 5.
+4 - (Revogado).
 
-3 - Nos 2.º e 3.º ciclos, a informação resultante da avaliação sumativa materializa-se numa escala de 1 a 5, em todas as disciplinas.
+> Nota: [Artigo 7.º, Decreto-Lei n.º 17/2016 - Diário da República n.º 65/2016, Série I de 2016-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2016-74007250) O n.º 1 do artigo 26.º do Decreto-Lei n.º 139/2012, de 5 de julho, com a redação dada pelo Decreto-Lei n.º 17/2016, de 4 de abril aplica-se a partir do ano letivo de 2016/2017.
 
-4 - Quando, em sequência da aplicação das medidas previstas no n.º 5 do artigo anterior, houver lugar ao prolongamento da duração do ano letivo pode o aluno aceder à 2.ª fase das provas finais respetivas.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 17/2016 - Diário da República n.º 65/2016, Série I de 2016-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2016-74007250), em vigor a partir de 2016-04-05
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 176/2014 - Diário da República n.º 240/2014, Série I de 2014-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2014-64297587), em vigor a partir de 2014-12-17
 

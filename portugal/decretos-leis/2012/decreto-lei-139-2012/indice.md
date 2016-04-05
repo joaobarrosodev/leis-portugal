@@ -62,15 +62,23 @@
 
 #### Secção I — Princípios gerais
 
-[Artigo 23.º — Avaliação da aprendizagem](artigo-0023.md)
+[Artigo 23.º — Finalidades](artigo-0023.md)
 
-[Artigo 24.º — Modalidades de avaliação](artigo-0024.md)
+[Artigo 24.º — Avaliação das aprendizagens](artigo-0024.md)
+
+[Artigo 24.º-A — Avaliação interna das aprendizagens](artigo-0024-a.md)
+
+[Artigo 24.º-B — Avaliação externa das aprendizagens](artigo-0024-b.md)
+
+[Artigo 24.º-C — Intervenientes no processo de avaliação](artigo-0024-c.md)
 
 #### Secção II — Ensino básico
 
 [Artigo 25.º — Efeitos da avaliação](artigo-0025.md)
 
-[Artigo 26.º — Avaliação sumativa](artigo-0026.md)
+[Artigo 26.º — Escala de avaliação](artigo-0026.md)
+
+[Artigo 26.º-A — Progressão e retenção](artigo-0026-a.md)
 
 [Artigo 27.º — Conclusão e certificação](artigo-0027.md)
 
