@@ -60,12 +60,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#src.E0001)) JO L 9 de 14.1.2009, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0001)) JO L 9 de 14.1.2009, p. 12.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#src.E0002)) JO L 162 de 1.7.2003, p. 5.
+> ([^2^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0002)) JO L 162 de 1.7.2003, p. 5.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#src.E0003)) JO L 276 de 19.9.1992, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0003)) JO L 276 de 19.9.1992, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#src.E0004)) JO L 359 de 4.12.2004, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0004)) JO L 359 de 4.12.2004, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#src.E0012)) *UN/ECE Trade Facilitation Recommendation n.º 3*, terceira edição, adoptada pelo Grupo de trabalho da CEE/ONU sobre a facilitação dos procedimentos do comércio internacional, Genebra, Janeiro de 1996, *ECE/TRADE/201*.
+> ([^5^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0011)) *UN/ECE Trade Facilitation Recommendation n.º 3*, terceira edição, adoptada pelo Grupo de trabalho da CEE/ONU sobre a facilitação dos procedimentos do comércio internacional, Genebra, Janeiro de 1996, *ECE/TRADE/201*.

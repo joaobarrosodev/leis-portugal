@@ -2,10 +2,10 @@
 
 | EPC | CAT | UNIDADE | Descrição | A | P | D |
 | --- | --- | --- | --- | --- | --- | --- |
-| T200 | T | 4 | Cigarros, tal como definidos no n.º 1 do artigo 4.º e no n.º 2 do artigo 7.º da Directiva 95/59/CE [(^1^)](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#E0013) | N | N | N |
-| T300 | T | 4 | Charutos e cigarrilhas, tal como definidos no artigo 3.º e no n.º 1 do artigo 7.º da Directiva 95/59/CE | N | N | N |
-| T400 | T | 1 | Tabaco de corte fino destinado a cigarros de enrolar, conforme definidos no artigo 6.º da Directiva 95/59/CE | N | N | N |
-| T500 | T | 1 | Restantes tabacos de fumar, tal como definidos no artigo 5.º e no n.º 2 do artigo 7.º da Directiva 95/59/CE | N | N | N |
+| T200 | T | 4 | [**►M4**](http://publications.europa.eu/resource/celex/32016R0379) Cigarros, tal como definidos no artigo 3.º da Diretiva 2011/64/UE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#E0012), e produtos equiparados a cigarros nos termos do artigo 2.º, n.º 2, da referida diretiva**◄** | N | N | N |
+| T300 | T | 4 | [**►M4**](http://publications.europa.eu/resource/celex/32016R0379) Charutos e cigarrilhas, tal como definidos no artigo 4.º da Diretiva 2011/64/UE**◄** | N | N | N |
+| T400 | T | 1 | [**►M4**](http://publications.europa.eu/resource/celex/32016R0379) Tabaco de corte fino destinado a cigarros de enrolar, conforme definidos no artigo 5.º, n.º 2, da Diretiva 2011/64/UE**◄** | N | N | N |
+| T500 | T | 1 | [**►M4**](http://publications.europa.eu/resource/celex/32016R0379) Tabacos para fumar, tal como definidos no artigo 5.º, n.º 1, da Diretiva 2011/64/UE, exceto o tabaco de corte fino destinado a cigarros de enrolar, conforme definidos no artigo 5.º, n.º 2, da mesma diretiva, e produtos equiparados a tabaco para fumar que não sejam tabaco de corte fino destinado a cigarros de enrolar, em conformidade com o artigo 2.º, n.º 2, da referida diretiva**◄** | N | N | N |
 | B000 | B | 3 | Cerveja, tal como definida no artigo 2.º da Directiva 92/83/CEE | S | S | N |
 | W200 | W | 3 | Vinho tranquilo e outras bebidas tranquilas fermentadas com excepção do vinho ou da cerveja, tal como definidos no n.º 1 do artigo 8.º e no n.º 1 do artigo 12.º da Directiva 92/83/CEE | S | N | N |
 | W300 | W | 3 | Vinho espumante e bebidas fermentadas espumantes com excepção do vinho ou da cerveja, tal como definidos no n.º 2 do artigo 8.º e no n.º 2 do artigo 12.º da Directiva 92/83/CEE | S | N | N |
@@ -14,7 +14,7 @@
 | S300 | S | 3 | Álcool etílico, tal como definido no primeiro travessão do artigo 20.º da Directiva 92/83/CEE, classificado nos códigos NC 2207 e 2208, com excepção das bebidas espirituosas (S200) | S | N | N |
 | S400 | S | 3 | Álcool parcialmente desnaturado, na acepção do artigo 20.º da Directiva 92/83/CEE, tratando se de álcool que foi desnaturado mas ainda não satisfaz as condições para beneficiar da isenção prevista no n.º 1, alíneas a) ou b), do artigo 27.º dessa directiva, com excepção das bebidas espirituosas (S200) e do álcool parcialmente desnaturado (S400) | S | N | N |
 | S500 | S | 3 | Produtos que contenham álcool etílico, tal como definidos no primeiro travessão do artigo 20.º da Directiva 92/83/CEE, classificado nos códigos NC que não os códigos 2207 e 2208 | S | N | N |
-| E200 | E | 2 | Óleos vegetais e animais – Produtos abrangidos pelos códigos NC 1507 a 1518, quando destinados a serem utilizados como carburante ou combustível de aquecimento [n.º 1, alínea a), do artigo 20.º da Directiva 2003/96/CE do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#E0014)] | N | N | S |
+| E200 | E | 2 | Óleos vegetais e animais – Produtos abrangidos pelos códigos NC 1507 a 1518, quando destinados a serem utilizados como carburante ou combustível de aquecimento [n.º 1, alínea a), do artigo 20.º da Directiva 2003/96/CE do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#E0013)] | N | N | S |
 | E300 | E | 2 | Óleos minerais (produtos energéticos) Produtos abrangidos pelos códigos NC 2707 10, 2707 20, 2707 30 e 2707 50 [n.º 1, alínea b), do artigo 20.º da Directiva 2003/96/CE] | N | N | S |
 | E410 | E | 2 | Gasolina com chumbo abrangida pelos códigos NC 2710 11 31, 2710 11 51 e 2710 11 59 [n.º 1, alínea c), do artigo 20.º da Directiva 2003/96/CE] | N | N | S |
 | E420 | E | 2 | Gasolina sem chumbo abrangida pelos códigos NC 2710 11 31, 2710 11 41, 2710 11 45 e 2710 11 49 [n.º 1, alínea c), do artigo 20.º da Directiva 2003/96/CE] | N | N | S |
@@ -34,7 +34,7 @@
 | [▼M1](http://publications.europa.eu/resource/celex/32012R1221) |  |  |  |  |  |  |
 | E930 | E | 2 | Aditivos dos códigos NC 3811 11, 3811 19 00 e 3811 90 00 | N | N | N |
 | [▼B](http://publications.europa.eu/resource/celex/32009R0684) |  |  |  |  |  |  |
-| (^1^)JO L 291 de 6.12.1995, p. 40. (^2^)JO L 283 de 31.10.2003, p. 51. |  |  |  |  |  |  |
+| (^1^)Diretiva 2011/64/UE do Conselho, de 21 de junho de 2011, relativa à estrutura e taxas dos impostos especiais sobre o consumo de tabacos manufaturados (JO L 176 de 5.7.2011, p. 24). (^2^)JO L 283 de 31.10.2003, p. 51. |  |  |  |  |  |  |
 
 *Nota*: Os códigos NC utilizados no quadro para os produtos energéticos são os do Regulamento (CE) n.º 2031/2000 da Comissão (JO L 279 de 23.10.2001).
 

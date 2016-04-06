@@ -6,9 +6,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2008/118/CE do Conselho, de 16 de Dezembro de 2008, relativa ao regime geral dos impostos especiais de consumo e que revoga a Directiva 92/12/CEE ([^1^](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 29.º,
+Tendo em conta a Directiva 2008/118/CE do Conselho, de 16 de Dezembro de 2008, relativa ao regime geral dos impostos especiais de consumo e que revoga a Directiva 92/12/CEE ([^1^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 29.º,
 
-(1) A circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto deve ser coberta pelo documento administrativo electrónico a que se refere o n.º 1 do artigo 21.º da Directiva 2008/118/CE, para o qual deve ser usado o sistema informatizado estabelecido pela Decisão n.º 1152/2003/CE do Parlamento Europeu e do Conselho, de 16 de Junho de 2003, relativa à informatização dos movimentos e dos controlos dos produtos sujeitos a impostos especiais de consumo ([^2^](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#E0002)).
+(1) A circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto deve ser coberta pelo documento administrativo electrónico a que se refere o n.º 1 do artigo 21.º da Directiva 2008/118/CE, para o qual deve ser usado o sistema informatizado estabelecido pela Decisão n.º 1152/2003/CE do Parlamento Europeu e do Conselho, de 16 de Junho de 2003, relativa à informatização dos movimentos e dos controlos dos produtos sujeitos a impostos especiais de consumo ([^2^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#E0002)).
 
 (2) Dado que o sistema informatizado se destina a permitir que a circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto seja acompanhada e monitorizada, é necessário definir a estrutura e o teor das mensagens a utilizar para essa circulação.
 
@@ -18,7 +18,7 @@ Tendo em conta a Directiva 2008/118/CE do Conselho, de 16 de Dezembro de 2008, r
 
 (5) É necessário estabelecer a estrutura dos documentos em suporte papel a que se referem os artigos 26.º e 27.º da Directiva 2008/118/CE a utilizar em caso de indisponibilidade do sistema informatizado.
 
-(6) Dado que as regras estabelecidas pelo presente regulamento deverão substituir as fixadas pelo Regulamento (CEE) n.º 2719/92 da Comissão, de 11 de Setembro de 1992, relativo ao documento administrativo de acompanhamento dos produtos sujeitos a impostos especiais de consumo que circulem em regime de suspensão ([^3^](http://publications.europa.eu/resource/cellar/809aa855-afb6-4a8b-8d6d-99896f347c95.0018.02/DOC_1#E0003)), aquele regulamento deve ser revogado.
+(6) Dado que as regras estabelecidas pelo presente regulamento deverão substituir as fixadas pelo Regulamento (CEE) n.º 2719/92 da Comissão, de 11 de Setembro de 1992, relativo ao documento administrativo de acompanhamento dos produtos sujeitos a impostos especiais de consumo que circulem em regime de suspensão ([^3^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#E0003)), aquele regulamento deve ser revogado.
 
 (7) As medidas previstas no presente regulamento são conformes com o parecer do Comité dos Impostos Especiais de Consumo,
 
