@@ -1,5 +1,0 @@
-### 3. Marítimos
-
-Em derrogação dos artigos 4.º e 7.º, os Estados-Membros podem autorizar os marítimos titulares de um documento de identificação de marítimo emitido em conformidade com as Convenções relativas aos documentos de identificação dos marítimos n.º 108 (1958) ou n.º 185 (2003) da Organização Internacional do Trabalho (OIT), com a Convenção sobre Facilitação do Tráfego Marítimo Internacional (Convenção FAL) e com o disposto no direito nacional aplicável, a entrar no território dos Estados-Membros, deslocando-se a terra para pernoitar na localidade do porto em que o seu navio faz escala ou em municípios limítrofes, ou a sair do território dos Estados-Membros, regressando ao seu navio sem ter de se apresentar num ponto de passagem de fronteira, desde que constem da lista da tripulação, previamente submetida a controlo pelas autoridades competentes, do navio a que pertencem.
-
-No entanto, com base na avaliação de riscos respeitantes à segurança interna e à imigração clandestina, os guardas de fronteira devem submeter os marítimos a um controlo nos termos do artigo 7.º antes de estes se deslocarem a terra.

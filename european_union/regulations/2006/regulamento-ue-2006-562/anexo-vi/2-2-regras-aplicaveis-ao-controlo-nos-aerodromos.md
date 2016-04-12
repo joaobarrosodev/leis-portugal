@@ -1,7 +1,0 @@
-### 2.2. Regras aplicáveis ao controlo nos aeródromos
-
-2.2.1. Também é assegurado o controlo das pessoas, em conformidade com as disposições dos artigos 6.º a 13.º, nos aeroportos que não tenham o estatuto de aeroporto internacional à luz do direito nacional aplicável («aeródromos»), mas nos quais sejam autorizados voos provenientes de países terceiros.
-
-2.2.2. Não obstante o disposto no ponto 2.1.1, poder-se-á prescindir da instalação nos aeródromos de estruturas destinadas a efectuar a separação física entre os fluxos de passageiros de voos internos e de outros voos, sem prejuízo das disposições do Regulamento (CE) n.º 2320/2002 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil ([^36^](http://publications.europa.eu/resource/cellar/e28df596-c3b6-4afd-915e-cf8674657881.0018.03/DOC_17#E0036)). Além disso, quando o volume do tráfego aéreo for baixo, não é necessário manter guardas de fronteira em permanência nos aeródromos, desde que fique assegurado que os agentes podem, em caso de necessidade, estar presentes no local em tempo útil.
-
-2.2.3. Quando num aeródromo não haja guardas de fronteira a título permanente, o director do aeródromo informa com suficiente antecedência os guardas de fronteira sobre a aterragem e a descolagem de aeronaves em voos provenientes ou com destino a países terceiros.

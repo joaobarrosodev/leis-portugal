@@ -1,3 +1,0 @@
-### 7. Membros dos serviços de salvamento, polícia, corporações de bombeiros e guardas de fronteira.
-
-As modalidades de entrada e a saída de membros dos serviços de salvamento, polícia e corporações de bombeiros que intervenham em situações de emergência, bem como dos guardas de fronteira que passem a fronteira no exercício das suas funções, são estabelecidas no direito nacional. Os Estados-Membros podem celebrar acordos bilaterais com países terceiros sobre a entrada e saída destas categorias de pessoas. Essas modalidades e acordos bilaterais podem prever derrogações aos artigos 4.º, 5.º e 7.º.
