@@ -14,7 +14,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de Dezembro de 2001, relativa à segurança geral dos produtos ([^1^](http://publications.europa.eu/resource/cellar/0d4bde0f-5d8f-4679-ab7d-c9956209c89f.0015.02/DOC_1#E0001)), nomeadamente o artigo 13.º,
+Tendo em conta a Directiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de Dezembro de 2001, relativa à segurança geral dos produtos ([^1^](http://publications.europa.eu/resource/cellar/ad73d14c-de00-446f-8539-e0f82ae64bcf.0015.02/DOC_1#E0001)), nomeadamente o artigo 13.º,
 
 (1) Nos termos da Directiva 2001/95/CE, os produtores são obrigados a colocar no mercado unicamente produtos seguros.
 
@@ -34,7 +34,7 @@ Tendo em conta a Directiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 
 
 (9) Existem duas normas técnicas aplicáveis a isqueiros: a norma europeia e internacional EN ISO 9994:2002 «Isqueiros — Especificações de Segurança», relativa à qualidade, fiabilidade e segurança dos isqueiros, bem como aos procedimentos de ensaio adequados na fase de fabrico, que não inclui requisitos em matéria de segurança das crianças, e a norma europeia EN 13869:2002 «Lighters — Child-resistance for lighters — Safety requirements and test methods» (Isqueiros — isqueiros seguros para as crianças — requisitos de segurança e métodos de ensaio), que estabelece especificações em matéria de risco de uso indevido por crianças.
 
-(10) Em conformidade com o procedimento previsto no artigo 4.º da Directiva 2001/95/CE, a Comissão publicou no *Jornal Oficial da União Europeia* ([^2^](http://publications.europa.eu/resource/cellar/0d4bde0f-5d8f-4679-ab7d-c9956209c89f.0015.02/DOC_1#E0002)) as referências da norma EN ISO 9994:2002, conferindo presunção de conformidade com a obrigação geral de segurança da Directiva 2001/95/CE, no que se refere aos riscos mencionados nesta norma. Para enfrentar o risco de utilização indevida por crianças, alguns Estados-Membros entendem que a Comissão deve também publicar no JO as referências da norma EN 13869:2002. Outros, todavia, são de opinião que esta norma EN 13869:2002 deve primeiro ser objecto de uma revisão profunda.
+(10) Em conformidade com o procedimento previsto no artigo 4.º da Directiva 2001/95/CE, a Comissão publicou no *Jornal Oficial da União Europeia* ([^2^](http://publications.europa.eu/resource/cellar/ad73d14c-de00-446f-8539-e0f82ae64bcf.0015.02/DOC_1#E0002)) as referências da norma EN ISO 9994:2002, conferindo presunção de conformidade com a obrigação geral de segurança da Directiva 2001/95/CE, no que se refere aos riscos mencionados nesta norma. Para enfrentar o risco de utilização indevida por crianças, alguns Estados-Membros entendem que a Comissão deve também publicar no JO as referências da norma EN 13869:2002. Outros, todavia, são de opinião que esta norma EN 13869:2002 deve primeiro ser objecto de uma revisão profunda.
 
 (11) Na ausência de medidas comunitárias em matéria de segurança das crianças relativamente aos isqueiros e à proibição de isqueiros novidade (*novelty lighters*), é possível que determinados Estados-Membros adoptem medidas nacionais distintas. A introdução de tais medidas daria inevitavelmente azo a um nível de protecção desigual e a obstáculos ao comércio intracomunitário de isqueiros.
 

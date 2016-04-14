@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-03-05 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 1 de março de 2013 |
 | 2014-02-07 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 5 de fevereiro de 2014 |
 | 2015-02-17 | DECISÃO DE EXECUÇÃO (UE) 2015/249 |
+| 2016-04-14 | DECISÃO DE EXECUÇÃO (UE) 2016/575 |
