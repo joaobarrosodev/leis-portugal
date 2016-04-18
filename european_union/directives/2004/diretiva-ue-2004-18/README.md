@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | DIRETIVA 2013/16/UE DO CONSELHO de 13 de maio de 2013 |
 | 2014-01-01 | REGULAMENTO (UE) N. o 1336/2013 |
 | 2016-01-01 | REGULAMENTO (UE) 2015/2342 |
+| 2016-04-18 | leis-portugal (ato por identificar) |
