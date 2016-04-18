@@ -1,3 +1,0 @@
-### Croácia
-
-Entidades adjudicantes a que se refere o artigo 6.º da *Zakon o javnoj nabavi (Narodne novine broj 90/11*) (Lei relativa aos contratos públicos, Boletim Oficial n.º 90/11) que, ao abrigo de regulamentações especiais, exercem atividades de construção (fornecimento) ou exploração de redes fixas destinadas a prestar serviços públicos relacionados com a produção, transporte e distribuição de água potável e fornecimento de água potável a redes fixas, tais como as entidades governamentais autónomas locais que ajam como o prestador público de serviços de fornecimento de água ou de serviços de drenagem em conformidade com a Lei das águas (Boletim Oficial n.º 153/09 e 130/11).

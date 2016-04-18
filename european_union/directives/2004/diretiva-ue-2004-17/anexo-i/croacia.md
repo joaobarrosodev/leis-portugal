@@ -1,3 +1,0 @@
-### Croácia
-
-Entidades adjudicantes a que se refere o artigo 6.º da *Zakon o javnoj nabavi (Narodne novine broj 90/11*) (Lei relativa aos contratos públicos, Boletim Oficial n.º 90/11) que, ao abrigo de regulamentações especiais, exercem atividades de construção (fornecimento) ou exploração de redes fixas destinadas a prestar serviços públicos relacionados com a produção, transporte e distribuição de gás e energia térmica e fornecimento de gás e energia térmica a redes fixas, tais como as entidades que exerçam as referidas atividades com base na Licença para exercer atividades no domínio da energia em conformidade com a Lei da energia (Boletim Oficial n.º 120/12).

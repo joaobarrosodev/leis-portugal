@@ -1,3 +1,0 @@
-### Croácia
-
-Entidades adjudicantes a que se refere o artigo 6.º da *Zakon o javnoj nabavi (Narodne novine broj 90/11*) (Lei relativa aos contratos públicos, Boletim Oficial n.º 90/11) que, ao abrigo de regulamentações especiais, exercem atividades relativas à exploração de uma área geográfica para fins de disponibilização de portos marítimos, de portos interiores e de outros terminais de transporte a operadores de transportes marítimos ou fluviais, tais como as entidades que exercem as referidas atividades em conformidade com a Lei do domínio marítimo e dos portos (Boletim Oficial n.º 158/03, 100/04, 141/06 e 38/09.

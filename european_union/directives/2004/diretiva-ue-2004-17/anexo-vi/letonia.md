@@ -1,3 +1,0 @@
-### Letónia
-
-— VAS «Latvijas Pasts»

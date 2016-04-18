@@ -1,3 +1,0 @@
-### Estónia
-
-— AS Eesti Põlevkivi

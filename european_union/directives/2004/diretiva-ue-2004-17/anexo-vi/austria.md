@@ -1,3 +1,0 @@
-### ÁUSTRIA
-
-Österreichische Post AG

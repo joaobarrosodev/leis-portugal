@@ -1,3 +1,0 @@
-### Luxemburgo
-
-— Aéroport du Findel.
