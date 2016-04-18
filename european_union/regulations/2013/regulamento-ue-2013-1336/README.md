@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-12-14 | Regulamento (UE) n. ° 1336/2013 da Comissão, de 13 de dezembro de 2013 |
+| 2016-04-18 | DIRETIVA 2014/24/UE e mais 1 ato |
