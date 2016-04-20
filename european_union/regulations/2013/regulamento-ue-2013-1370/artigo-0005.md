@@ -2,7 +2,7 @@
 
 1. A ajuda da União para o fornecimento às crianças de frutas e produtos hortícolas, frutas e produtos hortícolas transformados e de produtos derivados de bananas a que se refere o artigo 23.º do Regulamento (UE) n.º 1308/2013 não deve:
 
-a) Exceder qualquer dos seguintes limites: i) 150 milhões EUR por ano letivo; ii) 75 % dos custos de fornecimento e dos custos conexos referidos no artigo 23.º, n.º 1, do Regulamento (UE) n.º 1308/2013 ou 90 % desses custos nas regiões menos desenvolvidas e nas regiões ultraperiféricas referidas no artigo 349.º do Tratado; nem
+a) Exceder qualquer dos seguintes limites:
 
 i) 150 milhões EUR por ano letivo;
 
@@ -10,7 +10,7 @@ ii) 75 % dos custos de fornecimento e dos custos conexos referidos no artigo 23.
 
 b) Cobrir outros custos que não sejam os custos de fornecimento e os custos conexos referidos no artigo 23.º, n.º 1, do Regulamento (UE) n.º 1308/2013.
 
-Para os efeitos do primeiro parágrafo, alínea a), subalínea ii), entende-se por «regiões menos desenvolvidas» as regiões tal como definidas no artigo 90.º, n.º 2, primeiro parágrafo, alínea a), do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho [([^4])](http://publications.europa.eu/resource/cellar/820c3e64-6974-11e3-a7e4-01aa75ed71a1.0019.03/DOC_1#ntr4-L_2013346PT.01001201-E0004).
+Para os efeitos do primeiro parágrafo, alínea a), subalínea ii), entende-se por «regiões menos desenvolvidas» as regiões tal como definidas no artigo 90.º, n.º 2, primeiro parágrafo, alínea a), do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/c05d51e6-3f3f-4753-91d0-c200d47a183c.0015.02/DOC_2#E0004)).
 
 2. Cada um dos Estados-Membros participantes no regime de distribuição de fruta e produtos hortícolas nas escolas recebe pelo menos 290 000 EUR de ajuda da União.
 

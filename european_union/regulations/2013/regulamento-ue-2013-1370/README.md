@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-12-20 | Regulamento (UE) n. ° 1370/2013 do Conselho, de 16 de dezembro de 2013 |
+| 2016-04-20 | REGULAMENTO (UE) 2016/591 DO CONSELHO de 15 de abril de 2016 |

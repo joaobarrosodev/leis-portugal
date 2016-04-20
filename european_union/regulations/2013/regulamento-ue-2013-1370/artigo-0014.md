@@ -4,7 +4,7 @@
 
 Caso seja necessário para assegurar uma resposta ágil a condições de mercado em rápida mutação, a Comissão pode adotar atos de execução, sem aplicar o procedimento a que se refere o artigo 15.º, n.º 2, que alterem aqueles montantes corretores.
 
-A Comissão pode aplicar o presente número aos produtos dos setores dos cereais e do arroz exportados sob a forma de mercadorias transformadas, nos termos do Regulamento (CE) n.º 1216/2009 do Conselho [([^5])](http://publications.europa.eu/resource/cellar/820c3e64-6974-11e3-a7e4-01aa75ed71a1.0019.03/DOC_1#ntr5-L_2013346PT.01001201-E0005).
+A Comissão pode aplicar o presente número aos produtos dos setores dos cereais e do arroz exportados sob a forma de mercadorias transformadas, nos termos do Regulamento (CE) n.º 1216/2009 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/c05d51e6-3f3f-4753-91d0-c200d47a183c.0015.02/DOC_2#E0005)).
 
 2. Para os três primeiros meses da campanha de comercialização, a restituição aplicável às exportações de malte armazenado no final da campanha de comercialização anterior ou feito de cevada armazenada nessa ocasião é a que teria sido aplicada a respeito do certificado de exportação em causa às exportações efetuadas durante o último mês da campanha de comercialização anterior.
 

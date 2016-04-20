@@ -10,7 +10,7 @@ Os referidos atos de execução são adotados pelo procedimento de exame a que s
 
 2. As restituições à exportação para um produto são fixadas tendo em conta um ou mais dos seguintes elementos:
 
-a) Situação existente e perspetivas de evolução: i) dos preços e disponibilidades do produto no mercado da União, ii) dos preços desse produto no mercado mundial;
+a) Situação existente e perspetivas de evolução:
 
 i) dos preços e disponibilidades do produto no mercado da União,
 
