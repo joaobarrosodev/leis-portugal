@@ -1,4 +1,4 @@
-### 2.1. Directiva 75/324/CEE do Conselho, de 20 de Maio de 1975, relativa à aproximação das legislações dos Estados-Membros respeitantes às embalagens aerossóis ([^8^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0008))
+### 2.1. Directiva 75/324/CEE do Conselho, de 20 de Maio de 1975, relativa à aproximação das legislações dos Estados-Membros respeitantes às embalagens aerossóis ([^8^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0008))
 
 No que se refere à Directiva 75/324/CEE, deverá ser atribuída competência à Comissão para aprovar as adaptações técnicas necessárias dessa directiva, bem como as alterações exigidas para adaptar o anexo ao progresso técnico. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 75/324/CEE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

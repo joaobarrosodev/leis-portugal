@@ -1,4 +1,4 @@
-### 2.7. Regulamento (CE) n.º 273/2004 do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativo aos precursores de drogas ([^16^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0016))
+### 2.7. Regulamento (CE) n.º 273/2004 do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativo aos precursores de drogas ([^15^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0016))
 
 No que se refere ao Regulamento (CE) n.º 273/2004, deverá ser atribuída competência à Comissão para aprovar medidas de execução do regulamento. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 273/2004, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -20,7 +20,7 @@ As medidas referidas na alínea f) do primeiro parágrafo são aprovadas pelo pr
 
 Procedimento de comité
 
-1. A Comissão é assistida pelo comité criado pelo artigo 30.º do Regulamento (CE) n.º 111/2005 do Conselho ([^17^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0017)).
+1. A Comissão é assistida pelo comité criado pelo artigo 30.º do Regulamento (CE) n.º 111/2005 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0017)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

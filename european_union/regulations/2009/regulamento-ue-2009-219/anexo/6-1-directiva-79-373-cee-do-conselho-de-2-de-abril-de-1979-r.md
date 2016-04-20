@@ -1,4 +1,4 @@
-### 6.1. Directiva 79/373/CEE do Conselho, de 2 de Abril de 1979, relativa à circulação de alimentos compostos para animais ([^39^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0039))
+### 6.1. Directiva 79/373/CEE do Conselho, de 2 de Abril de 1979, relativa à circulação de alimentos compostos para animais ([^38^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0039))
 
 No que se refere à Directiva 79/373/CEE, deverá ser atribuída competência à Comissão para aprovar excepções às prescrições constantes da embalagem dos alimentos e para alterar o anexo. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 79/373/CEE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

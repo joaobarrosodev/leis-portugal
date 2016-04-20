@@ -1,4 +1,4 @@
-### 7.10. Directiva 2005/44/CE do Parlamento Europeu e do Conselho, de 7 de Setembro de 2005, relativa a serviços de informação fluvial (RIS) harmonizados nas vias navegáveis interiores da Comunidade ([^63^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0065))
+### 7.10. Directiva 2005/44/CE do Parlamento Europeu e do Conselho, de 7 de Setembro de 2005, relativa a serviços de informação fluvial (RIS) harmonizados nas vias navegáveis interiores da Comunidade ([^62^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0065))
 
 No que se refere à Directiva 2005/44/CE deverá ser atribuída competência à Comissão para adaptar os anexos ao progresso técnico. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 2005/44/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -14,7 +14,7 @@ Os anexos I e II podem ser alterados, à luz da experiência adquirida com a apl
 
 Procedimento de comité
 
-1. A Comissão é assistida pelo comité criado pelo artigo 7.º da Directiva 91/672/CEE do Conselho, de 16 de Dezembro de 1991, sobre o reconhecimento recíproco dos certificados nacionais de condução de embarcações para transporte de mercadorias e de passageiros por navegação interior ([^64^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0066)).
+1. A Comissão é assistida pelo comité criado pelo artigo 7.º da Directiva 91/672/CEE do Conselho, de 16 de Dezembro de 1991, sobre o reconhecimento recíproco dos certificados nacionais de condução de embarcações para transporte de mercadorias e de passageiros por navegação interior ([^63^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0066)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 3.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

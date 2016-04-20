@@ -1,4 +1,4 @@
-### 2.4. Regulamento (CE) n.º 2003/2003 do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativo aos adubos ([^11^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0011))
+### 2.4. Regulamento (CE) n.º 2003/2003 do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativo aos adubos ([^10^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0011))
 
 No que se refere ao Regulamento (CE) n.º 2003/2003, deverá ser atribuída competência à Comissão para adaptar os anexos deste ao progresso técnico, para adaptar os métodos de medição, amostragem e análise, para aprovar regras relativas às medidas de controlo e para incluir novos tipos de adubos CE. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 2003/2003, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

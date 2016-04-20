@@ -1,4 +1,4 @@
-#### Directiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa às ofertas públicas de aquisição ([^38^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0038))
+#### Directiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa às ofertas públicas de aquisição ([^37^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0038))
 
 No que se refere à Directiva 2004/25/CE, deverá ser atribuída competência à Comissão para aprovar normas de execução do n.º 3 do artigo 6.º relativo ao conteúdo do documento de oferta. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 2004/25/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

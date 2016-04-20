@@ -1,4 +1,4 @@
-### 6.6. Directiva 2003/99/CE do Parlamento Europeu e do Conselho, de 17 de Novembro de 2003, relativa à vigilância das zoonoses e dos agentes zoonóticos ([^45^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0045))
+### 6.6. Directiva 2003/99/CE do Parlamento Europeu e do Conselho, de 17 de Novembro de 2003, relativa à vigilância das zoonoses e dos agentes zoonóticos ([^44^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0045))
 
 No que se refere à Directiva 2003/99/CE, deverá ser atribuída competência à Comissão para estabelecer programas coordenados de controlo para a zoonose e dos agentes zoonóticos. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 2003/99/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

@@ -1,4 +1,4 @@
-### 2.5. Directiva 2004/9/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à inspecção e verificação das boas práticas de laboratório (BPL) (versão codificada) ([^12^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0012))
+### 2.5. Directiva 2004/9/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à inspecção e verificação das boas práticas de laboratório (BPL) (versão codificada) ([^11^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0012))
 
 No que se refere à Directiva 2004/9/CE, deverá ser atribuída competência à Comissão para adaptar o anexo I ao progresso técnico e modificar a fórmula referida no n.º 2 do artigo 2.º. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 2004/9/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -12,7 +12,7 @@ Essas medidas, que têm por objecto alterar elementos não essenciais da present
 
 2. O artigo 7.º passa a ter a seguinte redacção:
 
-1. A Comissão é assistida pelo comité criado pelo n.º 1 do artigo 29.º da Directiva 67/548/CEE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/73d2169f-0ea4-4370-980f-7e65b57da9d6.0019.03/DOC_1#E0013)), a seguir designado “comité”.
+1. A Comissão é assistida pelo comité criado pelo n.º 1 do artigo 29.º da Directiva 67/548/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0013)), a seguir designado “comité”.
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
