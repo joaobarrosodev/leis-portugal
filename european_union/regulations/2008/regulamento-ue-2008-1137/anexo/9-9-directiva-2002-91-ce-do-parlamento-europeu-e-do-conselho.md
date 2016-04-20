@@ -1,4 +1,4 @@
-### 9.9. Directiva 2002/91/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa ao desempenho energético dos edifícios ([^71^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0071)).
+### 9.9. Directiva 2002/91/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa ao desempenho energético dos edifícios ([^70^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0071)).
 
 No que se refere à Directiva 2002/91/CE, deve, em especial, ser atribuída competência à Comissão para adaptar ao progresso técnico certas partes do enquadramento geral estabelecido no anexo dessa directiva. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 2002/91/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

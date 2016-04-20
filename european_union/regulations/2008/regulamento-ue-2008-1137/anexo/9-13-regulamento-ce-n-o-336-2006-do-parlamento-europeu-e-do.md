@@ -1,4 +1,4 @@
-### 9.13. Regulamento (CE) n.º 336/2006 do Parlamento Europeu e do Conselho, de 15 de Fevereiro de 2006, relativo à aplicação do Código Internacional de Gestão da Segurança na Comunidade ([^76^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0076)).
+### 9.13. Regulamento (CE) n.º 336/2006 do Parlamento Europeu e do Conselho, de 15 de Fevereiro de 2006, relativo à aplicação do Código Internacional de Gestão da Segurança na Comunidade ([^75^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0076)).
 
 No que se refere ao Regulamento (CE) n.º 336/2006, deve, em especial, ser atribuída competência à Comissão para alterar o anexo no que se refere às disposições destinadas às administrações relativas à aplicação do Código Internacional de Gestão para a Segurança. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais do Regulamento (CE) n.º 336/2006, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -10,7 +10,7 @@ Por conseguinte, o Regulamento (CE) n.º 336/2006 é alterado do seguinte modo:
 
 2. O artigo 12.º passa a ter a seguinte redacção:
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), instituído pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^77^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0077)).
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), instituído pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^76^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0077)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

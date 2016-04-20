@@ -1,4 +1,4 @@
-### 4.7. Directiva 1999/94/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa às informações sobre a economia de combustível e as emissões de CO2 disponíveis para o consumidor na comercialização de automóveis novos de passageiros ([^33^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0033)).
+### 4.7. Directiva 1999/94/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa às informações sobre a economia de combustível e as emissões de CO2 disponíveis para o consumidor na comercialização de automóveis novos de passageiros ([^32^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0033)).
 
 No que se refere à Directiva 1999/94/CE, deve, em especial, ser atribuída competência à Comissão para adaptar os seus anexos. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 1999/94/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

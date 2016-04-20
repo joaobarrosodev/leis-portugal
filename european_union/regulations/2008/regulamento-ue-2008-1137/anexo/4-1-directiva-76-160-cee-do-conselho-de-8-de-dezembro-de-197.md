@@ -1,4 +1,4 @@
-### 4.1. Directiva 76/160/CEE do Conselho, de 8 de Dezembro de 1975, relativa à qualidade das águas balneares ([^27^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0027)).
+### 4.1. Directiva 76/160/CEE do Conselho, de 8 de Dezembro de 1975, relativa à qualidade das águas balneares ([^26^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0027)).
 
 No que se refere à Directiva 76/160/CEE, deve, em especial, ser atribuída competência à Comissão para adaptar ao progresso técnico os valores dos parâmetros G e I, bem como os métodos de análise fixados no anexo dessa directiva. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 76/160/CEE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

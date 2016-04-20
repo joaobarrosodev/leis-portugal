@@ -1,4 +1,4 @@
-### 3.3. Directiva 94/25/CE do Parlamento Europeu e do Conselho, de 16 de Junho de 1994, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes às embarcações de recreio ([^20^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0020)).
+### 3.3. Directiva 94/25/CE do Parlamento Europeu e do Conselho, de 16 de Junho de 1994, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes às embarcações de recreio ([^20^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0020)).
 
 No que se refere à Directiva 94/25/CE, deve, em especial, ser atribuída competência à Comissão para introduzir as alterações necessárias para ter em conta a evolução do conhecimento tecnológico e os novos dados científicos. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 94/25/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

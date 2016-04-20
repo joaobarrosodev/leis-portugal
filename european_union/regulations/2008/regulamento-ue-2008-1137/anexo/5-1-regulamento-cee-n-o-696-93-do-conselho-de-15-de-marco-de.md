@@ -1,4 +1,4 @@
-### 5.1. Regulamento (CEE) n.º 696/93 do Conselho, de 15 de Março de 1993, relativo às unidades estatísticas de observação e de análise do sistema produtivo na Comunidade ([^41^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0041)).
+### 5.1. Regulamento (CEE) n.º 696/93 do Conselho, de 15 de Março de 1993, relativo às unidades estatísticas de observação e de análise do sistema produtivo na Comunidade ([^40^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0041)).
 
 No que se refere ao Regulamento (CEE) n.º 696/93, deve, em especial, ser atribuída competência à Comissão para adaptar o anexo dessa directiva ao progresso económico e técnico. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais do Regulamento (CEE) n.º 696/93, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

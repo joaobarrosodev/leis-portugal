@@ -1,4 +1,4 @@
-### 4.13. Directiva 2006/44/CE do Parlamento Europeu e do Conselho, de 6 de Setembro de 2006, relativa à qualidade das águas doces que necessitam de ser protegidas ou melhoradas a fim de estarem aptas para a vida dos peixes ([^39^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0039)).
+### 4.13. Directiva 2006/44/CE do Parlamento Europeu e do Conselho, de 6 de Setembro de 2006, relativa à qualidade das águas doces que necessitam de ser protegidas ou melhoradas a fim de estarem aptas para a vida dos peixes ([^38^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0039)).
 
 No que se refere à Directiva 2006/44/CEE, deve, em especial, ser atribuída competência à Comissão para adaptar os valores G dos parâmetros e os métodos de análise que figuram no anexo I dessa directiva ao progresso técnico e científico. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 2006/44/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

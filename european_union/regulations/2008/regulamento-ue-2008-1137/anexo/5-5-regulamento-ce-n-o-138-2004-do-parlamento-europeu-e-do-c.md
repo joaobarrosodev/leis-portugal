@@ -1,4 +1,4 @@
-### 5.5. Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho, de 5 de Dezembro de 2003, sobre as contas económicas da agricultura na Comunidade ([^45^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0045)).
+### 5.5. Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho, de 5 de Dezembro de 2003, sobre as contas económicas da agricultura na Comunidade ([^44^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0045)).
 
 No que se refere ao Regulamento (CE) n.º 138/2004, deve, em especial, ser atribuída competência à Comissão para actualizar a metodologia das contas económicas da agricultura (CEA) na Comunidade, bem como a lista de variáveis e os limites temporais para a transmissão de dados das contas económicas. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais do Regulamento (CE) n.º 138/2004, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

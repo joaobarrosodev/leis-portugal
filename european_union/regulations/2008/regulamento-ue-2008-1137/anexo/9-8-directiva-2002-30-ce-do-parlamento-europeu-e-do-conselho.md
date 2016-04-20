@@ -1,4 +1,4 @@
-### 9.8. Directiva 2002/30/CE do Parlamento Europeu e do Conselho, de 26 de Março de 2002, relativa ao estabelecimento de regras e procedimentos para a introdução de restrições de operação relacionadas com o ruído nos aeroportos comunitários ([^70^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0070)).
+### 9.8. Directiva 2002/30/CE do Parlamento Europeu e do Conselho, de 26 de Março de 2002, relativa ao estabelecimento de regras e procedimentos para a introdução de restrições de operação relacionadas com o ruído nos aeroportos comunitários ([^69^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0070)).
 
 No que se refere à Directiva 2002/30/CE, deve, em especial, ser atribuída competência à Comissão para alterar a lista dos aeroportos urbanos do anexo I. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 2002/30/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

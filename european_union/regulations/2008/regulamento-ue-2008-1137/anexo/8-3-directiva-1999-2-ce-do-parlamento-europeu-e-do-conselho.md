@@ -1,4 +1,4 @@
-### 8.3. Directiva 1999/2/CE do Parlamento Europeu e do Conselho, de 22 de Fevereiro de 1999, relativa à aproximação das legislações dos Estados-Membros respeitantes aos alimentos e ingredientes alimentares tratados por radiação ionizante ([^55^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0055)).
+### 8.3. Directiva 1999/2/CE do Parlamento Europeu e do Conselho, de 22 de Fevereiro de 1999, relativa à aproximação das legislações dos Estados-Membros respeitantes aos alimentos e ingredientes alimentares tratados por radiação ionizante ([^54^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0055)).
 
 No que se refere à Directiva 1999/2/CEE, deve, em especial, ser atribuída competência à Comissão para aplicar regras relativas à irradiação de alimentos. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 1999/2/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -26,7 +26,7 @@ Por conseguinte, a Directiva 1999/2/CE é alterada do seguinte modo:
 
 5. O artigo 12.º passa a ter a seguinte redacção:
 
-1. A Comissão é assistida pelo Comité da Cadeia Alimentar e da Saúde Animal instituído pelo Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^56^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0056)).
+1. A Comissão é assistida pelo Comité da Cadeia Alimentar e da Saúde Animal instituído pelo Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^55^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0056)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

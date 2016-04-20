@@ -1,4 +1,4 @@
-### 6.1. Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas electrónicas ([^49^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0049)).
+### 6.1. Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas electrónicas ([^48^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0049)).
 
 No que se refere à Directiva 1999/93/CE, deve, em especial, ser atribuída competência à Comissão para estabelecer os critérios que os Estados-Membros devem observar para decidir se uma entidade pode ser designada para determinar a conformidade dos dispositivos de criação de assinaturas seguras com os requisitos estabelecidos no seu Anexo III. Atendendo a que têm alcance geral e que tem por objecto completar a Directiva 1999/93/CE mediante o aditamento de novos elementos não essenciais, deve ser aprovada pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

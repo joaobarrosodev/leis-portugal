@@ -1,4 +1,4 @@
-### 8.4. Directiva 2002/46/CE do Parlamento Europeu e do Conselho, de 10 de Junho de 2002, relativa à aproximação das legislações dos Estados-Membros respeitantes aos suplementos alimentares ([^57^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0057)).
+### 8.4. Directiva 2002/46/CE do Parlamento Europeu e do Conselho, de 10 de Junho de 2002, relativa à aproximação das legislações dos Estados-Membros respeitantes aos suplementos alimentares ([^56^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0057)).
 
 No que se refere à Directiva 2002/46/CE, deve, em especial, ser atribuída competência à Comissão para aprovar disposições específicas no que se refere às vitaminas e aos minerais utilizados como ingredientes de suplementos alimentares, adoptando nomeadamente valores específicos correspondentes aos limites máximos e mínimos de vitaminas e minerais presentes nos suplementos alimentares, bem como os respectivos critérios de pureza. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 2002/46/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -24,7 +24,7 @@ Por conseguinte, a Directiva 2002/46/CE é alterada do seguinte modo:
 
 5. O artigo 13.º passa a ter a seguinte redacção:
 
-1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal criado pelo Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^58^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0058)).
+1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal criado pelo Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^57^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0058)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

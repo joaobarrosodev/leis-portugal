@@ -1,4 +1,4 @@
-### 4.6. Directiva 1999/31/CE do Conselho, de 26 de Abril de 1999, relativa à deposição de resíduos em aterros ([^32^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0032)).
+### 4.6. Directiva 1999/31/CE do Conselho, de 26 de Abril de 1999, relativa à deposição de resíduos em aterros ([^31^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0032)).
 
 No que se refere à Directiva 1999/31/CE, deve, em especial, ser atribuída competência à Comissão para adaptar os seus anexos ao progresso científico e técnico e para aprovar medidas relativas à normalização dos métodos de controlo, amostragem e análise. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 1999/31/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas são aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

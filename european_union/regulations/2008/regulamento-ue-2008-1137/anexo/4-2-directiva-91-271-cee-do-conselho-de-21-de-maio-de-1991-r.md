@@ -1,4 +1,4 @@
-### 4.2. Directiva 91/271/CEE do Conselho, de 21 de Maio de 1991, relativa ao tratamento de águas residuais urbanas ([^28^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0028)).
+### 4.2. Directiva 91/271/CEE do Conselho, de 21 de Maio de 1991, relativa ao tratamento de águas residuais urbanas ([^27^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0028)).
 
 No que se refere à Directiva 91/271/CEE, deve, em especial, ser atribuída competência à Comissão para alterar os requisitos estabelecidos nos pontos A, B e C do anexo I dessa directiva. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 91/271/CEE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

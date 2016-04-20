@@ -1,4 +1,4 @@
-### 6.2. Regulamento (CE) n.º 733/2002 do Parlamento Europeu e do Conselho, de 22 de Abril de 2002, relativo à implementação do domínio de topo.eu ([^50^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0050)).
+### 6.2. Regulamento (CE) n.º 733/2002 do Parlamento Europeu e do Conselho, de 22 de Abril de 2002, relativo à implementação do domínio de topo.eu ([^49^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0050)).
 
 No que se refere ao Regulamento (CE) n.º 733/2002, deve, em especial, ser atribuída competência à Comissão para estabelecer os critérios e o procedimento para a designação do registo e para aprovar regras de política de interesse público relativas à implementação e às funções do *Top Level Domain* (TLD).eu e aos princípios de política de interesse público em matéria de registo. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais do Regulamento (CE) n.º 733/2002, completando-o com novos elementos não essenciais, devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -28,7 +28,7 @@ e) O tratamento da propriedade intelectual e outros direitos.»;
 
 3. O artigo 6.º passa a ter a seguinte redacção:
 
-1. A Comissão é assistida pelo Comité estabelecido pelo n.º 1 do artigo 22.º da Directiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de Março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações electrónicas (directiva-quadro) ([^51^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0051)).
+1. A Comissão é assistida pelo Comité estabelecido pelo n.º 1 do artigo 22.º da Directiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de Março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações electrónicas (directiva-quadro) ([^50^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0051)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 3.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

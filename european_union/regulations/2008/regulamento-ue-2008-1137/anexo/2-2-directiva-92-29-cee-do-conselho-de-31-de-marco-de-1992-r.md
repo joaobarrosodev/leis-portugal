@@ -1,4 +1,4 @@
-### 2.2. Directiva 92/29/CEE do Conselho, de 31 de Março de 1992, relativa às prescrições mínimas de segurança e de saúde com vista a promover uma melhor assistência médica a bordo dos navios ([^12^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0012))
+### 2.2. Directiva 92/29/CEE do Conselho, de 31 de Março de 1992, relativa às prescrições mínimas de segurança e de saúde com vista a promover uma melhor assistência médica a bordo dos navios ([^12^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0012))
 
 No que se refere à Directiva 92/29/CEE, deve, em especial, ser atribuída competência à Comissão para proceder a adaptações estritamente técnicas dos seus anexos, em função do progresso técnico ou da evolução das regulamentações ou especificações internacionais e dos conhecimentos. Atendendo a que têm alcance geral e têm por objecto alterar elementos não essenciais da Directiva 92/29/CEE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

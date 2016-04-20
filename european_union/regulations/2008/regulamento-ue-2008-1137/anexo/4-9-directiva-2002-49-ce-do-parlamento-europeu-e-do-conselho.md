@@ -1,4 +1,4 @@
-### 4.9. Directiva 2002/49/CE do Parlamento Europeu e do Conselho, de 25 de Junho de 2002, relativa à avaliação e gestão do ruído ambiente ([^35^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0035)).
+### 4.9. Directiva 2002/49/CE do Parlamento Europeu e do Conselho, de 25 de Junho de 2002, relativa à avaliação e gestão do ruído ambiente ([^34^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0035)).
 
 No que se refere à Directiva 2002/49/CE, deve, em especial, ser atribuída competência à Comissão para adaptar o ponto 3 do anexo I e os anexos II e III ao progresso científico e técnico e para estabelecer métodos comuns de avaliação. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 2002/49/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 

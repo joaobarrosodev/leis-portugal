@@ -1,4 +1,4 @@
-### 3.5. Directiva 1999/45/CE do Parlamento Europeu e do Conselho, de 31 de Maio de 1999, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas ([^22^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0022)).
+### 3.5. Directiva 1999/45/CE do Parlamento Europeu e do Conselho, de 31 de Maio de 1999, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas ([^22^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0022)).
 
 No que se refere à Directiva 1999/45/CE, deve, em especial, ser atribuída competência à Comissão para adaptar os anexos dessa directiva ao progresso técnico. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 1999/45/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -22,7 +22,7 @@ A Comissão adapta ao progresso técnico os anexos da presente directiva. Essas 
 
 5. É aditado o seguinte artigo:
 
-1. A Comissão é assistida pelo comité estabelecido pelo n.º 1 do artigo 29.º da Directiva 67/548/CEE do Conselho ([^23^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0023)).
+1. A Comissão é assistida pelo comité estabelecido pelo n.º 1 do artigo 29.º da Directiva 67/548/CEE do Conselho ([^23^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0023)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-11-21 | Regulamento (CE) n. o 1137/2008 do Parlamento Europeu e do Conselho, de 22 de Outubro de 2008 |
 | 2008-12-11 | leis-portugal (ato por identificar) |
+| 2016-04-20 | DIRETIVA 2014/32/UE |

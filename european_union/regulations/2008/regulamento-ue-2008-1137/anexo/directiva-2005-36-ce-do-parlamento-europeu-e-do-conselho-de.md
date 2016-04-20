@@ -1,4 +1,4 @@
-#### Directiva 2005/36/CE do Parlamento Europeu e do Conselho, de 7 de Setembro de 2005, relativa ao reconhecimento das qualificações profissionais ([^52^](http://publications.europa.eu/resource/cellar/72da160b-4638-4dfa-af0a-8c39d1a8bcfd.0014.03/DOC_1#E0052)).
+#### Directiva 2005/36/CE do Parlamento Europeu e do Conselho, de 7 de Setembro de 2005, relativa ao reconhecimento das qualificações profissionais ([^51^](http://publications.europa.eu/resource/cellar/78419d4c-bc66-48ed-85b5-11e649e5937a.0015.02/DOC_1#E0052)).
 
 No que se refere à Directiva 2005/36/CE, deve, em especial, ser atribuída competência à Comissão para alterar determinados elementos do texto e definir os critérios necessários para a execução das plataformas comuns tendo por objectivo a dispensa das medidas de compensação. Atendendo a que têm alcance geral e que têm por objecto alterar elementos não essenciais da Directiva 2005/36/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 
