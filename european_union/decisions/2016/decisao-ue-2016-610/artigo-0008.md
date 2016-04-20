@@ -1,0 +1,11 @@
+###### Artigo 8.º — Participação de Estados terceiros
+
+1. Sem prejuízo da autonomia de decisão da União e do seu quadro institucional único, e de acordo com as orientações relevantes do Conselho Europeu, podem convidar-se Estados terceiros a participar na EUTM RCA.
+
+2. O Conselho autoriza o CPS a convidar Estados terceiros a oferecerem o seu contributo e a tomar as decisões pertinentes quanto à aceitação dos contributos propostos, sob recomendação do Comandante da Missão e do CMUE.
+
+3. As modalidades exatas da participação de Estados terceiros são objeto de acordos a celebrar ao abrigo do artigo 37.º do TUE e nos termos do artigo 218.º do TFUE. Sempre que a União e um Estado terceiro tenham celebrado um acordo que estabeleça um quadro para a participação desse Estado nas missões da União no domínio da gestão de crises, as disposições desse acordo são aplicáveis no contexto da EUTM RCA.
+
+4. Os Estados terceiros que fornecerem contributos militares significativos para a EUTM RCA têm os mesmos direitos e obrigações em termos de gestão corrente da EUTM RCA que os Estados-Membros que participam na EUTM RCA.
+
+5. O Conselho autoriza o CPS a tomar as decisões pertinentes sobre a criação de um Comité de Contribuintes no caso de os Estados terceiros darem contributos militares significativos.
