@@ -6,7 +6,17 @@ Para efeitos do presente regulamento, aplicam-se as seguintes definições:
 
 2. «Inspecção da Comissão», um exame dos controlos de qualidade existentes e das medidas, procedimentos e estruturas de segurança da aviação civil efectuado por inspectores da Comissão para determinar os níveis de cumprimento do disposto no Regulamento (CE) n.º 300/2008;
 
-3. «Inspector da Comissão», uma pessoa com as qualificações adequadas contratada pela Comissão ou uma pessoa contratada pelo Estado-Membro para realizar actividades de controlo da conformidade a nível nacional em nome da autoridade competente e que tenha sido seleccionada para participar nas inspecções da Comissão;
+3. «Inspetor da Comissão», uma pessoa selecionada pela Comissão para participar em inspeções da Comissão, que seja cidadão da União ou nacional de um dos Estados membros da Associação Europeia de Comércio Livre (EFTA) e esteja ao serviço de uma das entidades seguintes:
+
+— a Comissão;
+
+— um Estado-Membro da União, como auditor nacional;
+
+— um Estado membro da EFTA, como pessoa responsável pela realização das atividades de controlo da conformidade a nível nacional, em nome desse Estado membro;
+
+— o Órgão de Fiscalização da EFTA;
+
+— o secretariado da Conferência Europeia da Aviação Civil;
 
 4. «Comité», o comité instituído pelo n.º 1 do artigo 19.º do Regulamento (CE) n.º 300/2008;
 

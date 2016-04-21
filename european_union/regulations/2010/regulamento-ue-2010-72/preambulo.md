@@ -8,9 +8,7 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 [([^1])](http://publications.europa.eu/resource/cellar/c1edc4d1-7357-4f3c-8a24-e46ff8da27da.0018.02/DOC_1#ntr1-L_2010023PT.01000101-E0001), nomeadamente o artigo 15.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 ([^1^](http://publications.europa.eu/resource/cellar/3effd327-fbad-4f1e-a522-9926344d007f.0015.02/DOC_1#E0001)), nomeadamente o artigo 15.º,
 
 (1) A Comissão deve realizar inspecções para controlar a aplicação das disposições do Regulamento (CE) n.º 300/2008 pelos Estados-Membros. A organização de inspecções sob a supervisão da Comissão é necessária para verificar a eficácia dos programas nacionais de controlo da qualidade.
 

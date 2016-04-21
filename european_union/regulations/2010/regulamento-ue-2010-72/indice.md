@@ -52,4 +52,4 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c1edc4d1-7357-4f3c-8a24-e46ff8da27da.0018.02/DOC_1#ntc1-L_2010023PT.01000101-E0001) [JO L 97 de 9.4.2008, p. 72](http://publications.europa.eu/resource/oj/JOL_2008_097_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/3effd327-fbad-4f1e-a522-9926344d007f.0015.02/DOC_1#src.E0001)) JO L 97 de 9.4.2008, p. 72.

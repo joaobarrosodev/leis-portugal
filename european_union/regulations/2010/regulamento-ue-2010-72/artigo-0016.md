@@ -6,12 +6,4 @@ O presente regulamento é aplicável a partir da data definida nas regras de exe
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
 
-Feito em Bruxelas, em 26 de Janeiro de 2010.
-
-***Pela Comissão***
-
-***O Presidente***
-
-**José Manuel BARROSO**
-
 ---
