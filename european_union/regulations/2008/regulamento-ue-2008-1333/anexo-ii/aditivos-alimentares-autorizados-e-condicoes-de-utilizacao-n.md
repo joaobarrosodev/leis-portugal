@@ -2,23 +2,25 @@
 
 | Categoria n.º | Número E | Designação | Teor máximo (mg/kg ou mg/l consoante o caso) | Notas de rodapé | Restrições/excepções |
 | --- | --- | --- | --- | --- | --- |
-| **0.** | **Aditivos alimentares permitidos em todas as categorias de géneros alimentícios** |  |  |  |  |
-| E 290 | Dióxido de carbono | *quantum satis* |  |  |  |
-| E 938 | Árgon | *quantum satis* |  |  |  |
-| E 939 | Hélio | *quantum satis* |  |  |  |
-| E 941 | Azoto | *quantum satis* |  |  |  |
-| E 942 | Óxido nitroso | *quantum satis* |  |  |  |
-| E 948 | Oxigénio | *quantum satis* |  |  |  |
-| E 949 | Hidrogénio | *quantum satis* |  |  |  |
-| E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 10 000 | (1) (4) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32016R0324) |  |  |  |  |  |
+| **0** | **Aditivos alimentares permitidos em todas as categorias de géneros alimentícios à exceção dos alimentos destinados a lactentes e crianças jovens, salvo quando especificamente determinado** |  |  |  |  |
+| E 290 | Dióxido de carbono | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
+| E 938 | Árgon | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
+| E 939 | Hélio | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
+| E 941 | Azoto | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
+| E 942 | Óxido nitroso | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
+| E 948 | Oxigénio | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
+| E 949 | Hidrogénio | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
+| E 338-452 | Ácido fosfórico — fosfatos — di, tri e polifosfatos | 10 000 | (1) (4) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A Período de aplicação: até 31 de janeiro de 2014 |  |
-| E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32016R0324) |  |  |  |  |  |
+| E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
 | E 459 | Beta-ciclodextrina | *quantum satis* |  | Unicamente géneros alimentícios em comprimidos e drageias, excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente géneros alimentícios em comprimidos e drageias, excluindo os géneros alimentícios enumerados no quadro 1 da parte A Período de aplicação: até 31 de janeiro de 2014 |  |
-| E 551-553 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente géneros alimentícios em comprimidos e drageias, excluindo os géneros alimentícios enumerados no quadro 1 da parte A Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32016R0324) |  |  |  |  |  |
+| E 551-553 | Dióxido de silício – silicatos | *quantum satis* | (1) | Unicamente géneros alimentícios em comprimidos e drageias, excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
@@ -2714,6 +2716,9 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 320 | (52) |  |  |
 | E 955 | Sucralose | 140 |  |  |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
+| [▼M62](http://publications.europa.eu/resource/celex/32016R0441) |  |  |  |  |  |
+| E 960 | Glicosídeos de esteviol | 120 | (60) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 12 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)b (49) (50) |  |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
@@ -2728,6 +2733,8 @@
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
+| [▼M62](http://publications.europa.eu/resource/celex/32016R0441) |  |  |  |  |  |
+| (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3403,12 +3410,21 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente produtos em pó para a preparação de bebidas quentes |  |
 | E 481-482 | Estearoíl-2-lactilatos de sódio e cálcio | 2 000 | (1) | Unicamente produtos em pó para a preparação de bebidas quentes |  |
 | E 491-495 | Ésteres de sorbitano | 500 | (1) | Unicamente chá líquido concentrado e infusões líquidas concentradas de frutos e plantas |  |
+| [▼M63](http://publications.europa.eu/resource/celex/32016R0479) |  |  |  |  |  |
+| E 960 | Glicosídeos de esteviol | 30 | (60) (93) | Unicamente café, chá e infusões de plantas, com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 30 | (60) (93) | Unicamente produtos aromatizados de café instantâneo e de cappuccino instantâneo, com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 20 | (60) (93) | Unicamente bebidas à base de malte e bebidas aromatizadas com chocolate/*cappuccino*, com baixo valor energético ou sem adição de açúcar |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
+| [▼M63](http://publications.europa.eu/resource/celex/32016R0479) |  |  |  |  |  |
+| (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| (93): O teor máximo aplica-se aos produtos prontos a beber (p. ex. em lata) e suas misturas e concentrados, após preparação e prontos a consumir |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2** | **Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico** |  |  |  |  |
 | **14.2.1** | **Cerveja e bebidas à base de malte** |  |  |  |  |
 | [▼M40](http://publications.europa.eu/resource/celex/32014R0505) |  |  |  |  |  |

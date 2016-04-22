@@ -42,3 +42,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-11-02 | REGULAMENTO (UE) 2015/1832 |
 | 2016-02-09 | REGULAMENTO (UE) 2016/56 |
 | 2016-03-17 | REGULAMENTO (UE) 2016/263 |
+| 2016-04-22 | REGULAMENTO (UE) 2016/324 DA COMISSÃO de 7 de março de 2016 e mais 2 atos |
