@@ -4,33 +4,55 @@ Derrogações para os Estados-Membros, relativas ao transporte de mercadorias pe
 
 Numeração das derrogações: RO-a/bi/bii-EM-nn
 
-RO = estrada
+**RO** = estrada
 
-a/bi/bii = artigo 6.º, n.º 2, alínea a) ou alínea b)(i)/(ii)
+**a/bi/bii** = artigo 6.º, n.º 2, alínea a) ou alínea b)(i)/(ii)
 
-EM = designação abreviada do Estado-Membro
+**EM** = designação abreviada do Estado-Membro
 
-nn = número de ordem
+**nn** = número de ordem
+
+Objeto: Transporte de pequenas quantidades de mercadorias de todas as classes com exceção das classes 1, 6.2 e 7
+
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulo 3.4.
+
+Teor do anexo da diretiva: Transporte de mercadorias perigosas embaladas em quantidades limitadas
+
+Teor da legislação nacional: Até 30 kg ou l de mercadorias perigosas não pertencentes à categoria de transporte 0 ou 1, em embalagens interiores LQ ou em embalagens em conformidade com o ADR ou, tratando-se de artigos robustos que podem ser embalados em comum, em caixas X ensaiadas e marcadas.
+
+Os utilizadores finais estão autorizados a recolhê-las nos pontos de venda e a trazê-las de volta e os retalhistas estão autorizados a transportá-las até aos utilizadores finais ou entre os seus próprios pontos de venda.
+
+O limite por unidade de transporte é de 333 kg ou l, sendo o perímetro permitido de 100 km.
+
+As caixas devem ser marcadas de modo uniforme e acompanhadas de um documento de transporte simplificado.
+
+É apenas aplicável um pequeno número de disposições relativas à carga e movimentação.
+
+Referência inicial à legislação nacional: —
+
+Observações:
+
+Termo: 30 de junho de 2022
 
 Objeto: Classe 1 — Pequenas quantidades.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecção 1.1.3.6.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: subsecção 1.1.3.6.
 
 Teor do anexo da diretiva: A subsecção 1.1.3.6 limita a 20 kg a quantidade de explosivos de mina que podem ser transportados num veículo comum.
 
 Teor da legislação nacional: Os operadores de depósitos distantes dos postos de abastecimento podem ser autorizados a transportar, em veículos a motor comuns, um máximo de 25 kg de dinamite ou explosivos dificilmente inflamáveis e 300 detonadores, nas condições estabelecidas pelo serviço de explosivos.
 
-Referência inicial à legislação nacional: *Arrêté royal du 23 septembre 1958 sur les produits explosifs, artigo 111.º*
+Referência inicial à legislação nacional: *Article 111 de l'arrêté royal 23 septembre 1958 sur les produits explosifs*.
 
 Termo: 30 de junho de 2020
 
 Objeto: Transporte de embalagens vazias, por limpar, que contiveram produtos de diferentes classes.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecção 5.4.1.1.6.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Ponto 5.4.1.1.6.
 
 Teor da legislação nacional: Indicação no documento de transporte: «embalagens vazias, por limpar, que contiveram produtos de diferentes classes».
 
-Referência inicial à legislação nacional: Derrogação 6-97.
+Referência inicial à legislação nacional: *Derrogação 6-97*.
 
 Observações: Derrogação registada pela Comissão com o n.º 21 (artigo 6.º, n.º 10, da Diretiva 94/55/CE).
 
@@ -38,7 +60,7 @@ Termo: 30 de junho de 2020
 
 Objeto: Adoção da derrogação RO-a-UK-4.
 
-Referência inicial à legislação nacional: *Arrêté royal relatif au transport des marchandises dangereuses par route*.
+Referência inicial à legislação nacional: *Arrêté royal relatif au transport de marchandises dangereuses par route.*
 
 Termo: 30 de junho de 2020
 
@@ -46,9 +68,9 @@ Objeto: Isenção total das prescrições do ADR para o transporte no territóri
 
 Referência ao ADR: Todas as prescrições.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: —
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE:
 
-Teor da legislação nacional: O uso doméstico de detetores de fumo de tipos homologados não está sujeito a controlo regulamentar do ponto de vista radiológico. O transporte destes detetores até ao utilizador final também está isento das prescrições do ADR [ver 2.2.7.1.2.d)].
+Teor da legislação nacional: O uso doméstico de detetores iónicos de fumo de tipos homologados não está sujeito a controlo regulamentar do ponto de vista radiológico. O transporte destes detetores de fumo até ao utilizador final também está isento das prescrições do ADR [ver 2.2.7.1.2.d)].
 
 A Diretiva 2002/96/CE (relativa aos resíduos de equipamentos elétricos e eletrónicos) prevê a recolha seletiva de detetores de fumo usados, com vista ao tratamento das placas de circuitos e, no caso dos detetores iónicos, à remoção das matérias radioativas. Para permitir esta recolha seletiva, foi estabelecido um plano para incentivar os particulares a entregarem os detetores usados num ponto de recolha a partir do qual serão transportados para uma instalação de tratamento, por vezes via um segundo ponto de recolha ou uma unidade de armazenagem intermédia.
 
@@ -68,7 +90,7 @@ Teor do anexo da diretiva: Disposições relativas à embalagem em comum e ao ca
 
 Teor da legislação nacional: As mercadorias com os n.^os^ ONU 0431 e 0503 podem ser carregadas conjuntamente com certas mercadorias perigosas (produtos de construção automóvel) em determinadas quantidades, indicadas na isenção. O valor 1 000 (comparável ao do ponto 1.1.3.6.4) não deve ser excedido.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung* — *GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); derrogação 28*.
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350), derrogação 28*.
 
 Observações: A isenção é necessária para possibilitar a entrega rápida de componentes de segurança para automóveis em resposta à procura local. Dada a grande variedade de gamas, o armazenamento destes produtos em oficinas locais não é prática corrente.
 
@@ -76,13 +98,13 @@ Termo: 30 de junho de 2021
 
 Objeto: Dispensa da presença a bordo do documento de transporte e da declaração do carregador para o transporte de determinadas quantidades de mercadorias perigosas definidas na subsecção 1.1.3.6 (n1).
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecções 5.4.1.1.1 e 5.4.1.1.6.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Pontos 5.4.1.1.1 e 5.4.1.1.6.
 
 Teor do anexo da diretiva: Conteúdo do documento de transporte.
 
-Teor da legislação nacional: Dispensa do documento de transporte para todas as classes, exceto a classe 7, no caso de as mercadorias transportadas não excederem as quantidades indicadas na subsecção 1.1.3.6.
+Teor da legislação nacional: Para todas as classes, exceto a classe 7: Dispensa do documento de transporte no caso de as mercadorias transportadas não excederem as quantidades indicadas na subsecção 1.1.3.6.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung* — *GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); derrogação 18*.
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350), derrogação 18*.
 
 Observações: Considera-se que as informações fornecidas pelas marcações e etiquetas apostas nos volumes são suficientes para as operações de transporte nacional, dado que o documento de transporte nem sempre é apropriado quando se trata de distribuição local.
 
@@ -98,7 +120,7 @@ Teor do anexo da diretiva: Embalagem, marcação, documentação, instruções d
 
 Teor da legislação nacional: Especificação das prescrições aplicáveis e disposições adicionais para aplicação da derrogação; < 1 000 litros: equiparação a embalagens vazias por limpar; > 1 000 litros: observância de certas prescrições aplicáveis às cisternas; reservado ao transporte de equipamento vazio, por limpar.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung* — *GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); derrogação 24*.
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350), derrogação 24*.
 
 Observações: n.º 7, 38 e 38a na lista.
 
@@ -106,13 +128,13 @@ Termo: 30 de junho de 2021
 
 Objeto: Autorização de embalagem combinada.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subseçção 4.1.10.4 MP2.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecção 4.1.10.4 MP2.
 
 Teor do anexo da diretiva: Interdição de embalagem combinada.
 
 Teor da legislação nacional: Classes 1.4S, 2, 3 e 6.1; autorização de embalagem combinada de objetos da classe 1.4S (cartuchos para armas de pequeno calibre), aerossóis (classe 2) e produtos de limpeza e tratamento das classes 3 e 6.1 (n.^os^ ONU indicados) como conjuntos para venda em embalagens combinadas do grupo de embalagem II, em pequenas quantidades.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung* — *GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); derrogação 21*.
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350), derrogação 21*.
 
 Observações: n.º 30*, 30a, 30b, 30c, 30d, 30e, 30f e 30g na lista.
 
@@ -158,39 +180,59 @@ Observações: Os gestores de resíduos não podem aplicar todas as disposiçõe
 
 Termo: 1 de janeiro de 2019
 
-Objeto: Transporte de determinadas quantidades de mercadorias perigosas em autocarros e de pequenas quantidades de matérias radioativas de reduzida atividade para efeitos de cuidados de saúde e investigação.
+Objeto: Transporte de determinadas quantidades de mercadorias perigosas em autocarros.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulos 4.1 e 5.4.
+Base jurídica: Diretiva 2008/68/CE, artigo 6.º, n.º 2, alínea a).
 
-Teor do anexo da diretiva: Disposições relativas à embalagem e à documentação.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Partes 1, 4 e 5.
 
-Teor da legislação nacional: É autorizado o transporte em autocarros de determinadas quantidades de mercadorias perigosas, inferiores às indicadas na subsecção 1.1.3.6, com uma massa líquida máxima não superior a 200 kg, sem documento de transporte e sem que sejam satisfeitas todas as prescrições de embalagem. Aquando do transporte de matérias radioativas de reduzida atividade (máximo 50 kg) para efeitos de cuidados de saúde e investigação, o veículo não necessita de ser marcado nem equipado de acordo com o ADR.
+Teor do anexo da diretiva: Isenções, disposições relativas à embalagem, marcação e documentação.
 
-Referência inicial à legislação nacional: *Liikenne- ja viestintäministeriön asetus vaarallisten aineiden kuljetuksesta tiellä (277/2002; 313/2003; 312/2005)*.
+Teor da legislação nacional:
+
+Nos autocarros de passageiros, é permitido transportar pequenas quantidades de mercadorias perigosas especificadas como carga, desde que a massa total não seja superior a 200 quilos. Um particular pode transportar, num autocarro, as mercadorias perigosas referidas na secção 1.1.3 se as mercadorias em questão estiverem embaladas para fins de venda a retalho e se destinarem a uso pessoal. A quantidade total de líquidos inflamáveis em recipientes recarregáveis não pode ser superior a 5 litros.
+
+Referência inicial à legislação nacional:
+
+Regulamento relativo ao transporte rodoviário de mercadorias perigosas da Agência Finlandesa para a Segurança do Transporte e Decreto Governamental relativo ao Transporte Rodoviário de Mercadorias Perigosas (194/2002).
 
 Termo: 30 de junho de 2021
 
 Objeto: Descrição das cisternas vazias no documento de transporte.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecção 54.1.1.6.
+Base jurídica: Diretiva 2008/68/CE, artigo 6.º, n.º 2, alínea a).
 
-Teor do anexo da diretiva: Disposições particulares relativas às embalagens, veículos, contentores, cisternas, veículos-bateria e contentores para gás de elementos múltiplos (CGEM) vazios, por limpar.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Parte 5, secção 5.4.1.
 
-Teor da legislação nacional: No caso dos veículos-cisterna vazios, por limpar, que tenham transportado duas ou mais matérias com os n.^os^ ONU 1202, 1203 ou 1223, a designação no documento de transporte poderá ser completada com a expressão «Último carregamento», juntamente com o nome da matéria que tiver o ponto de inflamação mais baixo; «Veículo-cisterna vazio, 3, último carregamento: ONU 1203 gasolina para motores, II».
+Teor do anexo da diretiva:
 
-Referência inicial à legislação nacional: *Liikenne- ja viestintäministeriön asetus vaarallisten aineiden kuljetuksesta tiellä (277/2002; 313/2003)*.
+Disposições particulares relativas ao transporte em veículos-cisterna ou em unidades de transporte que comportem mais de uma cisterna.
+
+Teor da legislação nacional:
+
+Quando do transporte de veículos-cisterna vazios, por limpar, ou de unidades de transporte com uma ou mais cisternas marcadas em conformidade com o ponto 5.3.2.1.3, a última matéria transportada indicada no documento de transporte pode ser a matéria com o ponto de inflamação mais baixo.
+
+Referência inicial à legislação nacional:
+
+Regulamento relativo ao transporte rodoviário de mercadorias perigosas da Agência Finlandesa para a Segurança do Transporte.
 
 Termo: 30 de junho de 2021
 
-Objeto: Etiquetagem e marcação da unidade de transporte para matérias explosivas.
+Objeto: Sinalização e marcação da unidade de transporte para matérias explosivas.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecção 5.3.2.1.1.
+Base jurídica: Diretiva 2008/68/CE, artigo 6.º, n.º 2, alínea a).
 
-Teor do anexo da diretiva: Disposições gerais relativas aos painéis laranja.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Ponto 5.3.2.1.1.
 
-Teor da legislação nacional: As unidades de transporte (normalmente furgonetas) que carregam pequenas quantidades de explosivos [máximo 1 000 kg (líquidos)] para pedreiras ou estaleiros podem ostentar na parte dianteira e à retaguarda uma etiqueta conforme com o modelo n.º 1.
+Teor do anexo da diretiva: Disposições gerais relativas aos painéis laranja
 
-Referência inicial à legislação nacional: *Liikenne- ja viestintäministeriön asetus vaarallisten aineiden kuljetuksesta tiellä (277/2002; 313/2003)*.
+Teor da legislação nacional:
+
+As unidades de transporte (normalmente furgonetas) que carregam pequenas quantidades de explosivos (com uma massa líquida inferior a 1 000 kg) para pedreiras ou estaleiros podem ostentar na parte dianteira e à retaguarda uma etiqueta conforme com o modelo 1.
+
+Referência inicial à legislação nacional:
+
+Regulamento relativo ao transporte rodoviário de mercadorias perigosas da Agência Finlandesa para a Segurança do Transporte.
 
 Termo: 30 de junho de 2021
 
@@ -200,13 +242,13 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Anexos A e B.
 
 Teor da legislação nacional: Isenção das prescrições do ADR relativas ao transporte de resíduos de atividades de cuidados de saúde com risco infeccioso, com o n.º ONU 3291, de massa igual ou inferior a 15 kg.
 
-Referência inicial à legislação nacional: *Arrêté du 1^er^ juin 2001 relatif au transport de marchandises dangereuses par route, artigo 12.º*
+Referência inicial à legislação nacional: *Arrêté du 1^er^ juin 2001 relatif au transport des marchandises dangereuses par route, artigo 12.º*.
 
 Termo: 30 de junho de 2021
 
 Objeto: Transporte de matérias perigosas em veículos de transporte coletivo de passageiros (18).
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Secção 8.3.1.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: secção 8.3.1.
 
 Teor do anexo da diretiva: Transporte de passageiros e matérias perigosas.
 
@@ -220,7 +262,7 @@ Termo: 28 de fevereiro de 2022
 
 Objeto: Transporte por conta própria de pequenas quantidades de mercadorias perigosas (18).
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Secção 5.4.1.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: secção 5.4.1.
 
 Teor do anexo da diretiva: Obrigatoriedade do documento de transporte.
 
@@ -236,9 +278,9 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Partes 1 a 9.
 
 Teor do anexo da diretiva: Disposições gerais, classificação, disposições especiais e isenções relativas ao transporte de mercadorias perigosas embaladas em quantidades limitadas, disposições relativas à utilização de embalagens e cisternas, procedimentos de expedição, prescrições relativas à construção de embalagens, disposições relativas às condições de transporte, movimentação, carga e descarga, prescrições relativas ao equipamento de transporte e às operações de transporte, prescrições relativas à construção e aprovação de veículos.
 
-Teor da legislação nacional: As amostras de substâncias químicas, misturas e artigos que contenham mercadorias perigosas e sejam transportadas para análise no quadro da atividade de fiscalização do mercado devem ser acondicionadas em embalagens combinadas e cumprir as regras relativas às quantidades máximas para a embalagem interior, de acordo com o tipo de mercadorias perigosas em causa. A embalagem exterior deve satisfazer as prescrições para as caixas de plástico sólidas (4H2, anexo I, secção I.1, capítulo 6.1, da Diretiva 2008/68/CE). A embalagem exterior deve ostentar a marcação prevista no anexo I, secção I.1, subsecção 3.4.7, da Diretiva 2008/68/CE e incluir o texto «amostras para análise» (em inglês: «Samples for analysis» e em francês: «*Echantillons destinés à l'analyse*»). Se forem cumpridas estas disposições, o transporte não está sujeito às disposições do anexo I, secção I.1, da Diretiva 2008/68/CE.
+Teor da legislação nacional: As amostras de substâncias químicas, misturas e artigos que contenham mercadorias perigosas e sejam transportadas para análise no quadro da atividade de fiscalização do mercado devem ser acondicionadas em embalagens combinadas e cumprir as regras relativas às quantidades máximas para a embalagem interior, de acordo com o tipo de mercadorias perigosas em causa. A embalagem exterior deve satisfazer as prescrições para as caixas de plástico sólidas (4H2, anexo I, secção I.1, capítulo 6.1, da Diretiva 2008/68/CE). A embalagem exterior deve ostentar a marcação prevista no anexo I, secção I.1, subsecção 3.4.7, da Diretiva 2008/68/CE e incluir o texto «amostras para análise» (em inglês: «*Samples for analysis*» e em francês: «*Echantillons destinés à l'analyse*»). Se forem cumpridas estas disposições, o transporte não está sujeito às disposições do anexo I, secção I.1, da Diretiva 2008/68/CE.
 
-Referência inicial à legislação nacional: *Arrêté du 12 décembre 2012 modifiant l'arrêté du 29 mai 2009 relatif aux transports de marchandises dangereuses par voies terrestres*.
+Referência inicial à legislação nacional: *Arrêté du 12 décembre 2012 modifiant l'arrêté du 29 mai 2009 relatif aux transports de marchandises dangereuses par voies terrestres.*
 
 Observações: A isenção prevista no anexo I, secção I.1, subsecção 1.1.3, da Diretiva 2008/68/CE não se aplica ao transporte de amostras de mercadorias perigosas para análise colhidas pelas autoridades competentes ou por terceiros em seu nome. Para assegurar a fiscalização efetiva do mercado, a França introduziu um procedimento baseado no sistema aplicável às quantidades limitadas, de modo a garantir a segurança do transporte de amostras que contêm mercadorias perigosas. Como nem sempre é possível aplicar as disposições do quadro A, a quantidade máxima para a embalagem interior foi definida de uma forma mais funcional.
 
@@ -256,7 +298,7 @@ Referência inicial à legislação nacional: *A nemzeti fejlesztési miniszter 
 
 Termo: 30 de janeiro de 2020
 
-Objeto: Isenção das prescrições da secção 5.4.0 do ADR relativas ao documento de transporte para o transporte de pesticidas da classe 3, enumerados na subsecção 2.2.3.3 como pesticidas FT2 (ponto de inflamação < 23 °C), e da classe 6.1, enumerados na subsecção 2.2.61.3 como pesticidas líquidos T6 (ponto de inflamação > 23 °C), desde que as quantidades de mercadorias perigosas transportadas não excedam as previstas na subsecção 1.1.3.6 do ADR.
+Objeto: Isenção das prescrições da secção 5.4.0 do ADR relativas ao documento de transporte para o transporte de pesticidas da classe 3, enumerados na subsecção 2.2.3.3 como pesticidas FT2 (ponto de inflamação < 23 ºC), e da classe 6.1, enumerados na subsecção 2.2.61.3 como pesticidas líquidos T6 (ponto de inflamação > 23 °C), desde que as quantidades de mercadorias perigosas transportadas não excedam as previstas na subsecção 1.1.3.6 do ADR.
 
 Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulo 5.4.
 
@@ -272,7 +314,7 @@ Termo: 30 de junho de 2021
 
 Objeto: Isenção das prescrições dos capítulos 5.3 e 5.4, da parte 7 e do anexo B do ADR para o transporte de garrafas de gás para máquinas de servir bebidas à pressão no mesmo veículo que as bebidas (a que se destinam).
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulos 5.3, 5.4, 7 e anexo B.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulos 5.3, 5.4, da parte 7 e anexo B.
 
 Teor do anexo da diretiva: Marcação dos veículos, documentos de bordo e disposições relativas ao equipamento de transporte e às operações de transporte.
 
@@ -288,11 +330,11 @@ Termo: 30 de junho de 2021
 
 Objeto: Isenção, para as operações de transporte nacional realizadas na Irlanda, das prescrições relativas à construção, ensaio e utilização de recipientes estabelecidas nos capítulos 4.1 e 6.2 do ADR aplicáveis às garrafas e tambores que contenham gases sob pressão da classe 2, que tenham sido objeto de uma operação de transporte multimodal, incluindo um segmento marítimo, na condição de as garrafas e tambores: i) terem sido construídas e ensaiadas e serem utilizadas em conformidade com o Código IMDG; ii) não voltarem a ser enchidas na Irlanda e serem devolvidas nominalmente vazias ao país de origem da operação de transporte multimodal; iii) se destinarem à distribuição local em pequenas quantidades.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecção 1.1.4.2 e capítulos 4.1 e 6.2.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: subsecção 1.1.4.2 e capítulos 4.1 e 6.2.
 
 Teor do anexo da diretiva: Prescrições aplicáveis às operações de transporte multimodal que incluem um segmento marítimo e à utilização, construção e ensaio de garrafas e tambores para gases sob pressão da classe 2 do ADR.
 
-Teor da legislação nacional: As prescrições dos capítulos 4.1 e 6.2 não se aplicam às garrafas e tambores que contêm gases sob pressão da classe 2, na condição de tais garrafas e tambores sob pressão, i) terem sido construídos e ensaiados em conformidade com o Código IMDG, ii) serem utilizados em conformidade com o Código IMDG, iii) terem sido entregues ao distribuidor via uma operação de transporte multimodal, incluindo um segmento marítimo, iv) serem entregues pelo destinatário do transporte multimodal (a que se refere a alínea iii)) ao utilizador final via uma única operação de transporte, concluída no mesmo dia, v) não voltarem a ser enchidos no país e serem devolvidos nominalmente vazios ao país de origem da operação de transporte multimodal [a que se refere a alínea iii)] e vi) se destinarem à distribuição local, em pequenas quantidades, no território irlandês.
+Teor da legislação nacional: As prescrições dos capítulos 4.1 e 6.2 não se aplicam às garrafas e tambores que contêm gases sob pressão da classe 2, na condição de tais garrafas e tambores sob pressão, i) terem sido construídos e ensaiados em conformidade com o Código IMDG, ii) serem utilizados em conformidade com o Código IMDG, iii) terem sido entregues ao distribuidor via uma operação de transporte multimodal, incluindo um segmento marítimo, iv) serem entregues pelo destinatário do transporte multimodal [a que se refere a alínea iii)] ao utilizador final via uma única operação de transporte, concluída no mesmo dia, v) não voltarem a ser enchidos no país e serem devolvidos nominalmente vazios ao país de origem da operação de transporte multimodal [a que se refere a alínea iii)] e vi) se destinarem à distribuição local, em pequenas quantidades, no território irlandês.
 
 Referência inicial à legislação nacional: *Carriage of Dangerous Goods by Road Regulations, 2004, proposta de alteração*.
 
@@ -308,11 +350,37 @@ Teor do anexo da diretiva: Disposições gerais, classificação, prescrições 
 
 Teor da legislação nacional: As disposições do anexo I, secção I.1, da Diretiva 2008/68/CE, relativas à embalagem e à marcação e etiquetagem, não se aplicam ao transporte de dispositivos pirotécnicos fora de validade com os n.^os^ ONU 0092, 0093, 0191, 0195, 0197, 0240, 0312, 0403, 0404, 0453, 0505, 0506 ou 0507 para quartéis ou instalações militares, desde que sejam satisfeitas as prescrições gerais de embalagem do anexo I, secção I.1, da Diretiva 2008/68/CE e que do documento de transporte constem informações adicionais. A derrogação aplica-se apenas ao transporte local, para quartéis ou instalações militares, de pequenas quantidades destes dispositivos pirotécnicos fora de validade, com vista à sua eliminação segura.
 
-Referência inicial à legislação nacional: *S.I. 349 de 2011, regra 57, alíneas f) e g)*
+Referência inicial à legislação nacional: *S.I 349 de 2011, regra 57, alíneas f) e g)*.
 
 Observações: O transporte de pequenas quantidades de dispositivos pirotécnicos navais fora de validade, nomeadamente provenientes de proprietários de embarcações de recreio e de fornecedores de navios, para quartéis ou instalações militares, com vista à sua eliminação segura, tem criado dificuldades, particularmente no que se refere às prescrições de embalagem. A derrogação abrange o transporte local de pequenas quantidades (inferiores às especificadas na subsecção 1.1.3.6), englobando todos os números ONU atribuídos aos dispositivos pirotécnicos navais.
 
 Termo: 30 de janeiro de 2020
+
+Objeto: Adoção da derrogação RO-a-UK-4
+
+Referência inicial à legislação nacional: —
+
+Termo: 30 de junho de 2022
+
+Objeto: Adoção da derrogação RO-a-UK-4
+
+Referência inicial à legislação nacional: —
+
+Termo: 30 de janeiro de 2022
+
+Objeto: Adoção da derrogação RO-a-FR-7
+
+Base jurídica: Diretiva 2008/68/CE, artigo 6.º, n.º 2, alínea a) (pequenas quantidades)
+
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Partes 1 a 9.
+
+Contexto da diretiva:
+
+Referência à legislação nacional: Särskilda bestämmelser om vissa inrikes transporter av farligt gods på väg och i terräng.
+
+Observações:
+
+Termo: 30 de junho de 2022
 
 Objeto: Transporte de fontes radioativas de baixo risco, nomeadamente relógios, detetores de fumo e bússolas (E1).
 
@@ -320,9 +388,9 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Maioria das prescr
 
 Teor do anexo da diretiva: Prescrições relativas ao transporte de matérias da classe 7.
 
-Teor da legislação nacional: Isenção total das disposições da regulamentação nacional para certos produtos comerciais que incorporam quantidades reduzidas de matérias radioativas. (Um dispositivo luminoso para uso pessoal; em qualquer veículo ou veículo ferroviário, um máximo de 500 detetores de fumo de uso doméstico com uma atividade por unidade que não exceda 40 kBq; ou em qualquer veículo ou veículo ferroviário um máximo de cinco dispositivos luminosos de trítio gasoso com uma atividade por unidade que não exceda 10 GBq).
+Teor da legislação nacional: Isenção total das disposições da regulamentação nacional para certos produtos comerciais que incorporam quantidades reduzidas de matérias radioativas. (Um dispositivo luminoso para uso pessoal; em qualquer veículo ou veículo ferroviário, um máximo de 500 detetores de fumo de uso doméstico com uma atividade por unidade que não exceda 40 kBq; ou, em qualquer veículo ou veículo ferroviário, um máximo de cinco dispositivos luminosos de trítio gasoso com uma atividade por unidade que não exceda 10 GBq).
 
-Referência inicial à legislação nacional: *The Radioactive Material (Road Transport) Regulations 2002:* regra 5(4)(d). *The Carriage of Dangerous Goods and Use of Transportable Pressure Equipment Regulations 2004, regra 3(10)*.
+Referência inicial à legislação nacional: *The Radioactive Material (Road Transport) Regulations 2002: regra 5(4)(d). The Carriage of Dangerous Goods and Use of Transportable Pressure Equipment Regulations 2004, regra 3(10)*.
 
 Observações: Esta derrogação constitui uma medida temporária, que deixará de ser necessária logo que sejam incorporadas no ADR alterações similares aos regulamentos da Agência Internacional da Energia Atómica (AIEA).
 
@@ -344,7 +412,7 @@ Termo: 30 de junho de 2021
 
 Objeto: Isenção da obrigatoriedade de transporte de equipamento de extinção de incêndios para os veículos que transportem matérias de baixa radioatividade (E4).
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Secção 8.1.4.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: secção 8.1.4.
 
 Teor do anexo da diretiva: Obrigatoriedade de meios de extinção de incêndios a bordo dos veículos.
 
@@ -352,7 +420,7 @@ Teor da legislação nacional: Suprime a obrigatoriedade de transporte de extint
 
 Restringe o nível de exigência nos casos em que é transportado apenas um pequeno número de pacotes.
 
-Referência inicial à legislação nacional: *The Radioactive Material (Road Transport) Regulations 2002, regra 5(4)(d)*.
+Referência inicial à legislação nacional: *The Radioactive Material (Road Transport) Regulations 2002: regra 5(4)(d)*.
 
 Observações: Na prática, a presença de extintores de incêndio a bordo é irrelevante para o transporte de matérias com os n.^os^ ONU 2908, 2909, 2910 e 2911, que podem frequentemente ser transportadas em pequenos veículos.
 
@@ -380,7 +448,7 @@ Teor do anexo da diretiva: Isenções relativas às quantidades transportadas po
 
 Teor da legislação nacional: Estabelece regras para as isenções a aplicar ao transporte de quantidades limitadas e ao carregamento em comum de explosivos.
 
-Referência inicial à legislação nacional: *Carriage of Explosives by Road Regulations 1996, regra 13 e apêndice 5; regra 14 e apêndice 4*.
+Referência inicial à legislação nacional: *Carriage of Explosives by Road Regulations 1996, regra 13 e apêndice 5, regra 14 e apêndice 4*.
 
 Observações: Autorizar limites de quantidade diferentes para as mercadorias da classe 1, nomeadamente «50» para a categoria de transporte 1 e «500» para a categoria de transporte 2. Para efeitos do cálculo para carregamentos em comum, os coeficientes de multiplicação serão «20» para a categoria de transporte 1 e «2» para a categoria de transporte 2.
 
@@ -404,7 +472,7 @@ Muitos objetos da classe 1.1C, 1,1D, 1.1E e 1.1J em circulação na União são 
 
 No Reino Unido, o transporte de explosivos militares é essencialmente efetuado por transportadores comerciais, não podendo por conseguinte beneficiar das isenções previstas na Diretiva 2008/68/CE para os veículos militares. Para solucionar este problema, o Reino Unido tem autorizado o transporte de tais objetos em veículos EX/II num máximo de 5 000 kg. O limite atual nem sempre é suficiente, visto que um objeto pode conter mais de 1 000 kg de explosivos.
 
-Desde 1950 registaram-se apenas dois incidentes (ambos na década de 50) com explosivos de mina de massa superior a 5 000 kg, causados por incêndio num pneu e por aquecimento excessivo do sistema de escape, que pegou fogo ao toldo. Os incêndios, que poderiam ter ocorrido com um carregamento mais pequeno não causaram vítimas mortais nem feridos.
+Desde 1950 registaram-se apenas dois incidentes (ambos na década de 50) com explosivos de mina de massa superior a 5 000 kg, causados por incêndio num pneu e por aquecimento excessivo do sistema de escape, que pegou fogo ao toldo. Os incêndios, que poderiam ter ocorrido com um carregamento mais pequeno, não causaram vítimas mortais nem feridos.
 
 Os dados empíricos indicam que os objetos explosivos corretamente embalados não detonam facilmente por impacto, por exemplo, decorrente de colisão do veículo. Os dados de relatórios militares e de ensaios de impacto de mísseis mostram que é necessária uma velocidade de impacto superior à verificada nos ensaios de queda de 12 metros para que se inicie o processo de deflagração dos cartuchos.
 
@@ -418,7 +486,7 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulos 8.4 e 8
 
 Teor do anexo da diretiva: Prescrições relativas à vigilância dos veículos que transportam determinadas quantidades de mercadorias perigosas.
 
-Teor da legislação nacional: Prevê o estacionamento seguro e os meios de vigilância, mas não obriga a que certos carregamentos de matérias da classe 1 sejam objeto de vigilância permanente conforme previsto no capítulo 8.5, S1 (6) do ADR.
+Teor da legislação nacional: Prevê o estacionamento seguro e os meios de vigilância, mas não obriga a que certos carregamentos de matérias da classe 1 sejam objeto de vigilância permanente conforme previsto no capítulo 8.5, S1(6) do ADR.
 
 Referência inicial à legislação nacional: *Carriage of Dangerous Goods by Road Regulations 1996, regra 24*.
 
@@ -446,25 +514,25 @@ Exemplos de variantes que o Reino Unido poderá querer autorizar:
 
 3. Os explosivos classificados 1.4G poderão ser transportados conjuntamente com líquidos inflamáveis e gases inflamáveis da categoria de transporte 2, gases não inflamáveis e não tóxicos da categoria de transporte 3, ou qualquer combinação de ambos, num mesmo veículo, desde que o volume ou a massa total das mercadorias perigosas não exceda 200 quilos ou litros e que a massa líquida total dos explosivos não exceda 20 kg.
 
-4. Os objetos explosivos afetados aos n.^os^ ONU 0106, 0107 e 0257 poderão ser transportados conjuntamente com objetos explosivos dos grupos de compatibilidade D, E ou F de que sejam componentes. A quantidade total de explosivos dos n.^os^ ONU 0106, 0107 e 0257 não deve exceder 20 kg.
+4. Os objetos explosivos afetados aos n.^os^ ONU 0106, 0107 e 0257 podem ser transportados conjuntamente com objetos explosivos dos grupos de compatibilidade D, E ou F de que sejam componentes. A quantidade total de explosivos dos n.^os^ ONU 0106, 0107 e 0257 não deve exceder 20 kg.
 
 Termo: 30 de junho de 2021
 
 Objeto: Alternativa à aposição de painéis laranja para pequenas remessas de matérias radioativas transportadas em pequenos veículos.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Secção 5.3.2.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: secção 5.3.2.
 
-Teor do anexo da Diretiva: Obrigatoriedade de aposição de painéis laranja nos pequenos veículos que transportem matérias radioativas.
+Teor do anexo da diretiva: Obrigatoriedade de aposição de painéis laranja nos pequenos veículos que transportem matérias radioativas.
 
 Teor da legislação nacional: Autoriza derrogações aprovadas segundo este processo. A derrogação solicitada prevê o seguinte:
 
 Os veículos devem:
 
-a) ser sinalizados de acordo com as disposições aplicáveis da secção 5.3.2 do ADR; ou
+a) Ser sinalizados de acordo com as disposições aplicáveis da secção 5.3.2 do ADR; ou
 
-b) em alternativa, tratando-se de veículos que transportem um máximo de 10 pacotes de matérias radioativas não cindíveis ou cindíveis isentas e em que a soma dos índices de transporte dos pacotes não exceda 3, levar um aviso conforme com as prescrições da legislação nacional.
+b) Em alternativa, tratando-se de veículos que transportem um máximo de dez pacotes de matérias radioativas não cindíveis ou cindíveis isentas e em que a soma dos índices de transporte dos pacotes não exceda 3, podem levar um aviso conforme com as prescrições da legislação nacional.
 
-Referência inicial à legislação nacional: *The Radioactive Material (Road Transport) Regulations 2002*, regra 5(4) d).
+Referência inicial à legislação nacional: *The Radioactive Material (Road Transport) Regulations 2002, regra 5(4) d)*.
 
 Observações:
 
@@ -486,7 +554,7 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulo 3.2.
 
 Teor da legislação nacional: Em derrogação do disposto no quadro do capítulo 3.2 é autorizada a utilização de um contentor-cisterna com o código L4BH em lugar do código L4DH para o transporte de líquidos hidrorreativos, tóxicos, III, n.s.a., sob certas condições.
 
-Referência inicial à legislação nacional: *derrogação 01-2002*.
+Referência inicial à legislação nacional: *derrogação 01* — *2002*.
 
 Observações: Esta derrogação é válida apenas para o transporte de resíduos perigosos em distâncias curtas.
 
@@ -500,7 +568,7 @@ Teor do anexo da diretiva: Classificação, marcação e prescrições de embala
 
 Teor da legislação nacional: Em vez de serem classificados de acordo com o ADR, os resíduos são classificados em diferentes grupos (solventes inflamáveis, tintas, ácidos, baterias, etc.) para evitar reações perigosas ao nível de um mesmo grupo. As prescrições aplicáveis ao fabrico das embalagens são menos restritivas.
 
-Referência inicial à legislação nacional: *Arrêté royal relatif au transport des marchandises dangereuses par route*.
+Referência inicial à legislação nacional: *Arrêté royal relatif au transport de marchandises dangereuses par route.*
 
 Observações: Esta regulamentação pode ser aplicada ao transporte de pequenas quantidades de resíduos para instalações de eliminação.
 
@@ -508,25 +576,25 @@ Termo: 30 de junho de 2020
 
 Objeto: Adoção da derrogação RO-bi-SE-5.
 
-Referência inicial à legislação nacional: *Arrêté royal relatif au transport des marchandises dangereuses par route*.
+Referência inicial à legislação nacional: *Arrêté royal relatif au transport de marchandises dangereuses par route.*
 
 Termo: 30 de junho de 2020
 
 Objeto: Adoção da derrogação RO-bi-SE-6.
 
-Referência inicial à legislação nacional: *Arrêté royal relatif au transport des marchandises dangereuses par route*.
+Referência inicial à legislação nacional: *Arrêté royal relatif au transport de marchandises dangereuses par route.*
 
 Termo: 30 de junho de 2020
 
 Objeto: Adoção da derrogação RO-bi-UK-2.
 
-Referência inicial à legislação nacional: *Arrêté royal relatif au transport des marchandises dangereuses par route*.
+Referência inicial à legislação nacional: *Arrêté royal relatif au transport de marchandises dangereuses par route.*
 
 Termo: 30 de junho de 2020
 
 Objeto: Adoção da derrogação RO-bi-SE-3.
 
-Referência inicial à legislação nacional: *Arrêté royal relatif au transport des marchandises dangereuses par route*.
+Referência inicial à legislação nacional: *Arrêté royal relatif au transport de marchandises dangereuses par route.*
 
 Termo: 15 de janeiro de 2018
 
@@ -538,7 +606,7 @@ Teor do anexo da diretiva: Anexos A e B.
 
 Teor da legislação nacional: As derrogações dizem respeito à documentação, à etiquetagem e à marcação de volumes e ao certificado de motorista.
 
-Referência inicial à legislação nacional: *Arrêté royal relatif au transport de marchandises dangereuses par route*.
+Referência inicial à legislação nacional: *Arrêté royal relatif au transport de marchandises dangereuses par route.*
 
 Observações: A lista que se segue indica o número da derrogação na legislação nacional, a distância autorizada e as mercadorias perigosas em causa.
 
@@ -569,28 +637,26 @@ Observações: A lista que se segue indica o número da derrogação na legisla�
 | Derrogação 9-2009 | : | máximo 20 km (mercadorias da classe 2, embaladas) — Termo: 9 de setembro de 2015 |
 | --- | --- | --- |
 
-| Derrogação 16-2009 | : | 200 m (IBC) — Termo: 15 de janeiro de 2018 |
+| Derrogação 16-2009 | : | 200 m (GRG) — Termo: 15 de janeiro de 2018 |
 | --- | --- | --- |
 
 Termo: 15 de janeiro de 2018
 
 Objeto: Dispensa da inclusão de certas indicações no documento de transporte (n2).
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecção 5.4.1.1.1.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Ponto 5.4.1.1.1.
 
 Teor do anexo da diretiva: Conteúdo do documento de transporte.
 
-Teor da legislação nacional: Para todas as classes, exceto as classes 1 (com exclusão de 1.4 S), 5.2 e 7,
+Teor da legislação nacional: Para todas as classes, exceto as classes 1 (com exclusão de 1.4S), 5.2 e 7:
 
 Não é necessário indicar no documento de transporte:
 
-a) o destinatário, caso se trate de distribuição local (exceto para carregamentos completos e para transportes em certos itinerários);
+a) O destinatário, caso se trate de distribuição local (exceto para carregamentos completos e para transportes em certos itinerários);
 
-b) o número e os tipos de embalagens, se a subsecção 1.1.3.6 não for aplicável e o veículo satisfizer todas as prescrições aplicáveis dos anexos A e B;
+b) O número e os tipos de embalagens, se a subsecção 1.1.3.6 não for aplicável e o veículo satisfizer todas as prescrições aplicáveis dos anexos A e B;
 
-c) caso se trate de cisternas vazias, por limpar, é suficiente o documento de transporte do último carregamento.
-
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung* — *GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350), derrogação 18*.
+c) Caso se trate de cisternas vazias, por limpar, é suficiente o documento de transporte do último carregamento.
 
 Observações: Atendendo ao tipo de tráfego em causa, não seria possível cumprir todas as disposições aplicáveis.
 
@@ -600,13 +666,13 @@ Termo: 30 de junho de 2021
 
 Objeto: Transporte de resíduos perigosos embalados.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulos 1 a 5.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Partes 1 a 5.
 
 Teor do anexo da diretiva: Classificação, embalagem e marcação.
 
 Teor da legislação nacional: Classes 2 a 6.1, 8 e 9: embalagem em comum e transporte de resíduos perigosos em volumes e em GRG; os resíduos devem ser acondicionados em embalagens interiores (tal como recolhidos) e classificados por grupos específicos (para evitar reações perigosas num grupo de resíduos); utilização de instruções escritas especiais de acordo com os grupos de resíduos, que servem também de documento de transporte; recolha de resíduos domésticos e de laboratórios, etc.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung* — *GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350), derrogação 20*.
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350), derrogação 20*.
 
 Observações: n.º 6* na lista.
 
@@ -618,9 +684,9 @@ Referência inicial à legislação nacional: —
 
 Termo: 1 de janeiro de 2017
 
-Objeto: Transporte local de mercadorias com o n.º ONU 3343 (nitroglicerina em mistura, dessensibilizada, líquida, inflamável, n.s.a., com um máximo de 30 % de nitroglicerina em massa, em derrogação do disposto no anexo I, secção I.1, subsecção 4.3.2.1.1, da Diretiva 2008/68/CE.
+Objeto: Transporte local de mercadorias com o n.º ONU 3343 (nitroglicerina em mistura, dessensibilizada, líquida, inflamável, n.s.a., com um máximo de 30 % de nitroglicerina em massa) em contentores-cisterna, em derrogação do disposto no anexo I, secção I.1, ponto 4.3.2.1.1, da Diretiva 2008/68/CE.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulo 3.2 e subsecção 4.3.2.1.1.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulo 3.2 e ponto 4.3.2.1.1.
 
 Teor do anexo da diretiva: Prescrições aplicáveis à utilização de contentores-cisterna.
 
