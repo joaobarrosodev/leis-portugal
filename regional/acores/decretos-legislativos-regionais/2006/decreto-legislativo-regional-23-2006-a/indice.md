@@ -56,7 +56,7 @@
 
 [Artigo 24.º — Falta superveniente dos requisitos de acesso à actividade](artigo-0024.md)
 
-[Artigo 25.º — Autarquias e pessoas colectivas sem fins lucrativos](artigo-0025.md)
+[Artigo 25.º — Isenção de licenciamento e requisitos de acesso à atividade](artigo-0025.md)
 
 ### Capítulo IV — Regulação da actividade
 
@@ -109,3 +109,5 @@
 [Artigo 47.º — Adaptação de regime](artigo-0047.md)
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
+
+[Assinatura](assinatura.md)

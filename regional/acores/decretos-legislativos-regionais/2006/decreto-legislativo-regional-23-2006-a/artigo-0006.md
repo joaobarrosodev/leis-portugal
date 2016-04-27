@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Encarregados
 
-1 - Os veículos pesados de passageiros onde se efectue o transporte colectivo de crianças até aos 12 anos, em serviços regulares especializados ou em serviços ocasionais, devem circular com, pelo menos, um encarregado, para além do condutor.
+1 - Os veículos pesados de passageiros onde se efetue o transporte coletivo de crianças, em serviços regulares especializados ou em serviços ocasionais, devem circular com, pelo menos, um encarregado, para além do condutor.
 
 2 - O encarregado tem por obrigação o acompanhamento das crianças durante o serviço de transporte, bem como o auxílio da entrada e saída destas do veículo, assegurando que são entregues em segurança no seu destino.
 
@@ -11,3 +11,5 @@
 5 - Cabe ao transportador colectivo de crianças assegurar a presença do encarregado, bem como a comprovação da sua idoneidade, nos termos do artigo 20.º
 
 6 - A presença do encarregado pode ser assegurada pela entidade organizadora do transporte, mediante acordo escrito para o efeito, ficando esta responsável pela comprovação da respectiva idoneidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2016/A - Diário da República n.º 80/2016, Série I de 2016-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2016-74243466), em vigor a partir de 2016-04-27

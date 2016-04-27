@@ -9,3 +9,5 @@
 4 - A direcção regional competente em matéria de transportes terrestres reconhece os certificados de capacidade profissional para transportes rodoviários de passageiros emitidos em Portugal, ao abrigo do Decreto-Lei n.º 3/2001, de 10 de Janeiro, e em outros Estados membros da União Europeia, desde que atestados pela respectiva autoridade competente.
 
 5 - Na Região o nível de conhecimento a tomar em consideração, para efeitos do reconhecimento da capacidade técnica e profissional, não pode ser inferior à escolaridade obrigatória.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 8/2016/A - Diário da República n.º 80/2016, Série I de 2016-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2016-74243466), em vigor a partir de 2016-04-27
