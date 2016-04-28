@@ -1,0 +1,3 @@
+###### Artigo 3.º — Definições
+
+Para efeitos de aplicação do presente regulamento e para além das definições constantes do artigo 3.º do Decreto-Lei n.º 159/2014, de 27 de outubro, entende-se por «Política Marítima Integrada» (PMI), a política da União Europeia que tem por objetivo fomentar a tomada de decisões coordenadas e coerentes a fim de maximizar o desenvolvimento sustentável, o crescimento económico e a coesão social dos Estados-Membros, nomeadamente das regiões costeiras, insulares e ultraperiféricas da União, bem como dos setores marítimos, através de políticas coerentes no domínio marítimo e da cooperação internacional.
