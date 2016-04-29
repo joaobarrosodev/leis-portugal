@@ -109,3 +109,5 @@
 [Artigo 48.º — Referências](artigo-0048.md)
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
+
+[Assinatura](assinatura.md)
