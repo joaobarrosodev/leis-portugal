@@ -2,7 +2,9 @@
 
 1. As autoridades reguladoras nacionais acompanham e supervisionam o cumprimento do presente regulamento no seu território.
 
-2. As autoridades reguladoras nacionais disponibilizam ao público informações atualizadas sobre a aplicação do presente regulamento, em especial dos artigos 7.º, 8.º, 9.º, 10.º, 12.º e 13.º, de um modo que permita um fácil acesso a essas informações pelos interessados.
+As autoridades reguladoras nacionais controlam e supervisionam rigorosamente os prestadores de serviços de itinerância prestados ao abrigo dos artigos 6.º-B e 6.º-C e do artigo 6.º-E, n.º 3.
+
+2. As autoridades reguladoras nacionais disponibilizam ao público informações atualizadas sobre a aplicação do presente regulamento, em especial dos artigos 6.º-A, 6.º-B, 6.º-C, 6.º-E, 7.º, 9.º e 12.º, de um modo que permita um fácil acesso a essas informações pelos interessados.
 
 3. Em preparação da revisão prevista no artigo 19.º, as autoridades reguladoras nacionais acompanham a evolução das tarifas grossistas e retalhistas na prestação, aos clientes de itinerância, de serviços de voz e de comunicação de dados, incluindo SMS e MMS, nomeadamente nas regiões ultraperiféricas a que se refere o artigo 349.º do Tratado sobre o Funcionamento da União Europeia. As autoridades reguladoras nacionais devem igualmente estar atentas ao caso particular da itinerância inadvertida nas regiões fronteiriças dos Estados-Membros limítrofes, e verificar se as técnicas de orientação de tráfego são utilizadas em prejuízo dos clientes.
 
