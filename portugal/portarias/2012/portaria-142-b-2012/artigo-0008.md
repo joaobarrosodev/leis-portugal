@@ -10,7 +10,7 @@
 
 5 - Os encargos resultantes do transporte para consultas de pré-transplante são da responsabilidade da ARS da área de residência do utente.
 
-6 - Os encargos resultantes do transporte para consultas de pós-transplante são da responsabilidade do hospital responsável pela transplantação.
+6 - Os encargos resultantes do transporte para o transplante e para as consultas de pós-transplante são da responsabilidade do hospital responsável pela transplantação.
 
 7 - Os encargos com o transporte solicitado pelas equipas referenciadoras dos Agrupamentos de Centros de Saúde, no âmbito da Rede Nacional de Cuidados Continuados Integrados (RNCCI), são da responsabilidade da respetiva ARS, assim como os encargos com o transporte não urgente de doentes proveniente da RNCCI, sem prejuízo do disposto no número seguinte.
 
@@ -23,5 +23,7 @@ b) Os encargos com o transporte não urgente de doentes transferidos para a equi
 c) Os encargos com o transporte decorrente de tratamentos programados prescritos pelo hospital.
 
 9 - Os encargos com o transporte referidos nos n.os 2 e 3 do artigo 11.º são suportados pelos serviços e estabelecimentos do SNS com serviços de urgência, que receberam o doente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 83/2016 - Diário da República n.º 71/2016, Série I de 2016-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/83-2016-74115577), em vigor a partir de 2016-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 178-B/2012 - Diário da República n.º 107/2012, 1º Suplemento, Série I de 2012-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2012-276424), produz efeitos a partir de 2012-06-01
