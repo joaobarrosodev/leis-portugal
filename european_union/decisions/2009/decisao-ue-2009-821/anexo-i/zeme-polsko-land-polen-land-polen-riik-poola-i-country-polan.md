@@ -4,9 +4,11 @@
 | --- | --- | --- | --- | --- | --- |
 | Bezledy(13) | PL BEZ 3 | R |  | HC, NHC | U, E, O |
 | Dorohusk | PL DOR 3 | R |  | HC, NHC-T(FR), NHC-NT | O |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32016D0685) |  |  |  |  |  |
 | Gdańsk | PL GDN 1 | P | IC 1 | HC(2), NHC |  |
 | IC 2 | HC(2), NHC(2) |  |  |  |  |
+| IC 3 | HC-T(FR)(2) |  |  |  |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Gdynia | PL GDY 1 | P | IC 1 | HC, NHC | U, E, O |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Hrebenne | PL HRE 3 | R |  | HC, NHC |  |

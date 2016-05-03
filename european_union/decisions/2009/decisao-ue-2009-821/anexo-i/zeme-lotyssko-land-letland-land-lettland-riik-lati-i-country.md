@@ -4,6 +4,8 @@
 | --- | --- | --- | --- | --- | --- |
 | Daugavpils | LV DGP 2 | F |  | HC(2), NHC-NT(2) |  |
 | Grebņeva(13) | LV GRE 3 | R |  | HC, NHC-T(CH), NHC-NT |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32016D0685) |  |  |  |  |  |
+| Liepaja (port) | LV LPX 1 | P |  | NHC-NT(2)(4) |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Patarnieki | LV PAT 3 | R | IC 1 | HC, NHC-T(CH), NHC-NT |  |
 | IC 2 |  | U, E, O |  |  |  |

@@ -39,15 +39,14 @@
 | Gijón | ES GIJ 1 | P |  | HC, NHC |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32014D0704) |  |  |  |  |  |
 | Gran Canaria | ES LPA 4 | A |  | HC(2), NHC-NT(2) (*) | O (*) |
-| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
-| Huelva | ES HUV 1 | P | Puerto Interior | HC-T(FR)(2), HC-T(CH)(2) |  |
-| Puerto Exterior (*) | NHC-NT (*) |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32016D0685) |  |  |  |  |  |
+| Huelva | ES HUV 1 | P |  | HC-T(2), NHC-NT(2)(*) |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Las Palmas de Gran Canaria | ES LPA 1 | P | Productos | HC, NHC |  |
 | Animales (*) |  | U (*), E (*), O (*) |  |  |  |
-| [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
-| Madrid | ES MAD 4 | A | Iberia | HC-T(FR)(2) (*), HC-NT(2) (*), NHC(2) | U, E, O |
-| Swissport | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32016D0685) |  |  |  |  |  |
+| Madrid | ES MAD 4 | A | Iberia | HC-T(FR)(2)(*), HC-NT(2)(*), NHC(2) | U, E, O |
+| Swissport | HC(2), NHC(2) | O |  |  |  |
 | PER4 | HC-T(CH)(2) |  |  |  |  |
 | WFS: World Wide Flight Services | HC(2), NHC-T(CH)(2), NHC-NT | O |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

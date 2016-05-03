@@ -28,9 +28,9 @@
 | Gioia Tauro | IT GIT 1 | P |  | HC, NHC-NT |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | La Spezia | IT SPE 1 | P |  | HC, NHC | U (*), E (*) |
-| [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
-| Livorno-Pisa | IT LIV 1 | P | Porto Commerciale | HC-T(FR), NHC-NT |  |
-| Sintemar (*) | HC (*), NHC (*) |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32016D0685) |  |  |  |  |  |
+| Livorno-Pisa | IT LIV 1 | P | Porto Commerciale(*) | HC-T(FR)(*), NHC-NT(*) |  |
+| Sintemar(*) | HC(*), NHC(*) |  |  |  |  |
 | Lorenzini | HC, NHC-NT |  |  |  |  |
 | Terminal Darsena Toscana | HC, NHC |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
