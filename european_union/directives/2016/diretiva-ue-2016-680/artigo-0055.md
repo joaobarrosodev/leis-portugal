@@ -1,0 +1,3 @@
+###### Artigo 55.º — Representação dos titulares dos dados
+
+Os Estados-Membros preveem, nos termos do direito processual dos Estados-Membros, que o titular dos dados tem o direito de mandatar um organismo, organização ou associação, sem fins lucrativos, devidamente constituído nos termos do direito de um Estado-Membro, cujos objetivos estatutários sejam do interesse público e cuja atividade abranja a proteção dos direitos e liberdades dos titulares de dados no que respeita à proteção dos seus dados pessoais, para apresentar reclamação em seu nome e exercer também em seu nome os direitos previstos nos artigos 52.º, 53.º e 54.º.
