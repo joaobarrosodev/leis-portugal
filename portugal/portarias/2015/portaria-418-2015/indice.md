@@ -50,6 +50,8 @@
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis do apoio «Custos de funcionamento e animação»](anexo-i/anexo.md)
 
 [Anexo II — Reduções, suspensões e exclusões](anexo-ii/anexo.md)

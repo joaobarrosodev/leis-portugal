@@ -28,6 +28,8 @@ B) Outros custos diretos
 
 9 - Aquisição de bens e serviços, incluindo os recursos a apoios técnicos especializados, como o desenvolvimento aplicacional, nos domínios das comunicações, da Internet, multimédia, publicidade, divulgação e sensibilização;
 
+9-A - Encargos relacionados com a constituição de garantia relativa ao adiantamento previsto no n.º 5 do artigo 14.º
+
 C) Custos indiretos
 
 10 - Encargos com instalações, tais como despesas de funcionamento como água, eletricidade, comunicações, serviços de limpeza, produtos de higiene e limpeza.
@@ -35,3 +37,5 @@ C) Custos indiretos
 Despesas não elegíveis
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 124/2016 - Diário da República n.º 86/2016, Série I de 2016-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/124-2016-74334115), em vigor a partir de 2016-05-05
