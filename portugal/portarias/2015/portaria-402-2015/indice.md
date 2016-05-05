@@ -56,6 +56,8 @@
 
 [Artigo 24.º — Entrada em vigor e produção de efeitos](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Prioridades e Domínios Temáticos para a Inovação no âmbito da Política de Desenvolvimento Rural](anexo-i/anexo.md)
 
 [Anexo II — Despesas elegíveis e não elegíveis](anexo-ii/anexo.md)
