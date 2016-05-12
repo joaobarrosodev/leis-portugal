@@ -46,37 +46,19 @@
 
 ### Da colaboração entre os Estados-Membros e com a Comissão
 
-[Artigo 11.º](artigo-0011.md)
-
-[Artigo 12.º](artigo-0012.md)
-
 ## SECÇÃO 2
 
 ### Do mecanismo de compensação
 
 [Artigo 13.º](artigo-0013.md)
 
-[Artigo 14.º](artigo-0014.md)
-
-[Artigo 15.º](artigo-0015.md)
-
-[Artigo 16.º](artigo-0016.md)
-
 ## SECÇÃO 3
 
 ### Das medidas reguladoras do equilíbrio no mercado de trabalho
 
-[Artigo 17.º](artigo-0017.md)
-
 ## SECÇÃO 4
 
 ### Do Gabinete Europeu de Coordenação
-
-[Artigo 18.º](artigo-0018.md)
-
-[Artigo 19.º](artigo-0019.md)
-
-[Artigo 20.º](artigo-0020.md)
 
 ## CAPÍTULO III
 
@@ -128,8 +110,6 @@
 
 [Artigo 37.º](artigo-0037.md)
 
-[Artigo 38.º](artigo-0038.md)
-
 [Artigo 39.º](artigo-0039.md)
 
 [Artigo 40.º](artigo-0040.md)
@@ -138,14 +118,18 @@
 
 [Artigo 42.º](artigo-0042.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/41e24e15-dbd6-44b6-935b-950b289d7664.0022.03/DOC_1#ntc1-L_2011141PT.01000101-E0001) [JO C 44 de 11.2.2011, p. 170](http://publications.europa.eu/resource/oj/JOC_2011_044_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0001)) JO C 44 de 11.2.2011, p. 170.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/41e24e15-dbd6-44b6-935b-950b289d7664.0022.03/DOC_1#ntc2-L_2011141PT.01000101-E0002) Posição do Parlamento Europeu de 7 de Setembro de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 21 de Março de 2011.
+> ([^2^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 7 de Setembro de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 21 de Março de 2011.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/41e24e15-dbd6-44b6-935b-950b289d7664.0022.03/DOC_1#ntc3-L_2011141PT.01000101-E0003) [JO L 257 de 19.10.1968, p. 2](http://publications.europa.eu/resource/oj/JOL_1968_257_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0003)) JO L 257 de 19.10.1968, p. 2.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/41e24e15-dbd6-44b6-935b-950b289d7664.0022.03/DOC_1#ntc4-L_2011141PT.01000101-E0004) Ver anexo I.
+> ([^4^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0004)) Ver anexo I.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/41e24e15-dbd6-44b6-935b-950b289d7664.0022.03/DOC_1#ntc5-L_2011141PT.01000101-E0005) [JO L 255 de 30.9.2005, p. 22](http://publications.europa.eu/resource/oj/JOL_2005_255_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0005)) JO L 255 de 30.9.2005, p. 22.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-05-27 | Regulamento (UE) n. ° 492/2011 do Parlamento Europeu e do Conselho, de 5 de Abril de 2011 |
+| 2016-05-12 | REGULAMENTO (UE) 2016/589 |
