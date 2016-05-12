@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-12-20 | Regulamento (UE) n. ° 1296/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013 |
+| 2016-05-12 | REGULAMENTO (UE) 2016/589 |
