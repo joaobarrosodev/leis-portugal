@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/f89a2904-188d-4ec1-b41a-08d04a03d7ad.0015.02/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0022) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/f89a2904-188d-4ec1-b41a-08d04a03d7ad.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -542,7 +542,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.118 | 4-Metoxicinamaldeído | 1963-36-6 | 687 | 11919 |  |  |  | AESA |
 | 05.119 | (1R)2,2,3-Trimetilciclopent-3-en-1-il-acetaldeído | 4501-58-0 | 967 | 10325 |  |  |  | AESA |
 | 05.120 | Dodeca-2,6-dienal | 21662-13-5 | 1197 |  |  |  | 2 | AESA |
-| 05.121 | 2,6,6-Trimetil-2-ciclo-hexeno-1-carboxaldeído | 432-25-7 | 979 | 2133 |  |  | 2 | AESA |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0637) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.122 | p-Metilcinamaldeído | 1504-75-2 | 682 | 10352 |  |  |  | AESA |
 | 05.123 | (1R,2R,5S)5-Isopropenil-2-metilciclopentanocarboxaldeído | 55253-28-6 | 968 |  |  |  |  | AESA |
 | 05.124 | 3-Metilcrotonaldeído | 107-86-8 | 1202 | 10354 |  |  |  | AESA |
@@ -1309,7 +1310,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.269 | Acetato de fenquilo | 13851-11-1 | 1399 | 11769 |  |  |  | AESA |
 | 09.270 | Butirato de hex-3-enilo | 16491-36-4 | 157 | 11859 |  |  |  | CMPAA |
 | 09.271 | Hexanoato de hex-3-enilo | 31501-11-8 | 165 | 11779 |  |  |  | CMPAA |
-| 09.272 | Formato de mirtenilo | 72928-52-0 | 983 | 10858 |  |  | 2 | AESA |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0637) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.273 | Crotonato de isobutilo | 589-66-2 | 1206 | 10706 |  |  |  | AESA |
 | 09.274 | Undecanoato de etilo | 627-90-7 | 36 | 10633 |  |  |  | CMPAA |
 | 09.275 | Acetato de hept-3(trans)-enilo | 1576-77-8 | 135 | 10662 |  |  |  | CMPAA |
@@ -1842,8 +1844,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.895 | 2-Metilpropionato de 4-metoxibenzilo | 71172-26-4 |  |  |  |  |  | AESA |
 | 09.897 | Butirato de 3-metilbut-3-en-1-ilo | 54702-13-5 |  |  |  |  |  | AESA |
 | 09.898 | Hexanoato de 3-metilbut-3-en-1-ilo | 53655-22-4 |  |  |  |  |  | AESA |
-| 09.899 | 2-Metilbutirato de mirtenilo | 138530-44-6 |  |  |  |  | 2 | AESA |
-| 09.900 | 3-Metilbutirato de mirtenilo | 33900-84-4 |  |  |  |  | 2 | AESA |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0637) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.916 | 3-Hidroxioctanoato de etilo | 7367-90-0 |  | 10603 |  |  |  | AESA |
 | 09.917 | Acetato de 4-pentenilo | 1576-85-8 | 1270 |  |  |  |  | AESA |
 | 09.918 | Acetato de cis-4-decenilo | 67452-27-1 | 1288 |  |  |  |  | AESA |

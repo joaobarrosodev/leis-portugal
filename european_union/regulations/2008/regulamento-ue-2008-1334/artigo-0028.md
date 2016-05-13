@@ -4,7 +4,7 @@ O Regulamento (CE) n.º 110/2008 é alterado do seguinte modo:
 
 1. A alínea c) do n.º 2 do artigo 5.º passa a ter a seguinte redacção:
 
-«c) Contém substâncias aromatizantes, tal como definidas na alínea b) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho de, 16 de Dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros de alimentícios ([^20^](http://publications.europa.eu/resource/cellar/f89a2904-188d-4ec1-b41a-08d04a03d7ad.0015.02/DOC_1#E0020)) e preparações aromatizantes, tal como definidas na alínea d) do n.º 2 do artigo 3.º do referido regulamento;
+«c) Contém substâncias aromatizantes, tal como definidas na alínea b) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho de, 16 de Dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros de alimentícios ([^20^](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0020)) e preparações aromatizantes, tal como definidas na alínea d) do n.º 2 do artigo 3.º do referido regulamento;
 
 2. A alínea c) do n.º 3 do artigo 5.º passa a ter a seguinte redacção:
 
