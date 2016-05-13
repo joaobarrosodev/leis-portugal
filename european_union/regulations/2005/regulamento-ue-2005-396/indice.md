@@ -210,8 +210,6 @@
 
 > Milbemectina — código 0500000: milbemectina
 
-> Miclobutanil — código 1000000: alfa-(3-hidroxibutil)-alfa-(4-clorofenil)-1H-1,2,4- triazole-1-propanonitrilo (RH9090), expresso em miclobutanil
-
 > Espiroxamina — código 1000000: ácido carboxílico da espiroxamina, expresso em espiroxamina
 
 > Fenemedifame — código 1000000: fenemedifame (N-(3-hidroxifenil)carbamato de metilo) (MHPC), expresso em fenemedifame
@@ -234,7 +232,7 @@
 
 ## ANEXO IV
 
-[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º ►M82 (^43^)◄](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
+[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º ►M82 (^42^)◄](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
 
 ## ANEXO V
 
