@@ -30,4 +30,6 @@ m) Executar obras de recuperação, reparação ou beneficiação com vista à s
 
 3 - Junto da DCN funciona um serviço de apoio administrativo, chefiado por um chefe de departamento, ao qual compete coordenar todos os assuntos de natureza técnico-administrativa no âmbito da Divisão.
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 21/2016/M - Diário da República n.º 93/2016, Série I de 2016-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2016-74443081), em vigor a partir de 2016-05-14
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 19/99/M - Diário da República n.º 279/1999, Série I-B de 1999-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-1999-639916), em vigor a partir de 1999-12-01
