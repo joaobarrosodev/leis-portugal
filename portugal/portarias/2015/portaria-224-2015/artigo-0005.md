@@ -4,7 +4,7 @@
 
 2 - A prescrição de um medicamento inclui obrigatoriamente a respetiva denominação comum internacional (DCI) da substância ativa, a forma farmacêutica, a dosagem, a apresentação, a quantidade e a posologia.
 
-3 - A prescrição de medicamentos é feita por via eletrónica, sem prejuízo de, excecionalmente e nos casos previstos no artigo 8.º da presente portaria, poder ser feita por via manual.
+3 - A prescrição de medicamentos é feita por via eletrónica desmaterializada, sem prejuízo de, excecionalmente e nos casos previstos no artigo 8.º da presente portaria, poder ser feita por via manual.
 
 4 - Salvo o disposto nos n.os 5 a 8, em cada receita médica, podem ser prescritos:
 
@@ -25,3 +25,5 @@ a) No caso de receita materializada, ser prescritos em receita eletrónica renov
 b) No caso de receita desmaterializada, coexistir com outros medicamentos, com um limite máximo de seis embalagens por receita.
 
 9 - A SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E. e o INFARMED Autoridade Nacional do Medicamento e Produtos de Saúde, I. P., devem disponibilizar ao prescritor informação relativa a interações medicamentosas, por meios eletrónicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 138/2016 - Diário da República n.º 93/2016, Série I de 2016-05-13](https://diariodarepublica.pt/dr/detalhe/portaria/138-2016-74443078), em vigor a partir de 2016-05-14
