@@ -1,6 +1,6 @@
-###### Artigo 18.º — Competências da entidade gestora
+###### Artigo 18.º — Competências da entidade avaliadora
 
-1 - À entidade gestora, compete:
+1 - À entidade avaliadora, compete:
 
 a) Rececionar as candidaturas;
 
@@ -18,7 +18,7 @@ g) Reapreciar a candidatura, no prazo de dez dias úteis, na eventualidade de o 
 
 h) Comunicar ao promotor a decisão relativa à candidatura;
 
-i) Preparar o contrato de concessão de incentivos;
+i) Preparar o contrato de concessão de incentivos ou o termo de aceitação;
 
 j) Analisar os pedidos de pagamento de incentivo na vertente documental, contabilística e financeira;
 
@@ -30,7 +30,7 @@ m) Enviar para processamento os incentivos devidos;
 
 n) Propor a renegociação dos contratos;
 
-o) Submeter ao membro do Governo Regional responsável pela concessão do incentivo as propostas de encerramento dos processos e a atribuição dos prémios de realização;
+o) Submeter ao membro do Governo Regional responsável pela concessão do incentivo ou à Autoridade de Gestão do PO Açores 2020 as propostas de encerramento dos processos e a atribuição dos prémios de realização;
 
 p) Efetuar o acompanhamento durante o período de afetação dos projetos à atividade e localização;
 
@@ -39,3 +39,5 @@ q) Efetuar a gestão dos reembolsos do incentivo reembolsável ou, quando aplic�
 2 - No decorrer da avaliação das candidaturas, podem ser solicitados ao promotor esclarecimentos complementares, a prestar no prazo máximo de dez dias úteis, decorrido o qual, a ausência de resposta significa a desistência da candidatura.
 
 3 - Os prazos previstos nas alíneas e) e g) do n.º 1 suspendem-se sempre que, nos termos do número anterior, sejam solicitados esclarecimentos complementares.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 9/2016/A - Diário da República n.º 96/2016, Série I de 2016-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2016-74454667), em vigor a partir de 2016-05-19

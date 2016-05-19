@@ -10,7 +10,7 @@
 
 a) Ser exclusivamente utilizados nos estabelecimentos beneficiários do incentivo;
 
-b) Ser amortizáveis;
+b) Ser amortizáveis, exceto terrenos;
 
 c) Ser adquiridos em condições de mercado a terceiros não relacionados com o adquirente.
 
@@ -21,3 +21,5 @@ c) Ser adquiridos em condições de mercado a terceiros não relacionados com o 
 a) O projeto de investimento deve conduzir a um aumento líquido do número de trabalhadores do estabelecimento em causa, em comparação com a média dos doze meses anteriores, após dedução ao número de postos de trabalho previsto criar do número de postos de trabalho a suprimir durante o mesmo período de tempo;
 
 b) Os postos de trabalho devem ser preenchidos no prazo de quatro meses, após a data de conclusão do projeto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 9/2016/A - Diário da República n.º 96/2016, Série I de 2016-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2016-74454667), em vigor a partir de 2016-05-19

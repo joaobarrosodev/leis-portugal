@@ -24,7 +24,7 @@
 
 [Artigo 11.º — Concessão dos incentivos](artigo-0011.md)
 
-[Artigo 12.º — Contrato de concessão dos incentivos](artigo-0012.md)
+[Artigo 12.º — Aceitação da decisão e contrato de concessão dos incentivos](artigo-0012.md)
 
 [Artigo 13.º — Renegociação do contrato e cessão da posição contratual](artigo-0013.md)
 
@@ -32,11 +32,11 @@
 
 [Artigo 15.º — Pagamento do incentivo](artigo-0015.md)
 
-[Artigo 16.º — Antecipação do pagamento](artigo-0016.md)
+[Artigo 16.º — Adiantamento do pagamento](artigo-0016.md)
 
 [Artigo 17.º — Obrigações dos promotores](artigo-0017.md)
 
-[Artigo 18.º — Competências da entidade gestora](artigo-0018.md)
+[Artigo 18.º — Competências da entidade avaliadora](artigo-0018.md)
 
 [Artigo 19.º — Acompanhamento, fiscalização e avaliação](artigo-0019.md)
 
@@ -55,5 +55,7 @@
 [Artigo 26.º — Norma revogatória](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Formulário de pedido de auxílio ao investimento com finalidade regional](anexo/anexo.md)
