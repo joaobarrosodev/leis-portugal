@@ -1,4 +1,4 @@
-###### Artigo 16.º — Competência
+###### Artigo 17.º — Competência
 
 1 - Compete ao Coordenador Geral:
 
@@ -33,3 +33,5 @@ m) Outras que lhe sejam delegadas ou subdelegadas pelo conselho de administraç�
 3 - A competência a que se refere o número anterior pode ser delegada nos diretores de centro de saúde.
 
 4 - Não é permitida a acumulação das funções de Coordenador Geral com as de diretor de centro de saúde ou de unidade funcional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 22/2016/M - Diário da República n.º 98/2016, Série I de 2016-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2016-74502681), em vigor a partir de 2016-05-21

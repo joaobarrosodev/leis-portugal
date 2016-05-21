@@ -1,4 +1,4 @@
-###### Artigo 22.º — Direção dos centros de saúde
+###### Artigo 23.º — Direção dos centros de saúde
 
 1 - Ao Diretor do centro de saúde compete, designadamente:
 
@@ -27,3 +27,5 @@ k) Zelar pela manutenção das instalações e equipamentos em utilização no c
 l) Outras que lhe sejam delegadas ou subdelegadas pelo Coordenador Geral.
 
 2 - Sem prejuízo das competências dos titulares dos cargos de direção ou chefia integrados em carreiras, todos os trabalhadores do centro de saúde dependem hierarquicamente do Diretor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 22/2016/M - Diário da República n.º 98/2016, Série I de 2016-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2016-74502681), em vigor a partir de 2016-05-21
