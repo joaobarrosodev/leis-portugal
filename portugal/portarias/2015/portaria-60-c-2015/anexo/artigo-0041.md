@@ -14,12 +14,14 @@ d) Coordenação e gestão do projeto, fiscalização, coordenação de seguran�
 
 e) Aquisição de terrenos que se revelem imprescindíveis, sujeita ao limite de 10 % da despesa total elegível, desde que preenchidas as condições legais previstas;
 
-f) Aquisição e instalação de equipamento escolar, de equipamento informático, eletrónico e redes de informação, de comunicação e de monitorização;
+f) Aquisição e instalação de equipamento técnico e didático e de redes de informação e comunicação;
 
 g) Despesas relativas a ações de informação e publicidade imprescindíveis à operação e à divulgação e promoção dos resultados da mesma;
 
 h) Outras despesas ou custos necessários à boa execução da operação, desde que se enquadrem na tipologia e limites definidos na regulamentação nacional e europeia aplicável e sejam devidamente fundamentadas e discriminados pelo beneficiário e aprovados pela Autoridade de Gestão.
 
 3 - Não são elegíveis as despesas como tal definidas nos regulamentos europeus, bem como as intervenções de modernização de infraestruturas financiadas há menos de 10 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 148/2016 - Diário da República n.º 99/2016, Série I de 2016-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/148-2016-74498467), em vigor a partir de 2016-05-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-A/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-a-2015-67552509), em vigor a partir de 2015-06-20

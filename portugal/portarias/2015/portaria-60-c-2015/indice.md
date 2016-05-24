@@ -10,6 +10,8 @@
 
 [Artigo 2.º — Definições](anexo/artigo-0002.md)
 
+[Artigo 2.º-A — Eixos prioritários e prioridades de investimento](anexo/artigo-0002-a.md)
+
 [Artigo 3.º — Taxas de financiamento das despesas elegíveis](anexo/artigo-0003.md)
 
 [Artigo 4.º — Apresentação de candidaturas](anexo/artigo-0004.md)

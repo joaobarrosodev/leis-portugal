@@ -11,3 +11,5 @@ c) Eixo 2 Ensino e Qualificação do Capital Humano do programa operacional regi
 d) Eixo 7 Investir na educação, na formação e na formação profissional para a aquisição de competências e na aprendizagem ao longo da vida, do programa operacional regional de Lisboa;
 
 e) Eixo 7 Reforçar as competências, do programa operacional regional do Algarve.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 148/2016 - Diário da República n.º 99/2016, Série I de 2016-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/148-2016-74498467), em vigor a partir de 2016-05-24

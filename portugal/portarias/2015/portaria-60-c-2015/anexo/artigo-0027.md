@@ -19,3 +19,5 @@ i) PI 10.i - Redução do abandono escolar precoce e promoção da igualdade de 
 ii) PI 10.iii - Melhoria da igualdade de acesso à aprendizagem ao longo da vida, para todas as faixas etárias em contextos formais, não-formais e informais, atualização do conhecimento, das aptidões e das competências dos trabalhadores e promoção de percursos de aprendizagem flexíveis, inclusive através de orientação profissional e da validação das competências adquiridas;
 
 iii) PI 10.iv - Melhoria da pertinência dos sistemas do ensino e da formação ministrados para o mercado de trabalho, facilitação da transição da educação para o trabalho e reforço dos sistemas de ensino e formação profissionais e da sua qualidade, inclusive através de mecanismos de antecipação de competências, adaptação dos currículos e criação e desenvolvimento de sistemas de ensino baseados no trabalho, nomeadamente sistemas de ensino dual e de aprendizagem.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 148/2016 - Diário da República n.º 99/2016, Série I de 2016-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/148-2016-74498467), em vigor a partir de 2016-05-24
