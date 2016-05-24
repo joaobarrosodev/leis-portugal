@@ -16,6 +16,10 @@ e) Revogada.
 
 3 - A comunicação da penhora contém a assinatura electrónica qualificada do titular do órgão da execução, valendo como autenticação a certificação de acesso das conservatórias aos serviços electrónicos da administração tributária.
 
+5 - A penhora de imóveis pode também ser efetuada nos termos do Código de Processo Civil, com as especificidades previstas na presente lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2016 - Diário da República n.º 99/2016, Série I de 2016-05-23](https://diariodarepublica.pt/dr/detalhe/lei/13-2016-74498465), em vigor a partir de 2016-05-24
+
 > Alterado pelo/a Artigo 84.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 41.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01

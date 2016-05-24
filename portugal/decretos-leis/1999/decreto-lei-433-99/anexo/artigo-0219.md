@@ -8,7 +8,11 @@
 
 4 - Caso a dívida tenha garantia real onerando bens do devedor por estes começará a penhora que só prosseguirá noutros bens quando se reconheça a insuficiência dos primeiros para conseguir os fins da execução.
 
-5 - Quando exista plano de pagamento em prestações devidamente autorizado, e a execução fiscal deva prosseguir os seus termos normais, pode a penhora iniciar-se por bens distintos daqueles cujo valor pecuniário seja de mais fácil realização, quando indicados pelo executado e desde que o pagamento em prestações se encontre a ser pontualmente cumprido.
+5 - A penhora sobre o bem imóvel com finalidade de habitação própria e permanente está sujeita às condições previstas no artigo 244.º.
+
+6 - Quando exista plano de pagamento em prestações devidamente autorizado, e a execução fiscal deva prosseguir os seus termos normais, pode a penhora iniciar-se por bens distintos daqueles cujo valor pecuniário seja de mais fácil realização, quando indicados pelo executado e desde que o pagamento em prestações se encontre a ser pontualmente cumprido.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2016 - Diário da República n.º 99/2016, Série I de 2016-05-23](https://diariodarepublica.pt/dr/detalhe/lei/13-2016-74498465), em vigor a partir de 2016-05-24
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
