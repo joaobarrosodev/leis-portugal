@@ -10,6 +10,6 @@ c) A associação profissional ou organismo similar em que o prestador de servi�
 
 d) O título profissional ou, na falta deste, o título de formação do prestador de serviços e o Estado-Membro no qual ele foi concedido;
 
-e) Se o prestador de serviços exercer uma actividade sujeita a IVA, o número de identificação referido no n.º 1 do artigo 22.º da Sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — Sistema Comum do imposto sobre o valor acrescentado: matéria colectável uniforme ([^26^](http://publications.europa.eu/resource/cellar/92fa2e60-d5a9-40e8-8847-524743fee76e.0018.03/DOC_4#E0026));
+e) Se o prestador de serviços exercer uma actividade sujeita a IVA, o número de identificação referido no n.º 1 do artigo 22.º da Sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — Sistema Comum do imposto sobre o valor acrescentado: matéria colectável uniforme ([^26^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#E0026));
 
 f) Elementos circunstanciados relativos a um eventual seguro, ou a outro meio de protecção, individual ou colectiva, no tocante à responsabilidade profissional.

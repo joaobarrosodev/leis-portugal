@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-08-01 | REGULAMENTO (UE) N. o 623/2012 |
 | 2013-07-01 | DIRETIVA 2013/25/UE DO CONSELHO de 13 de maio de 2013 e mais 1 ato |
 | 2014-01-17 | DIRETIVA 2013/55/UE |
+| 2016-05-24 | DECISÃO DELEGADA (UE) 2016/790 |
