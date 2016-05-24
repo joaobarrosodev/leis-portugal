@@ -14,7 +14,11 @@ b) Enquanto não houver decisão definitiva ou transitada em julgado, que ponha 
 
 c) Desde a instauração até ao trânsito em julgado da ação de impugnação pauliana intentada pelo Ministério Público.
 
+d) Durante o período de impedimento legal à realização da venda de imóvel afeto a habitação própria e permanente.
+
 5 - O prazo de prescrição legal suspende-se, ainda, desde a instauração de inquérito criminal até ao arquivamento ou trânsito em julgado da sentença.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 13/2016 - Diário da República n.º 99/2016, Série I de 2016-05-23](https://diariodarepublica.pt/dr/detalhe/lei/13-2016-74498465), em vigor a partir de 2016-05-24
 
 > Alterado pelo/a Artigo 173.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
