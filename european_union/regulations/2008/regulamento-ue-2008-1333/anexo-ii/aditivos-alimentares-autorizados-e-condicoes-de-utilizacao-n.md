@@ -362,6 +362,23 @@
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (30): No leite para queijo ou teor equivalente no caso de ser adicionado após a remoção do soro lácteo e a adição de água |  |  |  |  |  |
+| [▼M65](http://publications.europa.eu/resource/celex/32016R0691) |  |  |  |  |  |
+| **01.9** | **Caseinatos alimentares** |  |  |  |  |
+| E 170 | Carbonato de cálcio | *quantum satis* |  |  |  |
+| E 331 | Citratos de sódio | *quantum satis* |  |  |  |
+| E 332 | Citratos de potássio | *quantum satis* |  |  |  |
+| E 333 | Citratos de cálcio | *quantum satis* |  |  |  |
+| E 380 | Citrato triamónico | *quantum satis* |  |  |  |
+| E 500 | Carbonatos de sódio | *quantum satis* |  |  |  |
+| E 501 | Carbonatos de potássio | *quantum satis* |  |  |  |
+| E 503 | Carbonatos de amónio | *quantum satis* |  |  |  |
+| E 504 | Carbonatos de magnésio | *quantum satis* |  |  |  |
+| E 524 | Hidróxido de sódio | *quantum satis* |  |  |  |
+| E 525 | Hidróxido de potássio | *quantum satis* |  |  |  |
+| E 526 | Hidróxido de cálcio | *quantum satis* |  |  |  |
+| E 527 | Hidróxido de amónio | *quantum satis* |  |  |  |
+| E 528 | Hidróxido de magnésio | *quantum satis* |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **02** | **Gorduras, óleos e emulsões de gorduras e óleos** |  |  |  |  |
 | **02.1** | **Gorduras e óleos essencialmente isentos de água (excepto a matéria gorda láctea anidra)** |  |  |  |  |
 | E 100 | Curcumina | *quantum satis* |  | Unicamente gorduras |  |
@@ -1700,9 +1717,11 @@
 | Grupo I | Aditivos |  |  | Excepto produtos das categorias 7.1.1 e 7.1.2 |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente pão de malte |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente pão pré-embalado em fatias e pão de centeio, [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Produtos de panificação e pastelaria**◄** parcialmente cozidos pré-embalados destinados à venda a retalho e pão com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** destinado à venda a retalho |  |
-| E 280-283 | Ácido propiónico – propionatos | 3 000 | (1) (6) | Unicamente pão pré-embalado em fatias e pão de centeio |  |
-| E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | Unicamente pão com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, pão parcialmente cozido pré-embalado, pãezinhos e pão pita pré-embalados, *pølsebrød, boller* e *dansk flutes* pré-embalados |  |
-| E 280-283 | Ácido propiónico – propionatos | 1 000 | (1) (6) | Unicamente pão pré-embalado |  |
+| [▼M64](http://publications.europa.eu/resource/celex/32016R0683) |  |  |  |  |  |
+| E 280-283 | Ácido propiónico — propionatos | 3 000 | (1) (6) | Unicamente pão pré-embalado em fatias e pão de centeio |  |
+| E 280-283 | Ácido propiónico — propionatos | 2 000 | (1) (6) | Unicamente pão com valor energético reduzido; pão parcialmente cozido pré-embalado; pãezinhos, «tortillas» e pão pita pré-embalados; *pølsebrød*, *boller* e *dansk flutes* pré-embalados |  |
+| E 280-283 | Ácido propiónico — propionatos | 1 000 | (1) (6) | Unicamente pão pré-embalado |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente *soda bread* |  |
 | [▼M47](http://publications.europa.eu/resource/celex/32014R1084) |  |  |  |  |  |
 | E 450 | Difosfatos | 12 000 | (4) | Unicamente massas com levedura refrigeradas e pré-embaladas, utilizadas como base para pizzas, quiches, tartes e produtos semelhantes |  |
