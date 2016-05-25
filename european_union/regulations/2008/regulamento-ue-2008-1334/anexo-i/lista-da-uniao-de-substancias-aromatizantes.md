@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0022) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -2556,9 +2556,13 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.036 | 3-Metil-1,2,4-tritiano | 43040-01-3 | 574 |  |  |  |  | CMPAA |
 | 15.038 | 2-Acetil-4-metiltiazole | 7533-07-5 |  | 11589 |  |  |  | AESA |
 | 15.039 | 2-Acetil-5-metiltiazole | 59303-17-2 |  |  |  |  |  | AESA |
-| 15.040 | 2-Acetiltiofeno | 88-15-3 |  | 11728 |  |  | 2 | AESA |
+| [▼M13](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
+| 15.040 | 2-Acetiltiofeno | 88-15-3 |  | 11728 |  |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.044 | 2-Butiltiazole | 37645-61-7 |  | 11597 |  |  |  | AESA |
-| 15.045 | 2-Butiltiofeno | 1455-20-5 |  |  |  |  | 4 | AESA |
+| [▼M13](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
+| 15.045 | 2-Butiltiofeno | 1455-20-5 |  |  |  |  |  | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.047 | 3,5-Diisobutil-1,2,4-tritiolano | 92900-67-9 |  |  |  |  |  | AESA |
 | 15.048 | 3,5-Diisopropil-1,2,4-tritiolano | 54934-99-5 |  |  |  |  |  | AESA |
 | 15.049 | 3,5-Dietil-1,2,4-tritiolano | 54644-28-9 | 1686 |  |  |  |  | AESA |
@@ -2584,9 +2588,10 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.069 | 4-Etil-5-metiltiazole | 52414-91-2 |  |  |  |  |  | AESA |
 | 15.071 | 2-Etiltiazole | 15679-09-1 |  |  |  |  |  | AESA |
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
+| 15.074 | 5-Etiltiofeno-2-carbaldeído | 36880-33-8 |  |  |  |  |  | EFSA |
+| 15.076 | 2-Hexiltiofeno | 18794-77-9 | 1764 | 11616 |  |  |  | EFSA |
 | [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
-| 15.074 | 5-Etiltiofeno-2-carbaldeído | 36880-33-8 |  |  |  |  | 2 | AESA |
-| 15.076 | 2-Hexiltiofeno | 18794-77-9 | 1764 | 11616 |  |  | 4 | CMPAA/AESA |
 | 15.078 | 2-Isobutil-4,5-dimetiltiazole | 53498-32-1 |  | 11617 |  |  |  | AESA |
 | 15.079 | 2-Isobutildi-hidro-4,6-dimetil-1,3,5-ditiazina | 101517-87-7 |  |  | No mínimo 64 % de 2-isobutil-4,6-dimetil- e 18 % de 4-isobutil-2,6-dimetil-; componentes secundários: pelo menos 13 % de 2,4,6-trimetil-1,3,5-ditiazina; 2,4-diisobutil-6-metil-1,3,5-ditiazina; 2,6-dimetil-4-butyldi-hidro-1,3,5-ditiazina; 1,3,5-tiadiazina substituída |  | 3 | AESA |
 | 15.080 | 2-Isopropil-4,5-dimetiltiazole | 53498-30-9 |  |  |  |  |  | AESA |
@@ -2601,10 +2606,11 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.087 | 2-Metil-3-mercaptotiofeno | 2527-76-6 |  |  |  |  |  | AESA |
 | 15.089 | 2-Metiltiazole | 3581-87-1 |  | 11626 |  |  |  | AESA |
 | [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
+| 15.093 | 2-Octiltiofeno | 880-36-4 |  |  |  |  |  | EFSA |
+| 15.096 | 2-Pentiltiofeno | 4861-58-9 | 2106 | 11634 |  |  |  | EFSA |
+| 15.097 | 2-Propioniltiofeno | 13679-75-9 |  | 11635 |  |  |  | EFSA |
 | [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
-| 15.093 | 2-Octiltiofeno | 880-36-4 |  |  |  |  | 4 | AESA |
-| 15.096 | 2-Pentiltiofeno | 4861-58-9 |  | 11634 |  |  | 4 | AESA |
-| 15.097 | 2-Propioniltiofeno | 13679-75-9 |  | 11635 |  |  | 2 | AESA |
 | 15.098 | 2-Propiltiazole | 17626-75-4 |  |  |  |  |  | AESA |
 | 15.103 | 1,2,4,5-Tetratiano | 291-22-5 |  |  |  |  |  | AESA |
 | 15.108 | 2-Tiofenometanotiol | 6258-63-5 |  |  |  |  |  | AESA |

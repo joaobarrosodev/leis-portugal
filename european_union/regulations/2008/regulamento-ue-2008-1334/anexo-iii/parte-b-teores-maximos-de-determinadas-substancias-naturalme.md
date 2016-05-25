@@ -3,7 +3,7 @@
 | Nome da substância | Géneros alimentícios compostos nos quais a presença da substância é limitada | Teor máximo mg/kg |
 | --- | --- | --- |
 | Beta-azarona | Bebidas alcoólicas | 1,0 |
-| 1-alil-4-metoxibenzeno, Estragol [(^1^)](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0024) | Lacticínios | 50 |
+| 1-alil-4-metoxibenzeno, Estragol [(^1^)](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0024) | Lacticínios | 50 |
 | Frutas, produtos hortícolas (incluindo cogumelos, raízes, tubérculos e leguminosas), frutos de casca rija e sementes transformados | 50 |  |
 | Produtos da pesca | 50 |  |
 | Bebidas não alcoólicas | 10 |  |
@@ -14,7 +14,7 @@
 | Microconfeitos destinados a refrescar o hálito | 3 000 |  |
 | Pastilha elástica | 1 000 |  |
 | Bebidas alcoólicas que contenham hortelã ou hortelã-pimenta | 200 |  |
-| 4-alil-1,2-dimetoxibenzeno, Metileugenol [(^1^)](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0024) | Lacticínios | 20 |
+| 4-alil-1,2-dimetoxibenzeno, Metileugenol [(^1^)](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0024) | Lacticínios | 20 |
 | Preparados de carne e produtos à base de carne, incluindo aves de capoeira e caça | 15 |  |
 | Preparados de peixe e produtos derivados de peixe | 10 |  |
 | Sopas e molhos | 60 |  |
@@ -28,12 +28,12 @@
 | Quassina | Bebidas não alcoólicas | 0,5 |
 | Produtos de panificação | 1 |  |
 | Bebidas alcoólicas | 1,5 |  |
-| 1-alil-3,4-metileno-dioxibenzeno, safrol [(^1^)](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0024) | Preparados de carne e produtos à base de carne, incluindo aves de capoeira e caça | 15 |
+| 1-alil-3,4-metileno-dioxibenzeno, safrol [(^1^)](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0024) | Preparados de carne e produtos à base de carne, incluindo aves de capoeira e caça | 15 |
 | Preparados de peixe e produtos derivados de peixe | 15 |  |
 | Sopas e molhos | 25 |  |
 | Bebidas não alcoólicas | 1 |  |
-| Teucrina A | Bebida espirituosa com sabor amargo ou «*bitter*» [(^2^)](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0025) | 5 |
-| Licores [(^3^)](http://publications.europa.eu/resource/cellar/7844ac3f-f4d3-47b1-bb88-7842606175f2.0015.02/DOC_1#E0026) com sabor amargo | 5 |  |
+| Teucrina A | Bebida espirituosa com sabor amargo ou «*bitter*» [(^2^)](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0025) | 5 |
+| Licores [(^3^)](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0026) com sabor amargo | 5 |  |
 | Outras bebidas alcoólicas | 2 |  |
 | Tuiona (alfa e beta) | Bebidas alcoólicas, à excepção das produzidas a partir da espécie Artemisia | 10 |
 | Bebidas alcoólicas produzidas a partir da espécie Artemisia | 35 |  |
