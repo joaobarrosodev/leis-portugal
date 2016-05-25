@@ -182,7 +182,11 @@
 
 ### Capítulo VI — Juntas médicas da Armada
 
+#### Secção I — Disposição geral
+
 [Artigo 74.º — Juntas médicas da Armada](artigo-0074.md)
+
+#### Secção II — Junta de Recrutamento e Classificação
 
 [Artigo 75.º — Dependência](artigo-0075.md)
 
@@ -198,6 +202,8 @@
 
 [Artigo 81.º — Gabinete de Avaliação da Condição Física e Psíquica](artigo-0081.md)
 
+#### Secção III — Juntas de saúde dos comandos
+
 [Artigo 82.º — Constituição das juntas](artigo-0082.md)
 
 [Artigo 83.º — Competências](artigo-0083.md)
@@ -208,6 +214,8 @@
 
 [Artigo 86.º — Decisão](artigo-0086.md)
 
+#### Secção IV — Junta de Saúde Naval
+
 [Artigo 87.º — Dependência](artigo-0087.md)
 
 [Artigo 88.º — Competências](artigo-0088.md)
@@ -217,6 +225,8 @@
 [Artigo 90.º — Apresentação à Junta de Saúde Naval](artigo-0090.md)
 
 [Artigo 91.º — Decisão](artigo-0091.md)
+
+#### Secção V — Junta Médica de Revisão da Armada
 
 [Artigo 92.º — Natureza](artigo-0092.md)
 
@@ -231,6 +241,8 @@
 [Artigo 97.º — Participação e audições](artigo-0097.md)
 
 [Artigo 98.º — Pareceres](artigo-0098.md)
+
+#### Secção VI — Disposições comuns
 
 [Artigo 99.º — Apoio administrativo](artigo-0099.md)
 
@@ -270,11 +282,19 @@
 
 [Artigo 112.º — Escola Naval](artigo-0112.md)
 
+#### Secção IV — Escolas e centros de formação do Sistema de Formação Profissional da Marinha
+
+##### Subsecção I — Disposições gerais
+
 [Artigo 113.º — Sistema de Formação Profissional da Marinha](artigo-0113.md)
 
 [Artigo 114.º — Escolas e centros de formação](artigo-0114.md)
 
+##### Subsecção II — Escolas do Sistema de Formação Profissional da Marinha
+
 [Artigo 115.º — Escola de Tecnologias Navais](artigo-0115.md)
+
+##### Subsecção III — Centros do Sistema de Formação Profissional da Marinha
 
 [Artigo 116.º — Centro Integrado de Treino e Avaliação Naval](artigo-0116.md)
 
@@ -286,17 +306,27 @@
 
 #### Secção VI — Órgãos de execução de serviços
 
+##### Subsecção I — Disposição geral
+
 [Artigo 119.º — Composição](artigo-0119.md)
+
+##### Subsecção II — Sistema de Saúde Naval
 
 [Artigo 120.º — Centro de Medicina Subaquática e Hiperbárica](artigo-0120.md)
 
 [Artigo 121.º — Centro de Medicina Naval](artigo-0121.md)
 
+##### Subsecção III — Laboratórios
+
 [Artigo 122.º — Laboratório de Análise Químicas](artigo-0122.md)
 
 [Artigo 123.º — Laboratório de Explosivos da Marinha](artigo-0123.md)
 
+##### Subsecção IV — Depósitos
+
 [Artigo 124.º — Depósito de Munições NATO de Lisboa](artigo-0124.md)
+
+##### Subsecção V — Outros órgãos
 
 [Artigo 125.º — Pontos de apoio naval](artigo-0125.md)
 
@@ -314,8 +344,6 @@
 
 [Artigo 130.º — Diretor da Comissão Cultural de Marinha](artigo-0130.md)
 
-##### Subsecção II — Academia de Marinha
-
 [Artigo 131.º — Aquário Vasco da Gama](artigo-0131.md)
 
 [Artigo 132.º — Banda da Armada](artigo-0132.md)
@@ -327,6 +355,8 @@
 [Artigo 135.º — Planetário Calouste Gulbenkian](artigo-0135.md)
 
 [Artigo 136.º — Revista da Armada](artigo-0136.md)
+
+##### Subsecção II — Academia de Marinha
 
 [Artigo 137.º — Academia de Marinha](artigo-0137.md)
 
@@ -375,6 +405,8 @@
 [Artigo 155.º — Norma revogatória](artigo-0155.md)
 
 [Artigo 156.º — Entrada em vigor](artigo-0156.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 113.º)](anexo-i/anexo.md)
 
