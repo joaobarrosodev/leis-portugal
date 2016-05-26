@@ -1,0 +1,3 @@
+###### Artigo 52.º — Fundamentação
+
+As decisões tomadas em aplicação da presente diretiva, que digam respeito à avaliação da conformidade ou da aptidão para utilização de componentes de interoperabilidade e à verificação dos subsistemas que constituem o sistema ferroviário da União, e as decisões tomadas em aplicação dos artigos 7.º, 12.º e 17.º devem ser fundamentadas de modo preciso. Essas decisões devem ser notificadas ao interessado o mais rapidamente possível e devem especificar as vias de recurso previstas na lei em vigor no Estado-Membro em questão, bem como os prazos dentro dos quais os recursos devem ser interpostos.
