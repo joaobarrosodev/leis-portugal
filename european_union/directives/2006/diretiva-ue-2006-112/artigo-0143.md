@@ -4,7 +4,7 @@
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/00fcac32-9996-4abd-ab6f-2c7a342d7576.0015.02/DOC_2#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/00fcac32-9996-4abd-ab6f-2c7a342d7576.0015.02/DOC_2#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/00fcac32-9996-4abd-ab6f-2c7a342d7576.0015.02/DOC_2#E0007)) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/f9685134-5a24-48ab-9914-e43bfddfa81a.0015.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/f9685134-5a24-48ab-9914-e43bfddfa81a.0015.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/f9685134-5a24-48ab-9914-e43bfddfa81a.0015.03/DOC_1#E0007)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 
