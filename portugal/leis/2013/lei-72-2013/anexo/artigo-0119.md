@@ -47,3 +47,5 @@ d) Quando o veículo deixe de ser utilizado na via pública, mediante apresenta�
 12 - O titular do registo de propriedade pode ainda requerer o cancelamento da matrícula, quando tenha transferido a propriedade do veículo a terceiro há mais de um ano e este não tenha procedido à respetiva atualização do registo de propriedade, mediante apresentação de pedido de apreensão de veículo, apresentado há mais de seis meses.
 
 13 - Quem infringir o prazo previsto no n.º 4 é sancionado com coima de (euro) 60 a (euro) 300.
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-A/2013 - Diário da República n.º 212/2013, 1º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-a-2013-263197), produz efeitos a partir de 2014-01-01

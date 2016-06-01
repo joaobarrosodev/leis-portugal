@@ -27,3 +27,5 @@ f) Número e identificação do documento que titula o exercício da atividade, 
 7 - No caso de existir aluguer operacional do veículo, aluguer de longa duração ou locação financeira, quando for identificado o locatário, é este notificado para proceder à identificação do condutor, nos termos do número anterior, sob pena de o processo correr contra ele.
 
 8 - Quem infringir o disposto nos n.os 6 e 7 é sancionado nos termos do n.º 2 do artigo 4.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 46-A/2013 - Diário da República n.º 212/2013, 1º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-a-2013-263197), produz efeitos a partir de 2014-01-01

@@ -28,8 +28,10 @@ m) A não utilização do sinal de pré-sinalização de perigo e das luzes avis
 
 n) A utilização, durante a marcha do veículo, de auscultadores sonoros e de aparelhos radiotelefónicos, salvo nas condições previstas no n.º 2 do artigo 84.º;
 
-o) A paragem e o estacionamento nas passagens assinaladas para a travessia de peões;
+o) A paragem e o estacionamento nas passagens assinaladas para a travessia de pões ou velocípedes;
 
 p) O transporte de passageiros menores ou inimputáveis sem que estes façam uso dos acessórios de segurança obrigatórios.
 
 2 - Considera-se igualmente grave a circulação de veículo sem seguro de responsabilidade civil, caso em que é aplicável o disposto na alínea b) do n.º 3 do artigo 135.º, com os efeitos previstos e equiparados nos n.os 2 e 3 do artigo 147.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/116-2015-70133808), em vigor a partir de 2016-06-01

@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — CÓDIGO DA ESTRADA](anexo/anexo.md)
 
 ## Título I — Disposições gerais
@@ -372,6 +374,8 @@
 
 [Artigo 121.º — Habilitação legal para conduzir](anexo/artigo-0121.md)
 
+[Artigo 121.º-A — Atribuição de pontos](anexo/artigo-0121-a.md)
+
 [Artigo 122.º — Regime probatório](anexo/artigo-0122.md)
 
 [Artigo 123.º — Carta de condução](anexo/artigo-0123.md)
@@ -436,9 +440,9 @@
 
 [Artigo 147.º — Inibição de conduzir](anexo/artigo-0147.md)
 
-[Artigo 148.º — Cassação do título de condução](anexo/artigo-0148.md)
+[Artigo 148.º — Sistema de pontos e cassação do título de condução](anexo/artigo-0148.md)
 
-[Artigo 149.º — Registo de infrações do condutor](anexo/artigo-0149.md)
+[Artigo 149.º — Registo de infrações](anexo/artigo-0149.md)
 
 ### Capítulo III — Garantia da responsabilidade civil
 

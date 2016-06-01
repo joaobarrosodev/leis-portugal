@@ -18,4 +18,6 @@ f) O condutor que saia de uma zona residencial ou de coexistência deve ceder pa
 
 3 - Quem infringir o disposto nas alíneas c), d) e e) do n.º 1 é sancionado com coima de (euro) 60 a (euro) 300.
 
-4 - Quem infringir o disposto na alínea f) do n.º 1 é sancionado com coima de (euro) 90 a (euro) 450.
+4 - Quem infringir o disposto na alínea f) do n.º 1 é sancionado com coima de (euro) 120 a (euro) 600.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/116-2015-70133808), em vigor a partir de 2016-06-01

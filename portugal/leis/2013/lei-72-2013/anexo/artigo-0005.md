@@ -12,8 +12,10 @@ b) Prejudicar a visibilidade nas curvas, cruzamentos ou entroncamentos;
 
 c) Perturbar a atenção do condutor, prejudicando a segurança da condução;
 
-d) Dificultar, restringir ou comprometer a comodidade e segurança da circulação de peões nos passeios.
+d) Dificultar, restringir ou comprometer a comodidade e segurança da circulação de peões nos passeios ou nas zonas de coexistência.
 
 4 - Quem infringir o disposto no n.º 2 é sancionado com coima de (euro) 100 a (euro) 500.
 
 5 - Quem infringir o disposto no n.º 3 é sancionado com coima de (euro) 700 a (euro) 3500, podendo ainda os meios de publicidade em causa ser mandados retirar pela entidade competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/116-2015-70133808), em vigor a partir de 2016-06-01
