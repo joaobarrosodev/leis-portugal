@@ -9,3 +9,7 @@
 4 - As superfícies forrageiras de sequeiro são consideradas na totalidade desde que a exploração agrícola mantenha, durante o período de retenção para cada espécie, um encabeçamento de bovinos, ovinos ou caprinos, em pastoreio, do próprio, expressos em CN por ha de superfície forrageira, igual ou superior a 0,2.
 
 5 - Caso o beneficiário não cumpra o encabeçamento previsto no número anterior devido aos casos de força maior referidos nas alíneas g), h) e i) do n.º 2 do artigo 33.º, mantém o direito à totalidade do pagamento das superfícies forrageiras.
+
+6 - Caso o montante total das candidaturas apresentadas exceda a dotação orçamental disponível, os montantes do apoio a conceder por beneficiário são objeto de rateio, reduzindo-se proporcionalmente em função do excesso verificado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 154-B/2016 - Diário da República n.º 104/2016, 1º Suplemento, Série I de 2016-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/154-b-2016-74590179), em vigor a partir de 2016-06-01, produz efeitos a partir de 2016-01-01

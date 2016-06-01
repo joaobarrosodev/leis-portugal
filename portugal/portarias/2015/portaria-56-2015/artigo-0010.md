@@ -13,3 +13,5 @@ d) Candidaturas respeitantes a beneficiários que recorram ao aconselhamento agr
 e) Candidaturas respeitantes a beneficiários em primeira instalação como jovem agricultor.
 
 2 - A hierarquização dos critérios constantes do número anterior, bem como a respetiva ponderação e critérios de desempate, são definidos pela autoridade de gestão e divulgados no portal do PDR 2020, em www.pdr-2020.pt, e no portal do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), em www.ifap.pt, aquando da abertura de candidaturas ao Pedido Único (PU).
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 154-B/2016 - Diário da República n.º 104/2016, 1º Suplemento, Série I de 2016-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/154-b-2016-74590179), em vigor a partir de 2016-06-01, produz efeitos a partir de 2016-01-01
