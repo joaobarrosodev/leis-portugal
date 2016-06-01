@@ -8,10 +8,8 @@ a) As medidas previstas no presente regulamento;
 
 b) As subdivisões comunitárias complementares, denominadas «subposições Taric», necessárias à aplicação de medidas comunitárias específicas enumeradas no anexo II;
 
-c) Qualquer outro elemento de informação necessário à aplicação ou à gestão dos códigos Taric e dos códigos adicionais, como definidos nos n.os 2 e 3 do artigo 3.o;
+c) Qualquer outro elemento de informação necessário à aplicação ou à gestão dos códigos Taric e dos códigos adicionais, como definidos nos n.^os^ 2 e 3 do artigo 3.º;
 
 d) As taxas dos direitos aduaneiros e outras imposições à importação e à exportação aplicáveis, incluindo as isenções de direitos e as taxas de direitos preferenciais aplicáveis na importação ou na exportação de mercadorias específicas;
 
 e) As medidas enumeradas no anexo II aplicáveis na importação ou na exportação de mercadorias específicas.
-
-[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31987R2658:PT:NOT)

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1987-09-07 | Regulamento (CEE) nº 2658/87 do Conselho de 23 de Julho de 1987 |
 | 2000-01-01 | leis-portugal (ato por identificar) |
+| 2016-06-01 | REGULAMENTO (CEE) N. o 3528/89 e mais 5 atos |

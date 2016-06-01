@@ -1,6 +1,6 @@
 ###### Artigo 8.º
 
-O Comité [►M3](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992R2913:PT:NOT) previsto no artigo 247. do Código Aduaneiro Comunitário ◄ pode examinar qualquer questão apresentada pelo seu presidente, quer por iniciativa deste, quer a pedido do representante de um Estado-membro:
+O Comité [**►M3**](http://publications.europa.eu/resource/celex/31992R2913) previsto no artigo 247. do Código Aduaneiro Comunitário**◄** pode examinar qualquer questão apresentada pelo seu presidente, quer por iniciativa deste, quer a pedido do representante de um Estado-membro:
 
 a) Relativa à Nomenclatura Combinada;
 

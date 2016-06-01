@@ -9,7 +9,3 @@ b) Atribuir códigos Taric e códigos adicionais;
 c) Actualizar de imediato a Taric;
 
 d) Divulgar de imediato, em formato electrónico, as alterações introduzidas na Taric.
-
-[▼M3](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992R2913:PT:NOT) —————
-
-[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31987R2658:PT:NOT)
