@@ -1,3 +1,0 @@
-###### Artigo 15.º
-
-Todas as informações de carácter confidencial ou prestadas a título confidencial estão cobertas pela obrigação de sigilo profissional. Essas informações não devem ser divulgadas pelas autoridades competentes sem autorização expressa da pessoa ou da autoridade que as prestou. A comunicação dessas informações deve ser, no entanto, autorizada quando as autoridades competentes forem obrigadas a fazê-lo por força das disposições em vigor, em particular no âmbito de acções judiciais. A divulgação ou comunicação dessas informações deve ter lugar sem prejuízo das disposições relativas à protecção de dados em vigor, em particular a Directiva 95/46/CE e o Regulamento (CE) n.º 45/2001.

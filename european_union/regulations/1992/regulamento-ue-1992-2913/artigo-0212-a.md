@@ -1,3 +1,0 @@
-###### Artigo 212.ºA
-
-Sempre que a regulamentação aduaneira preveja um tratamento pautal favorável de uma mercadoria devido à sua natureza ou ao seu destino especial, uma franquia ou uma isenção total ou parcial de direitos de importação ou de direitos de exportação nos termos dos artigos 21.º, 82.º, 145.º ou 184.º a 187.º, esse tratamento favorável, essa franquia ou essa isenção serão também aplicáveis nos casos de constituição de uma dívida aduaneira nos termos dos artigos 202.º a 205.º, 210.º ou 211.º, sempre que o comportamento do interessado não implique prática fraudulenta nem negligência manifesta e que este último apresente a prova de que se encontram reunidas as outras condições necessárias à aplicação do tratamento favorável, da franquia ou da isenção.

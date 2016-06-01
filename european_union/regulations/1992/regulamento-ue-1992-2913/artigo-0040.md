@@ -1,3 +1,0 @@
-###### Artigo 40.º
-
-As mercadorias introduzidas no território aduaneiro da Comunidade devem ser apresentadas à alfândega pela pessoa que as introduziu nesse território ou, se for caso disso, pela pessoa que assume a responsabilidade pelo seu transporte após terem entrado nesse território, com excepção das mercadorias transportadas em meios de transporte que atravessem as águas territoriais ou o espaço aéreo do território aduaneiro da Comunidade sem nele fazerem escala. A pessoa que apresenta as mercadorias deve fazer uma referência à declaração sumária ou à declaração aduaneira anteriormente apresentada no que respeita às mercadorias.

@@ -1,31 +1,9 @@
-de 12 de Outubro de 1992
+> 1992R2913 — PT — 01.06.2016 — 007.001
 
-que estabelece o Código Aduaneiro Comunitário
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-O CONSELHO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31992R2913) [REGULAMENTO (CEE) N.º 2913/92 DO CONSELHO](http://publications.europa.eu/resource/celex/31992R2913) [de 12 de Outubro de 1992](http://publications.europa.eu/resource/celex/31992R2913) [que estabelece o Código Aduaneiro Comunitário](http://publications.europa.eu/resource/celex/31992R2913) (JO L 302, 19.10.1992, p.1)
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os artigos 28º, 100ºA e 113º,
+**revogado por:**
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7530b201-46ea-47d6-b6fd-7cd541fa851e.0014.02/DOC_1#E0001)),
-
-Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/7530b201-46ea-47d6-b6fd-7cd541fa851e.0014.02/DOC_1#E0002)),
-
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/7530b201-46ea-47d6-b6fd-7cd541fa851e.0014.02/DOC_1#E0003)),
-
-Considerando que a Comunidade se baseia numa união aduaneira; que, no interesse tanto dos operadores económicos da Comunidade como no das administrações aduaneiras, se devem reunir num código as disposições de direito aduaneiro actualmente dispersas por inúmeros regulamentos e directivas comunitárias; que esta tarefa se reveste de primordial importância na perspectiva do mercado interno;
-
-Considerando que o código aduaneiro assim estabelecido, a seguir denominado «código», deve retomar a actual legislação comunitária; que há, no entanto, que introduzir modificações nessa legislação de modo a torná-la mais coerente, simplificá-la e preencher algumas lacunas existentes, a fim de adoptar uma legislação comunitária completa neste domínio;
-
-Considerando que, partindo de ideia de um mercado interno, o código deve conter normas e procedimentos gerais capazes de garantir a aplicação das medidas pautais e outras tomadas no plano comunitário no âmbito das trocas comerciais entre a Comunidade e os países terceiros, incluindo as medidas de política agrícola e de política comercial e tendo em conta as exigências dessas políticas comuns;
-
-Considerando que se revela oportuno precisar que o código se aplica sem prejuízo de disposições especiais para outras áreas; que semelhantes disposições especiais podem nomeadamente existir ou ser estabelecidas na área da legislação agrícola, estatística ou de política comercial e dos recursos próprios;
-
-Considerando que, para garantir o equilíbrio entre as necessidades das administrações aduaneiras de modo a garantir a boa aplicação da legislação aduaneira e o direito dos operadores económicos a um tratamento equitativo, devem ser nomeadamente dadas às referidas administrações possibilidades alargadas de controlo e aos referidos operadores o direito de recurso; que a instauração de um sistema de recursos aduaneiros requer que o Reino Unido introduza novos procedimentos administrativos, que não podem ser efectivos antes de 1 de Janeiro de 1995;
-
-Considerando que é necessário, tendo em conta a enorme importância de que se reveste para a Comunidade o comércio externo, suprimir ou, pelo menos, limitar na medida do possível as formalidades e os controlos aduaneiros;
-
-Considerando que importa garantir a aplicação uniforme do código e, para isso, prever um processso comunitário que permita aprovar as modalidades da sua aplicação dentro de prazos adequados; que se deve criar um Comité do código aduaneiro, a fim de garantir uma colaboração estreita e eficaz entre os Estados-membros e a Comissão nestes domínios;
-
-Considerando que, com a adopção das medidas de aplicação do código, se deve procurar, na medida do possível, prevenir as fraudes ou irregularidades susceptíveis de prejudicar o orçamento geral das Comunidades Europeias,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento (UE) n.o 952/2013 do Parlamento Europeu e do Conselho de 9 de outubro de 2013](http://publications.europa.eu/resource/celex/32013R0952) — L 269 — 1 — 10.10.2013
