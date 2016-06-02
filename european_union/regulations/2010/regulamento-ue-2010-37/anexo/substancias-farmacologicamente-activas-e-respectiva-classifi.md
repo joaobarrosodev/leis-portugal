@@ -162,6 +162,9 @@
 | Carbetocina | NÃO SE APLICA | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Carbonato de cálcio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Carbonato de cobalto | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M64](http://publications.europa.eu/resource/celex/32016R0710) |  |  |  |  |  |  |
+| Carbonato de cobre | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | Trato digestivo e metabolismo/suplementos minerais |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Carbonato de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | [▼M30](http://publications.europa.eu/resource/celex/32013R1057) |  |  |  |  |  |  |
 | Carbonato de manganês | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR NÃO EXIGIDO | NÃO SE APLICA | NENHUMA ENTRADA | Trato digestivo e metabolismo/sais minerais |
