@@ -6,7 +6,7 @@ a) Tenham a sua situação contributiva regularizada perante a administração f
 
 b) Não tenham dívidas ao Fundo;
 
-c) Não estejam inibidas de concorrer nos termos das alíneas b) e i) do n.º 1 do artigo 34.º da presente Portaria;
+c) Não estejam inibidas de concorrer nos termos das alíneas b) e i) do artigo 35.º da presente portaria;
 
 d) Demonstrem capacidade de financiamento do projeto;
 
@@ -25,3 +25,5 @@ d) O cumprimento das disposições legais nacionais e comunitárias, nos procedi
 e) A acreditação, nos termos legais, do titular do pedido, ou das entidades a que recorra, para efeitos de execução de atividades de formação;
 
 f) A comprovação de como será assegurada a contrapartida nacional, quando aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 156-A/2016 - Diário da República n.º 106/2016, 1º Suplemento, Série I de 2016-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/156-a-2016-74590252), em vigor a partir de 2016-06-03, produz efeitos a partir de 2015-11-25

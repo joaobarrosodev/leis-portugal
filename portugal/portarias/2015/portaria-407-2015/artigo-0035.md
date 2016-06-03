@@ -1,6 +1,6 @@
 ###### Artigo 35.º — Revogação da decisão
 
-1 - Os fundamentos para a revogação da decisão de aprovação do pedido de financiamento são os seguintes:
+Os fundamentos para a revogação da decisão de aprovação do pedido de financiamento são os seguintes:
 
 a) Falsas declarações;
 
@@ -14,7 +14,7 @@ e) Verificação posterior, em sede de acompanhamento ou auditoria, do incumprim
 
 f) Constatação de situação não regularizada face à administração fiscal, à segurança social ou ao Fundo, que coloque em causa a continuação das atividades;
 
-g) Não regularização das deficiências detetadas no prazo previsto no n.º 2 do artigo 28.º da presente Portaria;
+g) Não regularização das deficiências detetadas no prazo previsto no n.º 2 do artigo 29.º da presente portaria;
 
 h) Recusa das entidades ao controlo a que estejam legalmente sujeitas;
 
@@ -23,3 +23,5 @@ i) Declarações inexatas, incompletas ou desconformes sobre o processo de forma
 j) Inexistência de contabilização das despesas;
 
 k) Não apresentação atempada dos pedidos de pagamento de reembolso, ou do pedido saldo, exceto nos casos devidamente fundamentados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 156-A/2016 - Diário da República n.º 106/2016, 1º Suplemento, Série I de 2016-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/156-a-2016-74590252), em vigor a partir de 2016-06-03, produz efeitos a partir de 2015-11-25
