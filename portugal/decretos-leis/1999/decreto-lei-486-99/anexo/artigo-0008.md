@@ -12,6 +12,10 @@ c) Respeitem a instituições de investimento colectivo.
 
 3 - (Revogado.)
 
+4 - No caso de as informações trimestrais ou semestrais terem sido sujeitas a auditoria ou a revisão limitada, é incluído o relatório de auditoria ou de revisão ou, no caso de não terem sido, deve ser declarado tal facto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04
+
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 148/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

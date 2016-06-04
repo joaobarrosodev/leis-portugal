@@ -94,7 +94,7 @@
 
 [Artigo 16.º — Deveres de comunicação](anexo/artigo-0016.md)
 
-[Artigo 16.º-A — Liquidação e criação de mercado](anexo/artigo-0016-a.md)
+[Artigo 16.º-A — Isenção de dever de comunicação](anexo/artigo-0016-a.md)
 
 [Artigo 16.º-B — Participação qualificada não transparente](anexo/artigo-0016-b.md)
 
@@ -508,7 +508,7 @@
 
 [Artigo 163.º — Frustração de admissão à negociação](anexo/artigo-0163.md)
 
-[Artigo 163.º-A — Idioma](anexo/artigo-0163-a.md)
+[Artigo 163.º-A — Regime linguístico](anexo/artigo-0163-a.md)
 
 #### Secção II — Recolha de intenções de investimento
 
@@ -726,7 +726,7 @@
 
 [Artigo 237.º — Reconhecimento mútuo e cooperação](anexo/artigo-0237.md)
 
-[Artigo 237.º-A — Idioma](anexo/artigo-0237-a.md)
+[Artigo 237.º-A — Regime linguístico](anexo/artigo-0237-a.md)
 
 [Artigo 238.º — Regime do prospecto de admissão](anexo/artigo-0238.md)
 
@@ -746,15 +746,19 @@
 
 [Artigo 244.º — Regras gerais](anexo/artigo-0244.md)
 
-[Artigo 244.º-A — Escolha da autoridade competente](anexo/artigo-0244-a.md)
+[Artigo 244.º-A — Escolha do Estado membro competente](anexo/artigo-0244-a.md)
 
 [Artigo 245.º — Relatório e contas anuais](anexo/artigo-0245.md)
+
+[Artigo 244.º-B — Regime linguístico](anexo/artigo-0244-b.md)
 
 [Artigo 245.º-A — Relatório anual sobre governo das sociedades](anexo/artigo-0245-a.md)
 
 [Artigo 246.º — Informação semestral](anexo/artigo-0246.md)
 
-[Artigo 246.º-A — Informação trimestral e informação intercalar da administração](anexo/artigo-0246-a.md)
+[Artigo 245.º-B — Relatório sobre os pagamentos efetuados a Administrações Públicas](anexo/artigo-0245-b.md)
+
+[Artigo 246.º-A — Informação trimestral](anexo/artigo-0246-a.md)
 
 [Artigo 247.º — Regulamentação](anexo/artigo-0247.md)
 

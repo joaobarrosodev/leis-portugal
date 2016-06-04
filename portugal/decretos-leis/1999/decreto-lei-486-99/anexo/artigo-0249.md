@@ -14,7 +14,7 @@ b) Alteração, atribuição e pagamento ou exercício de quaisquer direitos ine
 
 c) Alteração dos direitos dos obrigacionistas que resultem, nomeadamente, de modificação das condições do empréstimo ou da taxa de juro;
 
-d) Emissão de acções e obrigações, com indicação dos privilégios e garantias de que beneficiam, incluindo informações sobre quaisquer procedimentos de atribuição, subscrição, cancelamento, conversão, troca ou reembolso;
+d) Emissão de ações, com indicação dos privilégios de que beneficiam, incluindo informações sobre quaisquer procedimentos de atribuição, subscrição, cancelamento, conversão, troca ou reembolso;
 
 e) Alterações aos elementos que tenham sido exigidos para a admissão dos valores mobiliários à negociação;
 
@@ -25,6 +25,8 @@ g) A deliberação da assembleia geral relativa aos documentos de prestação de
 3 - Os emitentes de acções no n.º 1 do artigo 244.º divulgam o número total de direitos de voto e o capital social no final de cada mês civil em que ocorra um aumento ou uma diminuição desse número total.
 
 4 - A convocatória para a assembleia de titulares de valores mobiliários representativos de dívida admitidos à negociação em mercado regulamentado deve respeitar o disposto no n.º 1 do artigo 23.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
 

@@ -1,18 +1,10 @@
-###### Artigo 237.º-A — Idioma
+###### Artigo 237.º-A — Regime linguístico
 
-1 - O prospecto de admissão pode ser, no todo ou em parte, redigido numa língua de uso corrente nos mercados financeiros internacionais:
+1 - Sem prejuízo do disposto no número seguinte, é aplicável ao prospeto de admissão, com as devidas adaptações, o disposto no artigo 163.º-A.
 
-a) Se os valores mobiliários a admitir tiverem um valor nominal igual ou superior a (euro) 100 000 ou, em caso de valores mobiliários sem valor nominal, se o valor inicial previsto de admissão for igual ou superior àquele montante;
+2 - O prospeto de admissão relativo a valores mobiliários não representativos de capital com valor nominal unitário igual ou superior a (euro) 100 000 ou, quando denominados noutra moeda, de valor equivalente na data de emissão, pode ser redigido em idioma aceite pela CMVM ou num idioma de uso corrente nos mercados financeiros internacionais, à escolha do emitente, do oferente ou da pessoa que solicita a admissão.
 
-b) Se tiver sido elaborado no âmbito de um pedido de admissão dirigido a mercados de vários Estados;
-
-c) Se a lei pessoal do emitente for estrangeira;
-
-d) Se se destinar a mercado ou segmento de mercado que, pelas suas características, apenas seja acessível a investidores qualificados.
-
-2 - Aos casos previstos nas alíneas b) e c) do número anterior é aplicável o n.º 2 do artigo 163.º-A.
-
-3 - A informação periódica relativa a emitentes de valores mobiliários admitidos à negociação nas situações previstas no artigo 163.º-A pode ser redigida numa língua de uso corrente nos mercados financeiros internacionais.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 

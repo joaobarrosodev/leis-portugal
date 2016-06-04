@@ -10,7 +10,9 @@ a) A oferta dirigida à generalidade dos accionistas de sociedade aberta, ainda 
 
 b) A oferta que, no todo ou em parte, seja precedida ou acompanhada de prospecção ou de recolha de intenções de investimento junto de destinatários indeterminados ou de promoção publicitária;
 
-c) A oferta dirigida a, pelo menos, 150 pessoas que sejam investidores não qualificados com residência ou estabelecimento em Portugal.
+c) A oferta dirigida a, pelo menos, 150 pessoas que sejam investidores não qualificados, por Estado membro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 

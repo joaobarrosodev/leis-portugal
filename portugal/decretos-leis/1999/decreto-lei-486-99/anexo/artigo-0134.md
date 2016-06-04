@@ -4,7 +4,7 @@
 
 2 - Exceptuam-se do disposto no número anterior:
 
-a) As ofertas de valores mobiliários a atribuir, por ocasião de uma fusão ou cisão, a pelo menos 150 acionistas que não sejam investidores qualificados, desde que esteja disponível, com pelo menos 15 dias de antecedência em relação à data da assembleia geral, um documento com informações consideradas pela CMVM equivalentes às de um prospeto;
+a) As ofertas de valores mobiliários a atribuir, por ocasião de uma fusão ou cisão, desde que esteja disponível, com pelo menos 15 dias de antecedência em relação à data da assembleia geral, um documento com informações consideradas pela CMVM equivalentes às de um prospeto;
 
 b) O pagamento de dividendos sob a forma de acções da mesma categoria das acções em relação às quais são pagos os dividendos, desde que esteja disponível um documento com informações sobre o número e a natureza das acções, bem como sobre as razões e características da oferta;
 
@@ -39,6 +39,8 @@ b) Os mercados no país terceiro em questão obedecem a normas claras e transpar
 c) Os emitentes de valores mobiliários estão sujeitos a requisitos de prestação periódica e permanente de informações para assegurar um nível elevado de proteção dos investidores; e
 
 d) A transparência e a integridade do mercado estão garantidas através da prevenção do abuso de mercado sob a forma de abuso de informação privilegiada e de manipulação de mercado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 
