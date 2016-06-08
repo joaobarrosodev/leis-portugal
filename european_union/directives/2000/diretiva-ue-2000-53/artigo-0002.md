@@ -22,7 +22,7 @@ Para efeitos da presente directiva, entende-se por:
 
 10. «Operadores económicos», os produtores, os distribuidores, as companhias de seguro automóvel, os operadores de instalações de recolha, desmantelamento, retalhamento, valorização e reciclagem e outras instalações de tratamento de veículos em fim de vida, incluindo os seus componentes e materiais.
 
-11. «Substância perigosa», qualquer substância que preencha os critérios para qualquer das seguintes classes ou categorias de perigo estabelecidas no anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^8^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#E0008));
+11. «Substância perigosa», qualquer substância que preencha os critérios para qualquer das seguintes classes ou categorias de perigo estabelecidas no anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^8^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#E0008));
 
 a) Classes de perigo 2.1 a 2.4, 2.6 e 2.7, 2.8 dos tipos A e B, 2.9, 2.10, 2.12, 2.13 das categorias 1 e 2, 2.14 das categorias 1 e 2, e 2.15 dos tipos A a F;
 

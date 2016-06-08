@@ -32,24 +32,30 @@
 
 [Requisitos técnicos mínimos para o tratamento nos termos dos n.^os^ 1 e 3 do artigo 6.º](anexo-i/requisitos-tecnicos-minimos-para-o-tratamento-nos-termos-dos.md)
 
-[ANEXO II](anexo-ii/anexo.md)
+## ANEXO II
+
+[Materiais e componentes isentos da aplicação do disposto no artigo 4.º, n.º 2, alínea a)](anexo-ii/materiais-e-componentes-isentos-da-aplicacao-do-disposto-no.md)
+
+[Notas:](anexo-ii/notas.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#src.E0001)) JO C 337 de 7.11.1997, p. 3 eJO C 156 de 3.6.1999, p. 5.
+> ([^1^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0001)) JO C 337 de 7.11.1997, p. 3 eJO C 156 de 3.6.1999, p. 5.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#src.E0002)) JO C 129 de 27.4.1998, p. 44.
+> ([^2^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0002)) JO C 129 de 27.4.1998, p. 44.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 11 de Fevereiro de 1999 (JO C 150 de 28.5.1999, p. 420), posição comum do Conselho de 29 de Julho de 1999 (JO C 317 de 4.11.1999, p. 19), decisão do Parlamento Europeu de 3 de Fevereiro de 2000 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 20 de Julho de 2000 e decisão do Parlamento Europeu de 7 de Setembro de 2000.
+> ([^3^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 11 de Fevereiro de 1999 (JO C 150 de 28.5.1999, p. 420), posição comum do Conselho de 29 de Julho de 1999 (JO C 317 de 4.11.1999, p. 19), decisão do Parlamento Europeu de 3 de Fevereiro de 2000 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 20 de Julho de 2000 e decisão do Parlamento Europeu de 7 de Setembro de 2000.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#src.E0004)) JO 196 de 16.8.1967, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/98/CE da Comissão (JO L 355 de 30.12.1998, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0004)) JO 196 de 16.8.1967, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/98/CE da Comissão (JO L 355 de 30.12.1998, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#src.E0005)) JO L 42 de 23.2.1970, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/91/CE do Parlamento Europeu e do Conselho (JO L 11 de 16.1.1999, p. 25).
+> ([^5^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0005)) JO L 42 de 23.2.1970, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/91/CE do Parlamento Europeu e do Conselho (JO L 11 de 16.1.1999, p. 25).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#src.E0006)) JO L 194 de 25.7.1975, p. 39. Directiva com a última redacção que lhe foi dada pela Decisão 96/350/CE da Comissão (JO L 135 de 6.6.1996, p. 32).
+> ([^6^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0006)) JO L 194 de 25.7.1975, p. 39. Directiva com a última redacção que lhe foi dada pela Decisão 96/350/CE da Comissão (JO L 135 de 6.6.1996, p. 32).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
+> ([^7^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#src.E0008)) JO L 353 de 31.12.2008, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0008)) JO L 353 de 31.12.2008, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/3da541b6-73ab-472d-8c6b-c73b9c042444.0018.03/DOC_1#src.E0009)) JO L 377 de 31.12.1991, p. 48.
+> ([^9^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0009)) JO L 377 de 31.12.1991, p. 48.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/281f9c39-5f10-4311-8e7d-b4c06ea9ffa7.0015.02/DOC_1#src.E0014)) Não se aplica aos pesos de equilibragem das rodas, às escovas de carbono dos motores elétricos e aos calços de travões.

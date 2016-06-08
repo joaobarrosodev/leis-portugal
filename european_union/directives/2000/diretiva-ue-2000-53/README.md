@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-12-01 | DIRECTIVA 2008/112/CE |
 | 2011-04-20 | Directiva 2011/37/UE |
 | 2013-06-11 | DIRETIVA 2013/28/UE |
+| 2016-06-08 | DIRETIVA (UE) 2016/774 |
