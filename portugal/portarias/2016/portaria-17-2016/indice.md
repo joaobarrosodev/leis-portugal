@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Coordenadas das captações](anexo-i/anexo.md)
 
 [Anexo II — Zona de proteção imediata](anexo-ii/anexo.md)
