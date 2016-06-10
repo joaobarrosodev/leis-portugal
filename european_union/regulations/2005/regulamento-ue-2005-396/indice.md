@@ -212,8 +212,6 @@
 
 > Espiroxamina — código 1000000: ácido carboxílico da espiroxamina, expresso em espiroxamina
 
-> Fenemedifame — código 1000000: fenemedifame (N-(3-hidroxifenil)carbamato de metilo) (MHPC), expresso em fenemedifame
-
 > Tiabendazol — código 1000000: soma do tiabendazol e do 5-hidroxitiabendazol
 
 > Tiofanato-metilo — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
@@ -232,7 +230,7 @@
 
 ## ANEXO IV
 
-[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º ►M82 (^42^)◄](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
+[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º ►M82 (^30^)◄](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
 
 ## ANEXO V
 

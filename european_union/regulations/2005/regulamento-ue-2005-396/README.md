@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-10-28 | REGULAMENTO (UE) 2015/400 e mais 2 atos |
 | 2016-02-12 | REGULAMENTO (UE) 2015/603 DA COMISSÃO de 13 de abril de 2015 e mais 3 atos |
 | 2016-05-13 | REGULAMENTO (UE) 2015/1910 e mais 8 atos |
+| 2016-06-10 | REGULAMENTO (UE) 2015/2075 e mais 1 ato |
