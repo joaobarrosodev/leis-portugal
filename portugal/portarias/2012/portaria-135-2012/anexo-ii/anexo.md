@@ -2,252 +2,242 @@
 
 Aveiro
 
-Centro Infantil da Arrifana.
+Centro Infantil de Aveiro
 
-Centro Infantil de Lourosa.
+Centro Infantil de Lourosa
 
-Centro Infantil de Espinho I.
+Centro Infantil de Espinho II
 
-Centro Infantil de Espinho II.
+Centro Infantil de Ílhavo
 
-Centro Infantil de Ílhavo.
+Centro Infantil de São João da Madeira
 
-Centro Infantil de Ovar.
+Centro Infantil de Santa Maria da Feira
 
-Centro Infantil de S. João da Madeira.
+Centro Infantil de Santa Maria de Lamas
 
-Centro Infantil de Santa Maria de Lamas.
+Centro Infantil de Cortegaça
 
-Colónia de Férias da Barra.
-
-Colónia de Férias da Torreira.
-
-Centro Infantil de Oliveira de Azeméis.
-
-Centro Infantil de Cortegaça.
-
-Casa da Criança.
-
-ATL do CSCDA 513.
+Casa da Criança de Albergaria-a-Velha
 
 Beja
 
-Casa Pia de Beja.
-
-Centro de Apoio à Terceira Idade.
-
-Centro Infantil de Ferreira do Alentejo.
-
-Estabelecimento de Educação Especial.
+Casa Pia de Beja (Centro Infantil Coronel Sousa Tavares)
 
 Braga
 
-Centro Infantil de Barcelos.
+Centro Infantil de Barcelos
 
-Centro Infantil de Guimarães.
+Centro Infantil de Guimarães
 
-Centro Infantil de Delães.
+Centro Infantil de Delães
 
-Centro Social de Bairro.
+Centro Social de Bairro
 
-Centro Social de Pousada de Saramagos.
+Centro Infantil de Pevidém
 
-Instituto Novais e Sousa.
+Centro Social de Pousada de Saramagos
 
-Colónia de Férias da Apúlia.
-
-Centro Infantil de Fafe.
+Centro Infantil de Fafe
 
 Bragança
 
-Centro Infantil de Bragança.
+Centro de Educação Especial de Bragança
 
-Lar de São Francisco.
+Centro Infantil de Bragança
+
+Lar de São Francisco
+
+Castelo Branco
+
+Centro Infantil de Alcains
+
+Centro Infantil de Castelo Branco I
+
+Centro Infantil de Castelo Branco II
+
+Centro Infantil de Teixoso - O Meu Cantinho
+
+Centro Infantil da Covilhã III - Bolinha de Neve
+
+Centro Infantil de Tortosendo - Capuchinho Vermelho
+
+Lar de Infância e Juventude Especializado Casa da Tapada da Renda - Louriçal do Campo
+
+Casa de Acolhimento de Jovens de Castelo Branco
 
 Coimbra
 
-Centro de Apoio de S. Martinho do Bispo - CATI.
+Centro Acolhimento do Loreto
 
-Centro de Reabilitação de Paralisia Cerebral de Coimbra.
+Centro de Apoio à Terceira Idade de São Martinho do Bispo - CATI
 
-Centro Infantil de Coimbra.
+Centro de Reabilitação de Paralisia Cerebral de Coimbra
 
-Centro Infantil de Miranda do Corvo.
+Centro Infantil de Coimbra Centro Infantil de Miranda do Corvo Instituto de Surdos de Bencanta
 
-Centro Infantil de Montes Claros.
+Évora
 
-Instituto de Surdos de Bencacanta.
+Casa de Acolhimento dos Pinheiros
 
 Faro
 
-Creche e Jardim-de-Infância de Albufeira O Búzio.
+Creche e Jardim-de-Infância de Albufeira O Búzio
 
-Centro de Bem-Estar Infantil de Nossa Senhora de Fátima.
+Centro de Bem-Estar Infantil de Nossa Senhora de Fátima
 
-Jardim-de-Infância de Tavira O Pinóquio.
+Jardim-de-Infância de Tavira O Pinóquio
 
-Jardim-de-Infância de Sagres A Alvorada.
+Jardim-de-Infância de Sagres A Alvorada
 
-Jardim-de-Infância de Cabanas A Boneca.
+Jardim-de-Infância de Cabanas A Boneca
 
-Jardim-de-Infância de Santa Luzia O Girassol.
+Jardim-de-Infância de Santa Luzia O Girassol
 
 Guarda
 
-Semi-Internato de Deficientes de Seia.
+Infantário Favo de Mel - Manteigas
 
-Lar Feminino da Guarda.
+Lar Feminino da Guarda
 
 Leiria
 
-Centro Infantil da Nazaré.
+Centro Infantil da Nazaré o Balancé
 
-Centro Infantil de Peniche.
+Centro Infantil de Peniche O Traquinas
 
-Centro Infantil da Marinha Grande/ATL.
+Centro Infantil da Marinha Grande/ATL Arco-Íris
 
-Internato Masculino de Leiria.
+Internato Masculino de Leiria
+
+Lar Residencial de Alcobaça
 
 Lisboa
 
-Casa da Luz.
+Casa da Luz
 
-Centro de Apoio Social do Pisão.
+Centro de Apoio Social do Pisão
 
-Centro Infantil de Alvalade I.
+Centro Infantil de Alvalade I
 
-Centro Infantil de Alvalade II.
+Centro Infantil de Alvalade II
 
-Colónia de Férias da Praia Azul.
+Colónia de Férias da Praia Azul
 
-Instituto Adolfo Coelho.
+Lar de Santa Tecla
 
-Lar de Santa Tecla.
+Lar Madre Teresa de Saldanha
 
-Lar Madre Teresa de Saldanha.
+Mansão de Santa Maria de Marvila
 
-Mansão de Santa Maria de Marvila.
+Centro de Acolhimento Temporário de Tercena
 
-Centro de Acolhimento Temporário de Tercena.
+Centro de Apoio a Jovens Deficientes (CAO Luz)
 
-Centro de Apoio a Jovens Deficientes.
+Centro Infantil A-da-Beja
 
-Centro Infantil A-da-Beja.
+Centro Infantil Olivais Sul
 
-Centro Infantil Olivais Sul.
+Casa de Repouso de Cascais
 
-Casa da Alameda.
+Centro de Acolhimento Temporário Francisca Lindoso/Centro Infantil da Madorna (Instituto da Sagrada Família)
 
-Casa da Boavista.
+Centro de Reabilitação de Paralisia Cerebral Calouste Gulbenkian
 
-Casa da Fonte.
+Centro Infantil da Parede
 
-Casa das Marés.
+Centro Infantil de Odivelas
 
-Casa de Repouso de Cascais.
+Lar de Odivelas
 
-Casa do Lago - Centro de Acolhimento de Emergência.
+Lar de Santa Clara
 
-Centro Comunitário de Telheiras.
+Portalegre
 
-Instituto da Sagrada Família da Madorna - Centro de Acolhimento Temporário Francisca Lindoso.
+Centro Infantil de Santa Eulália
 
-Centro de Apoio a Deficientes Visuais.
+Internato Distrital de N.ª Sr.ª da Conceição
 
-Centro de Apoio Laboral de Benfica.
+Internato Distrital de Santo António
 
-Centro de Apoio Social de Lisboa.
-
-Centro de Dia do Engenheiro Álvaro de Sousa.
-
-Centro de Estudo e Apoio à Criança e à Família.
-
-Centro de Reabilitação de Paralisia Cerebral Calouste Gulbenkian.
-
-Centro de Reabilitação Nossa Senhora dos Anjos.
-
-Centro Infantil O Roseiral.
-
-Centro Infantil da Parede.
-
-Centro Infantil de Odivelas.
-
-Centro Infantil de Ribamar.
-
-Centro Infantil de Santos-o-Novo.
-
-Centro Infantil Manuel da Maia.
-
-Centro Infantil Olivais Norte.
-
-Centro Infantil Visconde Valmor.
-
-Centro Residencial Arco-Íris.
-
-Instituto Médico Pedagógico e Centro Residencial Condessa de Rilvas.
-
-Lar Branco Rodrigues.
-
-Lar da Luz.
-
-Lar de Odivelas.
-
-Lar de Santa Clara.
-
-Recolhimentos da Capital.
-
-Lar Escola Araújo.
+Centro Infantil de Santo António das Areias
 
 Porto
 
-Centro de Educação Especial do Dr. Leonardo Coimbra.
+Centro de Educação Especial do Dr. Leonardo Coimbra
 
-Centro de Reabilitação de Paralisia Cerebral do Porto.
+Centro de Reabilitação de Paralisia Cerebral do Porto
 
-Centro Infantil A Minha Janela.
+Centro Infantil de Crestuma
 
-Centro Infantil de S. Mamede de Infesta.
+Centro Infantil A Minha Janela
 
-Colónia de Férias da Praia da Árvore.
+Centro Infantil de São Mamede de Infesta
 
-Jardim de Infância M. Pires Quesado.
+Colónia de Férias da Praia da Árvore
 
-Lar Monte dos Burgos.
+Jardim-de-Infância Monsenhor Pires Quesado
 
-Centro Infantil de Matosinhos.
+Lar Monte dos Burgos
+
+Centro Infantil de Matosinhos
+
+Centro Infantil de Santo Tirso
+
+Centro Infantil de Valbom
+
+Centro Infantil do Bougado/Trofa
+
+Serviços de Assistência e Organização de Maria (SAOM)
+
+Associação dos Pescadores Aposentados de Matosinhos (Casa dos Pescadores)
+
+Casa da Amizade - Centro de Apoio aos Sem-Abrigo
+
+Santarém
+
+Lar de Idosos de S. Domingos
 
 Setúbal
 
-Centro de Santo André O Moinho.
+Centro de Bem-Estar da Baixa da Banheira
 
-Centro Infantil da Trafaria.
+Centro de Bem-Estar Social do Laranjeiro
 
-Centro Infantil Setúbal II.
+Centro de Santo André O Moinho
 
-Centro Infantil do Barreiro.
+Centro Infantil da Costa da Caparica
 
-Centro Infantil do Lousal.
+Centro Infantil da Trafaria
 
-Infantário e Jardim-de-lnfância da Romeira.
+Centro Infantil de Alcácer do Sal
 
-Viana do Castelo
+Centro Infantil de Sines - A Conchinha
 
-Centro Infantil de Caminha.
+Centro Infantil do Barreiro - O Caracol
 
-Centro Infantil de Vila Praia de Âncora.
+Centro Infantil do Lavradio - O Barquinho
 
-Centro Infantil de Darque.
+Centro Infantil do Lousal
 
-Centro Infantil do Cabedelo.
+Centro Infantil Setúbal I - O Ninho
+
+Centro Infantil Setúbal II - O Comboio
+
+Infantário e Jardim-de-Infância da Romeira
+
+Centro de Apoio à Terceira Idade - CATI
 
 Vila Real
 
-Escola de Ensino Especial de Vila Real.
+Escola de Ensino Especial de Vila Real
 
 Viseu
 
-Infantário do Caramulo.
+Infantário do Caramulo
 
-Internato Vítor Fontes.
+Internato Vítor Fontes
 
-Lar de S. José.
+Lar de S. José
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 160/2016 - Diário da República n.º 111/2016, Série I de 2016-06-09](https://diariodarepublica.pt/dr/detalhe/portaria/160-2016-74661191), em vigor a partir de 2016-06-14
