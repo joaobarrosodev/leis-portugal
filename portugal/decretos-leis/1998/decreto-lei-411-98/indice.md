@@ -88,6 +88,8 @@
 
 [Artigo 31.º — Modelos](artigo-0031.md)
 
+[Artigo 31.º-A — Honras do Panteão Nacional](artigo-0031-a.md)
+
 [Artigo 32.º — Norma revogatória](artigo-0032.md)
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
