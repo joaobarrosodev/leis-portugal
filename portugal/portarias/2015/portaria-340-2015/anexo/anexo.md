@@ -137,3 +137,5 @@ A utilização do tubo de poliamida apenas pode ser permitida nas calhas técnic
 Deve existir frigorífico de modelo laboratorial próprio para a conservação de medicamentos, certificado para o efeito, equipado com registador de temperatura e alarme.
 
 (1) Em substituição do segundo grupo eletrogéneo com motor de combustão interna, poder-se-á recorrer a outro tipo de alimentação alternativa, tal como uma UPS - Unidade de Alimentação Ininterrupta, não havendo critério de obrigatoriedade neste aspeto, deixando-se margem para que, desde que tecnicamente bem fundamentada, seja utilizada uma ou outra solução.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 165/2016 - Diário da República n.º 112/2016, Série I de 2016-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/165-2016-74671910), em vigor a partir de 2016-06-15

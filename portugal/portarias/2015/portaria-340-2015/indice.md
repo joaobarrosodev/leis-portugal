@@ -40,7 +40,7 @@
 
 [Artigo 12.º — Referenciação de utentes na RNCP](artigo-0012.md)
 
-[Artigo 13.º — Transferência de utentes na RNCP](artigo-0013.md)
+[Artigo 13.º — Referenciação de utentes da RNCP para a RNCCI](artigo-0013.md)
 
 #### Secção VI — Condições de instalação das unidades da RNCP
 
@@ -51,5 +51,7 @@
 ### Capítulo III — Disposições finais
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — RNCP - Rede Nacional de Cuidados Paliativos](anexo/anexo.md)

@@ -4,12 +4,14 @@ Compete às equipas locais no seu âmbito de referência:
 
 a) Proceder à admissão ou readmissão dos doentes com necessidade de cuidados paliativos;
 
-b) Articular com as outras equipas locais a afetação ou a transferência de doentes, tendo em vista a prestação de cuidados paliativos eficazes, oportunos e eficientes àqueles que, independentemente da idade e patologia, cumpram os critérios definidos pela Comissão;
+b) Articular com as outras equipas locais a afetação ou a transferência de doentes, tendo em vista a prestação de cuidados paliativos eficazes, oportunos e eficientes àqueles que, independentemente da idade e patologia, deles necessitem;
 
-c) Articular-se com as Equipas Coordenadoras Regionais da RNCCI;
+c) [Revogada];
 
 d) Definir e concretizar, em relação a cada doente, um plano individual de cuidados;
 
 e) Divulgar junto da população a informação sobre cuidados paliativos e acesso à RNCP;
 
 f) Articular-se com os outros prestadores de cuidados de saúde, na sua área de influência.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 165/2016 - Diário da República n.º 112/2016, Série I de 2016-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/165-2016-74671910), em vigor a partir de 2016-06-15
