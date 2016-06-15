@@ -1,3 +1,0 @@
-###### Artigo 15.º — Interoperabilidade no interior do sistema ferroviário comunitário
-
-Sem prejuízo das derrogações previstas no artigo 7.º da directiva relativa à interoperabilidade ferroviária, a Agência examina, do ponto de vista da interoperabilidade, a pedido da Comissão, os projectos de concepção e/ou construção, de renovação ou de valorização do subsistema para os quais seja apresentado um pedido de apoio financeiro comunitário. A Agência emite um parecer sobre a conformidade do projecto com as ETI aplicáveis num prazo a acordar com a Comissão em função da importância do projecto e dos recursos disponíveis, que não pode ser superior a dois meses.

@@ -1,3 +1,0 @@
-###### Artigo 16.º-C — Pessoal de acompanhamento
-
-Nos termos do artigo 28.º da directiva relativa aos maquinistas, a Agência determina, num relatório a apresentar até 4 de Junho de 2009, e tendo em conta a ETI relativa à exploração e gestão do tráfego elaborada ao abrigo das Directivas 96/48/CE e 2001/16/CE, o perfil e as tarefas dos outros membros da tripulação que efectuam tarefas críticas em termos de segurança e cujas qualificações profissionais contribuem, por essa razão, para a segurança ferroviária, que deverão ser regulados a nível comunitário através de um sistema de licenças e/ou certificados que pode ser semelhante ao sistema estabelecido pela directiva relativa aos maquinistas.
