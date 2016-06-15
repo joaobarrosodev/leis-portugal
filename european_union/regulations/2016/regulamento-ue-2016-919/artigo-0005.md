@@ -1,0 +1,3 @@
+###### Artigo 5.º — Notificação de informações sobre a verificação do ETCS e do GSM-R de via
+
+Em conformidade com o disposto no ponto 6.1.2.3 do anexo, os Estados-Membros devem garantir que, quando dão início ao processo de verificação CE de um subsistema de controlo-comando e sinalização de via, sejam disponibilizadas à Agência Ferroviária Europeia, com a maior brevidade possível, as normas de engenharia e os cenários de ensaio operacionais preliminares relacionados com as interações entre as partes relativas ao ETCS e ao GSM-R e as partes correspondentes do subsistema de controlo-comando e sinalização de bordo. A Agência Ferroviária Europeia deve ser informada de todas as alterações introduzidas nos cenários de ensaios operacionais utilizados durante a verificação CE.

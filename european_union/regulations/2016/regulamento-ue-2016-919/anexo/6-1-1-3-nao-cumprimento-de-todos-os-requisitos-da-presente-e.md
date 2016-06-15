@@ -1,0 +1,11 @@
+### 6.1.1.3. Não cumprimento de todos os requisitos da presente ETI
+
+No que respeita à verificação do cumprimento dos requisitos essenciais através da conformidade com os parâmetros fundamentais, e sem prejuízo das obrigações estabelecidas no capítulo 7 da presente ETI, os componentes de interoperabilidade do subsistema de controlo-comando e sinalização e os subsistemas que não implementem todas as funções, níveis de desempenho e interfaces especificados no capítulo 4 (incluindo as especificações referenciadas no anexo A) podem obter certificados CE de conformidade ou, respetivamente, certificados de verificação, nas seguintes condições de emissão e de utilização desses certificados:
+
+1. O requerente da verificação CE de um subsistema de controlo-comando e sinalização de via é responsável por decidir das funções, do nível de desempenho e das interfaces que devem ser implementados para atingir os objetivos do serviço e garantir que não sejam exportados para os subsistemas de controlo-comando e sinalização de bordo quaisquer requisitos contraditórios com as ETI ou que as excedam;
+
+2. O funcionamento de um subsistema de controlo-comando e sinalização de bordo que não implemente todas as funções, níveis de desempenho e interfaces especificados na presente ETI pode ser submetido a condições ou restrições para efeitos de compatibilidade e/ou integração segura com os subsistemas de controlo-comando e sinalização de via. Sem prejuízo das funções de um organismo notificado descritas na legislação da União aplicável e documentos conexos, o requerente da verificação CE é responsável por assegurar que o processo técnico fornece todas as informações de que um operador precisa para identificar essas condições e restrições;
+
+3. O Estado-Membro pode recusar, por razões devidamente justificadas, a autorização de entrada em serviço *—* ou impor condições e restrições de exploração — dos subsistemas de controlo-comando e sinalização que não implementem todas as funções, níveis de desempenho e interfaces especificados na presente ETI.
+
+Se um componente de interoperabilidade do subsistema de controlo-comando e sinalização ou o subsistema não implementarem todas as funções, níveis de desempenho e interfaces especificados na presente ETI, são aplicáveis as disposições do ponto 6.4.3.

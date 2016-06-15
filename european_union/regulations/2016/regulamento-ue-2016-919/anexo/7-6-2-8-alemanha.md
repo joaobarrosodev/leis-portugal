@@ -1,0 +1,6 @@
+### 7.6.2.8. Alemanha
+
+| Caso específico | Categoria | Notas |
+| --- | --- | --- |
+| 4.2.10 Sistemas de deteção de comboios instalados na viaÍndice 77, ponto 3.1.7.1:A carga mínima por eixo dos veículos para circulação nas linhas específicas indicadas no registo da infraestrutura é de 5 t Este caso específico aplica-se apenas aos veículos; não altera os requisitos técnicos para os sistemas de deteção de comboios especificados no índice 77 nem as disposições do ponto 7.2.8 relacionadas com a sua aplicação | T3 | Este caso específico é necessário enquanto forem utilizados circuitos de via do tipo WSSB |
+| 4.2.10 Sistemas de deteção de comboios instalados na viaÍndice 77, ponto 3.1.2.2:Para velocidades não superiores a 140 km/h, a distância ai (figura 1) entre dois eixos consecutivos (relativos aos 5 primeiros eixos da composição ou ao conjunto dos eixos se o número total de eixos for inferior a 5) deve, em qualquer caso, ser inferior a 1 000 mm Este caso específico aplica-se apenas aos veículos; não altera os requisitos técnicos para os sistemas de deteção de comboios especificados no índice 77 nem as disposições do ponto 7.2.8 relacionadas com a sua aplicação | T3 | Este caso específico é necessário enquanto forem utilizadas passagens de nível de proteção do tipo EBUET 80. |

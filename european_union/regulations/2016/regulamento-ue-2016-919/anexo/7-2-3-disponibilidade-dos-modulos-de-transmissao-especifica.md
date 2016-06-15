@@ -1,0 +1,5 @@
+### 7.2.3. Disponibilidade dos módulos de transmissão específica
+
+Se as linhas abrangidas pelo âmbito de aplicação da presente ETI não estiverem equipadas com o sistema de proteção de comboios de classe A, o Estado-Membro deve envidar todos os esforços para assegurar a disponibilidade de um módulo de transmissão específica (STM) externo para o(s) seu(s) sistema(s) antigo(s) de proteção de comboios de classe B.
+
+Neste contexto, deve ter-se devidamente em conta a necessidade de garantir um mercado aberto para os STM, em condições comerciais justas. Se, por razões de ordem técnica ou comercial ([^13^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#E0025)), não for possível garantir a disponibilidade de um STM, o Estado-Membro em causa deve informar o Comité a que é feita referência no artigo 29.º, n.º 1, da Diretiva 2008/57/CE das razões subjacentes a esse problema e das medidas de atenuação que tenciona adotar para permitir o acesso dos operadores, nomeadamente dos operadores estrangeiros, à sua infraestrutura.
