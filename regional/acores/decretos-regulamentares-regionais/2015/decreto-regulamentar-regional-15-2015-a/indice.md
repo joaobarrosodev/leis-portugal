@@ -52,6 +52,8 @@
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Área Bruta Máxima por Tipologia](anexo-i/anexo.md)
 
 [Anexo II — TABELA I](anexo-ii/anexo.md)
