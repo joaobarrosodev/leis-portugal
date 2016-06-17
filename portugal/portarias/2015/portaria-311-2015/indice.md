@@ -85,3 +85,57 @@
 [Artigo 35.º — Norma Revogatória](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Figuras ilustrativas ao presente anexo](anexo/anexo.md)
+
+[Artigo 1.º — Materiais e equipamentos](anexo/artigo-0001.md)
+
+[Artigo 2.º — Posicionamento do posto de praia na UB](anexo/artigo-0002.md)
+
+[Artigo 3.º — Posicionamento do posto de piscina](anexo/artigo-0003.md)
+
+[Artigo 4.º — Posto de praia](anexo/artigo-0004.md)
+
+[Artigo 5.º — Posto de piscina](anexo/artigo-0005.md)
+
+[Artigo 6.º — Cadeira telescópica](anexo/artigo-0006.md)
+
+[Artigo 7.º — Cercado de proteção do posto de praia](anexo/artigo-0007.md)
+
+[Artigo 8.º — Armação de praia](anexo/artigo-0008.md)
+
+[Artigo 9.º — Armação do posto de piscina](anexo/artigo-0009.md)
+
+[Artigo 10.º — Mastro de sinais](anexo/artigo-0010.md)
+
+[Artigo 11.º — Bandeiras de sinais](anexo/artigo-0011.md)
+
+[Artigo 12.º — Boia circular](anexo/artigo-0012.md)
+
+[Artigo 13.º — Boia torpedo](anexo/artigo-0013.md)
+
+[Artigo 14.º — Cinto de salvamento](anexo/artigo-0014.md)
+
+[Artigo 15.º — Prancha de salvamento](anexo/artigo-0015.md)
+
+[Artigo 16.º — Carretel](anexo/artigo-0016.md)
+
+[Artigo 17.º — Vara de salvamento](anexo/artigo-0017.md)
+
+[Artigo 18.º — Mala de primeiros socorros](anexo/artigo-0018.md)
+
+[Artigo 19.º — Plano rígido com cintas de fixação e imobilizador de cabeça](anexo/artigo-0019.md)
+
+[Artigo 20.º — Material complementar de informação, vigilância, socorro e salvamento](anexo/artigo-0020.md)
+
+[Artigo 21.º — Embarcação de pequeno porte](anexo/artigo-0021.md)
+
+[Artigo 22.º — Viatura 4x4 preparada para assistência a banhistas](anexo/artigo-0022.md)
+
+[Artigo 23.º — Moto de salvamento marítimo](anexo/artigo-0023.md)
+
+[Artigo 25.º — Torre de vigia](anexo/artigo-0025.md)
+
+[Artigo 26.º — Binóculos de aproximação](anexo/artigo-0026.md)
