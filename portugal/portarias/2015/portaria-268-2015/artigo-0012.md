@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Apresentação de candidaturas
 
-1 - São estabelecidos períodos para apresentação de candidaturas, de acordo com o plano de abertura de candidaturas previsto na alínea m) do n.º 1 do artigo 31.º do Decreto-Lei n.º 137/2014, de 12 de setembro, sendo o mesmo divulgado no portal do Portugal 2020, em www.portugal.2020.pt, e no portal do PDR 2020, em www.pdr-2020.pt, e publicitado em dois órgãos de comunicação social.
+1 - São estabelecidos períodos para apresentação de candidaturas, de acordo com o plano de abertura de candidaturas previsto na alínea m) do n.º 1 do artigo 31.º do Decreto -Lei n.º 137/2014, de 12 de setembro, sendo o mesmo divulgado no portal do Portugal 2020, em www.portugal2020.pt, e no portal do PDR 2020, em www.pdr-2020.pt, e publicitado em dois órgãos de comunicação social.
 
 2 - A apresentação das candidaturas efetua-se através de submissão de formulário eletrónico disponível no portal do Portugal 2020, em www.portugal2020.pt, ou do PDR 2020, em www.pdr-2020.pt, e estão sujeitos a confirmação por via eletrónica, a efetuar pela autoridade de gestão, considerando-se a data de submissão como a data de apresentação da candidatura.
 
@@ -29,3 +29,5 @@ i) Genotipagem para características de interesse e indesejáveis;
 j) Conservação ex situ;
 
 k) Inseminação Artificial.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 42/2015 - Diário da República n.º 185/2015, Série I de 2015-09-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2015-70348605), em vigor a partir de 2015-09-02

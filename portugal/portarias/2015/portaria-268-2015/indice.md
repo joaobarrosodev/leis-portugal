@@ -10,7 +10,9 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
-### Capítulo II — Apoio 7.1.8., «Conservação e melhoramentos de recursos genéticos animais»
+### Capítulo II — Apoio 7.8.3, "Conservação e melhoramentos de recursos genéticos animais"
+
+> Rectificado pelo/a [Declaração de Retificação n.º 42/2015 - Diário da República n.º 185/2015, Série I de 2015-09-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2015-70348605), em vigor a partir de 2015-09-02
 
 [Artigo 4.º — Beneficiários](artigo-0004.md)
 
@@ -55,6 +57,8 @@
 [Artigo 23.º — Reduções e exclusões](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Estrutura geral do Programa de Conservação Genética Animal (a que se refere o n.º 2 do artigo 5.º)](anexo-i/anexo.md)
 

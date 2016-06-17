@@ -18,4 +18,6 @@ g) A forma e o nível dos apoios a conceder, respeitando o disposto no artigo 11
 
 2 - Os anúncios dos períodos de apresentação das candidaturas podem prever dotações específicas para determinadas tipologias de operações a apoiar.
 
-3 - Os anúncios dos períodos de apresentação das candidaturas são divulgados, no portal do Portugal 2020, em www.pt-2020.pt, e no portal do PDR 2020, em www.pdr-2020.pt, e publicitados em dois órgãos de comunicação social.
+3 - Os anúncios dos períodos de apresentação das candidaturas são divulgados, no portal do Portugal 2020, em www.portugal2020.pt, e no portal do PDR 2020, em www.pdr-2020.pt, e publicitados em dois órgãos de comunicação social.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 42/2015 - Diário da República n.º 185/2015, Série I de 2015-09-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2015-70348605), em vigor a partir de 2015-09-02
