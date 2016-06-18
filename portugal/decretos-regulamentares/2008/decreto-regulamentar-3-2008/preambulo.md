@@ -1,3 +1,5 @@
+Decreto Regulamentar n.º 3/2008
+
 de 21 de Janeiro
 
 A revisão do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário operada pelo Decreto-Lei n.º 15/2007, de 19 de Janeiro, acentua uma orientação de política educativa no sentido do reforço das exigências no acesso e no próprio exercício profissional da função docente, no quadro de uma revalorização global da profissão.

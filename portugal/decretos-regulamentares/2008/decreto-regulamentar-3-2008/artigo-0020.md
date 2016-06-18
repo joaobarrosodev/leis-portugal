@@ -16,6 +16,8 @@ c) Tenham obtido avaliação de desempenho igual ou superior a Bom.
 
 5 - Os candidatos abrangidos pelo disposto nos n.os 1, 3 e 4, desde que se tenham apresentado a concurso e não tenham obtido colocação, beneficiam da dispensa da prova nos anos subsequentes.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 16/2016 - Diário da República n.º 115/2016, Série I de 2016-06-17](https://diariodarepublica.pt/dr/detalhe/lei/16-2016-74717230), em vigor a partir de 2016-06-18
+
 > Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 75/2010 - Diário da República n.º 120/2010, Série I de 2010-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2010-335228), em vigor a partir de 2010-06-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 27/2009 - Diário da República n.º 193/2009, Série I de 2009-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/27-2009-491398), em vigor a partir de 2009-10-11
