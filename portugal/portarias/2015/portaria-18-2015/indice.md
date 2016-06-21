@@ -41,3 +41,5 @@
 ### Capítulo IV — Disposição final
 
 [Artigo 16.º — Entrada em vigor e produção de efeitos](artigo-0016.md)
+
+[Assinatura](assinatura.md)
