@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do disposto no presente regulamento, são aplicáveis as definições constantes do artigo 2.º do Regulamento (CE) n.º 549/2004 e do artigo 2.º do Regulamento (CEE) n.º 95/93 ([^4^](http://publications.europa.eu/resource/cellar/90e39c44-82ef-4fa0-86d3-5a12eee413a6.0018.03/DOC_1#E0004)).
+Para efeitos do disposto no presente regulamento, são aplicáveis as definições constantes do artigo 2.º do Regulamento (CE) n.º 549/2004 e do artigo 2.º do Regulamento (CEE) n.º 95/93 ([^4^](http://publications.europa.eu/resource/cellar/4b94b95c-5c2c-44c3-ba65-890cecfab2b6.0015.02/DOC_1#E0004)).
 
 De igual modo, entende-se por:
 

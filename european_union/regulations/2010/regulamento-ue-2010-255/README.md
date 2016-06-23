@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-03-26 | Regulamento (UE) n. o 255/2010 da Comissão, de 25 de Março de 2010 |
 | 2012-12-04 | REGULAMENTO DE EXECUÇÃO (UE) N. o 923/2012 |
+| 2016-06-23 | REGULAMENTO DE EXECUÇÃO (UE) 2016/1006 |
