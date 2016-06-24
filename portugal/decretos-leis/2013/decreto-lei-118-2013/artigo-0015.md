@@ -10,9 +10,9 @@ Tipo e validade do pré-certificado e do certificado do Sistema de Certificaçã
 
 a) Os pré-certificados têm um prazo de validade de 10 anos, salvo o disposto na alínea c) do n.º 8;
 
-b) Os certificados SCE têm um prazo de validade de 10 anos;
+b) Os certificados SCE têm um prazo de validade de 10 anos, sem prejuízo da possibilidade de, dentro desse prazo e sem que haja lugar ao respetivo alargamento, serem objeto de atualização;
 
-c) Os certificados SCE para GES sujeitos a avaliação energética periódica, nos termos do artigo 47.º, têm um prazo de validade de oito anos.
+c) Os certificados SCE para os GES sujeitos a avaliação energética periódica, nos termos do artigo 47.º, têm um prazo de validade de oito anos, sem prejuízo da possibilidade de, dentro desse prazo e sem que haja lugar ao respetivo alargamento, serem objeto de atualização.
 
 4 - Ressalva-se do disposto no número anterior:
 
@@ -22,7 +22,7 @@ b) Nos edifícios de comércio e serviços existentes que não disponham de plan
 
 c) Nos edifícios de comércio e serviços existentes sujeitos a PRE, desde que o respetivo plano tenha sido submetido ao SCE, o prazo de validade do certificado é o constante de portaria a aprovar pelos membros do Governo responsáveis pelas áreas da energia e da segurança social;
 
-d) Nos edifícios de comércio e serviços devolutos, para os efeitos previstos na alínea e) do artigo 4.º, a validade do certificado SCE é de um ano, prorrogável mediante solicitação à ADENE.
+d) Nos edifícios de comércio e serviços devolutos, para os efeitos previstos na alínea f) do artigo 4.º, a validade do certificado SCE é de um ano, prorrogável mediante solicitação à ADENE.
 
 5 - A metodologia de determinação da classe de desempenho energético para a tipologia de pré-certificados e certificados SCE é definida em portaria do membro do Governo responsável pela área da energia.
 
@@ -49,6 +49,8 @@ d) Não conste do registo pesquisável na zona pública do Portal SCE;
 e) Haja outro pré-certificado ou certificado registado, para o mesmo edifício, com data de emissão posterior, caso em que vale o documento mais recente;
 
 f) Contenha erros ou omissões detetados em procedimentos de verificação de qualidade, nos casos constantes de regulamento da DGEG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2016 - Diário da República n.º 119/2016, Série I de 2016-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2016-74774858), em vigor a partir de 2016-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26
 

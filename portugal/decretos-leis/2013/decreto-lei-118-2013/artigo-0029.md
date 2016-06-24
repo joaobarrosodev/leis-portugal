@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Eficiência dos sistemas técnicos de edifícios sujeitos a intervenção
 
-1 - Os componentes instalados, intervencionados ou substituídos em sistemas técnicos devem cumprir os requisitos de eficiência e outros definidos em portaria do membro do Governo responsável pela área da energia, sem prejuízo da obrigação geral de melhoria do desempenho energético de edifício ou de parte de edifício que seja sujeito a grande intervenção, na medida em que tal seja possível do ponto de vista técnico, funcional e económico.
+1 - Os componentes instalados, intervencionados ou substituídos em sistemas técnicos devem cumprir os requisitos mínimos de eficiência e outros definidos em portaria do membro do Governo responsável pela área da energia, sem prejuízo da obrigação geral de melhoria do desempenho energético de edifício ou de parte de edifício que seja sujeito a intervenção, na medida em que tal seja possível do ponto de vista técnico e funcional.
 
 2 - A instalação de sistemas solares térmicos para aquecimento de água sanitária num edifício sujeito a grande intervenção é obrigatória sempre que haja exposição solar adequada e desde que os sistemas de produção e de distribuição de água quente sanitária sejam parte dessa intervenção, de acordo com as seguintes regras:
 
@@ -12,19 +12,15 @@ c) No caso do sistema solar térmico se destinar adicionalmente à climatizaçã
 
 3 - Em alternativa à utilização de sistemas solares térmicos prevista no número anterior, podem ser considerados outros sistemas de aproveitamento de energias renováveis que garantam, numa base anual, energia equivalente ao sistema solar térmico.
 
-4 - A contribuição de sistemas de aproveitamento de energia renovável para a avaliação energética de um edifício sujeito a grande intervenção, e independentemente da dimensão dessa intervenção, só pode ser contabilizada, para efeitos do presente capítulo, mediante o cumprimento do disposto em portaria do membro do Governo responsável pela área da energia, em termos de requisitos de qualidade, e calculando a respetiva contribuição de acordo com as regras definidas para o efeito pela DGEG.
+4 - A contribuição de sistemas de aproveitamento de energia renovável para a avaliação energética de um edifício sujeito a intervenção, e independentemente da dimensão dessa intervenção, só pode ser contabilizada, para efeitos do presente capítulo, mediante o cumprimento do disposto em portaria do membro do Governo responsável pela área da energia, em termos de requisitos de qualidade, e calculando a respetiva contribuição de acordo com as regras definidas para o efeito pela DGEG.
 
-5 - Nas situações previstas nos n.os 1 a 3 em que exista inviabilidade de ordem técnica ou funcional e ou económica, reconhecida pela entidade gestora do sistema de certificação energética, e ainda de valor arquitetónico, reconhecido por entidade competente para o efeito, na medida em que o cumprimento de certos requisitos mínimos de desempenho energético poderia alterar de forma inaceitável o caráter ou o aspeto dos edifícios, excluindo os previstos na alínea b) do n.º 3 do artigo 23.º, pode o técnico autor do projeto optar pelo cumprimento parcial ou não cumprimento dos referidos requisitos, desde que, para isso:
-
-a) Justifique as incompatibilidades existentes e a impossibilidade de cumprimento dos requisitos aplicáveis;
-
-b) Demonstre que, com as soluções alternativas preconizadas, o desempenho do edifício não diminui em relação à situação anterior à intervenção;
-
-c) As situações de incompatibilidade, respetivas soluções alternativas e potenciais consequências sejam expressamente mencionadas no pré-certificado e no certificado SCE, quando for caso disso.
+5 - Os requisitos mínimos de desempenho energético previstos nos números anteriores, para os componentes instalados, intervencionados ou substituídos em sistemas técnicos que tenham impacto significativo no seu desempenho energético, são sempre aplicados desde que tal seja possível do ponto de vista técnico e funcional, sendo as situações de exceção, reconhecidas pela entidade competente para o licenciamento de operações urbanísticas, identificadas e justificadas pelo técnico autor do projeto, nomeadamente, no pré-certificado e certificado, podendo ser adotadas soluções alternativas para os componentes dos sistemas técnicos a instalar, intervencionar ou substituir, desde que seja demonstrado que o desempenho do edifício não diminui em relação à situação existente antes da intervenção.
 
 6 - A razão entre o valor de Ntc de um edifício de habitação sujeito a grande intervenção, calculado de acordo com o previsto pela DGEG e o valor de Nt não pode exceder o estabelecido em portaria do membro do Governo responsável pela área da energia, exceto nas situações previstas no número anterior.
 
 7 - Os sistemas técnicos a instalar em edifícios sujeitos a ampliação devem cumprir com o disposto no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2016 - Diário da República n.º 119/2016, Série I de 2016-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2016-74774858), em vigor a partir de 2016-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26
 

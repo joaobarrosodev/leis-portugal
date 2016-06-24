@@ -6,23 +6,25 @@ a) As instalações industriais, pecuárias ou agrícolas não residenciais com 
 
 b) Os edifícios utilizados como locais de culto ou para atividades religiosas;
 
-c) Os edifícios ou frações exclusivamente destinados a estacionamentos não climatizados, a oficinas e a armazéns em que a presença humana não seja significativa, não ocorrendo por mais de 2 horas/dia e não representando uma ocupação superior a 0,025 pessoas/m2;
+c) Os edifícios ou as frações exclusivamente destinados a estacionamentos não climatizados e oficinas;
 
-d) Os edifícios unifamiliares na medida em que constituam edifícios autónomos com área útil igual ou inferior a 50 m2;
+d) Os armazéns em que a presença humana não seja significativa, não ocorrendo por mais de 2 horas/dia ou não representando uma ocupação superior a 0,025 pessoas/m2;
 
-d) Os edifícios unifamiliares com área útil igual ou inferior a 50 m2;
+e) Os edifícios unifamiliares na medida em que constituam edifícios autónomos com área útil igual ou inferior a 50 m2;
 
-e) Os edifícios de comércio e serviços devolutos, até à sua venda ou locação depois da entrada em vigor do presente diploma;
+f) Os edifícios de comércio e serviços devolutos, até à sua venda ou locação depois da entrada em vigor do presente diploma;
 
-f) Os edifícios em ruínas;
-
-g) As infraestruturas militares e os edifícios afetos aos sistemas de informações ou a forças e serviços de segurança que se encontrem sujeitos a regras de controlo e de confidencialidade;
+g) Os edifícios em ruínas;
 
 h) (Revogada);
 
 i) (Revogada);
 
-j) Os edifícios de comércio e serviços inseridos em instalações sujeitas ao regime aprovado pelo Decreto-Lei n.º 71/2008, de 15 de abril, alterado pela Lei n.º 7/2013, de 22 de janeiro.
+j) As infraestruturas militares e os edifícios afetos aos sistemas de informações ou a forças e serviços de segurança que se encontrem sujeitos a regras de controlo e de confidencialidade;
+
+k) Os edifícios de comércio e serviços inseridos em instalações sujeitas ao regime aprovado pelo Decreto-Lei n.º 71/2008, de 15 de abril, alterado pela Lei n.º 7/2013, de 22 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2016 - Diário da República n.º 119/2016, Série I de 2016-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2016-74774858), em vigor a partir de 2016-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26
 

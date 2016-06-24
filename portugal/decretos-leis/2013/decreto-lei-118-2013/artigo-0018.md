@@ -1,7 +1,9 @@
 ###### Artigo 18.º — Taxas de registo
 
-1 - O registo no SCE dos pré-certificados e dos certificados SCE por parte dos PQ é feito mediante o pagamento de uma taxa à ADENE.
+1 - O registo no SCE dos pré-certificados e dos certificados SCE por parte dos PQ é feito mediante o pagamento de uma taxa, cuja receita é repartida, até 10 %, por um fundo destinado a apoiar projetos de eficiência energética a definir por despacho do membro do Governo responsável pela área da energia e o restante pela ADENE.
 
 2 - A ADENE pode cobrar uma taxa pelo registo dos técnicos do SCE.
 
 3 - Os valores das taxas de registo referidas nos números anteriores são aprovados por portaria do membro do Governo responsável pela área da energia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2016 - Diário da República n.º 119/2016, Série I de 2016-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2016-74774858), em vigor a partir de 2016-06-24

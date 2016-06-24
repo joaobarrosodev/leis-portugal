@@ -34,9 +34,9 @@ o) «Edifício adjacente», um edifício que confine com o edifício em estudo e
 
 p) «Edifício de comércio e serviços», o edifício, ou parte, licenciado ou que seja previsto licenciar para utilização em atividades de comércio, serviços ou similares;
 
-q) «Edifício devoluto», o edifício considerado como tal nos termos do disposto no Decreto-Lei n.º 159/2006, de 8 de agosto;
+q) 'Edifício devoluto', o edifício considerado como tal nos termos do disposto no Decreto-Lei n.º 159/2006, de 8 de agosto, ou como tal declarado pela Direção-Geral do Tesouro e Finanças (DGTF) no âmbito das respetivas atribuições;
 
-r) «Edifício em ruínas», o edifício existente com tal degradação da sua envolvente que, para efeitos do presente diploma, fica prejudicada, total ou parcialmente, a sua utilização para o fim a que se destina, tal como comprovado por declaração da câmara municipal respetiva ou pelo perito qualificado, cumprindo a este proceder ao respetivo registo no SCE;
+r) 'Edifício em ruínas', o imóvel existente com tal degradação da sua envolvente que, para efeitos do presente decreto-lei, fica prejudicada, total ou parcialmente, a sua utilização para o fim a que se destina, tal como comprovado por declaração da DGTF no âmbito das respetivas atribuições, por declaração da câmara municipal respetiva ou pelo perito qualificado, cumprindo a este último proceder ao respetivo registo no SCE;
 
 s) «Edifício em tosco», o edifício sem revestimentos interiores nem sistemas técnicos instalados e de que se desconheçam ainda os detalhes de uso efetivo;
 
@@ -66,7 +66,7 @@ ee) «Fração», a unidade mínima de um edifício, com saída própria para um
 
 ff) «Grande edifício de comércio e serviços» ou «GES», o edifício de comércio e serviços cuja área interior útil de pavimento, descontando os espaços complementares, iguale ou ultrapasse 1000 m2, ou 500 m2 no caso de centros comerciais, hipermercados, supermercados e piscinas cobertas;
 
-gg) «Grande intervenção», a intervenção em edifício em que se verifique que: (i) o custo da obra relacionada com a envolvente ou com os sistemas técnicos seja superior a 25 % do valor da totalidade do edifício, compreendido, quando haja frações, como o conjunto destas, com exclusão do valor do terreno em que este está implantado; e ou (ii) tratando-se de ampliação, o custo da parte ampliada exceda em 25 % o valor do edifício existente (da área interior útil de pavimento, no caso de edifícios de comércio e serviços) respeitante à totalidade do edifício, devendo ser considerado, para determinação do valor do edifício, o custo de construção da habitação por metro quadrado, fixado anualmente para as diferentes zonas do país, por portaria dos membros do Governo responsáveis pelas áreas da energia e do ordenamento do território;
+gg) 'Grande intervenção', a intervenção em edifício em que se verifique que: (i) o custo da obra relacionada com a envolvente e ou com os sistemas técnicos seja superior a 25 % do valor da totalidade do edifício, compreendido, quando haja frações, como o conjunto destas, com exclusão do valor do terreno em que este está implantado; e ou (ii) tratando-se de ampliação, o custo da parte ampliada exceda em 25 % o valor do edifício existente (da área interior útil de pavimento, no caso de edifícios de comércio e serviços) respeitante à totalidade do edifício, devendo ser considerado, para determinação do valor do edifício, o custo de construção da habitação por metro quadrado, fixado anualmente para as diferentes zonas do país, por portaria dos membros do Governo responsáveis pelas áreas da energia e do ordenamento do território;
 
 hh) «Indicador de eficiência energética», ou «IEE», o indicador de eficiência energética do edifício, expresso por ano em unidades de energia primária por metro quadrado de área interior útil de pavimento (kWh/m2.ano), distinguindo-se, pelo menos, três tipos: o IEE previsto (IEE(índice pr)), o efetivo (IEE(índice ef)) e o de referência (IEE(índice ref));
 
@@ -118,9 +118,11 @@ eee) [Revogada];
 
 fff) «Inviabilidade de ordem técnica, funcional e ou económica», a inviabilidade, justificada de forma adequada pelo autor do projeto, da aplicação ou do estabelecimento dos requisitos mínimos de desempenho energético em edifícios existentes, sujeitos a intervenção na respetiva envolvente que determine a alteração estrutural ou funcional das características do respetivo projeto original, sempre que nenhuma das opções possíveis para aplicar ou estabelecer aqueles requisitos seja técnica, funcional e ou economicamente viável, nomeadamente, por impossibilidade de passagem de infraestruturas técnicas ou criação de zonas para esse efeito, conflitos com a aplicação de requisitos estabelecidos em outra legislação aplicável, inexistência de zonas técnicas ou locais para acomodar sistemas técnicos e ou existência de uma taxa interna de retorno ou um valor de retorno do capital investido negativo, relativamente ao valor atual líquido no momento da intervenção;
 
-ggg) «Redes urbanas de aquecimento» ou «Redes urbanas de arrefecimento», a distribuição de energia térmica sob a forma de vapor, de água quente ou de líquidos refrigerados a partir de uma fonte de produção central através de um sistema de transporte e distribuição para múltiplos edifícios ou locais, para o aquecimento ou arrefecimento de espaços ou processos industriais.
+ggg) (Revogada).
 
 hhh) «Redes urbanas de aquecimento» ou «Redes urbanas de arrefecimento», a distribuição de energia térmica sob a forma de vapor, de água quente ou de líquidos refrigerados a partir de uma fonte de produção central através de um sistema de transporte e distribuição para múltiplos edifícios ou locais, para o aquecimento ou arrefecimento de espaços ou processos industriais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2016 - Diário da República n.º 119/2016, Série I de 2016-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2016-74774858), em vigor a partir de 2016-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26
 

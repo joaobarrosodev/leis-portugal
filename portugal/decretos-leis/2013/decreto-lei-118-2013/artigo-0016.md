@@ -2,7 +2,7 @@
 
 1 - O parque edificado deve progressivamente ser composto por edifícios com necessidades quase nulas de energia.
 
-2 - São edifícios com necessidades quase nulas de energia os que tenham um elevado desempenho energético, determinado nos termos do presente diploma, nomeadamente em resultado de energia proveniente de fontes renováveis, designadamente a produzida no local ou nas proximidades.
+2 - São edifícios com necessidades quase nulas de energia os que tenham um muito elevado desempenho energético, determinado nos termos do presente diploma, em que as necessidades de energia quase nulas ou muito reduzidas são em larga medida satisfeitas com recurso a energia proveniente de fontes renováveis, designadamente a produzida no local ou nas proximidades.
 
 3 - Devem ter necessidades quase nulas de energia os edifícios novos licenciados após 31 de dezembro de 2020, ou após 31 de dezembro de 2018 no caso de edifícios novos na propriedade de uma entidade pública e ocupados por uma entidade pública.
 
@@ -17,5 +17,7 @@ b) Formas de captação local de energias renováveis que cubram grande parte do
 i) Preferencialmente, no próprio edifício ou na parcela de terreno onde está construído;
 
 ii) Em complemento, em infraestruturas de uso comum tão próximas do local quanto possível, quando não seja possível suprir as necessidades de energia renovável com recurso à captação local prevista especificamente para o efeito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2016 - Diário da República n.º 119/2016, Série I de 2016-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2016-74774858), em vigor a partir de 2016-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15
