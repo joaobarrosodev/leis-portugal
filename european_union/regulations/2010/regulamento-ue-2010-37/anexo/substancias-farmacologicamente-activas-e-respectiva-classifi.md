@@ -337,9 +337,8 @@
 | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 100 μg/kg 200 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
 | Enxofre | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Epinefrina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M45](http://publications.europa.eu/resource/celex/32014R1390) |  |  |  |  |  |  |
-| Eprinomectina | Eprinomectina B1a | Bovinos | 50 μg/kg 250 μg/kg 1 500 μg/kg 300 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/agentes ativos contra endo- e ectoparasitas |
-| Ovinos, caprinos | 50 μg/kg 250 μg/kg 1 500 μg/kg 300 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | Os limites máximos de resíduos provisórios expiram em 30 de junho de 2016 |  |  |  |
+| [▼M65](http://publications.europa.eu/resource/celex/32016R0885) |  |  |  |  |  |  |
+| Eprinomectina | Eprinomectina B1a | Todos os ruminantes | 50 μg/kg 250 μg/kg 1 500 μg/kg 300 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/agentes ativos contra endo- e ectoparasitas |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Espectinomicina | Espectinomicina | Ovinos | 300 μg/kg 500 μg/kg 2 000 μg/kg 5 000 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-infecciosos/antibióticos |
 | Todas as outras espécies destinadas à produção de alimentos | 300 μg/kg 500 μg/kg 1 000 μg/kg 5 000 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim Leite |  |  |  |  |
