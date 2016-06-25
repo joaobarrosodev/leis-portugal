@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
-[Artigo 4.º — Entidade competente](artigo-0004.md)
+[Artigo 4.º — Entidades de acompanhamento](artigo-0004.md)
 
 [Artigo 5.º — Prevenção](artigo-0005.md)
 
@@ -44,7 +44,7 @@
 
 [Artigo 17.º — Fiscalização do mercado e controlo dos EEE que entram no mercado da União Europeia](artigo-0017.md)
 
-[Artigo 18.º — Fiscalização](artigo-0018.md)
+[Artigo 18.º — Autoridades de fiscalização de mercado](artigo-0018.md)
 
 [Artigo 19.º — Contraordenações ambientais](artigo-0019.md)
 
