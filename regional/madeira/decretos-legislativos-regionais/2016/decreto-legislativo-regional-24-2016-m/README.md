@@ -1,0 +1,16 @@
+# Decreto Legislativo Regional n.º 24/2016/M
+
+Cria o Código Fiscal do Investimento na Região Autónoma da Madeira
+
+- Identificador: `pt:dre:74811912:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2016-206198288)
+- Registo no leis-portugal: `data/regional/madeira/decretos-legislativos-regionais/2016/decreto-legislativo-regional-24-2016-m.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2016-06-28 | Decreto Legislativo Regional n.º 24/2016/M |
