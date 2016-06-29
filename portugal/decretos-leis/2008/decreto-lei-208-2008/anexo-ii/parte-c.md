@@ -1,21 +1,39 @@
 ## Parte C
 
-Informações relativas aos poluentes e aos respectivos indicadores para os quais foram estabelecidos limiares
+1 - Os planos de gestão de região hidrográfica devem incluir informações sobre a forma como foi efetuado o procedimento previsto na parte A do presente anexo.
 
-1 - Nos planos de gestão da bacia hidrográfica constará um resumo da forma como foi efectuado o procedimento previsto na parte A do presente anexo.
+2 - Devem ser fornecidos os seguintes elementos:
 
-2 - Sempre que possível, serão fornecidos os seguintes elementos:
+a) Informações sobre cada uma das massas de água subterrâneas e cada um dos grupos de massas de água subterrânea caracterizados como encontrando-se em risco, incluindo:
 
-a) Informações sobre o número de massas ou de grupos de massas de água subterrânea caracterizadas como encontrando-se em risco, bem como sobre os poluentes e indicadores de poluição que contribuem para essa classificação, incluindo as concentrações/valores observados;
+i) A dimensão da(s) massa(s) de água;
 
-b) Informações sobre cada uma das massas de água subterrânea caracterizadas como encontrando-se em risco, nomeadamente a respectiva dimensão, a relação entre as massas de água subterrânea e as águas de superfície associadas e os ecossistemas terrestres directamente dependentes e, no caso de substâncias que ocorram naturalmente, as suas concentrações na massa de água subterrânea;
+ii) Cada poluente ou indicador de poluição que caracteriza a(s) massa(s) de água subterrânea(s) como encontrando-se em risco;
 
-c) Os limiares, quer se apliquem a nível nacional quer a nível da região hidrográfica ou da parte da região hidrográfica internacional situada no território nacional, ou a nível de determinadas massas ou grupos de massas de água subterrânea;
+iii) Os objetivos de qualidade ambiental aos quais o risco se reporta, incluindo as utilizações ou funções legítimas reais ou potenciais da(s) massa(s) de água subterrânea(s) e a relação entre a(s) massa(s) de água subterrânea(s) e as águas de superfície associadas e os ecossistemas terrestres dela(s) diretamente dependentes;
 
-d) A relação entre os limiares e:
+iv) As concentrações de fundo geoquímico da(s) massa(s) de água subterrânea(s), no caso das substâncias que ocorrem naturalmente;
 
-i) No caso de substâncias que ocorram naturalmente, as suas concentrações observadas;
+v) Se os limiares forem excedidos, informações sobre essas excedências;
 
-ii) Os objectivos de qualidade ambiental e outras normas que visem a protecção dos recursos hídricos em vigor a nível nacional, comunitário ou internacional; e
+b) Os limiares, quer se apliquem a nível nacional, quer a nível da região hidrográfica ou da parte da região hidrográfica internacional situada no território nacional, ou a nível de uma massa de água subterrânea ou de um grupo de massas de água subterrâneas;
 
-iii) As informações pertinentes sobre toxicologia, ecotoxicologia, persistência, potencial de bioacumulação e tendência de dispersão dos poluentes.
+c) A relação entre os limiares e cada um dos seguintes elementos:
+
+i) No caso das substâncias que ocorrem naturalmente, as concentrações de fundo geoquímico;
+
+ii) As águas de superfície associadas e os ecossistemas terrestres delas diretamente dependentes;
+
+iii) Os objetivos de qualidade ambiental e outras normas de proteção dos recursos hídricos em vigor a nível nacional, europeu ou internacional;
+
+iv) Informações pertinentes sobre toxicologia, ecotoxicologia, persistência, potencial de bioacumulação e tendência de dispersão dos poluentes;
+
+d) A metodologia de determinação das concentrações de fundo geoquímico com base nos princípios estabelecidos no n.º 6 da parte A do presente anexo;
+
+e) As razões que fundamentam a ausência de limiares para algum dos poluentes e indicadores identificados na parte B do presente anexo;
+
+f) Os elementos fundamentais de avaliação do estado químico de massas de água subterrâneas, incluindo o nível, o método e o período de agregação dos resultados da monitorização, bem como a definição da extensão aceitável de excedência e o seu método de cálculo, de acordo com a alínea a) do n.º 4 do artigo 4.º e o n.º 3 do anexo III.
+
+3 - A omissão de quaisquer dados referidos nas alíneas do número anterior deve ser justificada nos planos de gestão de bacia hidrográfica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 34/2016 - Diário da República n.º 122/2016, Série I de 2016-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2016-74811911), em vigor a partir de 2016-06-29
