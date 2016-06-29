@@ -1,0 +1,5 @@
+###### Artigo 17.º — Índices de referência de dados regulados
+
+1. O artigo 11.º, n.º 1, alíneas d) e e), e n.^os^ 2 e 3, o artigo 14.º, n.^os^ 1 e 2, e os artigos 15.º e 16.º não se aplicam à elaboração de índices de referência de dados regulados nem à contribuição para esses índices de referência. O artigo 8.º, n.º 1, alínea a), não se aplica à elaboração de índices de referência de dados regulados no caso de dados de cálculo fornecidos inteira e diretamente nos termos do artigo 3.º, n.º 1, ponto 24.
+
+2. Os artigos 24.º e 25.º ou o artigo 26.º aplicam-se, consoante o caso, à elaboração de índices de referência de dados regulados e à contribuição para esses índices de referência, utilizados direta ou indiretamente no âmbito de uma combinação de índices de referência como referência para instrumentos financeiros ou contratos financeiros ou para aferir o desempenho de fundos de investimento cujo valor total não seja superior a 500 mil milhões de EUR com base em toda a gama de maturidades ou teores do índice de referência, se aplicável.
