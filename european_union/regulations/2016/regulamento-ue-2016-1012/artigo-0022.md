@@ -1,0 +1,7 @@
+###### Artigo 22.º — Métodos de verificação da identidade
+
+1. No caso de animais reprodutores de raça pura das espécies bovina, ovina, caprina e equina serem usados para a colheita de sémen para inseminação artificial, as associações de criadores exigem que esses animais reprodutores sejam identificados através de uma análise do seu grupo sanguíneo ou de qualquer outro método adequado que ofereça, no mínimo, o mesmo grau de certeza que uma análise do ADN.
+
+2. No caso de animais reprodutores das espécies bovina, suína, ovina, caprina e equina serem usados para a colheita de oócitos e embriões e no caso de animais reprodutores da espécie suína serem usados para a colheita de sémen para inseminação artificial, as associações de criadores e os centros de produção animal podem exigir que esses animais sejam identificados utilizando um dos métodos referidos no n.º 1.
+
+3. A pedido de um Estado-Membro ou de uma associação europeia de animais reprodutores da espécie em causa, a Comissão pode adotar atos de execução que visem aprovar métodos para a verificação da identidade de animais reprodutores desde que ofereçam, no mínimo, o mesmo grau de certeza que a análise do grupo sanguíneo desses animais, tendo em conta o progresso técnico e as recomendações dos centros de referência da União Europeia referidos no artigo 29.º, do ICAR ou da Sociedade Internacional de Genética Animal (ISAG — International Society for Animal Genetics). Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 62.º, n.º 2.

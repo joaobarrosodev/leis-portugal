@@ -1,0 +1,3 @@
+###### Artigo 11.º — Recusa de aprovação de programas de melhoramento
+
+Se a autoridade competente que tiver reconhecido uma associações de criadores ou um centro de produção animal nos termos do artigo 4.º, n.º 3, recusar a aprovação de um programa de melhoramento apresentado pela associação de criadores ou pelo centro de produção animal em causa, nos termos do artigo 8.º, n.º 1, ou recusar a aprovação das alterações a um programa de melhoramento notificado nos termos do artigo 9.º, n.º 1, a referida autoridade deve fornecer uma justificação fundamentada da sua recusa à associação de criadores ou ao centro de produção animal em causa.

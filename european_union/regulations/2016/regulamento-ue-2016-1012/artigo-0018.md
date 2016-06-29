@@ -1,0 +1,7 @@
+###### Artigo 18.º — Inscrição de animais reprodutores de raça pura na secção principal do livro genealógico
+
+1. As associações de criadores, a pedido dos criadores, inscrevem ou registam para efeitos de inscrição na secção principal do seu livro genealógico os animais reprodutores de raça pura da raça abrangida pelo seu programa de melhoramento, desde que esses animais cumpram os requisitos enunciados no anexo II, parte 1, capítulo I e, se for caso disso, que esses animais sejam descendentes de animais reprodutores ou resultem dos respetivos produtos germinais, nos termos das disposições previstas no artigo 21.º.
+
+2. As associações de criadores não podem recusar a inscrição na secção principal dos seus livros genealógicos de um animal reprodutor de raça pura com o argumento de que esse animal já está inscrito na secção principal de um livro genealógico para a mesma raça ou, no caso de um programa de cruzamento executado em animais reprodutores de raça pura da espécie equina, para uma raça diferente, estabelecido por outra associação de criadores reconhecida nos termos do artigo 4.º, n.º 3, ou por uma entidade de produção animal num país terceiro incluído na lista prevista no artigo 34.º.
+
+3. Se a secção principal do livro genealógico estiver dividida em classes, os animais reprodutores de raça pura que satisfaçam os critérios de inscrição na secção principal são inscritos pela associação de criadores na classe que corresponde ao mérito desses animais.

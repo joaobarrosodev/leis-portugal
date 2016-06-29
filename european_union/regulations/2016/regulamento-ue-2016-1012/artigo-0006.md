@@ -1,0 +1,5 @@
+###### Artigo 6.º — Apresentação de programas de melhoramento alterados em caso de recusa e de retirada do reconhecimento de associações de criadores ou de centros de produção animal na ausência de programas de melhoramento aprovados
+
+1. Se a autoridade competente que tenha reconhecido uma associação de criadores ou um centro de produção animal nos termos do artigo 4.º, n.º 3, se recusar a aprovar um programa de melhoramento apresentado por essa associação de criadores ou esse centro de produção animal nos termos do artigo 8.º, essa associação de criadores ou esse centro de produção animal tem a possibilidade de apresentar uma versão alterada do referido programa de melhoramento no prazo de seis meses após essa recusa.
+
+2. A autoridade competente retira o reconhecimento dessa associação de criadores ou desse centro de produção animal se, no final do prazo a que se refere o n.º 1 do presente artigo, não tiver sido apresentada qualquer versão alterada do programa de melhoramento e se essa associação de criadores ou esse centro de produção animal não tiver outro programa de melhoramento aprovado nos termos do artigo 8.º, n.º 3, e, se aplicável, do artigo 12.º.

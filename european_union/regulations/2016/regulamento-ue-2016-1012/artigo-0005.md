@@ -1,0 +1,5 @@
+###### Artigo 5.º — Recusa do reconhecimento de associações de criadores e de centros de produção animal
+
+1. Para efeitos do artigo 4.º, n.º 1, se a autoridade competente pretender recusar reconhecer um requerente como associação de criadores ou centro de produção animal, deve fornecer ao requerente uma justificação fundamentada dessa intenção. O requerente tem o direito de solicitar à autoridade competente a reapreciação dessa intenção de recusa no prazo de 60 dias a contar da data de receção da justificação fundamentada, ou mais cedo caso as regras nacionais fixem prazos mais curtos.
+
+2. Se, na sequência da reapreciação referida no n.º 1, a autoridade competente decidir confirmar a sua recusa, deve fornecer ao requerente uma justificação fundamentada da sua decisão de recusar o reconhecimento no prazo de 90 dias a contar da data em que recebeu o pedido de reapreciação, ou mais cedo caso as regras nacionais fixem prazos mais curtos. Em simultâneo, a autoridade competente informa a Comissão da sua decisão de recusar o reconhecimento bem como dos motivos subjacentes.
