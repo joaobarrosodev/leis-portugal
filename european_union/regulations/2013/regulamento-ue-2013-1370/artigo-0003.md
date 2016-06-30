@@ -8,7 +8,7 @@ b) Para a manteiga, 50 000 toneladas;
 
 c) Para o leite em pó desnatado, 109 000 toneladas.
 
-Em derrogação do primeiro parágrafo, em 2016, as limitações quantitativas para a compra de manteiga e de leite em pó desnatado a preço fixado são de 100 000 toneladas para a manteiga e de 218 000 toneladas para o leite em pó desnatado. Os eventuais volumes comprados no âmbito de um procedimento concursal em curso em 19 de abril de 2016 não são imputados nos referidos limites quantitativos.
+Em derrogação ao disposto no primeiro parágrafo, em 2016, as limitações quantitativas aplicáveis à compra de manteiga e de leite em pó desnatado a preço fixado são de 100 000 toneladas para a manteiga e de 350 000 toneladas para o leite em pó desnatado. Os eventuais volumes comprados no âmbito de um procedimento concursal em curso em 29 de junho de 2016 não são imputados nos referidos limites quantitativos.
 
 2. Caso a intervenção pública seja aberta nos termos do artigo 13.º, n.º 1, do Regulamento (UE) n.º 1308/2013:
 
