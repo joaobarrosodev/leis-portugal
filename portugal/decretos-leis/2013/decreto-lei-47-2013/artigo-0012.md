@@ -8,10 +8,10 @@
 
 4 - Em caso de acentuada perda de poder de compra em qualquer país pelo efeito isolado ou conjugado da inflação e da variação cambial, designadamente quando se verifique que a remuneração base mensal é inferior ao salário mínimo local, pode haver lugar à revisão intercalar das respetivas tabelas remuneratórias.
 
-5 - Nos postos ou missões diplomáticas situados fora da Zona Euro, quando se verifique uma variação negativa da taxa de câmbio média anual euro/moeda local que ultrapasse os 7,5%,pode ser aplicado ao montante mensal fixado nas tabelas remuneratórias referidas no n.º 1 um fator de correção cambial correspondente a essa variação, com efeitos a partir do mês de janeiro do ano seguinte, por despacho dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública e dos negócios estrangeiros, sem prejuízo do disposto no número seguinte.
+5 - (revogado).
 
-6 - O disposto no número anterior não se aplica quando nos dois anos anteriores tenha ocorrido uma variação positiva da taxa de câmbio média, euro/moeda local, que tenha atingido ou ultrapassado os 7,5%.
+6 - (revogado).
 
-7 - O fator de correção cambial previsto no número anterior pode, a todo o momento, ser suspenso por despacho dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública e dos negócios estrangeiros, designadamente quando deixem de se verificar os fundamentos que determinaram a correção cambial prevista no n.º 5.
+7 - (revogado).
 
-> Nota: [Artigo 8.º, Decreto-Lei n.º 103-A/2023 - Diário da República n.º 217/2023, 1º Suplemento, Série I de 2023-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-a-2023-224081984) mantêm em vigor os anexos do Decreto Regulamentar n.º 3/2013, de 8 de maio, até à aprovação da portaria referida no n.º 1 do presente artigo.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 35-B/2016 - Diário da República n.º 124/2016, 1º Suplemento, Série I de 2016-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-b-2016-74843538), em vigor a partir de 2016-07-01
