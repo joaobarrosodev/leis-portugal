@@ -1,17 +1,18 @@
-### Lista de espécies, referidas no artigo 1.º, n.º 2, alínea a), que devem obedecer aos protocolos de ensaio do ICVV
+## ANEXO I
 
-| Nome científico | Nome comum | Protocolo ICVV |
+| **Nome científico** | **Nome comum** | **Protocolo ICVV** |
 | --- | --- | --- |
-| *Allium cepa* L. (grupo *Ccepa*) | Cebola e “echalion” | TP 46/2 de 1.4.2009 |
-| *Allium cepa* L. (grupo *aggregatum*) | Chalota | TP 46/2 de 1.4.2009 |
+| *Allium cepa* L. (grupo cepa) | Cebola e echalion | TP 46/2 de 1.4.2009 |
+| *Allium cepa* L. (grupo *Aggregatum*) | Chalota | TP 46/2 de 1.4.2009 |
 | *Allium fistulosum* L. | Cebolinha-comum | TP 161/1 de 11.3.2010 |
 | *Allium porrum* L. | Alho-francês (alho-porro) | TP 85/2 de 1.4.2009 |
 | *Allium sativum* L. | Alho | TP 162/1 de 25.3.2004 |
-| *Allium schoenoprasum* L. | Cebolinho | TP 198/1 de 1.4.2009 |
+| *Allium schoenoprasum* L. | Cebolinho | TP 198/2 de 11.3.2015 |
 | *Apium graveolens* L. | Aipo | TP 82/1 de 13.3.2008 |
 | *Apium graveolens* L. | Aipo-rábano | TP 74/1 de 13.3.2008 |
-| *Asparagus officinalis* L. | Espargos | TP 130/2 de 16.2.2011 |
-| *Beta vulgaris* L. | Beterraba, incluindo “Cheltenham beet” | TP 60/1 de 1.4.2009 |
+| *Asparagus officinalis* L. | Espargo | TP 130/2 de 16.2.2011 |
+| *Beta vulgaris* L. | Beterraba, incluindo «Cheltenham beet» | TP 60/1 de 1.4.2009 |
+| *Beta vulgaris* L. | Acelga | TP 106/1 de 11.3.2015 |
 | *Brassica oleracea* L. | Couve-frisada | TP 90/1 de 16.2.2011 |
 | *Brassica oleracea* L. | Couve-flor | TP 45/2 de 11.3.2010 |
 | *Brassica oleracea* L. | Couve-brócolo | TP 151/2 de 21.3.2007 |
@@ -22,10 +23,11 @@
 | *Capsicum annuum* L. | Pimento | TP 76/2 de 21.3.2007 |
 | *Cichorium endivia* L. | Chicória-frisada e escarola | TP 118/3 de 19.3.2014 |
 | *Cichorium intybus* L. | Chicória para café | TP 172/2 de 1.12.2005 |
-| *Cichorium intybus* L. | Chicória “witloof” | TP 173/1 de 25.3.2004 |
+| *Cichorium intybus* L. | Chicória «witloof» | TP 173/1 de 25.3.2004 |
 | *Citrullus lanatus* (Thunb.) Matsum. et Nakai | Melancia | TP 142/2 de 19.3.2014 |
 | *Cucumis melo* L. | Melão | TP 104/2 de 21.3.2007 |
 | *Cucumis sativus* L. | Pepino e pepininho | TP 61/2 de 13.3.2008 |
+| *Cucurbita maxima* Duchesne | Abóbora-menina | TP 155/1 de 11.3.2015 |
 | *Cucurbita pepo* L. | Abóbora-porqueira e aboborinha | TP 119/1rev. de 19.3.2014 |
 | *Cynara cardunculus* L. | Alcachofra e cardo | TP 184/2 de 27.2.2013 |
 | *Daucus carota* L. | Cenoura e cenoura-forrageira | TP 49/3 de 13.3.2008 |
@@ -35,13 +37,14 @@
 | *Petroselinum crispum* (Mill.) Nyman ex A. W. Hill | Salsa | TP 136/1 de 21.3.2007 |
 | *Phaseolus coccineus* L. | Feijão-escarlate | TP 9/1 de 21.3.2007 |
 | *Phaseolus vulgaris* L. | Feijões | TP 12/4 de 27.2.2013 |
-| *Pisum sativum* L. (partim) | Ervilha-rugosa, ervilha-lisa e ervilha-torta | TP 7/2 de 11.3.2010 |
-| *Raphanus sativus* L. | Rabanete, rábano | TP 64/2 de 27.2.2013 |
+| *Pisum sativum* L. (partim) | Ervilha-rugosa, ervilha-lisa e ervilha-torta | TP 7/2 rev. de 11.3.2015 |
+| *Raphanus sativus* L. | Rabanete, rábano | TP 64/2 rev. de 11.3.2015 |
+| *Scorzonera hispanica* L. | Escorcioneira | TP 116/1 de 11.3.2015 |
 | *Solanum melongena* L. | Beringela | TP 117/1 de 13.3.2008 |
 | *Spinacia oleracea* L. | Espinafres | TP 55/5 de 27.2.2013 |
 | *Valerianella locusta* (L.) Laterr. | Alface-de-cordeiro | TP 75/2 de 21.3.2007 |
 | *Vicia faba* L. (partim) | Fava | TP Broadbean/1 de 25.3.2004 |
 | *Zea mays* L. (partim) | Milho-doce e milho-pipoca | TP 2/3 de 11.3.2010 |
-| *Solanum lycopersicum* L. × *Solanum habrochaites* S. Knapp & D.M. Spooner; *Solanum lycopersicum* L. × *Solanum peruvianum* (L.) Mill.; *Solanum lycopersicum* L. × *Solanum cheesmaniae* (L. Ridley) Fosberg | Porta-enxertos de tomate | TP 294/1 de 19.3.2014 |
+| *Solanum lycopersicum L. × Solanum habrochaites S. Knapp & D.M. Spooner; Solanum lycopersicum L. × Solanum peruvianum (L.) Mill.; Solanum lycopersicum L. × Solanum cheesmaniae (L. Ridley) Fosberg* | Porta-enxertos de tomate | TP 294/1 de 19.3.2014 |
 
 O texto destes protocolos encontra-se no sítio *web* do ICVV (www.cpvo.europa.eu).
