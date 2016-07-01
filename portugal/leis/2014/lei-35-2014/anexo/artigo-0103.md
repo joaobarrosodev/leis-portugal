@@ -6,7 +6,7 @@
 
 3 - Considera-se período de atendimento o intervalo de tempo diário durante o qual os órgãos ou serviços estão abertos para atender o público, podendo este período ser igual ou inferior ao período de funcionamento.
 
-4 - O período de atendimento deve, tendencialmente, ter a duração mínima de oito horas diárias e abranger os períodos da manhã e da tarde, devendo ser obrigatoriamente afixadas, de modo visível ao público, nos locais de atendimento, as horas do seu início e do seu termo.
+4 - O período de atendimento deve, tendencialmente, ter a duração mínima de sete horas diárias e abranger os períodos da manhã e da tarde, devendo ser obrigatoriamente afixadas, de modo visível ao público, nos locais de atendimento, as horas do seu início e do seu termo.
 
 5 - Na definição e fixação do período de atendimento deve atender-se aos interesses dos utentes dos serviços e respeitar-se os direitos dos trabalhadores dos serviços.
 
@@ -17,3 +17,5 @@
 8 - Compete ao dirigente máximo dos serviços fixar os períodos de funcionamento e atendimento, assegurando a sua compatibilidade com os regimes de prestação de trabalho, por forma a garantir o regular cumprimento das missões que lhe estão cometidas.
 
 9 - Por diploma próprio podem ser estabelecidos regimes de funcionamento especial.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2016 - Diário da República n.º 116/2016, Série I de 2016-06-20](https://diariodarepublica.pt/dr/detalhe/lei/18-2016-74738647), em vigor a partir de 2016-07-01

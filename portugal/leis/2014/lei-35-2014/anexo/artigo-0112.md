@@ -6,14 +6,16 @@
 
 a) Serviços de regime de funcionamento comum que encerram ao sábado:
 
-Período da manhã - das 9 horas às 13 horas;
+Período da manhã - das 9 horas às 12 horas e 30 minutos;
 
-Período da tarde - das 14 horas às 18 horas.
+Período da tarde - das 14 horas às 17 horas e 30 minutos.
 
 b) Serviços de regime de funcionamento especial que funcionam ao sábado de manhã:
 
-Período da manhã - das 9 horas e 30 minutos às 13 horas, de segunda-feira a sexta-feira, e até às 12 horas, aos sábados;
+Período da manhã - das 9 horas e 30 minutos às 12 horas e 30 minutos, de segunda-feira a sexta-feira, e até às 12 horas, aos sábados;
 
-Período da tarde - das 14 horas às 18 horas, de segunda-feira a sexta-feira.
+Período da tarde - das 14 horas às 17 horas e 30 minutos, de segunda-feira a sexta-feira.
 
 3 - A adoção do horário rígido não prejudica a possibilidade de fixação, para os trabalhadores com deficiência, pelo respetivo dirigente máximo e a pedido do interessado, de mais do que um intervalo de descanso e com duração diferente da prevista no regime geral, mas sem exceder no total os limites neste estabelecidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2016 - Diário da República n.º 116/2016, Série I de 2016-06-20](https://diariodarepublica.pt/dr/detalhe/lei/18-2016-74738647), em vigor a partir de 2016-07-01
