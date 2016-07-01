@@ -12,7 +12,7 @@ d) Às pessoas que negoceiam por conta própria em instrumentos financeiros com 
 
 i) sejam criadores de mercado,
 
-ii) sejam membros ou participantes num mercado regulamentado ou num MTF ou disponham de acesso eletrónico direto a uma plataforma de negociação,
+ii) sejam membros de um mercado regulamentado ou um MTF, ou participantes num tal mercado ou MTF, por um lado, ou disponham de acesso eletrónico direto a uma plataforma de negociação, por outro, exceto as entidades não financeiras que executam transações numa plataforma de negociação que reduzam, de forma objetivamente mensurável, os riscos diretamente relacionados com a atividade comercial ou a atividade de financiamento de tesouraria dessas entidades não financeiras ou dos respetivos grupos,
 
 iii) apliquem uma técnica de negociação algorítmica de alta frequência, ou
 
@@ -48,7 +48,7 @@ m) Aos *agenti di cambio* cujas atividades e funções são reguladas pelo artig
 
 n) Aos operadores de redes de transporte definidos no artigo 2.º, ponto 4, da Diretiva 2009/72/CE ou no artigo 2.º, ponto 4, da Diretiva 2009/73/CE, quando realizam as suas tarefas ao abrigo dessas diretivas, ao abrigo do Regulamento (CE) n.º 714/2009, ao abrigo do Regulamento (CE) n.º 715/2009 ou ao abrigo de códigos ou orientações relativos às redes adotados em aplicação desses regulamentos, a pessoas que atuem como prestadores de serviços em seu nome para desempenharem as suas funções ao abrigo desses atos legislativos ou de códigos ou orientações relativos às redes adotados em aplicação desses regulamentos, e a qualquer operador ou administrador de um mecanismo de ajustamento dos fluxos de energia ou uma rede ou sistema de oleodutos para manter o equilíbrio entre a oferta e a procura de energia no desempenho dessas tarefas.
 
-o) As CSDs, exceto nos termos previstos no artigo 73.º do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^42^](http://publications.europa.eu/resource/cellar/a57fcbc2-47b8-45aa-926e-8da2455accf3.0015.02/DOC_1#E0042)).
+o) As CSDs, exceto nos termos previstos no artigo 73.º do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cbf71e02-b4ff-4a1d-83af-9578972eaeb7.0015.02/DOC_7#E0001)).
 
 2. Os direitos conferidos pela presente diretiva não se aplicam à prestação de serviços, na qualidade de contraparte, no âmbito de transações efetuadas por organismos públicos que negoceiam dívida pública ou por membros do SEBC no exercício das suas funções, tal como previstas pelo TFUE e pelo Protocolo n.º 4 sobre os Estatutos do Sistema Europeu de Bancos Centrais e do Banco Central Europeu, ou que exercem funções equivalentes ao abrigo de disposições nacionais.
 

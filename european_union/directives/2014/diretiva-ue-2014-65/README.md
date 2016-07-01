@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-06-12 | Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014 |
 | 2014-09-17 | REGULAMENTO (UE) N. o 909/2014 |
+| 2016-07-01 | DIRETIVA (UE) 2016/1034 |

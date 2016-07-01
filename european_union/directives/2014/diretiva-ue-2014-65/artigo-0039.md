@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Estabelecimento de uma sucursal
 
-1. Os Estados-Membros podem exigir que uma empresa de um país terceiro que pretende prestar serviços de investimento ou exercer atividades de investimento, em conjunto com ou sem a oferta de serviços auxiliares a clientes não profissionais e não profissionais, na aceção do Anexo II, secção II, no seu território, estabeleça uma sucursal no referido Estado-Membro.
+1. Os Estados-Membros podem exigir que uma empresa de um país terceiro que pretende prestar serviços de investimento ou exercer atividades de investimento, [**►C4**](http://publications.europa.eu/resource/celex/32014L0065R%2810%29) em conjunto com ou sem a oferta de serviços auxiliares a clientes não profissionais ou a clientes profissionais,**◄** na aceção do Anexo II, secção II, no seu território, estabeleça uma sucursal no referido Estado-Membro.
 
 2. Caso um Estado-Membro exija que uma empresa de um país terceiro, que pretende prestar serviços de investimento ou exercer atividades de investimento, em conjunto com ou sem a oferta de serviços auxiliares, no respetivo território, estabeleça uma sucursal, essa sucursal deve obter uma autorização prévia das autoridades competentes desse Estado-Membro cumprindo as seguintes condições:
 

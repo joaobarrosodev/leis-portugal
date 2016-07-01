@@ -50,7 +50,7 @@ A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamenta�
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
-12. A ESMA redige projetos de normas técnicas de execução destinadas à elaboração de formulários, modelos e procedimentos normalizados para a transmissão de informações nos termos dos n.^os^ 3, 4, 7 e 10.
+12. [**►C3**](http://publications.europa.eu/resource/celex/32014L0065R%2809%29) A ESMA redige projetos de normas técnicas de execução destinadas à elaboração de formulários, modelos e procedimentos normalizados para a transmissão de informações nos termos dos n.^os^ 2, 3, 4, 7 e 10.**◄**
 
 A ESMA apresenta à Comissão esses projetos de normas técnicas de execução até 3 de janeiro de 2016.
 

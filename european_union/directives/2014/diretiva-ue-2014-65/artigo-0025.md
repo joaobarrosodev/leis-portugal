@@ -28,6 +28,14 @@ v) depósitos estruturados, com exclusão dos que incorporem uma estrutura que t
 
 vi) outros instrumentos financeiros não complexos para efeitos do presente número.
 
+i) os mercados estão sujeitos a autorização e são objeto de supervisão e controlo do cumprimento efetivos e constantes,
+
+ii) os mercados regem-se por normas claras e transparentes no que respeita à admissão de valores mobiliários à negociação, de modo a que tais valores mobiliários possam ser negociados de forma equitativa, ordenada e eficiente e livre,
+
+iii) os emitentes de valores mobiliários estão sujeitos a requisitos de informação periódica e constante que garantam um nível elevado de proteção dos investidores, e
+
+iv) a transparência e a integridade do mercado estão garantidas através da prevenção do abuso de mercado sob a forma de abuso de informação privilegiada e manipulação de mercado.
+
 b) O serviço ser prestado por iniciativa do cliente ou cliente potencial;
 
 c) O cliente ou cliente potencial ter sido claramente informado de que, na prestação desse serviço, a empresa de investimento não é obrigada a determinar a adequação do instrumento financeiro ou serviço prestado ou oferecido e de que, por conseguinte, não beneficia da proteção correspondente das regras de conduta relevantes. Esse aviso pode ser feito em formato normalizado;
@@ -48,7 +56,7 @@ b) A empresa de investimento ter dado ao cliente a possibilidade de atrasar a tr
 
 Caso uma empresa de investimento preste serviços de gestão de carteiras ou tenha informado o cliente de que realizará uma avaliação periódica da adequação, o relatório periódico deve conter uma declaração atualizada sobre o modo como o investimento corresponde às preferências, aos objetivos e a outras características do cliente não profissional.
 
-7. Se um contrato de crédito para imóveis de habitação, que está sujeito às disposições relativas à avaliação de solvabilidade dos consumidores prevista na Diretiva 2014/17/UE do Parlamento Europeu e do Conselho ([^49^](http://publications.europa.eu/resource/cellar/a57fcbc2-47b8-45aa-926e-8da2455accf3.0015.02/DOC_1#E0049)), tiver como condição prévia o fornecimento ao consumidor em causa de um serviço de investimento relacionado com uma obrigação hipotecária emitida especificamente para garantir o financiamento do contrato de crédito para imóveis de habitação e com os mesmos prazos que este, por forma a que o empréstimo possa ser pago, refinanciado ou resgatado, esse serviço não está sujeito às obrigações estabelecidas no presente artigo.
+7. Se um contrato de crédito para imóveis de habitação, que está sujeito às disposições relativas à avaliação de solvabilidade dos consumidores prevista na Diretiva 2014/17/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/cbf71e02-b4ff-4a1d-83af-9578972eaeb7.0015.02/DOC_7#E0008)), tiver como condição prévia o fornecimento ao consumidor em causa de um serviço de investimento relacionado com uma obrigação hipotecária emitida especificamente para garantir o financiamento do contrato de crédito para imóveis de habitação e com os mesmos prazos que este, por forma a que o empréstimo possa ser pago, refinanciado ou resgatado, esse serviço não está sujeito às obrigações estabelecidas no presente artigo.
 
 8. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, para garantir que as empresas de investimento respeitam os princípios enunciados nos n.^os^ 2 a 6 do presente artigo ao prestarem serviços de investimento ou auxiliares aos seus clientes, incluindo as informações a obter quando avaliarem a adequação dos serviços ou dos instrumentos financeiros para os clientes, os critérios para avaliação dos instrumentos financeiros não complexos para efeitos do n.º 4, alínea a), subalínea vi), do presente artigo o teor e o formato dos registos e acordos de prestação de serviços aos clientes e de fornecimento de relatórios periódicos aos clientes sobre os serviços prestados. Esses atos delegados devem ter em conta:
 
