@@ -12,7 +12,7 @@ As CSDs podem cobrar uma comissão comercial razoável pela prestação dos seus
 
 3. As CSDs podem recusar-se a prestar serviços a um emitente. Essa recusa só pode basear-se numa avaliação exaustiva do risco ou no facto de a CSD em causa não prestar os serviços a que se refere o Anexo, Secção A, ponto 1), em relação a valores mobiliários constituídos ao abrigo do direito das sociedades ou de ramo de direito similar do Estado-Membro em causa.
 
-4. Sem prejuízo da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho [([^25])](http://publications.europa.eu/resource/cellar/e58428b4-2e81-11e4-8c3c-01aa75ed71a1.0019.03/DOC_1#ntr25-L_2014257PT.01000101-E0025) e da Diretiva 2006/70/CE da Comissão [([^26])](http://publications.europa.eu/resource/cellar/e58428b4-2e81-11e4-8c3c-01aa75ed71a1.0019.03/DOC_1#ntr26-L_2014257PT.01000101-E0026), caso uma CSD recuse a prestação de serviços a um emitente, apresenta por escrito ao emitente requerente a fundamentação dessa recusa.
+4. Sem prejuízo da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/f2c6a55b-d7e6-4b2b-97ef-6f0e242f420c.0016.02/DOC_2#E0003)) e da Diretiva 2006/70/CE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/f2c6a55b-d7e6-4b2b-97ef-6f0e242f420c.0016.02/DOC_2#E0004)), caso uma CSD recuse a prestação de serviços a um emitente, apresenta por escrito ao emitente requerente a fundamentação dessa recusa.
 
 Em caso de recusa, o emitente requerente tem direito a apresentar queixa junto da autoridade competente da CSD que lhe recusou o acesso.
 

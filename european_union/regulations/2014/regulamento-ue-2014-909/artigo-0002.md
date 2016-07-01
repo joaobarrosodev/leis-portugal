@@ -90,7 +90,7 @@
 
 44) «Mercado de crescimento das PME», um mercado de crescimento das PME, na aceção do artigo 4.º, n.º 1, ponto 12, da Diretiva 2014/65/UE;
 
-45) «Órgão de administração», o órgão ou órgãos de uma CSD, designados nos termos do direito nacional, com poderes para definir a estratégia, os objetivos e a direção global da CSD, que fiscalizam e monitorizam o processo decisório de gestão e que incluem as pessoas que dirigem efetivamente as atividades da CSD. Se, de acordo com o direito nacional, o órgão de administração for constituído por diferentes órgãos com funções específicas, os requisitos do presente regulamento são exclusivamente aplicáveis aos membros do órgão de administração aos quais o direito nacional aplicável atribui as responsabilidades respetivas;
+45) «Órgão de administração», o órgão ou órgãos de uma CSD, designados nos termos do direito nacional, com poderes para definir a estratégia, os objetivos e a direção global da CSD, que fiscalizam e monitorizam o processo decisório de gestão e que incluem as pessoas que dirigem efetivamente as atividades da CSD.
 
 46) «Quadros superiores», as pessoas singulares que exercem funções executivas numa CSD e que são responsáveis perante o órgão de administração pela gestão corrente dessa CSD.
 

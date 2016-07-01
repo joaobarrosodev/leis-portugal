@@ -52,4 +52,4 @@ A autoridade competente controla pelo menos uma vez por ano o respeito do limiar
 
 A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 18 de junho de 2015.
 
-A Comissão fica habilitada a adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+A Comissão fica habilitada a adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

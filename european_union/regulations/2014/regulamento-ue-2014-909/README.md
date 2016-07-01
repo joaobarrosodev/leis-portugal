@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-08-28 | Regulamento (UE) n. ° 909/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014 |
+| 2016-07-01 | REGULAMENTO (UE) 2016/1033 |

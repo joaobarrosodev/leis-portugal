@@ -16,26 +16,10 @@ Os MTF que satisfaçam os critérios estabelecidos no artigo 33.º, n.º 3, da D
 
 a) Até à determinação final do seu pedido de registo ao abrigo do artigo 33.º da Diretiva 2014/65/UE; ou
 
-b) Caso não tenham apresentado um pedido de registo ao abrigo do artigo 33.º da Diretiva 2014/65/UE, até 13 de junho de 2017.
+b) Caso não tenham apresentado um pedido de registo ao abrigo do artigo 33.º da Diretiva 2014/65/UE, até [**►M1**](http://publications.europa.eu/resource/celex/32016R1033) 13 de junho de 2018**◄**.
 
 6. As obrigações de comunicação referidas no artigo 9.º, n.º 1, são aplicáveis a partir da data de entrada em vigor do ato de execução adotado pela Comissão nos termos do artigo 9.º, n.º 3.
 
-7. As referências do presente regulamento à Diretiva 2014/65/UE e ao Regulamento (UE) n.º 600/2014 devem ser lidas, antes de 3 de janeiro de 2017, como sendo referências à Diretiva 2004/39/CE, de acordo com o quadro de correspondência constante do Anexo IV da Diretiva 2014/65/UE, na medida em que esse quadro de correspondência contenha disposições que façam referência à Diretiva 2004/39/CE.
+7. As referências do presente regulamento à Diretiva 2014/65/UE e ao Regulamento (UE) n.º 600/2014 devem ser lidas, antes de [**►M1**](http://publications.europa.eu/resource/celex/32016R1033) 3 de janeiro de 2018**◄**, como sendo referências à Diretiva 2004/39/CE, de acordo com o quadro de correspondência constante do Anexo IV da Diretiva 2014/65/UE, na medida em que esse quadro de correspondência contenha disposições que façam referência à Diretiva 2004/39/CE.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 23 de julho de 2014.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**M. SCHULZ**
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**S. GOZI**
-
----
