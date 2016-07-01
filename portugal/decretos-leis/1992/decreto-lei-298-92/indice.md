@@ -56,6 +56,8 @@
 
 [Artigo 13.º-B — Imputação de direitos de voto relativos a acções integrantes de organismos de investimento colectivo, de fundos de pensões ou de carteiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013-b.md)
 
+[Artigo 13.º-C — Limites estatutários à detenção ou ao exercício de direitos de voto em instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013-c.md)
+
 ## Título II — Autorização das instituições de crédito com sede em Portugal
 
 ### Capítulo I — Princípios gerais
