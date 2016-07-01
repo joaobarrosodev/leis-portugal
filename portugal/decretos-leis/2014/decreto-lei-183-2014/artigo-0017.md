@@ -8,4 +8,6 @@ a) Assegurar ações de bem-estar social dos beneficiários;
 
 b) Assegurar a gestão do sistema de assistência na doença aos militares das Forças Armadas.
 
-3 - O IASFA, I. P., é dirigido por um conselho diretivo, constituído por um presidente e um vogal.
+3 - O IASFA, I. P., é dirigido por um conselho diretivo, constituído por um presidente e dois vogais.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 35/2016 - Diário da República n.º 123/2016, Série I de 2016-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2016-74813524), em vigor a partir de 2016-07-01
