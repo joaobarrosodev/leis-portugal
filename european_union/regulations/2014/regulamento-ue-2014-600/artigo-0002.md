@@ -52,9 +52,9 @@ ii) número diário médio das transações nesses instrumentos financeiros;
 
 iii) volume de negócios diário médio desses instrumentos financeiros;
 
-18) «Autoridade competente»: uma autoridade competente tal como definida no artigo 2.º, n.º 1, ponto 26, da Diretiva 2014/65/UE;
+18) «Autoridade competente»: uma autoridade competente tal como definida no artigo 4.º, n.º 1, ponto 26, da Diretiva 2014/65/UE;
 
-19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0020));
+19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0003));
 
 20) «Sucursal»: uma sucursal tal como definida no artigo 4.º, n.º 1, ponto 30, da Diretiva 2014/65/UE;
 
@@ -98,13 +98,13 @@ iii) volume de negócios diário médio desses instrumentos financeiros;
 
 40) «Acordo de interoperabilidade»: um acordo de interoperabilidade tal como definido no artigo 2.º, n.º 12, do Regulamento (UE) n.º 648/2012;
 
-41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0021)), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0022)), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0023)) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0024));
+41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0004)), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0005)), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0006)) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0007));
 
 42) «Empresa de um país terceiro»: uma empresa de um país terceiro tal como definida no artigo 4.º, n.º 1, ponto 57, da Diretiva 2014/65/UE;
 
-43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0025));
+43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0008));
 
-44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0026));
+44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0009));
 
 45) «Fragmentação da liquidez»: uma situação em que:
 
@@ -114,6 +114,24 @@ b) Um membro compensador ou os seus clientes se veem forçados a deter as suas p
 
 46) «Dívida soberana»: uma dívida soberana tal como definida no artigo 4.º, n.º 1, ponto 61, da Diretiva 2014/65/UE;
 
-47) «Compressão de carteiras»: um serviço de redução de risco em que duas ou mais contrapartes terminam total ou parcialmente os derivados apresentados por essas contrapartes para inclusão na compressão de carteira e substituem os derivados terminados por outros derivados cujo valor nocional seja inferior ao valor nocional combinado dos derivados terminados.
+47) «Compressão de carteiras»: um serviço de redução de risco em que duas ou mais contrapartes terminam total ou parcialmente os derivados apresentados por essas contrapartes para inclusão na compressão de carteira e substituem os derivados terminados por outros derivados cujo valor nocional seja inferior ao valor nocional combinado dos derivados terminados;
+
+48) «Troca pelo ativo subjacente (Exchange for physical)»: uma transação de um contrato de derivados ou de outro instrumento financeiro subordinada à execução simultânea de uma quantidade equivalente de ativos físicos subjacentes;
+
+49) «Ordem em pacote»: uma ordem à qual é atribuído um preço unitário:
+
+a) Para efeitos da execução de uma troca pelo ativo subjacente; ou
+
+b) Em dois ou mais instrumentos financeiros, para efeitos da execução de uma transação em pacote;
+
+a) Uma troca pelo ativo subjacente; ou
+
+b) Uma transação que envolva a execução de duas ou mais transações componentes de instrumentos financeiros e que satisfaça cumulativamente os seguintes critérios:
+
+i) a transação é executada entre duas ou mais contrapartes,
+
+ii) cada componente da transação tem um risco económico ou financeiro significativo relacionado com todas as outras componentes,
+
+iii) a execução de cada componente é simultânea e está subordinada à execução de todas as outras componentes.
 
 2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º destinados a especificar determinados elementos técnicos das definições estabelecidas no n.º 1, a fim de as ajustar à evolução do mercado.

@@ -2,7 +2,7 @@
 
 1. São permitidos acordos de compensação indireta no que diz respeito aos derivados negociados em mercado regulamentado, na condição de esses acordos não aumentarem o risco de contraparte e assegurarem que os ativos e as posições da contraparte beneficiam de proteção de efeito equivalente à referida nos artigos 39.º e 48.º do Regulamento (UE) n.º 648/2012.
 
-2. A ESMA elabora projetos de normas técnicas de regulamentação a fim de especificar os tipos de acordos de serviços de compensação indireta já estabelecidos que satisfazem as condições referidas no n.º 1, garantindo a coerência com as disposições estabelecidas para os derivados OTC nos termos do Capítulo II do Regulamento Delegado (UE) n.º 149/2013 da Comissão ([^28^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0028)).
+2. A ESMA elabora projetos de normas técnicas de regulamentação a fim de especificar os tipos de acordos de serviços de compensação indireta já estabelecidos que satisfazem as condições referidas no n.º 1, garantindo a coerência com as disposições estabelecidas para os derivados OTC nos termos do Capítulo II do Regulamento Delegado (UE) n.º 149/2013 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0011)).
 
 A ESMA apresenta à Comissão os referidos projetos de normas técnicas de regulamentação até 3 de julho de 2015.
 

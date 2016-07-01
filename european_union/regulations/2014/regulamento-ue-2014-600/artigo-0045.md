@@ -24,7 +24,7 @@ b) Não crie riscos de arbitragem regulamentar, medidos nos termos do n.º 10, a
 
 c) Não tem qualquer dos seguintes efeitos prejudiciais para a eficiência dos mercados financeiros de forma desproporcionada relativamente aos seus benefícios: redução da liquidez nesses mercados, restrição das condições para redução dos riscos diretamente relacionados com a atividade comercial da contraparte não financeira ou criação de incerteza para os participantes no mercado;
 
-A ESMA consulta a Agência de Cooperação dos Reguladores da Energia, instituída pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0029)), antes de tomar qualquer medida que diga respeito a produtos energéticos grossistas.
+A ESMA consulta a Agência de Cooperação dos Reguladores da Energia, instituída pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0012)), antes de tomar qualquer medida que diga respeito a produtos energéticos grossistas.
 
 A ESMA consulta os organismos públicos competentes pela supervisão, administração e regulação dos mercados agrícolas físicos ao abrigo do Regulamento (CE) n.º 1234/2007, antes de tomar qualquer medida que diga respeito a derivados de mercadorias agrícolas.
 

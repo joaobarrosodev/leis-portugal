@@ -27,3 +27,5 @@ Os internalizadores sistemáticos não ficam sujeitos à obrigação de publicar
 No entanto, em casos devidamente justificados, os internalizadores sistemáticos podem executar ordens a melhor preço, desde que o preço se situe dentro de um intervalo de variação divulgado ao público e próximo das condições de mercado.
 
 10. Os internalizadores sistemáticos não ficam sujeitos ao presente artigo quando negociarem com volumes superiores ao volume específico do instrumento financeiro determinado nos termos do artigo 9.º, n.º 5, alínea d).
+
+11. No que respeita a uma ordem em pacote, e sem prejuízo do disposto no n.º 2, as obrigações previstas no presente artigo são aplicáveis exclusivamente à ordem em pacote no seu conjunto e não a uma componente separada desse pacote.

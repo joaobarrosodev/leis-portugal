@@ -14,13 +14,15 @@ e) A poderes de intervenção das autoridades competentes, da ESMA e da EBA sobr
 
 f) À prestação de serviços de investimento ou exercício de atividades de investimento por empresas de países terceiros com ou sem sucursais, na sequência de uma decisão de equivalência aplicável adotada pela Comissão, com ou sem o estabelecimento de sucursais.
 
-2. O presente regulamento é aplicável às empresas de investimento, autorizadas nos termos da Diretiva 2014/65/UE e às instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/c580edb1-8200-4624-b037-6183e108fc75.0017.02/DOC_1#E0019)) que prestem serviços de investimento e/ou exerçam atividades de investimento e aos operadores de mercado, incluindo as plataformas de negociação que operem.
+2. O presente regulamento é aplicável às empresas de investimento, autorizadas nos termos da Diretiva 2014/65/UE e às instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0001)) que prestem serviços de investimento e/ou exerçam atividades de investimento e aos operadores de mercado, incluindo as plataformas de negociação que operem.
 
 3. O Título V do presente regulamento é igualmente aplicável a todas as contrapartes financeiras definidas no artigo 2.º, ponto 8, do Regulamento (UE) n.º 648/2012, e a todas as contrapartes não financeiras abrangidas pelo artigo 10.º, n.º 1, alínea b), do mesmo regulamento.
 
 4. O Título VI do presente regulamento aplica-se igualmente às CCP e aos titulares de direitos de propriedade industrial sobre índices de referência.
 
 5. O Título VIII do presente regulamento é aplicável às empresas de países terceiros que prestem serviços de investimento ou exerçam atividades de investimento na União com ou sem sucursais, na sequência de uma decisão de equivalência aplicável adotada pela Comissão, com ou sem o estabelecimento de sucursais.
+
+5-A. O título II e o título III do presente regulamento não são aplicáveis às operações de financiamento através de valores mobiliários na aceção do artigo 3.º, ponto 11, do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/75da0e2d-dae8-48fb-a0d3-7bf77e81f925.0016.02/DOC_4#E0002)).
 
 6. Os artigos 8.º, 10.º, 18.º e 21.º não são aplicáveis aos mercados regulamentados, aos operadores de mercado e às empresas de investimento relativamente a uma transação na qual a contraparte seja membro do Sistema Europeu de Bancos Centrais (SEBC), sendo a transação efetuada no quadro da execução das políticas monetárias, cambiais e de estabilidade financeira que esse membro do SEBC está legalmente habilitado a executar e esse membro tenha notificado previamente s sua contraparte de que a transação em causa está isenta.
 

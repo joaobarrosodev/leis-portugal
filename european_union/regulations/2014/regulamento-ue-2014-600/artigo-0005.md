@@ -24,7 +24,7 @@ a) Permitam a identificação de todas as negociações realizadas na respetiva 
 
 b) Assegurem que a plataforma não exceda, em circunstância alguma, a percentagem de negociação autorizada ao abrigo dessas dispensas tal como referido no n.º 1, alínea a).
 
-8. O período para a publicação, pela ESMA, dos dados relativos à negociação e para o controlo da negociação num instrumento financeiro ao abrigo dessas dispensas tem início em 3 de janeiro de 2016. Sem prejuízo do artigo 4.º, n.º 5, as autoridades competentes ficam habilitadas a suspender a utilização dessas dispensas a partir da data de aplicação do presente regulamento e, depois dessa data, numa base mensal.
+8. O período para a publicação, pela ESMA, dos dados relativos à negociação e para o controlo da negociação num instrumento financeiro ao abrigo dessas dispensas tem início em [**►M1**](http://publications.europa.eu/resource/celex/32016R1033) 3 de janeiro de 2017**◄**. Sem prejuízo do artigo 4.º, n.º 5, as autoridades competentes ficam habilitadas a suspender a utilização dessas dispensas a partir da data de aplicação do presente regulamento e, depois dessa data, numa base mensal.
 
 9. A ESMA elabora projetos de normas técnicas de regulamentação a fim de especificar o método, incluindo a sinalização das transações, pelo qual são compilados, calculados e publicados os dados relativos às transações, em aplicação do n.º 4, de modo a fornecer uma medição precisa do volume total da negociação por instrumento financeiro e as percentagens de negociação que utilizam essas dispensas na União e por plataforma de negociação.
 

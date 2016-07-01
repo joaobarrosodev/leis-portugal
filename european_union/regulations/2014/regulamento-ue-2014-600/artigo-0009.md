@@ -6,9 +6,21 @@ a) Ordens de volume elevado relativamente ao volume normal de mercado e às orde
 
 b) Indicações de interesse executáveis em sistemas de negociação de solicitação de ofertas de preços e de voz de volume superior a um determinado volume específico do instrumento financeiro, que exponham os fornecedores de liquidez a um grau indevido de risco e tenham em conta se os participantes no mercado em causa são investidores não profissionais ou profissionais;
 
-c) Derivados não sujeitos à obrigação de negociação prevista no artigo 28.º e a outros instrumentos financeiros para os quais não exista um mercado líquido.
+c) Derivados não sujeitos à obrigação de negociação prevista no artigo 28.º e a outros instrumentos financeiros para os quais não exista um mercado líquido;
+
+d) Ordens para efeitos da execução de uma troca pelo ativo subjacente;
+
+e) Ordens em pacote que satisfaçam um dos seguintes critérios:
+
+i) pelo menos uma das suas componentes é um instrumento financeiro para o qual não existe um mercado líquido, a menos que exista um mercado líquido para a ordem em pacote no seu conjunto,
+
+ii) pelo menos uma das suas componentes tem um volume elevado relativamente ao volume normal de mercado, salvo se existir um mercado líquido para a ordem em pacote no seu conjunto,
+
+iii) todas as suas componentes são executadas com base em sistemas de pedidos de cotação ou de negociação de viva voz e têm um volume superior ao volume específico do instrumento.
 
 2. Antes de concederem uma dispensa nos termos do n.º 1, as autoridades competentes notificam a ESMA e as outras autoridades competentes da utilização pretendida de cada dispensa e fornecem uma explicação sobre o seu funcionamento. A notificação da intenção de conceder uma dispensa é efetuada com uma antecedência mínima de quatro meses em relação ao momento em que se pretende que a dispensa comece a produzir efeitos. No prazo de dois meses após a receção da notificação, a ESMA emite um parecer à autoridade competente em questão, avaliando a compatibilidade da dispensa com os requisitos estabelecidos no n.º 1 e especificados nas normas técnicas de regulamentação adotadas nos termos do n.º 5. Caso a autoridade competente conceda uma dispensa e uma autoridade competente de outro Estado-Membro discorde da decisão, essa autoridade competente pode remeter a questão para a ESMA, que pode exercer a competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010. A ESMA controla a aplicação das dispensas e apresenta um relatório anual à Comissão sobre o modo como estas são aplicadas na prática.
+
+2-A. As autoridades competentes podem dispensar cada componente individual de uma ordem em pacote da obrigação a que se refere o artigo 8.º, n.º 1.
 
 3. As autoridades competentes podem, quer por iniciativa própria quer a pedido de outras autoridades competentes, revogar uma dispensa concedida nos termos do n.º 1 se verificarem que a dispensa está a ser utilizada de uma forma que se afasta da sua finalidade inicial ou se considerarem que a dispensa está a ser utilizada para contornar os requisitos estabelecidos no presente artigo.
 
@@ -37,5 +49,11 @@ ii) se o mercado do instrumento financeiro, ou categoria de instrumentos finance
 e) Os instrumentos financeiros ou categorias de instrumentos financeiros para os quais não exista um mercado líquido em que a divulgação pré-negociação possa ser dispensada nos termos do n.º 1.
 
 A ESMA apresenta à Comissão os referidos projetos de normas técnicas de regulamentação até 3 de julho de 2015.
+
+É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+6. A fim de garantir uma aplicação coerente do n.º 1, alínea e), subalíneas i) e ii), a ESMA elabora projetos de normas técnicas de regulamentação destinadas a estabelecer uma metodologia para determinar as ordens em pacote para as quais existe um mercado líquido. Ao desenvolver a metodologia para determinar se existe um mercado líquido para uma ordem em pacote no seu conjunto, a ESMA avalia se os pacotes são normalizados e comercializados com frequência.
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de fevereiro de 2017.
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
