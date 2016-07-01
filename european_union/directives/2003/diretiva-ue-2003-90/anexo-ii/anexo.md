@@ -1,6 +1,6 @@
-### Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios directores da UPOV
+## ANEXO II
 
-| Nome científico | Nome comum | Princípios diretores UPOV |
+| **Nome científico** | **Nome comum** | **Princípios diretores UPOV** |
 | --- | --- | --- |
 | *Beta vulgaris* L. | Beterraba-forrageira | TG/150/3 de 4.11.1994 |
 | *Agrostis canina* L. | Agrostis-canina | TG/30/6 de 12.10.1990 |
@@ -26,12 +26,11 @@
 | *Trifolium repens* L. | Trevo-branco | TG/38/7 de 9.4.2003 |
 | *Vicia faba* L. | Favarola | TG/8/6 de 17.4.2002 |
 | *Vicia sativa* L. | Ervilhaca-vulgar | TG/32/7 de 20.3.2013 |
-| *Brassica napus* L. var. *napobrassica* (L.) Rchb. | Rutabaga | TG/89/6rev. de 4.4.2001 + 1.4.2009 |
 | *Raphanus sativus* L. var. *oleiformis* Pers. | Rabanete-oleaginoso | TG/178/3 de 4.4.2001 |
 | *Arachis hypogaea* L. | Amendoim | TG/93/4 de 9.4.2014 |
-| *Brassica rapa* L. var. *silvestris* (Lam.) “Briggs” | Nabita | TG/185/3 de 17.4.2002 |
+| *Brassica rapa* L. var. *silvestris* (Lam.) Briggs | Nabita | TG/185/3 de 17.4.2002 |
 | *Carthamus tinctorius* L. | Cártamo | TG/134/3 de 12.10.1990 |
-| *Gossypium* spp. | Algodão | TG/88/6 de 4.4.2001 |
+| Gossypium spp. | Algodão | TG/88/6 de 4.4.2001 |
 | *Papaver somniferum* L. | Papoila-dormideira | TG/166/4 de 9.4.2014 |
 | *Sinapis alba* L. | Mostarda-branca | TG/179/3 de 4.4.2001 |
 | *Glycine max* (L.) Merr. | Soja | TG/80/6 de 1.4.1998 |
