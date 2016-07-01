@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Acordos de regularização voluntária de dívida](artigo-0002.md)
 
+[Artigo 2.º-A — Acordos de regularização voluntária de contribuições de entidades contratantes](artigo-0002-a.md)
+
 [Artigo 3.º — Condições de acesso](artigo-0003.md)
 
 [Artigo 4.º — Plano prestacional](artigo-0004.md)
@@ -23,3 +25,5 @@
 [Artigo 10.º — Regiões Autónomas](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
