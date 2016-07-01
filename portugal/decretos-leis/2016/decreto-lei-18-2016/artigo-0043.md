@@ -20,6 +20,8 @@ b) As estruturas da rede externa do Camões, I. P.
 
 6 - Os rendimentos de depósitos e de aplicações financeiras, auferidos pelas entidades previstas no artigo 86.º da Lei do Orçamento do Estado, em virtude do incumprimento do princípio da unidade de tesouraria e respetivas regras, constituem receitas gerais do Estado do corrente exercício orçamental, devendo ser entregues na tesouraria central do Estado até ao final do mês seguinte ao da sua obtenção.
 
-7 - As empresas públicas não financeiras ficam dispensadas do cumprimento do princípio da unidade de tesouraria devem prestar informação à DGTF sobre os montantes e as entidades em que se encontrem aplicadas a totalidade das suas disponibilidades, incluindo receitas próprias, seja qual for a origem e ou natureza das mesmas, e aplicações financeiras, em conformidade com o disposto no n.º 3 do artigo 28.º do Decreto-Lei n.º 133/2013, de 3 de outubro, alterado pela Lei n.º 75-A/2014, de 30 de setembro.
+7 - As empresas públicas não financeiras dispensadas do cumprimento do princípio da unidade de tesouraria devem prestar informação à DGTF sobre os montantes e as entidades em que se encontrem aplicadas a totalidade das suas disponibilidades, incluindo receitas próprias, seja qual for a origem e ou natureza das mesmas, e aplicações financeiras, em conformidade com o disposto no n.º 3 do artigo 28.º do Decreto-Lei n.º 133/2013, de 3 de outubro, alterado pela Lei n.º 75-A/2014, de 30 de setembro.
 
 8 - O controlo da receita do Estado decorrente da entrega dos juros auferidos em virtude do incumprimento do princípio da unidade de tesouraria é cometida à DGO.
+
+> Retificado pelo/a [Declaração de Retificação n.º 10-A/2016 - Diário da República n.º 111/2016, 1º Suplemento, Série I de 2016-06-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-a-2016-74671878), produz efeitos a partir de 2016-04-14

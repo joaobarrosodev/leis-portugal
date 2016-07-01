@@ -1,6 +1,6 @@
 ###### Artigo 96.º — Gastos operacionais das empresas públicas
 
-1 - Durante o ano de 2016, as empresas públicas, com exceção dos hospitais entidades públicas empresariais, devem prosseguir uma política de otimização da estrutura de gastos operacionais que promova o equilíbrio operacional, mediante a adoção, designadamente, das seguintes medidas:
+1 - Durante o ano de 2016, as empresas públicas, com exceção das entidades públicas empresariais integradas no SNS e da SPMS-Serviços Partilhados do Ministério da Saúde, E. P. E., devem prosseguir uma política de otimização da estrutura de gastos operacionais que promova o equilíbrio operacional, mediante a adoção, designadamente, das seguintes medidas:
 
 a) No caso de empresas deficitárias, garantir um orçamento económico equilibrado, traduzido num valor de EBITDA nulo, por via de uma redução dos custos das mercadorias vendidas e das matérias consumidas, fornecimentos e serviços externos e gastos com pessoal, expurgados dos efeitos salariais decorrentes das reversões das reduções remuneratórias, de 15 %, no seu conjunto, em 2016, face a 31 de dezembro de 2010;
 
@@ -14,4 +14,6 @@ a) Cada uma das rubricas de gastos com comunicações, com deslocações, com aj
 
 b) Deve ser assegurada a redução do número de veículos do seu parque automóvel e a revisão das categorias dos veículos em utilização, face a 31 de dezembro de 2015, maximizando o seu uso comum, salvo no que respeita à aquisição onerosa de veículos elétricos, em que se aplica o disposto no n.º 2 do artigo 9.º do Decreto-Lei n.º 170/2008, de 26 de agosto, alterado pelas Leis n.os 3-B/2010, de 21 de abril, e 55-A/2010, de 31 de dezembro.
 
-4 - O disposto no número anterior pode ser excecionado, por despacho dos membros do Governo responsáveis pela respetiva área setorial, caso se verifique que se encontra a decorrer um processo de reestruturação, de internacionalização ou de aumento de atividade devidamente justificados e aceites pelas tutelas.
+4 - O disposto no número anterior pode ser excecionado, por despacho dos membros do Governo responsáveis pela respetiva área setorial e pela área das finanças, caso se verifique que se encontra a decorrer um processo de restruturação, internacionalização ou de aumento de atividade devidamente justificados e aceites pela respetiva tutela setorial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35-A/2016 - Diário da República n.º 124/2016, 1º Suplemento, Série I de 2016-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2016-74843537), em vigor a partir de 2016-07-01, produz efeitos a partir de 2016-04-14

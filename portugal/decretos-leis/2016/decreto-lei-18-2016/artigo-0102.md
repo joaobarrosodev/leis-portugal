@@ -1,3 +1,5 @@
-###### Artigo 102.º — Norma revogatória
+###### Artigo 102.º — Produção de efeitos
 
-É revogado o n.º 2 do artigo 2.º do Decreto-Lei n.º 107/2012, de 18 de maio, alterado pela Lei n.º 83-C/2013, de 31 de dezembro.
+O presente decreto-lei produz efeitos à data da entrada em vigor da Lei do Orçamento do Estado.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 5/2016 - Diário da República n.º 78/2016, Série I de 2016-04-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2016-74226534), em vigor a partir de 2016-04-14

@@ -4,6 +4,8 @@
 
 a) No caso das empresas do setor empresarial do Estado que tenham sido objeto de restruturação e ou fusão, desde que, na sequência dessa operação, resulte um incremento de trabalhadores provenientes das correspondentes modificações, mediante autorização a conferir por despacho do membro do Governo responsável pela respetiva área setorial e pela área das finanças;
 
-b) No caso das empresas do setor empresarial do Estado com lucros antes de juros, impostos, depreciação e amortização (EBITDA) positivos, desde que se encontrem numa fase de crescimento da sua atividade e tenham previsto a correspondente verba no seu orçamento, mediante autorização a conferir por despacho do membro do Governo responsável pela respetiva área setorial e pela área das finanças.
+b) No caso das empresas do setor empresarial do Estado com resultados antes de juros, impostos, depreciações e amortizações (EBITDA) positivos, desde que o seu volume de negócios tenha aumentado em 2015 e se projete aumentar em 2016 e tenham previsto a correspondente verba no seu orçamento, mediante autorização a conferir por despacho dos membros do Governo responsáveis pela respetiva área setorial e pela área das finanças.
 
 2 - O disposto no presente artigo não se aplica ao setor empresarial local.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35-A/2016 - Diário da República n.º 124/2016, 1º Suplemento, Série I de 2016-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2016-74843537), em vigor a partir de 2016-07-01, produz efeitos a partir de 2016-04-14

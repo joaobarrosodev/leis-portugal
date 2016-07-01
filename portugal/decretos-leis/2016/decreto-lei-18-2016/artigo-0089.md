@@ -32,12 +32,6 @@ b) Formandos da Guarda Nacional Republicana (GNR) e da Polícia de Segurança P�
 
 c) Adjuntos de conservador dos registos e notariado que se encontrem numa das referidas modalidades de vinculação, na sequência de procedimento de ingresso previsto em diploma próprio.
 
-9 - O disposto no presente artigo não se aplica aos:
+9 - Relativamente ao pessoal docente e de investigação, incluindo os técnicos das atividades de enriquecimento curricular, que se rege por regras de contratação a termo previstas em diplomas próprios, os membros do Governo responsáveis pela áreas da ciência, tecnologia e ensino superior e da educação mantêm informados, trimestralmente, os membros do Governo responsáveis pelas áreas das finanças e da Administração Pública sobre o volume de contratação efetivamente realizado no trimestre antecedente e sobre o volume de contratação projetado para o trimestre subsequente.
 
-a) Militares das Forças Armadas em regimes de voluntariado e de contrato, cujo regime contratual consta de legislação especial, sendo a fixação dos quantitativos máximos de efetivos que aos mesmos respeita efetuada através de norma específica;
-
-b) Formandos da GNR e da PSP, cujos regimes jurídicos estatutários de formação impliquem o recurso a algumas das modalidades de vinculação em causa;
-
-c) Adjuntos de conservador dos registos e notariado que se encontrem numa das referidas modalidades de vinculação, na sequência de procedimento de ingresso previsto em diploma próprio.
-
-10 - Relativamente ao pessoal docente e de investigação, incluindo os técnicos das atividades de enriquecimento curricular, que se rege por regras de contratação a termo previstas em diplomas próprios, os membros do Governo responsáveis pela áreas da ciência, tecnologia e ensino superior e da educação mantêm informados, trimestralmente, os membros do Governo responsáveis pelas áreas das finanças e da Administração Pública sobre o volume de contratação efetivamente realizado no trimestre antecedente e sobre o volume de contratação projetado para o trimestre subsequente.
+> Retificado pelo/a [Declaração de Retificação n.º 10-A/2016 - Diário da República n.º 111/2016, 1º Suplemento, Série I de 2016-06-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-a-2016-74671878), produz efeitos a partir de 2016-04-14

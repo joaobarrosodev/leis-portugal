@@ -10,7 +10,7 @@ c) Princípio da unidade de tesouraria;
 
 d) Parecer prévio previsto no n.º 5 do artigo 35.º da Lei do Orçamento do Estado;
 
-e) Registo de informação a que se refere o artigo 64.º
+e) Registo de informação a que se refere o artigo 63.º.
 
 2 - As EPR referidas no n.º 10 do artigo 3.º da Lei do Orçamento do Estado estão sujeitas à aplicação do regime de classificação económica das receitas e das despesas públicas aprovado pelo Decreto-Lei n.º 26/2002, de 14 de fevereiro, alterado pelos Decretos-Leis n.os 69-A/2009, de 24 de março, 29-A/2011, de 1 de março, e 52/2014, de 7 de abril, no modelo simplificado definido pela DGO.
 
@@ -21,3 +21,5 @@ e) Registo de informação a que se refere o artigo 64.º
 a) SPGM - Sociedade de Investimento, S. A.;
 
 b) ANI - Agência Nacional de Inovação, S. A.
+
+> Retificado pelo/a [Declaração de Retificação n.º 10-A/2016 - Diário da República n.º 111/2016, 1º Suplemento, Série I de 2016-06-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-a-2016-74671878), produz efeitos a partir de 2016-04-14

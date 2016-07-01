@@ -232,9 +232,11 @@
 
 [Artigo 101.º — Prorrogação de efeitos](artigo-0101.md)
 
-[Artigo 102.º — Norma revogatória](artigo-0102.md)
+[Artigo 102.º — Produção de efeitos](artigo-0102.md)
 
-[Artigo 103.º — Produção de efeitos](artigo-0103.md)
+[Artigo 103.º — Entrada em vigor](artigo-0103.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 6 do artigo 19.º)](anexo-i/anexo.md)
 

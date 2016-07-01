@@ -32,7 +32,7 @@ d) As despesas a realizar pelo Instituto de Financiamento da Agricultura e Pesca
 
 e) As despesas com a aquisição, pela Direção Geral de Alimentação e Veterinária, de serviços de análise para assegurar o cumprimento do Plano de Erradicação do Programa Nacional de Saúde Animal e dos Planos de Controlo Oficial dos Alimentos e dos Alimentos para Animais e Géneros Alimentícios, nos casos em que não seja possível recorrer aos laboratórios públicos;
 
-f) As despesas com a aquisição, pela Direção-Geral de Recursos Naturais e Serviços Marítimos, de bens e serviços, quando necessárias à execução de obras de proteção portuária e de dragagens, quando o valor dos contratos a celebrar exceda os limites referidos na alínea a) do artigo 19.º e na alínea a) do n.º 1 do artigo 20.º do CCP.
+f) As despesas a realizar pela Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos, com a celebração de contratos de empreitada e aquisições de bens e serviços, quando necessárias para a realização de obras de proteção portuária e de dragagens, quando o valor dos contratos a celebrar exceda os limites referidos na alínea a) do artigo 19.º e na alínea a) do n.º 1 do artigo 20.º do CCP.
 
 6 - Ficam dispensados da prévia obtenção do parecer dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública previsto no n.º 5 do artigo 35.º da Lei do Orçamento do Estado, devendo comunicar os contratos celebrados ao abrigo da portaria a aprovar no âmbito do mesmo artigo:
 
@@ -40,10 +40,12 @@ a) Os serviços e organismos da Administração Pública, na celebração de con
 
 b) Os serviços e organismos tutelados pelo membro do Governo responsável pela área do mar, na celebração de contratos de aquisição de serviços para a «Iniciativa intergovernamental sobre o Oceano»;
 
-c) O Instituto de Gestão Financeira e Equipamentos da Justiça, I. P., a Direção Geral da Administração da Justiça, o Instituto dos Registos e Notariado, I. P. (IRN, I. P.), e a DGRSP relativamente às aquisições de serviços que respeitem diretamente ao processo de ajustamento do mapa judiciário e ao Programa Justiça + Próxima em curso no Ministério da Justiça.
+c) O ICNF, I. P., relativamente aos procedimentos que respeitem diretamente à execução do Plano de Ação Nacional de Controlo do Nemátodo da Madeira do Pinheiro, bem como aos procedimentos relativos ao abate e destroçamento de árvores com sintomas de declínio.
 
 7 - A abertura de procedimento relativo a despesas a realizar com a contratação de empreitadas nos termos do n.º 1, fica dispensada da prévia autorização a conferir por portaria de extensão de encargos, prevista no artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, desde que cumpridos os seguintes requisitos cumulativos:
 
 a) Prazo de execução igual ou inferior a três anos;
 
 b) Os seus encargos não excedam (euro) 300 000 em cada um dos anos económicos seguintes ao da sua contração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35-A/2016 - Diário da República n.º 124/2016, 1º Suplemento, Série I de 2016-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2016-74843537), em vigor a partir de 2016-07-01, produz efeitos a partir de 2016-04-14
