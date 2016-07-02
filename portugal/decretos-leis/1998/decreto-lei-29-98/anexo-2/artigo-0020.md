@@ -20,7 +20,9 @@ f) O reembolso com a aquisição de suportes magnéticos necessários à gravaç
 
 4 - No processo de execução fiscal, o reembolso a que se refere o n.º 2 não pode exceder o montante das despesas efectivamente realizadas.
 
-5 - As custas abrangem também os encargos relativos ao reembolso das despesas referidas nas alíneas a) a f) do n.º 1, levados a cabo no procedimento de verificação e graduação de créditos previsto no artigo 245.º do CPPT, os quais são devidos pelo credor ou credores reclamantes.
+5 - Quando se encontrar em execução fiscal quantia devida a entidade externa, cobrada pela Autoridade Tributária e Aduaneira e a mesma venha a ser anulada, o credor deve ressarcir a Autoridade Tributária e Aduaneira dos encargos que forem apurados no respetivo processo de execução fiscal.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 36/2016 - Diário da República n.º 125/2016, Série I de 2016-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2016-74843513), em vigor a partir de 2016-07-02
 
 > Alterado pelo/a Artigo 158.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

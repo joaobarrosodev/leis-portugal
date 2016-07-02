@@ -50,6 +50,8 @@
 
 [Artigo 8.º — Valor atendível noutros incidentes](anexo/artigo-0008.md)
 
+[Anexo — tabela a que se refere o n.º 4 do artigo 9.º](anexo-2/anexo.md)
+
 ### Capítulo II — Taxa de justiça
 
 #### Secção I — Tabela aplicável
@@ -99,5 +101,3 @@
 [Anexo — Tabela a que se refere o artigo 1.º do diploma preambular](anexo-3/anexo.md)
 
 [Anexo — Tabela a que se refere o n.º 1 do artigo 9.º](anexo-4/anexo.md)
-
-[Anexo — tabela a que se refere o n.º 4 do artigo 9.º](anexo-2/anexo.md)

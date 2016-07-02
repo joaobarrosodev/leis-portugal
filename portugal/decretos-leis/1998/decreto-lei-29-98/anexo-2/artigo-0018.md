@@ -4,6 +4,12 @@
 
 2 - Não sendo pagas as quantias previstas no número anterior, o juiz, na decisão final, condenará o faltoso numa multa compreendida entre o triplo e o décuplo das quantias em dívida, com o limite de 20 UC.
 
-3 - Os prazos de remessa a tribunal referidos no Código de Processo Tributário iniciam-se com o termo do prazo estipulado no artigo anterior ou no n.º 1 do presente artigo.
+3 - Excetua-se do previsto nos números anteriores a falta de pagamento pontual da taxa de justiça inicial no procedimento de verificação e graduação de créditos em processo de execução fiscal, caso em que o interessado deve proceder, de forma espontânea, ao pagamento omitido, no prazo de três dias seguintes a contar do termo do prazo referido no n.º 1 do artigo anterior, com o acréscimo de taxa de justiça de igual montante, conforme tabela a que se refere o n.º 4 do artigo 9.º deste diploma.
+
+4 - Expirado o prazo referido no número anterior, sem que se mostre efetuado o pagamento integral da taxa de justiça devida, incluindo o respetivo acréscimo, o reclamante é excluído do procedimento de verificação e graduação de créditos, considerando-se a reclamação de créditos como não entregue para todos os efeitos legais.
+
+5 - Os prazos de remessa a tribunal referidos no Código de Processo Tributário iniciam-se com o termo do prazo estipulado no artigo anterior ou no n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 36/2016 - Diário da República n.º 125/2016, Série I de 2016-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2016-74843513), em vigor a partir de 2016-07-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 307/2002 - Diário da República n.º 290/2002, Série I-A de 2002-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2002-405757), em vigor a partir de 2002-12-17
