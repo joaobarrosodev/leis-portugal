@@ -6,7 +6,7 @@ a) Quando a modalidade de venda for a de propostas em carta fechada e no dia des
 
 b) Quando os bens a vender forem valores mobiliários admitidos à cotação em bolsa;
 
-c) ...
+c) Quando for determinado pelo órgão de execução fiscal.
 
 d) ...
 
@@ -15,6 +15,8 @@ e) Quando for determinado pelo dirigente máximo do serviço.
 2 - Quando haja fundada urgência na venda de bens, ou estes sejam de valor não superior a 40 unidades de conta, pode o órgão de execução fiscal determinar a venda por negociação particular.
 
 3 - Quando tenha lugar a venda por negociação particular, são publicitados na Internet, nos termos definidos em portaria do Ministro das Finanças, o nome ou firma do executado, o órgão por onde corre o processo, a identificação sumária dos bens, o local, o prazo e as horas em que estes podem ser examinados, o valor base da venda e o nome ou firma do negociador, bem como a residência ou sede deste.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 36/2016 - Diário da República n.º 125/2016, Série I de 2016-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2016-74843513), em vigor a partir de 2016-07-02
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
