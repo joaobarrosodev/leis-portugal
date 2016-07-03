@@ -14,7 +14,7 @@ d) A prática de mercado tem em conta o mecanismo de negociação do mercado em 
 
 e) A prática de mercado específica não cria riscos para a integridade dos mercados direta ou indiretamente relacionados, regulamentados ou não, em que o instrumento financeiro em causa é negociado na União;
 
-f) O resultado de qualquer investigação da prática de mercado em causa pela autoridade competente ou qualquer outra autoridade, em especial quando a prática em questão infringiu as regras ou as disposições destinadas a evitar o abuso de mercado, ou os códigos de conduta, independentemente de dizer respeito ao mercado relevante ou aos mercados com ele relacionados, direta ou indiretamente, na União;
+f) O resultado de qualquer investigação da prática de mercado em causa pela autoridade competente ou qualquer outra autoridade, em especial quando a prática em questão infringiu as regras ou as disposições destinadas a evitar o abuso de mercado, ou os códigos de conduta [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), independentemente de dizer respeito ao mercado relevante ou aos mercados com ele relacionados, direta ou indiretamente, na União; e**◄**
 
 g) As características estruturais do mercado em questão, nomeadamente o seu caráter regulamentado ou não, os tipos de instrumentos financeiros negociados e o tipo de participantes no mercado, nomeadamente o grau de participação dos pequenos investidores.
 
@@ -22,7 +22,7 @@ Uma prática de mercado que seja definida por uma autoridade competente como pr�
 
 3. Antes de definirem uma prática de mercado aceite em conformidade com o n.º 2, as autoridades competentes devem comunicar à ESMA e às outras autoridades competentes a intenção de estabelecer uma prática de mercado aceite e fornecer pormenores da avaliação efetuada nos termos dos critérios enunciados no n.º 2. Tal notificação deve ocorrer pelo menos três meses antes da entrada em vigor da prática de mercado aceite.
 
-4. No prazo de dois meses após a receção da notificação, a ESMA deve emitir um parecer a enviar à autoridade competente que faz a notificação, avaliando a conformidade de cada prática de mercado aceite com o n.º 2 e com as normas técnicas de regulamentação adotadas nos termos do n.º 7. A ESMA deve igualmente ponderar se a definição da prática de mercado aceite não ameaçará a confiança do mercado no mercado financeiro da União. O parecer deve ser publicado no sítio *web* da ESMA.
+4. No prazo de dois meses após a receção da notificação, a ESMA deve emitir um parecer a enviar à autoridade competente que faz a notificação, avaliando a conformidade de cada prática de mercado aceite com o n.º 2 e com as normas técnicas de regulamentação adotadas nos termos do n.º 7. [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) A ESMA deve igualmente ponderar se a definição da prática de mercado aceite não ameaçará a confiança no mercado financeiro da União.**◄** O parecer deve ser publicado no sítio *web* da ESMA.
 
 5. Caso uma autoridade competente defina uma prática de mercado aceite que seja contrária a um parecer da ESMA emitido nos termos do n.º 4, deve publicar no seu sítio *web*, no prazo de 24 horas a contar da definição da prática de mercado aceite, uma comunicação explicando na íntegra os seus motivos, nomeadamente as razões pelas quais a prática de mercado aceite não ameaça a confiança do mercado.
 

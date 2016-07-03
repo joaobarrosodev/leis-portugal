@@ -1,10 +1,10 @@
 ###### Artigo 20.º — Recomendações de investimento e estatísticas
 
-1. As pessoas que produzem ou divulgam recomendações de investimento ou outras informações recomendando ou sugerindo uma estratégias de investimento tomam as medidas necessárias para garantir que essas informações sejam apresentadas de forma objetiva e divulgar os seus interesses ou a existência de conflitos de interesses relativamente aos instrumentos financeiros a que se referem as informações.
+1. As pessoas que produzem ou divulgam recomendações de investimento ou outras informações [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) recomendando ou sugerindo uma estratégia de investimento tomam as medidas necessárias**◄** para garantir que essas informações sejam apresentadas de forma objetiva e divulgar os seus interesses ou a existência de conflitos de interesses relativamente aos instrumentos financeiros a que se referem as informações.
 
 2. As instituições públicas que difundem estatísticas ou previsões suscetíveis de ter um impacto significativo nos mercados financeiros devem difundi-las de forma objetiva e transparente.
 
-3. Para garantir a coerência do presente artigo, a ESMA elabora projetos de normas técnicas de regulamentação com vista a determinar as modalidades técnicas, aplicáveis às categorias de pessoas a que se refere o n.º 1, da comunicação objetiva das recomendações de investimento ou outras informações recomendando ou sugerindo estratégias de investimento, bem como da menção de interesses particulares ou de conflitos de interesses.
+3. Para garantir a coerência do presente artigo, a ESMA elabora projetos de normas técnicas de regulamentação com vista a determinar as modalidades técnicas, aplicáveis às categorias de pessoas a que se refere o n.º 1, da comunicação objetiva das recomendações de investimento ou outras informações [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) recomendando ou sugerindo uma estratégia de investimento, bem como da menção de interesses particulares ou de conflitos de interesses.**◄**
 
 A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 3 de julho de 2015.
 

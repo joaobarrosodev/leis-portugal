@@ -10,7 +10,7 @@ c) Por qualquer ministério, agência ou veículo com finalidade específica de 
 
 d) E, no caso de um Estado-Membro que seja um Estado federal, por um dos membros da federação.
 
-2. O presente regulamento também não se aplica às operações realizadas, às ordens colocadas ou às condutas praticadas pela Comissão Europeia ou qualquer outro organismo designado oficialmente ou por qualquer pessoa que atue por conta do mesmo na prossecução da política de gestão da dívida pública.
+2. O presente regulamento também não se aplica às operações realizadas, às ordens colocadas ou às condutas praticadas pela [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) Comissão**◄** ou qualquer outro organismo designado oficialmente ou por qualquer pessoa que atue por conta do mesmo na prossecução da política de gestão da dívida pública.
 
 O presente regulamento não se aplica às operações realizadas, às ordens colocadas ou às condutas praticadas:
 
@@ -22,7 +22,7 @@ c) Pelo Banco Europeu de Investimento;
 
 d) Pelo Fundo Europeu de Estabilidade Financeira;
 
-e) pelo Fundo Europeu de Estabilidade Financeira;
+e) Pelo Mecanismo Europeu de Estabilidade;
 
 f) Por uma instituição financeira internacional instituída por dois ou mais Estados-Membros que tenha por finalidade mobilizar financiamento e prestar assistência financeira aos membros que estejam a ser afetados ou ameaçados por graves problemas de financiamento.
 

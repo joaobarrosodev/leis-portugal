@@ -4,7 +4,7 @@
 
 a) Elaborar uma lista das pessoas que têm acesso a informação privilegiada e que trabalham para eles ao abrigo de um contrato de trabalho, ou que de outra forma desempenham tarefas através das quais têm acesso a informação privilegiada, como consultores, contabilistas ou agências de notação de crédito (listas de pessoas com acesso a informação privilegiada);
 
-b) Atualizar de imediato a lista, nos termos do n.º 4; e
+b) Atualizar de imediato a lista de pessoas com acesso a informação privilegiada, nos termos do n.º 4; e
 
 c) Facultar a lista de pessoas com acesso a informação privilegiada às autoridades competentes, a pedido destas e com a maior brevidade possível.
 
@@ -24,7 +24,7 @@ d) A data em que foi criada a lista de pessoas com acesso a informação privile
 
 4. Os emitentes ou qualquer pessoa que atue em seu nome ou por sua conta atualizam a lista de pessoas com acesso a informação privilegiada, incluindo a data da atualização nas seguintes circunstâncias:
 
-a) Quando ocorrer uma alteração do motivo de inclusão de uma pessoa inscrita na lista;
+a) Quando ocorrer uma alteração do motivo de inclusão de uma pessoa inscrita na lista de pessoas com acesso a informação privilegiada;
 
 b) Quando houver uma nova pessoa com acesso a informação privilegiada, que deve, por conseguinte, ser adicionada à lista de pessoas com acesso a informação privilegiada;
 
@@ -40,7 +40,7 @@ a) O emitente toma as medidas necessárias para garantir que qualquer pessoa que
 
 b) O emitente pode facultar à autoridade competente, quando tal lhe for solicitado, uma lista de lista de pessoas com acesso a informação privilegiada.
 
-7. O presente artigo aplica-se aos emitentes que solicitaram ou aprovaram a admissão dos seus instrumentos financeiros à negociação num mercado regulamentado de um Estado-Membro ou, caso se trate de um instrumento negociado exclusivamente num MTF ou OTF, que aprovaram a admissão dos seus instrumentos financeiros à negociação num MTF ou OTF ou solicitaram a admissão à negociação dos seus instrumentos financeiros num MTF num Estado-Membro.
+7. O presente artigo aplica-se aos emitentes que solicitaram ou aprovaram a admissão dos seus instrumentos financeiros à negociação num mercado regulamentado de um Estado-Membro ou, caso se trate de um instrumento negociado exclusivamente num MTF ou OTF [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), que aprovaram a negociação dos seus instrumentos financeiros num MTF ou num OTF, ou solicitaram a admissão dos seus instrumentos financeiros à negociação num MTF num Estado-Membro.**◄**
 
 8. Os n.^os^ 1 a 5 do presente artigo também se aplicam:
 

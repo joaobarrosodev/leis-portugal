@@ -10,7 +10,7 @@ c) Aos instrumentos financeiros negociados num OTF;
 
 d) Aos instrumentos financeiros não abrangidos pelas alíneas a), b) ou c) e cujo preço ou valor dependa ou tenha efeitos no preço ou valor de um instrumento financeiro referido nessas alíneas, incluindo mas não se limitando a *swaps* de risco de incumprimento ou contratos diferenciais.
 
-O presente regulamento também se aplica a condutas ou transações, incluindo licitações, relativas à venda em leilão numa plataforma de leilões autorizada como mercado autorizado de licenças de emissão ou de outros produtos leiloados que neles se baseiem, incluindo os casos em que os produtos leiloados não sejam instrumentos financeiros, em conformidade com o Regulamento (UE) n.º 1031/2010. Sem prejuízo de disposições específicas relativas às licitações apresentadas no contexto de um leilão, todas as obrigações e proibições previstas no presente regulamento que digam respeito a ordens são aplicáveis a essas licitações.
+[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) O presente regulamento também se aplica a condutas ou operações, incluindo licitações, relativas à venda em leilão numa plataforma de leilões autorizada como mercado regulamentado de licenças de emissão**◄** ou de outros produtos leiloados que neles se baseiem, incluindo os casos em que os produtos leiloados não sejam instrumentos financeiros, em conformidade com o Regulamento (UE) n.º 1031/2010. Sem prejuízo de disposições específicas relativas às licitações apresentadas no contexto de um leilão, todas as obrigações e proibições previstas no presente regulamento que digam respeito a ordens são aplicáveis a essas licitações.
 
 2. Os artigos 12.º e 15.º também são aplicáveis aos:
 

@@ -2,7 +2,7 @@
 
 1. Sem prejuízo de quaisquer sanções penais e sem prejuízo dos poderes de supervisão das autoridades competentes, em conformidade com o artigo 23.º, os Estados-Membros devem, em conformidade com a legislação nacional, atribuir às autoridades competentes os poderes para aplicarem sanções e outras medidas administrativas adequadas, pelo menos, no caso das seguintes infrações:
 
-a) Violação dos deveres previstos nos artigos 14.º e 15.º, artigo 16.º n.^os^ 1 e 2, artigo 17.º, n.^os^ 1, 2, 4 e 5, e n.º 8, artigo 18.º, n.^os^ 1 a 6, artigo 19.º, n.^os^ 1, 2, 5, 6, 7 e 11, e artigo 20.º, n.º 1, do presente regulamento; e
+a) Violação dos deveres previstos nos artigos 14.º e 15.º, artigo 16.º, n.^os^ 1 e 2, artigo 17.º, n.^os^ 1, 2, 4, 5 e 8, artigo 18.º, n.^os^ 1 a 6, artigo 19.º, n.^os^ 1, 2, 3, 5, 6, 7 e 11, e artigo 20.º, n.º 1; e
 
 b) Falta de cooperação ou incumprimento numa investigação ou inspeção ou incumprimento de pedido abrangidos pelo artigo 23.º, n.º 2.
 
@@ -32,7 +32,7 @@ i) No caso das pessoas singulares, coimas máximas correspondentes, pelo menos, 
 
 i) 5 000 000 EUR ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, em 2 de julho de 2014, por violações dos artigos 14.º e 15.º;
 
-ii) 1 000 000 EUR ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, em 2 de julho de 2014, por violações não abrangidas pelos artigos 16.º e 17.º,e
+ii) 1 000 000 EUR ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, em 2 de julho de 2014 [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), por violações dos artigos 16.º e 17.º, e**◄**
 
 iii) 500 000 EUR ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, em 2 de julho de 2014, por violações dos artigos 18.º, 19.º e 20.º, e
 
@@ -40,12 +40,12 @@ j) No caso das pessoas coletivas, coimas máximas correspondentes, pelo menos, a
 
 i) 15 000 000 EUR ou 15 % do volume de negócios anual total da pessoa coletiva, de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração, ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, em 2 de julho de 2014, por violações dos artigos 14.º e 15.º,
 
-ii) 2 500 000 EUR ou 2 % do volume de negócios anual total, de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, em 2 de julho de 2014, por violações não abrangidas pelos artigos 16.º e 17.º,
+ii) 2 500 000 EUR ou 2 % do volume de negócios anual total, de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, em 2 de julho de 2014 [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), por violações não abrangidas pelos artigos 16.º e 17.º,**◄**
 
 iii) 1 000 000 EUR ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, em 2 de julho de 2014, por violações dos artigos 18.º, 19.º e 20.º.
 
 A referência à autoridade competente no presente número não prejudica a capacidade de a autoridade competente exercer as suas funções de qualquer uma das formas referidas no artigo 23.º, n.º 1.
 
-Para efeitos das alíneas i) e ii) do primeiro parágrafo, se a pessoa coletiva for uma empresa-mãe ou uma filial de uma empresa-mãe obrigada a elaborar contas financeiras consolidadas por força da Diretiva 2013/34/UE ([^28^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0028)), o volume de negócios anual total aplicável é o volume de negócios anual total ou o tipo de rendimento correspondente, nos termos das diretivas contabilísticas pertinentes, a Diretiva 86/635/CEE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0029)), para os bancos, e a Diretiva 91/674/CEE do Conselho ([^30^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0030)), para as companhias de seguros, de acordo com as últimas contas consolidadas disponíveis aprovadas pelo órgão de administração da empresa-mãe.
+[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) Para efeitos do primeiro parágrafo, alínea j), subalíneas i) e ii), se a pessoa coletiva for uma empresa-mãe**◄** ou uma filial de uma empresa-mãe obrigada a elaborar contas financeiras consolidadas por força da Diretiva 2013/34/UE ([^11^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0011)), o volume de negócios anual total aplicável é o volume de negócios anual total ou o tipo de rendimento correspondente, nos termos das diretivas contabilísticas pertinentes, a Diretiva 86/635/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0012)), para os bancos, e a Diretiva 91/674/CEE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0013)), para as companhias de seguros, de acordo com as últimas contas consolidadas disponíveis aprovadas pelo órgão de administração da empresa-mãe.
 
 3. Os Estados-Membros podem prever que as autoridades competentes disponham de outros poderes sancionatórios na legislação nacional para além dos previstos no n.º 2 e podem prever níveis de sanções mais elevados do que os estabelecidos nesse número.

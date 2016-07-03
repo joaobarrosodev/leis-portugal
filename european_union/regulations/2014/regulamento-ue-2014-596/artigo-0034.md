@@ -1,6 +1,6 @@
 ###### Artigo 34.º — Publicação de decisões
 
-1. Sem prejuízo do disposto no terceiro parágrafo, as autoridades competentes devem publicar no seu sítio Internet qualquer decisão de aplicação de uma sanção ou outra medida administrativa em caso de infração ao presente regulamento, imediatamente após a pessoa objeto dessa decisão ter sido dela informado. Esta publicação inclui, pelo menos, informações sobre o tipo e a natureza da infração e a identidade da pessoa objeto dessa decisão.
+[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) 1. Sem prejuízo do disposto no terceiro parágrafo, as autoridades competentes devem publicar no seu sítio *web* todas as decisões de aplicação de uma sanção ou de outra medida administrativa no caso de infração ao presente regulamento, imediatamente após as pessoas objeto da decisão terem sido dela informadas.**◄** Esta publicação inclui, pelo menos, informações sobre o tipo e a natureza da infração e a identidade da pessoa objeto dessa decisão.
 
 O primeiro parágrafo não é aplicável a decisões de aplicação de medidas de cariz investigativo.
 
@@ -16,8 +16,8 @@ i) que a estabilidade dos mercados financeiros não seja posta em causa, ou
 
 ii) a proporcionalidade da publicação dessas decisões em relação a sanções consideradas menos graves.
 
-Se uma autoridade competente decide publicar a decisão de forma anónima conforme referido no terceiro parágrafo, alínea b), pode deferir a publicação dos dados relevantes por um período de tempo razoável quando seja previsível que as razões para a publicação anónima cessarão nesse período.
+[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) Se uma autoridade competente decidir publicar a decisão de forma anónima, conforme referido no terceiro parágrafo, alínea b), pode diferir a publicação dos dados relevantes**◄** por um período de tempo razoável quando seja previsível que as razões para a publicação anónima cessarão nesse período.
 
-2. Se a decisão objeto de recurso para as autoridades nacionais judiciais, administrativas ou outras autoridades, as autoridades competentes publicam também, de imediato, no seu sítio Internet, essas informações e quaisquer informações subsequentes sobre o resultado do recurso. Adicionalmente, qualquer decisão que anule uma decisão anterior objeto de recurso deve igualmente ser publicada.
+[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) 2. Se a decisão for objeto de recurso para as autoridades nacionais judiciais, administrativas ou para outras autoridades, as autoridades competentes publicam também de imediato, no seu sítio *web*, essas informações**◄** e quaisquer informações subsequentes sobre o resultado do recurso. Adicionalmente, qualquer decisão que anule uma decisão anterior objeto de recurso deve igualmente ser publicada.
 
-3. As autoridades competentes asseguram que qualquer decisão que seja publicada, nos termos do presente artigo, permanece acessível no seu sítio Internet durante um período de, pelo menos, cinco anos após a sua publicação. Os dados pessoais contidos nessa publicação serão mantidos no sítio Internet da autoridade competente durante o período necessário, em conformidade com as regras aplicáveis em matéria de proteção de dados.
+3. As autoridades competentes asseguram que qualquer decisão que seja publicada, nos termos do presente artigo, permanece acessível no seu [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) sítio *web* **◄** durante um período de, pelo menos, cinco anos após a sua publicação. Os dados pessoais contidos nessa publicação serão mantidos no sítio Internet da autoridade competente durante o período necessário, em conformidade com as regras aplicáveis em matéria de proteção de dados.

@@ -10,6 +10,16 @@ As comunicações devem ser efetuadas prontamente e, o mais tardar, três dias �
 
 O disposto no primeiro parágrafo aplica-se quando o montante total das operações atingir o limiar previsto no n.º 8 ou 9, consoante o caso, num ano civil.
 
+1-A. A obrigação de notificação referida no n.º 1 não é aplicável às transações que incidam sobre instrumentos financeiros ligados a ações ou instrumentos de dívida do emitente a que se refere esse número se, no momento da transação, o instrumento financeiro:
+
+a) For uma ação ou uma unidade de participação num organismo de investimento coletivo em que a posição de risco das ações ou dos instrumentos de dívida do emitente não exceda 20 % dos ativos detidos pelo organismo de investimento coletivo;
+
+b) Proporcionar uma exposição a uma carteira de ativos em que a posição de risco das ações ou dos instrumentos de dívida do emitente não exceda 20 % da carteira de ativos;
+
+c) For uma ação ou uma unidade de participação num organismo de investimento coletivo ou proporcionar uma exposição a uma carteira de ativos e a pessoa com responsabilidades de gestão ou uma pessoa estreitamente associada com ela não tenha, nem pudesse ter, conhecimento da composição do investimento ou da exposição desse organismo de investimento coletivo ou dessa carteira de ativos a ações ou instrumentos de dívida do emitente, não havendo, além disso, qualquer razão para que essa pessoa possa crer que as ações ou os instrumentos de dívida do emitente excedam os limiares indicados nas alíneas a) ou b).
+
+Se estiverem disponíveis informações sobre a composição de investimento do organismo de investimento coletivo ou sobre a exposição à carteira de ativos, a pessoa com responsabilidades de gestão ou a pessoa estreitamente associada com ela fazem todos os esforços razoáveis para tirar partido dessas informações.
+
 2. Para efeitos do disposto no n.º 1, e sem prejuízo do direito dos Estados-Membros de preverem outras obrigações de notificação não referidas neste artigo, todas as operações efetuadas por conta das pessoas referidas no n.º 1 são notificadas por essas pessoas às autoridades competentes.
 
 As regras aplicáveis às notificações a que as pessoas referidas no n.º 1 estão sujeitas são as do Estado-Membro em que o emitente ou o participante no mercado de licenças de emissão está registado. As notificações são efetuadas à autoridade competente desse Estado-Membro no prazo de três dias úteis a contar da data da operação. Quando o emitente não esteja registado num Estado-Membro, a notificação deve ser efetuada à autoridade competente do Estado-Membro de origem nos termos do artigo 2.º, n.º 1, alínea i), da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ou, na sua falta, à autoridade competente da plataforma de negociação.
@@ -20,13 +30,13 @@ O emitente ou o participante no mercado de licenças de emissão deve utilizar o
 
 Em alternativa, a legislação nacional pode prever que uma autoridade competente divulgue ela própria a informação.
 
-4. O presente artigo não se aplica aos emitentes que
+4. O presente artigo aplica-se aos emitentes que:
 
 a) Solicitaram ou aprovaram a admissão dos seus instrumentos financeiros à negociação num mercado regulamentado; ou
 
-b) Caso se trate de um instrumento negociado exclusivamente num MTF ou OTF, que aprovaram a admissão dos seus instrumentos financeiros à negociação num MTF ou OTF ou solicitaram a admissão à negociação dos seus instrumentos financeiros num MTF.
+b) Caso se trate de um instrumento negociado exclusivamente num MTF ou OTF [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), que aprovaram a negociação dos seus instrumentos financeiros num MTF ou num OTF, ou solicitaram a admissão dos seus instrumentos financeiros à negociação num MTF.**◄**
 
-5. Os emitentes e os participantes no mercado de licenças de emissão devem notificar por escrito os dirigentes quanto às suas obrigações ao abrigo do presente artigo. Os emitentes e os participantes no mercado de licenças de emissão devem elaborar uma lista de todos os dirigentes e das pessoas com eles estreitamente relacionadas.
+5. Os emitentes e os participantes no mercado de licenças de emissão devem notificar por escrito os dirigentes quanto às suas obrigações ao abrigo do presente artigo. Os emitentes e os participantes no mercado de licenças de emissão devem elaborar uma lista de todos os dirigentes e das pessoas [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) estreitamente relacionadas com eles**◄**.
 
 Os dirigentes devem notificar por escrito as pessoas com eles estreitamente relacionadas quanto às suas obrigações ao abrigo do presente artigo e devem conservar uma cópia dessa notificação.
 
@@ -48,13 +58,13 @@ g) Preço e volume da operação ou operações. No caso de um penhor cujos term
 
 7. Para efeitos do disposto no n.º 1, incluem-se também nas operações a notificar:
 
-a) O penhor ou o empréstimo de instrumentos financeiros por uma pessoa referida no n.º 1, ou por conta dela;
+a) O penhor ou o empréstimo de instrumentos financeiros por um dirigente, ou por uma pessoa estreitamente relacionada com ele, ou por conta destes, conforme referido no n.º 1;
 
-b) As operações realizadas por qualquer pessoa que, a título profissional, prepare ou execute as operações ou por outrem atuando por conta de um dirigente ou pessoa com este estreitamente relacionada, conforme referido no n.º 1, inclusive no âmbito da gestão discricionária;
+b) As operações realizadas por uma pessoa que, a título profissional, prepare ou execute operações, ou por terceiros que atuem por conta de um dirigente ou de uma pessoa estreitamente relacionada com ele, conforme referido no n.º 1, inclusive no âmbito da gestão discricionária;
 
-c) As operações efetuadas ao abrigo de uma apólice de seguro de vida, definidas em conformidade com a Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0026)), quando:
+c) As operações efetuadas ao abrigo de uma apólice de seguro de vida, definidas em conformidade com a Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0009)), quando:
 
-i) o titular da apólice seja um dirigente ou uma pessoa com este estreitamente relacionada, tal como referido no n.º 1,
+i) o titular da apólice seja um dirigente ou uma pessoa [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) estreitamente relacionada com este**◄**, tal como referido no n.º 1,
 
 ii) o risco de investimento seja suportado pelo titular da apólice, bem como
 
@@ -62,15 +72,17 @@ iii) o titular da apólice tenha o poder ou a capacidade de decisão de tomar de
 
 Para efeitos do disposto na alínea a), o penhor ou outra garantia equivalente que recaiam sobre instrumentos financeiros, no âmbito de uma conta de custódia de instrumentos financeiros não tem de ser notificado, exceto se e na medida em que o penhor ou outra garantia equivalente se destine a garantir um crédito específico.
 
+Para efeitos do disposto na alínea b), as transações executadas em ações ou instrumentos de dívida de um emitente ou instrumentos derivados ou outros instrumentos financeiros com eles relacionados pelos gestores de organismos de investimento coletivo, em que investiu a pessoa com responsabilidades de gestão ou uma pessoa que lhe esteja estreitamente associada, não necessitam de ser notificadas se o gestor do organismo de investimento coletivo agir com total discricionariedade, o que exclui a possibilidade de o gestor receber, direta ou indiretamente, quaisquer instruções ou sugestões sobre a composição da carteira de ativos da parte de investidores do referido organismo de investimento coletivo.
+
 Na medida em que um titular de uma apólice de um contrato de seguro tenha a obrigação de notificar as operações de acordo com o presente número, a companhia de seguros está isenta da obrigação de notificação.
 
 8. O n.º 1 é aplicável a qualquer operação subsequente, uma vez atingido um valor total de 5 000 EUR num ano civil. O limiar de 5 000 EUR deve ser calculado, adicionando, sem compensação, todas as operações referidas no n.º 1.
 
 9. Uma autoridade competente pode decidir aumentar o limiar estabelecido no n.º 8 para 20 000 EUR e deve informar a ESMA da sua decisão e da justificação da sua decisão de adotar o limiar superior, referindo especificamente as condições de mercado, antes da sua aplicação. A ESMA deve publicar no seu sítio *web* a lista de limiares aplicáveis em conformidade com o presente artigo e as justificações apresentadas pelas autoridades competentes para esses limiares.
 
-10. O presente artigo é igualmente aplicável a operações de dirigentes de qualquer plataforma de leilões, leiloeiro e supervisor de leilões, envolvidas nos leilões realizados em conformidade com o Regulamento (UE) n.º 1031/2010, bem como a pessoas com elas estreitamente relacionadas, na medida em que as suas operações envolvam licenças de emissão, seus derivados ou produtos leiloados com base nelas. Essas pessoas devem notificar as respetivas operações às plataformas de leilões, leiloeiros e supervisores de leilões, consoante o caso, e à autoridade competente em que está registada a plataforma de leilões, o leiloeiro ou o supervisor de leilões. A informação que é notificada desta forma é publicada pela plataforma de leilões, pelo leiloeiro, pelo supervisor de leilões ou pela autoridade competente nos termos do n.º 3.
+10. O presente artigo é igualmente aplicável a operações de dirigentes de qualquer plataforma de leilões, leiloeiro e supervisor de leilões, envolvidas nos leilões realizados em conformidade com o Regulamento (UE) n.º 1031/2010, bem como a pessoas [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) estreitamente relacionadas com eles**◄**, na medida em que as suas operações envolvam licenças de emissão, seus derivados ou produtos leiloados com base nelas. Essas pessoas devem notificar as respetivas operações às plataformas de leilões, leiloeiros e supervisores de leilões, consoante o caso, e à autoridade competente em que está registada a plataforma de leilões, o leiloeiro ou o supervisor de leilões. A informação que é notificada desta forma é publicada pela plataforma de leilões, pelo leiloeiro, pelo supervisor de leilões ou pela autoridade competente nos termos do n.º 3.
 
-11. Sem prejuízo dos artigos 14.º e 15.º, um dirigente de um emitente não deve efetuar qualquer operação por conta própria ou por conta de terceiros, direta ou indiretamente, relacionada com as ações ou os instrumentos de dívida do emitente ou com os derivados ou outros instrumentos financeiros com eles relacionados durante um período de negociação limitada de 30 dias úteis antes do anúncio de um relatório financeiro intercalar ou de um relatório anual, que o emitente deve divulgar segundo as:
+11. Sem prejuízo dos artigos 14.º e 15.º, um dirigente de um emitente não deve efetuar qualquer operação por conta própria ou por conta de terceiros, direta ou indiretamente, relacionada com as ações ou os instrumentos de dívida do emitente ou com os derivados ou outros instrumentos financeiros com eles relacionados [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) durante um período de negociação limitada de 30 dias de calendário**◄** antes do anúncio de um relatório financeiro intercalar ou de um relatório anual, que o emitente deve divulgar segundo as:
 
 a) Regras da plataforma de negociação em que as ações do emitente são admitidas à negociação; ou
 
@@ -80,9 +92,9 @@ b) A legislação nacional.
 
 a) Caso a caso, devido à existência de circunstâncias excecionais, como graves problemas financeiros, que exijam a venda imediata das ações; ou
 
-b) Devido às características da negociação em causa nas operações realizadas no ou relacionadas com o âmbito de um regime de participação dos trabalhadores, regimes de garantia ou de direito a ações no caso de operações em que não existe alteração da titularidade do valor mobiliário relevante.
+b) Devido às características da negociação em causa nas operações realizadas no âmbito de um regime de participação ou de poupança dos trabalhadores, ou de regimes de garantia ou de direito a ações, ou em operações com eles relacionadas, ou em operações em que não existe alteração da titularidade do valor mobiliário relevante.
 
-13. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 35.º, especificando as circunstâncias em que a negociação durante um período de encerramento pode ser autorizada pelo emitente, conforme referido no n.º 12, inclusive as circunstâncias consideradas excecionais e os tipos de operações que justifiquem a autorização de negociação.
+13. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 35.º, especificando as circunstâncias [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) em que a negociação durante um período de negociação limitada pode ser autorizada pelo emitente, conforme referido no n.º 12,**◄** inclusive as circunstâncias consideradas excecionais e os tipos de operações que justifiquem a autorização de negociação.
 
 14. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 35.º, especificando os tipos de operação que desencadeiam o n.º 1.
 

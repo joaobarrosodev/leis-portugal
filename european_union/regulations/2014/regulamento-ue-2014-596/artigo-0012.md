@@ -2,11 +2,11 @@
 
 1. Para efeitos do presente regulamento, manipulação de mercado engloba as seguintes atividades:
 
-a) Realizar operações, colocar uma ordem ou qualquer outra conduta que:
+a) Realizar uma operação, colocar uma ordem ou qualquer outra conduta que:
 
-i) dê ou seja idónea para dar indicações falsas ou enganosas no que respeita à oferta, à procura ou ao preço de instrumentos financeiros, de um contrato de mercadorias à vista com eles relacionado ou de um produto leiloado baseado em licenças de emissão, ou
+i) dê, ou seja idónea para dar, indicações falsas ou enganosas no que respeita à oferta, à procura ou ao preço de um instrumento financeiro, de um contrato de mercadorias à vista com ele relacionado ou de um produto leiloado baseado em licenças de emissão, ou
 
-ii) assegure ou seja idónea para assegurar o preço de um ou mais instrumentos financeiros de contratos de mercadorias à vista com eles relacionados ou de um produto leiloado baseado em licenças de emissão a um nível anormal ou artificial;
+ii) assegure, ou seja idónea para assegurar, o preço de um ou mais instrumentos financeiros, de contratos de mercadorias à vista com eles relacionados ou de um produto leiloado baseado em licenças de emissão, a um nível anormal ou artificial;
 
 b) Realizar operações, colocar uma ordem ou qualquer outra atividade ou conduta que afete, ou seja idónea para afetar, o preço de um ou mais instrumentos financeiros, um contrato de mercadorias à vista com eles relacionado ou um produto leiloado baseado em licenças de emissão, recorrendo a procedimentos fictícios ou quaisquer outras formas de engano ou artifício;
 
@@ -16,17 +16,17 @@ d) Transmitir informações falsas ou enganosas ou facultar dados falsos ou enga
 
 2. Considera-se como manipulação de mercado, entre outros, a seguinte conduta:
 
-a) O facto de uma pessoa, ou pessoas agindo de forma concertada, assegurarem uma posição dominante sobre a oferta ou a procura de um instrumento financeiro contratos de mercadorias à vista com ele relacionados produtos leiloados baseados em licenças de emissão, tendo, ou sendo idónea para ter, por efeito a fixação, de forma direta ou indireta, de preços de compra ou de venda ou que crie, ou seja idónea para criar, outras condições de negociação não equitativas;
+a) O facto de uma pessoa, ou pessoas agindo de forma concertada, assegurarem uma posição dominante sobre a oferta [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) ou a procura de um instrumento financeiro, contratos de mercadorias à vista com ele relacionados ou produtos leiloados**◄** baseados em licenças de emissão, tendo, ou sendo idónea para ter, por efeito a fixação, de forma direta ou indireta, de preços de compra ou de venda ou que crie, ou seja idónea para criar, outras condições de negociação não equitativas;
 
-b) Comprar ou vender instrumentos financeiros no momento da abertura ou do fecho do mercado tendo, ou sendo idónea para ser ter, por efeito induzir em erro os investidores que agem com base nos preços apresentados, incluindo os preços de abertura ou de fecho;
+[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) b) Comprar ou vender instrumentos financeiros no momento da abertura ou do fecho do mercado tendo, ou sendo idónea para ter, por efeito induzir em erro**◄** os investidores que agem com base nos preços apresentados, incluindo os preços de abertura ou de fecho;
 
-c) Colocar ordens numa plataforma de negociação, incluindo o seu cancelamento ou alteração, por meio de qualquer mecanismo de negociação, incluindo meios eletrónicos como estratégias de negociação algorítmica e de alta frequência, tendo um dos efeitos referidos no n.º 1, alíneas a) ou b):
+c) Colocar ordens numa plataforma de negociação, incluindo o seu cancelamento ou alteração, por meio de qualquer mecanismo de negociação, incluindo meios eletrónicos como estratégias de negociação algorítmica e de alta frequência [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), tendo um dos efeitos referidos no n.º 1, alíneas a) ou b), ao:**◄**
 
 i) perturbar ou atrasar o funcionamento do sistema de negociação da plataforma de negociação, ou que seja idónea para o fazer,
 
 ii) dificultar a identificação por outras pessoas de ordens verdadeiras no sistema de negociação da plataforma de negociação, ou que seja idónea para o fazer, nomeadamente através da introdução de ordens que resultem na sobrecarga ou desestabilização do livro de ofertas, ou
 
-iii) gerar, ou ser idónea para gerar, uma indicação falsa ou enganosa sobre a oferta ou a procura, ou o preço, de um instrumento financeiro, nomeadamente através da introdução colocação ou execução de ordens para iniciar ou exacerbar uma tendência;
+iii) gerar, ou ser idónea para gerar, uma indicação falsa ou enganosa sobre a oferta ou a procura, ou o preço, de um instrumento financeiro [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), nomeadamente através da introdução de ordens para iniciar ou exacerbar uma tendência;**◄**
 
 d) Tirar proveito do acesso ocasional ou regular aos meios de comunicação social tradicionais ou eletrónicos emitindo opiniões sobre um instrumento financeiro, um contrato de mercadorias à vista com ele relacionado ou um produto leiloado baseado em licenças de emissão (ou indiretamente sobre o respetivo emitente), tendo previamente tomado posições nesse mesmo instrumento financeiro ou contrato de mercadorias à vista com ele relacionado ou produto leiloado baseado em licenças de emissão e tirando seguidamente proveito do impacto dessa opinião no preço do instrumento financeiro ou contrato de mercadorias à vista com ele relacionado ou produto leiloado baseado em licenças de emissão, sem simultaneamente ter divulgado, de forma adequada e eficaz, o conflito de interesses existente;
 

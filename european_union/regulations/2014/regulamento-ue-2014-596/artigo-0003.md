@@ -6,7 +6,7 @@
 
 2) «Empresa de investimento», uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2014/65/UE;
 
-3) «Instituição de crédito», uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0018));
+3) «Instituição de crédito», uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0001));
 
 4) «Instituição Financeira», uma instituição financeira na aceção do artigo 4.º, n.º 1, ponto 26, do Regulamento (UE) n.º 575/2013;
 
@@ -22,19 +22,19 @@
 
 10) «Plataforma de negociação», uma plataforma de negociação na aceção do artigo 4.º, n.º 1, ponto 24, da Diretiva 2014/65/UE;
 
-11) «Mercado de PME em crescimento», um Mercado de PME em crescimento na aceção do artigo 4.º, n.º 1, ponto 12, da Diretiva 2014/65/UE;
+[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) 11) «Mercado de PME em crescimento», um mercado de PME em crescimento**◄** na aceção do artigo 4.º, n.º 1, ponto 12, da Diretiva 2014/65/UE;
 
 12) «Autoridade competente», uma autoridade competente designada de acordo com o artigo 22.º, salvo disposto em contrário no presente regulamento;
 
 13) «Pessoa», qualquer pessoa singular ou coletiva;
 
-14) «Mercadoria», uma mercadoria na aceção do artigo 2.º, n.º 1, do Regulamento (CE) n.º 1287/2006 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0019));
+14) «Mercadoria», uma mercadoria na aceção do artigo 2.º, n.º 1, do Regulamento (CE) n.º 1287/2006 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0002));
 
-15) «Contrato de mercadorias à vista», um contrato de fornecimento de uma mercadoria negociada num mercado à vista que é imediatamente entregue quando a transação é liquidada, bem como um contrato para o fornecimento de uma mercadoria que não seja um instrumentos financeiro, incluindo um contrato a prazo liquidado mediante uma entrega física;
+15) «Contrato de mercadorias à vista», um contrato de fornecimento de uma mercadoria negociada num mercado à vista que é imediatamente entregue quando a transação é liquidada, bem como um contrato para o fornecimento de [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) uma mercadoria que não seja um instrumento financeiro, incluindo um contrato a prazo liquidado mediante uma entrega física**◄**;
 
 16) «Mercado à vista», qualquer mercado de mercadorias em que estas são vendidas contra pagamento em numerário e imediatamente entregues quando a transação é liquidada, bem como outros mercados não financeiros, como os mercados a prazo de mercadorias;
 
-17) «Programa de recompra», a negociação sobre ações próprias, nos termos dos artigos 21.º a 27.º da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0020));
+17) «Programa de recompra», a negociação sobre ações próprias, nos termos dos artigos 21.º a 27.º da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0003));
 
 18) «Negociação algorítmica», a negociação algorítmica na aceção do artigo 4.º, n.º 1, ponto 39, da Diretiva 2014/65/UE;
 
@@ -48,7 +48,7 @@
 
 23) «Autoridade reguladora nacional», uma autoridade reguladora nacional na aceção do artigo 2.º, n.º 10, do Regulamento (UE) n.º 1227/2011;
 
-24) «Instrumentos derivados», instrumentos derivados na aceção do artigo 2.º, n.º 1, ponto 30, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0021));
+24) «Instrumentos derivados sobre mercadorias», instrumentos derivados sobre mercadorias na aceção do artigo 2.º, n.º 1, ponto 30, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0004));
 
 25) «Dirigente», uma pessoa no seio de um emitente, um participante no mercado de licenças de emissão ou outra entidade referida no artigo 19.º, n.º 10, que seja:
 
@@ -64,13 +64,13 @@ b) Filhos a cargo de acordo com a legislação nacional;
 
 c) Outros familiares da pessoa, que coabitem com essa pessoa durante, pelo menos, um ano à data da operação em causa; ou
 
-d) Uma pessoa coletiva, um fundo fiduciário ou uma sociedade de pessoas, cujas responsabilidades de gestão sejam exercidas pela pessoa com responsabilidades de gestão ou pela pessoa referida nas alíneas a), b) e c), que seja, direta ou indiretamente, controlada por essa pessoa, a qual é constituída em benefício dessa pessoa, ou cujos interesses económicos sejam substancialmente equivalentes aos dessa pessoa;
+d) Uma pessoa coletiva, um fundo fiduciário ou uma sociedade de pessoas, cujas responsabilidades de gestão sejam exercidas por um dirigente ou por uma pessoa referida nas alíneas a), b) ou c), ou que sejam, direta ou indiretamente, controlados por essa pessoa, ou que sejam constituídos em benefício dessa pessoa, ou cujos interesses económicos sejam substancialmente equivalentes aos dessa pessoa;
 
-27) «Registos de tráfego de dados», os registos de «tráfego de dados» na aceção do artigo 2.º, segundo parágrafo, alínea b), da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/099b6261-5084-4dda-8ce4-93719ae8c1d0.0001.02/DOC_1#E0022));
+27) «Registos de tráfego de dados», os registos de «tráfego de dados» na aceção do artigo 2.º, segundo parágrafo, alínea b), da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0005));
 
 28) «Pessoas que, a título profissional, preparem ou executem operações», uma pessoa envolvida, a título profissional, na receção e transmissão de ordens ou na execução de operações sobre instrumentos financeiros;
 
-29) «Índice de referência», qualquer taxa, índice ou valor divulgado ou publicado que seja, periódica ou regularmente, determinado pela aplicação de uma fórmula ou com base no valor de um ou mais ativos ou preços subjacentes, incluindo preços, taxas de juro ou outros valores reais ou estimados, ou inquéritos por referência aos quais é determinado o montante a pagar ao abrigo de um instrumento financeiro ou o valor de um instrumento financeiro;
+29) «Índice de referência», qualquer taxa, índice ou valor divulgado ou publicado que seja, periódica ou regularmente, determinado pela aplicação de uma fórmula ou com base no valor de um ou mais ativos ou preços subjacentes [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), incluindo preços estimados, taxas de juro ou outros valores reais ou estimados, ou inquéritos, por referência aos quais é determinado o montante a pagar ao abrigo de um instrumento financeiro ou o valor de um instrumento financeiro;**◄**
 
 30) «Criador de mercado», um criador de mercado na aceção do artigo 4.º, n.º 1, alínea 7, da Diretiva 2014/65/UE;
 
@@ -98,9 +98,9 @@ ii) obrigações ou outras formas de títulos de dívida, ou
 
 iii) títulos de dívida convertíveis ou passíveis de troca por ações ou por outros valores mobiliários equivalentes a ações;
 
-b) «Instrumentos associados», os instrumentos financeiros a seguir enumerados, incluindo os que não são admitidos à negociação ou que sejam negociados numa plataforma de negociação ou que não foram objeto de um pedido de admissão à negociação nessas plataformas»:
+b) «Instrumentos associados», os instrumentos financeiros a seguir enumerados, incluindo os que não são admitidos à negociação ou negociados numa plataforma de negociação, ou que não foram objeto de um pedido de admissão à negociação numa plataforma de negociação:
 
-i) contratos ou direitos de subscrição, aquisição ou alienação de valores mobiliários relevantes,
+i) contratos ou direitos de subscrição, aquisição ou alienação de valores mobiliários,
 
 ii) instrumentos financeiros derivados sobre valores mobiliários,
 
@@ -112,4 +112,4 @@ v) quando os valores mobiliários forem equivalentes a ações, as ações repre
 
 c) «Distribuição importante», uma oferta inicial ou secundária de valores mobiliários, que se distingue das operações normais, tanto do ponto de vista do valor dos títulos oferecidos como dos métodos de negociação utilizados.
 
-d) «Estabilização», qualquer aquisição ou oferta de aquisição de valores mobiliários, ou qualquer operação relativa a instrumentos associados equivalentes, efetuada por instituições de crédito ou empresas de investimento ou no contexto de uma distribuição importante desses valores mobiliários com o único objetivo de apoiar o seu preço no mercado, durante um prazo predeterminado, devido a uma pressão de venda sobre esses valores mobiliários.
+d) «Estabilização», qualquer aquisição ou oferta de aquisição de valores mobiliários, ou qualquer operação relativa a [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) instrumentos associados equivalentes, efetuada por instituições de crédito ou por empresas de investimento no contexto**◄** de uma distribuição importante desses valores mobiliários com o único objetivo de apoiar o seu preço no mercado, durante um prazo predeterminado, devido a uma pressão de venda sobre esses valores mobiliários.

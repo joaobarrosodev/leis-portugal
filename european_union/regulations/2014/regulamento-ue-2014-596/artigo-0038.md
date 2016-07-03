@@ -12,4 +12,8 @@ d) Avaliar a possibilidade de criação de um quadro da União para a supervisã
 
 e) O âmbito de aplicação das normas relativas a índices de referência.
 
-Para os efeitos do primeiro parágrafo, alínea a), a ESMA deve realizar um levantamento da aplicação das sanções administrativas e, se os Estados-Membros tiverem decidido, em conformidade com o artigo 30.º, n.º 1, segundo parágrafo, prever sanções penais para as infrações ao presente regulamento referidas nesse artigo, da aplicação dessas sanções penais nos Estados-Membros. Este levantamento deve incluir também quaisquer dados disponibilizados ao abrigo do artigo 33.º, n.^os^ 1 e 2. A Comissão deve apresentar o seu relatório acompanhado, se for caso disso, de uma proposta legislativa.
+Para os efeitos do primeiro parágrafo, alínea a), a ESMA deve realizar um levantamento da aplicação das sanções administrativas e, se os Estados-Membros tiverem decidido, em conformidade com o artigo 30.º, n.º 1, segundo parágrafo, prever sanções penais para as infrações ao presente regulamento referidas nesse artigo, da aplicação dessas sanções penais nos Estados-Membros. Este levantamento deve incluir também os dados disponibilizados ao abrigo do artigo 33.º, n.^os^ 1 e 2.
+
+Até 3 de julho de 2019, a Comissão apresenta, após consultar a ESMA, um relatório ao Parlamento Europeu e ao Conselho sobre o nível dos limiares estabelecidos no artigo 19.º, n.º 1-A, alíneas a) e b), relativos às operações efetuadas por gestores em que as ações ou instrumentos de dívida do emitente fazem parte de um organismo de investimento coletivo ou proporcionam exposição a uma carteira de ativos, a fim de determinar se o nível é apropriado ou deve ser ajustado.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 35.º para adaptar os limiares referidos no artigo 19.º, n.º 1-A, alíneas a) e b), se concluir, nesse relatório, que esses limiares devem ser ajustados.

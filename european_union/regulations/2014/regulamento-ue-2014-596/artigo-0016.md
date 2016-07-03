@@ -6,7 +6,7 @@ Qualquer pessoa referida no primeiro parágrafo deve comunicar de imediato à au
 
 2. Qualquer pessoa que, a título profissional, prepare ou execute operações deve estabelecer e manter dispositivos, sistemas e procedimentos eficazes para detetar e comunicar ordens e operações suspeitas. Sempre que essa pessoa tenha motivos razoáveis para suspeitar que uma ordem ou uma operação sobre qualquer instrumento financeiro, independentemente de ser colocada ou executada numa plataforma de negociação ou fora dela, pode constituir abuso de informação privilegiada, manipulação de mercado ou uma tentativa de abuso de informação privilegiada ou manipulação de mercado, notifica de imediato a autoridade competente nos termos do n.º 3.
 
-3. Sem prejuízo do disposto no artigo 22.º, as pessoas que realizem operações a título profissional devem ficar sujeitas às regras de notificação do Estado-Membro em que se encontrem registadas ou possuam a sua sede social ou, no caso de uma sucursal, do Estado-Membro em que se situe a filial. A notificação deve ser dirigida à autoridade competente deste Estado-Membro.
+3. Sem prejuízo do disposto no artigo 22.º, as pessoas que, a título profissional, preparem ou executem operações devem ficar sujeitas às regras de notificação do Estado-Membro em que se encontrem registadas ou em que possuam a sua sede social, ou, no caso de uma sucursal, do Estado-Membro em que a sucursal se situe. A notificação deve ser dirigida à autoridade competente deste Estado-Membro.
 
 4. As autoridades competentes, nos termos do n.º 3, que recebem a notificação das ordens e operações suspeitas transmitem imediatamente essa informação às autoridades competentes das plataformas de negociação em causa.
 
