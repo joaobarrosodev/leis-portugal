@@ -1,3 +1,0 @@
-###### Artigo 17.ºA
-
-Até 1 de Dezembro de 2011, a Comissão deve rever os artigos 1.º, 6.º, 8.º, 14.º e 16.º e apresentar eventuais propostas legislativas adequadas para permitir, no que se refere à presente directiva, a plena aplicação de actos delegados adoptados nos termos do artigo 290.º do TFUE e de actos de execução adoptados nos termos do artigo 291.º do TFUE. Sem prejuízo das medidas de execução já adoptadas, as competências atribuídas à Comissão no artigo 17.º para adoptar medidas de execução que subsistam após a entrada em vigor do Tratado de Lisboa deixam de ser aplicáveis a 1 de Dezembro de 2012.
