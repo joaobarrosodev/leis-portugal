@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-04-29 | REGULAMENTO (UE) N. o 426/2014 |
 | 2015-02-14 | REGULAMENTO (UE) 2015/210 |
 | 2016-02-22 | REGULAMENTO (UE) 2016/235 |
+| 2016-07-05 | REGULAMENTO (UE) 2016/1067 DA COMISSÃO de 1 de julho de 2016 |
