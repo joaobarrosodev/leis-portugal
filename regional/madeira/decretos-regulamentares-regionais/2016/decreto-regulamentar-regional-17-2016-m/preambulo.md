@@ -1,0 +1,11 @@
+Decreto Regulamentar Regional n.º 17/2016/M
+
+Aprova a orgânica do Laboratório Regional de Engenharia Civil
+
+O Decreto Regulamentar Regional n.º 6/2015/M, de 10 de julho, alterado pelo Decreto Regulamentar Regional n.º 3/2016/M, de 21 de janeiro, aprovou a orgânica da Secretaria Regional dos Assuntos Parlamentares e Europeus, a qual, conforme estatui a alínea h) do n.º 1 do respetivo artigo 5.º, integra na sua estrutura o Laboratório Regional de Engenharia Civil, serviço da administração direta da Região Autónoma da Madeira.
+
+O Laboratório Regional de Engenharia Civil, com atividade focada na investigação científica e desenvolvimento tecnológico nos domínios da indústria da construção civil e das obras públicas, dos materiais e dos componentes do urbanismo, da habitação e do ambiente, vem prestando serviços de grande interesse público da análise comportamental de infraestruturas, da modernização e da inovação tecnológica do setor da construção, da proteção e reabilitação do património natural e edificado, da avaliação de riscos e da segurança na Região Autónoma da Madeira.
+
+Com a necessária salvaguarda das suas atribuições e da generalidade dos projetos e programas implementados, interessa dotar o Laboratório Regional de Engenharia Civil com uma nova estrutura orgânica e funcional, numa perspetiva de racionalização e otimização dos meios humanos e logísticos ao seu dispor, em convergência com uma política regional de grande rigor e contenção orçamental, e sem prejuízo dos objetivos regionais estabelecidos em matéria de investigação e de desenvolvimento tecnológico.
+
+Assim, nos termos da alínea d) do n.º 1 do artigo 227.º e do n.º 6 do artigo 231.º da Constituição da República Portuguesa, das alíneas c) e d) do artigo 69.º e do n.º 1 do artigo 70.º do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela Lei n.º 13/91, de 5 de junho, e revisto pelas Leis n.os 130/99, de 21 de agosto, e 12/2000, de 21 de junho, do n.º 1 do artigo 24.º do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, alterado pelo Decreto Legislativo Regional n.º 24/2012/M, de 30 de agosto, e republicada em Anexo ao Decreto Legislativo Regional n.º 2/2013/M, de 2 de janeiro, e o Decreto Regulamentar Regional n.º 2/2015/M, de 12 de maio, o Governo Regional da Madeira decreta o seguinte:
