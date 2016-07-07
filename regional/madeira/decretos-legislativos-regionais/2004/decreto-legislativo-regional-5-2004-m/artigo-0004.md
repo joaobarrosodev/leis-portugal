@@ -4,4 +4,6 @@
 
 2 - (Revogado.)
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 27/2016/M - Diário da República n.º 128/2016, Série I de 2016-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2016-74878702), em vigor a partir de 2016-07-07
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 27/2006/M - Diário da República n.º 135/2006, Série I de 2006-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2006-537430)

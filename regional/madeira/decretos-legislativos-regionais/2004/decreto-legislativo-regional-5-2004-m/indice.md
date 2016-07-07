@@ -6,15 +6,21 @@
 
 [Artigo 2.º — Cargos dirigentes](artigo-0002.md)
 
-[Artigo 3.º — Competências do pessoal dirigente](artigo-0003.md)
+[Artigo 3.º — Competências dos titulares de cargos de direção superior](artigo-0003.md)
 
 [Artigo 3.º-A — Requisitos e condições gerais de recrutamento dos cargos de direcção intermédia](artigo-0003-a.md)
 
+[Artigo 3.º-B — Competências dos titulares de cargos de direção intermédia](artigo-0003-b.md)
+
 [Artigo 4.º — Recrutamento dos cargos de direcção intermédia](artigo-0004.md)
 
-[Artigo 4.º-A — Procedimento de selecção dos cargos de direcção intermédia](artigo-0004-a.md)
+[Artigo 4.º-A — Procedimento concursal dos cargos de direção intermédia](artigo-0004-a.md)
 
 [Artigo 5.º — Provimento](artigo-0005.md)
+
+[Artigo 5.º-A — Cessação e suspensão da comissão de serviço dos dirigentes superiores](artigo-0005-a.md)
+
+[Artigo 5.º-B — Designação em regime de substituição](artigo-0005-b.md)
 
 [Artigo 6.º — Renovação da comissão de serviço dos cargos de direcção intermédia](artigo-0006.md)
 
@@ -26,7 +32,11 @@
 
 [Artigo 10.º — Adaptação de competências](artigo-0010.md)
 
+[Artigo 10.º-A — Formação profissional específica](artigo-0010-a.md)
+
 [Artigo 11.º — Publicitação](artigo-0011.md)
+
+[Artigo 11.º-A — Prazos](artigo-0011-a.md)
 
 [Artigo 12.º — Prevalência](artigo-0012.md)
 
