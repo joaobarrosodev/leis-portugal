@@ -6,11 +6,27 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
+[Artigo 1.º-A — Definições](artigo-0001-a.md)
+
 [Artigo 2.º — Promotores](artigo-0002.md)
+
+[Artigo 2.º-A — Condições de acesso dos promotores](artigo-0002-a.md)
 
 [Artigo 3.º — Condições de acesso dos projetos](artigo-0003.md)
 
 [Artigo 4.º — Despesas elegíveis](artigo-0004.md)
+
+[Artigo 4.º-A — Critérios de seleção](artigo-0004-a.md)
+
+[Artigo 4.º-B — Apresentação de candidaturas](artigo-0004-b.md)
+
+[Artigo 4.º-C — Condições de alteração do projeto](artigo-0004-c.md)
+
+[Artigo 4.º-D — Reduções, revogações, exclusões e sanções administrativas aplicáveis](artigo-0004-d.md)
+
+[Artigo 4.º-E — Modalidades e procedimentos para apresentação, análise e decisão dos pedidos de pagamento](artigo-0004-e.md)
+
+[Artigo 4.º-F — Obrigações dos promotores](artigo-0004-f.md)
 
 ### Capítulo II — Bens e serviços transacionáveis
 
@@ -44,4 +60,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — Estrutura do Plano de Ação - Projetos de promoção turística](anexo/anexo.md)
+[Anexo — Estrutura do Plano de Ação - projetos de promoção turística](anexo/anexo.md)

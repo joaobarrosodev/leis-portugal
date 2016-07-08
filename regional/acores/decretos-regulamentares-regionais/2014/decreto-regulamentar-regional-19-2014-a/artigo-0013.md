@@ -4,7 +4,7 @@
 
 2 - O prazo do financiamento do incentivo reembolsável é de dez anos, dos quais os quatro primeiros são de carência de capital, contados a partir da data do primeiro pagamento do incentivo, sendo de doze anos, dos quais os quatro primeiros são de carência de capital, para projetos com despesas elegíveis superiores a (euro) 2.000.000,00 (dois milhões de euros).
 
-3 - Pode ser concedido um prémio de realização após a conclusão do projeto de investimento, tendo por base o grau de obtenção de resultados, o qual consiste na transformação do incentivo reembolsável em incentivo não reembolsável, até ao limite máximo do montante do incentivo reembolsável.
+3 - Pode ser concedido um prémio de realização após a avaliação do ano cruzeiro, tendo por base o grau de obtenção de resultados, o qual consiste na transformação do incentivo reembolsável em incentivo não reembolsável, até ao limite máximo do montante do incentivo reembolsável.
 
 4 - O prémio de realização, referido no número anterior, corresponde à aplicação das seguintes percentagens sobre as despesas elegíveis do projeto, em função dos seguintes indicadores de obtenção de resultados:
 
@@ -38,7 +38,7 @@ d) Ano cruzeiro = ano normal de laboração referenciado pelo promotor, que não
 
 7 - Podem, ainda, ser atribuídas as seguintes majorações de incentivo não reembolsável:
 
-a) 2,5% de incentivo não reembolsável, se o projeto incluir investimentos em eficiência energética de valor igual ou superior a, pelo menos, 5% das despesas elegíveis;
+a) 2,5 % de incentivo não reembolsável, se o projeto incluir investimentos elegíveis em eficiência energética de valor igual ou superior a, pelo menos, 5 % das despesas elegíveis;
 
 b) 5% de incentivo não reembolsável, no caso dos projetos que obtenham a classificação de projetos de interesse regional (PIR), de acordo com os critérios definidos em regulamentação específica.
 
@@ -46,9 +46,13 @@ b) 5% de incentivo não reembolsável, no caso dos projetos que obtenham a class
 
 9 - O valor máximo do apoio a conceder é de (euro) 5.000.000,00 (cinco milhões de euros), sob a forma de subsídio não reembolsável, e de (euro) 5.000.000,00 (cinco milhões de euros) sob a forma de subsídio reembolsável, por projeto.
 
-10 - As majorações das taxas de comparticipação de incentivo não reembolsável nos concelhos a que se refere o n.º 3 do artigo 8.º do Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, podem ser objeto de regulamentação em decreto regulamentar próprio.
+10 - O limite referido no número anterior não se aplica aos projetos de investimentos apoiados de acordo com o definido no n.º 12.
 
-11 - No caso de projetos com um investimento total superior a (euro) 15.000.000,00 (quinze milhões de euros) e inferior a (euro) 50.000.000,00 (cinquenta milhões de euros) pode ser atribuído um apoio financeiro, sob a forma de incentivo não reembolsável, de 45 % dos custos elegíveis, desde que sejam criados pelo menos cem postos de trabalho, os quais se devem manter afetos ao projeto de investimento por um período mínimo de cinco anos.
+11 - As majorações das taxas de comparticipação de incentivo não reembolsável nos concelhos a que se refere o n.º 3 do artigo 8.º do Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, podem ser objeto de regulamentação em decreto regulamentar próprio.
+
+12 - No caso de projetos com um investimento total superior a (euro) 15.000.000,00 (quinze milhões de euros) e inferior a (euro) 50.000.000,00 (cinquenta milhões de euros) pode ser atribuído um apoio financeiro, sob a forma de incentivo não reembolsável, de 45 % dos custos elegíveis, desde que sejam criados pelo menos cinquenta postos de trabalho, os quais se devem manter afetos ao projeto de investimento por um período mínimo de cinco anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 4/2016/A - Diário da República n.º 129/2016, Série I de 2016-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2016-74895681), em vigor a partir de 2016-07-08
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 11/2015/A - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2015-67332419), em vigor a partir de 2015-05-29
 

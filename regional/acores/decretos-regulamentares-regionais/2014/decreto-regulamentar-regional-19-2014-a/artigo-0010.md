@@ -2,7 +2,7 @@
 
 1 - Para além das despesas elegíveis referidas no artigo 4.º, constituem despesas elegíveis no âmbito dos projetos que se desenvolvam na área do turismo, as seguintes:
 
-a) Aquisição de terrenos para campos de golfe e parques temáticos, até ao limite de 30% do investimento elegível;
+a) Aquisição de terrenos para parques temáticos, até ao limite de 10 % do investimento elegível;
 
 b) Aquisição de edifícios degradados, desde que destinados aos projetos de instalação dos empreendimentos a que se referem as alíneas a) a d) do n.º 1 do artigo 9.º, até ao limite de 30% do investimento elegível;
 
@@ -39,3 +39,5 @@ g) Despesas relacionadas com a preparação do dossier de candidatura.
 4 - As despesas com a preparação dos dossiers de candidatura dos projetos a que se refere o n.º 2 do artigo 9.º, incluindo as despesas com projetos, são elegíveis até 3% do valor total do investimento elegível, com o limite máximo de (euro) 1.500,00 (mil e quinhentos euros).
 
 5 - Nos projetos que tenham por objeto a construção, remodelação ou ampliação de empreendimentos turísticos explorados, em parte, em regime de direito de habitação periódica, só são comparticipáveis as despesas de investimento correspondentes às unidades de alojamento afetas à exploração turística e, sendo o caso, não exploradas segundo aquele regime, bem como na proporção dessa afetação, as despesas de investimento relativas às partes comuns dos empreendimentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 4/2016/A - Diário da República n.º 129/2016, Série I de 2016-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2016-74895681), em vigor a partir de 2016-07-08
