@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Serviço de Mediação](anexo/artigo-0005.md)
 
-[Artigo 6.º — Competência da Direcção-Geral da Administração Extrajudicial](anexo/artigo-0006.md)
+[Artigo 6.º — Competência da Direção-Geral da Política de Justiça](anexo/artigo-0006.md)
 
 [Artigo 7.º — Competência da Câmara Municipal do Seixal](anexo/artigo-0007.md)
 

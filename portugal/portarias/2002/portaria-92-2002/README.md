@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-01-30 | Portaria n.º 92/2002 |
 | 2003-08-27 | Portaria n.º 892/2003 |
 | 2008-07-18 | Portaria n.º 620/2008 |
+| 2016-07-09 | Portaria n.º 182/2016 |
