@@ -10,11 +10,11 @@ ii) Adoção de novos, ou significativamente melhorados, processos ou métodos d
 
 iii) Expansão de capacidades de produção em atividades com procuras internacionais dinâmicas;
 
-iv) Criação de empresas intensivas em tecnologia e conhecimento, ou que desenvolvam atividades em setores com fortes dinâmicas de crescimento, e que se proponham criar postos de trabalho qualificados;
+iv)  (Revogada.)
 
-v) Criação de unidades ou linhas de produção com impacte relevante ao nível da produtividade, do produto, das exportações, do emprego, da segurança alimentar ou industrial ou da eficiência energética e ambiental;
+v) Criação de unidades ou linhas de produção com impacte relevante ao nível da produtividade, do produto, das exportações, do emprego, da segurança alimentar, industrial ou ambiental;
 
-vi) Introdução de melhorias tecnológicas com impacte relevante ao nível da produtividade, do produto, das exportações, do emprego, da segurança alimentar ou industrial ou da eficiência energética e ambiental;
+vi) Introdução de melhorias tecnológicas com impacte relevante ao nível da produtividade, do produto, das exportações, do emprego, da segurança alimentar, industrial ou ambiental;
 
 b) Investimento em sistemas de qualidade, designadamente nas seguintes áreas de intervenção:
 
@@ -42,6 +42,8 @@ xi) Medição sistemática de satisfação de clientes e colaboradores;
 
 xii) Sistemas de qualificação e avaliação de fornecedores;
 
-xiii) Aumento da eficiência energética e diversificação das fontes de energia com base na utilização de recursos renováveis;
+xiii) (Revogada.)
 
 xiv) Desenvolvimento e consolidação de sistemas de gestão já certificados no âmbito do SPQ.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 5/2016/A - Diário da República n.º 131/2016, Série I de 2016-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2016-74915210), em vigor a partir de 2016-07-12

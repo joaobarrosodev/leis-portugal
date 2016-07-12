@@ -24,7 +24,7 @@ j) Despesas com a promoção e divulgação dos resultados de projetos de inova�
 
 k) Viagens e estadas no estrangeiro diretamente imputáveis ao projeto e comprovadamente necessárias à sua realização, excluindo deslocações para contactos e outros fins de natureza comercial;
 
-l) Investimentos na área de eficiência energética e energias renováveis, nomeadamente assistência técnica, auditorias energéticas, testes e ensaios;
+l) (Revogada.)
 
 m) Despesas com o processo de certificação do Sistema de Gestão da Investigação, Desenvolvimento e Inovação, designadamente honorários de consultoria, formação e instrução do processo junto da entidade certificadora;
 
@@ -79,3 +79,9 @@ h) Custos salariais dos novos postos de trabalho criados com a realização do i
 3 - As despesas com ensaios e calibrações a que se referem as subalíneas iv) a vii) da alínea g) do n.º 2 do presente artigo só são elegíveis desde que os ensaios sejam efetuados por laboratórios acreditados no âmbito do Sistema Português da Qualidade.
 
 4 - As despesas a que se referem a alínea g) do n.º 1 e a subalínea ii) da alínea g) do n.º 2 apenas são consideradas elegíveis para as PME.
+
+5 - Os postos de trabalho devem ser preenchidos no prazo máximo de quatro meses, após a data de conclusão do projeto, por desempregados inscritos nas Agências para a Qualificação e Emprego da Região Autónoma dos Açores ou por trabalhadores seriamente desfavorecidos.
+
+6 - Para efeitos da alínea b) do n.º 4 do artigo 6.º do Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, os ativos devem ser amortizáveis, exceto terrenos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 5/2016/A - Diário da República n.º 131/2016, Série I de 2016-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2016-74915210), em vigor a partir de 2016-07-12
