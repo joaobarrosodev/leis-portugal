@@ -1,23 +1,9 @@
 ###### Artigo 17.º — Critérios de seleção
 
-1 - Aos projetos é atribuída uma pontuação em função dos seguintes critérios:
+1 - As candidaturas a que se refere o artigo 11.º são analisadas e selecionadas de acordo com os critérios de seleção previstos no Anexo II ao presente diploma, que dele faz parte integrante, sendo-lhes atribuídas as pontuações nele definidas.
 
-a) Relevância dos objetivos e metas definidas no projeto, das parcerias estabelecidas e dos meios humanos e físicos envolvidos;
+2 - Para efeitos de seleção, apenas podem ser considerados os projetos que obtenham uma pontuação final igual ou superior a 3,00.
 
-b) Grau de inovação da abordagem metodológica, dos recursos a utilizar e dos mecanismos de acompanhamento e avaliação para alcance das metas;
+3 - [Revogado]
 
-c) Grau de coerência entre as ações a desenvolver e os objetivos e metas a alcançar.
-
-2 - Os critérios referidos no número anterior são pontuados do seguinte modo:
-
-a) Muito Forte = 5 pontos;
-
-b) Forte = 4 pontos;
-
-c) Médio = 3 pontos;
-
-d) Fraco = 2 pontos;
-
-e) Muito Fraco = 1 ponto.
-
-3 - A pontuação final do projeto é determinada pela média aritmética das pontuações parcelares obtidas em cada um dos critérios, sendo considerados elegíveis os projetos com uma pontuação global superior a 3,3 pontos, desde que nenhum dos critérios referidos no n.º 1 seja pontuado com menos de 3 pontos.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 6/2016/A - Diário da República n.º 133/2016, Série I de 2016-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2016-74925436), em vigor a partir de 2016-07-14

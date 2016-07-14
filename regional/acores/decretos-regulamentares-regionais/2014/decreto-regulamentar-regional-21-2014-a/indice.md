@@ -6,9 +6,19 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
+[Artigo 1.º-A — Definições](artigo-0001-a.md)
+
+[Artigo 1.º-B — Apresentação de candidaturas](artigo-0001-b.md)
+
 [Artigo 2.º — Análise das candidaturas](artigo-0002.md)
 
 [Artigo 3.º — Concessão dos incentivos](artigo-0003.md)
+
+[Artigo 3.º-A — Condições de alteração do projeto](artigo-0003-a.md)
+
+[Artigo 3.º-B — Reduções, revogações, exclusões e sanções administrativas aplicáveis](artigo-0003-b.md)
+
+[Artigo 3.º-C — Obrigações dos promotores](artigo-0003-c.md)
 
 ### Capítulo II — Empreende Jovem
 
@@ -27,6 +37,8 @@
 [Artigo 10.º — Natureza e montante do incentivo](artigo-0010.md)
 
 [Artigo 10.º-A — Norma transitória](artigo-0010-a.md)
+
+[Artigo 10.º-B — Modalidades e procedimentos para apresentação, análise e decisão dos pedidos de pagamento](artigo-0010-b.md)
 
 ### Capítulo III — Ações coletivas de empreendedorismo
 
@@ -51,3 +63,7 @@
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — Metodologia para a determinação do mérito dos projetos a que se refere a alínea a) do artigo 1.º](anexo-i/anexo.md)
+
+[Anexo II — Metodologia para a determinação do mérito dos projetos a que se refere a alínea b) do artigo 1.º](anexo-ii/anexo.md)

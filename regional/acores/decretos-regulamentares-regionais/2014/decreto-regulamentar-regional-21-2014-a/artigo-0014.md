@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Condições de acesso dos projetos
 
-1 - Os projetos podem ser apresentados por uma ou várias entidades promotoras, organizadas em copromoção, devendo uma das entidades assumir obrigatoriamente a condição de liderança por forma a assegurar a interlocução com a entidade gestora.
+1 - Os projetos podem ser apresentados por uma ou várias entidades promotoras, organizadas em copromoção, devendo uma das entidades assumir obrigatoriamente a condição de liderança.
 
 2 - Pode ser admitida a participação de empresas em projetos de copromoção desde que não sejam entidades líder, nem sejam beneficiárias diretas do financiamento.
 
@@ -19,3 +19,17 @@ c) Ter a duração máxima de execução de dois anos, a contar da data da celeb
 a) Identificar o beneficiário líder do projeto;
 
 b) Apresentar um protocolo que explicite o âmbito da cooperação e identifique os diversos parceiros, os papéis e atividades de cada um, a orçamentação associada a cada intervenção, bem como os mecanismos de articulação, acompanhamento e avaliação previstos.
+
+c) Cumprir as condições gerais de acesso previstas no artigo 6.º da Resolução do Conselho de Governo n.º 30/2015, de 26 de fevereiro;
+
+d) Demonstrar enquadramento em instrumentos de política pública em vigor, para as áreas de intervenção aplicáveis;
+
+e) Evidenciar uma natureza coletiva, abrangente e não discriminatória e, da sua execução, resultarem benefícios potenciais para o público-alvo ao desenvolverem-se como medidas de carácter geral e destinadas a reforçar a competitividade da economia regional;
+
+f) Demonstrar adequado grau de maturidade;
+
+g) Demonstrar, no caso dos projetos geradores de receitas, o cumprimento das normas comunitárias e nacionais aplicáveis, nomeadamente o previsto no artigo 19.º do Decreto-Lei n.º 159/2014, de 27 de outubro;
+
+h) Demonstrar o cumprimento dos normativos em matéria de contratação pública, quando aplicável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 6/2016/A - Diário da República n.º 133/2016, Série I de 2016-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2016-74925436), em vigor a partir de 2016-07-14
