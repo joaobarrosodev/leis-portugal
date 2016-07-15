@@ -1,0 +1,33 @@
+###### Artigo 5.º — Natureza e objetivos
+
+1 - A satisfação das necessidades permanentes de pessoal docente das escolas efetua-se através dos seguintes concursos:
+
+a) Concurso interno por ausência de serviço;
+
+b) Concurso interno;
+
+c) Concurso externo.
+
+2 - O concurso interno destina-se a docentes dos quadros de escola ou de zona pedagógica que pretendam concorrer para transitar de quadro no âmbito do mesmo grupo de recrutamento ou pretendam transitar de grupo.
+
+3 - O concurso externo destina-se ao recrutamento de docentes profissionalizados que pretendam ingressar na carreira através do preenchimento de vagas nos quadros de escola ou de zona pedagógica.
+
+4 - Quando se justifique, poderá ser aberto concurso interno por ausência de serviço, destinado aos docentes de carreira a quem não seja possível atribuir, pelo menos, seis horas de componente letiva ou que tenham perdido a sua componente letiva, designadamente por motivo de extinção, fusão, suspensão ou reestruturação.
+
+5 - As necessidades temporárias, não supridas pelos concursos referidos nos números anteriores ou que ocorram após a sua abertura, são satisfeitas, sequencialmente, através dos seguintes concursos:
+
+a) Concurso de afetação;
+
+b) Mobilidade interna;
+
+c) Contratação;
+
+d) Oferta pública.
+
+6 - O concurso de afetação visa a colocação de docentes dos quadros de zona pedagógica, numa determinada escola.
+
+7 - A mobilidade interna destina-se a docentes dos quadros de escola que pretendam exercer transitoriamente funções docentes noutra escola.
+
+8 - O concurso de contratação e as ofertas públicas de emprego visam suprir necessidades transitórias não satisfeitas pelos demais concursos, através da celebração de contrato de trabalho a termo resolutivo.
+
+9 - Os docentes colocados através dos concursos referidos nas alíneas a) e c) do n.º 5, nas situações em que se afigura necessário assegurar os serviços da educação especial, as atividades de enriquecimento curricular ou a disciplina de inglês no 1.º ciclo do ensino básico, podem completar o horário numa ou mais escolas, devendo a vaga ser disponibilizada na escola com maior componente letiva, a qual será responsável pela remuneração.
