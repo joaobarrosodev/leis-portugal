@@ -6,6 +6,8 @@ a) As instituições de crédito com sede principal e efectiva da administraçã
 
 b) As filiais, em Portugal, de instituições de crédito que não tenham a sua sede principal e efectiva da administração em território português;
 
-c) As sucursais, em Portugal, de instituições de crédito com sede principal e efectiva da administração fora da União Europeia.
+c) As sucursais em Portugal de instituições de crédito com sede principal e efetiva fora do território português.
 
-2 - Para efeitos do disposto no número anterior, consideram-se instituições de crédito, filiais e sucursais as referidas, respectivamente, no artigo 2.º e nos n.os 1 e 5 do artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro.
+2 - Para efeitos do disposto no número anterior, consideram-se instituições de crédito, filiais e sucursais as definidas, respetivamente, nas alíneas w), u) e ll) do artigo 2.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 165-A/2016 - Diário da República n.º 112/2016, 1º Suplemento, Série I de 2016-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/165-a-2016-74699730), em vigor a partir de 2016-07-15
