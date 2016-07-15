@@ -1,0 +1,5 @@
+###### Artigo 44.º — Superfície plantada
+
+1. Para efeitos das medidas a que se referem os artigos 46.º e 47.º do Regulamento (UE) n.º 1308/2013, entende-se por «superfície plantada com vinha» a superfície delimitada pelo perímetro exterior das cepas, ampliada com uma faixa tampão de largura igual a metade da distância entre as linhas. A superfície plantada deve ser determinada conforme disposto no artigo 38.º, n.º 2, primeiro parágrafo, do Regulamento de Execução (UE) n.º 809/2004 da Comissão.
+
+2. Se um Estado-Membro decidir verificar os custos elegíveis das operações de reestruturação e reconversão de vinhas e da colheita em verde exclusivamente por confronto com tabelas normalizadas de custos unitários baseadas em unidades de medida diferentes da superfície ou dos documentos comprovativos apresentados pelos beneficiários, em conformidade com o artigo 44.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2016/1149, as autoridades competentes podem decidir não medir a superfície plantada, como estabelecido no n.º 1 do presente artigo.
