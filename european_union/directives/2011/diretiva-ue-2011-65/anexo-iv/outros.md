@@ -34,15 +34,15 @@
 
 25. Chumbo em revestimentos de superfície de sistemas de conexão por pinos que necessitem de conectores não magnéticos, utilizados de forma durável a temperaturas inferiores a – 20 °C, em condições normais de funcionamento e armazenagem. Caduca em 30 de junho de 2021
 
-26. Chumbo em
+26. Chumbo nas seguintes aplicações, que são utilizadas de forma durável a temperaturas inferiores a – 20 °C, em condições normais de funcionamento e armazenagem:
 
-— soldas para placas de circuito impresso,
+a) soldas para placas de circuitos impressos,
 
-— revestimentos de pontos terminais de componentes elétricos e eletrónicos e revestimentos de placas de circuito impresso,
+b) revestimentos de pontos terminais de componentes elétricos e eletrónicos e revestimentos de placas de circuitos impressos,
 
-— soldas para fios e cabos de ligação,
+c) soldas para fios e cabos de ligação,
 
-— soldas para ligação de transdutores e sensores,
+d) soldas para ligação de transdutores e sensores.
 
 27. Chumbo em
 
@@ -119,3 +119,5 @@ c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitoriz
 41. Chumbo como estabilizador térmico no poli(cloreto de vinilo) (PVC) utilizado como material de base em sensores eletroquímicos amperométricos, potenciométricos e condutimétricos, que são usados em dispositivos médicos para diagnóstico *in vitro* para a análise de amostras de sangue e de outros fluidos e gases corporais.
 
 42. Mercúrio em conectores elétricos rotativos utilizados em sistemas de imagiologia de ultrassom intravascular capazes de funcionar a alta frequência (> 50 MHz).
+
+43. Ânodos de cádmio em células Hersch para sensores de oxigénio utilizados em instrumentos industriais de monitorização e controlo, se for necessária uma sensibilidade inferior a 10 ppm.
