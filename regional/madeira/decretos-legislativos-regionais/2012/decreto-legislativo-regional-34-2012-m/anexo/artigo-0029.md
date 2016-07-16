@@ -1,7 +1,9 @@
-###### Artigo 29.º — Mandatos dos órgãos
+###### Artigo 29.º — Mandato do fiscal único
 
-1 - Os mandatos em curso dos membros do conselho diretivo mantêm-se até ao final dos respetivos prazos ou quando ocorrer a tomada de posse da comissão de recrutamento e seleção para a administração regional da Madeira, caso esta venha a ocorrer em data anterior à cessação dos respetivos mandatos.
+1 - [Revogado.]
 
-2 - O mandato em curso do fiscal único mantém-se, até nova designação.
+2 - O mandato em curso do fiscal único mantém-se, até nova designação, nos termos da lei.
 
-3 - O disposto no n.º 1 deste artigo não prejudica a aplicação das novas regras de remuneração introduzidas pelo Decreto-Lei n.º 8/2012, de 18 de janeiro, aos mandatos em curso.
+3 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 29/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2016-74953322), em vigor a partir de 2016-07-16

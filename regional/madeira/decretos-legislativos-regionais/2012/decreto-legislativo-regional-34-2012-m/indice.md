@@ -56,7 +56,7 @@
 
 ### Capítulo VI — Pessoal
 
-[Artigo 15.º — Regime de pessoal](anexo/artigo-0015.md)
+[Artigo 15.º — Regime e mapa de pessoal](anexo/artigo-0015.md)
 
 [Artigo 16.º — Cargos dirigentes](anexo/artigo-0016.md)
 
@@ -82,6 +82,8 @@
 
 [Artigo 24.º — Aplicação do regime especial de execução de dívidas à RAM](anexo/artigo-0024.md)
 
+[Artigo 24.º-A — Adaptação do regime jurídico de instalação, funcionamento e fiscalização dos estabelecimentos de apoio social](anexo/artigo-0024-a.md)
+
 [Artigo 25.º — Legitimidade](anexo/artigo-0025.md)
 
 [Artigo 26.º — Negócios jurídicos subsistentes](anexo/artigo-0026.md)
@@ -90,8 +92,10 @@
 
 [Artigo 28.º — Regalias e isenções](anexo/artigo-0028.md)
 
+[Artigo 28.º-A — Assunção de encargos, prestação de serviços e despesas](anexo/artigo-0028-a.md)
+
 #### Secção II — Disposições transitórias
 
-[Artigo 29.º — Mandatos dos órgãos](anexo/artigo-0029.md)
+[Artigo 29.º — Mandato do fiscal único](anexo/artigo-0029.md)
 
 [Artigo 30.º — Concursos pendentes](anexo/artigo-0030.md)
