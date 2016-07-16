@@ -4,7 +4,11 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 #### Secção I — Objeto e âmbito do concurso
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
@@ -14,9 +18,13 @@
 
 #### Secção II — Natureza e objetivos do concurso
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 [Artigo 4.º — Natureza e objetivos](artigo-0004.md)
 
 #### Secção III — Procedimentos dos concursos
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 5.º — Abertura dos concursos](artigo-0005.md)
 
@@ -54,7 +62,11 @@
 
 ### Capítulo II — Necessidades permanentes das escolas
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 #### Secção I — Dotação de pessoal
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 22.º — Dotação das vagas](artigo-0022.md)
 
@@ -62,11 +74,15 @@
 
 #### Secção II — Concurso interno
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 [Artigo 24.º — Vagas a concurso](artigo-0024.md)
 
 [Artigo 25.º — Candidatos](artigo-0025.md)
 
 #### Secção III — Concurso externo
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 26.º — Vagas a concurso](artigo-0026.md)
 
@@ -74,7 +90,11 @@
 
 ### Capítulo III — Necessidades temporárias
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 #### Secção I — Identificação e suprimento das necessidades temporárias
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 28.º — Necessidades temporárias](artigo-0028.md)
 
@@ -83,6 +103,8 @@
 [Artigo 30.º — Procedimento de colocação](artigo-0030.md)
 
 #### Secção II — Mobilidade interna
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 31.º — Candidatos](artigo-0031.md)
 
@@ -94,6 +116,8 @@
 
 #### Secção III — Contratação inicial
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 [Artigo 35.º — Contratação inicial](artigo-0035.md)
 
 [Artigo 36.º — Procedimento](artigo-0036.md)
@@ -102,17 +126,23 @@
 
 #### Secção IV — Reserva de recrutamento
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 [Artigo 38.º — Constituição de reserva](artigo-0038.md)
 
 [Artigo 39.º — Procedimento](artigo-0039.md)
 
 #### Secção V — Contratação
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 [Artigo 40.º — Oferta de emprego](artigo-0040.md)
 
 [Artigo 41.º — Documentos](artigo-0041.md)
 
 #### Secção VI — Contrato
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 42.º — Do contrato](artigo-0042.md)
 
@@ -122,11 +152,17 @@
 
 ### Capítulo IV — Situações especiais
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 #### Secção I — Licença sem vencimento de longa duração
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 45.º — Docentes em gozo de licença sem vencimento de longa duração](artigo-0045.md)
 
 #### Secção II — Permutas
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 46.º — Âmbito de aplicação](artigo-0046.md)
 
@@ -134,11 +170,15 @@
 
 #### Secção III — Normas transitórias
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 [Artigo 48.º — Consolidação da mobilidade](artigo-0048.md)
 
 [Artigo 49.º — Situações específicas de graduação profissional](artigo-0049.md)
 
 ### Capítulo V — Disposições transitórias
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
 
 [Artigo 50.º — Regime especial de afetação e contratação](artigo-0050.md)
 

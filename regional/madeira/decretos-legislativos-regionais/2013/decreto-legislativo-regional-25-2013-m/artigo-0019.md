@@ -5,3 +5,5 @@
 ... (nome),... (documento de identificação), declara aceitar a colocação obtida no concurso para seleção e recrutamento do pessoal docente da educação e dos ensinos básico e secundário e do pessoal docente especializado em educação e ensino especial, na escola .../no quadro de zona pedagógica ...
 
 2 - Os candidatos colocados na sequência dos restantes concursos devem aceitar a colocação junto das entidades referidas no n.º 1, no prazo de 48 horas, correspondentes aos dois primeiros dias úteis seguintes à publicitação da lista de colocação, com exceção dos candidatos à contratação nos termos dos n.os 7 do artigo 39.º e do n.º 6 do artigo 40.º
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16

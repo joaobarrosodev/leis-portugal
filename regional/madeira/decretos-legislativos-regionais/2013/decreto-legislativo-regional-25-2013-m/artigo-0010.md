@@ -22,4 +22,6 @@ d) A majoração referida na alínea anterior não é cumulativa com os efeitos 
 
 4 - Para efeitos da graduação profissional dos candidatos opositores ao grupo de recrutamento de educação e ensino especial, é aplicável o disposto no presente artigo, bem como nos artigos 11.º e 12.º, relevando para a classificação profissional a obtida pelo docente no curso de formação especializada que o qualifica para o ensino de crianças e jovens com deficiência ou com outras necessidades educativas especiais.
 
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2014/M - Diário da República n.º 142/2014, Série I de 2014-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-55021038), em vigor a partir de 2014-07-28

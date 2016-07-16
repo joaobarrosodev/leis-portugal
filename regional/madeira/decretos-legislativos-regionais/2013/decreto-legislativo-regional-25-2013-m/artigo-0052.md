@@ -11,3 +11,5 @@ c) Os docentes dos grupos de recrutamento de educação especial da pré-escolar
 d) Os docentes dos grupos de recrutamento de educação especial da pré-escolar e do 1.º ciclo do ensino básico da zona pedagógica do Porto Santo transitam para a zona pedagógica D;
 
 e) Os docentes dos grupos de recrutamento de educação especial dos 2.º e 3.º ciclos do ensino básico e ensino secundário das zonas pedagógicas de Machico, Santana e Porto Santo transitam para a zona pedagógica C.
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16

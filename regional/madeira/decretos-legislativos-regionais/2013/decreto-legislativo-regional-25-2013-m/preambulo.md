@@ -21,3 +21,5 @@ Foram observados os procedimentos decorrentes da Lei n.º 23/98, de 26 de maio.
 Assim:
 
 A Assembleia Legislativa da Região Autónoma da Madeira decreta, ao abrigo da alínea d) do n.º 1 do artigo 227.º da Constituição da República Portuguesa, conjugada com o artigo 39.º do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela Lei n.º 13/91, de 5 de junho, na redação dada pelas Leis n.os 130/99, de 21 de agosto e 12/2000, de 21 de junho, e com o artigo 27.º do Estatuto da Carreira Docente da Região Autónoma da Madeira, aprovado pelo Decreto Legislativo Regional n.º 6/2008/M, de 25 de fevereiro, alterado pelos Decretos Legislativos Regionais n.os 17/2010/M, de 18 de agosto e 20/2012/M, de 29 de agosto, o seguinte:
+
+> Nota: [Artigo 4.º, Decreto Legislativo Regional n.º 5/2015/M - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2015-69782195) As referências legais feitas a Secretaria Regional da Educação e Recursos Humanos consideram-se feitas a Secretaria Regional de Educação.

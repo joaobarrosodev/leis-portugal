@@ -17,3 +17,5 @@ i) Do número de dias de serviço docente ou equiparado, contado a partir do dia
 ii) Com o número de dias de serviço docente ou equiparado prestado anteriormente à obtenção da dispensa da profissionalização, ponderado pelo fator 0,5, com arredondamento à milésima.
 
 5 - Para efeitos das situações específicas abrangidas pelo presente artigo é contado aos docentes de carreira, o tempo de serviço desde a última avaliação mínima de Bom obtida no último momento em que foi avaliado nos termos do Estatuto.
+
+> Revogado pelo/a Artigo 60.º do/a [Decreto Legislativo Regional n.º 28/2016/M - Diário da República n.º 135/2016, Série I de 2016-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2016-74953321), em vigor a partir de 2016-07-16
