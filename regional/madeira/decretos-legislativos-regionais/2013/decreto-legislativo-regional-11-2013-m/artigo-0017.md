@@ -1,3 +1,5 @@
-###### Artigo 17º — Comunicação do encerramento
+###### Artigo 17.º — Comunicação do encerramento
 
-O encerramento dos estabelecimentos e conjuntos comerciais abrangidos pelo presente diploma deve ser comunicado à DRCIE, até 20 dias após a sua ocorrência, nos termos do artigo 2º do Decreto Legislativo Regional nº 7/2008/M, de 4 de março, através do modelo constante da Portaria nº 49/2008, de 29 abril.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 30/2016/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-2016-74967188), publicado em 2016-07-18.

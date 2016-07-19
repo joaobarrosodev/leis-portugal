@@ -38,11 +38,11 @@
 
 ### CAPÍTULO III — Funcionamento
 
-[Artigo 16º — Comunicação de abertura](artigo-0016.md)
+[Artigo 16.º — Comunicação de abertura](artigo-0016.md)
 
-[Artigo 17º — Comunicação do encerramento](artigo-0017.md)
+[Artigo 17.º — Comunicação do encerramento](artigo-0017.md)
 
-[Artigo 18º — Registo](artigo-0018.md)
+[Artigo 18.º — Registo](artigo-0018.md)
 
 ### CAPÍTULO IV — Pedidos de informação, fiscalização e sanções
 
