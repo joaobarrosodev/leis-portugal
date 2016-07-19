@@ -7,3 +7,5 @@
 [Artigo 2.º — Repartição dos resultados líquidos de exploração dos jogos sociais](artigo-0002.md)
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
+
+[Assinatura](assinatura.md)
