@@ -4,23 +4,23 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
 
 [Artigo 3.º — Comparticipação financeira](artigo-0003.md)
 
-[Artigo 4.º — Objectivos gerais](artigo-0004.md)
+[Artigo 4.º — Objetivos gerais](artigo-0004.md)
 
 ### Capítulo II — Formas de cooperação técnica e financeira
 
 #### Secção I — Contratos-programa
 
-[Artigo 5.º — Objecto](artigo-0005.md)
+[Artigo 5.º — Objeto dos contratos-programa](artigo-0005.md)
 
 [Artigo 6.º — Apresentação de propostas](artigo-0006.md)
 
-[Artigo 7.º — Selecção e aprovação das propostas](artigo-0007.md)
+[Artigo 7.º — Seleção e aprovação das propostas](artigo-0007.md)
 
 [Artigo 8.º — Celebração, coordenação e publicidade dos contratos-programa](artigo-0008.md)
 
@@ -40,7 +40,7 @@
 
 #### Secção III — Contratos de financiamento
 
-[Artigo 15.º — Objecto](artigo-0015.md)
+[Artigo 15.º — Objeto dos contratos de financiamento](artigo-0015.md)
 
 [Artigo 16.º — Participação financeira regional](artigo-0016.md)
 
