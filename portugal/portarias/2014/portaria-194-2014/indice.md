@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Norma transitória](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DO PROCESSO DE CANDIDATURA AO RECONHECIMENTO DE CENTROS DE REFERÊNCIA
 
 [Artigo 1.º — Candidatos](anexo/artigo-0001.md)
@@ -39,5 +41,7 @@
 [Artigo 3.º — Abertura de candidaturas](anexo/artigo-0003.md)
 
 [Artigo 4.º — Avaliação das candidaturas](anexo/artigo-0004.md)
+
+[Artigo 4.º-A — Candidaturas posteriores à conclusão do processo de candidatura inicial](anexo/artigo-0004-a.md)
 
 [Artigo 5.º — Avaliação periódica](anexo/artigo-0005.md)

@@ -21,3 +21,7 @@ b) Divulgar pública e periodicamente os resultados da sua atividade;
 c) Comunicar à Comissão Nacional para os Centros de Referência qualquer alteração ou ocorrência que ponha em causa os pressupostos relativos ao seu reconhecimento;
 
 d) Iniciar, no prazo de um ano, após o seu reconhecimento, o processo de certificação e acreditação da qualidade e segurança da prestação de cuidados, seguindo o modelo de acreditação indicado pela Direção-Geral da Saúde.
+
+e) Notificar a Comissão Nacional para os Centros de Referência quando da sua candidatura à integração em Redes Europeias de Referência.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 195/2016 - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/195-2016-74967223), em vigor a partir de 2016-07-20
