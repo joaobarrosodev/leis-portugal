@@ -4,11 +4,13 @@
 
 (ver documento original)
 
-2 - O quantitativo do rendimento coletável, quando superior a (euro) 7 000, é dividido em duas partes: uma, igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra, igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
+2 - O quantitativo do rendimento coletável, quando superior a (euro) 7 035, é dividido em duas partes: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da col. (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da col. (A) respeitante ao escalão imediatamente superior.
 
 3 - A tabela de taxas prevista no n.º 1 é aplicável aos rendimentos obtidos pelos sujeitos passivos de IRS residentes na Região Autónoma da Madeira referidos na alínea a) do artigo 12.º da Lei n.º 13/98, de 24 de Fevereiro.
 
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 33/2016/M - Diário da República n.º 138/2016, Série I de 2016-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2016-74985443), em vigor a partir de 2016-07-21
 
 > Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 17/2015/M - Diário da República n.º 254/2015, Série I de 2015-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2015-72991305), em vigor a partir de 2015-12-31, produz efeitos a partir de 2016-01-01
 
