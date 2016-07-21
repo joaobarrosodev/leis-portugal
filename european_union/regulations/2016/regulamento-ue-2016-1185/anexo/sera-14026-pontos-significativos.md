@@ -1,0 +1,3 @@
+#### SERA.14026 Pontos significativos
+
+Normalmente, para referir o ponto significativo nas comunicações de voz, deve ser utilizado o nome em linguagem clara dos pontos significativos definidos pela localização de uma ajuda de radionavegação, ou o “nome-código” pronunciável de cinco letras único dos pontos significativos não definidos pela localização de uma ajuda de radionavegação. Se não for utilizado o nome em linguagem clara da localização de uma ajuda de radionavegação, este deve ser substituído pelo designador codificado que, nas comunicações de voz, deve ser pronunciado em conformidade com o alfabeto de soletração.
