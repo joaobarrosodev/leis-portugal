@@ -10,4 +10,6 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Tabela de taxas a cobrar pela Autoridade Nacional de Segurança Rodoviária](anexo/anexo.md)
