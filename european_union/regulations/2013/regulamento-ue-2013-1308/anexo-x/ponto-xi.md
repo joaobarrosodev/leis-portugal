@@ -25,3 +25,5 @@ g) O levantamento da polpa pelo vendedor de beterraba;
 h) Regras sobre a adaptação dos preços em caso de celebração de contratos plurianuais;
 
 i) Regras em matéria de amostragem e métodos para determinar o peso bruto, a tara e o teor de açúcar.
+
+5. A empresa açucareira e os vendedores de beterraba em causa podem acordar cláusulas de partilha de valor, incluindo bonificações de comercialização e perdas de mercado, para determinar a forma como a evolução dos preços de mercado do açúcar ou outros mercados de produtos de base deve ser repartida entre eles.

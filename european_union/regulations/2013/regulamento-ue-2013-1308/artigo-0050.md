@@ -4,13 +4,13 @@
 
 2. O apoio previsto no n.º 1, à taxa máxima:
 
-a) Apenas é aplicável às micro, pequenas e médias empresas, na aceção da Recomendação 2003/361/CE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/3eff96cc-d1da-11e3-8cd4-01aa75ed71a1.0016.02/DOC_2#E0024));
+a) Apenas é aplicável às micro, pequenas e médias empresas, na aceção da Recomendação 2003/361/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0005));
 
-b) Pode, além disso, aplicar-se a todas as empresas das regiões ultraperiféricas referidas no artigo 349.º do TFUE e das ilhas menores do mar Egeu, definidas no artigo 1.º, n.º 2, do Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/3eff96cc-d1da-11e3-8cd4-01aa75ed71a1.0016.02/DOC_2#E0025)).
+b) Pode, além disso, aplicar-se a todas as empresas das regiões ultraperiféricas referidas no artigo 349.º do TFUE e das ilhas menores do mar Egeu, definidas no artigo 1.º, n.º 2, do Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0006)).
 
 A intensidade máxima da ajuda é reduzida para metade no caso de empresas não abrangidas pelo Anexo, Título I, artigo 2.º, n.º 1, da Recomendação 2003/361/CE que empreguem menos de 750 pessoas ou cujo volume de negócios seja inferior a 200 milhões EUR.
 
-Não é concedido apoio a empresas em dificuldade, na aceção das orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação a empresas em dificuldade ([^26^](http://publications.europa.eu/resource/cellar/3eff96cc-d1da-11e3-8cd4-01aa75ed71a1.0016.02/DOC_2#E0026)).
+Não é concedido apoio a empresas em dificuldade, na aceção das orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação a empresas em dificuldade ([^7^](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0007)).
 
 3. As despesas elegíveis não incluem as despesas não elegíveis referidas no artigo 69.º, n.º 3, do Regulamento (UE) n.º 1303/2013.
 

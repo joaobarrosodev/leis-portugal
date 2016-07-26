@@ -34,7 +34,7 @@ g) O artigo 182.º, n.º 7, até 31 de março de 2014;
 
 h) O Anexo XV, Parte III, ponto 3, até 31 de dezembro de 2015;
 
-i) O Anexo XX, até à data de entrada em vigor do ato legislativo que substitui o Regulamento (CE) n.º 1216/2009 e o Regulamento (CE) n.º 614/2009 do Conselho ([^45^](http://publications.europa.eu/resource/cellar/3eff96cc-d1da-11e3-8cd4-01aa75ed71a1.0016.02/DOC_2#E0045)).
+i) O Anexo XX, até à data de entrada em vigor do ato legislativo que substitui o Regulamento (CE) n.º 1216/2009 e o Regulamento (CE) n.º 614/2009 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0026)).
 
 2. As referências ao Regulamento (CE) n.º 1234/2007 devem entender-se como sendo feitas para o presente regulamento e para o Regulamento (UE) n.º 1306/2013 e ler-se de acordo com a tabela de correspondência constante do Anexo XIV do presente regulamento.
 

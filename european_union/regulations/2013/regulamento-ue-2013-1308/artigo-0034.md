@@ -14,7 +14,7 @@ a) Ser apresentado por várias organizações de produtores da União que partic
 
 b) Ser apresentado por uma ou mais organizações de produtores que participem em ações de caráter interprofissional;
 
-c) Abranger apenas apoios específicos à produção de produtos biológicos abrangidos pelo Regulamento (CE) n.º 834/2007 do Conselho ([^23^](http://publications.europa.eu/resource/cellar/3eff96cc-d1da-11e3-8cd4-01aa75ed71a1.0016.02/DOC_2#E0023));
+c) Abranger apenas apoios específicos à produção de produtos biológicos abrangidos pelo Regulamento (CE) n.º 834/2007 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0004));
 
 d) Ser o primeiro apresentado por uma organização de produtores reconhecida que resulte de uma fusão entre duas organizações de produtores reconhecidas;
 
