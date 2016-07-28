@@ -1,3 +1,0 @@
-###### Artigo 22.º — Medidas excepcionais de aplicação territorial limitada
-
-Sempre que se revele que estão reunidas as condições estabelecidas para a adopção de medidas bilaterais de salvaguarda em um ou mais Estados-Membros, a Comissão, depois de examinar soluções alternativas, pode, a título excepcional e nos termos do artigo 134.º do Tratado, autorizar a aplicação de medidas de salvaguarda ou de vigilância limitadas a um ou mais Estados-Membros em causa, se considerar que a aplicação a esse nível das referidas medidas é mais adequada do que a aplicação das medidas em toda a Comunidade. Essas medidas devem ser estritamente limitadas no tempo e perturbar o menos possível o funcionamento do mercado interno.

@@ -1,3 +1,0 @@
-###### Artigo 17.º — Encerramento do inquérito e do processo sem instituição de medidas
-
-Sempre que as medidas bilaterais de salvaguarda sejam consideradas desnecessárias e não haja objecções do Comité Consultivo referido no artigo 21.º, o inquérito e o processo serão encerrados por decisão da Comissão. Em todos os outros casos, a Comissão apresentará imediatamente ao Conselho um relatório sobre o resultado das consultas, bem como uma proposta de regulamento do Conselho que encerra o processo. O processo é considerado encerrado se, no prazo de um mês, o Conselho, deliberando por maioria qualificada, não tiver tomado uma decisão diferente.

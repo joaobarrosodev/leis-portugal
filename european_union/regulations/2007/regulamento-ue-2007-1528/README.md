@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-12-31 | Regulamento (CE) n.° 1528/2007 do Conselho, de 20 de Dezembro de 2007 |
+| 2016-07-28 | leis-portugal (ato por identificar) |
