@@ -20,4 +20,6 @@
 
 10 - Nos casos em que seja exercido o direito de opção referido no número anterior, os gestores não auferem o abono mensal para despesas de representação a que se refere o n.º 2 nas situações em que o respetivo vencimento mensal ultrapasse o limite fixado pelo n.º 1.
 
+> Retificado pelo/a [Declaração de Retificação n.º 2/2012 - Diário da República n.º 18/2012, Série I de 2012-01-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-2012-544418), em vigor a partir de 2012-01-19
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2012 - Diário da República n.º 13/2012, Série I de 2012-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), em vigor a partir de 2012-01-19

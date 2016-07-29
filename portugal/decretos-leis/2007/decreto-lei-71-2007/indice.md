@@ -4,7 +4,7 @@
 
 ### Capítulo I — Âmbito
 
-[Artigo 1.º — Gestor público](artigo-0001.md)
+[Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Extensão](artigo-0002.md)
 
