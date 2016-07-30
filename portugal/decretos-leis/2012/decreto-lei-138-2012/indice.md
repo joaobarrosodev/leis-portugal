@@ -42,6 +42,8 @@
 
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
 
+[Artigo 14.º-A — Emissão e transmissão eletrónica do atestado médico](artigo-0014-a.md)
+
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
 [Assinatura](assinatura.md)
@@ -218,7 +220,7 @@
 
 [Artigo 63.º — Regulamentação](anexo/artigo-0063.md)
 
-[Anexo I — Disposições relativas ao modelo da carta de condução da União Europeia (modelo e conteúdo da carta de condução da União Europeia)](anexo-i/anexo.md)
+[Anexo I — Disposições relativas ao modelo da carta de condução da União Europeia](anexo-i/anexo.md)
 
 [Secção A](anexo-i/seccao-a.md)
 
@@ -248,9 +250,7 @@
 
 > Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2014-04-01
 
-#### Secção C — Autorização especial de condução
-
-> Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-04-01
+[Secção C — Autorização especial de condução](anexo-iv/seccao-c.md)
 
 [Anexo V — Normas mínimas relativas à aptidão física e mental para a condução de um veículo a motor](anexo-v/anexo.md)
 
@@ -264,7 +264,7 @@
 
 [Secção III — Inaptidão](anexo-vi/seccao-iii.md)
 
-## Anexo VII — (a que se refere o n.º 2 do artigo 35.º do Regulamento da Habilitação Legal para Conduzir)
+[Anexo VII — (a que se refere o n.º 2 do artigo 35.º do Regulamento da Habilitação Legal para Conduzir)](anexo-vii/anexo.md)
 
 ## Parte I — Prova teórica
 

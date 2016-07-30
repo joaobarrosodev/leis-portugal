@@ -28,6 +28,8 @@ b) Veículos agrícolas das categorias II e III: 18 anos.
 
 4 - A obtenção de título de condução por pessoa com idade inferior a 18 anos depende, ainda, de autorização escrita de quem sobre ela exerça o poder paternal.
 
-5 - Só podem conduzir veículos da categoria CE cuja massa máxima autorizada exceda 20000 kg os condutores que não tenham completado 65 anos de idade.
+5 - Só podem conduzir veículos da categoria CE cuja massa máxima autorizada exceda 20.000 kg os condutores que não tenham completado 67 anos de idade.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

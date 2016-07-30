@@ -264,4 +264,6 @@ b) Os condutores do Grupo 2 devem ser submetidos a exames regulares com a period
 
 12.5 - Outras situações - a carta ou licença de condução não deve ser emitida ou renovada a candidato ou condutor que sofra de afeção não mencionada nos números anteriores suscetível de constituir ou provocar uma diminuição das suas capacidades para o exercício da condução com segurança, exceto se fundamentado em parecer médico da especialidade favorável.
 
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30
+
 > Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-04-01

@@ -18,6 +18,8 @@ b) Os títulos de condução emitidos por Estado membro da União Europeia ou do
 
 5 - Findo o prazo referido no número anterior, o título deve ser revalidado nos termos e com os requisitos exigidos na lei portuguesa para os títulos nacionais.
 
-6 - As condições impostas no n.º 1 são aplicáveis a todos os títulos de condução que habilitem a conduzir em Portugal.
+6 - As condições impostas no n.º 1 são também aplicáveis aos restantes títulos estrangeiros que, nos termos do artigo 125.º do Código da Estrada, habilitam a conduzir em Portugal.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

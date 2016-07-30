@@ -2,11 +2,11 @@
 
 1 - A prova prática só pode ser prestada em veículos licenciados para instrução ou para exame, com possibilidade de recurso a equipamento de monitorização da prova, nos termos a fixar por deliberação do conselho diretivo do IMT, I. P.
 
-2 - Exceciona-se do disposto no número anterior das provas dos candidatos:
+2 - Exceciona-se do disposto no número anterior as provas dos candidatos:
 
 a) Cujos certificados de aptidão médica e psicológica imponham a condução de veículos com determinadas características ou especialmente adaptados;
 
-b) Em regime de autopropositura.
+b) Em regime de autopropositura, nos termos previstos no n.º 2 e na alínea e) do n.º 3 do artigo 33.º
 
 3 - A prova prática pode ser prestada em veículo de caixa manual ou de caixa automática.
 
@@ -23,5 +23,7 @@ b) Em regime de autopropositura.
 a) Menos 5 cm3, relativamente à cilindrada mínima exigida, para as categorias A1, A2 e A;
 
 b) Menos 5 kg de massa mínima exigida para a categoria A.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-04-01

@@ -16,7 +16,7 @@ ii) Tratores agrícolas ou florestais com reboque ou máquina agrícola ou flore
 
 c) Categoria III - tratores agrícolas ou florestais com ou sem reboque e máquinas agrícolas pesadas.
 
-4 - Os titulares de licença de condução de tratores agrícolas válida para veículos da categoria I estão habilitados a conduzir máquinas industriais com massa máxima autorizada não superior a 2 500 kg.
+4 - Os titulares de licença de condução de trator agrícola válida para veículos da categoria I estão habilitados a conduzir máquinas industriais com massa máxima autorizada não superior a 2500 kg.
 
 5 - Os titulares de licença de condução de tratores agrícolas válida para veículos da categoria II estão habilitados a conduzir:
 
@@ -27,5 +27,7 @@ b) Máquinas agrícolas ou florestais ligeiras de massa máxima autorizada não 
 c) Tratocarros de massa máxima autorizada não superior a 3 500 kg.
 
 6 - Os titulares de licença de condução de tratores agrícolas válida para veículos da categoria III consideram-se habilitados para a condução de veículos das categorias I e II.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19
