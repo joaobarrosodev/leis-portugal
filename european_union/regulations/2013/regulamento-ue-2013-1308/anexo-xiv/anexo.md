@@ -19,12 +19,12 @@
 | Artigo 10.º | Artigo 11.º | — |
 | Artigo 11.º | Artigo 12.º | — |
 | Artigo 12.º | Artigo 13.º | — |
-| Artigo 13.º | Artigo 14.º [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Artigo 13.º | Artigo 14.º [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Artigo 14.º (suprimido) | — | — |
 | Artigo 15.º (suprimido) | — | — |
 | Artigo 16.º (suprimido) | — | — |
 | Artigo 17.º (suprimido) | — | — |
-| Artigo 18.º, n.^os^ 1 a 4 | Artigo 15.º, n.º 2 [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Artigo 18.º, n.^os^ 1 a 4 | Artigo 15.º, n.º 2 [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Artigo 18.º, n.º 5 | — | — |
 | Artigo 19.º (suprimido) | — | — |
 | Artigo 20.º (suprimido) | — | — |
@@ -59,16 +59,16 @@
 | Artigo 46.º, n.º 2 | Artigo 220.º, n.º 6 | — |
 | Artigo 47.º | Artigo 219.º | — |
 | Artigo 48.º | Artigo 219.º | — |
-| Artigo 49.º | Artigo 135.º [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Artigo 49.º | Artigo 135.º [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Artigo 50.º | Artigos 125.º e 127.º | — |
-| Artigo 51.º | Artigo 128.º [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Artigo 51.º | Artigo 128.º [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Artigo 52.º | Artigo 130.º | — |
 | Artigo 52.º-A | — | — |
 | Artigo 53.º, alínea a) | Artigo 132.º, alínea c) | — |
 | Artigo 53.º, alínea b) | Artigo 130.º, n.º 2 | — |
 | Artigo 53.º, alínea c) | Artigo 130.º, n.º 6 | — |
 | Artigo 54.º | Artigo 166.º | — |
-| Artigo 55.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
+| Artigo 55.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
 | Artigo 56.º | Artigo 136.º | — |
 | Artigo 57.º | Artigo 137.º | — |
 | Artigo 58.º | — | — |
@@ -78,48 +78,48 @@
 | Artigo 62.º | Artigo 140.º | — |
 | Artigo 63.º | Artigo 141.º | — |
 | Artigo 64.º, n.º 1 | Artigo 142.º, n.º 1 | — |
-| Artigo 64.º, n.^os^ 2 e 3 | Artigo 142.º, n.º 2 [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 65.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
+| Artigo 64.º, n.^os^ 2 e 3 | Artigo 142.º, n.º 2 [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 65.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
 | [▼C3](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) |  |  |
-| Artigo 66.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 67.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 68.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 69.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 70.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 71.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 72.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 73.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 74.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 75.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 76.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 77.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 78.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 79.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 80.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 81.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 82.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 83.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 84.º | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 85.º | No que diz respeito ao leite: — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) No que diz respeito a outros setores: | — |
+| Artigo 66.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 67.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 68.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 69.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 70.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 71.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 72.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 73.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 74.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 75.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 76.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 77.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 78.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 79.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 80.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 81.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 82.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 83.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 84.º | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 85.º | No que diz respeito ao leite: — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) No que diz respeito a outros setores: | — |
 | — Artigo 85.º, alínea a) | Artigo 143.º, n.º 1, e artigo 144.º, alínea a) | — |
 | — Artigo 85.º, alínea b) | Artigo 144.º, alínea j) | — |
 | — Artigo 85.º, alínea c) | Artigo 144.º, alínea i) | — |
 | — Artigo 85.º, alínea d) | — | — |
 | [▼B](http://publications.europa.eu/resource/celex/32013R1308) |  |  |
-| Artigo 85.º-A | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-B | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-C | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-D | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-E | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-F | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-G | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-H | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-I | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-J | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-K | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-L | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-M | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 85.º-N | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Artigo 85.º-A | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-B | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-C | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-D | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-E | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-F | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-G | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-H | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-I | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-J | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-K | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-L | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-M | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 85.º-N | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Artigo 85.º-O | — | — |
 | Artigo 85.º-P | — | — |
 | Artigo 85.º-Q | — | — |
@@ -143,12 +143,12 @@
 | Artigo 95.º | — | — |
 | Artigo 95.º-A | — | — |
 | Artigo 96.º (suprimido) | — | — |
-| Artigo 97.º | Artigo 129.º [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 98.º | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Artigo 97.º | Artigo 129.º [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 98.º | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Artigo 99.º | — | — |
 | Artigo 100.º | — | — |
 | Artigo 101.º (suprimido) | — | — |
-| Artigo 102.º | Artigo 26.º [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Artigo 102.º | Artigo 26.º [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Artigo 102.º, n.º 2 | Artigo 217.º | — |
 | Artigo 102.º-A | Artigo 58.º | — |
 | Artigo 103.º | Artigos 29.º, 30.º e 31.º | — |
@@ -204,7 +204,7 @@
 | Artigo 113.º, n.º 3, segundo parágrafo | — | Artigo 89.º |
 | Artigo 113.º-A, n.^os^ 1 a 3 | Artigo 76.º | — |
 | [▼C3](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) |  |  |
-| Artigo 113.º-A, n.º 4 | — [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
+| Artigo 113.º-A, n.º 4 | — [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
 | Artigo 113.º-B | Artigo 78.º | — |
 | [▼B](http://publications.europa.eu/resource/celex/32013R1308) |  |  |
 | Artigo 113.º-C | Artigo 167.º | — |
@@ -213,9 +213,9 @@
 | Artigo 113.º-D, n.º 2 | Artigo 78.º, n.º 3 | — |
 | Artigo 113.º-D, n.º 3 | Artigo 82.º | — |
 | [▼C3](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) |  |  |
-| Artigo 114.º | Artigo 78.º, n.º 1 [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 115.º | Artigo 78.º, n.º 1, artigo 75.º, n.º 1, alínea h) [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
-| Artigo 116.º | Artigo 78.º, n.º 1, artigo 75.º, n.º 1, alíneas f) e g) [(^2^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0051) | — |
+| Artigo 114.º | Artigo 78.º, n.º 1 [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 115.º | Artigo 78.º, n.º 1, artigo 75.º, n.º 1, alínea h) [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
+| Artigo 116.º | Artigo 78.º, n.º 1, artigo 75.º, n.º 1, alíneas f) e g) [(^2^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0051) | — |
 | [▼B](http://publications.europa.eu/resource/celex/32013R1308) |  |  |
 | Artigo 117.º | Artigo 77.º | — |
 | Artigo 118.º | Artigo 78.º, n.º 1 | — |
@@ -367,9 +367,9 @@
 | Artigo 162.º | Artigo 196.º | — |
 | Artigo 163.º | Artigo 197.º | — |
 | Artigo 164.º, n.º 1 | Artigo 198.º, n.º 1 | — |
-| Artigo 164.º, n.^os^ 2 a 4 | Artigo 198.º, n.º 2 [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 165.º | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Artigo 166.º | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Artigo 164.º, n.^os^ 2 a 4 | Artigo 198.º, n.º 2 [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 165.º | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Artigo 166.º | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Artigo 167.º | Artigo 199.º | — |
 | Artigo 168.º | Artigo 200.º | — |
 | Artigo 169.º | Artigo 201.º | — |
@@ -408,7 +408,7 @@
 | Artigo 186.º | Artigo 219.º | — |
 | Artigo 187.º | Artigo 219.º | — |
 | Artigo 188.º | Artigo 219.º | — |
-| Artigo 188.º-A, n.º 1 e n.º 2 | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Artigo 188.º-A, n.º 1 e n.º 2 | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Artigo 188.º-A, n.º 3 e n.º 4 | — | — |
 | Artigo 188.º-A, n.º 5 a n.º 7 | [Artigo 223.º] | — |
 | Artigo 189.º | [Artigo 223.º] | — |
@@ -444,8 +444,8 @@
 | Anexo VIIb | — | — |
 | Anexo VIIc | — | — |
 | Anexo VIII | Anexo XIII | — |
-| Anexo IX | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
-| Anexo X | — [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Anexo IX | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
+| Anexo X | — [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Anexo Xa | — | — |
 | Anexo Xb | Anexo VI | — |
 | Anexo Xc | — | — |
@@ -461,7 +461,7 @@
 | Anexo XIV.A, ponto IV | Artigo 89.º | — |
 | [▼B](http://publications.europa.eu/resource/celex/32013R1308) |  |  |
 | Anexo XIV.B | Anexo VII, Parte V | — |
-| Anexo XIV.C | Artigo 75.º, n.^os^ 2 e 3 [(^1^)](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0050) | — |
+| Anexo XIV.C | Artigo 75.º, n.^os^ 2 e 3 [(^1^)](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0050) | — |
 | Anexo XV | Anexo VII, Parte VII | — |
 | Anexo XVa | Anexo VIII, Parte I | — |
 | Anexo XVb | Anexo VIII, Parte II | — |

@@ -1,5 +1,5 @@
 ###### Artigo 118.º — Aplicabilidade das regras horizontais
 
-Salvo disposição em contrário do presente regulamento, a Diretiva 89/396/CEE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0017)), a Diretiva 2000/13/CE, a Diretiva 2007/45/CE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0018)), a Diretiva 2008/95/CE e o Regulamento (UE) n.º 1169/2011 aplicam-se à rotulagem e à apresentação.
+Salvo disposição em contrário do presente regulamento, a Diretiva 89/396/CEE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0017)), a Diretiva 2000/13/CE, a Diretiva 2007/45/CE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0018)), a Diretiva 2008/95/CE e o Regulamento (UE) n.º 1169/2011 aplicam-se à rotulagem e à apresentação.
 
 A rotulagem dos produtos referidos no Anexo VII, Parte II, pontos 1 a 11, 13, 15 e 16, só pode ser completada por indicações diferentes das previstas no presente regulamento se as mesmas respeitarem os requisitos previstos na Diretiva 2000/13/CE ou no Regulamento (UE) n.º 1169/2011.

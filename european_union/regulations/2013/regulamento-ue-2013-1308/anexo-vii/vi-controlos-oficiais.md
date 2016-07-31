@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros designam a ou as autoridades competentes responsáveis pelos controlos oficiais realizados para verificar a aplicação do presente anexo e informam desse facto a Comissão.
 
-2. Os controlos oficiais são executados pela ou pelas autoridades competentes de acordo com os princípios gerais estabelecidos no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/cc95236d-dff0-4876-8fc7-63fdbf1c2d4c.0015.02/DOC_1#E0040)).
+2. Os controlos oficiais são executados pela ou pelas autoridades competentes de acordo com os princípios gerais estabelecidos no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0040)).
 
 3. Os peritos da Comissão efetuam, sempre que necessário, conjuntamente com as autoridades competentes em causa e, se for caso disso, peritos dos Estados-Membros, controlos *in loco* a fim de se assegurarem da execução das disposições do presente anexo.
 
