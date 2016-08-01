@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Dignidade e não discriminação](artigo-0003.md)
 
-[Artigo 4.º — Condições de admissibilidade](artigo-0004.md)
+[Artigo 4.º — Recurso à PMA](artigo-0004.md)
 
 [Artigo 5.º — Centros autorizados e pessoas qualificadas](artigo-0005.md)
 
@@ -46,7 +46,7 @@
 
 [Artigo 19.º — Inseminação com sémen de dador](artigo-0019.md)
 
-[Artigo 20.º — Determinação da paternidade](artigo-0020.md)
+[Artigo 20.º — Determinação da parentalidade](artigo-0020.md)
 
 [Artigo 21.º — Exclusão da paternidade do dador de sémen](artigo-0021.md)
 
