@@ -14,7 +14,7 @@ e) Automóveis ligeiros de passageiros que se destinem ao serviço de aluguer co
 
 f) Veículos apreendidos no âmbito de um processo-crime, enquanto durar a apreensão;
 
-g) Veículos considerados abandonados nos termos do Código da Estrada a partir do momento em que sejam adquiridos por ocupação pelo Estado ou pelas autarquias locais;
+g) Veículos considerados abandonados, nos termos do Código da Estrada, a partir do momento em que sejam adquiridos por ocupação pelo Estado ou pelas autarquias locais, bem como navios considerados abandonados que integrem o património do Estado nos termos do Decreto-Lei n.º 202/98, de 10 de julho, alterado pelo Decreto-Lei n.º 64/2005, de 15 de março;
 
 h) Veículos declarados perdidos a favor do Estado;
 
@@ -22,7 +22,7 @@ i) Veículos utilizados pelas equipas de sapadores florestais que integrem o Sis
 
 2 - Estão ainda isentos de imposto, os seguintes sujeitos passivos:
 
-a) Pessoas com deficiência cujo grau de incapacidade seja igual ou superior a 60 % em relação a veículos das categorias A, B e E e nas condições previstas nos n.os 5 e 6;
+a) Pessoas com deficiência cujo grau de incapacidade seja igual ou superior a 60 %, em relação a veículos da categoria B que possuam um nível de emissão de CO(índice 2) até 180 g/km ou a veículos das categorias A e E, e nas condições previstas nos n.os 5 e 6;
 
 b) Instituições particulares de solidariedade social, nas condições previstas no n.º 7.
 
@@ -30,7 +30,7 @@ b) Instituições particulares de solidariedade social, nas condições prevista
 
 4 - A isenção a que se refere a alínea c) do n.º 1 deve ser objecto de comprovação em qualquer serviço de finanças, relativamente a cada ano a que respeite, mediante pedido apresentado no prazo para pagamento do imposto e acompanhado do título de propriedade e documento de identificação ou certificado de registo ou matrícula do veículo.
 
-5 - A isenção prevista na alínea a) do n.º 2 só pode ser usufruída por cada beneficiário em relação a um veículo em cada ano e é reconhecida nos seguintes termos:
+5 - A isenção prevista na alínea a) do n.º 2 só pode ser usufruída por cada beneficiário em relação a um veículo em cada ano, e não pode ultrapassar o montante de (euro) 200, sendo reconhecida nos seguintes termos:
 
 a) Em qualquer serviço de finanças, produzindo efeitos a partir do ano do pedido, ou da data do nascimento da obrigação tributária se anterior e o pedido for efetuado até ao termo do prazo de pagamento previsto no artigo 17.º, desde que verificados os respetivos pressupostos;
 
@@ -47,6 +47,8 @@ a) Os veículos da categoria D, quando autorizados ou licenciados para o transpo
 b) Os veículos das categorias C e D que efectuem transporte exclusivamente na área territorial de uma região autónoma.
 
 9 - Estão isentos os veículos que, embora permaneçam em território nacional por um período superior a 183 dias, se encontrem matriculados em série normal de outro Estado membro e preencham os requisitos exigíveis para beneficiar do regime de admissão temporária previsto no artigo 34.º do Código do Imposto sobre Veículos para missões, estágios, estudos e trabalho transfronteiriço.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 
 > Alterado pelo/a Artigo 214.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

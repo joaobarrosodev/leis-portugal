@@ -252,6 +252,8 @@
 
 [Artigo 18.º — Liquidação oficiosa](anexo-ii/artigo-0018.md)
 
+[Artigo 18.º-A — Revisão oficiosa da liquidação](anexo-ii/artigo-0018-a.md)
+
 ### Capítulo III — Obrigações acessórias, fiscalização e regime contra-ordenacional
 
 [Artigo 19.º — Obrigações específicas dos locadores de veículos](anexo-ii/artigo-0019.md)
@@ -263,3 +265,5 @@
 [Artigo 22.º — Apreensão e imobilização do veículo](anexo-ii/artigo-0022.md)
 
 [Artigo 23.º — Pagamento imediato do imposto](anexo-ii/artigo-0023.md)
+
+[Artigo 24.º — Cancelamento da matrícula](anexo-ii/artigo-0024.md)
