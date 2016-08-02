@@ -46,10 +46,10 @@ c) Os sujeitos passivos que tenham deixado de efetuar vendas ou prestações de 
 
 d) Os sujeitos passivos a que seja aplicado o regime simplificado de determinação da matéria coletável.
 
-12 - Quando seja aplicável o regime especial de tributação dos grupos de sociedades, é devido um pagamento especial por conta por cada uma das sociedades do grupo, incluindo a sociedade dominante, cabendo a esta última as obrigações de determinar o valor global do pagamento especial por conta, deduzindo o montante dos pagamentos por conta que seria devido por cada uma das sociedades do grupo se este regime não fosse aplicável, e de proceder à sua entrega.
+12 - Quando seja aplicável o regime especial de tributação dos grupos de sociedades, é devido um pagamento especial por conta por cada uma das sociedades do grupo, incluindo a sociedade dominante, cabendo a esta última as obrigações de determinar o valor global do pagamento especial por conta e de proceder à sua entrega.
 
-13 - O montante dos pagamentos por conta a que se refere o número anterior é o que resulta da declaração periódica de rendimentos de cada uma das sociedades do grupo, incluindo a da sociedade dominante, prevista na alínea b) do n.º 6 do artigo 120.º
+13 - O montante do pagamento especial por conta a que se refere o número anterior é calculado para cada uma das sociedades do grupo, incluindo a sociedade dominante, nos termos do n.º 2, deduzindo, nos termos do n.º 3, o montante dos pagamentos por conta que seria obtido a partir dos dados resultantes da declaração periódica de rendimentos de cada uma das sociedades do grupo.
 
 14 - Nos casos em que ocorra a cessação do regime simplificado de determinação da matéria coletável nos termos do n.º 6 do artigo 86.º-A por não verificação dos requisitos previstos nas alíneas a) ou b) do n.º 1 daquele artigo o sujeito passivo deve efetuar o pagamento especial por conta previsto nos n.os 1 e 2 até ao fim do 3.º mês do período de tributação seguinte.
 
-> Nota: [Artigo 197.º, Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672) O limite mínimo de pagamento especial por conta previsto no n.º 2 do artigo 106.º do Código do IRC é reduzido progressivamente até 2019, sendo substituído por um regime adequado de apuramento da matéria coletável, nos termos previstos no artigo 90.º, através da aplicação de coeficientes técnico-económicos por atividade económica a publicar em portaria.
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02

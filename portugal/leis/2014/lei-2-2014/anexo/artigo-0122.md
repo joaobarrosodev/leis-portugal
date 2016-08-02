@@ -7,3 +7,7 @@
 3 - Em caso de decisão administrativa ou sentença superveniente, o prazo previsto no número anterior conta-se a partir da data em que o declarante tome conhecimento da decisão ou sentença.
 
 4 - Sempre que seja aplicado o disposto no número anterior, o prazo de caducidade é alargado até ao termo do prazo aí previsto, acrescido de um ano.
+
+5 - Quando for aplicável o regime especial de tributação dos grupos de sociedades e alguma das sociedades do grupo apresente declaração de substituição da declaração prevista na alínea b) do n.º 6 do artigo 120.º, a sociedade dominante procede à substituição da declaração periódica de rendimentos do grupo prevista na alínea a) do referido n.º 6 do artigo 120.º
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
