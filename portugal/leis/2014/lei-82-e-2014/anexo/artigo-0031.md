@@ -16,7 +16,7 @@ f) 0,10 aos subsídios destinados à exploração e restantes rendimentos da cat
 
 g) 1 aos rendimentos decorrentes de prestações de serviços efetuadas pelo sócio a uma sociedade abrangida pelo regime da transparência fiscal, nos termos da alínea b) do n.º 1 do artigo 6.º do Código do IRC.
 
-2 - Os sujeitos passivos que obtenham os rendimentos previstos nas alíneas b) e c) do número anterior, após aplicação dos coeficientes aí previstos, podem deduzir, até à concorrência do rendimento líquido desta categoria, os montantes comprovadamente suportados com contribuições obrigatórias para regimes de proteção social, conexas com as atividades em causa, na parte em que excedam 10 % dos rendimentos brutos, quando não tenham sido deduzidas a outro título.
+2 - Os sujeitos passivos que obtenham os rendimentos previstos nas alíneas b) e c) do número anterior, após aplicação dos coeficientes aí previstos, podem deduzir, até à concorrência do rendimento líquido assim obtido, os montantes comprovadamente suportados com contribuições obrigatórias para regimes de proteção social, conexas com as atividades em causa, na parte em que excedam 10 % dos rendimentos brutos, quando não tenham sido deduzidas a outro título.
 
 3 - O rendimento coletável é objeto de englobamento e tributado nos termos gerais.
 
@@ -28,7 +28,7 @@ g) 1 aos rendimentos decorrentes de prestações de serviços efetuadas pelo só
 
 7 - (Revogado.)
 
-8 - Cessando a aplicação do regime simplificado no decurso do período referido no número anterior, as frações dos subsídios ainda não tributadas serão imputadas, para efeitos de tributação, ao último exercício de aplicação daquele regime.
+8 - Cessando a aplicação do regime simplificado no decurso do período referido no n.º 5, as frações de subsídios ainda não tributadas serão imputadas, para efeitos de tributação, ao último exercício de aplicação daquele regime.
 
 9 - Para efeitos do cálculo das mais-valias referidas na alínea c) do n.º 2 do artigo 3.º, são utilizadas as quotas mínimas de amortização, calculadas sobre o valor definitivo, se superior, considerado para efeitos de liquidação de imposto municipal sobre as transmissões onerosas de imóveis.
 
@@ -37,3 +37,5 @@ g) 1 aos rendimentos decorrentes de prestações de serviços efetuadas pelo só
 11 - O disposto no número anterior não é aplicável nos casos em que tenha ocorrido cessação de atividade há menos de cinco anos.
 
 12 - Os sujeitos passivos que obtenham rendimentos no âmbito do exercício de profissões de desgaste rápido podem deduzir, até à concorrência do rendimento líquido desta categoria, após aplicação do coeficiente estabelecido para esses rendimentos, as importâncias a que se refere o artigo 27.º, nos termos e condições aí previstos, quando aquelas não tenham sido deduzidas a outro título.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02

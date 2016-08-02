@@ -32,7 +32,7 @@ k) Aos benefícios fiscais.
 
 5 - As deduções previstas no n.º 1 aplicam-se apenas aos sujeitos passivos residentes em território português.
 
-6 - As deduções referidas nas alíneas a) a h) bem como na alínea j) do n.º 1 só podem ser realizadas:
+6 - As deduções referidas nas alíneas a) a i) e na alínea k) do n.º 1 só podem ser realizadas:
 
 a) Mediante a identificação fiscal dos dependentes, ascendentes, colaterais ou beneficiários a que se reportem, feita na declaração a que se refere o n.º 1 do artigo 57.º;
 
@@ -59,5 +59,7 @@ c) Para contribuintes que tenham um rendimento coletável superior a (euro) 80 0
 10 - A dedução à coleta prevista no artigo 83.º-A impede a consideração das demais deduções referentes ao dependente por referência ao qual o sujeito passivo efetua pagamentos de pensões de alimentos.
 
 11 - No caso de sujeitos passivos casados ou unidos de facto, sempre que o valor das deduções à coleta previstas no presente Código é determinado por referência ao agregado familiar, não havendo opção pela tributação conjunta, esses valores são reduzidos para metade, por sujeito passivo.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 
 > Alterado pelo/a Artigo 129.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31

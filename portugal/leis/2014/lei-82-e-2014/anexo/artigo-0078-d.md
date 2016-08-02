@@ -2,7 +2,7 @@
 
 1 - À coleta do IRS devido pelos sujeitos passivos é dedutível um montante correspondente a 30 % do valor suportado a título de despesas de formação e educação por qualquer membro do agregado familiar, com o limite global de (euro) 800:
 
-a) Que conste de faturas que titulem prestações de serviços e aquisições de bens, isentos de IVA ou tributados à taxa reduzida, comunicadas à Autoridade Tributária e Aduaneira nos termos do Decreto-Lei n.º 197/2012, de 24 de agosto, enquadradas, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE - Rev. 3), aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, nos seguintes setores de atividade:
+a) Que conste de faturas que titulem prestações de serviços e aquisições de bens, isentos do IVA ou tributados à taxa reduzida, comunicadas à Autoridade Tributária e Aduaneira nos termos do Decreto-Lei n.º 198/2012, de 24 de agosto, enquadradas, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE - Rev. 3), aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, nos seguintes setores de atividade:
 
 i) Secção P, classe 85 - Educação;
 
@@ -27,6 +27,8 @@ b) Que tenham sido objeto de comunicação nos termos dos n.os 5 e 8.
 8 - Caso as despesas de educação e formação tenham sido realizadas fora do território português, pode o sujeito passivo comunicá-las através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte, sendo ainda de observar o disposto no artigo 128.º
 
 9 - Nas atividades previstas na alínea a) do n.º 1 consideram-se abrangidas as atividades equivalentes previstas na tabela a que se refere o artigo 151.º
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 
 > Alterado pelo/a Artigo 129.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

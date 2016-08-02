@@ -2,7 +2,7 @@
 
 1 - As entidades que disponham ou devam dispor de contabilidade organizada são obrigadas a reter o imposto, mediante a aplicação, aos rendimentos ilíquidos de que sejam devedoras e sem prejuízo do disposto nos números seguintes, das seguintes taxas:
 
-a) 16,5 %, tratando-se de rendimentos da categoria B referidos na alínea c) do n.º 1 do artigo 3.º, de rendimentos da categoria E ou de incrementos patrimoniais previstos nas alíneas b) e c) do n.º 1 do artigo 9.º;
+a) 16,5 %, tratando-se de rendimentos da categoria B referidos na alínea c) do n.º 1 do artigo 3.º ou de incrementos patrimoniais previstos nas alíneas b) e c) do n.º 1 do artigo 9.º;
 
 b) 25 %, tratando-se de rendimentos decorrentes das atividades profissionais especificamente previstas na tabela a que se refere o artigo 151.º;
 
@@ -39,3 +39,5 @@ b) Às entidades que paguem ou coloquem à disposição os rendimentos referidos
 12 - As sociedades gestoras de património residentes em território português com conta aberta nos termos do n.º 1 do artigo 5.º do Decreto-Lei n.º 163/94, de 4 de junho, alterado pelos Decretos-Leis n.os 17/97, de 21 de janeiro, e 99/98, de 21 de abril, junto de entidades registadoras ou depositárias, estão obrigadas ao cumprimento das obrigações previstas no presente Código para as entidades registadoras ou depositárias, designadamente as de retenção na fonte, de pagamento e declarativas.
 
 13 - Sempre que os rendimentos decorrentes do arrendamento se enquadrem na categoria B, o locador deve comunicar esse facto ao locatário.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02

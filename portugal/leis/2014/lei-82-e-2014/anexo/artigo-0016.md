@@ -26,7 +26,7 @@ d) Desempenhem no estrangeiro funções ou comissões de carácter público, ao 
 
 9 - O sujeito passivo que seja considerado residente não habitual adquire o direito a ser tributado como tal pelo período de 10 anos consecutivos a partir do ano, inclusive, da sua inscrição como residente em território português.
 
-10 - O sujeito passivo deve solicitar a inscrição como residente não habitual no ato da inscrição como residente em território português ou, posteriormente, até 31 de março, inclusive, do ano seguinte àquele em que se torne residente nesse território.
+10 - O sujeito passivo deve solicitar a inscrição como residente não habitual, por via eletrónica, no Portal das Finanças, posteriormente ao ato da inscrição como residente em território português e até 31 de março, inclusive, do ano seguinte àquele em que se torne residente nesse território.
 
 11 - O direito a ser tributado como residente não habitual em cada ano do período referido no n.º 9 depende de o sujeito passivo ser considerado residente em território português, em qualquer momento desse ano.
 
@@ -47,3 +47,5 @@ a) Noutro Estado membro da União Europeia ou do Espaço Económico Europeu, des
 b) Noutro Estado, não abrangido na alínea anterior, em que a taxa de tributação aplicável àqueles rendimentos não seja inferior a 60 % daquela que lhes seria aplicável caso o sujeito passivo mantivesse a sua residência em território português.
 
 16 - Um sujeito passivo considera-se, ainda, residente em território português durante a totalidade do ano sempre que volte a adquirir a qualidade de residente durante o ano subsequente àquele em que, nos termos do n.º 4, perdeu aquela mesma qualidade.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02

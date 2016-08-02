@@ -1,6 +1,6 @@
 ###### Artigo 78.º-F — Dedução pela exigência de fatura
 
-1 - À coleta do IRS devido pelos sujeitos passivos é dedutível um montante correspondente a 15 % do IVA suportado por qualquer membro do agregado familiar, com o limite global de (euro) 250 por agregado familiar, que conste de faturas que titulem prestações de serviços comunicadas à Autoridade Tributária e Aduaneira nos termos do Decreto-Lei n.º 197/2012, de 24 de agosto, ou emitidas no Portal das Finanças, nos termos da Portaria n.º 426-B/2012, de 28 de dezembro, pelos emitentes que estejam enquadrados, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE - Rev. 3), aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, nos seguintes setores de atividade:
+1 - À coleta do IRS devido pelos sujeitos passivos é dedutível um montante correspondente a 15 % do IVA suportado por qualquer membro do agregado familiar, com o limite global de (euro) 250 por agregado familiar, que conste de faturas que titulem prestações de serviços comunicadas à Autoridade Tributária e Aduaneira nos termos do Decreto-Lei n.º 198/2012, de 24 de agosto, ou emitidas no Portal das Finanças, nos termos da alínea a) do n.º 1 do artigo 115.º, pelos emitentes que estejam enquadrados, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE - Rev. 3), aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, nos seguintes setores de atividade:
 
 a) Secção G, classe 4520 - Manutenção e reparação de veículos automóveis;
 
@@ -23,6 +23,8 @@ c) À mesma pessoa coletiva de utilidade pública que desenvolva atividades de n
 3 - Os n.os 2 a 8 do artigo 78.º-B são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo.
 
 4 - Nas atividades previstas no n.º 1 consideram-se abrangidas as atividades equivalentes previstas na tabela a que se refere o artigo 151.º.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 
 > Alterado pelo/a Artigo 129.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

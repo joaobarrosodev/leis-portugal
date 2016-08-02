@@ -164,7 +164,7 @@
 
 [Artigo 37.º — Dedução de prejuízos fiscais](anexo/artigo-0037.md)
 
-[Artigo 38.º — Entrada de património para realização](anexo/artigo-0038.md)
+[Artigo 38.º — Entrada de património para realização do capital de sociedade](anexo/artigo-0038.md)
 
 [Artigo 39.º — Aplicação de métodos indiretos](anexo/artigo-0039.md)
 

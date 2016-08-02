@@ -12,7 +12,7 @@ d) Com importâncias pagas a título de rendas por contrato de locação finance
 
 2 - Para efeitos do disposto na alínea a) do número anterior, apenas são considerados os encargos:
 
-a) Que constem de faturas que titulem prestações de serviços, isentos de IVA, comunicadas à Autoridade Tributária e Aduaneira nos termos do Decreto-Lei n.º 197/2012, de 24 de agosto, enquadradas, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE - Rev. 3), aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, no setor de atividade da secção L, classe 68200 - Arrendamento de bens imobiliários; ou
+a) Que constem de faturas que titulem prestações de serviços, isentos do IVA, comunicadas à Autoridade Tributária e Aduaneira nos termos do Decreto-Lei n.º 198/2012, de 24 de agosto, enquadradas, de acordo com a Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE - Rev. 3), aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, no setor de atividade da secção L, classe 68200 - Arrendamento de bens imobiliários; ou
 
 b) Que foram comunicados utilizando os meios descritos no n.º 5 do artigo 115.º sempre que os senhorios sejam sujeitos passivos de IRS não abrangidos pela obrigação de emissão de fatura;
 
@@ -41,5 +41,7 @@ b) Para contribuintes que tenham um rendimento coletável superior a (euro) 7 03
 7 - As entidades a que se refere a subalínea ii) da alínea b) do n.º 6 do artigo 78.º são obrigadas a comunicar as rendas recebidas através do meio previsto na alínea b) do n.º 5 do artigo 115.º, exceto quando emitam e comuniquem faturas.
 
 8 - Caso os encargos com imóveis tenham sido realizadas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, neste último caso desde que exista intercâmbio de informações em matéria fiscal, pode o sujeito passivo comunicá-los através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 
 > Alterado pelo/a Artigo 129.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
