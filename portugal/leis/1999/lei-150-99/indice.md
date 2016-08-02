@@ -174,7 +174,7 @@
 
 [Artigo 63.º — Obrigações de fiscalização](anexo-i/artigo-0063.md)
 
-[Artigo 63.º-A — Levantamento de depósitos de valores monetários](anexo-i/artigo-0063-a.md)
+[Artigo 63.º-A — Levantamento de valores](anexo-i/artigo-0063-a.md)
 
 [Artigo 64.º — Cheques](anexo-i/artigo-0064.md)
 

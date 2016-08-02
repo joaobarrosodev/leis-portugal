@@ -12,12 +12,14 @@ a) Estabelecimentos localizados em imóveis a que seja aplicável um coeficiente
 
 b) Estabelecimentos localizados em imóveis a que seja aplicável um coeficiente entre 1,2 e 1,8 - 7;
 
-c) Estabelecimentos localizados em imóveis a que seja aplicável um coeficiente entre 1,8 e 3 - 10;
+c) Estabelecimentos localizados em imóveis a que seja aplicável um coeficiente entre 1,8 e 3,5 - 10;
 
 d) Estabelecimentos não localizados em imóveis urbanos - 5.
 
 3 - Os imóveis, automóveis e motociclos, bem como as aeronaves de turismo e os barcos de recreio, são tributados autonomamente de acordo com as regras de determinação do valor tributável que lhes são aplicáveis.
 
 4 - O valor dos estabelecimentos previstos no n.º 1 é, no entanto, o que lhe for atribuído em partilha ou liquidação judicial ou, sendo liquidado ou partilhado extrajudicialmente, o que lhe tiver sido atribuído, se for superior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01

@@ -6,21 +6,9 @@
 
 3 - O valor das acções, títulos e certificados da dívida pública e outros papéis de crédito é o da cotação na data da transmissão e, não a havendo nesta data, o da última mais próxima dentro dos seis meses anteriores, observando-se o seguinte na falta de cotação oficial:
 
-a) O valor das acções é o correspondente ao seu valor nominal, quando o total do valor assim determinado, relativamente a cada sociedade participada, correspondente às acções transmitidas, não ultrapassar (euro) 500 e o que resultar da aplicação da seguinte fórmula nos restantes casos:
+a) O valor das ações é o correspondente ao seu valor nominal, quando o total do valor assim determinado, relativamente a cada sociedade participada, correspondente às ações transmitidas, não ultrapassar (euro) 500 e o que resultar da aplicação da seguinte fórmula nos restantes casos:
 
-Va = 1/2n[S + ((R1 + R2)/2)f]
-
-em que:
-
-Va representa o valor de cada acção à data da transmissão;
-
-n é o número de acções representativas do capital da sociedade participada;
-
-S é o valor substancial da sociedade participada, o qual é calculado a partir do valor contabilístico correspondente ao último exercício anterior à transmissão com as correcções que se revelem justificadas, considerando-se, sempre que for caso disso, a provisão para impostos sobre lucros;
-
-R1 e R2 são os resultados líquidos obtidos pela sociedade participada nos dois últimos exercícios anteriores à transmissão, considerando-se R1 + R2 = 0 nos casos em que o somatório desses resultados for negativo;
-
-f é o factor da capitalização dos resultados líquidos calculado com base na taxa de juro aplicada pelo Banco Central Europeu às suas principais operações de refinanciamento, tal como publicada no Jornal Oficial da União Europeia e em vigor na data em que ocorra a transmissão;
+(ver documento original)
 
 b) No caso de sociedades constituídas há menos de dois anos, quando tiver de recorrer-se ao uso da fórmula, o valor das respectivas acções é o que lhes corresponder no valor substancial, ou seja:
 
@@ -53,6 +41,8 @@ b) O valor dos títulos representativos do capital social das cooperativas é o 
 c) O valor das acções que apenas conferem direito a participação nos lucros é o que resultar da multiplicação da média do dividendo distribuído nos dois exercícios anteriores ao da transmissão pelo factor f mencionado na alínea a) do número anterior.
 
 5 - O valor tributável dos valores monetários corresponde ao montante existente à data da transmissão, o qual, quando estiver expresso em moeda sem curso legal em Portugal, é determinado de acordo com o disposto no artigo 10.º, aplicando-se as taxas de câmbio à data da transmissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 
 > Alterado pelo/a Artigo 14.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, 1º Suplemento, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03
 

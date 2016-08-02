@@ -12,6 +12,10 @@
 
 6 - Quando a propriedade for transmitida separadamente do usufruto, o imposto devido pelo adquirente, em consequência da consolidação da propriedade com o usufruto, incide sobre a diferença entre o valor patrimonial tributário do prédio constante da matriz e o valor da sua propriedade considerado na respectiva liquidação.
 
+7 - Nas aquisições por usucapião, em que o prédio usucapido seja habitacional, comercial, industrial ou para serviços, e a totalidade das construções erigidas durante a posse tenham sido comprovadamente realizadas a expensas do usucapiente, considera-se que o valor tributável é correspondente a 20 % do valor patrimonial tributário constante da matriz à data do nascimento da obrigação tributária.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
+
 > Alterado pelo/a Artigo 47.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
