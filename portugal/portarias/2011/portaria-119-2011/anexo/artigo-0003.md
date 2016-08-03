@@ -6,4 +6,6 @@ a) As alíneas a), b) e c) não podem exceder individualmente 60 % do montante d
 
 b) As alíneas d) e e) não podem exceder individualmente 20 % do montante disponível.
 
-2 - Cabe ao conselho directivo do IGFIJ deliberar anualmente a afectação financeira, no quadro do plano anual de actividades do Fundo.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 210/2016 - Diário da República n.º 147/2016, Série I de 2016-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/210-2016-75079789), em vigor a partir de 2016-08-03

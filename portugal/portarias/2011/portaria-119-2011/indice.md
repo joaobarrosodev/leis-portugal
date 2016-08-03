@@ -22,7 +22,7 @@
 
 [Artigo 7.º — Despesas elegíveis](anexo/artigo-0007.md)
 
-[Artigo 8.º — Processo de decisão](anexo/artigo-0008.md)
+[Artigo 8.º — Processo de decisão e contrato de financiamento](anexo/artigo-0008.md)
 
 [Artigo 9.º — Pagamentos](anexo/artigo-0009.md)
 
