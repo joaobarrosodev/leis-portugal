@@ -22,7 +22,7 @@ c) Tramitação em caso de não apresentação de candidaturas.
 
 5 - O valor da média ponderada é calculado através da seguinte expressão:
 
-V = 14 D + 5 E + F
+V = (14 D + 5 E + F) / 20
 
 sendo:
 
@@ -43,3 +43,5 @@ b) Não são contabilizadas as abstenções.
 7 - Se nenhum candidato obtiver o valor mínimo previsto no n.º 4 do presente artigo, terá lugar uma segunda volta, no prazo máximo de cinco dias úteis contados a partir da data de apuramento dos resultados, sendo eleito o que obtiver maior média ponderada.
 
 8 - A segunda volta será disputada pelos dois candidatos mais votados ou pelo candidato único, se for o caso.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 913/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/913-2009-3697556), publicado em 2009-03-27.
