@@ -154,21 +154,23 @@
 
 #### SECÇÃO I — Disposições transitórias
 
-[Artigo 62.º — Conselho Geral](artigo-0062.md)
+[Artigo 62.º — Transformação de Escola](artigo-0062.md)
 
-[Artigo 63.º — Estatutos das Escolas](artigo-0063.md)
+[Artigo 63.º — Criação de Escola](artigo-0063.md)
 
-[Artigo 64.º — Racionalização das unidades orgânicas](artigo-0064.md)
+[Artigo 64.º — Comissão instaladora](artigo-0064.md)
+
+[Artigo 64.º-A — Estatutos das Escolas](artigo-0064-a.md)
 
 [Artigo 65.º — Autonomia financeira](artigo-0065.md)
 
-[Artigo 66.º — Património afecto às Escolas](artigo-0066.md)
+[Artigo 66.º — Partilha de recursos](artigo-0066.md)
 
-[Artigo 67.º — Termo dos mandatos em curso](artigo-0067.md)
+[Artigo 67.º — Mandato dos membros do Conselho Geral do IPP](artigo-0067.md)
 
 #### SECÇÃO II — Disposições finais
 
-[Artigo 68.º — Eleição do Presidente da Escola](artigo-0068.md)
+[Artigo 68.º — Entrada em vigor](artigo-0068.md)
 
 [Artigo 69.º — Fundação](artigo-0069.md)
 
