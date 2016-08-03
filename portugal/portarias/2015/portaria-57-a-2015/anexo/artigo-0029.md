@@ -4,7 +4,7 @@
 
 a) Apresentar uma situação económico-financeira equilibrada conforme estabelecido no anexo C;
 
-b) Ter concluído os projetos anteriormente aprovados ao abrigo da presente secção para o mesmo estabelecimento da empresa, exceto nos casos de projetos do regime contratual de investimento;
+b) Ter concluído os projetos aprovados ao abrigo da presente secção para o mesmo estabelecimento da empresa, exceto no caso de projetos do regime contratual de investimento ou quando o cumprimento desta condição esteja excecionado no aviso para apresentação de candidaturas;
 
 c) Não ter encerrado a mesma atividade, ou uma atividade semelhante, no Espaço Económico Europeu nos dois anos que antecedem a data de candidatura ou que, à data de candidatura, tenha planos concretos para encerrar essa atividade no prazo máximo de dois anos após a conclusão do projeto a apoiar, conforme previsto na alínea d) do artigo 13.º do Regulamento (UE) n.º 651/2014, de 16 de junho.
 
@@ -17,5 +17,7 @@ b) Não ter projetos aprovados nas tipologias identificadas nos n.os 3 e 5 do ar
 c) Corresponder a uma empresa criada há menos de dois anos.
 
 3- Os critérios de elegibilidade dos beneficiários estabelecidos nos números anteriores devem ser reportados à data da candidatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 211-A/2016 - Diário da República n.º 147/2016, 1º Suplemento, Série I de 2016-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/211-a-2016-75082097), em vigor a partir de 2016-08-03, produz efeitos a partir de 2015-03-04
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

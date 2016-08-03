@@ -12,7 +12,7 @@ d) Demonstrar o efeito de incentivo, conforme previsto no artigo seguinte do pre
 
 e) Ter uma duração máxima de execução de 24 meses, exceto em casos devidamente justificados;
 
-f) Demonstrar, quando integrar ações de formação profissional, que o projeto formativo se revela coerente e consonante com os objetivos do projeto, cumpre os normativos estabelecidos no âmbito dos incentivos à formação profissional, e não inclui ações de formação obrigatórias para cumprir as normas nacionais em matéria de formação;
+f) Demonstrar, quando integrar ações de formação profissional, que o projeto formativo se revela coerente e consonante com os objetivos do projeto, que cumpre os normativos estabelecidos no âmbito dos incentivos à formação profissional e que não inclui ações de formação obrigatórias para cumprir as normas nacionais em matéria de formação, não sendo esta última condição aplicável quando o incentivo é atribuído ao abrigo da regra de minimis;
 
 g) Iniciar a execução do projeto no prazo máximo de seis meses, após a comunicação da decisão de financiamento;
 
@@ -47,3 +47,5 @@ e) Identificar de forma clara, objetiva e prática, o problema a solucionar e de
 f) Demonstrar a natureza incremental e não recorrente da atividade contratada;
 
 g) Corresponder a uma aquisição de serviços a entidade registada enquanto entidades acreditadas, nos termos definidos no artigo 17.º, e evidenciar que no âmbito da aquisição do serviço foi efetuada a consulta a pelo menos duas das entidades acreditadas no domínio de intervenção selecionado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 211-A/2016 - Diário da República n.º 147/2016, 1º Suplemento, Série I de 2016-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/211-a-2016-75082097), em vigor a partir de 2016-08-03, produz efeitos a partir de 2015-03-04
