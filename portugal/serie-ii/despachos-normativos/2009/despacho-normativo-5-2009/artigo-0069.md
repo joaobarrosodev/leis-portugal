@@ -1,3 +1,5 @@
 ###### Artigo 69.º — Fundação
 
-O Instituto integra no seu âmbito a Fundação Instituto Politécnico do Porto, cujos Estatutos estão publicados no Diário da República.
+(Revogado.)
+
+> Revogado pelo/a [Despacho Normativo n.º 6/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-2016-75076033), publicado em 2016-08-02.

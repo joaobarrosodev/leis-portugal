@@ -1,3 +1,5 @@
-###### Artigo 68.º — Eleição do Presidente da Escola
+###### Artigo 68.º — Entrada em vigor
 
-Nas Escolas cujo número de professores ou investigadores de carreira seja inferior a quatro, pode ser eleito Presidente da Escola um professor, um investigador ou um equiparado a professor.
+Os presentes Estatutos entram em vigor no dia útil seguinte ao da sua publicação no Diário da República.
+
+> Alterado pelo/a [Despacho Normativo n.º 6/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-2016-75076033), publicado em 2016-08-02.

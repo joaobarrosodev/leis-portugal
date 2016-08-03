@@ -14,13 +14,15 @@ b) O Instituto Superior de Contabilidade e Administração do Porto (ISCAP);
 
 c) A Escola Superior de Educação (ESE);
 
-d) A Escola Superior de Música e Artes do Espectáculo (ESMAE);
+d) A Escola Superior de Música e Artes do Espetáculo (ESMAE);
 
-e) A Escola Superior de Estudos Industriais e de Gestão (ESEIG);
+e) A Escola Superior de Hotelaria e Turismo (ESHT);
 
-f) A Escola Superior de Tecnologia e Gestão de Felgueiras (ESTGF);
+f) A Escola Superior de Tecnologia e Gestão (ESTG);
 
-g) A Escola Superior de Tecnologia da Saúde do Porto (ESTSP).
+g) A Escola Superior de Saúde (ESS);
+
+h) A Escola Superior de Media Artes e Design (ESMAD).
 
 3 - As Escolas incluem ou podem criar subunidades, nomeadamente de investigação.
 
@@ -31,3 +33,5 @@ a) Criar unidades transversais para reforçar a coesão interna e para racionali
 b) Criar outras unidades.
 
 5 - Os serviços são estruturas permanentes vocacionadas para o apoio técnico e administrativo às actividades do Instituto e das Escolas.
+
+> Alterado pelo/a [Despacho Normativo n.º 6/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-2016-75076033), publicado em 2016-08-02.
