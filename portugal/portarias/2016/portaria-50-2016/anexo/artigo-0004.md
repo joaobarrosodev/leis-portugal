@@ -24,17 +24,7 @@ i) Realização de estudos de viabilidade técnica ou económica de produtos ou 
 
 a) A criação de serviços de gestão, de substituição e de aconselhamento;
 
-b) A aquisição de serviços de aconselhamento de caráter técnico, científico, jurídico, ambiental ou económico, designadamente ao nível:
-
-i) Das necessidades de gestão que permitam cumprir a legislação ambiental nacional e da União Europeia, bem como as exigências em matéria de ordenamento do espaço marítimo;
-
-ii) Da avaliação de impacte ambiental referida na Diretiva n.º 2001/42/CE, do Parlamento Europeu e do Conselho, de 27 de junho de 2001, e na Diretiva n.º 92/43/CEE, do Conselho, de 21 de maio de 1992, transpostas para a ordem jurídica nacional;
-
-iii) Das necessidades de gestão que permitam cumprir a legislação nacional e da União Europeia relativa à saúde e ao bem-estar dos animais aquáticos ou à saúde pública;
-
-iv) Das normas de saúde e de segurança previstas na legislação nacional e da União Europeia;
-
-v) Das estratégias de comercialização e empresariais.
+b) A aquisição de serviços de aconselhamento de caráter técnico, científico, jurídico, ambiental ou económico.
 
 3 - No âmbito dos investimentos produtivos são suscetíveis de apoio as seguintes operações:
 
@@ -59,3 +49,17 @@ i) Requalificação de lagos naturais ou artificiais utilizados para a aquicultu
 j) Investimentos em sistemas aquícolas fechados em que os produtos aquícolas sejam explorados em sistemas de recirculação fechados, minimizando assim a utilização de água;
 
 k) Investimentos que reduzam substancialmente o impacto das empresas aquícolas na utilização e na qualidade da água, especialmente reduzindo a quantidade de água, de produtos químicos, de antibióticos e de outros medicamentos utilizados ou melhorando a qualidade da água de saída, inclusive através da utilização de sistemas aquícolas multitróficos ou de decantação.
+
+4 - Os serviços de aconselhamento referidos no n.º 2 abrangem:
+
+a) As necessidades de gestão que permitam cumprir a legislação ambiental nacional e da União Europeia, bem como as exigências em matéria de ordenamento do espaço marítimo;
+
+b) A avaliação de impacte ambiental referida na Diretiva n.º 2001/42/CE do Parlamento Europeu e do Conselho, de 27 de junho de 2001, e na Diretiva n.º 92/43/CEE do Conselho, de 21 de maio de 1992, transpostas para a ordem jurídica nacional;
+
+c) As necessidades de gestão que permitam cumprir a legislação nacional e da União Europeia relativa à saúde e ao bem-estar dos animais aquáticos ou à saúde pública;
+
+d) As normas de saúde e de segurança previstas na legislação nacional e da União Europeia;
+
+e) As estratégias de comercialização e empresariais.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 214/2016 - Diário da República n.º 149/2016, Série I de 2016-08-04](https://diariodarepublica.pt/dr/detalhe/portaria/214-2016-75099114), em vigor a partir de 2016-08-05, produz efeitos a partir de 2016-03-24
