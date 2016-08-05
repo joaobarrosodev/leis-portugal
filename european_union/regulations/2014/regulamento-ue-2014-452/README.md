@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-05-06 | Regulamento (UE) n. ° 452/2014 da Comissão, de 29 de abril de 2014 |
+| 2016-08-05 | REGULAMENTO (UE) 2016/1158 |

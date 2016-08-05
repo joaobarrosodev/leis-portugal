@@ -13,13 +13,3 @@ Após a Agência ter tomado uma decisão relativamente ao operador do país terc
 4. Ao receber um pedido, a Agência deve avaliar a conformidade do operador do país terceiro com os requisitos aplicáveis. A avaliação deve ser concluída no prazo máximo de 30 meses após a entrada em vigor do presente regulamento.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 29 de abril de 2014.
-
-***Pela Comissão***
-
-***O Presidente***
-
-**José Manuel BARROSO**
-
----
