@@ -46,6 +46,10 @@ o) (Revogada.)
 
 3 - As directrizes para definição da qualidade de construção, localização excepcional, estado deficiente de conservação e localização e operacionalidade relativas são estabelecidas pela CNAPU com base em critérios dotados de objectividade e, sempre que possível, com base em fundamentos técnico-científicos adequados.
 
+4 - Sem prejuízo do disposto no n.º 1, caso o produto do valor base do prédio edificado, determinado nos termos do artigo 39.º, pela área bruta de construção mais a área excedente à área de implantação, definida no n.º 1 do artigo 38.º, seja inferior a (euro) 250 000, o limite do coeficiente de localização e operacionalidade relativas da Tabela I é 0,05.'
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-09
+
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05, produz efeitos a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 77.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01, produz efeitos a partir de 2007-07-01
