@@ -11,3 +11,5 @@ b) 2 (euro)/m2 em 2015;
 c) 4 (euro)/m2 em 2016.
 
 3 - Sem prejuízo da aplicação do disposto no artigo 9.º da presente portaria, os valores fixados são obrigatoriamente revistos até ao início do ano de 2017 no sentido de se alcançar a paridade com os valores de renda praticados no mercado.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 222-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/portaria/222-a-2016-75150233), em vigor a partir de 2016-08-13, produz efeitos a partir de 2017-01-01
