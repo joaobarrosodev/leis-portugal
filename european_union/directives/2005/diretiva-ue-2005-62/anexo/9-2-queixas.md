@@ -1,0 +1,3 @@
+### 9.2. Queixas
+
+Todas as queixas e outras informações, designadamente sobre reacções adversas graves e incidentes adversos graves, que possam sugerir a disponibilização de componentes sanguíneos em mau estado devem ser documentadas, cuidadosamente analisadas em relação às causas e, se necessário, dar origem à sua retirada e à aplicação de medidas correctivas para evitar novas ocorrências. Devem existir procedimentos que assegurem que as autoridades competentes sejam adequadamente notificadas em relação às reacções adversas graves e aos incidentes adversos graves em conformidade com os requisitos regulamentares.

@@ -1,0 +1,7 @@
+### 6.6. Aprovação do sangue e dos componentes sanguíneos
+
+1. Deve existir um sistema seguro que evite que uma unidade de sangue ou de componentes sanguíneos seja aprovada até que tenham sido observados todos os requisitos obrigatórios estabelecidos na presente directiva. Todos os serviços de sangue devem poder provar que todas as unidades de sangue ou de componentes sanguíneos foram formalmente aprovadas por uma pessoa autorizada. Os registos devem comprovar que, antes da aprovação de um componente sanguíneo, todos os formulários de declaração vigentes, registos médicos pertinentes e resultados das análises observam todos os critérios de aceitação.
+
+2. Antes da aprovação, o sangue e os componentes sanguíneos devem ser mantidos administrativa e fisicamente separados do sangue e componentes sanguíneos já aprovados. Na ausência de um sistema informatizado devidamente validado de controlo da sua situação, os rótulos das unidades de sangue e de componentes sanguíneos devem indicar a situação em matéria de aprovação em conformidade com o ponto 6.5.1.
+
+3. Se o componente acabado não for aprovado devido a um resultado positivo confirmado de um teste de infecção, em conformidade com os requisitos estabelecidos nas secções 6.3.2 e 6.3.3, deve ser efectuada uma verificação que assegure que sejam identificados os outros componentes provenientes da mesma dádiva e os componentes preparados com base em dádivas anteriores do mesmo dador. Deve proceder-se a uma actualização imediata do registo desse dador.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-10-01 | Directiva 2005/62/CE da Comissão, de 30 de Setembro de 2005 |
+| 2016-08-15 | DIRETIVA (UE) 2016/1214 |
