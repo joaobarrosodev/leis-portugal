@@ -12,8 +12,12 @@ c) Controlo da infeção hospitalar;
 
 d) Hospitalar de transfusão;
 
-e) Farmácia e terapêutica.
+e) Farmácia e terapêutica;
+
+f) Gestão de riscos técnicos e clínicos.
 
 3 - Podem ser criadas pelo conselho de administração outras comissões de apoio técnico que, nos termos da lei, da atividade do SESARAM, E. P. E., e das leges artis se justifiquem, devendo a sua estrutura, composição e funcionamento constar de regulamento interno.
 
 4 - Compete ao conselho de administração, sob proposta do diretor clínico, a designação do presidente e dos membros das comissões de apoio técnico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 36/2016/M - Diário da República n.º 156/2016, Série I de 2016-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2016-75150221), em vigor a partir de 2016-08-17
