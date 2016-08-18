@@ -2,7 +2,7 @@
 
 1. Sem prejuízo do disposto no ponto 2, os aromas devem ser designados da seguinte forma:
 
-— pelo termo “aromas”, ou por uma designação ou descrição mais específica do aroma, se o componente aromatizante contiver aromas tal como definidos nas alíneas b), c), d), e), f), g) e h) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas alimentares e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^21^](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0021));
+— pelo termo “aromas”, ou por uma designação ou descrição mais específica do aroma, se o componente aromatizante contiver aromas tal como definidos nas alíneas b), c), d), e), f), g) e h) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas alimentares e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^4^](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#E0004));
 
 — pelo termo “aroma(s) de fumo”, ou “aroma(s) de fumo ‘produzido(s) a partir de’ alimento(s) ou categoria alimentar ou fonte(s)” (ou seja, aroma de fumo produzido a partir de faia, se o componente aromatizante contiver aromas tal como definidos na alínea f) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 e conferir aos géneros alimentícios um aroma a fumado.
 

@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0022) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#E0005) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/03fc65ae-6ddb-4154-833a-1f5eb6887ce0.0015.02/DOC_1#E0023), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -159,7 +159,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.057 | Undecan-1-ol | 112-42-5 | 106 | 751 |  |  |  | CMPAA |
 | 02.058 | (Z)-Nerol | 106-25-2 | 1224 | 2018 |  |  |  | AESA |
 | 02.059 | DL-Isoborneol | 124-76-5 | 1386 | 2020 | No mínimo 92 %; componente secundário: 3-5 % de borneol |  |  | AESA |
-| 02.060 | p-Menta-1,8-dien-7-ol | 536-59-4 | 974 |  |  |  | 2 | AESA |
+| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| 02.060 | p-Menta-1,8-dien-7-ol | 536-59-4 | 974 | 2024 |  | Nas categorias 1, 3, 4.2, 5 (exceto categoria 5.3), 6, 7, 14.1, 14.2 e 16 | 1 | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.061 | Di-hidrocarveol | 619-01-2 | 378 | 2025 |  |  |  | CMPAA |
 | 02.062 | Carveol | 99-48-9 | 381 | 2027 |  |  |  | CMPAA |
 | 02.063 | D-Neomentol | 2216-52-6 | 428 | 2028 |  |  |  | CMPAA |
@@ -187,7 +189,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.088 | Pentan-2-ol | 6032-29-7 | 280 | 11696 |  |  |  | CMPAA |
 | 02.089 | Hexan-3-ol | 623-37-0 | 282 | 11775 |  |  |  | CMPAA |
 | 02.090 | Non-2(trans)-en-1-ol | 31502-14-4 | 1365 | 10292 |  |  | 2 | AESA |
-| 02.091 | Mirtenol | 515-00-4 | 981 | 10285 |  |  | 2 | AESA |
+| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| 02.091 | Mirtenol | 515-00-4 | 981 | 10285 |  | Nas categorias 1, 3, 5, 6, 14.1, 14.2, 15 e 16 | 1 | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.092 | Desidrodi-hidroionol | 57069-86-0 | 397 | 10195 | No mínimo 70 %; componente secundário: 25-27 % de tetra-hidroionona |  |  | CMPAA |
 | [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 02.093 | (Z)-Non-6-en-1-ol | 35854-86-5 | 324 | 10294 |  |  |  | CMPAA |
@@ -526,7 +530,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.103 | 3-Fenilpent-4-enal | 939-21-9 | 679 | 10378 |  |  |  | AESA |
 | 05.104 | 2,6,6-Trimetilciclo-hexa-1,3-dieno-1-carbaldeído | 116-26-7 | 977 | 10383 |  |  |  | AESA |
 | 05.105 | 2-Butilbut-2-enal | 25409-08-9 | 1214 | 10324 |  |  | 1 | AESA |
-| 05.106 | Mirtenal | 564-94-3 | 980 | 10379 |  |  | 2 | AESA |
+| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| 05.106 | Mirtenal | 564-94-3 | 980 | 10379 |  | Nas categorias 1, 2, 3, 4.2, 5, 6, 7, 8, 9, 10, 11, 12, 14.1, 14.2, 15 e 16 | 1 | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.107 | 2-Isopropil-5-metil-hex-2-enal | 35158-25-9 | 1215 | 10361 |  |  | 1 | AESA |
 | 05.108 | Undeca-2,4-dienal | 13162-46-4 | 1195 | 10385 |  |  | 2 | AESA |
 | 05.109 | 2-Undecenal | 2463-77-6 | 1366 | 11827 |  |  | 2 | AESA |
@@ -1317,7 +1323,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.275 | Acetato de hept-3(trans)-enilo | 1576-77-8 | 135 | 10662 |  |  |  | CMPAA |
 | 09.276 | Acetato de oct-2-enilo | 3913-80-2 | 1367 | 11906 |  |  | 2 | AESA |
 | 09.277 | Butirato de oct-2(trans)-enilo | 84642-60-4 | 1368 | 11907 |  |  | 2 | AESA |
-| 09.278 | Acetato de p-menta-1,8-dien-7-ilo | 15111-96-3 | 975 | 10742 |  |  | 2 | AESA |
+| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| 09.278 | Acetato de p-menta-1,8-dien-7-ilo | 15111-96-3 | 975 | 10742 |  | Nas categorias 1, 3, 5, 6, 7, 8, 14.1, 14,2 e 16 | 1 | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.280 | Diacetato de nonano-1,4-diilo | 67715-81-5 | 609 | 11927 | No mínimo 92 %; componente secundário: 5-8 % de monoacetato |  |  | CMPAA |
 | 09.281 | Acetato de oct-1-en-3-ilo | 2442-10-6 | 1836 | 11716 |  |  | 1 | AESA |
 | 09.282 | Butirato de oct-1-en-3-ilo | 16491-54-6 | 1837 |  |  |  | 1 | AESA |
@@ -1336,7 +1344,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.299 | Oct-2(trans)-enoato de metilo | 7367-81-9 | 1811 | 11800 | No mínimo 90 %; componente secundário: 5-6 % de trans-3-octenoato de metilo |  |  | AESA |
 | 09.300 | (E,E)-Hexa-2,4-dienoato de etilo | 689-89-4 | 1177 |  |  |  |  | AESA |
 | 09.301 | Octanoato de p-tolilo | 59558-23-5 | 703 |  |  |  |  | AESA |
-| 09.302 | Acetato de mirtenilo | 1079-01-2 | 982 | 10887 |  |  | 2 | AESA |
+| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| 09.302 | Acetato de mirtenilo | 1079-01-2 | 982 | 10887 |  | Nas categorias 1, 3, 4.2, 5, 6, 7, 14.1 e 14.2 | 1 | EFSA |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.303 | Isovalerato de hept-2-enilo | 253596-70-2 | 1799 | 10664 |  |  | 2 | AESA |
 | 09.304 | Isovalerato de sec-heptilo | 238757-71-6 |  | 10806 |  |  |  | AESA |
 | 09.305 | Acetato de beta-ionilo | 22030-19-9 | 1409 | 10702 | No mínimo 92 %; componentes secundários: 2-5 % de ácido acético e 1-2 % de beta-ionol |  | 2 | AESA |
