@@ -8,8 +8,10 @@
 
 4 - O pessoal com vínculo à administração pública que atualmente exerce as suas funções profissionais em regime de mobilidade na IGSERV - Investimentos, Gestão e Serviços, S.A., na IGA - Investimentos e Gestão da Água, S.A., na Valor Ambiente - Gestão e Administração de Resíduos da Madeira, S.A. e na IGH - Investimentos e Gestão Hidroagrícola, S.A. transita automaticamente para a ARM, S.A., mantendo o regime de mobilidade existente à data.
 
-5 - O acordo de empresa aplicável a alguns trabalhadores da Valor Ambiente - Gestão e Administração de Resíduos da Madeira, S.A., apenas é aplicável até ao termo do respetivo prazo de vigência ou durante um período de 12 meses a contar da incorporação da Valor Ambiente - Gestão e Administração de Resíduos da Madeira, S.A. na ARM, S.A., consoante a situação que ocorrer primeiro.
+5 - O acordo de empresa aplicável a alguns trabalhadores da Valor Ambiente - Gestão e Administração de Resíduos da Madeira, S. A., apenas é aplicável até ao termo do respetivo prazo de vigência ou durante um período de 24 meses a contar da incorporação da Valor Ambiente - Gestão e Administração de Resíduos da Madeira, S. A. na ARM, S. A., consoante a situação que ocorrer primeiro.
 
 6 - Finda a concessão, os trabalhadores de origem pública cedidos na ARM, S.A. regressam ao seu serviço de origem.
 
 7 - A concedente obriga-se a consagrar, nas cláusulas e condições que venham a servir de base à atribuição da futura concessão do sistema, a obrigação do novo concessionário assumir e integrar os trabalhadores da concessionária afetos à concessão, nos termos da lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 38/2016/M - Diário da República n.º 157/2016, Série I de 2016-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/38-2016-75150259), em vigor a partir de 2016-08-18
