@@ -1,29 +1,9 @@
-de 11 de Maio de 2006
+> 2006R0730 — PT — 18.08.2016 — 002.001
 
-relativo à classificação do espaço aéreo e ao acesso dos voos de acordo com as regras do voo visual acima do nível de voo 195
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-(Texto relevante para efeitos do EEE)
+[►B](http://publications.europa.eu/resource/celex/32006R0730) [REGULAMENTO (CE) N.º 730/2006 DA COMISSÃO](http://publications.europa.eu/resource/celex/32006R0730) [de 11 de Maio de 2006](http://publications.europa.eu/resource/celex/32006R0730) [relativo à classificação do espaço aéreo e ao acesso dos voos de acordo com as regras do voo visual acima do nível de voo 195](http://publications.europa.eu/resource/celex/32006R0730) [(Texto relevante para efeitos do EEE)](http://publications.europa.eu/resource/celex/32006R0730) (JO L 128, 16.5.2006, p.3)
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta o Regulamento (CE) n.º 551/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à organização e utilização do espaço aéreo no céu único europeu (Regulamento relativo ao espaço aéreo) ([^1^](http://publications.europa.eu/resource/cellar/10312302-b472-4ae8-919f-0acc4dbb1725.0019.03/DOC_1#E0001)), nomeadamente o artigo 4.º,
-
-Tendo em conta o Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu (Regulamento-quadro) ([^2^](http://publications.europa.eu/resource/cellar/10312302-b472-4ae8-919f-0acc4dbb1725.0019.03/DOC_1#E0002)), nomeadamente o n.º 2 do artigo 8.º,
-
-(1) O parágrafo 6 do capítulo 2 do anexo 11 ([^3^](http://publications.europa.eu/resource/cellar/10312302-b472-4ae8-919f-0acc4dbb1725.0019.03/DOC_1#E0003)) da Convenção de Chicago de 1944 sobre a Aviação Civil Internacional estabelece que volumes definidos de espaço aéreo onde são prestados serviços de tráfego aéreo são classificados por ordem alfabética da classe A à classe G, volumes esses no interior dos quais são permitidos tipos específicos de voos para os quais são especificados serviços de tráfego aéreo e regras de operação.
-
-(2) A Organização Europeia de Segurança da Navegação Aérea (Eurocontrol) foi mandatada nos termos do n.º 1 do artigo 8.º do Regulamento (CE) n.º 549/2004 para estudar a harmonização da classificação do espaço aéreo no âmbito do céu único europeu. Os relatórios de 30 de Dezembro de 2004 e de 30 de Abril de 2005, elaborados no âmbito desse mandato, propõem a classe C do espaço aéreo como a classificação apropriada para o espaço aéreo acima do nível de voo 195. O presente regulamento tem na devida conta os referidos relatórios. A fim de assegurar a coerência na aplicação de tal classificação pelos Estados-Membros, é necessário estabelecer uma classificação harmonizada do espaço aéreo e prever o acesso de voos de acordo com as regras do voo visual.
-
-(3) Embora não seja especificado no presente regulamento nenhum limite superior do espaço aéreo, a classificação do espaço aéreo acima do nível de voo 195 deve ser coerente para todos os voos efectuados nesse espaço aéreo.
-
-(4) O parágrafo 5 do capítulo 4 do anexo 2 ([^4^](http://publications.europa.eu/resource/cellar/10312302-b472-4ae8-919f-0acc4dbb1725.0019.03/DOC_1#E0004)) da Convenção de Chicago de 1944 sobre a Aviação Civil Internacional estabelece que não são permitidos voos de acordo com as regras de voo visual, voos VFR, acima do nível de voo 290, em espaço aéreo onde seja aplicada a separação vertical mínima reduzida. O parágrafo 4 do referido capítulo estabelece que os voos VFR acima do nível de voo 200 carecem de autorização.
-
-(5) Os procedimentos de autorização de acesso dos voos VFR ao espaço aéreo acima do nível de voo 195, até e incluindo o nível de voo 285, devem ser abertos e transparentes em todos os Estados-Membros, sem restringir o acesso legítimo dos voos VFR e a flexibilidade dos serviços de tráfego aéreo.
-
-(6) Os Estados-Membros deverão garantir a transição segura para a introdução da classificação do espaço aéreo da classe C acima do nível de voo 195. Uma vez que os Estados-Membros necessitam de tempo para alterar a classificação do espaço aéreo, a aplicação do presente regulamento é diferida para 1 de Julho de 2007.
-
-(7) As medidas previstas no presente regulamento são conformes com o parecer do Comité do Céu Único,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento de Execução (UE) 2016/1185 da Comissão de 20 de julho de 2016](http://publications.europa.eu/resource/celex/32016R1185) — L 196 — 3 — 21.7.2016
