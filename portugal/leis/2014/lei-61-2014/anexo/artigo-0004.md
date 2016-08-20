@@ -12,6 +12,20 @@
 
 6 - Os gastos incorridos e as variações patrimoniais registadas pelas sociedades fundidas, e por estas ainda não deduzidos na determinação do lucro tributável em resultado da aplicação do disposto no n.º 1, podem ser deduzidos, nos mesmos termos e condições, na determinação do lucro tributável da sociedade beneficiária numa operação de fusão a que seja aplicado o regime especial estabelecido no artigo 74.º do Código do IRC.
 
-7 - Os sujeitos passivos devem integrar no processo de documentação fiscal a que se refere o artigo 130.º do Código do IRC a informação e documentação respeitantes, designadamente, aos métodos utilizados na determinação das perdas por imparidade em créditos e das responsabilidades com benefícios pós-emprego ou a longo prazo de empregados, bem como as políticas contabilísticas adotadas em matéria de impostos diferidos.
+7 - Os sujeitos passivos devem integrar no processo de documentação fiscal a que se refere o artigo 130.º do Código do IRC a informação respeitante:
 
-8 - As políticas e os métodos contabilísticos referidos no número anterior são certificados por revisor oficial de contas.
+a) Aos métodos utilizados na determinação das perdas por imparidade em créditos e das responsabilidades com benefícios pós-emprego ou a longo prazo de empregados, bem como a respetiva documentação;
+
+b) Às políticas contabilísticas adotadas em matéria de impostos diferidos, bem como a respetiva documentação;
+
+c) Ao montante dos ativos por impostos diferidos correspondentes aos gastos e às perdas por imparidade relativos a créditos e benefícios pós-emprego ou a longo prazo de empregados;
+
+d) Ao montante dos ativos por impostos diferidos correspondentes a gastos e variações patrimoniais negativas relativos a créditos abrangidos e não excluídos do âmbito de aplicação do presente regime especial, discriminado por período de tributação em que foram gerados;
+
+e) Ao montante dos ativos por impostos diferidos correspondentes a gastos e variações patrimoniais negativas relativos a benefícios pós-emprego ou a longo prazo de empregados abrangidos e não excluídos do âmbito de aplicação do presente regime especial, discriminado por período de tributação em que foram gerados;
+
+f) Ao montante dos ativos por impostos diferidos convertidos em créditos tributários ao abrigo do presente regime especial, discriminado por período de tributação em que foram gerados e em que foram utilizados.
+
+8 - As políticas e os métodos contabilísticos referidos nas alíneas a) e b) do número anterior, bem como os elementos previstos nas alíneas c) a f) do mesmo número, são certificados por revisor oficial de contas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2016 - Diário da República n.º 159/2016, Série I de 2016-08-19](https://diariodarepublica.pt/dr/detalhe/lei/23-2016-75170385), em vigor a partir de 2016-08-20
