@@ -26,7 +26,7 @@ Para o efeito, o beneficiário pode confirmar as informações já apresentadas 
 
 A autoridade competente deve avaliar, com base nas correções ou informações complementares apresentadas pelos beneficiários no formulário preestabelecido, se é necessária uma atualização da parcela de referência correspondente, tendo em conta o artigo 5.º, n.º 3, do Regulamento Delegado (UE) n.º 640/2014.
 
-6. Se o beneficiário executar práticas equivalentes, nos termos do artigo 43.º, n.º 3, alínea a), do Regulamento (UE) n.º 1307/2013, em cumprimento de compromissos assumidos em conformidade com o artigo 39.º, n.º 2, do Regulamento (CE) n.º 1698/2005 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/8d93b3d1-87b9-42be-8cb4-6e81888cb0c3.0015.02/DOC_1#E0014)) ou com o artigo 28.º, n.º 2, do Regulamento (UE) n.º 1305/2013, devem esses compromissos ser indicados no pedido de ajuda, com referência ao pedido de pagamento correspondente.
+6. Se o beneficiário executar práticas equivalentes, nos termos do artigo 43.º, n.º 3, alínea a), do Regulamento (UE) n.º 1307/2013, em cumprimento de compromissos assumidos em conformidade com o artigo 39.º, n.º 2, do Regulamento (CE) n.º 1698/2005 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#E0004)) ou com o artigo 28.º, n.º 2, do Regulamento (UE) n.º 1305/2013, devem esses compromissos ser indicados no pedido de ajuda, com referência ao pedido de pagamento correspondente.
 
 Se o beneficiário executar práticas equivalentes em cumprimento de regimes nacionais ou regionais de certificação ambiental, nos termos do artigo 43.º, n.º 3, alínea b), do Regulamento (UE) n.º 1307/2013, ao formulário preestabelecido e à declaração do beneficiário aplicam-se, *mutatis mutandis*, os n.^os^ 4 e 5 do presente artigo.
 
@@ -38,7 +38,7 @@ a) Todas as informações necessárias para identificar as parcelas semeadas com
 
 b) A indicação das quantidades de sementes utilizadas (quilogramas por hectare);
 
-c) Os rótulos oficiais utilizados nas embalagens das sementes, em conformidade com a Diretiva 2002/57/CE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/8d93b3d1-87b9-42be-8cb4-6e81888cb0c3.0015.02/DOC_1#E0015)), nomeadamente o seu artigo 12.º, ou qualquer outro documento reconhecido como equivalente pelo Estado-Membro.
+c) Os rótulos oficiais utilizados nas embalagens das sementes, em conformidade com a Diretiva 2002/57/CE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#E0005)), nomeadamente o seu artigo 12.º, ou qualquer outro documento reconhecido como equivalente pelo Estado-Membro.
 
 Em derrogação ao primeiro parágrafo, alínea c), se a sementeira tiver lugar após a data-limite para apresentação do pedido único, os rótulos devem ser apresentados até 30 de junho. Caso os rótulos devam ser apresentados também a outras autoridades nacionais, os Estados-Membros podem determinar que sejam devolvidos ao beneficiário, após terem sido apresentados em conformidade com essa alínea. Os rótulos devolvidos devem conter a menção de que foram utilizados para um pedido.
 

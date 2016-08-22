@@ -2,7 +2,7 @@
 
 1. As despesas objeto dos controlos no local devem representar, pelo menos, 5% das despesas a que se refere o artigo 46.º, que são financiadas pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader) e devem ser pagas pelo organismo pagador em cada ano civil.
 
-Sempre que uma operação sujeita a um controlo no local tenha recebido adiantamentos ou pagamentos intercalares, esses pagamentos devem ser tidos em conta na verificação das despesas abrangidas pelas verificações no local a que se refere o primeiro parágrafo.
+Sempre que uma operação sujeita a um controlo no local tenha recebido adiantamentos ou pagamentos intercalares, esses pagamentos devem ser tidos em conta para as despesas abrangidas pelos controlos no local a que se refere o primeiro parágrafo.
 
 2. Só os controlos realizados até final do ano civil em causa devem ser tidos em conta para o cumprimento do nível mínimo referido no n.º 1.
 
