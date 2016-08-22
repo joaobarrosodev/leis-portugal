@@ -1,0 +1,19 @@
+###### Artigo 24.º — Redução do pagamento por ecologização em caso de incumprimento da diversificação das culturas
+
+1. Nos casos em que o artigo 44.º do Regulamento (UE) n.º 1307/2013 determina que a cultura principal não deve cobrir mais de 75 % da superfície total de terras aráveis, mas se verifique que a superfície determinada para o grupo da cultura principal cobre mais de 75 %, deve subtrair-se à superfície prevista para o cálculo do pagamento por ecologização em conformidade com o artigo 23.º do presente regulamento o produto de 50 % da superfície total determinada de terras aráveis pela razão da diferença.
+
+Por «razão da diferença» entende-se, no primeiro parágrafo, a proporção que a superfície além de 75 % do total de terras aráveis determinado para o grupo da cultura principal representa em relação à superfície total exigida para os outros grupos de culturas.
+
+2. Nos casos em que o artigo 44.º do Regulamento (UE) n.º 1307/2013 determina que as duas culturas principais não devem cobrir mais de 95 % da superfície total de terras aráveis determinada, mas se verifique que a superfície determinada para os dois grupos de culturas principais cobre mais de 95 %, deve subtrair-se à superfície prevista para o cálculo do pagamento por ecologização em conformidade com o artigo 23.º do presente regulamento o produto de 50 % da superfície total determinada de terras aráveis pela razão da diferença.
+
+Por «razão da diferença» entende-se, no primeiro parágrafo, a proporção que a superfície dos dois grupos de culturas principais além de 95 % do total da superfície determinada de terras aráveis representa em relação à superfície total exigida para os outros grupos de culturas.
+
+3. Nos casos em que o artigo 44.º do Regulamento (UE) n.º 1307/2013 determina que a cultura principal não deve cobrir mais de 75 % da superfície total determinada de terras aráveis e que as duas culturas principais não devem cobrir mais de 95 %, mas se verifique que a superfície determinada para o grupo da cultura principal cobre mais de 75 % e a superfície determinada para os dois grupos de culturas principais cobre mais de 95 %, deve subtrair-se à superfície prevista para o cálculo do pagamento por ecologização em conformidade com o artigo 23.º do presente regulamento o produto de 50 % da superfície total determinada de terras aráveis pela razão da diferença.
+
+Por «razão da diferença» entende-se, no primeiro parágrafo, a soma das proporções da diferença calculadas em conformidade com os n.^os^ 1 e 2. No entanto, o valor desta proporção não pode exceder 1.
+
+3-A. Nos casos em que o artigo 44.º, n.º 2, do Regulamento (UE) n.º 1307/2013 determina que a cultura principal nas terras aráveis remanescentes não deve cobrir mais de 75 % dessas terras aráveis, mas se verifique que a superfície determinada para o grupo da cultura principal cobre mais de 75 % dessas terras aráveis remanescentes, deve subtrair-se à superfície prevista para o cálculo do pagamento por ecologização em conformidade com o artigo 23.º do presente regulamento o produto de 50 % da superfície remanescente determinada de terras aráveis pela razão da diferença.
+
+Por «razão da diferença» entende-se, no primeiro parágrafo, a proporção que a superfície além de 75 % do total de terras aráveis determinado para o grupo da cultura principal nas terras aráveis remanescentes representa em relação à superfície remanescente exigida para os outros grupos de culturas nas terras aráveis remanescentes.
+
+4. Se, durante três anos, forem constatados casos de incumprimento, por um beneficiário, do disposto no presente artigo relativamente à diversificação das culturas, à superfície prevista para o cálculo do pagamento por ecologização nos anos seguintes deve subtrair-se, em conformidade com os n.^os^ 1, 2, 3 e 3-A, o produto da superfície total determinada de terras aráveis pela razão da diferença aplicável.

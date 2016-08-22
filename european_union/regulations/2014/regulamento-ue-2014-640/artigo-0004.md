@@ -1,0 +1,11 @@
+###### Artigo 4.º — Força maior e circunstâncias excecionais
+
+1. No respeitante aos pagamentos diretos, se, por motivos de força maior ou devido a circunstâncias excecionais, não cumprir os critérios de elegibilidade ou outras obrigações, o beneficiário conserva o direito à ajuda que detinha em relação à superfície ou aos animais elegíveis no momento em que o motivo de força maior ou as circunstâncias excecionais ocorreram.
+
+No respeitante às medidas de apoio ao desenvolvimento rural ao abrigo dos artigos 28.º, 29.º, 33.º e 34.º do Regulamento (UE) n.º 1305/2013, se, por motivos de força maior ou devido a circunstâncias excecionais, um beneficiário não cumprir um compromisso, ser-lhe-á retirado proporcionalmente o respetivo pagamento correspondente aos anos em que o motivo de força maior ou as circunstâncias excecionais ocorreram. A retirada incide apenas nas partes do compromisso para as quais os custos adicionais ou as perdas de rendimento não se tenham verificado antes da ocorrência do motivo de força maior ou das circunstâncias excecionais. Não se aplicam retiradas em relação aos critérios de elegibilidade e às outras obrigações nem podem ser impostas sanções administrativas.
+
+No respeitante às outras medidas de apoio ao desenvolvimento rural, em caso de força maior ou circunstâncias excecionais, os Estados-Membros não podem exigir o reembolso parcial ou total do apoio. No caso de pagamentos ou compromissos plurianuais, não é exigido o reembolso do apoio recebido em anos anteriores, devendo o compromisso ou o pagamento prosseguir nos anos subsequentes em conformidade com a sua duração inicial.
+
+Tratando-se de incumprimento, por motivos de força maior ou circunstâncias excecionais, relacionado com a condicionalidade, não se aplica a correspondente sanção administrativa a que se refere o artigo 91.º, n.º 1, do Regulamento (UE) n.º 1306/2013.
+
+2. A comunicação dos casos de força maior e de circunstâncias excecionais, assim como dos pertinentes elementos de prova, considerados suficientes pela autoridade competente, deve ser efetuada por escrito a essa autoridade no prazo de quinze dias úteis a contar da data em que o beneficiário, ou a pessoa por ele mandatada, o possa fazer.
