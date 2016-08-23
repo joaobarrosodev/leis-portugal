@@ -234,6 +234,8 @@
 
 [Artigo 93.º — Taxas reduzidas](anexo/artigo-0093.md)
 
+[Artigo 93.º-A — Reembolso parcial para o gasóleo profissional](anexo/artigo-0093-a.md)
+
 [Artigo 94.º — Taxas na Região Autónoma dos Açores](anexo/artigo-0094.md)
 
 [Artigo 95.º — Taxas na Região Autónoma da Madeira](anexo/artigo-0095.md)
