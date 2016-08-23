@@ -4,6 +4,10 @@
 
 2 - Caso a interdição se refira à unidade populacional de imperadores, Beryx spp., a partir da data do fecho da pesca dirigida, é proibida a descarga de qualquer espécie, com exceção do imperador Beryx decadactylus, cuja pesca dirigida continua a ser autorizada.
 
-3- Quando o nível de utilização de 80% da quota de uma unidade populacional é atingido após 30 de Setembro, pode ser determinada a continuidade da pesca dirigida por despacho do diretor-geral de Recursos Naturais, Segurança e Serviços Marítimos.
+3 - Exceciona-se do disposto no n.º 1, a unidade populacional tamboris (Lophiidae), cuja pesca dirigida é interdita a partir de um nível de utilização da respetiva quota de 95 %, ficando as respetivas descargas limitadas a capturas acessórias até 5 % do total descarregado por embarcação, em cada maré de pesca.
+
+4- Quando o nível de utilização de 80% da quota de uma unidade populacional é atingido após 30 de Setembro, pode ser determinada a continuidade da pesca dirigida por despacho do diretor-geral de Recursos Naturais, Segurança e Serviços Marítimos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 226/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/portaria/226-2016-75177815), em vigor a partir de 2016-08-23
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 388-B/2015 - Diário da República n.º 212/2015, 1º Suplemento, Série I de 2015-10-29](https://diariodarepublica.pt/dr/detalhe/portaria/388-b-2015-70865878), em vigor a partir de 2015-10-31
