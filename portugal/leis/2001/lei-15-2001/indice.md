@@ -298,6 +298,8 @@
 
 [Artigo 109.º — Introdução irregular no consumo](anexo/artigo-0109.md)
 
+[Artigo 109.º-A — Irregularidades no reembolso de imposto sobre produtos petrolíferos e energéticos](anexo/artigo-0109-a.md)
+
 [Artigo 110.º — Recusa de entrega, exibição ou apresentação de documentos e mercadorias](anexo/artigo-0110.md)
 
 [Artigo 110.º-A — Falta ou atraso de entrega, exibição ou apresentação de documentos ou de declarações](anexo/artigo-0110-a.md)
