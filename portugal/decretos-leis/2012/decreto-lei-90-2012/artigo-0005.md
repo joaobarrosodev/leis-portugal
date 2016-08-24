@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Verificações periódicas e informação aos consumidores
 
-1 - A eficiência da captura de vapores de gasolina dos sistemas de fase ii de recuperação de vapores de gasolina nas estações de serviço deve ser comprovada anualmente, através da verificação da conformidade da razão vapor/gasolina em condições simuladas de fluxo de gasolina com o disposto no n.º 4 do artigo anterior.
+1 - A eficiência da captura de vapores de gasolina dos sistemas de fase ii de recuperação de vapores de gasolina nas estações de serviço deve ser comprovada anualmente, de acordo com a norma EN 16321-2.
 
 2 - As verificações periódicas referidas no número anterior podem ser realizadas pelas entidades licenciadoras ou pelo titular da licença de exploração.
 
@@ -18,4 +18,6 @@ c) O sistema deve interromper automaticamente o fluxo de gasolina proveniente da
 
 6 - Nas estações de serviço que tenham instalado um sistema de fase ii de recuperação de vapores de gasolina, é obrigatória a afixação de um dístico na própria unidade de abastecimento de gasolina ou na sua proximidade, com vista a informar os consumidores da existência do referido sistema.
 
-7 - O modelo do dístico referido no número anterior é definido por despacho do diretor-geral da Direção-Geral de Energia e Geologia.
+7 - O modelo do dístico referido no número anterior é definido por despacho do diretor-geral da Direção-Geral de Energia e Geologia (DGEG).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 50/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2016-75170444), publicado em 2016-08-23.
