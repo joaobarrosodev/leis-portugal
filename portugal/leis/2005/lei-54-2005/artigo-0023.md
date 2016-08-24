@@ -1,16 +1,18 @@
 ###### Artigo 23.º — Zonas ameaçadas pelas cheias
 
-1 - O Governo pode classificar como zona adjacente por se encontrar ameaçada pelas cheias a área contígua à margem de um curso de águas.
+1 - O Governo, ou os Governos Regionais das respetivas regiões autónomas, podem classificar como zona adjacente por se encontrar ameaçada pelas cheias a área contígua à margem de um curso de águas.
 
 2 - Tem iniciativa para a classificação de uma área ameaçada pelas cheias como zona adjacente:
 
 a) O Governo;
 
-b) A Agência Portuguesa do Ambiente, I. P., como autoridade nacional da água;
+b) Os Governos Regionais, no território das respetivas regiões autónomas;
 
-c) O Instituto da Conservação da Natureza e Florestas, I. P., nas áreas classificadas e nos terrenos submetidos ao regime florestal por ele administrados;
+c) A Agência Portuguesa do Ambiente, I. P., como autoridade nacional da água;
 
-d) O município, através da respectiva câmara municipal.
+d) O Instituto da Conservação da Natureza e Florestas, I. P., nas áreas classificadas e nos terrenos submetidos ao regime florestal por ele administrados;
+
+e) O município, através da respectiva câmara municipal.
 
 3 - A classificação de uma área como zona adjacente é feita por portaria do membro do Governo responsável pelas áreas do ambiente e da conservação da natureza, ouvidas as autoridades marítimas e, quando aplicável as autoridades portuárias, em relação aos trechos sujeitos à sua jurisdição e as entidades referidas no número anterior, quando a iniciativa não lhes couber.
 
@@ -19,5 +21,7 @@ d) O município, através da respectiva câmara municipal.
 5 - Podem ser sujeitas a medidas preventivas, nos termos do capítulo II do Decreto-Lei n.º 794/76, de 5 de Novembro, as áreas que, de acordo com os estudos elaborados, se presumam venham a ser classificadas ao abrigo do presente artigo.
 
 6 -  (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 31/2016 - Diário da República n.º 161/2016, Série I de 2016-08-23](https://diariodarepublica.pt/dr/detalhe/lei/31-2016-75170439), em vigor a partir de 2016-08-24
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2014 - Diário da República n.º 116/2014, Série I de 2014-06-19](https://diariodarepublica.pt/dr/detalhe/lei/34-2014-25676901), em vigor a partir de 2014-06-24, produz efeitos a partir de 2014-07-01

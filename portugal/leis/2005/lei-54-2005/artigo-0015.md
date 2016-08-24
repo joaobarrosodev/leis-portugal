@@ -16,6 +16,10 @@ b) Ocupem as margens dos cursos de água previstos na alínea a) do n.º 1 do ar
 
 c) Estejam integrados em zona urbana consolidada como tal definida no Regime Jurídico da Urbanização e da Edificação, fora da zona de risco de erosão ou de invasão do mar, e se encontrem ocupados por construção anterior a 1951, documentalmente comprovado.
 
+6 - Sem prejuízo do disposto nos números anteriores, compete às Regiões Autónomas dos Açores e da Madeira regulamentar, por diploma das respetivas Assembleias Legislativas o processo de reconhecimento de propriedade privada sobre parcelas de leitos e margens públicos, nos respetivos territórios.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 31/2016 - Diário da República n.º 161/2016, Série I de 2016-08-23](https://diariodarepublica.pt/dr/detalhe/lei/31-2016-75170439), em vigor a partir de 2016-08-24
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2014 - Diário da República n.º 116/2014, Série I de 2014-06-19](https://diariodarepublica.pt/dr/detalhe/lei/34-2014-25676901), em vigor a partir de 2014-06-24, produz efeitos a partir de 2014-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 78/2013 - Diário da República n.º 226/2013, Série I de 2013-11-21](https://diariodarepublica.pt/dr/detalhe/lei/78-2013-503829), em vigor a partir de 2013-11-22
