@@ -1,0 +1,5 @@
+###### Artigo 5.º — Desenvolvimento da TDT
+
+1 - A ANACOM e a ERC promovem conjuntamente, e apresentam à Assembleia da República, assumindo os respetivos custos, os estudos financeiros, técnicos e jurídicos que permitam uma análise sobre as diferentes possibilidades de alargamento adicional da oferta de serviços de programas na Plataforma de Televisão Digital Terrestre, devendo obrigatoriamente ter em conta as diferentes experiências europeias, incidindo, entre outros, sobre a adequação do espetro disponível para a TDT, a evolução das normas tecnológicas associadas a esta forma de difusão, a opção por transmissão em alta definição (HD), o regime e procedimento de adjudicação de licenças e a garantia de transmissão dos restantes serviços de programas do serviço público, no prazo de 180 dias a contar da data da entrada em vigor da presente lei.
+
+2 - As entidades externas especializadas que venham a ser contratadas para o efeito do disposto nos números anteriores são selecionadas por concurso público, de acordo com regulamento aprovado, após consulta da ANACOM e da ERC, pela Assembleia da República.
