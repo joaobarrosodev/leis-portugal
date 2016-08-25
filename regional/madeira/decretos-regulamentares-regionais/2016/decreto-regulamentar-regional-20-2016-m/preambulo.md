@@ -1,0 +1,11 @@
+Decreto Regulamentar Regional n.º 20/2016/M
+
+Aprova a orgânica da Direção Regional de Planeamento, Recursos e Gestão de Obras Públicas
+
+O Decreto Regulamentar Regional n.º 6/2015/M, de 10 de julho, alterado pelo Decreto Regulamentar Regional n.º 3/2016/M, de 21 de janeiro, que aprovou a estrutura orgânica da Secretaria Regional dos Assuntos Parlamentares e Europeus, integrou, no contexto dos seus serviços centrais, a Direção Regional de Planeamento, Recursos e Gestão de Obras Públicas, nos termos da alínea g) do n.º 1 do seu artigo 5.º
+
+Nessa decorrência, o presente decreto regulamentar regional aprova a estrutura orgânica da Direção Regional de Planeamento, Recursos e Gestão de Obras Públicas, a qual tem por missão assegurar as funções de apoio técnico e logístico no âmbito da gestão dos recursos humanos, do apoio técnico-jurídico, da documentação de informação, dos contratos públicos, da programação e planeamento estratégico e do controlo e gestão orçamental, ao serviço previsto na alínea i) do n.º 1 do artigo 5.º do referenciado decreto regulamentar regional que aprovou a orgânica da Secretaria Regional dos Assuntos Parlamentares e Europeus.
+
+De igual modo, e tendo subjacentes os princípios de racionalização e, concomitantemente, de otimização e eficiência dos serviços, esta Direção Regional, quando solicitado, assegurará o apoio técnico nos domínios da contratação pública, do planeamento estratégico e da identificação de imóveis, aos restantes serviços da Secretaria Regional dos Assuntos Parlamentares e Europeus.
+
+Assim, ao abrigo da alínea d) do n.º 1 do artigo 227.º e do n.º 6 do artigo 231.º da Constituição da República Portuguesa, das alíneas c) e d) do artigo 69.º e do n.º 1 do artigo 70.º, ambos do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela Lei n.º 13/91, de 5 de junho, revisto pelas Leis n.os 130/99, de 21 de agosto, e 12/2000, de 21 de junho, das alíneas f) e h) do n.º 1 do artigo 3.º e do artigo 12.º do Decreto Regulamentar Regional n.º 2/2015/M, de 12 de maio, e da alínea g) do n.º 1 do artigo 5.º do Decreto Regulamentar Regional n.º 6/2015/M, de 10 de julho, alterado pelo Decreto Regulamentar Regional n.º 3/2016/M, de 21 de janeiro, o Governo Regional da Madeira decreta o seguinte:
