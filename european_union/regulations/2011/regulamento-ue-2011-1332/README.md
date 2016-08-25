@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-12-20 | Regulamento (UE) n. ° 1332/2011 da Comissão, de 16 de Dezembro de 2011 |
+| 2016-08-25 | REGULAMENTO (UE) 2016/583 DA COMISSÃO de 15 de abril de 2016 |
