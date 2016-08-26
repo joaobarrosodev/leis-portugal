@@ -202,8 +202,6 @@
 
 > Fenepropimorfe — código 1000000: fenepropimorfe forma ácido carboxílico (BF 421-2), expresso em fenepropimorfe
 
-> **Folpete (R)**: A definição de resíduo para efeitos de controlo do cumprimento para os seguintes códigos é «a soma de captana e folpete»: 0130000; 0152000; 0153010; 0153030; 0154030; 0154040; 0231010; 0260010; 0260020;
-
 > Metabolito 490M1 = ácido 2-metoxi-imino-2-[2-(o-toliloximetil)fenil]acético. Metabolito 490M9 = ácido 2-[2-(4-hidroxi-2-metilfenoximetil)fenil]-2-metoxi-iminoacético
 
 > Lambda-cialotrina - código 1000000 exceto 1040000: lambda-cialotrina, incluindo outras misturas de isómeros constituintes (soma dos isómeros)
