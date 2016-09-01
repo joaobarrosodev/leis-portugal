@@ -29,3 +29,7 @@ l) Apresentem um plano de comunicação a desenvolver no decurso da implementaç
 m) Cumpram as orientações e normas técnicas aplicáveis à tipologia de operação, tal como definidas pelas entidades competentes;
 
 n) Os beneficiários devem declarar não terem salários em atraso.
+
+o) Evidenciem o cumprimento das disposições em matéria de Auxílios de Estado, se aplicável.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01

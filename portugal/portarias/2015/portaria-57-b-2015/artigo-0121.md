@@ -8,6 +8,8 @@ b) Reabilitação de espaço público, desde que associada a ações de reabilit
 
 c) Reabilitação de espaços e unidades industriais abandonadas com vista à sua reconversão, destinadas às tipologias de uso referidas nas alíneas anteriores;
 
-d) Desenvolvimento de ações com vista à gestão e animação da área urbana, à promoção da atividade económica, à valorização dos espaços urbanos e à mobilização das comunidades locais, desde que diretamente relacionadas com as ações previstas nas alíneas anteriores.
+d) Desenvolvimento de ações com vista à gestão e animação da área urbana, à promoção da atividade económica, à valorização dos espaços urbanos e à mobilização das comunidades locais, desde que estejam enquadradas no plano de ação para a regeneração urbana.
 
 2 - São ainda elegíveis os estudos e ações associados à melhoria da qualidade do ar e à redução do ruído e à qualidade de vida em meio urbano, nomeadamente a realização de projetos-piloto de redução da poluição do ar, o reforço e modernização da rede urbana de medição de qualidade do ar de âmbito regional, a realização de inventários de emissões regionais com informação relevante para os modelos de qualidade do ar, e posterior integração e disponibilização no sistema nacional de informação (QualAr), a criação de modelos de avaliação da qualidade do ar com resolução espacial a nível regional, urbano e de vias de tráfego, e a elaboração de estudos e planos com vista à produção de informação de apoio à decisão sobre ruído.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01

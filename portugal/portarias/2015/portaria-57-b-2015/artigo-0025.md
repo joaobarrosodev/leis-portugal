@@ -22,10 +22,12 @@ b) Custos incorridos com ações de realojamento;
 
 c) Despesas associadas a outras intervenções em edifícios que não se encontrem relacionadas com o aumento do desempenho energético, como sejam:
 
-i) Pintura, exceto nos casos em que seja promovida a instalação de isolamento térmico pelo exterior da fachada;
+i) Pintura, exceto nos casos em que seja promovida a instalação de isolamento térmico pelo exterior da fachada, bem como nas situações em que o isolamento térmico seja instalado pelo interior, sendo que em ambos os casos apenas se considera elegível a despesa associada à pintura das superfícies que foram objeto da colocação de isolamento térmico;
 
 ii) Reforço estrutural;
 
 iii) Intervenções nas redes elétricas, de abastecimento de água, de saneamento, de infraestruturas de telecomunicações em edifícios (ITED), ou outras;
 
 iv) Outras pequenas reparações.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01

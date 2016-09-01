@@ -14,10 +14,12 @@ iv) Instalação de sistemas e equipamentos que permitam a gestão de consumos d
 
 b) Intervenções ao nível da promoção de energias renováveis nos edifícios e equipamentos da administração local para autoconsumo desde que façam parte de soluções integradas que visem a eficiência energética, nos quais se inclui:
 
-i) Instalação de painéis solares térmicos para produção de água quente sanitária;
+i) Instalação de painéis solares térmicos para produção de água quente sanitária e climatização;
 
 ii) Instalação de sistemas de produção de energia para autoconsumo a partir de fontes de energia renovável.
 
 c) Intervenções nos sistemas de iluminação pública, sistemas semafóricos e sistemas de iluminação decorativa, tais como monumentos, jardins, entre outros, com o objetivo de reduzir os consumos de energia, através da instalação de sistemas e tecnologias mais eficientes, assim como pela introdução de sistemas de gestão capazes de potenciar reduções do consumo de energia elétrica associado a estes sistemas;
 
 d) Auditorias, diagnósticos e outros trabalhos necessários à realização de investimentos, bem como a avaliação «ex-post» independente que permita a avaliação e o acompanhamento do desempenho e da eficiência energética do investimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01

@@ -4,7 +4,7 @@ As operações abrangidas são as que se revelem indispensáveis para a prossecu
 
 a) Intervenções que visem o aumento da eficiência energética dos edifícios e equipamentos públicos da administração central, nas quais se inclui:
 
-i) Intervenções na envolvente opaca dos edifícios, com o objetivo de proceder à instalação de isolamento térmico em paredes, pavimentos, coberturas e caixas de estore;
+i) Instalação de painéis solares térmicos para produção de água quente sanitária e climatização;
 
 ii) Intervenções na envolvente envidraçada dos edifícios, nomeadamente através da substituição de caixilharia com vidro simples, e caixilharia com vidro duplo sem corte térmico, por caixilharia com vidro duplo e corte térmico, ou solução equivalente em termos de desempenho energético, e respetivos dispositivos de sombreamento;
 
@@ -23,3 +23,5 @@ ii) Instalação de sistemas de produção de energia para autoconsumo a partir 
 c) Auditorias, estudos, diagnósticos e análises energéticas necessários à realização dos investimentos, e à implementação de Planos de Ação de eficiência energética bem como a avaliação «ex-post» independente que permita a avaliação e o acompanhamento do desempenho e da eficiência energética do investimento;
 
 d) Campanhas de sensibilização e de promoção da eficiência energética dirigidas à Administração Pública.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01

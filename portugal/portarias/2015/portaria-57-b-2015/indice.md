@@ -24,6 +24,8 @@
 
 [Artigo 9.º — Procedimentos de análise e seleção das candidaturas](artigo-0009.md)
 
+[Artigo 9.º-A — Pagamentos](artigo-0009-a.md)
+
 [Artigo 10.º — Procedimentos para apresentação, análise e decisão dos pedidos de pagamento](artigo-0010.md)
 
 [Artigo 11.º — Acompanhamento e controlo da execução das operações](artigo-0011.md)

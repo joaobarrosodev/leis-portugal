@@ -28,8 +28,10 @@ b) O Plano de ação para a regeneração urbana;
 
 c) Os Planos de ação integrados para as comunidades desfavorecidas.
 
-3 - No caso dos restantes centros urbanos, os territórios dos Municípios devem estar abrangidos por Planos de ação de mobilidade urbana sustentável, definido ao nível de NUTS III.
+3 - No caso dos restantes centros urbanos, os territórios dos Municípios devem estar abrangidos por Planos de ação de mobilidade urbana sustentável, definido ao nível de NUTS III, ou sub-regional, no caso do POR Algarve.
 
 4 - Os planos referidos nos números 2 e 3 do presente artigo são os referidos no artigo 120.º
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 404-A/2015 - Diário da República n.º 226/2015, 1º Suplemento, Série I de 2015-11-18](https://diariodarepublica.pt/dr/detalhe/portaria/404-a-2015-71049717), em vigor a partir de 2015-11-19, produz efeitos a partir de 2015-02-27

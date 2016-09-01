@@ -16,7 +16,7 @@ f) Realizar as ações previstas no plano de comunicação da operação, junto 
 
 g) Executar, se a operação incidir sobre prédio(s) e tiver uma incidência territorial, o cadastro predial do(s) mesmo(s), até à data de conclusão da operação;
 
-h) Comunicar anualmente as economias de energia ou energia produzida resultantes do(s) projeto(s) apoiados no âmbito da eficiência energética ou produção de energia proveniente de fontes renováveis, à Autoridade de Gestão e à Direção-Geral de Energia e Geologia(DGEG);
+h) Comunicar anualmente as economias de energia ou energia produzida, resultantes do(s) projeto(s) apoiado(s) no âmbito da eficiência energética ou produção de energia proveniente de fontes renováveis, à Direção-Geral de Energia e Geologia (DGEG);
 
 i) Apresentar, no prazo de 3 meses, a contar da data de conclusão da operação:
 
@@ -33,3 +33,5 @@ j) Autorizar a Autoridade de Gestão a proceder à divulgação dos apoios conce
 2 - Para efeito das alíneas g) e i) do n.º 1, considera-se que a data de conclusão da operação ocorre quando todos os trabalhos se encontrem terminados e entregues ao beneficiário e seja comprovada a respetiva funcionalidade, devendo ainda a totalidade da despesa correspondente estar integralmente paga pelo beneficiário.
 
 3 - O disposto na alínea g) do n.º 1 produz efeitos com a entrada em vigor do diploma que procede à reforma do modelo do cadastro predial.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01

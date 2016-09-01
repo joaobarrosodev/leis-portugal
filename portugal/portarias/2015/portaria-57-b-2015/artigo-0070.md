@@ -4,7 +4,7 @@ As operações abrangidas são as que se revelem indispensáveis para a prossecu
 
 a) No domínio "Conservação da Natureza":
 
-i) Ações dirigidas para a recuperação e proteção de espécies e habitats com estatuto de conservação desfavorável, tais como a recuperação da conectividade fluvial nos cursos de água e bacias hidrográficas relevantes para as populações piscícolas migradoras, protegidas e ameaçadas, a proteção e recuperação de locais de desova de espécies de peixes migradores, a recuperação de habitats naturais e o fomento de presas;
+i) Ações dirigidas para a recuperação e proteção de espécies e habitats com estatuto de conservação desfavorável, tais como a recuperação da conectividade fluvial nos cursos de água e bacias hidrográficas relevantes para as populações piscícolas migradoras, protegidas e ameaçadas, a proteção e recuperação de locais de desova de espécies de peixes migradores, a recuperação de habitats naturais e o fomento de presas, incluindo ações de diagnóstico de fatores de ameaça;
 
 ii) Ações de prevenção, controlo e erradicação de espécies exóticas invasoras;
 
@@ -37,3 +37,5 @@ vi) Instalação de sistemas nacionais de prevenção e intervenção sobre os r
 vii) Mapeamento e avaliação, a nível nacional, dos ecossistemas e dos seus serviços, com prioridade territorial para as zonas integradas no sistema nacional de áreas classificadas e para os serviços dos ecossistemas agroflorestais, marinhos e costeiros, de bens associados aos produtos agroflorestais diversificados de sistemas extensivos, ao turismo e à biotecnologia;
 
 viii) Desenvolvimento de conteúdos e ações de sensibilização para a conservação da natureza junto da comunidade jovem e escolar.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01
