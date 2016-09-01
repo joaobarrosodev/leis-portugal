@@ -16,4 +16,4 @@ f) Conhecimentos especializados disponíveis;
 
 g) Retenções, apreensões ou confiscos de mercadorias;
 
-h) Retenções, apreensões ou confiscos de dinheiro líquido tal como definido no artigo 2.º do Regulamento (CE) n.º 1889/2005 do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativo ao controlo das somas em dinheiro líquido que entram ou saem da Comunidade ([^11^](http://publications.europa.eu/resource/cellar/90e87ee7-1fb1-47f7-bf0e-f609b3c31554.0015.02/DOC_1#E0011)).
+h) Retenções, apreensões ou confiscos de dinheiro líquido tal como definido no artigo 2.º do Regulamento (CE) n.º 1889/2005 do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativo ao controlo das somas em dinheiro líquido que entram ou saem da Comunidade ([^8^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0008)).

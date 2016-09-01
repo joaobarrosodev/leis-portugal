@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-03-22 | Regulamento (CE) nº 515/97 do Conselho de 13 de Março de 1997 |
 | 2008-08-16 | REGULAMENTO (CE) N. o 807/2003 e mais 1 ato |
 | 2015-10-08 | REGULAMENTO (UE) 2015/1525 |
+| 2016-09-01 | leis-portugal (ato por identificar) |

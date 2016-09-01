@@ -10,7 +10,7 @@ c) As despesas ligadas à aquisição, estudo, desenvolvimento e manutenção da
 
 d) As despesas ligadas ao fornecimento de informações e as despesas ligadas às acções conexas que permitem o acesso à informação, aos dados e às fontes de dados para a realização das acções previstas no presente regulamento, em particular a prevenção e a luta contra a fraude;
 
-e) As despesas ligadas à utilização do SIA previsto pelos instrumentos aprovados ao abrigo dos artigos 29.º e 30.º do Tratado da União Europeia, nomeadamente pela Convenção sobre a utilização da informática no domínio aduaneiro estabelecida pelo Acto do Conselho de 26 de Julho de 1995 ([^12^](http://publications.europa.eu/resource/cellar/90e87ee7-1fb1-47f7-bf0e-f609b3c31554.0015.02/DOC_1#E0012)), desde que estes instrumentos prevejam que as referidas despesas sejam suportadas pelo orçamento geral da União Europeia.
+e) As despesas ligadas à utilização do SIA previsto pelos instrumentos aprovados ao abrigo dos artigos 29.º e 30.º do Tratado da União Europeia, nomeadamente pela Convenção sobre a utilização da informática no domínio aduaneiro estabelecida pelo Acto do Conselho de 26 de Julho de 1995 ([^10^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0010)), desde que estes instrumentos prevejam que as referidas despesas sejam suportadas pelo orçamento geral da União Europeia.
 
 2. As despesas ligadas à aquisição, estudo, desenvolvimento e manutenção dos elementos comunitários da rede comum de comunicação utilizada para os efeitos da alínea c) do n.º 1 são igualmente suportadas pelo orçamento geral da União Europeia. A Comissão celebra, em nome da Comunidade, os contratos necessários para assegurar o carácter operacional destes elementos.
 

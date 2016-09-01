@@ -2,7 +2,7 @@
 
 1. Para efeitos do presente regulamento, entende-se por:
 
-— *regulamentação aduaneira*, o conjunto das disposições de carácter comunitário e das disposições adoptadas para efeitos de aplicação da regulamentação comunitária que rege a importação, a exportação, o trânsito e a permanência das mercadorias objecto de trocas comerciais entre os Estados-membros e países terceiros, bem como entre os Estados-membros no que respeita a mercadorias que não tenham o estatuto comunitário na acepção do n.º 2 do artigo 9.º do Tratado, ou em relação às quais as condições de aquisição do estatuto comunitário sejam objecto de controlos ou de inquéritos complementares,
+— *«regulamentação aduaneira»*, a legislação aduaneira na aceção do artigo 5.º, ponto 2, do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0001)),
 
 — *regulamentação agrícola*, o conjunto das disposições adoptadas no âmbito da política agrícola comum e das regulamentações específicas adoptadas em relação a mercadorias resultantes da transformação de produtos agrícolas,
 
@@ -28,7 +28,11 @@ d) formulação de observações, hipóteses ou recomendações susceptíveis de
 
 — *intercâmbio automático periódico*, a comunicação sistemática de informações, previamente definidas, sem pedido prévio, a intervalos regulares previamente definidos,
 
-— *intercâmbio automático ocasional*, a comunicação sistemática de informações previamente definidas, sem pedido prévio, à medida que vão ficando disponíveis.
+— *intercâmbio automático ocasional*, a comunicação sistemática de informações previamente definidas, sem pedido prévio, à medida que vão ficando disponíveis,
+
+— *«território aduaneiro da União»*, o território aduaneiro da União na aceção do artigo 4.º do Regulamento (UE) n.º 952/2013,
+
+— *«transportador»*, a pessoa na aceção do artigo 5.º, ponto 40, do Regulamento (UE) n.º 952/2013.
 
 2. Cada Estado-membro comunicará aos outros Estados-membros e à Comissão a lista das autoridades competentes designadas para efeitos de aplicação do presente regulamento.
 
