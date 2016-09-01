@@ -5,3 +5,7 @@
 2 - O pagamento da renda deve ser efetuado no dia do seu vencimento e no lugar e pela forma estabelecidos no contrato.
 
 3 - Quando o pagamento da renda seja efetuado por transferência ou débito em conta bancária do arrendatário, o comprovativo do respetivo movimento é equiparado a recibo para todos os efeitos legais.
+
+4 - Em caso de mora pode ser celebrado um acordo de liquidação de dívida.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-09-01

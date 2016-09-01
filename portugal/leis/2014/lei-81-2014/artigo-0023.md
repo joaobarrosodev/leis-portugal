@@ -16,6 +16,10 @@ b) Aplicação da correção prevista na alínea g) do artigo 3.º em caso de su
 
 6 - A renda atualizada ou revista nos termos dos números anteriores é devida no segundo mês subsequente ao da data da receção, pelo arrendatário, da comunicação do senhorio com o respetivo valor.
 
-7 - Quando da revisão da renda resulte o seu aumento e as comunicações do arrendatário tenham sido realizadas fora dos prazos previstos no n.º 1 ou no n.º 4, o senhorio pode exigir-lhe o pagamento do montante correspondente ao dobro da diferença entre a renda paga e a renda que seria devida desde a data da alteração.
+7 - Quando da revisão da renda resulte o seu aumento e as comunicações do arrendatário tenham sido realizadas fora dos prazos previstos no n.º 1 ou no n.º 4, o senhorio pode exigir-lhe o pagamento do montante correspondente a 1,25 vezes a diferença entre a renda paga e a renda que seria devida desde a data da alteração.
 
 8 - A não atualização ou a não revisão da renda por motivo imputável ao senhorio impossibilita-o de recuperar os montantes que lhe seriam devidos a esse título.
+
+9 - Não há lugar a aumento de renda por efeito de atualização quando, em resultado de vistoria técnica à habitação por parte da entidade locadora, se constate um estado de conservação mau ou péssimo, nos termos do disposto no Decreto-Lei n.º 266-B/2012, de 31 de dezembro, que não resulte de razões imputáveis ao arrendatário e enquanto tal condição persistir.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-11-01

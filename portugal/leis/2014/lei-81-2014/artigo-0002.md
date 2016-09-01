@@ -6,4 +6,8 @@
 
 3 - As disposições da presente lei são ainda aplicáveis, com as necessárias adaptações, ao subarrendamento de habitações em regime de arrendamento apoiado pelas entidades referidas no n.º 1.
 
-> Nota: [Acórdão do Tribunal Constitucional n.º 197/2023 - Diário da República n.º 90/2023, Série I de 2023-05-10](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/197-2023-212837361) declara a inconstitucionalidade, com força obrigatória geral, das normas contidas nos n.os 4 e 5 do presente artigo, na redação da Lei n.º 32/2016, de 24 de agosto (Novo regime do arrendamento apoiado para habitação).
+4 - No quadro da autonomia das regiões autónomas e das autarquias locais, podem estas aprovar regulamentação própria visando adaptar a presente lei às realidades física e social existentes nos bairros e habitações de que são proprietárias.
+
+5 - O disposto no número anterior não pode conduzir à definição de normas regulamentares menos favoráveis para os arrendatários, quer quanto ao cálculo do valor de rendas, quer quanto às garantias de manutenção do contrato de arrendamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-09-01

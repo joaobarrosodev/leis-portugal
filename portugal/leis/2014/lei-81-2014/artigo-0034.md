@@ -10,12 +10,26 @@ b) As consequências para o caso de incumprimento da obrigação de envio dos el
 
 3 - Cabe ao senhorio ou ao proprietário enviar ao arrendatário ou ao ocupante dois exemplares do contrato, devendo um dos exemplares ser-lhe devolvido no prazo máximo de 30 dias, devidamente assinado, podendo o senhorio optar pela celebração presencial do contrato nas suas instalações.
 
-4 - As comunicações entre o senhorio ou proprietário e o arrendatário ou ocupante são efetuadas nos termos dos n.os 1 a 6 do artigo 9.º e dos n.os 1 a 4 do artigo 10.º do NRAU, sem prejuízo do disposto nos números seguintes.
+4 - As comunicações entre as partes relativas a cessação do contrato de arrendamento apoiado e atualização ou revisão da renda são realizadas nos termos dos regulamentos previstos na presente lei e das notificações previstas no Código do Procedimento Administrativo, com as seguintes especificidades:
 
-5 - A falta ou a insuficiência de resposta dos arrendatários ou dos ocupantes às comunicações no prazo fixado ou a recusa dos mesmos em celebrar o contrato de arrendamento apoiado constitui fundamento para a resolução do contrato vigente ou para a cessação da utilização da habitação, consoante for o caso, e torna exigível a desocupação e a entrega da habitação.
+a) As cartas dirigidas ao arrendatário ou ao ocupante devem ser remetidas, preferencialmente, para o local arrendado ou ocupado;
 
-6 - A comunicação do senhorio ou do proprietário relativa à resolução ou à cessação da ocupação é realizada nos termos do n.º 7 do artigo 9.º ou do n.º 5 do artigo 10.º do NRAU, com menção à obrigação de desocupação e entrega da habitação no prazo neles fixado, nunca inferior a 90 dias, e à consequência do seu não cumprimento.
+b) As cartas dirigidas ao senhorio ou proprietário devem ser remetidas para o endereço constante do contrato de arrendamento ou para o endereço indicado pelo próprio à outra parte;
 
-7 - As comunicações referidas no n.º 1 e no número anterior constituem base bastante para o despejo ou para a desocupação da habitação nos termos do número seguinte.
+c) Qualquer comunicação deve conter o endereço completo da parte que a subscreve, devendo as partes comunicar mutuamente a alteração daquele;
 
-8 - Ao despejo e desocupação da habitação aplica-se o disposto na última parte do n.º 3 do artigo 64.º e no artigo 76.º do Decreto-Lei n.º 280/2007, de 7 de agosto, alterado pelas Leis n.os 55-A/2010, de 31 de dezembro, 64-B/2011, de 30 de dezembro, 66-B/2012, de 31 de dezembro, pelo Decreto-Lei n.º 36/2013, de 11 de março, e pela Lei n.º 83-C/2013, de 31 de dezembro.
+d) Quando a comunicação assinada pelo senhorio ou proprietário for entregue em mão, deve o destinatário apor a sua assinatura na respetiva cópia, com nota de receção;
+
+e) Caso se opte pelo envio de carta registada com aviso de receção e a mesma seja devolvida por o destinatário se ter recusado a recebê-la ou não a tiver levantado no prazo previsto no regulamento dos serviços postais, ou ainda, se o aviso de receção tiver sido assinado por pessoa diferente do destinatário, o senhorio ou proprietário procederá à entrega dessa comunicação em mão;
+
+f) Se o destinatário recusar a receção da comunicação entregue em mão ou recusar a assinatura na respetiva cópia, o senhorio ou proprietário manda afixar edital com conteúdo idêntico ao da comunicação na porta da entrada da habitação arrendada ou ocupada e na entrada da sede da respetiva junta de freguesia, considerando-se a comunicação recebida no dia em que o edital for afixado.
+
+5 - A falta ou a insuficiência de resposta dos arrendatários ou dos ocupantes às comunicações no prazo fixado ou a recusa dos mesmos em celebrar o contrato de arrendamento apoiado constituem fundamento para a resolução do contrato vigente ou para a cessação da utilização da habitação, consoante for o caso.
+
+6 - A comunicação do senhorio ou do proprietário, relativa à resolução ou à cessação da ocupação, é realizada nos termos da presente lei e dos regulamentos nela previstos, com menção à obrigação de desocupação e entrega da habitação no prazo nunca inferior a 90 dias e à consequência do seu não cumprimento.
+
+7 - (Revogado.)
+
+8 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-09-01

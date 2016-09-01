@@ -18,4 +18,6 @@ b) Que o não uso da habitação por período superior a seis meses a contar da 
 
 c) O prazo, no mínimo de 30 dias, de que o arrendatário e os elementos do seu agregado familiar dispõem, após o decurso dos seis meses, para procederem à desocupação e entrega voluntária da habitação, livre de pessoas e bens.
 
-4 - A cessação do contrato opera no termo do prazo de seis meses a contar da data da primeira tentativa de contacto pessoal referida na alínea a) do n.º 2 e confere ao senhorio o direito de tomar posse do locado e de considerar abandonados a seu favor os bens móveis nele existentes, após o decurso do prazo de 30 dias referido na alínea c) do número anterior.
+4 - A cessação do contrato opera no termo do prazo de seis meses a contar da data da primeira tentativa de contacto pessoal referida na alínea a) do n.º 2 e confere ao senhorio o direito de tomar posse do locado e de considerar abandonados a seu favor os bens móveis nele existentes, se, após o decurso do prazo de 60 dias sobre a tomada de posse do locado, não forem reclamados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-09-01

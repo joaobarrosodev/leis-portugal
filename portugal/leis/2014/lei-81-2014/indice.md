@@ -46,6 +46,8 @@
 
 [Artigo 16.º — Mobilidade](artigo-0016.md)
 
+[Artigo 16.º-A — Transferência de habitação](artigo-0016-a.md)
+
 ### Capítulo III — Contrato de arrendamento apoiado
 
 #### Secção I — Condições contratuais
@@ -60,11 +62,15 @@
 
 [Artigo 21.º — Valor da renda](artigo-0021.md)
 
+[Artigo 21.º-A — Taxa de esforço máxima](artigo-0021-a.md)
+
 [Artigo 22.º — Rendas máxima e mínima](artigo-0022.md)
 
 [Artigo 23.º — Atualização e revisão da renda](artigo-0023.md)
 
 [Artigo 24.º — Obrigações do arrendatário](artigo-0024.md)
+
+[Artigo 24.º-A — Obrigações das entidades locadoras](artigo-0024-a.md)
 
 #### Secção II — Cessação do contrato de arrendamento apoiado
 
@@ -75,6 +81,8 @@
 [Artigo 27.º — Danos na habitação](artigo-0027.md)
 
 [Artigo 28.º — Despejo](artigo-0028.md)
+
+[Artigo 28.º-A — Resolução alternativa de conflitos](artigo-0028-a.md)
 
 ### Capítulo IV — Disposições complementares, transitórias e finais
 
@@ -101,6 +109,8 @@
 [Artigo 39.º — Aplicação no tempo](artigo-0039.md)
 
 [Artigo 40.º — Entrada em vigor](artigo-0040.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — [a que se refere a alínea d) do artigo 3.º]](anexo-i/anexo.md)
 

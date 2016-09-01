@@ -8,6 +8,8 @@ a) No primeiro ano, o montante da renda corresponde ao da renda anterior acresci
 
 b) No segundo e terceiro anos, ao montante da renda praticado em cada um dos anos anteriores é acrescido mais um terço do aumento.
 
-3 - Durante o faseamento não é aplicável o regime de atualização anual da renda.
+3 - Durante o faseamento não é aplicável o regime de atualização anual da renda, mantendo-se o direito que assiste ao arrendatário, nos termos do n.º 1 do artigo 23.º, de solicitar a revisão do valor da renda quando haja diminuição dos rendimentos ou alteração da composição do agregado familiar
 
 4 - O disposto no n.º 2 não prejudica a possibilidade de aceitação pelo senhorio do faseamento com valores diferentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-09-01

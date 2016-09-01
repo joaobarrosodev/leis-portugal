@@ -18,6 +18,8 @@ g) O tempo, o lugar e a forma de pagamento da renda;
 
 h) A periodicidade da apresentação da declaração de rendimentos do agregado familiar, que não pode ser superior a três anos.
 
-2 - Do contrato de arrendamento, assim como dos recibos de renda quando a eles haja lugar, deve igualmente constar, para efeitos meramente informativos, o valor que corresponderia ao valor real da renda sem o apoio.
+2 - Do contrato de arrendamento deve igualmente constar, para efeitos meramente informativos, o valor que corresponderia ao valor real da renda sem o apoio.
 
 3 - Nos casos previstos no artigo 14.º, a habitação pode ser atribuída em arrendamento mediante registo em livro ou em suporte informático contendo a identificação dos indivíduos e dos membros dos agregados familiares que se encontrem em situação de necessidade habitacional urgente e ou temporária, a data da respetiva admissão e o montante da renda.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-09-01

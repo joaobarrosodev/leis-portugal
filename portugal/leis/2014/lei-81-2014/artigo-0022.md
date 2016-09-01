@@ -4,4 +4,6 @@
 
 2 - A renda máxima em regime de arrendamento apoiado é a renda máxima aplicável aos contratos de arrendamento para fim habitacional em regime de renda condicionada.
 
-3 - O disposto no número anterior não prejudica a possibilidade de a entidade locadora, por razões de planeamento e desde que as características do locado o permitam, aplicar às rendas no seu parque habitacional uma renda máxima de valor superior, correspondente a uma taxa de esforço a aplicar ao rendimento mensal corrigido dos agregados familiares nos termos do artigo anterior, não podendo, porém, daí resultar uma renda de valor superior a 25 % do rendimento mensal corrigido do agregado familiar, devendo ser aplicado neste caso o faseamento previsto nos n.os 2 a 4 do artigo 37.º
+3 -  (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-09-01
