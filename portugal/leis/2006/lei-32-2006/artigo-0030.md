@@ -32,8 +32,10 @@ n) Receber e avaliar os relatórios previstos na alínea anterior;
 
 o) Contribuir para a divulgação das técnicas disponíveis e para o debate acerca das suas aplicabilidades;
 
-p) Centralizar toda a informação relevante acerca da aplicação das técnicas de PMA, nomeadamente registo de dadores, beneficiários e crianças nascidas;
+p) Centralizar toda a informação relevante acerca da aplicação das técnicas de PMA, nomeadamente registo de dadores, incluindo as gestantes de substituição, beneficiários e crianças nascidas;
 
 q) Deliberar caso a caso sobre a utilização das técnicas de PMA para selecção de grupo HLA compatível para efeitos de tratamento de doença grave.
 
 3 - O CNPMA apresenta à Assembleia da República e aos Ministérios da Saúde e da Ciência e Tecnologia um relatório anual sobre as suas actividades e sobre as actividades dos serviços públicos e privados, descrevendo o estado da utilização das técnicas de PMA, formulando as recomendações que entender pertinentes, nomeadamente sobre as alterações legislativas necessárias para adequar a prática da PMA à evolução científica, tecnológica, cultural e social.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/25-2016-75177806), em vigor a partir de 2016-09-01

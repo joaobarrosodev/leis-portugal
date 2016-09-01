@@ -1,9 +1,27 @@
-###### Artigo 8.º — Maternidade de substituição
+###### Artigo 8.º — Gestação de substituição
 
-1 - São nulos os negócios jurídicos, gratuitos ou onerosos, de maternidade de substituição.
+1 - Entende-se por 'gestação de substituição' qualquer situação em que a mulher se disponha a suportar uma gravidez por conta de outrem e a entregar a criança após o parto, renunciando aos poderes e deveres próprios da maternidade.
 
-2 - Entende-se por «maternidade de substituição» qualquer situação em que a mulher se disponha a suportar uma gravidez por conta de outrem e a entregar a criança após o parto, renunciando aos poderes e deveres próprios da maternidade.
+2 - A celebração de negócios jurídicos de gestação de substituição só é possível a título excecional e com natureza gratuita, nos casos de ausência de útero, de lesão ou de doença deste órgão que impeça de forma absoluta e definitiva a gravidez da mulher ou em situações clínicas que o justifiquem.
 
-3 - A mulher que suportar uma gravidez de substituição de outrem é havida, para todos os efeitos legais, como a mãe da criança que vier a nascer.
+3 - A gestação de substituição só pode ser autorizada através de uma técnica de procriação medicamente assistida com recurso aos gâmetas de, pelo menos, um dos respetivos beneficiários, não podendo a gestante de substituição, em caso algum, ser a dadora de qualquer ovócito usado no concreto procedimento em que é participante.
 
-> Nota: [Acórdão do Tribunal Constitucional n.º 225/2018 - Diário da República n.º 87/2018, Série I de 2018-05-07](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/225-2018-115226940) Declara a inconstitucionalidade, com força obrigatória geral, das seguintes normas: dos n.os 4, 10, e 11 do art. 8.º, e, consequentemente, das normas dos n.os 2 e 3 do mesmo artigo, na parte em que admitem a celebração de negócios de gestação de substituição a título excecional e mediante autorização prévia; do n.º 8 do artigo 8.º, em conjugação com o n.º 5 do artigo 14.º da mesma Lei, na parte em que não admite a revogação do consentimento da gestante de substituição até à entrega da criança aos beneficiários; consequentemente, do n.º 7 do artigo 8.º; do n.º 12 do artigo 8.º; das normas do n.º 1, na parte em que impõe uma obrigação de sigilo absoluto relativamente às pessoas nascidas em consequência de processo de procriação medicamente assistida com recurso a dádiva de gâmetas ou embriões, incluindo nas situações de gestação de substituição, sobre o recurso a tais processos ou à gestação de substituição e sobre a identidade dos participantes nos mesmos como dadores ou enquanto gestante de substituição, e do n.º 4 do artigo 15.º.
+4 - A celebração de negócios jurídicos de gestação de substituição carece de autorização prévia do Conselho Nacional de Procriação Medicamente Assistida, entidade que supervisiona todo o processo, a qual é sempre antecedida de audição da Ordem dos Médicos e apenas pode ser concedida nas situações previstas no n.º 2.
+
+5 - É proibido qualquer tipo de pagamento ou a doação de qualquer bem ou quantia dos beneficiários à gestante de substituição pela gestação da criança, exceto o valor correspondente às despesas decorrentes do acompanhamento de saúde efetivamente prestado, incluindo em transportes, desde que devidamente tituladas em documento próprio.
+
+6 - Não é permitida a celebração de negócios jurídicos de gestação de substituição quando existir uma relação de subordinação económica, nomeadamente de natureza laboral ou de prestação de serviços, entre as partes envolvidas.
+
+7 - A criança que nascer através do recurso à gestação de substituição é tida como filha dos respetivos beneficiários.
+
+8 - No tocante à validade e eficácia do consentimento das partes, ao regime dos negócios jurídicos de gestação de substituição e dos direitos e deveres das partes, bem como à intervenção do Conselho Nacional de Procriação Medicamente Assistida e da Ordem dos Médicos, é aplicável à gestação de substituição, com as devidas adaptações, o disposto no artigo 14.º da presente lei.
+
+9 - Os direitos e os deveres previstos nos artigos 12.º e 13.º são aplicáveis em casos de gestação de substituição, com as devidas adaptações, aos beneficiários e à gestante de substituição.
+
+10 - A celebração de negócios jurídicos de gestação de substituição é feita através de contrato escrito, estabelecido entre as partes, supervisionado pelo Conselho Nacional de Procriação Medicamente Assistida, onde devem constar obrigatoriamente, em conformidade com a legislação em vigor, as disposições a observar em caso de ocorrência de malformações ou doenças fetais e em caso de eventual interrupção voluntária da gravidez.
+
+11 - O contrato referido no número anterior não pode impor restrições de comportamentos à gestante de substituição, nem impor normas que atentem contra os seus direitos, liberdade e dignidade.
+
+12 - São nulos os negócios jurídicos, gratuitos ou onerosos, de gestação de substituição que não respeitem o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/25-2016-75177806), em vigor a partir de 2016-09-01

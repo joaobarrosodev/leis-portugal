@@ -18,7 +18,7 @@
 
 [Artigo 7.º — Finalidades proibidas](artigo-0007.md)
 
-[Artigo 8.º — Maternidade de substituição](artigo-0008.md)
+[Artigo 8.º — Gestação de substituição](artigo-0008.md)
 
 [Artigo 9.º — Investigação com recurso a embriões](artigo-0009.md)
 
@@ -94,7 +94,7 @@
 
 [Artigo 38.º — Criação de quimeras ou híbridos](artigo-0038.md)
 
-[Artigo 39.º — Maternidade de substituição](artigo-0039.md)
+[Artigo 39.º — Gestação de substituição](artigo-0039.md)
 
 [Artigo 40.º — Utilização indevida de embriões](artigo-0040.md)
 
