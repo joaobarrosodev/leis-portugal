@@ -68,8 +68,10 @@ f) Equipamentos e sistemas informáticos exclusivamente destinados ao apoio admi
 
 g) De funcionamento ou materiais consumíveis;
 
-h) Encargos financeiros, à exceção dos previstos na alínea v) do n.º 1, bancários e administrativos, transferência de propriedade de uma empresa, constituição de fundo de maneio, pagamento de impostos, taxas e multas, despesas notariais, jurídicas, judiciais ou contabilísticas;
+h) Encargos financeiros, à exceção dos previstos na alínea v) do n.º 1, bancários e administrativos, transferência de propriedade de uma empresa, constituição de fundo de maneio, pagamento de taxas e multas, despesas notariais, jurídicas, judiciais ou contabilísticas;
 
 i) Relacionadas com o comércio retalhista.
 
-> Nota: [Artigo 3.º, Portaria n.º 50/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/50-2022-177875733) As alterações introduzidas pela portaria n.º 50/2022, de 20 de janeiro, produzem efeitos relativamente às operações aprovadas e em curso, desde que ainda não tenha ocorrido o pagamento integral do apoio público atribuído.
+6 - Sem prejuízo do disposto nos números anteriores, podem ser consideradas elegíveis outras despesas desde que imprescindíveis à realização dos objetivos subjacentes à operação e aprovadas pelo gestor.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 240/2016 - Diário da República n.º 169/2016, Série I de 2016-09-02](https://diariodarepublica.pt/dr/detalhe/portaria/240-2016-75243684), em vigor a partir de 2016-09-03

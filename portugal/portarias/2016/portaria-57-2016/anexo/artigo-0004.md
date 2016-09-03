@@ -6,14 +6,18 @@ a) Modernização de infraestruturas e/ou de instalações terrestres dos portos
 
 b) Aquisição e modernização de equipamentos em portos, lotas, postos de vendagem, locais de desembarque e abrigos que facilitem a obrigação de desembarcar todas as capturas;
 
-c) Aquisição, requalificação ou modernização de instalações ou equipamentos para armazenamento e tratamento de desperdícios, ou que contribuam para a redução das rejeições; Aquisição e instalação de meios ou equipamentos de conservação de componentes subutilizadas das capturas;
+c) Aquisição, requalificação ou modernização de instalações ou equipamentos para armazenamento e tratamento de desperdícios, ou que contribuam para a redução das rejeições;
 
-d) Investimentos que visem aumentar a qualidade, o controlo e a rastreabilidade dos produtos desembarcados;
+d) Aquisição e instalação de meios ou equipamentos de conservação de componentes subutilizadas das capturas;
 
-e) Investimentos que visem aumentar a eficiência energética;
+e) Investimentos que visem aumentar a qualidade, o controlo e a rastreabilidade dos produtos desembarcados;
 
-f) Investimentos que contribuam para proteção do ambiente, incluindo instalações de recolha de detritos e lixo marinho;
+f) Investimentos que visem aumentar a eficiência energética;
 
-g) Investimentos que melhorem as condições de segurança e de trabalho nos portos, lotas, postos de vendagem, locais de desembarque e abrigos;
+g) Investimentos que contribuam para proteção do ambiente, incluindo instalações de recolha de detritos e lixo marinho;
 
-h) Construção ou modernização de abrigos.
+h) Investimentos que melhorem as condições de segurança e de trabalho nos portos, lotas, postos de vendagem, locais de desembarque e abrigos;
+
+i) Construção ou modernização de abrigos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 240/2016 - Diário da República n.º 169/2016, Série I de 2016-09-02](https://diariodarepublica.pt/dr/detalhe/portaria/240-2016-75243684), em vigor a partir de 2016-09-03
