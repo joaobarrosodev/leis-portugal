@@ -2,14 +2,18 @@
 
 Podem apresentar candidaturas ao presente regime de apoio:
 
-a) Direção-Geral da Autoridade Marítima (DGAM);
+a) Marinha Portuguesa;
 
-b) Direção-Geral dos Recursos Naturais, Segurança e Serviços Marítimos (DGRM), responsável pela coordenação do controlo das pescas a nível nacional;
+b) Direção-Geral da Autoridade Marítima (DGAM);
 
-c) Direção Regional de Pescas da Região Autónoma da Madeira (DRPM);
+c) Direção-Geral dos Recursos Naturais, Segurança e Serviços Marítimos (DGRM), responsável pela coordenação do controlo das pescas a nível nacional;
 
-d) Força Aérea Portuguesa (FAP);
+d) Direção Regional de Pescas da Região Autónoma da Madeira (DRPM);
 
-e) Guarda Nacional Republicana - Unidade de Controlo Costeiro (GNR);
+e) Força Aérea Portuguesa (FAP);
 
-f) Inspeção Regional de Pescas dos Açores (IRPA).
+f) Guarda Nacional Republicana - Unidade de Controlo Costeiro (GNR);
+
+g) Inspeção Regional de Pescas dos Açores (IRPA).
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 241/2016 - Diário da República n.º 170/2016, Série I de 2016-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/241-2016-75253107), em vigor a partir de 2016-09-06
