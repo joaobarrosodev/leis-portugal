@@ -1,6 +1,6 @@
 #### Critérios
 
-O estatuto dos Estados-Membros, dos países terceiros, ou das suas regiões (adiante designados «países ou regiões») em matéria de EEB será determinado com base nos critérios enunciados nas alíneas a) a e).
+O estatuto dos Estados-Membros, países terceiros ou suas regiões (adiante designados «países ou regiões») em matéria de EEB deve ser determinado com base nos critérios enunciados nas alíneas a) a e). Para efeitos do presente anexo, «EEB» exclui a «EEB atípica» como doença que se presume ocorrer espontaneamente em todas as populações bovinas a um nível muito baixo.
 
 No país ou na região:
 

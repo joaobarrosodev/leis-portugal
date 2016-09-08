@@ -158,13 +158,19 @@ a) animais abatidos para consumo humano;
 
 b) animais mortos ou abatidos na exploração, mas que não foram abatidos no âmbito de uma campanha de erradicação da doença.
 
-4.2. Só podem ser introduzidos na exploração os animais a seguir especificados:
+4.2. Só podem ser introduzidos na exploração os seguintes ovinos:
 
 a) ovinos machos do genótipo ARR/ARR;
 
-b) ovinos fêmeas portadoras de pelo menos um alelo ARR e não portadores de alelo VRQ;
+b) ovinos fêmeas portadores de pelo menos um alelo ARR e não portadores de alelo VRQ.
 
-c) ovinos machos portadores de pelo menos um alelo ARR e sem alelo VRQ;
+i) a raça criada na exploração é uma raça local em risco de abandono, em conformidade com artigo 7.º, n.^os^ 2 e 3, do Regulamento Delegado (UE) n.º 807/2014 da Comissão ([^26^](http://publications.europa.eu/resource/cellar/393b564a-10e1-4447-9921-4eb8f59e6686.0015.02/DOC_1#E0032)),
+
+ii) a raça criada na exploração é abrangida por um programa de conservação realizado por uma organização ou associação de criadores, oficialmente aprovada em conformidade com o artigo 5.º da Diretiva 89/361/CEE do Conselho ([^27^](http://publications.europa.eu/resource/cellar/393b564a-10e1-4447-9921-4eb8f59e6686.0015.02/DOC_1#E0033)), ou por um organismo oficial, e
+
+iii) a frequência do alelo ARR na raça criada na exploração é baixa;
+
+c) ovinos machos portadores de pelo menos um alelo ARR e não portadores de alelo VRQ;
 
 d) ovinos fêmeas não portadores de alelo VRQ.
 
@@ -172,9 +178,15 @@ d) ovinos fêmeas não portadores de alelo VRQ.
 
 a) ovinos machos do genótipo ARR/ARR;
 
-b) sémen de machos reprodutores do genótipo ARR/ARR;
+b) sémen de carneiros do genótipo ARR/ARR;
 
 c) embriões portadores de pelo menos um alelo ARR e não portadores de alelo VRQ.
+
+i) a raça criada na exploração é uma raça local em risco de abandono, em conformidade com artigo 7.º, n.^os^ 2 e 3, do Regulamento Delegado (UE) n.º 807/2014,
+
+ii) a raça criada na exploração é abrangida por um programa de conservação realizado por uma organização ou associação de criadores, oficialmente aprovada em conformidade com o artigo 5.º da Diretiva 89/361/CEE, ou por um organismo oficial, e
+
+iii) a frequência do alelo ARR na raça criada na exploração é baixa;
 
 d) ovinos machos portadores de pelo menos um alelo ARR e não portadores de alelo VRQ;
 
@@ -182,21 +194,15 @@ e) sémen de ovinos machos portadores de pelo menos um alelo ARR e não portador
 
 f) embriões não portadores de alelo VRQ.
 
-4.4. A circulação de animais a partir da exploração deve ser autorizada para efeitos de destruição, ou ser sujeita às seguintes condições:
+4.4. A circulação de animais a partir da exploração deve ser autorizada para efeitos de destruição ou de envio direto para abate para consumo humano, ou ser sujeita às seguintes condições:
 
-a) os carneiros e ovelhas do genótipo ARR/ARR poderão ser transferidos da exploração para todos os fins, incluindo a reprodução, desde que sejam transferidos para outras explorações que estejam sujeitas à aplicação das medidas em conformidade com o ponto 2.2.2, alínea c) ou d);
+a) os carneiros e ovelhas do genótipo ARR/ARR podem ser transferidos da exploração para todos os fins, incluindo a reprodução, desde que sejam transferidos para outras explorações que estejam sujeitas à aplicação das medidas em conformidade com o ponto 2.2.2, alínea c) ou d);
 
-b) os animais a seguir especificados podem ser transferidos da exploração para irem diretamente para o abate para consumo humano:
+b) se o Estado-Membro assim o decidir, os borregos e cabritos podem ser transferidos para outras explorações situadas no seu território exclusivamente para fins de engorda antes do abate, desde que respeitadas as seguintes condições:
 
-— ovinos portadores de pelo menos um alelo ARR e, se o Estado-Membro assim o decidir, borregos e cabritos com menos de três meses de idade no momento do abate;
+i) a exploração de destino não tem quaisquer outros ovinos ou caprinos, exceto os que se destinam a engorda antes do abate,
 
-— todos os animais caso o Estado-Membro tenha decidido aplicar a derrogação da opção 2 prevista no ponto 2.2.2, alínea c), subalínea iii) ou da opção 3 prevista no ponto 2.2.2, alínea d).
-
-c) se o Estado-Membro assim o decidir, os borregos e cabritos podem ser transferidos para outras explorações situadas no seu território exclusivamente para fins de engorda antes do abate, sob reserva do respeito das seguintes condições:
-
-— a exploração de destino não tem quaisquer outros ovinos ou caprinos, exceto os que se destinam a engorda antes do abate;
-
-— no final do período de engorda, os borregos e cabritos provenientes das explorações sujeitas às medidas de erradicação devem ser transportados diretamente para um matadouro situado no território do mesmo Estado-Membro para serem abatidos antes de atingirem os doze meses de idade.
+ii) no final do período de engorda, os borregos e cabritos provenientes das explorações sujeitas às medidas de erradicação referidas no ponto 2.2.2., alínea c), subalínea iii), ou no ponto 2.2.2., alínea d), devem ser transportados diretamente para um matadouro situado no território do mesmo Estado-Membro para serem abatidos antes de atingirem os 12 meses de idade.
 
 4.5. A circulação de produtos germinais a partir da exploração é sujeita às seguintes condições: o Estado-Membro deve garantir que não será expedido da exploração quaisquer sémen, embriões e óvulos.
 
