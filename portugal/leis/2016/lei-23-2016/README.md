@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-08-19 | Lei n.º 23/2016 |
+| 2016-09-08 | Declaração de Retificação n.º 16/2016 |
