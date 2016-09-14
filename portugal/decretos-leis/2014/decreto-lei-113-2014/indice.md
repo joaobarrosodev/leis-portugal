@@ -32,7 +32,7 @@
 
 [Artigo 10.º — Ciclos de estudos a que se podem candidatar](artigo-0010.md)
 
-[Artigo 11.º — Prova de ingresso](artigo-0011.md)
+[Artigo 11.º — Condições específicas](artigo-0011.md)
 
 #### Secção IV — Titulares de outros cursos superiores
 
@@ -73,3 +73,5 @@
 [Artigo 27.º — Norma revogatória](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor e produção de efeitos](artigo-0028.md)
+
+[Assinatura](assinatura.md)

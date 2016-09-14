@@ -4,7 +4,7 @@
 
 a) De cada um dos concursos especiais para acesso e ingresso no ensino superior regulados pelo presente diploma;
 
-b) Dos concursos de mudança de curso e de transferência para o 1.º ano curricular.
+b) Dos concursos de mudança de par instituição/curso para o 1.º ano curricular.
 
 2 - O número total de vagas aberto anualmente em cada instituição de ensino superior para a candidatura à matrícula e inscrição através do concurso a que se refere a alínea a) do n.º 2 do artigo 3.º não pode ser inferior a 5% do número de vagas fixado para o regime geral de acesso para o conjunto dos ciclos de estudos dessa instituição.
 
@@ -17,3 +17,5 @@ b) Dos concursos de mudança de curso e de transferência para o 1.º ano curric
 6 - As vagas não preenchidas num par instituição/ciclo de estudos no regime geral de acesso podem reverter para o mesmo par instituição/ciclo de estudos nas modalidades de acesso a que se refere o n.º 1 nos termos fixados pelos regulamentos do concurso nacional e dos concursos institucionais.
 
 7 - As vagas sobrantes das modalidades de acesso a que se refere o n.º 1 não podem ser utilizadas de forma diferente da prevista no n.º 5.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
