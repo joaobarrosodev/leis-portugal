@@ -14,7 +14,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 4.º — Graus académicos](artigo-0004.md)
+[Artigo 4.º — Graus académicos e diplomas](artigo-0004.md)
 
 ### Capítulo II — Licenciatura
 
@@ -90,11 +90,103 @@
 
 [Artigo 38.º — Normas regulamentares do doutoramento](artigo-0038.md)
 
-### Capítulo V — Diplomas de ensino superior
+### Capítulo V — Diploma de técnico superior profissional
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
+
+#### Secção I — Princípios gerais
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 
 [Artigo 39.º — Diplomas que podem ser conferidos](artigo-0039.md)
 
 [Artigo 40.º — Titulação dos diplomas](artigo-0040.md)
+
+[Artigo 40.º-A — Diploma de técnico superior profissional](artigo-0040-a.md)
+
+[Artigo 40.º-B — Atribuição do diploma de técnico superior profissional](artigo-0040-b.md)
+
+[Artigo 40.º-C — Articulação com o mercado de trabalho](artigo-0040-c.md)
+
+[Artigo 40.º-D — Redes](artigo-0040-d.md)
+
+#### Secção II — Acesso, ingresso e número máximo de estudantes
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
+
+[Artigo 40.º-E — Acesso ao ciclo de estudos conducente ao diploma de técnico superior profissional](artigo-0040-e.md)
+
+[Artigo 40.º-F — Ingresso no ciclo de estudos conducente ao diploma de técnico superior profissional](artigo-0040-f.md)
+
+[Artigo 40.º-G — Número máximo de estudantes](artigo-0040-g.md)
+
+#### Secção III — Propinas
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
+
+[Artigo 40.º-H — Propinas do ciclo de estudos conducente ao diploma de técnico superior profissional](artigo-0040-h.md)
+
+#### Secção IV — Ciclo de estudos
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
+
+[Artigo 40.º-I — Ciclo de estudos conducente ao diploma de técnico superior profissional](artigo-0040-i.md)
+
+[Artigo 40.º-J — Estrutura do ciclo de estudos conducente ao diploma de técnico superior profissional](artigo-0040-j.md)
+
+[Artigo 40.º-K — Componente de formação geral e científica](artigo-0040-k.md)
+
+[Artigo 40.º-L — Componente de formação técnica](artigo-0040-l.md)
+
+[Artigo 40.º-M — Componente de formação em contexto de trabalho](artigo-0040-m.md)
+
+[Artigo 40.º-N — Organização do currículo](artigo-0040-n.md)
+
+[Artigo 40.º-O — Ministração do ensino](artigo-0040-o.md)
+
+#### Secção V — Concessão
+
+[Artigo 40.º-P — Concessão do diploma de técnico superior profissional](artigo-0040-p.md)
+
+[Artigo 40.º-Q — Classificação final do diploma de técnico superior profissional](artigo-0040-q.md)
+
+#### Secção VI — Entrada em funcionamento e registo
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
+
+[Artigo 40.º-R — Entrada em funcionamento](artigo-0040-r-2.md)
+
+[Artigo 40.º-S — Registo](artigo-0040-s.md)
+
+[Artigo 40.º-T — Despacho de registo](artigo-0040-t.md)
+
+[Artigo 40.º-U — Alterações](artigo-0040-u.md)
+
+[Artigo 40.º-V — Cancelamento do registo](artigo-0040-v.md)
+
+#### Secção VII — Entrada em funcionamento e registo
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
+
+[Artigo 40.º-W — Comissão de acompanhamento](artigo-0040-w.md)
+
+[Artigo 40.º-X — Avaliação da qualidade](artigo-0040-x.md)
+
+#### Secção VIII — Outras disposições
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
+
+[Artigo 40.º-Y — Normas regulamentares do diploma de técnico superior profissional](artigo-0040-y.md)
+
+[Artigo 40.º-Z — Taxas](artigo-0040-z.md)
+
+[Artigo 40.º-AA — Monitorização dos diplomados](artigo-0040-aa.md)
+
+[Artigo 40.º-AB — Pessoal docente](artigo-0040-ab.md)
+
+[Artigo 40.º-AC — Ação social](artigo-0040-ac.md)
+
+[Artigo 40.º-AD — Financiamento das instituições de ensino superior públicas](artigo-0040-ad.md)
 
 ### Capítulo VI — Atribuição de graus e diplomas em associação
 
@@ -130,9 +222,13 @@
 
 [Artigo 49.º — Registo de graus e diplomas, certidões e cartas](artigo-0049.md)
 
+[Artigo 49.º-A — Plataforma eletrónica de registo](artigo-0049-a.md)
+
 [Artigo 50.º — Depósito legal](artigo-0050.md)
 
 [Artigo 51.º — Línguas estrangeiras](artigo-0051.md)
+
+[Artigo 51.º-A — Financiamento](artigo-0051-a.md)
 
 ## Título III — Acreditação e entrada em funcionamento dos ciclos de estudos
 
@@ -238,11 +334,11 @@
 
 [Artigo 80.º — Publicação das alterações](artigo-0080.md)
 
+## Título VII — Normas finais e transitórias
+
 [Artigo 80.º-A — Cooperação administrativa](artigo-0080-a.md)
 
 [Artigo 80.º-B — Título de doutor honoris causa](artigo-0080-b.md)
-
-## Título VII — Normas finais e transitórias
 
 [Artigo 81.º — Mestrados e doutoramentos em curso](artigo-0081.md)
 

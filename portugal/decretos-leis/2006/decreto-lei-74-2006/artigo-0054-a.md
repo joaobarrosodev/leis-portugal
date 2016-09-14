@@ -4,7 +4,7 @@
 
 2 - O procedimento de registo dos ciclos de estudos é fixado por portaria do membro do Governo responsável pela área do ensino superior.
 
-3 - Proferida decisão sobre a acreditação de um ciclo de estudos, a mesma é comunicada pela Agência de Avaliação e Acreditação do Ensino Superior ao requerente e ao serviço do ministério da tutela competente para a realização do registo, acompanhada da informação necessária ao cumprimento por este dos ulteriores termos procedimentais.
+3 - Proferida decisão sobre a acreditação de um ciclo de estudos, a mesma é comunicada pela Agência de Avaliação e Acreditação do Ensino Superior ao requerente e à Direção-Geral do Ensino Superior para a realização do registo, acompanhada da informação necessária ao cumprimento por este dos ulteriores termos procedimentais.
 
 4 - No caso de pedido de acreditação de ciclo de estudos a ministrar inicialmente, inserido em processo de reconhecimento ou de alteração de reconhecimento de interesse público de estabelecimento de ensino superior privado ou de criação de um estabelecimento de ensino superior público, a decisão de acreditação deve ser proferida no prazo máximo de seis meses sobre a formulação do pedido devidamente instruído.
 
@@ -17,5 +17,7 @@
 8 - A decisão sobre o pedido de registo deve ser proferida no prazo máximo de 60 dias sobre a decisão de acreditação ou do deferimento tácito da mesma.
 
 9 - Findo aquele prazo, considera-se tacitamente deferido o pedido de registo e este efetuado para todos os efeitos legais.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06

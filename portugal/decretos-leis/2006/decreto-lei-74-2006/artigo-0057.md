@@ -12,10 +12,12 @@ c) Os recursos humanos e materiais indispensáveis para garantir o nível e a qu
 
 3 - São requisitos especiais para a acreditação de um ciclo de estudos conducente ao grau de mestre numa determinada especialidade os fixados pelo artigo 16.º.
 
-4 - São requisitos especiais para a acreditação de um ciclo de estudos conducente ao grau de doutor num determinado ramo do conhecimento ou especialidade, os fixados pelo artigo 29.º.
+4 - São requisitos especiais para a acreditação de um ciclo de estudos conducente ao grau de doutor num determinado ramo do conhecimento ou numa sua especialidade, os fixados pelo artigo 29.º
 
 5 - A Agência de Avaliação e Acreditação do Ensino Superior pode, excecional e fundamentadamente, e por referência aos valores padrão fixados nos artigos 6.º, 16.º e 29.º, admitir, transitoriamente, a aplicação de valores inferiores, quando se trate:
 
 a) De domínios científicos em que comprovadamente não exista pessoal docente academicamente qualificado em número suficiente para suprir as necessidades dos ciclos de estudos das instituições de ensino superior;
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06

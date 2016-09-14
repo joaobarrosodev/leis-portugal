@@ -1,8 +1,8 @@
 ###### Artigo 46.º-A — Inscrição em unidades curriculares
 
-1 - Os estabelecimentos de ensino facultam a inscrição nas unidades curriculares que ministram.
+1 - As instituições de ensino superior facultam a inscrição nas unidades curriculares que ministram.
 
-2 - A inscrição pode ser feita quer por alunos inscritos num curso de ensino superior quer por outros interessados.
+2 - A inscrição pode ser feita quer por estudantes inscritos num ciclo de estudos de ensino superior, quer por outros interessados.
 
 3 - A inscrição pode ser feita em regime sujeito a avaliação ou não.
 
@@ -10,11 +10,13 @@
 
 a) São objecto de certificação;
 
-b) São obrigatoriamente creditadas, com os limites fixados na alínea c) do n.º 1 do artigo 45.º, caso o seu titular tenha ou venha a adquirir o estatuto de aluno de um ciclo de estudos de ensino superior;
+b) São obrigatoriamente creditadas, nos termos do artigo 45.º, caso o seu titular tenha ou venha a adquirir o estatuto de aluno de um ciclo de estudos de ensino superior;
 
 c) São incluídas em suplemento ao diploma que venha a ser emitido.
 
 5 - Pela inscrição nos termos deste artigo são devidos os montantes que forem fixados, de forma proporcionada, pelo órgão legal e estatutariamente competente do estabelecimento de ensino superior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06
 

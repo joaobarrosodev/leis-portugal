@@ -50,8 +50,10 @@ ii) Um mínimo de 20% do corpo docente total é constituído por doutores especi
 
 7 - Os docentes com o grau de doutor especializados na área ou áreas de formação fundamentais do ciclo de estudos podem, igualmente, ser contabilizados para os efeitos da alínea b) do número anterior.
 
-8 - Quando exista mais de uma área de formação fundamental num ciclo de estudos, os docentes especializados a que se referem a alínea b) do n.º 3 e a alínea b) do n.º 5 devem ter uma distribuição por áreas adequada ao peso de cada uma.
+8 - Quando exista mais de uma área de formação fundamental num ciclo de estudos, os docentes especializados a que se referem a alínea c) do n.º 3 e a alínea c) do n.º 6 devem ter uma distribuição por áreas adequada ao peso de cada uma.
 
 9 - A verificação da satisfação dos requisitos referidos nos números anteriores é feita no âmbito do processo de acreditação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06

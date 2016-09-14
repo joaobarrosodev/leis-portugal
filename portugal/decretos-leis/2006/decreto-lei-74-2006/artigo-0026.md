@@ -6,7 +6,7 @@ a) Regras sobre a admissão no ciclo de estudos, em especial as condições de n
 
 b) Condições de funcionamento;
 
-c) Estrutura curricular, plano de estudos e créditos, nos termos das normas técnicas a que se refere o artigo 12.º do Decreto-Lei n.º 42/2005, de 22 de Fevereiro;
+c) Estrutura curricular, plano de estudos e créditos, nos termos das normas técnicas a que se refere o artigo 12.º do Decreto-Lei n.º 42/2005, de 22 de fevereiro, alterado pelo Decreto-Lei n.º 107/2008, de 25 de junho;
 
 d) Processo de creditação;
 
@@ -14,7 +14,7 @@ e) Concretização da componente a que se refere a alínea b) do n.º 1 do artig
 
 f Regimes de precedências e de avaliação de conhecimentos no curso de mestrado;
 
-g) Regime de prescrição do direito à inscrição, tendo em consideração, no ensino público e quando aplicável, o disposto sobre esta matéria na Lei n.º 37/2003, de 22 de Agosto;
+g) Regime de prescrição do direito à inscrição, tendo em consideração, no ensino público e quando aplicável, o disposto sobre esta matéria na Lei n.º 37/2003, de 22 de agosto, alterada pelas Leis n.os 49/2005, de 30 de agosto, e 62/2007, de 10 de setembro;
 
 h) Processo de nomeação do orientador ou dos orientadores, condições em que é admitida a co-orientação e regras a observar na orientação;
 
@@ -33,6 +33,8 @@ n) Elementos que constam obrigatoriamente dos diplomas e cartas de curso;
 o) Prazo de emissão do diploma, da carta de curso e do suplemento ao diploma;
 
 p) Processo de acompanhamento pelos órgãos pedagógico e científico.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2013 - Diário da República n.º 151/2013, Série I de 2013-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), em vigor a partir de 2013-09-06
 

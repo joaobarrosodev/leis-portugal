@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Normas regulamentares do doutoramento
 
-O órgão legal e estatutariamente competente de cada universidade aprova as normas relativas às seguintes matérias:
+O órgão legal e estatutariamente competente de cada universidade ou instituto universitário aprova as normas relativas às seguintes matérias:
 
 a) Regras sobre a admissão no ciclo de estudos, em especial as condições de natureza académica e curricular, as normas de candidatura e os critérios de selecção;
 
@@ -25,6 +25,8 @@ j) Processo de atribuição da qualificação final;
 l) Elementos que constam obrigatoriamente dos diplomas e cartas doutorais;
 
 m) Prazo de emissão do diploma, da carta doutoral e do suplemento ao diploma;
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 81/2009 - Diário da República n.º 208/2009, Série I de 2009-10-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/81-2009-483125), em vigor a partir de 2009-09-19
 

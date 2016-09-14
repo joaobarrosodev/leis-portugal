@@ -4,10 +4,12 @@
 
 a) Os titulares do grau de mestre ou equivalente legal;
 
-b) Os titulares de grau de licenciado, detentores de um currículo escolar ou científico especialmente relevante que seja reconhecido como atestando capacidade para a realização deste ciclo de estudos pelo órgão científico legal e estatutariamente competente da universidade onde pretendem ser admitidos;
+b) Os titulares de grau de licenciado, detentores de um currículo escolar ou científico especialmente relevante que seja reconhecido como atestando capacidade para a realização deste ciclo de estudos pelo órgão científico legal e estatutariamente competente da universidade ou instituto universitário onde pretendem ser admitidos;
 
-c) Os detentores de um currículo escolar, científico ou profissional que seja reconhecido como atestando capacidade para a realização deste ciclo de estudos pelo órgão científico legal e estatutariamente competente da universidade onde pretendem ser admitidos.
+c) Os detentores de um currículo escolar, científico ou profissional, que seja reconhecido como atestando capacidade para a realização deste ciclo de estudos pelo órgão científico legal e estatutariamente competente da universidade ou instituto universitário onde pretendem ser admitidos.
 
 2 - As normas regulamentares a que se refere o artigo 38.º fixam as condições específicas para o ingresso neste ciclo de estudos.
 
-3 - O reconhecimento a que se referem as alíneas b) e c) do número anterior tem como efeito apenas o acesso ao ciclo de estudos conducente ao grau de doutor e não confere ao seu titular a equivalência ao grau de licenciado ou de mestre, ou ao seu reconhecimento.
+3 - O reconhecimento a que se referem as alíneas b) e c) do n.º 1 tem como efeito apenas o acesso ao ciclo de estudos conducente ao grau de doutor e não confere ao seu titular a equivalência ao grau de licenciado ou de mestre, ou ao seu reconhecimento
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
