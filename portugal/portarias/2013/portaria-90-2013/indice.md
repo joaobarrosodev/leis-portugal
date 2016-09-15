@@ -6,7 +6,9 @@
 
 [Artigo 2.º — Repartição da quota de espadarte do Oceano Atlântico a Norte de 5ºN](artigo-0002.md)
 
-[Artigo 3.º — Repartição da quota de espadarte no Oceano Atlântico a Sul de 5ºN](artigo-0003.md)
+[Artigo 2.º-A — Licença para o exercício da pesca com palangre de superfície no Mar Mediterrâneo](artigo-0002-a.md)
+
+[Artigo 3.º — Quota de espadarte do Oceano Atlântico a Sul de 5º N](artigo-0003.md)
 
 [Artigo 4.º — Gestão Conjunta das quotas de espadarte](artigo-0004.md)
 
