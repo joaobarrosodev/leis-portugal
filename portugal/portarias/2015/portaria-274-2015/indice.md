@@ -118,6 +118,8 @@
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Nível dos apoios](anexo-i/anexo.md)
 
 [Anexo II — Despesas elegíveis e não elegíveis](anexo-ii/anexo.md)
