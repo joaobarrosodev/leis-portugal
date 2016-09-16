@@ -46,6 +46,8 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Formação agrícola complementar](anexo-i/anexo.md)
 
 [Anexo II — Reduções e exclusões](anexo-ii/anexo.md)
