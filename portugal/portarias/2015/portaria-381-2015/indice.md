@@ -54,6 +54,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estrutura e conteúdo do plano de ação](anexo-i/anexo.md)
 
 [Anexo II — Tipologias de atividades do plano de ação](anexo-ii/anexo.md)
