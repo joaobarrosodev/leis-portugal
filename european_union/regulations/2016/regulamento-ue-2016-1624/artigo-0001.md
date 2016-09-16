@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+O presente regulamento cria uma Guarda Europeia de Fronteiras e Costeira para assegurar uma gestão europeia integrada das fronteiras externas, com vista gerir de forma eficiente a passagem das fronteiras externas. Esta gestão inclui responder aos desafios migratórios e às potenciais ameaças futuras nessas fronteiras, contribuindo assim para combater a criminalidade grave com dimensão transfronteiriça, para garantir um elevado nível de segurança na União, no pleno respeito dos direitos fundamentais, e de forma a salvaguardar ao mesmo tempo a livre circulação de pessoas no seu interior.

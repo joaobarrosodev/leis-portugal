@@ -1,0 +1,3 @@
+###### Artigo 26.º — Avaliação das atividades
+
+O diretor-executivo avalia os resultados das operações conjuntas e das intervenções rápidas nas fronteiras, bem como dos projetos-piloto, dos destacamentos das equipas de apoio à gestão dos fluxos migratórios e da cooperação operacional com países terceiros, e transmite ao conselho de administração os relatórios de avaliação exaustiva no prazo de 60 dias a contar do termo dessas atividades, acompanhados das observações do provedor de direitos fundamentais. O diretor-executivo efetua uma análise comparativa global desses resultados, tendo em vista a melhoria da qualidade, da coerência e da eficácia das futuras atividades e inclui-a no relatório anual de atividades da Agência.

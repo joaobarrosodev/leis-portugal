@@ -1,0 +1,11 @@
+###### Artigo 30.º — Reserva de escoltas para operações de regresso forçado
+
+1. A Agência constitui uma reserva de escoltas para operações de regresso forçado provenientes de organismos nacionais competentes, que realiza operações de regresso de acordo com os requisitos previstos no artigo 8.º, n.^os^ 4 e 5, da Diretiva 2008/115/CE, tendo recebido formação nos termos do artigo 36.º do presente regulamento.
+
+2. O conselho de administração, sob proposta do diretor-executivo, deve determina o perfil e o número de escoltas a disponibilizar para as operações de regresso forçado que integrarão a referida reserva. O mesmo procedimento é aplicável às alterações ulteriores dos perfis e do número total de agentes. Os Estados-Membros contribuem para a constituição da reserva, designando as escoltas das operações de regresso forçado correspondentes ao perfil definido. A reserva deve ser também constituída por escoltas para operações de regresso forçado com competência específica em matéria de proteção de crianças.
+
+3. O contributo dos Estados-Membros em escoltas para operações de regresso forçado no âmbito de operações e intervenções de regresso, para o ano seguinte, é planeado com base em negociações e acordos bilaterais e anuais entre a Agência e os Estados-Membros. Nos termos destes acordos, os Estados-Membros disponibilizam para destacamento, a pedido da Agência, as escoltas para operações de regresso forçado, exceto se se confrontarem com uma situação excecional que afete substancialmente o cumprimento de missões nacionais. Esse pedido é apresentado pelo menos 21 dias úteis antes do destacamento previsto, ou cinco dias úteis, no caso de uma intervenção rápida de regresso.
+
+4. Mediante pedido, a Agência disponibiliza essas escoltas aos Estados-Membros participantes, para escoltarem, em seu nome, retornados e participarem em operações e intervenções em matéria de regresso. A Agência disponibiliza escoltas para operações de regresso forçado com competência específica em matéria de proteção de crianças para operações de regresso que envolvam crianças.
+
+5. As escoltas para operações de regresso forçado permanecem sujeitas a medidas disciplinares do seu Estado-Membro de origem no decurso de uma operação de regresso ou intervenção de regresso.

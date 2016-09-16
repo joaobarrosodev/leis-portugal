@@ -1,0 +1,11 @@
+###### Artigo 29.º — Reserva de agentes de controlo dos regressos forçados
+
+1. A Agência constitui, após consulta ao provedor de direitos fundamentais, uma reserva de agentes de controlo dos regressos forçados provenientes de organismos competentes, que procede ao controlo dos regressos forçados nos termos do artigo 8.º, n.º 6, da Diretiva 2008/115/CE, tendo recebido formação nos termos do artigo 36.º do presente regulamento.
+
+2. O conselho de administração, sob proposta do diretor-executivo, determina o perfil e o número de agentes de controlo dos regressos forçados a disponibilizar para integrar o referido grupo. O mesmo procedimento é aplicável às alterações ulteriores dos perfis e do número total de agentes. Os Estados-Membros são responsáveis por contribuir para a constituição da reserva, designando os agentes de controlo dos regressos forçados correspondentes ao perfil definido. A reserva deve ser também constituída por agentes de controlo dos regressos forçados com competência específica em matéria de proteção de crianças.
+
+3. O contributo dos Estados-Membros em agentes de controlo dos regressos forçados para operações e intervenções de regresso, para o ano seguinte, é planeado com base em negociações e acordos bilaterais e anuais entre a Agência e os Estados-Membros. Nos termos destes acordos, os Estados-Membros disponibilizam, a pedido da Agência, os agentes de controlo dos regressos forçados para destacamento, exceto se se se confrontarem com uma situação excecional que afete substancialmente o cumprimento de missões nacionais. Esse pedido é apresentado pelo menos 21 dias úteis antes do destacamento previsto, ou cinco dias úteis, no caso de uma intervenção rápida de regresso.
+
+4. Mediante pedido, a Agência disponibiliza aos Estados-Membros participantes agentes de controlo dos regressos forçados para controlarem, em seu nome, a correta execução da operação de regresso e das intervenções de regresso durante a sua realização. A Agência disponibiliza agentes de controlo dos regressos forçados com competência específica em matéria de proteção de crianças para operações de regresso que envolvam crianças.
+
+5. Os agentes de controlo dos regressos forçados permanecem sujeitos a medidas disciplinares do seu Estado-Membro de origem no decurso de uma operação de regresso ou intervenção de regresso.

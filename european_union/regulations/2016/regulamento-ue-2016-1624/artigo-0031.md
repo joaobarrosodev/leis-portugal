@@ -1,0 +1,11 @@
+###### Artigo 31.º — Reservas de peritos em regresso
+
+1. A Agência constitui uma reserva de peritos em regresso provenientes de organismos nacionais competentes e do pessoal da Agência, que possuam as competências e experiência necessárias para a realização de atividades relacionadas com o regresso e que tenham recebido formação nos termos do artigo 36.º. Esses peritos são disponibilizados com vista à realização de funções específicas, nomeadamente a identificação de determinados grupos de nacionais de países terceiros, a obtenção de documentos de viagem de países terceiros e a facilitação da cooperação consular.
+
+2. O conselho de administração, sob proposta do diretor-executivo, determina o perfil e o número de peritos em regresso a disponibilizar para o referido grupo. O mesmo procedimento é aplicável às alterações ulteriores dos perfis e do número total de agentes. Os Estados-Membros contribuem para a constituição da reserva, designando os peritos correspondentes ao perfil definido. A reserva deve ser também constituída por peritos em regresso com competência específica no domínio da proteção de crianças.
+
+3. O contributo dos Estados-Membros em peritos em regresso no âmbito de operações e intervenções de regresso, para o ano seguinte, é planeado com base em negociações e acordos bilaterais e anuais entre a Agência e os Estados-Membros. Nos termos destes acordos, os Estados-Membros disponibilizam, a pedido da Agência, os peritos em regresso para destacamento, exceto se se confrontarem com uma situação excecional que afete substancialmente o cumprimento de missões nacionais. Esse pedido é apresentado pelo menos 21 dias úteis antes do destacamento previsto, ou cinco dias úteis, no caso de uma intervenção rápida de regresso.
+
+4. Mediante pedido, a Agência disponibiliza os peritos em matéria de regresso aos Estados-Membros que participam em operações e intervenções de regresso. A Agência disponibiliza peritos em matéria de regresso com competência específica no domínio da proteção de crianças para operações de regresso que envolvam crianças.
+
+5. Os peritos em regresso permanecem sujeitos a medidas disciplinares da Agência ou do seu Estado-Membro de origem no decurso de uma operação de regresso ou intervenção de regresso.

@@ -1,0 +1,9 @@
+###### Artigo 58.º — Pessoal
+
+1. São aplicáveis ao pessoal da Agência o Estatuto do Pessoal da União Europeia («Estatuto dos Funcionários») e o Regime Aplicável aos Outros Agentes da União Europeia («Regime Dos Outros Agentes»), estabelecidos pelo Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho [([^35])](http://publications.europa.eu/resource/cellar/65db3442-7bcf-11e6-b076-01aa75ed71a1.0019.03/DOC_1#ntr35-L_2016251PT.01000101-E0035), assim como as respetivas normas de execução aprovadas de comum acordo pelas instituições da União.
+
+2. Para efeitos dos artigos 12.º, 22.º e 32.º, n.º 2, apenas podem ser designados como agente de coordenação ou oficial de ligação os membros do pessoal da Agência sujeitos ao Estatuto dos Funcionários ou ao Título II do Regime Dos Outros Agentes. Para efeitos de aplicação do artigo 20.º, n.º 11, apenas os guardas de fronteira destacados ou outro pessoal competente podem ser designados para destacamento para as equipas europeias de guardas de fronteira e costeiros. A Agência designa os peritos nacionais que devem ser destacados para as equipas europeias de guardas de fronteira e costeiros nos termos do referido artigo.
+
+3. O conselho de administração adota as medidas de execução necessárias em acordo com a Comissão, nos termos do artigo 110.º do Estatuto dos Funcionários.
+
+4. O conselho de administração pode adotar disposições destinadas a permitir que guardas de fronteira ou outros agentes competentes dos Estados-Membros sejam destacados para a Agência. Essas disposições têm em conta os requisitos do artigo 20.º, n.º 11, em especial o facto de os guardas de fronteira destacados ou outro pessoal competente serem considerados membros das equipas e desempenharem as funções e os poderes previstos no artigo 40.º. Incluem também as condições de destacamento.

@@ -1,0 +1,3 @@
+###### Artigo 10.º — Obrigação de intercâmbio de informações
+
+Para que a Agência possa exercer as atribuições que lhe são conferidas pelo presente regulamento, em particular de modo a que possa acompanhar os fluxos migratórios para a União e dentro dela, e proceder à análise de risco e realizar avaliações da vulnerabilidade, a Agência e as autoridades nacionais responsáveis pela gestão das fronteiras e pelo regresso, incluindo as guardas costeiras na medida em que realizem controlos nas fronteiras, partilham, de forma atempada e rigorosa, todas as informações necessárias, nos termos do presente regulamento e demais legislação da União e nacional aplicável em matéria de intercâmbio de informações.
