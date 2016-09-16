@@ -94,6 +94,8 @@
 
 [Artigo 39.º — Entrada em vigor](artigo-0039.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis e não elegíveis do apoio «Instalação ou recuperação de galerias ripícolas»](anexo-i/anexo.md)
 
 [Anexo II — Despesas elegíveis e não elegíveis do apoio «Erradicação de espécies invasoras lenhosas»](anexo-ii/anexo.md)
