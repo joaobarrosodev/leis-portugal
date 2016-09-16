@@ -28,27 +28,35 @@ Taxas
 
 1 - O valor das taxas devidas pelo licenciamento e exercício da actividade de fornecedor e pelo pedido de inscrição no RNMB é o seguinte:
 
-a) Pelo licenciamento de fornecedor - (euro) 100;
+a) Licenciamento de fornecedor - (euro) 125;
 
-b) Pelo exercício da actividade de fornecedor - (euro) 50/ano;
+> Alterado pelo/a [Portaria n.º 248/2016](https://diariodarepublica.pt/dr/detalhe/portaria/248-2016-75341996), publicado em 2016-09-15.
 
-c) Pelo pedido de inscrição de pomares de semente, clones, misturas clonais e progenitores familiares - (euro) 1000.
+b) Exercício anual da actividade de fornecedor - (euro) 65;
 
-2 - O valor das taxas devidas pela certificação de MFR é o seguinte:
+c) Pedido de inscrição no Registo Nacional de Materiais de Base de Pomares de Semente, Clones, Mistura Coloniais e Progenitores Familiares - (euro) 1000;
 
-a) Pela certificação de sementes e partes de plantas - (euro) 5 por certificado;
+d) Certificação de MFR:
 
-b) Pela certificação da qualidade externa de plantas para arborização:
+i) Sementes e partes de plantas (por certificado) - (euro) 6;
 
-i) Pela primeira visita para certificação - (euro) 130;
+e) Certificação da qualidade externa de plantas para arborização:
 
-ii) Por cada visita suplementar - (euro) 180;
+i) Primeira visita para certificação - (euro) 140;
 
-iii) Por cada 100 plantas certificadas ou fracção - (euro) 0,13.
+ii) Cada visita suplementar - (euro) 190;
 
-3 - Os fornecedores licenciados ao abrigo do artigo 50.º do Decreto-Lei n.º 205/2003, de 12 de Setembro, estão isentos do pagamento da taxa referida na alínea a) do n.º 1 deste número.
+iii) Por cada 100 plantas certificadas ou fracção - (euro) 0,14.
 
-4 - Os fornecedores que cumpram os requisitos previstos no n.º 3 do artigo 35.º do Decreto-Lei n.º 205/2003, de 12 de Setembro, estão apenas sujeitos ao pagamento de uma taxa única pela emissão do certificado de qualidade externa de plantas destinadas a arborização, no montante de (euro) 0,24 por cada 1000 plantas ou fracção.
+2 - Os fornecedores licenciados ao abrigo do artigo 50.º do [Decreto-Lei n.º 205/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2003-505211), de 12 de Setembro, estão isentos do pagamento da taxa referida na alínea a) do n.º 1 deste número.
+
+3 - Os fornecedores que cumpram os requisitos previstos no n.º 3 do artigo 35.º do [Decreto-Lei n.º 205/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2003-505211), de 12 de Setembro, estão apenas sujeitos ao pagamento de uma taxa única pela emissão do certificado de qualidade externa de plantas destinadas a arborização, no montante de (euro) 0,50 por cada 1000 plantas ou fracção.
+
+> Alterado pelo/a [Portaria n.º 1405/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1405-2008-440515), publicado em 2008-12-04.
+
+4 - A taxa referida na alínea a) do n.º 1, já inclui o custo da inspeção inicial obrigatória decorrente da inscrição no registo oficial como operador económico.
+
+> Aditado pelo/a [Portaria n.º 248/2016](https://diariodarepublica.pt/dr/detalhe/portaria/248-2016-75341996), publicado em 2016-09-15.
 
 3.º
 
