@@ -74,6 +74,8 @@
 
 [Artigo 30.º — Entrada em vigor e produção de efeitos](artigo-0030.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 3.º)](anexo-i/anexo.md)
 
 [Anexo II — Despesas elegíveis e não elegíveis](anexo-ii/anexo.md)
