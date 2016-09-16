@@ -62,6 +62,8 @@
 
 [Artigo 26.º — Entrada em vigor e produção de efeitos](artigo-0026.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Sectores industriais enquadrados no PDR 2020](anexo-i/anexo.md)
 
 [Anexo II — Despesas elegíveis e não elegíveis](anexo-ii/anexo.md)
