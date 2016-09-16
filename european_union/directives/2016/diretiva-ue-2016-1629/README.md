@@ -1,0 +1,16 @@
+# Diretiva (UE) 2016/1629 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016
+
+Diretiva (UE) 2016/1629 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, que estabelece as prescrições
+
+- Identificador: `eu:celex:32016L1629:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02016L1629-20260101)
+- Registo no leis-portugal: `data/european_union/directives/2016/diretiva-ue-2016-1629.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2016-09-16 | Diretiva (UE) 2016/1629 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016 |
