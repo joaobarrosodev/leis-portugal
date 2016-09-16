@@ -74,6 +74,8 @@
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis e não elegíveis](anexo-i/anexo.md)
 
 [Anexo II — Níveis de apoio](anexo-ii/anexo.md)
