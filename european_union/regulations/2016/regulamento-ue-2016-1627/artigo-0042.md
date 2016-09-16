@@ -1,0 +1,3 @@
+###### Artigo 42.º — Documentação das capturas de atum-rabilho
+
+Os Estados-Membros responsáveis por explorações devem proibir o enjaulamento, para fins de cultura, do atum-rabilho não acompanhado pela documentação exigida pela ICCAT e em conformidade com o Regulamento (UE) n.º 640/2010 do Parlamento Europeu e do Conselho [([^18])](http://publications.europa.eu/resource/cellar/471330e3-7bd1-11e6-b076-01aa75ed71a1.0019.03/DOC_1#ntr18-L_2016252PT.01000101-E0018). Essa documentação deve ser exata e completa e deve estar confirmada e validada pelas autoridades do Estado-Membro ou da PCC dos navios de captura ou das armações.

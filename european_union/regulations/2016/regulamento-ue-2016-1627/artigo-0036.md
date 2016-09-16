@@ -1,0 +1,11 @@
+###### Artigo 36.º — Verificação pelos observadores regionais da ICCAT e abertura e realização de investigações
+
+1. O observador regional da ICCAT a bordo do navio de captura ou presente na armação, tal como previsto no artigo 51.º e no anexo VII, deve registar e comunicar informações sobre as operações de transferência efetuadas, observar e estimar as capturas transferidas e verificar os elementos comunicados na autorização prévia de transferência referida no artigo 33.º e na declaração de transferência ICCAT referida no artigo 38.º.
+
+2. Se as estimativas das capturas feitas pelo observador regional da ICCAT, pelas autoridades de controlo pertinentes e/ou pelo capitão do navio de captura ou pelo representante da armação diferirem em mais de 10 %, em número, ou se o registo vídeo carecer de qualidade ou não for suficientemente claro para permitir essas estimativas, o Estado-Membro responsável pelo navio de captura, pela exploração ou pela armação deve abrir uma investigação, a qual deve estar concluída antes do enjaulamento na exploração ou, em qualquer caso, no prazo de 96 horas. Enquanto os resultados dessa investigação não estiverem disponíveis, o enjaulamento não é autorizado, e a secção «Capturas» do BCD não é validada.
+
+3. No entanto, se o registo vídeo carecer de qualidade ou não for suficientemente claro para permitir uma estimativa do número, o operador pode pedir às autoridades do Estado de pavilhão do navio, da armação ou da exploração autorização para realizar uma nova operação de transferência e para fornecer o correspondente registo vídeo ao observador regional da ICCAT.
+
+4. Sem prejuízo das verificações efetuadas por um inspetor, os observadores regionais da ICCAT só assinam a declaração de transferência ICCAT se as suas observações estiverem em conformidade com as medidas de conservação e gestão da ICCAT e se as informações contidas na declaração de transferência forem coerentes com as suas observações, incluindo um registo vídeo conforme, como exigido pelo artigo 35.º, n.º 1. Devem assinar a referida declaração indicando claramente por escrito o seu nome e o seu número ICCAT.
+
+5. Os observadores regionais da ICCAT devem também verificar se a declaração de transferência ICCAT foi transmitida ao capitão do rebocador ou ao representante da exploração ou da armação.

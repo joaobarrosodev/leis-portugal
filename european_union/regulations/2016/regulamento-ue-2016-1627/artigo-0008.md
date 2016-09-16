@@ -1,0 +1,3 @@
+###### Artigo 8.º — Repartição das possibilidades de pesca
+
+Nos termos do artigo 17.º do Regulamento (UE) n.º 1380/2013, ao atribuírem as possibilidades de pesca de que dispõem, os Estados-Membros devem aplicar critérios transparentes e objetivos, incluindo critérios de natureza ambiental, social e económica, devem procurar distribuir de forma equitativa as quotas nacionais entre os diferentes segmentos da frota, tendo em consideração a pesca tradicional e artesanal, e devem conceder incentivos aos navios de pesca da União que utilizem artes de pesca seletivas ou técnicas de pesca com um impacto reduzido no ambiente.
