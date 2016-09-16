@@ -146,6 +146,8 @@
 
 [Artigo 62.º — Entrada em vigor](artigo-0062.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis e não elegíveis do apoio «Pequenos investimentos nas explorações agrícolas»](anexo-i/anexo.md)
 
 [Anexo II — Níveis de apoio do apoio «Pequenos investimentos nas explorações agrícolas»](anexo-ii/anexo.md)
