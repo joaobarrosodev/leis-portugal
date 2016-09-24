@@ -20,7 +20,11 @@ e) Motivo da reclamação.
 
 5 - O prazo para apresentação de reclamação conta-se a partir da data do respectivo concurso e é de 12 dias para os prémios de valor igual ou superior a (euro) 5000 e de 60 dias para os outros, salvo no caso de acumulação com prémios de valor superior a (euro) 5000, em que o prazo é de 12 dias.
 
-6 - O prazo é de caducidade, não sendo considerada qualquer reclamação que entre no Departamento de Jogos fora do prazo.
+6 - Sempre que se realizem os sorteios adicionais referidos no n.º 17 do artigo 10.º os prazos referidos no número anterior contam-se a partir da data da realização do respetivo sorteio adicional.
+
+7 - O prazo é de caducidade, não sendo considerada qualquer reclamação que entre no Departamento de Jogos fora do prazo.
+
+> Alterado pelo/a [Portaria n.º 228/2016 - Diário da República n.º 163/2016, Série I de 2016-08-25](https://diariodarepublica.pt/dr/detalhe/portaria/228-2016-75195060), em vigor a partir de 2016-09-24
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 127/2011 - Diário da República n.º 64/2011, Série I de 2011-03-31](https://diariodarepublica.pt/dr/detalhe/portaria/127-2011-277587), em vigor a partir de 2011-05-07
 
