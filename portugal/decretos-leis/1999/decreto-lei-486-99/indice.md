@@ -132,6 +132,8 @@
 
 [Artigo 23.º-D — Acta da assembleia geral](anexo/artigo-0023-d.md)
 
+[Artigo 23.º-E — Reagrupamento de ações](anexo/artigo-0023-e.md)
+
 [Artigo 24.º — Suspensão de deliberação social](anexo/artigo-0024.md)
 
 [Artigo 25.º — Aumento de capital social](anexo/artigo-0025.md)
