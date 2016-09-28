@@ -1,6 +1,6 @@
 #### ML13Equipamento blindado ou de proteção, construções e seus componentes, como se segue:
 
-a. Chapa blindada com qualquer uma das seguintes características:
+a. Chapa blindada metálica ou não com qualquer uma das seguintes características:
 
 1. Fabricada segundo uma norma ou especificação militar; ou
 
@@ -24,10 +24,10 @@ d. Fatos blindados ou vestuário de proteção e respetivos componentes, como se
 
 *Nota 2* *O ponto ML13.c. não abrange os capacetes de aço convencionais, não equipados, modificados ou concebidos para aceitar qualquer tipo de acessórios.*
 
-*Nota 3* *Os pontos ML13.c. e ML13.d. não abrangem os capacetes, os fatos blindados nem o vestuário de proteção quando acompanhem os seus utilizadores para proteção pessoal do próprio utilizador.*
+*Nota 3* *O ponto ML13.d. não abrange os fatos blindados nem o vestuário de proteção quando acompanhem os seus utilizadores para proteção pessoal do próprio utilizador.*
 
 *Nota 4* *Os únicos capacetes especialmente concebidos para pessoal das minas e armadilhas abrangidos pelo ponto ML13. são os especialmente concebidos para uso militar.*
 
 *N.B. 1* *Ver também o ponto 1A005 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
 
-*N.B. 2* *Para os “materiais fibrosos ou filamentosos” usados no fabrico de fatos e capacetes blindados, ver ponto 1C010 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
+*N.B. 2* *Para os "materiais fibrosos ou filamentosos" usados no fabrico de fatos e capacetes blindados, ver ponto 1C010 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*

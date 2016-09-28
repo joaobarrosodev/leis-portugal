@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros garantem que, aquando do cumprimento das formalidades de exportação de produtos relacionados com a defesa na estância aduaneira de tramitação da declaração de exportação, o exportador prove que foi obtida a necessária autorização de exportação.
 
-2. Sem prejuízo do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^10^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#E0010)), um Estado-Membro pode também, por um período não superior a 30 dias úteis, suspender o processo de exportação a partir do seu território dos produtos relacionados com a defesa recebidos de outro Estado-Membro ao abrigo de uma licença de transferência e incorporados noutro produto relacionado com a defesa ou, se necessário, impedir de qualquer outro modo que tais produtos saiam da Comunidade a partir do seu território, quando considerar que:
+2. Sem prejuízo do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^1^](http://publications.europa.eu/resource/cellar/97bcd76c-8159-4ef8-be3e-0f5d29df16b8.0015.02/DOC_1#E0001)), um Estado-Membro pode também, por um período não superior a 30 dias úteis, suspender o processo de exportação a partir do seu território dos produtos relacionados com a defesa recebidos de outro Estado-Membro ao abrigo de uma licença de transferência e incorporados noutro produto relacionado com a defesa ou, se necessário, impedir de qualquer outro modo que tais produtos saiam da Comunidade a partir do seu território, quando considerar que:
 
 a) Não foram tomadas em consideração informações pertinentes aquando da concessão da licença de exportação; ou
 

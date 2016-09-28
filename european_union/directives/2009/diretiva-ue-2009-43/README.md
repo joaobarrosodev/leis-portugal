@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-02-20 | DIRETIVA 2012/47/UE |
 | 2014-03-03 | DIRETIVA 2014/18/UE |
 | 2015-01-05 | DIRETIVA 2014/108/UE |
+| 2016-09-28 | DIRETIVA (UE) 2016/970 |

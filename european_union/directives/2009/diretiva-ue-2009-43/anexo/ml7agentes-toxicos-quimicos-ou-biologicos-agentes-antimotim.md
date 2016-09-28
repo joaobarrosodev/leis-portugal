@@ -1,16 +1,12 @@
-#### ML7Agentes tóxicos químicos ou biológicos, “agentes antimotim”, materiais radioativos, equipamento conexo, componentes e materiais a seguir indicados:
+#### ML7Agentes tóxicos químicos ou biológicos, "agentes antimotim", materiais radioativos, equipamento conexo, componentes e materiais a seguir indicados:
 
-a. Agentes biológicos ou materiais radioativos “adaptados para fins militares”, de modo a causar baixas em homens ou animais, danificar equipamento, causar danos a culturas ou ao ambiente; b.
+a. Agentes biológicos ou materiais radioativos "adaptados para fins militares", de modo a causar baixas em homens ou animais, danificar equipamento, causar danos a culturas ou ao ambiente;
 
 b. Agentes de guerra química (agentes Q), incluindo;
 
 1. Os seguintes agentes Q neurotóxicos:
 
-a. Alquil (metil, etil, n-propil ou isopropil) — fosfonofluoridatos de O-alquilo (igual ou inferior a C10, incluindo cicloalquilo), tais como:
-
-Sarim (GB) metilfosfonofluoridato de O-isopropilo (CAS 107-44-8); e
-
-Soman (GD): metilfosfonofluoridato de O-pinacolilo (CAS 96-64-0);
+a. Alquil (metil, etil, n-propil ou isopropil) -fosfonofluoridatos de O-alquilo (igual ou inferior a C10, incluindo cicloalquilo), tais como:
 
 b. N,N-dialquil (metil, etil, n-propil ou isopropil) fosforamidocianidatos de O-alquilo (igual ou inferior a C10, incluindo cicloalquilo), tais como:
 
@@ -62,7 +58,7 @@ a. Benzilato de 3-quinuclidinilo (BZ) (CAS 6581-06-2);
 
 a. 2-Cloro-4-fluorofenoxiacetato de butilo (LNF);
 
-b. Ácido 2,4,5-triclorofenoxiacético (CAS 93-76-5) misturado com ácido 2,4-diclorofenoxiacético (CAS 94-75-7) («agente laranja» (CAS 39277-47-9));
+b. Ácido 2,4,5-triclorofenoxiacético (CAS 93-76-5) misturado com ácido 2,4-diclorofenoxiacético (CAS 94-75-7) (agente laranja (CAS 39277-47-9));
 
 c. Precursores binários e precursores chave de agentes Q a seguir indicados:
 
@@ -74,11 +70,11 @@ c. Precursores binários e precursores chave de agentes Q a seguir indicados:
 
 4. Clorosoman: metilfosfonocloridato de O-pinacolilo (CAS 7040-57-5);
 
-d. “Agentes antimotim”, substâncias químicas constituintes ativas e suas combinações, que incluem:
+d. "Agentes antimotim", substâncias químicas constituintes ativas e suas combinações, que incluem:
 
 1. α-Bromobenzeneacetonitrilo, (Cianeto de bromobenzilo) (CA) (CAS 5798-79-8);
 
-2. [(2-clorofenil)metileno] propanodinitrilo, (ortoclorobenzilidenomalononitrilo(CS) (CAS 2698-41-1);
+2. [(2-clorofenil)metileno] propanodinitrilo, (ortoclorobenzilidenomalononitrilo (CS) (CAS 2698-41-1);
 
 3. 2-cloro-1-feniletanona, Cloreto de fenilacilo (ω-cloroacetofenona) (CN) (CAS 532-27-4);
 
@@ -88,19 +84,19 @@ d. “Agentes antimotim”, substâncias químicas constituintes ativas e suas c
 
 6. N-Nonanoilmorfolina, (MPA) (CAS 5299-64-9);
 
-*Nota 1* *O ponto ML7.d. não abrange os agentes “antimotim” embalados individualmente e utilizados para fins de autodefesa.*
+*Nota 1* *O ponto ML7.d. não abrange os "agentes antimotim" embalados individualmente e utilizados para fins de autodefesa.*
 
 *Nota 2* *O ponto ML7.d. não abrange substâncias químicas constituintes ativas e suas combinações identificadas e embaladas para fins de produção de alimentos ou médicos.*
 
 e. Equipamento especialmente concebido ou modificado para uso militar, concebido ou modificado para a disseminação de qualquer dos seguintes componentes, e especialmente concebidos para o mesmo:
 
-1. Materiais ou agentes abrangidos pelos pontos ML7.a. ML7.b ou ML7d.; ou
+1. Materiais ou agentes abrangidos pelos pontos ML7.a. ML7.b. ou ML7d.; ou
 
-2. Agentes Q fabricados com precursores abrangidos pelo ponto ML7.c.
+2. Agentes Q fabricados com precursores abrangidos pelo ponto ML7.c.;
 
 f. Equipamentos de proteção e de descontaminação especialmente concebidos ou modificados para uso militar e misturas químicas como se segue:
 
-1. Equipamento concebido ou modificado para a defesa contra os materiais abrangidos pelo ponto ML7.a. ML7.b. ou ML7.d, e componentes especialmente concebidos para o mesmo;
+1. Equipamento concebido ou modificado para a defesa contra os materiais abrangidos pelo ponto ML7.a. ML7.b. ou ML7.d., e componentes especialmente concebidos para o mesmo;
 
 2. Equipamento concebido ou modificado para a descontaminação de objetos contaminados com materiais abrangidos pelo ponto ML7.a. ou ML7.b. e componentes especialmente concebidos para o mesmo;
 
@@ -120,15 +116,15 @@ g. Equipamento especialmente concebido ou modificado para uso militar, concebido
 
 *N.B.* *Ver também o ponto 1A004 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
 
-h. “Biopolímeros” especialmente concebidos ou modificados para a deteção ou identificação de agentes Q abrangidos pelo ponto ML7.b. e culturas de células específicas usadas na sua produção;
+h. "Biopolímeros" especialmente concebidos ou modificados para a deteção ou identificação de agentes Q abrangidos pelo ponto ML7.b. e culturas de células específicas usadas na sua produção;
 
-i. “Biocatalisadores” para a descontaminação ou degradação de agentes Q, e sistemas biológicos para os mesmos, a seguir indicados:
+i. "Biocatalisadores" para a descontaminação ou degradação de agentes Q, e sistemas biológicos para os mesmos, a seguir indicados:
 
-1. “Biocatalisadores” especialmente concebidos para a descontaminação ou degradação de agentes Q abrangidos pelo ponto ML7.b., e resultantes duma seleção laboratorial controlada ou da manipulação genética de sistemas biológicos;
+1. "Biocatalisadores" especialmente concebidos para a descontaminação ou degradação de agentes Q abrangidos pelo ponto ML7.b., e resultantes duma seleção laboratorial controlada ou da manipulação genética de sistemas biológicos;
 
-2. Sistemas biológicos que contenham a informação genética específica para a produção de “biocatalisadores” abrangidos pelo ponto ML7.i.1., a seguir indicados:
+2. Sistemas biológicos que contenham a informação genética específica para a produção de "biocatalisadores" abrangidos pelo ponto ML7.i.1., a seguir indicados:
 
-a. “Vetores de expressão”;
+a. "Vetores de expressão";
 
 b. Vírus;
 
@@ -166,6 +162,6 @@ c. Culturas de células.
 
 *o.* *Iodoacetona (CAS 3019-04-3);*
 
-*p.* *Cloropicrina (CAS 76-06-2). Ver o ponto 1C450.a.7. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia;*
+*p.* *Cloropicrina (CAS 76-06-2). Ver o ponto 1C450.a.7. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
 
 *Nota 2* *As culturas de células e os sistemas biológicas referidos nos pontos ML7.h. e ML7.i.2. constituem matéria exclusiva desses pontos, que não abrangem as células nem os sistemas biológicos destinados a utilização civil, por exemplo no âmbito agrícola, farmacêutico, médico, veterinário, ambiental, da gestão de resíduos ou da indústria alimentar.*

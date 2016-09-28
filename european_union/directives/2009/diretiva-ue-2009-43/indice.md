@@ -68,11 +68,11 @@
 
 ## ANEXO
 
-[Lista de produtos relacionados com a defesa](anexo/lista-de-produtos-relacionados-com-a-defesa.md)
+[Lista de Produtos relacionados com a Defesa](anexo/lista-de-produtos-relacionados-com-a-defesa.md)
 
-[ML1Armas de canos de alma lisa de calibre inferior a 20 mm, outras armas e armas automáticas de calibre igual ou inferior a 12,7 mm (calibre 0,50 polegada) e acessórios, como se segue, e componentes especialmente concebidos para as mesmas:](anexo/ml1armas-de-canos-de-alma-lisa-de-calibre-inferior-a-20-mm-o.md)
+[ML1Armas de canos de alma lisa de calibre inferior a 20 mm, outras armas e armas automáticas de calibre igual ou inferior a 12,7 mm (calibre 0,50 polegadas) e acessórios, como se segue, e componentes especialmente concebidos para as mesmas:](anexo/ml1armas-de-canos-de-alma-lisa-de-calibre-inferior-a-20-mm-o.md)
 
-[ML2Armas de cano de alma lisa de calibre igual ou superior a 20 mm, outras armas ou armamento de calibre superior a 12,7 mm (calibre 0,50 polegada), lançadores e acessórios, como se segue, e componentes especialmente concebidos para os mesmos:](anexo/ml2armas-de-cano-de-alma-lisa-de-calibre-igual-ou-superior-a.md)
+[ML2Armas de cano de alma lisa de calibre igual ou superior a 20 mm, outras armas ou armamento de calibre superior a 12,7 mm (calibre 0,50 polegadas), lançadores e acessórios, como se segue, e componentes especialmente concebidos para os mesmos:](anexo/ml2armas-de-cano-de-alma-lisa-de-calibre-igual-ou-superior-a.md)
 
 [ML3Munições e dispositivos de ajustamento de espoletas, como se segue, e respetivos componentes especialmente concebidos para o efeito:](anexo/ml3municoes-e-dispositivos-de-ajustamento-de-espoletas-como.md)
 
@@ -86,9 +86,9 @@
 
 [Nota técnica](anexo/nota-tecnica-2.md)
 
-[ML7Agentes tóxicos químicos ou biológicos, “agentes antimotim”, materiais radioativos, equipamento conexo, componentes e materiais a seguir indicados:](anexo/ml7agentes-toxicos-quimicos-ou-biologicos-agentes-antimotim.md)
+[ML7Agentes tóxicos químicos ou biológicos, "agentes antimotim", materiais radioativos, equipamento conexo, componentes e materiais a seguir indicados:](anexo/ml7agentes-toxicos-quimicos-ou-biologicos-agentes-antimotim.md)
 
-[ML8“Materiais energéticos” e substâncias com eles relacionadas, a seguir indicados:](anexo/ml8materiais-energeticos-e-substancias-com-eles-relacionadas.md)
+[ML8"Materiais energéticos" e substâncias com eles relacionadas, a seguir indicados:](anexo/ml8-materiais-energeticos-e-substancias-com-eles-relacionada.md)
 
 [Notas técnicas](anexo/notas-tecnicas.md)
 
@@ -100,17 +100,17 @@
 
 [Nota técnica](anexo/nota-tecnica-4.md)
 
-[ML10“Aeronaves”, “veículos mais leves que o ar”, veículos aéreos não tripulados (“UAV”), motores aeronáuticos e equipamento para “aeronaves”, componentes e equipamentos associados, especialmente concebidos ou modificados para uso militar.](anexo/ml10aeronaves-veiculos-mais-leves-que-o-ar-veiculos-aereos-n.md)
+[ML10"Aeronaves", "veículos mais leves que o ar", veículos aéreos não tripulados ("UAV"), motores aeronáuticos e equipamento para "aeronaves", componentes e equipamentos associados, especialmente concebidos ou modificados para uso militar.](anexo/ml10-aeronaves-veiculos-mais-leves-que-o-ar-veiculos-aereos.md)
 
 [Nota técnica](anexo/nota-tecnica-5.md)
 
-[ML11Equipamento eletrónico, “veículos espaciais” e componentes, não incluídos noutros pontos da Lista Militar Comum da União Europeia, como se segue:](anexo/ml11equipamento-eletronico-veiculos-espaciais-e-componentes.md)
+[ML11Equipamento eletrónico, "veículos espaciais" e componentes, não incluídos noutros pontos da Lista Militar Comum da União Europeia, como se segue:](anexo/ml11equipamento-eletronico-veiculos-espaciais-e-componentes.md)
 
 [ML12Sistemas de armas de energia cinética de alta velocidade e equipamento associado, como se segue, e componentes especialmente concebidos para os mesmos:](anexo/ml12sistemas-de-armas-de-energia-cinetica-de-alta-velocidade.md)
 
 [ML13Equipamento blindado ou de proteção, construções e seus componentes, como se segue:](anexo/ml13equipamento-blindado-ou-de-protecao-construcoes-e-seus-c.md)
 
-#### ML14Equipamento especializado para treino militar ou para simulação de cenários militares, simuladores especialmente concebidos para treino na utilização de qualquer arma de fogo especificada nos pontos ML1 ou ML2, e componentes e acessórios especialmente concebidos para os mesmos.
+#### ML14'Equipamento especializado para treino militar' ou para simulação de cenários militares, simuladores especialmente concebidos para treino na utilização de qualquer arma de fogo especificada nos pontos ML1 ou ML2, e componentes e acessórios especialmente concebidos para os mesmos.
 
 [Nota técnica](anexo/nota-tecnica-6.md)
 
@@ -118,120 +118,26 @@
 
 [ML16Peças forjadas, vazadas e outros produtos inacabados que tenham sido especialmente concebidos para os produtos especificados nos pontos ML1 a ML4, ML6, ML9, ML10, ML12 ou ML19.](anexo/ml16pecas-forjadas-vazadas-e-outros-produtos-inacabados-que.md)
 
-[ML17Equipamentos, materiais e «bibliotecas» diversos, como se segue, e componentes especialmente concebidos para os mesmos:](anexo/ml17equipamentos-materiais-e-bibliotecas-diversos-como-se-se.md)
+[ML17Equipamentos, materiais e "bibliotecas" diversos, como se segue, e componentes especialmente concebidos para os mesmos:](anexo/ml17equipamentos-materiais-e-bibliotecas-diversos-como-se-se.md)
 
 [Nota técnica](anexo/nota-tecnica-7.md)
 
 [Notas técnicas](anexo/notas-tecnicas-3.md)
 
-[ML18Equipamento de produção e componentes, como se segue:](anexo/ml18equipamento-de-producao-e-componentes-como-se-segue.md)
+[ML18Equipamento de 'produção' e componentes, como se segue:](anexo/ml18equipamento-de-producao-e-componentes-como-se-segue.md)
 
 [Nota técnica](anexo/nota-tecnica-8.md)
 
 [ML19Sistemas de armas de energia dirigida (DEW), equipamento conexo ou de contramedidas e modelos de ensaio, como se segue, e componentes especialmente concebidos para os mesmos:](anexo/ml19sistemas-de-armas-de-energia-dirigida-dew-equipamento-co.md)
 
-[ML20Equipamentos criogénicos e “supercondutores” como se segue, e acessórios e componentes especialmente concebidos para os mesmos:](anexo/ml20equipamentos-criogenicos-e-supercondutores-como-se-segue.md)
+[ML20Equipamentos criogénicos e "supercondutores" como se segue, e acessórios e componentes especialmente concebidos para os mesmos:](anexo/ml20equipamentos-criogenicos-e-supercondutores-como-se-segue.md)
 
-[ML21“Software”, como se segue:](anexo/ml21software-como-se-segue.md)
+[ML21"Software", como se segue:](anexo/ml21-software-como-se-segue.md)
 
-[ML22“Tecnologia”, como se segue:](anexo/ml22tecnologia-como-se-segue.md)
+[ML22"Tecnologia", como se segue:](anexo/ml22-tecnologia-como-se-segue.md)
 
 [DEFINIÇÕES DOS TERMOS EMPREGUES NA PRESENTE LISTA](anexo/definicoes-dos-termos-empregues-na-presente-lista.md)
 
-[ML7“Adaptado para fins militares”](anexo/ml7adaptado-para-fins-militares.md)
-
-[ML8“Aditivos”](anexo/ml8aditivos.md)
-
-[ML8, 10, 14“Aeronave”](anexo/ml8-10-14aeronave.md)
-
-[ML4, 10“Aeronaves civis”](anexo/ml4-10aeronaves-civis.md)
-
-[ML7“Agentes antimotim”](anexo/ml7agentes-antimotim.md)
-
-[ML7, 22“Biocatalisadores”](anexo/ml7-22biocatalisadores.md)
-
-[Nota técnica](anexo/nota-tecnica-9.md)
-
-[ML7, 22“Biopolímeros”](anexo/ml7-22biopolimeros.md)
-
-[Notas técnicas](anexo/notas-tecnicas-4.md)
-
-[ML21, 22“Desenvolvimento”](anexo/ml21-22desenvolvimento.md)
-
-[ML22“Do domínio público”](anexo/ml22do-dominio-publico.md)
-
-[ML8, 18“Explosivos”](anexo/ml8-18explosivos.md)
-
-[ML22“Investigação científica fundamental”](anexo/ml22investigacao-cientifica-fundamental.md)
-
-[ML9, 19“Laser”](anexo/ml9-19laser.md)
-
-[ML 8“Materiais energéticos”](anexo/ml-8materiais-energeticos.md)
-
-[ML13“Materiais fibrosos ou filamentosos”:](anexo/ml13materiais-fibrosos-ou-filamentosos.md)
-
-[ML22“Necessário”](anexo/ml22necessario.md)
-
-[ML 17“Pilha de combustível”](anexo/ml-17pilha-de-combustivel.md)
-
-[ML8“Precursores”](anexo/ml8precursores.md)
-
-[ML18, 21, 22“Produção”](anexo/ml18-21-22producao.md)
-
-[ML4, 8“Produto(s) pirotécnico(s)”](anexo/ml4-8produto-s-pirotecnico-s.md)
-
-[ML8“Propergóis”](anexo/ml8propergois.md)
-
-[ML19“Qualificados para uso espacial”](anexo/ml19qualificados-para-uso-espacial.md)
-
-[ML17“Reator nuclear”](anexo/ml17reator-nuclear.md)
-
-[ML17“Robô”](anexo/ml17robo.md)
-
-[ML21“Software”](anexo/ml21software.md)
-
-[ML20“Supercondutores”](anexo/ml20supercondutores.md)
-
-[Nota técnica](anexo/nota-tecnica-10.md)
-
-[ML22“Tecnologia”](anexo/ml22tecnologia.md)
-
-[Notas técnicas](anexo/notas-tecnicas-5.md)
-
-[ML17“Terminais”](anexo/ml17terminais.md)
-
-[Nota técnica](anexo/nota-tecnica-11.md)
-
-[ML15“Tubos intensificadores de imagem de primeira geração”](anexo/ml15tubos-intensificadores-de-imagem-de-primeira-geracao.md)
-
-[ML21, 22“Utilização”](anexo/ml21-22utilizacao.md)
-
-[ML10“Veículo aéreo não tripulado” (“UAV”)](anexo/ml10veiculo-aereo-nao-tripulado-uav.md)
-
-[ML 11“Veículos espaciais”](anexo/ml-11veiculos-espaciais.md)
-
-[ML10“Veículos mais leves do que o ar”](anexo/ml10veiculos-mais-leves-do-que-o-ar.md)
-
-[ML7“Vetores de expressão”](anexo/ml7vetores-de-expressao.md)
-
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0001)) Parecer emitido em 23 de Outubro de 2008 (ainda não publicado no Jornal Oficial).
-
-> ([^2^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 16 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 23 de Abril de 2009.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0003)) JO L 88 de 29.3.2007, p. 58.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0004)) JO L 338 de 9.12.1997, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0005)) JO L 256 de 13.9.1991, p. 51.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0006)) JO L 121 de 15.5.1993, p. 20.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0007)) JO L 335 de 13.12.2008, p. 99.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0009)) JO C 321 de 31.12.2003, p. 1.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/88eda6f6-26fb-4c66-8547-43e24534f695.0014.02/DOC_1#src.E0010)) JO L 302 de 19.10.1992, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/97bcd76c-8159-4ef8-be3e-0f5d29df16b8.0015.02/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1.

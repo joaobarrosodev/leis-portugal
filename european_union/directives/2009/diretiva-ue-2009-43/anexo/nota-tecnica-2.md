@@ -1,6 +1,6 @@
 #### Nota técnica
 
-*Para efeitos do ponto ML6 a., «veículos terrestres» abrange os reboques.*
+*Para efeitos do ponto ML6.a., o termo veículos terrestres abrange os reboques.*
 
 b. Outros veículos terrestres e seus componentes, como se segue:
 
@@ -10,7 +10,7 @@ a. Serem fabricados ou equipados com materiais ou componentes que confiram prote
 
 b. Disporem de transmissão que imprima simultaneamente tração às rodas dianteiras e traseiras, incluindo os veículos equipados de rodas adicionais para efeitos de suporte de carga, quer sejam motrizes quer não;
 
-c. Terem um Peso Total Autorizado em Carga (PTAC) superior a 4 500 kg. e
+c. Terem um Peso Total Autorizado em Carga (PTAC) superior a 4 500 kg; e
 
 d. Serem concebidos ou modificados para utilização fora de estrada;
 
