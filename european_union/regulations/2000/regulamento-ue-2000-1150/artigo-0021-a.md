@@ -1,3 +1,0 @@
-###### Artigo 21.ºA
-
-A taxa prevista no artigo 11.º do presente regulamento com a redacção anterior à entrada em vigor do Regulamento (CE, Euratom) n.º 2028/2004 do Conselho, de 16 Novembro de 2004, que altera o Regulamento (CE, Euratom) n.º 1150/2000 relativo à aplicação da Decisão 94/728/CE, Euratom relativa ao sistema dos recursos próprios das Comunidades ([^17^](http://publications.europa.eu/resource/cellar/191ffb1b-7431-40f4-afc4-ba1e53788046.0015.03/DOC_1#E0017)), continuará a aplicar-se para efeitos do cálculo dos juros de mora nos casos em que a data de vencimento ocorra antes do final do mês em que o Regulamento (CE, Euratom) n.º 2028/2004 entra em vigor.
