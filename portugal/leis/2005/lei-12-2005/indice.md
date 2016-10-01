@@ -45,3 +45,5 @@
 [Artigo 21.º — Relatório sobre a aplicação da lei](artigo-0021.md)
 
 [Artigo 22.º — Regulamentação](artigo-0022.md)
+
+[Assinatura](assinatura.md)
