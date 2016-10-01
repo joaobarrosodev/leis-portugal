@@ -25,3 +25,5 @@ g) Estudos de impacte ambiental e avaliações de risco relativas a elementos am
 5 - As autoridades públicas devem garantir que, em caso de ameaça iminente para a saúde humana ou o ambiente, causada por acção humana ou por fenómenos naturais, sejam divulgadas imediatamente todas as informações na posse das autoridades públicas ou detidas em seu nome que permitam às populações em risco tomar medidas para evitar ou reduzir os danos decorrentes dessa ameaça.
 
 6 - À divulgação da informação aplicam-se os fundamentos de indeferimento do pedido de acesso à informação estabelecidos pela presente lei.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

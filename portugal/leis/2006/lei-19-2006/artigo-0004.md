@@ -15,3 +15,5 @@ e) Informar o público sobre o direito de acesso à informação e prestar apoio
 f) Adoptar procedimentos que garantam a uniformização da informação sobre ambiente de forma a assegurar informação exacta, actualizada e comparável.
 
 2 - As medidas referidas no número anterior devem ser adoptadas, quando aplicável, com recurso a meios electrónicos.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

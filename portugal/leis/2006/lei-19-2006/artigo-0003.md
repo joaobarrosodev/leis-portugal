@@ -29,3 +29,5 @@ d) «Informação detida em nome de uma autoridade pública» a informação sob
 e) «Público» uma ou mais pessoas singulares ou colectivas, associações, grupos e organizações representativas, designadamente organizações não governamentais de ambiente;
 
 f) «Requerente» qualquer pessoa singular ou colectiva que solicite informações sobre o ambiente.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

@@ -31,3 +31,5 @@ h) A protecção do ambiente a que a informação se refere, designadamente a lo
 7 - Os fundamentos de indeferimento referidos nas alíneas a), d), f), g) e h) do número anterior não podem ser invocados quando o pedido de informação incida sobre emissões para o ambiente.
 
 8 - Os fundamentos de indeferimento previstos no presente artigo devem ser interpretados de forma restritiva pelas autoridades públicas, ponderando o interesse público servido pela divulgação da informação e os interesses protegidos que fundamentam o indeferimento.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

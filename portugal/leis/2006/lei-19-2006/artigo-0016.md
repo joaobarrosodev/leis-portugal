@@ -7,3 +7,5 @@
 3 - As organizações não governamentais de ambiente e equiparadas abrangidas pela Lei n.º 35/98, de 18 de Julho, gozam de uma redução de 50% no pagamento das taxas devidas pelo acesso à informação sobre ambiente.
 
 4 - As autoridades públicas afixam em local visível e no sítio da Internet, quando disponível, a tabela de taxas, bem como informação sobre isenção, redução ou dispensa de pagamento.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01
