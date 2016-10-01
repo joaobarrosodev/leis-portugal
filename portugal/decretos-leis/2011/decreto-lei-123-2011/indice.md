@@ -76,6 +76,8 @@
 
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 23.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 23.º)](anexo-ii/anexo.md)
