@@ -10,11 +10,11 @@ c) Implementar medidas personalizadas de acompanhamento, avaliação e controlo 
 
 d) Prestar apoio e acompanhamento personalizado ao beneficiário na aquisição de estratégias de aproximação ao mercado de trabalho ou outras intervenções promotoras da empregabilidade, nomeadamente através da orientação, formação e acompanhamento dos esforços de procura activa e melhoria das condições de empregabilidade a desenvolver pelo beneficiário;
 
-e) Convocar os beneficiários das prestações de desemprego para comparência periódica no serviço público de emprego;
+e) Convocar os beneficiários das prestações de desemprego para comparência no serviço público de emprego, ou outro local a definir em função do objetivo e proximidade com a residência do beneficiário, no âmbito de ações de controlo não periódicas, acompanhamento personalizado e avaliação;
 
 f) Proceder à qualificação do emprego como conveniente e do trabalho como socialmente necessário;
 
-g) Avaliar a justificação das faltas de comparência do beneficiário a convocatória do serviço público de emprego e à apresentação quinzenal;
+g) Avaliar a justificação das faltas de comparência do beneficiário a convocatória do serviço público de emprego;
 
 h) Avaliar a justificação da recusa de emprego conveniente e da recusa, desistência ou exclusão de trabalho socialmente necessário ou formação profissional;
 
@@ -37,6 +37,8 @@ j) Aplicar advertência escrita e decidir da anulação da inscrição no centro
 8 - Em caso de ausência de acesso à caixa postal eletrónica, deve ser efetuada nova transmissão eletrónica de dados, no prazo de 3 dias seguintes ao respetivo conhecimento por parte do centro de emprego que tenha procedido à emissão da notificação, considerando-se esta efetuada no 3.º dia posterior à data do segundo envio, salvo nos casos em que se comprove que o beneficiário comunicou a alteração daquela ao centro de emprego ou que demonstre ter sido impossível essa comunicação.
 
 9 - Para o exercício da sua função de verificação e controlo das situações de desemprego, os centros de emprego podem estabelecer formas concertadas de cooperação com outras entidades.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/34-2016-75194223), em vigor a partir de 2016-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 13/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2013-256986), em vigor a partir de 2013-02-01
 

@@ -44,7 +44,7 @@
 
 [Artigo 16.º — Plano pessoal de emprego](artigo-0016.md)
 
-[Artigo 17.º — Dever de apresentação quinzenal](artigo-0017.md)
+[Artigo 17.º — Acompanhamento personalizado para o emprego](artigo-0017.md)
 
 ### Capítulo III — Condições de atribuição das prestações
 

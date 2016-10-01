@@ -45,19 +45,3 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido na Lei n.º 32/2002, de 20 de Dezembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a [Decreto-Lei n.º 167-E/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-e-2013-164427), em vigor a partir de 2014-01-01
-
-> Alterado pelo/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
-
-> Alterado pelo/a [Decreto-Lei n.º 13/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2013-256986), em vigor a partir de 2013-02-01
-
-> Alterado pelo/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
-
-> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 72/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2010-335467), em vigor a partir de 2010-07-01
-
-> Alterado pelo/a Artigo 6.º do/a [Lei n.º 5/2010 - Diário da República n.º 87/2010, Série I de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/lei/5-2010-613928), em vigor a partir de 2010-04-29
-
-> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 68/2009 - Diário da República n.º 56/2009, Série I de 2009-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2009-605538), em vigor a partir de 2009-04-01
-
-> Alterado pelo/a [Declaração de Rectificação n.º 85/2006 - Diário da República n.º 249/2006, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/85-2006-552335), em vigor a partir de 2007-01-01
