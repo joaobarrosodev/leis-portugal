@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-11-13 | REGULAMENTO (CE) N. o 1053/2009 |
 | 2011-12-25 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1369/2011 |
 | 2014-01-01 | Regulamento de Execução (UE) n. o 994/2013 |
+| 2016-10-01 | REGULAMENTO DE EXECUÇÃO (UE) 2015/2000 |
