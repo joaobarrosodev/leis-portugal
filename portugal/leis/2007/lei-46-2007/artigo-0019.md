@@ -11,3 +11,5 @@ b) Indicar as razões de recusa, total ou parcial, de reutilização do document
 3 - O dever de indicar as razões de recusa compreende a indicação da pessoa singular ou colectiva titular do direito de autor ou de direitos conexos sobre o documento, quando essa titularidade constitua o fundamento da recusa da reutilização pretendida.
 
 4 - O prazo previsto no n.º 1 pode ser prorrogado uma vez, por igual período, nos casos de pedidos extensos ou complexos, mediante notificação ao requerente nos cinco dias subsequentes à recepção do pedido.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

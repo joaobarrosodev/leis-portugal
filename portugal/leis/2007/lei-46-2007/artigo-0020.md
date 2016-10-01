@@ -13,3 +13,5 @@
 6 - Devem ser introduzidos regimes diferenciados de preços consoante os documentos sejam reutilizados para fins comerciais ou não comerciais, sendo gratuita a reutilização de documentos para fins educativos ou de investigação e desenvolvimento.
 
 7 - As condições de reutilização e os valores cobrados não devem restringir desnecessariamente as possibilidades de reutilização, não podendo a entidade requerida, por essa via, discriminar categorias de reutilização equivalentes ou limitar a concorrência.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

@@ -9,3 +9,5 @@
 4 - Todos os membros têm direito a ajudas de custo e ao reembolso de despesas com transportes e com telecomunicações nos termos previstos para o cargo de director-geral.
 
 5 - Nas deslocações das personalidades designadas pelos Governos das Regiões Autónomas o abono das ajudas de custo será processado segundo o regime vigente nas respectivas administrações regionais.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

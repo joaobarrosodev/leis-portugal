@@ -23,3 +23,5 @@ h) Um membro designado, de entre os seus vogais, pela Comissão Nacional de Prot
 3 - Os membros da CADA tomam posse perante o Presidente da Assembleia da República nos 10 dias seguintes à publicação da respectiva lista na 1.ª série do Diário da República.
 
 4 - Os mandatos são de dois anos, renováveis, e cessam com a posse dos novos titulares.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

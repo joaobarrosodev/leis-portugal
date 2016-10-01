@@ -9,3 +9,5 @@
 4 - Se o pedido não for suficientemente preciso, a entidade requerida deve, no prazo de cinco dias, indicar ao requerente essa deficiência e convidá-lo a supri-la em prazo fixado para o efeito.
 
 5 - Os órgãos e entidades a que se refere o artigo 4.º prestarão, através dos seus funcionários, assistência ao público na identificação dos documentos pretendidos, designadamente informando sobre a forma de organização e utilização dos seus arquivos e registos.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

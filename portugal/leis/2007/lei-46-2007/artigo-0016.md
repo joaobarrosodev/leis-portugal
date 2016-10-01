@@ -15,3 +15,5 @@ c) Pessoas colectivas públicas ou privadas que se dediquem à prestação de ac
 4 - A troca de documentos entre as entidades referidas no artigo 4.º, exclusivamente no desempenho das suas funções, não constitui reutilização.
 
 5 - Salvo acordo da Administração, quem reutilizar documentos administrativos não deve alterar a informação neles vertida, nem deve permitir que o seu sentido seja desvirtuado e deve mencionar sempre as fontes, bem como a data da última actualização dessa informação.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

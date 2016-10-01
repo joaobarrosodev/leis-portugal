@@ -13,3 +13,5 @@
 6 - Um terceiro só tem direito de acesso a documentos administrativos que contenham segredos comerciais, industriais ou sobre a vida interna de uma empresa se estiver munido de autorização escrita desta ou demonstrar interesse directo, pessoal e legítimo suficientemente relevante segundo o princípio da proporcionalidade.
 
 7 - Os documentos administrativos sujeitos a restrições de acesso são objecto de comunicação parcial sempre que seja possível expurgar a informação relativa à matéria reservada.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

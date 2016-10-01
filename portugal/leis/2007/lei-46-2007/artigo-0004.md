@@ -23,3 +23,5 @@ a) A respectiva actividade seja financiada maioritariamente por alguma das entid
 b) A respectiva gestão esteja sujeita a um controlo por parte de alguma das entidades referidas no número anterior ou no presente número;
 
 c) Os respectivos órgãos de administração, de direcção ou de fiscalização sejam compostos, em mais de metade, por membros designados por alguma das entidades referidas no número anterior ou no presente número.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

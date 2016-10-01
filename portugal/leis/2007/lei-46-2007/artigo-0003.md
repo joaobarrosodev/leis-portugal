@@ -11,3 +11,5 @@ b) «Documento nominativo» o documento administrativo que contenha, acerca de p
 a) As notas pessoais, esboços, apontamentos e outros registos de natureza semelhante;
 
 b) Os documentos cuja elaboração não releve da actividade administrativa, designadamente referentes à reunião do Conselho de Ministros e de secretários de Estado, bem como à sua preparação.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

@@ -25,3 +25,5 @@ d) Perda do mandato.
 6 - Perdem o mandato os membros da CADA que venham a ser abrangidos por incapacidade ou incompatibilidade prevista na lei, ou que faltem, no mesmo ano civil, a três reuniões consecutivas ou a seis interpoladas, salvo motivo justificado.
 
 7 - A perda do mandato é objecto de deliberação a publicar na 2.ª série do Diário da República.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

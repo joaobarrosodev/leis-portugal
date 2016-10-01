@@ -9,3 +9,5 @@
 4 - O juiz tem sempre competência para arbitrar uma indemnização a quem entenda ter a ela direito.
 
 5 - Da decisão final do juiz cabe recurso per saltum para o Supremo Tribunal Administrativo, que decidirá de direito.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

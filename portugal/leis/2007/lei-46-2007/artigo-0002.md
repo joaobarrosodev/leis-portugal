@@ -9,3 +9,5 @@
 4 - O regime de exercício do direito dos cidadãos a serem informados pela Administração sobre o andamento dos processos em que sejam directamente interessados e a conhecer as resoluções definitivas que sobre eles forem tomadas consta de legislação própria.
 
 5 - O acesso aos documentos notariais e registrais, aos documentos de identificação civil e criminal e aos documentos depositados em arquivos históricos rege-se por legislação própria.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01

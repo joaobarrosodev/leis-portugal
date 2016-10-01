@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01
+
 [Artigo 1.º — Administração aberta](artigo-0001.md)
 
 [Artigo 2.º — Objecto](artigo-0002.md)
@@ -26,7 +28,11 @@
 
 ### Capítulo II — Exercício do direito de acesso e de reutilização dos documentos administrativos
 
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01
+
 #### Secção I — Direito de acesso
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01
 
 [Artigo 11.º — Forma do acesso](artigo-0011.md)
 
@@ -39,6 +45,8 @@
 [Artigo 15.º — Direito de queixa](artigo-0015.md)
 
 #### Secção II — Da reutilização dos documentos
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01
 
 [Artigo 16.º — Princípio geral](artigo-0016.md)
 
@@ -60,6 +68,8 @@
 
 ### Capítulo III — CADA
 
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01
+
 [Artigo 25.º — Natureza](artigo-0025.md)
 
 [Artigo 26.º — Composição](artigo-0026.md)
@@ -77,6 +87,8 @@
 [Artigo 32.º — Serviços de apoio](artigo-0032.md)
 
 ### Capítulo IV — Contra-ordenações
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01
 
 [Artigo 33.º — Contra-ordenações](artigo-0033.md)
 

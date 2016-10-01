@@ -11,3 +11,5 @@
 5 - Recebido o relatório referido no número anterior, a entidade requerida comunica ao requerente a sua decisão final fundamentada, no prazo de 10 dias, sem o que se considera haver falta de decisão.
 
 6 - Tanto a decisão como a falta de decisão a que se refere o número anterior podem ser impugnadas pelo interessado junto dos tribunais administrativos, aplicando-se, com as devidas adaptações, as regras do processo de intimação referido no n.º 2.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 26/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), em vigor a partir de 2016-10-01
