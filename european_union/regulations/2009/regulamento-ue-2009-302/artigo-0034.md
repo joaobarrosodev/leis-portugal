@@ -1,7 +1,0 @@
-###### Artigo 34.º — Medidas de mercado
-
-1. São proibidos o comércio comunitário, desembarque, importação, exportação, enjaulamento para engorda ou cultura, reexportação e transbordo de atum rabilho do Atlântico Este e do Mediterrâneo que não esteja acompanhado da documentação exacta, completa e validada exigida pelo presente regulamento e pela Recomendação 08-12 da ICCAT relativa a um programa de documentação das capturas do atum rabilho.
-
-2. São proibidos o comércio comunitário, importação, desembarque, enjaulamento para engorda ou cultura, transformação, exportação, reexportação e transbordo de atum rabilho do Atlântico Este e do Mediterrâneo capturado por navios de pesca cujo Estado de pavilhão não detenha qualquer quota, limite de capturas ou parte atribuída no esforço de pesca para o atum rabilho do Atlântico Este e do Mediterrâneo, nos termos das medidas de gestão e conservação da ICCAT, ou quando as possibilidades de pesca atribuídas ao Estado de pavilhão ou cujas quotas individuais tiverem sido esgotadas. Com base na informação recebida do Secretariado da ICCAT, a Comissão informa todos os Estados-Membros de que a quota de uma PCC se encontra esgotada.
-
-3. São proibidos o comércio comunitário, importação, desembarque, transformação e exportação de atum rabilho a partir de explorações de engorda ou cultura que não cumpram a Recomendação 06-07 da ICCAT relativa à cultura de atum rabilho.
