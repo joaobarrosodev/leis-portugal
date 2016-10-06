@@ -22,4 +22,6 @@ i) Contribuir para a execução uniforme do regime de controlo da Política Comu
 
 — a organização da coordenação operacional das actividades de controlo dos Estados-Membros para a execução de programas específicos de controlo, programas de controlo da pesca ilegal não declarada e não regulamentada (INN) e programas internacionais de controlo,
 
-— as inspecções necessárias à realização das tarefas da Agência nos termos do artigo 17.º-A.
+— as inspecções necessárias à realização das tarefas da Agência nos termos do artigo 17.º-A;
+
+j) Cooperar com a Agência Europeia da Guarda de Fronteiras e Costeira, criada pelo Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#E0001)), e com a Agência Europeia da Segurança Marítima, criada pelo Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#E0002)), no âmbito dos respetivos mandatos, a fim de apoiar as autoridades nacionais que exercem funções de guarda costeira, tal como previsto no artigo 7.º-A do presente regulamento, através da disponibilização de serviços, informações, equipamentos e formação, bem como da coordenação de operações polivalentes.

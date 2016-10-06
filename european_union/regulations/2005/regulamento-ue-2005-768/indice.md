@@ -24,6 +24,8 @@
 
 [Artigo 7.º — Apoio à Comissão e aos Estados-Membros](artigo-0007.md)
 
+[Artigo 7.º-A — Cooperação europeia no domínio das funções de guarda costeira](artigo-0007-a.md)
+
 ## CAPÍTULO III
 
 ### COORDENAÇÃO OPERACIONAL
@@ -132,32 +134,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0001)) Parecer de 23 de Fevereiro de 2005 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#src.E0001)) Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo à Guarda Europeia de Fronteiras e Costeira, que altera o Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho e que revoga o Regulamento (CE) n.º 863/2007 do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 2007/2004 do Conselho e a Decisão 2005/267/CE do Conselho (JO L 251 de 16.9.2016, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0002)) JO L 358 de 31.12.2002, p. 59.
+> ([^2^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0003)) JO L 261 de 20.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1954/2003 (JO L 289 de 7.11.2003, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#src.E0003)) JO L 343 de 22.12.2009, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0004)) JO L 145 de 31.5.2001, p. 43.
+> ([^4^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#src.E0004)) JO L 56 de 4.3.1968, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 723/2004 (JO L 124 de 27.4.2004, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0005)) JO L 8 de 12.1.2001, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#src.E0005)) JO 17 de 6.10.1958, p. 385/58.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0006)) JO L 136 de 31.5.1999, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#src.E0006)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0007)) JO L 136 de 31.5.1999, p. 15.
+> ([^7^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#src.E0007)) JO L 357 de 31.12.2002, p. 72.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23. (Rectificação no JO L 269 de 19.10.1999, p. 15.)
+> ([^8^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#src.E0008)) JO L 358 de 21.12.2002, p. 59.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0009)) JO L 343 de 22.12.2009, p. 1.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0010)) JO L 56 de 4.3.1968, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 723/2004 (JO L 124 de 27.4.2004, p. 1).
-
-> ([^11^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0011)) JO 17 de 6.10.1958, p. 385/58.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0012)) JO L 248 de 16.9.2002, p. 1.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0013)) JO L 357 de 31.12.2002, p. 72.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0014)) JO L 358 de 21.12.2002, p. 59.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/b325cc19-4be9-4592-805e-6a8425975beb.0018.03/DOC_1#src.E0015)) JO L 128 de 21.5.2005, p. 1.».
+> ([^9^](http://publications.europa.eu/resource/cellar/478dc728-9d40-42a7-8cb4-2f85ecb6f57d.0015.02/DOC_1#src.E0009)) JO L 128 de 21.5.2005, p. 1.».

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-06-16 | Regulamento (CE) n.° 768/2005 do Conselho, de 26 de Abril de 2005 |
 | 2010-01-01 | REGULAMENTO (CE) N. o 1224/2009 |
+| 2016-10-06 | REGULAMENTO (UE) 2016/1626 |
