@@ -8,10 +8,10 @@ Durante todo o período de validade, o certificado emitido por força do Regulam
 
 3. Os Estados-Membros podem exigir que sejam preenchidas as condições técnicas fixadas no Regulamento de Inspecção das Embarcações do Reno. Os Estados-Membros podem exigir como título de prova o certificado previsto no segundo parágrafo do n.º 2.
 
-4. Quando as embarcações transportem matérias perigosas, na acepção do ADNR, os Estados-Membros podem exigir que sejam preenchidas as condições fixadas por este acordo. Podem exigir, a título de prova, a apresentação da autorização prevista nesse acordo.
+4. Quando as embarcações transportem matérias perigosas, na aceção do ADN, os Estados-Membros podem exigir que sejam preenchidas as condições fixadas por este acordo. Podem exigir, a título de prova, a apresentação da autorização prevista nesse acordo.
 
 5. As embarcações que preencham as condições fixadas no Regulamento de Inspecção das Embarcações do Reno podem a navegar em todas as vias navegáveis interiores da Comunidade. O certificado previsto no segundo parágrafo do n.º 2 pode servir de prova do preenchimento dessas condições.
 
-As condições especiais para o transporte de matérias perigosas são consideradas como preenchidas em todas as vias navegáveis da Comunidade, desde que as embarcações preencham as condições do ADNR. A prova do preenchimento dessas condições é fornecida pelo certificado de autorização previsto no n.º 4.
+As condições especiais para o transporte de matérias perigosas são consideradas como preenchidas em todas as vias navegáveis da Comunidade, desde que as embarcações preencham as condições do ADN. A prova do preenchimento dessas condições é fornecida pelo certificado de autorização previsto no n.º 4.
 
 6. Os Estados-Membros podem exigir que, nas vias navegáveis com carácter marítimo, sejam preenchidas condições adicionais equivalentes às exigidas às embarcações nacionais. Os Estados-Membros comunicam à Comissão as suas vias navegáveis de carácter marítimo cuja lista é elaborada pela Comissão, tendo em conta as indicações fornecidas pelos Estados-Membros.

@@ -16,14 +16,16 @@
 
 [Artigo 7.º](artigo-0007.md)
 
-## Notas
+## ANEXO I
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b6f8c7fd-3ac9-4ffa-aa2f-e8568716e9ac.0018.02/DOC_1#ntc1-L_2009259PT.01000801-E0001) [JO C 204 de 9.8.2008, p. 47](http://publications.europa.eu/resource/oj/JOC_2008_204_R_TOC).
+### INFORMAÇÕES MÍNIMAS A INDICAR NOS CERTIFICADOS
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/b6f8c7fd-3ac9-4ffa-aa2f-e8568716e9ac.0018.02/DOC_1#ntc2-L_2009259PT.01000801-E0002) Parecer do Parlamento Europeu de 17 de Junho de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 13 de Julho de 2009.
+[(referidas no n.º 3 do artigo 2.º)](anexo-i/referidas-no-n-o-3-do-artigo-2-o.md)
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/b6f8c7fd-3ac9-4ffa-aa2f-e8568716e9ac.0018.02/DOC_1#ntc3-L_2009259PT.01000801-E0003) [JO L 21 de 29.1.1976, p. 10](http://publications.europa.eu/resource/oj/JOL_1976_021_R_TOC).
+## ANEXO II
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/b6f8c7fd-3ac9-4ffa-aa2f-e8568716e9ac.0018.02/DOC_1#ntc4-L_2009259PT.01000801-E0004) Ver parte A do anexo II.
+[PARTE A](anexo-ii/parte-a.md)
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/b6f8c7fd-3ac9-4ffa-aa2f-e8568716e9ac.0018.02/DOC_1#ntc5-L_2009259PT.01000801-E0005) [JO L 389 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_389_R_TOC).
+[PARTE B](anexo-ii/parte-b.md)
+
+[ANEXO III](anexo-iii/anexo.md)

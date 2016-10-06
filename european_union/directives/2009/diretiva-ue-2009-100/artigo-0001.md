@@ -1,9 +1,9 @@
 ###### Artigo 1.º
 
-Em conformidade com o artigo 21.º da Directiva 2006/87/CE, a presente directiva aplica-se às embarcações afectas aos transportes de mercadorias nas vias navegáveis interiores com um porte de vinte toneladas ou mais:
+A presente diretiva aplica-se a embarcações utilizadas no transporte de mercadorias nas vias navegáveis interiores e com um porte bruto de 20 toneladas ou mais:
 
-a) De menos de 20 metros de comprimento; ou
+a) Com um comprimento inferior a 20 metros; e
 
-b) Em que o produto Comprimento (L) x Boca (B) x Calado (T) é inferior a 100 m^3^.
+b) Em que o produto comprimento (L) x boca (B) x calado (T) representa um volume inferior a 100 metros cúbicos.
 
-A presente directiva não prejudica as disposições do Regulamento sobre a Inspecção das Embarcações do Reno e do Acordo relativo ao Transporte de Matérias Perigosas no Reno (ADNR).
+A presente diretiva não prejudica o Regulamento de Inspeção de Embarcações do Reno nem o Acordo Europeu relativo ao Transporte Internacional de Mercadorias Perigosas por Via Navegável Interior (ADN).
