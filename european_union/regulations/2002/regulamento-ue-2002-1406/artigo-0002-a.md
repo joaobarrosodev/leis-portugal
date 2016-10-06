@@ -14,7 +14,7 @@ e) Não devem interferir com os direitos e obrigações dos Estados-Membros, em 
 
 2. A Agência assiste a Comissão:
 
-a) No contexto da execução da Diretiva 2008/56/CE do Parlamento Europeu e do Conselho (Diretiva-Quadro «Estratégia Marinha») ([^16^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#E0016)), contribuindo para o objetivo de obter um bom estado ambiental das águas marinhas através dos seus elementos associados aos transportes marítimos e explorando os resultados obtidos pelo recurso a instrumentos existentes, como o SafeSeaNet e o CleanSeaNet;
+a) No contexto da execução da Diretiva 2008/56/CE do Parlamento Europeu e do Conselho (Diretiva-Quadro «Estratégia Marinha») ([^9^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#E0009)), contribuindo para o objetivo de obter um bom estado ambiental das águas marinhas através dos seus elementos associados aos transportes marítimos e explorando os resultados obtidos pelo recurso a instrumentos existentes, como o SafeSeaNet e o CleanSeaNet;
 
 b) Prestando-lhe assistência técnica na área das emissões de gases com efeito de estufa provenientes de navios, em particular no seguimento das evoluções registadas a nível internacional;
 
@@ -24,7 +24,7 @@ d) Na criação de um ambiente comum de partilha de informação no domínio mar
 
 e) No que respeita às instalações petrolíferas e gaseiras móveis ao largo, na análise dos requisitos da OMI e na recolha de informações básicas sobre as ameaças potenciais ao transporte marítimo e ao meio marinho;
 
-f) Prestando-lhe informações relevantes a respeito das sociedades de classificação de embarcações de navegação interior de acordo com a Diretiva 2006/87/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, que estabelece as prescrições técnicas das embarcações de navegação interior ([^17^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#E0017)). Essas informações devem também constar dos relatórios a que se refere o artigo 3.º, n.^os^ 4 e 5, do presente regulamento.
+f) Prestando-lhe informações relevantes a respeito das sociedades de classificação de embarcações de navegação interior de acordo com a Diretiva 2006/87/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, que estabelece as prescrições técnicas das embarcações de navegação interior ([^10^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#E0010)). Essas informações devem também constar dos relatórios a que se refere o artigo 3.º, n.^os^ 4 e 5, do presente regulamento.
 
 3. A Agência assiste a Comissão e os Estados-Membros:
 

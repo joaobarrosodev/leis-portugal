@@ -32,6 +32,6 @@ j) Aprova o seu regulamento interno;
 
 k) Adopta, nos termos da alínea d), um plano detalhado da capacidade de resposta e das actividades da Agência no domínio do combate à poluição, com vista à utilização optimizada dos meios financeiros à disposição da Agência;
 
-l) Examina a execução financeira do plano detalhado referido na alínea k) do presente número e as autorizações orçamentais previstas no Regulamento (CE) n.º 2038/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao financiamento plurianual das atividades da Agência Europeia da Segurança Marítima no domínio do combate à poluição causada por navios ([^22^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#E0022));
+l) Examina a execução financeira do plano detalhado referido na alínea k) do presente número e as autorizações orçamentais previstas no Regulamento (CE) n.º 2038/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao financiamento plurianual das atividades da Agência Europeia da Segurança Marítima no domínio do combate à poluição causada por navios ([^17^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#E0017));
 
 m) Nomeia, de entre os membros que o compõem, um observador para acompanhar o processo de seleção da Comissão para a nomeação do diretor executivo.

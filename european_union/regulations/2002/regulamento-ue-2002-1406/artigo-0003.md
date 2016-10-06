@@ -4,7 +4,7 @@
 
 2. A Agência informa com a devida antecedência o Estado-Membro em causa da visita prevista, da identidade dos funcionários autorizados, da data do início da visita e da duração estimada. Os funcionários da Agência mandatados para essas visitas efetuam-nas mediante a apresentação, por escrito, de uma decisão do diretor executivo da Agência, especificando o objetivo e a finalidade da sua missão.
 
-3. A Agência efetua inspeções em nome da Comissão exigidas por atos jurídicos vinculativos da União no que se refere a organizações reconhecidas pela União, nos termos do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo às regras comuns para as organizações de vistoria e inspeção de navios ([^18^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#E0018)), e no que se refere à formação e certificação dos marítimos em países terceiros, nos termos da Diretiva 2008/106/CE.
+3. A Agência efetua inspeções em nome da Comissão exigidas por atos jurídicos vinculativos da União no que se refere a organizações reconhecidas pela União, nos termos do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo às regras comuns para as organizações de vistoria e inspeção de navios ([^13^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#E0013)), e no que se refere à formação e certificação dos marítimos em países terceiros, nos termos da Diretiva 2008/106/CE.
 
 4. No fim de cada visita ou inspeção, a Agência elabora um relatório e envia-o à Comissão e ao Estado-Membro interessado.
 

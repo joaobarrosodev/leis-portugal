@@ -12,6 +12,8 @@
 
 [Artigo 2.º-A — Funções acessórias da Agência](artigo-0002-a.md)
 
+[Artigo 2.º-B — Cooperação europeia no que se refere a funções de guarda costeira](artigo-0002-b.md)
+
 [Artigo 3.º — Visitas aos Estados-Membros e inspeções](artigo-0003.md)
 
 [Artigo 4.º — Transparência e protecção das informações](artigo-0004.md)
@@ -70,50 +72,38 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0001)) JO C 120 E de 24.4.2001, p. 83, e
+> ([^1^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0001)) JO L 129 de 29.4.2004, p. 6.
 
-> JO C 103 E de 30.4.2002, p. 184.
+> ([^2^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0002)) JO L 131 de 28.5.2009, p. 47.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0002)) JO C 221 de 7.8.2001, p. 64.
+> ([^3^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0003)) JO L 314 de 1.12.2007, p. 9.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0003)) JO C 357 de 14.12.2001, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0004)) JO L 131 de 28.5.2009, p. 114.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 14 de Junho de 2001 (JO C 53 E de 28.2.2002, p. 312), posição comum do Conselho de 7 de Março de 2002 (JO C 119 E de 22.5.2002, p. 27) e decisão do Parlamento Europeu de 12 de Junho de 2002 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2002.
+> ([^5^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0005)) JO L 131 de 28.5.2009, p. 57.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0005)) Ver página 10 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0006)) JO L 323 de 3.12.2008, p. 33.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0006)) JO L 136 de 31.5.1999, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0007)) JO L 255 de 30.9.2005, p. 11.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0007)) JO L 136 de 31.5.1999, p. 15.
+> ([^8^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0008)) JO L 283 de 29.10.2010, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0008)) JO L 129 de 29.4.2004, p. 6.
+> ([^9^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0009)) JO L 164 de 25.6.2008, p. 19.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0009)) JO L 131 de 28.5.2009, p. 47.
+> ([^10^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0010)) JO L 389 de 30.12.2006, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0010)) JO L 314 de 1.12.2007, p. 9.
+> ([^11^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0011)) Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo à Guarda Europeia de Fronteiras e Costeira, que altera o Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho e que revoga o Regulamento (CE) n.º 863/2007 do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 2007/2004 do Conselho e a Decisão 2005/267/CE do Conselho (JO L 251 de 16.9.2016, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0011)) JO L 131 de 28.5.2009, p. 114.
+> ([^12^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0012)) Regulamento (CE) n.º 768/2005 do Conselho, de 26 de abril de 2005, que estabelece uma Agência Comunitária de Controlo das Pescas e que altera o Regulamento (CEE) n.º 2847/93 que institui um regime de controlo aplicável à política comum das pescas (JO L 128 de 21.5.2005, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0012)) JO L 131 de 28.5.2009, p. 57.
+> ([^13^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0013)) JO L 131 de 28.5.2009, p. 11.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0013)) JO L 323 de 3.12.2008, p. 33.
+> ([^14^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0014)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0014)) JO L 255 de 30.9.2005, p. 11.
+> ([^15^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0015)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0015)) JO L 283 de 29.10.2010, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0016)) JO 17 de 6.10.1958, p. 385/58. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0016)) JO L 164 de 25.6.2008, p. 19.
+> ([^17^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0017)) JO L 394 de 30.12.2006, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0017)) JO L 389 de 30.12.2006, p. 1.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0018)) JO L 131 de 28.5.2009, p. 11.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0019)) JO L 145 de 31.5.2001, p. 43.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0020)) JO L 8 de 12.1.2001, p. 1.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0021)) JO 17 de 6.10.1958, p. 385/58. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0022)) JO L 394 de 30.12.2006, p. 1.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/b64d6f7f-90b0-4fdc-bdb5-f7a16c54986a.0018.03/DOC_1#src.E0023)) JO L 357 de 31.12.2002, p. 72 (rectificação no JO L 2 de 7.1.2003, p. 39).
+> ([^18^](http://publications.europa.eu/resource/cellar/e2689954-0196-4f39-81ff-ab8cac87bfc9.0015.02/DOC_1#src.E0018)) JO L 357 de 31.12.2002, p. 72 (rectificação no JO L 2 de 7.1.2003, p. 39).
