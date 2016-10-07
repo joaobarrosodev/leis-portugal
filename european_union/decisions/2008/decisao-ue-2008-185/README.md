@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-10-05 | DECISÃO DE EXECUÇÃO 2011/648/UE |
 | 2012-11-15 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 13 de novembro de 2012 |
 | 2015-03-11 | DECISÃO DE EXECUÇÃO (UE) 2015/398 |
+| 2016-10-07 | DECISÃO DE EXECUÇÃO (UE) 2016/1782 |

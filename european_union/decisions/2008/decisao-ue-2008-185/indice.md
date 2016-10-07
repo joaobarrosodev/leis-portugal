@@ -41,11 +41,3 @@
 [ANEXO V](anexo-v/anexo.md)
 
 [ANEXO VI](anexo-vi/anexo.md)
-
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/7ded307e-47d5-4bbf-aea3-af8914c9032c.0015.02/DOC_1#src.E0001)) JO 121 de 29.7.1964, p. 1977/64. Directiva com a última redacção que lhe foi dada pela Decisão 2007/729/CE da Comissão (JO L 294 de 13.11.2007, p. 26).
-
-> ([^2^](http://publications.europa.eu/resource/cellar/7ded307e-47d5-4bbf-aea3-af8914c9032c.0015.02/DOC_1#src.E0002)) JO L 215 de 9.8.2001, p. 48. Decisão com a última redacção que lhe foi dada pela Decisão 2007/729/CE.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/7ded307e-47d5-4bbf-aea3-af8914c9032c.0015.02/DOC_1#src.E0003)) Ver anexo V.

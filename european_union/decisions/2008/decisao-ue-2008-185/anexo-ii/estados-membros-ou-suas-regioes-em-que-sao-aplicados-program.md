@@ -3,4 +3,5 @@
 | Código ISO | Estado-Membro | Regiões |
 | --- | --- | --- |
 | ES | Espanha | Todas as regiões |
+| LT | Lituânia | Todas as regiões |
 | PL | Polónia | Todas as regiões |
