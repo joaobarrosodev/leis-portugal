@@ -594,7 +594,7 @@
 
 [Artigo 234.º — Fluxos específicos e sua regulamentação](artigo-0234.md)
 
-[Artigo 235.º — PEGRA e planos de acção em matéria de resíduos](artigo-0235.md)
+[Artigo 235.º — Planos de ação em matéria de resíduos](artigo-0235.md)
 
 [Artigo 236.º — Procedimentos em curso](artigo-0236.md)
 
@@ -617,6 +617,8 @@
 [Artigo 245.º — Aplicação subsidiária](artigo-0245.md)
 
 [Artigo 246.º — Entrada em vigor](artigo-0246.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Lista harmonizada de operações de eliminação de resíduos (código D)](anexo-i/anexo.md)
 
