@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Definições
 
-Para efeitos do presente decreto-lei, entende-se por:
+1-Para efeitos do presente decreto-lei, entende-se por:
 
 a) «Autoridade competente» de um Estado-Membro, a autoridade que tenha sido designada como tal pelo respetivo Estado-Membro da União Europeia;
 
@@ -18,7 +18,7 @@ g) «Diligências administrativas», todos os controlos, verificações e açõe
 
 h) «Troca de informações a pedido», a troca de informações realizada com base numa solicitação apresentada pelo Estado-Membro requerente ao Estado-Membro requerido num caso específico;
 
-i) «Troca obrigatória e automática de informações», a comunicação sistemática de informações pré-definidas a outro Estado-Membro, sem pedido prévio, em intervalos regulares pré-estabelecidos;
+i) 'Troca obrigatória e automática de informações', a comunicação sistemática de informações predefinidas sobre residentes noutros Estados-membros ao Estado-membro de residência relevante, sem pedido prévio, em intervalos regulares preestabelecidos;
 
 j) «Troca espontânea de informação», a comunicação não sistemática, a qualquer momento e sem pedido prévio, de informações a outro Estado-Membro;
 
@@ -36,4 +36,6 @@ m) «Por via eletrónica», a utilização de equipamento eletrónico de process
 
 n) «Rede CCN», a plataforma comum baseada na Rede Comum de Comunicações (CCN), desenvolvida pela União Europeia para assegurar todas as transmissões por via eletrónica entre autoridades competentes nos domínios aduaneiro e fiscal.
 
-> Nota: [Artigo 11.º, Lei n.º 36/2023 - Diário da República n.º 144/2023, Série I de 2023-07-26](https://diariodarepublica.pt/dr/detalhe/lei/36-2023-216188321) As disposições constantes da alínea q) do n.º 1 do presente artigo, na redação introduzida pela presente lei, produzem efeitos a partir de 1 de janeiro de 2024.
+2 - Para efeitos da troca obrigatória e automática de informações a que se referem os n.os 3 a 5 do artigo 6.º, são igualmente relevantes as definições constantes nos artigos 4.º-A a 4.º-H e no anexo ao presente decreto-lei, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-12, produz efeitos a partir de 2016-01-01
