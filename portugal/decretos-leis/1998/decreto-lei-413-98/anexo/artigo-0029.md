@@ -20,6 +20,8 @@ h) Controlar, nos termos da lei, os bens em circulação;
 
 i) Solicitar informações às administrações tributárias estrangeiras, no âmbito dos instrumentos de assistência mútua e cooperação administrativa europeia ou internacional.
 
+j) Verificar no âmbito do acesso e da troca automática e obrigatória de informações para fins fiscais, do cumprimento das obrigações de comunicação de informações financeiras e de diligência devida por parte das instituições financeiras reportantes, registadas, para esse efeito, nos termos a definir por portaria do membro do Governo responsável pela área das finanças.
+
 2 - Para efeitos do disposto na alínea a) do número anterior, consideram-se susceptíveis de revelar a situação tributária dos contribuintes os seguintes elementos:
 
 a) Os livros obrigatórios previstos na legislação comercial e fiscal;
@@ -43,6 +45,8 @@ a) Enviar aos contribuintes, bem como a quaisquer outras entidades públicas ou 
 b) Solicitar às entidades referidas na alínea anterior o envio de cópia de documentos e informações relevantes para o apuramento e controlo da sua situação ou de terceiro, designadamente facturas, documentos de transporte, registos contabilísticos e cópias ou extractos de actos e documentos de cartórios notariais, conservatórias e outros serviços oficiais.
 
 4 - Os pedidos e as requisições referidos no número anterior serão efectuados por carta registada com aviso de recepção, fixando-se para o seu cumprimento um prazo não inferior a 10 dias.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-12
 
 > Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
