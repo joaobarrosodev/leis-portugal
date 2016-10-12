@@ -3,3 +3,5 @@
 — Konkurzné konanie
 
 — Reštrukturalizačné konanie
+
+— Oddlženie

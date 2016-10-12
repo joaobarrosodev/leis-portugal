@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-07-08 | REGULAMENTO DE EXECUÇÃO (UE) N. o 583/2011 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
 | 2014-07-09 | REGULAMENTO DE EXECUÇÃO (UE) N. o 663/2014 |
+| 2016-10-12 | REGULAMENTO DE EXECUÇÃO (UE) 2016/1792 |

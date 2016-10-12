@@ -60,7 +60,7 @@
 
 [Artigo 25.º — Reconhecimento e carácter executório de outras decisões](artigo-0025.md)
 
-[Artigo 26.º (^6^) — Ordem pública](artigo-0026-6.md)
+[Artigo 26.º (^1^) — Ordem pública](artigo-0026-1.md)
 
 ## CAPÍTULO III
 
@@ -86,7 +86,7 @@
 
 [Artigo 36.º — Abertura posterior do processo principal](artigo-0036.md)
 
-[Artigo 37.º (^7^) — Conversão do processo anterior](artigo-0037-7.md)
+[Artigo 37.º (^2^) — Conversão do processo anterior](artigo-0037-2.md)
 
 [Artigo 38.º — Medidas cautelares](artigo-0038.md)
 
@@ -116,7 +116,9 @@
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
 
-[ANEXO A](anexo-a/anexo.md)
+## ANEXO A
+
+### Processos de insolvência a que se refere o artigo 2.º, alínea a):
 
 [BELGIQUE/BELGIË](anexo-a/belgique-belgie.md)
 
@@ -172,7 +174,9 @@
 
 [UNITED KINGDOM](anexo-a/united-kingdom.md)
 
-[ANEXO B](anexo-b/anexo.md)
+## ANEXO B
+
+### Processos de liquidação a que se refere o artigo 2.º, alínea c):
 
 [BELGIQUE/BELGIË](anexo-b/belgique-belgie.md)
 
@@ -228,7 +232,9 @@
 
 [UNITED KINGDOM](anexo-b/united-kingdom.md)
 
-[ANEXO C](anexo-c/anexo.md)
+## ANEXO C
+
+### Síndicos a que se refere o artigo 2.º, alínea b):
 
 [BELGIQUE/BELGIË](anexo-c/belgique-belgie.md)
 
@@ -272,7 +278,7 @@
 
 [PORTUGAL](anexo-c/portugal.md)
 
-[ROMÉNIA](anexo-c/romenia.md)
+[ROMÂNIA](anexo-c/romania.md)
 
 [SLOVENIJA](anexo-c/slovenija.md)
 
@@ -286,24 +292,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/48b5d5c4-e683-4398-a303-cd9e719a9e85.0014.02/DOC_1#src.E0001)) Parecer emitido em 2 de Março de 2000 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/74d4d8e9-6dd1-49ee-b2a0-09b472b99823.0015.02/DOC_1#src.E0001)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/48b5d5c4-e683-4398-a303-cd9e719a9e85.0014.02/DOC_1#src.E0002)) Parecer emitido em 26 de Janeiro de 2000 (ainda não publicado no Jornal Oficial).
-
-> ([^3^](http://publications.europa.eu/resource/cellar/48b5d5c4-e683-4398-a303-cd9e719a9e85.0014.02/DOC_1#src.E0003)) JO L 299 de 31.12.1972, p. 32.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/48b5d5c4-e683-4398-a303-cd9e719a9e85.0014.02/DOC_1#src.E0004)) JO L 204 de 2.8.1975, p. 28.
-
-> JO L 304 de 30.10.1978, p. 1.
-
-> JO L 388 de 31.12.1982, p. 1.
-
-> JO L 285 de 3.10.1989, p. 1.
-
-> JO C 15 de 15.1.1997, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/48b5d5c4-e683-4398-a303-cd9e719a9e85.0014.02/DOC_1#src.E0005)) JO L 166 de 11.6.1998, p. 45.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/48b5d5c4-e683-4398-a303-cd9e719a9e85.0014.02/DOC_1#src.E0006)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/48b5d5c4-e683-4398-a303-cd9e719a9e85.0014.02/DOC_1#src.E0007)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/74d4d8e9-6dd1-49ee-b2a0-09b472b99823.0015.02/DOC_1#src.E0002)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).

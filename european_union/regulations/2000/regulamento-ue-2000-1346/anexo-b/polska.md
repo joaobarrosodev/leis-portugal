@@ -1,3 +1,5 @@
-### POLSKA
+#### POLSKA
 
-— Upadłość obejmująca likwidację,
+— Upadłość obejmująca likwidację
+
+— Upadłość
