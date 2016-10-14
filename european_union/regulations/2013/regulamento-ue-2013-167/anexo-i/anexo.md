@@ -8,10 +8,10 @@
 | 3 | 17.º, n.º 2(b) | Sistema de travagem e Ligação do sistema de travagem com os reboques | RVBR |  | X | X | XLL | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X |
 | 4 | 17.º, n.º 2(b) | Direção para tratores rápidos | RVFSR (baseado no ECE 79 REV [novo número]) | Y | NA | X | NA | X | NA | X | NA | X | NA | X | NA | X | NA | I | NA | NA | NA | NA |
 | 5 | 17.º, n.º 2(b) | Direção | RVFSR | Y | X | NA | X | NA | X | NA | X | NA | X | NA | X | NA | I | NA | NA | NA | NA | NA |
-| 6 | 17.º, n.º 2(b) | Velocímetro |  |  | X | X | X | X | X | X | X | X | X | X | X | X | X | X | NA | NA | NA | NA |
+| 6 | 17.º, n.º 2(b) | Velocímetro | [**►M2**](http://publications.europa.eu/resource/celex/32016R1788) RVFSR**◄** |  | X | X | X | X | X | X | X | X | X | X | X | X | X | X | NA | NA | NA | NA |
 | 7 | 17.º, n.º 2(c) | Campo de visão e limpa para-brisas | RVFSR (baseado no ECE 71 REV 1) | Y | X | X | X | X | X | X | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
 | 8 | 17.º, n.º 2(c) | Vidraças | RVFSR (baseado no ECE 43 Rev2 Alt3 Sup11) |  | X | X | X | X | X | X | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
-| 9 | 17.º, n.º 2(c) | Espelhos retrovisores | RVFSR | Y | X | X | X | X | NA | X | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
+| 9 | 17.º, n.º 2(c) | Espelhos retrovisores | RVFSR | Y | X | X | X | X | [**►M2**](http://publications.europa.eu/resource/celex/32016R1788) X**◄** | X | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
 | 10 | 17.º, n.º 2.(c) | Sistemas de informação ao condutor | RVFSR | Y | X | X | X | X | X | X | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
 | 11 | 17.º, n.º 2(d) | Dispositivos de iluminação e de sinalização luminosa e respetivas fontes de luz | RVFSR (baseado no ECE 3 Rev3 Alt1 Sup11; ECE 4 Rev4 Sup14; ECE 5 Suplemento 7 à série 02 de alterações; ECE 6 Rev4 Sup17; ECE 7 Rev4 Sup15; ECE 19 Rev5 Sup1; ECE 23 Rev2 Sup15; ECE 31 Suplemento 7 à série 02 de alterações; ECE 37 Suplemento 36 à série 03 de alterações; ECE 38 Rev2 Sup14; ECE 98 Rev4 Sup11; ECE 99 Suplemento 6 à versão original do regulamento ECE 112 série 01 de alterações; ECE 113 Suplemento 9 à versão original do regulamento; | Y | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X |
 | 12 | 17.º, n.º 2(d) | Instalação dos dispositivos de iluminação | RVFSR (baseado no ECE 86 alt [novo número]) |  | X | X | X | X | X | X | X | X | X | X | X | X | I | I | X | X | X | X |
@@ -19,24 +19,24 @@
 | 14 | 17.º, n.º 2(f) | Exterior do veículo e acessórios; | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X |
 | 15 | 17.º, n.º 2(g) | Compatibilidade eletromagnética | RVFSR | Y | X | X | X | X | X | X | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
 | 16 | 17.º, n.º 2(h) | Avisador sonoro | RVFSR | Y | X | X | X | X | X | X | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
-| 17 | 17.º, n.º 2(i) | Sistemas de aquecimento | RVFSR | Y | X | X | X | X | X | NA | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
+| 17 | 17.º, n.º 2(i) | Sistemas de aquecimento | RVFSR | Y | X | X | X | X | X | [**►M2**](http://publications.europa.eu/resource/celex/32016R1788) X**◄** | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
 | 18 | 17.º, n.º 2(j) | Dispositivos de proteção contra a utilização não autorizada; | RVFSR | Y (apenas para as categorias T– e C-) | X | X | X | X | X | X | X | X | X | X | X | X | I | I | Z | Z | X | X |
 | 19 | 17.º, n.º 2(k) | Chapas de matrícula | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | I | I | X | X | X | X |
 | 20 | 17.º, n.º 2(k) | Chapa regulamentar e marcação | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | I | I | X | X | X | X |
 | 21 | 17.º, n.º 2(l) | Dimensões e massas rebocáveis | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | I | I | X | X | X | X |
 | 22 | 17.º, n.º 2(l) | Massa máxima com carga | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X |
-| 23 | 17.º, n.º 2(l) | Massas de lastragem | RVFSR |  | X | X | X | X | NA | NA | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
+| 23 | 17.º, n.º 2(l) | Massas de lastragem | RVFSR |  | X | X | X | X | [**►M2**](http://publications.europa.eu/resource/celex/32016R1788) X**◄** | [**►M2**](http://publications.europa.eu/resource/celex/32016R1788) X**◄** | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
 | 24 | 17.º, n.º 2(m) | Segurança dos sistemas elétricos | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X | X |
 | 25 | 17.º, n.º 2(a), 17.º, n.º 2(m) 18.º, n.º 2(l) | Reservatório de combustível | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | X | X | NA | NA | NA | NA |
 | 26 | 17.º, n.º 2(n) | Dispositivo de proteção da retaguarda | RVFSR |  | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | X | X | NA | NA |
 | 27 | 17.º, n.º 2(o) | Proteção lateral | RVFSR |  | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | X | NA | NA |
 | 28 | 17.º, n.º 2(p) | Plataforma de carga | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
 | 29 | 17.º, n.º 2(q) | Dispositivos de reboque | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | I | I | NA | NA | NA | NA |
-| 30 | 17.º, n.º 2(r) | Pneus | RVFSR (baseado no ECE 106 Alt5 Sup6) |  | X | X | X | X | X | X | X | X | X | X | X | X | NA | NA | X | X | X | X |
+| 30 | 17.º, n.º 2(r) | Pneus | RVFSR (baseado no ECE 106 Alt5 Sup6) |  | X | X | X | X | X | X | X | X | X | X | X | X | [**►M2**](http://publications.europa.eu/resource/celex/32016R1788) X**◄** | [**►M2**](http://publications.europa.eu/resource/celex/32016R1788) X**◄** | X | X | X | X |
 | 31 | 17.º, n.º 2(s) | Sistemas antiprojeção | RVFSR | Y | NA | X | NA | X | NA | X | NA | X | NA | X | NA | X | NA | NA | NA | X | NA | NA |
 | 32 | 17.º, n.º 2(t) | Marcha-atrás | RVFSR |  | X | X | X | X | X | X | X | X | X | X | X | X | X | X | NA | NA | NA | NA |
 | 33 | 17.º, n.º 2(u) | Lagartas | RVFSR |  | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | X | X | NA | NA | NA | NA |
-| 34 | 17.º, n.º 2(v) | Ligações mecânicas | RVFSR |  | X | X | X | X | X |  | X | X | X | X | X | X | I | I | X | X | X | X |
+| 34 | 17.º, n.º 2(v) | Ligações mecânicas | RVFSR |  | X | X | X | X | X | [**►M2**](http://publications.europa.eu/resource/celex/32016R1788) X**◄** | X | X | X | X | X | X | I | I | X | X | X | X |
 | 35 | 18.º, n.º 2(a) | ROPS | RVCR (relatório de ensaios alternativo ao do domínio de aplicação do Código OCDE 3, tal como modificado) |  | X | X | NA | NA | NA | NA | NA | NA | X | X | X | X | NA | NA | NA | NA | NA | NA |
 | 36 | 18.º, n.º 2(a) | ROPS (instalado nas lagartas) | RVCR (relatório de ensaios alternativo ao do domínio de aplicação do Código OCDE 8, tal como modificado) |  | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | X | X | NA | NA | NA | NA |
 | 37 | 18.º, n.º 2(a) | Proteção em caso de capotagem (ensaios estáticos) | RVCR (relatório de ensaios alternativo ao do domínio de aplicação do Código OCDE 4, tal como modificado) |  | X | X | NA | NA | NA | NA | NA | NA | X | X | X | X | X | X | NA | NA | NA | NA |
