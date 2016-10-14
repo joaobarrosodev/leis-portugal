@@ -538,6 +538,8 @@
 
 [Artigo 212.º — Beneficiários](anexo/artigo-0212.md)
 
+[Artigo 212.º-A — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0212-a.md)
+
 #### Secção III — Programa Escolhas
 
 [Artigo 213.º — Objetivos](anexo/artigo-0213.md)
@@ -545,6 +547,8 @@
 [Artigo 214.º — Ações elegíveis](anexo/artigo-0214.md)
 
 [Artigo 215.º — Beneficiários](anexo/artigo-0215.md)
+
+[Artigo 215.º-A — Modalidades e procedimentos para apresentação das candidaturas](anexo/artigo-0215-a.md)
 
 #### Secção IV — Bolsa especializada de voluntariado
 

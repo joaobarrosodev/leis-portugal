@@ -6,9 +6,13 @@
 
 3 - Os avisos para apresentação de candidaturas devem conter os elementos previstos no n.º 6 do artigo 16.º do Decreto-Lei n.º 159/2014, de 27 de outubro.
 
-4 - As candidaturas apresentadas pelas entidades beneficiárias podem ter uma duração anual ou plurianual, não podendo ultrapassar, neste último caso, os 36 meses, sem prejuízo do disposto no n.º 3 do artigo 242.º no que diz respeito às operações de Títulos de Impacto Social.
+4 - As candidaturas apresentadas pelas entidades beneficiárias podem ter uma duração anual ou plurianual, não podendo ultrapassar, neste último caso, os 36 meses, exceto nas seguintes situações:
 
-5 - Após a submissão da candidatura, o beneficiário deve submeter eletronicamente o termo de responsabilidade, no prazo máximo de 10 dias úteis, devidamente autenticado nos termos previstos no artigo 11.º do Decreto-Lei n.º 159/2014, de 27 de outubro.
+a) Programa Escolhas, que podem ter a duração máxima de 42 meses nos casos previstos no artigo 215.º-A;
+
+b) Títulos de Impacto Social, que podem ter a duração máxima de cinco anos nos casos previstos no artigo 242.º
+
+5 - No momento da submissão da candidatura, o beneficiário submete eletronicamente o termo de responsabilidade, devidamente autenticado nos termos previstos no artigo 11.º do Decreto-Lei n.º 159/2014, de 27 de outubro, alterado pelo Decreto-Lei n.º 215/2015, de 6 de outubro.
 
 6 - A apresentação de candidaturas pode ser feita por convite, em casos excecionais, devidamente justificados, mediante deliberação da Comissão Interministerial de Coordenação (CIC Portugal 2020) ou da CIC especializada da Inclusão Social e Emprego por delegação daquela.
 
@@ -16,10 +20,4 @@
 
 8 - Os capítulos seguintes podem prever disposições específicas em matéria de modalidades e procedimentos para apresentação de candidaturas em função da natureza das tipologias de operações em causa.
 
-> Nota: [Artigo 3.º, Portaria n.º 265/2022 - Diário da República n.º 211/2022, Série I de 2022-11-02](https://diariodarepublica.pt/dr/detalhe/portaria/265-2022-202899920) As alterações introduzidas no presente artigo produzem efeitos relativamente às operações aprovadas e em curso, desde que sobre as mesmas não tenha sido proferida decisão de saldo final.
-
-> Nota: [Artigo 3.º, Portaria n.º 88/2022 - Diário da República n.º 26/2022, Série I de 2022-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/88-2022-178714899) As alterações introduzidas ao Regulamento Específico do Domínio da Inclusão Social e Emprego produzem efeitos relativamente às operações aprovadas e em curso, desde que sobre as mesmas não tenha recaído decisão de saldo final.
-
-> Nota: [Artigo 3.º, Portaria n.º 305/2021 - Diário da República n.º 243/2021, Série I de 2021-12-17](https://diariodarepublica.pt/dr/detalhe/portaria/305-2021-176075691) As alterações introduzidas ao Regulamento Específico do Domínio da Inclusão Social e Emprego, pela Portaria n.º 305/2021, de 17 de dezembro, produzem efeitos relativamente às operações aprovadas e em curso, desde que sobre as mesmas não tenha recaído decisão de saldo final.
-
-> Nota: [Artigo 3.º, Portaria n.º 163/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/portaria/163-2020-136990470) A alteração introduzida ao artigo 9.º produz efeitos relativamente às operações que se encontram ainda em curso.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 265/2016 - Diário da República n.º 197/2016, Série I de 2016-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/265-2016-75521169), em vigor a partir de 2016-10-14, produz efeitos a partir de 2015-03-31
