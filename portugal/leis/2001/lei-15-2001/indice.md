@@ -328,6 +328,8 @@
 
 [Artigo 119.º-A — Omissões ou inexactidões nos pedidos de informação vinculativa](anexo/artigo-0119-a.md)
 
+[Artigo 119.º-B — Incumprimento das regras de comunicação e diligência devida a aplicar pelas instituições financeiras](anexo/artigo-0119-b.md)
+
 [Artigo 120.º — Inexistência de contabilidade ou de livros fiscalmente relevantes](anexo/artigo-0120.md)
 
 [Artigo 121.º — Não organização da contabilidade de harmonia com as regras de normalização contabilística e atrasos na sua execução](anexo/artigo-0121.md)

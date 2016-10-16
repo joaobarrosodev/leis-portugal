@@ -18,6 +18,10 @@
 
 9 - Quando a infração prevista no n.º 1 diga respeito às comunicações exigidas nos artigos 3.º e 3.º-A do Decreto-Lei n.º 198/2012, de 24 de agosto, alterado pela Lei n.º 66-B/2012, de 31 de dezembro, e pelo Decreto-Lei n.º 71/2013, de 30 de maio, a mesma constitui contraordenação grave, punível com coima de (euro) 200 a (euro) 10 000.
 
+10 - A falta de apresentação ou apresentação fora do prazo legal da declaração de registo e da comunicação à administração tributária, da informação a que as instituições financeiras reportantes se encontram obrigadas a prestar por força do disposto no Decreto-Lei n.º 61/2013, de 10 de maio, ou do Regime de acesso automático a informações financeiras relativas a residentes, no prazo que legalmente seja fixado, é punível com coima de (euro)500 a (euro)22 500.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16
+
 > Alterado pelo/a Artigo 180.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 226.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
