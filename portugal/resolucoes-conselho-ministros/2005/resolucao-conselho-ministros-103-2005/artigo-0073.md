@@ -32,16 +32,12 @@ iii) Paredes em madeira, contraplacados, ou materiais compósitos para o paramen
 
 iv) Cobertura em madeira, material natural sobre base impermeável, painéis de alumínio termolacado com isolamento térmico, ferro pintado, materiais compósitos ou telas;
 
-c) Construções pesadas:
-
-i) Base de suporte em alvenaria ou estrutura de betão;
-
-ii) Estrutura em betão ou metal;
-
-iii) Paredes em alvenaria de tijolo rebocada ou pedra à vista;
-
-iv) Cobertura em painéis de alumínio termolacado com isolamento térmico, ferro pintado, materiais compósitos, telha de barro vermelho, telas ou lajetas em betão ou pedra em terraços.
+c) (Revogada.)
 
 4 - Os edifícios destinados a apoio de praia e equipamento, quando localizados em sistema dunar, são obrigatoriamente em construção ligeira sobrelevada, sobre estacaria que salvaguarde um afastamento mínimo de 0,5 m em relação ao nível médio do solo e que tenha em conta a morfologia do local.
 
 5 - Os edifícios destinados a apoio balnear, apoio recreativo e apoio mínimo devem ser localizados no areal e são obrigatoriamente sazonais e amovíveis em construção ligeira.
+
+6 - O abastecimento dos apoios de praia apenas pode ser efetuado nos trajetos devidamente autorizados pela Agência Portuguesa do Ambiente, I. P. (APA, I. P.), ouvido o Instituto da Conservação da Natureza e das Florestas, I. P., e a Capitania de Porto respetiva.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 65/2016 - Diário da República n.º 201/2016, Série I de 2016-10-19](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2016-75554999), em vigor a partir de 2016-10-24

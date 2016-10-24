@@ -40,8 +40,6 @@ s) Cais sazonal de Cabanas, ilha - Tavira;
 
 t) Ponte-cais de Cabanas - Tavira.
 
-2 - Em Fuseta-terra, Santa Luzia-terra e Cabanas-terra é ainda permitida a colocação de passadiço flutuante, paralelo à margem, para apoio à náutica de recreio.
+u) Cais de Cabanas Poente - Tavira.
 
-3 - Compete às entidades que tutelam o domínio hídrico, à entidade portuária ou à entidade gestora, conforme os casos, a manutenção e a conservação destas instalações em condições de segurança e compatíveis com o ambiente lagunar.
-
-4 - Estas instalações devem ser objecto de normas de utilização a elaborar pela entidade competente e aprovadas pelo Instituto da Conservação da Natureza, após parecer da autoridade marítima.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 65/2016 - Diário da República n.º 201/2016, Série I de 2016-10-19](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2016-75554999), em vigor a partir de 2016-10-24

@@ -1,7 +1,5 @@
 ###### Artigo 67.º — Comunicações
 
-O sistema de comunicações é definido de acordo com a classificação da praia, a sua proximidade à rede pública e as características físicas da praia e deve obedecer às seguintes condições:
+Os apoios de praia, apoios balneares e apoios recreativos devem assegurar um sistema de comunicações móvel ou fixo.
 
-a) Nas praias dos tipos I, II e III é obrigatória a ligação à rede pública fixa ou a sistema de comunicações móveis e a sistema de comunicação de emergência;
-
-b) Nas restantes praias não é permitida a ligação à rede pública fixa.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 65/2016 - Diário da República n.º 201/2016, Série I de 2016-10-19](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2016-75554999), em vigor a partir de 2016-10-24

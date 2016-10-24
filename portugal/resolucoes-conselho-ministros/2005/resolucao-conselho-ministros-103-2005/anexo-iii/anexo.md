@@ -1,10 +1,10 @@
 ## Anexo III — Praias objecto de plano de praia
 
-No âmbito do POOC são objecto de plano de praia as seguintes praias, identificadas na planta de síntese e delimitadas nas plantas dos planos de praia, à escala 1:2000:
+No âmbito do POOC são objeto de plano de praia as seguintes praias, delimitadas nas plantas dos planos de praia, com escala variável entre 1:2000 e 1:7000:
 
 a) Praia de Vilamoura;
 
-b) Praias de Quarteira (6);
+b) Praias de Quarteira;
 
 c) Praia do Forte Novo;
 
@@ -14,38 +14,58 @@ e) Praia de Loulé Velho;
 
 f) Praia do Vale de Lobo;
 
-g) Praias do Garrão (2);
+g) Praias do Garrão Poente;
 
-h) Praia do Ancão;
+h) Praias do Garrão Nascente;
 
-i) Praia da Quinta do Lago;
+i) Praias do Ancão;
 
-j) Praia da Armona Mar;
+j) Praia da Quinta do Lago;
 
-k) Praia dos Cavacos;
+l) Praia de Faro;
 
-l) Praia da Fuseta - mar;
+m) Praia da Barreta/Ilha Deserta;
 
-m) Praia da Fuseta - ria;
+n) Praia do Farol;
 
-n) Praia do Barril;
+o) Praia da Culatra;
 
-o) Praia da Terra Estreita;
+p) Praia da Armona Mar;
 
-p) Praia de Tavira;
+q) Praia da Armona Ria;
 
-q) Praia de Cabanas;
+r) Praia dos Cavacos;
 
-r) Praia da Manta Rota;
+s) Praia da Fuseta Ria;
 
-s) Praia da Lota;
+t) Praia da Fuseta Mar;
 
-t) Praia da Alagoa/Altura;
+u) Praia do Barril;
 
-u) Praia Verde;
+v) Praia da Terra Estreita;
 
-v) Praia do Cabeço;
+x) Praia de Tavira;
 
-w) Praia de Monte Gordo;
+z) Praia de Cabanas poente;
 
-x) Praia de Santo António.
+aa) Praia de Cabanas Nascente;
+
+bb) Praia de Cacela/Fábrica;
+
+cc) Praia da Manta Rota;
+
+dd) Praia da Lota;
+
+ee) Praia da Alagoa;
+
+ff) Praia de Verdelago:
+
+gg) Praia Verde;
+
+hh) Praia do Cabeço;
+
+ii) Praia de Monte Gordo;
+
+jj) Praia de Santo António.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 65/2016 - Diário da República n.º 201/2016, Série I de 2016-10-19](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2016-75554999), em vigor a partir de 2016-10-24

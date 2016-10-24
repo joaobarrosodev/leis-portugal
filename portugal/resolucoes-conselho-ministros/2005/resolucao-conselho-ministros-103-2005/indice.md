@@ -170,7 +170,7 @@
 
 [Artigo 68.º — Tipologia](artigo-0068.md)
 
-[Artigo 69.º — Apoios de praia](artigo-0069.md)
+[Artigo 69.º — Apoios de praia e equipamentos](artigo-0069.md)
 
 [Artigo 70.º — Apoios balneares](artigo-0070.md)
 
@@ -182,13 +182,15 @@
 
 #### Secção IV — Ordenamento do areal
 
-[Artigo 74.º — Unidades balneares](artigo-0074.md)
+[Artigo 74.º — Unidades balneares e de recreio náutico](artigo-0074.md)
 
 [Artigo 75.º — Constituição de unidades balneares](artigo-0075.md)
 
 [Artigo 76.º — Zonamento da unidade balnear](artigo-0076.md)
 
 [Artigo 77.º — Instalações associadas às unidades balneares](artigo-0077.md)
+
+[Artigo 77.º-A — Constituição de unidades de recreio náutico](artigo-0077-a.md)
 
 #### Secção V — Acessos e estacionamento
 

@@ -4,26 +4,28 @@
 
 2 - Os apoios e equipamentos devem respeitar os seguintes condicionamentos:
 
-a) Localizar-se nos polígonos de implantação e nas áreas de localização preferencial indicados nas plantas dos planos de praia;
+a) Localizar-se de acordo com as localizações indicadas nas plantas dos planos de praia, exceto quando tecnicamente justificado e validado pelas entidades com jurisdição na área;
 
 b) Respeitar as áreas e outras indicações constantes das fichas de intervenção dos planos de praia e do presente Regulamento.
 
-3 - Nos casos em que o polígono de implantação definido nos planos de praia abranja duas ou mais instalações existentes, é lançado um concurso limitado ao conjunto das mesmas para atribuição de nova licença.
+3 - (Revogado.)
 
-4 - As novas ocupações de apoios de praia ou equipamentos deverão ser alvo de concurso público.
+4 - As novas ocupações de apoios de praia ou equipamentos devem ser alvo de concurso público.
 
 5 - As áreas máximas admissíveis a afectar a cada tipologia de apoio são as seguintes:
 
-(ver tabela no documento original)
+(ver documento original)
 
-6 - Excepcionalmente, admite-se que as áreas máximas indicadas no número anterior para os equipamentos que passaram a ter funções de apoio de praia possam ser acrescidas até ao limite de 50%, quando se trate de instalações existentes que, pelas suas características construtivas e arquitectónicas, sejam susceptíveis de serem mantidas sem a necessidade de alterações profundas.
+6 - A área máxima de construção de cada apoio consta do quadro do número anterior, podendo, em casos devidamente identificados nas fichas dos planos de praia, ser apenas admitidas áreas inferiores a estas.
 
-7 - No caso referido no número anterior, a integração das funções de apoio de praia não pode implicar o aumento da área já edificada.
+7 - Nas situações em que o apoio balnear e o apoio de praia estejam associados, a área máxima do apoio de praia pode ser aumentada em 10 m2.
 
-8 - Os apoios completos que assegurem cumulativamente funções de escola náutica podem ter um acréscimo máximo de 25 m2 de área de construção afecta a esse uso.
+8 - Nos apoios de praia mínimos apenas é admissível o comércio de produtos alimentares embalados sem confeção no local.
 
-9 - Admite-se também que os apoios de praia com função de equipamento localizados em passeio marginal ou frente urbana possam aumentar a sua área de construção até ao máximo de 15%, caso em que a área de esplanada terá de diminuir na mesma proporção.
+9 - Os apoios de praia simples e completos podem exercer a atividade comercial definida como estabelecimento de bebidas com serviço de produtos confecionados, pré-confecionados e pré-preparados, de acordo com o que define o n.º 3 do artigo 127.º do Decreto-Lei n.º 48/96, de 15 de maio, alterado pelo Decreto-Lei n.º 10/2015, de 16 de janeiro.
 
-10 - Em função da capacidade de carga estimada, admite-se que as instalações existentes possam afectar parte da sua área de construção actual, até ao limite de 10%, para serviços de fruição pública definidos no âmbito dos planos de praia.
+10 - (Revogado.)
 
-11 - A área máxima de construção de cada apoio consta do quadro síntese anexo a cada plano de praia. O valor referente à área máxima descoberta dos apoios constante no quadro síntese anexo a cada plano de praia é indicativo.
+11 - (Revogado.)
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 65/2016 - Diário da República n.º 201/2016, Série I de 2016-10-19](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2016-75554999), em vigor a partir de 2016-10-24

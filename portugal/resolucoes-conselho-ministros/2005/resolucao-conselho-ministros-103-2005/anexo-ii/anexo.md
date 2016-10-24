@@ -2,74 +2,84 @@
 
 No âmbito do POOC são consideradas as seguintes praias, identificadas na planta de síntese, às quais corresponde a seguinte classificação:
 
-a) Praia de Vilamoura - (I);
+a) Praia de Vilamoura (I);
 
-b) Praias de Quarteira - 6 (I/II);
+b) Praias de Quarteira (I);
 
-c) Praia do Forte Novo - (III);
+c) Praia do Forte Novo (II);
 
-d) Praia de Almargem - (III);
+d) Praia de Almargem (III);
 
-e) Praia de Loulé Velho - (III);
+e) Praia de Loulé Velho (III);
 
 f) Praia do Trafal (IV);
 
-g) Praia do Vale de Lobo - (II);
+g) Praia do Vale de Lobo (II);
 
-h) Praias do Garrão - (III);
+h) Praias do Garrão Poente (II);
 
-i) Praias do Ancão - (III);
+i) Praias do Garrão Nascente (II);
 
-j) Praia da Quinta do Lago - (III);
+j) Praias do Ancão (III);
 
-k) Praia de Faro (I/II/III);
+l) Praia da Quinta do Lago (III);
 
-l) Praia da Barrinha/Barra de São Luís - (V);
+m) Praia de Faro (II);
 
-m) Praia da Barreta/Ilha Deserta (área portuária) - (III);
+n) Praia da Barrinha/Barra de São Luís (V);
 
-n) Praia do Farol (área portuária) - (I);
+o) Praia da Barreta/Ilha Deserta (III);
 
-o) Praia da Culatra - (IV);
+p) Praia do Farol (II);
 
-p) Praia da Armona - (III);
+q) Praia da Culatra (III);
 
-q) Praia dos Cavacos - (III);
+r) Praia da Armona Mar (II);
 
-r) Praia da Fuseta Ria - (III);
+s) Praia da Armona Ria (II);
 
-s) Praia da Fuseta Mar - (III);
+t) Praia dos Cavacos (III);
 
-t) Praia do Homem Nu - (V);
+u) Praia da Fuseta Ria (III);
 
-u) Praia do Barril - (II);
+v) Praia da Fuseta Mar (III);
 
-v) Praia da Terra Estreita - (III);
+x) Praia do Homem Nu (V);
 
-w) Praia da ilha de Tavira Ria - (IV);
+z) Praia do Barril (II);
 
-x) Praia de Tavira - (II);
+aa) Praia da Terra Estreita (III);
 
-y) Praia dos Tesos - (IV);
+bb) Praia da ilha de Tavira Ria (IV);
 
-z) Praia do Forte da Barra - (IV);
+cc) Praia de Tavira (II);
 
-aa) Praia de Cabanas - (III);
+dd) Praia dos Tesos (IV);
 
-bb) Praia da Barra do Lacém - (IV);
+ee) Praia do Forte da Barra (IV);
 
-cc) Praia de Cacela/Fábrica - (IV);
+ff) Praia de Cabanas Poente (III);
 
-dd) Praia da Manta Rota - (II);
+gg) Praia de Cabanas Nascente (II);
 
-ee) Praia da Lota - (III);
+hh) Praia da Barra do Lacém (IV);
 
-ff) Praia da Alagoa - (II);
+ii) Praia de Cacela/Fábrica (IV);
 
-gg) Praia Verde (III);
+jj) Praia da Manta Rota (II);
 
-hh) Praia do Cabeço - (III);
+ll) Praia da Lota (II);
 
-ii) Praia de Monte Gordo - (I/II);
+mm) Praia da Alagoa (II);
 
-jj) Praia de Santo António - (III).
+nn) Praia de Verdelago (III):
+
+oo) Praia Verde (III);
+
+pp) Praia do Cabeço (III);
+
+qq) Praia de Monte Gordo (I)
+
+rr) Praia de Santo António (III).
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 65/2016 - Diário da República n.º 201/2016, Série I de 2016-10-19](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2016-75554999), em vigor a partir de 2016-10-24

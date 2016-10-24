@@ -26,12 +26,14 @@ l) Circulação, acesso à margem e estacionamento de embarcações e meios náu
 
 m) A circulação de modos náuticos no plano de água das áreas balneares durante a época balnear a menos de 100 m da costa fora dos canais de circulação e acessos à margem, com excepção dos veículos de emergência ou segurança ou de serviços específicos de apoio e manutenção da orla costeira;
 
-n) Prática de surf e windsurf em áreas reservadas a banhistas;
+n) Prática de surf, kitesurf, windsurf e outras atividades desportivas passíveis de constituir perigo à integridade física dos banhistas, nas unidades balneares;
 
-o) Pesca desportiva e submarina nas zonas de praia balnear na época balnear;
+o) Pesca lúdica, nas zonas de praia balnear durante a época balnear, entre o nascer e o pôr-do-sol;
 
 p) Utilização de biocida para limpeza do areal, esplanadas, passeios, marítimos e outras áreas próximas do areal;
 
 q) Utilização de meios mecanizados de limpeza em praias dos tipos IV e V dentro do Parque Natural da Ria Formosa;
 
-r) Outras actividades que constem do edital de praia aprovado pela autoridade marítima.
+r) Outras atividades que constem dos editais aprovados pela autoridade marítima.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 65/2016 - Diário da República n.º 201/2016, Série I de 2016-10-19](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2016-75554999), em vigor a partir de 2016-10-24
