@@ -50,6 +50,8 @@ Caso tenham sido medidas emissões múltiplas, são necessárias as variáveis d
 
 (ver documento original)
 
-6 - Emissões
+6 - Conceção do produto.
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 278/2016 - Diário da República n.º 204/2016, Série I de 2016-10-24](https://diariodarepublica.pt/dr/detalhe/portaria/278-2016-75584794), em vigor a partir de 2016-10-25, produz efeitos a partir de 2016-09-30
