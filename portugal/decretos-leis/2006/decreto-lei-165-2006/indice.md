@@ -130,6 +130,8 @@
 
 [Artigo 36.º-A — Protecção no desemprego](artigo-0036-a.md)
 
+[Artigo 36.º-B — Docentes contratados](artigo-0036-b.md)
+
 ### Capítulo IV — Disposições finais e transitórias
 
 [Artigo 37.º — Regime transitório](artigo-0037.md)

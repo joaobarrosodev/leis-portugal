@@ -2,7 +2,7 @@
 
 1 - A comissão de serviço cessa:
 
-a) Por ter atingido os limites de duração previstos nos n.os 2 e 3 do artigo 20.º;
+a) (Revogada.);
 
 b) No seu termo, em caso de comunicação da decisão de não renovação;
 
@@ -34,7 +34,9 @@ a) Três dias de remuneração base por cada mês de duração do vínculo no ca
 
 b) Dois dias de remuneração base por cada mês de duração do vínculo no caso em que a comissão de serviço cumprida exceda seis meses.
 
-3 - A identificação das doenças incapacitantes referidas na subalínea iv) da alínea f) do n.º 1 é efectuada por despacho conjunto dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, das finanças, da Administração Pública e da saúde, publicado no Diário da República, e deve ser justificada com relatório médico que a ateste e comprove.
+3 - A identificação das doenças incapacitantes referidas na subalínea iv) da alínea f) do n.º 1 é efectuada por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, das finanças, da Administração Pública e da saúde, publicado no Diário da República, e deve ser justificada com relatório médico que a ateste e comprove.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 

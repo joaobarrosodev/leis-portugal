@@ -2,7 +2,7 @@
 
 1 - A intervenção do Estado concretiza-se nas seguintes linhas de actuação:
 
-a) Desenvolvimento de iniciativas diplomáticas especialmente dirigidas a obter a plena integração do ensino da língua portuguesa e em língua portuguesa nos sistemas educativos dos países estrangeiros, em particular onde se encontrem estabelecidas comunidades portuguesas;
+a) Desenvolvimento de iniciativas diplomáticas especialmente dirigidas a obter a plena integração do ensino da língua portuguesa e em língua portuguesa nos sistemas educativos dos países estrangeiros, em particular, onde se encontrem estabelecidas comunidades portuguesas, bem como a inclusão de exames de língua portuguesa no acesso ao ensino superior nesses sistemas;
 
 b) Promoção de cursos e atividades em regime de complementaridade relativamente aos sistemas educativos dos países onde se encontrem estabelecidas comunidades portuguesas significativas ou apoio às iniciativas de associações portuguesas e de entidades estrangeiras, públicas e privadas, que prossigam o mesmo fim;
 
@@ -10,9 +10,9 @@ c) Promoção e divulgação do ensino da língua, da história, da geografia e 
 
 d) Definição e aprovação de um quadro de referências que permita a elaboração e avaliação de programas, linhas de orientação curricular e escolha de materiais pedagógicos e didácticos e estabeleça as bases de certificação das aprendizagens;
 
-e) Recrutamento, colocação e contratação do pessoal docente;
+e) Recrutamento, colocação, contratação ou provimento em comissão de serviço do pessoal docente para os cargos de professor e de leitor;
 
-f) Apoio ao recrutamento e selecção do pessoal docente, quando este seja contratado por outras entidades;
+f) Apoio ao recrutamento e seleção do pessoal docente quando este seja contratado por outras entidades ao abrigo de protocolos de cooperação;
 
 g) Formação e apoio à formação do pessoal docente;
 
@@ -33,6 +33,8 @@ i) Apoio à produção, aquisição e utilização dos recursos referidos na al�
 7 - As taxas referidas nos n.os 5 e 6 constituem receita do Camões - Instituto da Cooperação e da Língua, I. P. (Camões, I. P.).
 
 8 - Sempre que possível o Estado desenvolve as acções e actividades referidas no n.º 1 em cooperação com os restantes Estados membros da Comunidade dos Países de Língua Portuguesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
