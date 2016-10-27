@@ -1367,6 +1367,9 @@
 | E 927b | Ureia (carbamida) | 30 000 |  | Unicamente produtos sem adição de açúcar |  |
 | E 950 | Acessulfame K | 800 | (12) | Unicamente produtos com adição de açúcar ou polióis, como intensificador de sabor |  |
 | E 951 | Aspartame | 2 500 | (12) | Unicamente produtos com adição de açúcar ou polióis, como intensificador de sabor |  |
+| [▼M66](http://publications.europa.eu/resource/celex/32016R1776) |  |  |  |  |  |
+| E 955 | Sucralose | 1 200 | (12) | Unicamente produtos com adição de açúcares ou polióis, como intensificador de sabor |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 959 | Neo-hesperidina DC | 150 | (12) | Unicamente produtos com adição de açúcar ou polióis, como intensificador de sabor |  |
 | E 957 | Taumatina | 10 | (12) | Unicamente produtos com adição de açúcar ou polióis, como intensificador de sabor |  |
 | E 961 | Neotame | 3 | (12) | Unicamente produtos com adição de açúcar ou polióis, como intensificador de sabor |  |
@@ -1397,7 +1400,8 @@
 | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
-| (12): Se os aditivos E 950, E 951, E 957, E 959 e E 961 forem utilizados em combinação nas gomas de mascar, os respectivos teores máximos devem ser reduzidos proporcionalmente |  |  |  |  |  |
+| [▼M66](http://publications.europa.eu/resource/celex/32016R1776) |  |  |  |  |  |
+| (12): Se os aditivos E 950, E 951, E 955, E 957, E 959 e E 961 forem utilizados em combinação nas gomas de mascar, os respetivos teores máximos devem ser reduzidos proporcionalmente |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (25): A quantidade de cada um dos corantes E 122 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |

@@ -167,7 +167,7 @@ l) E 338-341, E 343 e E 450-452: Ácido fosfórico – fosfatos – di, tri e po
 | E 340 | Fosfatos de potássio |
 | E 341 | Fosfatos de cálcio |
 | E 343 | Fosfatos de magnésio |
-| E 450 | Difosfatos [(^1^)](http://publications.europa.eu/resource/cellar/6f482d05-48c3-4df1-9ac6-bb623df2a50a.0015.02/DOC_1#E0056) |
+| E 450 | Difosfatos [(^1^)](http://publications.europa.eu/resource/cellar/82c6fc3a-9555-4158-8d99-1bc8742e0ced.0015.02/DOC_1#E0029) |
 | E 451 | Trifosfatos |
 | E 452 | Polifosfatos |
 | (^1^)Não se inclui o E 450 (ix) |  |
@@ -238,7 +238,7 @@ E 522 Sulfato de alumínio e potássio
 
 E 523 Sulfato de alumínio e amónio
 
-s.1) E 551 – 559: Dióxido de silício – silicatos ([^34^](http://publications.europa.eu/resource/cellar/6f482d05-48c3-4df1-9ac6-bb623df2a50a.0015.02/DOC_1#E0057))
+s.1) E 551 – 559: Dióxido de silício – silicatos ([^7^](http://publications.europa.eu/resource/cellar/82c6fc3a-9555-4158-8d99-1bc8742e0ced.0015.02/DOC_1#E0030))
 
 Número E Designação
 
@@ -258,7 +258,7 @@ E 556 Silicato de alumínio e cálcio
 
 E 559 Silicato de alumínio (caulino)
 
-s.2) E 551 – 553: Dióxido de silício – silicatos ([^35^](http://publications.europa.eu/resource/cellar/6f482d05-48c3-4df1-9ac6-bb623df2a50a.0015.02/DOC_1#E0058))
+s.2) E 551 – 553: Dióxido de silício – silicatos ([^8^](http://publications.europa.eu/resource/cellar/82c6fc3a-9555-4158-8d99-1bc8742e0ced.0015.02/DOC_1#E0031))
 
 Número E Designação
 
