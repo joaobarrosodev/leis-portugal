@@ -4,6 +4,10 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Abamectina | Avermectina B1a | Bovinos | 10 μg/kg 20 μg/kg | Tecido adiposo Fígado | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra os endo- e ectoparasitas |
 | Ovinos | 20 μg/kg 50 μg/kg 25 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano |  |  |  |
+| [▼M66](http://publications.europa.eu/resource/celex/32016R1444) |  |  |  |  |  |  |
+| Aceponato de hidrocortisona | Soma da hidrocortisona e dos seus ésteres após hidrólise alcalina, expressa como hidrocortisona | Todos os ruminantes, equídeos | 10 μg/kg | Leite | Exclusivamente para uso intramamário | Corticosteroides |
+| NÃO SE APLICA | Todos os ruminantes, equídeos | LMR não exigido em nenhum tecido à exceção do leite | NÃO SE APLICA |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Acetato de cálcio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Acetato de deslorelina | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Acetato de fertirelina | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -926,5 +930,3 @@
 | Metronidazol | Não é possível estabelecer um LMR |
 | Nitrofuranos (incluindo furazolidona) | Não é possível estabelecer um LMR |
 | Ronidazol | Não é possível estabelecer um LMR |
-
----
