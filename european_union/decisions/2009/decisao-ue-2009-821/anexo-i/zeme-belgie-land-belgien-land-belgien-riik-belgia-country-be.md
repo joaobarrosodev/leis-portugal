@@ -5,8 +5,8 @@
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Antwerpen Anvers | BE ANR 1 | P | GIP LO | HC(2), NHC |  |
 |  | Afrulog | HC(2), NHC |  |  |  |
-| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
-| Brussels South Charleroi Airport | BE CRL 4 | A |  |  | O(14) |
+| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
+| Charleroi Airport | BE CRL 4 | A |  |  | O(14) |
 | [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
 | Brussel-Zaventem Bruxelles-Zaventem | BE BRU 4 | A | Flight Care 2 | NHC(2) | U, E, O |
 | Avia Partner | HC(2) |  |  |  |  |

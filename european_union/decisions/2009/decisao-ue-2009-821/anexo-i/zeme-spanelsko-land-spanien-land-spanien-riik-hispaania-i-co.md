@@ -18,10 +18,9 @@
 | Almería | ES LEI 1 | P |  | HC, NHC | O |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Asturias (*) | ES AST 4 | A |  | HC(2) (*) |  |
-| [▼M16](http://publications.europa.eu/resource/celex/32014D0704) |  |  |  |  |  |
-| Barcelona | ES BCN 4 | A | Iberia | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |
+| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
+| Barcelona | ES BCN 4 | A | WFS | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |
 | Swissport | HC(2), NHC(2) | O |  |  |  |
-| WFS | HC-T(CH)(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Barcelona | ES BCN 1 | P |  | HC, NHC |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |

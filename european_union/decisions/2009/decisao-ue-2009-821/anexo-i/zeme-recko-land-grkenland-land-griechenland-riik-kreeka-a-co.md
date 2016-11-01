@@ -7,8 +7,8 @@
 | Astakos | GR AST 1 | P |  | HC-T(FR)(2), HC-NT(2), NHC-NT |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Athens International Airport | GR ATH 4 | A |  | HC(2), NHC-NT(2) | U, E, O |
-| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
-| Idomeni | GR EID 2 | F |  | HC(2) |  |
+| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
+| Idomeni (*) | GR EID 2 | F |  | HC(2) (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Kakavia | GR KKV 3 | R |  | HC(2), NHC-NT |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) ————— |  |  |  |  |  |

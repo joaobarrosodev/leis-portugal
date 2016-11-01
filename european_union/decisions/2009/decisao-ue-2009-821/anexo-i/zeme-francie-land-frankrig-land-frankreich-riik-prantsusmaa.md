@@ -26,8 +26,8 @@
 | Lorient | FR LRT 1 | P | CCIM | NHC-NT(4) |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Lyon-Saint Exupéry | FR LIO 4 | A |  | HC-T(1), HC-NT, NHC |  |
-| [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
-| Marseille Port | FR MRS 1 | P | Hangar 14 |  | E |
+| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
+| Marseille Port | FR MRS 1 | P | Hangar 14 |  | U(14), E |
 | Hangar 23 | HC-T(1)(2), HC-NT(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Marseille – Fos-sur-Mer | FR FOS 1 | P |  | HC-T(1), HC-NT, NHC |  |

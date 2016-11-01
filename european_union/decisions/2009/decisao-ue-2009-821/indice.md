@@ -314,7 +314,9 @@
 
 [IT00009 TOSCANA](anexo-ii/it00009-toscana.md)
 
-[IT00004 TRENTINO-ALTO ADIGE](anexo-ii/it00004-trentino-alto-adige.md)
+[IT00041 PROVINCIA AUTONOMA DI BOLZANO](anexo-ii/it00041-provincia-autonoma-di-bolzano.md)
+
+[IT00042 PROVINCIA AUTONOMA DI TRENTO](anexo-ii/it00042-provincia-autonoma-di-trento.md)
 
 [IT00010 UMBRIA](anexo-ii/it00010-umbria.md)
 
@@ -533,31 +535,3 @@
 [GB00003 SCOTTISH GOVERNMENT](anexo-ii/gb00003-scottish-government.md)
 
 [GB00002 WELSH ASSEMBLY GOVERNMENT](anexo-ii/gb00002-welsh-assembly-government.md)
-
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0001)) JO L 224 de 18.8.1990, p. 29.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0002)) JO L 268 de 24.9.1991, p. 56.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0003)) JO L 24 de 30.1.1998, p. 9.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0004)) JO L 191 de 28.5.2004, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0005)) JO L 326 de 11.12.2001, p. 44.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0006)) JO L 146 de 13.6.2003, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0007)) JO L 77 de 24.3.2009, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0008)) JO L 38 de 12.2.1998, p. 10.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0009)) JO L 221 de 9.8.1991, p. 30.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0010)) JO L 159 de 17.6.2002, p. 27.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0011)) JO L 243 de 25.8.1992, p. 27.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0012)) JO L 8 de 14.1.2003, p. 44.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/6c4d926a-7853-4047-9521-538ed4c35493.0015.02/DOC_1#src.E0013)) JO L 94 de 31.3.2004, p. 63.

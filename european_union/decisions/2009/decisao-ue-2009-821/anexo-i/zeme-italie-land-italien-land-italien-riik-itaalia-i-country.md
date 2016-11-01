@@ -22,8 +22,7 @@
 | Nino Ronco (terminal Messina) | NHC-NT(2) |  |  |  |  |
 | Porto di Voltri (Voltri) | HC(2), NHC-NT(2) |  |  |  |  |
 | Ponte Paleocapa | NHC-NT(6) |  |  |  |  |
-| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
-| Genova (*) | IT GOA 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
+| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) ————— |  |  |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) |  |  |  |  |  |
 | Gioia Tauro | IT GIT 1 | P |  | HC, NHC-NT |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
@@ -36,12 +35,12 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Livorno-Pisa | IT PSA 4 | A |  | HC(2), NHC(2) |  |
 | [▼M18](http://publications.europa.eu/resource/celex/32015D1997) ————— |  |  |  |  |  |
-| [▼M9](http://publications.europa.eu/resource/celex/32012D0450) |  |  |  |  |  |
+| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
 | Milano-Malpensa | IT MXP 4 | A | Magazzini aeroportuali ALHA | HC(2), NHC(2) |  |
-| SEA |  | U, E |  |  |  |
+| ALHA Airport MXP SpA |  | U, E |  |  |  |
 | Cargo City MLE | HC(2) | O |  |  |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32010D0277) |  |  |  |  |  |
 | Napoli | IT NAP 1 | P | Molo Bausan | HC, NHC-NT |  |
+| Terminal Flavio Gioia SPA | HC(2), NHC(2) |  |  |  |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Napoli (*) | IT NAP 4 | A |  | HC (*), NHC-NT (*) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |

@@ -7,8 +7,7 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Eperjeske | HU EPE 2 | F |  | HC-T(CH)(2), HC-NT(2), NHC-T(CH)(2), NHC-NT(2) |  |
 | [▼M13](http://publications.europa.eu/resource/celex/32013D0290) ————— |  |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Kelebia | HU KEL 2 | F |  | HC-T(CH)(2), HC-NT(2), NHC-T(CH)(2), NHC-NT(2) |  |
+| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) ————— |  |  |  |  |  |
 | [▼M13](http://publications.europa.eu/resource/celex/32013D0290) ————— |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Röszke | HU ROS 3 | R |  | HC(2), NHC-NT(2) | E |

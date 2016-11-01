@@ -2,11 +2,13 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
-| Amsterdam | NL AMS 4 | A | Aviapartner Cargo B.V. | HC(2), NHC-T(FR), NHC-NT(2) | O(14) |
+| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
+| Amesterdam | NL AMS 4 | A | dnata B.V. | HC(2), NHC-T(FR), NHC-NT(2) | O(14) |
 | Schiphol Animal Centre |  | U, E, O(14) |  |  |  |
 | KLM-2 |  | U, E, O(14) |  |  |  |
-| Freshport | HC(2), NHC(2) | O(14) |  |  |  |
+| Fresh port | HC(2), NHC(2) | O(14) |  |  |  |
+| Kuehne + Nagel N.V. | HC-T(CH)(2) |  |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
 | Amsterdam | NL AMS 1 | P | Cornelis Vrolijk | HC-T(FR)(2)(3) |  |
 | Daalimpex, Velsen | HC-T |  |  |  |  |
 | PCA | HC(2), NHC(2) |  |  |  |  |
