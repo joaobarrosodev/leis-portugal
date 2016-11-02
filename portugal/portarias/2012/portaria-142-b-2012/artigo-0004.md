@@ -10,7 +10,9 @@ b) Reabilitação em fase aguda decorrente das situações previstas no n.º 1 d
 
 c) Doentes oncológicos e transplantados, bem como doentes insuficientes renais crónicos que realizam diálise peritoneal ou hemodiálise domiciliária;
 
-d) Noutras situações clínicas devidamente justificadas pelo médico assistente, previamente avaliadas e autorizadas, caso a caso, pelas entidades do SNS responsáveis pelo pagamento dos encargos.
+d) Reabilitação ao longo da vida para doentes com grau de incapacidade igual ou superior a 60 %, de natureza motora;
+
+e) Noutras situações clínicas devidamente justificadas pelo médico assistente, previamente avaliadas e autorizadas, caso a caso, pelas entidades do SNS responsáveis pelo pagamento dos encargos.
 
 3 - As situações de prestação de cuidados de saúde de forma prolongada e continuada nos termos referidos nos números anteriores deverá ser objeto de prescrição única.
 
@@ -19,6 +21,8 @@ d) Noutras situações clínicas devidamente justificadas pelo médico assistent
 5 - (Revogado).
 
 6 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 275/2016 - Diário da República n.º 200/2016, Série I de 2016-10-18](https://diariodarepublica.pt/dr/detalhe/portaria/275-2016-75542156), em vigor a partir de 2016-11-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 83/2016 - Diário da República n.º 71/2016, Série I de 2016-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/83-2016-74115577), em vigor a partir de 2016-05-01
 
