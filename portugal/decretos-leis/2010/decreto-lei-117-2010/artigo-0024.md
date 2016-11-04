@@ -1,7 +1,17 @@
 ###### Artigo 24.º — Compensações
 
-1 - Pelo incumprimento do disposto no n.os 1 e 3 do artigo 11.º e do n.º 1 do artigo 28.º ficam os incorporadores sujeitos ao pagamento de compensações num valor a definir por portaria dos membros do Governo responsáveis pelas áreas da energia e do ambiente, por cada TdB em falta.
+1 - O incumprimento das obrigações de apresentação dos TdB como comprovativo da incorporação de biocombustíveis nos termos do n.º 2 do artigo 11.º e dos artigos 13.º e 18.º determina o pagamento de compensações no valor de (euro) 2 000, por cada TdB em falta.
 
-2 - Pelo incumprimento do n.º 4 do artigo 30.º ficam os produtores de biocombustíveis sujeitos ao pagamento de compensações num valor a definir por portaria referida no número anterior, por cada TdB reservado e não incorporado.
+2 - Em alternativa ao disposto no número anterior, a ENMC, E. P. E., mediante requerimento do incorporador, pode autorizar o cumprimento da obrigação de incorporação no trimestre seguinte, considerando-se a obrigação cumprida com a apresentação dos TdB na razão de 1,5 vezes por cada TdB em falta.
 
-3 - A determinação e a liquidação do pagamento de compensações devidas competem à DGEG.
+3 - Para efeitos do número anterior, os incorporadores apresentam o requerimento junto da ENMC, E. P. E., até ao final do mês seguinte ao trimestre a que respeita o incumprimento.
+
+4 - No caso de os incorporadores em incumprimento não regularizarem a respetiva obrigação de incorporação nos termos dos números anteriores, a ENMC, E. P. E., determina a suspensão da certificação de interveniente do Sistema Petrolífero Nacional, emitida nos termos do Decreto-Lei n.º 31/2006, de 15 de fevereiro, alterado e republicado pelo Decreto-Lei n.º 244/2015, de 19 de outubro, até à regularização da situação de incumprimento.
+
+5 - A determinação e liquidação do pagamento das compensações, bem como a suspensão da certificação, competem à ENMC, E. P. E.
+
+6 - No caso de aplicação do disposto no n.º 2, a ENMC, E. P. E., deve proceder ao cancelamento dos TdB em número equivalente ao número de TdB em falta, devendo os remanescentes reverter para a DGEG, que os pode colocar a leilão juntamente com os TdB correspondentes aos biocombustíveis introduzidos no consumo pelos pequenos produtores dedicados que beneficiem de ISP.
+
+7 - Sem prejuízo do disposto no n.º 4 do artigo 19.º, a receita obtida com estes TdB reverte para o Fundo Português de Carbono e para o Fundo de Eficiência Energética, na proporção prevista no n.º 1 do artigo 27.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2016-75644170), em vigor a partir de 2016-11-04

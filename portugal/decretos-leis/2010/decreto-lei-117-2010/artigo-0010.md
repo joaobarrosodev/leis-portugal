@@ -4,6 +4,8 @@
 
 2 - É permitida a venda, aos produtores de biocombustíveis, de biocombustível no estado puro, para a sua utilização em frotas de transporte de passageiros ou mercadorias.
 
-3 - São produtores de biocombustíveis quaisquer entidades que produzam biocombustíveis e que sejam reconhecidos como entreposto fiscal de transformação (EFT) nos termos do Código dos Impostos Especiais de Consumo.
+3 - São produtores de biocombustíveis quaisquer entidades que produzam biocombustíveis e estejam registadas na ENMC - Entidade Nacional para o Mercado dos Combustíveis, E. P. E. (ENMC, E. P. E.),para efeitos do cadastro nacional centralizado do Sistema Petrolífero Nacional, nos termos do artigo 13.º-A do Decreto-Lei n.º 31/2006, de 15 de fevereiro, alterado e republicado pelo Decreto-Lei n.º 244/2015, de 19 de outubro.
 
 4 - Para efeitos do n.º 2, devem os produtores notificar a Direcção-Geral de Energia e Geologia (DGEG) dos contratos celebrados com empresas que possuam frotas de transporte.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2016-75644170), em vigor a partir de 2016-11-04

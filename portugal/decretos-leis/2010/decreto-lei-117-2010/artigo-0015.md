@@ -2,6 +2,8 @@
 
 1 - A emissão de TdB depende da verificação do cumprimento dos critérios de sustentabilidade, fixados nos artigos 4.º, 6.º, 7.º e 8.º
 
-2 - Sem prejuízo do n.º 2 do artigo anterior, pode haver lugar à emissão de TdB representativos de biocombustíveis não provenientes de produtores de biocombustíveis, caso os produtores previstos no n.º 3 do artigo 10.º não assegurem uma produção suficiente para o cumprimento das obrigações dos incorporadores.
+2 - (Revogado).
 
-3 - Cabe ao director-geral de Energia e Geologia, a pedido dos incorporadores, mediante despacho, definir a quantidade de biocombustíveis que pode ser incorporada ao abrigo do número anterior, que é atribuída a cada incorporador tendo em conta a sua quota no mercado de combustíveis.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 69/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2016-75644170), em vigor a partir de 2016-11-04

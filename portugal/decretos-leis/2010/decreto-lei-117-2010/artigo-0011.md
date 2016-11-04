@@ -12,10 +12,12 @@ d) 2017 e 2018 - 9,0 %;
 
 e) 2019 e 2020 - 10,0 %.
 
-2 - Os incorporadores estão obrigados a comprovar a incorporação prevista no número anterior, nos termos do artigo 13.º
+2 - A obrigação de incorporação é comprovada, trimestralmente, através da apresentação de títulos de biocombustíveis junto da ENMC, E. P. E., pelos incorporadores, nos termos dos artigos 13.º e 18.º
 
-3 - Para o cumprimento da obrigação referida no n.º 1 os incorporadores devem comprovar a incorporação, para os anos de 2015 a 2020, nos termos do artigo 13.º, de 2,5 %, em teor energético, de biocombustíveis substitutos de gasolina, relativamente às quantidades de gasolina por si colocadas no consumo.
+3 - (Revogado).
 
 4 - Os valores do teor energético a considerar para os vários combustíveis são fixados nos termos do anexo ii ao presente decreto-lei, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2016-75644170), em vigor a partir de 2016-11-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 6/2012 - Diário da República n.º 12/2012, Série I de 2012-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2012-544388), em vigor a partir de 2012-01-18
