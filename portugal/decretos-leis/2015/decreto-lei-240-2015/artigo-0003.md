@@ -2,7 +2,7 @@
 
 1 - A gestão dos estabelecimentos integrados do ISS, I. P., identificados no anexo III ao presente decreto-lei, do qual faz parte integrante, é cedida temporariamente à SCML.
 
-2 - A cedência temporária da gestão dos estabelecimentos é efetuada por um prazo de um ano, com início a 30 de setembro de 2015.
+2 - A cedência temporária da gestão dos estabelecimentos é efetuada até 30 de setembro de 2017.
 
 3 - A SCML sucede ao ISS, I. P., no património e posições contratuais, nos termos do disposto no artigo 9.º do Decreto-Lei n.º 16/2011, de 25 de janeiro.
 
@@ -11,3 +11,5 @@
 5 - O processo de transmissão definitiva dos equipamentos cedidos temporariamente à SCML para outra entidade da rede solidária da economia social é da competência do ISS, I. P..
 
 6 - A concretização da transferência referida no número anterior é comunicada pelo ISS, I. P., à SCML, com uma antecedência mínima de 60 dias.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 68/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2016-75644169), em vigor a partir de 2016-11-04
