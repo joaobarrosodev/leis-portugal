@@ -2,14 +2,16 @@
 
 1 - A CPSS é presidida pelo membro do Governo responsável pela área da segurança social.
 
-2 - A CPSS reúne mensalmente e sempre que convocada por iniciativa do seu presidente, ou a pedido de metade dos seus membros.
+2 - A organização e funcionamento da CPSS regem-se pelo disposto no respetivo regulamento interno.
 
 3 - A CPSS funciona junto do ministério responsável pela área da segurança social, em plenário.
 
-4 - Podem ser constituídas comissões especializadas, em razão das matérias.
+4 - [Revogado].
 
-5 - Os membros da CPSS podem, em função das matérias a tratar, fazer-se acompanhar por representantes dos serviços competentes, sendo que tais representantes não têm direito a voto.
+5 - [Revogado].
 
-6 - Sem prejuízo da composição prevista no n.º 3 do artigo anterior, pode ainda a CPSS integrar outras entidades, sem direito a voto, convocadas pelo presidente, por sua iniciativa ou por indicação de qualquer dos membros, de acordo com as matérias específicas a tratar.
+6 - [Revogado].
 
 7 - Os membros ou participantes na CPSS não são remunerados por essa função.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 68/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2016-75644169), em vigor a partir de 2016-11-04

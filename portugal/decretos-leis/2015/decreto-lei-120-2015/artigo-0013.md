@@ -18,8 +18,14 @@ b) Um membro do Governo responsável pela área da saúde;
 
 c) Um membro do Governo responsável pela área da educação;
 
-d) Um representante da Confederação Nacional das Instituições de Solidariedade;
+d) Um membro do Governo responsável pela área das finanças;
 
-e) Um representante da União das Misericórdias Portuguesas;
+e) Um representante da Confederação Nacional das Instituições de Solidariedade;
 
-f) Um representante da União das Mutualidades Portuguesas.
+f) Um representante da União das Misericórdias Portuguesas;
+
+g) Um representante da União das Mutualidades Portuguesas.
+
+h) Um representante da Santa Casa da Misericórdia de Lisboa.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 68/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2016-75644169), em vigor a partir de 2016-11-04
