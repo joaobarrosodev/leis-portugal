@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Prescrição excecional por via manual](artigo-0008.md)
 
+[Artigo 8.º-A — Prescrição com recurso a dispositivos móveis](artigo-0008-a.md)
+
 [Artigo 9.º — Validação da prescrição](artigo-0009.md)
 
 [Artigo 10.º — Autenticação eletrónica do prescritor](artigo-0010.md)

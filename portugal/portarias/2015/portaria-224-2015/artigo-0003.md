@@ -19,3 +19,7 @@ Para efeitos do disposto na presente portaria, entende-se por:
 8) «Linha de prescrição» é o item de prescrição que, quando aplicável, tem uma correspondência unívoca com um Código Nacional para a Prescrição Eletrónica de Medicamentos (CNPEM), ou um número de registo de um medicamento ou outro código oficial identificador do produto prescrito.
 
 9) «Tipo de linha» corresponde ao tipo de produto constante em cada linha de prescrição.
+
+10) «Ato de prescrição» - ato durante o qual o prescritor efetua a prescrição de medicamentos, nomeadamente por meios eletrónicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 284-A/2016 - Diário da República n.º 212/2016, 1º Suplemento, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/portaria/284-a-2016-75660778), em vigor a partir de 2016-11-05

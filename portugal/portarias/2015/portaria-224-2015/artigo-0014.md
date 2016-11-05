@@ -12,4 +12,6 @@
 
 6 - Os modelos de guia de tratamento são aprovados por despacho do membro do governo responsável pela área da saúde.
 
-7 - Nos casos de receita desmaterializada, o guia de tratamento e os códigos previstos no n.º 5 podem ser remetidos, no momento da prescrição, para o endereço de correio eletrónico do utente ou por SMS, mantendo-se a possibilidade de, a pedido do utente, serem fornecidos em suporte papel.
+7 - Nos casos de receita desmaterializada, a informação constante no guia de tratamento e os códigos previstos no n.º 5 podem ser remetidos, no momento da prescrição, para o endereço de correio eletrónico do utente, por SMS, através da app MySNS, ou disponibilizados por outros meios eletrónicos, mantendo-se a possibilidade de, a pedido do utente, serem fornecidos em suporte papel.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 284-A/2016 - Diário da República n.º 212/2016, 1º Suplemento, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/portaria/284-a-2016-75660778), em vigor a partir de 2016-11-05
