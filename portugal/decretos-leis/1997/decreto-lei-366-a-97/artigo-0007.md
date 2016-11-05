@@ -26,4 +26,8 @@ v) 15% em peso para a madeira.
 
 2 - Para a prossecução dos objectivos estabelecidos no n.º 1 apenas são considerados os resíduos de embalagens exportados para fora da Comunidade, em conformidade com o Regulamento (CEE) n.º 259/93, do Conselho, de 1 de Fevereiro, com o Regulamento n.º 1420/1999, do Conselho, de 29 de Abril, e com o Regulamento (CE) n.º 1547/1999, da Comissão, de 12 de Julho, relativamente aos quais seja demonstrado que a operação de valorização e ou reciclagem teve lugar em circunstâncias equiparadas às estabelecidas pelas disposições comunitárias aplicáveis.
 
+3 - Os operadores económicos e as entidades referidos nos artigos 4.º e 5.º são corresponsáveis pelo cumprimento dos objetivos a que se reporta o n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2016 - Diário da República n.º 212/2016, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2016-75662181), em vigor a partir de 2016-11-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2006 - Diário da República n.º 101/2006, Série I-A de 2006-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2006-284949), em vigor a partir de 2006-05-30

@@ -32,7 +32,9 @@ o) «Acordo voluntário», qualquer acordo formal entre as autoridades públicas
 
 p) «Sistema de consignação», sistema pelo qual o consumidor da embalagem paga um determinado valor de depósito no acto da compra, valor esse que lhe é devolvido quando da entrega da embalagem usada;
 
-q) «Sistema integrado», sistema pelo qual o consumidor da embalagem é informado, através da marcação aposta nesta, de que deverá colocar a embalagem usada (enquanto resíduo) em locais devidamente identificados, isto é, com marcação semelhante à da embalagem.
+q) «Sistema integrado», sistema pelo qual o consumidor da embalagem é informado, através da marcação aposta nesta, de que deverá colocar a embalagem usada (enquanto resíduo) em locais devidamente identificados, isto é, com marcação semelhante à da embalagem;
+
+r) 'Embalagem de serviço', embalagem que se destine a um enchimento num ponto de venda, para acondicionamento e transporte de produtos pelo consumidor.
 
 2 - A definição de embalagem referida na alínea a) do número anterior compreende as embalagens urbanas, que são embalagens utilizadas nos sectores doméstico, comercial ou de serviços, e aquelas que, pela sua natureza ou composição, são similares às embalagens urbanas, bem como todas as demais embalagens, empregues em fins industriais ou outros, mas desde que se trate de algum dos seguintes tipos:
 
@@ -43,5 +45,7 @@ b) Embalagem grupada ou embalagem secundária, que compreende qualquer embalagem
 c) Embalagem de transporte ou embalagem terciária, que engloba qualquer embalagem concebida de modo a facilitar a movimentação e o transporte de uma série de unidades de venda ou embalagens grupadas, a fim de evitar danos físicos durante a movimentação e o transporte; a embalagem de transporte não inclui os contentores para transporte rodoviário, ferroviário, marítimo e aéreo.
 
 3 - As responsabilidades atribuídas pelo presente diploma ao embalador e ao importador são atribuídas, quando estes não estiverem identificados na embalagem ou tiverem sede noutro Estado membro da União Europeia, ao responsável pela primeira colocação no mercado nacional dos produtos embalados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2016 - Diário da República n.º 212/2016, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2016-75662181), em vigor a partir de 2016-11-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2006 - Diário da República n.º 101/2006, Série I-A de 2006-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2006-284949), em vigor a partir de 2006-05-30
