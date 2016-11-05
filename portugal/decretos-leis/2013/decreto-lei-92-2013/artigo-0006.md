@@ -9,3 +9,7 @@
 4 - Sem prejuízo do direito de alienação das respetivas participações sociais a terceiras entidades, em observância do disposto nos estatutos de cada entidade gestora, os municípios acionistas podem acordar com a nova entidade gestora que esta adquira a participação social de que esses municípios são titulares nessa entidade gestora, ficando esta com ações próprias.
 
 5 - Na situação prevista no número anterior, os municípios em causa podem compensar, na parte correspondente, eventuais débitos que, enquanto utilizadores do sistema, tenham perante a entidade gestora.
+
+6 - No caso de sistemas multimunicipais criados por cisão, nos termos do n.º 4 do artigo 3.º, o capital social da nova entidade gestora pode ser definido com base no capital social ou no capital próprio das entidades gestoras extintas pelos Decretos-Leis n.os 92/2015, 93/2015, e 94/2015, todos de 29 de maio, sendo o valor do capital das entidades cindidas reduzido pelo valor do capital social das entidades extintas, à data da respetiva agregação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2016 - Diário da República n.º 212/2016, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2016-75662182), em vigor a partir de 2016-11-05
