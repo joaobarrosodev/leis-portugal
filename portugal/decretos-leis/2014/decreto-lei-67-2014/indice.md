@@ -130,6 +130,8 @@
 
 [Artigo 49.º — Entrada em vigor e produção de efeitos](artigo-0049.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
