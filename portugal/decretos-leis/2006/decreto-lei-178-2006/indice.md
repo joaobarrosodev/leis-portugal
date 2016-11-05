@@ -26,7 +26,7 @@
 
 [Artigo 9.º — Princípio da regulação da gestão de resíduos](artigo-0009.md)
 
-[Artigo 10.º — Princípio da equivalência](artigo-0010.md)
+[Artigo 10.º — Princípios da equivalência, da eficiência e da eficácia](artigo-0010.md)
 
 [Artigo 10.º-A — Princípio da responsabilidade alargada do produtor](artigo-0010-a.md)
 
@@ -60,7 +60,7 @@
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
 
-[Artigo 20.º — Normas técnicas](artigo-0020.md)
+[Artigo 20.º — Normas e especificações técnicas](artigo-0020.md)
 
 [Artigo 21.º — Transporte de resíduos](artigo-0021.md)
 

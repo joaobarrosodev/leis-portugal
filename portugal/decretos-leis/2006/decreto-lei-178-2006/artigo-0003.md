@@ -58,7 +58,7 @@ aa) «Produtor do produto» qualquer pessoa, singular ou colectiva, que desenvol
 
 bb) «Reciclagem» qualquer operação de valorização, incluindo o reprocessamento de materiais orgânicos, através da qual os materiais constituintes dos resíduos são novamente transformados em produtos, materiais ou substâncias para o seu fim original ou para outros fins mas que não inclui a valorização energética nem o reprocessamento em materiais que devam ser utilizados como combustível ou em operações de enchimento;
 
-cc) «Recolha» a apanha de resíduos, incluindo a triagem e o armazenamento preliminares dos resíduos para fins de transporte para uma instalação de tratamento de resíduos;
+cc) 'Recolha' a coleta de resíduos, incluindo a triagem e o armazenamento preliminares dos resíduos, para fins de transporte para uma instalação de tratamento de resíduos;
 
 dd) «Recolha selectiva» a recolha efectuada de forma a manter o fluxo de resíduos separados por tipo e natureza com vista a facilitar o tratamento específico;
 
@@ -76,7 +76,7 @@ ii) «Resíduo industrial» o resíduo gerado em processos produtivos industriai
 
 jj) «Resíduo inerte» o resíduo que não sofre transformações físicas, químicas ou biológicas importantes e, em consequência, não pode ser solúvel nem inflamável, nem ter qualquer outro tipo de reacção física ou química, e não pode ser biodegradável, nem afectar negativamente outras substâncias com as quais entre em contacto de forma susceptível de aumentar a poluição do ambiente ou prejudicar a saúde humana, e cujos lixiviabilidade total, conteúdo poluente e ecotoxicidade do lixiviado são insignificantes e, em especial, não põem em perigo a qualidade das águas superficiais e ou subterrâneas;
 
-ll) «Resíduo perigoso» os resíduos que apresentam uma ou mais das características de perigosidade constantes do anexo iii do presente decreto-lei, do qual faz parte integrante;
+ll) 'Resíduo perigoso' resíduo que apresenta uma ou mais características de perigosidade constantes do Regulamento (UE) n.º 1357/2014, da Comissão, de 18 de dezembro de 2014;
 
 mm)  «Resíduo urbano» o resíduo proveniente de habitações bem como outro resíduo que, pela sua natureza ou composição, seja semelhante ao resíduo proveniente de habitações;
 
@@ -87,5 +87,7 @@ oo) «Tratamento» qualquer operação de valorização ou de eliminação de re
 pp) «Triagem» o acto de separação de resíduos mediante processos manuais ou mecânicos, sem alteração das suas características, com vista ao seu tratamento;
 
 qq) «Valorização» qualquer operação, nomeadamente as constantes no anexo ii do presente decreto-lei, cujo resultado principal seja a transformação dos resíduos de modo a servirem um fim útil, substituindo outros materiais que, caso contrário, teriam sido utilizados para um fim específico ou a preparação dos resíduos para esse fim na instalação ou conjunto da economia.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2016 - Diário da República n.º 212/2016, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2016-75662181), em vigor a partir de 2016-11-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18

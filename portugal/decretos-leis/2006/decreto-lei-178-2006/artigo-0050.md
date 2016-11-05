@@ -1,6 +1,6 @@
 ###### Artigo 50.º — Comissão de Acompanhamento da Gestão de Resíduos
 
-1 - É criada a Comissão de Acompanhamento da Gestão de Resíduos, adiante designada por CAGER, que constitui uma entidade de consulta técnica funcionando na dependência da ANR e a quem compete, nomeadamente:
+1 - É criada a Comissão de Acompanhamento da Gestão de Resíduos, doravante designada por CAGER, que constitui uma entidade de apoio técnico à formulação, ao acompanhamento e à avaliação de políticas sustentáveis de gestão de resíduos, em particular dos fluxos específicos de resíduos, com vista a uma gestão mais eficiente dos recursos que promova uma efetiva transição de uma economia linear para uma economia circular, a quem compete, nomeadamente:
 
 a) Preparar decisões ou dar parecer, quando solicitada, sobre todas as questões relacionadas com a gestão de resíduos;
 
@@ -10,12 +10,16 @@ c) Acompanhar os aspectos técnicos, económicos e sociais ligados ao mercado de
 
 d) Acompanhar o funcionamento do mercado de resíduos e auxiliar a ANR a disponibilizar informação relevante nesse âmbito potenciando as trocas de resíduos entre indústrias com vista à sua valorização;
 
-e) Auxiliar a ANR na disponibilização de informação técnica fiável relacionada com produtos fabricados com materiais reciclados através de uma base de dados online.
+e) Auxiliar a ANR na disponibilização de informação técnica fiável relacionada com produtos fabricados com materiais reciclados através de uma base de dados online;
+
+f) Assegurar a definição, regulamentação e supervisão dos mecanismos de alocação e compensação entre as entidades gestoras dos fluxos específicos de resíduos.
 
 2 - Podem ser constituídos, no âmbito da CAGER, grupos de trabalho e comissões de acompanhamento de gestão em função dos tipos de resíduos e das operações de gestão de resíduos.
 
-3 - A CAGER integra elementos de reconhecido mérito técnico da ANR, das ARR e de outros organismos públicos com responsabilidade nas áreas do ambiente, da economia e da saúde pública, bem como de universidades, de organizações não governamentais do ambiente, de entidades operadoras de gestão de resíduos e, ainda, de outras entidades que desempenhem um papel de relevo no sector.
+3 - (Revogado).
 
 4 - A participação na CAGER não é remunerada.
 
 5 - A composição e o funcionamento da CAGER são definidos em regulamento interno, aprovado por portaria do membro do Governo responsável pela área do ambiente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2016 - Diário da República n.º 212/2016, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2016-75662181), em vigor a partir de 2016-11-05
