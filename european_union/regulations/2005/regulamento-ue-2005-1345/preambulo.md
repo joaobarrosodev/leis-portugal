@@ -1,21 +1,9 @@
-de 16 de Agosto de 2005
+> 2005R1345 — PT — 06.11.2016 — 004.001
 
-que estabelece as normas de execução do regime de certificados de importação no sector do azeite
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/32005R1345) [REGULAMENTO (CE) N.º 1345/2005 DA COMISSÃO](http://publications.europa.eu/resource/celex/32005R1345) [de 16 de Agosto de 2005](http://publications.europa.eu/resource/celex/32005R1345) [que estabelece as normas de execução do regime de certificados de importação no sector do azeite](http://publications.europa.eu/resource/celex/32005R1345) (JO L 212, 17.8.2005, p.13)
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
+**revogado por:**
 
-Tendo em conta o Regulamento (CE) n.º 865/2004 do Conselho, de 29 de Abril 2004, relativo à organização comum de mercado no sector do azeite e da azeitona de mesa e que altera o Regulamento (CEE) n.º 827/68 ([^1^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#E0001)), nomeadamente o n.º 4 do artigo 10.º,
-
-(1) O artigo 10.º do Regulamento (CE) n.º 865/2004 estabelece disposições específicas no respeitante à emissão de certificados de importação no sector do azeite. É conveniente prever certas normas específicas de execução relativas à emissão desses certificados.
-
-(2) As disposições do presente regulamento completam as disposições do Regulamento (CE) n.º 1291/2000 da Comissão, de 9 de Junho de 2000, que estabelece normas comuns de execução do regime de certificados de importação, de exportação e de prefixação para os produtos agrícolas ([^2^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#E0002)).
-
-(3) Num intuito de clareza e transparência, há que revogar, a partir de 1 de Novembro de 2005, o Regulamento (CE) n.º 1476/95 da Comissão, de 28 de Junho de 1995, que estabelece normas específicas de execução do regime de certificados de importação no sector do azeite ([^3^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#E0003)).
-
-(4) O Regulamento (CE) n.º 2543/95 da Comissão, de 30 de Outubro de 1995, que estabelece normas específicas de execução do regime de certificados de exportação no sector do azeite ([^4^](http://publications.europa.eu/resource/cellar/664ab60c-220b-46aa-8031-0c32fc2fd7b3.0018.02/DOC_1#E0004)), prevê um sistema obrigatório de emissão de certificados de exportação. Por força do n.º 3 do artigo 10.º do Regulamento (CE) n.º 865/2004, a emissão de certificados de exportação passa a ser uma medida facultativa e dependente da evolução do mercado. Em consequência, é conveniente revogar igualmente o Regulamento (CE) n.º 2543/95 a partir de 1 de Novembro de 2005.
-
-(5) As medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão do Azeite e da Azeitona de Mesa,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento Delegado (UE) 2016/1237 da Comissão de 18 de maio de 2016](http://publications.europa.eu/resource/celex/32016R1237) — L 206 — 1 — 30.7.2016
