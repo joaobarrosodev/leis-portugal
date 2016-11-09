@@ -24,4 +24,6 @@
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 8.º)](anexo/anexo.md)

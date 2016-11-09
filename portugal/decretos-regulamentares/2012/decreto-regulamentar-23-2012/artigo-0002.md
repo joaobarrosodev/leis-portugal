@@ -28,6 +28,8 @@ l) Assegurar a elaboração do orçamento de funcionamento da SG e dos gabinetes
 
 m) Assegurar o normal funcionamento do MS nas áreas que não sejam da competência específica de outros serviços;
 
-n) Prestar apoio logístico e administrativo aos serviços, organismos e órgãos do MS cujos diplomas orgânicos assim o determinem.
+n) Prestar apoio logístico e administrativo aos serviços, organismos e órgãos do MS cujos diplomas orgânicos assim o determinem;
 
-> Nota: [Artigo 17.º, Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019) . As alterações ao presente artigo produzem efeitos com a entrada em vigor da Lei do Orçamento do Estado para 2023.
+o) Assegurar o apoio, coordenação e acompanhamento do Subsistema de Avaliação do Desempenho dos Serviços da Administração Pública (SIADAP 1) no âmbito dos órgãos, serviços e organismos do MS que não integram o SNS.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2016 - Diário da República n.º 214/2016, Série I de 2016-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2016-75688300), em vigor a partir de 2016-11-09
