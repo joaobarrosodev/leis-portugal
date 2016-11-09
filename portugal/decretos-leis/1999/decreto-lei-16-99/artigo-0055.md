@@ -1,3 +1,5 @@
 ###### Artigo 55.º — Direcção técnica e pessoal
 
-As unidades devem dispor de responsáveis técnicos com habilitação e formação adequadas nas áreas da psicologia e da socioterapia.
+As unidades devem dispor de responsáveis técnicos com habilitação e formação adequada na área da psicologia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2016 - Diário da República n.º 214/2016, Série I de 2016-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2016-75688298), em vigor a partir de 2016-11-09

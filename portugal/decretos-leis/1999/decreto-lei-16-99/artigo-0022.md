@@ -1,3 +1,5 @@
 ###### Artigo 22.º — Resíduos hospitalares
 
-À gestão dos resíduos produzidos pelas unidades abrangidas pelo presente diploma aplica-se o disposto no Decreto-Lei n.º 239/97, de 9 de Setembro, nas Portarias dos Ministros da Saúde e do Ambiente n.os 174/97, de 10 de Março, e 178/97, de 11 de Março, e no despacho do Ministro da Saúde n.º 242/96, de 13 de Agosto.
+As unidades devem dispor de sistema de gestão de resíduos nos termos da legislação em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2016 - Diário da República n.º 214/2016, Série I de 2016-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2016-75688298), em vigor a partir de 2016-11-09

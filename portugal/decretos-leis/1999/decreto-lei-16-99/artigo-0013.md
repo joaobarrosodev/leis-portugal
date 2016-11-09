@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Circulações
 
-1 - As instalações devem permitir a fácil circulação e deslocação de utentes, garantindo a eliminação de barreiras arquitectónicas, nos termos do Decreto-Lei n.º 123/97, de 22 de Maio.
+1 - As instalações devem permitir a fácil circulação e deslocação de utentes, garantindo a eliminação de barreiras arquitetónicas, nos termos da legislação em vigor.
 
 2 - Os corredores de acesso aos quartos devem ter a largura mínima de 1,40 m.
 
@@ -8,4 +8,6 @@
 
 4 - Todas as escadas onde, em situações de emergência, seja forçada a circulação de macas devem ter largura não inferior a 1,40 m e uma inclinação de acordo com a legislação em vigor.
 
-5 - As portas dos quartos devem ter o mínimo de 90 cm de largura útil e ser basculantes.
+5 - As portas dos quartos devem ter o mínimo de 90 cm de largura útil e ser pivotantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2016 - Diário da República n.º 214/2016, Série I de 2016-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2016-75688298), em vigor a partir de 2016-11-09

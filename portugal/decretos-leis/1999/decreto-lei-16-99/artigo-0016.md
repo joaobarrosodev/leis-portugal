@@ -8,7 +8,7 @@ a) Instalações eléctricas;
 
 b) Aquecimento e ventilação;
 
-c) Desinfecção e esterilização de materiais e equipamentos;
+c) Reprocessamento de dispositivos médicos e outros materiais;
 
 d) Destino final dos resíduos hospitalares;
 
@@ -23,3 +23,5 @@ h) Abastecimento de águas e tratamento de efluentes;
 i) Segurança contra incêndios e intrusão.
 
 3 - O projecto, concepção e funcionamento das instalações técnicas e equipamentos especiais devem obedecer às normas em vigor, bem como às recomendações específicas que a natureza dos vários serviços venha a justificar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2016 - Diário da República n.º 214/2016, Série I de 2016-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2016-75688298), em vigor a partir de 2016-11-09

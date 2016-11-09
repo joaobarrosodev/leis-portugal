@@ -56,7 +56,7 @@
 
 [Artigo 20.º — Climatização](artigo-0020.md)
 
-[Artigo 21.º — Desinfecção e esterilização](artigo-0021.md)
+[Artigo 21.º — Reprocessamento de dispositivos médicos e outros materiais](artigo-0021.md)
 
 [Artigo 22.º — Resíduos hospitalares](artigo-0022.md)
 
@@ -160,6 +160,8 @@
 
 [Artigo 57.º — Licenciamento](artigo-0057.md)
 
+[Artigo 57.º-A — Licenciamento, fiscalização e contraordenações](artigo-0057-a.md)
+
 [Artigo 58.º — Remissão](artigo-0058.md)
 
 [Artigo 59.º — Vistoria](artigo-0059.md)
@@ -180,14 +182,18 @@
 
 [Artigo 66.º — Entrada em vigor](artigo-0066.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
 
-[Anexo III](anexo-iii/anexo.md)
+[Anexo III — Requisitos mínimos a considerar no reprocessamento de dispositivos médicos e outros materiais, para efeitos do n.º 2 do artigo 21.º](anexo-iii/anexo.md)
 
-[Anexo IV](anexo-iv/anexo.md)
+[Anexo IV — Equipamento mínimo a considerar na confecção da alimentação nas unidades, para os efeitos dos n.os 2 e 3 do artigo 23.º](anexo-iv/anexo.md)
 
 [Anexo V](anexo-v/anexo.md)
 
-[Anexo VI](anexo-vi/anexo.md)
+[Anexo V — Equipamentos mínimos a considerar na lavagem e tratamento de roupa, nas unidades, para os efeitos dos n.os 2 e 3 do artigo 24.º](anexo-v-2/anexo.md)
+
+[Anexo VI — Equipamentos frigoríficos mínimos a considerar nas unidades, para os efeitos dos n.os 1 e 2 do artigo 25.º](anexo-vi/anexo.md)

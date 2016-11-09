@@ -19,3 +19,5 @@ b) A falta de notificação ao SPTT, no prazo de 30 dias, sobre a transferência
 3 - Sendo o titular da unidade privada de saúde pessoa singular, os montantes máximos das coimas previstas nos números anteriores são reduzidos a 750000$00.
 
 4 - A negligência é punível.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 74/2016 - Diário da República n.º 214/2016, Série I de 2016-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2016-75688298), em vigor a partir de 2016-11-09
