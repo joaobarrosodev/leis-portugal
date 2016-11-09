@@ -30,7 +30,7 @@
 
 #### PARTE I
 
-[Solventes de extracção a utilizar respeitando as boas práticas de fabrico, para todos os usos (^7^)](anexo-i/solventes-de-extraccao-a-utilizar-respeitando-as-boas-pratic.md)
+[Solventes de extracção a utilizar respeitando as boas práticas de fabrico, para todos os usos (^2^)](anexo-i/solventes-de-extraccao-a-utilizar-respeitando-as-boas-pratic.md)
 
 #### PARTE II
 
@@ -50,18 +50,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0001)) JO C 224 de 30.8.2008, p. 87.
+> ([^1^](http://publications.europa.eu/resource/cellar/2136d39e-78d1-428b-9b01-0cebb3ec4081.0015.02/DOC_1#src.E0001)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 23 de Setembro de 2008 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 23 de Março de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/2136d39e-78d1-428b-9b01-0cebb3ec4081.0015.02/DOC_1#src.E0002)) Considera-se que um solvente de extracção é utilizado respeitando as boas práticas de fabrico se o seu emprego levar apenas à presença de resíduos ou de derivados em quantidades tecnicamente inevitáveis e que não representem riscos para a saúde humana.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0003)) JO L 157 de 24.6.1988, p. 28.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0004)) Ver parte A do anexo II.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0006)) JO L 31 de 1.2.2002, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0007)) Considera-se que um solvente de extracção é utilizado respeitando as boas práticas de fabrico se o seu emprego levar apenas à presença de resíduos ou de derivados em quantidades tecnicamente inevitáveis e que não representem riscos para a saúde humana.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#src.E0008)) É proibido o uso de acetona na refinação de óleo de bagaço de azeitona.
+> ([^3^](http://publications.europa.eu/resource/cellar/2136d39e-78d1-428b-9b01-0cebb3ec4081.0015.02/DOC_1#src.E0003)) É proibido o uso de acetona na refinação de óleo de bagaço de azeitona.

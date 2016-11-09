@@ -1,4 +1,4 @@
-#### Solventes de extracção a utilizar respeitando as boas práticas de fabrico, para todos os usos ([^7^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#E0007))
+#### Solventes de extracção a utilizar respeitando as boas práticas de fabrico, para todos os usos ([^2^](http://publications.europa.eu/resource/cellar/2136d39e-78d1-428b-9b01-0cebb3ec4081.0015.02/DOC_1#E0002))
 
 Nome:
 
@@ -12,6 +12,6 @@ Etanol
 
 Dióxido de carbono
 
-Acetona ([^8^](http://publications.europa.eu/resource/cellar/186c6d4b-a784-4b6e-b6e8-d0bec044a66c.0019.03/DOC_1#E0008))
+Acetona ([^3^](http://publications.europa.eu/resource/cellar/2136d39e-78d1-428b-9b01-0cebb3ec4081.0015.02/DOC_1#E0003))
 
 Óxido nitroso
