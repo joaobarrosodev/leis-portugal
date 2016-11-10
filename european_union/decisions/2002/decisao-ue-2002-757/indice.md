@@ -46,10 +46,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/688c951f-001e-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/801b3c06-45bc-420f-bc42-87c4778a6187.0015.03/DOC_1#src.E0001)) JO L 4 de 8.1.1993, p. 22.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/688c951f-001e-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0002)) JO L 116 de 3.5.2002, p. 16.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/688c951f-001e-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0003)) JO L 4 de 8.1.1993, p. 22.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/688c951f-001e-11e4-831f-01aa75ed71a1.0014.03/DOC_1#src.E0004)) JO L 344 de 26.11.1992, p. 38.
+> ([^2^](http://publications.europa.eu/resource/cellar/801b3c06-45bc-420f-bc42-87c4778a6187.0015.03/DOC_1#src.E0002)) JO L 344 de 26.11.1992, p. 38.

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-04-30 | DECISÃO DA COMISSÃO de 29 de Abril de 2004 |
 | 2007-03-30 | DECISÃO DA COMISSÃO de 27 de Março de 2007 |
 | 2013-12-20 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 18 de dezembro de 2013 |
+| 2016-11-10 | DECISÃO DE EXECUÇÃO (UE) 2016/1967 |
