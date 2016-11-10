@@ -10,9 +10,13 @@ Ao abrigo do disposto nos artigos 41.º, n.º 1, e 44.º, n.º 1 e alínea d) do
 
 Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-1.º Autorizar o Chefe do Estado-Maior-General das Forças Armadas, com vista à participação portuguesa na UNAMA, no Afeganistão, a aprontar e empregar uma missão militar, constituída por um oficial superior, a qual ficará colocada na sua dependência directa.
+1.º Autorizar o Chefe do Estado-Maior-General das Forças Armadas a empregar e a sustentar, como contributo de Portugal para a United Nations Assistance Mission in Afghanistan (UNAMA), um efetivo de dois oficiais superiores para exercer funções no quartel-general da missão, no Afeganistão.
 
-2.º A duração da missão será de um ano.
+> Alterado pelo/a [Portaria n.º 391/2016](https://diariodarepublica.pt/dr/detalhe/portaria/391-2016-75702038), publicado em 2016-11-10.
+
+2.º A duração da missão será de um ano, automaticamente renovável por iguais períodos, até se manter o interesse do Estado português de nela participar.
+
+> Alterado pelo/a [Portaria n.º 781/2015](https://diariodarepublica.pt/dr/detalhe/portaria/781-2015-70510006), publicado em 2015-10-13.
 
 3.º De acordo com o n.º 5 da [Portaria n.º 87/99](https://diariodarepublica.pt/dr/detalhe/portaria/87-1999-184957) (2.ª série), de 30 de Dezembro de 1998, publicada no Diário da República, 2.ª série, n.º 23, de 28 de Janeiro de 1999, o militar que integra o contingente nacional desempenha funções em país da classe C.
 
