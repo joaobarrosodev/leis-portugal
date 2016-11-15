@@ -18,11 +18,11 @@ Para efeitos do presente regulamento, entende-se por:
 
 8) «Autoridade(s) competente(s)», a(s) autoridade(s) designada(s) pelos Estados-Membros para verificar as licenças FLEGT;
 
-9) «Produtos de madeira», os produtos enumerados nos anexos II e III, aos quais o regime de licenciamento FLEGT é aplicável, e que, quando importados para a Comunidade, não possam ser qualificados como «mercadorias desprovidas de carácter comercial» na acepção do artigo 1.º, ponto 6, do Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de Julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário ([^2^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#E0002));
+9) «Produtos de madeira», os produtos enumerados nos anexos II e III, aos quais o regime de licenciamento FLEGT é aplicável, e que, quando importados para a Comunidade, não possam ser qualificados como «mercadorias desprovidas de carácter comercial» na acepção do artigo 1.º, ponto 6, do Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de Julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário ([^1^](http://publications.europa.eu/resource/cellar/bfab8489-8e4a-446d-a5e2-fbd361dc24c0.0015.02/DOC_1#E0001));
 
 10) «Madeira obtida legalmente», os produtos de madeira obtidos a partir de madeira nacional legalmente abatida ou madeira legalmente importada para um país parceiro em conformidade com a legislação nacional determinada por esse país parceiro indicada no Acordo de Parceria;
 
-11) «Importações», a introdução em livre prática de produtos de madeira na acepção do artigo 79.º do Regulamento (CEE) n.º 2913/1992 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^3^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#E0003));
+11) «Importações», a introdução em livre prática de produtos de madeira na acepção do artigo 79.º do Regulamento (CEE) n.º 2913/1992 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^2^](http://publications.europa.eu/resource/cellar/bfab8489-8e4a-446d-a5e2-fbd361dc24c0.0015.02/DOC_1#E0002));
 
 12) «Expedição», a remessa de produtos de madeira;
 

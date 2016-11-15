@@ -42,7 +42,7 @@
 
 ## ANEXO I
 
-### PAÍSES PARCEIROS E RESPECTIVAS AUTORIDADES DE LICENCIAMENTO DESIGNADAS
+[PAÍSES PARCEIROS E RESPECTIVAS AUTORIDADES DE LICENCIAMENTO DESIGNADAS](anexo-i/paises-parceiros-e-respectivas-autoridades-de-licenciamento.md)
 
 [ANEXO II](anexo-ii/anexo.md)
 
@@ -50,14 +50,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0001)) JO L 184 de 17.7.1999, p. 23.
+> ([^1^](http://publications.europa.eu/resource/cellar/bfab8489-8e4a-446d-a5e2-fbd361dc24c0.0015.02/DOC_1#src.E0001)) JO L 253 de 11.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 883/2005 (JO L 148 de 11.6.2005, p. 5).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0002)) JO L 253 de 11.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 883/2005 (JO L 148 de 11.6.2005, p. 5).
+> ([^2^](http://publications.europa.eu/resource/cellar/bfab8489-8e4a-446d-a5e2-fbd361dc24c0.0015.02/DOC_1#src.E0002)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 648/2005 do Parlamento Europeu e do Conselho (JO L 117 de 4.5.2005, p. 13).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0003)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 648/2005 do Parlamento Europeu e do Conselho (JO L 117 de 4.5.2005, p. 13).
+> ([^3^](http://publications.europa.eu/resource/cellar/bfab8489-8e4a-446d-a5e2-fbd361dc24c0.0015.02/DOC_1#src.E0003)) Regulamento (CE) n.º 338/97 do Conselho, de 9 de dezembro de 1996, relativo à proteção de espécies da fauna e da flora selvagens através do controlo do comércio (JO L 61 de 3.3.1997, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0004)) Regulamento (CE) n.º 338/97 do Conselho, de 9 de dezembro de 1996, relativo à proteção de espécies da fauna e da flora selvagens através do controlo do comércio (JO L 61 de 3.3.1997, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/bfab8489-8e4a-446d-a5e2-fbd361dc24c0.0015.02/DOC_1#src.E0004)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0005)) JO L 145 de 31.5.2001, p. 43.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/5871e3cd-7656-45af-93bc-b8defc19f1d8.0015.02/DOC_1#src.E0006)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^5^](http://publications.europa.eu/resource/cellar/bfab8489-8e4a-446d-a5e2-fbd361dc24c0.0015.02/DOC_1#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
