@@ -50,7 +50,7 @@
 
 [Artigo 19.º — Procedimento para a revisão excecional](artigo-0019.md)
 
-[Artigo 20.º](artigo-0020.md)
+[Artigo 20.º — Definição e revisão dos preços máximos de aquisição de medicamentos pelos estabelecimentos e serviços do Serviço Nacional de Saúde](artigo-0020.md)
 
 #### Secção VI — Disposições finais e transitórias
 
