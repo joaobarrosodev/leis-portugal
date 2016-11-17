@@ -1,3 +1,5 @@
 ###### Artigo 23.º — Reduções e exclusões
 
-Em caso de incumprimento ou irregularidade detectada, nomeadamente no âmbito dos controlos realizados, são aplicáveis aos GAL as reduções e as exclusões previstas no Regulamento (CE) n.º 1975/2006, da Comissão, de 7 de Dezembro.
+Em caso de incumprimento ou irregularidade detectada, nomeadamente no âmbito dos controlos realizados, são aplicáveis aos GAL as reduções e as exclusões previstas no Regulamento (UE) n.º 65/2011, da Comissão, de 27 de Janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 228/2011 - Diário da República n.º 112/2011, Série I de 2011-06-09](https://diariodarepublica.pt/dr/detalhe/portaria/228-2011-670056), em vigor a partir de 2010-06-10
