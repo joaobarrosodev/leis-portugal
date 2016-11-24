@@ -186,8 +186,6 @@
 
 > Carbendazime — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
 
-> **Captana (R)**: A definição de resíduo para efeitos de controlo do cumprimento para os seguintes códigos é «a soma de captana e folpete»: 0130000; 0152000; 0153010; 0153030; 0154030; 0154040; 0231010; 0260010; 0260020;
-
 > Clordano — código 1000000: soma dos isómeros cis e trans e do oxiclordano, expressa em clordano
 
 > Clorprofame — código 0211000: clorprofame
@@ -208,8 +206,6 @@
 
 > Milbemectina — código 0500000: milbemectina
 
-> Espiroxamina — código 1000000: ácido carboxílico da espiroxamina, expresso em espiroxamina
-
 > Tiabendazol — código 1000000: soma do tiabendazol e do 5-hidroxitiabendazol
 
 > Tiofanato-metilo — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
@@ -228,7 +224,7 @@
 
 ## ANEXO IV
 
-[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º ►M82 (^30^)◄](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
+[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º ►M82 (^23^)◄](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
 
 ## ANEXO V
 

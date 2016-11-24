@@ -1,20 +1,20 @@
-### Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º [►M82](http://publications.europa.eu/resource/celex/32015R1608) ([^30^](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0057))◄
+### Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º [►M82](http://publications.europa.eu/resource/celex/32015R1608) ([^23^](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0057))◄
 
-1,4-Diaminobutano (putrescina) ([^31^](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058))
+1,4-Diaminobutano (putrescina) ([^24^](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058))
 
-1-Decanol [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+1-Decanol [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Ácido acético [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácido acético [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Ácido S-abcísico [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácido S-abcísico [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 Ácido L-ascórbico
 
 Vírus da granulose de *Adoxophyes orana*, estirpe BV-0001
 
-Silicato de alumínio (caulino) [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Silicato de alumínio (caulino) [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Acetato de amónio [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Acetato de amónio [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 *Ampelomyces quisqualis* estirpe AQ10
 
@@ -34,7 +34,7 @@ Acetato de amónio [(31)](http://publications.europa.eu/resource/cellar/1598e672
 
 Carboneto de cálcio
 
-Carbonato de cálcio [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Carbonato de cálcio [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 Hidróxido de cálcio
 
@@ -42,7 +42,9 @@ Hidróxido de cálcio
 
 Ácido cáprico
 
-Dióxido de carbono [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Dióxido de carbono [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
+
+Carvona ([^25^](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0059))
 
 Cerevisana
 
@@ -54,51 +56,53 @@ Vírus da granulose de *Cydia pomonella* (CpGV)
 
 Cloridrato de quisotano
 
-Etileno [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Fosfato diamónico
 
-Extracto de *Melaleuca alternifolia* [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Etileno [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
+
+Extracto de *Melaleuca alternifolia* [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 *Equisetum arvense* L.
 
-Ácido giberélico [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácido giberélico [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-cidos gordos/Ácido láurico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+cidos gordos/Ácido láurico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Ácidos gordos C7-C20 [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácidos gordos C7-C20 [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Ácidos gordos: éster metílico de ácido gordo [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácidos gordos: éster metílico de ácido gordo [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Ácidos gordos: ácido heptanóico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácidos gordos: ácido heptanóico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Ácidos gordos: ácido octanóico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácidos gordos: ácido octanóico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Ácidos gordos: ácido decanóico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácidos gordos: ácido decanóico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Ácidos gordos: ácido oleico, incluindo oleato de etilo [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácidos gordos: ácido oleico, incluindo oleato de etilo [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Ácidos gordos: ácido pelargónico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Ácidos gordos: ácido pelargónico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Álcoois gordos/Álcoois alifáticos [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Álcoois gordos/Álcoois alifáticos [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄** [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 FEN 560 (também denominado feno-grego ou sementes de feno-grego em pó)
 
 Fosfato férrico (fosfato de ferro (III))
 
-Sulfato ferroso (sulfato de ferro (II)) [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058) [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄**
+Sulfato ferroso (sulfato de ferro (II)) [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058) [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄**
 
 Ácido fólico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄**
 
 Frutose
 
-Extracto de alho [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Extracto de alho [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Geraniol [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058) [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄**
+Geraniol [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058) [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄**
 
-Giberelina [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Giberelina [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-*Gliocladium catenulatum* estirpe J1446 [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+*Gliocladium catenulatum* estirpe J1446 [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Kieselguhr (terra de diatomáceas) [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Kieselguhr (terra de diatomáceas) [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 Ácido láctico [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄**
 
@@ -108,15 +112,15 @@ Laminarina
 
 Lecitinas
 
-Calcário [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Calcário [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Calda sulfocálcica [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Calda sulfocálcica [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Maltodextrina [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Maltodextrina [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 Decanoato de metilo (CAS 110-42-9)
 
-Metilnonilcetona [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Metilnonilcetona [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 Octanoato de metilo (CAS 111-11-5)
 
@@ -136,47 +140,49 @@ Octanoato de metilo (CAS 111-11-5)
 
 Vírus do mosaico da pera-melão, estirpe CH2, isolado 1906
 
-Pimenta (do género *Piper*) [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Pimenta (do género *Piper*) [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 *Phlebiopsis gigantea*
 
-Óleo de laranja [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Óleo de laranja [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Óleos vegetais/Citronelol [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Óleos vegetais/Citronelol [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Óleos vegetais/Óleo de cravo-da-índia [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Óleos vegetais/Óleo de cravo-da-índia [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Óleos vegetais/Óleo de colza [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Óleos vegetais/Óleo de colza [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Óleos vegetais/Óleo de hortelã [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Óleos vegetais/Óleo de hortelã [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Hidrogenocarbonato de potássio [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Hidrogenocarbonato de potássio [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 Iodeto de potássio [**►M94**](http://publications.europa.eu/resource/celex/32016R0439) **◄**
 
 Tri-iodeto de potássio
 
-Tiocianato de potássio [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Tiocianato de potássio [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 *Pseudomonas chlororaphis* estirpe MA342
 
-Areia quartzítica [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Areia quartzítica [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Repulsivos: farinha de sangue [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Repulsivos: farinha de sangue [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Repulsivos: óleo de peixe [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Repulsivos: óleo de peixe [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Repulsivos: gordura de ovino [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Repulsivos: gordura de ovino [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Repulsivos: «Tall-oil» [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Repulsivos: «Tall-oil» [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 Rescalure
 
+*Saccharomyces cerevisae* estirpe LAS02
+
 *Salix* spp. cortex
 
-Extractos de algas marinhas [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Extractos de algas marinhas [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
-Silicato de alumínio e sódio [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Silicato de alumínio e sódio [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 Hidrogenocarbonato de sódio
 
@@ -190,7 +196,7 @@ Enxofre
 
 Mistura de terpenoides QRD 460
 
-Timol [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058) [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄**
+Timol [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058) [**►M82**](http://publications.europa.eu/resource/celex/32015R1608) **◄**
 
 *Trichoderma asperellum* (anteriormente *T. harzianum*), estirpes ICC012, T25 e TV1
 
@@ -206,13 +212,15 @@ Timol [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bf
 
 *Trichoderma polysporum*, estirpe IMI 206039
 
-Cloridrato de trimetilamina [(31)](http://publications.europa.eu/resource/cellar/1598e672-3499-49be-bfd3-3adecfe717a3.0019.03/DOC_1#E0058)
+Cloridrato de trimetilamina [(24)](http://publications.europa.eu/resource/cellar/81194c24-8cd2-489b-9d54-4bdfb116c484.0019.03/DOC_1#E0058)
 
 Ureia
 
 *Verticillium albo atrum,* isolado WCS850
 
 Vinagre
+
+Soro de leite
 
 Vírus do mosaico amarelo da aboborinha – estirpe atenuada
 
