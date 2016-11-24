@@ -8,4 +8,6 @@ b) Comprovada ineficiência técnica não removida pelo utente, depois de para t
 
 c) Não cumprimento reiterado das disposições legais aplicáveis à Zona Franca.
 
-2 - Na hipótese prevista na alínea a) do número anterior, o Secretário Regional do Plano, quando entenda que a inexecução ocorre por motivo justificado, pode, a pedido do requerente, alterar os seus termos por forma a permitir ainda a sua execução em tempo útil.
+2 - Na hipótese prevista na alínea a) do número anterior, o Secretário Regional, quando entenda que a inexecução ocorre por motivo justificado, pode, a pedido do requerente, alterar os seus termos por forma a permitir ainda a sua execução em tempo útil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 23/2016/M - Diário da República n.º 225/2016, Série I de 2016-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2016-75784269), em vigor a partir de 2016-11-24

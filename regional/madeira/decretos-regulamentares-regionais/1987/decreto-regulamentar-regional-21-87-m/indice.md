@@ -64,7 +64,7 @@
 
 [Artigo 23.º — Infra-estruturas e instalações](anexo-i/artigo-0023.md)
 
-[Artigo 24.º — Infra-estruturas e equipamentos portuários](anexo-i/artigo-0024.md)
+[Artigo 24.º — Infraestruturas e equipamentos](anexo-i/artigo-0024.md)
 
 [Artigo 25.º — Contabilidade e fiscalização das mercadorias](anexo-i/artigo-0025.md)
 

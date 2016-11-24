@@ -6,10 +6,10 @@ a) Taxa de instalação;
 
 b) Taxa anual de funcionamento.
 
-2 - O montante das taxas referidas no número anterior consta do anexo II do presente diploma.
+2 - O montante das taxas referidas no número anterior será regulado e revisto por Portaria da Secretaria Regional da tutela, sob proposta da concessionária, sendo os montantes revistos somente aplicados aos utentes que se instalem depois da data de revisão.
 
-3 - Os montantes das taxas serão revistos por portaria do Governo Regional da Madeira, sob proposta da concessionária, sendo os montantes revistos somente aplicados aos utentes que se instalem depois da data de revisão.
+3 - A concessionária não poderá cobrar taxas diversas das aprovadas.
 
-4 - A concessionária não poderá cobrar taxas diversas das aprovadas.
+4 - As licenças emitidas estipularão o coeficiente de actualização das taxas devidas até ao fim do prazo inicialmente concedido, caso se justifique a sua previsão.
 
-5 - As licenças emitidas estipularão o coeficiente de actualização das taxas devidas até ao fim do prazo inicialmente concedido, caso se justifique a sua previsão.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 23/2016/M - Diário da República n.º 225/2016, Série I de 2016-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2016-75784269), em vigor a partir de 2016-11-24
