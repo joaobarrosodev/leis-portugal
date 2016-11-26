@@ -2,7 +2,7 @@
 
 1. É revogado o Regulamento (CEE) n.º 3626/82.
 
-2. Enquanto não tiverem sido adoptadas as medidas previstas nos n.^os^ 1 e 2 do artigo 19.º, os Estados-membros poderão manter ou continuar a aplicar as medidas adoptadas nos termos do Regulamento (CEE) n.º 3626/82 e do Regulamento (CEE) n.º 3418/83 da Comissão, de 28 de Novembro de 1983, relativo às disposições respeitantes à emissão e à utilização uniformes de documentos exigidos para a aplicação na Comunidade da Convenção sobre o comércio internacional das espécies da fauna e da flora selvagens ameaçadas de extinção ([^9^](http://publications.europa.eu/resource/cellar/da197261-3ff3-4e2e-908a-2bb9ac1a5c5a.0014.02/DOC_1#E0009)).
+2. Enquanto não tiverem sido adoptadas as medidas previstas nos n.^os^ 1 e 2 do artigo 19.º, os Estados-membros poderão manter ou continuar a aplicar as medidas adoptadas nos termos do Regulamento (CEE) n.º 3626/82 e do Regulamento (CEE) n.º 3418/83 da Comissão, de 28 de Novembro de 1983, relativo às disposições respeitantes à emissão e à utilização uniformes de documentos exigidos para a aplicação na Comunidade da Convenção sobre o comércio internacional das espécies da fauna e da flora selvagens ameaçadas de extinção ([^4^](http://publications.europa.eu/resource/cellar/bc92b021-bd0f-4cac-b78c-2388e84c16ba.0015.02/DOC_2#E0004)).
 
 3. Dois meses antes da data de início de aplicação do presente regulamento e nos termos do procedimento de regulamentação a que se refere o n.º 2 do artigo 18.º, em consulta com o Grupo de análise científica, a Comissão:
 

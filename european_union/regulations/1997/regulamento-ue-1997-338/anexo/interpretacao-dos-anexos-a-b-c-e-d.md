@@ -2,15 +2,15 @@
 
 1. As espécies incluídas nos anexos A, B, C e D são designadas:
 
-a) pelo nome da espécie; ou
+a) Pelo nome da espécie; ou
 
-b) pelo conjunto das espécies pertencentes a um táxon superior ou a uma parte designada do referido táxon.
+b) Pelo conjunto das espécies pertencentes a um táxon superior ou a uma parte designada do referido táxon.
 
-2. A abreviatura «spp». é utilizada para designar todas as espécies de um táxon superior.
+2. A abreviatura «spp.» é utilizada para designar todas as espécies de um táxon superior.
 
 3. As outras referências a taxa superiores à espécie são dadas unicamente a título de informação ou para fins de classificação.
 
-4. As espécies cujo nome se encontra impresso a negrito no anexo A constam desse anexo em virtude do estatuto de espécies protegidas previsto pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/da197261-3ff3-4e2e-908a-2bb9ac1a5c5a.0014.02/DOC_1#E0010)) ou pela Diretiva 92/43/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/da197261-3ff3-4e2e-908a-2bb9ac1a5c5a.0014.02/DOC_1#E0011)).
+4. As espécies cujo nome se encontra impresso a negrito no anexo A constam desse anexo em virtude do estatuto de espécies protegidas previsto pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/bc92b021-bd0f-4cac-b78c-2388e84c16ba.0015.02/DOC_2#E0005)) ou pela Diretiva 92/43/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/bc92b021-bd0f-4cac-b78c-2388e84c16ba.0015.02/DOC_2#E0006)).
 
 5. As seguintes abreviaturas são utilizadas para os taxa vegetais inferiores à espécie:
 
@@ -74,7 +74,7 @@ f) produtos acabados de *Euphorbia antisyphilitica*, embalados e prontos para co
 
 #8 Designa partes subterrâneas (ou seja, raízes, rizomas): inteiras, partes e em pó.
 
-#9 Designa todas as partes e produtos derivados, com exceção dos que ostentam uma etiqueta com o texto «Produced from *Hoodia* spp. material obtained through controlled harvesting and production under the terms of an agreement with the relevant *CITES Management Authority of [Botsuana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]*».
+#9 Designa todas as partes e produtos derivados, com exceção dos que ostentam uma etiqueta com o texto «Produced from *Hoodia* spp. material obtained through controlled harvesting and production under the terms of an agreement with the relevant CITES Management Authority of [Botsuana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]».
 
 #10 Designa toros, madeira de serração e folheados de madeira, incluindo artigos de madeira não acabados, utilizados para o fabrico de arcos para instrumentos musicais de cordas.
 
