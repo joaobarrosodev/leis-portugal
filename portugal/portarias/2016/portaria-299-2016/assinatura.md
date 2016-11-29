@@ -1,0 +1,1 @@
+A Ministra da Justiça, Francisca Eugénia da Silva Dias Van Dunem, em 17 de novembro de 2016. - A Secretária de Estado da Administração e do Emprego Público, Carolina Maria Gomes Ferra, em 23 de novembro de 2016.
