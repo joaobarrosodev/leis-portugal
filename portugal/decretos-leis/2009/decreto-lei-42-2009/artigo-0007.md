@@ -2,7 +2,7 @@
 
 1 - A Unidade Nacional Contra-Terrorismo, designada abreviadamente pela sigla UNCT, tem competências em matéria de prevenção, detecção, investigação criminal e de coadjuvação das autoridades judiciárias relativamente aos seguintes crimes:
 
-a) Organizações terroristas e terrorismo;
+a) Organizações terroristas, terrorismo e o seu financiamento, incluindo os atos praticados com recurso, através de ou contra sistema informático;
 
 b) Contra a segurança do Estado, com excepção dos que respeitem ao processo eleitoral;
 
@@ -27,3 +27,5 @@ d) Participação em motim armado;
 e) Tráfico de armas;
 
 f) Relacionados com os referidos nas alíneas anteriores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 81/2016 - Diário da República n.º 228/2016, Série I de 2016-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2016-105263934), em vigor a partir de 2016-11-29

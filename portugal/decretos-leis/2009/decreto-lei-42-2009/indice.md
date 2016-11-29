@@ -86,6 +86,8 @@
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estrutura indiciária da escala salarial](anexo-i/anexo.md)
 
 [Anexo II — Valor correspondente ao índice 100 da escala salarial](anexo-ii/anexo.md)
