@@ -1,0 +1,3 @@
+## Anexo — REGULAMENTO DA AVALIAÇÃO DO MÉRITO DOS MILITARES DAS FORÇAS ARMADAS
+
+(a que se refere o artigo 1.º)
