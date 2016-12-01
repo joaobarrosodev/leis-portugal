@@ -9,3 +9,5 @@
 4 - A autoridade de gestão prevê uma dotação específica para as operações relativas às candidaturas referidas no n.º 2.
 
 5 - Os candidatos que apresentem candidaturas ao abrigo da presente portaria podem ter que adaptar as suas candidaturas na sequência da aprovação formal do programa pela Comissão Europeia.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 301-B/2016 - Diário da República n.º 230/2016, 1º Suplemento, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-b-2016-105283971), em vigor a partir de 2016-12-01

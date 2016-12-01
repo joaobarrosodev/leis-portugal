@@ -16,10 +16,14 @@ f) Manter um sistema de contabilidade organizada ou simplificada nos termos da l
 
 g) Manter a atividade e as condições legais necessárias ao exercício da mesma durante o período de cinco anos a contar da data de aceitação da concessão do apoio, ou até à data da conclusão da operação, se esta ultrapassar os cinco anos;
 
-h) Não locar ou alienar os equipamentos, as plantações e as instalações cofinanciadas, durante o período de cinco anos a contar da data de aceitação da concessão do apoio, ou até à data da conclusão da operação, se esta ultrapassar os cinco anos, sem prévia autorização da autoridade de gestão;
+h) Não locar ou alienar os equipamentos, as plantações e as instalações cofinanciadas, durante o período de cinco anos a contar do último pagamento, sem a prévia autorização da autoridade de gestão.
 
 i) Garantir que todos os pagamentos e recebimentos referentes à operação são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário, exceto em situações devidamente justificadas.
+
+j) Manter a situação relativa aos critérios de seleção nas condições definidas no aviso de abertura.
 
 2 - Os beneficiários do apoio à ação 3.2, «Investimento na exploração agrícola», devem ainda manter o registo da respetiva exploração no Sistema de Identificação Parcelar, até à data da conclusão da operação.
 
 3 - Os beneficiários do apoio à ação 3.3, «Investimento na transformação e comercialização», devem ainda possuir uma situação económica e financeira equilibrada, com uma autonomia financeira (AF) pós-projeto igual ou superior a 20 %, aferida no momento do último pagamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 301-B/2016 - Diário da República n.º 230/2016, 1º Suplemento, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-b-2016-105283971), em vigor a partir de 2016-12-01

@@ -12,7 +12,7 @@ d) Terem a situação regularizada em matéria de reposições no âmbito do fin
 
 e) Não terem sido condenados em processo-crime por factos que envolvam disponibilidades financeiras no âmbito do FEADER e do FEAGA;
 
-f) Deterem um sistema de contabilidade organizada ou simplificada nos termos da legislação em vigor;
+f) Deterem um sistema de contabilidade organizada ou, no caso da ação 3.2 «Investimento na exploração agrícola», um sistema de contabilidade simplificada, nos termos da legislação em vigor.
 
 g) Serem titulares da exploração agrícola e efetuarem o respetivo registo no Sistema de Identificação Parcelar, no caso do apoio à ação 3.2, «Investimento na exploração agrícola».
 
@@ -29,3 +29,5 @@ b) Obrigarem-se a que o montante dos suprimentos ou empréstimos de sócios ou a
 5 - A condição prevista na alínea c) do n.º 1 pode ser aferida até à data de apresentação do primeiro pedido de pagamento.
 
 6 - As condições previstas nas alíneas f) e g) do n.º 1 podem ser demonstradas até à data de aceitação da concessão do apoio, quando o candidato não tenha desenvolvido qualquer atividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 301-B/2016 - Diário da República n.º 230/2016, 1º Suplemento, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-b-2016-105283971), em vigor a partir de 2016-12-01
