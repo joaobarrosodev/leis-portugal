@@ -10,7 +10,13 @@ b) Acompanhar a gestão de contratos de concessão nos quais o Estado seja conce
 
 c) Apoiar o Governo na elaboração de diplomas legais e regulamentares e na preparação e condução de procedimentos pré-contratuais nos setores dos transportes terrestres, fluviais e dos portos comerciais e transportes marítimos, na sua vertente económica, e das infraestruturas rodoviárias, no âmbito das suas atribuições;
 
-d) Representar o Estado Português, em articulação com o Ministério dos Negócios Estrangeiros, em organismos internacionais dos setores da mobilidade, dos transportes terrestres e das infraestruturas rodoviárias, acompanhando ou assegurando, quando necessário, a representação e participação internacionais no setor dos portos comerciais e transportes marítimos, sem prejuízo da representação da Autoridade da Mobilidade e dos Transportes (AMT) enquanto autoridade reguladora.
+d) Representar o Estado Português, em articulação com o Ministério dos Negócios Estrangeiros, em organismos internacionais dos setores da mobilidade, dos transportes terrestres e das infraestruturas rodoviárias, acompanhando ou assegurando a representação e participação internacionais no setor dos portos comerciais e transportes marítimos, sem prejuízo da representação da Autoridade da Mobilidade e dos Transportes (AMT) em matéria de regulação;
+
+e) Coordenar, no quadro dos assuntos europeus, a participação nas áreas das infraestruturas, dos transportes e das comunicações, designadamente, através do acompanhamento dos processos de transposição das diretivas e de execução dos regulamentos, bem como dos processos de pré-contencioso e do contencioso da União Europeia;
+
+f) Assegurar o relacionamento com as instituições europeias e demais instituições internacionais, bem como a representação no quadro da celebração de instrumentos de direito internacional convencional de natureza bilateral ou multilateral nas áreas das infraestruturas, transportes e comunicações, sem prejuízo da representação das entidades administrativas independentes de supervisão e regulação;
+
+g) Assegurar a divulgação e difusão da informação referente a temas relacionados com a Política Europeia dos Transportes e da Política Europeia das Telecomunicações e proceder à sua divulgação.
 
 3 - São atribuições do IMT, I. P., em matéria de mobilidade e transportes terrestres:
 
@@ -113,5 +119,7 @@ f) Regulamentar a atividade das entidades que atuam no setor marítimo-portuári
 7 - O IMT, I. P., deve proporcionar às entidades públicas os acessos necessários que permitam utilizar, inserir ou atualizar dados relevantes para o exercício das suas atribuições, de forma segura e registável, e convencionar com outras entidades interações suscetíveis de contribuir para a qualidade, integralidade e atualidade dos registos, desde que compatíveis com a privacidade da informação registada.
 
 8 - O IMT, I. P., pode estabelecer relações de cooperação ou associação, no âmbito das suas atribuições, com outras entidades, públicas ou privadas, nacionais ou estrangeiras, nomeadamente no quadro da União Europeia, desde que isso não implique delegação ou partilha das suas atribuições e competências.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2016 - Diário da República n.º 225/2016, Série I de 2016-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2016-75784268), em vigor a partir de 2016-12-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2014 - Diário da República n.º 92/2014, Série I de 2014-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), em vigor a partir de 2014-05-15
