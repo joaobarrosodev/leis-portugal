@@ -130,4 +130,6 @@ d) No grupo superior um militar ultrapassa os militares de maior antiguidade se 
 
 11 - Elaboradas as listas a que se refere o número anterior, são enviadas aos CASE com vista à elaboração das listas de promoção por escolha e das propostas de preterição dos militares que considerem não satisfazer, neste âmbito, as condições gerais de promoção, após o que são devolvidos ao órgão de administração e direcção de pessoal do Exército.
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 12/2016 - Diário da República n.º 21/2016, Série I de 2016-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/12-2016-73372028), em vigor a partir de 2016-02-06, produz efeitos a partir de 2016-01-01

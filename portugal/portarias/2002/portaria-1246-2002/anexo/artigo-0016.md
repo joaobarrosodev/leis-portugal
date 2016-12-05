@@ -137,3 +137,5 @@ C1, C2, ... - coeficiente de ponderação dos factores com os códigos 01, 02, .
 13 - Qualquer rasura ou emenda feita na FAI deve ter do respectivo avaliador referência expressa na redacção livre da caixa que lhe está reservada.
 
 14 - A FAI, uma vez preenchida, deve ser entregue pessoalmente, sempre que as circunstâncias o permitam, pelo primeiro avaliador ao segundo avaliador e por este ao Cmdt/Dir/Ch da U/E/O a que pertence, para efeitos do disposto nos n.os 1 e 8 do artigo 13.º
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01

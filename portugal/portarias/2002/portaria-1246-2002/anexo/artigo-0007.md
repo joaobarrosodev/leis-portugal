@@ -45,3 +45,5 @@ d) O 2.º comandante, subdirector ou subchefe de U/E/O em relação aos 2.os com
 11 - O oficial general também pode ser segundo avaliador em relação aos subordinados que prestem serviço na U/E/O onde desempenha o cargo e a qualquer militar subordinado de cujo desempenho tenha conhecimento concreto, o que deve ser objectivamente definido nas reuniões a que se refere o n.º 2 do artigo 13.º
 
 12 - Nas U/E/O em que surjam situações não contempladas neste Regulamento quanto a quem competirão as funções de avaliador, o respectivo Cmdt/Dir/Ch designá-los-á tendo em atenção a coerência do presente sistema.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01

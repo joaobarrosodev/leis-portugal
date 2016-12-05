@@ -17,3 +17,5 @@ d) A antiguidade (A).
 4 - O registo disciplinar consiste na quantificação dos louvores, das punições e das penas que lhe foram averbadas na categoria a que pertence, com exclusão das que lhe tiverem sido anuladas como resultado de reclamação, recurso, revisão de processo disciplinar ou criminal ou amnistia.
 
 5 - A antiguidade consiste na quantificação do tempo de permanência no respectivo posto, determinada pela data fixada no documento oficial de promoção, observado que seja o disposto no Estatuto dos Militares das Forças Armadas (EMFAR) e medida em períodos de 30 dias completos.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01

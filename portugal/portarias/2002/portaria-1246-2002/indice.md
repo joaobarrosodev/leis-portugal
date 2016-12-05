@@ -6,6 +6,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
+
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Âmbito](anexo/artigo-0002.md)
@@ -14,11 +16,15 @@
 
 ### Capítulo II — Sistema de avaliação do mérito dos militares do Exército
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
+
 [Artigo 4.º — Finalidade](anexo/artigo-0004.md)
 
 [Artigo 5.º — Bases](anexo/artigo-0005.md)
 
 ### Capítulo III — Avaliação individual
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
 
 [Artigo 6.º — Princípios gerais](anexo/artigo-0006.md)
 
@@ -40,6 +46,8 @@
 
 ### Capítulo IV — Processamento do sistema de avaliação do mérito dos militares do Exército
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
+
 [Artigo 15.º — Documentação](anexo/artigo-0015.md)
 
 [Artigo 16.º — Ficha de avaliação individual](anexo/artigo-0016.md)
@@ -50,6 +58,8 @@
 
 ### Capítulo V — Orgão de administração e direcção de pessoal do Exército
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
+
 [Artigo 19.º — Atribuições](anexo/artigo-0019.md)
 
 ### Capítulo VI — Conselhos das armas e serviços do Exército
@@ -57,6 +67,8 @@
 [Artigo 20.º — Atribuições](anexo/artigo-0020.md)
 
 ### Capítulo VII — Reclamações e recursos
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
 
 [Artigo 21.º — Reclamação e recurso](anexo/artigo-0021.md)
 
@@ -70,6 +82,8 @@
 
 ### Capítulo VIII — Avaliação individual do militar que presta serviço fora da estrutura das Forças Armadas
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
+
 [Artigo 26.º — Princípios gerais](anexo/artigo-0026.md)
 
 [Artigo 27.º — Avaliadores](anexo/artigo-0027.md)
@@ -77,6 +91,8 @@
 [Artigo 28.º — Ficha de avaliação individual](anexo/artigo-0028.md)
 
 ### Capítulo IX — Avaliação individual dos brigadeiros-generais e majores-generais
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
 
 [Artigo 29.º — Princípios gerais](anexo/artigo-0029.md)
 
@@ -89,6 +105,8 @@
 [Artigo 33.º — Ficha de avaliação individual](anexo/artigo-0033.md)
 
 ### Capítulo X — Disposições transitórias
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
 
 [Artigo 34.º — Aproveitamento em cursos](anexo/artigo-0034.md)
 

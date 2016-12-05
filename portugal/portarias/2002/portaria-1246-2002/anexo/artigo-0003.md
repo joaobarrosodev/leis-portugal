@@ -17,3 +17,5 @@ i) Conhecer os princípios orientadores da avaliação do mérito;
 ii) Aplicar correctamente as normas e procedimentos da avaliação individual;
 
 iii) Emitir um juízo justo sobre o valor do trabalho desenvolvido e sobre o potencial de cada avaliado.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01

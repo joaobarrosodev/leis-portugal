@@ -35,3 +35,5 @@ g) Ter presente a influência das circunstâncias redutoras da eficácia do aval
 10 - Ao avaliado que declarar pretender reclamar ou recorrer da avaliação que lhe foi atribuída será fornecida cópia autenticada da respectiva FAI.
 
 11 - A quantificação da FAI incide sobre as avaliações do último avaliador efectivo na mesma.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 301/2016 - Diário da República n.º 230/2016, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926), em vigor a partir de 2016-12-05, produz efeitos a partir de 2018-01-01
