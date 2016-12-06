@@ -13,3 +13,5 @@ c) Não apresentação de, pelo menos, 1 pedido de pagamento ou de adiantamento 
 3 - O termo de aceitação pode ser denunciado por iniciativa do beneficiário, através de comunicação escrita e fundamentada ao IFAP, I. P., que comunica à EG.
 
 4 - Salvo casos excecionais, devidamente fundamentados, a resolução ou a denúncia do termo de aceitação implica a devolução dos montantes já recebidos pelo beneficiário, no prazo de 30 dias a contar da data de notificação da decisão, findo o qual são devidos juros de mora sobre o montante a devolver.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 303/2016 - Diário da República n.º 232/2016, Série I de 2016-12-05](https://diariodarepublica.pt/dr/detalhe/portaria/303-2016-105300327), em vigor a partir de 2016-12-06
