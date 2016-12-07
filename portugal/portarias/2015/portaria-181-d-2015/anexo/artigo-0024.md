@@ -6,4 +6,6 @@
 
 3 - As vagas eventualmente sobrantes dos concursos a que se refere o presente artigo não podem ser destinadas a qualquer outro fim.
 
-> Nota: [Artigo 2.º, Portaria n.º 249-A/2019 - Diário da República n.º 148/2019, 1º Suplemento, Série I de 2019-08-05](https://diariodarepublica.pt/dr/detalhe/portaria/249-a-2019-123666172) As alterações aprovadas pela portaria n.º 249-A/2019, de 5 de agosto aplicam-se a partir do ano letivo 2018-2019, inclusive.
+4 - Nos concursos a que se refere o presente artigo, as condições habilitacionais fixadas pelas alíneas b) e c) do n.º 1 do artigo 9.º bem como pelos artigos 10.º e 12.º podem, por decisão do órgão legal e estatutariamente competente da instituição de ensino superior que abre o concurso, ser substituídas por uma avaliação do currículo já realizado pelo estudante no curso encerrado que demonstre que dispõe da formação adequada ao prosseguimento dos estudos naquela instituição.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 305/2016 - Diário da República n.º 233/2016, Série I de 2016-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/305-2016-105322292), em vigor a partir de 2016-12-07
