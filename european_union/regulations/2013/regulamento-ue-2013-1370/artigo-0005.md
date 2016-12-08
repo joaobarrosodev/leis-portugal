@@ -10,7 +10,7 @@ ii) 75 % dos custos de fornecimento e dos custos conexos referidos no artigo 23.
 
 b) Cobrir outros custos que não sejam os custos de fornecimento e os custos conexos referidos no artigo 23.º, n.º 1, do Regulamento (UE) n.º 1308/2013.
 
-Para os efeitos do primeiro parágrafo, alínea a), subalínea ii), entende-se por «regiões menos desenvolvidas» as regiões tal como definidas no artigo 90.º, n.º 2, primeiro parágrafo, alínea a), do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6ee2bb2e-a216-4a2e-bc2c-8c47fdc5303d.0015.02/DOC_1#E0004)).
+Para os efeitos do primeiro parágrafo, alínea a), subalínea ii), entende-se por «regiões menos desenvolvidas» as regiões tal como definidas no artigo 90.º, n.º 2, primeiro parágrafo, alínea a), do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0e61b1bf-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0001)).
 
 2. Cada um dos Estados-Membros participantes no regime de distribuição de fruta e produtos hortícolas nas escolas recebe pelo menos 290 000 EUR de ajuda da União.
 
