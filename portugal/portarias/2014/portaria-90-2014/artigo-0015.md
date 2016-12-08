@@ -14,4 +14,8 @@ e) Manter devidamente organizados todos os documentos suscetíveis de comprovar 
 
 f) Apresentar um relatório final da execução do programa, incluindo informação sobre os valores de financiamentos recebidos no quadro de outros apoios financeiros à promoção de vinho e produtos vínicos, nos termos a publicitar no sítio do IVV, I. P., na Internet.
 
+g) Aderir ao Programa Wine in Moderation, no âmbito do apoio do Eixo 2.
+
 2 - O não cumprimento do disposto na alínea f) do número anterior condiciona a aceitação de futuras candidaturas a este regime de apoio, até à apresentação do respetivo relatório ao IVV, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 307/2016 - Diário da República n.º 234/2016, Série I de 2016-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/307-2016-105323791), em vigor a partir de 2016-12-08

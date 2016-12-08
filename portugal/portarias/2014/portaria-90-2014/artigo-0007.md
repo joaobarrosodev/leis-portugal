@@ -22,7 +22,7 @@ e) Relação das ações por mercado, correspondente estimativa de custos com in
 
 f) Quadro de indicadores de desempenho;
 
-g) Comprovativo de situação regularizada perante a administração fiscal e a segurança social;
+g) Comprovativo ou autorização de consulta da situação regularizada perante a administração fiscal e a segurança social;
 
 h) Informação adicional estabelecida no aviso.
 
@@ -47,3 +47,5 @@ h) Quadro de indicadores de desempenho;
 i) Comprovativo de situação regularizada perante a administração fiscal e a segurança social;
 
 j) Informação adicional prevista no aviso de abertura de concurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 307/2016 - Diário da República n.º 234/2016, Série I de 2016-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/307-2016-105323791), em vigor a partir de 2016-12-08

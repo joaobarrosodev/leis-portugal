@@ -1,5 +1,7 @@
 ###### Artigo 14.º — Formalização da concessão do financiamento
 
-1 - Os programas aceites tornam-se efetivos com a celebração de um contrato entre o beneficiário e o IVV, I. P.
+1 - Nos termos a definir no aviso, os programas aceites tornam-se efetivos, com a celebração de um contrato ou termo de aceitação, entre beneficiário e o IVV, I. P..
 
-2 - A não celebração do contrato por razões imputáveis ao beneficiário, no prazo de trinta dias após a comunicação do IVV, I. P., determina a caducidade do direito ao apoio.
+2 - A não celebração do contrato ou termo de aceitação no prazo de trinta dias após a comunicação do IVV. I. P., determina a caducidade do direito ao apoio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 307/2016 - Diário da República n.º 234/2016, Série I de 2016-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/307-2016-105323791), em vigor a partir de 2016-12-08

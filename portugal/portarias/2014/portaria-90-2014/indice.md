@@ -44,6 +44,8 @@
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 3 do artigo 8.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se referem o n.º 4 do artigo 8.º e o n.º 2 do artigo 9.º)](anexo-ii/anexo.md)
