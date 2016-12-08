@@ -6,4 +6,8 @@
 
 3 - Cessa igualmente o direito de reabrir a farmácia e é cassado o alvará, se o encerramento voluntário não tiver sido previamente comunicado, nos termos do artigo 39.º ou se tiver durado por mais de um ano.
 
+4 - Não é considerado voluntário o encerramento de uma farmácia realizado no âmbito de um processo de insolvência do proprietário ou quando este se tenha iniciado no prazo de um ano a contar da data do encerramento da farmácia, não lhe sendo aplicável o prazo referido no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 75/2016 - Diário da República n.º 214/2016, Série I de 2016-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2016-75688299), em vigor a partir de 2016-12-08
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2012-179072), em vigor a partir de 2012-08-02

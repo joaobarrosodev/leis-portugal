@@ -8,8 +8,10 @@
 
 4 - As farmácias só podem abrir ao público depois de lhes ser atribuído o respetivo alvará, emitido pelo INFARMED.
 
-5 - A alteração da propriedade ou a transferência da localização da farmácia dependem de averbamento no alvará.
+5 - A alteração da propriedade ou a transferência da localização da farmácia estão sujeitas a averbamento no alvará, disponibilizado em local apropriado no sítio eletrónico do INFARMED, I. P., de forma a permitir a consulta pública do mesmo.
 
 6 - O INFARMED indefere os pedidos de emissão ou averbamento de alvará que não cumpram o preceituado no presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 75/2016 - Diário da República n.º 214/2016, Série I de 2016-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2016-75688299), em vigor a partir de 2016-12-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2012-179072), em vigor a partir de 2012-08-02

@@ -88,7 +88,7 @@
 
 [Artigo 35.º — Abastecimento de medicamentos](artigo-0035.md)
 
-[Artigo 36.º — Serviços farmacêuticos](artigo-0036.md)
+[Artigo 36.º — Prestação de serviços na área da saúde](artigo-0036.md)
 
 [Artigo 37.º — Documentos](artigo-0037.md)
 
@@ -134,9 +134,9 @@
 
 [Artigo 52.º — Destino das coimas](artigo-0052.md)
 
-[Artigo 53.º — Nulidade](artigo-0053.md)
+[Artigo 53.º — Nulidade e cassação](artigo-0053.md)
 
-[Artigo 54.º — Notários](artigo-0054.md)
+[Artigo 54.º — Prestação de informação](artigo-0054.md)
 
 ### Capítulo X — Disposições transitórias
 
