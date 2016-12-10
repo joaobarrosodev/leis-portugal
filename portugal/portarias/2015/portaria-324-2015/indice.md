@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Prioridades e domínios temáticos para a inovação no âmbito da Política de Desenvolvimento Rural](anexo-i/anexo.md)
 
 [Anexo II — Critérios de apreciação das iniciativas](anexo-ii/anexo.md)
