@@ -1,11 +1,5 @@
-###### Artigo 7.º — Difusão
+###### Artigo 7.º — Divulgação
 
-1. As estatísticas da Comunidade baseadas nos dados especificados nos anexos A a H do presente regulamento são divulgadas pelo Eurostat. Neste contexto, e atendendo às características do mercado ferroviário europeu, os dados considerados confidenciais na acepção do n.o 1 do artigo 13.o do Regulamento (CE) n.o 322/97 do apenas podem ser divulgados desde que:
+As estatísticas baseadas nos dados especificados nos anexos A, C, E, F, G e L são divulgadas pela Comissão (Eurostat).
 
-a) Já estejam acessíveis ao público nos Estados-Membros; ou
-
-b) As empresas interessadas tenham prévia e expressamente autorizado a sua divulgação.
-
-As autoridades nacionais pedem a essas empresas autorização para a divulgação dos dados e informam o Eurostat do resultado desse pedido aquando da transmissão desses dados ao Eurostat.
-
-2. As informações comunicadas ao abrigo do anexo I não podem ser divulgadas.
+A Comissão adota atos de execução que estabelecem as disposições aplicáveis à divulgação dos resultados. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 11.º, n.º 2.

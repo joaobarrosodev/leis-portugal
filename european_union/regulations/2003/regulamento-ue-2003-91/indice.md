@@ -14,37 +14,27 @@
 
 [Artigo 6.º — Transmissão de estatísticas ao Eurostat](artigo-0006.md)
 
-[Artigo 7.º — Difusão](artigo-0007.md)
+[Artigo 7.º — Divulgação](artigo-0007.md)
 
 [Artigo 8.º — Qualidade das estatísticas](artigo-0008.md)
 
-[Artigo 9.º — Relatório](artigo-0009.md)
+[Artigo 9.º — Relatórios de aplicação](artigo-0009.md)
 
-[Artigo 10.º](artigo-0010.md)
+[Artigo 10.º — Exercício da delegação](artigo-0010.md)
 
-[Artigo 11.º](artigo-0011.md)
-
-[Artigo 12.º — Directiva 80/1177/CEE](artigo-0012.md)
+[Artigo 11.º — Procedimento de comité](artigo-0011.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
 [ANEXO A](anexo-a/anexo.md)
 
-[ANEXO B](anexo-b/anexo.md)
-
 [ANEXO C](anexo-c/anexo.md)
-
-[ANEXO D](anexo-d/anexo.md)
 
 [ANEXO E](anexo-e/anexo.md)
 
 [ANEXO F](anexo-f/anexo.md)
 
 [ANEXO G](anexo-g/anexo.md)
-
-[ANEXO H](anexo-h/anexo.md)
-
-[ANEXO I](anexo-i/anexo.md)
 
 ## ANEXO J
 
@@ -54,22 +44,14 @@
 
 [CLASSIFICAÇÃO DAS MERCADORIAS PERIGOSAS](anexo-k/classificacao-das-mercadorias-perigosas.md)
 
+[ANEXO L](anexo-l/anexo.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b466505b-39e5-4d40-b813-8143ba26e269.0018.03/DOC_1#src.E0001)) JO C 180 E de 26.6.2001, p. 94.
+> ([^1^](http://publications.europa.eu/resource/cellar/5f3751ed-ddbd-46d9-8648-96d396085700.0015.02/DOC_1#src.E0001)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b466505b-39e5-4d40-b813-8143ba26e269.0018.03/DOC_1#src.E0002)) JO C 221 de 30.5.2001, p. 63.
+> ([^2^](http://publications.europa.eu/resource/cellar/5f3751ed-ddbd-46d9-8648-96d396085700.0015.02/DOC_1#src.E0002)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b466505b-39e5-4d40-b813-8143ba26e269.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 4 de Setembro de 2001 (JO C 72 E de 21.3.2002, p. 58), posição comum do Conselho de 27 de Junho de 2002 (ainda não publicada no Jornal Oficial) e decisão do Parlamento Europeu de 24 de Outubro de 2002 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/5f3751ed-ddbd-46d9-8648-96d396085700.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b466505b-39e5-4d40-b813-8143ba26e269.0018.03/DOC_1#src.E0004)) JO L 237 de 24.8.1991, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2001/12/CE do Parlamento Europeu e do Conselho (JO L 75 de 15.3.2001, p. 1).
-
-> ([^5^](http://publications.europa.eu/resource/cellar/b466505b-39e5-4d40-b813-8143ba26e269.0018.03/DOC_1#src.E0005)) JO L 350 de 23.12.1980, p. 23. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/b466505b-39e5-4d40-b813-8143ba26e269.0018.03/DOC_1#src.E0006)) JO L 52 de 22.2.1997, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/b466505b-39e5-4d40-b813-8143ba26e269.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/b466505b-39e5-4d40-b813-8143ba26e269.0018.03/DOC_1#src.E0008)) JO L 181 de 28.6.1989, p. 47.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/b466505b-39e5-4d40-b813-8143ba26e269.0018.03/DOC_1#src.E0009)) JO L 235 de 17.9.1996, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2001/6/CE (JO L 30 de 1.2.2001, p. 42).
+> ([^4^](http://publications.europa.eu/resource/cellar/5f3751ed-ddbd-46d9-8648-96d396085700.0015.02/DOC_1#src.E0004)) JO L 235 de 17.9.1996, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2001/6/CE (JO L 30 de 1.2.2001, p. 42).

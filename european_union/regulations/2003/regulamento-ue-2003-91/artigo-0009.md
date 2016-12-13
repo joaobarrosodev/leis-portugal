@@ -1,3 +1,11 @@
-###### Artigo 9.º — Relatório
+###### Artigo 9.º — Relatórios de aplicação
 
-Após três anos de recolha de dados, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a experiência adquirida no trabalho realizado ao abrigo do presente regulamento, eventualmente acompanhado das propostas adequadas. Esse relatório deve incluir os resultados da avaliação de qualidade mencionada no artigo 8.o, avaliar o impacto que tem sobre a qualidade das estatísticas relativas ao transporte ferroviário a aplicação ao presente regulamento das disposições em matéria de confidencialidade das estatísticas previstas no Regulamento (CE) n.o 322/97 e avaliar igualmente as vantagens da existência de estatísticas neste domínio, os custos inerentes à sua produção e o ónus que representam para as empresas.
+Até 31 de dezembro de 2020 e, seguidamente, de quatro em quatro anos, a Comissão apresenta ao Parlamento Europeu e ao Conselho, após consultar o Comité do Sistema Estatístico Europeu, um relatório sobre a aplicação do presente regulamento e sobre a evolução futura.
+
+Nesse relatório, a Comissão tem em conta as informações pertinentes, prestadas pelos Estados-Membros, relativas à qualidade dos dados transmitidos, aos métodos de recolha de dados utilizados e à informação sobre as melhorias potenciais e sobre as necessidades dos utilizadores.
+
+Esse relatório avalia, nomeadamente:
+
+a) Os benefícios, resultantes para a União, para os Estados-Membros, para os fornecedores e para os utilizadores, das estatísticas elaboradas, em relação aos seus custos;
+
+b) A qualidade dos dados transmitidos, os métodos de recolha de dados utilizados e a qualidade das estatísticas elaboradas.

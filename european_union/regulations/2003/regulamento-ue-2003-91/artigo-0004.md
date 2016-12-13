@@ -4,23 +4,23 @@
 
 a) Estatísticas anuais sobre transporte de mercadorias — declaração detalhada (anexo A);
 
-b) Estatísticas anuais sobre transporte de mercadorias — declaração simplificada (anexo B);
-
 c) Estatísticas anuais sobre transporte de passageiros — declaração detalhada (anexo C);
-
-d) Estatísticas anuais sobre transporte de passageiros — declaração simplificada (anexo D);
 
 e) Estatísticas trimestrais sobre transporte de mercadorias e de passageiros (anexo E);
 
 f) Estatísticas regionais sobre transporte de mercadorias e de passageiros (anexo F);
 
-g) Estatísticas sobre fluxos de tráfego na rede ferroviária (anexo G);
+g) Estatísticas sobre fluxos de tráfego na rede ferroviária (anexo G).
 
-h) Estatísticas sobre acidentes (anexo H).
+2. Nos termos dos anexos A e C, os Estados-Membros comunicam dados relativos às empresas:
 
-2. Os anexos B e D determinam os requisitos da declaração simplificada que podem ser utilizados pelos Estados-Membros em alternativa à declaração normal detalhada prevista nos anexos A e C, para as empresas cujo volume total de transporte de mercadorias ou de passageiros seja inferior a 500 milhões de toneladas-quilómetro ou a 200 milhões de passageiros-quilómetro, respectivamente. Estes limiares podem ser adaptados pela Comissão. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 11.º.
+a) Cujo volume total de transporte de mercadorias seja, pelo menos, de 200 000 000 de toneladas-quilómetro ou, pelo menos, de 500 000 toneladas;
 
-3. Os Estados-Membros fornecem igualmente uma relação das empresas de transporte ferroviário objecto das estatísticas, tal como previsto no anexo I.
+b) Cujo volume total de transporte de passageiros seja, pelo menos, de 100 000 000 de passageiros-quilómetro.
+
+A apresentação de relatórios nos termos dos anexos A e C é facultativa em relação às empresas que se situem abaixo dos limiares referidos nas alíneas a) e b).
+
+3. Nos termos do anexo L, os Estados-Membros comunicam os dados totais relativos às empresas que se situem abaixo dos limiares referidos no n.º 2 se esses dados não forem comunicados nos termos dos anexos A e C, conforme especificado no anexo L.
 
 4. Para efeitos do presente regulamento, as mercadorias são classificadas nos termos do anexo J. As mercadorias perigosas são, além disso, classificadas nos termos do anexo K.
 

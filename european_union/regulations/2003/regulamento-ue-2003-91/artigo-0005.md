@@ -6,12 +6,12 @@
 
 a) Inquéritos obrigatórios;
 
-b) Dados administrativos, incluindo dados recolhidos pelas autoridades reguladoras;
+b) Dados administrativos, incluindo dados recolhidos pelas autoridades reguladoras, em especial a guia de remessa do transporte ferroviário de mercadorias, se disponível;
 
 c) Procedimentos de cálculo estatístico;
 
 d) Dados fornecidos por organizações profissionais do sector ferroviário;
 
-e) Estudos ad hoc.
+e) Estudos *ad hoc*.
 
 3. As autoridades nacionais tomam medidas para coordenar as fontes de dados utilizadas e garantir a qualidade das estatísticas transmitidas ao Eurostat.

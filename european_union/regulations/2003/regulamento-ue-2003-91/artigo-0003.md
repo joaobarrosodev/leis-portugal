@@ -46,20 +46,8 @@
 
 22. «Vagão completo», qualquer remessa de mercadorias para a qual é necessária a utilização exclusiva de um vagão, quer a sua capacidade de carga seja totalmente utilizada ou não;
 
-23. «TEU (unidade equivalente a vinte pés)», unidade normalizada com base num contentor ISO de 20 pés de comprimento (6,10 m), usada como medida estatística de fluxos ou capacidades de tráfego. Um contentor normalizado ISO série 1 de 40 pés equivale a 2 TEU. Uma caixa móvel inferior a 20 pés corresponde a 0,75 TEU, entre 20 pés e 40 pés corresponde a 1,5 TEU e acima de 40 pés corresponde a 2,25 TEU;
+23. «TEU (unidade equivalente a vinte pés)», unidade normalizada com base num contentor ISO de 20 pés de comprimento (6,10 m), usada como medida estatística de fluxos ou capacidades de tráfego. Um contentor normalizado ISO série 1 de 40 pés equivale a 2 TEU. Uma caixa móvel inferior a 20 pés corresponde a 0,75 TEU, entre 20 pés e 40 pés corresponde a 1,5 TEU e acima de 40 pés corresponde a 2,25 TEU.
 
-24. «Acidente grave», qualquer acidente que implique pelo menos um veículo ferroviário em movimento e provoque a morte ou ferimentos graves em, pelo menos, uma pessoa, ou consideráveis prejuízos ao material, às vias, a outras instalações, ou ao ambiente, ou interrupções prolongadas da circulação. Excluem-se os acidentes ocorridos em oficinas, armazéns e depósitos;
+2. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 10.º, no que diz respeito à alteração do presente artigo para adaptar as definições técnicas constantes do n.º 1, pontos 8 a 10 e 21 a 23, e para elaborar novas definições técnicas, sempre que tal seja necessário para ter em conta novos factos que exijam a definição de certo nível de pormenores técnicos a fim de garantir a harmonização das estatísticas.
 
-25. «Acidente com feridos graves», qualquer acidente que implique pelo menos um veículo ferroviário em movimento e provoque a morte ou ferimentos graves em, pelo menos, uma pessoa. Excluem-se os acidentes ocorridos em oficinas, armazéns e depósitos;
-
-26. «Morto em acidente ferroviário», óbito resultante de um acidente ou em sua consequência registado dentro de 30 dias, excluindo os suicídios;
-
-27. «Ferido grave», qualquer pessoa que, em consequência de um acidente, tenha sofrido lesões que levem à sua hospitalização por períodos superiores a 24 horas, excluindo as tentativas de suicídio;
-
-28. «Acidente que envolva o transporte de mercadorias perigosas», qualquer acidente ou incidente que deva ser objecto de uma declaração em conformidade com o RID/ADR, secção 1.8.5;
-
-29. «Suicídio», qualquer acto deliberado contra si próprio destinado a provocar a morte, tal como registado e classificado pelas autoridades nacionais competentes.
-
-30. «Tentativa de suicídio», qualquer acto deliberado contra si próprio resultante em ferimentos graves mas não em morte, tal como registado e classificado pelas autoridades nacionais competentes.
-
-2. As definições constantes do n.º 1 podem ser adaptadas, podendo a Comissão aprovar definições técnicas suplementares necessárias para garantir a harmonização das estatísticas. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 11.º.
+Ao exercer esses poderes, a Comissão assegura que os atos delegados não imponham encargos adicionais significativos aos Estados-Membros nem aos respondentes. Além disso, a Comissão fundamenta devidamente as medidas estatísticas previstas nos referidos atos delegados, recorrendo, se necessário, a uma análise de custo-benefício, incluindo uma avaliação da carga que recai sobre os respondentes e dos custos de produção, tal como referido no artigo 14.º, n.º 3, alínea c), do Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/5f3751ed-ddbd-46d9-8648-96d396085700.0015.02/DOC_1#E0001)).
