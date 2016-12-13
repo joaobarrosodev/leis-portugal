@@ -54,6 +54,8 @@ d) Encargos com realização de encontros, workshops e estudos de diagnóstico;
 
 e) Encargos com a promoção e divulgação das ações.
 
+f) Encargos com formandos, nomeadamente remunerações dos ativos pelo período em que se encontrem em formação, contabilizadas nos termos do artigo 20.º da Portaria n.º 60-A/2015, de 2 de março, alterada pelas Portarias n.os 242/2015, de 13 de agosto, e 122/2016, de 4 de maio, bem como outras despesas associadas à da frequência das ações formativas no que respeita a transportes, alimentação e alojamento dos formandos nos termos previstos no artigo 13.º da mesma portaria.
+
 8 - No âmbito das ações previstas na alínea g) do n.º 1 do artigo 30.º são elegíveis as seguintes despesas:
 
 a) Encargos com salários dos docentes e técnicos afetos aos projetos;
@@ -87,3 +89,5 @@ d) Encargos com aquisição de produtos e tecnologias de apoio à aprendizagem p
 10 - No âmbito das ações previstas na alínea i) do n.º 1 do artigo 30.º são elegíveis, com as necessárias adaptações, em função da natureza transnacional dos projetos, as despesas previstas no n.º 8 do presente artigo.
 
 11 - No âmbito das ações previstas na alínea k) do artigo 30.º são elegíveis os encargos decorrentes dos contratos de desenvolvimento celebrados, nos termos e montantes previstos na legislação aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 311/2016 - Diário da República n.º 236/2016, Série I de 2016-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/311-2016-105347308), em vigor a partir de 2016-12-13
