@@ -20,7 +20,7 @@ d) 60 %, para as regiões em transição não referidas na alínea c);
 
 e) 50 %, para as regiões mais desenvolvidas não referidas na alínea c).
 
-Para o período compreendido entre 1 de janeiro de 2014 e 30 de junho de 2017, a taxa de cofinanciamento a nível de cada eixo prioritário, para todos os programas operacionais em Chipre, não pode exceder 85 %.
+Para o período compreendido entre 1 de janeiro de 2014 e a data de encerramento do programa operacional, a taxa de cofinanciamento a nível de cada eixo prioritário, para todos os programas operacionais em Chipre, não pode ser superior a 85 %.
 
 A Comissão procede a um reexame para avaliar se se justifica manter a taxa de cofinanciamento, a que se refere o segundo parágrafo, após 30 de junho de 2017 e, se necessário, apresentará uma proposta legislativa antes de 30 de junho de 2016.
 

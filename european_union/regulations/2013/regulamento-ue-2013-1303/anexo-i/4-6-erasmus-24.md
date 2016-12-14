@@ -1,4 +1,4 @@
-### 4.6. Erasmus+ ([^24^](http://publications.europa.eu/resource/cellar/f159b422-72ae-49e5-86e6-2f2ea93955f1.0016.02/DOC_2#E0024))
+### 4.6. Erasmus+ ([^24^](http://publications.europa.eu/resource/cellar/1f66ab69-b99b-467e-815a-ba51a01044a1.0016.02/DOC_1#E0024))
 
 1. Os Estados-Membros devem procurar utilizar os FEEI para integrar os instrumentos e os métodos desenvolvidos e testados com êxito pelo programa «Erasmus +», de modo a maximizar o impacto social e económico do investimento nas pessoas e, entre outros, impulsionar as iniciativas dos jovens e as ações dos cidadãos.
 
