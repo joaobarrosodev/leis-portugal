@@ -92,8 +92,46 @@
 
 [Artigo 25.º — Alteração da Diretiva 2009/16/CE](artigo-0025.md)
 
+[Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+## ANEXO I
+
+### Métodos de monitorização das emissões de CO2
+
+[A. CÁLCULO DAS EMISSÕES DE CO2 (ARTIGO 9.º)](anexo-i/a-calculo-das-emissoes-de-co2-artigo-9-o.md)
+
+[B. MÉTODOS PARA DETERMINAÇÃO DAS EMISSÕES DE CO2](anexo-i/b-metodos-para-determinacao-das-emissoes-de-co2.md)
+
+[1. Método A: BDN e inventários periódicos dos tanques de combustível](anexo-i/1-metodo-a-bdn-e-inventarios-periodicos-dos-tanques-de-combu.md)
+
+[2. Método B: monitorização dos tanques de combustível a bordo](anexo-i/2-metodo-b-monitorizacao-dos-tanques-de-combustivel-a-bordo.md)
+
+[3. Método C: medidores de fluxo para os processos de combustão aplicáveis](anexo-i/3-metodo-c-medidores-de-fluxo-para-os-processos-de-combustao.md)
+
+[4. Método D: medição direta das emissões de CO2](anexo-i/4-metodo-d-medicao-direta-das-emissoes-de-co2.md)
+
+## ANEXO II
+
+### Monitorização de outras informações pertinentes em termos de clima
+
+[A. MONITORIZAÇÃO POR VIAGEM (ARTIGO 9.º)](anexo-ii/a-monitorizacao-por-viagem-artigo-9-o.md)
+
+[B. MONITORIZAÇÃO ANUAL (ARTIGO 10.º)](anexo-ii/b-monitorizacao-anual-artigo-10-o.md)
+
+## ANEXO III
+
+### Elementos a considerar para os atos delegados previstos nos artigos 15.º e 16.º
+
+[A. PROCEDIMENTOS DE VERIFICAÇÃO](anexo-iii/a-procedimentos-de-verificacao.md)
+
+[B. ACREDITAÇÃO DOS VERIFICADORES](anexo-iii/b-acreditacao-dos-verificadores.md)
+
 ## Notas
 
-> [(^*1^)](http://publications.europa.eu/resource/cellar/c895b0b3-fdf7-11e4-a4c8-01aa75ed71a1.0019.03/DOC_1#ntc*1-L_2015123PT.01005501-E0016) [JO L 123 de 19.5.2015, p. 55](http://publications.europa.eu/resource/oj/JOL_2015_123_R_TOC) » "
+> ([^1^](http://publications.europa.eu/resource/cellar/62a0862f-d1bd-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, participação do público no processo de tomada de decisão e acesso à justiça em matéria de ambiente às instituições e órgãos comunitários (JO L 264 de 25.9.2006, p. 13).
 
-[Artigo 26.º — Entrada em vigor](artigo-0026.md)
+> ([^2^](http://publications.europa.eu/resource/cellar/62a0862f-d1bd-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/62a0862f-d1bd-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13).
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/62a0862f-d1bd-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0004)) JO L 123 de 19.5.2015, p. 55».

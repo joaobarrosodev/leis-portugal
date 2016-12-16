@@ -16,7 +16,7 @@ d) Descrição dos procedimentos, sistemas e responsabilidades utilizados para a
 
 e) Descrição dos procedimentos utilizados para monitorizar a exaustividade da lista de viagens;
 
-f) Descrição dos procedimentos utilizados para monitorizar o consumo de combustível do navio, incluindo: i) o método escolhido entre os previstos no anexo I, para calcular o consumo de combustível de cada fonte de emissão de CO2, incluindo, se for caso disso, uma descrição do equipamento de medição utilizado, ii) os procedimentos para a medição dos abastecimentos de combustível e do combustível existente nos tanques, descrição do equipamento de medição utilizado e procedimentos de registo, recuperação, transmissão e armazenamento de informações sobre as medições, quando relevante, iii) método escolhido para determinar a densidade, quando aplicável, iv) um procedimento destinado a garantir que a incerteza total inerente às medições do combustível é conforme com os requisitos do presente regulamento, se possível com referência à legislação nacional, às cláusulas constantes dos contratos dos clientes ou às normas de precisão do fornecedor de combustível;
+f) Descrição dos procedimentos utilizados para monitorizar o consumo de combustível do navio, incluindo:
 
 i) o método escolhido entre os previstos no anexo I, para calcular o consumo de combustível de cada fonte de emissão de CO2, incluindo, se for caso disso, uma descrição do equipamento de medição utilizado,
 
@@ -28,7 +28,7 @@ iv) um procedimento destinado a garantir que a incerteza total inerente às medi
 
 g) Cada um dos fatores de emissão utilizados para cada tipo de combustível, ou, em caso de combustíveis alternativos, as metodologias para a determinação dos fatores de emissão, incluindo a metodologia aplicada à amostragem, métodos de análise e descrição dos laboratórios utilizados com a acreditação ISO 17025 desses laboratórios, se existir;
 
-h) A descrição dos procedimentos utilizados para determinar os dados de atividade por viagem, incluindo: i) os procedimentos, as responsabilidades e as fontes de dados para determinação e registo da distância, ii) os procedimentos, as responsabilidades, as fórmulas e as fontes de dados para determinação e registo da carga transportada e o número de passageiros, consoante os casos, iii) os procedimentos, as responsabilidades, as fórmulas e as fontes de dados para determinação e registo do tempo passado no mar entre o porto de partida e o porto de chegada;
+h) A descrição dos procedimentos utilizados para determinar os dados de atividade por viagem, incluindo:
 
 i) os procedimentos, as responsabilidades e as fontes de dados para determinação e registo da distância,
 

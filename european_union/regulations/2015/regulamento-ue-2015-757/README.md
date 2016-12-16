@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-05-19 | Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho, de 29 de abril de 2015 |
+| 2016-12-16 | REGULAMENTO DELEGADO (UE) 2016/2071 |

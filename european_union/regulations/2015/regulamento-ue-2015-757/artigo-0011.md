@@ -6,7 +6,7 @@
 
 3. As companhias incluem no relatório de emissões as seguintes informações:
 
-a) Dados de identificação do navio e da companhia, incluindo: i) nome do navio, ii) número de identificação IMO, iii) porto de registo ou porto de armamento, iv) classe de gelo do navio, se incluída no plano de monitorização, v) eficiência técnica do navio [Índice Nominal de Eficiência Energética (EEDI) ou Índice Estimativo do Valor (EIV) em conformidade com a Resolução MEPC.215 (63) da OMI, se aplicável], vi) nome do proprietário do navio, vii) endereço do proprietário do navio e do seu estabelecimento principal, viii) nome da companhia (se não for a proprietária do navio), ix) endereço da companhia (se não for a proprietária do navio) e do seu estabelecimento principal, x) endereço, números de telefone e de fax e endereço eletrónico de uma pessoa de contacto;
+a) Dados de identificação do navio e da companhia, incluindo:
 
 i) nome do navio,
 
