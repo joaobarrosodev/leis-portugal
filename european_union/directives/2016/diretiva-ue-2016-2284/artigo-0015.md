@@ -1,0 +1,3 @@
+###### Artigo 15.º — Cooperação com países terceiros e coordenação com organizações internacionais
+
+A União e os Estados-Membros prosseguem, se adequado, sem prejuízo do disposto no artigo 218.º do TFUE, a cooperação bilateral e multilateral com países terceiros e a coordenação no seio de organizações internacionais relevantes, tais como o Programa das Nações Unidas para o Ambiente (PNUA), a UNECE, a Organização das Nações Unidas para a Alimentação e a Agricultura (FAO), a Organização Marítima Internacional (OMI) e a Organização da Aviação Civil Internacional (OACI), nomeadamente através do intercâmbio de informações, no que se refere à investigação e ao desenvolvimento científico, com o objetivo de melhorar a base para a facilitação das medidas de redução das emissões.
