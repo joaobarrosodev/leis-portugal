@@ -20,4 +20,6 @@ b) Após o início da execução da medida específica, mediante a prestação d
 
 6 - Sempre que circunstâncias especiais devidamente fundamentadas o determinem, e sem prejuízo do disposto no n.º 3 do presente artigo, o prazo de apresentação dos pedidos de pagamento pode ser prorrogado pelo IFAP, I. P., mediante autorização do membro do Governo responsável pela área da agricultura.
 
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 219/2015 - Diário da República n.º 142/2015, Série I de 2015-07-23](https://diariodarepublica.pt/dr/detalhe/portaria/219-2015-69866575), em vigor a partir de 2015-07-24

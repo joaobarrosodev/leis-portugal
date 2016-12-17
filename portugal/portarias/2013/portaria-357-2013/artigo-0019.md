@@ -17,3 +17,5 @@ b) A adoção de boas condições agrícolas e ambientais a que se refere o anex
 6 - O disposto no número anterior aplica-se aos beneficiários que, a partir da data da entrada em vigor da presente portaria, não procedam à entrega da sua produção a uma estrutura associativa ou empresa comercial, representante da agrupada, nos termos definidos do n.º 4.
 
 7 - O beneficiário fica sujeito ao cumprimento das regras comunitárias e nacionais aplicáveis ao presente regime de apoio e a manter as condições de admissibilidade e de aprovação da candidatura.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17

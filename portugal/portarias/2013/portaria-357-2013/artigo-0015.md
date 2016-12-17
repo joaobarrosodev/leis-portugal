@@ -28,4 +28,6 @@ ii) Quando a área executada for inferior em mais de 6% e 0,5 ha em relação à
 
 10 - No caso de incumprimento dos requisitos legais de gestão e das boas condições agrícolas e ambientais a que se refere o n.º 3 do artigo 19.º, verificado até três anos após o pagamento do apoio, e que resulte de um ato ou omissão diretamente imputável ao beneficiário, o montante do pagamento é reduzido ou cancelado, parcial ou totalmente, em função da gravidade, extensão, permanência e reiteração do incumprimento.
 
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 67/2014 - Diário da República n.º 50/2014, Série I de 2014-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/67-2014-571899), em vigor a partir de 2014-03-13

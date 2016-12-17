@@ -46,4 +46,6 @@ ii) Quando a parcela possua mais de 50% da sua superfície com declive inferior 
 
 6 - No caso da Região Demarcada do Douro a alteração do perfil com terraceamento ou manutenção dos socalcos do Douro aplica-se, independentemente do declive, à abertura sistemática de terraços, ou de terraços de trabalho para instalação de vinhas ao alto, ou manutenção dos socalcos do Douro, em pelo menos 50% da sua área total, entendendo-se por socalcos do Douro plataformas horizontais ou inclinadas suportadas por muros em pedra posta.
 
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 67/2014 - Diário da República n.º 50/2014, Série I de 2014-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/67-2014-571899), em vigor a partir de 2014-03-13

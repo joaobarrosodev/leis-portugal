@@ -63,3 +63,5 @@ b) Emitir os pareceres técnicos previstos na alínea e) do artigo 2.º, do n.º
 c) Realizar as ações de controlo, no âmbito das suas competências;
 
 d) Exercer as demais funções e competências delegadas pelo IFAP, I.P., nos termos da alínea m) do número anterior.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17

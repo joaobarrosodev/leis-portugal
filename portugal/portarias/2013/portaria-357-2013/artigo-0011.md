@@ -10,4 +10,6 @@ a) No caso de transmissão da titularidade, os transmissários devem reunir as c
 
 b) No caso de um ou mais proponentes de uma candidatura agrupada ser excluído ou desistir ou apresentar um pedido de alteração da área, antes da apresentação do pedido de pagamento, a referida candidatura pode ser reformulada, desde que os restantes proponentes mantenham as condições mínimas de admissibilidade da candidatura agrupada, podendo para tal, excecionalmente, aqueles que ainda não tenham apresentado o pedido de pagamento, repor a área em falta.
 
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 67/2014 - Diário da República n.º 50/2014, Série I de 2014-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/67-2014-571899), em vigor a partir de 2014-03-13

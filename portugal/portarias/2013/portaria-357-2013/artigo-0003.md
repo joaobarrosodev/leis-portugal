@@ -45,3 +45,5 @@ e) As vias de acesso e elevadores;
 f) As vinhas com idade inferior a 10 anos, exceto em situações excecionais devidamente fundamentadas e autorizadas pelo IVV, I.P.;
 
 g) As explorações que detenham plantações ilegais pertencentes, quer ao candidato, quer ao titular dos direitos usados na candidatura.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17

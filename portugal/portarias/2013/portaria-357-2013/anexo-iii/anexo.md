@@ -43,3 +43,5 @@ ii) Construção de muros em gabião - (euro) 28,33/m3.
 i) Sejam efetuadas em parcelas com um declive igual ou superior a 15% em pelo menos 50% da sua área total; ou
 
 ii) Quando a parcela possua mais de 50% da sua superfície com declive inferior a 15%, a ajuda será calculada em função da respetiva repartição, «com» e «sem» alteração do perfil.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17

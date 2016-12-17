@@ -20,4 +20,6 @@ b) Nos casos de sobreenxertia ou reenxertia, uma compensação financeira, no va
 
 4 - A garantia a que se refere o número anterior é liberada, ao viticultor, no prazo máximo de 45 dias após a comunicação do arranque da vinha velha à DRAP territorialmente competente.
 
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 67/2014 - Diário da República n.º 50/2014, Série I de 2014-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/67-2014-571899), em vigor a partir de 2014-03-13

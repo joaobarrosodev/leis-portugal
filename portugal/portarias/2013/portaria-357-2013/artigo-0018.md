@@ -11,3 +11,5 @@ c) Fundos bloqueados num banco, correspondentes a depósitos caução.
 2 - Considera-se equivalente às garantias referidas no número anterior o compromisso escrito das autoridades públicas candidatas à ajuda, no qual estas se comprometem a pagar o montante devido no caso de não ter sido comprovado o direito ao adiantamento.
 
 3 - As condições de prestação das garantias a que se refere a alínea b) do n.º 1 do artigo 13.º, encontram-se definidas no sítio da internet do IFAP, I.P.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17

@@ -8,4 +8,6 @@
 
 4 - Caso se venha a verificar a necessidade de aplicação de critérios de prioridade na aprovação das candidaturas, os mesmos serão estabelecidos no aviso de abertura de candidaturas, a publicitar nos sítios da internet do IVV, I. P. e do IFAP, I. P.
 
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 219/2015 - Diário da República n.º 142/2015, Série I de 2015-07-23](https://diariodarepublica.pt/dr/detalhe/portaria/219-2015-69866575), em vigor a partir de 2015-07-24

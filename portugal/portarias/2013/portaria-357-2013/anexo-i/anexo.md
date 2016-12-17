@@ -15,3 +15,5 @@
 2 - Áreas máximas:
 
 Da parcela de vinha ou conjunto de parcelas de vinhas contíguas reestruturadas - sem limite.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17

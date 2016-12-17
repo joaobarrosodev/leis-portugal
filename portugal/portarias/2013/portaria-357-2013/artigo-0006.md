@@ -18,4 +18,6 @@ iii) Agrupada, apresentada por três ou mais viticultores, podendo as parcelas s
 
 2 - Os candidatos que apresentem candidaturas conjuntas devem respeitar o estabelecido nas subalíneas i) e ii) da alínea a) do n.º 1.
 
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 320/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772), em vigor a partir de 2016-12-17
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 219/2015 - Diário da República n.º 142/2015, Série I de 2015-07-23](https://diariodarepublica.pt/dr/detalhe/portaria/219-2015-69866575), em vigor a partir de 2015-07-24
