@@ -431,14 +431,18 @@
 | Ftalato de dimetilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Fumarato de ferro | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Furosemida | NÃO SE APLICA | Bovinos, equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente por via endovenosa | NENHUMA ENTRADA |
-| [▼M47](http://publications.europa.eu/resource/celex/32015R0150) |  |  |  |  |  |  |
-| Gamitromicina | Gamitromicina | Suínos | 100 μg/kg | Músculo | NENHUMA ENTRADA | Agentes anti-infeciosos/antibióticos |
+| [▼M68](http://publications.europa.eu/resource/celex/32016R2045) |  |  |  |  |  |  |
+| Gamitromicina | Gamitromicina | Todos os ruminantes, exceto bovinos | 50 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano | Agentes anti-infecciosos/antibióticos |
+| 50 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 300 μg/kg | Fígado |  |  |  |  |  |
+| 200 μg/kg | Rim |  |  |  |  |  |
+| Bovinos | 20 μg/kg | Tecido adiposo |  |  |  |  |
+| 200 μg/kg | Fígado |  |  |  |  |  |
+| 100 μg/kg | Rim |  |  |  |  |  |
+| Suínos | 100 μg/kg | Músculo | NENHUMA ENTRADA |  |  |  |
 | 100 μg/kg | Pele e tecido adiposo em proporções naturais |  |  |  |  |  |
 | 100 μg/kg | Fígado |  |  |  |  |  |
 | 300 μg/kg | Rim |  |  |  |  |  |
-| Bovinos | 20 μg/kg | Tecido adiposo | Não utilizar em animais produtores de leite para consumo humano |  |  |  |
-| 200 μg/kg | Fígado |  |  |  |  |  |
-| 100 μg/kg | Rim |  |  |  |  |  |
 | [▼M61](http://publications.europa.eu/resource/celex/32016R0305) |  |  |  |  |  |  |
 | Gentamicina | Soma de gentamicina C1, gentamicina C1a, gentamicina C2 e gentamicina C2a | Todas as espécies de mamíferos destinadas à produção de alimentos e peixes de barbatana | 50 μg/kg 50 μg/kg 200 μg/kg 750 μg/kg 100 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». No tocante aos suínos, tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-infecciosos/antibióticos |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
@@ -610,12 +614,16 @@
 | 50 μg/kg | Fígado |  |  |  |  |  |
 | 10 μg/kg | Rim |  |  |  |  |  |
 | 2 μg/kg | Leite |  |  |  |  |  |
-| [▼M26](http://publications.europa.eu/resource/celex/32013R0394) |  |  |  |  |  |  |
-| Monepantel | Monepantel-sulfona | Ovinos Caprinos | 700 μg/kg | Músculo |  | Agentes antiparasitários/Agentes ativos contra os endoparasitas |
+| [▼M67](http://publications.europa.eu/resource/celex/32016R1834) |  |  |  |  |  |  |
+| Monepantel | Monepantel-sulfona | Ovinos, caprinos | 700 μg/kg | Músculo | NENHUMA ENTRADA | Agentes antiparasitários/Agentes (ativos) contra os endoparasitas |
 | 7 000 μg/kg | Tecido adiposo |  |  |  |  |  |
 | 5 000 μg/kg | Fígado |  |  |  |  |  |
 | 2 000 μg/kg | Rim |  |  |  |  |  |
 | 170 μg/kg | Leite |  |  |  |  |  |
+| Bovinos | 300 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano |  |  |  |
+| 7 000 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 2 000 μg/kg | Fígado |  |  |  |  |  |
+| 1 000 μg/kg | Rim |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Monoestearato de alumínio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Monooleato e trioleato de polioxietileno sorbitano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
