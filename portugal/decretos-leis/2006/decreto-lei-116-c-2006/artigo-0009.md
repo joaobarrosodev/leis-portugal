@@ -11,3 +11,5 @@ c) Interligação com bases sectoriais de informação jurídica complementar, d
 2 - O sítio na Internet referido no n.º 2 do artigo 2.º deve identificar todos os sítios da Internet destinados à publicitação oficial sectorial ou especializada de determinadas categorias de actos sujeitos a divulgação obrigatória.
 
 3 - Os conteúdos referidos nos números anteriores são estabelecidos por despacho do membro do Governo responsável pela edição do Diário da República.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 83/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2016-105371771), em vigor a partir de 2016-12-17
