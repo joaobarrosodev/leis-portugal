@@ -96,7 +96,17 @@
 
 [Artigo 34.º — Compromissos dos agricultores](anexo/artigo-0034.md)
 
-### Capítulo VIII — Disposições finais e transitórias
+### Capítulo VIII — Pagamento redistributivo
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 321/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/321-2016-105371773), em vigor a partir de 2016-12-17, produz efeitos a partir de 2017-01-01
+
+[Artigo 34.º-A — Regras gerais](anexo/artigo-0034-a.md)
+
+[Artigo 34.º-B — Montante de pagamento](anexo/artigo-0034-b.md)
+
+### Capítulo IX — Disposições finais e transitórias
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 321/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/321-2016-105371773), em vigor a partir de 2016-12-17, produz efeitos a partir de 2017-01-01
 
 [Artigo 35.º — Disposição transitória](anexo/artigo-0035.md)
 
