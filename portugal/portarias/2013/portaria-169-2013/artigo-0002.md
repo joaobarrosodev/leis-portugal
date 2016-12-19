@@ -2,6 +2,8 @@
 
 1 - A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
 
-2 - Sem prejuízo do referido no número anterior, é fixado um período de transição de três anos, a contar daquela data, findo o qual não será permitido o uso de artigos não previstos no Regulamento agora aprovado, sem prejuízo daqueles que venham a ser criados posteriormente por despacho do membro do Governo responsável pela área da administração interna, sob proposta do Comandante-Geral da GNR, conforme previsto no mesmo.
+2 - Sem prejuízo do referido no número anterior, é fixado um período de transição de seis anos, a contar daquela data, findo o qual não será permitido o uso de artigos não previstos no Regulamento agora aprovado, sem prejuízo daqueles que venham a ser criados posteriormente por despacho do membro do Governo responsável pela área da administração interna, sob proposta do Comandante-Geral da GNR, conforme previsto no mesmo.
 
 3 - Havendo necessidade de flexibilizar a gestão de alguns artigos de fardamento específicos, o período de transição poderá, na medida e nos casos estritamente necessários, ser alterado por Despacho do Comandante-Geral da GNR.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 317/2016 - Diário da República n.º 238/2016, Série I de 2016-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/317-2016-105367400), em vigor a partir de 2016-12-19

@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições preliminares e gerais
@@ -94,7 +96,7 @@
 
 [Artigo 32.º — Localização dos distintivos nos uniformes](anexo/artigo-0032.md)
 
-[Artigo 33.º — Tecido e cor das passadeiras](anexo/artigo-0033.md)
+[Artigo 33.º — Tecido e cor das passadeiras e platinas](anexo/artigo-0033.md)
 
 [Artigo 34.º — Colocação dos distintivos](anexo/artigo-0034.md)
 

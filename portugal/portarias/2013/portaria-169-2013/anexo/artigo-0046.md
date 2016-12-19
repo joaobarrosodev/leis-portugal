@@ -2,7 +2,7 @@
 
 O uso das insígnias das ordens honoríficas, das medalhas militares e das outras condecorações é regido pelos seguintes Diplomas:
 
-a) Lei Orgânica das Ordens Honoríficas (Decreto-lei n.º 414-A/86, de 15 de dezembro);
+a) Lei das Ordens Honoríficas Portuguesas;
 
 b) Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas (Decreto-lei n.º 316/2002, de 27 de dezembro);
 
@@ -15,3 +15,5 @@ e) Regulamento de Concessão da Medalha de Mérito de Proteção e Socorro (Port
 f) Regulamento das Medalhas Florestais (Portaria n.º 498/2001, de 14 de maio);
 
 g) Regulamento de Concessão de Medalha de Mérito da União Europeia (Portaria n.º 1612-A/2007, de 20 de dezembro).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 317/2016 - Diário da República n.º 238/2016, Série I de 2016-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/317-2016-105367400), em vigor a partir de 2016-12-19

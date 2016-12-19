@@ -2,20 +2,22 @@
 
 1 - Os distintivos de categoria hierárquica na face superior da pala dos barretes de gala e de grande uniforme têm:
 
-a) Oficial-general (fig. 110A) - duas ordens de bordado em canotilho de ouro;
+a) Oficial-general (fig. VI-5A) - uma ordem em folhas de carvalho afrontadas de bordado em canotilho de ouro;
 
-b) Oficial superior (fig. 110B) - uma ordem de bordado em canotilho de ouro;
+b) Oficial superior (fig. VI-5B) - uma ordem de bordado em canotilho de ouro;
 
-c) Restantes oficiais (fig. 110C) - um trancelim dourado de 0,3 cm.
+c) Restantes oficiais (fig. VI-5C) - um trancelim dourado de 0,5 cm.
 
 2 - Os distintivos de categoria hierárquica na orla do bivaque têm:
 
-a) Oficial-general (fig. 111A) - três galões dourados de 6 mm, sem intervalo;
+a) Oficial-general (fig. VI-6A) - três galões dourados de 5 mm, sem intervalo;
 
-b) Oficial superior (fig. 111B) - dois galões dourados de 6 mm, sem intervalo;
+b) Oficial superior (fig. VI-6B) - dois galões dourados de 5 mm, sem intervalo;
 
-c) Restantes oficiais e de sargento-mor a sargento-ajudante (fig. 111C) - um galão dourado de 6 mm, sem intervalo;
+c) Restantes oficiais e de sargento-mor a sargento-ajudante (fig. VI-6C) - um galão dourado de 6 mm, sem intervalo;
 
-d) Restantes sargentos (fig. 111D) - um galão dourado de 4 mm, sem intervalo;
+d) Restantes sargentos (fig. VI-6D) - um galão dourado de 4 mm, sem intervalo;
 
-e) Guardas (fig. 111E) - um galão dourado de 2 mm, sem intervalo.
+e) Guardas (fig. VI-6E) - um galão dourado de 3 mm, sem intervalo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 317/2016 - Diário da República n.º 238/2016, Série I de 2016-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/317-2016-105367400), em vigor a partir de 2016-12-19

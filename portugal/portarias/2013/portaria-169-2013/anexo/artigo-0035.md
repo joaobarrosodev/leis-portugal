@@ -1,3 +1,5 @@
 ###### Artigo 35.º — Distintivos heráldicos de cursos, especialidades e funções especiais
 
-Os distintivos heráldicos de especialidades, cursos e funções especiais nacionais ou estrangeiros, assim como as condições de uso e a sua localização nos uniformes, são aprovados por despacho do membro do Governo responsável pela área da administração interna, sob proposta do Comandante-Geral da GNR, nos termos do Regulamento de Heráldica e Simbologia da GNR.
+Os distintivos heráldicos de especialidades, cursos e funções especiais nacionais ou estrangeiros, assim como as condições de uso e a sua localização nos uniformes, são aprovados por despacho do Comandante-Geral da GNR, nos termos do Regulamento de Heráldica e Simbologia da GNR.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 317/2016 - Diário da República n.º 238/2016, Série I de 2016-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/317-2016-105367400), em vigor a partir de 2016-12-19

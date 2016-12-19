@@ -1,3 +1,5 @@
 ###### Artigo 50.º — Validade
 
-O tempo de vida útil das diferentes peças de fardamento é aprovado por Despacho do Comandante-Geral.
+O tempo de vida útil das diferentes peças de fardamento suportadas por conta do Estado, em carga nas unidades, estabelecimento e órgãos da GNR nos termos do n.º 1 do artigo 55.º, é aprovado por Despacho do Comandante-Geral.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 317/2016 - Diário da República n.º 238/2016, Série I de 2016-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/317-2016-105367400), em vigor a partir de 2016-12-19

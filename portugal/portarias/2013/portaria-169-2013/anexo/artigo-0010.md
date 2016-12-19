@@ -4,7 +4,7 @@
 
 2 - Os alunos da Academia Militar com destino à GNR e os formandos que ingressam no Curso de Formação de Guardas recebem uma dotação inicial de fardamento, de acordo com o previsto no n.º 2 do art.º 9.º do Decreto-Lei n.º 298/2009, de 14 de outubro, com a composição constante no Anexo III ao presente Regulamento.
 
-3 - Ao militar que seja transferido para uma unidade ou subunidade em que o desempenho funcional exija fardamento específico, este é fornecido pela GNR, nos termos previstos no n.º 3 do artigo 9.º do Decreto-Lei n.º 298/2009, de 14 de outubro, e em conformidade com o disposto no artigo 11.º do presente Regulamento.
+3 - Ao militar que seja transferido para uma unidade ou subunidade em que o desempenho funcional exija fardamento específico, este é fornecido pela GNR, nos termos previstos no n.º 3 do artigo 9.º do Decreto-Lei n.º 298/2009, de 14 de outubro, e em conformidade com o disposto no artigo 12.º do presente Regulamento.
 
 4 - A renovação, total ou parcial, de qualquer artigo de fardamento, sempre que este não se encontre em condições de apresentação ou utilização, é da responsabilidade do militar, exceto se tal resultar de situações de força maior ou de acidente ocorrido no exercício das funções ou por causa delas, em qualquer dos casos mediante confirmação do respetivo superior hierárquico com competência disciplinar.
 
@@ -16,4 +16,6 @@
 
 8 - A gestão dos artigos de fardamento à carga das unidades, estabelecimentos ou órgãos é da responsabilidade dos respetivos comandantes, diretores ou chefes.
 
-9 - Para a realização de missões no estrangeiro serão fornecidas dotações de fardamento cuja composição e prazo de duração serão fixadas, caso a caso, por despacho do membro do Governo responsável pela área da administração interna, sob proposta do Comandante-Geral da GNR.
+9 - Para a realização de missões no estrangeiro serão fornecidas dotações de fardamento cuja composição e prazo de duração serão fixadas, caso a caso, por despacho do Comandante-Geral da GNR.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 317/2016 - Diário da República n.º 238/2016, Série I de 2016-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/317-2016-105367400), em vigor a partir de 2016-12-19
