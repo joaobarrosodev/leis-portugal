@@ -97,3 +97,5 @@
 [Artigo 36.º — Disposição transitória](artigo-0036.md)
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
+
+[Assinatura](assinatura.md)

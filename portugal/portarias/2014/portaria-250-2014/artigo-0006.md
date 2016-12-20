@@ -12,8 +12,10 @@ c) Entrevista profissional de seleção.
 
 3 - Os métodos de seleção previstos nas alíneas a) e b) do n.º 1 terão carácter eliminatório.
 
-4 - Nos concursos para a categoria de enfermeiro, o método de seleção utilizado é o de avaliação curricular, complementada pela entrevista profissional de seleção.
+4 - Nos concursos para a categoria de enfermeiro, o método de seleção utilizado é o de avaliação curricular, complementada pela entrevista profissional de seleção por decisão da entidade competente para autorizar a abertura do procedimento de recrutamento, a qual deve ser fundamentada e publicitada no aviso de abertura do correspondente procedimento concursal.
 
 5 - Nos concursos para a categoria de enfermeiro-principal serão obrigatoriamente utilizados os métodos referidos nas alíneas a) e b) do n.º 1.
 
 6 - O método de seleção referido na alínea c) do n.º 1 poderá ser utilizado, como complemento, por decisão da entidade competente para autorizar a abertura do procedimento de recrutamento para categoria de enfermeiro principal.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 323/2016 - Diário da República n.º 241/2016, Série I de 2016-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/323-2016-105387219), em vigor a partir de 2016-12-20
