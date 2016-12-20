@@ -1,0 +1,3 @@
+###### Artigo 5.º — Norma revogatória
+
+É revogado o Despacho n.º 11728/2004, publicado no Diário da República, 2.ª série, n.º 139, de 15 de junho, alterado pelo Despacho n.º 5775/2005, publicado no Diário da República, 2.ª série, n.º 54, de 17 de março, este último objeto da Declaração de Retificação n.º 653/2005, publicada no Diário da República, 2.ª série, n.º 79, de 22 de abril, e alterado pelo Despachos n.os 10303/2009, 12456/2010, 13654/2012 e 7468/2015, publicados no Diário da República, 2.ª série, n.os 76, de 20 de abril, 148, de 2 de agosto, 204, de 22 de outubro, e 130, de 7 de julho, respetivamente.
