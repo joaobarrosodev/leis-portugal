@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-19 | Regulamento (UE) n. o 1254/2009 da Comissão, de 18 de Dezembro de 2009 |
+| 2016-12-21 | REGULAMENTO (UE) 2016/2096 |
