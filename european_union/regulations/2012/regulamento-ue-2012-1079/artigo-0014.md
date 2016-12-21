@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Isenções
 
-1. Ao abrigo do artigo 4.º, n.º 1, do Regulamento (CE) n.º 730/2006 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#E0010)), os Estados-Membros podem conceder derrogações temporárias à obrigação de equipar as aeronaves prevista no artigo 5.º, n.º 1, do presente regulamento para os voos operados segundo as regras de voo visual.
+1. Ao abrigo do artigo 4.º, n.º 1, do Regulamento (CE) n.º 730/2006 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/b5539ae6-bedf-40e6-8f37-892f0b94dc8d.0015.02/DOC_1#E0005)), os Estados-Membros podem conceder derrogações temporárias à obrigação de equipar as aeronaves prevista no artigo 5.º, n.º 1, do presente regulamento para os voos operados segundo as regras de voo visual.
 
 2. Os Estados-Membros podem tomar medidas locais para conceder isenções ao cumprimento do disposto no artigo 4.º, n.º 5, no artigo 5.º, n.º 4, e no artigo 6.º, n.º 10, para casos com impacto limitado na rede.
 

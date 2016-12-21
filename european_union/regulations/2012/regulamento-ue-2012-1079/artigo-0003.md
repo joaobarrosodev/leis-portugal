@@ -40,6 +40,6 @@ Para efeitos do presente regulamento, são aplicáveis as definições constante
 
 19) «Aeronave do Estado do tipo "transporte"», aeronave do Estado de asa fixa, destinada a transportar pessoas e/ou carga;
 
-20) «Operador aeroportuário», a entidade gestora de um aeroporto, conforme definida no Regulamento (CEE) n.º 95/93 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#E0007));
+20) «Operador aeroportuário», a entidade gestora de um aeroporto, conforme definida no Regulamento (CEE) n.º 95/93 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b5539ae6-bedf-40e6-8f37-892f0b94dc8d.0015.02/DOC_1#E0002));
 
 21) «Comunicação de controlo operacional», comunicação efetuada pelos operadores de aeronaves, que também afeta a segurança do transporte aéreo, a regularidade e a eficiência dos voos.

@@ -4,7 +4,7 @@
 
 2. O presente regulamento aplica-se aos sistemas de processamento de dados de voo utilizados pelos órgãos de controlo do tráfego aéreo que prestam serviços ao tráfego aéreo geral, aos seus componentes e procedimentos conexos.
 
-3. O presente regulamento aplica-se a todos os voos operados como tráfego aéreo geral no espaço aéreo da região EUR da Organização da Aviação Civil Internacional (OACI) em que os Estados-Membros são responsáveis pela prestação de serviços de tráfego aéreo em conformidade com o Regulamento (CE) n.º 550/2004 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/0666b895-f971-496e-bd18-7627232e24a2.0018.03/DOC_1#E0006)).
+3. O presente regulamento aplica-se a todos os voos operados como tráfego aéreo geral no espaço aéreo da região EUR da Organização da Aviação Civil Internacional (OACI) em que os Estados-Membros são responsáveis pela prestação de serviços de tráfego aéreo em conformidade com o Regulamento (CE) n.º 550/2004 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b5539ae6-bedf-40e6-8f37-892f0b94dc8d.0015.02/DOC_1#E0001)).
 
 4. Os requisitos relativos à conversão não são aplicáveis às atribuições de frequências:
 
