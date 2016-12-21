@@ -28,12 +28,36 @@
 
 [Artigo 13.º — Entrada em vigor e aplicação](artigo-0013.md)
 
+## ANEXO I
+
+[Disposições da Organização da Aviação Civil Internacional referidas no artigo 3.º, n.º 1, e no Anexo III, ponto 2](anexo-i/disposicoes-da-organizacao-da-aviacao-civil-internacional-re.md)
+
+## ANEXO II
+
+[Parte A: Requisitos para os pedidos de códigos de interrogador referidos no n.º 2 do artigo 4.º e nos n.^os^ 1 e 2 do artigo 5.º](anexo-ii/parte-a-requisitos-para-os-pedidos-de-codigos-de-interrogado.md)
+
+[Parte B: Requisitos para a atribuição de códigos de interrogador referida no n.º 10 do artigo 2.º e nos n.^os^ 3 e 4 do artigo 4.º](anexo-ii/parte-b-requisitos-para-a-atribuicao-de-codigos-de-interroga.md)
+
+## ANEXO III
+
+[Funcionamento com códigos II/SI mencionado no n.º 2 do artigo 3.º](anexo-iii/funcionamento-com-codigos-ii-si-mencionado-no-n-o-2-do-artig.md)
+
+## ANEXO IV
+
+[Parte A: Requisitos de avaliação da conformidade ou da adequação para utilização dos componentes dos sistemas referidos no artigo 10.º](anexo-iv/parte-a-requisitos-de-avaliacao-da-conformidade-ou-da-adequa.md)
+
+[Parte B: Módulo de controlo interno do fabrico](anexo-iv/parte-b-modulo-de-controlo-interno-do-fabrico.md)
+
+## ANEXO V
+
+[Condições referidas no artigo 11.º](anexo-v/condicoes-referidas-no-artigo-11-o.md)
+
+## ANEXO VI
+
+[Parte A: Requisitos para a verificação dos sistemas referidos no n.º 1 do artigo 11.º](anexo-vi/parte-a-requisitos-para-a-verificacao-dos-sistemas-referidos.md)
+
+[Parte B: Requisitos para a verificação dos sistemas referidos no n.º 2 do artigo 11.º](anexo-vi/parte-b-requisitos-para-a-verificacao-dos-sistemas-referidos.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/32e9e31f-8af0-47db-9f70-8597674354c5.0018.02/DOC_1#ntc1-L_2009084PT.01002001-E0001) [JO L 96 de 31.3.2004, p. 26](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/32e9e31f-8af0-47db-9f70-8597674354c5.0018.02/DOC_1#ntc2-L_2009084PT.01002001-E0002) [JO L 96 de 31.3.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/32e9e31f-8af0-47db-9f70-8597674354c5.0018.02/DOC_1#ntc3-L_2009084PT.01002001-E0003) [JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/32e9e31f-8af0-47db-9f70-8597674354c5.0018.02/DOC_1#ntc4-L_2009084PT.01002001-E0004) [JO L 335 de 21.12.2005, p. 13](http://publications.europa.eu/resource/oj/JOL_2005_335_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/973bfc3d-d1c2-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0001)) JO L 335 de 21.12.2005, p. 13.

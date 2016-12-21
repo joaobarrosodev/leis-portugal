@@ -20,7 +20,7 @@ São ainda aplicáveis as seguintes definições:
 
 8. «Bloqueio» — o protocolo que permite a supressão das respostas às chamadas normais Modo S de alvos Modo S já adquiridos.
 
-9. «Operador de Modo S» — uma pessoa, organização ou empresa que opera ou se propõe operar um interrogador Modo S, incluindo: a) prestadores de serviços de navegação aérea; b) fabricantes de interrogadores Modo S; c) operadores de aeroportos; d) estabelecimentos de investigação; e) qualquer outra entidade com direito a operar um interrogador Modo S.
+9. «Operador de Modo S» — uma pessoa, organização ou empresa que opera ou se propõe operar um interrogador Modo S, incluindo:
 
 a) prestadores de serviços de navegação aérea;
 
@@ -42,7 +42,7 @@ e) qualquer outra entidade com direito a operar um interrogador Modo S.
 
 14. «Plano de atribuição de códigos de interrogador» — o mais recente conjunto completo de atribuições de códigos de interrogador aprovado.
 
-15. «Interrogador Modo S elegível» — um interrogador Modo S que satisfaz, pelo menos, uma das seguintes condições: a) o interrogador confia, pelos menos em parte, nas interrogações e respostas a chamadas normais Modo S para a aquisição de alvos Modo S; ou b) o interrogador bloqueia, permanente ou intermitentemente, em parte ou na totalidade da sua zona de cobertura, os alvos Modo S adquiridos em resposta a interrogações normais Modo S; ou c) o interrogador utiliza protocolos de comunicação multissítios para aplicações de ligação de dados.
+15. «Interrogador Modo S elegível» — um interrogador Modo S que satisfaz, pelo menos, uma das seguintes condições:
 
 a) o interrogador confia, pelos menos em parte, nas interrogações e respostas a chamadas normais Modo S para a aquisição de alvos Modo S; ou
 
@@ -50,7 +50,7 @@ b) o interrogador bloqueia, permanente ou intermitentemente, em parte ou na tota
 
 c) o interrogador utiliza protocolos de comunicação multissítios para aplicações de ligação de dados.
 
-16. «Código de interrogador elegível» — qualquer código de entre os códigos II e SI, excepto: a) o código II 0; b) o(s) código(s) de interrogador cuja gestão e atribuição estão reservadas a entidades militares, incluindo organizações interestatais, em particular a Organização do Tratado do Atlântico Norte.
+16. «Código de interrogador elegível» — qualquer código de entre os códigos II e SI, excepto:
 
 a) o código II 0;
 
@@ -60,9 +60,9 @@ b) o(s) código(s) de interrogador cuja gestão e atribuição estão reservadas
 
 18. «Código de interrogador operacional» — qualquer código de interrogador elegível que não o código II 14.
 
-19. «Estado-Membro competente»: a) no caso de um prestador de serviços de navegação aérea, o Estado-Membro que tiver certificado o prestador em conformidade com o Regulamento (CE) n.º 2096/2005 da Comissão [([^4])](http://publications.europa.eu/resource/cellar/32e9e31f-8af0-47db-9f70-8597674354c5.0018.02/DOC_1#ntr4-L_2009084PT.01002001-E0004); b) nos restantes casos, o Estado-Membro em cuja zona de responsabilidade o operador de Modo S opera, ou tenciona operar, um interrogador Modo S elegível.
+19. «Estado-Membro competente»:
 
-a) no caso de um prestador de serviços de navegação aérea, o Estado-Membro que tiver certificado o prestador em conformidade com o Regulamento (CE) n.º 2096/2005 da Comissão [([^4])](http://publications.europa.eu/resource/cellar/32e9e31f-8af0-47db-9f70-8597674354c5.0018.02/DOC_1#ntr4-L_2009084PT.01002001-E0004);
+a) no caso de um prestador de serviços de navegação aérea, o Estado-Membro que tiver certificado o prestador em conformidade com o Regulamento (CE) n.º 2096/2005 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/973bfc3d-d1c2-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0001));
 
 b) nos restantes casos, o Estado-Membro em cuja zona de responsabilidade o operador de Modo S opera, ou tenciona operar, um interrogador Modo S elegível.
 

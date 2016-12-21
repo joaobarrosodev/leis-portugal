@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-03-31 | Regulamento (CE) n. o 262/2009 da Comissão, de 30 de Março de 2009 |
+| 2016-12-21 | REGULAMENTO DE EXECUÇÃO (UE) 2016/2345 |

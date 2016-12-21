@@ -8,7 +8,7 @@ a) verifique se os pedidos de códigos de interrogador estão conformes com as c
 
 b) verifique se os pedidos de códigos de interrogador estão completos, exactos e dentro do prazo;
 
-c) no prazo máximo de 6 meses após o pedido: i) efectue simulações de actualização do plano de atribuição de códigos de interrogador com base nos pedidos pendentes, ii) prepare uma proposta de actualização do plano de atribuição de códigos de interrogador a apresentar, para aprovação, aos Estados-Membros por ele afectados, iii) garanta que a proposta de actualização do plano de atribuição de códigos de interrogador satisfaça, tanto quanto possível, os requisitos operacionais dos pedidos de códigos de interrogador, conforme descritos pelos elementos essenciais g), h) e i) enumerados no anexo II, Parte A, iv) actualize o plano de atribuição de códigos de interrogador, e o comunique aos Estados-Membros imediatamente após a sua aprovação, sem prejuízo dos procedimentos nacionais para a comunicação de informações sobre os interrogadores Modo S operados pelo sector militar.
+c) no prazo máximo de 6 meses após o pedido:
 
 i) efectue simulações de actualização do plano de atribuição de códigos de interrogador com base nos pedidos pendentes,
 
