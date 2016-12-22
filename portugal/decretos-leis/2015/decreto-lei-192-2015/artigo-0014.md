@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Disposições transitórias
 
-1 - Durante o ano de 2016 todas as entidades públicas devem assegurar as condições e tomar as decisões necessárias para a transição para o SNC-AP.
+1 - Durante o ano de 2017 todas as entidades públicas devem assegurar as condições e tomar as decisões necessárias para a transição para o SNC-AP.
 
 2 - As entidades públicas que adotam o SNC-AP pela primeira vez devem:
 
@@ -16,4 +16,6 @@ d) Aplicar as normas de contabilidade pública na mensuração de todos os ativo
 
 4 - As entidades públicas devem reconhecer ainda os correspondentes ajustamentos no período comparativo anterior.
 
-5 - A prestação de contas relativa ao ano de 2016 a realizar em 2017 é efetuada de acordo com os planos de contabilidade pública em vigor em 2016.
+5 - A prestação de contas relativa aos anos de 2016 e 2017 a realizar, respetivamente, em 2017 e 2018 é efetuada de acordo com os planos de contabilidade pública em vigor em 2016 e 2017.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 85/2016 - Diário da República n.º 243/2016, Série I de 2016-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2016-105583346), em vigor a partir de 2016-12-22
