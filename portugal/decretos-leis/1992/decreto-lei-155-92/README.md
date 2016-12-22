@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-01 | Lei n.º 55-B/2004 |
 | 2011-03-02 | Decreto-Lei n.º 29-A/2011 |
 | 2014-01-01 | Lei n.º 83-C/2013 |
+| 2016-12-22 | Decreto-Lei n.º 85/2016 |
