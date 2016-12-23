@@ -1,0 +1,3 @@
+###### Artigo 3.º — Aplicação às IRPPP que gerem regimes de segurança social
+
+As IRPPP que gerem igualmente planos de pensões obrigatórios associados a um vínculo laboral considerados como parte integrante dos regimes de segurança social abrangidos pelos Regulamentos (CE) n.º 883/2004 e (CE) n.º 987/2009 são abrangidas pela presente diretiva na parte relativa à gestão dos planos de pensões profissionais não obrigatórios. Nesse caso, as responsabilidades e os ativos correspondentes devem ser autonomizados, e não podem ser transferidos para os planos de pensões obrigatórios considerados como regimes de segurança social, ou vice-versa.

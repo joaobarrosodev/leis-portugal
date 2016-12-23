@@ -1,0 +1,7 @@
+###### Artigo 4.º — Aplicação facultativa às instituições abrangidas pela Diretiva 2009/138/CE
+
+Os Estados-Membros de origem podem optar pela aplicação do disposto nos artigos 9.º a 14.º e 19.º a 22.º, no artigo 23.º, n.^os^ 1 e 2, e nos artigos 24.º a 58.º da presente diretiva às atividades de realização de planos de pensões profissionais exercidas por empresas de seguros de vida, nos termos do artigo 2.º, n.º 3, alínea a), subalíneas i) a iii), e alínea b), subalíneas ii) a iv), da Diretiva 2009/138/CE. Nesse caso, os ativos e as responsabilidades correspondentes às atividades de realização de planos de pensões profissionais devem ser autonomizados, geridos e organizados separadamente das restantes atividades das empresas de seguros de vida, sem possibilidade de transferência.
+
+No caso a que se refere o primeiro parágrafo do presente artigo, e apenas em relação às suas atividades de realização de planos de pensões profissionais, as empresas de seguros de vida não ficam sujeitas ao disposto nos artigos 76.º a 86.º e 132.º, no artigo 134.º, n.º 2, no artigo 173.º, no artigo 185.º, n.^os^ 5, 7 e 8, e no artigo 209.º da Diretiva 2009/138/CE.
+
+O Estado-Membro de origem assegura que as autoridades competentes, ou as autoridades responsáveis pela supervisão das empresas de seguros de vida abrangidas pela Diretiva 2009/138/CE, verifiquem, como parte das suas funções de supervisão, a estrita separação das atividades de realização de planos de pensões profissionais relevantes.

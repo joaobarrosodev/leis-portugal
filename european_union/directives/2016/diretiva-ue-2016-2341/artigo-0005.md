@@ -1,0 +1,5 @@
+###### Artigo 5.º — IRPPP de reduzida dimensão e planos obrigatórios
+
+Com exceção dos artigos 32.º a 35.º, os Estados-Membros podem optar pela não aplicação, total ou parcial, da presente diretiva às IRPPP registadas ou autorizadas no seu território que gerem planos de pensões que contenham, no seu conjunto, um número de participantes inferior a 100. Sem prejuízo do artigo 2.º, n.º 2, essas IRPPP devem, contudo, ter o direito de aplicar a presente diretiva numa base voluntária. Todavia, o artigo 11.º só pode ser aplicado se se aplicarem todas as outras disposições da presente diretiva. Os Estados-Membros devem aplicar o artigo 19.º, n.º 1, e o artigo 21.º, n.^os^ 1 e 2, às IRPPP registadas ou autorizadas no seu território que gerem planos de pensões que contenham, no seu conjunto, mais de 15 participantes.
+
+Os Estados-Membros podem optar pela aplicação dos artigos 1.º a 8.º, 19.º e 32.º a 35.º às instituições em que os planos de pensões profissionais sejam impostos pelo direito nacional e garantidos por uma autoridade pública.
