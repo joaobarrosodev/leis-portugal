@@ -4,7 +4,7 @@
 
 2 - As entrevistas de seleção são conduzidas por uma comissão de seleção e avaliação, designada para cada uma das áreas de estágio, nos termos do artigo 15.º.
 
-3 - A entrevista consiste na realização de um conjunto de perguntas previamente determinadas pela comissão de seleção e avaliação.
+3 - A entrevista consiste na realização de um conjunto de perguntas previamente determinadas pela comissão de seleção e avaliação, com a duração mínima de 15 e máxima de 30 minutos.
 
 4 - Na avaliação da entrevista são ponderados os seguintes elementos:
 
@@ -15,3 +15,5 @@ b) Demonstração de apetência pela vida em missão e experiência em ambientes
 c) Apresentação e clareza na exposição oral.
 
 5 - No contexto da entrevista, são ainda aferidas as competências nas línguas em que o candidato alegou fluência.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 331-B/2016 - Diário da República n.º 244/2016, 2º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/331-b-2016-105602342), em vigor a partir de 2016-12-23

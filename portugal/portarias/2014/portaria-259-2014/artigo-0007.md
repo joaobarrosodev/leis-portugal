@@ -20,7 +20,7 @@ b) Experiência de trabalho no estrangeiro;
 
 c) Outra experiência laboral ou de voluntariado.
 
-5 - Na competência linguística é avaliado o domínio da língua inglesa, bem como de outras línguas estrangeiras.
+5 - Na competência linguística é avaliado o domínio das línguas portuguesa e inglesa, bem como de outras línguas estrangeiras.
 
 6 - A ordenação dos candidatos na lista a que se refere o n.º 2 do artigo 11.º e que se encontrem em igualdade de valoração e em situação não configurada pela lei como preferencial, é efetuada, de forma decrescente:
 
@@ -28,6 +28,8 @@ a) Em função da titularidade de grau académico mais elevado;
 
 b) Subsistindo o empate, em função da mais elevada classificação final obtida no grau académico mais elevado;
 
-c) Subsistindo o empate, em função da mais elevada classificação final obtida no grau académico imediatamente inferior, até à classificação final obtida no ensino secundário ou equivalente;
+c) (Revogada.)
 
 d) Subsistindo o empate, em função da data mais antiga e ordem de submissão da candidatura.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 331-B/2016 - Diário da República n.º 244/2016, 2º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/331-b-2016-105602342), em vigor a partir de 2016-12-23

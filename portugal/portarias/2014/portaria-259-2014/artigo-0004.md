@@ -20,7 +20,7 @@ a) A área de formação académica, com indicação da respetiva licenciatura e
 
 b) Outras habilitações académicas de grau superior à licenciatura e referência à respetiva classificação final, arredondada à unidade;
 
-c) Classificação final do 12.º ano ou equivalente, arredondada à primeira casa decimal;
+c) (Revogada.);
 
 d) Competências linguísticas;
 
@@ -31,3 +31,5 @@ e) Experiência profissional.
 5 - O registo das informações e dados referidos nos números anteriores apenas pode ser alterado dentro do prazo fixado para apresentação de candidaturas.
 
 6 - Ao candidato pode ser solicitada, na proposta prevista no artigo 11.º, informação adicional, nomeadamente com vista à confirmação da idoneidade do candidato para o estágio.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 331-B/2016 - Diário da República n.º 244/2016, 2º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/331-b-2016-105602342), em vigor a partir de 2016-12-23

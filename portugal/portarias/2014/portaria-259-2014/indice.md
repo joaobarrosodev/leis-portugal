@@ -34,7 +34,7 @@
 
 [Artigo 16.º — Início dos estágios](artigo-0016.md)
 
-[Artigo 17.º — Duração](artigo-0017.md)
+[Artigo 17.º — Duração e estrutura do estágio](artigo-0017.md)
 
 [Artigo 18.º — Seminário final](artigo-0018.md)
 
@@ -52,8 +52,10 @@
 
 [Artigo 25.º — Suspensão e cessação do contrato de estágio](artigo-0025.md)
 
-[Artigo 26.º — Norma supletiva](artigo-0026.md)
+[Artigo 26.º — Norma supletiva e regulamentação](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (referido no Artigo 19.º)](anexo/anexo.md)

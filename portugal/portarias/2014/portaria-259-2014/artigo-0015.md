@@ -24,6 +24,8 @@ c) Realizar as entrevistas de seleção dos candidatos aprovados na fase de aval
 
 d) Elaborar o modelo de formulário de avaliação do estágio;
 
-e) Receber os relatórios dos estagiários.
+e) (Revogada.)
 
 7 - Sempre que o número de candidatos o justifique podem ser constituídas comissões de seleção e avaliação adicionais para cada uma das áreas de estágio.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 331-B/2016 - Diário da República n.º 244/2016, 2º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/331-b-2016-105602342), em vigor a partir de 2016-12-23
