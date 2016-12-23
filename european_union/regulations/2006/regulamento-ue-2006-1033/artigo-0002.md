@@ -54,4 +54,4 @@ j) equipamento da aeronave e suas capacidades.
 
 15) «Hora estimada de saída dos calços»: hora estimada em que a aeronave iniciará o movimento associado à partida;
 
-16) «Procedimentos na área terminal»: procedimentos normalizados de partida por instrumentos e rotas normalizadas de chegada por instrumentos, conforme definição constante dos *Procedures for Operational Services* da OACI (PANS-OPS, Doc. 8168 Volume 1 — Quarta Edição — 1993 — incluindo a emenda n.º 13).
+16) «Procedimentos na área terminal»: procedimentos normalizados de partida por instrumentos e rotas normalizadas de chegada por instrumentos, conforme definição constante dos *Procedures for Operational Services* da OACI (PANS-OPS, Doc. 8168 — Volume 1 — Quinta Edição — 2006 — incluindo todas as emenda até ao n.º 6).
