@@ -1,0 +1,5 @@
+###### Artigo 7.º — Zonas de pesca de profundidade existentes
+
+1. Até 13 de julho de 2017, os Estados-Membros cujos navios possuam uma autorização de pesca de profundidade, em conformidade com o artigo 3.º, n.º 1, do Regulamento (CE) n.º 2347/2002 e na medida em que respeita às atividades de pesca dos navios que capturam mais de dez toneladas por ano civil, informam a Comissão, por meio de registos VMS ou, se não estiverem disponíveis os registos VMS, por outros meios de informação pertinentes e verificáveis relativamente à localização das atividades de pesca dirigidas as espécies de profundidade desses navios durante os anos civis de referência de 2009-2011.
+
+2. Com base nas informações fornecidas nos termos do n.º 1, assim como nas melhores informações científicas e técnicas disponíveis, a Comissão define, até 13 de janeiro de 2018, por meio de atos de execução, a zonas de pesca de profundidade existentes. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 18.º.

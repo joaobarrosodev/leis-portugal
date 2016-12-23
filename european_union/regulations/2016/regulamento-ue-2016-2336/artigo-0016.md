@@ -1,0 +1,11 @@
+###### Artigo 16.º — Presença de observadores
+
+1. Os Estados-Membros criam um programa de cobertura de observação para garantir a recolha de dados pertinentes, oportunos e exatos sobre a captura e a captura acessória de espécies de profundidade, descobertas de EMV e outras informações relevantes, tendo em vista a efetiva aplicação do presente regulamento. Os navios que utilizem redes de arrasto pelo fundo ou redes de emalhar fundeadas e sejam titulares de uma autorização de pesca que lhes permita a pesca dirigida a espécies de profundidade devem respeitar uma presença de observadores de pelo menos 20 %, excluindo os navios que, por motivos de segurança, não sejam adequados ao embarque de um observador. Todos os outros navios titulares de uma autorização de pesca dirigida a espécies de profundidade devem respeitar uma presença de observadores de pelo menos 10 %, excluindo os navios que, por motivos de segurança, não sejam adequados ao embarque de um observador.
+
+2. Caso um Estado-Membro tenha solicitado a um operador que embarque um observador no seu navio, a ausência de um observador por motivos alheios à vontade do operador não impede a saída do navio do porto.
+
+3. Até 1 de janeiro de 2018, a Comissão procura obter um parecer científico, baseado nos dados recolhidos ao abrigo do presente regulamento, a fim de determinar se a cobertura de observação definida no n.º 1 do presente artigo é suficiente para alcançar os objetivos do artigo 1.º, especificamente para prevenir efeitos adversos significativos nos EMV no âmbito da pesca de profundidade, e de decidir se os níveis de presença devem ser ajustados com base numa metodologia de amostragem atualizada. A Comissão comunica sem demora ao Parlamento Europeu e ao Conselho os resultados do parecer científico obtido.
+
+4. Caso a Comissão considere, com base no parecer científico a que se refere o n.º 3, que é necessário ajustar as percentagens de cobertura de observação estabelecidas no n.º 1, pode apresentar, com caráter de urgência, uma proposta para a revisão dessas percentagens.
+
+5. Em derrogação do artigo 2.º, o presente artigo aplica-se, com as necessárias adaptações, à pesca de espécies de profundidade por navios que utilizam redes de arrasto pelo fundo ou redes de emalhar fundeadas na zona de regulamentação da NEAFC.

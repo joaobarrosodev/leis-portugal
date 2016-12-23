@@ -1,0 +1,3 @@
+###### Artigo 12.º — Notificação prévia
+
+Em derrogação do artigo 17.º do Regulamento (CE) n.º 1224/2009, os capitães de navios de pesca da União que tencionem desembarcar 100 kg ou mais de espécies de profundidade, independentemente do comprimento dos navios de pesca, notificam essa intenção à autoridade competente do seu Estado-Membro de pavilhão, pelo menos quatro horas antes da hora prevista de chegada ao porto. O capitão ou outra pessoa responsável pelo funcionamento de um navio de pesca de comprimento igual ou inferior a 12 metros notifica as autoridades competentes, pelo menos, uma hora antes da hora prevista de chegada ao porto.
