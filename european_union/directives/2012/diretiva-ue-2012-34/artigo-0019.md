@@ -8,4 +8,6 @@ b) Declaradas falidas ou insolventes;
 
 c) Condenadas por infrações graves previstas em legislação específica aplicável aos transportes;
 
-d) Condenadas por incumprimento grave ou reiterado das obrigações decorrentes do direito social ou laboral, nomeadamente obrigações decorrentes da legislação de proteção do trabalho, e das obrigações decorrentes da regulamentação aduaneira, no caso de empresas que pretendam efetuar transportes transfronteiriços de mercadorias sujeitos a trâmites aduaneiros.
+d) Condenadas por incumprimento grave ou reiterado das obrigações decorrentes do direito social ou laboral, nomeadamente obrigações decorrentes da legislação de proteção do trabalho, e das obrigações decorrentes da regulamentação aduaneira, no caso de empresas que pretendam efetuar transportes transfronteiriços de mercadorias sujeitos a trâmites aduaneiros;
+
+e) Condenadas por infrações graves a obrigações decorrentes, nos termos do direito nacional, de convenções coletivas vinculativas, se aplicável.

@@ -30,7 +30,19 @@
 
 [Artigo 6.º — Separação das contas](artigo-0006.md)
 
-[Artigo 7.º — Independência das funções essenciais do gestor de infraestrutura](artigo-0007.md)
+[Artigo 7.º — Independência do gestor de infraestrutura](artigo-0007.md)
+
+[Artigo 7.º-A — Independência das funções essenciais](artigo-0007-a.md)
+
+[Artigo 7.º-B — Imparcialidade do gestor de infraestrutura em matéria de gestão do tráfego e planeamento da manutenção](artigo-0007-b.md)
+
+[Artigo 7.º-C — Externalização e partilha das funções do gestor de infraestrutura](artigo-0007-c.md)
+
+[Artigo 7.º-D — Transparência financeira](artigo-0007-d.md)
+
+[Artigo 7.º-E — Mecanismos de coordenação](artigo-0007-e.md)
+
+[Artigo 7.º-F — Rede Europeia de Gestores de Infraestrutura](artigo-0007-f.md)
 
 ## SECÇÃO 3
 

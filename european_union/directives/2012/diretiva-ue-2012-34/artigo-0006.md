@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem assegurar que as demonstrações de resultados e os balanços relativos, por um lado, à atividade de prestação de serviços de transporte por empresas ferroviárias e, por outro, à atividade de gestão da infraestrutura ferroviária sejam elaborados e publicados separadamente. O financiamento de uma dessas atividades pelo Estado não pode ser transferido para a outra.
 
-2. Os Estados-Membros podem, além disso, prever que esta separação comporte divisões orgânicas distintas dentro da mesma empresa ou que a gestão da infraestrutura e dos serviços de transporte seja assegurada por entidades distintas.
+2. Para efeitos do presente artigo, os Estados-Membros que apliquem o artigo 7.º-A, n.º 3, exigem que a empresa seja organizada em divisões distintas sem personalidade jurídica distinta dentro de uma mesma empresa.
 
 3. Os Estados-Membros devem assegurar que as demonstrações de resultados e os balanços relativos à prestação, por um lado, de serviços ferroviários de transporte de mercadorias e, por outro lado, de serviços ferroviários de transporte de passageiros sejam elaborados e publicados separadamente. Os financiamentos públicos concedidos às atividades de prestação de serviços públicos de transporte devem ser apresentados separadamente, nos termos do artigo 7.º do Regulamento (CE) n.º 1370/2007, nas respetivas contas, e não podem ser transferidos para atividades de prestação de outros serviços de transporte nem para outras atividades.
 

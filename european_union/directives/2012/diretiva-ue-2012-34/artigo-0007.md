@@ -1,15 +1,25 @@
-###### Artigo 7.º — Independência das funções essenciais do gestor de infraestrutura
+###### Artigo 7.º — Independência do gestor de infraestrutura
 
-1. Os Estados-Membros devem assegurar que as funções essenciais que determinam um acesso equitativo e não discriminatório à infraestrutura sejam atribuídas a entidades ou empresas que não forneçam, elas próprias, serviços de transporte ferroviário. Independentemente das estruturas organizativas, deve ser demonstrado que esse objetivo foi atingido.
+1. Os Estados-Membros asseguram que o gestor de infraestrutura seja responsável pela exploração, manutenção e renovação da rede e fique encarregado de desenvolver a infraestrutura ferroviária dessa rede, nos termos do direito nacional.
 
-As funções essenciais são:
+Os Estados-Membros asseguram que nenhuma das restantes entidades jurídicas pertencentes à empresa verticalmente integrada exerça uma influência decisiva nas decisões tomadas pelo gestor de infraestrutura sobre as funções essenciais.
 
-a) Tomada de decisões sobre a repartição dos canais horários, incluindo a definição e avaliação da disponibilidade e a repartição de canais horários individuais; e
+Os Estados-Membros asseguram que os membros do conselho de fiscalização e do conselho de administração do gestor de infraestrutura, bem como os gestores que estejam diretamente sob a sua responsabilidade, atuem de forma não discriminatória e que a sua imparcialidade não seja afetada por conflitos de interesses.
 
-b) Tomada de decisões sobre a tarifação da utilização da infraestrutura, incluindo a determinação e a cobrança das taxas, sem prejuízo do artigo 29.º, n.º 1.
+2. Os Estados-Membros asseguram que o gestor de infraestrutura seja organizado como entidade juridicamente distinta das empresas ferroviárias e, em caso de empresa verticalmente integrada, de outras entidades jurídicas pertencentes a essa empresa.
 
-Contudo, os Estados-Membros podem atribuir às empresas ferroviárias, ou a qualquer outra entidade, a responsabilidade de contribuir para o desenvolvimento da infraestrutura ferroviária, nomeadamente através de investimentos, da manutenção e do financiamento.
+3. Os Estados-Membros asseguram que as mesmas pessoas não possam concomitantemente ser nomeadas ou ter atividade enquanto:
 
-2. Se o gestor de infraestrutura não for independente das empresas ferroviárias no plano jurídico, organizativo e decisório, as funções a que se refere o capítulo IV, secções 2 e 3, são desempenhadas, respetivamente, por um organismo de tarifação e por um organismo de repartição independentes das empresas ferroviárias no plano jurídico, organizativo e decisório.
+a) Membros do conselho de administração de um gestor de infraestrutura e membros do conselho de administração de uma empresa ferroviária;
 
-3. As disposições do capítulo IV, secções 2 e 3, respeitantes às funções essenciais do gestor de infraestrutura devem entender-se como sendo aplicáveis ao organismo de tarifação ou ao organismo de repartição, de acordo com as respetivas competências.
+b) Responsáveis por tomar decisões sobre as funções essenciais e membros do conselho de administração de uma empresa ferroviária;
+
+c) Membros do conselho de fiscalização, caso exista, de um gestor de infraestrutura e membros do conselho de fiscalização de uma empresa ferroviária;
+
+d) Membros do conselho de fiscalização de uma empresa que faça parte de uma empresa verticalmente integrada e que exerça controlo tanto sobre uma empresa ferroviária como sobre um gestor de infraestrutura, e membros do conselho de administração desse gestor de infraestrutura.
+
+4. Em caso de empresa verticalmente integrada, os membros do conselho de administração do gestor de infraestrutura e as pessoas responsáveis por tomar decisões sobre as funções essenciais não podem receber nenhuma remuneração baseada no desempenho por parte de outras entidades jurídicas pertencentes à empresa verticalmente integrada, nem prémios principalmente relacionados com o desempenho financeiro de determinadas empresas ferroviárias. No entanto, podem ser-lhes oferecidos incentivos relacionados com o desempenho global do sistema ferroviário.
+
+5. Caso haja sistemas de informação comuns a diferentes entidades de uma empresa verticalmente integrada, o acesso a informações sensíveis relativas às funções essenciais fica limitado ao pessoal autorizado do gestor de infraestrutura. As informações sensíveis não são transmitidas a outras entidades pertencentes a uma empresa verticalmente integrada.
+
+6. O disposto no n.º 1 do presente artigo não prejudica os poderes decisórios dos Estados-Membros em matéria de desenvolvimento e financiamento da infraestrutura ferroviária nem as competências dos Estados-Membros em matéria de financiamento e tarifação da utilização da infraestrutura e de repartição da capacidade, tal como definido no artigo 4.º, n.º 2, e nos artigos 8.º, 29.º e 39.º.

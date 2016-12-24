@@ -4,7 +4,19 @@ Para efeitos da presente diretiva, entende-se por:
 
 1) «Empresa ferroviária», uma empresa de estatuto privado ou público, detentora de uma licença nos termos da presente diretiva, cuja atividade principal consiste na prestação de serviços de transporte de mercadorias e/ou de passageiros por caminho de ferro, desde que a tração seja assegurada pela própria empresa; incluem-se nesta definição as empresas que apenas prestem serviços de tração;
 
-2) «Gestor de infraestrutura», uma entidade ou empresa concretamente responsável pela instalação, gestão e manutenção da infraestrutura ferroviária, incluindo a gestão do tráfego e o controlo-comando e sinalização; as funções do gestor de infraestrutura de uma rede, ou de parte de uma rede, podem ser repartidas por diferentes entidades ou empresas;
+2) «Gestor de infraestrutura», uma entidade ou uma empresa responsável pela exploração, pela manutenção e pela renovação da infraestrutura ferroviária numa rede, bem como pela participação no seu desenvolvimento, de acordo com o estabelecido pelo Estado-Membro no quadro da sua política geral de desenvolvimento e financiamento da infraestrutura;
+
+2-A) «Desenvolvimento da infraestrutura ferroviária», o planeamento da rede, o planeamento financeiro e de investimento, bem como a construção e a modernização da infraestrutura;
+
+2-B) «Exploração da infraestrutura ferroviária», a repartição dos canais horários, a gestão do tráfego e a tarifação da utilização da infraestrutura;
+
+2-C) «Manutenção da infraestrutura ferroviária», as obras que se destinam a manter as boas condições e a capacidade da infraestrutura existente;
+
+2-D) «Renovação da infraestrutura ferroviária», grandes obras de substituição da infraestrutura existente que não alteram o seu desempenho geral;
+
+2-E) «Modernização da infraestrutura ferroviária», grandes obras de alteração da infraestrutura que melhoram o seu desempenho geral;
+
+2-F) «Funções essenciais» da gestão da infraestrutura, a tomada de decisões a respeito da repartição dos canais horários, incluindo a definição e a avaliação da disponibilidade e a repartição de canais horários individuais, e a tomada de decisões a respeito da tarifação da utilização da infraestrutura, incluindo a determinação e a cobrança das taxas, de acordo com o quadro tarifário e com o quadro de repartição da capacidade estabelecido pelos Estados-Membros nos termos dos artigos 29.º e 39.º;
 
 3) «Infraestrutura ferroviária», o conjunto dos elementos referidos no Anexo I;
 
@@ -60,4 +72,22 @@ Para efeitos da presente diretiva, entende-se por:
 
 29) «Feixes de resguardo», ramais especificamente destinados ao estacionamento temporário dos veículos ferroviários entre dois serviços;
 
-30) «Manutenção pesada», trabalhos que não são realizados regularmente no âmbito das atividades quotidianas e que exigem que o veículo seja retirado do serviço.
+30) «Manutenção pesada», trabalhos que não são realizados regularmente no âmbito das atividades quotidianas e que exigem que o veículo seja retirado do serviço;
+
+31) «Empresa verticalmente integrada», uma empresa em que, na aceção do Regulamento (CE) n.º 139/2004 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/99c50e2a-0ca8-40d8-9da7-343aadce7eef.0015.02/DOC_1#E0001)):
+
+a) um gestor de infraestrutura é controlado por uma empresa que exerce simultaneamente controlo sobre uma ou várias empresas ferroviárias que prestam serviços ferroviários na rede do gestor de infraestrutura,
+
+b) um gestor de infraestrutura é controlado por uma ou várias empresas ferroviárias que prestam serviços ferroviários na rede do gestor de infraestrutura, ou
+
+c) uma ou várias empresas ferroviárias que prestam serviços ferroviários na rede do gestor de infraestrutura são controladas por um gestor de infraestrutura.
+
+32) «Parceria público-privada», um acordo vinculativo entre organismos públicos e uma ou mais empresas que não sejam o principal gestor de infraestrutura de um Estado-Membro, nos termos do qual as empresas constroem e/ou financiam uma parte ou a totalidade de uma infraestrutura ferroviária e/ou adquirem o direito ao exercício das funções referidas no ponto 2 durante um período predefinido. Esse acordo pode assumir qualquer forma juridicamente vinculativa prevista na legislação nacional;
+
+33) «Conselho de administração», o órgão superior de uma empresa, que exerce funções executivas e administrativas e que é responsável e responde pela gestão diária da empresa;
+
+34) «Conselho de fiscalização», o órgão supremo de uma empresa, que desempenha funções de fiscalização, nomeadamente funções de controlo do conselho de administração, e que toma decisões de natureza estratégica geral para a empresa;
+
+35) «Bilhete único», um ou mais bilhetes que representam um contrato de transporte relativo a uma série de serviços ferroviários explorados por uma ou mais empresas ferroviárias;
+
+36) «Serviços de passageiros de alta velocidade», serviços ferroviários de transporte de passageiros, explorados sem paragens intermédias entre dois lugares separados pelo menos por uma distância superior a 200 km, em linhas especialmente construídas para alta velocidade preparadas para velocidades geralmente iguais ou superiores a 250 km/h, e que circulam, em média, a tais velocidades.
