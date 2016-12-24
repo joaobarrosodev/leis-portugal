@@ -26,7 +26,7 @@ ii) no caso de uma pessoa singular:
 
 — a um montante que pode ir até ao dobro dos lucros obtidos ou das perdas evitadas em resultado da infração, caso possam ser determinados.
 
-Caso a entidade jurídica referida no primeiro parágrafo, alínea e), subalínea i), seja uma empresa-mãe ou uma filial de uma empresa-mãe obrigada a elaborar demonstrações financeiras consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#E0020)), o volume de negócios total relevante é o total do volume de negócios anual ou o tipo de rendimento correspondente de acordo com o direito aplicável da União em matéria contabilística, em conformidade com as últimas demonstrações financeiras consolidadas disponíveis aprovadas pelo órgão de gestão da empresa-mãe.
+Caso a entidade jurídica referida no primeiro parágrafo, alínea e), subalínea i), seja uma empresa-mãe ou uma filial de uma empresa-mãe obrigada a elaborar demonstrações financeiras consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/47239013-33be-4778-bce3-f51b2dc63334.0016.02/DOC_1#E0003)), o volume de negócios total relevante é o total do volume de negócios anual ou o tipo de rendimento correspondente de acordo com o direito aplicável da União em matéria contabilística, em conformidade com as últimas demonstrações financeiras consolidadas disponíveis aprovadas pelo órgão de gestão da empresa-mãe.
 
 3. Os Estados-Membros podem prever sanções ou medidas adicionais e níveis de coimas mais elevados do que os previstos no presente regulamento.
 

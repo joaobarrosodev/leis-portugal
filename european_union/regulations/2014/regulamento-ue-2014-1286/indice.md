@@ -108,42 +108,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0001)) JO C 70 de 9.3.2013, p. 2.
+> ([^1^](http://publications.europa.eu/resource/cellar/47239013-33be-4778-bce3-f51b2dc63334.0016.02/DOC_1#src.E0001)) Diretiva 2003/41/CE do Parlamento Europeu e do Conselho, de 3 de junho de 2003, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (JO L 235 de 23.9.2003, p. 10).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0002)) JO C 11 de 15.1.2013, p. 59.
+> ([^2^](http://publications.europa.eu/resource/cellar/47239013-33be-4778-bce3-f51b2dc63334.0016.02/DOC_1#src.E0002)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0003)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
-
-> ([^4^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0004)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
-
-> ([^5^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0005)) Diretiva 2002/92/CE do Parlamento Europeu e do Conselho, de 9 de dezembro de 2012, relativa à mediação de seguros (JO L 9 de 15.1.2003, p. 3).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão (JO L 331 de 15.12.2010, p. 12).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0007)) Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/79/CE da Comissão (JO L 331 de 15.12.2010, p. 48).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0008)) Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/77/CE da Comissão (JO L 331 de 15.12.2010, p. 84).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0009)) Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação e que altera a Diretiva 2001/34/CE (JO L 345 de 31.12.2013, p. 64).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0010)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
-
-> ([^11^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0011)) Regulamento (UE) n.º 346/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo aos fundos europeus de empreendedorismo social (JO L 115 de 25.4.2013, p. 18).
-
-> ([^12^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0012)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros, e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0013)) Diretiva 2000/31/CE do Parlamento Europeu e do Conselho, de 8 de junho de 2000, relativa a certos aspetos legais dos serviços da sociedade de informação, em especial do comércio eletrónico, no mercado interno («Diretiva sobre comércio eletrónico») (JO L 178 de 17.7.2000, p. 1).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0014)) Diretiva 2002/65/CE do Parlamento Europeu e do Conselho, de 23 de setembro de 2002, relativa à comercialização à distância de serviços financeiros prestados a consumidores e que altera as Diretivas 90/619/CEE do Conselho, 97/7/CE e 98/27/CE (JO L 271 de 9.10.2002, p. 16).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0015)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
-
-> ([^16^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0016)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos da UE e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
-
-> ([^17^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0017)) JO C 100 de 6.4.2013, p. 12.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0018)) Diretiva 2003/41/CE do Parlamento Europeu e do Conselho, de 3 de junho de 2003, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (JO L 235 de 23.9.2003, p. 10).
-
-> ([^19^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0019)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
-
-> ([^20^](http://publications.europa.eu/resource/cellar/75a1a2d4-578e-461f-be2d-0bafc66b80b0.0015.02/DOC_1#src.E0020)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^3^](http://publications.europa.eu/resource/cellar/47239013-33be-4778-bce3-f51b2dc63334.0016.02/DOC_1#src.E0003)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
