@@ -1,6 +1,6 @@
-###### Artigo 12.º — Certidão do registo de infracções do condutor
+###### Artigo 12.º — Certidão do registo de infrações do condutor e da pontuação dos títulos de condução
 
-1 - A certidão do registo de infracções do condutor é emitida, com recurso preferencial a meios informáticos, pela ANSR, a requerimento do titular dos dados.
+1 - A certidão do registo de infrações do condutor e do número de pontos associados ao título de condução é emitida pela ANSR, preferencialmente por meio eletrónico, a requerimento do titular, podendo ser disponibilizada online mediante a introdução de um código de validação facultado para o efeito.
 
 2 - (Revogado).
 
@@ -11,6 +11,8 @@
 5 - As certidões são devidamente autenticadas pela entidade onde se processa a emissão, não sendo válidas as que apresentem emendas, rasuras ou entrelinhas.
 
 6 - As certidões são válidas por três meses a contar da data da sua emissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2016 - Diário da República n.º 228/2016, Série I de 2016-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2016-105263933), em vigor a partir de 2016-12-28
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
 

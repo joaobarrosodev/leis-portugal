@@ -1,18 +1,20 @@
 ###### Artigo 7.º — Acesso aos dados
 
-1 - A ANSR e, nas Regiões Autónomas, os serviços competentes acedem aos dados contidos na base de dados a que se refere o artigo 2.º através de uma linha de transmissão de dados.
+1 - A ANSR e, nas Regiões Autónomas, os serviços competentes, acedem aos dados contidos na base de dados a que se refere o artigo 1.º através de uma linha de transmissão de dados.
 
-2 - Podem ainda aceder à informação contida na base de dados a que se refere o artigo 2.º:
+2 - Podem ainda aceder à informação contida na base de dados a que se refere o artigo 1.º:
 
 a) Os magistrados judiciais e do Ministério Público para fins de investigação criminal, de instrução de processos criminais ou no âmbito de recursos de decisões proferidas pela ANSR;
 
 b) As entidades que, no âmbito da lei processual, recebam delegação de competências para a prática de actos de inquérito ou de instrução;
 
-c) O Instituto de Mobilidade e Transportes Terrestres, I. P. (IMTT, I. P.), para efeitos de revalidação, troca, substituição e emissão de duplicado de título de condução;
+c) O Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), para efeitos de revalidação, troca, substituição e emissão de 2.ª via de título de condução;
 
 d) (Revogada).
 
 3 - A Guarda Nacional Republicana e a Polícia de Segurança Pública podem aceder indirectamente à base de dados, no âmbito de acções de fiscalização do trânsito, bem como quando exista obrigação ou autorização legal nesse sentido e, ainda, quando os dados sejam indispensáveis ao destinatário para o cumprimento das suas competências próprias e desde que a finalidade da recolha ou do tratamento dos dados pelo destinatário não seja incompatível com a finalidade determinante da recolha na origem ou com obrigações legais da ANSR.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2016 - Diário da República n.º 228/2016, Série I de 2016-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2016-105263933), em vigor a partir de 2016-12-28
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
 

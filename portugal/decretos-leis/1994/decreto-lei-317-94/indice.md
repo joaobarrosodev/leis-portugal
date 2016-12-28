@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Dados recolhidos](artigo-0003.md)
 
-[Artigo 4.º — Registo de infracções de condutores](artigo-0004.md)
+[Artigo 4.º — Registo de infrações e da pontuação dos condutores](artigo-0004.md)
 
 [Artigo 5.º — Registo de infractores habilitados com título de condução estrangeiro](artigo-0005.md)
 
@@ -24,7 +24,7 @@
 
 [Artigo 11.º — Direito à informação e acesso aos dados](artigo-0011.md)
 
-[Artigo 12.º — Certidão do registo de infracções do condutor](artigo-0012.md)
+[Artigo 12.º — Certidão do registo de infrações do condutor e da pontuação dos títulos de condução](artigo-0012.md)
 
 [Artigo 13.º — Segurança da informação](artigo-0013.md)
 

@@ -10,13 +10,15 @@ b) Os números dos títulos de condução;
 
 c) A identificação da entidade emissora;
 
-d) O número do bilhete de identidade ou do passaporte;
+d) O número do bilhete de identidade, ou do cartão do cidadão, ou do passaporte;
 
 e) A residência;
 
 f) O nome.
 
 3 - Relativamente às infrações punidas com inibição ou proibição de condução em território nacional, à aplicação de medidas de segurança que impliquem cassação dos títulos de condução e à aplicação da proibição de conduzir veículos a motor em sede de suspensão provisória do processo penal são recolhidos os dados referidos nos n.os 3 e 5 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2016 - Diário da República n.º 228/2016, Série I de 2016-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2016-105263933), em vigor a partir de 2016-12-28
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 27/2015 - Diário da República n.º 72/2015, Série I de 2015-04-14](https://diariodarepublica.pt/dr/detalhe/lei/27-2015-66970760), em vigor a partir de 2015-05-14
 
