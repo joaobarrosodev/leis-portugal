@@ -48,7 +48,7 @@ v) «Olival tradicional», superfícies ocupadas com oliveiras, em que pelo meno
 
 w) «Parcela de referência», a porção contínua de terreno homogéneo com limites estáveis agronómica e geograficamente, com uma identificação única conforme registado no iSIP, classificada em função da categoria de ocupação de solo;
 
-x) «Período de retenção», o período durante o qual os animais têm de ser mantidos na exploração agrícola, compreendido entre 1 de fevereiro e 31 de julho para os bovinos e 1 de fevereiro e 31 de maio, para ovinos e caprinos;
+x) 'Período de retenção', o período durante o qual os animais têm que ser mantidos na exploração agrícola, compreendido entre 1 de janeiro e 30 de abril de cada ano, para os bovinos, ovinos e caprinos;
 
 y) «Pomar tradicional de sequeiro do Algarve», superfícies exploradas em regime de sequeiro, cuja ocupação cultural seja cultura frutícola de alfarrobal, amendoal, figueiral ou misto de culturas permanentes das espécies atrás referidas incluindo olival, que respeitem as densidades constantes do anexo VII à presente portaria;
 
@@ -77,3 +77,5 @@ jj) «Tabela de dotações de rega», quadro de referência elaborado pela Dire�
 kk) «Terras aráveis», as subparcelas cultivadas para produção vegetal ou as disponíveis para produção vegetal, ainda que se encontrem em pousio;
 
 ll) «Transumância na atividade apícola», a metodologia com recurso a transporte para aproveitamento de produções específicas ou melhores florações.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 338-A/2016 - Diário da República n.º 248/2016, 2º Suplemento, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/338-a-2016-105643559), em vigor a partir de 2016-12-29
