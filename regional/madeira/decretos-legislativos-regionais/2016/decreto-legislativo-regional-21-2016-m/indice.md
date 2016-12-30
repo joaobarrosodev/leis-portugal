@@ -18,6 +18,8 @@
 
 ### Capítulo III — Órgãos, competências e funcionamento
 
+[Artigo 6.º — Órgãos](artigo-0006.md)
+
 #### Secção I — Conselho Diretivo
 
 [Artigo 7.º — Composição e designação](artigo-0007.md)
@@ -73,3 +75,5 @@
 [Artigo 27.º — Norma revogatória](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
