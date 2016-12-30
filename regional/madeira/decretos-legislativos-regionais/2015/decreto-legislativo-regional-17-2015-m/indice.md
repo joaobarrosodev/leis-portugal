@@ -173,3 +173,5 @@
 [Artigo 73.º — Execução do Estatuto Político-Administrativo](artigo-0073.md)
 
 [Artigo 74.º — Entrada em vigor](artigo-0074.md)
+
+[Assinatura](assinatura.md)
