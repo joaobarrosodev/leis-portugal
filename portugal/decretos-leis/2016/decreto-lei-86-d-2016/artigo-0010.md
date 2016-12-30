@@ -1,0 +1,3 @@
+###### Artigo 10.º — Articulação no exercício de competências das autoridades de transportes
+
+O Estado e o município de Lisboa exercem de forma articulada as suas competências de autoridade de transportes, ao abrigo do disposto no n.º 2 artigo 10.º do RJSPTP, designadamente com vista a garantir a concertação das decisões de planeamento estratégico e de investimentos nas redes de transporte da Carris e do Metropolitano de Lisboa, E. P. E., da oferta de transporte, da integração dos sistemas de bilhética e de informação ao público e, bem assim, com vista a garantir a utilização exclusiva de tarifários intermodais.
