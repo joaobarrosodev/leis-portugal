@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | DIRECTIVA 2006/105/CE DO CONSELHO de 20 de Novembro de 2006 e mais 1 ato |
 | 2009-04-20 | REGULAMENTO (CE) n. o 219/2009 |
 | 2013-07-01 | DIRETIVA 2013/17/UE DO CONSELHO de 13 de maio de 2013 |
+| 2016-12-31 | DIRETIVA (UE) 2016/2284 |
