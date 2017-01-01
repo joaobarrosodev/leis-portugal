@@ -72,7 +72,7 @@
 
 ### Capítulo IV — Incentivo fiscal ao abate de veículos em fim de vida
 
-[Artigo 25.º — Incentivo fiscal ao abate de veículos em fim de vida](artigo-0025.md)
+[Artigo 25.º — Incentivo pela introdução no consumo de um veículo de baixas emissões](artigo-0025.md)
 
 [Artigo 26.º — Fiscalização](artigo-0026.md)
 
