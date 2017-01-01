@@ -14,6 +14,8 @@ e) Os regulamentos de taxas municipais;
 
 f) O montante total das dívidas desagregado por rubricas e individualizando os empréstimos bancários.
 
+g) As deliberações previstas no n.º 2 do artigo 16.º, a respetiva fundamentação e os dados da respetiva despesa fiscal, desagregados por tipo de isenção concedida.
+
 2 - As autarquias locais, as entidades intermunicipais, as entidades associativas municipais e as entidades do setor empresarial local disponibilizam no respetivo sítio eletrónico os documentos previsionais e de prestação de contas referidos na presente lei, nomeadamente:
 
 a) A proposta de orçamento apresentada pelo órgão executivo ao órgão deliberativo;
@@ -23,3 +25,5 @@ b) Os planos de atividades e os relatórios de atividades dos últimos dois anos
 c) Os planos plurianuais de investimentos e os orçamentos, os quadros plurianuais de programação orçamental, bem como os relatórios de gestão, os balanços e a demonstração de resultados, inclusivamente os consolidados, os mapas de execução orçamental e os anexos às demonstrações financeiras, dos últimos dois anos;
 
 d) Os dados relativos à execução anual dos planos plurianuais.
+
+> Alterado pelo/a Artigo 258.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
