@@ -20,6 +20,8 @@ e) Beneficiários da pensão social de invalidez.
 
 5 - Os valores da contribuição devem ser atualizados à taxa anual de inflação, através da Lei do Orçamento do Estado.
 
+6 - A contribuição para o audiovisual, nos termos previstos nos números anteriores, não incide sobre a eletricidade fornecida para o exercício das atividades incluídas nos grupos 011 a 015 da divisão 01 da secção A da Classificação Portuguesa das Atividades Económicas - Revisão 3 (CAE-Rev. 3), aprovada pelo Decreto-Lei n.º 381/2007, de 14 de novembro, quando o contador permitir a individualização, de forma inequívoca, da energia consumida nas referidas atividades.
+
 > Nota: [Artigo 187.º, Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532) Valor mensal da contribuição é de (euro) 2,85 e de (euro) 1
 
 > Nota: [Artigo 155.º, Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) Valor mensal da contribuição para o áudio-visual a cobrar em 2011 - (euro) 2,25
@@ -37,6 +39,8 @@ e) Beneficiários da pensão social de invalidez.
 > Nota: [Artigo 49.º, Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420) Valor mensal da contribuição para o áudio-visual a cobrar em 2005 - (euro) 1,63
 
 > Nota: [Artigo 49.º, Lei n.º 107-B/2003 - Diário da República n.º 301/2003, 2º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556) Valor mensal da contribuição para o áudio-visual a cobrar em 2004 - (euro) 1,60
+
+> Alterado pelo/a Artigo 249.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 198.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31, produz efeitos a partir de 2016-07-01
 

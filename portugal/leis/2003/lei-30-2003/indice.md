@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Valor e isenções](artigo-0004.md)
 
-[Artigo 5.º — Liquidação e cobrança](artigo-0005.md)
+[Artigo 5.º — Liquidação e pagamento](artigo-0005.md)
 
 [Artigo 6.º — Consignação](artigo-0006.md)
 
