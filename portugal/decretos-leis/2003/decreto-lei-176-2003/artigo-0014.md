@@ -10,19 +10,23 @@
 
 3.º escalão - rendimentos superiores a 1 e iguais ou inferiores a 1,5;
 
-4.º escalão - rendimentos superiores a 1,5.
+4.º escalão - rendimentos superiores a 1,5 e iguais ou inferiores a 2,5;
+
+5.º escalão - rendimentos superiores a 2,5;
 
 3 - O valor anual dos rendimentos a considerar para efeitos do número anterior corresponde a 14 vezes o valor do IAS.
 
 4 - O montante do abono de família para crianças e jovens inseridos em agregados familiares monoparentais é majorado em 35 %.
 
-5 - Nos primeiros 12 meses de vida, o montante do abono de família para crianças e jovens é majorado nos termos a fixar em portaria.
+5 - Nos primeiros 36 meses de vida, o montante do abono de família para crianças e jovens é majorado nos termos a fixar em portaria.
 
 6 - A majoração prevista no n.º 4 incide sobre o valor dos respectivos subsídios e das respectivas majorações e bonificações previstas na lei.
 
 7 - Após apresentação da prova anual, sempre que haja modificação dos rendimentos ou da composição do agregado familiar que determine a alteração dos rendimentos de referência, o escalão de rendimentos de que depende a modulação dos montantes do abono de família para crianças e jovens pode ser reavaliado, em termos a definir em diploma próprio.
 
 8 - Os efeitos decorrentes da reavaliação, prevista no número anterior, produzem-se a partir do mês seguinte àquele em que ocorreram os factos determinantes da alteração do escalão.
+
+> Alterado pelo/a Artigo 251.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2016 - Diário da República n.º 3/2016, Série I de 2016-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2016-73017524), em vigor a partir de 2016-02-01
 
