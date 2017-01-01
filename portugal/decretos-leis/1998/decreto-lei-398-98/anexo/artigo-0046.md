@@ -1,6 +1,6 @@
 ###### Artigo 46.º — Suspensão do prazo de caducidade
 
-1 - O prazo de caducidade suspende-se com a notificação ao contribuinte, nos termos legais, da ordem de serviço ou despacho no início da acção de inspecção externa, cessando, no entanto, esse efeito, contando-se o prazo do seu início, caso a duração da inspecção externa tenha ultrapassado o prazo de seis meses após a notificação.
+1 - O prazo de caducidade suspende-se com a notificação ao contribuinte, nos termos legais, da ordem de serviço ou despacho no início da ação de inspeção externa, cessando, no entanto, esse efeito, contando-se o prazo desde o seu início, caso a duração da inspeção externa tenha ultrapassado o prazo de seis meses após a notificação, acrescido do período em que esteja suspenso o prazo para a conclusão do procedimento de inspeção.
 
 2 - O prazo de caducidade suspende-se ainda:
 
@@ -15,6 +15,8 @@ d) Em caso de o direito à liquidação resultar de reclamação ou impugnação
 e) Com a apresentação do pedido de revisão da matéria colectável, até à notificação da respectiva decisão.
 
 3 - Em caso de aplicação de sanções da perda de benefícios fiscais de qualquer natureza, o prazo de caducidade suspende-se desde o início do respectivo procedimento criminal, fiscal ou contra-ordenacional até ao trânsito em julgado da decisão final.
+
+> Alterado pelo/a Artigo 228.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 149.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

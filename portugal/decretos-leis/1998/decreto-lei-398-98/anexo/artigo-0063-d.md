@@ -16,4 +16,14 @@ d) A legislação ou a prática administrativa não permita o acesso e a troca e
 
 4 - As alterações que sejam introduzidas na lista a que se refere o n.º 1, nomeadamente em consequência de pedidos nos termos do número anterior, apenas produzem efeitos para o futuro.
 
+5 - São, igualmente, considerados países, territórios ou regiões com regime claramente mais favorável aqueles que, ainda que não constem da lista referida no n.º 1 deste artigo, não disponham de um imposto de natureza idêntica ou similar ao IRC ou, existindo, a taxa aplicável seja inferior a 60 % da taxa de imposto prevista no n.º 1 do artigo 87.º do Código do IRC, sempre que, cumulativamente:
+
+a) Os códigos e leis tributárias o refiram expressamente;
+
+b) Existam relações especiais, nos termos do n.º 4 do artigo 63.º do Código do IRC, entre pessoas ou entidades aí residentes e residentes em território português.
+
+6 - O disposto no n.º 5 não é aplicável quando os países, territórios ou regiões correspondam a Estado membro da União Europeia ou a Estado membro do Espaço Económico Europeu, neste último caso desde que esse Estado esteja vinculado a cooperação administrativa no domínio da fiscalidade equivalente à estabelecida no âmbito da União Europeia.
+
+> Alterado pelo/a Artigo 228.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
 > Aditado pelo/a Artigo 214.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
