@@ -24,7 +24,7 @@ j) «Livro genealógico», o registo que tem por fim assegurar a identidade e pr
 
 k) «Machos reprodutores», os machos que estejam inscritos no livro de adultos como reprodutores da raça;
 
-l) «Período de retenção», o período durante o qual os animais têm de ser mantidos na exploração agrícola, compreendido entre, 1 de fevereiro e 31 de julho, para os bovinos, 1 de fevereiro e 31 de maio, para os ovinos e caprinos, e 1 de janeiro e 31 de dezembro, para o restante efetivo;
+l) 'Período de retenção', o período durante o qual os animais têm que ser mantidos na exploração agrícola, compreendido entre 1 de janeiro e 30 de abril de cada ano, para os bovinos, ovinos e caprinos e 1 de janeiro e 31 de dezembro, para o restante efetivo;
 
 m) «Prados e pastagens permanentes», as superfícies ocupadas com erva ou outras forrageiras herbáceas, quer semeadas quer espontâneas, por um período igual ou superior a cinco anos e que não estejam incluídas no sistema de rotação da exploração e as superfícies ocupadas com vegetação arbustiva;
 
@@ -39,3 +39,5 @@ q) «Superfície agrícola», qualquer subparcela de terras aráveis, prados, pa
 r) «Superfície forrageira», as subparcelas destinadas à alimentação animal ocupadas por culturas forrageiras temporárias, prados e pastagens permanentes, e superfícies em sobcoberto de sobreiros para produção de cortiça utilizadas para pastoreio;
 
 s) «Valor genético», o valor de um indivíduo para determinado carácter, como reprodutor ou num programa de seleção.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 338-A/2016 - Diário da República n.º 248/2016, 2º Suplemento, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/338-a-2016-105643559), em vigor a partir de 2017-01-01

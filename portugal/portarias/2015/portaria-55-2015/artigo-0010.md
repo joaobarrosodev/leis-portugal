@@ -4,7 +4,7 @@
 
 a) Manter os critérios de elegibilidade em cada ano do compromisso;
 
-b) Manter, durante o período de retenção para cada espécie, um efetivo pecuário de equídeos, bovinos, ovinos, caprinos, suínos, galináceos ou outras aves de capoeira, em pastoreio, do próprio ou de outrem, expressos em CN por hectare (ha), com um encabeçamento igual ou inferior a:
+b) Manter, em cada ano do compromisso, durante o período de retenção para cada espécie, exceto para a raça caprina Serrana, a exploração com um nível de encabeçamento de equídeos, bovinos, ovinos, caprinos, suínos, galináceos ou outras aves de capoeira, em pastoreio, do próprio ou de outrem, expressos em CN por hectare (ha), igual ou inferior a:
 
 i) 3 CN/ha de superfície agrícola, no caso de explorações com dimensão igual ou inferior a 2 ha de superfície agrícola;
 
@@ -18,7 +18,7 @@ d) Manter fora do período de retenção, no mínimo, uma fêmea reprodutora exp
 
 e) Participar nas ações decorrentes das atividades diretamente relacionadas com a execução de um programa de conservação genética animal ou de um programa de melhoramento genético animal, sempre que solicitado pela respetiva associação de criadores oficialmente reconhecida ou pela DGAV;
 
-f) Comunicar à entidade responsável pela gestão do livro genealógico ou registo fundador todas as alterações do efetivo pecuário, de forma a assegurar que os animais detidos a 31 de maio de cada ano estão em conformidade com os registos mantidos pela entidade gestora;
+f) Comunicar à entidade responsável pela gestão do livro genealógico ou registo fundador todas as alterações do efetivo pecuário, de forma a assegurar que os animais detidos até 30 de abril de cada ano estão em conformidade com os registos mantidos pela entidade gestora;
 
 g) Cumprir as normas constantes do livro genealógico ou registo fundador;
 
@@ -27,3 +27,5 @@ h) Disponibilizar a recolha de material genético, quando solicitado pelo Banco 
 2 - Para efeitos de aplicação da alínea b) do número anterior, a tabela de conversão das espécies animais em CN consta do anexo II à presente portaria, da qual faz parte integrante.
 
 3 - Para efeitos de aplicação das subalíneas ii) e iii) da alínea b) do n.º 1, as zonas de montanha e restantes zonas são as definidas na Portaria n.º 22/2015, de 5 de fevereiro.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 338-A/2016 - Diário da República n.º 248/2016, 2º Suplemento, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/338-a-2016-105643559), em vigor a partir de 2017-01-01
