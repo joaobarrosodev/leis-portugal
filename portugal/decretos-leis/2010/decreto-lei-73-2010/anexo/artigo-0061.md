@@ -32,7 +32,7 @@ g) Tabaco aquecido, 20 g;
 
 h) Líquidos contendo nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos, 30 ml.
 
-4 - Para efeitos de aplicação da alínea e) do n.º 2, presume-se que a detenção de bebidas alcoólicas tem fins comerciais quando forem ultrapassados os seguintes limites quantitativos:
+4 - Para efeitos de aplicação da alínea e) do n.º 2, presume-se que a detenção de bebidas alcoólicas e de bebidas não alcoólicas tem fins comerciais quando forem ultrapassados os seguintes limites quantitativos:
 
 a) Bebidas espirituosas, 10 l;
 
@@ -42,11 +42,15 @@ c) Vinhos (dos quais 60 l, no máximo, de vinhos espumantes), 90 l;
 
 d) Cervejas, 110 l.
 
+e) Bebidas não alcoólicas, 20 l.
+
 5 - Presume-se que a detenção de produtos petrolíferos não se destina ao uso pessoal do seu detentor quando forem transportados por formas de transporte atípicas, efectuadas por particulares ou por sua conta.
 
 6 - Para efeitos do número anterior, considera-se forma de transporte atípica o transporte de combustível que não se encontre no reservatório de um veículo, ou num recipiente de reserva apropriado, até ao limite de 10 l, bem como o transporte de produtos líquidos para aquecimento que não seja efectuado em camiões-cisterna utilizados por operadores profissionais.
 
 7 - Os produtos adquiridos em território nacional por particulares de outros Estados membros, para seu uso pessoal e transportados pelos próprios, estão sujeitos a imposto.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

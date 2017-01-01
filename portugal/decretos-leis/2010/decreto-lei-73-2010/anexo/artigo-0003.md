@@ -2,7 +2,7 @@
 
 1 - As disposições do Código aplicam-se no território nacional, entendendo-se como tal o território historicamente definido no continente europeu e os arquipélagos dos Açores e da Madeira, bem como o mar territorial e a sua zona contígua, nos termos da lei aplicável.
 
-2 - Sem prejuízo do disposto no número anterior, as disposições relativas à circulação e ao controlo dos produtos sujeitos a impostos especiais de consumo, previstas no presente Código, são aplicáveis aos movimentos que se iniciam em território nacional com destino a um outro Estado membro, e vice-versa, incluindo os seguintes territórios:
+2 - Com exceção das bebidas não alcoólicas, as disposições relativas à circulação e ao controlo dos produtos sujeitos a impostos especiais de consumo, previstas no presente Código, são igualmente aplicáveis aos movimentos que se iniciam em território nacional com destino a um outro Estado membro, e vice-versa, incluindo os seguintes territórios:
 
 a) Principado do Mónaco;
 
@@ -39,5 +39,7 @@ j) Campione d'Italia;
 l) Águas italianas do lago Lugano.
 
 4 - À entrada e à saída de produtos sujeitos a impostos especiais de consumo provenientes ou destinados a um dos territórios referidos no número anterior são aplicáveis, respectivamente, as formalidades estabelecidas pelas disposições aduaneiras comunitárias para a entrada e a saída de produtos no território aduaneiro da Comunidade.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 19.º do/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01, produz efeitos a partir de 2014-01-01

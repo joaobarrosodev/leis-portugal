@@ -11,3 +11,7 @@ a) O imposto a que essas bebidas estão sujeitas tenha sido regularmente declara
 b) O montante pago ou a pagar não seja inferior ao do imposto devido pelo produto final resultante da mistura.
 
 4 - Mediante pedido fundamentado, pode o director-geral das Alfândegas e dos Impostos Especiais sobre o Consumo autorizar a constituição de entrepostos fiscais de produção ou de transformação de álcool a destilarias inscritas no organismo competente do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas, nomeadamente para reaproveitamento de bebidas alcoólicas impróprias para consumo humano ou em outras situações em que seja demonstrado um interesse económico relevante decorrente de circunstâncias excepcionais, dispensando-se o cumprimento das obrigações constantes das alíneas a) a d) do artigo seguinte.
+
+5 - Podem ser dispensados dos requisitos relativos à constituição e funcionamento dos entrepostos fiscais de produção, os pequenos produtores de bebidas alcoólicas, cujas reduzidas dimensão e capacidade produtiva o justifique, autorizados nos termos definidos por portaria do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

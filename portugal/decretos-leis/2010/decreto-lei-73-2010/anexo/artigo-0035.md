@@ -22,4 +22,8 @@ c) Um dos destinatários isentos previstos no n.º 1 do artigo 6.º, se os produ
 
 4 - Nos casos referidos nas alíneas a) e b) do n.º 1 e nas alíneas a) e b) do n.º 2, os produtos sujeitos a impostos especiais de consumo podem circular em regime de suspensão do imposto para um local de entrega direta, designado pelo depositário autorizado ou pelo destinatário registado, situado em território nacional.
 
+5 - O presente capítulo não é aplicável à circulação de bebidas não alcoólicas, em regime de suspensão do imposto, a qual se efetua nos termos do artigo 87.º-E.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01

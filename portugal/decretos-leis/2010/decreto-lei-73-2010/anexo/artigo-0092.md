@@ -6,9 +6,9 @@
 
 2 - O gasóleo misturado por razões técnicas ou operacionais com o fuelóleo é tributado com a taxa aplicável ao fuelóleo que for utilizado na mistura, desde que a operação seja aprovada pela autoridade aduaneira e realizada sob controlo aduaneiro.
 
-3 - A taxa aplicável ao metano e aos gases de petróleo usados como carburante é de (euro) 127,88/1000 kg e, quando usados como combustível, é fixada entre (euro) 7,81 e (euro) 9,00/1000 kg, sendo igualmente aplicável ao acetileno usado como combustível.
+3 - A taxa aplicável ao metano e aos gases de petróleo usados como carburante é de (euro) 131,72/ 1000 kg e, quando usados como combustível é fixada entre (euro) 7,81 e (euro) 9,00/1000 kg, sendo igualmente aplicável ao acetileno usado como combustível.
 
-4 - A taxa aplicável ao gás natural usado como carburante é de (euro) 2,84/gJ.
+4 - A taxa aplicável ao gás natural usado como carburante é de (euro) 2,87/GJ e quando usado como combustível é de (euro) 0,303/GJ.
 
 5 - A taxa aplicável aos produtos petrolíferos e energéticos obtidos a partir de óleos usados ou de resíduos e que sejam utilizados como carburante ou como combustível são tributados de acordo com o nível de tributação aplicável a esses produtos.
 
@@ -37,6 +37,8 @@ g) Com a taxa compreendida entre (euro) 100 e (euro) 400/1000 l, o gasóleo de a
 10 - Os produtos referidos nas alíneas a) e c) do n.º 1 do artigo 88.º usados como combustível, para os quais não esteja prevista qualquer taxa, estão sujeitos à taxa aplicável ao produto petrolífero e energético combustível substituído.
 
 11 - Os aditivos classificados pelo código NC 3811 90 00 estão sujeitos à taxa aplicável aos produtos petrolíferos e energéticos nos quais se destinam a ser incorporados.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 157.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

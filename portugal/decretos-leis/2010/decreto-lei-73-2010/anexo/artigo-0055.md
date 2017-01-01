@@ -26,7 +26,11 @@ b) A outro Estado membro, com o acordo desse Estado.
 
 11 - A responsabilidade do garante cessa quando for emitido o respectivo relatório de recepção ou, tratando-se de uma exportação, o relatório de exportação ou a certificação de saída.
 
-12 - Sem prejuízo do regime aplicável aos pequenos produtores de vinho, o montante mínimo de fixação da garantia prevista no n.º 5 é reduzido para metade para os expedidores de produtos tributados à taxa 0 e para expedidores de produtos intermédios.
+12 - Tratando-se de bebidas não alcoólicas, a responsabilidade do garante cessa com a receção desses produtos pelo destinatário.
+
+13 - Sem prejuízo do regime aplicável aos pequenos produtores de vinho, o montante mínimo de fixação da garantia prevista no n.º 5 é reduzido para metade para os expedidores de produtos tributados à taxa 0 e para expedidores de produtos intermédios.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

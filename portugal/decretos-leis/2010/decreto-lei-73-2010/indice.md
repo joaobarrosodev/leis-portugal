@@ -172,7 +172,13 @@
 
 ## Parte II — Parte especial
 
-### Capítulo I — Imposto sobre o álcool e as bebidas alcoólicas
+### Capítulo I — Imposto sobre o álcool, as bebidas alcoólicas e as bebidas adicionadas de açúcar ou outros edulcorantes
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
+#### Secção I — Álcool e bebidas alcoólicas
+
+> Aditado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 [Artigo 66.º — Incidência objectiva](anexo/artigo-0066.md)
 
@@ -217,6 +223,22 @@
 [Artigo 86.º — Sistema de selagem](anexo/artigo-0086.md)
 
 [Artigo 87.º — Venda de mercadorias](anexo/artigo-0087.md)
+
+#### Secção II — Bebidas não alcoólicas
+
+> Aditado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
+[Artigo 87.º-A — Incidência objetiva](anexo/artigo-0087-a.md)
+
+[Artigo 87.º-B — Isenções](anexo/artigo-0087-b.md)
+
+[Artigo 87.º-C — Base tributável e taxas](anexo/artigo-0087-c.md)
+
+[Artigo 87.º-D — Produção e armazenagem](anexo/artigo-0087-d.md)
+
+[Artigo 87.º-E — Circulação](anexo/artigo-0087-e.md)
+
+[Artigo 87.º-F — Sistema de selagem](anexo/artigo-0087-f.md)
 
 ### Capítulo II — Imposto sobre os produtos petrolíferos e energéticos
 

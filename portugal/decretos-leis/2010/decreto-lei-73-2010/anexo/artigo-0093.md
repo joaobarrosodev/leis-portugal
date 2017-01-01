@@ -10,7 +10,7 @@ a) Motores estacionários utilizados na rega;
 
 b) Embarcações referidas nas alíneas c) e h) do n.º 1 do artigo 89.º;
 
-c) Tratores agrícolas, ceifeiras-debulhadoras, motocultivadores, motoenxadas, motoceifeiras, colhedores de batata automotrizes, colhedores de ervilha, colhedores de forragem para silagem, colhedores de tomate, gadanheiras-condicionadoras, máquinas de vindimar, vibradores de tronco para colheita de azeitona e outros frutos, bem como outros equipamentos, incluindo os utilizados para a atividade aquícola, aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, da agricultura e do mar;
+c) Tratores agrícolas, ceifeiras debulhadoras, motocultivadores, motoenxadas, motoceifeiras, colhedores de batata automotrizes, colhedores de ervilha, colhedores de forragem para silagem, colhedores de tomate, gadanheiras-condicionadoras, máquinas de vindimar, vibradores de tronco para colheita de azeitona e outros frutos, bem como outros equipamentos, incluindo os utilizados para a atividade aquícola e na pesca com a arte-xávega, aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, da agricultura e do mar;
 
 d) Veículos de transporte de passageiros e de mercadorias por caminhos de ferro;
 
@@ -29,6 +29,8 @@ f) Motores frigoríficos autónomos, instalados em veículos pesados de transpor
 8 - Enquanto não existirem condições técnicas para a implementação do gasóleo de aquecimento com as características previstas no anexo vi do Decreto-Lei n.º 89/2008, de 30 de Maio, pode ser utilizado na Região Autónoma da Madeira, colorido e marcado, o gasóleo classificado pelos códigos NC 2710 19 41, 2710 19 45 e 2710 19 49.
 
 9 - Na aquisição do gasóleo colorido e marcado na Região Autónoma da Madeira é dispensada a utilização do cartão electrónico, enquanto não existirem as condições técnicas descritas no número anterior.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

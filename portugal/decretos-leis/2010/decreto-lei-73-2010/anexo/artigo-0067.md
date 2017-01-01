@@ -18,11 +18,11 @@ g) No fabrico de produtos constituintes não sujeitos ao imposto;
 
 h) No fabrico de produtos agro-alimentares desde que se trate de vinhos modificados.
 
-2 - Beneficia ainda da isenção do imposto a aguardente produzida em pequenas destilarias, aprovadas como entreposto fiscal, até ao limite de 30 l de produto acabado, por ano e por produtor, destinada ao seu consumo, e desde que não seja objecto de venda.
+2 - (Revogado).
 
 3 - Está ainda isento do imposto o álcool:
 
-a) Utilizado em fins industriais, nos termos do artigo 69.º;
+a) Utilizado em fins industriais, nos termos do artigo 68.º;
 
 b) Distribuído sob a forma de álcool totalmente desnaturado nos termos fixados pelo Regulamento de Execução (UE) n.º 162/2013, da Comissão, de 21 de fevereiro;
 
@@ -33,5 +33,7 @@ d) Destinado a testes laboratoriais e à investigação científica;
 e) Destinado a fins terapêuticos e sanitários;
 
 f) Utilizado no fabrico de medicamentos, tal como definidos na alínea ee) do artigo 3.º do Decreto-Lei n.º 176/2006, de 30 de Agosto.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 195.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

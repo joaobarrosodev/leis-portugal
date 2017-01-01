@@ -28,6 +28,8 @@ c) Na situação referida na alínea f) do número anterior, ao momento da cessa
 
 d) Na situação referida no n.º 4 do artigo 35.º, ao momento da entrega do relatório de receção desses produtos pelo depositário autorizado ou pelo destinatário registado.
 
+e) No caso das bebidas não alcoólicas, que circulem em regime de suspensão do imposto, ao momento da receção desses produtos pelo destinatário registado.
+
 3 - No caso de não ser possível determinar, com exactidão, o momento em que ocorreu a introdução no consumo, o momento a considerar para efeitos de exigibilidade do imposto é o da constatação dessa introdução pela autoridade aduaneira.
 
 4 - Não é considerada introdução no consumo a inutilização total ou a perda irreparável dos produtos em regime de suspensão do imposto, por causa inerente à natureza dos produtos, dentro dos limites fixados no presente Código, devido a caso fortuito ou de força maior ou na sequência de autorização da estância aduaneira competente.
@@ -35,6 +37,8 @@ d) Na situação referida no n.º 4 do artigo 35.º, ao momento da entrega do re
 5 -  (Revogado.)
 
 6 - Para além do disposto no n.º 1, considera-se ainda terem sido introduzidos no consumo os produtos correspondentes às estampilhas especiais que não se mostrem devidamente utilizadas, os que sejam inutilizados com preterição das regras aplicáveis ou as perdas que ultrapassem os limites fixados, nos termos e nas condições previstos no presente Código.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

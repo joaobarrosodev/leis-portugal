@@ -15,3 +15,7 @@ b) Após a recepção dos produtos, apresentar nessa estância aduaneira cópia 
 c) Manter um registo dos produtos recepcionados.
 
 5 - No caso de incumprimento das obrigações previstas no número anterior, é responsável pelo pagamento do imposto o adquirente dos produtos.
+
+6 - Tratando-se de bebidas não alcoólicas, é responsável pelo cumprimento das obrigações constantes do presente artigo o adquirente dos produtos.
+
+> Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
