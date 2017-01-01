@@ -22,7 +22,7 @@ i) «Muro de pedra posta», a estrutura artificial de pedra posta ligando dois l
 
 j) «Parcela de referência», a porção contínua de terreno homogéneo com limites estáveis agronómica e geograficamente, com uma identificação única conforme registado no iSIP, classificada em função da categoria de ocupação de solo;
 
-k) «Período de retenção», o período durante o qual os animais têm que ser mantidos na exploração agrícola, compreendido entre, 1 de fevereiro e 31 de julho, para os bovinos, e 1 de fevereiro e 31 de maio, para ovinos e caprinos;
+k) 'Período de retenção', o período durante o qual os animais têm que ser mantidos na exploração agrícola, compreendido entre 1 de janeiro e 30 de abril de cada ano para os bovinos, ovinos e caprinos.
 
 l) «Plano de gestão florestal (PGF)», o plano que, de acordo com as orientações definidas no plano regional de ordenamento florestal, determina, no espaço e no tempo, as intervenções de natureza cultural e de exploração dos recursos, visando a produção sustentada dos bens e serviços por eles proporcionados e tendo em conta as atividades e os usos dos espaços envolventes;
 
@@ -41,3 +41,5 @@ r) «Superfície agrícola», qualquer subparcela de terras aráveis, prados e p
 s) «Superfície forrageira», as subparcelas destinadas à alimentação animal ocupadas por culturas forrageiras temporárias, prados e pastagens permanentes e as superfícies em sobcoberto de sobreiros para produção de cortiça utilizadas para pastoreio;
 
 t) «Terras aráveis», as subparcelas cultivadas para produção vegetal ou disponíveis para produção vegetal, ainda que se encontrem em pousio.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 338-A/2016 - Diário da República n.º 248/2016, 2º Suplemento, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/338-a-2016-105643559), em vigor a partir de 2017-01-01
