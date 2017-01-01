@@ -16,13 +16,15 @@ f) Cassação de licenças ou concessões e suspensão de autorizações;
 
 g) Publicação da decisão condenatória a expensas do agente da infracção.
 
-2 - Sempre que a infracção prevista no n.º 6 do artigo 108.º seja cometida a título de dolo e o montante de dinheiro líquido objecto da referida infracção seja de valor superior a (euro) 150000, é decretada, a título de sanção acessória, a perda do montante total que exceda aquele quantitativo.
+2 - Sempre que a infração prevista no n.º 6 do artigo 108.º seja cometida a título de dolo e o montante de dinheiro líquido objeto da referida infração seja de valor superior a (euro) 10 000, é decretada, a título de sanção acessória, a perda do montante total que exceda aquele quantitativo.
 
 3 - Os pressupostos da aplicação das sanções acessórias previstas nos números anteriores são os estabelecidos no regime geral do ilícito de mera ordenação social.
 
 4 - A sanção acessória de inibição de obter benefícios fiscais e franquias aduaneiras tem a duração máxima de dois anos e pode recair sobre quaisquer benefícios ou incentivos directa ou indirectamente ligados aos impostos sobre o rendimento, a despesa ou o património e às prestações tributárias a favor da segurança social.
 
 5 - As mercadorias de importação e exportação proibida são sempre declaradas perdidas.
+
+> Alterado pelo/a Artigo 232.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 95.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, Suplemento n.º 1, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

@@ -8,6 +8,12 @@
 
 4 - As inexactidões ou omissões praticadas nas declarações ou fichas para inscrição ou actualização de elementos do número fiscal de contribuinte das pessoas singulares são puníveis com coima entre (euro) 35 e (euro) 750.
 
+5 - Às omissões ou inexatidões relativas à situação tributária nas declarações a que se referem os n.os 2 e 3 do artigo 58.º-A do Código do IRS, que não constituam fraude fiscal nem contraordenação prevista no artigo anterior, é aplicável a coima prevista no n.º 1 do artigo 117.º
+
+6 - Não é aplicada a coima prevista no número anterior se estiver regularizada a falta cometida e a mesma revelar um diminuto grau de culpa, o que se presume quando as inexatidões se refiram ao montante de rendimentos comunicados por substituto tributário.
+
+> Alterado pelo/a Artigo 232.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
 > Alterado pelo/a Artigo 155.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 86.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

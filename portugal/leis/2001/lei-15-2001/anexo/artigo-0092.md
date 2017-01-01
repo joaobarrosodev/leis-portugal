@@ -10,9 +10,13 @@ c) Retirar do território nacional objectos de considerável interesse históric
 
 d) Obtiver, mediante falsas declarações ou qualquer outro meio fraudulento, o despacho aduaneiro de quaisquer mercadorias ou um benefício ou vantagem fiscal;
 
-é punido com pena de prisão até três anos, ou com pena de multa até 360 dias, se o valor da prestação tributária em falta for superior a (euro) 15 000 ou, não havendo lugar a prestação tributária, a mercadoria objeto da infração for de valor aduaneiro superior a (euro) 50 000, se pena mais grave não lhe couber por força de outra disposição legal, ou ainda, quando inferiores a estes valores e com a intenção de os iludir, as condutas que lhe estão associadas sejam praticadas de forma organizada ou assumam dimensão internacional.
+é punido com pena de prisão até três anos, ou com pena de multa até 360 dias, se o valor da prestação tributária em falta for superior a (euro) 15 000 ou, não havendo lugar a prestação tributária, a mercadoria objeto da infração for de valor aduaneiro superior a (euro) 50 000, se pena mais grave não lhe couber por força de outra disposição legal, ou ainda, quando inferiores a estes valores e com a intenção de os iludir, as condutas que lhe estão associadas sejam praticadas de forma organizada ou assumam dimensão internacional;
+
+e) Omitir, à entrada ou saída do território nacional, a declaração de dinheiro líquido, tal como definido na legislação comunitária e nacional, quando esse montante seja superior a (euro) 300 000 e não seja, de imediato, justificada a sua origem e destino;
 
 2 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 232.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 226.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
