@@ -1,0 +1,17 @@
+###### Artigo 5.º — Abertura dos inquéritos
+
+1. O Diretor-Geral pode abrir um inquérito quando existam suspeitas suficientes, que também podem ter como base informações facultadas por terceiros ou informações anónimas, da existência de fraude ou corrupção ou de quaisquer outros atos ilegais lesivos dos interesses financeiros da União. A decisão do Diretor-Geral de abrir ou não um inquérito tem em conta as prioridades da política de inquérito e o plano anual de gestão do Organismo, fixado nos termos do artigo 17.º, n.º 5. Essa decisão tem igualmente em conta a necessidade da utilização eficaz dos recursos do Organismo e da proporcionalidade dos meios utilizados. No que se refere aos inquéritos internos, é tida em conta especificamente a instituição, órgão, organismo ou agência mais bem colocados para os realizar, com base, em especial, na natureza dos factos, no impacto financeiro, efetivo ou potencial, do caso e na probabilidade de seguimento judicial.
+
+2. A decisão de abrir um inquérito externo é tomada pelo Diretor-Geral, por iniciativa própria ou a pedido de um Estado-Membro interessado ou de uma instituição, órgão, organismo ou agência da União.
+
+A decisão de abrir um inquérito interno é tomada pelo Diretor-Geral, por iniciativa própria ou a pedido da instituição, órgão, organismo ou agência em que o inquérito deva efetuar-se, ou a pedido de um Estado-Membro.
+
+3. Enquanto o Diretor-Geral examina a oportunidade de abrir um inquérito interno na sequência de um pedido, tal como previsto no n.º 2, e/ou enquanto o Organismo realiza um inquérito interno, as instituições, órgãos, organismos ou agências em causa não instauram um inquérito paralelo sobre os mesmos factos, salvo acordo em contrário com o Organismo.
+
+4. A decisão de abrir ou não um inquérito é tomada no prazo de dois meses após a receção de um pedido pelo Organismo, tal como previsto no n.º 2. A decisão é comunicada sem demora ao Estado-Membro, instituição, órgão, organismo ou agência que fez o pedido. A decisão de não abrir um inquérito deve ser fundamentada. Se, no termo desse prazo de dois meses, o Organismo não tiver tomado uma decisão, considera-se que o Organismo decidiu não abrir inquérito.
+
+Se um funcionário ou outro agente, membro de uma instituição ou órgão, chefe de organismo ou agência ou membro do pessoal, agindo nos termos do artigo 22.º-A do Estatuto, prestar ao Organismo informações relativas a uma suspeita de fraude ou irregularidade, o Organismo deve informá-lo da decisão de abrir ou não um inquérito sobre os factos em questão.
+
+5. Se o Diretor-Geral decidir não abrir um inquérito interno, pode transmitir sem demora as informações relevantes à instituição, órgão, organismo ou agência em causa, a fim de lhe ser dado o seguimento adequado, de acordo com as regras aplicáveis a essa instituição, órgão, organismo ou agência. Se for caso disso, o Organismo acorda com essa instituição, órgão, organismo ou agência as medidas adequadas para proteger a confidencialidade da fonte de informação e, se necessário, solicita que lhe sejam comunicadas as medidas adotadas.
+
+6. Se o Diretor-Geral decidir não abrir um inquérito externo, pode transmitir sem demora as informações relevantes às autoridades competentes do Estado-Membro em causa, a fim de lhe ser dado o seguimento adequado, de acordo com as respetivas regras nacionais. Se necessário, o Organismo informa também a instituição, órgão, organismo ou agência em causa.
