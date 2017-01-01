@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-10-27 | Regulamento (CE) nº 2494/95 do Conselho, de 23 de Outubro de 1995 |
 | 2009-08-07 | M1 e mais 1 ato |
+| 2017-01-01 | leis-portugal (ato por identificar) |
