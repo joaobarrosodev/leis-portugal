@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-08-30 | Portaria n.º 913-I/2003 |
 | 2004-10-01 | leis-portugal (ato por identificar) |
 | 2005-09-01 | Portaria n.º 712/2005 |
+| 2017-01-01 | Portaria n.º 342-B/2016 |
