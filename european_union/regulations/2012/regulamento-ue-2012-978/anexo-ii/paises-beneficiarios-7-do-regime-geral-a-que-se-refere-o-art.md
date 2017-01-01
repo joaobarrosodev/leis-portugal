@@ -1,4 +1,4 @@
-### Países beneficiários ([^14^](http://publications.europa.eu/resource/cellar/7cda03eb-5ffb-4ea1-89d4-7d7877ebd480.0015.02/DOC_1#E0015))do regime geral a que se refere o artigo 1.º, n.º 2, alínea a)
+### Países beneficiários ([^7^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#E0008))do regime geral a que se refere o artigo 1.º, n.º 2, alínea a)
 
 | Coluna A | : | código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -26,8 +26,7 @@
 | CI | Costa do Marfim |
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | CK | Ilhas Cook |
-| [▼M6](http://publications.europa.eu/resource/celex/32014R1016) |  |
-| CM | Camarões |
+| [▼M10](http://publications.europa.eu/resource/celex/32015R1979) ————— |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | CN | China, República Popular da |
 | [▼M5](http://publications.europa.eu/resource/celex/32014R1015) ————— |  |
@@ -37,11 +36,10 @@
 | EC | Equador |
 | ER | Eritreia |
 | ET | Etiópia |
-| [▼M6](http://publications.europa.eu/resource/celex/32014R1016) |  |
-| FJ | Fiji |
+| [▼M10](http://publications.europa.eu/resource/celex/32015R1979) ————— |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | FM | Micronésia, Estados Federados da |
-| GE | Geórgia |
+| [▼M10](http://publications.europa.eu/resource/celex/32015R1979) ————— |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32014R1016) |  |
 | GH | Gana |
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
@@ -56,7 +54,7 @@
 | HT | Haiti |
 | ID | Indonésia |
 | IN | Índia |
-| IQ | Iraque |
+| [▼M10](http://publications.europa.eu/resource/celex/32015R1979) ————— |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32014R1016) |  |
 | KE | Quénia |
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
@@ -69,7 +67,8 @@
 | LR | Libéria |
 | LS | Lesoto |
 | MG | Madagáscar |
-| MH | Ilhas Marshall |
+| [▼M10](http://publications.europa.eu/resource/celex/32015R1979) ————— |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | ML | Mali |
 | MM | Mianmar/Burma |
 | MN | Mongólia |
@@ -107,12 +106,14 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | TD | Chade |
 | TG | Togo |
-| TH | Tailândia [(^1^)](http://publications.europa.eu/resource/cellar/7cda03eb-5ffb-4ea1-89d4-7d7877ebd480.0015.02/DOC_1#E0016) |
+| TH | Tailândia [(^1^)](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#E0009) |
 | TJ | Tajiquistão |
 | TL | Timor Leste |
 | [▼M5](http://publications.europa.eu/resource/celex/32014R1015) ————— |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32015R1979) ————— |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32017R0217) |  |
 | TO | Tonga |
+| [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | TV | República de Tuvalu |
 | TZ | Tanzânia |
 | UA | Ucrânia |
@@ -123,4 +124,4 @@
 | WS | Samoa |
 | YE | Iémen |
 | ZM | Zâmbia |
-| (^1^)Este país beneficiário deve ser retirado da lista de países beneficiários do SPG um ano após a data de entrada em vigor do presente regulamento |  |
+| (^*1^)Este país beneficiário deve ser retirado da lista de países beneficiários do SPG um ano após a data de entrada em vigor do presente regulamento |  |

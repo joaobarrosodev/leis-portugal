@@ -1,4 +1,4 @@
-### Países beneficiários ([^16^](http://publications.europa.eu/resource/cellar/7cda03eb-5ffb-4ea1-89d4-7d7877ebd480.0015.02/DOC_1#E0018))do regime especial para os países menos avançados a que se refere o artigo 1.º, n.º 2, alínea c)
+### Países beneficiários ([^9^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#E0011))do regime especial para os países menos avançados a que se refere o artigo 1.º, n.º 2, alínea c)
 
 | Coluna A | : | código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
