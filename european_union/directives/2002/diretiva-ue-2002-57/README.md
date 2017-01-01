@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-07-20 | Directiva 2002/57/CE do Conselho, de 13 de Junho de 2002 |
 | 2005-01-25 | DIRECTIVA 2002/68/CE DO CONSELHO de 19 de Julho de 2002 e mais 3 atos |
 | 2009-07-04 | DIRECTIVA 2009/74/CE |
+| 2017-01-01 | DIRETIVA DE EXECUÇÃO (UE) 2016/11 |
