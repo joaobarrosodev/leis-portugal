@@ -12,6 +12,8 @@
 
 6 - Os serviços e organismos da administração central, regional e local não podem impedir a frequência de acções de autoformação quando estas tenham lugar fora do período laboral.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 86-A/2016 - Diário da República n.º 249/2016, 3º Suplemento, Série I de 2016-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2016-105658704), em vigor a partir de 2017-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 174/2001 - Diário da República n.º 126/2001, Série I-A de 2001-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2001-332215), em vigor a partir de 2001-06-05, produz efeitos a partir de 2001-01-01
 
 > Alterado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 70-A/2000 - Diário da República n.º 104/2000, 1º Suplemento, Série I-A de 2000-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-a-2000-510265), em vigor a partir de 2000-05-10, produz efeitos a partir de 2000-04-10

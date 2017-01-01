@@ -13,3 +13,5 @@ d) Multidisciplinaridade, porque abarca diversos ramos de conhecimento e técnic
 e) Desconcentração e descentralização, porque procura diversificar os locais de realização das acções de formação, procurando facilitar o acesso dos funcionários às mesmas;
 
 f) Complementaridade, enquanto sequência natural do sistema educativo.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 86-A/2016 - Diário da República n.º 249/2016, 3º Suplemento, Série I de 2016-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2016-105658704), em vigor a partir de 2017-01-01

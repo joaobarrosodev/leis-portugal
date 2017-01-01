@@ -19,3 +19,5 @@ f) Desenvolver projectos de formação ajustados às necessidades específicas d
 g) Elaborar relatórios de actividades que contenham as acções desenvolvidas e o balanço dos resultados obtidos.
 
 3 - O Instituto Nacional de Administração e o Centro de Estudos e Formação Autárquica remetem, até ao dia 30 de Abril de cada ano, ao órgão coordenador a que se refere o artigo 30.º do presente diploma os relatórios de actividades referidos na alínea g) do número anterior.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 86-A/2016 - Diário da República n.º 249/2016, 3º Suplemento, Série I de 2016-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2016-105658704), em vigor a partir de 2017-01-01
