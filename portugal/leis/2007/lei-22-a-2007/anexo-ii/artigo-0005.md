@@ -10,7 +10,7 @@ c) Automóveis e motociclos que, tendo mais de 20 anos e constituindo peças de 
 
 d) Veículos não motorizados, exclusivamente eléctricos ou movidos a energias renováveis não combustíveis, veículos especiais de mercadorias sem capacidade de transporte, ambulâncias, veículos funerários e tractores agrícolas;
 
-e) Automóveis ligeiros de passageiros que se destinem ao serviço de aluguer com condutor (letra «T»), bem como ao transporte em táxi.
+e) Veículos da categoria B que possuam um nível de emissão de CO2 até 180g/km e veículos da categoria A, que se destinem ao serviço de aluguer com condutor (letra «T») ou ao transporte em táxi;
 
 f) Veículos apreendidos no âmbito de um processo-crime, enquanto durar a apreensão;
 
@@ -30,7 +30,7 @@ b) Instituições particulares de solidariedade social, nas condições prevista
 
 4 - A isenção a que se refere a alínea c) do n.º 1 deve ser objecto de comprovação em qualquer serviço de finanças, relativamente a cada ano a que respeite, mediante pedido apresentado no prazo para pagamento do imposto e acompanhado do título de propriedade e documento de identificação ou certificado de registo ou matrícula do veículo.
 
-5 - A isenção prevista na alínea a) do n.º 2 só pode ser usufruída por cada beneficiário em relação a um veículo em cada ano, e não pode ultrapassar o montante de (euro) 200, sendo reconhecida nos seguintes termos:
+5 - A isenção prevista na alínea a) do n.º 2 só pode ser usufruída por cada beneficiário em relação a um veículo em cada ano, e não pode ultrapassar o montante de (euro) 240, sendo reconhecida nos seguintes termos:
 
 a) Em qualquer serviço de finanças, produzindo efeitos a partir do ano do pedido, ou da data do nascimento da obrigação tributária se anterior e o pedido for efetuado até ao termo do prazo de pagamento previsto no artigo 17.º, desde que verificados os respetivos pressupostos;
 
@@ -47,6 +47,8 @@ a) Os veículos da categoria D, quando autorizados ou licenciados para o transpo
 b) Os veículos das categorias C e D que efectuem transporte exclusivamente na área territorial de uma região autónoma.
 
 9 - Estão isentos os veículos que, embora permaneçam em território nacional por um período superior a 183 dias, se encontrem matriculados em série normal de outro Estado membro e preencham os requisitos exigíveis para beneficiar do regime de admissão temporária previsto no artigo 34.º do Código do Imposto sobre Veículos para missões, estágios, estudos e trabalho transfronteiriço.
+
+> Alterado pelo/a Artigo 222.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 

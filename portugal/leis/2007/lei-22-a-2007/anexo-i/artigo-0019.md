@@ -6,7 +6,9 @@
 
 3 - Enquanto perdure a suspensão de imposto, o local de armazenagem usado pelos operadores reconhecidos é considerado como área de entreposto fiscal, não sendo permitido que os veículos usados dele saiam sem autorização expressa do director da alfândega territorialmente competente, considerando-se de outro modo haver introdução ilegal no consumo.
 
-4 - Os operadores reconhecidos que introduzam no consumo veículos usados ficam sujeitos à apresentação da documentação referida no n.º 2 do artigo 20.º
+4 -  Os operadores reconhecidos que introduzam no consumo veículos usados ficam sujeitos à apresentação da documentação prevista no artigo 20.º
+
+> Alterado pelo/a Artigo 217.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 198.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

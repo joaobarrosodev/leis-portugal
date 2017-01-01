@@ -8,4 +8,8 @@ b) No prazo máximo de 10 dias úteis após o termo dos regimes de admissão ou 
 
 2 - A DAV deve ser acompanhada do certificado de matrícula estrangeiro ou de documento equivalente, de factura comercial ou de declaração de venda no caso de aquisição a particular, do certificado de conformidade, do documento de transporte e respectivo recibo de pagamento sempre que o veículo não ingresse no território nacional pelos seus próprios meios, bem como do documento comprovativo da medição efectiva do nível de emissão de dióxido de carbono por centro técnico legalmente autorizado sempre que tal elemento não conste do respectivo certificado de conformidade.
 
+3 - É dispensada a apresentação do certificado de conformidade quando seja indicado o «Número de Registo Nacional de Homologação» emitido pelo Instituto da Mobilidade e dos Transportes, I. P., sendo a base tributável apurada recorrendo aos elementos constantes daquele registo e, quando aplicável, ao documento comprovativo de medição efetiva do nível de emissão de dióxido de carbono previsto no número anterior.
+
+> Alterado pelo/a Artigo 217.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
 > Alterado pelo/a Artigo 198.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

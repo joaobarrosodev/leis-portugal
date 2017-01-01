@@ -16,6 +16,8 @@ c) Exista erro de identificação ou omissão de veículo tributável na base de
 
 5 - Quando se verifique furto, extravio ou inutilização da documentação comprovativa do pagamento do imposto ou de isenção pode ser obtida certidão comprovativa em qualquer serviço de finanças ou através da Internet.
 
+6 - Não é devido pagamento nem há lugar a qualquer cobrança sempre que o montante do imposto liquidado seja inferior a (euro) 10.'
+
 > Alterado pelo/a Artigo 214.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 201.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

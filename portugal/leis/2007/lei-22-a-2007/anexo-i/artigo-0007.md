@@ -48,7 +48,11 @@ Componente cilindrada
 
 7 - (Revogado.)
 
-8 - Os veículos que se apresentem equipados com motores preparados para o consumo, no seu sistema de propulsão, exclusivamente de gás de petróleo liquefeito (GPL) ou gás natural são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasolina, previstas na tabela a que se refere o n.º 1.
+8 - Os veículos que se encontrem equipados com motores preparados para o consumo, no seu sistema de propulsão, exclusivamente de gás de petróleo liquefeito (GPL), gás natural ou bioetanol, são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasolina.
+
+9 - Os veículos que se encontrem equipados com motores preparados para o consumo, no seu sistema de propulsão, de biodiesel são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasóleo.
+
+> Alterado pelo/a Artigo 217.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 159.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

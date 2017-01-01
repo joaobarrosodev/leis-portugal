@@ -18,7 +18,9 @@ d) A inaptidão para a condução, caso exista.
 
 5 - Em derrogação do prazo a que se refere o n.º 1, nas situações de pessoas com deficiência definitiva não sujeita a reavaliação, o atestado médico de incapacidade multiúso tem validade vitalícia.
 
-6 - Para os efeitos previstos no n.º 1, ficam dispensadas da apresentação da habilitação legal para a condução as pessoas referidas nas alíneas a) e e) do n.º 1 do artigo anterior, desde que apresentem uma incapacidade permanente de natureza motora igual ou superior a 80 %, bem como as pessoas referidas nas alíneas b), c) e d) do n.º 1 do mesmo artigo, desde que observadas as condições e graus de incapacidade fixados nas referidas alíneas.
+6 - Para os efeitos previstos no n.º 1, ficam dispensadas da apresentação da habilitação legal para a condução as pessoas referidas na alínea a) do n.º 1, do artigo anterior, desde que apresentem uma incapacidade permanente de natureza motora igual ou superior a 80 %, bem como as pessoas referidas nas alíneas b), c), d) e e) do n.º 1 do mesmo artigo, desde que observadas as condições e graus de incapacidade fixados nas referidas alíneas.
+
+> Alterado pelo/a Artigo 217.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-01
 
