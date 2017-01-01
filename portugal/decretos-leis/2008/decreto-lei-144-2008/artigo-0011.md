@@ -16,11 +16,13 @@ e) Outras expressões artísticas e actividades que incidam nos domínios identi
 
 3 - São transferidas para os municípios as dotações inscritas no orçamento do Ministério da Educação para pagamento das despesas a que se refere o n.º 1.
 
-4 - Em 2016, as transferências de recursos para pagamento das despesas a que se refere o presente artigo não são atualizadas.
+4 - Em 2017, as transferências de recursos para pagamento das despesas a que se refere o presente artigo não são atualizadas.
 
-5 - A partir de 2017, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e atualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+5 - A partir de 2018, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e atualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
 
 6 - O regime que define as normas sobre as actividades de enriquecimento curricular é desenvolvido em diploma próprio.
+
+> Alterado pelo/a Artigo 268.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 189.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
