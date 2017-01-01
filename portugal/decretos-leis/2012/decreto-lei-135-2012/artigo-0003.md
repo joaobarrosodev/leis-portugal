@@ -66,4 +66,6 @@ ad) Assegurar as funções de Autoridade Administrativa da Convenção sobre o C
 
 ae) Assegurar a gestão do Centro Nacional de Reprodução do Lince Ibérico, do Centro de Estudo da Migração e Proteção das Aves, bem como das infraestruturas enquadradas na Rede Florestal.
 
-3 - O Fundo de Conservação da Natureza e Biodiversidade, o Fundo Florestal Permanente e o Conselho Florestal Nacional funcionam junto do ICNF, I. P., regendo-se por legislação própria.
+3 - O Fundo Florestal Permanente e o Conselho Florestal Nacional funcionam junto do ICNF, I. P., regendo-se por legislação própria.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01
