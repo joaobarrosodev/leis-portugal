@@ -334,4 +334,18 @@
 
 [Artigo 118.º — Entrada em vigor](artigo-0118.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexos
+
+[MAPA I](anexos/mapa-i.md)
+
+[MAPA II](anexos/mapa-ii.md)
+
+[MAPA III](anexos/parte-mapa-iii.md)
+
+[MAPA IV](anexos/mapa-iv.md)
+
+[MAPA V](anexos/mapa-v.md)
+
+[MAPA VI](anexos/mapa-vi.md)
