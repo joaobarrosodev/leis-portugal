@@ -812,7 +812,7 @@
 
 [Artigo 317.º — (Notificação e compensação de testemunhas, peritos e consultores técnicos)](codigo-de-processo-penal/artigo-0317.md)
 
-[Artigo 318.º — (Residentes fora da comarca)](codigo-de-processo-penal/artigo-0318.md)
+[Artigo 318.º — Residentes fora do município](codigo-de-processo-penal/artigo-0318.md)
 
 [Artigo 319.º — (Tomada de declarações no domicílio)](codigo-de-processo-penal/artigo-0319.md)
 
