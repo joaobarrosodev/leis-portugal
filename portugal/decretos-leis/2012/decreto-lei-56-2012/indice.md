@@ -37,3 +37,5 @@
 [Artigo 17.º — Norma revogatória](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)

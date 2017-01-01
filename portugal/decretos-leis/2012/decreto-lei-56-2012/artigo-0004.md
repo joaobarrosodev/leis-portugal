@@ -10,4 +10,6 @@ c) O conselho consultivo;
 
 d) Os conselhos de região hidrográfica.
 
-2 - Junto da APA, I. P., funcionam o Fundo Português de Carbono, o Fundo de Intervenção Ambiental, o Fundo de Protecção de Recursos Hídricos e a estrutura de coordenação e acompanhamento da Estratégia Nacional para os Efluentes Agro-Pecuários e Agro-Industriais (ENEAPAI).
+2 - Funciona junto da APA, I. P., a estrutura de coordenação e acompanhamento da Estratégia Nacional para os Efluentes Agropecuários e Agroindustriais (ENEAPAI).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2016 - Diário da República n.º 164/2016, Série I de 2016-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), em vigor a partir de 2017-01-01

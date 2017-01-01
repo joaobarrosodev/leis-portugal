@@ -4,7 +4,7 @@
 
 2 - São atribuições da APA, I. P., no âmbito da implementação de uma política sustentável do ambiente:
 
-a) Propor, desenvolver e acompanhar a execução das políticas de ambiente, nomeadamente no âmbito do combate às alterações climáticas, da gestão de recursos hídricos, dos resíduos, da protecção da camada do ozono e qualidade do ar, da recuperação e valorização dos solos e outros locais contaminados, da prevenção e controlo integrados da poluição, da prevenção e controlo do ruído, da prevenção de riscos industriais graves, da segurança ambiental e das populações, da rotulagem ecológica, das compras ecológicas, dos sistemas voluntários de gestão ambiental, bem como da avaliação de impacte ambiental e avaliação ambiental de planos e programas;
+a) Propor, desenvolver e acompanhar a execução das políticas de ambiente, nomeadamente no âmbito do combate às alterações climáticas, da gestão de recursos hídricos, da gestão integrada da zona costeira, dos resíduos, da proteção da camada do ozono e qualidade do ar, da recuperação e da valorização dos solos e outros locais contaminados, da prevenção e do controlo integrados da poluição, da prevenção e controlo do ruído, da prevenção de riscos industriais graves, da segurança ambiental e das populações, da rotulagem ecológica, das compras ecológicas, dos sistemas voluntários de gestão ambiental, da avaliação de impacte ambiental e da avaliação ambiental de planos e programas, bem como do Licenciamento Único do Ambiente;
 
 b) Elaborar estudos e análises prospectivas e de cenarização, modelos e instrumentos de simulação de suporte à formulação de políticas e para apoio à tomada de decisões em matéria de política de ambiente, designadamente às conducentes a uma economia «verde» e de baixo carbono;
 
@@ -28,7 +28,7 @@ l) Exercer as competências próprias de licenciamento, qualificação, produç�
 
 m) Propor e acompanhar, em articulação com o Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), as políticas de conservação da natureza e da biodiversidade, garantindo o cumprimento dos objectivos decorrentes dos regimes relativos a estas políticas.
 
-3 - No domínio dos recursos hídricos, exercer as funções de Autoridade Nacional da Água, prosseguindo as seguintes atribuições:
+3 - No domínio da gestão de recursos hídricos, prosseguir as seguintes atribuições, atuando regionalmente através das Administrações de Região Hidrográfica:
 
 a) Propor, desenvolver e acompanhar a execução da política nacional dos recursos hídricos, de forma a assegurar a sua gestão sustentável, bem como garantir a efectiva aplicação da Lei da Água e demais legislação complementar;
 
@@ -46,19 +46,39 @@ g) Gerir situações de seca e de cheia, coordenar a adopção de medidas excepc
 
 h) Promover a conciliação de eventuais conflitos que envolvam utilizadores de recursos hídricos, nomeadamente, promovendo o recurso a arbitragens, cooperando na criação de centros de arbitragem e estabelecendo acordos com centros de arbitragem institucionalizados já existentes;
 
-i) Promover a elaboração e a execução da estratégia de gestão integrada da zona costeira e assegurar a sua aplicação ao nível regional, assegurando a protecção e a valorização das zonas costeiras;
+i) (Revogada);
 
 j) Prosseguir as demais atribuições referidas na Lei da Água e legislação complementar.
 
-4 - No domínio das alterações climáticas e da protecção do ar, a APA, I. P., prossegue as seguintes atribuições:
+4 - No domínio da gestão integrada das zonas costeiras, prosseguir as seguintes atribuições.
 
-a) Desenvolver e assegurar a aplicação das opções estratégicas, políticas e medidas conducentes a uma economia de baixo carbono, em particular em matéria de mitigação das emissões de gases com efeito de estufa e de adaptação aos impactes das alterações climáticas;
+a) Promover a elaboração e a execução da estratégia de gestão integrada da zona costeira e assegurar a sua aplicação aos níveis nacional, regional e local, assegurando a proteção e a valorização das zonas costeiras;
 
-b) Exercer as funções de Autoridade Nacional Competente no âmbito do comércio europeu de licenças de emissão (CELE), bem como de Administrador e Gestor do Registo Português de Licenças de Emissão (RPLE), de Autoridade Nacional designada para os mecanismos de flexibilidade do Protocolo de Quioto e de Entidade Competente para o Sistema Nacional de Inventário de Emissões Antropogénicas por Fontes e Remoção por Sumidouros de Poluentes Atmosféricos (SNIERPA);
+b) Promover a proteção e a valorização dos recursos hídricos do litoral, designadamente através da elaboração e da execução de um plano de ação de proteção e valorização do litoral em articulação com os demais organismos na esfera do membro do Governo responsável pela área do ambiente e da conservação da natureza, bem como da definição de diretrizes que permitam a harmonização de critérios, normas técnicas e procedimentos em matéria de ordenamento, proteção e valorização dos recursos hídricos do litoral e ecossistemas associados;
 
-c) Promover uma política de gestão da qualidade do ar, visando a protecção da saúde pública e a qualidade de vida das populações, nomeadamente assegurando o acompanhamento das matérias relacionadas com a protecção da camada de ozono, da poluição atmosférica e da qualidade do ar interior, com vista ao cumprimento das obrigações comunitárias e internacionais relevantes.
+c) Promover e coordenar a elaboração de planos anuais de ação para o litoral, identificando e sistematizando as propostas de intervenção das diversas entidades com competências sobre a zona costeira, no sentido de concertar antecipadamente as ações a implementar e as respetivas calendarização e operacionalização, sem prejuízo das competências dessas entidades;
 
-5 - No âmbito do combate à poluição, licenciamento e avaliação ambientais, a APA, I. P., prossegue as seguintes atribuições:
+d) Dirigir e executar o Programa de Monitorização da Faixa Costeira de Portugal Continental (COSMO);
+
+e) Assegurar a gestão do Sistema de Administração do Recurso Litoral (SIARL);
+
+f) Assegurar o inventário e cadastro do domínio público marítimo, com permanente atualização do registo das águas e margens dominiais nos sistemas de informação de apoio à gestão;
+
+g) Assegurar a demarcação do leito e da margem das águas do mar para todo o território nacional e a respetiva divulgação.
+
+5 - No domínio das alterações climáticas e da proteção do ar, a APA, I. P., prossegue as seguintes atribuições:
+
+a) Desenvolver e assegurar a aplicação das opções estratégicas e políticas e das medidas conducentes a uma economia de baixo carbono, em particular no âmbito da mitigação das emissões de gases com efeito de estufa e da adaptação aos impactos das alterações climáticas;
+
+b) Exercer as funções de Autoridade Nacional competente no âmbito do Comércio Europeu de Licenças de Emissão (CELE), bem como de administrador e gestor do Registo Português de Licenças de Emissão (RPLE);
+
+c) Exercer as funções de autoridade nacional designada para implementar os mecanismos de flexibilidade do Protocolo de Quioto e de entidade competente pelo Sistema Nacional de Inventário de Emissões por Fontes e Remoção por Sumidouros de Poluentes Atmosféricos (SNIERPA);
+
+d) Promover uma política de gestão da qualidade do ar, visando a proteção da saúde pública e a qualidade de vida das populações, nomeadamente assegurando o acompanhamento das matérias relacionadas com a poluição atmosférica, a proteção da camada de ozono e a qualidade do ar interior, com vista ao cumprimento das obrigações europeias e internacionais relevantes;
+
+e) Coordenar o Sistema Nacional de Políticas e Medidas e assegurar o respetivo funcionamento.
+
+6 - No âmbito do combate à poluição, licenciamento e avaliação ambientais, a APA, I. P., prossegue as seguintes atribuições:
 
 a) Exercer as funções de Autoridade Nacional para a Prevenção e Controlo Integrados da Poluição, nomeadamente administrar o processo de licenciamento ambiental das grandes instalações e acompanhar e avaliar a conformidade das condições do licenciamento;
 
@@ -66,13 +86,13 @@ b) Exercer as funções de autoridade competente para o registo europeu de emiss
 
 c) Exercer as funções de Autoridade Nacional de Avaliação de Impacte Ambiental e de Avaliação Ambiental Estratégica de Planos e Programas.
 
-6 - No âmbito dos resíduos, a APA, I. P., prossegue as seguintes atribuições:
+7 - No âmbito dos resíduos, a APA, I. P., prossegue as seguintes atribuições:
 
 a) Exercer as funções de Autoridade Nacional de Resíduos, nomeadamente assegurar e acompanhar a execução da estratégia nacional para os resíduos;
 
 b) Assegurar o exercício de competências próprias de licenciamento, da emissão de normas técnicas aplicáveis às operações de gestão de resíduos, do desempenho de tarefas de acompanhamento das actividades de gestão de resíduos, bem como de uniformização dos procedimentos de licenciamento.
 
-7 - No âmbito da prevenção de riscos e da segurança ambiental, a APA, I. P., prossegue as seguintes atribuições:
+8 - No âmbito da prevenção de riscos e da segurança ambiental, a APA, I. P., prossegue as seguintes atribuições:
 
 a) Garantir a adopção das medidas necessárias à protecção da saúde humana e do ambiente, elaborar e adoptar quadros de referência para a gestão de riscos, designadamente assegurando a consideração dos riscos tecnológicos nos instrumentos de planeamento territorial, proceder à avaliação dos riscos associados às substâncias químicas e organismos geneticamente modificados e propor medidas de gestão de riscos ambientais;
 
@@ -82,10 +102,12 @@ c) Exercer as funções de Autoridade Nacional de Segurança de Barragens, nomea
 
 d) Contribuir para a definição e actualização das políticas de planeamento civil de emergência, na área do ambiente.
 
-8 - Constituem, ainda, atribuições da APA, I. P.:
+9 - Constituem, ainda, atribuições da APA, I. P.:
 
 a) Assegurar, em cooperação com as entidades competentes, sem prejuízo das competências próprias do ministério dos negócios estrangeiros, a participação e representação técnica em matéria de ambiente e desenvolvimento sustentável nas instâncias internacionais no quadro da União Europeia, da Organização das Nações Unidas e da Organização para a Cooperação e Desenvolvimento Económico e de cariz bilateral, o acompanhamento das questões e a transposição e o cumprimento do direito internacional e comunitário em matéria de ambiente, bem como a monitorização do cumprimento dos compromissos assumidos por Portugal, a nível europeu e internacional em matéria de política de ambiente;
 
 b) Exercer as funções de Autoridade Competente para o regime de responsabilidade ambiental;
 
 c) Promover, acordar e gerir parcerias que venham a ser estabelecidas no âmbito das competências definidas na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2016 - Diário da República n.º 164/2016, Série I de 2016-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), em vigor a partir de 2017-01-01
