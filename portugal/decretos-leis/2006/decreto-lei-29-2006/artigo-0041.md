@@ -8,9 +8,11 @@
 
 4 - O planeamento das redes de distribuição deve ter em conta e facilitar o desenvolvimento de medidas de gestão da procura e de produção distribuída de electricidade.
 
-5 - O membro do Governo responsável pela área da energia aprova o PDIRD, após parecer da ERSE e do operador da RNT e submissão a consulta pública, nos termos definidos em legislação complementar.
+5 - O membro do Governo responsável pela área da energia aprova o PDIRD, após parecer da ERSE e do operador do RNT e submissão a consulta pública e discussão na Assembleia da República, nos termos definidos em legislação complementar.
 
 6 - O PDIRD e o respetivo procedimento de elaboração obedecem aos termos estabelecidos em legislação complementar.
+
+> Alterado pelo/a Artigo 262.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
 

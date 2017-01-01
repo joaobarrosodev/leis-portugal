@@ -14,9 +14,11 @@ a) As obrigações decorrentes do Mercado Ibérico de Electricidade (MIBEL) e os
 
 b) As medidas de articulação necessárias ao cumprimento junto da Agência de Cooperação dos Reguladores da Energia e da REORT para a electricidade, nomeadamente no âmbito do plano decenal não vinculativo de desenvolvimento da rede à escala comunitária.
 
-6 - O membro do Governo responsável pela área da energia aprova o PDIRT, após parecer da ERSE e submissão a consulta pública, nos termos definidos em legislação complementar.
+6 - O membro do Governo responsável pela área da energia aprova o PDIRT, após parecer da ERSE, submissão a consulta pública e discussão na Assembleia da República, nos termos definidos em legislação complementar.
 
 7 - O procedimento de elaboração do PDIRT é definido em legislação complementar.
+
+> Alterado pelo/a Artigo 262.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
 

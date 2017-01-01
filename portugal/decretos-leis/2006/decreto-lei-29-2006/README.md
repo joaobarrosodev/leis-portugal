@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-05-24 | Decreto-Lei n.º 112/2012 |
 | 2012-10-09 | Declaração de Retificação n.º 74/2012 e mais 1 ato |
 | 2015-09-01 | Decreto-Lei n.º 178/2015 |
+| 2017-01-01 | Lei n.º 42/2016 |
