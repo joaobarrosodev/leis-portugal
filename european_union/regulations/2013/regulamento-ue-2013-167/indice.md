@@ -240,8 +240,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/062ac19d-dd84-4af8-8155-3243773da26f.0015.03/DOC_1#src.E0001)) JO L 374 de 27.12.2006, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/c47b03f5-adeb-452a-8f70-2922feaaa6c6.0015.02/DOC_1#src.E0001)) JO L 374 de 27.12.2006, p. 10.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/062ac19d-dd84-4af8-8155-3243773da26f.0015.03/DOC_1#src.E0002)) JO L 263 de 9.10.2007, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/c47b03f5-adeb-452a-8f70-2922feaaa6c6.0015.02/DOC_1#src.E0002)) Regulamento (UE) 2016/1628 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo aos requisitos respeitantes aos limites de emissão de gases e partículas poluentes e de homologação de motores de combustão interna para máquinas móveis não rodoviárias, que altera os Regulamentos (UE) 1024/2012 e (UE) n.º 167/2013 e altera e revoga a Diretiva 97/68/CE (JO L 252 de 16.9.2016, p. 53).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/062ac19d-dd84-4af8-8155-3243773da26f.0015.03/DOC_1#src.E0003)) JO L 199 de 28.7.2008, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/c47b03f5-adeb-452a-8f70-2922feaaa6c6.0015.02/DOC_1#src.E0003)) Regulamento Delegado (UE) 2015/96 da Comissão, de 1 de outubro de 2014, que completa o Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, no que respeita aos requisitos de desempenho ambiental e da unidade de propulsão de tratores agrícolas e florestais (JO L 16 de 23.1.2015, p. 1).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/c47b03f5-adeb-452a-8f70-2922feaaa6c6.0015.02/DOC_1#src.E0004)) JO L 263 de 9.10.2007, p. 1.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/c47b03f5-adeb-452a-8f70-2922feaaa6c6.0015.02/DOC_1#src.E0005)) JO L 199 de 28.7.2008, p. 1.
