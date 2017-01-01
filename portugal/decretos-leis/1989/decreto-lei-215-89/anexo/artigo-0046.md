@@ -10,9 +10,13 @@
 
 5 - 5 - Para efeitos do disposto nos n.os 1 e 3, o período de isenção a conceder é de três anos, aplicável a prédios urbanos cujo valor patrimonial tributário não exceda (euro) 125 000.
 
-6 - Nos casos previstos neste artigo, a isenção é reconhecida pelo chefe de finanças da área da situação do prédio, em requerimento devidamente documentado.
+6 - Nos casos previstos no presente artigo, a isenção é:
 
-7 - Se o pedido for apresentado para além do prazo, ou se a afetação a residência própria e permanente do sujeito passivo ou do seu agregado familiar ocorrer após o decurso do prazo, a isenção inicia-se a partir do ano da comunicação, cessando, todavia, no ano em que findaria se a afetação se tivesse verificado nos seis meses imediatos ao da conclusão da construção, ampliação, melhoramentos ou aquisição a título oneroso.
+a) Automática, nas situações de aquisição onerosa a que se refere o n.º 1, com base nos elementos de que a Autoridade Tributária e Aduaneira disponha;
+
+b) Reconhecida, nos demais casos, pelo chefe do serviço de finanças da área da situação do prédio, em requerimento devidamente documentado.
+
+7 - Se a afetação a habitação própria e permanente do sujeito passivo ou do seu agregado familiar ocorrer após o decurso do prazo previsto no n.º 1 e, nas situações dependentes de reconhecimento, se o pedido for apresentado fora do prazo, a isenção inicia-se no ano da afetação ou do pedido, respetivamente, cessando, todavia, no ano em que findaria se os prazos tivessem sido cumpridos.
 
 8 - Os benefícios fiscais a que se refere este artigo cessam logo que deixem de verificar-se os pressupostos que os determinaram, devendo os proprietários, usufrutuários ou superficiários dar cumprimento ao disposto no n.º 1 do artigo 13.º do Código do Imposto Municipal sobre Imóveis.
 
@@ -25,6 +29,8 @@
 12 - A isenção prevista no n.º 3 pode ser reconhecida ao mesmo sujeito passivo por cada prédio ou fracção autónoma destinada ao fim nele prevista.
 
 13 - Podem beneficiar da isenção prevista neste artigo os emigrantes, na definição que lhes é dada pelo artigo 3.º do Decreto-Lei n.º 323/95, de 29 de Novembro, desde que verificados os condicionalismos previstos, salvo quanto ao prazo para a respectiva afectação do imóvel a sua habitação própria e permanente ou do respectivo agregado familiar.
+
+> Alterado pelo/a Artigo 224.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 206.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

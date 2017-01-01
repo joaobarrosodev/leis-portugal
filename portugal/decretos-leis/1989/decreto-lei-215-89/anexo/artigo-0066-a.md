@@ -44,7 +44,9 @@ b) Os rendimentos resultantes das quotas pagas pelas cooperativas associadas e c
 
 13 - As isenções e demais benefícios previstos neste artigo aplicam-se às cooperativas de primeiro grau, de grau superior e às régies cooperativas, desde que constituídas, registadas e funcionando nos termos do Código Cooperativo e demais legislação aplicável.
 
-14 - As cooperativas de habitação e construção estão isentas de imposto do selo previsto na verba 28.1 da Tabela Geral do Imposto do Selo.
+14 - (Revogado).
+
+> Alterado pelo/a Artigo 227.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 170.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

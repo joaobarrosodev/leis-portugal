@@ -1,8 +1,14 @@
 ###### Artigo 17.º — Regime público de capitalização
 
-1 - São dedutíveis à colecta de IRS, nos termos e condições previstos no artigo 78.º do respectivo Código, 20 % dos valores aplicados, por sujeito passivo não casado, ou por cada um dos cônjuges não separados judicialmente de pessoas e bens, em contas individuais geridas em regime público de capitalização, tendo como limite máximo (euro) 350 por sujeito passivo.
+1 - São dedutíveis à coleta de IRS, nos termos e condições previstos no artigo 78.º do respetivo Código, 20 % dos valores aplicados, por sujeito passivo não casado, ou por cada um dos cônjuges não separados judicialmente de pessoas e bens, em contas individuais geridas em regime público de capitalização, tendo como limite máximo:
+
+a) (euro) 400 por sujeito passivo com idade inferior a 35 anos;
+
+b) (euro) 350 por sujeito passivo com idade superior a 35 anos.
 
 2 - Às importâncias pagas, sob a forma de renda vitalícia ou resgate do capital acumulado, no âmbito do regime público de capitalização é aplicável o regime previsto nos n.os 2 a 5 do artigo 21.º
+
+> Alterado pelo/a Artigo 224.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

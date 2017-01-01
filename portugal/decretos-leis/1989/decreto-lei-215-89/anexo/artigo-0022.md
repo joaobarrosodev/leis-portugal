@@ -6,7 +6,7 @@
 
 3 - Para efeitos do apuramento do lucro tributável, não são considerados os rendimentos referidos nos artigos 5.º, 8.º e 10.º do Código do IRS, exceto quando tais rendimentos provenham de entidades com residência ou domicílio em país, território ou região sujeito a um regime fiscal claramente mais favorável constante de lista aprovada em portaria do membro do Governo responsável pela área das finanças, os gastos ligados àqueles rendimentos ou previstos no artigo 23.º-A do Código do IRC, bem como os rendimentos, incluindo os descontos, e gastos relativos a comissões de gestão e outras comissões que revertam para as entidades referidas no n.º 1.
 
-4 - Os prejuízos fiscais apurados em determinado período de tributação nos termos do disposto nos números anteriores são deduzidos aos lucros tributáveis, havendo-os, de um ou mais dos 12 períodos de tributação posteriores, aplicando-se o disposto no n.º 2 do artigo 52.º do Código do IRC.
+4 - Os prejuízos fiscais apurados nos termos do disposto nos números anteriores são deduzidos aos lucros tributáveis nos termos do disposto nos n.º 1 e 2 do artigo 52.º do Código do IRC.
 
 5 - Sobre a matéria coletável correspondente ao lucro tributável deduzido dos prejuízos fiscais, tal como apurado nos termos dos números anteriores, aplica-se a taxa geral prevista no n.º 1 do artigo 87.º do Código do IRC.
 
@@ -35,6 +35,8 @@ b) No ano da cessação da atividade, em que é constituído pelo período decor
 15 - As entidades gestoras de sociedades ou fundos referidos no n.º 1 são solidariamente responsáveis pelas dívidas de imposto das sociedades ou fundos cuja gestão lhes caiba.
 
 16 - No caso de entidades referidas no n.º 1 divididas em compartimentos patrimoniais autónomos, as regras previstas no presente artigo são aplicáveis, com as necessárias adaptações, a cada um dos referidos compartimentos, sendo-lhes ainda aplicável o disposto no Decreto-Lei n.º 14/2013, de 28 de janeiro.
+
+> Alterado pelo/a Artigo 224.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2015 - Diário da República n.º 8/2015, Série I de 2015-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328), em vigor a partir de 2015-01-18, produz efeitos a partir de 2015-07-01
 
