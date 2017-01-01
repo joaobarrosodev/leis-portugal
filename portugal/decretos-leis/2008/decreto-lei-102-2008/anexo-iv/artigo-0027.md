@@ -14,6 +14,20 @@
 
 7 - Quando a saída dos bens do regime de entreposto não aduaneiro, a que se refere o n.º 6 do artigo 15.º, for efectuada por uma pessoa que não esteja obrigada à apresentação da declaração prevista no artigo 41.º, o imposto deve ser entregue em qualquer serviço de finanças, no prazo previsto no n.º 3.
 
+8 - Os sujeitos passivos podem optar pelo pagamento do imposto devido pelas importações de bens nos termos do n.º 1, desde que:
+
+a) Se encontrem abrangidos pelo regime de periodicidade mensal previsto na alínea a) do n.º 1 do artigo 41.º;
+
+b) Tenham a situação fiscal regularizada;
+
+c) Pratiquem exclusivamente operações sujeitas e não isentas ou isentas com direito à dedução, sem prejuízo da realização de operações imobiliárias ou financeiras que tenham caráter meramente acessório;
+
+d) Não beneficiem, à data em que a opção produza efeitos, de diferimento do pagamento do IVA relativo a anteriores importações.
+
+9 - A forma e prazo de exercício da opção prevista no número anterior são reguladas por portaria do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 200.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672)
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 119.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

@@ -4,7 +4,7 @@
 
 2 - No caso previsto no número anterior e na falta do pagamento no prazo aí estabelecido, é extraída, pela Direcção-Geral dos Impostos, certidão de dívida nos termos e para os efeitos do disposto no artigo 88.º do Código de Procedimento e de Processo Tributário.
 
-3 - O pagamento do imposto devido pelas importações de bens é efectuado junto dos serviços aduaneiros competentes, de acordo com as regras previstas na regulamentação comunitária aplicável aos direitos de importação, salvo nas situações em que, mediante a prestação de garantia, seja concedido o diferimento do pagamento, caso em que este é efectuado:
+3 - Sem prejuízo do disposto no n.º 8 do artigo anterior, o pagamento do imposto devido pelas importações de bens é efetuado junto dos serviços aduaneiros competentes, de acordo com as regras previstas na regulamentação comunitária aplicável aos direitos de importação, salvo nas situações em que, mediante a prestação de garantia, seja concedido o diferimento do pagamento, caso em que este é efetuado:
 
 a) No prazo de 60 dias contados da data do registo de liquidação, quando o diferimento for concedido isoladamente para cada montante de imposto objecto daquele registo;
 
@@ -21,5 +21,7 @@ b) Até ao 15.º dia do 2.º mês seguinte aos períodos de globalização do re
 8 - A prestação e utilização da garantia prevista no n.º 4 obedece às regras a estabelecer em portaria do membro do Governo responsável pela área das finanças.
 
 9 - Em caso de incumprimento, e independentemente da instauração de processo de execução fiscal nos termos da lei, é retirada ao devedor a faculdade de utilização da garantia referida no n.º 4, durante o período de um ano, sem prejuízo da possibilidade de recorrer às garantias previstas no n.º 3.
+
+> Alterado pelo/a Artigo 200.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 249/2009 - Diário da República n.º 185/2009, Série I de 2009-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2009-490420), em vigor a partir de 2009-09-24, produz efeitos a partir de 2009-01-01

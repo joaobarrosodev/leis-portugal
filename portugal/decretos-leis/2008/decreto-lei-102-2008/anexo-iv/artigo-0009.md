@@ -6,7 +6,7 @@ Estão isentas do imposto:
 
 2) As prestações de serviços médicos e sanitários e as operações com elas estreitamente conexas efectuadas por estabelecimentos hospitalares, clínicas, dispensários e similares;
 
-3) As prestações de serviços efectuadas no exercício da sua actividade por protésicos dentários;
+3) As prestações de serviços efetuadas no exercício da sua atividade por protésicos dentários bem como as transmissões de próteses dentárias efetuadas por dentistas e protésicos dentários;
 
 4) As transmissões de órgãos, sangue e leite humanos;
 
@@ -109,6 +109,8 @@ c) Ensino de ballet e de música;
 36) Os serviços de alimentação e bebidas fornecidos pelas entidades patronais aos seus empregados;
 
 37) As actividades das empresas públicas de rádio e televisão que não tenham carácter comercial.
+
+> Alterado pelo/a Artigo 200.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 142.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
