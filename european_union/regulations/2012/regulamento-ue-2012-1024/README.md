@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-11-14 | Regulamento (UE) n. ° 1024/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012 |
 | 2014-01-17 | DIRETIVA 2013/55/UE |
 | 2014-06-17 | DIRETIVA 2014/60/UE e mais 1 ato |
+| 2017-01-01 | REGULAMENTO (UE) 2016/1628 |
