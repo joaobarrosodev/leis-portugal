@@ -4,4 +4,6 @@
 
 2 - A constituição ou a participação nos entes previstos no presente capítulo está sujeita ao visto prévio do Tribunal de Contas, independentemente do valor associado ao ato.
 
-3 - Aos entes previstos nos números anteriores é aplicável, com as devidas adaptações, o disposto nos artigos 53.º a 55.º
+3 - Aos entes previstos nos números anteriores é aplicável, com as devidas adaptações, o disposto nos artigos 53.º a 55.º, sem prejuízo do estabelecido no n.º 3 do artigo 59.º
+
+> Alterado pelo/a Artigo 256.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
