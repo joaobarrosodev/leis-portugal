@@ -32,7 +32,7 @@ n) «Organismo de controlo e certificação acreditado», a entidade reconhecida
 
 o) «Parcela de referência», a porção contínua de terreno homogéneo com limites estáveis agronómica e geograficamente, com uma identificação única conforme registado no iSIP, classificada em função da categoria de ocupação de solo;
 
-p) «Período de retenção», o período durante o qual os animais têm que ser mantidos na exploração agrícola, compreendido entre 1 de fevereiro e 31 de julho, para os bovinos, e 1 de fevereiro e 31 de maio, para ovinos e caprinos;
+p) 'Período de retenção', o período durante o qual os animais têm que ser mantidos na exploração agrícola, compreendido entre 1 de janeiro e 30 de abril de cada ano, para os bovinos, ovinos e caprinos.
 
 q) «Prados e pastagens permanentes», as superfícies ocupadas com erva ou outras forrageiras herbáceas, quer semeadas quer espontâneas, por um período igual ou superior a cinco anos e que não estejam incluídas no sistema de rotação da exploração e as superfícies ocupadas com vegetação arbustiva;
 
@@ -47,5 +47,7 @@ u) «Superfície forrageira», as subparcelas destinadas à alimentação animal
 v) 'Superfície forrageira elegível', as subparcelas destinadas à alimentação animal ocupadas por culturas forrageiras temporárias, prados e pastagens permanentes sem predominância de vegetação arbustiva, superfícies em sobcoberto de sobreiros para produção de cortiça utilizadas para pastoreio e, no caso da Agricultura Biológica, os prados e pastagens permanentes prática local;
 
 w) «Terras aráveis», as subparcelas cultivadas para produção vegetal ou as disponíveis para produção vegetal, ainda que se encontrem em pousio.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 338-A/2016 - Diário da República n.º 248/2016, 2º Suplemento, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/338-a-2016-105643559), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21
