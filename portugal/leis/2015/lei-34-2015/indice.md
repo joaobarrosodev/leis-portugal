@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — NOVO ESTATUTO DAS ESTRADAS DA REDE RODOVIÁRIA NACIONAL](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais

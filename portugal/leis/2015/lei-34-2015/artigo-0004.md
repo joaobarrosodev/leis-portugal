@@ -6,8 +6,10 @@
 
 3 - Aos procedimentos pendentes para apreciação e decisão final aplica-se o disposto no Estatuto, aprovado em anexo à presente lei.
 
-4 - A administração rodoviária procede, no prazo de um ano a contar da data da entrada em vigor da presente lei, ao levantamento dos acessos existentes nas estradas sob sua administração, e promove relativamente às situações de inexistência de título administrativo a respetiva regularização.
+4 - A administração rodoviária procede, no prazo de um ano a contar da data da entrada em vigor do Orçamento do Estado para 2017, ao levantamento dos acessos existentes nas estradas sob sua administração e promove, relativamente às situações de inexistência de título administrativo, a respetiva regularização, sem que tal possa constituir custos administrativos para os titulares dos imóveis onde se localizam os acessos a regularizar.
 
 5 - A regularização da implantação dos acessos é feita nos termos do Estatuto, aprovado em anexo à presente lei.
 
 6 - A não regularização dos acessos no prazo de um ano a contar da notificação para o efeito constitui contraordenação punível com coima de (euro) 500 a (euro) 2500, quando praticada por pessoas singulares, e de (euro) 1000 a (euro) 5000, quando praticada por pessoas coletivas.
+
+> Alterado pelo/a Artigo 259.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
