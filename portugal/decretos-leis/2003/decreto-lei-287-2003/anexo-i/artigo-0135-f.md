@@ -1,0 +1,11 @@
+###### Artigo 135.º-F — Taxa
+
+1 - Ao valor tributável determinado nos termos do artigo 135.º-C e após aplicação das deduções aí previstas, quando existam, é aplicada a taxa de 0,4 % às pessoas coletivas e de 0,7 % às pessoas singulares e heranças indivisas.
+
+2 - Ao valor tributável, determinado nos termos do n.º 1 do artigo 135.º-C, superior a um milhão de euros, ou o dobro deste valor quando seja exercida a opção prevista no n.º 1 do artigo 135.º-D, é aplicada a taxa marginal de 1 %, quando o sujeito passivo seja uma pessoa singular.
+
+3 - O valor dos prédios detidos por pessoas coletivas afetos a uso pessoal dos titulares do respetivo capital, dos membros dos órgãos sociais ou de quaisquer órgãos de administração, direção, gerência ou fiscalização ou dos respetivos cônjuges, ascendentes e descendentes, fica sujeito à taxa de 0,7 %, sendo sujeito à taxa marginal de 1 % para a parcela do valor que exceda um milhão de euros.
+
+4 - Para os prédios que sejam propriedade de entidades sujeitas a um regime fiscal mais favorável, a que se refere o n.º 1 do artigo 63.º-D da Lei Geral Tributária, a taxa é de 7,5 %.
+
+> Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

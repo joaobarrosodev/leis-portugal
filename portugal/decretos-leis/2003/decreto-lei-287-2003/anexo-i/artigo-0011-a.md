@@ -6,7 +6,7 @@
 
 3 - O rendimento referido no n.º 1 é determinado individualmente sempre que, no ano do pedido da isenção, o sujeito passivo já não integre o agregado familiar a que se refere o número anterior.
 
-4 - As isenções a que se refere o n.º 1 são automáticas, sendo reconhecidas oficiosamente e com uma periodicidade anual pela Autoridade Tributária e Aduaneira, a partir da data da aquisição dos prédios ou da data da verificação dos respetivos pressupostos.
+4 - As isenções a que se refere o n.º 1 são automáticas, nelas não se incluindo os prédios pertencentes a sujeitos passivos não residentes, sendo reconhecidas oficiosamente e com uma periodicidade anual pela Autoridade Tributária e Aduaneira, a partir da data de aquisição dos prédios ou da data da verificação dos respetivos pressupostos.
 
 5 - O não cumprimento atempado, pelo sujeito passivo ou pelos membros do seu agregado familiar, das suas obrigações declarativas em sede de IRS e de IMI, determina a não atribuição das isenções previstas no n.º 1.
 
@@ -17,5 +17,7 @@
 8 - Para efeitos do disposto no presente artigo, considera-se prédio ou parte de prédio urbano afeto à habitação própria e permanente do sujeito passivo ou do seu agregado familiar aquele no qual esteja fixado o respetivo domicílio fiscal.
 
 9 - Sem prejuízo do disposto no número anterior, o sujeito passivo que, a 31 de dezembro do ano a que respeita o imposto, se encontre a residir em lar de terceira idade pode beneficiar da isenção prevista no presente artigo, efetuando até aquela data prova, junto da Autoridade Tributária e Aduaneira, de que o prédio ou parte de prédio urbano em causa antes constituía a sua habitação própria e permanente.
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Aditado pelo/a Artigo 162.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31

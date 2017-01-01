@@ -38,7 +38,7 @@ c) Não terem sido neles praticadas as operações silvícolas mínimas necessá
 
 13 - (Revogado.)
 
-14 - No caso de as deliberações compreenderem zonas delimitadas de freguesias ou prédios individualmente considerados, das comunicações referidas no número anterior deve constar a indicação dos artigos matriciais dos prédios abrangidos, bem como o número de identificação fiscal dos respectivos titulares.
+14 - As deliberações da assembleia municipal referidas no presente artigo devem ser comunicadas à Autoridade Tributária e Aduaneira, por transmissão eletrónica de dados, para vigorarem no ano seguinte, aplicando-se a taxa mínima referida na alínea c) do n.º 1, caso as comunicações não sejam recebidas até 31 de dezembro.
 
 15 - Para efeitos da aplicação da taxa do IMI prevista no n.º 3, a identificação dos prédios ou fracções autónomas em ruínas compete às câmaras municipais e deve ser comunicada à Direcção-Geral dos Impostos, nos termos e prazos referidos no n.º 13.
 
@@ -47,6 +47,8 @@ c) Não terem sido neles praticadas as operações silvícolas mínimas necessá
 17 - O disposto no n.º 4 não se aplica aos prédios que sejam propriedade de pessoas singulares.
 
 18 - Os municípios abrangidos por programa de apoio à economia local, ao abrigo da Lei n.º 43/2012, de 28 de agosto, ou programa de ajustamento municipal, ao abrigo da Lei n.º 53/2014, de 25 de agosto, alterada pela Lei n.º 69/2015, de 16 de julho, podem determinar que a taxa máxima do imposto municipal prevista na alínea c) do n.º 1, seja de 0,5 /prct., com fundamento na sua indispensabilidade para cumprir os objetivos definidos nos respetivos planos ou programas.
+
+> Alterado pelo/a Artigo 218.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 161.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

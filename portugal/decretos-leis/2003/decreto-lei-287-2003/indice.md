@@ -458,7 +458,59 @@
 
 [Artigo 135.º — Avaliação de prédio em regime de propriedade horizontal](anexo-i/artigo-0135.md)
 
-### Capítulo XV — Disposições diversas
+### Capítulo XV — Adicional ao imposto municipal sobre imóveis
+
+> Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
+#### Secção I — Incidência
+
+> Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
+[Artigo 135.º-A — Incidência subjetiva](anexo-i/artigo-0135-a.md)
+
+[Artigo 135.º-B — Incidência objetiva](anexo-i/artigo-0135-b.md)
+
+#### Secção II — Valor tributável
+
+> Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
+[Artigo 135.º-C — Regras de determinação do valor tributável](anexo-i/artigo-0135-c.md)
+
+[Artigo 135.º-D — Sujeitos passivos casados ou em união de facto](anexo-i/artigo-0135-d.md)
+
+[Artigo 135.º-E — Heranças indivisas](anexo-i/artigo-0135-e.md)
+
+#### Secção III — Taxa
+
+> Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
+[Artigo 135.º-F — Taxa](anexo-i/artigo-0135-f.md)
+
+#### Secção IV — Liquidação e Pagamento
+
+> Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
+[Artigo 135.º-G — Forma e prazo da liquidação](anexo-i/artigo-0135-g.md)
+
+[Artigo 135.º-H — Pagamento](anexo-i/artigo-0135-h.md)
+
+#### Secção V — Disposições relativas a impostos de rendimento
+
+> Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
+[Artigo 135.º-I — Dedução em IRS](anexo-i/artigo-0135-i.md)
+
+[Artigo 135.º-J — Dedução em IRC](anexo-i/artigo-0135-j.md)
+
+#### Secção VI — Outras disposições
+
+> Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
+[Artigo 135.º-K — Situações especiais](anexo-i/artigo-0135-k.md)
+
+### Capítulo XVI — Disposições diversas
+
+> Alterado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 [Artigo 136.º — Serviço de finanças competente](anexo-i/artigo-0136.md)
 
