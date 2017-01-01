@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-04-27 | Directiva2006/32/CE do Parlamento Europeu e do Conselho, de 5 de Abril de 2006 |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
 | 2014-06-05 | Diretiva 2012/27/UE |
+| 2017-01-01 | leis-portugal (ato por identificar) |

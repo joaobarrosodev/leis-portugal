@@ -1,9 +1,0 @@
-### 2.1. Dados e métodos baseados em medições
-
-As facturas detalhadas de consumo de energia constituem a base de medição de um período representativo anterior à introdução da medida de melhoria da eficiência energética. Tais facturas podem seguidamente ser comparadas com facturas detalhadas do consumo no período posterior à introdução e utilização da medida, também num período de tempo representativo. Os resultados deverão ser comparados com um grupo de controlo (grupo não participante), se possível, ou então ser normalizados conforme descrito no ponto 1.2.
-
-O consumo de diferentes tipos de energia (por exemplo electricidade, gás ou gasóleo de aquecimento) pode ser medido através da comparação dos dados das vendas de retalhistas ou distribuidores, obtidos antes da introdução das medidas de melhoria da eficiência energética, com os dados das vendas registados depois da introdução da medida. Poderá utilizar‐se um grupo de controlo ou proceder‐se à normalização dos dados.
-
-O desempenho dos equipamentos e aparelhos pode ser calculado com base em informações obtidas directamente do fabricante. Os dados sobre a venda de equipamentos e aparelhos podem geralmente ser obtidos através dos retalhistas. Poderão também ser efectuados levantamentos e medições. Os dados acessíveis podem ser comparados com os dados relativos às vendas, a fim de determinar o valor das economias de energia. Ao utilizar‐se este método, deverá proceder‐se a correcções em função de quaisquer alterações na forma de utilização dos equipamentos ou aparelhos.
-
-O consumo de energia de um edifício ou instalação pode ser totalmente monitorizado a fim de registar a procura de energia antes e depois da introdução de uma medida de melhoria da eficiência energética. Factores importantes (por exemplo, processo de produção, equipamento especial, instalações de aquecimento) podem ser medidos de forma mais precisa.
