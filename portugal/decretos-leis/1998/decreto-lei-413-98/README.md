@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-10-01 | Lei n.º 75-A/2014 |
 | 2016-07-02 | Decreto-Lei n.º 36/2016 |
 | 2016-10-12 | Decreto-Lei n.º 64/2016 |
+| 2017-01-01 | Lei n.º 42/2016 |

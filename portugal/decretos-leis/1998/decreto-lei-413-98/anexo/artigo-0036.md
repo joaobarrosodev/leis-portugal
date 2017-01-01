@@ -10,7 +10,7 @@ a) Situações tributárias de especial complexidade resultante, nomeadamente, d
 
 b) Quando, na acção de inspecção, se apure ocultação dolosa de factos ou rendimentos;
 
-c) Nos casos em que a administração tributária tenha necessidade de recorrer aos instrumentos de assistência mútua e cooperação administrativa internacional;
+c) (Revogada);
 
 d) Outros motivos de natureza excecional, mediante autorização fundamentada do diretor-geral da Autoridade Tributária e Aduaneira.
 
@@ -24,9 +24,13 @@ b) Em caso de oposição às diligências de inspeção pelo sujeito passivo com
 
 c) Seja instaurado processo de inquérito criminal sem que seja feita a liquidação dos impostos em dívida, mantendo-se a suspensão até ao arquivamento ou trânsito em julgado da sentença.
 
+d) A administração tributária tenha necessidade de recorrer aos instrumentos de assistência mútua e cooperação administrativa internacional, mantendo-se a suspensão pelo prazo de 12 meses.
+
 6 - Caso se verifique alguma das situações referidas no número anterior, deve o sujeito passivo ser notificado do início da data de suspensão.
 
 7 - O decurso do prazo do procedimento de inspeção determina o fim dos atos externos de inspeção, não afetando, porém, o direito à liquidação dos tributos.
+
+> Alterado pelo/a Artigo 233.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
