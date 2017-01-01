@@ -6,4 +6,6 @@
 
 3 - À retribuição devida por trabalho noturno prestado por trabalhadores das entidades referidas no n.º 1 é aplicável o regime previsto para a remuneração do trabalho noturno prestado por trabalhadores em funções públicas, nos termos do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela Lei n.º 59/2008, de 11 de setembro.
 
-4 - O regime fixado no presente artigo tem natureza imperativa, prevalecendo sobre quaisquer outras normas, especiais ou excecionais, em contrário e sobre instrumentos de regulamentação coletiva de trabalho, não podendo ser afastado ou modificado pelos mesmos, com exceção do que se encontrar estabelecido na Lei do Orçamento do Estado.
+4 - [Revogado.]
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
