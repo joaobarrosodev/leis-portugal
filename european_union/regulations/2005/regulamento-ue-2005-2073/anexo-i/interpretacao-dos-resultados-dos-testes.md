@@ -1,8 +1,8 @@
 #### Interpretação dos resultados dos testes
 
-Os limites indicados referem-se a cada unidade de amostra testada, salvo no caso dos testes de *E. coli* em moluscos bivalves vivos e equinodermes, tunicados e gastrópodes vivos, em que o limite se refere a uma amostra colectiva.
+Os limites indicados referem-se a cada unidade de amostra testada.
 
-Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^7^](http://publications.europa.eu/resource/cellar/835444dc-fc83-11e3-831f-01aa75ed71a1.0013.02/DOC_3#E0030)).
+Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^7^](http://publications.europa.eu/resource/cellar/d6491f9d-bc98-44b4-ae65-24fa74c7cf3c.0014.02/DOC_1#E0030)).
 
 *L. monocytogenes* em alimentos prontos para consumo destinados a lactentes e a fins medicinais específicos:
 
@@ -16,7 +16,17 @@ Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^
 
 — insatisfatória, se for detectada a presença da bactéria em qualquer uma das unidades da amostra.
 
-*L. monocytogenes* noutros alimentos prontos para consumo e *E. coli* em moluscos bivalves vivos:
+*L. monocytogenes* noutros alimentos prontos para consumo:
+
+— satisfatória, se todos os valores observados forem ≤ ao limite,
+
+— insatisfatória, se qualquer dos valores for > ao limite.
+
+*E. coli* em moluscos bivalves vivos e equinodermes, tunicados e gastrópodes marinhos vivos:
+
+— satisfatória, se todos os cinco valores observados forem ≤ 230 NMP/100 g de carne e de líquido intravalvar ou se um dos cinco valores observados for > 230 NMP/100 g de carne e de líquido intravalvar, mas ≤ 700 NMP/100 g de carne e de líquido intravalvar,
+
+— insatisfatória, se qualquer dos cinco valores observados for > 700 NMP/100 g de carne e de líquido intravalvar ou se pelo menos dois dos cinco valores observados forem > 230 NMP/100 g de carne e de líquido intravalvar.
 
 — satisfatória, se todos os valores observados forem < ao limite,
 

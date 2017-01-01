@@ -68,16 +68,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/835444dc-fc83-11e3-831f-01aa75ed71a1.0013.02/DOC_3#src.E0001)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22.
+> () JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/835444dc-fc83-11e3-831f-01aa75ed71a1.0013.02/DOC_3#src.E0002)) JO L 139 de 30.4.2004, p. 206. Rectificação no JO L 226 de 25.6.2004, p. 83.
+> () JO L 139 de 30.4.2004, p. 206. Rectificação no JO L 226 de 25.6.2004, p. 83.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/835444dc-fc83-11e3-831f-01aa75ed71a1.0013.02/DOC_3#src.E0003)) JO L 229 de 30.8.1980, p. 1.
+> () JO L 229 de 30.8.1980, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/835444dc-fc83-11e3-831f-01aa75ed71a1.0013.02/DOC_3#src.E0004)) JO L 175 de 4.7.1991, p. 35.
+> () JO L 175 de 4.7.1991, p. 35.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/835444dc-fc83-11e3-831f-01aa75ed71a1.0013.02/DOC_3#src.E0005)) JO L 91 de 7.4.1999, p. 29.
+> () JO L 91 de 7.4.1999, p. 29.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/835444dc-fc83-11e3-831f-01aa75ed71a1.0013.02/DOC_3#src.E0006)) Ver página 16 do presente Jornal Oficial.
+> ([^1^](http://publications.europa.eu/resource/cellar/d6491f9d-bc98-44b4-ae65-24fa74c7cf3c.0014.02/DOC_1#src.E0006)) Ver página 16 do presente Jornal Oficial.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/835444dc-fc83-11e3-831f-01aa75ed71a1.0013.02/DOC_3#src.E0030)) Os resultados dos testes podem também ser utilizados para verificar a eficácia dos princípios de análise dos perigos e de pontos de controlo críticos ou das boas práticas de higiene nos processos.
+> ([^2^](http://publications.europa.eu/resource/cellar/d6491f9d-bc98-44b4-ae65-24fa74c7cf3c.0014.02/DOC_1#src.E0030)) Os resultados dos testes podem também ser utilizados para verificar a eficácia dos princípios de análise dos perigos e de pontos de controlo críticos ou das boas práticas de higiene nos processos.
