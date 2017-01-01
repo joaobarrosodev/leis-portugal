@@ -38,7 +38,7 @@ g) no caso de contratos relativos a imóveis, após prospeção do mercado local
 
 h) no caso de contratos relativos a uma das seguintes situações:
 
-i) representação jurídica por um advogado na aceção do artigo 1.º da Diretiva 77/249/CEE ([^13^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0013)) do Conselho em processos de arbitragem, conciliação ou judiciais,
+i) representação jurídica por um advogado na aceção do artigo 1.º da Diretiva 77/249/CEE ([^6^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0006)) do Conselho em processos de arbitragem, conciliação ou judiciais,
 
 ii) no aconselhamento jurídico prestado em preparação de qualquer dos processos acima referidos ou quando haja indícios concretos e uma grande probabilidade de a questão à qual o aconselhamento diz respeito se tornar o objeto desses processos, desde que o aconselhamento seja prestado por um advogado, na aceção do artigo 1.º da Diretiva 77/249/CEE,
 
@@ -48,11 +48,11 @@ iv) em serviços de certificação e autenticação de documentos que devam ser 
 
 i) no caso dos contratos que sejam declarados secretos, ou cuja execução deva ser acompanhada de medidas especiais de segurança, nos termos das disposições administrativas em vigor, ou quando a proteção dos interesses essenciais da União assim o exigir, desde que os interesses essenciais em causa não possam ser assegurados por outras medidas; estas medidas podem consistir em requisitos de proteção do carácter confidencial das informações que a entidade adjudicante disponibiliza no procedimento de contratação;
 
-j) no caso de serviços financeiros ligados à emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros, na aceção da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0014)), bem como no caso de serviços prestados por bancos centrais e de operações realizadas com o Fundo Europeu de Estabilidade Financeira e com o Mecanismo Europeu de Estabilidade;
+j) no caso de serviços financeiros ligados à emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros, na aceção da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0007)), bem como no caso de serviços prestados por bancos centrais e de operações realizadas com o Fundo Europeu de Estabilidade Financeira e com o Mecanismo Europeu de Estabilidade;
 
 k) no caso de empréstimos, relacionados ou não com a emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros;
 
-l) no caso da aquisição de redes públicas de comunicações e serviços de comunicações eletrónicas, na aceção da Diretiva 2002/21/CE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0015));
+l) no caso da aquisição de redes públicas de comunicações e serviços de comunicações eletrónicas, na aceção da Diretiva 2002/21/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0008));
 
 m) serviços prestados por uma organização internacional, quando esta não puder participar em procedimentos concorrenciais nos termos dos seus estatutos ou ato de estabelecimento.
 

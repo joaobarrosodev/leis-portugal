@@ -24,7 +24,7 @@ d) para os contratos de serviços referidos no anexo XIV da Diretiva 2014/24/UE;
 
 e) para serviços de investigação e desenvolvimento que não os abrangidos pelos códigos do CPV 73000000-2 a 73120000-9, 73300000-5, 73420000-2 e 73430000-5, exceto aqueles cujos resultados se destinem exclusivamente à entidade adjudicante para utilização no exercício da sua própria atividade ou exceto se a prestação do serviço for inteiramente remunerada pela referida autoridade;
 
-f) para os contratos de serviços para a aquisição, desenvolvimento, produção ou coprodução de materiais de programas destinados a serviços de comunicação social audiovisuais ou radiofónicos, conforme definido na Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0016)) ou contratos de tempo de antena ou de fornecimento de programas.
+f) para os contratos de serviços para a aquisição, desenvolvimento, produção ou coprodução de materiais de programas destinados a serviços de comunicação social audiovisuais ou radiofónicos, conforme definido na Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0009)) ou contratos de tempo de antena ou de fornecimento de programas.
 
 2. Uma proposta é considerada irregular em qualquer dos seguintes casos:
 

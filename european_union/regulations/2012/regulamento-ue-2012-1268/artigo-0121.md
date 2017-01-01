@@ -8,7 +8,7 @@
 
 2. Os contratos de fornecimento têm por objeto a compra, locação financeira, locação ou locação-venda, com ou sem opção de compra, de produtos. Um contrato de fornecimento pode incluir, a título acessório, as operações de montagem e instalação.
 
-3. Os contratos de empreitada de obras têm por objeto quer a execução, quer conjuntamente a conceção e execução de trabalhos ou de obras relativos a uma das atividades mencionadas no anexo II da Diretiva 2014/24/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0011)), ou a realização, por qualquer meio, de uma obra que responda às necessidades especificadas pela entidade adjudicante que exerça uma influência decisiva sobre o tipo ou a conceção da obra.
+3. Os contratos de empreitada de obras têm por objeto quer a execução, quer conjuntamente a conceção e execução de trabalhos ou de obras relativos a uma das atividades mencionadas no anexo II da Diretiva 2014/24/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0004)), ou a realização, por qualquer meio, de uma obra que responda às necessidades especificadas pela entidade adjudicante que exerça uma influência decisiva sobre o tipo ou a conceção da obra.
 
 Por «obra», deve entender-se o resultado de um conjunto de trabalhos de construção ou de engenharia civil destinado a desempenhar, por si só, uma função económica ou técnica.
 
@@ -18,7 +18,7 @@ Por «obra», deve entender-se o resultado de um conjunto de trabalhos de constr
 
 Um contrato que abranja um tipo de contratação (obras, fornecimentos ou serviços) e concessões (obras ou serviços) deve ser adjudicado nos termos das disposições aplicáveis aos contratos públicos.
 
-6. Quaisquer referências a nomenclaturas no contexto da contratação pública são feitas utilizando o «Vocabulário Comum para os Contratos Públicos (CPV)», conforme estabelecido pelo Regulamento (CE) n.º 2195/2002 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0012)).
+6. Quaisquer referências a nomenclaturas no contexto da contratação pública são feitas utilizando o «Vocabulário Comum para os Contratos Públicos (CPV)», conforme estabelecido pelo Regulamento (CE) n.º 2195/2002 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0005)).
 
 7. Para efeitos de apresentação da proposta ou do pedido de participação, a entidade adjudicante não pode exigir que um agrupamento de operadores económicos adote uma determinada forma jurídica, mas o agrupamento selecionado pode ser obrigado a adotar uma forma jurídica determinada uma vez que lhe seja adjudicado o contrato, na medida em que tal seja necessário para a boa execução do mesmo.
 

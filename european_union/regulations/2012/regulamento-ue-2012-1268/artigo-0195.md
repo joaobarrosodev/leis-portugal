@@ -20,7 +20,7 @@ d) Garantia da proteção dos dados pessoais em conformidade com os requisitos d
 
 Para efeitos do terceiro parágrafo, alínea c), o gestor orçamental competente só examina o conteúdo das candidaturas findo o prazo previsto para a sua apresentação.
 
-O gestor orçamental competente pode exigir que as propostas apresentadas por via eletrónica sejam acompanhadas de uma assinatura eletrónica tecnicamente avançada, na aceção da Diretiva 1999/93/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0019)).
+O gestor orçamental competente pode exigir que as propostas apresentadas por via eletrónica sejam acompanhadas de uma assinatura eletrónica tecnicamente avançada, na aceção da Diretiva 1999/93/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0012)).
 
 2. Sempre que o gestor orçamental competente autoriza a apresentação das candidaturas por via eletrónica, os instrumentos utilizados, bem como as suas especificações técnicas, devem assumir uma natureza não discriminatória, estar disponíveis em geral e ser compatíveis com as tecnologias de informação e comunicação geralmente utilizadas. As informações relativas às especificações necessárias para a apresentação dos pedidos, incluindo a cifragem, são colocadas à disposição dos requerentes.
 

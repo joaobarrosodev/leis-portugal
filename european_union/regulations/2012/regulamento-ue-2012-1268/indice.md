@@ -876,40 +876,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0001)) JO L 298 de 26.10.2012, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0001)) JO L 130 de 31.5.2000, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0002)) JO L 248 de 16.9.2002, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0002)) JO L 209 de 2.8.1997, p. 6.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0003)) JO L 357 de 31.12.2002, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0003)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0004)) JO L 134 de 30.4.2004, p. 114.
+> ([^4^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0004)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE, (JO L 94 de 28.3.2014, p. 65).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0005)) JO L 163 de 23.6.2007, p. 17.
+> ([^5^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0005)) Regulamento (CE) n.º 2195/2002 do Parlamento Europeu e do Conselho, de 5 de novembro de 2002, relativo ao Vocabulário Comum para os Contratos Públicos (CPV) (JO L 340 de 16.12.2002, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0006)) JO L 48 de 23.2.2011, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0006)) Diretiva 77/249/CEE do Conselho, de 22 de março de 1977, tendente a facilitar o exercício efetivo da livre prestação de serviços pelos advogados (JO L 78 de 26.3.1977, p. 17).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0007)) JO L 347 de 11.12.2006, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0007)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0008)) JO L 130 de 31.5.2000, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0008)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0009)) JO L 209 de 2.8.1997, p. 6.
+> ([^9^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0009)) Diretiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Diretiva «Serviços de Comunicação Social Audiovisual» (JO L 95 de 15.4.2010, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0010)) JO L 8 de 12.1.2001, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0010)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0011)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE, (JO L 94 de 28.3.2014, p. 65).
+> ([^11^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0011)) Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativo à participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS), que revoga o Regulamento (CE) n.º 761/2001 e as Decisões 2001/681/CE e 2006/193/CE da Comissão (JO L 342 de 22.12.2009, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0012)) Regulamento (CE) n.º 2195/2002 do Parlamento Europeu e do Conselho, de 5 de novembro de 2002, relativo ao Vocabulário Comum para os Contratos Públicos (CPV) (JO L 340 de 16.12.2002, p. 1).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0013)) Diretiva 77/249/CEE do Conselho, de 22 de março de 1977, tendente a facilitar o exercício efetivo da livre prestação de serviços pelos advogados (JO L 78 de 26.3.1977, p. 17).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0014)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0015)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
-
-> ([^16^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0016)) Diretiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Diretiva «Serviços de Comunicação Social Audiovisual» (JO L 95 de 15.4.2010, p. 1).
-
-> ([^17^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0017)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
-
-> ([^18^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0018)) Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativo à participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS), que revoga o Regulamento (CE) n.º 761/2001 e as Decisões 2001/681/CE e 2006/193/CE da Comissão (JO L 342 de 22.12.2009, p. 1).
-
-> ([^19^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#src.E0019)) JO L 13 de 19.1.2000, p. 12.
+> ([^12^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0012)) JO L 13 de 19.1.2000, p. 12.

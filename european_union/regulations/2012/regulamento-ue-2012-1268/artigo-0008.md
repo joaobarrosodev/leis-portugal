@@ -4,7 +4,7 @@ Contribuições dos Estados-Membros para programas de investigação
 
 (Artigo 21.º, n.º 2, alínea a), do Regulamento Financeiro)
 
-1. As contribuições dos Estados-Membros para o financiamento de certos programas complementares de investigação, previstas no artigo 5.º do Regulamento (CE, Euratom) n.º 1150/2000 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/109b7282-f0ec-42e5-bb38-7652c84577a8.0015.02/DOC_1#E0008)), são pagas:
+1. As contribuições dos Estados-Membros para o financiamento de certos programas complementares de investigação, previstas no artigo 5.º do Regulamento (CE, Euratom) n.º 1150/2000 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0f93c920-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0001)), são pagas:
 
 a) Até um máximo de sete duodécimos do montante inscrito no orçamento, impreterivelmente até 31 de janeiro do exercício em curso;
 
