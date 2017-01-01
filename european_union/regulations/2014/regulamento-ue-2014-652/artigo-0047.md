@@ -6,6 +6,6 @@ A Diretiva 2000/29/CE é alterada do seguinte modo:
 
 2) É inserido o seguinte artigo:
 
-Os Estados-Membros preveem que qualquer pessoa que tenha conhecimento da presença de uma praga enumerada no anexo I ou no anexo II ou de uma praga abrangida por uma medida nos termos do artigo 16.º, n.º 2 ou n.º 3, ou que tenha razões para suspeitar dessa presença, notifica, por escrito, a autoridade competente num prazo de dez dias de calendário e, se a autoridade competente o solicitar, fornece a informação em seu poder sobre essa presença.»;
+Os Estados-Membros preveem que qualquer pessoa que tome conhecimento da presença de uma praga enumerada no anexo I ou no anexo II ou de uma praga abrangida por uma medida nos termos do artigo 16.º, n.º 2 ou n.º 3, ou que tenha razões para suspeitar dessa presença, notifica imediatamente a autoridade competente e, se a autoridade competente o solicitar, fornece a informação em seu poder sobre essa presença. Se a notificação não tiver sido apresentada por escrito, a autoridade competente regista-a oficialmente.»;
 
 3) São suprimidos os artigos 22.º a 26.º.
