@@ -28,6 +28,8 @@ Porto Santo - 1%;
 
 Póvoa de Varzim - 21%;
 
+Açores - 3 %.
+
 Bancas duplas:
 
 Algarve - 15%;
@@ -48,6 +50,8 @@ Porto Santo - 2,5%;
 
 Póvoa de Varzim - 35%;
 
+Açores - 4,5 %.
+
 B) Jogos não bancados - quanto ao apuramento da receita cobrada dos pontos, proceder-se-á pela forma seguinte:
 
 Em cada mesa de jogo o produto da percentagem que constitui receita da empresa concessionária é obrigatoriamente anunciado em voz alta pelo pagador e só será lançado na caixa nela existente para esse fim depois de destacado de cadernetas fornecidas pela Inspecção-Geral de Jogos e inutilizados bilhetes que perfaçam importância igual à anunciada;
@@ -67,3 +71,5 @@ b) A Inspecção-Geral de Jogos fixa anualmente, de harmonia com as respectivas 
 c) O capital a qual se refere a alínea anterior é fixado em relação a cada máquina oferecida à exploração ou, a solicitação da concessionária, por grupos de máquinas, sendo, nesta última hipótese, o imposto devido em relação ao referido capital, ainda que não funcionem todas as máquinas do grupo respectivo.
 
 2 - Quando a Inspecção-Geral de Jogos o julge necessário, o registo das quantias que constituem receita da concessionária nos jogos não bancados será feito em máquinas de modelo a aprovar pela Inspecção-Geral de Jogos, dispensando-se, neste caso, a utilização de cadernetas.
+
+> Alterado pelo/a Artigo 246.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
