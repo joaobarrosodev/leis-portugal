@@ -56,24 +56,12 @@
 
 ## ANEXO III
 
-[Infracções](anexo-iii/infraccoes.md)
+[1. Grupos de infrações ao Regulamento (CE) n.º 561/2006](anexo-iii/1-grupos-de-infracoes-ao-regulamento-ce-n-o-561-2006.md)
+
+[2. Grupos de infrações ao Regulamento (CE) n.º 165/2014 do Parlamento Europeu e do Conselho (^2^)(Tacógrafo)](anexo-iii/2-grupos-de-infracoes-ao-regulamento-ce-n-o-165-2014-do-parl.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/43764628-c0de-46a9-843b-37cfe656fa7f.0018.03/DOC_1#src.E0001)) JO C 241 de 28.9.2004, p. 65.
+> ([^1^](http://publications.europa.eu/resource/cellar/6d411be1-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0001)) JO L 42 de 23.2.1970, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/28/CE da Comissão (JO L 65 de 7.3.2006, p. 27).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/43764628-c0de-46a9-843b-37cfe656fa7f.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 20 de Abril de 2004 (JO C 104 E de 30.4.2004, p. 385), posição comum do Conselho de 9 de Dezembro de 2004 (JO C 63 E de 15.3.2005, p. 1) e posição do Parlamento Europeu de 13 de Abril de 2005 (JO C 33 E de 9.2.2006, p. 415). Resolução legislativa do Parlamento Europeu de 2 de Fevereiro de 2006 e decisão do Conselho de 2 de Fevereiro de 2006.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/43764628-c0de-46a9-843b-37cfe656fa7f.0018.03/DOC_1#src.E0003)) JO L 370 de 31.12.1985, p. 1. Regulamento alterado pela Directiva 2003/59/CE do Parlamento Europeu e do Conselho (JO L 226 de 10.9.2003, p. 4).
-
-> ([^4^](http://publications.europa.eu/resource/cellar/43764628-c0de-46a9-843b-37cfe656fa7f.0018.03/DOC_1#src.E0004)) JO L 370 de 31.12.1985, p. 8. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 432/2004 da Comissão (JO L 71 de 10.3.2004, p. 3).
-
-> ([^5^](http://publications.europa.eu/resource/cellar/43764628-c0de-46a9-843b-37cfe656fa7f.0018.03/DOC_1#src.E0005)) JO L 80 de 23.3.2002, p. 35.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/43764628-c0de-46a9-843b-37cfe656fa7f.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23; rectificação no JO L 269 de 19.10.1999, p. 45.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/43764628-c0de-46a9-843b-37cfe656fa7f.0018.03/DOC_1#src.E0007)) JO L 102 de 11.4.2006, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/43764628-c0de-46a9-843b-37cfe656fa7f.0018.03/DOC_1#src.E0008)) JO L 325 de 29.11.1988, p. 55. Directiva alterada pelo Regulamento (CE) n.º 2135/98 (JO L 274 de 9.10.1998, p. 1).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/43764628-c0de-46a9-843b-37cfe656fa7f.0018.03/DOC_1#src.E0009)) JO L 42 de 23.2.1970, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/28/CE da Comissão (JO L 65 de 7.3.2006, p. 27).
+> ([^2^](http://publications.europa.eu/resource/cellar/6d411be1-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 165/2014 do Parlamento Europeu e do Conselho, de 4 de fevereiro de 2014, relativo à utilização de tacógrafos nos transportes rodoviários, que revoga o Regulamento (CEE) n.º 3821/85 do Conselho relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários e que altera o Regulamento (CE) n.º 561/2006 do Parlamento Europeu e do Conselho relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários (JO L 60 de 28.2.2014, p. 1).
