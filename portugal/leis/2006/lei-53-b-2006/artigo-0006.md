@@ -2,9 +2,9 @@
 
 1 - O valor das pensões atribuídas pelo sistema de segurança social é actualizado anualmente com efeitos a partir do dia 1 de Janeiro de cada ano, tendo em conta os indicadores previstos no artigo 4.º
 
-2 - As pensões de valor igual ou inferior a uma vez e meia o valor do IAS são actualizadas de acordo com a regra prevista no n.º 1 do artigo 5.º
+2 - As pensões de valor igual ou inferior a duas vezes o valor do IAS são atualizadas de acordo com a regra prevista no n.º 1 do artigo 5.º
 
-3 - As pensões de valor compreendido entre uma vez e meia e seis vezes o valor do IAS são actualizadas de acordo com a seguinte regra:
+3 - As pensões de valor compreendido entre duas vezes e seis vezes o valor do IAS são atualizadas de acordo com a seguinte regra:
 
 a) Se a média do crescimento real do PIB for igual ou superior a 3%, a actualização corresponde ao IPC acrescido de 12,5% da taxa de crescimento real do PIB;
 
@@ -30,4 +30,4 @@ c) Se a média do crescimento real do PIB for inferior a 2%, a actualização co
 
 9 - A actualização anual das pensões consta de portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças e do trabalho e da solidariedade social.
 
-> Nota: [Artigo 5.º, Decreto-Lei n.º 74/2024 - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2024-891867280) A redação introduzida pelo Decreto-Lei n.º 74/2024, de 21 de outubro, aplica-se a todas as pessoas que passaram à situação de reformado ou pensionista no ano de 2024.
+> Alterado pelo/a Artigo 250.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
