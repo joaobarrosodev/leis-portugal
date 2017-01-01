@@ -18,6 +18,8 @@ d) Quando houver continuidade de aplicação do regime após a saída de uma ou 
 
 5 - Sem prejuízo do disposto no artigo 52.º, no caso em que a sociedade dominante de um grupo de sociedades (nova sociedade dominante) adquire o domínio de uma sociedade dominante de um outro grupo de sociedades (anterior sociedade dominante) e a nova sociedade dominante opte pela inclusão das sociedades pertencentes ao grupo da anterior sociedade dominante nos termos da subalínea 1) da alínea b) do n.º 7 do artigo 69.º, que preencham os requisitos previstos nos n.os 2, 3 e nas alíneas a), b) e d) a g) do n.º 4 do artigo 69.º, as quotas-partes dos prejuízos fiscais do grupo da anterior sociedade dominante imputáveis às sociedades que integrem o grupo da nova sociedade dominante são dedutíveis nos termos da alínea a) do n.º 1.
 
-6 - Na dedução dos prejuízos fiscais devem ser primeiramente deduzidos os apurados há mais tempo.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 199.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

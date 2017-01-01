@@ -22,11 +22,11 @@ a) Viaturas ligeiras de passageiros, motos e motociclos, afetos à exploração 
 
 b) Viaturas automóveis relativamente às quais tenha sido celebrado o acordo previsto no n.º 9) da alínea b) do n.º 3 do artigo 2.º do Código do IRS.
 
-7 - São tributados autonomamente à taxa de 10 % os encargos dedutíveis relativos a despesas de representação, considerando-se como tal, nomeadamente, as despesas suportadas com receções, refeições, viagens, passeios e espetáculos oferecidos no País ou no estrangeiro a clientes ou fornecedores ou ainda a quaisquer outras pessoas ou entidades.
+7 - São tributados autonomamente à taxa de 10 % os encargos efetuados ou suportados relativos a despesas de representação, considerando-se como tal, nomeadamente, as despesas suportadas com receções, refeições, viagens, passeios e espetáculos oferecidos no País ou no estrangeiro a clientes ou fornecedores ou ainda a quaisquer outras pessoas ou entidades.
 
-8 - São sujeitas ao regime do n.º 1 ou do n.º 2, consoante os casos, sendo as taxas aplicáveis, respetivamente, 35 % ou 55 %, as despesas correspondentes a importâncias pagas ou devidas, a qualquer título, a pessoas singulares ou coletivas residentes fora do território português e aí submetidas a um regime fiscal claramente mais favorável, tal como definido nos termos do Código, salvo se o sujeito passivo puder provar que correspondem a operações efetivamente realizadas e não têm um caráter anormal ou um montante exagerado.
+8 - São sujeitas ao regime dos n.os 1 ou 2, consoante os casos, sendo as taxas aplicáveis, respetivamente, 35 % ou 55 %, as despesas correspondentes a importâncias pagas ou devidas, a qualquer título, a pessoas singulares ou coletivas residentes fora do território português e aí submetidas a um regime fiscal claramente mais favorável a que se refere o n.º 1 do artigo 63.º-D da Lei Geral Tributária, ou cujo pagamento seja efetuado em contas abertas em instituições financeiras aí residentes ou domiciliadas, salvo se o sujeito passivo puder provar que correspondem a operações efetivamente realizadas e não têm um caráter anormal ou um montante exagerado.
 
-9 - São ainda tributados autonomamente, à taxa de 5 %, os encargos dedutíveis relativos a ajudas de custo e à compensação pela deslocação em viatura própria do trabalhador, ao serviço da entidade patronal, não faturados a clientes, escriturados a qualquer título, exceto na parte em que haja lugar a tributação em sede de IRS na esfera do respetivo beneficiário, bem como os encargos não dedutíveis nos termos da alínea h) do n.º 1 do artigo 23.º-A suportados pelos sujeitos passivos que apresentem prejuízo fiscal no período de tributação a que os mesmos respeitam.
+9 - São ainda tributados autonomamente, à taxa de 5 %, os encargos efetuados ou suportados relativos a ajudas de custo e à compensação pela deslocação em viatura própria do trabalhador, ao serviço da entidade patronal, não faturados a clientes, escriturados a qualquer título, exceto na parte em que haja lugar a tributação em sede de IRS na esfera do respetivo beneficiário.
 
 10 - (Revogado.)
 
@@ -57,6 +57,8 @@ b) Os gastos ou encargos relativos a bónus e outras remunerações variáveis p
 21 - A liquidação das tributações autónomas em IRC é efetuada nos termos previstos no artigo 89.º e tem por base os valores e as taxas que resultem do disposto nos números anteriores, não sendo efetuadas quaisquer deduções ao montante global apurado.
 
 > Nota: [Artigo 5.º, Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083) O disposto no n.º 3 do artigo 88.º, com a redação dada pela presente lei, aplica-se aos períodos de tributação que se iniciem em ou após 1 de janeiro de 2015.
+
+> Alterado pelo/a Artigo 197.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

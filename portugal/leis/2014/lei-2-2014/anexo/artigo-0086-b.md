@@ -2,7 +2,7 @@
 
 1 - A matéria coletável relevante para efeitos da aplicação do presente regime simplificado obtém-se através da aplicação dos seguintes coeficientes:
 
-a) 0,04 das vendas de mercadorias e produtos, bem como das prestações de serviços efetuadas no âmbito de atividades hoteleiras e similares, restauração e bebidas;
+a) 0,04 das vendas de mercadorias e produtos, bem como das prestações de serviços efetuadas no âmbito de atividades de restauração e bebidas e de atividades hoteleiras e similares, com exceção daquelas que se desenvolvam no âmbito da atividade de exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento;
 
 b) 0,75 dos rendimentos das atividades profissionais especificamente previstas na tabela a que se refere o artigo 151.º do Código do IRS;
 
@@ -13,6 +13,8 @@ d) 0,30 dos subsídios não destinados à exploração;
 e) 0,95 dos rendimentos provenientes de contratos que tenham por objeto a cessão ou utilização temporária da propriedade intelectual ou industrial ou a prestação de informações respeitantes a uma experiência adquirida no setor industrial, comercial ou científico, dos outros rendimentos de capitais, do resultado positivo de rendimentos prediais, do saldo positivo das mais e menos-valias e dos restantes incrementos patrimoniais;
 
 f) 1,00 do valor de aquisição dos incrementos patrimoniais obtidos a título gratuito determinado nos termos do n.º 2 do artigo 21.º
+
+g) 0,35 dos rendimentos da exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento.
 
 2 - O valor determinado nos termos do número anterior não pode ser inferior a 60 % do valor anual da retribuição mensal mínima garantida.
 
@@ -33,5 +35,7 @@ f) 1,00 do valor de aquisição dos incrementos patrimoniais obtidos a título g
 10 - Em caso de correção aos valores de base contabilística utilizados para o apuramento da matéria coletável nos termos do n.º 1 por recurso a métodos indiretos, de acordo com o artigo 90.º da Lei Geral Tributária, é aplicável, com as necessárias adaptações, o disposto nos artigos 57.º a 62.º
 
 11 - Quando o sujeito passivo tenha beneficiado da aplicação do regime previsto no artigo 48.º, não sendo concretizado o reinvestimento até ao fim do 2.º período de tributação seguinte ao da realização, acresce à matéria coletável desse período de tributação a diferença ou a parte proporcional da diferença prevista no n.º 1 daquele artigo não incluída no lucro tributável majorada em 15 %.
+
+> Alterado pelo/a Artigo 197.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

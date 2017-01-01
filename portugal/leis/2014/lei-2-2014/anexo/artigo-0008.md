@@ -2,7 +2,7 @@
 
 1 - O IRC, salvo o disposto no n.º 10, é devido por cada período de tributação, que coincide com o ano civil, sem prejuízo das exceções previstas neste artigo.
 
-2 - As pessoas coletivas com sede ou direção efetiva em território português, bem como as pessoas coletivas ou outras entidades sujeitas a IRC que não tenham sede nem direção efetiva neste território e nele disponham de estabelecimento estável, podem adotar um período anual de imposto diferente do estabelecido no número anterior, o qual deve ser mantido durante, pelo menos, os cinco períodos de tributação imediatos.
+2 - As pessoas coletivas com sede ou direção efetiva em território português, bem como as pessoas coletivas ou outras entidades sujeitas a IRC que não tenham sede nem direção efetiva neste território e nele disponham de estabelecimento estável, podem adotar um período anual de imposto diferente do estabelecido no número anterior, o qual deve coincidir com o período social de prestação de contas, devendo ser mantido durante, pelo menos, os cinco períodos de tributação imediatos.
 
 3 - A limitação prevista na parte final do número anterior não se aplica quando o sujeito passivo passe a integrar um grupo de sociedades obrigado a elaborar demonstrações financeiras consolidadas, em que a empresa mãe adote um período de tributação diferente daquele adotado pelo sujeito passivo.
 
@@ -41,3 +41,5 @@ c) Incrementos patrimoniais referidos na alínea e) do n.º 3 do artigo 4.º, em
 11 - Sempre que, no projeto de fusão ou cisão, seja fixada uma data a partir da qual as operações das sociedades a fundir ou a cindir são consideradas, do ponto de vista contabilístico, como efetuadas por conta da sociedade beneficiária, a mesma data é considerada relevante para efeitos fiscais desde que se situe num período de tributação coincidente com aquele em que ocorra a produção dos efeitos jurídicos da operação em causa.
 
 12 - Quando seja aplicável o disposto no número anterior, os resultados realizados pelas sociedades a fundir ou a cindir, durante o período decorrido entre a data fixada no projeto e a data da produção dos efeitos jurídicos da operação, são transferidos para efeitos de serem incluídos no lucro tributável da sociedade.
+
+> Alterado pelo/a Artigo 197.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

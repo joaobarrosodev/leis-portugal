@@ -38,7 +38,9 @@ e) Quando o adquirente seja trabalhador ou membro dos órgãos sociais da socied
 
 14 - Sempre que estejam em causa prejuízos fiscais relativos ao período imediatamente anterior ao da ocorrência de alguma das alterações previstas no n.º 8 e esta ocorra antes do termo do prazo de entrega da respetiva declaração de rendimentos, o requerimento referido no n.º 12 pode ser apresentado no prazo de 30 dias contados do termo do prazo de entrega dessa declaração.
 
-15 - Para efeitos do n.º 1, devem ser deduzidos em 1.º lugar os prejuízos fiscais apurados há mais tempo.
+15 - (Revogado).
+
+> Alterado pelo/a Artigo 199.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

@@ -26,4 +26,8 @@ b) Os bens em que seja reinvestido o valor de realização:
 
 9 - O disposto nos n.os 1 e 2 não é aplicável às mais e menos-valias realizadas pelas sociedades fundidas, cindidas ou contribuidoras no âmbito de operações de fusão, cisão ou entrada de ativos, bem como às mais e menos-valias realizadas na afetação permanente de bens a fins alheios à atividade exercida pelo sujeito passivo ou realizadas pelas sociedades em liquidação.
 
+10 - Não são suscetíveis de beneficiar deste regime as propriedades de investimento, ainda que reconhecidas na contabilidade como ativo fixo tangível.
+
+> Alterado pelo/a Artigo 197.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
 > Rectificado pelo/a [Declaração de Retificação n.º 18/2014 - Diário da República n.º 51/2014, Série I de 2014-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2014-571890), em vigor a partir de 2014-01-21

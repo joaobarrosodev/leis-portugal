@@ -10,6 +10,10 @@
 
 5 - Para efeitos da prova do cumprimento dos requisitos previstos no presente artigo, é aplicável, com as necessárias adaptações, o disposto no artigo anterior.
 
+6 - As perdas por imparidade e outras correções de valor de partes sociais ou de outros instrumentos de capital próprio, que tenham concorrido para a formação do lucro tributável, ao abrigo do estabelecido no n.º 2 do artigo 28.º-A, consideram-se componentes positivas do lucro tributável no período de tributação em que ocorra a respetiva transmissão onerosa, sempre que seja aplicado o disposto nos n.os 1 a 3 do presente artigo.
+
+> Alterado pelo/a Artigo 197.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
 > Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05
