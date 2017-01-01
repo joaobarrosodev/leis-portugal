@@ -6,8 +6,6 @@
 
 3. Sem prejuízo das disposições especiais constantes da parte II, título IV, as subvenções incluem o cofinanciamento.
 
-Salvo especificação em contrário no presente regulamento, as regras que regem o estatuto e o financiamento dos partidos políticos a nível europeu encontram-se estabelecidas no Regulamento (CE) n.º 2004/2003 do Parlamento europeu e do Conselho, de 4 de novembro de 2003, relativo ao estatuto e ao financiamento dos partidos políticos a nível europeu ([^29^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0029)).
-
 4. As subvenções não têm por objeto nem por efeito a obtenção de um lucro no âmbito da ação ou do programa de trabalho do beneficiário (princípio da inexistência de fins lucrativos).
 
 O primeiro parágrafo não se aplica:
@@ -30,11 +28,7 @@ As receitas a que se refere o primeiro parágrafo limitam-se às receitas gerada
 
 Em caso de subvenções de funcionamento, os montantes destinados à constituição de reservas não são tidos em conta para efeitos de verificação do respeito do princípio da inexistência de fins lucrativos.
 
-6. Se um partido político a nível da União tiver realizado um excedente de receitas em relação às despesas no final de um exercício para o qual tenha recebido uma subvenção de funcionamento, a parte desse excedente correspondente no máximo a 25 % das receitas totais desse exercício pode transitar para o exercício seguinte, em derrogação do princípio da inexistência de fins lucrativos previsto no n.º 4, desde que seja utilizada até ao final do primeiro trimestre desse exercício seguinte.
-
-Para efeitos de verificação do respeito do princípio da inexistência de fins lucrativos, não são tidos em conta os recursos próprios, em especial os donativos e as quotizações dos membros, agregados nas operações anuais de um partido político a nível da União, que excedam 15 % dos custos elegíveis a cargo do beneficiário.
-
-O segundo parágrafo não se aplica se as reservas financeiras de um partido político a nível da União excederem 100 % das suas receitas anuais médias.
+6. Se uma fundação política europeia, na aceção do Regulamento (UE, Euratom) n.º 1141/2014 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0022)), tiver realizado um excedente de receitas em relação às despesas até ao fim do exercício para o qual tenha recebido uma subvenção de financiamento, a parte desse excedente correspondente no máximo a 25 % das receitas totais desse exercício pode transitar para o exercício seguinte, em derrogação do princípio da inexistência de fins lucrativos previsto no artigo 4.º do presente artigo, desde que seja utilizada até ao final do primeiro trimestre desse exercício.
 
 7. Podem ser concedidas subvenções sem convite à apresentação de propostas ao BEI ou ao Fundo Europeu de Investimento para ações de assistência técnica. Em tais casos, os artigos 131.º, n.ºs 2 a 5, e 132.º, n.º 1, não se aplicam.
 

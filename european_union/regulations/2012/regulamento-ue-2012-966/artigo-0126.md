@@ -26,7 +26,7 @@ a) Os custos relativos a uma garantia de pré-financiamento constituída pelo be
 
 b) Os custos relativos a auditorias externas, caso tais auditorias sejam exigidas pelo gestor orçamental competente para fundamentar os pedidos de pagamento;
 
-c) O imposto sobre o valor acrescentado (IVA), caso não seja reembolsável nos termos da legislação nacional em matéria de IVA e seja pago por um beneficiário que não seja sujeito passivo na aceção do artigo 13.º, n.º 1, primeiro parágrafo, da Diretiva 2006/112/CE do Conselho, de 28 de novembro de 2006, relativa ao sistema comum do imposto sobre o valor acrescentado ([^30^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0030));
+c) O imposto sobre o valor acrescentado (IVA), caso não seja reembolsável nos termos da legislação nacional em matéria de IVA e seja pago por um beneficiário que não seja sujeito passivo na aceção do artigo 13.º, n.º 1, primeiro parágrafo, da Diretiva 2006/112/CE do Conselho, de 28 de novembro de 2006, relativa ao sistema comum do imposto sobre o valor acrescentado ([^22^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0023));
 
 d) Os custos de amortização, desde que sejam realmente suportados pelo beneficiário;
 

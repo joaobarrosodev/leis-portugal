@@ -1,6 +1,6 @@
 ###### Artigo 62.º — Agências de execução
 
-1. A Comissão pode delegar poderes nas agências de execução para a execução, no todo ou em parte, de um programa ou projeto da União, por conta da Comissão e sob a sua responsabilidade, nos termos do Regulamento (CE) n.º 58/2003 do Conselho, de 19 de Dezembro de 2002, que define o estatuto das agências de execução encarregadas de determinadas funções de gestão de programas comunitários ([^16^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0016)). As agências de execução são criadas mediante decisão da Comissão e são pessoas coletivas ao abrigo do direito da União.
+1. A Comissão pode delegar poderes nas agências de execução para a execução, no todo ou em parte, de um programa ou projeto da União, por conta da Comissão e sob a sua responsabilidade, nos termos do Regulamento (CE) n.º 58/2003 do Conselho, de 19 de Dezembro de 2002, que define o estatuto das agências de execução encarregadas de determinadas funções de gestão de programas comunitários ([^8^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0008)). As agências de execução são criadas mediante decisão da Comissão e são pessoas coletivas ao abrigo do direito da União.
 
 A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito às regras de execução aplicáveis ao exercício dos poderes delegados nas agências de execução.
 

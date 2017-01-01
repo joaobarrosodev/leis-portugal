@@ -22,7 +22,7 @@ f) Os instrumentos financeiros são estabelecidos com base numa avaliação *ex 
 
 5. As entidades às quais foram confiadas tarefas de execução orçamental nos termos do artigo 58.º, n.º 1, alínea c), subalíneas ii), iii), v) e vi), os intermediários financeiros referidos no n.º 4 do presente artigo envolvidos na gestão de instrumentos financeiros da União, e os destinatários finais do apoio da União ao abrigo do presente título proporcionam ao Tribunal de Contas todas as facilidades e prestam-lhe todas as informações que o Tribunal de Contas considere necessárias para o desempenho da sua missão, nos termos do artigo 161.º.
 
-Aplicam-se ao apoio da União ao abrigo do presente título, o Regulamento (Euratom, CE) n.º 2185/96 e o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho, de 25 de maio de 1999, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) ([^32^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0032)).
+Aplicam-se ao apoio da União ao abrigo do presente título, o Regulamento (Euratom, CE) n.º 2185/96 e o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho, de 25 de maio de 1999, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) ([^24^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0025)).
 
 6. Para a consecução dos objetivos específicos visados por meio dos instrumentos financeiros, são utilizados montantes correspondentes, pelo menos, à contribuição da União ou, se necessário, múltiplos desses montantes, que não devem gerar vantagens indevidas, em particular sob a forma de dividendos ou lucros indevidos de terceiros.
 

@@ -10,7 +10,7 @@ As informações contidas nessa base de dados são atualizadas, se for caso diss
 
 2. A deteção precoce de riscos que ameaçam os interesses financeiros da União, referida no artigo 105.º-A, n.º 1, alínea a), do presente regulamento, baseia-se na transmissão de informações à Comissão:
 
-a) Pelo OLAF, em conformidade com o Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0026)), sempre que um inquérito do OLAF em curso demonstre que poderia ser adequado tomar medidas cautelares para proteger os interesses financeiros da União, no devido respeito pelos direitos processuais e fundamentais e pela proteção dos autores de denúncias;
+a) Pelo OLAF, em conformidade com o Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0018)), sempre que um inquérito do OLAF em curso demonstre que poderia ser adequado tomar medidas cautelares para proteger os interesses financeiros da União, no devido respeito pelos direitos processuais e fundamentais e pela proteção dos autores de denúncias;
 
 b) Por um gestor orçamental da Comissão, de um serviço europeu criado pela Comissão ou de uma agência de execução em caso de presunção de falta grave em matéria profissional, irregularidade, fraude, corrupção ou violação grave do contrato;
 

@@ -26,11 +26,13 @@ e) As despesas efetuadas em regime de gestão partilhada e de gestão indireta n
 
 f) Os pagamentos efetuados às agências de execução referidas no artigo 62.º ao abrigo do ato de base constitutivo de cada agência;
 
-g) As despesas inerentes aos mercados das pescas referidas no artigo 3.º, n.º 2, alínea f), do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de junho de 2005, relativo ao financiamento da política agrícola comum ([^28^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0028));
+g) As despesas inerentes aos mercados das pescas referidas no artigo 3.º, n.º 2, alínea f), do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de junho de 2005, relativo ao financiamento da política agrícola comum ([^20^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0020));
 
 h) O reembolso de despesas de viagem e estadia suportadas por pessoas convidadas ou mandatadas pelas instituições, ou outros subsídios eventualmente pagos a essas pessoas;
 
-i) Os prémios atribuídos como recompensa no âmbito de um concurso aos quais se aplica a parte I, título VII.
+i) Os prémios atribuídos como recompensa no âmbito de um concurso aos quais se aplica a parte I, título VII;
+
+j) Contribuições a favor dos partidos políticos europeus referidas no título VIII da parte II.
 
 3. As bonificações de juros e as contribuições para prémios de garantias devem ser tratadas como subvenções, desde que não sejam combinadas numa única medida com os instrumentos financeiros a que se refere a parte I, título VIII.
 

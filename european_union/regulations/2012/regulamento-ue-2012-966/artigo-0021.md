@@ -8,7 +8,7 @@ a) As contribuições financeiras dos Estados-Membros relativas a certos program
 
 b) As contribuições financeiras dos Estados-Membros e de países terceiros, incluindo, em ambos os casos, as suas agências públicas, entidades jurídicas e pessoas singulares, relativas a determinados projetos ou programas de assistência externa financiados pela União e geridos pela Comissão em seu nome;
 
-c) Os juros sobre os depósitos e as sanções pecuniárias previstas pelo Regulamento (CE) n.º 1467/97 do Conselho, de 7 de julho de 1997, relativo à aceleração e clarificação da aplicação do procedimento relativo aos défices excessivos ([^13^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0013));
+c) Os juros sobre os depósitos e as sanções pecuniárias previstas pelo Regulamento (CE) n.º 1467/97 do Conselho, de 7 de julho de 1997, relativo à aceleração e clarificação da aplicação do procedimento relativo aos défices excessivos ([^5^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0005));
 
 d) As receitas afetadas a fins específicos, como os rendimentos de fundações, as subvenções, os donativos e os legados, incluindo as receitas afetadas próprias de cada instituição;
 

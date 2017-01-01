@@ -1,6 +1,6 @@
 ###### Artigo 178.º-A — Transição das dotações de autorização do Mecanismo Interligar a Europa
 
-1. Relativamente aos exercícios de 2014, 2015 e 2016, as dotações de autorização relativas a projetos financiados no quadro do Mecanismo Interligar a Europa criado pelo Regulamento (UE) n.º 1316/2013 do Parlamento Europeu e do Conselho ([^41^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0041)) ainda não utilizadas até ao fim do exercício podem transitar apenas para o exercício seguinte.
+1. Relativamente aos exercícios de 2014, 2015 e 2016, as dotações de autorização relativas a projetos financiados no quadro do Mecanismo Interligar a Europa criado pelo Regulamento (UE) n.º 1316/2013 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0034)) ainda não utilizadas até ao fim do exercício podem transitar apenas para o exercício seguinte.
 
 2. A Comissão apresenta propostas de transição relativamente ao exercício anterior ao Parlamento Europeu e ao Conselho até 15 de fevereiro do exercício em curso.
 

@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Regras contabilísticas aplicáveis às receitas e às dotações
 
-1. As receitas de um exercício são imputadas ao exercício com base nos montantes recebidos no decurso desse exercício. No entanto, os recursos próprios do mês de janeiro do exercício seguinte podem ser disponibilizados antecipadamente, nos termos do Regulamento (CE, Euratom) n.º 1150/2000 do Conselho, de 22 de maio de 2000, relativo à aplicação da Decisão 2007/436/CE, Euratom relativa ao sistema de recursos próprios das Comunidades Europeias ([^12^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0012)).
+1. As receitas de um exercício são imputadas ao exercício com base nos montantes recebidos no decurso desse exercício. No entanto, os recursos próprios do mês de janeiro do exercício seguinte podem ser disponibilizados antecipadamente, nos termos do Regulamento (CE, Euratom) n.º 1150/2000 do Conselho, de 22 de maio de 2000, relativo à aplicação da Decisão 2007/436/CE, Euratom relativa ao sistema de recursos próprios das Comunidades Europeias ([^4^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0004)).
 
 2. A inscrição dos recursos próprios provenientes do imposto sobre o valor acrescentado, do recurso complementar baseado no rendimento nacional bruto e, se for caso disso, das contribuições financeiras pode ser reajustada em conformidade com o Regulamento (CE, Euratom) n.º 1150/2000.
 

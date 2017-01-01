@@ -1,6 +1,6 @@
 ###### Artigo 209.º — Regulamento financeiro-tipo para os organismos resultantes de parcerias público-privadas
 
-[**►M2**](http://publications.europa.eu/resource/celex/32015R1929) 1.**◄** Os organismos com personalidade jurídica criados por um ato de base e incumbidos de executar das parcerias público-privadas adotam as respetivas regras financeiras.
+[**►M3**](http://publications.europa.eu/resource/celex/32015R1929) 1.**◄** Os organismos com personalidade jurídica criados por um ato de base e incumbidos de executar das parcerias público-privadas adotam as respetivas regras financeiras.
 
 Essas regras incluem um conjunto de princípios necessários para garantir a boa gestão financeira dos fundos da União.
 

@@ -10,6 +10,6 @@ A execução dos contratos pode igualmente ser suspensa para se verificar se for
 
 Se os erros substanciais, irregularidades ou fraudes forem imputáveis ao contratante, a entidade adjudicante pode, além disso, recusar a realização do pagamento ou recuperar os montantes pagos indevidamente, em medida proporcional à gravidade desses erros substanciais, irregularidades ou fraudes.
 
-4. O OLAF exerce as competências conferidas à Comissão pelo Regulamento (Euratom, CE) n.º 2185/96 do Conselho ([^27^](http://publications.europa.eu/resource/cellar/57a6a121-3846-4407-90aa-4ca222e46837.0016.02/DOC_1#E0027)) para efetuar inspeções e verificações no local nos Estados-Membros e, em conformidade com os acordos de cooperação e de assistência mútua em vigor, nos países terceiros e nas instalações de organizações internacionais.
+4. O OLAF exerce as competências conferidas à Comissão pelo Regulamento (Euratom, CE) n.º 2185/96 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/322fd25b-d727-11e6-ad7c-01aa75ed71a1.0016.02/DOC_1#E0019)) para efetuar inspeções e verificações no local nos Estados-Membros e, em conformidade com os acordos de cooperação e de assistência mútua em vigor, nos países terceiros e nas instalações de organizações internacionais.
 
 5. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 210.º no que diz respeito às regras pormenorizadas relativas à suspensão da execução dos contratos em caso de erros substanciais, de irregularidades ou fraudes.
