@@ -104,8 +104,6 @@
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436)
 
-[Artigo 23.º — Ligação à RNTGN](artigo-0023.md)
-
 [Artigo 24.º — Acesso regulado às infra-estruturas da RNTIAT](artigo-0024.md)
 
 [Artigo 24.º-A — Infraestruturas de armazenamento subterrâneo em regime de acesso negociado](artigo-0024-a.md)

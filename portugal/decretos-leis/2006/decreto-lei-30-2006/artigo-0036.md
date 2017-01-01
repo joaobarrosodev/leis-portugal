@@ -8,11 +8,13 @@
 
 4 - (Revogado).
 
-5 - O membro do Governo responsável pela área da energia aprova os PDIRD após parecer da ERSE e do operador da RNTGN e submissão a consulta pública, nos termos definidos em legislação complementar.
+5 - O membro do Governo responsável pela área da energia aprova o PDIRD, após parecer da ERSE e do operador da RNTGN, submissão a consulta pública e discussão na Assembleia da República, nos termos definidos em legislação complementar.
 
 6 - (Revogado).
 
 7 - O procedimento de elaboração dos PDIRD é definido em legislação complementar.
+
+> Alterado pelo/a Artigo 263.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27
 
