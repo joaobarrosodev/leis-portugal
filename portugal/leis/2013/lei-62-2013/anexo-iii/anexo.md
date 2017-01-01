@@ -36,8 +36,10 @@ Sede: Santarém.
 
 Área de competência: território nacional.
 
-Central de Instrução Criminal
+Tribunal Central de Instrução Criminal
 
 Sede: Lisboa.
 
 Área de competência: território nacional.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 42/2013 - Diário da República n.º 206/2013, Série I de 2013-10-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2013-502981)

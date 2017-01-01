@@ -42,9 +42,9 @@
 
 [Artigo 15.º — Solicitadores](artigo-0015.md)
 
-[Artigo 16.º — Câmara dos Solicitadores](artigo-0016.md)
+[Artigo 16.º — Ordem dos Solicitadores e dos Agentes de Execução](artigo-0016.md)
 
-[Artigo 17.º — Instalações para uso da Ordem dos Advogados e da Câmara dos Solicitadores](artigo-0017.md)
+[Artigo 17.º — Instalações para uso da Ordem dos Advogados e da Ordem dos Solicitadores e dos Agentes de Execução](artigo-0017.md)
 
 ### Capítulo IV — Oficiais de justiça
 
@@ -214,6 +214,10 @@
 
 [Artigo 82.º — Realização de audiências de julgamento ou outras diligências processuais](artigo-0082.md)
 
+[Artigo 82.º-A — Realização de diligências em municípios onde não esteja sediado tribunal ou juízo](artigo-0082-a.md)
+
+[Artigo 82.º-B — Inquirição de reclusos](artigo-0082-b.md)
+
 [Artigo 83.º — Tribunais de competência territorial alargada](artigo-0083.md)
 
 [Artigo 84.º — Quadro de juízes e de magistrados do Ministério Público](artigo-0084.md)
@@ -234,7 +238,7 @@
 
 ##### Subsecção I — Objetivos
 
-[Artigo 90.º — Objetivos estratégicos e monitorização](artigo-0090.md)
+[Artigo 90.º — Objetivos e monitorização](artigo-0090.md)
 
 [Artigo 91.º — Definição de objetivos processuais](artigo-0091.md)
 
@@ -264,7 +268,7 @@
 
 [Artigo 102.º — Formação](artigo-0102.md)
 
-[Artigo 103.º — Recurso](artigo-0103.md)
+[Artigo 103.º — Recursos](artigo-0103.md)
 
 ##### Subsecção IV — Administrador judiciário
 
@@ -310,17 +314,25 @@
 
 [Artigo 116.º — Competência](artigo-0116.md)
 
-#### Secção VI — Instância central
+#### Secção VI — Juízos centrais, juízos de instrução criminal, juízos de família e menores, juízos do trabalho, juízos de comércio e juízos de execução
 
-##### Subsecção I — Secções cíveis
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333)
+
+##### Subsecção I — Juízos centrais cíveis
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333)
 
 [Artigo 117.º — Competência](artigo-0117.md)
 
-##### Subsecção II — Secções criminais
+##### Subsecção II — Juízos centrais criminais
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333)
 
 [Artigo 118.º — Competência](artigo-0118.md)
 
-##### Subsecção III — Secções de instrução criminal
+##### Subsecção III — Juízos de instrução criminal
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333)
 
 [Artigo 119.º — Competência](artigo-0119.md)
 
@@ -328,7 +340,9 @@
 
 [Artigo 121.º — Juízes de instrução criminal](artigo-0121.md)
 
-##### Subsecção IV — Secções de família e menores
+##### Subsecção IV — Juízos de família e menores
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333)
 
 [Artigo 122.º — Competência relativa ao estado civil das pessoas e família](artigo-0122.md)
 
@@ -338,21 +352,29 @@
 
 [Artigo 125.º — Constituição](artigo-0125.md)
 
-##### Subsecção V — Secções do trabalho
+##### Subsecção V — Juízos do trabalho
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333)
 
 [Artigo 126.º — Competência cível](artigo-0126.md)
 
 [Artigo 127.º — Constituição do tribunal coletivo](artigo-0127.md)
 
-##### Subsecção VI — Secções de comércio
+##### Subsecção VI — Juízos de comércio
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333)
 
 [Artigo 128.º — Competência](artigo-0128.md)
 
-##### Subsecção VII — Secções de execução
+##### Subsecção VII — Juízos de execução
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333)
 
 [Artigo 129.º — Competência](artigo-0129.md)
 
-#### Secção VII — Instância local
+#### Secção VII — Juízos locais cíveis, locais criminais, locais de pequena criminalidade, de competência genérica e de proximidade
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333)
 
 [Artigo 130.º — Competência](artigo-0130.md)
 
@@ -496,7 +518,7 @@
 
 [Artigo 173.º — Constituição do conselho consultivo](artigo-0173.md)
 
-[Artigo 174.º — Juízes em exercício de funções nos tribunais da Relação](artigo-0174.md)
+[Artigo 174.º — Extinção de vagas de juízes auxiliares nos tribunais da Relação](artigo-0174.md)
 
 [Artigo 175.º — Provimento dos lugares de juiz](artigo-0175.md)
 
@@ -527,6 +549,8 @@
 [Artigo 187.º — Norma revogatória](artigo-0187.md)
 
 [Artigo 188.º — Entrada em vigor](artigo-0188.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 32.º)](anexo-i/anexo.md)
 

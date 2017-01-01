@@ -1,29 +1,35 @@
 ###### Artigo 81.º — Desdobramento
 
-1 - Os tribunais de comarca desdobram-se em:
+1 - Os tribunais de comarca desdobram-se em juízos, a criar por decreto-lei, que podem ser de competência especializada, de competência genérica e de proximidade, nos termos do presente artigo e do artigo 130.º
 
-a) Instâncias centrais que integram secções de competência especializada;
+2 - Os juízos designam-se pela competência e pelo nome do município em que estão instalados.
 
-b) Instâncias locais que integram secções de competência genérica e secções de proximidade.
+3 - Podem ser criados os seguintes juízos de competência especializada:
 
-2 - Nas instâncias centrais podem ser criadas as seguintes secções de competência especializada:
+a) Central cível;
 
-a) Cível;
+b) Local cível;
 
-b) Criminal;
+c) Central criminal;
 
-c) Instrução criminal;
+d) Local criminal;
 
-d) Família e menores;
+e) Local de pequena criminalidade;
 
-e) Trabalho;
+f) Instrução criminal;
 
-f) Comércio;
+g) Família e menores;
 
-g) Execução.
+h) Trabalho;
 
-3 - Nas instâncias locais, as secções de competência genérica podem ainda desdobrar-se em secções cíveis, em secções criminais e em secções de pequena criminalidade, quando o volume ou a complexidade do serviço o justifiquem.
+i) Comércio;
 
-4 - Sempre que o volume processual o justifique podem ser criadas nas instâncias centrais, por decreto-lei, secções de competência especializada mista.
+j) Execução.
 
-5 - Podem ser alteradas, por decreto-lei, a estrutura e a organização dos tribunais de comarca definidos na presente lei e que importem a criação ou a extinção de secções.
+4 - Sempre que o volume processual o justifique podem ser criados, por decreto-lei, juízos de competência especializada mista.
+
+5 - Podem ser alteradas, por decreto-lei, a estrutura e a organização dos tribunais de comarca definidos na presente lei e que importem a criação ou a extinção de juízos.
+
+6 - Pode proceder-se à agregação de juízos por portaria do membro do Governo responsável pela área da justiça, ouvidos o Conselho Superior da Magistratura, o Conselho Superior do Ministério Público e a Ordem dos Advogados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01

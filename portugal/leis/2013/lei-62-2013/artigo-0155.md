@@ -16,7 +16,7 @@ f) Aprovar o regulamento interno e a proposta de orçamento relativos ao Conselh
 
 g) Adotar as providências necessárias à organização e boa execução do processo eleitoral;
 
-h) Alterar a distribuição de processos nas secções onde exercem funções mais do que um juiz, a fim de assegurar a igualação e operacionalidade dos serviços, designadamente em articulação com os juízes presidentes das comarcas;
+h) Alterar a distribuição de processos nos juízos onde exercem funções mais do que um juiz, a fim de assegurar a igualização e operacionalidade dos serviços, designadamente em articulação com os presidentes das comarcas;
 
 i) Estabelecer prioridades no processamento de causas que se encontrem pendentes nos tribunais por período considerado excessivo, designadamente em articulação com os juízes presidentes das comarcas, sem prejuízo dos restantes processos de carácter urgente;
 
@@ -29,3 +29,5 @@ l) Nomear o juiz presidente dos tribunais de comarca;
 m) Acompanhar o desempenho processual dos tribunais de primeira instância nos termos descritos nos artigos 90.º e 91.º;
 
 n) Exercer as demais funções conferidas por lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01

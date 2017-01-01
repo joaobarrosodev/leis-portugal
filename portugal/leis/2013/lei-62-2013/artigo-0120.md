@@ -24,10 +24,12 @@ j) Infrações económico-financeiras cometidas de forma organizada, nomeadament
 
 k) Infrações económico-financeiras de dimensão internacional ou transnacional.
 
-2 - A competência das secções de instrução criminal da sede dos tribunais da Relação abrange a respetiva área de competência relativamente aos crimes a que se refere o número anterior quando a atividade criminosa ocorrer em comarcas diferentes dentro da área de competência do mesmo tribunal da Relação.
+2 - A competência dos juízos de instrução criminal da sede dos tribunais da Relação abrange a respetiva área de competência relativamente aos crimes a que se refere o número anterior, quando a atividade criminosa ocorrer em comarcas diferentes dentro da área de competência do mesmo tribunal da Relação.
 
-3 - Nas comarcas em que o movimento processual o justifique e sejam criados departamentos de investigação e ação penal (DIAP), são também criadas secções de instrução criminal com competência circunscrita à área abrangida.
+3 - Nas comarcas em que o movimento processual dos tribunais o justifique e sejam criados departamentos de investigação e ação penal (DIAP), são também criados juízos de instrução criminal com competência circunscrita à área abrangida.
 
-4 - A competência a que se refere o n.º 1 do artigo anterior, quanto aos crimes estritamente militares, cabe às unidades orgânicas de instrução criminal militar das secções de instrução criminal de Lisboa e do Porto, com jurisdição nas áreas indicadas no Código de Justiça Militar.
+4 - A competência a que se refere o n.º 1 do artigo anterior, quanto aos crimes estritamente militares, cabe às unidades orgânicas de instrução criminal militar dos juízos de instrução criminal de Lisboa e do Porto, com jurisdição nas áreas indicadas no Código de Justiça Militar.
 
 5 - O disposto nos números anteriores não prejudica a competência do juiz de instrução da área onde os atos jurisdicionais, de carácter urgente, relativos ao inquérito, devam ser realizados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01

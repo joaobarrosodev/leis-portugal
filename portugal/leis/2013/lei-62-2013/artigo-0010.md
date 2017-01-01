@@ -4,10 +4,12 @@
 
 a) No Supremo Tribunal de Justiça, no Tribunal Constitucional, no Supremo Tribunal Administrativo e no Tribunal de Contas, pelo Procurador-Geral da República e por procuradores-gerais-adjuntos;
 
-b) Nos tribunais da Relação e nos tribunais centrais administrativos por procuradores-gerais-adjuntos;
+b) Nos tribunais da Relação pelo procurador-geral distrital e por procuradores-gerais-adjuntos e nos tribunais centrais administrativos por procuradores-gerais-adjuntos;
 
-c) Nos tribunais de competência territorial alargada, nas secções da instância central e da instância local e nos tribunais administrativos de círculo e tribunais tributários, por procuradores-gerais-adjuntos, por procuradores da República e por procuradores-adjuntos.
+c) Nos tribunais de competência territorial alargada, nos juízos centrais e locais e nos tribunais administrativos de círculo e tribunais tributários, por procuradores-gerais-adjuntos, por procuradores da República e por procuradores-adjuntos.
 
-2 - Nos tribunais ou secções referidos no n.º 2 do artigo 81.º e no n.º 3 do artigo 83.º, a representação é assegurada, em regra, por procurador da República.
+2 - Nos juízos centrais a representação é assegurada, em regra, por procurador da República.
 
 3 - Os magistrados referidos no n.º 1 fazem-se substituir nos termos do Estatuto do Ministério Público.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01

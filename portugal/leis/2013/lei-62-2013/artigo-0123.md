@@ -1,6 +1,6 @@
 ###### Artigo 123.º — Competência relativa a menores e filhos maiores
 
-1 - Compete igualmente às secções de família e menores:
+1 - Compete igualmente aos juízos de família e menores:
 
 a) Instaurar a tutela e a administração de bens;
 
@@ -28,7 +28,7 @@ l) Proceder à averiguação oficiosa da maternidade e da paternidade e preparar
 
 m) Decidir, em caso de desacordo dos pais, sobre o nome e apelidos do menor.
 
-2 - Compete ainda às secções de família e menores:
+2 - Compete ainda aos juízos de família e menores:
 
 a) Havendo tutela ou administração de bens, determinar a remuneração do tutor ou do administrador, conhecer da escusa, da exoneração ou da remoção do tutor, do administrador ou do vogal do conselho de família, exigir e julgar as contas, autorizar a substituição da hipoteca legal e determinar o reforço e a substituição da caução prestada e nomear curador especial que represente o menor extrajudicialmente;
 
@@ -42,6 +42,8 @@ e) Exigir e julgar as contas que os pais devam prestar;
 
 f) Conhecer de quaisquer outros incidentes nos processos referidos no número anterior.
 
-3 - Nos casos em que a lei reserve a competência referida nos números anteriores a outras entidades, a competência das secções de família e menores respeita à reapreciação das decisões dessas entidades.
+3 - Nos casos em que a lei reserve a competência referida nos números anteriores a outras entidades, a competência dos juízos de família e menores respeita à reapreciação das decisões dessas entidades.
 
-4 - A prática de atos urgentes é assegurada pelas secções de competência genérica de instância local, ainda que a respetiva comarca seja servida por secção de família e menores, nos casos em que esta se encontre sediada em diferente município.
+4 - A prática de atos urgentes é assegurada pelo respetivo juízo de competência genérica, ainda que a respetiva comarca seja servida por juízo de família e menores, nos casos em que este se encontre sediado em diferente município.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01

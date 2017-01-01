@@ -4,7 +4,7 @@
 
 a) Os planos anuais e plurianuais de atividades e relatórios de atividades;
 
-b) Os regulamentos internos do tribunal de comarca e das respetivas secções;
+b) Os regulamentos internos do tribunal e dos juízos que o integram;
 
 c) Questões administrativas e de organização e funcionamento da comarca da competência do juiz presidente;
 
@@ -23,3 +23,5 @@ d) Resolução de problemas de serviço suscitados pelos representantes das prof
 e) Reclamações ou queixas recebidas do público sobre a organização e funcionamento em geral do tribunal de comarca ou de algum dos seus serviços, bem como sobre o funcionamento do regime de acesso ao direito, estudando-as e apresentando ao presidente do tribunal, ao magistrado coordenador do Ministério Público, ao diretor-geral da Administração da Justiça e ao representante da Ordem dos Advogados sugestões ou propostas destinadas a superar deficiências e a fomentar o seu aperfeiçoamento;
 
 f) Outras questões que lhe sejam submetidas pelo presidente do tribunal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01

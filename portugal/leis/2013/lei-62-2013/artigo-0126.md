@@ -1,6 +1,6 @@
 ###### Artigo 126.º — Competência cível
 
-1 - Compete às secções do trabalho conhecer, em matéria cível:
+1 - Compete aos juízos do trabalho conhecer, em matéria cível:
 
 a) Das questões relativas à anulação e interpretação dos instrumentos de regulamentação coletiva do trabalho que não revistam natureza administrativa;
 
@@ -40,4 +40,6 @@ r) De todas questões relativas ao controlo da legalidade da constituição, dos
 
 s) Das demais questões que por lei lhes sejam atribuídas.
 
-2 - Compete ainda às secções do trabalho julgar os recursos das decisões das autoridades administrativas em processos de contraordenação nos domínios laboral e da segurança social.
+2 - Compete ainda aos juízos do trabalho julgar os recursos das decisões das autoridades administrativas em processos de contraordenação nos domínios laboral e da segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01

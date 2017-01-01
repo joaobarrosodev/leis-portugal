@@ -1,6 +1,6 @@
 ###### Artigo 122.º — Competência relativa ao estado civil das pessoas e família
 
-1 - Compete às secções de família e menores preparar e julgar:
+1 - Compete aos juízos de família e menores preparar e julgar:
 
 a) Processos de jurisdição voluntária relativos a cônjuges;
 
@@ -16,4 +16,6 @@ f) Ações e execuções por alimentos entre cônjuges e entre ex-cônjuges;
 
 g) Outras ações relativas ao estado civil das pessoas e família.
 
-2 - As secções de família e menores exercem ainda as competências que a lei confere aos tribunais nos processos de inventário instaurados em consequência de separação de pessoas e bens, divórcio, declaração de inexistência ou anulação de casamento civil, bem como nos casos especiais de separação de bens a que se aplica o regime desses processos.
+2 - Os juízos de família e menores exercem ainda as competências que a lei confere aos tribunais nos processos de inventário instaurados em consequência de separação de pessoas e bens, divórcio, declaração de inexistência ou anulação de casamento civil, bem como nos casos especiais de separação de bens a que se aplica o regime desses processos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01

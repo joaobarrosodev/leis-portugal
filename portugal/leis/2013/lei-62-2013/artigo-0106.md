@@ -32,4 +32,6 @@ k) Divulgar anualmente os dados estatísticos da comarca.
 
 5 - O administrador judiciário pode delegar ou subdelegar nos secretários de justiça as competências de gestão, sem prejuízo de avocação.
 
-6 - Das decisões do administrador judiciário proferidas no âmbito das suas competências próprias cabe recurso para o Conselho Superior da Magistratura, ressalvadas as proferidas nos termos da parte final do n.º 2 do artigo 104.º, em que cabe recurso para o Conselho Superior do Ministério Público.
+6 - Das decisões do administrador judiciário proferidas no âmbito das suas competências cabe recurso necessário, sem efeito suspensivo, para o Conselho Superior da Magistratura, ressalvadas as proferidas nos termos da parte final do n.º 2 do artigo 104.º, em que cabe recurso necessário, sem efeito suspensivo, para o Conselho Superior do Ministério Público.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01
