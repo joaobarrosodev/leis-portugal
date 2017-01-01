@@ -13,3 +13,5 @@
 6 - Os municípios devem enviar à Direção-Geral das Autarquias Locais, no prazo previsto no n.º 2, a lista de dirigentes em exercício de funções e prazos de termo das comissões de serviço respetivas e, no caso do n.º 3, as comissões de serviço suscetíveis de renovação.
 
 7 - É admitida a faculdade da manutenção até ao final do respetivo período das comissões de serviço dos dirigentes em funções à data da entrada em vigor da presente lei, a qual, quando utilizada, determina a suspensão dos efeitos das correspondentes alterações decorrentes da adequação orgânica.
+
+> Revogado pelo/a Artigo 255.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
