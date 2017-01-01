@@ -356,6 +356,8 @@
 
 [Artigo 99.º — Consolidação da mobilidade na categoria](anexo/artigo-0099.md)
 
+[Artigo 99.º-A — Consolidação da mobilidade intercarreiras ou intercategorias](anexo/artigo-0099-a.md)
+
 [Artigo 100.º — Avaliação do desempenho e tempo de serviço em situação de mobilidade](anexo/artigo-0100.md)
 
 ### Capítulo IV — Tempo de trabalho
