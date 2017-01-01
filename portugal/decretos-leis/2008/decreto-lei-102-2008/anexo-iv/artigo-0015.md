@@ -48,7 +48,15 @@ c) Por um sujeito passivo, nos termos previstos nas alíneas l), m) e n) do n.º
 
 9 - Se os proprietários dos veículos adquiridos com a isenção conferida pelo número anterior ou importados com isenção ao abrigo da alínea j) do n.º 1 do artigo 13.º pretenderem proceder à sua alienação antes de decorridos cinco anos sobre a data de aquisição ou de importação, devem pagar, junto das entidades competentes para a cobrança do imposto sobre veículos, o imposto sobre o valor acrescentado correspondente ao preço de venda, que não pode ser inferior ao que resulta da aplicação ao preço do veículo novo à data de venda, com exclusão do IVA, das percentagens referidas no n.º 2 do artigo 3.º-A do Decreto-Lei n.º 143/86, de 16 de Junho.
 
-10 - Estão isentas do imposto as transmissões de bens a título gratuito, para posterior distribuição a pessoas carenciadas, efetuadas ao Estado, a instituições particulares de solidariedade social e a organizações não governamentais sem fins lucrativos, bem como as transmissões de livros a título gratuito efetuadas aos departamentos governamentais nas áreas da cultura e da educação, a instituições de caráter cultural e educativo, a centros educativos de reinserção social e a estabelecimentos prisionais.
+10 - Estão isentas de imposto:
+
+a) As transmissões de bens a título gratuito, para posterior distribuição a pessoas carenciadas, efetuadas ao Estado, a instituições particulares de solidariedade social e a organizações não-governamentais sem fins lucrativos;
+
+b) As transmissões de livros a título gratuito efetuadas aos departamentos governamentais nas áreas da cultura e da educação, a instituições de caráter cultural e educativo, a centros educativos de reinserção social e a estabelecimentos prisionais;
+
+c) As transmissões de bens a título gratuito efetuadas a entidades integradas na Rede Portuguesa de Museus e destinadas a integrar as respetivas coleções.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 36/2016 - Diário da República n.º 223/2016, Série I de 2016-11-21](https://diariodarepublica.pt/dr/detalhe/lei/36-2016-75774119), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 195.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
