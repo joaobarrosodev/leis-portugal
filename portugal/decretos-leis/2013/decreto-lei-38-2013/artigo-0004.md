@@ -8,7 +8,7 @@ b) Assegurar, em matéria da sua competência, a aplicação das disposições c
 
 c) Avaliar o pedido de TEGEE, apresentado pelo operador nos termos do artigo 7.º, e proceder à respetiva emissão;
 
-d) Atualizar os TEGEE em caso de alterações na respetiva instalação, de acordo com o previsto no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012, ou no nome e, ou, morada da instalação ou do operador;
+d) Atualizar os TEGEE em caso de alterações na respetiva instalação, de acordo com o previsto no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia!">601/2012</a>, da Comissão, de 21 de junho de 2012, ou no nome e, ou, morada da instalação ou do operador;
 
 e) Avaliar o montante preliminar de licenças de emissão a atribuir gratuitamente a novas instalações ou a alterações significativas da capacidade, nos termos da portaria referida no n.º 1 do artigo 11.º, e respetiva notificação à Comissão Europeia, se aplicável;
 
@@ -36,4 +36,6 @@ a) Assegurar a aplicação das disposições constantes do Regulamento (UE) n.º
 
 b) Assegurar a gestão das contas nacionais no Registo Português de Licenças de Emissão.
 
-3 - Compete à APA, I.P., enquanto entidade responsável pela gestão técnica do Fundo Português de Carbono (FPC), comunicar à Comissão Europeia as medidas que tenham sido aprovadas e a utilização dada às receitas de acordo com o n.º 3 do artigo 17.º.
+3 - Compete à APA, I. P., comunicar à Comissão Europeia as medidas que tenham sido aprovadas e a utilização dada às receitas previstas no n.º 3 do artigo 17.º, de acordo com a informação que lhe é prestada pelo Fundo Ambiental.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01

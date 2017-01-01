@@ -90,6 +90,8 @@
 
 [Artigo 37.º — Entrada em vigor e produção de efeitos](artigo-0037.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Gases com efeito de estufa (GEE)](anexo-i/anexo.md)
 
 [Anexo II — Atividades do regime CELE abrangidas a partir de 1 de janeiro de 2013](anexo-ii/anexo.md)
