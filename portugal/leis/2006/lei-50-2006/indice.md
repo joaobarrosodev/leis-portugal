@@ -204,7 +204,7 @@
 
 [Artigo 69.º — Criação](artigo-0069.md)
 
-[Artigo 70.º — Objectivos](artigo-0070.md)
+[Artigo 70.º — Fundo Ambiental](artigo-0070.md)
 
 ## Parte V — Disposições finais
 

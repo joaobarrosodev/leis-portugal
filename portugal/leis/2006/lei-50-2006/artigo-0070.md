@@ -1,3 +1,5 @@
-###### Artigo 70.º — Objectivos
+###### Artigo 70.º — Fundo Ambiental
 
-O Fundo arrecada parte das receitas provenientes das coimas aplicadas, nos termos definidos no artigo 73.º, que se destina a prevenir e reparar danos resultantes de actividades lesivas para o ambiente, nomeadamente nos casos em que os responsáveis não os possam ressarcir em tempo útil.
+O Fundo Ambiental arrecada parte das receitas provenientes das coimas aplicadas, nos termos definidos no artigo 73.º, que se destinam à prossecução dos objetivos estabelecidos no artigo 3.º do Decreto-Lei n.º 42-A/2016, de 12 de agosto.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01
