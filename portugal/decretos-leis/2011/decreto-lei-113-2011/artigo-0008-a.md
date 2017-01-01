@@ -60,6 +60,8 @@ a) A ACSS, I. P., comunica à AT, por via eletrónica e automatizada, o número 
 
 b) A AT fica autorizada a disponibilizar à ACSS, I. P., também por via eletrónica e automatizada, o domicílio fiscal associado ao número de identificação fiscal do utente a notificar, constante da sua base de dados fiscal.
 
+> Revogado pelo/a Artigo 135.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
+
 > Alterado pelo/a Artigo 15.º do/a [Lei n.º 51/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/lei/51-2013-498764), em vigor a partir de 2013-07-25
 
 > Alterado pelo/a Artigo 154.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
