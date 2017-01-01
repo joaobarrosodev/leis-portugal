@@ -6,7 +6,7 @@ a) O não envio de uma declaração de desembarque ou de uma nota de venda quand
 
 b) A manipulação de um motor com o objectivo de aumentar a sua potência para além da potência máxima contínua indicada no certificado do motor;
 
-c) O não desembarque de espécies sujeitas a quota capturadas durante uma operação de pesca em pescarias ou em zonas de pescas onde se apliquem as regras da Política Comum das Pescas, a não ser que colidisse com as obrigações previstas nas referidas regras.
+c) A omissão de embarcar e manter a bordo do navio de pesca e de desembarcar capturas de espécies sujeitas à obrigação de desembarque estabelecida no artigo 15.º do Regulamento (UE) n.º 1380/2013, a não ser que essas atividades colidam com as obrigações previstas, ou sejam objeto de derrogações, nas regras da política comum das pescas, em pescarias ou em zonas de pesca onde essas regras se apliquem.
 
 2. Os Estados-Membros asseguram que as pessoas singulares que tenham cometido uma infracção grave ou as pessoas colectivas reconhecidas responsáveis por uma infracção grave sejam punidas com sanções administrativas eficazes, proporcionadas e dissuasoras, em conformidade com as diversas sanções e medidas previstas no capítulo IX do Regulamento (CE) n.º 1005/2008.
 

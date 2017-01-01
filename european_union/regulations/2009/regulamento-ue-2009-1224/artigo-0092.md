@@ -1,6 +1,6 @@
 ###### Artigo 92.º — Sistema de pontos para infracções graves
 
-1. Para as infracções graves referidas no artigo 42.º, n.º 1, alínea a), do Regulamento (CE) n.º 1005/2008, os Estados-Membros aplicam um sistema de pontos com base no qual é imposto ao titular da licença de pesca um número de pontos adequado em consequência da infracção às regras da Política Comum das Pescas.
+1. Para as infrações graves referidas no artigo 42.º, n.º 1, alínea a), do Regulamento (CE) n.º 1005/2008 e para o incumprimento da obrigação de desembarque referida no artigo 90.º, n.º 1, alínea c), do presente regulamento, os Estados-Membros aplicam um sistema de pontos com base no qual é imposto aos titulares das licenças de pesca um número de pontos adequado, em consequência das infrações às regras da política comum das pescas.
 
 2. A cada infracção grave às regras da Política Comum das Pescas que tenha sido cometida por uma pessoa singular ou da qual seja considerada responsável uma pessoa colectiva corresponde um número de pontos adequado. Em caso de venda, transferência ou outras alterações da propriedade do navio após a data em que a infracção foi cometida, os pontos impostos são transferidos para o futuro titular da licença de pesca do navio de pesca em causa. O titular da licença de pesca pode interpor recurso em conformidade com a legislação nacional.
 

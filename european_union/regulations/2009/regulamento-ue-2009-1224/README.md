@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | Regulamento (UE) n. o 1380/2013 e mais 2 atos |
 | 2014-12-13 | REGULAMENTO (UE) N. o 1379/2013 |
 | 2015-06-01 | REGULAMENTO (UE) 2015/812 |
+| 2017-01-01 | leis-portugal (ato por identificar) |
