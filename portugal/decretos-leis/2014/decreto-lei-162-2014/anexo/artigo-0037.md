@@ -30,4 +30,10 @@ j) Despesas com ações de demonstração que decorram de projetos de investiga�
 
 5 - As despesas referidas na alínea b) do n.º 1, quando digam respeito a pessoal com habilitações literárias mínimas do nível 8 do Quadro Nacional de Qualificações, são consideradas em 120 % do seu quantitativo.
 
-> Nota: [Artigo 12.º, Lei n.º 21/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/lei/21-2023-213498830) Aos investimentos elegíveis ao abrigo da alínea f) do n.º 1 do presente artigo, anteriores à data de entrada em vigor da Lei n.º 75-B/2020, de 31 de dezembro, são aplicáveis os prazos previstos na alínea c) do n.º 7 do artigo 38.º, na redação da presente lei, devendo estes ser contados desde a data de produção de efeitos da presente lei.
+6 - As despesas que digam respeito a atividades de investigação e desenvolvimento associadas a projetos de conceção ecológica de produtos são consideradas em 110 %.
+
+7 - Para efeitos da majoração prevista no número anterior, as entidades interessadas devem submeter previamente o projeto de conceção ecológica do produto à Agência Portuguesa do Ambiente, I. P. (APA, I. P.), para efeitos de demonstração do benefício ambiental associado, devendo o pedido ser instruído com declaração ambiental de produto, patente ou rótulo ecológico, se existirem.
+
+8 - No caso em que o projeto seja validado pela APA, I. P., mediante declaração de benefício ambiental, este é submetido à auditoria tecnológica determinada pela comissão certificadora referida no n.º 1 do artigo 40.º
+
+> Alterado pelo/a Artigo 243.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
