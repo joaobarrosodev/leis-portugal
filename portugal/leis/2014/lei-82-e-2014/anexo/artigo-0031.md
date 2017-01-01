@@ -2,7 +2,7 @@
 
 1 - No âmbito do regime simplificado, a determinação do rendimento tributável obtém-se através da aplicação dos seguintes coeficientes:
 
-a) 0,15 às vendas de mercadorias e produtos, bem como às prestações de serviços efetuadas no âmbito de atividades hoteleiras e similares, restauração e bebidas;
+a) 0,15 às vendas de mercadorias e produtos, bem como às prestações de serviços efetuadas no âmbito de atividades de restauração e bebidas e de atividades hoteleiras e similares, com exceção daquelas que se desenvolvam no âmbito da atividade de exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento;
 
 b) 0,75 aos rendimentos das atividades profissionais especificamente previstas na tabela a que se refere o artigo 151.º;
 
@@ -37,5 +37,7 @@ g) 1 aos rendimentos decorrentes de prestações de serviços efetuadas pelo só
 11 - O disposto no número anterior não é aplicável nos casos em que tenha ocorrido cessação de atividade há menos de cinco anos.
 
 12 - Os sujeitos passivos que obtenham rendimentos no âmbito do exercício de profissões de desgaste rápido podem deduzir, até à concorrência do rendimento líquido desta categoria, após aplicação do coeficiente estabelecido para esses rendimentos, as importâncias a que se refere o artigo 27.º, nos termos e condições aí previstos, quando aquelas não tenham sido deduzidas a outro título.
+
+> Alterado pelo/a Artigo 190.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02

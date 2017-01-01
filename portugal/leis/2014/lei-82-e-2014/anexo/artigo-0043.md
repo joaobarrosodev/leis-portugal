@@ -8,7 +8,7 @@
 
 4 - Para efeitos do número anterior entende-se por micro e pequenas empresas as entidades definidas, nos termos do anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro.
 
-5 - Para apuramento do saldo positivo ou negativo referido no n.º 1, respeitante às operações efetuadas por residentes previstas nas alíneas b), e), f) e g) do n.º 1 do artigo 10.º, não relevam as perdas apuradas quando a contraparte da operação estiver sujeita no país, território ou região de domicílio a um regime fiscal claramente mais favorável, constante da lista aprovada por portaria do Ministro das Finanças.
+5 - Para apuramento do saldo positivo ou negativo referido no n.º 1, respeitante às operações efetuadas por residentes previstas nas alíneas b), e), f) e g) do n.º 1 do artigo 10.º, não relevam as perdas apuradas quando a contraparte da operação estiver sujeita a um regime fiscal a que se referem o n.º 1 ou 5 do artigo 63.º-D da Lei Geral Tributária.
 
 6 - Para efeitos do número anterior, considera-se que:
 
@@ -23,3 +23,5 @@ d) Tratando-se de valores mobiliários da mesma natureza e que confiram idêntic
 e) Nas permutas de partes de capital nas condições mencionadas no n.º 5 do artigo 73.º e no n.º 2 do artigo 77.º do Código do IRC, o período de detenção corresponde ao somatório dos períodos em que foram detidas as partes de capital entregues e as recebidas em troca;
 
 f) O regime da alínea anterior é aplicável, com as necessárias adaptações, à aquisição de partes sociais nos casos de fusão ou cisão a que seja aplicável o artigo 74.º do Código do IRC.
+
+> Alterado pelo/a Artigo 190.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

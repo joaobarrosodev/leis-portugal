@@ -15,3 +15,7 @@
 7 - (Revogado.)
 
 8 - (Revogado.)
+
+9 - As importâncias pagas ou devidas, a qualquer título, a pessoas singulares ou coletivas residentes fora do território português, e aí submetidas a um regime fiscal a que se referem o n.º 1 ou 5 do artigo 63.º-D da Lei Geral Tributária, ou cujo pagamento seja efetuado em contas abertas em instituições financeiras aí residentes ou domiciliadas, não são dedutíveis para efeitos de determinação do rendimento da categoria, salvo se o sujeito passivo provar que tais encargos correspondem a operações efetivamente realizadas e não têm um caráter anormal ou um montante exagerado.
+
+> Alterado pelo/a Artigo 190.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

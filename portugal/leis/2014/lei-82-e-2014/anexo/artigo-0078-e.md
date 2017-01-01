@@ -22,25 +22,27 @@ c) Que constem de outros documentos, no caso de prestações de serviços e tran
 
 4 - Não obstante o disposto na alínea a) do n.º 1, o limite da dedução à coleta aí previsto é elevado para os seguintes montantes, sendo o rendimento coletável, no caso de tributação conjunta, o que resultar da aplicação do divisor previsto no artigo 69.º:
 
-a) Para contribuintes que tenham um rendimento coletável inferior a (euro) 7 035, um montante de (euro) 800;
+a) Para contribuintes que tenham um rendimento coletável igual ou inferior ao valor do primeiro escalão do n.º 1 do artigo 68.º, um montante de (euro) 800;
 
-b) Para contribuintes que tenham um rendimento coletável superior a (euro) 7 035 e inferior a (euro) 30.000, o limite resultante da aplicação da seguinte fórmula:
+b) Para contribuintes que tenham um rendimento coletável superior ao valor do primeiro escalão do n.º 1 do artigo 68.º e igual ou inferior a (euro) 30 000, o limite resultante da aplicação da seguinte fórmula:
 
-(ver documento original)
+(euro) 502 + [(euro) 800 - (euro) 502) x [((euro) 30 000 - Rendimento Coletável)/((euro) 30 000 - valor do primeiro escalão)]]
 
 5 - Não obstante o disposto nas alíneas b) a d) do n.º 1, os limites das deduções à coleta aí previstos são elevados para os seguintes montantes, sendo o rendimento coletável, no caso de tributação conjunta, o que resultar da aplicação do divisor previsto no artigo 69.º:
 
-a) Para contribuintes que tenham um rendimento coletável inferior a (euro) 7 035, um montante de (euro) 450;
+a) Para contribuintes que tenham um rendimento coletável igual ou inferior ao valor do primeiro escalão do n.º 1 do artigo 68.º, um montante de (euro) 450;
 
-b) Para contribuintes que tenham um rendimento coletável superior a (euro) 7 035 e inferior a (euro) 30 000, o limite resultante da aplicação da seguinte fórmula:
+b) Para contribuintes que tenham um rendimento coletável superior ao valor do primeiro escalão do n.º 1 do artigo 68.º e igual ou inferior a (euro) 30 000, o limite resultante da aplicação da seguinte fórmula:
 
-(ver documento original)
+(euro) 296 + [(euro) 450 - (euro) 296) x [((euro) 30 000 - Rendimento Coletável(euro))/(30 000 - valor do primeiro escalão)]]
 
 6 - As deduções referidas no n.º 1 não são cumulativas.
 
 7 - As entidades a que se refere a subalínea ii) da alínea b) do n.º 6 do artigo 78.º são obrigadas a comunicar as rendas recebidas através do meio previsto na alínea b) do n.º 5 do artigo 115.º, exceto quando emitam e comuniquem faturas.
 
 8 - Caso os encargos com imóveis tenham sido realizadas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, neste último caso desde que exista intercâmbio de informações em matéria fiscal, pode o sujeito passivo comunicá-los através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte.
+
+> Alterado pelo/a Artigo 190.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 

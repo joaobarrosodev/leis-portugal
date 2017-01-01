@@ -228,6 +228,8 @@
 
 [Artigo 58.º — Dispensa de apresentação de declaração](anexo/artigo-0058.md)
 
+[Artigo 58.º-A — Declaração automática de rendimentos](anexo/artigo-0058-a.md)
+
 [Artigo 59.º — Tributação de casados e de unidos de facto](anexo/artigo-0059.md)
 
 [Artigo 60.º — Prazo de entrega da declaração](anexo/artigo-0060.md)
@@ -477,3 +479,5 @@
 [Artigo 151.º — Classificação das atividades](anexo/artigo-0151.md)
 
 [Artigo 152.º — Consignação a favor de instituições culturais com estatuto de utilidade pública](anexo/artigo-0152.md)
+
+[Artigo 153.º — Consignações em sede de IRS](anexo/artigo-0153.md)

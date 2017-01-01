@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Deduções
 
-1 - Aos rendimentos brutos referidos no artigo 8.º deduzem-se, relativamente a cada prédio ou parte de prédio, todos os gastos efetivamente suportados e pagos pelo sujeito passivo para obter ou garantir tais rendimentos, com exceção dos gastos de natureza financeira, dos relativos a depreciações e dos relativos a mobiliário, eletrodomésticos e artigos de conforto ou decoração.
+1 - Aos rendimentos brutos referidos no artigo 8.º deduzem-se, relativamente a cada prédio ou parte de prédio, todos os gastos efetivamente suportados e pagos pelo sujeito passivo para obter ou garantir tais rendimentos, com exceção dos gastos de natureza financeira, dos relativos a depreciações e dos relativos a mobiliário, eletrodomésticos e artigos de conforto ou decoração, bem como do adicional ao imposto municipal sobre imóveis.
 
 2 - No caso de fração autónoma de prédio em regime de propriedade horizontal, são dedutíveis, relativamente a cada fração ou parte de fração, outros encargos que, nos termos da lei, o condómino deva obrigatoriamente suportar e que sejam efetivamente pagos pelo sujeito passivo.
 
@@ -15,3 +15,5 @@
 7 - Podem ainda ser deduzidos gastos suportados e pagos nos 24 meses anteriores ao início do arrendamento relativos a obras de conservação e manutenção do prédio, desde que entretanto o imóvel não tenha sido utilizado para outro fim que não o arrendamento.
 
 8 - Os gastos referidos nos números anteriores devem ser documentalmente comprovados.
+
+> Alterado pelo/a Artigo 190.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

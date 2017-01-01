@@ -8,6 +8,8 @@ a) Os cônjuges ou os unidos de facto apresentam uma declaração da qual consta
 
 b) Ambos os cônjuges ou unidos de facto devem exercer a opção na declaração de rendimentos;
 
-c) A opção só é considerada se exercida dentro dos prazos previstos no artigo seguinte, sendo válida apenas para o ano em questão;
+c) A opção é válida apenas para o ano em questão;
 
-d) Tendo a opção sido exercida dentro de prazo, nos termos da alínea anterior, a mesma pode ser mantida ainda que seja apresentada declaração de substituição fora de prazo.
+d) (Revogada).
+
+> Alterado pelo/a Artigo 190.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
