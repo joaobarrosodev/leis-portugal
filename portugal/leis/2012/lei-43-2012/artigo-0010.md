@@ -9,3 +9,7 @@ b) Submeter à DGAL, durante os cinco anos subsequentes à assinatura do contrat
 c) Não promover quaisquer novas parcerias público-privadas.
 
 2 - Os municípios que integrem o Programa I ficam ainda obrigados a cumprir, com as devidas adaptações, as obrigações previstas na subalínea ii) da alínea d) do n.º 1 e nos n.os 2 e 3 do artigo 15.º do Decreto-Lei n.º 38/2008, de 7 de março.
+
+3 - As obrigações previstas nos n.os 2 e 3 do artigo 15.º do Decreto-Lei n.º 38/2008, de 7 de março, não se aplicam aos encargos ou investimentos com comparticipação dos Fundos Europeus Estruturais e de Investimento (FEEI) ou de outros fundos de apoio aos investimentos inscritos no orçamento da União Europeia, devendo os municípios, neste caso, proceder à comunicação dos mesmos aos membros do Governo responsáveis pelas áreas das finanças e das autarquias locais.
+
+> Alterado pelo/a Artigo 254.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
