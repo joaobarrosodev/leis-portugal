@@ -18,11 +18,13 @@ III) Até 60 dias antes do termo do prazo de caducidade, para a correcção de e
 
 4 - (Revogado).
 
-5 - Nos casos em que os erros ou omissões a corrigir decorram de divergência entre o contribuinte e o serviço na qualificação de actos, factos ou documentos invocados, em declaração de substituição apresentada no prazo legal para a reclamação graciosa, com relevância para a liquidação do imposto ou de fundada dúvida sobre a existência dos referidos actos, factos ou documentos, o chefe de finanças deve convolar a declaração de substituição em reclamação graciosa da liquidação, notificando da decisão o sujeito passivo.
+5 - A declaração de substituição entregue no prazo legal para a reclamação graciosa, quando a administração tributária não proceder à sua liquidação, é convolada em reclamação graciosa, de tal se notificando o sujeito passivo.
 
 6 - Da apresentação das declarações de substituição não pode resultar a ampliação dos prazos de reclamação graciosa, impugnação judicial ou revisão do acto tributário, que seriam aplicáveis caso não tivessem sido apresentadas.
 
 7 - Sempre que a entidade competente tome conhecimento de factos tributários não declarados pelo sujeito passivo e do suporte probatório necessário, o procedimento de liquidação é instaurado oficiosamente pelos competentes serviços.
+
+> Alterado pelo/a Artigo 229.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

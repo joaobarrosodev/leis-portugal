@@ -554,6 +554,18 @@
 
 [Artigo 183.º — Garantia. Local da prestação. Levantamento](anexo/artigo-0183.md)
 
+[Artigo 183.º-A — Caducidade da garantia em caso de reclamação graciosa](anexo/artigo-0183-a.md)
+
+[Artigo 183.º-B — Caducidade da garantia por decisão em 1.ª instância](anexo/artigo-0183-b.md)
+
+[Artigo 184.º — Registo das execuções fiscais](anexo/artigo-0184.md)
+
+[Artigo 185.º — Formalidades das diligências](anexo/artigo-0185.md)
+
+[Artigo 186.º — Carta precatória extraída de execução](anexo/artigo-0186.md)
+
+[Artigo 187.º — Carta rogatória](anexo/artigo-0187.md)
+
 #### Secção II — Da instauração e citação
 
 [Artigo 188.º — Instauração e autuação da execução](anexo/artigo-0188.md)
