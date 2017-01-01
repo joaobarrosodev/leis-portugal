@@ -16,4 +16,6 @@ e) Actuação em quaisquer outras situações de mora, dificuldade ou impossibil
 
 3 - O FIA pode estabelecer mecanismos de articulação com outros fundos públicos, de direito nacional, comunitário ou internacional, que tenham como objectivo a prevenção e reparação de danos ambientais ou a concretização de políticas associadas à defesa do ambiente.
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 233/2015 - Diário da República n.º 200/2015, Série I de 2015-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2015-70641447), em vigor a partir de 2015-10-18
