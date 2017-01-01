@@ -20,6 +20,8 @@
 
 [Artigo 9.º](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos da Sociedade de Transportes Colectivos do Porto, S. A.
 
 ### Capítulo I — Denominação, duração, sede e objecto
@@ -27,6 +29,8 @@
 [Artigo 1.º — Denominação e duração](anexo/artigo-0001.md)
 
 [Artigo 2.º — Sede](anexo/artigo-0002.md)
+
+[Artigo 2.º-A — Proibição de transmissão ou subconcessão](anexo/artigo-0002-a.md)
 
 [Artigo 3.º — Objecto](anexo/artigo-0003.md)
 
