@@ -12,7 +12,7 @@ d) As garantias inerentes a operações realizadas, registadas, liquidadas ou co
 
 e) Os juros e comissões cobrados, as garantias prestadas e, bem assim, a utilização de crédito concedido por instituições de crédito, sociedades financeiras e instituições financeiras a sociedades de capital de risco, bem como a sociedades ou entidades cuja forma e objecto preencham os tipos de instituições de crédito, sociedades financeiras e instituições financeiras previstos na legislação comunitária, umas e outras domiciliadas nos Estados membros da União Europeia ou em qualquer Estado, com excepção das domiciliadas em territórios com regime fiscal privilegiado, a definir por portaria do Ministro das Finanças;
 
-f) As garantias prestadas ao Estado no âmbito da gestão da respectiva dívida pública directa com a exclusiva finalidade de cobrir a sua exposição a risco de crédito;
+f) As garantias prestadas ao Estado no âmbito da gestão da respetiva dívida pública direta, e ao Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P., em nome próprio ou em representação dos fundos sob sua gestão, com a exclusiva finalidade de cobrir a sua exposição a risco de crédito;
 
 g) As operações financeiras, incluindo os respetivos juros, por prazo não superior a um ano, desde que exclusivamente destinadas à cobertura de carência de tesouraria e efetuadas por sociedades de capital de risco (SCR) a favor de sociedades em que detenham participações, bem como as efetuadas por outras sociedades a favor de sociedades por elas dominadas ou a sociedades em que detenham uma participação de, pelo menos, 10 % do capital com direito de voto ou cujo valor de aquisição não seja inferior a (euro) 5 000 000, de acordo com o último balanço acordado e, bem assim, efetuadas em benefício de sociedade com a qual se encontre em relação de domínio ou de grupo;
 
@@ -53,6 +53,8 @@ u) A constituição de garantias a favor do Estado ou das instituições de segu
 6 - São ainda aplicáveis às situações previstas na verba n.º 28 da Tabela Geral as isenções previstas no artigo 44.º do Estatuto dos Benefícios Fiscais.
 
 7 - O disposto na alínea e) do n.º 1 apenas se aplica às garantias e operações financeiras diretamente destinadas à concessão de crédito, no âmbito da atividade exercida pelas instituições e entidades referidas naquela alínea.
+
+> Alterado pelo/a Artigo 208.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

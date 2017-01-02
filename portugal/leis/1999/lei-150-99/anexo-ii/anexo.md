@@ -56,9 +56,9 @@
 
 11.2.3 - Cartões modelo C ... 400$00
 
-11.3 - Jogos sociais do Estado: Euromilhões, Lotaria Nacional, Lotaria Instantânea, Totobola, Totogolo, Totoloto, Joker e apostas desportivas à cota de base territorial - incluídos no preço de venda da aposta - 4,5 %;
+11.3 - Jogos sociais do Estado: incluídos no preço de venda da aposta - 4,5 %;
 
-11.4 - Jogos sociais do Estado: Euromilhões, Lotaria Nacional, Lotaria Instantânea, Totobola, Totogolo, Totoloto, Joker e apostas desportivas à cota de base territorial - sobre a parcela do prémio que exceder (euro) 5.000 - 20 %
+11.4 - Jogos sociais do Estado: sobre a parcela do prémio que exceder (euro) 5.000 - 20 %;
 
 12 - Licenças:
 
@@ -207,6 +207,8 @@
 24 - Títulos de dívida pública emitidos por governos estrangeiros, com exclusão dos títulos de dívida pública emitidos por Estados membros da União Europeia, quando existentes ou postos à venda no território nacional - sobre o valor nominal ... 0,9%
 
 25 - Vales de correio e telegráficos, com excepção dos chamados «de serviço» - por cada um ... 10$00
+
+> Alterado pelo/a Artigo 209.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

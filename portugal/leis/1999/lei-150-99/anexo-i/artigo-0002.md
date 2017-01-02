@@ -52,13 +52,15 @@ b) Nas demais transmissões gratuitas, incluindo as aquisições por usucapião,
 
 3 - Não obstante o disposto no n.º 1, nos atos ou contratos da verba 1.1 da Tabela Geral, são sujeitos passivos do imposto os adquirentes dos bens imóveis.
 
-4 - Nas situações previstas na verba n.º 28 da Tabela Geral, são sujeitos passivos do imposto os referidos no artigo 8.º do CIMI.
+4 - (Revogado).
 
 5 - Para efeitos do disposto na alínea g) do n.º 1, é sujeito passivo:
 
 a) Em caso de pluralidade de locadores ou de sublocadores, aquele que proceder à apresentação da declaração prevista no artigo 60.º ou o primeiro locador ou sublocador identificado na referida declaração, quando apresentada por terceiro autorizado, sem prejuízo da responsabilidade de qualquer dos locadores ou sublocadores, nos termos gerais, em caso de incumprimento da obrigação declarativa;
 
 b) No arrendamento e subarrendamento de prédio pertencente a herança indivisa ou de parte comum de prédio constituído em propriedade horizontal, a herança indivisa representada pelo cabeça de casal e o condomínio representado pelo administrador, respetivamente.
+
+> Alterado pelo/a Artigo 210.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

@@ -126,11 +126,9 @@
 
 27.2 - Subconcessões e trespasses de concessões feitos pelo Estado, pelas Regiões Autónomas ou pelas autarquias locais, para exploração de empresas ou de serviços de qualquer natureza, tenha ou não principiado a exploração sobre o seu valor ... 5%
 
-28 - Propriedade, usufruto ou direito de superfície de prédios urbanos cujo valor patrimonial tributário constante da matriz, nos termos do Código do Imposto Municipal sobre Imóveis (CIMI), seja igual ou superior a (euro) 1 000 000 - sobre o valor patrimonial tributário utilizado para efeito de IMI:
+28 - (Revogada)
 
-28.1 - Por prédio habitacional ou por terreno para construção cuja edificação, autorizada ou prevista, seja para habitação, nos termos do disposto no Código do IMI - 1 %.
-
-28.2 - Por prédio, quando os sujeitos passivos que não sejam pessoas singulares sejam residentes em país, território ou região sujeito a um regime fiscal claramente mais favorável, constante da lista aprovada por portaria do Ministro das Finanças - 7,5 %.
+> Alterado pelo/a Artigo 210.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 
 > Alterado pelo/a Artigo 194.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

@@ -12,13 +12,15 @@
 
 6 - Nos documentos e títulos sujeitos a imposto são mencionados o valor do imposto e a data da liquidação, com exceção dos contratos previstos na verba 2 da tabela geral, cuja liquidação é efetuada nos termos do n.º 8.
 
-7 - Tratando-se do imposto devido pelas situações previstas na verba n.º 28 da Tabela Geral, o imposto é liquidado anualmente, em relação a cada prédio urbano, pelos serviços centrais da Autoridade Tributária e Aduaneira, aplicando-se, com as necessárias adaptações, as regras contidas no CIMI.
+7 - (Revogado).
 
 8 - Tratando-se do imposto devido pelas situações previstas na verba n.º 29 da Tabela Geral, o imposto é liquidado trimestralmente pelo sujeito passivo, até ao último dia do mês subsequente ao do nascimento da obrigação tributária.
 
 9 - Tratando-se do imposto devido pelas situações previstas na verba n.º 29 da Tabela Geral, o imposto é liquidado trimestralmente pelo sujeito passivo, até ao último dia do mês subsequente ao do nascimento da obrigação tributária
 
 > Nota: [Artigo 206.º, Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527) As alterações introduzidas pela presente lei aos artigos 5.º, 8.º, 23.º, 41.º, 42.º, 44.º e 60.º do Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de setembro, apenas produzem efeitos a partir de 1 de abril de 2015.
+
+> Alterado pelo/a Artigo 210.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 
 > Retificado pelo/a [Declaração de Retificação n.º 12/2015 - Diário da República n.º 49/2015, Série I de 2015-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2015-66707710), em vigor a partir de 2015-01-18, produz efeitos a partir de 2015-07-01
 

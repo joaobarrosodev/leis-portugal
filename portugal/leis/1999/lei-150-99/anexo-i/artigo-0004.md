@@ -32,11 +32,13 @@ f) Os direitos de propriedade industrial, direitos de autor e direitos conexos r
 
 5 - Nas transmissões gratuitas, consideram-se domiciliadas em território nacional as pessoas referidas no artigo 16.º do Código do IRS.
 
-6 - Nas situações previstas na verba n.º 28 da Tabela Geral, o imposto é devido sempre que os prédios estejam situados em território português.
+6 - (Revogado);
 
 7 - Nas situações previstas na verba n.º 29 da Tabela Geral, o imposto é devido sempre que os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário sejam constituídos e operem de acordo com a legislação nacional.
 
 8 - Nas operações previstas na verba 21 da Tabela Geral, o imposto é devido sempre que o primeiro adquirente ou o primeiro alienante sejam domiciliados em território nacional, considerando-se domicílio a sede, filial, sucursal ou estabelecimento estável que intervenham na realização das operações.
+
+> Alterado pelo/a Artigo 210.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

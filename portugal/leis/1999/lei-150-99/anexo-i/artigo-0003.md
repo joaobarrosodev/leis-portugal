@@ -44,13 +44,15 @@ s) Em quaisquer outros actos, contratos e operações, o requerente, o requisita
 
 t) Nos prémios do bingo, das rifas, do jogo do loto e dos jogos sociais do Estado, bem como em quaisquer prémios de sorteios ou de concursos, o beneficiário;
 
-u) Nas situações previstas na verba n.º 28 da Tabela Geral, o sujeito passivo referido no n.º 4 do artigo anterior.
+u) (Revogada).
 
 v) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário.
 
 x) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário.
 
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 210.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 
 > Retificado pelo/a [Declaração de Retificação n.º 12/2015 - Diário da República n.º 49/2015, Série I de 2015-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2015-66707710), em vigor a partir de 2015-01-18, produz efeitos a partir de 2015-07-01
 
