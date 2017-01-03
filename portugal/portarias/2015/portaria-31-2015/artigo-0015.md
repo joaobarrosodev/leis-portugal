@@ -1,11 +1,13 @@
 ###### Artigo 15.º — Pagamento
 
-1 - O pagamento do prémio à instalação, deduzido do montante correspondente à majoração por ser membro de agrupamento ou organização de produtores reconhecido, é efetuado da seguinte forma:
+1 - O pagamento do prémio à instalação é efetuado da seguinte forma:
 
-a) 75 % do valor do prémio, após a data de aceitação da concessão do apoio;
+a) 80 % do valor total do prémio, após a data de aceitação da concessão do apoio;
 
-b) 25 % do valor do prémio, após verificação do cumprimento dos investimentos e da boa execução do plano empresarial.
+b) 20 % do valor total do prémio, após a verificação da realização dos investimentos e da boa execução do plano empresarial.
 
-2 - O pagamento da majoração prevista no n.º 3 do artigo 7.º, no valor de (euro) 5.000, é efetuado após demonstração da adesão ao agrupamento ou organização de produtores reconhecido.
+2 - (Revogado.)
 
 3 - Os pagamentos são efetuados pelo IFAP, I. P., por transferência bancária, de acordo com o calendário definido antes do início de cada ano civil e divulgado no respetivo portal, em www.ifap.pt.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2017 - Diário da República n.º 1/2017, Série I de 2017-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105669752), em vigor a partir de 2017-01-03

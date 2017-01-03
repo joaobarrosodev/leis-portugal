@@ -20,13 +20,13 @@ ii) Demonstração do potencial de produção da exploração agrícola, express
 
 iii) Indicação das etapas e metas para o desenvolvimento das atividades da exploração agrícola;
 
-iv) Descrição da totalidade dos investimentos a realizar, com valor igual ou superior a (euro) 55 000, por jovem agricultor, e inferior ou igual a (euro) 3 000 000, por beneficiário, incluindo, se aplicável, os investimentos constantes da candidatura à ação n.º 3.2, «Investimentos na exploração agrícola», do PDR 2020;
+iv) Descrição da totalidade dos investimentos a realizar, com valor igual ou superior a (euro) 25 000, por jovem agricultor, e inferior ou igual a (euro) 3 000 000, por beneficiário, incluindo, se aplicável, os investimentos constantes da candidatura à ação n.º 3.2, «Investimentos na exploração agrícola», do PDR 2020;
 
 v) Descrição detalhada das ações necessárias ao desenvolvimento das atividades da exploração agrícola, designadamente as relacionadas com a sustentabilidade ambiental e a eficiência na utilização dos recursos, o aconselhamento agrícola e a formação;
 
-g) Não ter obtido aprovação de quaisquer ajudas ao investimento nem ter recebido prémio à primeira instalação antes da data de apresentação da candidatura, com exceção das candidaturas que tenham sido aprovadas nos últimos doze meses no âmbito do regime de apoio à reestruturação e reconversão das vinhas (VITIS);
+g) Não ter obtido aprovação de quaisquer ajudas aos investimentos no sector agrícola nem ter recebido prémio à primeira instalação antes da data de apresentação da candidatura, com exceção das candidaturas que tenham sido aprovadas nos doze meses anteriores à submissão da candidatura no âmbito do regime de apoio à reestruturação e reconversão da vinha (VITIS);
 
-h) Não ter recebido quaisquer ajudas à produção ou à atividade agrícola no âmbito do pedido único, exceto nos dois anos anteriores ao ano de apresentação do pedido de apoio.
+h) Não ter recebido quaisquer ajudas à produção ou à atividade agrícola no âmbito do pedido único, exceto nos dois anos anteriores ao ano de apresentação da candidatura.
 
 2 - No caso de candidaturas apresentadas por pessoas coletivas, os sócios gerentes que sejam jovens agricultores devem reunir individualmente as condições previstas nas alíneas g) e h) do número anterior.
 
@@ -39,3 +39,5 @@ b) 75 % do total do investimento elegível apurado no âmbito do regime de apoio
 c) 100 % dos investimentos materiais e imateriais, diretamente relacionados com a primeira instalação, quando sejam suportados exclusivamente pelo beneficiário;
 
 d) Até 2.000 euros relativos a formação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2017 - Diário da República n.º 1/2017, Série I de 2017-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105669752), em vigor a partir de 2017-01-03

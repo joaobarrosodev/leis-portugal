@@ -10,10 +10,14 @@ c) «Exploração agrícola», o conjunto de parcelas ou animais utilizados para
 
 d) «Jovem agricultor», o agricultor que, à data da apresentação da candidatura, tenha idade compreendida entre os 18 e os 40 anos, inclusive, e se instale pela primeira vez numa exploração agrícola;
 
-e) «Primeira instalação», a situação em que o jovem agricultor, na qualidade de responsável pela exploração, assume formalmente a titularidade e a gestão da exploração agrícola, e encontra-se inscrito na autoridade tributária com atividade agrícola e no organismo pagador enquanto beneficiário;
+e) «Primeira instalação», a situação em que o jovem agricultor, na qualidade de responsável pela exploração, assume formalmente a titularidade e a gestão direta da exploração agrícola, e encontra-se inscrito na autoridade tributária com atividade agrícola e no organismo pagador enquanto beneficiário;
 
 f) «Produtos agrícolas», os produtos constantes do anexo I do Tratado de Funcionamento da União Europeia, com exceção dos produtos da pesca e da aquicultura abrangidos pelo Regulamento (UE) n.º 1379/2013, do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013;
 
 g) «Titular de uma exploração agrícola», o detentor, a qualquer título, do património fundiário necessário à produção de um ou vários produtos agrícolas, e gestor do aparelho produtivo;
 
 h) «Valor produção padrão», o valor de um produto agrícola, vegetal ou animal expresso em termos de padrão da produção bruta.
+
+i) «Instalação em regime de exclusividade», a situação em que o jovem agricultor não tem outra ocupação regular no período normal de trabalho, remunerada ou não, e obtém os seus rendimentos exclusivamente da atividade agrícola, sem prejuízo de auferir apoios públicos e outros rendimentos que não decorram de atividade profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2017 - Diário da República n.º 1/2017, Série I de 2017-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105669752), em vigor a partir de 2017-01-03

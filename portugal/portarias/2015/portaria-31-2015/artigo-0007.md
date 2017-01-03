@@ -2,12 +2,8 @@
 
 1 - O apoio previsto na presente portaria consiste num prémio à instalação, sob a forma de subvenção não reembolsável.
 
-2 - O montante do prémio à instalação é de (euro) 15 000 por jovem agricultor, ao qual pode acrescer uma das seguintes majorações:
+2 - O montante do prémio à instalação é de (euro) 20 000 por jovem agricultor, acrescido de (euro) 5000 no caso de o investimento na exploração ser igual ou superior a (euro) 100 000, por jovem agricultor, e de (euro) 5000 no caso de o jovem agricultor se instalar em regime de exclusividade.
 
-a) 25 % do montante do prémio, se o plano empresarial incluir, por jovem agricultor, investimentos na exploração cujo valor seja igual ou superior a (euro) 80 000;
+3 - (Revogado).
 
-b) 50 % do montante do prémio, se o plano empresarial incluir, por jovem agricultor, investimentos na exploração cujo valor seja igual ou superior a (euro) 100 000;
-
-c) 75 % do montante do prémio, se o plano empresarial incluir, por jovem agricultor, investimentos na exploração cujo valor seja igual ou superior a (euro) 140 000.
-
-3 - Quando o beneficiário seja membro de agrupamento ou organização de produtores reconhecido no sector relacionado com a instalação, é atribuída uma majoração de (euro) 5.000.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2017 - Diário da República n.º 1/2017, Série I de 2017-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105669752), em vigor a partir de 2017-01-03

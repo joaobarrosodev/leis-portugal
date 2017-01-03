@@ -1,9 +1,19 @@
 ###### Artigo 6.º — Critérios de seleção das candidaturas
 
-1 - Para efeitos de seleção das candidaturas, são considerados os seguintes critérios de prioridade:
+1 - Para efeitos de seleção das candidaturas, são considerados, designadamente, os seguintes critérios:
 
-a) Candidaturas de jovens agricultores que tenham adquirido a titularidade da exploração agrícola ou de qualquer das suas unidades através da bolsa nacional de terras prevista na Lei n.º 62/2012, de 10 de dezembro, e no Decreto-Lei n.º 21/2014, de 11 de fevereiro;
+a) Aquisição da titularidade da exploração agrícola ou de qualquer das suas parcelas através do Banco Nacional de Terras ou outras iniciativas públicas de facilitação do acesso à terra;
 
-b) Candidaturas de jovens agricultores que se instalem em regiões nas quais se verificou perda de população intercensitária, definidas pelo Gabinete de Planeamento Políticas e Administração Geral e divulgadas no portal do PDR 2020, em www.pdr-2020.pt.
+b) Localização da exploração agrícola;
 
-2 - A hierarquização dos critérios constantes do número anterior e respetivo critério de desempate são definidos pela autoridade de gestão e divulgados no portal do PDR 2020, em www.pdr-2020.pt, no respetivo anúncio do período de apresentação de candidaturas.
+c) Nível de qualificação e formação agrícola do candidato;
+
+d) Forma e regime de instalação do candidato;
+
+e) Participação como associado em organização ou agrupamento de produtores reconhecido, em cooperativa agrícola ou noutra entidade de natureza associativa agrícola que assegure a comercialização da produção dos seus associados.
+
+2 - A hierarquização dos critérios de seleção, bem como os respetivos fatores, fórmulas, ponderação e critérios de desempate, são definidos pela autoridade de gestão, no respetivo anúncio do período de apresentação de candidaturas, e divulgados no portal do PDR 2020, em www.pdr-2020.pt.
+
+3 - No caso de candidatura ao apoio previsto na presente portaria e à ação 3.2.1 - «Investimentos na exploração agrícola», a pontuação a atribuir à candidatura é a média resultante da pontuação obtida em cada um dos regimes de apoio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2017 - Diário da República n.º 1/2017, Série I de 2017-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105669752), em vigor a partir de 2017-01-03
