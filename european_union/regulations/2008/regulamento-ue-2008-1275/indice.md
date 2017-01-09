@@ -28,7 +28,11 @@
 
 ## ANEXO III
 
-[Procedimento de verificação](anexo-iii/procedimento-de-verificacao.md)
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-iii/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
+
+[1. PROCEDIMENTO DE VERIFICAÇÃO](anexo-iii/1-procedimento-de-verificacao.md)
+
+[2. PROCEDIMENTO DE ENSAIO PARA EQUIPAMENTO EM REDE](anexo-iii/2-procedimento-de-ensaio-para-equipamento-em-rede.md)
 
 ## ANEXO IV
 
@@ -36,10 +40,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/fb0ee745-b637-4050-bb27-015d72fd299d.0018.03/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
+> ([^1^](http://publications.europa.eu/resource/cellar/628360af-96f7-4e59-a32d-3f350f25cfb3.0015.02/DOC_1#src.E0001)) JO L 390 de 31.12.2004, p. 24.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/fb0ee745-b637-4050-bb27-015d72fd299d.0018.03/DOC_1#src.E0002)) JO L 390 de 31.12.2004, p. 24.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/fb0ee745-b637-4050-bb27-015d72fd299d.0018.03/DOC_1#src.E0003)) JO L 175 de 27.6.2013, p. 13.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/fb0ee745-b637-4050-bb27-015d72fd299d.0018.03/DOC_1#src.E0004)) JO L 285 de 31.10.2009, p. 10.
+> ([^2^](http://publications.europa.eu/resource/cellar/628360af-96f7-4e59-a32d-3f350f25cfb3.0015.02/DOC_1#src.E0002)) JO L 175 de 27.6.2013, p. 13.
