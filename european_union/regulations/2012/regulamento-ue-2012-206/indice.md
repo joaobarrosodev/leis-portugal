@@ -18,16 +18,36 @@
 
 [Artigo 8.º — Entrada em vigor e aplicação](artigo-0008.md)
 
+## ANEXO I
+
+### Requisitos de conceção ecológica
+
+[1. DEFINIÇÕES APLICÁVEIS PARA EFEITOS DOS ANEXOS](anexo-i/1-definicoes-aplicaveis-para-efeitos-dos-anexos.md)
+
+[2. REQUISITOS RELATIVOS À EFICIÊNCIA ENERGÉTICA MÍNIMA, AO CONSUMO ENERGÉTICO MÁXIMO EM MODO DESLIGADO E EM MODO ESPERA E AO NÍVEL MÁXIMO DE POTÊNCIA SONORA](anexo-i/2-requisitos-relativos-a-eficiencia-energetica-minima-ao-con.md)
+
+[3. REQUISITOS DE INFORMAÇÃO SOBRE O PRODUTO](anexo-i/3-requisitos-de-informacao-sobre-o-produto.md)
+
+## ANEXO II
+
+[Medições e cálculos](anexo-ii/medicoes-e-calculos.md)
+
+### Quadro 1
+
+[Barras de histograma das estações de arrefecimento e de aquecimento (j = índice da barra, Tj = temperatura exterior, hj = horas anuais por barra), sendo «db» a temperatura do bolbo seco](anexo-ii/barras-de-histograma-das-estacoes-de-arrefecimento-e-de-aque.md)
+
+## ANEXO III
+
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-iii/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
+
+## ANEXO IV
+
+[Padrões de referência](anexo-iv/padroes-de-referencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/07dc03ac-baf5-49f6-b12b-ea5fd52659c2.0005.02/DOC_1#ntc1-L_2012072PT.01000701-E0001) [JO L 285 de 31.10.2009, p. 10](http://publications.europa.eu/resource/oj/JOL_2009_285_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/0462b3c0-f109-40d3-81d7-02f86e8e43fd.0015.02/DOC_1#src.E0001)) Terceiro Relatório de Avaliação do PIAC de 2001. Relatório do Painel Intergovernamental sobre as Alterações Climáticas: http://www.ipcc.ch/publications_and_data/publications_and_data_reports.shtml
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/07dc03ac-baf5-49f6-b12b-ea5fd52659c2.0005.02/DOC_1#ntc2-L_2012072PT.01000701-E0002) [JO L 161 de 14.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_161_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/0462b3c0-f109-40d3-81d7-02f86e8e43fd.0015.02/DOC_1#src.E0002)) *Climate Change, The IPCC Scientific Assessment*, J. T. Houghton, G. J. Jenkins, J. J. Ephraums (ed.) Cambridge University Press, Cambridge (Reino Unido) 1990.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/07dc03ac-baf5-49f6-b12b-ea5fd52659c2.0005.02/DOC_1#ntc3-L_2012072PT.01000701-E0003) [JO L 153 de 18.6.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_153_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/07dc03ac-baf5-49f6-b12b-ea5fd52659c2.0005.02/DOC_1#ntc4-L_2012072PT.01000701-E0004) [JO L 339 de 18.12.2008, p. 45](http://publications.europa.eu/resource/oj/JOL_2008_339_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/07dc03ac-baf5-49f6-b12b-ea5fd52659c2.0005.02/DOC_1#ntc5-L_2012072PT.01000701-E0005) [JO L 178 de 6.7.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_178_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/07dc03ac-baf5-49f6-b12b-ea5fd52659c2.0005.02/DOC_1#ntc6-L_2012072PT.01000701-E0006) [JO L 217 de 5.8.1998, p. 18](http://publications.europa.eu/resource/oj/JOL_1998_217_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/0462b3c0-f109-40d3-81d7-02f86e8e43fd.0015.02/DOC_1#src.E0003)) JO L 390 de 31.12.2004, p. 24.

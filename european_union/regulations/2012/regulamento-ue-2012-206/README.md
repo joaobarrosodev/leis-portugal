@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-03-10 | Regulamento (UE) n. ° 206/2012 da Comissão, de 6 de março de 2012 |
+| 2017-01-09 | REGULAMENTO (UE) 2016/2282 |
