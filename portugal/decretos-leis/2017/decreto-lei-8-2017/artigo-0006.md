@@ -1,0 +1,11 @@
+###### Artigo 6.º — Agrupamento de equipas de sapadores florestais
+
+1 - As equipas de sapadores florestais com áreas de intervenção próximas, dentro de um mesmo concelho ou em concelhos adjacentes podem, para efeitos de maior operacionalidade e eficácia no exercício da atividade de silvicultura preventiva, nomeadamente pela utilização partilhada de equipamento mecânico para remoção de biomassa florestal, agrupar-se constituindo, assim, um agrupamento de equipas de sapadores florestais.
+
+2 - A constituição de um agrupamento de equipas de sapadores florestais implica a obtenção, por parte de todas as entidades titulares, de acordo escrito com todos os sapadores florestais para poderem desempenhar funções em outras áreas de intervenção, conquanto tal possibilidade não conste nos termos iniciais da contratação respetiva.
+
+3 - A constituição de um agrupamento de equipas de sapadores florestais está sujeita a autorização do ICNF, I. P., que dá conhecimento às respetivas comissões municipais de defesa da floresta para consideração nas medidas e ações dos respetivos planos municipais de defesa da floresta contra incêndios.
+
+4 - As regras relativas ao funcionamento do agrupamento de equipas de sapadores florestais, nomeadamente de utilização e gestão do equipamento comum, são definidas em regulamento das entidades titulares das equipas agrupadas e que deve acompanhar o pedido de autorização referido no número anterior.
+
+5 - Aos agrupamentos de equipas de sapadores florestais pode ser cedido equipamento coletivo específico para o desenvolvimento conjunto das suas funções na área da silvicultura preventiva.
