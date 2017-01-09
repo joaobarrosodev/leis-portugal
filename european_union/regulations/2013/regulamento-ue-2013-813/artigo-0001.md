@@ -8,7 +8,7 @@ a) aos aquecedores especificamente concebidos para utilizar combustíveis gasoso
 
 b) aos aquecedores que utilizam combustíveis sólidos;
 
-c) aos aquecedores abrangidos pelo âmbito do Regulamento 2010/75/UE do Parlamento Europeu e do Conselho [([^6])](http://publications.europa.eu/resource/cellar/01d788a0-1733-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntr6-L_2013239PT.01013601-E0006);
+c) aos aquecedores abrangidos pelo âmbito do Regulamento 2010/75/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0de0b3d1-6d7a-4b3f-978b-c197674b945e.0015.02/DOC_1#E0001));
 
 d) aos aquecedores que produzem calor exclusivamente para o fornecimento de água quente potável ou para fins sanitários;
 

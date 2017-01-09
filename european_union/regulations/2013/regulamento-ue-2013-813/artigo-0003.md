@@ -4,13 +4,13 @@
 
 2. Cada um desses requisitos é aplicável em conformidade com o seguinte calendário:
 
-a) A partir de 26 de setembro de 2015: i) os aquecedores devem cumprir os requisitos estabelecidos no anexo II, ponto 1, alínea a) e pontos 3 e 5; ii) os aquecedores combinados devem cumprir os requisitos estabelecidos no anexo II, ponto 2, alínea a);
+a) A partir de 26 de setembro de 2015:
 
 i) os aquecedores devem cumprir os requisitos estabelecidos no anexo II, ponto 1, alínea a) e pontos 3 e 5;
 
 ii) os aquecedores combinados devem cumprir os requisitos estabelecidos no anexo II, ponto 2, alínea a);
 
-b) A partir de 26 de setembro de 2017: i) os aquecedores de ambiente elétricos, os aquecedores combinados elétricos, os aquecedores de ambiente de cogeração, os aquecedores de ambiente com bomba de calor e os aquecedores combinados com bomba de calor devem cumprir os requisitos estabelecidos no anexo II, ponto 1, alínea b); ii) os aquecedores combinados devem cumprir os requisitos estabelecidos no anexo II, ponto 2, alínea b);
+b) A partir de 26 de setembro de 2017:
 
 i) os aquecedores de ambiente elétricos, os aquecedores combinados elétricos, os aquecedores de ambiente de cogeração, os aquecedores de ambiente com bomba de calor e os aquecedores combinados com bomba de calor devem cumprir os requisitos estabelecidos no anexo II, ponto 1, alínea b);
 

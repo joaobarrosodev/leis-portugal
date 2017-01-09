@@ -22,18 +22,52 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+## ANEXO I
+
+[Definições aplicáveis aos anexos II a V](anexo-i/definicoes-aplicaveis-aos-anexos-ii-a-v.md)
+
+[Definições relativas aos aquecedores](anexo-i/definicoes-relativas-aos-aquecedores.md)
+
+[Definições relativas aos aquecedores de ambiente com caldeira, aquecedores combinados com caldeira e aquecedores de ambiente com cogeração](anexo-i/definicoes-relativas-aos-aquecedores-de-ambiente-com-caldeir.md)
+
+[Definições relativas aos aquecedores de ambiente com bomba de calor e aquecedores combinados com bomba de calor](anexo-i/definicoes-relativas-aos-aquecedores-de-ambiente-com-bomba-d.md)
+
+[Definições relativas ao aquecimento de água em aquecedores combinados](anexo-i/definicoes-relativas-ao-aquecimento-de-agua-em-aquecedores-c.md)
+
+## ANEXO II
+
+### Requisitos de conceção ecológica
+
+[1. REQUISITOS DE EFICIÊNCIA ENERGÉTICA PARA O AQUECIMENTO AMBIENTE SAZONAL](anexo-ii/1-requisitos-de-eficiencia-energetica-para-o-aquecimento-amb.md)
+
+[2. REQUISITOS DE EFICIÊNCIA ENERGÉTICA DO AQUECIMENTO DE ÁGUA](anexo-ii/2-requisitos-de-eficiencia-energetica-do-aquecimento-de-agua.md)
+
+[3. REQUISITOS DE NÍVEL DE POTÊNCIA SONORA](anexo-ii/3-requisitos-de-nivel-de-potencia-sonora.md)
+
+[4. REQUISITOS DE EMISSÕES DE ÓXIDOS DE AZOTO](anexo-ii/4-requisitos-de-emissoes-de-oxidos-de-azoto.md)
+
+[5. REQUISITOS DE INFORMAÇÃO RELATIVA AO PRODUTO](anexo-ii/5-requisitos-de-informacao-relativa-ao-produto.md)
+
+## ANEXO III
+
+[Medições e cálculos](anexo-iii/medicoes-e-calculos.md)
+
+### Quadro 7
+
+[Perfis de carga de aquecimento de água de aquecedores combinados](anexo-iii/perfis-de-carga-de-aquecimento-de-agua-de-aquecedores-combin.md)
+
+## ANEXO IV
+
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-iv/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
+
+## ANEXO V
+
+[Valores de referência indicativos a que se refere o artigo 6.º](anexo-v/valores-de-referencia-indicativos-a-que-se-refere-o-artigo-6.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/01d788a0-1733-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2013239PT.01013601-E0001) [JO L 285 de 31.10.2009, p. 10](http://publications.europa.eu/resource/oj/JOL_2009_285_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/0de0b3d1-6d7a-4b3f-978b-c197674b945e.0015.02/DOC_1#src.E0001)) JO L 334 de 17.12.2010, p. 17.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/01d788a0-1733-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2013239PT.01013601-E0002) [JO L 167 de 22.6.1992, p. 17](http://publications.europa.eu/resource/oj/JOL_1992_167_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/0de0b3d1-6d7a-4b3f-978b-c197674b945e.0015.02/DOC_1#src.E0002)) JO L 315 de 14.11.2012, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/01d788a0-1733-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2013239PT.01013601-E0003) [JO L 330 de 16.12.2009, p. 10](http://publications.europa.eu/resource/oj/JOL_2009_330_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/01d788a0-1733-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2013239PT.01013601-E0004) Ver a página 1 do presente Jornal Oficial.
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/01d788a0-1733-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2013239PT.01013601-E0005) [JO L 316 de 14.11.2012, p. 12](http://publications.europa.eu/resource/oj/JOL_2012_316_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/01d788a0-1733-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2013239PT.01013601-E0006) [JO L 334 de 17.12.2010, p. 17](http://publications.europa.eu/resource/oj/JOL_2010_334_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/01d788a0-1733-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2013239PT.01013601-E0007) [JO L 315 de 14.11.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_315_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/0de0b3d1-6d7a-4b3f-978b-c197674b945e.0015.02/DOC_1#src.E0003)) JO L 390 de 31.12.2004, p. 24.

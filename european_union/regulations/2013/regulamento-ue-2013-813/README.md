@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-09-06 | Regulamento (UE) n. ° 813/2013 da Comissão, de 2 de agosto de 2013 |
+| 2017-01-09 | REGULAMENTO (UE) 2016/2282 |
