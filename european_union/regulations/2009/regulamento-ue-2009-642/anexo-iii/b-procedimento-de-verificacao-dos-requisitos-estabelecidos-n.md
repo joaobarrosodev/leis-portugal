@@ -16,10 +16,10 @@ O aparelho é colocado no estado ativo. Logo que esteja a funcionar adequadament
 
 Se um porto de rede físico for partilhado por dois ou mais tipos de portos de rede (lógicos), repete-se este procedimento para cada tipo de porto de rede lógico, desligando-se (em termos lógicos) os outros portos de rede lógicos.
 
-Considera-se que o modelo cumpre o presente regulamento se os resultados para cada tipo de porto de rede não excederem o valor-limite em mais de 7 %.
+Considera-se que o modelo cumpre o presente regulamento se os resultados para cada tipo de porto de rede não forem superiores ao valor declarado em mais de 7 %.
 
-Se não for o caso, devem submeter-se a ensaio mais três aparelhos. Considera-se que o modelo cumpre o presente regulamento se a média dos resultados destes três ensaios para cada tipo de porto de rede não exceder o valor-limite em mais de 7 %.
+Se não for o caso, devem submeter-se a ensaio mais três unidades. Considera-se que o modelo cumpre o presente regulamento se a média aritmética dos valores determinados não for superior ao valor declarado em mais de 7 %.
 
 Caso contrário, considera-se que o modelo em causa não cumpre os requisitos.
 
-As autoridades do Estado-Membro devem comunicar os resultados dos ensaios e outras informações pertinentes às autoridades dos restantes Estados-Membros e à Comissão, no prazo de um mês após ter sido tomada a decisão sobre a não-conformidade do modelo.
+As autoridades dos Estados-Membros devem, sem demora, comunicar os resultados dos ensaios e outras informações relevantes às autoridades dos restantes Estados-Membros e à Comissão após ter sido tomada a decisão de não conformidade do modelo.

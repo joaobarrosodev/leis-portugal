@@ -46,9 +46,9 @@
 
 ## ANEXO III
 
-### PROCEDIMENTO DE VERIFICAÇÃO
+### VERIFICAÇÃO DA CONFORMIDADE DOS PRODUTOS PELAS AUTORIDADES DE FISCALIZAÇÃO DO MERCADO
 
-[A. Procedimento de verificação dos requisitos estabelecidos no anexo I, pontos 1, 2, 4 e 5](anexo-iii/a-procedimento-de-verificacao-dos-requisitos-estabelecidos-n.md)
+[A. As tolerâncias de verificação definidas no presente anexo dizem apenas respeito à verificação, pelas autoridades dos Estados-Membros, dos parâmetros medidos e não podem ser utilizadas pelos fabricantes ou importadores como tolerâncias admitidas para o estabelecimento dos valores constantes da documentação técnica ou para a interpretação desses valores a fim de obter a conformidade ou de comunicar, por quaisquer meios, um melhor nível de desempenho.](anexo-iii/a-as-tolerancias-de-verificacao-definidas-no-presente-anexo.md)
 
 [B. Procedimento de verificação dos requisitos estabelecidos no anexo I, ponto 3](anexo-iii/b-procedimento-de-verificacao-dos-requisitos-estabelecidos-n.md)
 
@@ -60,18 +60,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0ece021b-71f4-48ae-a5e6-6e886108ff58.0019.03/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/0ece021b-71f4-48ae-a5e6-6e886108ff58.0019.03/DOC_1#src.E0002)) JO L 37 de 13.2.2003, p. 19.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/0ece021b-71f4-48ae-a5e6-6e886108ff58.0019.03/DOC_1#src.E0003)) JO L 37 de 13.2.2003, p. 24.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/0ece021b-71f4-48ae-a5e6-6e886108ff58.0019.03/DOC_1#src.E0004)) JO L 204 de 21.7.1998, p. 37.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/0ece021b-71f4-48ae-a5e6-6e886108ff58.0019.03/DOC_1#src.E0005)) JO L 82 de 28.3.2009, p. 3.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/0ece021b-71f4-48ae-a5e6-6e886108ff58.0019.03/DOC_1#src.E0006)) JO L 339 de 18.12.2008, p. 45.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/0ece021b-71f4-48ae-a5e6-6e886108ff58.0019.03/DOC_1#src.E0007)) JO L 390 de 31.12.2004, p. 24.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/0ece021b-71f4-48ae-a5e6-6e886108ff58.0019.03/DOC_1#src.E0008)) JO L 285 de 31.10.2009, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/7fee27ca-b033-4274-8282-a29eb30082ad.0015.02/DOC_1#src.E0001)) JO L 390 de 31.12.2004, p. 24.

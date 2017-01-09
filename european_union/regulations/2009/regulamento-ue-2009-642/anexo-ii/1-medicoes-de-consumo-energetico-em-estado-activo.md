@@ -22,6 +22,4 @@ c) Condições gerais
 
 — as medições serão feitas depois de o televisor ter estado em estado de desactivação durante, no mínimo, uma hora, seguida de, no mínimo, uma hora em estado activo e serão completadas antes de ter estado, no máximo, três horas em estado activo. O sinal vídeo pertinente será visualizado em toda a duração do estado activo. Para os televisores que se saiba ficarem estáveis num período inferior a uma hora, os referidos períodos podem ser reduzidos, no caso de se verificar que as medições resultantes não variam mais de 2 % em relação aos resultados a que se chegaria de outra forma, utilizando os períodos descritos acima,
 
-— nas medições efectuadas é admissível um grau de incerteza igual ou inferior a 2 % com um nível de confiança de 95 %,
-
 — as medições serão efectuadas com a função de controlo automático do brilho, caso esta função exista, desactivada. Se a função de controlo automático do brilho existir e não puder ser desactivada, as medições devem ser efectuadas com uma entrada directa de luz no sensor de luz ambiente a um nível igual ou superior a 300 lux.
