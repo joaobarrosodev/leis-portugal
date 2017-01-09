@@ -20,8 +20,14 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
-## Notas
+## ANEXO I
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d65e1c80-1e57-463b-8284-c2ce93a7dbbf.0018.02/DOC_1#ntc1-L_2009036PT.01000801-E0001) [JO L 191 de 22.7.2005, p. 29](http://publications.europa.eu/resource/oj/JOL_2005_191_R_TOC).
+[Requisitos de concepção ecológica](anexo-i/requisitos-de-concepcao-ecologica.md)
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/d65e1c80-1e57-463b-8284-c2ce93a7dbbf.0018.02/DOC_1#ntc2-L_2009036PT.01000801-E0002) [JO L 339 de 18.12.2008, p. 45](http://publications.europa.eu/resource/oj/JOL_2008_339_R_TOC).
+## ANEXO II
+
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-ii/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
+
+## ANEXO III
+
+[Padrões de referência](anexo-iii/padroes-de-referencia.md)

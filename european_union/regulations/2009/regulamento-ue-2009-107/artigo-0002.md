@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, aplicam-se as definições constantes da Directiva 2005/32/CE. Aplicam-se igualmente as seguintes definições:
 
-1. «Descodificador simples de televisão (descodificador simples)»: aparelho autónomo que, independentemente das interfaces utilizadas: a) Tem como função principal converter em sinais de radiodifusão analógicos, adequados a receptores televisivos ou radiofónicos analógicos, os sinais de radiodifusão digitais de emissão aberta em definição normal (SD) ou em alta definição (HD); b) Não dispõe da função de «acesso condicionado» (CA); c) Não oferece função de gravação baseada em meios amovíveis num formato-padrão. Os descodificadores simples podem ser equipados com as seguintes funções e/ou componentes adicionais, que não constituem especificação mínima de descodificador simples: a) Funções de mudança da hora e de gravação com recurso a disco rígido integrado; b) Conversão de sinais de radiodifusão em HD na entrada em sinais vídeo em HD ou SD na saída; c) Segundo sintonizador.
+1. «Descodificador simples de televisão (descodificador simples)»: aparelho autónomo que, independentemente das interfaces utilizadas:
 
 a) Tem como função principal converter em sinais de radiodifusão analógicos, adequados a receptores televisivos ou radiofónicos analógicos, os sinais de radiodifusão digitais de emissão aberta em definição normal (SD) ou em alta definição (HD);
 
@@ -16,7 +16,7 @@ b) Conversão de sinais de radiodifusão em HD na entrada em sinais vídeo em HD
 
 c) Segundo sintonizador.
 
-2. «Estado de vigília»: estado em que o equipamento se encontra ligado à rede eléctrica, depende do fornecimento de energia por essa rede para funcionar conforme se pretende e executa *apenas* as seguintes funções, que podem persistir por tempo indeterminado: a) Função de reactivação ou, alternativamente, função de reactivação acrescida da simples indicação de que a função de reactivação está activa e/ou; b) Visualização de informações ou de estado.
+2. «Estado de vigília»: estado em que o equipamento se encontra ligado à rede eléctrica, depende do fornecimento de energia por essa rede para funcionar conforme se pretende e executa *apenas* as seguintes funções, que podem persistir por tempo indeterminado:
 
 a) Função de reactivação ou, alternativamente, função de reactivação acrescida da simples indicação de que a função de reactivação está activa e/ou;
 
