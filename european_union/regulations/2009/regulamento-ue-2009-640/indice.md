@@ -34,7 +34,7 @@
 
 ## ANEXO III
 
-[PROCEDIMENTO DE VERIFICAÇÃO](anexo-iii/procedimento-de-verificacao.md)
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-iii/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
 
 ## ANEXO IV
 
@@ -42,12 +42,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3fa8c1d0-054c-458b-9b3f-14ee387545d0.0015.02/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/3fa8c1d0-054c-458b-9b3f-14ee387545d0.0015.02/DOC_1#src.E0002)) JO L 157 de 9.6.2006, p. 24.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/3fa8c1d0-054c-458b-9b3f-14ee387545d0.0015.02/DOC_1#src.E0003)) JO L 204 de 21.7.1998, p. 37.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/3fa8c1d0-054c-458b-9b3f-14ee387545d0.0015.02/DOC_1#src.E0004)) 1 TWh = 3,6 PJ.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/3fa8c1d0-054c-458b-9b3f-14ee387545d0.0015.02/DOC_1#src.E0005)) JO L 100 de 19.4.1994, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/b7386786-d1c8-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0001)) JO L 100 de 19.4.1994, p. 1.

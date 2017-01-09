@@ -20,6 +20,6 @@ iv) em locais onde a temperatura ambiente seja inferior a – 30 °C, para qualq
 
 v) em condições tais que a temperatura da água de arrefecimento à entrada no produto seja inferior a 0 °C ou superior a 32 °C, ou
 
-vi) em atmosferas potencialmente explosivas, tal como definidas na Diretiva 94/9/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/3fa8c1d0-054c-458b-9b3f-14ee387545d0.0015.02/DOC_1#E0005));
+vi) em atmosferas potencialmente explosivas, tal como definidas na Diretiva 94/9/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b7386786-d1c8-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0001));
 
 d) Aos motores-freio,
