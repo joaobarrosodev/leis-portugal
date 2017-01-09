@@ -44,7 +44,7 @@
 
 ## ANEXO III
 
-[PROCEDIMENTO DE VERIFICAÇÃO PARA EFEITOS DE FISCALIZAÇÃO DO MERCADO](anexo-iii/procedimento-de-verificacao-para-efeitos-de-fiscalizacao-do.md)
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-iii/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
 
 ## ANEXO IV
 
@@ -52,16 +52,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0001)) JO L 285 de 31.10.2009, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/4c489d69-0ff8-47dc-bc88-3f112584325c.0015.02/DOC_1#src.E0001)) JO L 100 de 19.4.1994, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0002)) JO L 191 de 23.7.2009, p. 26.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0003)) JO L 157 de 9.6.2006, p. 24.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0004)) JO L 153 de 18.6.2010, p. 13.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0005)) JO L 204 de 21.7.1998, p. 37.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0006)) JO L 100 de 19.4.1994, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#src.E0007)) JO L 40 de 11.2.1989, p. 12.
+> ([^2^](http://publications.europa.eu/resource/cellar/4c489d69-0ff8-47dc-bc88-3f112584325c.0015.02/DOC_1#src.E0002)) JO L 40 de 11.2.1989, p. 12.

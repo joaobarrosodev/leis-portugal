@@ -12,9 +12,9 @@ iii) exaustores de cozinha com uma potência eléctrica máxima total de entrada
 
 3. O presente regulamento não se aplica a ventoinhas:
 
-a) concebidas especificamente para funcionar em atmosferas potencialmente explosivas, tal como se encontra definido na Directiva 94/9/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#E0006));
+a) concebidas especificamente para funcionar em atmosferas potencialmente explosivas, tal como se encontra definido na Directiva 94/9/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4c489d69-0ff8-47dc-bc88-3f112584325c.0015.02/DOC_1#E0001));
 
-b) concebidas exclusivamente para utilização em caso de emergência, para funcionamento de curta duração, com respeito aos requisitos de protecção contra incêndios definidos na Directiva 89/106/CE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/69a93151-6233-44c6-8512-777e7c27ad8e.0019.03/DOC_1#E0007));
+b) concebidas exclusivamente para utilização em caso de emergência, para funcionamento de curta duração, com respeito aos requisitos de protecção contra incêndios definidos na Directiva 89/106/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/4c489d69-0ff8-47dc-bc88-3f112584325c.0015.02/DOC_1#E0002));
 
 c) concebidas especificamente para funcionar:
 
