@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-04-07 | Regulamento (CE) n. o 278/2009 da Comissão, de 6 de Abril de 2009 |
 | 2013-07-17 | REGULAMENTO (UE) N. o 617/2013 |
+| 2017-01-09 | REGULAMENTO (UE) 2016/2282 |

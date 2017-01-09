@@ -32,7 +32,7 @@
 
 ## ANEXO II
 
-[PROCEDIMENTO DE VERIFICAÇÃO](anexo-ii/procedimento-de-verificacao.md)
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-ii/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
 
 ## ANEXO III
 
@@ -44,8 +44,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/07c8dae4-902b-4121-bd5d-744eea7cf61e.0018.03/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/07c8dae4-902b-4121-bd5d-744eea7cf61e.0018.03/DOC_1#src.E0002)) JO L 339 de 18.12.2008, p. 45.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/07c8dae4-902b-4121-bd5d-744eea7cf61e.0018.03/DOC_1#src.E0003)) JO L 175 de 27.6.2013, p. 13.
+> ([^1^](http://publications.europa.eu/resource/cellar/9438c24c-fef6-4701-aa27-fbb628cdc89a.0015.02/DOC_1#src.E0001)) JO L 175 de 27.6.2013, p. 13.

@@ -18,7 +18,7 @@ e) estar ligado ao dispositivo que constitui a carga primária através de uma l
 
 f) ter uma potência de saída nominal não superior a 250 W;
 
-g) destinar-se a ser utilizado com equipamento elétrico e eletrónico doméstico e de escritório tal como referido no artigo 2.º, n.º 1, do Regulamento (CE) n.º 1275/2008 ou com computadores, conforme definido no Regulamento (UE) n.º 617/2013 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/07c8dae4-902b-4121-bd5d-744eea7cf61e.0018.03/DOC_1#E0003));
+g) destinar-se a ser utilizado com equipamento elétrico e eletrónico doméstico e de escritório tal como referido no artigo 2.º, n.º 1, do Regulamento (CE) n.º 1275/2008 ou com computadores, conforme definido no Regulamento (UE) n.º 617/2013 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/9438c24c-fef6-4701-aa27-fbb628cdc89a.0015.02/DOC_1#E0001));
 
 2. «fonte de alimentação externa de baixa tensão», fonte de alimentação externa com uma tensão de saída nominal inferior a 6 V e uma corrente de saída nominal igual ou superior a 550 mA;
 
