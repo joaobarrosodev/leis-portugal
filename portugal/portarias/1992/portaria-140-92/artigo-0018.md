@@ -2,6 +2,8 @@
 
 O montante mensal das prestações a que se reporta a presente secção não pode ser inferior a:
 
-a) 45000$00 para os beneficiários do grupo I;
+a) 281,32 (euro) para os beneficiários do grupo I;
 
 b) Um terço do montante referido na alínea anterior para os beneficiários do grupo II.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12/2017 - Diário da República n.º 6/2017, Série I de 2017-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/12-2017-105726272), em vigor a partir de 2017-01-10, produz efeitos a partir de 2017-01-01

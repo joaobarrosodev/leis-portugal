@@ -6,6 +6,8 @@ a) Os documentos comprovativos indispensáveis à verificação da situação de
 
 b) Quaisquer outros elementos que a Caixa de Previdência considere necessários à correcta definição da situação do beneficiário e do seu agregado familiar, se for caso disso.
 
-2 - A atribuição das prestações pecuniárias de apoio social está condicionada à instrução do processo com relatório do serviço social da Caixa de Previdência, do qual conste, devidamente fundamentado, parecer sobre a concessão da prestação requerida.
+2 - (Revogado);
 
 3 - A Caixa de Previdência deve dispensar os requerentes da entrega de documentos de que a instituição já disponha.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 12/2017 - Diário da República n.º 6/2017, Série I de 2017-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/12-2017-105726272), em vigor a partir de 2017-01-10, produz efeitos a partir de 2017-01-01

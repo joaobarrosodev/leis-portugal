@@ -1,5 +1,7 @@
 ###### Artigo 56.º — Revisão
 
-1 - Sempre que os resultados da avaliação da gestão a que se refere o artigo 46.º o aconselhem pode o Ministro do Emprego e da Segurança Social determinar a revisão do presente Regulamento, a solicitação da instituição gestora ou do conselho consultivo.
+1 - Sempre que os resultados da avaliação da gestão a que se refere o artigo 46.º o aconselhem, podem os membros de Governo responsáveis pelas áreas das Finanças, da Segurança Social e do Turismo determinar a revisão do presente Regulamento, a solicitação da instituição gestora ou do conselho consultivo.
 
 2 - Os projectos de alteração do Regulamento serão sempre sujeitos a parecer do conselho consultivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12/2017 - Diário da República n.º 6/2017, Série I de 2017-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/12-2017-105726272), em vigor a partir de 2017-01-10, produz efeitos a partir de 2017-01-01

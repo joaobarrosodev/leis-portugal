@@ -1,3 +1,5 @@
 ###### Artigo 24.º — Data a que se reporta o cálculo da prestação
 
-O montante mensal das prestações complementares de velhice é calculado com base nos montantes mínimos a que se refere o artigo 18.º em vigor à data do requerimento da pensão de velhice do regime geral de segurança social ou à data em que o beneficiário perfizer a idade mínima de reforma, caso esta seja posterior à data do requerimento.
+O montante mensal da prestação complementar de velhice é calculado com base no montante mínimo aplicável em vigor na data da receção do requerimento de pensão de velhice do regime geral ou à data em que o beneficiário perfizer a idade normal de acesso à pensão de velhice, caso esta seja posterior à data do requerimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12/2017 - Diário da República n.º 6/2017, Série I de 2017-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/12-2017-105726272), em vigor a partir de 2017-01-10, produz efeitos a partir de 2017-01-01

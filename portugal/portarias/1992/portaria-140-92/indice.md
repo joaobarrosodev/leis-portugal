@@ -40,7 +40,7 @@
 
 #### Secção II — Prestação complementares de invalidez
 
-[Artigo 16.º — Prazo de garantia](artigo-0016.md)
+[Artigo 16.º — Condições de atribuição](artigo-0016.md)
 
 [Artigo 17.º — Verificação da incapacidade](artigo-0017.md)
 
@@ -63,6 +63,8 @@
 #### Secção IV — Prestações complementares por morte
 
 ##### Subsecção I — Subsídio de morte
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 12/2017 - Diário da República n.º 6/2017, Série I de 2017-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/12-2017-105726272), em vigor a partir de 2017-01-10, produz efeitos a partir de 2017-01-01
 
 [Artigo 25.º — Prazo de garantia](artigo-0025.md)
 
@@ -87,6 +89,8 @@
 [Artigo 34.º — Extinção do direito de requerer](artigo-0034.md)
 
 #### Secção V — Prestações pecuniárias de apoio social
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 12/2017 - Diário da República n.º 6/2017, Série I de 2017-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/12-2017-105726272), em vigor a partir de 2017-01-10, produz efeitos a partir de 2017-01-01
 
 [Artigo 35.º — Condições de atribuição](artigo-0035.md)
 
