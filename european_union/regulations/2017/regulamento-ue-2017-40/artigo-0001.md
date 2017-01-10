@@ -1,0 +1,5 @@
+###### Artigo 1.º — Âmbito de aplicação e definições
+
+1. O presente regulamento estabelece normas que complementam o Regulamento (UE) n.º 1308/2013 no que respeita à ajuda da União para o fornecimento e a distribuição de frutas e produtos hortícolas, frutas e produtos hortícolas transformados e produtos frescos do setor das bananas («distribuição de fruta e produtos hortícolas nas escolas») e para o fornecimento e a distribuição de leite e produtos lácteos («distribuição de leite nas escolas») às crianças nos estabelecimentos de ensino, para as medidas educativas de acompanhamento e para certos custos conexos, no quadro do regime referido no artigo 23.º do referido regulamento («regime de distribuição nas escolas»).
+
+2. Para efeitos do presente regulamento, é aplicável a definição do ano escolar prevista no artigo 1.º, n.º 2, do Regulamento de Execução (UE) 2017/39 da Comissão [([^9])](http://publications.europa.eu/resource/cellar/453ecedd-d6fe-11e6-ad7c-01aa75ed71a1.0018.03/DOC_1#ntr9-L_2017005PT.01001101-E0009).
