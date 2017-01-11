@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objecto
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º [93/15/CEE](https://data.europa.eu/eli/dir/1993/15/oj?locale=pt), do Conselho, de 5 de Abril, relativa à harmonização das legislações dos Estados membros respeitantes à colocação no mercado e ao controlo dos explosivos para utilização civil.
+(Revogado.)
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 9/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2017-105711868), publicado em 2017-01-10.

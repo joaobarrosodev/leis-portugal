@@ -1,5 +1,5 @@
 ###### Artigo 5.º — Marcação de conformidade
 
-1 - A marcação CE de conformidade é constituída pelas iniciais CE, de acordo com o símbolo gráfico constante do anexo III ao presente diploma, que dele faz parte integrante.
+(Revogado.)
 
-2 - Em caso de redução ou ampliação do símbolo referido no número anterior, deverão ser respeitadas as suas proporções.
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 9/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2017-105711868), publicado em 2017-01-10.
