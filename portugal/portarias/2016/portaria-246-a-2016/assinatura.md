@@ -1,0 +1,1 @@
+A Ministra da Presidência e da Modernização Administrativa, Maria Manuel de Lemos Leitão Marques, em 6 de setembro de 2016. - O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 1 de setembro de 2016. - O Secretário de Estado da Energia, Jorge Filipe Teixeira Seguro Sanches, em 5 de setembro de 2016.

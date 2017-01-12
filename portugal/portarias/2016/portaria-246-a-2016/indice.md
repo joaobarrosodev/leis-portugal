@@ -30,4 +30,8 @@
 
 [Artigo 14.º — Suspensão do reembolso](artigo-0014.md)
 
+[Artigo 14.º-B — Regime transitório](artigo-0014-b.md)
+
 [Artigo 15.º — Produção de efeitos](artigo-0015.md)
+
+[Assinatura](assinatura.md)
