@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1969-06-28 | Regulamento (CEE) nº 1192/69 do Conselho, de 26 de Junho de 1969 |
 | 2007-01-01 | REGULAMENTO (CEE) N.O 3572/90 e mais 6 atos |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
+| 2017-01-12 | leis-portugal (ato por identificar) |
