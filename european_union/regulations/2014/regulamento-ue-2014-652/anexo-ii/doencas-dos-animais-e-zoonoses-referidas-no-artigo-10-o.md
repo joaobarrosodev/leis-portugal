@@ -49,3 +49,11 @@
 — Infeção por Bonamia ostreae
 
 — Doença da «mancha branca» nos crustáceos
+
+— Peste dos pequenos ruminantes
+
+— Varíola ovina
+
+— Varíola caprina
+
+— Dermatite nodular contagiosa

@@ -1,6 +1,6 @@
 ##### Laboratórios e centros de referência da União Europeia
 
-1. Podem ser concedidas subvenções aos laboratórios de referência da União Europeia referidos no artigo 32.º do Regulamento (CE) n.º 882/2004 e aos centros de referência da União Europeia referidos no artigo 29.º do Regulamento (UE) 2016/1012 do Parlamento e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/142ae446-40f9-44dc-8129-228c5b86db2d.0016.02/DOC_1#E0001)) para os custos em que incorrerem na execução dos programas de trabalho aprovados pela Comissão.
+1. Podem ser concedidas subvenções aos laboratórios de referência da União Europeia referidos no artigo 32.º do Regulamento (CE) n.º 882/2004 e aos centros de referência da União Europeia referidos no artigo 29.º do Regulamento (UE) 2016/1012 do Parlamento e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6a234f82-fbc5-425a-a2b9-77a4bcb9b348.0015.02/DOC_1#E0001)) para os custos em que incorrerem na execução dos programas de trabalho aprovados pela Comissão.
 
 2. Podem ser elegíveis para beneficiar de subvenções ao abrigo do n.º 1 os seguintes custos:
 
