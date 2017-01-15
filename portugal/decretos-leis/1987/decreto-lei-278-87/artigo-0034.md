@@ -22,6 +22,8 @@ i) A competência prevista no artigo 13.º, relativamente a agentes económicos 
 
 2 - Sempre que estejam em causa outros interesses pesqueiros específicos das Regiões Autónomas, o membro do Governo que tiver a seu cargo o sector das pescas, no exercício das competências que lhe são cometidas pelo presente diploma, consultará previamente os órgãos de governo próprio daquelas Regiões.
 
-3 - Nas Regiões Autónomas, as entidades competentes para o efeito do disposto nos artigos 15.º, 23.º e 27.º, no que respeita às atribuições da Inspecção-Geral das Pescas, serão designadas por acto normativo dos respectivos órgãos de governo próprio.
+3 - Nas Regiões Autónomas, as entidades competentes para o efeito do disposto nos artigos 15.º, 22.º-A a 22.º-F, 23.º, com exceção da centralização do registo e informação do sistema de pontos, e 27.º, no que respeita à Direção-Geral Recursos Naturais, Segurança e Serviços Marítimos (DGRM), são designadas por ato normativo dos respetivos órgãos de governo próprio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2017 - Diário da República n.º 7/2017, Série I de 2017-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2017-105711870), em vigor a partir de 2017-01-15, produz efeitos a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02

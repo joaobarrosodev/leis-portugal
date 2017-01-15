@@ -76,7 +76,19 @@
 
 [Artigo 22.º — Sanções acessórias](artigo-0022.md)
 
-[Artigo 23.º — Entidades competentes para aplicação das coimas e sanções acessórias](artigo-0023.md)
+[Artigo 22.º-A — Infrações graves e aplicação de pontos](artigo-0022-a.md)
+
+[Artigo 22.º-B — Imputação dos pontos](artigo-0022-b.md)
+
+[Artigo 22.º-C — Da aplicação e da anulação de pontos](artigo-0022-c.md)
+
+[Artigo 22.º-D — Efeitos da aplicação de pontos](artigo-0022-d.md)
+
+[Artigo 22.º-E — Imputação de pontos aos capitães de embarcações de pesca](artigo-0022-e.md)
+
+[Artigo 22.º-F — Direito subsidiário](artigo-0022-f.md)
+
+[Artigo 23.º — Entidades competentes para a decisão e aplicação do sistema de pontos](artigo-0023.md)
 
 #### Secção II — Das contra-ordenações em especial
 
@@ -119,3 +131,5 @@
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o n.º 3 do artigo 22.º-A)](anexo/anexo.md)
