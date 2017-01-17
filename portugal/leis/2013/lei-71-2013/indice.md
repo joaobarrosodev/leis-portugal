@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Registo profissional](artigo-0008.md)
 
+[Artigo 8.º-A — Regime de IVA](artigo-0008-a.md)
+
 [Artigo 9.º — Informação](artigo-0009.md)
 
 [Artigo 10.º — Seguro profissional](artigo-0010.md)
@@ -45,3 +47,5 @@
 [Artigo 21.º — Regulamentação](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)
