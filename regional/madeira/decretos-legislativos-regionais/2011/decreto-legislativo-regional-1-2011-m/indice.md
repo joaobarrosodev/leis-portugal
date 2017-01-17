@@ -15,3 +15,5 @@
 [Artigo 6.º — Disposições transitórias](artigo-0006.md)
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
+
+[Assinatura](assinatura.md)
