@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 1.º)](anexo/anexo.md)
 
 [Artigo 1.º — Âmbito](anexo/artigo-0001.md)

@@ -10,7 +10,7 @@ a) À avaliação positiva de ações de verificação realizadas, sob a forma d
 
 b) Ao cumprimento dos deveres previstos no artigo 3.º;
 
-c) À realização de formação de atualização, no mínimo de trinta horas, no período de quatro anos, nas áreas previstas nas alíneas b) e c) do artigo 2.º ou em áreas específicas recomendadas pela APA, I. P. no seu sítio da internet ou durante o Encontro de Verificadores, a qual deve ser evidenciada em sede do relatório de atividade do verificador;
+c) À realização de formação de atualização, no mínimo de trinta horas, no período de quatro anos, nas áreas previstas na alínea b) do artigo 2.º ou em áreas específicas recomendadas pela APA, I. P., no seu sítio da internet ou durante o Encontro de Verificadores, a qual deve ser evidenciada em sede do relatório de atividade do verificador;
 
 d) À demonstração da atividade do verificador nos quatro anos anteriores à validação da qualificação;
 
@@ -23,3 +23,5 @@ e) À participação no Encontro de Verificadores, e sempre que aplicável, com 
 6 - Em caso de alteração de elementos na declaração de validação, não imputável à APA, I. P., o verificador deve solicitar a respetiva atualização.
 
 7 - A não validação da qualificação inibe o verificador de exercer a atividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 30/2017 - Diário da República n.º 12/2017, Série I de 2017-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/30-2017-105761473), em vigor a partir de 2017-01-18
