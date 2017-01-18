@@ -1,0 +1,5 @@
+###### Artigo 13.º — Reporte de informação
+
+1 - Para além do depositário autorizado, o destinatário registado, o importador ou outro sujeito passivo responsável pela comercialização de um novo produto, marca, sabor ou embalagem, devem declarar previamente à estância aduaneira competente a quantidade respetiva de açúcar ou outros edulcorantes adicionados, bem como, tratando-se dos produtos previstos na alínea c) do n.º 1 do artigo 87.º-A do CIEC, o número de hectolitros de produto acabado que resulte da diluição e adicionamento de outros produtos para a preparação da mistura final.
+
+2 - Os operadores económicos responsáveis pela produção, importação ou entrada no território nacional de bebidas não alcoólicas isentas devem formalizar as introduções no consumo nos termos do artigo 10.º do CIEC, podendo, por razões de simplificação, a respetiva declaração ser processada com periodicidade semestral, até ao dia 15 de julho do próprio ano e ao dia 15 de janeiro do ano seguinte àquele a que respeita.
