@@ -24,7 +24,15 @@ b) CTT;
 
 c) Outras entidades cobradoras aderentes à rede.
 
-4.º (Revogado).
+4.º Se a apresentação tiver lugar via Internet, devem ser observados os seguintes procedimentos:
+
+a) Seleccionar a opção correspondente;
+
+b) Preencher a declaração;
+
+c) Validar a informação e corrigir os erros locais detectados;
+
+d) Submeter a declaração.
 
 5.º Depois de submetida a declaração, é criada uma chave de referência, que deve ser utilizada para o pagamento do imposto.
 
@@ -45,3 +53,7 @@ e) Serviço de homebanking para as instituições de crédito que o disponibiliz
 8.º A obrigatoriedade de utilização do novo modelo é aplicável às entregas de importâncias retidas na fonte de IRS ou de IRC e de pagamento do imposto do selo efectuadas a partir de 1 de Janeiro de 2004, independentemente do período a que se reportem.
 
 9.º A apresentação da declaração de pagamento de retenções na fonte de imposto sobre o rendimento das pessoas singulares (IRS) e de imposto sobre o rendimento das pessoas coletivas (IRC) e do imposto do selo (IS) não é aplicável às retenções na fonte constantes da Declaração Mensal de Remunerações (DMR), devendo o pagamento ser efetuado nos termos previstos no artigo 6.º com base em chave de referência (DUC) gerada mediante submissão da DMR.
+
+> Alterado pelo/a [Portaria n.º 293/2010 - Diário da República n.º 105/2010, Série I de 2010-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/293-2010-332465), produz efeitos a partir de 2009-06-01
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 31/2017 - Diário da República n.º 13/2017, Série I de 2017-01-18](https://diariodarepublica.pt/dr/detalhe/portaria/31-2017-105770334), em vigor a partir de 2017-01-19, produz efeitos a partir de 2017-01-01
