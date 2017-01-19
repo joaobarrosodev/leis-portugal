@@ -224,7 +224,7 @@
 
 ## ANEXO IV
 
-[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º ►M82 (^23^)◄](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
+[Lista de substâncias activas de produtos fitofarmacêuticos avaliadas no âmbito da Directiva 91/414/CEE, para as quais não são exigidos LMR, referidas no n.º 1 do artigo 5.º ►M82 (^24^)◄](anexo-iv/lista-de-substancias-activas-de-produtos-fitofarmaceuticos-a.md)
 
 ## ANEXO V
 
