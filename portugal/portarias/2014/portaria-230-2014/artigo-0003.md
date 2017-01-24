@@ -10,4 +10,6 @@ c) «Produtos agrícolas», os produtos abrangidos pelo anexo I do Tratado de Fu
 
 d) «Titular de uma exploração agrícola», o detentor, a qualquer título, do património fundiário necessário à produção de um ou vários produtos agrícolas e gestor do respetivo aparelho produtivo.
 
-> Nota: [Portaria n.º 91/2021 - Diário da República n.º 79/2021, Série I de 2021-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/91-2021-162025489) A Declaração de Retificação n.º 13/2021, de 28 de abril, retifica a Portaria n.º 91/2021, de 23 de abril, que procede à nona alteração da presente Portaria.
+e) «Membro de agrupamento ou organização de produtores reconhecido», a pessoa singular ou coletiva associada da entidade reconhecida como agrupamento ou organização de produtores ou, ainda, no caso do setor leiteiro, os associados de cooperativas associadas da entidade reconhecida.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 36/2017 - Diário da República n.º 16/2017, Série I de 2017-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/36-2017-105791088), em vigor a partir de 2017-01-24, produz efeitos a partir de 2014-11-12
