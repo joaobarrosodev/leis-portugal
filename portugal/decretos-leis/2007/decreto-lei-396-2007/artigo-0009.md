@@ -12,20 +12,24 @@ d) Cursos de educação e formação para adultos, entendendo-se como tais os cu
 
 e) Cursos de especialização tecnológica, entendendo-se como tais os cursos de nível pós-secundário não superior que visam conferir uma qualificação com base em formação técnica especializada;
 
-f) Outras formações modulares inseridas no Catálogo Nacional de Qualificações, no quadro da formação contínua.
+f) Formações modulares certificadas inseridas no CNQ, no quadro da formação contínua;
+
+g) Cursos artísticos especializados orientados na dupla perspetiva da inserção no mundo do trabalho e do prosseguimento de estudos.
 
 2 - As modalidades referidas no número anterior aplicam-se, com as devidas adaptações, a grupos com particulares dificuldades de inserção e no respeito pela igualdade de género.
 
-3 - As modalidades de formação referidas nas alíneas a) a d) e f) do n.º 1 são reguladas por portaria conjunta dos membros do Governo responsáveis pelas áreas da formação profissional e da educação.
+3 - As modalidades de formação referidas nas alíneas a) a d) e f) do n.º 1 são reguladas por portaria dos membros do Governo responsáveis pelas áreas da educação e da formação profissional.
 
-4 - Podem ainda ser criadas outras modalidades de formação de dupla certificação, nomeadamente de âmbito sectorial, reguladas através de portaria conjunta dos membros do Governo responsáveis pelas áreas da formação profissional, da educação e, quando aplicável, do sector respectivo.
+4 - Podem ainda ser criadas outras modalidades de formação de dupla certificação, nomeadamente de âmbito setorial, reguladas por portaria dos membros do Governo responsáveis pelas áreas da educação e da formação profissional e, quando aplicável, do setor respetivo.
 
 5 - A modalidade referida na alínea e) do n.º 1 é regulada por diploma próprio.
 
 6 - Constituem também modalidades de formação:
 
-a) A formação-acção, dirigida a micro, pequenas e médias empresas e assente na prestação de serviços integrados de formação e consultoria, regulada por portaria do membro do Governo responsável pela área da formação profissional;
+a) A formação-ação, dirigida a empresas e assente na prestação de serviços integrados de formação e consultoria, regulada por portaria do membro do Governo responsável pela área da formação profissional;
 
-b) Outras acções de formação contínua, nomeadamente as realizadas por empresas e inseridas em processos de inovação, modernização e reconversão empresarial, bem como as dirigidas à modernização da Administração Pública.
+b) Ações de formação inicial e contínua, nomeadamente as realizadas por empresas e inseridas em processos de inovação, modernização e reconversão empresarial, bem como as dirigidas à modernização da Administração Pública.
 
 7 - As competências adquiridas através das modalidades de formação referidas no número anterior podem ter dupla certificação no âmbito do processo de reconhecimento, validação e certificação de competências.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2017 - Diário da República n.º 19/2017, Série I de 2017-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2017-105808927), em vigor a partir de 2017-01-27

@@ -1,27 +1,37 @@
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O presente decreto-lei estabelece o regime jurídico do Sistema Nacional de Qualificações e define as estruturas que asseguram o seu funcionamento.
+1 - O presente decreto-lei estabelece o regime jurídico do Sistema Nacional de Qualificações (SNQ) e define as estruturas que asseguram o seu funcionamento.
 
 2 - Integram o Sistema Nacional de Qualificações, nos termos da legislação específica que lhes é aplicável:
 
-a) A Agência Nacional para a Qualificação, I. P., e outros serviços com competências nos domínios da concepção e da execução das políticas de educação e formação profissional;
+a) A Agência Nacional para a Qualificação e o Ensino Profissional, I. P. (ANQEP, I. P.), que coordena;
 
-b) O Conselho Nacional da Formação Profissional e os conselhos sectoriais para a qualificação;
+b) A Direção-Geral da Educação;
 
-c) Os centros novas oportunidades;
+c) A Direção-Geral do Emprego e das Relações de Trabalho (DGERT);
 
-d) Os estabelecimentos de ensino básico e secundário;
+d) O Instituto do Emprego e da Formação Profissional, I. P. (IEFP, I. P.);
 
-e) Os centros de formação e reabilitação profissional de gestão directa e protocolares;
+e) Os organismos e as estruturas com competências no domínio do financiamento das políticas de educação e formação profissional;
 
-f) Os pólos de excelência que sejam criados a partir de operadores de formação que se distingam pela qualidade das suas intervenções formativas, designadamente a partir dos centros protocolares de formação profissional.
+f) Os conselhos setoriais para a qualificação;
 
-g) Outras entidades com estruturas formativas certificadas.
+g) Os centros especializados em qualificação de adultos;
+
+h) Os estabelecimentos de ensino básico e secundário;
+
+i) Os centros de formação e reabilitação profissional de gestão directa e protocolares;
+
+j) Os pólos de excelência que sejam criados a partir de operadores de formação que se distingam pela qualidade das suas intervenções formativas, designadamente a partir dos centros protocolares de formação profissional.
+
+k) Outras entidades com estruturas formativas certificadas.
 
 3 - Integram ainda o Sistema Nacional de Qualificações as empresas que promovam a formação dos seus trabalhadores, bem como outras entidades que concorram para o mesmo fim.
 
 4 - As instituições do ensino superior integram também o Sistema Nacional de Qualificações, nos termos da legislação específica que lhes é aplicável.
 
-5 - No âmbito do presente decreto-lei são criados o Quadro Nacional de Qualificações, o Catálogo Nacional de Qualificações e a caderneta individual de competências.
+5 - O presente decreto-lei cria o Quadro Nacional de Qualificações (QNQ), o Catálogo Nacional de Qualificações (CNQ), o Sistema Nacional de Créditos do Ensino e Formação Profissionais e o instrumento de orientação e registo individual de qualificações e competências.
 
 6 - O presente decreto-lei é aplicável em todo o território nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2017 - Diário da República n.º 19/2017, Série I de 2017-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2017-105808927), em vigor a partir de 2017-01-27

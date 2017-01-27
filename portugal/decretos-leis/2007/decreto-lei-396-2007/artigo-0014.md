@@ -4,8 +4,10 @@
 
 2 - No âmbito da informação e orientação para a qualificação e o emprego, deve ser disponibilizada informação específica relevante para a decisão por parte das organizações e dos indivíduos, no que respeita à satisfação das suas necessidades, nomeadamente informação sobre oferta de formação profissional e de emprego.
 
-3 - A informação e orientação para a qualificação e o emprego são desenvolvidas pelos centros novas oportunidades, serviços de psicologia e orientação dos estabelecimentos de ensino, serviços públicos de emprego e outras entidades que desenvolvam actividades de informação reconhecidas pelo Estado.
+3 - A informação e orientação para a qualificação e o emprego são desenvolvidas pelos serviços públicos de emprego e formação, centros especializados em qualificação de adultos, serviços de psicologia e orientação dos estabelecimentos de ensino e outras entidades que desenvolvam atividades de informação reconhecidas pelo Estado.
 
 4 - No âmbito da informação e orientação para a qualificação e o emprego, compete à Agência Nacional para a Qualificação, I. P., promover a partilha de instrumentos técnicos produzidos no âmbito das actividades de informação e orientação para a qualificação e o emprego, dinamizar acções de formação conjuntas para os profissionais de orientação, bem como proporcionar a divulgação de diagnósticos de base territorial e sectorial de suporte a estas actividades.
 
-5 - A informação e orientação para a qualificação e o emprego são reguladas por portaria conjunta dos membros do Governo responsáveis pelas áreas da formação profissional e da educação.
+5 - A informação e orientação para a qualificação e o emprego são reguladas por portaria dos membros do Governo responsáveis pelas áreas da educação e da formação profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2017 - Diário da República n.º 19/2017, Série I de 2017-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2017-105808927), em vigor a partir de 2017-01-27

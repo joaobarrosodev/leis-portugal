@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Objectivos](artigo-0002.md)
 
-[Artigo 3.º — Conceitos](artigo-0003.md)
+[Artigo 3.º — Definições](artigo-0003.md)
 
 ### Capítulo II — Qualificação, formação e reconhecimento de competências
 
@@ -18,9 +18,11 @@
 
 [Artigo 6.º — Catálogo Nacional de Qualificações](artigo-0006.md)
 
+[Artigo 6.º-A — Sistema Nacional de Créditos do Ensino e Formação Profissionais](artigo-0006-a.md)
+
 [Artigo 7.º — Diplomas e certificados](artigo-0007.md)
 
-[Artigo 8.º — Caderneta individual de competências](artigo-0008.md)
+[Artigo 8.º — Instrumento de orientação e registo individual de qualificações e competências](artigo-0008.md)
 
 [Artigo 9.º — Modalidades de formação](artigo-0009.md)
 
@@ -36,7 +38,7 @@
 
 ### Capítulo III — Estruturas do Sistema Nacional de Qualificações
 
-[Artigo 15.º — Centros novas oportunidades](artigo-0015.md)
+[Artigo 15.º — Centros especializados em qualificação de adultos](artigo-0015.md)
 
 [Artigo 16.º — Entidades formadoras](artigo-0016.md)
 
@@ -63,3 +65,5 @@
 [Artigo 25.º — Norma revogatória](artigo-0025.md)
 
 [Artigo 26.º — Normas transitórias](artigo-0026.md)
+
+[Assinatura](assinatura.md)

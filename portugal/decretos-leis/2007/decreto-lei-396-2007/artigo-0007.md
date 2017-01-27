@@ -8,10 +8,12 @@
 
 4 - O certificado referido no número anterior é também emitido no caso da obtenção de uma qualificação prevista no Catálogo Nacional de Qualificações.
 
-5 - Os modelos de diploma e certificado referidos nos números anteriores são definidos no âmbito da regulamentação das modalidades de formação de dupla certificação e do reconhecimento, validação e certificação de competências, de acordo com o previsto, respectivamente, nos artigos 9.º e 12.º e disponibilizados no Sistema Integrado de Informação e Gestão da Oferta Educativa e Formativa (SIGO).
+5 - Os modelos de diploma e certificado referidos nos números anteriores são definidos por portaria dos membros do Governo responsáveis pelas áreas da educação e da formação profissional de acordo com o previsto, respetivamente, nos artigos 9.º e 12.º e disponibilizados no Sistema Integrado de Informação e Gestão da Oferta Educativa e Formativa (SIGO).
 
 6 - A conclusão com aproveitamento de uma acção de formação certificada não inserida no Catálogo Nacional de Qualificações é comprovada por certificado de formação profissional, regulado por portaria do membro do Governo responsável pela área da formação profissional.
 
 7 - Os diplomas e certificados referidos nos números anteriores são emitidos pelas entidades que integram a rede de entidades formadoras do Sistema Nacional de Qualificações.
 
-8 - A conclusão com aproveitamento de uma acção de formação contínua realizada por entidade formadora não certificada é comprovada por certificado emitido por esta, nomeadamente de acordo com o certificado previsto no n.º 6, devendo essa formação ser registada na caderneta individual de competências.
+8 - A conclusão com aproveitamento de uma ação de formação contínua realizada por entidade formadora não certificada é comprovada por certificado emitido por esta, nomeadamente de acordo com o certificado previsto no n.º 6, devendo essa formação ser registada no instrumento de orientação e registo individual de qualificações e competências.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2017 - Diário da República n.º 19/2017, Série I de 2017-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2017-105808927), em vigor a partir de 2017-01-27

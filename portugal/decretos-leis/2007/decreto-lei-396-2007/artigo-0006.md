@@ -2,20 +2,24 @@
 
 1 - O Catálogo Nacional de Qualificações é um instrumento dinâmico, de gestão estratégica das qualificações de nível não superior, essenciais para a competitividade e modernização das empresas e do tecido produtivo e para o desenvolvimento pessoal e social do indivíduo.
 
-2 - O Catálogo Nacional de Qualificações integra as qualificações baseadas em competências, identificando para cada uma os respectivos referenciais de competências, de formação e o nível de qualificação de acordo com o Quadro Nacional de Qualificações.
+2 - O CNQ integra as qualificações baseadas em competências e resultados de aprendizagem, identificando para cada uma os respetivos referenciais de competências, de formação, bem como o nível de qualificação de acordo com o QNQ e pontos de crédito.
 
-3 - A formação de dupla certificação desenvolvida com base nos referenciais de formação integrados no Catálogo Nacional de Qualificações é, na sua componente tecnológica, bem como na componente de formação de base dirigida a adultos, estruturada em módulos.
+3 - A formação de dupla certificação desenvolvida com base nos referenciais de formação integrados no CNQ é, na sua componente tecnológica e na componente de formação de base, estruturada em unidades de competência e/ou unidades de formação de curta duração, capitalizáveis e certificáveis autonomamente.
 
-4 - O Catálogo Nacional de Qualificações é organizado de acordo com a Classificação Nacional das Áreas de Educação e Formação, aprovada por portaria conjunta dos membros do governo responsáveis pelas áreas da formação profissional, da educação e do ensino superior.
+4 - O CNQ é organizado de acordo com a Classificação Nacional das Áreas de Educação e Formação, aprovada por portaria dos membros do Governo responsáveis pelas áreas do ensino superior, da educação e da formação profissional.
 
-5 - Compete à Agência Nacional para a Qualificação, I. P., elaborar e actualizar em permanência o Catálogo Nacional de Qualificações, mediante a inclusão, exclusão ou alteração de qualificações, tendo em conta as necessidades actuais e emergentes das empresas, dos sectores económicos e dos indivíduos, em colaboração com os conselhos sectoriais para a qualificação, nos termos do artigo 17.º
+5 - Compete à ANQEP, I. P., elaborar, avaliar e atualizar em permanência o CNQ, mediante a inclusão, exclusão ou alteração de qualificações, tendo em conta as necessidades atuais e emergentes das empresas, dos setores económicos e dos indivíduos, em colaboração com os conselhos setoriais para a qualificação, nos termos do disposto no artigo 17.º
 
-6 - Os elementos que integram o Catálogo Nacional de Qualificações devem ser objecto de avaliação e aprovação global, pelo menos de dois em dois anos, pelo Conselho Nacional da Formação Profissional.
+6 -  [Revogado].
 
-7 - As actualizações do Catálogo Nacional de Qualificações referidas no n.º 5, bem como as alterações decorrentes da avaliação e aprovação global referida no número anterior, são publicadas em separata do Boletim do Trabalho e Emprego, bem como publicitados no sítio da Internet da Agência Nacional para a Qualificação, I. P.
+7 - A atualização do CNQ referida no n.º 5 é publicada em separata do Boletim do Trabalho e Emprego, bem como publicitada no sítio na Internet da ANQEP, I. P.
 
-8 - As actualizações do Catálogo Nacional de Qualificações que correspondam à inclusão de qualificações entram imediatamente em vigor após a publicação referida no número anterior.
+8 - A inclusão, exclusão ou alteração de qualificações no CNQ entra imediatamente em vigor após a publicação referida no número anterior, sem prejuízo das ações de formação que se encontrem em curso.
 
-9 - As actualizações do Catálogo Nacional de Qualificações que correspondam à alteração ou exclusão de qualificações entram em vigor três meses após a publicação referida no n.º 7, sem prejuízo das acções em curso, e aplicam-se às acções que se iniciem após essa data.
+9 - Sem prejuízo do disposto no número anterior, a entidade formadora dispõe de um período de três meses, após a data de publicação referida no n.º 7, para implementar as referidas atualizações nas ações de formação com início previsto após essa data.
 
-10 - O Catálogo Nacional de Qualificações é regulado por portaria conjunta dos membros do Governo responsáveis pelas áreas da formação profissional, da educação e do ensino superior.
+10 - Para efeitos do disposto no n.º 8, todos os referenciais que integram uma qualificação objeto de alteração devem ser revistos aquando da revisão dessa qualificação.
+
+11 - O CNQ é regulado por portaria dos membros do Governo responsáveis pelas áreas do ensino superior, da educação e da formação profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2017 - Diário da República n.º 19/2017, Série I de 2017-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2017-105808927), em vigor a partir de 2017-01-27
