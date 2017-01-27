@@ -23,3 +23,5 @@ d) Um representante indicado pelo Ministro da Ciência, Tecnologia e Ensino Supe
 7 - Podem também ser convidados a participar nas reuniões do Conselho, com estatuto de observador, representantes de instituições e serviços de âmbito nacional do sistema de formação profissional, bem como os presidentes do Conselho Económico e Social, do Conselho Nacional de Educação e da Comissão para a Igualdade e para os Direitos das Mulheres e o director do Centro Protocolar de Formação Profissional para o Sector da Justiça.
 
 8 - Podem ainda ser convidadas a participar nas reuniões do Conselho, com o estatuto de observador, personalidades de reconhecido mérito ou outras entidades relevantes, indicadas pelos membros do Conselho, sob proposta do presidente.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 14/2017 - Diário da República n.º 19/2017, Série I de 2017-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2017-105808927), em vigor a partir de 2017-01-27
