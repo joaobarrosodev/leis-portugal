@@ -12,6 +12,10 @@
 
 [Artigo 5.º — Zonas geográficas carenciadas](artigo-0005.md)
 
+[Artigo 5.º-A — Mobilidade](artigo-0005-a.md)
+
 [Artigo 6.º — Disposição transitória](artigo-0006.md)
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
+
+[Assinatura](assinatura.md)
