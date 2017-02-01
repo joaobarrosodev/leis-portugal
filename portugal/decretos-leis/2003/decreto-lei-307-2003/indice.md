@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Procedimentos](artigo-0006.md)
 
-[Artigo 7.º — Validade do cartão](artigo-0007.md)
+[Artigo 7.º — Validade e revalidação do cartão](artigo-0007.md)
 
 [Artigo 8.º — Reconhecimento](artigo-0008.md)
 
@@ -25,5 +25,7 @@
 [Artigo 11.º — Norma transitória](artigo-0011.md)
 
 [Artigo 12.º — Revogação](artigo-0012.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Cartão de estacionamento para pessoas com deficiência](anexo/anexo.md)
