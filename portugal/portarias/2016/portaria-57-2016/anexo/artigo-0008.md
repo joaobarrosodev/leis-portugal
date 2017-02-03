@@ -14,7 +14,7 @@ e) A aquisição e montagem de equipamentos que beneficiem as condições de des
 
 f) A ampliação, requalificação e modernização de lotas e de outras estruturas ligadas à primeira venda de produtos da pesca e da aquicultura;
 
-g) A construção e requalificação de armazéns de aprestos;
+g) A construção e requalificação de armazéns de aprestos, bem como a aquisição de contentores para guardar redes e aprestos de pesca;
 
 h) A implantação de instalações e equipamentos específicos para o controlo higiossanitário e rastreabilidade dos produtos da pesca e da aquicultura;
 
@@ -73,5 +73,7 @@ h) Encargos financeiros, à exceção dos previstos na alínea v) do n.º 1, ban
 i) Relacionadas com o comércio retalhista.
 
 6 - Sem prejuízo do disposto nos números anteriores, podem ser consideradas elegíveis outras despesas desde que imprescindíveis à realização dos objetivos subjacentes à operação e aprovadas pelo gestor.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 53/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/53-2017-106388653), em vigor a partir de 2017-02-03
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 240/2016 - Diário da República n.º 169/2016, Série I de 2016-09-02](https://diariodarepublica.pt/dr/detalhe/portaria/240-2016-75243684), em vigor a partir de 2016-09-03
