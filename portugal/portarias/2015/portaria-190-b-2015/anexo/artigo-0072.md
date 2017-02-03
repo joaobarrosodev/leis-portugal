@@ -6,9 +6,9 @@ a) As despesas de natureza administrativa, de transporte e de armazenamento;
 
 b) As despesas com as medidas de acompanhamento.
 
-2 - As despesas de natureza administrativa, de transporte e de armazenamento são financiadas a uma taxa fixa de 5 % do valor dos géneros alimentares e ou bens de primeira necessidade.
+2 - As despesas de natureza administrativa, de transporte e de armazenamento são financiadas a uma taxa fixa de 5 % do valor de aquisição dos géneros alimentares e ou bens de primeira necessidade.
 
-3 - As despesas com as medidas de acompanhamento são financiadas a uma taxa fixa de 5 % do valor dos géneros alimentares e ou bens de primeira necessidade.
+3 - As despesas com as medidas de acompanhamento são financiadas a uma taxa fixa de 5 % do valor de aquisição dos géneros alimentares e ou bens de primeira necessidade, consoante os objetivos das ações realizadas se encontrem associadas a um ou outro tipo de bens.
 
 4 - As despesas referidas no número anterior apenas são atribuídas às organizações parceiras caso sejam apresentadas evidências da sua realização junto dos respetivos destinatários finais da operação.
 
@@ -19,3 +19,5 @@ b) As despesas com as medidas de acompanhamento.
 7 - São elegíveis as despesas que tenham sido realizadas entre os 60 dias úteis anteriores à data da apresentação da candidatura e os 45 dias úteis subsequentes à data da conclusão da operação, que constituem a data limite para apresentação do saldo final.
 
 8 - Quando a prorrogação do prazo de entrega do saldo seja autorizada pela autoridade de gestão para além dos 45 dias úteis subsequentes à data de conclusão da operação, considera-se elegível a despesa realizada e paga até à nova data fixada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

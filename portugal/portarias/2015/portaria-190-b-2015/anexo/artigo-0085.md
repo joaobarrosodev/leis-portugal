@@ -19,3 +19,5 @@ c) Comunicação no SI FEAC do início ou reinício da operação.
 6 - Os pagamentos aos beneficiários são efetuados para a conta bancária devidamente identificada, sendo que a mudança de domicílio ou de conta bancária, sem comunicação à autoridade de gestão no prazo de 30 dias úteis, determina a suspensão de pagamentos nos termos do artigo 38.º
 
 7 - A análise de pedido de reembolso que integre despesas previstas no n.º 2 do artigo anterior é efetuada em função da atividade comprovada e registada à data de referência do reembolso em causa, de acordo com as regras de aplicação previstas nos avisos para apresentação de candidaturas.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

@@ -9,3 +9,5 @@
 4 - O consumo destas refeições pode ser efetuado no domicílio, desde que devidamente embaladas e acondicionadas, ou nas instalações do beneficiário.
 
 5 - Através do apoio atribuído, os beneficiários adquirem os géneros alimentares, confecionam, e distribuem gratuitamente as refeições às pessoas mais carenciadas.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

@@ -19,3 +19,5 @@ d) Elaborar e submeter à autoridade de gestão a listagem de todas as despesas 
 5 - A aquisição de bens e serviços apenas pode ser justificada através de fatura ou documentos equivalentes fiscalmente aceites, sendo o seu pagamento aferido pelo respetivo recibo.
 
 6 - As faturas, os recibos ou os documentos equivalentes fiscalmente aceites, bem como os documentos de suporte à imputação de custos comuns, devem identificar o respetivo bem ou serviço.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

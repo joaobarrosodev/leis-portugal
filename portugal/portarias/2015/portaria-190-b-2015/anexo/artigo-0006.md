@@ -2,7 +2,7 @@
 
 Compete à Agência, I. P., enquanto órgão de coordenação técnica do FEAC:
 
-a) Garantir, em articulação com a autoridade de gestão, o apoio técnico ao órgão de coordenação política;
+a) Garantir, em articulação com a autoridade de gestão, o apoio técnico perante os membros do governo responsáveis pela coordenação política do FEAC;
 
 b) Emitir parecer prévio sobre a regulamentação específica do POAPMC, proposta pela autoridade de gestão;
 
@@ -23,3 +23,5 @@ i) Emitir orientações técnicas sobre os exercícios de avaliação e as metod
 j) Propor à coordenação política, após articulação com a autoridade de gestão, desenvolver instrumentos de reporte sobre a aplicação do FEAC e respetivo POAPMC;
 
 k) Assegurar, em articulação com a autoridade de gestão, a interlocução no plano técnico com a Comissão Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

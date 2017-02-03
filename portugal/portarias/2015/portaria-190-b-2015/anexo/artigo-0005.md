@@ -1,8 +1,6 @@
 ###### Artigo 5.º — Coordenação política
 
-1 - O órgão de coordenação política para o FEAC é a Comissão Interministerial de Coordenação, designada por CIC Portugal 2020.
-
-2 - Compete à coordenação política, designadamente:
+1 - A coordenação política do FEAC é da responsabilidade conjunta dos Ministros do Trabalho, Solidariedade e Segurança Social e do Planeamento e das Infraestruturas.
 
 a) Coordenar a execução do POAPMC;
 
@@ -21,3 +19,5 @@ g) Aprovar as propostas de alteração e reprogramação do POAPMC, sem prejuíz
 h) Aprovar, nos termos do artigo 11.º, os organismos intermédios, bem como as respetivas competências que neles sejam delegáveis pela autoridade de gestão, após audição, nos casos de organismos intermédios das regiões autónomas, dos respetivos governos regionais;
 
 i) Apreciar os relatórios anuais e o relatório final de execução do POAPMC.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

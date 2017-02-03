@@ -6,4 +6,6 @@
 
 a) A data do ato que determina o início do procedimento de contratação pública, no caso da operação relativa à aquisição de géneros alimentares e ou de bens de primeira necessidade;
 
-b) A data do registo do primeiro destinatário final no SI FEAC, no caso da operação relativa à distribuição de géneros alimentares e ou de bens de primeira necessidade e respetivas medidas de acompanhamento.
+b) A data do registo da elegibilidade do primeiro destinatário final ou a data da primeira receção de produto no polo de receção, correspondente ao registo no SI FEAC, da primeira guia de remessa, no caso da operação relativa à distribuição de géneros alimentares e ou de bens de primeira necessidade e respetivas medidas de acompanhamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

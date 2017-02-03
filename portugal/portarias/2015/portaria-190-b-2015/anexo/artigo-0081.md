@@ -9,3 +9,5 @@ b) Desenvolver medidas de acompanhamento com vista à inclusão social dos desti
 c) Indicar a medida mais adequada a cada um dos destinatários finais registado nos termos do n.º 6 do artigo 45.º;
 
 d) Garantir que as refeições fornecidas cumprem os requisitos definidos nos n.os 2 e 3 do artigo 75.º
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

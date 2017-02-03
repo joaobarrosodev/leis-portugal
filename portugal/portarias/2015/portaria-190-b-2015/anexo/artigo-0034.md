@@ -14,7 +14,7 @@
 
 7 - Para efeitos da contagem do prazo de apresentação do pedido de pagamento de saldo, considera-se que a data da conclusão da operação é a que consta do cronograma aprovado como data final para a realização da sua última ação.
 
-8 - No caso de candidaturas plurianuais, a não execução integral do financiamento aprovado para cada ano civil pode dar lugar à revisão da decisão de aprovação.
+8 - [Revogado.]
 
 9 - Os pedidos de reembolso e de saldo final são objeto de verificação administrativa e controlo no local, de acordo com as disposições previstas na legislação europeia e no regulamento específico.
 
@@ -24,6 +24,4 @@
 
 12 - Os pagamentos a que se refere o número anterior são integralmente efetuados nos termos do n.º 4 do artigo 20.º, não sendo suscetíveis de arresto, de penhora ou de cessão de créditos.
 
-CAPÍTULO IX
-
-Procedimento de candidatura
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

@@ -13,3 +13,5 @@ b) As despesas de natureza administrativa, de transporte e de armazenamento.
 4 - São elegíveis as despesas que tenham sido realizadas entre os 60 dias úteis anteriores à data da apresentação da candidatura e os 45 dias úteis subsequentes à data da conclusão da operação, que constituem a data limite para apresentação do saldo final.
 
 5 - Quando a prorrogação do prazo de entrega do saldo seja autorizada pela autoridade de gestão para além dos 45 dias úteis subsequentes à data de conclusão da operação, considera-se elegível a despesa realizada e paga até à nova data fixada.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

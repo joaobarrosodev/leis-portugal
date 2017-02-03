@@ -19,3 +19,5 @@ f) Relatórios, atas de reuniões ou outros documentos que demonstrem a evidênc
 g) Original de toda a publicidade e informação produzida para a divulgação das operações;
 
 h) Outra documentação que venha a ser exigida através de orientações emitidas pela autoridade de gestão.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

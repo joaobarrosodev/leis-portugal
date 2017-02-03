@@ -13,3 +13,5 @@ c) Alteração dos destinatários finais a abranger em número superior ou infer
 d) Substituição da entidade beneficiária da operação aprovada.
 
 3 - As alterações à decisão que não se enquadrem no número anterior, não carecem de decisão expressa da autoridade de gestão bastando a sua comunicação nos termos previstos no n.º 2 do artigo 47.º
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

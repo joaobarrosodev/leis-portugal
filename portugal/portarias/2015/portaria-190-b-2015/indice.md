@@ -74,13 +74,13 @@
 
 [Artigo 34.º — Financiamento e pagamento aos beneficiários do POAPMC](anexo/artigo-0034.md)
 
-[Artigo 37.º — Suspensão de pagamentos, redução, revogação e recuperação dos apoios](anexo/artigo-0037.md)
-
-[Artigo 38.º — Suspensão de pagamentos](anexo/artigo-0038.md)
-
 [Artigo 35.º — Apresentação de candidaturas, análise e seleção](anexo/artigo-0035.md)
 
 [Artigo 36.º — Decisão](anexo/artigo-0036.md)
+
+[Artigo 37.º — Suspensão de pagamentos, redução, revogação e recuperação dos apoios](anexo/artigo-0037.md)
+
+[Artigo 38.º — Suspensão de pagamentos](anexo/artigo-0038.md)
 
 [Artigo 39.º — Redução ou revogação do apoio](anexo/artigo-0039.md)
 
@@ -90,7 +90,7 @@
 
 [Artigo 40.º — Objeto](anexo/artigo-0040.md)
 
-[Artigo 41.º — Objetivos das medidas](anexo/artigo-0041.md)
+[Artigo 41.º — Objetivo da medida](anexo/artigo-0041.md)
 
 [Artigo 42.º — Âmbito territorial](anexo/artigo-0042.md)
 
@@ -120,7 +120,7 @@
 
 [Artigo 52.º — Modalidades de acesso](anexo/artigo-0052.md)
 
-[Artigo 53.º — Critérios de seleção das operações](anexo/artigo-0053.md)
+[Artigo 53.º — Requisitos específicos das operações](anexo/artigo-0053.md)
 
 [Artigo 54.º — Fundamentos para alteração da decisão de aprovação](anexo/artigo-0054.md)
 
@@ -133,6 +133,8 @@
 [Artigo 58.º — Elegibilidade das despesas](anexo/artigo-0058.md)
 
 [Artigo 59.º — Adiantamentos e pedidos de reembolso](anexo/artigo-0059.md)
+
+[Artigo 59.º-A — Responsabilidade da entidade beneficiária da operação de aquisição, transporte e armazenagem dos géneros alimentares e bens de primeira necessidade pela reposição de apoios.](anexo/artigo-0059-a.md)
 
 #### Secção III — Distribuição de géneros alimentares e ou de bens de primeira necessidade
 
@@ -150,6 +152,8 @@
 
 [Artigo 66.º — Critérios de seleção das operações](anexo/artigo-0066.md)
 
+[Artigo 66.º-A — Modelo de avaliação das candidaturas](anexo/artigo-0066-a.md)
+
 [Artigo 67.º — Fundamentos para alteração da decisão de aprovação](anexo/artigo-0067.md)
 
 [Artigo 68.º — Obrigações das entidades coordenadoras](anexo/artigo-0068.md)
@@ -162,9 +166,13 @@
 
 [Artigo 72.º — Elegibilidade das despesas](anexo/artigo-0072.md)
 
-[Artigo 73.º — Pedidos de reembolso](anexo/artigo-0073.md)
+[Artigo 73.º — Adiantamentos e pedidos de reembolso](anexo/artigo-0073.md)
+
+[Artigo 73.º-A — Redução ou revogação do apoio por causa imputável ao beneficiário da operação de aquisição, transporte e armazenagem de géneros alimentares ou bens de primeira necessidade.](anexo/artigo-0073-a.md)
 
 ### Capítulo III — Medida 2 - Fornecimento de refeições diárias gratuitas
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03
 
 [Artigo 74.º — Beneficiários](anexo/artigo-0074.md)
 
@@ -207,3 +215,5 @@
 [Artigo 90.º — Programas transitórios de aquisição e distribuição de alimentos](anexo/artigo-0090.md)
 
 [Artigo 91.º — Período transitório](anexo/artigo-0091.md)
+
+[Assinatura](anexo/assinatura.md)

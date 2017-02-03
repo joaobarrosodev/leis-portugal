@@ -20,4 +20,6 @@ h) Localização em Portugal continental e nas regiões autónomas dos Açores e
 
 i) Enquadramento no período definido para a duração da operação.
 
-2 - Na apreciação e seleção das operações são ainda observados os critérios previstos nos artigos 53.º, 66.º e 79.º
+2 - Na apreciação e seleção das operações são ainda observados os requisitos previstos no artigo 53.º e os critérios previstos no artigo 66.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

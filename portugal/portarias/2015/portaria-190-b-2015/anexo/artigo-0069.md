@@ -14,9 +14,9 @@ ii) Alteração das quantidades distribuídas aos destinatários finais;
 
 iii) Perdas e ou transferências de produtos.
 
-d) Levantar os produtos que lhe foram atribuídos no polo de receção respetivo e distribuí-los aos destinatários finais da sua área geográfica de atuação;
+d) Receber os produtos que lhe foram atribuídos pela entidade coordenadora respetiva e distribuí-los aos destinatários finais da sua área geográfica de atuação;
 
-e) Respeitar as seguintes condições específicas de armazenagem consoante os produtos alimentares:
+e) Respeitar as seguintes condições específicas de armazenagem consoante os produtos, caso a distribuição dos produtos aos destinatários finais não ocorra em simultâneo com a entrega realizada pela entidade coordenadora:
 
 i) Produtos secos, em local seco, fresco e arejado, sem exposição direta ao sol;
 
@@ -37,3 +37,5 @@ j) Desenvolver medidas de acompanhamento com vista à inclusão social dos desti
 k) Indicar a medida mais adequada a cada um dos destinatários finais registados na sua lista, de acordo com as respetivas caraterísticas, nos termos definidos no n.º 6 do artigo 45.º
 
 2 - A distribuição prevista na alínea g) do número anterior pode ser efetuada de forma a corresponder às necessidades de consumo e capacidade de armazenamento dos destinatários finais.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

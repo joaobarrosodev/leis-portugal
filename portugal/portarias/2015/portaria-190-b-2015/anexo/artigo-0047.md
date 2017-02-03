@@ -12,6 +12,8 @@
 
 6 - As alterações que não carecem de decisão expressa da autoridade de gestão consideram-se tacitamente aprovadas no prazo de 30 dias úteis a contar da data de receção da comunicação.
 
-7 - A natureza das alterações que se enquadram nos n.os 3 e 6 do presente artigo encontra-se definida nos artigos 54.º, 67.º e 80.º
+7 - A natureza das alterações que se enquadram nos n.os 3 e 6 do presente artigo encontra-se definida nos artigos 54.º e 67.º
 
 8 - Sem prejuízo do disposto nos números anteriores, quando, em candidaturas plurianuais, não haja execução integral do financiamento aprovado para o ano civil, as verbas não executadas transitam automaticamente para o ano civil seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

@@ -4,7 +4,7 @@
 
 2 - As candidaturas são apresentadas na sequência de aviso de abertura de candidaturas devidamente publicitado na página da internet da autoridade de gestão e no portal do Portugal 2020.
 
-3 - As candidaturas às operações de distribuição de alimentos devem:
+3 - Do protocolo de parceria devem constar, designadamente, os seguintes elementos:
 
 a) Corresponder a territórios delimitados, a definir no aviso de abertura de candidatura;
 
@@ -15,3 +15,5 @@ c) Conter informação relativa ao número de destinatários a abranger.
 4 - No aviso de abertura da candidatura é definida a abrangência dos territórios de intervenção.
 
 5 - Apenas será aprovada uma candidatura por território, o qual é definido nos termos previstos no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03
