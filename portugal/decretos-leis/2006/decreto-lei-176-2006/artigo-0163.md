@@ -7,3 +7,5 @@
 3 - A composição e as regras de funcionamento do CNPM são definidas por portaria do Ministro da Saúde.
 
 4 - As recomendações do CNPM são transmitidas ao INFARMED.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 5/2017 - Diário da República n.º 5/2017, Série I de 2017-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2017-105711790), em vigor a partir de 2017-02-05
