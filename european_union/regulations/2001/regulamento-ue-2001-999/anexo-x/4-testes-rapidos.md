@@ -22,8 +22,6 @@ Para efeitos da realização dos testes rápidos em conformidade com o artigo 5.
 
 — Imunodoseamento com utilização de um polímero químico para a captura seletiva do PrPSc e de um anticorpo monoclonal de deteção orientado para as regiões conservadas da molécula PrP (HerdChek BSE-Scrapie Antigen (IDEXX Laboratories));
 
-— Imunodoseamento de fluxo lateral com utilização de dois anticorpos monoclonais diferentes para deteção das frações PrP resistentes à proteinase K (Prionics — Check PrioSTRIP SR, protocolo de leitura visual);
-
 Em todos os testes rápidos, o tecido da amostra a que se deve aplicar o teste tem de estar em conformidade com as instruções de utilização do fabricante.
 
 Os produtores dos testes rápidos devem ter implementado um sistema de garantia de qualidade que tenha sido aprovado pelo laboratório de referência da UE e que garanta que o desempenho do teste não se altera. Os produtores devem fornecer os protocolos dos testes ao laboratório de referência da UE.

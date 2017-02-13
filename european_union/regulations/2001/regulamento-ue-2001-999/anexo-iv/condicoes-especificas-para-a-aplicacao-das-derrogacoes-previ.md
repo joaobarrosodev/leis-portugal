@@ -2,7 +2,13 @@
 
 As seguintes condições aplicam-se à produção e utilização de farinha de peixe e de alimentos compostos para animais que contenham farinha de peixe destinados a ser utilizados na alimentação de animais de criação não ruminantes, com exceção de animais destinados à produção de peles com pelo:
 
-a) A farinha de peixe deve ser produzida em unidades de transformação dedicadas exclusivamente à produção de produtos derivados de animais aquáticos, exceto mamíferos marinhos;
+a) A farinha de peixe deve ser produzida em unidades de transformação dedicadas exclusivamente à produção de produtos derivados de:
+
+i) animais aquáticos, exceto mamíferos marinhos,
+
+ii) invertebrados aquáticos de criação, com exceção dos abrangidos pela definição de «animal aquático» estabelecida no artigo 3.º, n.º 1, alínea e), da Diretiva 2006/88/CE, ou
+
+iii) estrelas-do-mar da espécie *Asterias rubens* que são colhidas numa zona de produção definida no anexo I, ponto 2.5, do Regulamento (CE) n.º 853/2004 e classificadas em conformidade;
 
 b) O documento comercial ou certificado sanitário de acompanhamento, consoante o caso, da farinha de peixe e dos alimentos compostos para animais que contenham farinha de peixe, bem como quaisquer embalagens que contenham estes produtos devem ostentar claramente a menção «Contém farinha de peixe — não utilizar na alimentação de ruminantes».
 
@@ -80,7 +86,13 @@ e) O documento comercial ou certificado sanitário de acompanhamento, consoante 
 
 As seguintes condições específicas aplicam-se à produção, à colocação no mercado e à utilização de substitutos do leite que contenham farinha de peixe na alimentação de animais de criação não desmamados das espécies ruminantes:
 
-a) A farinha de peixe utilizada nos substitutos do leite deve ser produzida em unidades de transformação dedicadas exclusivamente à produção de produtos derivados de animais aquáticos, exceto mamíferos marinhos, e deve cumprir as condições gerais estabelecidas no capítulo III;
+a) A farinha de peixe utilizada nos substitutos do leite deve ser produzida em unidades de transformação dedicadas exclusivamente à produção de produtos derivados de:
+
+i) animais aquáticos, exceto mamíferos marinhos,
+
+ii) invertebrados aquáticos de criação, com exceção dos abrangidos pela definição de «animal aquático» estabelecida no artigo 3.º, n.º 1, alínea e), da Diretiva 2006/88/CE, ou
+
+iii) estrelas-do-mar da espécie *Asterias rubens* que são colhidas numa zona de produção definida no anexo I, ponto 2.5, do Regulamento (CE) n.º 853/2004 e classificadas em conformidade.
 
 b) A utilização de farinha de peixe para animais de criação não desmamados das espécies ruminantes só deve ser autorizada na produção de substitutos do leite, distribuídos no estado seco e administrados após diluição numa determinada quantidade de líquido, destinados à alimentação de ruminantes não desmamados em complemento ou substituição do leite pós-colostral antes de completado o desmame;
 
