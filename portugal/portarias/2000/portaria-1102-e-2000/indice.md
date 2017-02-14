@@ -52,6 +52,8 @@
 
 [Artigo 22.º — Capturas interditas](artigo-0022.md)
 
+[Artigo 22.º-A — Comissão de Acompanhamento da Pesca com Ganchorra](artigo-0022-a.md)
+
 ### Capítulo III — Arrasto de vara
 
 [Artigo 23.º — Âmbito e espécies alvo](artigo-0023.md)

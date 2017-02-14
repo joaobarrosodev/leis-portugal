@@ -12,6 +12,10 @@ b) De arrasto licenciadas para a classe de malhagem de 65 mm-69 mm, mantendo-se 
 
 4 - As embarcações referidas no número anterior ficam obrigadas a dispor de equipamento de monitorização contínua e, bem assim, ao preenchimento do diário de pesca.
 
+5 - A partir de 1 de janeiro de 2018, as embarcações referidas no n.º 3 ficam obrigadas ao preenchimento do diário de pesca eletrónico (DPE).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2017 - Diário da República n.º 31/2017, Série I de 2017-02-13](https://diariodarepublica.pt/dr/detalhe/portaria/66-2017-106434270), em vigor a partir de 2017-02-14
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 189/2011 - Diário da República n.º 90/2011, Série I de 2011-05-10](https://diariodarepublica.pt/dr/detalhe/portaria/189-2011-287632), em vigor a partir de 2011-05-11
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 254/2008 - Diário da República n.º 68/2008, Série I de 2008-04-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2008-246303), em vigor a partir de 2008-04-08
