@@ -6,6 +6,8 @@ a) A pesca é autorizada seis dias por semana, de segunda-feira a sábado, para 
 
 b) Apenas pode ser efectuada uma maré diária entre as 6 e as 15 horas, excepto entre 1 de Junho e 30 de Setembro, meses em que a actividade é autorizada entre as 5 e as 14 horas;
 
-c) Até ao final de dezembro de 2015 é proibida a captura, manutenção a bordo e descarga de longueirão, lingueirão ou navalha (Ensis siliqua e Pharus legumen).
+c) Até ao final de dezembro de 2017 é proibida a captura, manutenção a bordo e descarga de longueirão, lingueirão ou navalha (Ensis siliqua e Pharus legumen).
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 66/2017 - Diário da República n.º 31/2017, Série I de 2017-02-13](https://diariodarepublica.pt/dr/detalhe/portaria/66-2017-106434270), em vigor a partir de 2017-02-14
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 170-A/2014 - Diário da República n.º 164/2014, 1º Suplemento, Série I de 2014-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/170-a-2014-56376279), em vigor a partir de 2014-09-01, produz efeitos a partir de 2014-08-27
