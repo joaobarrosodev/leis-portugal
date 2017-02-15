@@ -11,3 +11,5 @@
 5 - O capital estatutário da entidade pública empresarial referida na alínea c) do n.º 2 do artigo 1.º é fixado no mapa II do anexo I do presente decreto-lei e corresponde ao somatório do capital social da sociedade anónima, com uma dotação em numerário, realizada pelo Estado, no valor de (euro) 24960000.
 
 6 - O capital estatutário das entidades públicas empresariais referidas no n.º 3 do artigo 1.º corresponde ao montante do capital social das sociedades transformadas, fixado no mapa III do anexo I do presente decreto-lei.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 18/2017 - Diário da República n.º 30/2017, Série I de 2017-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), em vigor a partir de 2017-02-15, produz efeitos a partir de 2017-01-01

@@ -14,6 +14,8 @@
 
 ### Capítulo II — Regime jurídico
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 18/2017 - Diário da República n.º 30/2017, Série I de 2017-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), em vigor a partir de 2017-02-15, produz efeitos a partir de 2017-01-01
+
 [Artigo 5.º — Natureza e regime](artigo-0005.md)
 
 [Artigo 6.º — Superintendência](artigo-0006.md)
@@ -28,6 +30,8 @@
 
 ### Capítulo III — Regime financeiro
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 18/2017 - Diário da República n.º 30/2017, Série I de 2017-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), em vigor a partir de 2017-02-15, produz efeitos a partir de 2017-01-01
+
 [Artigo 10.º — Tutela](artigo-0010.md)
 
 [Artigo 11.º — Controlo financeiro](artigo-0011.md)
@@ -39,6 +43,8 @@
 [Artigo 13.º — Aquisição de bens e serviços](artigo-0013.md)
 
 ### Capítulo IV — Recursos humanos
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 18/2017 - Diário da República n.º 30/2017, Série I de 2017-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), em vigor a partir de 2017-02-15, produz efeitos a partir de 2017-01-01
 
 [Artigo 14.º — Regime de pessoal](artigo-0014.md)
 
@@ -53,6 +59,8 @@
 [Artigo 19.º — Regime de protecção social](artigo-0019.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 18/2017 - Diário da República n.º 30/2017, Série I de 2017-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), em vigor a partir de 2017-02-15, produz efeitos a partir de 2017-01-01
 
 [Artigo 20.º — Hospitais com ensino universitário](artigo-0020.md)
 

@@ -10,10 +10,12 @@ b) Centro Hospitalar de Setúbal, E. P. E., que integra, por fusão, o Hospital 
 
 c) Centro Hospitalar do Nordeste, E. P. E., que integra, por fusão, o Hospital Distrital de Bragança, S. A., o Hospital Distrital de Macedo de Cavaleiros e o Hospital Distrital de Mirandela.
 
-3 - São aprovados os Estatutos, constantes dos anexos I e II do presente decreto-lei, das entidades públicas empresariais previstas nos números anteriores, bem como de todas as unidades de saúde com a natureza de sociedades anónimas de capitais públicos, objecto de transformação em entidades públicas empresariais pelo Decreto-Lei n.º 93/2005, de 7 de Junho, constantes do mapa III do anexo I do presente decreto-lei.
+3 - (Revogado).
 
-4 - O presente decreto-lei aprova, ainda, as especificidades estatutárias e os Estatutos das Unidades Locais de Saúde, E. P. E. (ULS, E. P. E.), constantes respetivamente, do mapa IV do anexo I e do anexo III ao presente decreto-lei do qual fazem parte integrante.
+4 - (Revogado).
 
-5 - As unidades de saúde que dão origem às entidades públicas empresariais previstas nos números anteriores consideram-se extintas para todos os efeitos legais, com dispensa de todas as formalidades legais.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 18/2017 - Diário da República n.º 30/2017, Série I de 2017-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), em vigor a partir de 2017-02-15, produz efeitos a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2015 - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), em vigor a partir de 2015-01-31

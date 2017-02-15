@@ -5,3 +5,5 @@
 2 - Relativamente aos funcionários e agentes que não optem pelo regime do contrato de trabalho ou que, nos termos do número anterior, mantenham o regime de protecção social da função pública, os hospitais E. P. E. contribuem para o financiamento da Caixa Geral de Aposentações com a importância que se encontrar legalmente estabelecida para a contribuição das entidades empregadoras com autonomia administrativa e financeira.
 
 3 - Os hospitais E. P. E. observam, relativamente ao pessoal referido no número anterior, o regime previsto no Decreto-Lei n.º 118/83, de 25 de Fevereiro, e no Decreto-Lei n.º 503/99, de 20 de Novembro, para os organismos dotados de autonomia administrativa e financeira.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 18/2017 - Diário da República n.º 30/2017, Série I de 2017-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), em vigor a partir de 2017-02-15, produz efeitos a partir de 2017-01-01
