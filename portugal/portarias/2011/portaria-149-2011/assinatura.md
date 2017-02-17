@@ -1,0 +1,1 @@
+Pela Ministra do Trabalho e da Solidariedade Social, Pedro Manuel Dias de Jesus Marques, Secretário de Estado da Segurança Social, em 25 de Março de 2011. - A Ministra da Saúde, Ana Maria Teodoro Jorge, em 23 de Março de 2011.

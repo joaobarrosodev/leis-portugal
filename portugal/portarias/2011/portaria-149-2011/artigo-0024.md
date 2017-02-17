@@ -4,7 +4,7 @@
 
 2 - Para assegurar níveis adequados de qualidade dos serviços prestados, esta residência deve dispor, por referência à capacidade máxima, de uma equipa multidisciplinar, constituída por:
 
-a) Enfermeiro, preferencialmente com especialidade em saúde mental e psiquiatria;
+a) Enfermeiro com especialidade em saúde mental e psiquiatria;
 
 b) Assistente social;
 
@@ -39,3 +39,5 @@ c) Administrativo;
 d) Ajudante de acção directa;
 
 e) Trabalhador auxiliar dos serviços gerais.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 68/2017 - Diário da República n.º 34/2017, Série I de 2017-02-16](https://diariodarepublica.pt/dr/detalhe/portaria/68-2017-106471884), em vigor a partir de 2017-02-17

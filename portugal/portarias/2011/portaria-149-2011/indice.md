@@ -44,6 +44,8 @@
 
 [Artigo 18.º — Auditorias](artigo-0018.md)
 
+[Artigo 18.º-A — Recursos Humanos](artigo-0018-a.md)
+
 [Artigo 19.º — Formação inicial e contínua dos recursos humanos](artigo-0019.md)
 
 [Artigo 20.º — Admissão nas unidades e equipas](artigo-0020.md)
@@ -106,6 +108,8 @@
 
 [Artigo 41.º — Critérios de admissão](artigo-0041.md)
 
+[Artigo 41.º-A — Instalações das unidades de cuidados continuados integrados de saúde mental para a população adulta](artigo-0041-a.md)
+
 [Capítulo V](capitulo-v.md)
 
 #### Secção I — Unidades residenciais
@@ -141,3 +145,7 @@
 [Artigo 52.º — Serviços](artigo-0052.md)
 
 [Artigo 53.º — Critérios de admissão](artigo-0053.md)
+
+[Artigo 53.º-A — Instalações das unidades de cuidados continuados integrados de saúde mental para a infância e adolescência](artigo-0053-a.md)
+
+[Assinatura](assinatura.md)

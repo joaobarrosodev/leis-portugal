@@ -1,13 +1,15 @@
 ###### Artigo 6.º — Coordenação local
 
-1 - A coordenação local das unidades e equipas de CCISM é assegurada por equipas coordenadoras locais de cuidados continuados integrados de saúde mental (ECLSM), tendo por referência a área de influência de cada serviço local de saúde mental (SLSM).
+1 - A coordenação das CCISM é assegurada a nível local pelas equipas de coordenação local da RNCCI (ECL).
 
-2 - A ECLSM é multidisciplinar e integra, no mínimo, um médico, um enfermeiro e um assistente social do SLSM, designados pelo órgão máximo de gestão da entidade onde se insere o SLSM, sob proposta do coordenador do SLSM e, ainda, um assistente social da segurança social, designado pelo presidente do conselho directivo do ISS, I. P., sob proposta do director do centro distrital do ISS, I. P.
+2 - Para além dos profissionais da área da saúde e segurança social que compõem as ECL, devem ainda integrar as mesmas: um médico, um enfermeiro e um assistente social do Serviço Local de Saúde Mental (SLSM), designados pelo órgão máximo de gestão da entidade onde se insere o SLSM, sob proposta do coordenador do SLSM, devendo os mesmos ter um papel determinante no exercício das competências das ECL no âmbito dos CCISM.
 
-3 - Os profissionais que constituem a ECLSM são designados por um período de três anos, renovável.
+3 - Os profissionais que integram as ECL não podem ser simultaneamente, referenciadores e prestadores de cuidados no âmbito da RNCCI.
 
-4 - A coordenação de cada ECLSM é assegurada por um dos seus elementos, designado pelo órgão máximo de gestão da entidade onde se insere o SLSM.
+4 - [Revogado].
 
-5 - A ECLSM encontra-se sediada nas instalações do SLSM, que assegura os meios necessários ao desempenho das suas competências e atribuições.
+5 - [Revogado].
 
-6 - Os profissionais que integram as ECLSM não podem ser, simultaneamente, prestadores de cuidados no âmbito dos CCISM.
+6 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 68/2017 - Diário da República n.º 34/2017, Série I de 2017-02-16](https://diariodarepublica.pt/dr/detalhe/portaria/68-2017-106471884), em vigor a partir de 2017-02-17

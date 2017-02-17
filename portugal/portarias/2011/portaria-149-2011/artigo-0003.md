@@ -1,21 +1,23 @@
 ###### Artigo 3.º — Coordenação regional
 
-1 - A coordenação regional dos CCISM é assegurada por cinco equipas coordenadoras regionais de saúde mental (ECRSM).
+1 - A coordenação dos CCISM é assegurada a nível regional pelas equipas de coordenação regional da RNCCI (ECR).
 
-2 - Cada ECRSM é constituída, no mínimo, por um psiquiatra, um enfermeiro especialista em saúde mental, um assistente social com experiência na área da saúde mental e um assistente social, do centro distrital do Instituto da Segurança Social, I. P. (ISS, I. P.), e dimensionada em função das necessidades e constituída por profissionais com conhecimento e experiência nas áreas de planeamento, gestão e avaliação.
+2 - Para além dos profissionais da área da saúde e segurança social que compõem as ECR, devem ainda integrar as mesmas um psiquiatra, um enfermeiro especialista e um assistente social, com experiência na área da saúde mental, preferencialmente de entre os membros do gabinete de apoio técnico de assessoria para a área da saúde mental do conselho diretivo da Administração Regional de Saúde (ARS, I. P.) respetiva.
 
-3 - Os profissionais que constituem a ECRSM são designados, respectivamente, pelo presidente do conselho directivo de cada administração regional de saúde (ARS, I. P.) e pelo presidente do conselho directivo do ISS, I. P., ouvidas a coordenação nacional dos CCISM e a Coordenação Nacional para a Saúde Mental (CNSM), por um período de três anos, renovável.
+3 - Os profissionais referidos no número anterior são designados respetivamente, pelo presidente do conselho diretivo de cada ARS, I. P., e pelo presidente do conselho diretivo do ISS, I. P. e podem exercer as suas funções a tempo parcial.
 
-4 - Os profissionais referidos no número anterior podem exercer as suas funções a tempo parcial.
+4 - As ECR são assessoradas, dada a especificidade dos utentes em causa, por um médico especialista em psiquiatria da infância e adolescência, a quem compete emitir parecer sobre as propostas de admissão de crianças e adolescentes para as várias tipologias.
 
-5 - A ECRSM é assessorada por um profissional com reconhecido conhecimento e experiência na área da infância e adolescência, preferencialmente, um médico especialista em psiquiatria da infância e adolescência, a quem compete emitir parecer sobre as propostas de admissão de crianças e adolescentes para as várias tipologias.
+5 - [Revogado].
 
-6 - A ECRSM é, ainda, assessorada por elementos de instituições psiquiátricas do sector social, a quem compete emitir parecer sobre as propostas de admissão dos utentes provenientes desse sector.
+6 - [Revogado].
 
-7 - A coordenação de cada ECRSM é assegurada por um dos elementos da área da saúde, designado pelo respectivo presidente do conselho directivo da ARS, I. P.
+7 - [Revogado].
 
-8 - O coordenador da ECRSM exerce as suas funções a tempo inteiro, podendo exercê-las a tempo parcial desde que devidamente autorizado pelo respectivo presidente do conselho directivo da ARS, I. P.
+8 - [Revogado].
 
-9 - A ECRSM encontra-se sediada em instalações da ARS, I. P., que assegura os meios necessários ao desempenho das suas competências e atribuições.
+9 - [Revogado].
 
-10 - Os profissionais que integram as ECRSM não podem ser, simultaneamente, prestadores de cuidados no âmbito dos CCISM.
+10 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 68/2017 - Diário da República n.º 34/2017, Série I de 2017-02-16](https://diariodarepublica.pt/dr/detalhe/portaria/68-2017-106471884), em vigor a partir de 2017-02-17

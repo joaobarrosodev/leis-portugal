@@ -1,3 +1,5 @@
 ###### Artigo 2.º — Coordenação nacional
 
-A coordenação nacional das unidades e equipas de cuidados continuados integrados de saúde mental (CCISM) é assegurada pela Unidade de Missão para os Cuidados Continuados Integrados (UMCCI), através da equipa de projecto de cuidados continuados integrados de saúde mental (EPCCISM), nos termos da Resolução do Conselho de Ministros n.º 37/2010, de 14 de Maio.
+A coordenação das unidades e equipas de cuidados CCISM é assegurada a nível nacional pela coordenação nacional da RNCCI, nos termos do artigo 6.º do Decreto-Lei n.º 8/2010, de 28 de janeiro, alterado pelo Decreto-Lei n.º 22/2011, de 10 de fevereiro, e pelo Decreto-Lei n.º 136/2015, de 28 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 68/2017 - Diário da República n.º 34/2017, Série I de 2017-02-16](https://diariodarepublica.pt/dr/detalhe/portaria/68-2017-106471884), em vigor a partir de 2017-02-17
