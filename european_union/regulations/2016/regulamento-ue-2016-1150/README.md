@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-07-15 | Regulamento de Execução (UE) 2016/1150 da Comissão, de 15 de abril de 2016 |
+| 2017-02-18 | REGULAMENTO DE EXECUÇÃO (UE) 2017/256 |

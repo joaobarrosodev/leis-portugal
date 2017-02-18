@@ -6,23 +6,23 @@ O relatório deve conter a lista e a descrição das medidas às quais foi conce
 
 O relatório apresentado deve seguir o modelo constante do anexo III do presente regulamento.
 
-2. Em simultâneo com o relatório a que se refere o n.º 1, os Estados-Membros devem notificar à Comissão os dados técnicos e financeiros relativos à execução das medidas previstas nos seus programas de apoio, segundo o modelo constante do anexo IV.
+2. Em simultâneo com o relatório a que se refere o n.º 1, os Estados-Membros devem notificar à Comissão os dados técnicos e financeiros relativos à execução das medidas previstas nos seus programas de apoio, segundo o modelo constante do anexo IV ou do anexo IV-A.
 
 Os dados a comunicar por cada exercício financeiro e por cada medida são os seguintes:
 
-a) exercícios financeiros do período de cinco anos cujas despesas já foram efetuadas: dados técnicos reais e uma declaração das despesas, que, em caso algum, podem exceder o limite orçamental do Estado-Membro, fixado no anexo VI do Regulamento (UE) n.º 1308/2013;
+a) tratando-se de exercícios financeiros do período quinquenal cujas despesas tenham já sido efetuadas: dados técnicos reais e uma declaração das despesas, que, em caso algum, podem exceder o limite orçamental do Estado-Membro, fixado no anexo VI do Regulamento (UE) n.º 1308/2013;
 
-b) exercícios financeiros seguintes, até ao termo do período previsto para a execução do programa de apoio: dados técnicos previstos e previsões de despesas, até ao limite orçamental do Estado-Membro, fixado no anexo VI do Regulamento (UE) n.º 1308/2013, correspondentes à versão mais recente do quadro financeiro apresentado, que deve seguir o modelo constante do anexo II, em conformidade com o artigo 2.º, ambos do presente regulamento.
+b) tratando-se de exercícios financeiros subsequentes, até ao termo do período previsto para a execução do programa de apoio: dados técnicos previstos e previsão de despesas, até ao limite orçamental do Estado-Membro, fixado no anexo VI do Regulamento (UE) n.º 1308/2013, coerentes com a versão mais recente do quadro financeiro, que, nos termos do artigo 2.º do presente regulamento, deve ser apresentado segundo o modelo constante do anexo II ou do anexo II-A deste último.
 
 3. Os Estados-Membros devem elaborar um quadro com os dados sobre a concretização do apoio para as medidas de informação e de promoção a que se refere o artigo 45.º do Regulamento (UE) n.º 1308/2013, dentro do limite dos fundos disponíveis. Devem remeter esse quadro à Comissão anualmente, até 1 de março, seguindo o modelo constante do anexo V do presente regulamento.
 
-4. Os Estados-Membros devem notificar à Comissão, até 1 de março de 2017 e até 1 de março de 2019, uma avaliação da relação custo-eficácia e dos benefícios do programa de apoio, assim como o modo de aumentar a sua eficiência.
+4. Os Estados-Membros devem notificar à Comissão, até 1 de março de 2017, 1 de março de 2019, 1 de março de 2022 e 1 de março de 2024, uma avaliação da relação custo-eficácia e dos benefícios do programa de apoio, assim como o modo de aumentar a sua eficiência.
 
-As avaliações devem ser apresentadas segundo o modelo constante do anexo III, acompanhadas das informações financeiras e técnicas, segundo o modelo constante do anexo IV, e abranger todos os anos anteriores do período de cinco anos correspondente. Devem ser aditados às conclusões os seguintes elementos:
+As avaliações devem ser apresentadas segundo o modelo constante do anexo III, acompanhadas das informações financeiras e técnicas, segundo o modelo constante do anexo IV ou do anexo IV-A, e abranger todos os anos anteriores do período quinquenal correspondente. Devem ser aditados às conclusões os seguintes elementos:
 
-a) **C1**: Avaliação da relação custo-eficácia e dos benefícios do programa de apoio;
+a) C1: Avaliação da relação custo-eficácia e dos benefícios do programa de apoio;
 
-b) **C2**: Modos de aumentar a eficiência do programa de apoio.
+b) C2: Modos de aumentar a eficiência do programa de apoio.
 
 5. Os Estados-Membros devem transmitir à Comissão anualmente, até 1 de março, um relatório anual sobre os controlos a cada medida do programa de apoio efetuados no exercício financeiro anterior em cumprimento do disposto no capítulo IV. O relatório anual apresentado deve seguir o modelo constante do anexo VI.
 

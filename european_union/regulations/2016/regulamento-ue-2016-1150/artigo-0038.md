@@ -22,7 +22,7 @@ As cópias referidas na alínea a) do primeiro parágrafo só podem ser feitas c
 
 a) devem apresentar um mandato escrito que defina a sua identidade e a sua categoria;
 
-b) gozam, sem prejuízo das limitações impostas pelo Estado-Membro que designou o organismo requerido aos seus próprios agentes no exercício dos controlos em questão: i) dos direitos de acesso previstos no artigo 37.º, alíneas a), b) e d), ii) do direito de informação sobre os resultados dos controlos efetuados pelos agentes do organismo requerido às amostras a que se refere o artigo 37.º, alínea c);
+b) gozam, sem prejuízo das limitações impostas pelo Estado-Membro que designou o organismo requerido aos seus próprios agentes no exercício dos controlos em questão:
 
 i) dos direitos de acesso previstos no artigo 37.º, alíneas a), b) e d),
 

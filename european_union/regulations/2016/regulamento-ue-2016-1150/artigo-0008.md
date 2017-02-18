@@ -2,7 +2,7 @@
 
 Para efeitos do disposto no artigo 47.º do Regulamento (UE) n.º 1308/2013, os Estados-Membros devem:
 
-a) adotar disposições de aplicação da medida de apoio, que devem determinar: i) a comunicação prévia da colheita em verde, ii) o montante a pagar a título de compensação;
+a) adotar disposições de aplicação da medida de apoio, que devem determinar:
 
 i) a comunicação prévia da colheita em verde,
 

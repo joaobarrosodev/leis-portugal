@@ -162,32 +162,92 @@
 
 [Artigo 46.º — Entrada em vigor](artigo-0046.md)
 
+## ANEXO I
+
+[Programa de apoio nacional para 2014-2018](anexo-i/programa-de-apoio-nacional-para-2014-2018.md)
+
+[A. Descrição das medidas propostas e seus objetivos quantificados](anexo-i/a-descricao-das-medidas-propostas-e-seus-objetivos-quantific.md)
+
+## ANEXO I-A
+
+[Programa de apoio nacional para 2019-2023](anexo-i-a/programa-de-apoio-nacional-para-2019-2023.md)
+
+[A. Descrição das medidas propostas e seus objetivos quantificados](anexo-i-a/a-descricao-das-medidas-propostas-e-seus-objetivos-quantific.md)
+
+## ANEXO II
+
+[Dotação financeira do programa de apoio nacional para 2014-2018 (^9^)](anexo-ii/dotacao-financeira-do-programa-de-apoio-nacional-para-2014-2.md)
+
+## ANEXO II-A
+
+[Dotação financeira do programa de apoio nacional para 2019-2023 (^10^)](anexo-ii-a/dotacao-financeira-do-programa-de-apoio-nacional-para-2019-2.md)
+
+## ANEXO III
+
+[Informações sobre a aplicação do programa de apoio nacional](anexo-iii/informacoes-sobre-a-aplicacao-do-programa-de-apoio-nacional.md)
+
+## ANEXO IV
+
+[Dados técnicos relativos ao programa de apoio nacional para 2014-2018 (^13^)](anexo-iv/dados-tecnicos-relativos-ao-programa-de-apoio-nacional-para.md)
+
+## ANEXO IV-A
+
+[Dados técnicos relativos ao programa de apoio nacional para 2019-2023 (^14^)](anexo-iv-a/dados-tecnicos-relativos-ao-programa-de-apoio-nacional-para.md)
+
+## ANEXO V
+
+### Notificação relativa à medida de promoção
+
+#### Exercício financeiro:
+
+[1. Informação nos Estados-Membros](anexo-v/1-informacao-nos-estados-membros.md)
+
+[2. Promoção em países terceiros](anexo-v/2-promocao-em-paises-terceiros.md)
+
+## ANEXO VI
+
+[Relatório anual sobre os controlos efetuados](anexo-vi/relatorio-anual-sobre-os-controlos-efetuados.md)
+
+[1. Número de controlos](anexo-vi/1-numero-de-controlos.md)
+
+[2. Resultados dos controlos](anexo-vi/2-resultados-dos-controlos.md)
+
+## ANEXO VII
+
+### Informações sobre os auxílios estatais
+
+[relativas a auxílios estatais já autorizados ao abrigo dos artigos 107.º, 108.º e 109.º do Tratado, a auxílios estatais isentos de obrigação de notificação ou à aplicação de um regime de minimis (^15^)](anexo-vii/relativas-a-auxilios-estatais-ja-autorizados-ao-abrigo-dos-a.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2016190PT.01002301-E0001) [JO L 347 de 20.12.2013, p. 671](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 702/2014 da Comissão, de 25 de junho de 2014, que declara certas categorias de auxílios no setor agrícola e florestal e nas zonas rurais compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia (JO L 193 de 1.7.2014, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2016190PT.01002301-E0002) [JO L 347 de 20.12.2013, p. 549](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0002)) Regulamento (UE) n.º 1407/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* (JO L 352 de 24.12.2013, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2016190PT.01002301-E0003) Regulamento (CE) n.º 1234/2007 do Conselho, de 22 de outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas (Regulamento «OCM única») ([JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1408/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* no setor agrícola (JO L 352 de 24.12.2013, p. 9).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2016190PT.01002301-E0004) Regulamento (CE) n.º 555/2008 da Comissão, de 27 de junho de 2008, que estabelece regras de execução do Regulamento (CE) n.º 479/2008 do Conselho que estabelece a organização comum do mercado vitivinícola, no que respeita aos programas de apoio, ao comércio com países terceiros, ao potencial de produção e aos controlos no setor vitivinícola ([JO L 170 de 30.6.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_170_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0004)) Regulamento (UE) 2015/1588 do Conselho, de 13 de julho de 2015, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia a determinadas categorias de auxílios estatais horizontais (JO L 248 de 24.9.2015, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2016190PT.01002301-E0005) Regulamento Delegado (UE) 2016/1149 da Comissão, de 15 de abril de 2016, que complementa o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que diz respeito aos programas de apoio nacionais no setor vitivinícola e que altera o Regulamento (CE) n.º 555/2008 da Comissão (ver página 1 do presente Jornal Oficial).
+> ([^5^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0005)) Regulamento Delegado (UE) n.º 907/2014 da Comissão, de 11 de março de 2014, que completa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que se refere aos organismos pagadores e outros organismos, à gestão financeira, ao apuramento das contas, às garantias e à utilização do euro (JO L 255 de 28.8.2014, p. 18).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2016190PT.01002301-E0006) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu ([JO L 228 de 1.9.2009, p. 3](http://publications.europa.eu/resource/oj/JOL_2009_228_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativo às estatísticas europeias sobre culturas permanentes e que revoga o Regulamento (CEE) n.º 357/79 do Conselho e a Diretiva 2001/109/CE do Parlamento Europeu e do Conselho (JO L 347 de 30.12.2011, p. 7).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2016190PT.01002301-E0007) Regulamento (UE) n.º 702/2014 da Comissão, de 25 de junho de 2014, que declara certas categorias de auxílios no setor agrícola e florestal e nas zonas rurais compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia ([JO L 193 de 1.7.2014, p. 1](http://publications.europa.eu/resource/oj/JOL_2014_193_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0007)) Regulamento de Execução (UE) n.º 809/2014 da Comissão, de 17 de julho de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito ao sistema integrado de gestão e de controlo, às medidas de desenvolvimento rural e à condicionalidade (JO L 227 de 31.7.2014, p. 69).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2016190PT.01002301-E0008) Regulamento (UE) n.º 1407/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* ([JO L 352 de 24.12.2013, p. 1](http://publications.europa.eu/resource/oj/JOL_2013_352_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0008)) Regulamento (CE) n.º 1848/2006 da Comissão, de 14 de dezembro de 2006, relativo às irregularidades e à recuperação das importâncias pagas indevidamente no âmbito da política agrícola comum, assim como à organização de um sistema de informação nesse domínio, e que revoga o Regulamento (CEE) n.º 595/91 do Conselho (JO L 355 de 15.12.2006, p. 56).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2016190PT.01002301-E0009) Regulamento (UE) n.º 1408/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* no setor agrícola ([JO L 352 de 24.12.2013, p. 9](http://publications.europa.eu/resource/oj/JOL_2013_352_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0015)) Os montantes incluem as despesas de operações lançadas no âmbito do programa quinquenal anterior (2009-2013), cujo pagamento será efetuado na vigência do terceiro programa quinquenal (2014-2018).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2016190PT.01002301-E0010) Regulamento (UE) 2015/1588 do Conselho, de 13 de julho de 2015, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia a determinadas categorias de auxílios estatais horizontais ([JO L 248 de 24.9.2015, p. 1](http://publications.europa.eu/resource/oj/JOL_2015_248_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0019)) Os montantes incluem as despesas de operações lançadas no âmbito do programa quinquenal anterior (2014-2018), cujo pagamento será efetuado na vigência do terceiro programa quinquenal (2019-2023).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc11-L_2016190PT.01002301-E0011) Regulamento Delegado (UE) n.º 907/2014 da Comissão, de 11 de março de 2014, que completa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que se refere aos organismos pagadores e outros organismos, à gestão financeira, ao apuramento das contas, às garantias e à utilização do euro ([JO L 255 de 28.8.2014, p. 18](http://publications.europa.eu/resource/oj/JOL_2014_255_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0024)) Preencher apenas os pontos respeitantes às medidas introduzidas no programa de apoio.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc12-L_2016190PT.01002301-E0012) Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativo às estatísticas europeias sobre culturas permanentes e que revoga o Regulamento (CEE) n.º 357/79 do Conselho e a Diretiva 2001/109/CE do Parlamento Europeu e do Conselho ([JO L 347 de 30.12.2011, p. 7](http://publications.europa.eu/resource/oj/JOL_2011_347_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0025)) Avaliação do impacto nos planos técnico, económico, ambiental e social, com base nos critérios e indicadores quantitativos definidos para o acompanhamento e a avaliação do programa notificado.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc13-L_2016190PT.01002301-E0013) Regulamento de Execução (UE) n.º 809/2014 da Comissão, de 17 de julho de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito ao sistema integrado de gestão e de controlo, às medidas de desenvolvimento rural e à condicionalidade ([JO L 227 de 31.7.2014, p. 69](http://publications.europa.eu/resource/oj/JOL_2014_227_R_TOC)).
+> ([^13^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0026)) Inserir os dados de execução nos exercícios financeiros passados e os dados previsionais para os exercícios financeiros em curso e futuros.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/1f6e7ed7-4a46-11e6-9c64-01aa75ed71a1.0018.03/DOC_1#ntc14-L_2016190PT.01002301-E0014) Regulamento (CE) n.º 1848/2006 da Comissão, de 14 de dezembro de 2006, relativo às irregularidades e à recuperação das importâncias pagas indevidamente no âmbito da política agrícola comum, assim como à organização de um sistema de informação nesse domínio, e que revoga o Regulamento (CEE) n.º 595/91 do Conselho ([JO L 355 de 15.12.2006, p. 56](http://publications.europa.eu/resource/oj/JOL_2006_355_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0029)) Inserir os dados de execução nos exercícios financeiros passados e os dados previsionais para os exercícios financeiros em curso e futuros.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0045)) Notificação a que se refere o artigo 20.º, n.º 1 (*Notificação relativa ao auxílio estatal*).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/6ea5cab8-0e87-4671-bd94-100c0b202204.0015.02/DOC_1#src.E0048)) Indicar o regulamento aplicável.

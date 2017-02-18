@@ -18,4 +18,4 @@ g) a avaliação de todas as operações apoiadas, com base em indicadores adequ
 
 2. Se o apoio for prolongado ao abrigo do artigo 4.º do Regulamento Delegado (UE) 2016/1149, os resultados da operação apoiada devem ser avaliados antes do prolongamento e tidos em conta na decisão de prolongamento.
 
-3. Os beneficiários que pretendam fazer acompanhar os pedidos de pagamento de certificados das demonstrações financeiras, nos termos do artigo 41.º, devem comunicar essa intenção à autoridade competente no momento da apresentação da candidatura.
+3. Os candidatos que, ao abrigo do artigo 41.º, pretendam fazer acompanhar de certificados das demonstrações financeiras os pedidos de pagamento devem comunicar essa intenção à autoridade competente no momento da apresentação da candidatura.

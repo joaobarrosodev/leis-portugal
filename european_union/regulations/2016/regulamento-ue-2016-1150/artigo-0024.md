@@ -4,7 +4,7 @@
 
 a) estabelecer as tabelas antes da apresentação das candidaturas;
 
-b) estabelecer as tabelas segundo um método de cálculo justo, equitativo e verificável, baseado, alternativamente: i) em dados estatísticos ou outra informação objetiva, ii) em dados históricos, verificados, dos beneficiários individuais, iii) na aplicação das práticas habituais de contabilidade dos custos dos beneficiários individuais.
+b) estabelecer as tabelas segundo um método de cálculo justo, equitativo e verificável, baseado, alternativamente:
 
 i) em dados estatísticos ou outra informação objetiva,
 
