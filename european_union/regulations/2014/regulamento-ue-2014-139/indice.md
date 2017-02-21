@@ -64,14 +64,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0001)) JO L 79 de 13.3.2008, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/97f95557-a3ee-4817-ad4d-c5fc681d7103.0015.02/DOC_1#src.E0001)) JO L 167 de 4.7.2003, p. 23.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0002)) JO L 309 de 24.11.2009, p. 51.
+> ([^2^](http://publications.europa.eu/resource/cellar/97f95557-a3ee-4817-ad4d-c5fc681d7103.0015.02/DOC_1#src.E0002)) JO L 295 de 12.11.2010, p. 35.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0003)) JO L 167 de 4.7.2003, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/97f95557-a3ee-4817-ad4d-c5fc681d7103.0015.02/DOC_1#src.E0003)) JO L 294 de 13.11.2007, p. 3.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0004)) JO L 295 de 12.11.2010, p. 35.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0005)) JO L 294 de 13.11.2007, p. 3.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#src.E0006)) JO L 295 de 14.11.2007, p. 7.
+> ([^4^](http://publications.europa.eu/resource/cellar/97f95557-a3ee-4817-ad4d-c5fc681d7103.0015.02/DOC_1#src.E0004)) JO L 295 de 14.11.2007, p. 7.

@@ -38,7 +38,7 @@ a) Em caso de dificuldades significativas com a aplicação do Regulamento (CE) 
 
 b) A autoridade competente deve fornecer à Agência as informações pertinentes do ponto de vista da segurança operacional que constam dos relatórios de ocorrências anteriores.
 
-a) Sem prejuízo do disposto na Diretiva 2003/42/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/8720af13-47b1-4807-b0d6-5a7e6aa5d20c.0001.02/DOC_1#E0003)), a autoridade competente deve implementar um sistema de recolha, análise e divulgação adequadas das informações de segurança operacional.
+a) Sem prejuízo do disposto na Diretiva 2003/42/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/97f95557-a3ee-4817-ad4d-c5fc681d7103.0015.02/DOC_1#E0001)), a autoridade competente deve implementar um sistema de recolha, análise e divulgação adequadas das informações de segurança operacional.
 
 b) A Agência implementa um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança operacional e fornece sem demora aos Estados-Membros e à Comissão todas as informações, incluindo as recomendações formuladas ou as medidas corretivas a adotar, que se revelem necessárias para responder atempadamente a um problema de segurança operacional relacionado com aeródromos, operadores de aeródromos e prestadores de serviços de gestão da placa de estacionamento abrangidos pelo Regulamento (CE) n.º 216/2008 e pelas suas regras de execução.
 
