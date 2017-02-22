@@ -2,7 +2,7 @@
 
 a) Inscrições no livro genealógico ou no registo fundador (T)
 
-b) Exames de paternidade por análise de ADN
+b) Exames de paternidade por análise de ADN (T);
 
 c) Caracterização genética por análise demográfica
 
@@ -34,10 +34,12 @@ p) Avaliação genética
 
 q) Caracterização genómica
 
-r) Ações de promoção da raça (exposições, concursos, publicações)
+r) Ações de promoção da raça (exposições, concursos, publicações) (T);
 
 s) Ações de conservação ex situ - recolha de material genético para BPGA (T)
 
 t) Ações de conservação ex situ - manutenção de material genético no BPGA (T)
 
 (T) Ações que podem ser financiadas em região diferente daquela onde está sedeado o livro genealógico ou registo fundador, pelo programa de desenvolvimento rural que abrange essa região, conforme previsto nos n.os 5 e 6 do artigo 5.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 73/2017 - Diário da República n.º 37/2017, Série I de 2017-02-21](https://diariodarepublica.pt/dr/detalhe/portaria/73-2017-106499602), em vigor a partir de 2017-02-22

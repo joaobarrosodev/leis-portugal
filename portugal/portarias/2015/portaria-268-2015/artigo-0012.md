@@ -28,6 +28,12 @@ i) Genotipagem para características de interesse e indesejáveis;
 
 j) Conservação ex situ;
 
-k) Inseminação Artificial.
+k) Inseminação Artificial;
+
+l) Exames de paternidade por análise de ADN;
+
+m) Ações de promoção da raça (exposições, concursos, publicações).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 73/2017 - Diário da República n.º 37/2017, Série I de 2017-02-21](https://diariodarepublica.pt/dr/detalhe/portaria/73-2017-106499602), em vigor a partir de 2017-02-22
 
 > Rectificado pelo/a [Declaração de Retificação n.º 42/2015 - Diário da República n.º 185/2015, Série I de 2015-09-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2015-70348605), em vigor a partir de 2015-09-02
