@@ -244,13 +244,15 @@
 
 [Artigo 59.º-D — Incentivos fiscais à atividade silvícola](anexo/artigo-0059-d.md)
 
+[Artigo 59.º-E — Despesas com certificação biológica de explorações](anexo/artigo-0059-e.md)
+
+[Artigo 59.º-F — Incentivo fiscal à produção cinematográfica](anexo/artigo-0059-f.md)
+
 ### Capítulo IX — Benefícios fiscais à reestruturação empresarial
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Aditado pelo/a Artigo 83.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
-
-[Artigo 59.º-E — Despesas com certificação biológica de explorações](anexo/artigo-0059-e.md)
 
 [Artigo 60.º — Reorganização de empresas em resultado de operações de restruturação ou de acordos de cooperaçã](anexo/artigo-0060.md)
 
