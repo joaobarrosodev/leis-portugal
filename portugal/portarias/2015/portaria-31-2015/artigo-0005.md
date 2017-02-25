@@ -24,7 +24,7 @@ iv) Descrição da totalidade dos investimentos a realizar, com valor igual ou s
 
 v) Descrição detalhada das ações necessárias ao desenvolvimento das atividades da exploração agrícola, designadamente as relacionadas com a sustentabilidade ambiental e a eficiência na utilização dos recursos, o aconselhamento agrícola e a formação;
 
-g) Não ter obtido aprovação de quaisquer ajudas aos investimentos no sector agrícola nem ter recebido prémio à primeira instalação antes da data de apresentação da candidatura, com exceção das candidaturas que tenham sido aprovadas nos doze meses anteriores à submissão da candidatura no âmbito do regime de apoio à reestruturação e reconversão da vinha (VITIS);
+g) Não ter celebrado contrato de financiamento ou assinado termo de aceitação em quaisquer ajudas aos investimentos no setor agrícola nem ter recebido prémio à primeira instalação antes da data de apresentação da candidatura, com exceção das candidaturas que tenham sido aprovadas nos doze meses anteriores à submissão da candidatura no âmbito do regime de apoio à reestruturação e reconversão da vinha (VITIS);
 
 h) Não ter recebido quaisquer ajudas à produção ou à atividade agrícola no âmbito do pedido único, exceto nos dois anos anteriores ao ano de apresentação da candidatura.
 
@@ -39,5 +39,7 @@ b) 75 % do total do investimento elegível apurado no âmbito do regime de apoio
 c) 100 % dos investimentos materiais e imateriais, diretamente relacionados com a primeira instalação, quando sejam suportados exclusivamente pelo beneficiário;
 
 d) Até 2.000 euros relativos a formação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 85-A/2017 - Diário da República n.º 40/2017, 1º Suplemento, Série I de 2017-02-24](https://diariodarepublica.pt/dr/detalhe/portaria/85-a-2017-106522755), em vigor a partir de 2017-02-25, produz efeitos a partir de 2016-03-30
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2017 - Diário da República n.º 1/2017, Série I de 2017-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105669752), em vigor a partir de 2017-01-03

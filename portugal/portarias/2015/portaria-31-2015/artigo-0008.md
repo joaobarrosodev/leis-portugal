@@ -34,8 +34,16 @@ c) Formação agrícola de outras tipologias financiadas no âmbito do desenvolv
 
 a) Formação com base nas unidades de formação de curta duração do referencial de formação 621312, «Técnico/a de Produção Agropecuária», de nível 4, do Catálogo Nacional de Qualificações, constituída pelo código 7580, de 50 horas de duração, no prazo máximo de 12 meses a contar da data de aceitação da concessão do apoio;
 
-b) Formação complementar na área da produção agrícola ou animal diretamente relacionada com o sector do investimento ou de gestão com uma duração mínima de 150 horas, nomeadamente na tipologia «formação-ação» ou formação modular do Catálogo Nacional de Qualificações, ou recorrer aos serviços de aconselhamento agrícola, no prazo máximo de 24 meses a contar da data de aceitação da concessão do apoio.
+b) Formação complementar, nomeadamente na tipologia «formação-ação» ou formação modular do Catálogo Nacional de Qualificações, no prazo máximo de 24 meses a contar da data de aceitação da concessão do apoio, com uma duração mínima de 150 horas, numa ou em ambas as áreas abaixo indicadas:
+
+i) Área da produção agrícola ou animal diretamente relacionada com o setor do investimento;
+
+ii) Área de gestão.
+
+c) Formação complementar por recurso aos serviços de aconselhamento agrícola nos termos do sistema de aconselhamento agrícola e florestal criado pela Portaria n.º 151/2016, de 26 de maio.
 
 4 - Para efeitos de atribuição da majoração relativa à instalação em regime de exclusividade, os beneficiários devem assegurar o cumprimento desta condição no prazo de doze meses a contar da data de aceitação da concessão do apoio e manter a respetiva condição durante todo o período de duração do plano empresarial.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 85-A/2017 - Diário da República n.º 40/2017, 1º Suplemento, Série I de 2017-02-24](https://diariodarepublica.pt/dr/detalhe/portaria/85-a-2017-106522755), em vigor a partir de 2017-02-25, produz efeitos a partir de 2016-03-30
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2017 - Diário da República n.º 1/2017, Série I de 2017-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105669752), em vigor a partir de 2017-01-03
