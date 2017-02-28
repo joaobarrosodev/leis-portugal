@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
 | 2014-06-30 | REGULAMENTO (UE) N. o 652/2014 |
 | 2017-02-16 | REGULAMENTO (UE) N. o 880/2011 e mais 1 ato |
+| 2017-02-28 | REGULAMENTO (UE) 2017/212 |
