@@ -20,4 +20,6 @@ f) Participação, ensino e treino dos familiares ou cuidadores informais;
 
 g) Realização de atividades culturais e de lazer, tendo em vista a socialização.
 
-4 - A unidade de ambulatório pode funcionar em instalações físicas das unidades de internamento de média duração e reabilitação e de longa duração e manutenção, ou em espaços físicos a estas acoplados.
+4 - A unidade de ambulatório pode funcionar em instituições com unidades de internamento de média duração e reabilitação, de longa duração e manutenção e em outros estabelecimentos de instituições privadas de solidariedade social ou instituições legalmente equiparadas e entidades privadas com fins lucrativos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 50/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/50-2017-106388650), em vigor a partir de 2017-03-01

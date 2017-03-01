@@ -26,7 +26,7 @@
 
 [Artigo 9.º — Regulamento interno das unidades](artigo-0009.md)
 
-[Artigo 10.º — Processo individual do utente](artigo-0010.md)
+[Artigo 10.º — Processo individual de cuidados continuados](artigo-0010.md)
 
 [Artigo 11.º — Contrato de Prestação de Serviços](artigo-0011.md)
 
@@ -36,7 +36,7 @@
 
 [Artigo 13.º — Requisitos](artigo-0013.md)
 
-[Artigo 14.º — Dotações das unidades em recursos humanos](artigo-0014.md)
+[Artigo 14.º — Dotações de recursos humanos](artigo-0014.md)
 
 [Artigo 15.º — Direção técnica das unidades](artigo-0015.md)
 
@@ -50,7 +50,7 @@
 
 [Artigo 19.º — Referenciação para unidades e equipas](artigo-0019.md)
 
-[Artigo 20.º — Processo de referenciação](artigo-0020.md)
+[Artigo 20.º — Processo de referenciação dos utentes provenientes dos hospitais e dos cuidados de saúde primários](artigo-0020.md)
 
 [Artigo 21.º — Processo de admissão nas unidades e equipas](artigo-0021.md)
 
