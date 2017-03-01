@@ -1,0 +1,1 @@
+Pela Ministra de Estado e das Finanças, Hélder Manuel Gomes dos Reis, Secretário de Estado Adjunto e do Orçamento. - O Ministro do Ambiente, Ordenamento do Território e Energia, Jorge Manuel Lopes Moreira da Silva.
