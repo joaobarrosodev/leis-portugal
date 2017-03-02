@@ -42,7 +42,7 @@
 
 [Artigo 17.º — Extinção dos compromissos](artigo-0017.md)
 
-[Artigo 18.º — Transmissão do efetivo pecuário](artigo-0018.md)
+[Artigo 18.º — Transmissão do compromisso](artigo-0018.md)
 
 [Artigo 19.º — Reduções ou exclusões do apoio](artigo-0019.md)
 
@@ -51,6 +51,8 @@
 [Artigo 20.º — Transição](artigo-0020.md)
 
 [Artigo 21.º — Encabeçamento máximo](artigo-0021.md)
+
+[Artigo 21.º-A — Novos compromissos](artigo-0021-a.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
