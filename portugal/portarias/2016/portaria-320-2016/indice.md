@@ -46,6 +46,8 @@
 
 [Artigo 22.º — Entrada em vigor e produção de efeitos](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Áreas elegíveis](anexo-i/anexo.md)
 
 [Anexo II — Critérios de prioridade e respetiva pontuação](anexo-ii/anexo.md)
