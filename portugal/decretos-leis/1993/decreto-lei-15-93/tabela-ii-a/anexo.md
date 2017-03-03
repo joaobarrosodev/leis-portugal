@@ -10,6 +10,8 @@ Catinona - (-)-(alfa)-aminopropiofenona.
 
 DET - N-N-dietiltriptamina.
 
+3,4 - dicloro - N - [[1- (dimetilamino) ciclo-hexil] metil]benzamida (AH-7921)
+
 DMA - (mais ou menos)-2,5-dimetoxi-(alfa)-metilfeniletilamina.
 
 DMHP - 3-(1,2-dimetil-heptil)-1-hiroxi-7,8,9,10-tetraidro-6,6,9-trimetil-6H-dibenzo-( b,d) pirano.
@@ -30,15 +32,25 @@ Etriptamina — 3-(2-aminobutil)indol.
 
 Fenciclidina, PCP - 1-(1-fenilciclo-hexi) piperidina.
 
+JWH-018, AM - 2201
+
 Lisergida, LSD, LSD-25-(mais ou menos)-N-N-dietilisergamida; dietilamida do ácido dextro-lisérgico.
 
 4-metilmetcatinona (mefedrona)
+
+2 - (3 - metoxifenil) - 2 - (etilamino) ciclo - hexanona (metoxetamina)
+
+3,4 - metilenodioxipirovalerona (MDPV)
 
 MDMA - 3,4-metilenadioxianfetamina.
 
 Mescalina - 3,4,5-trimetoxifenetilamina.
 
+metilona (beta-ceto-MDMA)
+
 4-metilaminorex - (mais ou menos)-cis-2-amino-4-metil-5-fenil-2-oxazolina.
+
+4-iodo -2,5 - dimetoxi - N - (2 - metoxibenzil) fenetilamina (25I-NBOMe)
 
 Metcatinona — 2-(metilamino)-1-fenilpropan-1-ona.
 
@@ -75,6 +87,8 @@ TMA - (mais ou menos)-3,4,5-trimetoxi-a-metilfeniletilamina.
 TMA-2 (2,4,5-trimetoxianfetamina)
 
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2017 - Diário da República n.º 44/2017, Série I de 2017-03-02](https://diariodarepublica.pt/dr/detalhe/lei/7-2017-106542301), em vigor a partir de 2017-03-03
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2014 - Diário da República n.º 81/2014, Série I de 2014-04-28](https://diariodarepublica.pt/dr/detalhe/lei/22-2014-25343722), em vigor a partir de 2014-04-29
 
