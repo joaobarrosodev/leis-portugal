@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-08-31 | Lei n.º 52/2007 |
 | 2008-02-21 | Lei n.º 11/2008 |
 | 2015-01-01 | Lei n.º 82-B/2014 |
+| 2017-03-04 | Decreto-Lei n.º 25/2017 |
