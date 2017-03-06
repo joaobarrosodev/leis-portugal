@@ -22,9 +22,13 @@
 
 [Artigo 10.º — Revisão de preços](artigo-0010.md)
 
+[Artigo 10.º-A — Definição, alteração e revisão de preços](artigo-0010-a.md)
+
 [Artigo 11.º — Disposição transitória](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Lista de grupos de dispositivos médicos para o apoio aos doentes ostomizados e respetivos requisitos técnicos e funcionais](anexo-i/anexo.md)
 

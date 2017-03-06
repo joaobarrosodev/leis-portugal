@@ -139,3 +139,5 @@ Manga do Kit de Irrigação.
 Cone do Kit de Irrigação.
 
 Saco coletor de urina
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 92-F/2017 - Diário da República n.º 45/2017, 1º Suplemento, Série I de 2017-03-03](https://diariodarepublica.pt/dr/detalhe/portaria/92-f-2017-106555618), em vigor a partir de 2017-03-06
