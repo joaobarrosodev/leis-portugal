@@ -1,27 +1,9 @@
-de 22 de Dezembro de 1999
+> 02000D0057 — PT — 06.03.2017 — 003.001
 
-relativa ao sistema de alerta rápido e de resposta, para a prevenção e controlo das doenças transmissíveis em aplicação da Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-[notificada com o número C(1999) 4016]
+[►B](http://publications.europa.eu/resource/celex/32000D0057) [DECISÃO DA COMISSÃO](http://publications.europa.eu/resource/celex/32000D0057) [de 22 de Dezembro de 1999](http://publications.europa.eu/resource/celex/32000D0057) [relativa ao sistema de alerta rápido e de resposta, para a prevenção e controlo das doenças transmissíveis em aplicação da Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho](http://publications.europa.eu/resource/celex/32000D0057) [[notificada com o número C(1999) 4016]](http://publications.europa.eu/resource/celex/32000D0057) [(2000/57/CE)](http://publications.europa.eu/resource/celex/32000D0057) (JO L 021, 26.1.2000, p.32)
 
-(2000/57/CE)
+**revogado por:**
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
-
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta a Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho, de 24 de Setembro de 1998, que institui uma rede de vigilância epidemiológica e de controlo das doenças transmissíveis na Comunidade ([^1^](http://publications.europa.eu/resource/cellar/6022e537-a4b0-4d03-83c5-90b501b87500.0018.03/DOC_1#E0001)) e, nomeadamente, os seus artigos 1.º e 7.º,
-
-(1) Nos termos da Decisão n.º 2119/98/CE deve ser instituída uma rede a nível comunitário para fomentar a cooperação e a coordenação entre os Estados-Membros, com o apoio da Comissão, a fim de melhorar a prevenção e o controlo, na Comunidade, das categorias de doenças transmissíveis enumeradas no anexo à decisão. Esta rede deve ser utilizada para a vigilância epidemiológica daquelas doenças e para o estabelecimento de um sistema de alerta rápido e de resposta;
-
-(2) As doenças e os problemas de saúde especiais que deverão ser abrangidos pelo sistema de alerta rápido e de resposta a nível comunitário devem reflectir as necessidades actuais da Comunidade, em especial o valor acrescentado de uma reacção a nível comunitário;
-
-(3) O sistema de alerta rápido e de resposta deve responder aos problemas colocados pelas autoridades competentes em matéria de saúde pública de cada Estado-Membro ou evidenciados pelos dados recolhidos nos termos do disposto no artigo 4.º da Decisão n.º 2119/98/CE;
-
-(4) A presente decisão deve facilitar a integração desta rede comunitária em outras redes de alerta rápido instituídas aos níveis nacional ou comunitário relativamente a doenças e a problemas de saúde especiais que devem ser abrangidos pelo sistema de alerta rápido e de resposta. Por consequência, para efeitos da sua implementação, a rede comunitária deve funcionar, em primeiro lugar, com o Sistema de Vigilância Sanitária das Doenças Transmissíveis no Âmbito da Rede Europeia de Informação em Matéria de Saúde Pública, (EUPHIN-HSSCD), constituído por três componentes: a) um sistema de alerta rápido e de resposta encarregado das notificações de ameaças específicas para a população, transmitidas pelas autoridades competentes em matéria de saúde pública de cada Estado-Membro que são responsáveis pela determinação de medidas que possam ser necessárias para proteger a saúde pública; b) intercâmbio de informações entre estruturas e autoridades acreditadas dos Estados-Membros no domínio da saúde pública; c) redes específicas sobre doenças seleccionadas para serem alvo de vigilância epidemiológica entre estruturas e autoridades acreditadas dos Estados-Membros;
-
-(5) A evolução de novas tecnologias úteis deve ser objecto de um acompanhamento periódico e tida em consideração na melhoria do EUPHIN-HSSCD enquanto sistema de exploração.
-
-(6) As medidas previstas na presente decisão estão em conformidade com o parecer do Comité instituído pelo artigo 7.º da Decisão n.º 2119/98/CE,
-
-ADOPTOU A PRESENTE DECISÃO:
+- [Decisão de Execução (UE) 2017/253 da Comissão de 13 de fevereiro de 2017](http://publications.europa.eu/resource/celex/32017D0253) — L 37 — 23 — 14.2.2017
