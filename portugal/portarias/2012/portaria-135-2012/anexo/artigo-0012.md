@@ -1,8 +1,8 @@
-###### Artigo 12.º — Departamento de Administração, Património e Obras
+###### Artigo 12.º — Departamento de Administração e Património
 
-1 - Compete ao Departamento de Administração, Património e Obras, abreviadamente designado por DAPO, a gestão e aplicação de um sistema integrado de gestão do património móvel, imóvel e documental, com recurso a indicadores adequados aos diversos níveis de responsabilidade, bem como da sua conservação.
+1 - Compete ao Departamento de Administração e Património, abreviadamente designado por DAP, a gestão e aplicação de um sistema integrado de gestão do património móvel, imóvel e documental, com recurso a indicadores adequados aos diversos níveis de responsabilidade, bem como da sua conservação.
 
-2 - Compete, ainda, ao DAPO:
+2 - Compete, ainda, ao DAP:
 
 a) Desenvolver os procedimentos de aquisição de bens e serviços no âmbito do ISS, I. P.;
 
@@ -18,18 +18,20 @@ f) Elaborar de acordo com os planos e orientações estabelecidos as propostas d
 
 g) Definir normas e desenvolver os procedimentos necessários para a organização e gestão documental do ISS, I. P., incluindo o arquivo corrente, intermédio e histórico;
 
-h) Apoiar tecnicamente os demais serviços do ISS, I. P., nos processos da respetiva responsabilidade que impliquem a apreciação de matérias relacionadas com as áreas de engenharia e arquitetura;
+h) (Revogada.)
 
-i) Emitir parecer técnico sobre os estudos prévios ou fases posteriores dos projetos de equipamento social apresentados em candidaturas a programas de investimento geridos ou coordenados pelo ISS, I. P.;
+i) (Revogada.)
 
-j) Emitir parecer sobre os projetos de arquitetura e demais questões relativas a infraestruturas e trabalhos a realizar, para verificação das condições legalmente impostas à celebração de contratos de comparticipação financeira;
+j) (Revogada.)
 
-k) Proceder ao acompanhamento técnico, à avaliação do desenvolvimento e à elaboração de relatórios intercalares sobre os projetos de investimento aprovados;
+k) (Revogada.)
 
-l) Emitir parecer sobre pedidos de reprogramação de natureza física de projetos aprovados;
+l) (Revogada.)
 
-m) Emitir parecer sobre pedidos de licenciamento de equipamentos sociais no que se refere a instalações e equipamentos;
+m) (Revogada.)
 
-n) Colaborar na fiscalização de obras de equipamentos sociais;
+n) (Revogada.)
 
-o) Homologar a entidade responsável pela fiscalização técnica e higiene e segurança da obra.
+o) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

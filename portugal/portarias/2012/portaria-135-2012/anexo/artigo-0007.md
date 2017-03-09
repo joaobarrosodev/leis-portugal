@@ -1,8 +1,8 @@
-###### Artigo 7.º — Departamento de Desenvolvimento Social e Programas
+###### Artigo 7.º — Departamento de Desenvolvimento Social
 
-1 - Compete ao Departamento de Desenvolvimento Social e Programas, abreviadamente designado por DDSP, propor medidas, regular e definir parâmetros para o cumprimento de normativos, com vista ao desenvolvimento e a execução das políticas de ação social, das medidas de combate à pobreza e de promoção da inclusão social e a dinamização da cooperação com as entidades do sector social ou outras necessárias à respetiva execução da sua atividade.
+1 - Compete ao Departamento de Desenvolvimento Social, abreviadamente designado por DDS, propor medidas, regular e definir parâmetros para o cumprimento de normativos, com vista ao desenvolvimento e a execução das políticas de ação social, das medidas de combate à pobreza e de promoção da inclusão social e a dinamização da cooperação com as entidades do setor social ou outras necessárias à respetiva execução da sua atividade.
 
-2 - Compete, ainda ao DDSP, para o desenvolvimento das suas atribuições:
+2 - Compete, ainda ao DDS, para o desenvolvimento das suas atribuições:
 
 a) Promover a qualificação, o apoio técnico e a avaliação da intervenção, serviços e respostas sociais, bem como colaborar na qualificação dos respetivos interventores;
 
@@ -58,14 +58,16 @@ z) Colaborar na definição, implementação e avaliação de estratégias para 
 
 aa) Desenvolver, em articulação com os serviços competentes do Ministério da Saúde, a rede de cuidados continuados integrados;
 
-bb) Coordenar a elaboração de candidaturas do ISS, I. P., a fundos e programas europeus na área da proteção social e apresentar as candidaturas às entidades gestoras;
+bb) (Revogada.)
 
-cc) Assegurar, na componente social, a articulação e interlocução com a gestão dos fundos e programas europeus na área social;
+cc) (Revogada.)
 
-dd) Definir procedimentos para aprovação de candidaturas a programas de luta contra a pobreza ou de desenvolvimento social geridos pelo ISS, I. P., avaliar as candidaturas e criar instrumentos para a monitorização dos projetos aprovados;
+dd) (Revogada.)
 
-ee) Emitir parecer, na componente social, ao estudo prévio ou fase posterior do projeto apresentado pelo promotor do projeto de investimento;
+ee) (Revogada.)
 
-ff) Emitir pareceres sobre reprogramações dos projetos de investimento;
+ff) (Revogada.)
 
-gg) Analisar e validar, em articulação com o DGCF, os pedidos de reembolso apresentados pelas entidades.
+gg) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

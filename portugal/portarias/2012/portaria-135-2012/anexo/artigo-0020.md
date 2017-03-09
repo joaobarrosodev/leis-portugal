@@ -32,7 +32,7 @@ m) Apoiar o conselho diretivo na preparação das decisões em processos de impu
 
 n) Assegurar, em articulação com o GAJC, o patrocínio judicial do ISS, I. P., em matéria de prestações diferidas ou em ações que com estas se relacionam e acompanhar os respetivos processos em tribunal;
 
-o) Assegurar a tradução e retroversão do expediente relativo à execução dos instrumentos internacionais de segurança social;
+o) (Revogada);
 
 p) Assegurar, em articulação com o II, I. P., o desenvolvimento e manutenção do sistema de informação de gestão de prestações diferidas, garantindo a sua integração, normalização e coerência com o Sistema de Informação da Segurança Social;
 
@@ -45,3 +45,5 @@ s) Promover, nos termos das orientações do conselho diretivo, a modernização
 t) Promover, nos termos das orientações do conselho diretivo, a divulgação das atividades do CNP e dignificar a sua imagem no seu âmbito de atuação.
 
 3 - O diretor de segurança social do CNP exerce, por delegação de competências do conselho diretivo, com faculdade de as poder subdelegar, as competências previstas no número anterior.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

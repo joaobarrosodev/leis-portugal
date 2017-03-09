@@ -38,16 +38,18 @@ p) Desenvolver, em articulação com o GAQGR, os Sistemas de Controlo Interno do
 
 q) Articular com o Instituto de Gestão Financeira da Segurança Social, I. P., relativamente a matérias da sua competência;
 
-r) Colaborar com o DDSP na elaboração e apresentação de candidaturas do ISS, I. P., a fundos e programas europeus;
+r) Colaborar na elaboração e apresentação de candidaturas do ISS, I. P., a fundos e programas europeus;
 
-s) Colaborar com o DDSP na definição de procedimentos para aprovação de candidaturas a programas de luta contra a pobreza ou de desenvolvimento social geridos pelo ISS, I. P.; na avaliação das candidaturas e na criação de instrumentos para a monitorização dos projetos aprovados;
+s) Colaborar na definição de procedimentos para aprovação de candidaturas a programas de luta contra a pobreza ou de desenvolvimento social geridos pelo ISS, I. P.; na avaliação das candidaturas e na criação de instrumentos para a monitorização dos projetos aprovados;
 
-t) Emitir parecer, na componente financeira, a projetos de investimento, bem como eventuais reprogramações;
+t) Colaborar na emissão de pareceres a projetos de investimento, bem como eventuais reprogramações, no que se refere à componente financeira;
 
-u) Analisar os pedidos de reembolso apresentados pelas entidades e pedir a emissão das respetivas ordens de pagamento no âmbito dos fundos e programas europeus;
+u) Validar os pedidos de pagamento e de reembolso apresentados pelas entidades e pedir a emissão das respetivas ordens de pagamento no âmbito dos fundos e programas europeus, quando aplicável;
 
-v) Acompanhar a execução financeira dos projetos aprovados no âmbito dos fundos e programas europeus e elaborar os respetivos instrumentos de controlo;
+v) (Revogada.)
 
-w) Manter atualizados os planos de investimento de cada projeto nas diversas componentes de investimento e fontes de financiamento no âmbito dos fundos e programas europeus;
+w) (Revogada.)
 
-x) Assegurar, na componente financeira, a articulação e interlocução com a gestão dos fundos e programas europeus.
+x) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

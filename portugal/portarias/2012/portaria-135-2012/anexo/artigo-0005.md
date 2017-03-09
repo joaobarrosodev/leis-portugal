@@ -8,11 +8,11 @@ a) Assegurar os procedimentos de identificação de pessoas singulares e coletiv
 
 b) Assegurar os procedimentos necessários à adesão e à gestão da relação contributiva dos beneficiários do regime público de capitalização;
 
-c) Assegurar os procedimentos necessários, a título de instituição designada, para aplicação das disposições dos regulamentos da União Europeia, bem como dos acordos e convenções bilaterais, que preveem a celebração de acordos de derrogação das regras gerais em matéria de determinação da legislação aplicável;
+c) (Revogada);
 
-d) Assegurar os procedimentos necessários à determinação da legislação aplicável, provisoriamente, a título de instituição designada, para aplicação das disposições dos regulamentos da União Europeia que regulam o enquadramento na segurança social em caso de exercício de atividade em dois ou mais Estados membros;
+d) (Revogada);
 
-e) Instruir processos para decisão superior, no âmbito e ao abrigo da legislação interna, com vista à manutenção e ou exclusão de vínculo à segurança social portuguesa;
+e) (Revogada);
 
 f) Zelar pelo cumprimento das obrigações contributivas dos contribuintes e beneficiários da segurança social;
 
@@ -20,7 +20,7 @@ g) Assegurar e controlar a cobrança das contribuições da segurança social;
 
 h) Colaborar na definição e implementação de indicadores de gestão e performance na sua área de intervenção;
 
-i) Definir as normas para o acompanhamento das obrigações contributivas e gestão das contas-correntes dos contribuintes, por parte do gestor de contribuinte, e acompanhar a sua intervenção;
+i) (Revogada);
 
 j) Promover a constituição de hipotecas e outras garantias para cumprimento da obrigação contributiva dos contribuintes e beneficiários da segurança social;
 
@@ -38,6 +38,8 @@ p) Emitir parecer sobre dúvidas na aplicação da legislação referida na alí
 
 q) Apoiar o conselho diretivo, em articulação com os pertinentes serviços, na preparação das decisões em matéria de reclamações e recursos hierárquicos no âmbito das prestações imediatas da segurança social;
 
-r) Garantir, a nível das prestações, a correta e uniforme aplicação da legislação internacional, bem como o fornecimento de informação a organismos internacionais;
+r) (Revogada);
 
 s) Articular com o Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), no que respeita às matérias da sua competência.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

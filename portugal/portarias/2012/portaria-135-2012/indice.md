@@ -30,7 +30,7 @@
 
 [Artigo 6.º — Departamento de Comunicação e Gestão do Cliente](anexo/artigo-0006.md)
 
-[Artigo 7.º — Departamento de Desenvolvimento Social e Programas](anexo/artigo-0007.md)
+[Artigo 7.º — Departamento de Desenvolvimento Social](anexo/artigo-0007.md)
 
 [Artigo 8.º — Departamento de Fiscalização](anexo/artigo-0008.md)
 
@@ -42,7 +42,7 @@
 
 [Artigo 11.º — Departamento de Gestão e Controlo Financeiro](anexo/artigo-0011.md)
 
-[Artigo 12.º — Departamento de Administração, Património e Obras](anexo/artigo-0012.md)
+[Artigo 12.º — Departamento de Administração e Património](anexo/artigo-0012.md)
 
 #### Secção III — Áreas de apoio especializado
 
@@ -53,6 +53,18 @@
 [Artigo 15.º — Gabinete de Auditoria, Qualidade e Gestão de Risco](anexo/artigo-0015.md)
 
 [Artigo 16.º — Gabinete de Assuntos Jurídicos e Contencioso](anexo/artigo-0016.md)
+
+#### Secção IV — Unidades
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01
+
+[Artigo 16.º-A — Unidade de Contribuintes Estratégicos](anexo/artigo-0016-a.md)
+
+[Artigo 16.º-B — Unidade de Coordenação Internacional](anexo/artigo-0016-b.md)
+
+[Artigo 16.º-C — Unidade de Apoio a Programas](anexo/artigo-0016-c.md)
+
+[Artigo 16.º-D — Unidade Técnica de Arquitetura e Engenharia](anexo/artigo-0016-d.md)
 
 ### Capítulo III — Serviços desconcentrados
 
