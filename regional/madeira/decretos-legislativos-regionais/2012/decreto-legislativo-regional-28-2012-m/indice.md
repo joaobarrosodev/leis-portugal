@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
 
+[Artigo 2.º-A — Consumo](artigo-0002-a.md)
+
 [Artigo 3.º — Infrator](artigo-0003.md)
 
 [Artigo 4.º — Entidades competentes](artigo-0004.md)
@@ -22,7 +24,11 @@
 
 [Artigo 10.º — Contraordenações](artigo-0010.md)
 
+[Artigo 10.º-A — Admoestação](artigo-0010-a.md)
+
 [Artigo 11.º — Sanções acessórias](artigo-0011.md)
+
+[Artigo 11.º-A — Sujeição a tratamento](artigo-0011-a.md)
 
 [Artigo 12.º — Objetos pertencentes a terceiro](artigo-0012.md)
 
@@ -32,4 +38,8 @@
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
+
+[Anexo II](anexo-ii/anexo.md)
