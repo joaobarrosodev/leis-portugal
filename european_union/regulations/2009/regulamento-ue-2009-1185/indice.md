@@ -74,30 +74,10 @@
 
 [Relatório de qualidade](anexo-ii/relatorio-de-qualidade.md)
 
-[ANEXO III](anexo-iii/anexo.md)
+## ANEXO III
+
+[CLASSIFICAÇÃO HARMONIZADA DAS SUBSTÂNCIAS](anexo-iii/classificacao-harmonizada-das-substancias.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0001)) JO C 256 de 27.10.2007, p. 86.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 12 de Março de 2008 (JO C 66 E de 20.3.2009, p. 98), posição comum do Conselho de 20 de Novembro de 2008 (JO C 38 E de 17.2.2009, p. 1), posição do Parlamento Europeu de 24 de Abril de 2009 (ainda não publicada no Jornal Oficial), decisão do Conselho de 16 de Novembro de 2009 e resolução legislativa do Parlamento Europeu de 24 de Novembro de 2009.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0003)) JO L 242 de 10.9.2002, p. 1.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0004)) JO L 123 de 24.4.1998, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0005)) JO L 309 de 24.11.2009, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0006)) JO L 87 de 31.3.2009, p. 164.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0007)) JO L 309 de 24.11.2009, p. 71.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0008)) JO L 41 de 14.2.2003, p. 26.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0009)) JO L 264 de 25.9.2006, p. 13.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0010)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0011)) JO L 181 de 28.6.1989, p. 47.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#src.E0012)) JO L 321 de 1.12.2008, p. 14.
+> ([^1^](http://publications.europa.eu/resource/cellar/b5ea71d2-c80e-4413-bf26-c2dec0dbc57a.0015.02/DOC_1#src.E0001)) JO L 321 de 1.12.2008, p. 14.

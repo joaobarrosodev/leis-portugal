@@ -24,4 +24,4 @@ h) «Utilização agrícola», qualquer tipo de aplicação de produtos fitofarm
 
 i) «Utilizador profissional», um utilizador profissional, na acepção do ponto 1 do artigo 3.º da Directiva 2009/128/CE;
 
-j) «Exploração agrícola», uma exploração agrícola na acepção do Regulamento (CE) n.º 1166/2008 do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativo aos inquéritos sobre a estrutura das explorações agrícolas e ao inquérito aos modos de produção agrícola ([^12^](http://publications.europa.eu/resource/cellar/aa449e6a-6511-458b-b148-7c38e860ff94.0018.03/DOC_1#E0012)).
+j) «Exploração agrícola», uma exploração agrícola na acepção do Regulamento (CE) n.º 1166/2008 do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativo aos inquéritos sobre a estrutura das explorações agrícolas e ao inquérito aos modos de produção agrícola ([^1^](http://publications.europa.eu/resource/cellar/b5ea71d2-c80e-4413-bf26-c2dec0dbc57a.0015.02/DOC_1#E0001)).
