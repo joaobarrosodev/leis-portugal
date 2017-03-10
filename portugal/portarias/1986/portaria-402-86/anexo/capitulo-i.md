@@ -4,38 +4,50 @@ I
 
 (Denominação)
 
-O centro protocolar agora criado adopta a denominação de Centro de Formação Profissional de Artesanato.
+O Centro Protocolar adota a designação de Centro de Formação Profissional para o Artesanato e Património (CEARTE).
 
 II
 
 (Natureza e atribuições)
 
-1 - O Centro de Formação Profissional de Artesanato, de ora avante apenas designado por CEARTE, é um organismo dotado de personalidade jurídica de direito público, com autonomia administrativa e financeira e património próprio.
+1 - O Centro de Formação Profissional para o Artesanato e Património (CEARTE), de ora avante designado por CEARTE, é um organismo dotado de personalidade jurídica de direito público, com autonomia administrativa e financeira e património próprio.
 
-2 - São atribuições do CEARTE promover a valorização profissional no sector do artesanato, podendo vir a alargar a sua actividade a outros sectores da economia, através da realização de acções de formação profissional, quer no interior quer no exterior das suas instalações, abrangendo todos os níveis profissionais e nas suas várias formas, nomeadamente:
+2 - São atribuições do CEARTE promover atividades de formação profissional, de reconhecimento e validação de competências, de promoção do emprego, de fomento do empreendedorismo e da inovação, dirigidas a indivíduos e a unidades produtivas, microempresas e outros agentes económicos do setor social, criativo e do património cultural imaterial, em particular da área do artesanato, podendo vir a alargar a sua atividade a outros setores da economia, prosseguindo a seguinte missão:
 
-a) Formação inicial de jovens, incluindo a aprendizagem;
+a) Valorização dos recursos humanos pela qualificação, capacitação, reconversão e aperfeiçoamento técnico dos profissionais e candidatos a profissões do âmbito da sua intervenção, particularmente os que se encontram em situação de desemprego;
 
-b) Qualificação profissional, aperfeiçoamento e reciclagem;
+b) Valorização da capacidade empresarial, através do desenvolvimento de ações de consultoria e apoio técnico destinadas a empresas, associações, organizações de produtores ou outros agentes que integrem o seu âmbito de intervenção, podendo, ainda, desenvolver ações de cooperação com entidades estrangeiras, tanto na área formativa como de apoio técnico;
 
-c) Formação relacionada com planos de desenvolvimento regional e local visando a criação de novas actividades e empregos;
+c) Fomento do empreendedorismo e da inovação.
 
-d) Acções de formação a favor de deficientes visando a sua integração no mercado do trabalho;
+3 - Na prossecução da respetiva missão, o Centro tem as seguintes competências:
 
-e) Acções de formação visando os trabalhadores migrantes;
+a) Contribuir para a definição de estratégias setoriais, no domínio da valorização dos recursos humanos, no que respeita ao setor social, criativo e do património cultural imaterial, em particular da área do artesanato;
 
-f) Outras acções superiormente consideradas relevantes para o desenvolvimento da formação profissional.
+b) Assegurar a realização de formação profissional necessária à qualificação profissional, reconversão profissional e aprendizagem ao longo da vida;
+
+c) Realizar formação relacionada com planos de desenvolvimento regional e local, visando a criação de novas atividades e empregos;
+
+d) Proceder ao reconhecimento, validação e certificação de competências escolares e profissionais adquiridas em contextos de aprendizagem não formal e informal aos profissionais dos setores que integram o âmbito da sua atividade e outras para as quais venha a ser reconhecido;
+
+e) Contribuir para o fomento do empreendedorismo e da inovação e apoiar o desenvolvimento empresarial do setor;
+
+f) Contribuir para a organização do setor no plano do reconhecimento dos artesãos e unidades produtivas artesanais e da qualificação e certificação de produções artesanais tradicionais;
+
+g) Desenvolver outras ações consideradas relevantes para o desenvolvimento da qualificação, da formação profissional e da promoção do emprego.
+
+4 - O Centro colabora com entidades públicas ou privadas, nacionais, estrangeiras ou internacionais, com especial relevo para os países de expressão oficial portuguesa, com os quais pode celebrar convénios, protocolos, contratos ou acordos, no âmbito das suas atribuições.
 
 III
 
 (Sede e delegações)
 
-1 - O CEARTE terá a sua sede em Coimbra, podendo criar delegações dele dependentes em qualquer outra parte da sua área e para os sectores que o justifiquem, sem prejuízo do que se dispõe em IV.
-
-2 - Provisoriamente e enquanto não dispuser de instalações definitivas em Coimbra, o CEARTE sediar-se-á em Vendas de Galizes.
+O Centro tem a sua sede em Coimbra, podendo criar as delegações que se mostrarem comprovadamente necessárias, ou proceder à sua extinção.
 
 IV
 
-(Duração e âmbito territorial)
+(Âmbito e duração)
 
-O CEARTE durará por tempo indeterminado, desde a data da sua criação, sem prejuízo do disposto em XXIII, e o seu âmbito territorial é coincidente com a área territorial abrangida pela Cáritas Diocesana de Coimbra, podendo, por deliberação sua, rectificada pelos outorgantes do presente protocolo, alargar a sua actuação a outras zonas do País, estabelecendo para o efeito os necessários acordos com as entidades interessadas.
+O Centro exerce a sua competência no território nacional e durará por tempo indeterminado
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 103/2017 - Diário da República n.º 49/2017, Série I de 2017-03-09](https://diariodarepublica.pt/dr/detalhe/portaria/103-2017-106578566), em vigor a partir de 2017-03-10
