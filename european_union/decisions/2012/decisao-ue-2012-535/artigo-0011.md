@@ -22,6 +22,6 @@ Esses controlos incluem um controlo documental, no que se refere aos requisitos 
 
 Estes controlos incluem um controlo documental, no que se refere aos requisitos previstos no anexo III, secção 1, um controlo de identidade e um controlo fitossanitário, que inclui testes para deteção da presença do nemátodo da madeira do pinheiro.
 
-3. Os resultados dos controlos referidos no n.º 1 devem ser comunicados à Comissão e aos demais Estados-Membros com periodicidade mensal e os mencionados no n.º 2, anualmente, até 1 de março.
+3. Os Estados-Membros devem, até 30 de abril de cada ano, comunicar aos demais Estados-Membros e à Comissão as datas e os resultados dos controlos referidos nos n.^os^ 1 e 2 efetuados durante o ano anterior.
 
 Se esses controlos revelarem que o nemátodo da madeira do pinheiro está presente em vegetais suscetíveis ou em madeira ou casca suscetíveis, os Estados-Membros notificam imediatamente a Comissão e os outros Estados-Membros desse facto.

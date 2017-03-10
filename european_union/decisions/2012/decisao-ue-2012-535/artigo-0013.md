@@ -4,7 +4,7 @@
 
 a) Tratamento de madeira e casca suscetíveis, tal como estabelecido na secção 1, ponto 2, alínea a), do referido anexo e na secção 2, ponto 2, alínea c), primeiro parágrafo, do mesmo anexo;
 
-b) Emissão dos passaportes fitossanitários referidos na Diretiva 92/105/CEE da Comissão ([^6^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#E0006)) para a madeira e a casca suscetíveis tratadas pela instalação de tratamento em causa, em conformidade com a alínea a) do presente número, tal como estabelecido no anexo III, secção 1, ponto 2, alínea b), e secção 2, ponto 2, alínea b), segundo parágrafo;
+b) Emissão dos passaportes fitossanitários referidos na Diretiva 92/105/CEE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#E0002)) para a madeira e a casca suscetíveis tratadas pela instalação de tratamento em causa, em conformidade com a alínea a) do presente número, tal como estabelecido no anexo III, secção 1, ponto 2, alínea b), e secção 2, ponto 2, alínea b), segundo parágrafo;
 
 c) Tratamento dos materiais de embalagem de madeira, tal como definido no anexo referido, secção 1, ponto 3, alínea a), e secção 2, ponto 3; e
 

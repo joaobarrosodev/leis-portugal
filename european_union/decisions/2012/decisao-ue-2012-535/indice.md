@@ -66,16 +66,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#src.E0001)) Boletim EPPO 39 (3): 344-353.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0002)) JO L 52 de 23.2.2006, p. 34.
+> ([^2^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#src.E0002)) JO L 4 de 8.1.1993, p. 22.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0003)) JO L 206 de 22.7.1992, p. 7.
+> ([^3^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#src.E0003)) Secretariado da Convenção Fitossanitária Internacional (1995), norma internacional para as medidas fitossanitárias n.º 4: Requisitos para o estabelecimento de zonas indemnes de organismos prejudiciais.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0004)) JO L 20 de 26.1.2010, p. 7.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0005)) Boletim EPPO 39 (3): 344-353.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0006)) JO L 4 de 8.1.1993, p. 22.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#src.E0007)) Secretariado da Convenção Fitossanitária Internacional (2009), norma internacional para as medidas fitossanitárias n.º 15: Regulamento de materiais de embalagem de madeira no comércio internacional.
+> ([^4^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#src.E0004)) Secretariado da Convenção Fitossanitária Internacional (2009), norma internacional para as medidas fitossanitárias n.º 15: Regulamento de materiais de embalagem de madeira no comércio internacional.

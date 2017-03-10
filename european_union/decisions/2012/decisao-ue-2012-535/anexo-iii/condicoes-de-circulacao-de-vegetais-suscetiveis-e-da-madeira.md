@@ -22,7 +22,7 @@ c) Se a madeira não for isenta de casca, são movimentadas quer fora do períod
 
 3. A madeira suscetível sob a forma de materiais de embalagem de madeira pode circular, desde que cumpra as seguintes condições:
 
-a) Tenha sido submetida, numa instalação de tratamento autorizada, a um dos tratamentos aprovados, especificados no anexo I da norma internacional da FAO para as medidas fitossanitárias n.º 15 *in* Regulamento de materiais de embalagem de madeira no comércio internacional ([^7^](http://publications.europa.eu/resource/cellar/4ff92b20-4f0f-4f8f-8ec0-c86513c2c96e.0015.02/DOC_1#E0007)), assegurando a isenção de nemátodos do pinheiro vivos e vetores vivos.
+a) Tenha sido submetida, numa instalação de tratamento autorizada, a um dos tratamentos aprovados, especificados no anexo I da norma internacional da FAO para as medidas fitossanitárias n.º 15 *in* Regulamento de materiais de embalagem de madeira no comércio internacional ([^4^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#E0004)), assegurando a isenção de nemátodos do pinheiro vivos e vetores vivos.
 
 b) Encontra-se marcada em conformidade com o disposto no anexo II daquela norma internacional.
 
