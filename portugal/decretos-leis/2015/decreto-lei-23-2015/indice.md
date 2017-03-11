@@ -20,7 +20,7 @@
 
 [Artigo 6.º — Condições gerais de elegibilidade](artigo-0006.md)
 
-[Artigo 7.º](artigo-0007.md)
+[Artigo 7.º — Condições específicas de elegibilidade para publicações periódicas e órgãos de comunicação social digitais](artigo-0007.md)
 
 [Artigo 8.º — Condições específicas de elegibilidade para operadores de rádio](artigo-0008.md)
 
@@ -123,3 +123,5 @@
 [Artigo 46.º — Norma revogatória](artigo-0046.md)
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
+
+[Assinatura](assinatura.md)

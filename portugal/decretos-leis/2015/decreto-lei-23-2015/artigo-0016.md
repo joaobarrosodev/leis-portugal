@@ -8,7 +8,7 @@ a) Um elemento da CCDR, que preside;
 
 b) Um representante do membro do Governo responsável pela área das finanças;
 
-c) Um representante da Agência, I. P.;
+c) Um representante do GEPAC;
 
 d) Um representante do membro do Governo responsável pela área da comunicação social;
 
@@ -39,3 +39,5 @@ f) Acompanhar a execução dos projetos beneficiados.
 4 - Os membros da comissão de acompanhamento não são remunerados.
 
 5 - A lista dos membros que integram cada comissão de acompanhamento é publicada em Diário da República.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 27/2017 - Diário da República n.º 50/2017, Série I de 2017-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2017-106579661), em vigor a partir de 2017-03-11
