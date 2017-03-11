@@ -72,6 +72,8 @@ c) Intervir na atribuição e administração de financiamentos e de outras oper
 
 d) Assegurar o acompanhamento da articulação entre os fundos europeus estruturais e de investimento e outros instrumentos e políticas comunitárias, na perspetiva de potenciar as sinergias entre ambos.
 
-6 - Cabe ainda à Agência, I. P., no que respeita aos regimes de incentivos do Estado à comunicação social, proceder à certificação e pagamento dos montantes devidos aos beneficiários e aos operadores postais, consoante o caso, sem prejuízo de assegurar as demais funções que lhe sejam atribuídas por lei.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 27/2017 - Diário da República n.º 50/2017, Série I de 2017-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2017-106579661), em vigor a partir de 2017-03-11
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 24/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2015-66443112), em vigor a partir de 2015-02-07
