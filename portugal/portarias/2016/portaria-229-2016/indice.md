@@ -70,6 +70,8 @@
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis e não elegíveis relativas ao apoio «Desenvolvimento do regadio eficiente»](anexo-i/anexo.md)
 
 [Anexo II — Despesas elegíveis e não elegíveis relativas ao apoio «Drenagem e estruturação fundiária»](anexo-ii/anexo.md)

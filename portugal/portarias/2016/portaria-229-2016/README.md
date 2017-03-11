@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-08-26 | Portaria n.º 229/2016 |
+| 2017-03-11 | Portaria n.º 106/2017 |

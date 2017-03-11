@@ -46,7 +46,7 @@ Despesas elegíveis com as operações de estruturação fundiária
 
 8 - Expropriações e indemnizações necessárias à execução das obras até ao limite de 10 % da despesa elegível total aprovada da operação;
 
-9 - Elaboração de estudos ambientais exigidos a projetos tecnicamente aprovados;
+9 - Elaboração de estudos ambientais exigidos a projetos tecnicamente aprovados, desde 1 de janeiro de 2014 e com o limite de 5 % da despesa elegível total aprovada da operação;
 
 10 - Execução de obras e ações que incluam:
 
@@ -97,3 +97,5 @@ Despesas não elegíveis
 14 - Despesas com a constituição de cauções relativas aos adiantamentos de ajuda pública.
 
 15 - Despesas relativas a custos administrativos ligados a registos ou outros atos similares resultantes da aplicação da legislação nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 106/2017 - Diário da República n.º 50/2017, Série I de 2017-03-10](https://diariodarepublica.pt/dr/detalhe/portaria/106-2017-106579663), em vigor a partir de 2017-03-11
