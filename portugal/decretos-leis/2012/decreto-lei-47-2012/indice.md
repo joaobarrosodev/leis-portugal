@@ -28,4 +28,6 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Mapa a que se refere o artigo 8.º](anexo/anexo.md)

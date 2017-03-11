@@ -51,3 +51,5 @@ n) Dinamizar, em articulação com os serviços e organismos da área da cultura
 o) Emitir parecer, quando solicitado pela Secretaria-Geral, e após recolha dos contributos dos serviços e organismos da área da cultura, sobre o interesse cultural de atividades e sobre a utilidade pública de entidades com intervenção no setor cultural.
 
 4 - O GEPAC possui capacidade editorial própria, podendo proceder à venda das publicações e outros trabalhos por si editados ou quaisquer outros cujos direitos lhe pertençam ou, por qualquer outro modo, dispor do respetivo produto, assegurando os correspondentes direitos editoriais.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 27/2017 - Diário da República n.º 50/2017, Série I de 2017-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2017-106579661), em vigor a partir de 2017-03-11
