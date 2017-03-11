@@ -54,4 +54,6 @@
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Mapa de cargos dirigentes a que se refere o artigo 6.º](anexo-i/anexo.md)
