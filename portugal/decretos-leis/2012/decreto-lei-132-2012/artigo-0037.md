@@ -2,7 +2,7 @@
 
 1 - Para a satisfação das necessidades referidas no artigo anterior, os agrupamentos de escolas ou escolas não agrupadas acedem a uma aplicação informática disponibilizada pela Direção-Geral da Administração Escolar, introduzindo o respetivo grupo de recrutamento, o número de horas do horário e a duração prevista da colocação.
 
-2 - Os candidatos são selecionados respeitando as alíneas a), d) e e) do artigo 26.º e a ordenação das suas preferências manifestadas nos termos do presente diploma.
+2 - Os candidatos são selecionados respeitando as alíneas a), c) e e) do artigo 26.º e a ordenação das suas preferências manifestadas nos termos do presente decreto-lei.
 
 3 - No âmbito da reserva de recrutamento, os docentes referidos na alínea a) do n.º 1 do artigo 28.º podem ser colocados em horários completos e incompletos, de duração igual ou inferior a um ano escolar, até ao final do correspondente ano letivo.
 
@@ -16,13 +16,15 @@
 
 8 - Os candidatos são informados da sua colocação através da publicitação de listas na página da Internet da Direção-Geral da Administração Escolar.
 
-9 - A aceitação da colocação pelo candidato faz-se por via de aplicação informática até 48 horas, correspondentes aos dois primeiros dias úteis após a publicitação da colocação.
+9 - A aceitação da colocação pelo candidato faz-se por via de aplicação informática no prazo de 48 horas, correspondentes aos dois primeiros dias úteis após a publicitação da colocação, assim como a respetiva apresentação no agrupamento de escolas ou escola não agrupada.
 
-10 - A apresentação no agrupamento de escolas ou escola não agrupada é efetuada no prazo de 48 horas, correspondentes aos dois primeiros dias úteis após a respetiva colocação.
+10 - (Revogado.)
 
 11 - Na ausência de aceitação ou apresentação considera-se a colocação sem efeito, aplicando-se o disposto no artigo 18.º, com as necessárias adaptações.
 
 12 - Da colocação pode ser interposto recurso hierárquico, elaborado em formulário eletrónico, sem efeito suspensivo, a apresentar no prazo de cinco dias úteis ao membro do Governo competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2017 - Diário da República n.º 53/2017, Série I de 2017-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2017-106607298), em vigor a partir de 2017-03-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9/2016 - Diário da República n.º 46/2016, Série I de 2016-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2016-73788169), em vigor a partir de 2016-03-08
 

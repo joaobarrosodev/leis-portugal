@@ -2,21 +2,23 @@
 
 1 - Os candidatos ao concurso interno são ordenados de acordo com as seguintes prioridades:
 
-a) 1.ª prioridade - docentes de carreira que pretendam a mudança do lugar de vinculação;
+a) 1.ª prioridade - docentes de carreira vinculados a agrupamento de escolas ou escola não agrupada que pretendam a mudança do respetivo lugar;
 
-b) 2.ª prioridade - docentes de carreira que pretendem transitar de grupo de recrutamento e sejam portadores de habilitação profissional adequada;
+b) 2.ª prioridade - docentes de carreira vinculados a quadro de zona pedagógica que pretendam a mudança do respetivo lugar;
 
 c) (Revogada).
 
-2 - O número anterior é igualmente aplicável aos candidatos que, pertencendo aos quadros das Regiões Autónomas da Madeira e dos Açores, pretendam mudar para um agrupamento de escolas ou escola não agrupada no Continente ou de grupo de recrutamento em quadro do Continente.
+d) 3.ª prioridade - docentes de carreira que pretendam transitar de grupo de recrutamento e sejam portadores de qualificação profissional adequada.
+
+2 - Os docentes de carreira vinculados às Regiões Autónomas da Madeira e dos Açores são ordenados de acordo com as mesmas prioridades aplicadas aos docentes de carreira do continente nos respetivos regimes jurídicos de concurso, em condições de reciprocidade.
 
 3 - Os candidatos ao concurso externo são ordenados, na sequência da última prioridade referente ao concurso interno, de acordo com as seguintes prioridades:
 
-a) 1.ª prioridade - docentes que, nos termos do artigo 42.º, se encontram no último ano do limite do contrato ou na 4.ª renovação;
+a) 1.ª prioridade - docentes que, nos termos do artigo 42.º, se encontram no último ano do limite do contrato ou da 3.ª renovação;
 
-b) 2.ª prioridade - indivíduos qualificados profissionalmente para o grupo de recrutamento a que se candidatam, que tenham prestado funções docentes em pelo menos 365 dias nos últimos seis anos escolares;
+b) 2.ª prioridade - indivíduos qualificados profissionalmente para o grupo de recrutamento a que se candidatam, que tenham prestado funções docentes em pelo menos 365 dias nos últimos seis anos escolares, nos estabelecimentos referidos no número seguinte;
 
-c) São igualmente ordenados na 2.ª prioridade os docentes de estabelecimentos particulares com contrato de associação, desde que tenham sido opositores aos concursos previstos na alínea b) do n.º 2 do artigo 6.º, no ano imediatamente anterior ao da realização do concurso externo e tenham lecionado num horário anual não inferior a 365 dias em dois dos seis anos letivos imediatamente anteriores ao da data de abertura do concurso, em estabelecimentos particulares com contratos de associação e ou em estabelecimentos integrados na rede pública do Ministério da Educação e Ciência;
+c) (Revogada.)
 
 d) 3.ª prioridade - indivíduos qualificados profissionalmente para o grupo de recrutamento a que se candidatam.
 
@@ -31,6 +33,8 @@ c) Estabelecimentos do ensino superior público;
 d) Estabelecimentos ou instituições de ensino dependentes ou sob a tutela de outros ministérios que tenham protocolo com o Ministério da Educação e Ciência;
 
 e) Estabelecimentos do ensino português no estrangeiro, incluindo ainda o exercício de funções docentes como agentes da cooperação portuguesa nos termos do correspondente estatuto jurídico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2017 - Diário da República n.º 53/2017, Série I de 2017-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2017-106607298), em vigor a partir de 2017-03-16, produz efeitos a partir de 2019-01-01
 
 > Retificado pelo/a [Declaração de Retificação n.º 36/2014 - Diário da República n.º 139/2014, Série I de 2014-07-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2014-55021024), em vigor a partir de 2014-05-26
 

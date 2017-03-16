@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-05-26 | Declaração de Retificação n.º 36/2014 e mais 1 ato |
 | 2016-03-08 | Decreto-Lei n.º 9/2016 |
 | 2016-04-29 | Lei n.º 12/2016 |
+| 2017-03-16 | Decreto-Lei n.º 28/2017 |

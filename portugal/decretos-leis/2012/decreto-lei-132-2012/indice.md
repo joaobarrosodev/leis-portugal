@@ -116,6 +116,8 @@
 
 [Artigo 42.º — Contrato a termo resolutivo](artigo-0042.md)
 
+[Artigo 42.º-A — Horário anual](artigo-0042-a.md)
+
 [Artigo 43.º — Retribuição](artigo-0043.md)
 
 [Artigo 44.º — Período experimental e denúncia de contrato](artigo-0044.md)
@@ -171,6 +173,8 @@
 ### Capítulo V — Disposições finais
 
 [Artigo 50.º — Autorização para a celebração de contratos a termo resolutivo](artigo-0050.md)
+
+[Artigo 50.º-A — Consolidação da mobilidade](artigo-0050-a.md)
 
 [Artigo 51.º — Falsas declarações](artigo-0051.md)
 

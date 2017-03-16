@@ -6,13 +6,15 @@ a) Habilitações profissionalmente exigidas para a docência, no nível de ensi
 
 b) Declaração de robustez física, perfil psíquico e características de personalidade indispensáveis ao exercício da função e vacinação obrigatória;
 
-c) Certificado do registo criminal para efeitos do exercício de funções docentes ou de formação, nos termos da Lei n.º 113/2009, de 17 de setembro.
+c) [Revogada];
 
 d)[Revogada];
 
 2 - O formador ou técnico especializado selecionado está dispensado da apresentação dos elementos referidos na alínea a) do número anterior, sendo obrigado a apresentar prova documental das habilitações aplicáveis ao seu domínio de especialização ou requisitos específicos que a entidade competente vier a definir.
 
 3 - Ao presente artigo é aplicável o disposto no n.º 4 do artigo 7.º, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 28/2017 - Diário da República n.º 53/2017, Série I de 2017-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2017-106607298), em vigor a partir de 2017-03-16
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 9/2016 - Diário da República n.º 46/2016, Série I de 2016-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2016-73788169), em vigor a partir de 2016-03-08
 

@@ -8,7 +8,7 @@ a) [Revogada];
 
 b) Os horários inferiores a oito horas letivas, desde que não sejam utilizados para completamento;
 
-c) As que resultem de horários não ocupados na reserva de recrutamento;
+c) As resultantes de duas não colocações na reserva de recrutamento, referentes ao mesmo horário, independentemente do motivo;
 
 d) As resultantes de duas não aceitações, referentes ao mesmo horário, nas colocações da reserva de recrutamento.
 
@@ -18,7 +18,9 @@ d) As resultantes de duas não aceitações, referentes ao mesmo horário, nas c
 
 5 - (Revogado).
 
-6 - O presente procedimento é aplicável às escolas portuguesas no estrangeiro.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2017 - Diário da República n.º 53/2017, Série I de 2017-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2017-106607298), em vigor a partir de 2017-03-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9/2016 - Diário da República n.º 46/2016, Série I de 2016-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2016-73788169), em vigor a partir de 2016-03-08
 

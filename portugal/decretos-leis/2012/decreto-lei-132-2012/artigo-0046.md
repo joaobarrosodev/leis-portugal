@@ -15,3 +15,5 @@
 7 - Verificado o decurso do prazo previsto no n.º 3, a permuta dos docentes de carreira consolida-se, caso não haja oposição declarada pelos permutantes e desde que ambos permaneçam em exercício efetivo de funções.
 
 8 - As docentes que em resultado de gravidez de risco pretendam mudar de estabelecimento devem primeiro esgotar a possibilidade de permutar antes de serem deslocalizadas para outro estabelecimento mais próximo do local de assistência.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 28/2017 - Diário da República n.º 53/2017, Série I de 2017-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2017-106607298), em vigor a partir de 2017-03-16

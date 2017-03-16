@@ -7,3 +7,5 @@ a) O estabelecimento onde se encontram no exercício das suas funções possua a
 b) O docente tenha no presente ano componente letiva não inferior a seis horas e seja garantida a sua continuidade;
 
 c) Seja requerida pelo docente.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 28/2017 - Diário da República n.º 53/2017, Série I de 2017-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2017-106607298), em vigor a partir de 2017-03-16
