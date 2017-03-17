@@ -2,6 +2,8 @@
 
 1 - O funcionamento do SNIG deve obedecer às disposições de execução aprovadas para o efeito por regulamento comunitário, nos termos da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Março, que estabelece uma Infra-Estrutura de Informação Geográfica na Comunidade Europeia (INSPIRE).
 
-2 - As disposições de execução referidas no n.º 1 abrangem a definição dos aspectos técnicos da interoperabilidade e, se exequível, da harmonização dos conjuntos e serviços de dados geográficos e, ainda, a classificação de objectos geográficos pertinentes para os conjuntos de dados geográficos relacionados com as categorias temáticas enumeradas nos anexos i, ii ou iii da directiva referida no número anterior.
+2 - As disposições de execução referidas no número anterior abrangem a definição dos aspetos técnicos da interoperabilidade e, se exequível, da harmonização dos conjuntos e serviços de dados geográficos e, ainda, a classificação de objetos geográficos pertinentes para os conjuntos de dados geográficos relacionados com as categorias temáticas enumeradas nos anexos I, II e III ao presente decreto-lei.
 
 3 - As disposições de execução referidas no n.º 1 aplicam-se igualmente a outras infra-estruturas de informação geográfica de âmbito nacional e natureza temática ou de âmbito regional e local.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29/2017 - Diário da República n.º 54/2017, Série I de 2017-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122), em vigor a partir de 2017-03-17

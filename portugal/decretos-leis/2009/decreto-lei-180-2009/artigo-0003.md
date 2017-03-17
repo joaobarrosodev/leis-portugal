@@ -12,13 +12,13 @@ iii) Qualquer pessoa singular ou colectiva que tenha responsabilidades ou exerç
 
 b) «Cartografia hidrográfica» a cartografia que tem por objecto a representação gráfica da morfologia e da natureza do fundo das zonas imersas e da região emersa adjacente;
 
-c) «Cartografia homologada» a cartografia produzida por entidades privadas que tenha sido reconhecida como cumprindo os padrões técnicos considerados adequados para o tipo de cartografia em causa;
+c) «Cartografia homologada» a cartografia topográfica, topográfica de imagem e hidrográfica produzida pelas entidades a que se refere o artigo 8.º do Decreto-Lei n.º 193/95, de 28 de julho, alterado e republicado pelo Decreto-Lei n.º 141/2014, de 19 de setembro, que estabelece os princípios e as normas a que deve obedecer a produção cartográfica no território nacional, desde que tenha sido reconhecida como tendo cumprido as especificações técnicas que sustentaram a sua produção;
 
-d) «Cartografia oficial» a cartografia produzida pelos organismos e serviços públicos competentes, nos termos da legislação em vigor;
+d) «Cartografia oficial» toda a cartografia produzida nos termos do disposto no artigo 2.º do Decreto-Lei n.º 193/95, de 28 de julho, alterado e republicado pelo Decreto-Lei n.º 141/2014, de 19 de setembro;
 
-e) «Cartografia temática de base topográfica» a cartografia de finalidade singular, representando fenómenos localizáveis de qualquer natureza, quantitativos ou qualitativos, sobre uma base topográfica mais ou menos simplificada;
+e) «Cartografia temática», a cartografia específica que representa fenómenos localizáveis de qualquer natureza, quantitativos ou qualitativos, sobre uma base cartográfica oficial ou homologada;
 
-f) «Cartografia topográfica» a cartografia de finalidade múltipla representando, na forma analógica ou digital, os acidentes naturais e artificiais, de acordo com a escala de representação;
+f) «Cartografia topográfica», a cartografia de finalidade múltipla representando, na forma analógica ou digital, os acidentes naturais e artificiais, de acordo com exigências de conteúdo, posicionamento e escalas de reprodução;
 
 g) «Conjunto de dados geográficos» uma colecção identificável de dados geográficos;
 
@@ -39,3 +39,5 @@ o) «Serviços de dados geográficos» as operações que podem ser efectuadas, 
 p) «Terceiro» qualquer pessoa singular ou colectiva que não seja uma autoridade pública.
 
 2 - Os órgãos ou instituições que actuarem no exercício de poderes judiciais ou legislativos não são considerados autoridade pública para os efeitos do presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29/2017 - Diário da República n.º 54/2017, Série I de 2017-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122), em vigor a partir de 2017-03-17

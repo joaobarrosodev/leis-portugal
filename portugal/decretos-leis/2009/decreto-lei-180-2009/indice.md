@@ -22,6 +22,8 @@
 
 [Artigo 8.º — Regulamentação do funcionamento do SNIG e outras infra-estruturas de informação geográfica](artigo-0008.md)
 
+[Artigo 8.º-A — Articulação do Sistema Nacional de Informação Geográfica com outras infraestruturas de informação geográfica](artigo-0008-a.md)
+
 ### Capítulo III — Regime do Registo Nacional de Dados Geográficos
 
 [Artigo 9.º — Registo Nacional de Dados Geográficos](artigo-0009.md)
@@ -33,6 +35,8 @@
 ### Capítulo IV — Metadados
 
 [Artigo 12.º — Gestor de Metadados](artigo-0012.md)
+
+[Artigo 12.º-A — Características dos metadados](artigo-0012-a.md)
 
 [Artigo 13.º — Criação e publicação de metadados](artigo-0013.md)
 
@@ -73,3 +77,9 @@
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — [a que se referem a alínea d) do n.º 2 do artigo 2.º, o n.º 2 do artigo 8.º e o n.º 1 do artigo 12.º-A]](anexo-i/anexo.md)
+
+[Anexo II — [a que se referem a alínea d) do n.º 2 do artigo 2.º, o n.º 2 do artigo 8.º e o n.º 1 do artigo 12.º-A]](anexo-ii/anexo.md)
+
+[Anexo III — [a que se referem a alínea d) do n.º 2 do artigo 2.º, o n.º 2 do artigo 8.º e o n.º 1 do artigo 12.º-A]](anexo-iii/anexo.md)

@@ -8,7 +8,7 @@ b) Às autoridades públicas portuguesas com responsabilidades na produção e d
 
 2 - São abrangidos os conjuntos de dados geográficos que satisfaçam as seguintes condições:
 
-a) Incidam sobre território ou águas sob jurisdição nacional;
+a) Incidam sobre território ou águas sob soberania ou jurisdição nacional;
 
 b) Existam em formato electrónico;
 
@@ -18,7 +18,7 @@ i) Autoridade pública;
 
 ii) Terceiro ao qual a rede tenha sido disponibilizada, nos termos do presente diploma;
 
-d) Respeitem a temas enumerados nos anexos i, ii ou iii da Directiva n.º <a href="eurlex.asp?ano=2007&id=307L0002" title="Link para Directiva da Comunidade Europeia">2007/2/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Março.
+d) Respeitem às categorias temáticas enumeradas nos anexos I, II e III ao presente decreto-lei, do qual fazem parte integrante.
 
 3 - Incluem-se na subalínea i) da alínea c) do número anterior os dados que tenham sido fornecidos ou recebidos por autoridades públicas, ou que tenham sido geridos ou actualizados por essas autoridades, dentro do âmbito das respectivas atribuições.
 
@@ -31,3 +31,5 @@ d) Respeitem a temas enumerados nos anexos i, ii ou iii da Directiva n.º <a hre
 7 - Complementarmente podem ser disponibilizados através do SNIG outros conjuntos e serviços de dados geográficos, desde que obedeçam às disposições de execução.
 
 8 - O disposto no presente decreto-lei não afecta a existência ou a detenção de direitos de propriedade intelectual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29/2017 - Diário da República n.º 54/2017, Série I de 2017-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122), em vigor a partir de 2017-03-17

@@ -5,3 +5,7 @@
 2 - As autoridades públicas com responsabilidade na produção e disponibilização de informação geográfica devem assegurar que os restantes conjuntos e serviços de dados geográficos ainda em vigor estejam disponíveis em conformidade com as disposições de execução referidas no artigo 8.º no prazo de sete anos a contar da aprovação destas.
 
 3 - Os conjuntos de dados geográficos devem ser disponibilizados em conformidade com as disposições de execução quer através da adaptação dos conjuntos de dados geográficos existentes, quer através dos serviços de transformação fornecidos pelas autoridades públicas.
+
+4 - De forma a garantir a coerência dos conjuntos e serviços de dados geográficos quando estes envolvam objetos geográficos que transponham a fronteira terrestre entre Portugal e Espanha, ou respeitem a águas marinhas que sejam limítrofes com espaços marítimos internacionais sob jurisdição ou soberania de outros Estados, as entidades responsáveis pela sua produção procedem à identificação dos elementos comuns e elaboram uma proposta de harmonização que, após validação pelo Conselho de Orientação do SNIG, constitui a base do acordo de cooperação a celebrar entre os países envolvidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29/2017 - Diário da República n.º 54/2017, Série I de 2017-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122), em vigor a partir de 2017-03-17
