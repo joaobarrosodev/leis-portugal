@@ -2,7 +2,7 @@
 
 A presente lista da União inclui:
 
-— o nome do aditivo alimentar e o seu número E; em alternativa, podem usar-se números E e designações mais específicos enumerados no Regulamento (UE) n.º 231/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/82c6fc3a-9555-4158-8d99-1bc8742e0ced.0015.02/DOC_1#E0006)), excluindo os sinónimos, se os aditivos alimentares designados tiverem sido efetivamente adicionados a um determinado alimento,
+— o nome do aditivo alimentar e o seu número E; em alternativa, podem usar-se números E e designações mais específicos enumerados no Regulamento (UE) n.º 231/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/c7e78c30-82bc-4398-9253-161bfa39e774.0015.02/DOC_1#E0006)), excluindo os sinónimos, se os aditivos alimentares designados tiverem sido efetivamente adicionados a um determinado alimento,
 
 — os géneros alimentícios a que o aditivo alimentar pode ser adicionado,
 

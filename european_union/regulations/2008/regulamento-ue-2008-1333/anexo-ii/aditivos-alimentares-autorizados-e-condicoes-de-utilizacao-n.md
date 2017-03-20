@@ -1271,8 +1271,8 @@
 | E 955 | Sucralose | 1 000 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 957 | Taumatina | 50 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 350 | (60) | Unicamente produtos de confeitaria sem adição de açúcar |  |
+| [▼M67](http://publications.europa.eu/resource/celex/32017R0335) |  |  |  |  |  |
+| E 960 | Glicosídeos de esteviol | 350 | (60) | Unicamente produtos de confeitaria sem adição de açúcares Unicamente produtos de confeitaria duros com valor energético reduzido (rebuçados e chupa-chupas) Unicamente produtos de confeitaria moles com valor energético reduzido (caramelos, gomas de frutos e produtos esponjosos de açúcar/*marshmallows*) Unicamente alcaçuz com valor energético reduzido Unicamente nogado com valor energético reduzido Unicamente maçapão com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos de confeitaria sem adição de açúcar |  |
@@ -1284,8 +1284,8 @@
 | E 954 | Sacarina e seus sais de Na, K e Ca | 3 000 | (52) | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
 | E 955 | Sucralose | 2 400 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 400 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 2 000 | (60) | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
+| [▼M67](http://publications.europa.eu/resource/celex/32017R0335) |  |  |  |  |  |
+| E 960 | Glicosídeos de esteviol | 2 000 | (60) | Unicamente minirrebuçados para refrescar o hálito, com valor energético reduzido ou sem adição de açúcares |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 200 |  | Unicamente mini-rebuçados para refrescar o hálito sem adição de açúcar |  |
 | E 961 | Neotame | 3 |  | Unicamente mini-rebuçados para refrescar o hálito e pastilhas para a garganta muito aromatizadas, sem adição de açúcar, como intensificador de sabor |  |
@@ -1295,8 +1295,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 951 | Aspartame | 2 000 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
 | E 955 | Sucralose | 1 000 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 670 | (60) | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
+| [▼M67](http://publications.europa.eu/resource/celex/32017R0335) |  |  |  |  |  |
+| E 960 | Glicosídeos de esteviol | 670 | (60) | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, com valor energético reduzido ou sem adição de açúcares |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcar |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |

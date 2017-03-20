@@ -139,8 +139,8 @@
 | E 1450 | Octenilsuccinato de amido sódico | *quantum satis* | Todos os nutrientes | Sim |
 | E 1451 | Amido oxidado acetilado | *quantum satis* | Todos os nutrientes | Sim |
 | E 1452 | Octenilsuccinato de amido alumínico | 35 000 mg/kg no género alimentício final | Em suplementos alimentares, tal como definidos na Directiva 2002/46/CE, em virtude da sua utilização em preparações de vitaminas, unicamente para fins de encapsulação | Sim |
-| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/82c6fc3a-9555-4158-8d99-1bc8742e0ced.0015.02/DOC_1#E0044) | Todos os nutrientes | Sim, unicamente como agente de transporte |
-| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/82c6fc3a-9555-4158-8d99-1bc8742e0ced.0015.02/DOC_1#E0044) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/c7e78c30-82bc-4398-9253-161bfa39e774.0015.02/DOC_1#E0044) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/c7e78c30-82bc-4398-9253-161bfa39e774.0015.02/DOC_1#E0044) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
 | (^1^)Teor máximo de E 1518 e E 1520 a partir de todas as fontes em géneros alimentícios 3 000 mg/kg (estremes ou em combinação com E 1505 e E 1517). No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |  |  |  |  |
 
 — Aditivos alimentares adicionados aos nutrientes para uso em alimentos destinados a lactentes e crianças jovens, constantes do anexo II, parte E, ponto 13.1
