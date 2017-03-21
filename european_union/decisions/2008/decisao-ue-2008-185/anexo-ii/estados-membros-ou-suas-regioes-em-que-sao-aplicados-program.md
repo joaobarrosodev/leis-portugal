@@ -3,5 +3,6 @@
 | Código ISO | Estado-Membro | Regiões |
 | --- | --- | --- |
 | ES | Espanha | Todas as regiões |
+| IT | Itália | Região de Friul-Venécia Juliana |
 | LT | Lituânia | Todas as regiões |
 | PL | Polónia | Todas as regiões |
