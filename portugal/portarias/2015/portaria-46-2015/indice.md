@@ -35,3 +35,5 @@
 [Artigo 12.º — Republicação](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)
