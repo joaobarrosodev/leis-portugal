@@ -1,7 +1,7 @@
 ###### Artigo 9.º — Registo de existências e deslocações
 
-1 - Os detentores de animais da espécie bovina devem manter um RED permanentemente atualizado em que se indique o número de animais presentes ou que tenham detido na sua exploração ou centro de agrupamento.
+O registo de existências é facultativo e pode ser obtido a partir da plataforma eletrónica do SNIRA.
 
-2 - O representante da autoridade competente que realize ações de controlo à exploração ou centro de agrupamento deve apor o seu nome e assinatura no registo.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2017 - Diário da República n.º 59/2017, Série I de 2017-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2017-106647822), em vigor a partir de 2017-03-24
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 174/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2015-70095700), em vigor a partir de 2015-08-30

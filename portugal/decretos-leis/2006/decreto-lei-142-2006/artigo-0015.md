@@ -1,6 +1,6 @@
-###### Artigo 15.º — Modelos e emissão de documentos
+###### Artigo 15.º — Emissão de documentos
 
-1 - Os modelos de documentos previstos no presente decreto-lei são aprovados por despacho do diretor-geral de Alimentação e Veterinária.
+1 - A emissão das guias de circulação e demais documentos são asseguradas a partir do SNIRA, mediante acesso direto dos operadores ou por via das organizações de agricultores acreditadas perante o SNIRA.
 
 2 - Os formulários referidos no número anterior, bem como as instruções para o seu preenchimento, são disponibilizados, de forma gratuita, no portal do IFAP, I. P., em www.ifap.pt, bem como no Balcão Único Eletrónico.
 
@@ -9,5 +9,7 @@
 4 - A emissão de guias de circulação para os animais fica condicionada pelos requisitos sanitários, bem como pelas normas de carácter sanitário estabelecidas pela autoridade competente.
 
 5 - Aos documentos a que se refere o presente decreto-lei aplicam-se as normas previstas no Decreto-Lei n.º 135/99, de 22 de abril, alterado pelos Decretos-Leis n.os 29/2000, de 13 de março, 72-A/2010, de 18 de junho, e 73/2014, de 13 de maio, designadamente a possibilidade, prevista no artigo 28.º-A, de o requerente pedir a dispensa de apresentação de documentos ou informação já detidos por qualquer serviço ou organismo da Administração Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2017 - Diário da República n.º 59/2017, Série I de 2017-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2017-106647822), em vigor a partir de 2017-03-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 174/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2015-70095700), em vigor a partir de 2015-08-30

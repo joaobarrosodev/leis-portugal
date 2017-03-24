@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Apreensão
 
-1 - Os animais que circulem em circunstâncias indiciatórias da prática de alguma das contra-ordenações previstas neste decreto-lei são apreendidos, sendo, neste caso, aplicável à apreensão a tramitação processual prevista neste artigo.
+1 - Os animais que circulem ou sejam encontrados num estabelecimento em circunstâncias indiciárias da prática de alguma das contraordenações previstas no presente decreto-lei, são desde logo apreendidos, sendo, neste caso, aplicável à apreensão a tramitação processual prevista no presente artigo.
 
 2 - Da apreensão é elaborado auto, a enviar à entidade instrutora.
 
@@ -21,3 +21,5 @@
 10 - Os animais referidos no n.º 8 que não reúnam condições para abate imediato, ou quando este não se justifique pelo seu valor zootécnico, mediante parecer do inspector sanitário, pode, por decisão da autoridade competente, ser vendido, aplicando-se à venda as normas previstas para a venda judicial no Código de Processo Civil.
 
 11 - O produto líquido da venda dos animais referidos nos números anteriores é depositado na Caixa Geral de Depósitos, à ordem do respectivo processo, deduzidos os descontos legais e outras despesas que hajam sido efectuadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2017 - Diário da República n.º 59/2017, Série I de 2017-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2017-106647822), em vigor a partir de 2017-03-24

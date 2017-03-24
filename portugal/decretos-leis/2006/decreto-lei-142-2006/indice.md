@@ -8,11 +8,13 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Registo das explorações](artigo-0003.md)
+[Artigo 3.º — Registo dos estabelecimentos](artigo-0003.md)
 
-[Artigo 4.º — Identificação das explorações e centros de agrupamento](artigo-0004.md)
+[Artigo 4.º — Condições para registo dos estabelecimentos não sujeitos ao Novo Regime da Atividade Pecuária nem ao Sistema da Indústria Responsável](artigo-0004.md)
 
-[Artigo 4.º-A — Constituição e atribuição de marca de exploração](artigo-0004-a.md)
+[Artigo 4.º-A — Atribuição de marca](artigo-0004-a.md)
+
+[Artigo 4.º-B — Alterações e cancelamento de registos](artigo-0004-b.md)
 
 [Artigo 5.º — Obrigações dos detentores](artigo-0005.md)
 
@@ -40,19 +42,21 @@
 
 [Artigo 14.º — Normas sanitárias para a circulação](artigo-0014.md)
 
-[Artigo 15.º — Modelos e emissão de documentos](artigo-0015.md)
+[Artigo 15.º — Emissão de documentos](artigo-0015.md)
 
-[Artigo 16.º — Inutilização dos meios de identificação e documentos de circulação](artigo-0016.md)
+[Artigo 16.º — Inutilização dos meios de identificação, passaportes e documentação de suporte ao registo e movimentação animal](artigo-0016.md)
 
 [Artigo 17.º — Abate sanitário ou compulsivo](artigo-0017.md)
 
-[Artigo 18.º — Transumância](artigo-0018.md)
+[Artigo 18.º — Pastagens de transumância e outras de utilização comunitária](artigo-0018.md)
 
 [Artigo 19.º — Medidas em caso de surto de epizootia](artigo-0019.md)
 
-### Capítulo IV — Meios de identificação electrónica
+### Capítulo IV — Meios de identificação
 
-[Artigo 20.º — Introdução no mercado de meios de identificação electrónica](artigo-0020.md)
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 32/2017 - Diário da República n.º 59/2017, Série I de 2017-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2017-106647822), em vigor a partir de 2017-03-24
+
+[Artigo 20.º — Introdução no mercado de meios de identificação](artigo-0020.md)
 
 [Artigo 21.º — Taxas](artigo-0021.md)
 
@@ -131,6 +135,8 @@
 [Artigo 10.º — Declaração de existências](anexo-ii/artigo-0010.md)
 
 ## Anexo III — Marcação, identificação, registo e circulação de suínos
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2017 - Diário da República n.º 59/2017, Série I de 2017-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2017-106647822), em vigor a partir de 2017-03-24
 
 [Artigo 1.º — Marcação](anexo-iii/artigo-0001.md)
 
