@@ -3,7 +3,7 @@
 | Nome da substância | Géneros alimentícios compostos nos quais a presença da substância é limitada | Teor máximo mg/kg |
 | --- | --- | --- |
 | Beta-azarona | Bebidas alcoólicas | 1,0 |
-| 1-alil-4-metoxibenzeno, Estragol [(^1^)](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#E0007) | Lacticínios | 50 |
+| 1-alil-4-metoxibenzeno, Estragol [(^1^)](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#E0007) | Lacticínios | 50 |
 | Frutas, produtos hortícolas (incluindo cogumelos, raízes, tubérculos e leguminosas), frutos de casca rija e sementes transformados | 50 |  |
 | Produtos da pesca | 50 |  |
 | Bebidas não alcoólicas | 10 |  |
@@ -14,7 +14,7 @@
 | Microconfeitos destinados a refrescar o hálito | 3 000 |  |
 | Pastilha elástica | 1 000 |  |
 | Bebidas alcoólicas que contenham hortelã ou hortelã-pimenta | 200 |  |
-| 4-alil-1,2-dimetoxibenzeno, Metileugenol [(^1^)](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#E0007) | Lacticínios | 20 |
+| 4-alil-1,2-dimetoxibenzeno, Metileugenol [(^1^)](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#E0007) | Lacticínios | 20 |
 | Preparados de carne e produtos à base de carne, incluindo aves de capoeira e caça | 15 |  |
 | Preparados de peixe e produtos derivados de peixe | 10 |  |
 | Sopas e molhos | 60 |  |
@@ -28,12 +28,12 @@
 | Quassina | Bebidas não alcoólicas | 0,5 |
 | Produtos de panificação | 1 |  |
 | Bebidas alcoólicas | 1,5 |  |
-| 1-alil-3,4-metileno-dioxibenzeno, safrol [(^1^)](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#E0007) | Preparados de carne e produtos à base de carne, incluindo aves de capoeira e caça | 15 |
+| 1-alil-3,4-metileno-dioxibenzeno, safrol [(^1^)](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#E0007) | Preparados de carne e produtos à base de carne, incluindo aves de capoeira e caça | 15 |
 | Preparados de peixe e produtos derivados de peixe | 15 |  |
 | Sopas e molhos | 25 |  |
 | Bebidas não alcoólicas | 1 |  |
-| Teucrina A | Bebida espirituosa com sabor amargo ou «*bitter*» [(^2^)](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#E0008) | 5 |
-| Licores [(^3^)](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#E0009) com sabor amargo | 5 |  |
+| Teucrina A | Bebida espirituosa com sabor amargo ou «*bitter*» [(^1^)](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#E0008) | 5 |
+| Licores [(^2^)](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#E0009) com sabor amargo | 5 |  |
 | Outras bebidas alcoólicas | 2 |  |
 | Tuiona (alfa e beta) | Bebidas alcoólicas, à excepção das produzidas a partir da espécie Artemisia | 10 |
 | Bebidas alcoólicas produzidas a partir da espécie Artemisia | 35 |  |
@@ -42,4 +42,4 @@
 | Cereais para o pequeno-almoço, incluindo «muesli» | 20 |  |
 | Produtos de pastelaria fina, excepto os produtos de pastelaria tradicionais ou sazonais cujo rótulo indique que contêm canela | 15 |  |
 | Sobremesas | 5 |  |
-| (^1^)Os teores máximos não se aplicam sempre que um género alimentício composto não contenha qualquer aroma adicionado e os únicos ingredientes alimentares com propriedades aromatizantes adicionados tenham sido ervas aromáticas frescas, secas ou congeladas e especiarias. Após consulta dos Estados-Membros e da Autoridade, com base em dados disponibilizados pelos Estados-Membros e nas mais recentes informações de carácter científico, e tendo em conta a utilização de ervas aromáticas e especiarias, bem como de preparações aromatizantes naturais, a Comissão propõe, se necessário, alterações a esta derrogação. (^2^)Tal como definidas no ponto 30 do anexo II do Regulamento (CE) n.º 110/2008. (^3^)Tal como definidos no ponto 32 do anexo II do Regulamento (CE) n.º 110/2008. |  |  |
+| (^*1^)Os teores máximos não se aplicam sempre que um género alimentício composto não contenha qualquer aroma adicionado e os únicos ingredientes alimentares com propriedades aromatizantes adicionados tenham sido ervas aromáticas frescas, secas ou congeladas e especiarias. Após consulta dos Estados-Membros e da Autoridade, com base em dados disponibilizados pelos Estados-Membros e nas mais recentes informações de carácter científico, e tendo em conta a utilização de ervas aromáticas e especiarias, bem como de preparações aromatizantes naturais, a Comissão propõe, se necessário, alterações a esta derrogação. (^1^)Tal como definidas no ponto 30 do anexo II do Regulamento (CE) n.º 110/2008. (^2^)Tal como definidos no ponto 32 do anexo II do Regulamento (CE) n.º 110/2008. |  |  |

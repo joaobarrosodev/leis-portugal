@@ -148,10 +148,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#src.E0001)) JO L 186 de 30.6.1989, p. 21.
+> ([^1^](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#src.E0001)) JO L 186 de 30.6.1989, p. 21.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#src.E0002)) JO L 354 de 31.12.2008, p. 34.»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#src.E0002)) JO L 354 de 31.12.2008, p. 34.»;
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 34.»;
+> ([^*2^](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 34.»;
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e6b966a4-4b81-4b21-b8a5-6c6e9c66254a.0015.02/DOC_1#src.E0004)) JO L 354 de 31.12.2008, p. 34.».
+> ([^*3^](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#src.E0004)) JO L 354 de 31.12.2008, p. 34.».
