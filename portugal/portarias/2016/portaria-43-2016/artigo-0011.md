@@ -6,7 +6,7 @@ a) Tenham a sua situação tributária e contributiva regularizada perante a adm
 
 b) Não tenham dívidas ao FSI;
 
-c) Não estejam inibidas de concorrer por força dos factos descritos nas alíneas b) e i) do n.º 1 do artigo 36.º da presente portaria;
+c) Não estejam inibidas de concorrer por força dos factos descritos nas alíneas b) e i) do artigo 36.º da presente portaria;
 
 d) Demonstrem capacidade de financiamento do projeto;
 
@@ -25,3 +25,7 @@ d) O cumprimento das disposições legais nacionais e comunitárias, nos procedi
 e) A acreditação, nos termos legais, do titular do pedido, ou das entidades a que recorra, para efeitos de execução de atividades de formação;
 
 f) Comprovem que é assegurada a contrapartida nacional, quando aplicável.
+
+> Retificado pelo/a [Declaração de Retificação n.º 8/2016 - Diário da República n.º 90/2016, Série I de 2016-05-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/8-2016-74403501), produz efeitos a partir de 2016-03-12
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2016 - Diário da República n.º 88/2016, Série I de 2016-05-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2016-74376981), produz efeitos a partir de 2016-03-12

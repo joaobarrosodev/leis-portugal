@@ -1,0 +1,1 @@
+O Ministro dos Negócios Estrangeiros, Augusto Ernesto Santos Silva, em 9 de março de 2016. - O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 8 de março de 2016. - A Ministra da Administração Interna, Maria Constança Dias Urbano de Sousa, em 8 de março de 2016. - A Ministra da Justiça, Francisca Eugénia da Silva Dias Van Dunem, em 2 de março de 2016.
