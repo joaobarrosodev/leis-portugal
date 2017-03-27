@@ -8,4 +8,8 @@
 
 4 - O requerimento previsto no número anterior é apresentado no mês de Setembro e repercute-se na determinação do rendimento relevante para a fixação da base de incidência contributiva a considerar no período seguinte.
 
+5 - Não relevam para efeitos de determinação do rendimento relevante nos termos do artigo 162.º do Código os rendimentos provenientes de subsídios ou subvenções ao investimento, sem prejuízo de o trabalhador independente poder requerer à instituição de segurança social competente a sua consideração.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 2/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2017-106642829), em vigor a partir de 2017-03-27
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 50/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/50-2012-175522), em vigor a partir de 2012-09-26
