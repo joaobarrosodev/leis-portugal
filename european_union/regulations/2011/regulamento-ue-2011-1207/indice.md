@@ -42,11 +42,11 @@
 
 ## ANEXO II
 
-[Parte A: Capacidades dos transponders de radar de vigilância secundário a que se referem o artigo 4.º, n.º 3, o artigo 5.º, n.º 4, alínea a), e n.º 5, alínea a), o artigo 7.º, n.º 2, e o artigo 8.º, n.^os^ 1 e 2](anexo-ii/parte-a-capacidades-dos-transponders-de-radar-de-vigilancia.md)
+[Parte A: Capacidades dos transponders de radar de vigilância secundário a que se referem o artigo 4.º, n.º 3, o artigo 5.º, n.º 5, alínea a), o artigo 7.º, n.º 2, e o artigo 8.º, n.^os^ 1 e 3](anexo-ii/parte-a-capacidades-dos-transponders-de-radar-de-vigilancia.md)
 
-[Parte B: Capacidades dos transponders de radar de vigilância secundário a que se referem o artigo 4.º, n.º 3, o artigo 5.º, n.º 4, alínea b), n.º 5, alínea b), e n.º 7, o artigo 7.º, n.º 2, e o artigo 8.º, n.º 3](anexo-ii/parte-b-capacidades-dos-transponders-de-radar-de-vigilancia.md)
+[Parte B: Capacidades dos transponders de radar de vigilância secundário a que se referem o artigo 4.º, n.º 3, o artigo 5.º, n.º 5, alínea b), o artigo 5.º, n.º 7, o artigo 7.º, n.º 2, e o artigo 8.º, n.^os^ 2 e 3](anexo-ii/parte-b-capacidades-dos-transponders-de-radar-de-vigilancia.md)
 
-[Parte C: Capacidade dos transponders de radar de vigilância secundário para fornecerem os dados de vigilância adicionais a que se referem o artigo 4.º, n.º 3, o artigo 5.º, n.º 4, alínea c), e n.º 5, alínea c), o artigo 7.º, n.º 2, o artigo 8.º, n.º 3, e o artigo 14.º, n.º 1](anexo-ii/parte-c-capacidade-dos-transponders-de-radar-de-vigilancia-s.md)
+[Parte C: Capacidade dos transponders de radar de vigilância secundário para fornecerem os dados de vigilância adicionais a que se referem o artigo 4.º, n.º 3, o artigo 5.º, n.º 5, alínea c), o artigo 7.º, n.º 2, o artigo 8.º, n.^os^ 2 e 3, e o artigo 14.º, n.º 1](anexo-ii/parte-c-capacidade-dos-transponders-de-radar-de-vigilancia-s.md)
 
 ## ANEXO III
 
@@ -80,10 +80,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/15f7a6d5-5768-40ef-ba91-674df364b46b.0015.02/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 26.
+> ([^1^](http://publications.europa.eu/resource/cellar/82f8eb49-f5c2-4ca2-863a-7a8d9d7b5a02.0015.02/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 20.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/15f7a6d5-5768-40ef-ba91-674df364b46b.0015.02/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 1.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/15f7a6d5-5768-40ef-ba91-674df364b46b.0015.02/DOC_1#src.E0003)) JO L 96 de 31.3.2004, p. 20.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/15f7a6d5-5768-40ef-ba91-674df364b46b.0015.02/DOC_1#src.E0004)) JO L 79 de 19.3.2008, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/82f8eb49-f5c2-4ca2-863a-7a8d9d7b5a02.0015.02/DOC_1#src.E0002)) JO L 79 de 19.3.2008, p. 1.

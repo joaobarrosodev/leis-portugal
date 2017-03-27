@@ -1,4 +1,4 @@
-### Parte C: Capacidade dos transponders de radar de vigilância secundário para fornecerem os dados de vigilância adicionais a que se referem o artigo 4.º, n.º 3, o artigo 5.º, n.º 4, alínea c), e n.º 5, alínea c), o artigo 7.º, n.º 2, o artigo 8.º, n.º 3, e o artigo 14.º, n.º 1
+### Parte C: Capacidade dos transponders de radar de vigilância secundário para fornecerem os dados de vigilância adicionais a que se referem o artigo 4.º, n.º 3, o artigo 5.º, n.º 5, alínea c), o artigo 7.º, n.º 2, o artigo 8.º, n.^os^ 2 e 3, e o artigo 14.º, n.º 1
 
 1. Cada registo de *transponder* criado deve cumprir o disposto na secção correspondente do documento 9871 da ICAO (2.ª edição).
 
