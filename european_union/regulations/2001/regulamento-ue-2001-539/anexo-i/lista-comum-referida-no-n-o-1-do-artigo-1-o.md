@@ -82,8 +82,6 @@ Gâmbia
 
 Gana
 
-Geórgia
-
 Guiana
 
 Guiné

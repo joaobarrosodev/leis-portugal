@@ -2,23 +2,23 @@
 
 1. ESTADOS
 
-Albânia ([^10^](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0010))
+Albânia ([^5^](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0007))
 
 Andorra
 
-Antiga República Jugoslava da Macedónia ([^11^](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0011))
+Antiga República Jugoslava da Macedónia ([^6^](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0008))
 
-Antígua e Barbuda ([^12^](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0012))
+Antígua e Barbuda ([^7^](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0009))
 
 Argentina
 
 Austrália
 
-Bahamas [(12)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0012)
+Bahamas [(7)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0009)
 
-Barbados [(12)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0012)
+Barbados [(7)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0009)
 
-Bósnia e Herzegovina [(10)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0010)
+Bósnia e Herzegovina [(5)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0007)
 
 Brasil
 
@@ -28,19 +28,21 @@ Canadá
 
 Chile
 
-Colômbia ([^13^](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013))
+Colômbia ([^8^](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010))
 
 Coreia do Sul
 
 Costa Rica
 
-Dominica [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Dominica [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Emiratos Árabes Unidos [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Emiratos Árabes Unidos [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
 Estados Unidos
 
-Granada [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Geórgia ([^9^](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0011))
+
+Granada [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
 Guatemala
 
@@ -52,67 +54,67 @@ Japão
 
 Malásia
 
-Ilhas Marshall [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Ilhas Marshall [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Maurícia [(12)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0012)
+Maurícia [(7)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0009)
 
 México
 
-Micronésia [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Micronésia [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Moldávia, República da ([^14^](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0014))
+Moldávia, República da ([^10^](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0012))
 
 Mónaco
 
-Montenegro [(11)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0011)
+Montenegro [(6)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0008)
 
-Nauru [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Nauru [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
 Nicarágua
 
 Nova Zelândia
 
-Palau [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Palau [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
 Panamá
 
 Paraguai
 
-Peru [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Peru [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Quiribati [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Quiribati [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Ilhas Salomão [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Ilhas Salomão [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
 Salvador
 
-Samoa [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Samoa [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Santa Lúcia [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Santa Lúcia [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-São Cristóvão e Nevis [(12)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0012)
+São Cristóvão e Nevis [(7)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0009)
 
 São Marinho
 
-São Vicente e Granadinas [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+São Vicente e Granadinas [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Seicheles [(12)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0012)
+Seicheles [(7)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0009)
 
-Sérvia [excluindo os titulares de passaportes sérvios emitidos pela Direcção de Coordenação Ssérvia (em sérvio: *Koordinaciona uprava*)] [(11)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0011)
+Sérvia [excluindo os titulares de passaportes sérvios emitidos pela Direcção de Coordenação Ssérvia (em sérvio: *Koordinaciona uprava*)] [(6)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0008)
 
 Singapura
 
-Timor-Leste [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Timor-Leste [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Tonga [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Tonga [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Trindade e Tobago [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Trindade e Tobago [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
-Tuvalu [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Tuvalu [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
 Uruguai
 
-Vanuatu [(13)](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0013)
+Vanuatu [(8)](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0010)
 
 Vaticano
 
@@ -120,9 +122,9 @@ Venezuela
 
 2. REGIÕES ADMINISTRATIVAS ESPECIAIS DA REPÚBLICA POPULAR DA CHINA
 
-Região Administrativa Especial de Hong Kong ([^15^](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0016))
+Região Administrativa Especial de Hong Kong ([^11^](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0014))
 
-Região Administrativa Especial de Macau ([^16^](http://publications.europa.eu/resource/cellar/403a65d0-7a99-47b5-a942-7e8cb56627bb.0014.02/DOC_6#E0017))
+Região Administrativa Especial de Macau ([^12^](http://publications.europa.eu/resource/cellar/eefb2656-793b-467d-b73a-cdb73f979841.0016.02/DOC_1#E0015))
 
 3. CIDADÃOS BRITÂNICOS QUE NÃO SEJAM NACIONAIS DO REINO UNIDO DA GRÃ-BRETANHA E DA IRLANDA DO NORTE NA ACEÇÃO DO DIREITO DA UNIÃO:
 
