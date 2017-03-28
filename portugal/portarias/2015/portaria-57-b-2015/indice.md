@@ -230,15 +230,15 @@
 
 [Artigo 96.º — Beneficiários](artigo-0096.md)
 
-[Artigo 97.º — Critérios de Elegibilidade das Operações](artigo-0097.md)
-
 [Artigo 98.º — Critérios de elegibilidade dos beneficiários](artigo-0098.md)
+
+[Artigo 97.º — Critérios de Elegibilidade das Operações](artigo-0097.md)
 
 [Artigo 99.º — Despesas elegíveis](artigo-0099.md)
 
 [Artigo 100.º — Forma dos apoios](artigo-0100.md)
 
-[Artigo 101.º — Revisão do Financiamento](artigo-0101.md)
+[Artigo 101.º — Revisão e revogação do apoio](artigo-0101.md)
 
 [Artigo 102.º — Objetivos Específicos](artigo-0102.md)
 
@@ -284,9 +284,9 @@
 
 [Artigo 119.º — Objetivos Específicos](artigo-0119.md)
 
-[Artigo 120.º — Plano de ação de regeneração urbana](artigo-0120.md)
-
 [Artigo 121.º — Tipologias das Operações](artigo-0121.md)
+
+[Artigo 120.º — Plano de ação de regeneração urbana](artigo-0120.md)
 
 [Artigo 122.º — Beneficiários](artigo-0122.md)
 

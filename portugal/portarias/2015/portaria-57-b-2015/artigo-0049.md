@@ -1,6 +1,6 @@
 ###### Artigo 49.º — Tipologias das operações
 
-1 - As operações abrangidas são as que se revelem indispensáveis para a realização das intervenções em edifícios de habitação social, e que decorram da auditoria ou diagnóstico energético que demonstre os ganhos financeiros líquidos resultantes das respetivas operações, podendo assumir as seguintes tipologias:
+1 - As operações abrangidas são as que se revelem indispensáveis para a realização das intervenções em edifícios de habitação social, que decorram da auditoria ou diagnóstico energético que demonstre os ganhos potencialmente resultantes das respetivas operações, podendo assumir as seguintes tipologias:
 
 a) Intervenções na envolvente opaca dos edifícios, com o objetivo de proceder à instalação de isolamento térmico em paredes, pavimentos, coberturas e caixas de estore;
 
@@ -23,3 +23,5 @@ ii) Instalação de sistemas de produção de energia para autoconsumo a partir 
 h) Auditorias, estudos, diagnósticos e análises energéticas necessárias à realização dos investimentos bem como a avaliação «ex-post» independente que permita a avaliação e o acompanhamento do desempenho e da eficiência energética do investimento.
 
 2 - As auditorias, estudos e análises energéticas previstas na alínea h) do número anterior, deverão obrigatoriamente incidir sobre as componentes comuns do edifício e as frações individuais, permitindo estruturar e elaborar o projeto que deverá concretizar as soluções apontadas, no todo ou pelo menos para um conjunto de medidas identificadas que resultem em melhoramentos significativos em eficiência energética, e que constituem soluções integradas no domínio da eficiência energética.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 124/2017 - Diário da República n.º 61/2017, Série I de 2017-03-27](https://diariodarepublica.pt/dr/detalhe/portaria/124-2017-106657702), em vigor a partir de 2017-03-28

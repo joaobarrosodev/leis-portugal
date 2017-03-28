@@ -8,7 +8,7 @@ b) A despesa elegível com investimento em produção de energia elétrica para 
 
 2 - Não são elegíveis as seguintes despesas:
 
-a) Apoios a intervenções em frações autónomas, de edifícios ou fogos de habitação que tenham já sido alvo de apoios comunitários;
+a) Apoios a intervenções em frações autónomas, de edifícios ou fogos de habitação que tenham sido alvo de apoios comunitários há menos de 10 anos;
 
 b) Despesas associadas a outras intervenções em edifícios que não se encontrem relacionadas com o aumento do desempenho energético, como sejam:
 
@@ -19,5 +19,7 @@ ii) Reforço estrutural;
 iii) Intervenções nas redes elétricas, de abastecimento de água, de saneamento, de ITED, ou outras;
 
 iv) Outras pequenas reparações.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 124/2017 - Diário da República n.º 61/2017, Série I de 2017-03-27](https://diariodarepublica.pt/dr/detalhe/portaria/124-2017-106657702), em vigor a partir de 2017-03-28
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01
