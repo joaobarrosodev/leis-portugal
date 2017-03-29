@@ -9,3 +9,9 @@
 4 - Na falta de emissão de parecer nos prazos previstos no número anterior, a/o ministra/o proponente pode enviar o projeto para circulação e agendamento.
 
 5 - No caso de o projeto ser enviado para circulação e agendamento nos termos previstos no número anterior, não é dispensada a emissão de parecer pelo Ministro dos Negócios Estrangeiros, pela Ministra da Presidência e da Modernização Administrativa e pelo Ministro das Finanças, que pode ser proferido até ao início da reunião do Conselho de Ministros.
+
+6 - Os n.os 3 a 5 não são aplicáveis ao parecer referido no n.º 1 do artigo 29.º, que deve ser emitido após o envio de relatório final de avaliação prévia de impacto económico legislativo do projeto ao Gabinete da Ministra da Presidência e da Modernização Administrativa e até oito dias antes da Reunião de Secretárias/os de Estado.
+
+7 - A falta de envio do relatório final de avaliação prévia de impacto económico legislativo do projeto ao Gabinete da Ministra da Presidência e da Modernização Administrativa não prejudica a emissão de parecer pela Ministra da Presidência e da Modernização Administrativa no prazo previsto no número anterior.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 44/2017 - Diário da República n.º 60/2017, Série I de 2017-03-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/44-2017-106654347), em vigor a partir de 2017-03-29
