@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-09 | leis-portugal (ato por identificar) |
 | 2010-01-07 | Portaria n.º 8/2010 |
 | 2015-08-29 | Portaria n.º 263/2015 |
+| 2017-03-29 | Portaria n.º 86/2017 |

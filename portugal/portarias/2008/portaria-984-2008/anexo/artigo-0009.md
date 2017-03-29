@@ -19,3 +19,5 @@ a) O pagamento da taxa prevista no n.º 4.1 da tabela é efectuado aquando da en
 b) Uma vez considerados os processos completos, são os requerentes notificados para procederem ao pagamento, no prazo de 10 dias úteis, das taxas aplicáveis previstas nos n.os 4.2 e 4.3, sendo as mesmas determinadas tendo em consideração os custos suportados com a execução administrativa e técnica dos diferentes procedimentos associados à avaliação de cada processo e dos dados adicionais apresentados pelos requerentes.
 
 7 - No que respeita ao pagamento das taxas previstas no ponto C, n.os 1.1, 1.2 e 2.1 da tabela, devem ser pagos no momento da apresentação dos respectivos pedidos e os indicados nos n.os 1.3 e 2.2 devem ser pagos antes de cada inspecção, após comunicação da data acordada para a sua realização.
+
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 86/2017 - Diário da República n.º 41/2017, Série I de 2017-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/298-2017-108284970), em vigor a partir de 2017-03-29

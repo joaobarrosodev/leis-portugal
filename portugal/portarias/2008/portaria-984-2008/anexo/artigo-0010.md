@@ -29,3 +29,5 @@ c) Pela DGADR e pelas DRAP, consoante sejam as entidades emitentes, no que respe
 9 - Para efeitos do número anterior, os montantes repartidos pelas DRAP são apurados em função das intervenções que efectuem nos termos do n.º 6.º
 
 10 - Os montantes cobrados ao abrigo dos n.º 5 da tabela, constituem receitas das entidades emitentes.
+
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 86/2017 - Diário da República n.º 41/2017, Série I de 2017-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/298-2017-108284970), em vigor a partir de 2017-03-29

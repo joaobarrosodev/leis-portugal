@@ -8,4 +8,6 @@ TABELA
 
 2 - A entrega dos pedidos é efectuada na DGADR simultaneamente com o pagamento das respectivas taxas.
 
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 86/2017 - Diário da República n.º 41/2017, Série I de 2017-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/298-2017-108284970), em vigor a partir de 2017-03-29
+
 > Aditado pelo/a [Portaria n.º 622/2009 - Diário da República n.º 110/2009, Série I de 2009-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/622-2009-494501), em vigor a partir de 2009-06-09
