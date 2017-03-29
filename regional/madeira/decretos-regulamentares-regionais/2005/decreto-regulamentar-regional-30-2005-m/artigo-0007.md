@@ -1,3 +1,7 @@
-###### Artigo 7.º — Actos sujeitos a visto
+###### Artigo 7.º — (Revogado.)
 
-Os orçamentos e contas das instituições, aprovados pelos respectivos corpos gerentes, ficam sujeitos a visto por parte da Direcção Regional de Gestão e Desenvolvimento dos Recursos, nos termos previstos no respectivo Estatuto das Instituições Particulares de Solidariedade Social.
+(Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 6/2017/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2017-106663787), publicado em 2017-03-28.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 6/2017/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2017-106663787), publicado em 2017-03-28.

@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Apoio técnico e financeiro](artigo-0006.md)
 
-[Artigo 7.º — Actos sujeitos a visto](artigo-0007.md)
+[Artigo 7.º — (Revogado.)](artigo-0007.md)
 
 [Artigo 8.º — Fiscalização](artigo-0008.md)
 
