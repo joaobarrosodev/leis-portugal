@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-10-14 | eu:celex:32004D0842:por |
+| 2017-04-01 | DECISÃO DE EXECUÇÃO (UE) 2016/320 |

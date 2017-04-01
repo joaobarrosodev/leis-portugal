@@ -6,6 +6,8 @@
 
 a) O serviço de certificação e o Estado-Membro ou respectivas siglas;
 
+aa) o número de ordem atribuído oficialmente;
+
 b) O número de referência do lote;
 
 c) O mês e ano de fabrico;

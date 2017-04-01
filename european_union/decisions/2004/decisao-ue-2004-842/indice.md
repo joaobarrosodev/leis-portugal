@@ -96,18 +96,4 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/eb242c02-d5a7-4858-9d85-bcff8a39d60e.0016.03/DOC_1#ntc1-L_2004362PT.01002101-E0001) [JO 125 de 11.7.1966, p. 2298/66](http://publications.europa.eu/resource/oj/JOP_1966_125_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2004/55/CE ([JO L 114 de 21.4.2004, p. 18](http://publications.europa.eu/resource/oj/JOL_2004_114_R_TOC)).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/eb242c02-d5a7-4858-9d85-bcff8a39d60e.0016.03/DOC_1#ntc2-L_2004362PT.01002101-E0002) [JO 125 de 11.7.1966, p. 2309/66](http://publications.europa.eu/resource/oj/JOP_1966_125_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2003/61/CE ([JO L 165 de 3.7.2003, p. 23](http://publications.europa.eu/resource/oj/JOL_2003_165_R_TOC)).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/eb242c02-d5a7-4858-9d85-bcff8a39d60e.0016.03/DOC_1#ntc3-L_2004362PT.01002101-E0003) [JO L 193 de 20.7.2002, p. 12](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2003/61/CE.
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/eb242c02-d5a7-4858-9d85-bcff8a39d60e.0016.03/DOC_1#ntc4-L_2004362PT.01002101-E0004) [JO L 193 de 20.7.2002, p. 33](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho ([JO L 268 de 18.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_268_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/eb242c02-d5a7-4858-9d85-bcff8a39d60e.0016.03/DOC_1#ntc5-L_2004362PT.01002101-E0005) [JO L 193 de 20.7.2002, p. 60](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2003/61/CE.
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/eb242c02-d5a7-4858-9d85-bcff8a39d60e.0016.03/DOC_1#ntc6-L_2004362PT.01002101-E0006) [JO L 193 de 20.7.2002, p. 74](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2003/61/CE.
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/eb242c02-d5a7-4858-9d85-bcff8a39d60e.0016.03/DOC_1#ntc7-L_2004362PT.01002101-E0007) [JO L 193 de 20.7.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho.
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/eb242c02-d5a7-4858-9d85-bcff8a39d60e.0016.03/DOC_1#ntc8-L_2004362PT.01002101-E0008) [JO L 106 de 17.4.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_106_R_TOC). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1830/2003 ([JO L 268 de 18.10.2003, p. 24](http://publications.europa.eu/resource/oj/JOL_2003_268_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/a5294fbe-9f59-491b-b3db-153522afb166.0015.02/DOC_1#src.E0001)) JO L 106 de 17.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1830/2003 (JO L 268 de 18.10.2003, p. 24).
