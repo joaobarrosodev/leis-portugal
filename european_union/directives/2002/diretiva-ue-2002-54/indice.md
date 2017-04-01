@@ -128,14 +128,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0001)) Parecer emitido em 19 de Abril de 2002 (ainda não publicado no Jornal Oficial).
-
-> ([^2^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2290/66. Directiva com a última redacção que lhe foi dada pela Directiva 98/96/CE (JO L 25 de 1.2.1999, p. 27).
-
-> ([^3^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0003)) Ver parte A do anexo V.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0004)) Ver página 1 do presente Jornal Oficial.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0007)) JO 125 de 11.7.1966, p. 2289/66.
+> ([^1^](http://publications.europa.eu/resource/cellar/f71de4f3-a929-49bd-b293-f17872c38935.0015.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2289/66.

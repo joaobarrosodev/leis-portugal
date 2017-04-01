@@ -4,6 +4,8 @@
 
 2. Serviço de certificação e Estado-Membro ou a sua sigla.
 
+2A. Número de ordem atribuído oficialmente.
+
 3. Número de referência do lote.
 
 4. Mês e ano do empacotamento e fecho expressos pela indicação: «empacotado e fechado … (mês e ano)», ou mês e ano da última colheita oficial de amostras com vista à certificação expressos pela indicação: «amostragem feita … (mês e ano)».

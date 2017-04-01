@@ -67,8 +67,8 @@
 | Artigo 22.ºA, n.º 1 | Artigo 30.º, n.º 1 |
 | Artigo 22.ºA, n.º 2, alínea i) | Artigo 30.º, n.º 2, alínea a) |
 | Artigo 22.ºA, n.º 2, alínea ii) | Artigo 30.º, n.º 2, alínea b) |
-| — | Artigo 31.º [(^1^)](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#E0012) |
-| — | Artigo 32.º [(^2^)](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#E0013) |
+| — | Artigo 31.º [(^1^)](http://publications.europa.eu/resource/cellar/f71de4f3-a929-49bd-b293-f17872c38935.0015.02/DOC_1#E0007) |
+| — | Artigo 32.º [(^2^)](http://publications.europa.eu/resource/cellar/f71de4f3-a929-49bd-b293-f17872c38935.0015.02/DOC_1#E0008) |
 | — | Artigo 33.º |
 | — | Artigo 34.º |
 | — | Artigo 35.º |
