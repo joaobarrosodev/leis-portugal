@@ -828,6 +828,16 @@
 
 [Artigo 274.º — Recurso e averbamento](anexo/artigo-0274.md)
 
+##### Subsecção VII-A — Processo de regulação das responsabilidades parentais por mútuo acordo
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 5/2017 - Diário da República n.º 44/2017, Série I de 2017-03-02](https://diariodarepublica.pt/dr/detalhe/lei/5-2017-106542299), em vigor a partir de 2017-04-01
+
+[Artigo 274.º-A — Regulação das responsabilidades parentais junto da Conservatória](anexo/artigo-0274-a.md)
+
+[Artigo 274.º-B — Apreciação pelo Ministério Público](anexo/artigo-0274-b.md)
+
+[Artigo 274.º-C — Remessa para tribunal](anexo/artigo-0274-c.md)
+
 ##### Subsecção VIII — Processo para afastamento da presunção de paternidade
 
 [Artigo 275.º — Petição](anexo/artigo-0275.md)
