@@ -4,6 +4,8 @@
 
 2. Serviço de certificação e Estado-Membro ou sua sigla.
 
+2A. Número de ordem atribuído oficialmente.
+
 3. Número de identificação do produtor ou número de referência do lote.
 
 4. Mês e ano do empacotamento e fecho.

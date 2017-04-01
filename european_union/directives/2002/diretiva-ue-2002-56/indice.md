@@ -90,16 +90,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2d2026a9-db27-4ef2-a28b-6e90be258f77.0014.02/DOC_1#src.E0001)) Parecer emitido em 9 de Abril de 2002 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/cfcb3043-de8c-4418-96c4-f1138250681e.0015.02/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1. Directiva com última redacção que lhe foi dada pela Directiva 2002/28/CE da Comissão (JO L 77 de 20.3.2002, p. 23).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2d2026a9-db27-4ef2-a28b-6e90be258f77.0014.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2320/66. Directiva com a última redacção que lhe foi dada pela Decisão 1999/742/CE da Comissão (JO L 297 de 18.11.1999, p. 39).
-
-> ([^3^](http://publications.europa.eu/resource/cellar/2d2026a9-db27-4ef2-a28b-6e90be258f77.0014.02/DOC_1#src.E0003)) Ver parte A do anexo IV.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/2d2026a9-db27-4ef2-a28b-6e90be258f77.0014.02/DOC_1#src.E0004)) JO L 193 de 20.7.2002, p. 1
-
-> ([^5^](http://publications.europa.eu/resource/cellar/2d2026a9-db27-4ef2-a28b-6e90be258f77.0014.02/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/2d2026a9-db27-4ef2-a28b-6e90be258f77.0014.02/DOC_1#src.E0006)) JO L 169 de 10.7.2000, p. 1. Directiva com última redacção que lhe foi dada pela Directiva 2002/28/CE da Comissão (JO L 77 de 20.3.2002, p. 23).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/2d2026a9-db27-4ef2-a28b-6e90be258f77.0014.02/DOC_1#src.E0007)) JO 125 de 11.7.1966, p. 2289/66.
+> ([^2^](http://publications.europa.eu/resource/cellar/cfcb3043-de8c-4418-96c4-f1138250681e.0015.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2289/66.
