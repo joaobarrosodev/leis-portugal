@@ -12,7 +12,11 @@ d) Acordo sobre o destino da casa de morada de família;
 
 e) Certidão da escritura da convenção antenupcial, caso tenha sido celebrada.
 
+f) Acordo sobre o destino dos animais de companhia, caso existam.
+
 2 - Caso outra coisa não resulte dos documentos apresentados, entende-se que os acordos se destinam tanto ao período da pendência do processo como ao período posterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2017 - Diário da República n.º 45/2017, Série I de 2017-03-03](https://diariodarepublica.pt/dr/detalhe/lei/8-2017-106549655), em vigor a partir de 2017-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 

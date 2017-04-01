@@ -16,4 +16,8 @@ f) Os vestidos, roupas e outros objectos de uso pessoal e exclusivo de cada um d
 
 g) As recordações de família de diminuto valor económico.
 
+h) Os animais de companhia que cada um dos cônjuges tiver ao tempo da celebração do casamento.
+
 2. A incomunicabilidade dos bens não abrange os respectivos frutos nem o valor das benfeitorias úteis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2017 - Diário da República n.º 45/2017, Série I de 2017-03-03](https://diariodarepublica.pt/dr/detalhe/lei/8-2017-106549655), em vigor a partir de 2017-05-01

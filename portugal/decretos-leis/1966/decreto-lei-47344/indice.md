@@ -530,6 +530,16 @@
 
 [Artigo 201.º-A — Publicidade](anexo/artigo-0201-a.md)
 
+## Subtítulo I-A — Dos animais
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 8/2017 - Diário da República n.º 45/2017, Série I de 2017-03-03](https://diariodarepublica.pt/dr/detalhe/lei/8-2017-106549655), em vigor a partir de 2017-05-01
+
+[Artigo 201.º-B — Animais](anexo/artigo-0201-b.md)
+
+[Artigo 201.º-C — Proteção jurídica dos animais](anexo/artigo-0201-c.md)
+
+[Artigo 201.º-D — Regime subsidiário](anexo/artigo-0201-d.md)
+
 ## Subtítulo II — Das coisas
 
 [Artigo 202.º — (Noção)](anexo/artigo-0202.md)
@@ -1235,6 +1245,8 @@
 [Artigo 492.º — (Danos causados por edifícios ou outras obras)](anexo/artigo-0492.md)
 
 [Artigo 493.º — (Danos causados por coisas, animais ou actividades)](anexo/artigo-0493.md)
+
+[Artigo 493.º-A — Indemnização em caso de lesão ou morte de animal](anexo/artigo-0493-a.md)
 
 [Artigo 494.º — (Limitação da indemnização no caso de mera culpa)](anexo/artigo-0494.md)
 
@@ -3294,7 +3306,9 @@
 
 [Artigo 1304.º — (Domínio do Estado e de outras pessoas colectivas públicas)](anexo/artigo-1304.md)
 
-[Artigo 1305.º — (Conteúdo do direito de propriedade)](anexo/artigo-1305.md)
+[Artigo 1305.º — Propriedade das coisas](anexo/artigo-1305.md)
+
+[Artigo 1305.º-A — Propriedade de animais](anexo/artigo-1305-a.md)
 
 [Artigo 1306.º — («Numerus clausus»)](anexo/artigo-1306.md)
 
@@ -3326,9 +3340,11 @@
 
 [Artigo 1317.º — (Momento da aquisição)](anexo/artigo-1317.md)
 
-#### Secção II — Ocupação
+#### Secção II — Ocupação de coisas e animais
 
-[Artigo 1318.º — (Coisas susceptíveis de ocupação)](anexo/artigo-1318.md)
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 8/2017 - Diário da República n.º 45/2017, Série I de 2017-03-03](https://diariodarepublica.pt/dr/detalhe/lei/8-2017-106549655), em vigor a partir de 2017-05-01
+
+[Artigo 1318.º — Suscetibilidade de ocupação](anexo/artigo-1318.md)
 
 [Artigo 1319.º — (Caça e pesca)](anexo/artigo-1319.md)
 
@@ -4585,6 +4601,8 @@
 [Artigo 1792.º — Reparação de danos](anexo/artigo-1792.md)
 
 [Artigo 1793.º — (Casa de morada da família)](anexo/artigo-1793.md)
+
+[Artigo 1793.º-A — Animais de companhia](anexo/artigo-1793-a.md)
 
 #### Secção II — Separação judicial de pessoas e bens
 
