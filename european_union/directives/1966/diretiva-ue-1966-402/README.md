@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-14 | DIRETIVA DE EXECUÇÃO 2012/1/UE |
 | 2012-11-30 | DIRETIVA DE EXECUÇÃO 2012/37/UE |
 | 2016-07-01 | DIRETIVA DE EXECUÇÃO (UE) 2015/1955 |
+| 2017-04-01 | DIRETIVA DE EXECUÇÃO (UE) 2016/317 |

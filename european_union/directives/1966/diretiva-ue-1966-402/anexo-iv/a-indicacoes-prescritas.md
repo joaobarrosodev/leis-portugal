@@ -2,21 +2,23 @@
 
 a) Relativamente às sementes de base e às sementes certificadas:
 
-1. «Regras e normas [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄**»
+1. «Regras e normas [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄**».
 
 2. Serviço de certificação e Estado-membro ou sua sigla.
 
-3. Número de referência do lote
+2A. Número de ordem atribuído oficialmente.
+
+3. Número de referência do lote.
 
 3A. Mês e ano do empacotamento expressos pela indicação: «empacotado e fechado …» (mês e ano)
 
-4. Espécie [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem referência aos nomes dos autores, em caracteres latinos**◄**
+4. Espécie [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem referência aos nomes dos autores, em caracteres latinos**◄**.
 
-5. [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) Variedade indicada pelo menos em caracteres latinos**◄**
+5. [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) Variedade indicada pelo menos em caracteres latinos**◄**.
 
-6. Categoria
+6. Categoria.
 
-7. País de produção
+7. País de produção.
 
 8. Peso líquido ou bruto declarado ou número declarado de sementes.
 
@@ -34,17 +36,19 @@ a) Relativamente às sementes de base e às sementes certificadas:
 
 — para as sementes certificadas:
 
-— o nome da variedade a que pertencem as sementes, acompanhado pelo termo «híbrido»;
+— o nome da variedade a que pertencem as sementes, acompanhado pelo termo «híbrido».
 
 10. No caso em que pelo menos a germinação tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável por esta reanálise poderão ser mencionados. Essas indicações podero ser dadas através de uma ninheta adesiva oficial aposta sobre o rótulo oficial.
 
 b) Relativamente às misturas de sementes:
 
-1. «Mistura» (espécies) [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) ou variedades**◄**
+1. «Mistura» (espécies) [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) ou variedades**◄**.
 
-2. Serviço que procedeu ao fecho e Estado-membro
+2. Serviço que procedeu ao fecho e Estado-membro.
 
-3. Número de referência do lote
+2A. Número de ordem atribuído oficialmente.
+
+3. Número de referência do lote.
 
 3A. Mês e ano do empacotamento e fecho expressos pela indicação «empaco tado e fechado …» (mês e ano).
 

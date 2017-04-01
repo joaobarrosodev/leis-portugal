@@ -1,6 +1,8 @@
 ### C. Informações que devem constar do documento
 
-— autoridade que emite o documento.
+— autoridade que emite o documento,
+
+— número de ordem atribuído oficialmente,
 
 — espécie, indicada, pelo menos em caracteres latinos, pela sua designação botância, que pode ser dada em forma abreviada e sem referência aos nomes dos autores,
 
