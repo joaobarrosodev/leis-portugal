@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTO DO PESSOAL DO CORPO DA GUARDA PRISIONAL](anexo/anexo.md)
 
 ### Capítulo I — Objeto, âmbito de aplicação e meios coercivos
