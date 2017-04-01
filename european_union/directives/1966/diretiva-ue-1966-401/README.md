@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-03 | DIRECTIVA 2007/72/CE |
 | 2009-07-04 | DIRECTIVA 2009/74/CE |
 | 2012-11-30 | DIRETIVA DE EXECUÇÃO 2012/37/UE |
+| 2017-04-01 | DIRETIVA DE EXECUÇÃO (UE) 2016/317 |

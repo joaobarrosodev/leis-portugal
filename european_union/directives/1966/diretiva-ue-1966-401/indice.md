@@ -120,14 +120,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#src.E0001)) JO nº 109 de 9. 7. 1964, p. 1751.
+> ([^1^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0001)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacção que lhe foi dada pela Decisão 2000/441/CE (JO L 176 de 15.7.2000, p. 50).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#src.E0002)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacção que lhe foi dada pela Decisão 2000/441/CE (JO L 176 de 15.7.2000, p. 50).
+> ([^2^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0002)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0004)) JO n. L 225 de 12. 10. 1970, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#src.E0005)) JO n. L 225 de 12. 10. 1970, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0005)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#src.E0006)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#src.E0007)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial)
+> ([^5^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0006)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial)

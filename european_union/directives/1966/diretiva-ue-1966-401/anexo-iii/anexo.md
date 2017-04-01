@@ -3,7 +3,7 @@
 | Espécies | Peso máximo de um lote (t) | Peso mínimo de uma amostra a retirar de um lote (g) | Peso da amostra para as contagens referidas na secção I, ponto 2, parte A, colunas 12 a 14, e secção II, ponto 2, parte A, colunas 3 a 7, do anexo II (g) |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
-| [**►M36**](http://publications.europa.eu/resource/celex/32012L0037) ***Poaceae (Gramineae)*** [(^1^)](http://publications.europa.eu/resource/cellar/a5b36c11-b47c-458f-8dc0-2ebe0cfc90d6.0018.03/DOC_1#E0004) **◄** |  |  |  |
+| [**►M36**](http://publications.europa.eu/resource/celex/32012L0037) ***Poaceae (Gramineae)*** [(^1^)](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#E0003) **◄** |  |  |  |
 | *Agrostis canina* | 10 | 50 | 5 |
 | *Agrostis capillaris* | 10 | 50 | 5 |
 | *Agrostis gigantea* | 10 | 50 | 5 |

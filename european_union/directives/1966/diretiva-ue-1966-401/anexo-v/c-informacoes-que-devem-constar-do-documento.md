@@ -2,6 +2,8 @@
 
 — autoridade que emite o documento,
 
+— número de ordem atribuído oficialmente,
+
 — espécie, indicada pelo menos pela sua designação botânica que pode ser dada em forma abreviada e sem referência aos nomes dos autores, em caracteres latinos,
 
 — variedade, indicada pelo menos em caracteres latinos,
