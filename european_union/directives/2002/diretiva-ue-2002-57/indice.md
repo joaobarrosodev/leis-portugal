@@ -122,4 +122,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4f3b474e-2a0b-4e48-ab5c-e3723a4bc39b.0015.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2289/66.
+> ([^1^](http://publications.europa.eu/resource/cellar/ca257e51-1d2f-45d0-8bdc-c735e2868b9f.0015.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2289/66.

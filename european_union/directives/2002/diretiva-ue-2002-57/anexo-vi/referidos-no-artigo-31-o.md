@@ -2,10 +2,10 @@
 
 | Directivas | Data-limite de transposição |
 | --- | --- |
-| 69/208/CEE | 1 de Julho de 1970 [(^1^)](http://publications.europa.eu/resource/cellar/4f3b474e-2a0b-4e48-ab5c-e3723a4bc39b.0015.02/DOC_1#E0003) [(^2^)](http://publications.europa.eu/resource/cellar/4f3b474e-2a0b-4e48-ab5c-e3723a4bc39b.0015.02/DOC_1#E0004) |
+| 69/208/CEE | 1 de Julho de 1970 [(^1^)](http://publications.europa.eu/resource/cellar/ca257e51-1d2f-45d0-8bdc-c735e2868b9f.0015.02/DOC_1#E0003) [(^2^)](http://publications.europa.eu/resource/cellar/ca257e51-1d2f-45d0-8bdc-c735e2868b9f.0015.02/DOC_1#E0004) |
 | 71/162/CEE | 1 de Julho de 1970 (art. 5.º 1, 2 e 7) |
 | 1 de Julho de 1972 (art. 5.º 3) |  |
-| 1 de Julho de 1971 (outras disposições) [(^1^)](http://publications.europa.eu/resource/cellar/4f3b474e-2a0b-4e48-ab5c-e3723a4bc39b.0015.02/DOC_1#E0003) |  |
+| 1 de Julho de 1971 (outras disposições) [(^1^)](http://publications.europa.eu/resource/cellar/ca257e51-1d2f-45d0-8bdc-c735e2868b9f.0015.02/DOC_1#E0003) |  |
 | 72/274/CEE | 1 de Julho de 1972 (art. 1.º) |
 | 1 de Janeiro de 1973 (art. 2.º) |  |
 | 72/418/CEE | 1 de Julho de 1973 |
@@ -16,7 +16,7 @@
 | 1 de Julho de 1977 (outras disposições) |  |
 | 78/55/CEE | 1 de Julho de 1978 (art. 5.º 2) |
 | 1 de Julho de 1979 (outras disposições) |  |
-| 78/388/CEE | 1 de Janeiro de 1981 [art. 1.º 1 [(^3^)](http://publications.europa.eu/resource/cellar/4f3b474e-2a0b-4e48-ab5c-e3723a4bc39b.0015.02/DOC_1#E0005) e 1.2 [(^4^)](http://publications.europa.eu/resource/cellar/4f3b474e-2a0b-4e48-ab5c-e3723a4bc39b.0015.02/DOC_1#E0006)] |
+| 78/388/CEE | 1 de Janeiro de 1981 [art. 1.º 1 [(^3^)](http://publications.europa.eu/resource/cellar/ca257e51-1d2f-45d0-8bdc-c735e2868b9f.0015.02/DOC_1#E0005) e 1.2 [(^4^)](http://publications.europa.eu/resource/cellar/ca257e51-1d2f-45d0-8bdc-c735e2868b9f.0015.02/DOC_1#E0006)] |
 | 1 de Julho de 1980 (outras disposições) |  |
 | 78/692/CEE | 1 de Julho de 1977 (art. 6.º) |
 | 1 de Julho de 1979 (outras disposições) |  |
@@ -32,13 +32,13 @@
 | 87/120/CEE | 1 de Junho de 1988 |
 | 87/480/CEE | 1 de Julho de 1990 |
 | 88/332/CEE |  |
-| 88/380/CEE | 1 de Julho de 1992 [art. 5.º 10, 19, 23 e 25 [(^5^)](http://publications.europa.eu/resource/cellar/4f3b474e-2a0b-4e48-ab5c-e3723a4bc39b.0015.02/DOC_1#E0007) e art. 5.º 12] |
+| 88/380/CEE | 1 de Julho de 1992 [art. 5.º 10, 19, 23 e 25 [(^5^)](http://publications.europa.eu/resource/cellar/ca257e51-1d2f-45d0-8bdc-c735e2868b9f.0015.02/DOC_1#E0007) e art. 5.º 12] |
 | 1 de Julho de 1990 (outras disposições) |  |
 | 90/654/CEE |  |
 | 92/9/CEE | 30 de Junho de 1992 |
 | 92/107/CEE | 1 de Julho de 1994 |
 | 96/18/CE | 1 de Julho de 1996 |
-| 96/72/CE | 1 de Julho de 1997 [(^6^)](http://publications.europa.eu/resource/cellar/4f3b474e-2a0b-4e48-ab5c-e3723a4bc39b.0015.02/DOC_1#E0008) |
+| 96/72/CE | 1 de Julho de 1997 [(^6^)](http://publications.europa.eu/resource/cellar/ca257e51-1d2f-45d0-8bdc-c735e2868b9f.0015.02/DOC_1#E0008) |
 | 98/95/CE | 1 de Fevereiro de 2000 (rectificação JO L 126 de 20.5.1999, p. 23) |
 | 98/96/CE | 1 de Fevereiro de 2000 |
 | (^1^)1 de Julho de 1973 para o n.º 1 do artigo 14.º, 1 de Julho de 1974 para as disposições relativas às sementes de base e 1 de Julho de 1976 para as restantes disposições, para a Dinamarca, Irlanda e Reino Unido. (^2^)1 de Janeiro de 1986 para a Grécia, 1 de Março de 1986 para a Espanha e 1 de Janeiro de 1991 para Portugal. (^3^)Relativamente ao anexo I.3. (^4^)Relativamente ao anexo II.I.1. (^5^)Na medida que essas disposições exigem que a designação botânica de uma espécie seja indicada no rótulo das sementes. (^6^)As existências de rótulos com a abreviatura «CEE» podem continuar a ser utilizadas até 31 de Dezembro de 2001. |  |

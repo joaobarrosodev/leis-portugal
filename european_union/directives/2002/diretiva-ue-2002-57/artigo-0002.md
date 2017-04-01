@@ -4,35 +4,24 @@
 
 a) Comercialização: a venda, a detenção com vista à venda, a oferta para venda e qualquer cessão, fornecimento ou transferência de sementes a terceiros, a título oneroso ou não, para fins de exploração comercial. Não será considerado comercialização o intercâmbio de sementes sem objectivos comerciais, designadamente as seguintes operações: — fornecimento de sementes a instituições oficiais de ensaio e inspecção, — fornecimento de sementes a prestadores de serviços, para processamento e embalagem, desde que estes não adquiram direitos sobre as sementes fornecidas. Não será considerado comercialização o fornecimento de sementes, sob determinadas condições, a prestadores de serviços, com vista à produção de determinadas matérias-primas agrícolas destinadas a fins industriais, ou à multiplicação de sementes para esse efeito, desde que estes não adquiram direitos, quer sobre as sementes, quer sobre o produto da colheita. O fornecedor de sementes facultará à autoridade de certificação uma cópia das partes correspondentes do contrato celebrado com o prestador de serviços, devendo este contrato incluir as normas e condições a que obedecem as sementes fornecidas. As condições de aplicação da presente directiva serão determinadas de acordo com o procedimento referido no n.º 2 do artigo 25.º;
 
-b) Plantas oleaginosas e de fibras: as plantas dos géneros e espécies seguintes: *Arachis hypogaea L.* Amendoim [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica juncea* (L.) Czern.**◄** Mostarda da China *Brassica napus L. (partim)* Colza [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica nigra* (L.) W.D.J. Koch**◄** Mostarda *Brassica rapa L. var.* silvestris *(Lam.) Briggs* Nabita *Cannabis sativa L.* Cânhamo *Carthamus tinctorius L.* Cártamo *Carum carvi L.* Cominhos *Glycine max (L.) Merr.* Soja *Gossypium spp.* Algodão *Helianthus annuus L.* Girassol *Linum usitatissimum L.* Linho têxtil, linho oleaginoso [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Papaver somniferum* L. — Papoila-dormideira**◄** Dormideira *Sinapis alba L.* Mostarda branca
-
-*Arachis hypogaea L.* Amendoim
-
-[**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica juncea* (L.) Czern.**◄** Mostarda da China
-
-*Brassica napus L. (partim)* Colza
-
-[**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica nigra* (L.) W.D.J. Koch**◄** Mostarda
-
-*Brassica rapa L. var.* silvestris *(Lam.) Briggs* Nabita
-
-*Cannabis sativa L.* Cânhamo
-
-*Carthamus tinctorius L.* Cártamo
-
-*Carum carvi L.* Cominhos
-
-*Glycine max (L.) Merr.* Soja
-
-*Gossypium spp.* Algodão
-
-*Helianthus annuus L.* Girassol
-
-*Linum usitatissimum L.* Linho têxtil, linho oleaginoso
-
-[**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Papaver somniferum* L. — Papoila-dormideira**◄** Dormideira
-
-*Sinapis alba L.* Mostarda branca
+| b) | Plantas oleaginosas e de fibras: as plantas dos géneros e espécies seguintes: *Arachis hypogaea L.* Amendoim [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica juncea* (L.) Czern.**◄** Mostarda da China *Brassica napus L. (partim)* Colza [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica nigra* (L.) W.D.J. Koch**◄** Mostarda *Brassica rapa L. var.* silvestris *(Lam.) Briggs* Nabita *Cannabis sativa L.* Cânhamo *Carthamus tinctorius L.* Cártamo *Carum carvi L.* Cominhos *Glycine max (L.) Merr.* Soja *Gossypium spp.* Algodão *Helianthus annuus L.* Girassol *Linum usitatissimum L.* Linho têxtil, linho oleaginoso [▼M5](http://publications.europa.eu/resource/celex/32009L0074) *Papaver somniferum L.* Papoila-dormideira [▼B](http://publications.europa.eu/resource/celex/32002L0057) *Sinapis alba L.* Mostarda branca |
+| --- | --- |
+| *Arachis hypogaea L.* | Amendoim |
+| [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica juncea* (L.) Czern.**◄** | Mostarda da China |
+| *Brassica napus L. (partim)* | Colza |
+| [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica nigra* (L.) W.D.J. Koch**◄** | Mostarda |
+| *Brassica rapa L. var.* silvestris *(Lam.) Briggs* | Nabita |
+| *Cannabis sativa L.* | Cânhamo |
+| *Carthamus tinctorius L.* | Cártamo |
+| *Carum carvi L.* | Cominhos |
+| *Glycine max (L.) Merr.* | Soja |
+| *Gossypium spp.* | Algodão |
+| *Helianthus annuus L.* | Girassol |
+| *Linum usitatissimum L.* | Linho têxtil, linho oleaginoso |
+| [▼M5](http://publications.europa.eu/resource/celex/32009L0074) |  |
+| *Papaver somniferum L.* | Papoila-dormideira |
+| [▼B](http://publications.europa.eu/resource/celex/32002L0057) |  |
+| *Sinapis alba L.* | Mostarda branca |
 
 c) Sementes de base (variedades diversas dos híbridos): as sementes [▼B](http://publications.europa.eu/resource/celex/32002L0057) i) que foram produzidas sob responsabilidade do obtentor de acordo com as regras de selecção conservadora no que respeita à variedade, ii) previstas para a produção de sementes tanto da categoria «sementes certificadas» como das categorias «sementes certificadas da primeira reprodução» ou «sementes certificadas da segunda reprodução», ou, se for caso disso, «sementes certificadas da terceira reprodução», iii) que, sem prejuízo do disposto no artigo 5.º, obedeçam às condições previstas nos anexos I e II relativamente às sementes de base, e [▼M4](http://publications.europa.eu/resource/celex/32004L0117) iv) em relação às quais se tenha verificado, através de exame oficial ou, no caso das condições estipuladas no anexo II, através de exame oficial ou de exame realizado sob supervisão oficial, que satisfazem as condições estabelecidas nas subalíneas i), ii) e iii);
 

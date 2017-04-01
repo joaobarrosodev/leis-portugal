@@ -2,6 +2,8 @@
 
 — Autoridade responsável pela inspecção de campo e Estado-Membro ou respectivas iniciais.
 
+— Número de ordem atribuído oficialmente.
+
 — Espécie, indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem referência aos nomes dos autores, em caracteres latinos.
 
 — Variedade, indicada pelo menos em caracteres latinos; no caso de variedades (linhas puras, híbridos) destinadas a servir exclusivamente de variedades híbridas, acrescenta-se o termo «componente».

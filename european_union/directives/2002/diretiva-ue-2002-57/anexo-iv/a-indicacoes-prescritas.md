@@ -2,9 +2,11 @@
 
 a) *Relativamente às sementes de base e às sementes certificadas:*
 
-1. «Regras e normas CE»
+1. «Regras e normas CE».
 
 2. Serviço de certificação e Estado-Membro ou respectiva sigla.
+
+2A. Número de ordem atribuído oficialmente.
 
 3. Mês e ano do empacotamento e fecho expressos pela indicação: «empacotado e fechado …» (mês e ano), ou
 
@@ -12,7 +14,7 @@ a) *Relativamente às sementes de base e às sementes certificadas:*
 
 5. Espécie, indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem referência aos nomes dos autores, em caracteres latinos.
 
-6. Variedade indicada pelo menos em caracteres latinos,
+6. Variedade indicada pelo menos em caracteres latinos.
 
 7. Categoria.
 
@@ -26,15 +28,15 @@ a) *Relativamente às sementes de base e às sementes certificadas:*
 
 — para as sementes de base relativamente às quais o híbrido ou a linha pura a que pertencem as sementes tenha sido oficialmente aceite nos termos da Directiva 2002/53/CE:
 
-o nome desse componente, pelo qual foi oficialmente aceite, com ou sem referência à variedade final, juntamente, no caso dos híbridos ou linhas puras destinados exclusivamente a servir de componentes para variedades finais, com o termo «componente»,
+— o nome desse componente, pelo qual foi oficialmente aceite, com ou sem referência à variedade final, juntamente, no caso dos híbridos ou linhas puras destinados exclusivamente a servir de componentes para variedades finais, com o termo «componente»,
 
 — para as outras sementes de base:
 
-o nome do componente a que pertencem as sementes de base, que pode ser indicado em forma de código, juntamente com uma referência à variedade final, com ou sem referência à sua função (masculina ou feminina) e acompanhados pelo termo «componente»,
+— o nome do componente a que pertencem as sementes de base, que pode ser indicado em forma de código, juntamente com uma referência à variedade final, com ou sem referência à sua função (masculina ou feminina) e acompanhados pelo termo «componente»,
 
 — para as sementes certificadas:
 
-o nome da variedade a que pertencem as sementes acompanhado pelo termo «híbrido».
+— o nome da variedade a que pertencem as sementes acompanhado pelo termo «híbrido».
 
 12. No caso em que pelo menos a germinação tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável desta reanálise poderão ser mencionados. Essas indicações poderão ser dadas através de uma vinheta adesiva oficial aposta sobre o rótulo oficial.
 
@@ -49,6 +51,8 @@ b) *Relativamente às sementes comerciais:*
 2. Sementes comerciais (não certificadas em relação à variedade).
 
 3. Serviço de certificação e Estado-Membro ou respectiva sigla.
+
+3A. Número de ordem atribuído oficialmente.
 
 4. Mês e ano de empacotamento e fecho expressos pela indicação: «empacotado e fechado …» (mês e ano).
 
