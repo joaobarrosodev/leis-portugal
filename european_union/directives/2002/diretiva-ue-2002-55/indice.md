@@ -166,26 +166,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0001)) Parecer emitido em 9 de Abril de 2002 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/6b82d7f9-5192-4c35-8984-9d80bc25d28b.0015.02/DOC_1#src.E0001)) JO L 268 de 18.10.2003, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0002)) JO L 225 de 12.10.1970, p. 7. Directiva com a última redacção que lhe foi dada pela Directiva 98/96/CE (JO L 25 de 1.2.1999, p. 27).
+> ([^2^](http://publications.europa.eu/resource/cellar/6b82d7f9-5192-4c35-8984-9d80bc25d28b.0015.02/DOC_1#src.E0002)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0003)) Ver parte A do anexo VI.
+> ([^3^](http://publications.europa.eu/resource/cellar/6b82d7f9-5192-4c35-8984-9d80bc25d28b.0015.02/DOC_1#src.E0003)) JO L 227 de 1.9.1994, p. 1 Regulamento alterado pelo Regulamento (CE) n.º 2506/95 (JO L 258 de 28.10.1995, p. 3).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0004)) JO L 117 de 8.5.1990, p. 15. Directiva revogada pela Directiva 2001/18/CE do Parlamento Europeu e do Conselho (JO L 106 de 17.4.2001, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/6b82d7f9-5192-4c35-8984-9d80bc25d28b.0015.02/DOC_1#src.E0004)) JO L 159 de 28.6.1994, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0005)) JO L 43 de 14.2.1997, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/6b82d7f9-5192-4c35-8984-9d80bc25d28b.0015.02/DOC_1#src.E0005)) JO 125 de 11.7.1966, p. 2289/66.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0007)) JO L 268 de 18.10.2003, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0008)) JO L 31 de 1.2.2002, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0009)) JO L 227 de 1.9.1994, p. 1 Regulamento alterado pelo Regulamento (CE) n.º 2506/95 (JO L 258 de 28.10.1995, p. 3).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0010)) JO L 159 de 28.6.1994, p. 1.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0011)) JO 125 de 11.7.1966, p. 2289/66.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/bd219c91-fae7-4c17-a80a-89d15aa233e9.0018.03/DOC_1#src.E0012)) Ver página 1 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/6b82d7f9-5192-4c35-8984-9d80bc25d28b.0015.02/DOC_1#src.E0006)) Ver página 1 do presente Jornal Oficial.

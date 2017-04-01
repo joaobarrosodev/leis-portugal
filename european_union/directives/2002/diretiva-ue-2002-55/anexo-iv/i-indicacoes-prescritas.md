@@ -4,6 +4,8 @@
 
 2. Serviço de certificação e Estado-Membro ou a sua sigla.
 
+2A. Número de ordem atribuído oficialmente.
+
 3. Mês e ano do empacotamento e fecho expressos pela indicação: «empacotado e fechado …» (mês e ano)
 
 4. Número de referência do lote.
