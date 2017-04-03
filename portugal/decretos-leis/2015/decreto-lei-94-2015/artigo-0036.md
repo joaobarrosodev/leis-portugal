@@ -12,8 +12,10 @@
 
 6 - O valor da componente tarifária referida no n.º 3 aplicado ao volume de água faturado e cobrado trimestralmente pela EPAL, S. A., constitui receita própria da sociedade e deve ser transferido para a sociedade até ao último dia útil do mês seguinte ao fim de cada trimestre, tendo por referência os montantes cobrados pela EPAL, S. A., no respetivo trimestre.
 
-7 - Para efeitos do disposto no número anterior, a EPAL, S. A., deve, a partir do segundo trimestre do período de convergência tarifária e durante todo este período, remeter à sociedade até ao dia 15 do primeiro mês de cada trimestre, informação sobre os montantes faturados e sobre os montantes cobrados no trimestre imediatamente anterior no âmbito da atividade referida no n.º 1 do artigo 33.º
+7 - Para efeitos do disposto no número anterior, a EPAL, S. A., deve, a partir do segundo trimestre do período de convergência tarifária e durante todo este período, remeter à sociedade até ao dia 15 do primeiro mês de cada trimestre, informação sobre os montantes faturados e sobre os montantes cobrados no trimestre imediatamente anterior no âmbito da atividade referida no n.º 1 do artigo 32.º
 
 8 - O disposto nos n.os 2 a 4 do artigo anterior é aplicável às transferências previstas no n.º 6.
 
 9 - Sem prejuízo do disposto nos artigos 33.º a 35.º, o disposto nos n.os 6 e 7 é aplicável após o termo do período de convergência tarifária na medida em que o volume de água faturado pela EPAL, S. A., durante o período de convergência tarifária, nos termos do n.º 6, seja cobrado após o termo desse período.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 34/2015 - Diário da República n.º 144/2015, Série I de 2015-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2015-69879387), em vigor a partir de 2015-06-30

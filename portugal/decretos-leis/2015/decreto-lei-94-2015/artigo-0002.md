@@ -22,11 +22,11 @@ h) Sistema multimunicipal de abastecimento de água e de saneamento do Centro Al
 
 3 - O sistema integra como utilizadores:
 
-a) No abastecimento de água e saneamento de águas residuais, os municípios de Aguiar da Beira, Alandroal, Alcobaça, Alenquer, Almeida, Alter do Chão, Alvaiázere, Arronches, Arruda dos Vinhos, Avis, Azambuja, Belmonte, Bombarral, Borba, Caldas da Rainha, Campo Maior, Castanheira de Pêra, Castelo Branco, Castelo de Vide, Celorico da Beira, Cadaval, Crato, Entroncamento, Elvas, Évora, Ferreira do Zêzere, Figueira de Castelo Rodrigo, Figueiró dos Vinhos, Fornos de Algodres, Fronteira, Fundão, Gavião, Gouveia, Guarda, Idanha-a-Nova, Lourinhã, Mação, Mafra, Manteigas, Marvão, Meda, Monforte, Mourão, Nazaré, Nisa, Óbidos, Oleiros, Oliveira do Hospital, Pampilhosa da Serra, Pedrógão Grande, Penamacor, Peniche, Pinhel, Ponte de Sor, Portalegre, Portel, Proença-a-Nova, Redondo, Reguengos, Rio Maior, Sabugal, Sardoal, Seia, Sousel, Sertã, Sobral de Monte Agraço, Tomar, Torres Vedras, Vila Nova da Barquinha e Vila Velha de Ródão;
+a) No abastecimento de água e saneamento de águas residuais, os municípios de Aguiar da Beira, Alandroal, Almeida, Alter do Chão, Alvaiázere, Arronches, Avis, Belmonte, Borba, Campo Maior, Castanheira de Pêra, Castelo Branco, Castelo de Vide, Celorico da Beira, Crato, Entroncamento, Elvas, Évora, Ferreira do Zêzere, Figueira de Castelo Rodrigo, Figueiró dos Vinhos, Fornos de Algodres, Fronteira, Fundão, Gavião, Gouveia, Guarda, Idanha-a-Nova, Mação, Manteigas, Marvão, Meda, Monforte, Mourão, Nisa, Oleiros, Oliveira do Hospital, Pampilhosa da Serra, Pedrógão Grande, Penamacor, Pinhel, Ponte de Sor, Portalegre, Portel, Proença-a-Nova, Redondo, Reguengos, Sabugal, Sardoal, Seia, Sousel, Sertã, Tomar, Vila Nova da Barquinha e Vila Velha de Ródão;
 
-b) No saneamento de águas residuais os municípios de Alcochete, Amadora, Barreiro, Cascais, Lisboa, Loures, Moita, Montijo, Odivelas, Oeiras, Palmela, Seixal, Sesimbra, Setúbal, Sintra e Vila Franca de Xira.
+b) No abastecimento de água, os municípios de Alcobaça, Alenquer, Arruda dos Vinhos, Azambuja, Bombarral, Cadaval, Caldas da Rainha, Lourinhã, Nazaré, Óbidos, Peniche, Rio Maior, Sobral de Monte Agraço e Torres Vedras.
 
-4 - O sistema integra como utilizador, no saneamento de efluentes, o município de Setúbal, a partir do dia seguinte à data da extinção do contrato de concessão celebrado pelo município, em 24 de novembro de 1997, para a exploração do sistema de captação, tratamento e distribuição de água para consumo público e do sistema de recolha, tratamento e rejeição de efluentes do concelho de Setúbal ou a partir da data em que, por modificação do mesmo contrato, seja possível ao município exercer integralmente os direitos e cumprir as obrigações decorrentes da qualidade de utilizador do sistema.
+4 - (Revogado.)
 
 5 - São também utilizadores do sistema quaisquer pessoas singulares ou coletivas, públicas ou privadas, no caso da distribuição direta de água para consumo público ou da recolha direta de efluentes, integrados nos sistemas extintos.
 
@@ -39,3 +39,5 @@ b) No saneamento de águas residuais os municípios de Alcochete, Amadora, Barre
 9 - O sistema tem a configuração constante do projeto global previsto no contrato de concessão a que se refere o artigo 10.º e pode ser desenvolvido com as adaptações técnicas que a sua evolução aconselhar e por fases.
 
 10 - A criação do sistema não prejudica a vigência dos contratos de abastecimento de água celebrados entre a EPAL - Empresa Portuguesa das Águas Livres, S. A., (EPAL, S. A.), e os utilizadores do sistema.
+
+> Alterado pelo/a Parte IV do/a [Decreto-Lei n.º 34/2017 - Diário da República n.º 60/2017, Série I de 2017-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2017-106654350), em vigor a partir de 2017-04-03

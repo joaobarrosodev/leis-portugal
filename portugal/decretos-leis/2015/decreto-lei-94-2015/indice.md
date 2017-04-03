@@ -104,6 +104,8 @@
 
 [Artigo 45.º — Entrada em vigor](artigo-0045.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 1 do artigo 8.º)](anexo-i/anexo.md)
 
 ### Capítulo I — Denominação, duração e sede

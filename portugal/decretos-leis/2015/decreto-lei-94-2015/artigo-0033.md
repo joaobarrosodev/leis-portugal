@@ -6,7 +6,15 @@
 
 3 - A tarifa uniforme a que se refere o número anterior corresponde a uma tarifa por m3 de água fornecida e é obtida mediante a aplicação da seguinte fórmula para cada um dos anos do quinquénio:
 
-(ver documento original)
+Tarifa Uniforme para o ano i = (Tarifa EPAL x Volume a Faturar pela EPAL + Tarifa LVT x Volume a Faturar pela LVT)/(Volume a faturar pela EPAL + Volume a faturar pela LVT)
+
+em que:
+
+Tarifa EPAL, S. A., corresponde à tarifa, em (euro)/m3, aprovada para aplicação pela EPAL, S. A., nos municípios limítrofes de Lisboa no âmbito da atividade referida no n.º 1 do artigo 32.º no ano i do quinquénio seguinte, de acordo com o respetivo regime tarifário;
+
+Volume a faturar pela EPAL, S. A., corresponde ao volume previsto faturar pela EPAL, S. A., no ano i do quinquénio seguinte, no âmbito da atividade referida no n.º 1 do artigo 32.º e sem consideração do volume ao qual se aplicam as tarifas a que se refere o n.º 7, nos termos dos documentos de suporte às tarifas propostas para o quinquénio seguinte; Tarifa LVT, corresponde à tarifa por m3 aprovada para o sistema para o ano i do quinquénio seguinte, nos termos do artigo 15.º;
+
+Volume a faturar pela LVT, corresponde ao volume previsto faturar aos utilizadores municipais pela sociedade para o ano i do quinquénio seguinte, sem consideração do volume ao qual se aplicam as tarifas previstas no n.º 6, nos termos do projeto tarifário aprovado a que se refere o artigo 15.º
 
 4 - A tarifa uniforme é fixada até ao dia 31 de outubro do ano anterior ao primeiro ano do período quinquenal em que a tarifa uniforme deve ser aplicada, devendo ser imediatamente notificada à sociedade e à EPAL, S. A.
 
@@ -16,8 +24,10 @@
 
 a) O valor por m3 da tarifa uniforme, determinada nos termos do presente artigo, para o ano i do quinquénio seguinte;
 
-b) O valor por m3 da tarifa aprovada, de acordo com o respetivo regime tarifário estabelecido no Decreto-Lei n.º 230/91, de 21 de junho, para aplicação pela EPAL, S. A., nos municípios limítrofes de Lisboa no ano i do quinquénio seguinte no âmbito da atividade referida no n.º 1.
+b) O valor por m3 da tarifa aprovada, de acordo com o respetivo regime tarifário estabelecido no Decreto-Lei n.º 230/91, de 21 de junho, para aplicação pela EPAL, S. A., nos municípios limítrofes de Lisboa no ano i do quinquénio seguinte no âmbito da atividade referida no n.º 1 do artigo 32.º
 
 7 - À atualização da componente tarifária prevista no número anterior é aplicável o disposto no n.º 5.
 
 8 - Ocorrendo uma revisão extraordinária das tarifas a aplicar no sistema com efeitos durante o período quinquenal em curso, nos termos da alínea b) do n.º 9 do artigo 15.º, a tarifa uniforme e, quando existente, a componente relativa à uniformidade prevista no número anterior devem ser também revistas extraordinariamente, no prazo de 30 dias, nos termos do disposto nos n.os 5 e 7, respetivamente.
+
+> Rectificado pelo/a [Declaração de Retificação n.º 34/2015 - Diário da República n.º 144/2015, Série I de 2015-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2015-69879387), em vigor a partir de 2015-06-30
