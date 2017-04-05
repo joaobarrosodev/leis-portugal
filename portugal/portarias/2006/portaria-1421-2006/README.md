@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-21 | Portaria n.º 1421/2006 |
+| 2017-04-05 | Decreto-Lei n.º 40/2017 |
