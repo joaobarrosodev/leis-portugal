@@ -32,6 +32,8 @@
 
 ### Capítulo III — Das culturas marinhas
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982), em vigor a partir de 2017-04-05
+
 [Artigo 11.º — Regime de autorização](artigo-0011.md)
 
 [Artigo 12.º — Licenciamento](artigo-0012.md)
