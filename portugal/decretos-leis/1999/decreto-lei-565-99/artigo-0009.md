@@ -4,4 +4,8 @@
 
 2 - A licença para detenção de espécies não indígenas é concedida pelo ICN.
 
-3 - O disposto nos números anteriores não se aplica às espécies objecto de exploração agrícola, desde que incluídas nos catálogos comuns de variedades de espécies agrícolas e hortícolas, nem às espécies objecto de exploração zootécnica.
+3 - No caso dos procedimentos de instalação e exploração de estabelecimentos em águas interiores e estabelecimentos conexos, o ICNF emite parecer obrigatório e vinculativo, sem prejuízo do cumprimento dos requisitos de licenciamento previsto no presente diploma.
+
+4 - O disposto nos números anteriores não se aplica às espécies objecto de exploração agrícola, desde que incluídas nos catálogos comuns de variedades de espécies agrícolas e hortícolas, nem às espécies objecto de exploração zootécnica.
+
+> Alterado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982), em vigor a partir de 2017-04-05
