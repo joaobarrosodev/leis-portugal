@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Sucessão](artigo-0003.md)
 
-[Artigo 4.º — Objecto](artigo-0004.md)
+[Artigo 4.º — Objeto e atribuições](artigo-0004.md)
 
 [Artigo 5.º — Património](artigo-0005.md)
 
@@ -39,3 +39,5 @@
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
