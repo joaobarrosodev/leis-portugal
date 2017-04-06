@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regulamento que estabelece Normas Comuns sobre o Fundo Social Europeu
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
