@@ -1,0 +1,3 @@
+###### Artigo 70.º — Aplicação coerente dos artigos 66.º, 67.º e 68.º
+
+A Comissão estabelece, por meio de atos de execução, regras destinadas a garantir, em todos os postos de controlo fronteiriços referidos no artigo 59.º, n.º 1, e todos os pontos de controlo referidos no artigo 53.º, n.º 1, alínea a), a coerência das decisões e medidas tomadas e das ordens emitidas pelas autoridades competentes nos termos dos artigos 66.º, 67.º e 68.º, a respeitar pelas autoridades competentes para reagir a situações de incumprimento ou de risco comuns ou recorrentes. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 145.º, n.º 2.
