@@ -417,6 +417,13 @@
 | Suínos | 50 μg/kg 10 μg/kg 200 μg/kg 30 μg/kg | Músculo Pele e tecido adiposo Fígado Rim |  |  |  |  |
 | Equídeos | 10 μg/kg 20 μg/kg 100 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
 | 5-Hidroxiflunixina | Bovinos | 40 μg/kg | Leite |  |  |  |
+| [▼M70](http://publications.europa.eu/resource/celex/32017R0201) |  |  |  |  |  |  |
+| Fluralaner | Fluralaner | Aves de capoeira | 65 μg/kg | Músculo | NENHUMA ENTRADA | Agentes antiparasitários/Agentes ativos contra os ectoparasitas |
+| 650 μg/kg | Pele e tecido adiposo em proporções naturais |  |  |  |  |  |
+| 650 μg/kg | Fígado |  |  |  |  |  |
+| 420 μg/kg | Rim |  |  |  |  |  |
+| 1 300 μg/kg | Ovos |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Foeniculi aetheroleum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Formaldeído | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Formaldeidossulfoxilato de sódio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |

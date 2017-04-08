@@ -43,3 +43,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-10-31 | REGULAMENTO DE EXECUÇÃO (UE) 2016/1444 |
 | 2016-12-17 | REGULAMENTO DE EXECUÇÃO (UE) 2016/1834 e mais 1 ato |
 | 2017-01-25 | REGULAMENTO DE EXECUÇÃO (UE) 2016/2074 |
+| 2017-04-08 | REGULAMENTO DE EXECUÇÃO (UE) 2017/201 |
