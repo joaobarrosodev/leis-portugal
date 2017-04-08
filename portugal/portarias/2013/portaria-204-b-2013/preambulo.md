@@ -19,3 +19,7 @@ Foram ouvidos os parceiros sociais com assento na Comissão Permanente de Concer
 Assim:
 
 Ao abrigo do disposto na alínea h) do artigo 2.º, na alínea d) do n.º 1 do artigo 3.º, na alínea d) do artigo 12.º e no n.º 1 do artigo 17.º do Decreto-Lei n.º 132/99, de 21 de abril, manda o Governo, pelo Ministro da Economia e do Emprego, o seguinte:
+
+> Nota: [Artigo 26.º, Portaria n.º 131/2017 - Diário da República n.º 70/2017, Série I de 2017-04-07](https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789) As candidaturas apresentadas ao abrigo da presente Portaria, regem-se pela mesma até ao final dos respetivos processos. O reconhecimento do regime especial de projetos de interesse estratégico previsto na presente Portaria, aplica-se apenas às candidaturas apresentadas ao abrigo da mesma.
+
+> Nota: [Artigo 4.º, Portaria n.º 149-B/2014 - Diário da República n.º 141/2014, 1º Suplemento, Série I de 2014-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/149-b-2014-55021052) As alterações introduzidas pela Portaria n.º 149-B/2014, de 24 de julho aplicam-se às candidaturas apresentadas após a sua entrada em vigor.

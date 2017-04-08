@@ -9,3 +9,5 @@ a) Realizar o acompanhamento técnico e pedagógico do estagiário, supervisiona
 b) Avaliar os resultados obtidos pelo estagiário no final do estágio.
 
 3 - Cada orientador de estágio não deve ter mais de cinco estagiários sob sua orientação.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 131/2017 - Diário da República n.º 70/2017, Série I de 2017-04-07](https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789), em vigor a partir de 2017-04-08

@@ -13,3 +13,5 @@ d) 1,4 vezes do valor correspondente ao IAS, para o estagiário com qualificaç�
 e) 1,65 vezes do valor correspondente ao IAS, para o estagiário com qualificação de nível 6, 7 ou 8 do QNQ.
 
 2 - Nos casos não previstos no número anterior, é concedida ao estagiário uma bolsa mensal de valor correspondente ao IAS.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 131/2017 - Diário da República n.º 70/2017, Série I de 2017-04-07](https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789), em vigor a partir de 2017-04-08
