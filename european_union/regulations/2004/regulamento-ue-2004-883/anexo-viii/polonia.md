@@ -1,3 +1,3 @@
 #### POLÓNIA
 
-Todos os pedidos de pensão de invalidez, pensão de velhice abrangida pelo regime de prestações definidas e pensão de sobrevivência.
+Todos os pedidos de pensão por invalidez, pensão por velhice abrangida pelo regime de prestações definidas e pensão por sobrevivência, exceto nos casos em que o total dos períodos de seguro cumpridos ao abrigo da legislação de mais do que um Estado-Membro for igual ou superior a 20 anos para as mulheres e 25 anos para os homens, mas em que os períodos de seguro nacionais sejam inferiores a estes limites (e não menos de 15 anos para as mulheres e de 20 anos para os homens), e o cálculo seja feito nos termos dos artigos 27.º e 28.º da Lei de 17 de dezembro de 1998 (J.O. 2015, ponto 748).

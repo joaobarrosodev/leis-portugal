@@ -1,5 +1,5 @@
 #### SUÉCIA
 
-a) Os pedidos de pensão garantida sob a forma de pensão por velhice [capítulos 66 e 67 do Código da Segurança Social (2010:110)];
+a) Os pedidos de pensão por velhice sob a forma de pensão garantida (capítulos 66 e 67 do Código da Segurança Social);
 
-b) Os pedidos de pensão garantida sob a forma de pensão de sobrevivência [capítulo 81 do Código da Segurança Social (2010:110)].
+b) Os pedidos de pensão por velhice sob a forma de pensão suplementar (capítulo 63 do Código da Segurança Social).

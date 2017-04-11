@@ -474,13 +474,7 @@
 
 [SUÉCIA](anexo-vi/suecia.md)
 
-### REINO UNIDO
-
-### Subsídio de emprego e auxílio
-
-[a) Grã-Bretanha](anexo-vi/a-gra-bretanha.md)
-
-[b) Irlanda do Norte](anexo-vi/b-irlanda-do-norte.md)
+[REINO UNIDO](anexo-vi/reino-unido.md)
 
 ## ANEXO VII
 
@@ -698,22 +692,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0001)) JO C 38 de 12.2.1999, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0001)) JO L 124 de 20.5.2003, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0002)) JO C 75 de 15.3.2000, p. 29.
+> ([^2^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0002)) JO L 160 de 20.6.1985, p. 7.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0003)) Parecer do Parlamento Europeu de 3 de Setembro de 2003 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 26 de Janeiro de 2004 (JO C 79 E de 30.3.2004, p. 15) e posição do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 26 de Abril de 2004.
+> ([^3^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0003)) JO L 1 de 3.1.1994, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0004)) JO L 149 de 5.7.1971, p. 2. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 631/2004 do Parlamento Europeu e do Conselho (JO L 100 de 6.4.2004, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0004)) JO L 114 de 30.4.2002, p. 76. Acordo com a última redacção que lhe foi dada pela Decisão n.º 2/2003 do Comité UE-Suíça (JO L 187 de 26.7.2003, p. 55).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0005)) JO L 373 de 31.12.1991, p. 4.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0006)) JO L 124 de 20.5.2003, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0007)) JO L 160 de 20.6.1985, p. 7.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0008)) JO L 1 de 3.1.1994, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0009)) JO L 114 de 30.4.2002, p. 76. Acordo com a última redacção que lhe foi dada pela Decisão n.º 2/2003 do Comité UE-Suíça (JO L 187 de 26.7.2003, p. 55).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/a82696e9-1319-46bd-8dfa-8083c202d12f.0018.02/DOC_2#src.E0010)) JO L 209 de 25.7.1998, p. 46.
+> ([^5^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0005)) JO L 209 de 25.7.1998, p. 46.
