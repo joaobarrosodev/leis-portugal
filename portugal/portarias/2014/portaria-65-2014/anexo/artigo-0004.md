@@ -10,4 +10,6 @@ b) Associações de agricultores.
 
 3 - O contrato de seguro coletivo baseia-se nos princípios da adesão voluntária dos agricultores e do conhecimento por estes das condições do seguro celebrado com a empresa de seguros em cada campanha, devendo a entidade coletiva que os representa adotar as medidas necessárias para o efeito.
 
-4 - O contrato de seguro coletivo deve garantir os valores individuais de capital seguro de cada um dos agricultores, ficando os mesmos impossibilitados de celebrar um contrato de seguro individual ou coletivo para a mesma parcela e cultura.
+4 - O contrato de seguro coletivo deve garantir os valores individuais de capital seguro de cada um dos agricultores, ficando os mesmos impossibilitados de celebrar um contrato de seguro individual ou coletivo para a mesma parcela ou subparcela e cultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 132/2017 - Diário da República n.º 71/2017, Série I de 2017-04-10](https://diariodarepublica.pt/dr/detalhe/portaria/132-2017-106858892), em vigor a partir de 2017-04-11, produz efeitos a partir de 2017-01-01

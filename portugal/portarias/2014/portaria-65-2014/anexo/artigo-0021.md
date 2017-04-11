@@ -10,4 +10,8 @@ c) Quando ocorrer um sinistro numa fase do ciclo produtivo em que, técnica e ec
 
 d) As indemnizações por sinistros abrangidos pelo seguro de colheitas são pagas após o início das épocas normais de comercialização dos produtos.
 
-2 - São considerados como constituindo um único sinistro as perdas ou danos com a mesma causa que ocorram nas quarenta e oito horas seguintes ao momento em que as coisas seguras sofram os primeiros danos.
+2 - São considerados como constituindo um único sinistro as perdas ou danos com a mesma causa que ocorram nas quarenta e oito horas seguintes ao momento em que as coisas seguras sofram os primeiros danos, sem prejuízo do disposto no número seguinte.
+
+3 - São consideradas as perdas ou danos acumulados dos sinistros únicos ocorridos, durante a vigência do contrato, para efeito da observância de quebras de produção superiores a 30 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 132/2017 - Diário da República n.º 71/2017, Série I de 2017-04-10](https://diariodarepublica.pt/dr/detalhe/portaria/132-2017-106858892), em vigor a partir de 2017-04-11, produz efeitos a partir de 2017-01-01
