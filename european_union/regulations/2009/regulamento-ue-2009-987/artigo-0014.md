@@ -12,7 +12,7 @@
 
 5-A. Para efeitos da aplicação do Título II do regulamento de base, «sede ou centro de atividades» refere-se à sede social ou ao centro de atividades operacionais onde as decisões essenciais da empresa são adotadas e onde são executadas as funções da sua administração central.
 
-Para efeitos do artigo 13.º, n.º 1, do regulamento de base, um membro assalariado de uma tripulação de voo ou de cabina que efetue normalmente serviços aéreos de passageiros ou de carga em dois ou mais Estados-Membros fica sujeito à legislação do Estado-Membro em que está localizada a base, tal como definida no Anexo III do Regulamento (CEE) n.º 3922/91 do Conselho, de 16 de dezembro de 1991, relativo à harmonização de normas técnicas e dos procedimentos administrativos no setor da aviação civil ([^6^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#E0006)).
+Para efeitos do artigo 13.º, n.º 1, do regulamento de base, um membro assalariado de uma tripulação de voo ou de cabina que efetue normalmente serviços aéreos de passageiros ou de carga em dois ou mais Estados-Membros fica sujeito à legislação do Estado-Membro em que está localizada a base, tal como definida no Anexo III do Regulamento (CEE) n.º 3922/91 do Conselho, de 16 de dezembro de 1991, relativo à harmonização de normas técnicas e dos procedimentos administrativos no setor da aviação civil ([^1^](http://publications.europa.eu/resource/cellar/3003a812-7b7a-41d6-abda-471d284ffc8b.0015.02/DOC_1#E0001)).
 
 5-B. As atividades marginais não são tidas em conta para efeitos da determinação da legislação aplicável nos termos do artigo 13.º do regulamento de base. O artigo 16.º do regulamento de execução aplica-se a todos os casos abrangidos pelo presente artigo.
 

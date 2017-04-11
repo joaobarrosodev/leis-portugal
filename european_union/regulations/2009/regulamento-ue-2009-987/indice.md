@@ -344,8 +344,6 @@
 
 [BÉLGICA – ALEMANHA](anexo-1/belgica-alemanha.md)
 
-[BÉLGICA – IRLANDA](anexo-1/belgica-irlanda.md)
-
 [BÉLGICA – ESPANHA](anexo-1/belgica-espanha.md)
 
 [BÉLGICA – FRANÇA](anexo-1/belgica-franca.md)
@@ -365,8 +363,6 @@
 [REPÚBLICA CHECA – ESLOVÁQUIA](anexo-1/republica-checa-eslovaquia.md)
 
 [DINAMARCA – IRLANDA](anexo-1/dinamarca-irlanda.md)
-
-[DINAMARCA – GRÉCIA](anexo-1/dinamarca-grecia.md)
 
 [DINAMARCA – ESPANHA](anexo-1/dinamarca-espanha.md)
 
@@ -478,24 +474,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0001)) JO L 166 de 30.4.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/3003a812-7b7a-41d6-abda-471d284ffc8b.0015.02/DOC_1#src.E0001)) JO L 373 de 31.12.1991, p. 4.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0002)) JO C 324 de 30.12.2006, p. 59.
+> ([^2^](http://publications.europa.eu/resource/cellar/3003a812-7b7a-41d6-abda-471d284ffc8b.0015.02/DOC_1#src.E0002)) JO L 124 de 20.5.2003, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 9 de Julho de 2008 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 17 de Dezembro de 2008 (JO C 38 E de 17.2.2009, p. 26) e posição do Parlamento Europeu de 22 de Abril de 2009. Decisão do Conselho de 27 de Julho de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/3003a812-7b7a-41d6-abda-471d284ffc8b.0015.02/DOC_1#src.E0003)) JO L 160 de 20.6.1985, p. 7.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0004)) JO L 150 de 10.6.2008, p. 28.
+> ([^4^](http://publications.europa.eu/resource/cellar/3003a812-7b7a-41d6-abda-471d284ffc8b.0015.02/DOC_1#src.E0004)) JO L 1 de 3.1.1994, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0005)) JO L 74 de 27.3.1972, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/3003a812-7b7a-41d6-abda-471d284ffc8b.0015.02/DOC_1#src.E0005)) JO L 114 de 30.4.2002, p. 6.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0006)) JO L 373 de 31.12.1991, p. 4.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0007)) JO L 124 de 20.5.2003, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0008)) JO L 160 de 20.6.1985, p. 7.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0009)) JO L 1 de 3.1.1994, p. 1.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0010)) JO L 114 de 30.4.2002, p. 6.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/efcad437-188a-4ca6-967c-36d3058ad7a9.0015.02/DOC_1#src.E0011)) JO L 209 de 25.7.1998, p. 46.
+> ([^6^](http://publications.europa.eu/resource/cellar/3003a812-7b7a-41d6-abda-471d284ffc8b.0015.02/DOC_1#src.E0006)) JO L 209 de 25.7.1998, p. 46.
