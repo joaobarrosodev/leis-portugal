@@ -1,10 +1,10 @@
 ###### Artigo 10.º — Graduação profissional
 
-1 - A graduação profissional do docente, a que se refere o n.º 2 do artigo anterior, corresponde à soma da classificação profissional obtida no curso que o habilita para a docência, calculada de acordo com a legislação em vigor à data da sua conclusão, com as parcelas N x 1 valor e n x 0,5 valores, em que:
+1 - A graduação profissional do docente, a que se refere o n.º 2 do artigo anterior, corresponde à soma da classificação profissional obtida no curso que o habilita para a docência no grupo de recrutamento a que é opositor e com o qual se candidata, calculada de acordo com a legislação em vigor à data da sua conclusão, com as parcelas N x 1 valor e n x 0,5 valores, em que:
 
-a) N é o quociente, arredondado por excesso à milésima mais próxima, da divisão por 365 dias do número de dias de serviço docente oficial ou equiparado avaliado com a menção qualitativa mínima de Bom, contado a partir do dia 1 de setembro do ano civil em que o docente obteve qualificação profissional para a docência, até ao termo do ano escolar imediatamente anterior à data de cálculo;
+a) N é o quociente, arredondado por excesso à milésima mais próxima, da divisão por trezentos e sessenta e cinco dias do número de dias de serviço docente oficial ou equiparado avaliado com a menção qualitativa mínima de Regular, contado a partir do dia 1 de setembro do ano civil em que o docente concluiu o curso que lhe confere habilitação profissional para a docência no grupo de recrutamento a que é opositor e com o qual se candidata, até ao termo do ano escolar imediatamente anterior ao da data de abertura do concurso;
 
-b) n é o quociente, arredondado por excesso à milésima mais próxima, da divisão por 365 dias do número de dias de serviço docente oficial ou equiparado, prestado com a menção qualitativa mínima de Bom, anteriormente à obtenção de qualificação profissional para a docência e até ao termo do ano escolar imediatamente anterior à data de cálculo.
+b) n é o quociente, arredondado por excesso à milésima mais próxima, da divisão por trezentos e sessenta e cinco dias do número de dias de serviço docente oficial ou equiparado, prestado com a menção qualitativa mínima de Regular, anteriormente à conclusão do curso que lhe confere habilitação profissional para a docência no grupo de recrutamento a que é opositor e com o qual se candidata, até ao termo do ano escolar imediatamente anterior ao da data de abertura do concurso.
 
 2 - Dentro de cada uma das prioridades referidas no artigo 9.º os candidatos são ordenados por ordem decrescente da sua graduação profissional.
 
@@ -21,3 +21,17 @@ c) Candidatos com mais idade.
 5 - Para os educadores de infância e professores do 1.º ciclo do ensino básico é ainda considerado para efeitos de graduação profissional o tempo de frequência, com aproveitamento, respetivamente, do curso de promoção a educador de infância e dos cursos geral e especial das escolas de magistério primário.
 
 6 - O tempo de serviço referido no Decreto-Lei n.º 169/85, de 20 de maio, alterado pelo Decreto-Lei n.º 17/88, de 21 de janeiro, é considerado como serviço docente oficial, para efeitos de concurso previsto neste Regulamento.
+
+7 - Para efeitos de contagem do tempo de serviço a que se refere a alínea f) do n.º 2 do artigo 7.º, são consideradas como tempo de serviço as ausências elencadas no n.º 2 do artigo 247.º do Estatuto da Carreira Docente.
+
+8 - Sem prejuízo do disposto no n.º 1, para os candidatos aos grupos de recrutamento de Educação Especial releva, para efeitos do cálculo da graduação profissional, consoante opção dos mesmos, o curso de formação inicial para a docência ou o curso de qualificação especializada.
+
+9 - Para efeitos de colocação em regime de contrato a termo resolutivo, com exceção dos remuneratórios, considera-se horário anual aquele que corresponde ao intervalo entre, pelo menos, o último dia estabelecido pelo calendário escolar para o início das atividades letivas e 31 de agosto do mesmo ano escolar.
+
+10 - Para efeitos de contagem do tempo de serviço docente a que se referem as alíneas a) e b) do n.º 1, os anos escolares integrados no decurso do período avaliativo a decorrer consideram-se avaliados com a menção obtida no processo de avaliação imediatamente anterior.
+
+11 - Aos docentes que se mantiverem em exercício de funções no mesmo quadro de escola por mais de um ano escolar, na primeira candidatura ao concurso interno de provimento para transição de lugar de quadro, acresce, à graduação profissional calculada de acordo com o n.º 1, 0,5 valores por cada ano escolar de serviço docente efetivamente prestado, até ao máximo de três valores, nas unidades orgânicas e nos termos que, para o efeito, vierem a ser fixados por portaria do membro do Governo Regional competente em matéria de educação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto Legislativo Regional n.º 2/2013/A - Diário da República n.º 78/2013, Série I de 2013-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2013-260390), produz efeitos a partir de 2013-01-01

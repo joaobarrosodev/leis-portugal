@@ -4,7 +4,7 @@
 
 2 - Podem também candidatar-se indivíduos portadores de habilitação própria, sem prejuízo do disposto no número seguinte.
 
-3 - Condicionado à disponibilidade de meios humanos e materiais para garantia do processo de profissionalização em exercício, nos termos estabelecidos no artigo 122.º do Estatuto da Carreira Docente, e com o objetivo de satisfazer necessidades de grupos carenciados, podem ser fixados por portaria do membro do Governo Regional competente em matéria de educação contingentes de lugares nos quadros, a serem preenchidos por indivíduos portadores de habilitação própria, nos termos da lei em vigor.
+3 - Com o objetivo de satisfazer necessidades de grupos carenciados, podem ser fixados, por portaria do membro do Governo Regional competente em matéria de educação, contingentes de lugares nos quadros, a serem preenchidos por indivíduos portadores de habilitação própria, nos termos da lei em vigor.
 
 4 - Os candidatos ao procedimento concursal externo de provimento devem preencher os requisitos gerais e específicos constantes do artigo 39.º do Estatuto da Carreira Docente.
 
@@ -13,3 +13,5 @@
 6 - Para efeitos do número anterior, o diretor regional competente em matéria de educação nomeia um júri composto por três docentes de língua portuguesa, com vínculo definitivo em quadro de escola e com pelo menos cinco anos de serviço, aos quais compete a elaboração e condução da respetiva prova.
 
 7 - Estão dispensados da realização da prova a que se referem os números anteriores os candidatos que comprovem ter pelo menos cinco anos de serviço prestado em estabelecimento de educação ou ensino, de qualquer grau ou nível, da rede pública portuguesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12

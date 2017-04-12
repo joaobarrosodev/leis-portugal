@@ -9,3 +9,5 @@
 4 - Os docentes referidos no número anterior podem, por interesse da administração regional, manter-se em exercício de funções docentes no horário letivo que lhes fora distribuído, até final do ano escolar, com vencimento correspondente àquele número de horas e na qualidade de docente contratado portador de habilitação própria.
 
 5 - Para efeitos do número anterior, o docente celebra o respetivo contrato a termo resolutivo.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12

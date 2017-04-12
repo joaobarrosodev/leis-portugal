@@ -6,6 +6,8 @@
 
 3 - Cada concorrente pode indicar, de entre as suas preferências, as unidades orgânicas e os estabelecimentos de educação e de ensino em que pretende ser colocado, independentemente dos lugares vagos.
 
-4 - Os candidatos à contratação que pretendam ser colocados em horários incompletos ou em regime de substituição temporária devem manifestar tais preferências aquando da respetiva candidatura.
+4 - Os candidatos ao procedimento concursal para contratação a termo resolutivo que pretendam ser colocados em horários incompletos ou em regime de substituição temporária devem manifestar tais preferências por unidade orgânica, aquando da respetiva candidatura.
 
 5 - Consideram-se nulos os contratos que não obedecerem ao estabelecido no presente Regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12

@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DE CONCURSO DO PESSOAL DOCENTE DA EDUCAÇÃO PRÉ -ESCOLAR E ENSINOS BÁSICO E SECUNDÁRIO
 
 ### Capítulo I — Disposições gerais
@@ -68,7 +70,7 @@
 
 [Artigo 24.º — Oferta de emprego centralizada](anexo/artigo-0024.md)
 
-[Artigo 25.º — Contratos de escola](anexo/artigo-0025.md)
+[Artigo 25.º — Oferta de escola](anexo/artigo-0025.md)
 
 ### Capítulo III — Disposições finais e transitórias
 

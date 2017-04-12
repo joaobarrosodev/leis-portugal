@@ -1,5 +1,7 @@
 ###### Artigo 26.º — Docentes requisitados
 
-1 - Para que um docente possa beneficiar de mobilidade na forma de requisição tem de cumprir, obrigatoriamente, no quadro onde obteve colocação com nomeação definitiva, esse ano escolar e o subsequente.
+1 - Para que um docente colocado no concurso externo possa beneficiar de mobilidade na forma de requisição tem de cumprir, obrigatoriamente, no quadro onde obteve colocação com vínculo definitivo, esse ano escolar e o subsequente.
 
-2 - O incumprimento do disposto no número anterior determina a exoneração do lugar do quadro em que se encontra provido ou a cessação de contrato por tempo indeterminado.
+2 - O incumprimento do disposto no número anterior determina a cessação de contrato por tempo indeterminado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12
