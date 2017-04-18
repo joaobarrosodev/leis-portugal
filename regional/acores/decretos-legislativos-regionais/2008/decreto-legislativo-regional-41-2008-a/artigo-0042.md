@@ -1,6 +1,6 @@
 ###### Artigo 42.º — Requisitos funcionais para avaliação
 
-1 - No caso de trabalhador que, no ano civil anterior ao da realização do ciclo avaliativo, tenha constituído relação jurídica de emprego público há menos de seis meses, o desempenho relativo a este período é objeto de avaliação conjunta com o do ciclo seguinte.
+1 - No caso de trabalhador que, no ano civil anterior ao da realização do ciclo avaliativo, tenha constituído relação jurídica de emprego público há menos de um ano, o desempenho relativo a este período é objeto de avaliação conjunta com o ciclo seguinte.
 
 2 - No caso de trabalhador que, no biénio anterior, tenha relação jurídica de emprego público com, pelo menos, um ano e o correspondente serviço efetivo, independentemente do serviço onde o tenha prestado, o desempenho é objeto de avaliação nos termos do presente título.
 
@@ -13,5 +13,7 @@
 6 - No caso previsto no número anterior releva, para efeitos da respectiva carreira, a última avaliação atribuída nos termos do presente diploma ou das suas adaptações.
 
 7 - Se no caso previsto no n.º 5 o titular da relação jurídica de emprego público não tiver avaliação que releve nos termos do número anterior ou se pretender a sua alteração, requer avaliação do biénio, feita pelo conselho coordenador da avaliação, mediante proposta de avaliador especificamente nomeado pelo dirigente máximo do serviço.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 3/2017/A - Diário da República n.º 74/2017, Série I de 2017-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649), em vigor a partir de 2017-04-18, produz efeitos a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 26/2015/A - Diário da República n.º 250/2015, Série I de 2015-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281), em vigor a partir de 2015-12-24, produz efeitos a partir de 2015-01-01
