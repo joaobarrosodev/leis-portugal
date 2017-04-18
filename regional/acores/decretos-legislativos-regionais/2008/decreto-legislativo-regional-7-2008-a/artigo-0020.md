@@ -12,9 +12,11 @@
 
 6 - O disposto no número anterior bem como as disposições regulamentares associadas mantêm-se em vigor até à data do início da produção de efeitos do diploma que aprova o Orçamento da Região Autónoma dos Açores para o ano de 2014.
 
-7 - O regime fixado nos números 3 e 4 tem natureza imperativa, prevalecendo sobre quaisquer outras normas especiais ou excecionais em contrário, não podendo ser afastado ou modificado pelas mesmas, com exceção do que se encontrar estabelecido no diploma do Orçamento da Região Autónoma dos Açores, no respeito pelos princípios desse regime.
+7 - Revogado.
 
 > Nota: [Artigo 2.º, Decreto Legislativo Regional n.º 20/2014/A - Diário da República n.º 210/2014, Série I de 2014-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2014-58661945) Determina que os números 3 e 4 produzem efeitos a partir de 1 de janeiro de 2014.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto Legislativo Regional n.º 3/2017/A - Diário da República n.º 74/2017, Série I de 2017-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649), em vigor a partir de 2017-04-18, produz efeitos a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 20/2014/A - Diário da República n.º 210/2014, Série I de 2014-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2014-58661945), em vigor a partir de 2014-10-31
 
