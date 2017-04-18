@@ -1,6 +1,6 @@
-###### Artigo 8.º — Prova de pensão auferida e prova de residência
+###### Artigo 8.º — Prova de rendimentos auferidos e prova de residência
 
-1 - De Janeiro a Março de cada ano os beneficiários apresentarão nos serviços da segurança social documento que comprove o quantitativo que auferem referente à pensão ou pensões que lhes dá o direito ao complemento regional de pensão, excluindo aquelas que sejam do conhecimento oficioso daquela entidade.
+1 - De janeiro a março de cada ano, os beneficiários, cujos rendimentos de pensão, trabalho ou atividade por conta própria, não sejam obtidos de forma oficiosa, através de troca eletrónica de dados com as entidades detentoras da respetiva informação, apresentam nos serviços de segurança social documento que comprove o quantitativo mensal que auferem.
 
 2 - Os pensionistas referidos no artigo 4.º deverão, na data mencionada no número anterior, fazer prova de possuírem residência permanente na Região.
 
@@ -11,5 +11,7 @@
 5 - Qualquer cidadão que passe à situação de pensionista e reúna as condições para beneficiar do complemento regional de pensão deve apresentar, conjuntamente com o requerimento, nos 90 dias subsequentes, os documentos que comprovem o quantitativo da respectiva pensão e prova de residência, respectivamente, nos termos dos números anteriores.
 
 6 - O requerimento referido no número anterior, bem como os documentos referidos nos n.os 1, 2 e 4, poderão ainda ser apresentados em qualquer momento para além daquele prazo, processando-se, neste caso, o respectivo complemento a partir do mês seguinte à data da sua apresentação.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto Legislativo Regional n.º 3/2017/A - Diário da República n.º 74/2017, Série I de 2017-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649), em vigor a partir de 2017-04-18, produz efeitos a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 22/2007/A - Diário da República n.º 204/2007, Série I de 2007-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2007-629104), em vigor a partir de 2007-10-28, produz efeitos a partir de 2007-01-01

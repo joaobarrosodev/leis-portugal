@@ -22,7 +22,7 @@
 
 [Artigo 7.º — Cabimento orçamental](artigo-0007.md)
 
-[Artigo 8.º — Prova de pensão auferida e prova de residência](artigo-0008.md)
+[Artigo 8.º — Prova de rendimentos auferidos e prova de residência](artigo-0008.md)
 
 ### Capítulo IV — Remuneração complementar regional
 
