@@ -77,3 +77,5 @@
 [Artigo 32.º — Foro competente](artigo-0032.md)
 
 [Artigo 33.º — Disposições transitórias](artigo-0033.md)
+
+[Assinatura](assinatura.md)

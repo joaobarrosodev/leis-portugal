@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-11-21 | Decreto Legislativo Regional n.º 35/2002/A |
+| 2017-04-18 | Decreto Legislativo Regional n.º 3/2017/A |
