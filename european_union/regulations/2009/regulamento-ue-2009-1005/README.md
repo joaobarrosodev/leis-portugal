@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-10-31 | Regulamento (CE) n. o 1005/2009 do Parlamento Europeu e do Conselho, de 16 de Setembro de 2009 |
 | 2010-09-08 | REGULAMENTO (UE) N. o 744/2010 |
 | 2013-11-25 | REGULAMENTO (UE) N. o 1087/2013 e mais 1 ato |
+| 2017-04-19 | REGULAMENTO (UE) 2017/605 DA COMISSÃO de 29 de março de 2017 |

@@ -8,7 +8,7 @@ Para efeitos do presente anexo, entende-se por:
 
 a) assinatura do contrato de aquisição ou de desenvolvimento;
 
-b) apresentação do pedido de aprovação ou certificação do tipo à autoridade reguladora competente.
+b) apresentação do pedido de aprovação ou certificação do tipo à autoridade reguladora competente. [**►M4**](http://publications.europa.eu/resource/celex/32017R0605) No que respeita às aeronaves, a apresentação de um pedido de certificação do tipo refere-se à apresentação de um pedido de certificação do tipo para uma aeronave nova.**◄**
 
 3) «Instalação nova», instalação relativamente à qual não se havia procedido, à data de interdição, a nenhuma das seguintes operações:
 

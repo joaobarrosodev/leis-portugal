@@ -1,6 +1,6 @@
 ### SUBSTÂNCIAS REGULAMENTADAS
 
-| Grupo | Substância | Potencial de empobrecimento do ozono [(^1^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0019) |  |  |
+| Grupo | Substância | Potencial de empobrecimento do ozono [(^1^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0001) |  |  |
 | --- | --- | --- | --- | --- |
 | Grupo I | CFCl3 | CFC-11 | Triclorofluorometano | 1,0 |
 | CF2Cl2 | CFC-12 | Diclorodifluorometano | 1,0 |  |
@@ -21,7 +21,7 @@
 | CF3Br | halon-1301 | Bromotrifluorometano | 10,0 |  |
 | C2F4Br2 | halon-2402 | Dibromotetrafluoroetano | 6,0 |  |
 | Grupo IV | CCl4 | CTC | Tetraclorometano (Tetracloreto de carbono) | 1,1 |
-| Grupo V | C2H3Cl3 [(^2^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0020) | 1,1,1-TCA | 1,1,1-Tricloroetano (metilclorofórmio) | 0,1 |
+| Grupo V | C2H3Cl3 [(^2^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0002) | 1,1,1-TCA | 1,1,1-Tricloroetano (metilclorofórmio) | 0,1 |
 | Grupo VI | CH3Br | Brometo de metilo | Bromometano | 0,6 |
 | Grupo VII | CHFBr2 | HBFC-21 B2 | Dibromofluorometano | 1,00 |
 | CHF2Br | HBFC-22 B1 | Bromodifluorometano | 0,74 |  |
@@ -57,28 +57,28 @@
 | C3H5FBr2 | HBFC-261 B2 | Dibromofluoropropane | 0,4 |  |
 | C3H5F2Br | HBFC-262 B1 | Bromodifluoropropane | 0,8 |  |
 | C3H6FBr | HBFC-271 B1 | Bromofluoropropane | 0,7 |  |
-| Grupo VIII | CHFCl2 | HCFC-21 [(^3^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0021) | Diclorofluorometano | 0,040 |
-| CHF2Cl | HCFC-22 [(^3^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0021) | Clorodifluorometano | 0,055 |  |
+| Grupo VIII | CHFCl2 | HCFC-21 [(^3^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0003) | Diclorofluorometano | 0,040 |
+| CHF2Cl | HCFC-22 [(^3^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0003) | Clorodifluorometano | 0,055 |  |
 | CH2FCl | HCFC-31 | Clorofluorometano | 0,020 |  |
 | C2HFCl4 | HCFC-121 | Tetraclorofluoroetano | 0,040 |  |
 | C2HF2Cl3 | HCFC-122 | Triclorodifluoroetano | 0,080 |  |
-| C2HF3Cl2 | HCFC-123 [(^3^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0021) | Diclorotrifluoroetano | 0,020 |  |
-| C2HF4Cl | HCFC-124 [(^3^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0021) | Clorotetrafluoroetano | 0,022 |  |
+| C2HF3Cl2 | HCFC-123 [(^3^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0003) | Diclorotrifluoroetano | 0,020 |  |
+| C2HF4Cl | HCFC-124 [(^3^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0003) | Clorotetrafluoroetano | 0,022 |  |
 | C2H2FCl3 | HCFC-131 | Triclorofluoroetano | 0,050 |  |
 | C2H2F2Cl2 | HCFC-132 | Diclorodifluoroetano | 0,050 |  |
 | C2H2F3Cl | HCFC-133 | Clorotrifluoroetano | 0,060 |  |
 | C2H3FCl2 | HCFC-141 | Diclorofluoroetano | 0,070 |  |
-| CH3CFCl2 | HCFC-141b [(^3^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0021) | 1,1-Dicloro-1-fluoroetano | 0,110 |  |
+| CH3CFCl2 | HCFC-141b [(^3^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0003) | 1,1-Dicloro-1-fluoroetano | 0,110 |  |
 | C2H3F2Cl | HCFC-142 | Clorodifluoroetano | 0,070 |  |
-| CH3CF2Cl | HCFC-142b [(^3^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0021) | 1-Cloro-1,1-difluoroetano | 0,065 |  |
+| CH3CF2Cl | HCFC-142b [(^3^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0003) | 1-Cloro-1,1-difluoroetano | 0,065 |  |
 | C2H4FCl | HCFC-151 | Clorofluoroetano | 0,005 |  |
 | C3HFCl6 | HCFC-221 | Hexaclorofluoropropano | 0,070 |  |
 | C3HF2Cl5 | HCFC-222 | Pentaclorodifluoropropano | 0,090 |  |
 | C3HF3Cl4 | HCFC-223 | Tetraclorotrifluoropropano | 0,080 |  |
 | C3HF4Cl3 | HCFC-224 | Triclorotetrafluoropropano | 0,090 |  |
 | C3HF5Cl2 | HCFC-225 | Dicloropentafluoropropano | 0,070 |  |
-| CF3CF2CHCl2 | HCFC-225ca [(^3^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0021) | 3,3-Dicloro-1,1,1,2,2-pentafluoropropano | 0,025 |  |
-| CF2ClCF2CHClF | HCFC-225cb [(^3^)](http://publications.europa.eu/resource/cellar/8763c086-b40e-11e3-86f9-01aa75ed71a1.0018.03/DOC_1#E0021) | 1,3-Dicloro-1,1,2,2,3-pentafluoropropano | 0,033 |  |
+| CF3CF2CHCl2 | HCFC-225ca [(^3^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0003) | 3,3-Dicloro-1,1,1,2,2-pentafluoropropano | 0,025 |  |
+| CF2ClCF2CHClF | HCFC-225cb [(^3^)](http://publications.europa.eu/resource/cellar/66ab92a5-9067-462b-a774-8b390875ad3c.0015.02/DOC_1#E0003) | 1,3-Dicloro-1,1,2,2,3-pentafluoropropano | 0,033 |  |
 | C3HF6Cl | HCFC-226 | Clorohexafluoropropano | 0,100 |  |
 | C3H2FCl5 | HCFC-231 | Pentaclorodifluoropropano | 0,090 |  |
 | C3H2F2Cl4 | HCFC-232 | Tetraclorotrifluoropropano | 0,100 |  |
