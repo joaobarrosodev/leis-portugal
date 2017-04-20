@@ -20,14 +20,10 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/0b6f8bdf-c46c-423f-8269-723724114d7e.0016.03/DOC_1#ntc1-L_2005253PT.01002201-E0001) Parecer emitido em 7 de Junho de 2005 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/018e9453-5ff0-4297-8e0d-92b4bfa04113.0015.02/DOC_1#src.E0001)) Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativa à luta contra o terrorismo e que substitui a Decisão-Quadro 2002/475/JAI do Conselho e altera a Decisão 2005/671/JAI do Conselho (JO L 88 de 31.3.2017, p. 6).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/0b6f8bdf-c46c-423f-8269-723724114d7e.0016.03/DOC_1#ntc2-L_2005253PT.01002201-E0002) [JO L 16 de 22.1.2003, p. 68](http://publications.europa.eu/resource/oj/JOL_2003_016_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/018e9453-5ff0-4297-8e0d-92b4bfa04113.0015.02/DOC_1#src.E0002)) JO C 316 de 27.11.1995, p. 2. Convenção com a última redacção que lhe foi dada pelo Protocolo de 27 de Novembro de 2003 (JO C 2 de 6.1.2004, p. 3).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/0b6f8bdf-c46c-423f-8269-723724114d7e.0016.03/DOC_1#ntc3-L_2005253PT.01002201-E0003) [JO L 164 de 22.6.2002, p. 3](http://publications.europa.eu/resource/oj/JOL_2002_164_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/018e9453-5ff0-4297-8e0d-92b4bfa04113.0015.02/DOC_1#src.E0003)) JO L 63 de 6.3.2002, p. 1. Decisão alterada pela Decisão 2003/659/JAI do Conselho (JO L 245 de 29.9.2003, p. 44).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/0b6f8bdf-c46c-423f-8269-723724114d7e.0016.03/DOC_1#ntc4-L_2005253PT.01002201-E0004) [JO C 316 de 27.11.1995, p. 2](http://publications.europa.eu/resource/oj/JOC_1995_316_R_TOC). Convenção com a última redacção que lhe foi dada pelo Protocolo de 27 de Novembro de 2003 ([JO C 2 de 6.1.2004, p. 3](http://publications.europa.eu/resource/oj/JOC_2004_002_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/0b6f8bdf-c46c-423f-8269-723724114d7e.0016.03/DOC_1#ntc5-L_2005253PT.01002201-E0005) [JO L 63 de 6.3.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_063_R_TOC). Decisão alterada pela Decisão 2003/659/JAI do Conselho ([JO L 245 de 29.9.2003, p. 44](http://publications.europa.eu/resource/oj/JOL_2003_245_R_TOC)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/0b6f8bdf-c46c-423f-8269-723724114d7e.0016.03/DOC_1#ntc6-L_2005253PT.01002201-E0006) [JO L 344 de 28.12.2001, p. 93](http://publications.europa.eu/resource/oj/JOL_2001_344_R_TOC). Posição Comum com a última redacção que lhe foi dada pela Posição Comum 2005/220/PESC do Conselho ([JO L 69 de 16.3.2005, p. 59](http://publications.europa.eu/resource/oj/JOL_2005_069_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/018e9453-5ff0-4297-8e0d-92b4bfa04113.0015.02/DOC_1#src.E0004)) JO L 344 de 28.12.2001, p. 93. Posição Comum com a última redacção que lhe foi dada pela Posição Comum 2005/220/PESC do Conselho (JO L 69 de 16.3.2005, p. 59).
