@@ -2,7 +2,7 @@
 
 1 - Os critérios de elegibilidade dos projetos são os seguintes:
 
-a) Ter data de candidatura anterior à data de início dos trabalhos, não podendo incluir despesas anteriores à data da candidatura, à exceção dos adiantamentos para sinalização, relacionados com o projeto, até ao valor de 50 % do custo de cada aquisição e das despesas relativas aos estudos, desde que realizados há menos de um ano;
+a) Ter data de candidatura anterior à data de início dos trabalhos, conforme definição prevista na alínea uu) do artigo 2.º;
 
 b) Demonstrar que se encontram asseguradas as fontes de financiamento da parcela de investimento total não coberta pelo financiamento público, através de:
 
@@ -35,3 +35,5 @@ k) Não se constituir como passível de enquadramento nas regras de auxílios es
 a) Identificar o beneficiário líder;
 
 b) Apresentar um protocolo que explicite o âmbito da copromoção com a identificação dos diversos parceiros, as funções e atividades de cada um, a orçamentação associada a cada intervenção, bem como os mecanismos de articulação, acompanhamento e avaliação previstos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 142/2017 - Diário da República n.º 78/2017, Série I de 2017-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/142-2017-106901298), em vigor a partir de 2017-04-21

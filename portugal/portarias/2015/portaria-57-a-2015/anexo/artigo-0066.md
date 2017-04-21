@@ -2,7 +2,7 @@
 
 1- Os critérios de elegibilidade dos projetos, com exceção do vale I&D, são os seguintes:
 
-a) Ter data de candidatura anterior à data de início dos trabalhos, não podendo incluir despesas anteriores à data da candidatura, à exceção dos adiantamentos para sinalização, relacionados com o projeto, até ao valor de 50% do custo de cada aquisição, e das despesas relativas aos estudos de viabilidade, desde que realizados há menos de um ano;
+a) Ter data de candidatura anterior à data de início dos trabalhos, conforme definição prevista na alínea uu) do artigo 2.º;
 
 b) Inserir-se nos domínios prioritários da estratégia de investigação e inovação para uma especialização inteligente;
 
@@ -93,3 +93,5 @@ h) Corresponder a uma aquisição dos serviços a uma entidade registada enquant
 8- Para além dos critérios referidos nos números anteriores, quando o projeto se inserir numa nova atividade económica o beneficiário tem de demonstrar que o projeto visa expandir o âmbito de atividade económica da empresa.
 
 9- Os projetos desenvolvidos em copromoção podem integrar parceiros, nacionais ou estrangeiros, que não se constituam como beneficiários não podendo estes beneficiar de qualquer incentivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 142/2017 - Diário da República n.º 78/2017, Série I de 2017-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/142-2017-106901298), em vigor a partir de 2017-04-21

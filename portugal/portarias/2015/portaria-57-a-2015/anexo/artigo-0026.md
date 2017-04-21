@@ -2,7 +2,7 @@
 
 1- Os critérios de elegibilidade dos projetos para as áreas inovação produtiva Não PME e PME e empreendedorismo qualificado e criativo, com exceção dos vales empreendedorismo, são os seguintes:
 
-a) Ter data de candidatura anterior à data de início dos trabalhos, não podendo incluir despesas anteriores à data da candidatura, à exceção dos adiantamentos para sinalização, relacionados com o projeto, até ao valor de 50% do custo de cada aquisição e das despesas relativas aos estudos de viabilidade, desde que realizados há menos de um ano;
+a) Ter data de candidatura anterior à data de início dos trabalhos, conforme definição prevista na alínea uu) do artigo 2.º;
 
 b) Ser sustentado por uma análise estratégica da empresa que identifique as áreas de competitividade críticas para o negócio em que se insere, diagnostique a situação da empresa nestas áreas críticas e fundamente as opções de investimento consideradas na candidatura;
 
@@ -61,3 +61,5 @@ f) Demonstrar a natureza incremental e não recorrente da atividade contratada;
 g) Corresponder a uma aquisição dos serviços a uma entidade registada enquanto entidade acreditada, nos termos definidos no artigo 17.º, e evidenciar que no âmbito da aquisição do serviço foi efetuada a consulta a pelo menos duas das entidades acreditadas no domínio de intervenção selecionado, quando as houver.
 
 7- Os avisos para apresentação de candidatura definem os limiares mínimos de investimento para cada tipologia de projeto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 142/2017 - Diário da República n.º 78/2017, Série I de 2017-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/142-2017-106901298), em vigor a partir de 2017-04-21

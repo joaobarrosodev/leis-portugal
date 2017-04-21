@@ -2,7 +2,7 @@
 
 1- Os critérios de elegibilidade dos projetos para as áreas da qualificação das PME e internacionalização das PME, com exceção dos vales internacionalização e inovação, são os seguintes:
 
-a) Ter data de candidatura anterior à data de início dos trabalhos, não podendo incluir despesas anteriores à data da candidatura, à exceção dos adiantamentos para sinalização, relacionados com o projeto, até ao valor de 50% do custo de cada aquisição e das despesas relativas aos estudos de viabilidade, desde que realizados há menos de um ano;
+a) Ter data de candidatura anterior à data de início dos trabalhos, conforme definição prevista na alínea uu) do artigo 2.º;
 
 b) No caso da modalidade de candidatura projeto individual, ser sustentado por uma análise estratégica da empresa que identifique as áreas de competitividade críticas para o negócio em que se insere, diagnostique a situação da empresa nestas áreas críticas e fundamente as opções de investimento consideradas na candidatura, as quais devem estar devidamente enquadradas numa proposta financeira sustentável do negócio desenvolvido pela empresa;
 
@@ -47,5 +47,7 @@ e) Identificar de forma clara, objetiva e prática, o problema a solucionar e de
 f) Demonstrar a natureza incremental e não recorrente da atividade contratada;
 
 g) Corresponder a uma aquisição de serviços a entidade registada enquanto entidades acreditadas, nos termos definidos no artigo 17.º, e evidenciar que no âmbito da aquisição do serviço foi efetuada a consulta a pelo menos duas das entidades acreditadas no domínio de intervenção selecionado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 142/2017 - Diário da República n.º 78/2017, Série I de 2017-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/142-2017-106901298), em vigor a partir de 2017-04-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 211-A/2016 - Diário da República n.º 147/2016, 1º Suplemento, Série I de 2016-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/211-a-2016-75082097), em vigor a partir de 2016-08-03, produz efeitos a partir de 2015-03-04
