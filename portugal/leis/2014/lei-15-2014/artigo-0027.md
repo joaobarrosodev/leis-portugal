@@ -1,6 +1,6 @@
 ###### Artigo 27.º — Informação ao utente
 
-De forma a garantir o direito do utente à informação, previsto no artigo 25.º da presente lei, os estabelecimentos do SNS e do sector convencionado são obrigados a:
+1 - De forma a garantir o direito do utente à informação, previsto no artigo 25.º da presente lei, os estabelecimentos do SNS e do sector convencionado são obrigados a:
 
 a) Afixar em locais de fácil acesso e consulta pelo utente a informação atualizada relativa aos tempos máximos de resposta garantidos por patologia ou grupos de patologias, para os diversos tipos de prestações;
 
@@ -13,3 +13,9 @@ d) Informar o utente, sempre que a capacidade de resposta dos estabelecimentos d
 e) Manter disponível no seu sítio da Internet informação atualizada sobre os tempos máximos de resposta garantidos nas diversas modalidades de prestação de cuidados;
 
 f) Publicar e divulgar, até 31 de março de cada ano, um relatório circunstanciado sobre o acesso aos cuidados que prestam, os quais serão auditados, aleatória e anualmente, pela Inspeção-Geral das Atividades em Saúde.
+
+2 - O membro do Governo responsável pela área da saúde promove o desenvolvimento e a manutenção de um sítio da Internet onde se procede à divulgação atempada e transparente de informação relativa ao desempenho assistencial das instituições e estabelecimentos do Serviço Nacional de Saúde (SNS), assim como ao grau de cumprimento dos tempos máximos de resposta garantidos a nível nacional nas diversas modalidades de prestação de cuidados de saúde programados e não programados, de forma a qualificar as escolhas e o livre acesso e circulação dos utentes no SNS.
+
+3 - Para efeitos do disposto no número anterior, procede-se ao tratamento agregado, e de forma totalmente anonimizada, da informação sobre desempenho assistencial, como sejam o número de atos praticados e a respetiva tipologia, bem como sobre os tempos médios de resposta relativos a esses atos, já registada nas várias aplicações informáticas em uso no SNS, no estrito respeito pelas condições de confidencialidade e proteção de dados previstas na Lei de Proteção de Dados Pessoais, aprovada pela Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2017 - Diário da República n.º 78/2017, Série I de 2017-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2017-106901297), em vigor a partir de 2017-04-21

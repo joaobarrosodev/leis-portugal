@@ -14,6 +14,8 @@
 
 [Artigo 4.º — Adequação da prestação dos cuidados de saúde](artigo-0004.md)
 
+[Artigo 4.º-A — Atendimento](artigo-0004-a.md)
+
 [Artigo 5.º — Dados pessoais e proteção da vida privada](artigo-0005.md)
 
 [Artigo 6.º — Sigilo](artigo-0006.md)
@@ -72,6 +74,8 @@
 
 [Artigo 27.º — Informação ao utente](artigo-0027.md)
 
+[Artigo 27.º-A — Sistema Integrado de Gestão do Acesso](artigo-0027-a.md)
+
 [Artigo 28.º — Reclamação](artigo-0028.md)
 
 [Artigo 29.º — Regime sancionatório](artigo-0029.md)
@@ -85,3 +89,5 @@
 [Artigo 32.º — Adaptação dos estabelecimentos públicos de saúde ao direito de acompanhamento da mulher grávida](artigo-0032.md)
 
 [Artigo 33.º — Norma revogatória e produção de efeitos](artigo-0033.md)
+
+[Assinatura](assinatura.md)
