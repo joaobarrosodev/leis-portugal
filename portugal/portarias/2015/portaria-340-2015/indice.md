@@ -36,11 +36,15 @@
 
 [Artigo 11.º — Serviços assegurados pela ECSCP](artigo-0011.md)
 
-#### Secção V — Referenciação e transferência dos utentes na RNCP
+#### Secção V — Referenciação, admissão e prorrogação, mobilidade e alta dos utentes
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 75/2017 - Diário da República n.º 38/2017, Série I de 2017-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/75-2017-106509197), em vigor a partir de 2017-04-23
 
 [Artigo 12.º — Referenciação de utentes na RNCP](artigo-0012.md)
 
 [Artigo 13.º — Referenciação de utentes da RNCP para a RNCCI](artigo-0013.md)
+
+[Artigo 13.º-A — Prorrogação, mobilidade e alta dos utentes das UCP-RNCCI](artigo-0013-a.md)
 
 #### Secção VI — Condições de instalação das unidades da RNCP
 
