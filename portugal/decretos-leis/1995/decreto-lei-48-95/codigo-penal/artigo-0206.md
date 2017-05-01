@@ -1,9 +1,11 @@
 ###### Artigo 206.º — Restituição ou reparação
 
-1 - Nos casos previstos nas alíneas a), b) e e) do n.º 1 e na alínea a) do n.º 2 do artigo 204.º e no n.º 4 do artigo 205.º, extingue-se a responsabilidade criminal, mediante a concordância do ofendido e do arguido, sem dano ilegítimo de terceiro, até à publicação da sentença da 1.ª instância, desde que tenha havido restituição da coisa furtada ou ilegitimamente apropriada ou reparação integral dos prejuízos causados.
+1 - Nos casos previstos nas alíneas a), b) e e) do n.º 1, na alínea a) do n.º 2 do artigo 204.º e no n.º 4 do artigo 205.º, extingue-se a responsabilidade criminal, mediante a concordância do ofendido e do arguido, sem dano ilegítimo de terceiro, até à publicação da sentença da 1.ª instância, desde que tenha havido restituição da coisa ou do animal furtados ou ilegitimamente apropriados ou reparação integral dos prejuízos causados.
 
-2 - Se a restituição ou a reparação forem parciais, a pena pode ser especialmente atenuada.
+2 - Quando a coisa ou o animal furtados ou ilegitimamente apropriados forem restituídos, ou tiver lugar a reparação integral do prejuízo causado, sem dano ilegítimo de terceiro, até ao início da audiência de julgamento em 1.ª instância, a pena é especialmente atenuada.
 
 3 - Se a restituição ou a reparação forem parciais, a pena pode ser especialmente atenuada.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 8/2017 - Diário da República n.º 45/2017, Série I de 2017-03-03](https://diariodarepublica.pt/dr/detalhe/lei/8-2017-106549655), em vigor a partir de 2017-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

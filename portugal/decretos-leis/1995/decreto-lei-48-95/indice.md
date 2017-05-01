@@ -606,7 +606,7 @@
 
 [Artigo 208.º — Furto de uso de veículo](codigo-penal/artigo-0208.md)
 
-[Artigo 209.º — Apropriação ilegítima em caso de acessão ou de coisa achada](codigo-penal/artigo-0209.md)
+[Artigo 209.º — Apropriação ilegítima em caso de acessão ou de coisa ou animal achados](codigo-penal/artigo-0209.md)
 
 [Artigo 210.º — Roubo](codigo-penal/artigo-0210.md)
 

@@ -1,6 +1,6 @@
 ###### Artigo 204.º — Furto qualificado
 
-1 - Quem furtar coisa móvel alheia:
+1 - Quem furtar coisa móvel ou animal alheios:
 
 a) De valor elevado;
 
@@ -20,11 +20,11 @@ h) Fazendo da prática de furtos modo de vida; ou
 
 i) Deixando a vítima em difícil situação económica;
 
-é punido com pena de prisão até 5 anos ou com pena de multa até 600 dias.
-
 j) Impedindo ou perturbando, por qualquer forma, a exploração de serviços de comunicações ou de fornecimento ao público de água, luz, energia, calor, óleo, gasolina ou gás;
 
-2 - Quem furtar coisa móvel alheia:
+é punido com pena de prisão até cinco anos ou com pena de multa até 600 dias.
+
+2 - Quem furtar coisa móvel ou animal alheios:
 
 a) De valor consideravelmente elevado;
 
@@ -44,7 +44,9 @@ g) Como membro de bando destinado à prática reiterada de crimes contra o patri
 
 3 - Se na mesma conduta concorrerem mais do que um dos requisitos referidos nos números anteriores, só é considerado para efeito de determinação da pena aplicável o que tiver efeito agravante mais forte, sendo o outro ou outros valorados na medida da pena.
 
-4 - Não há lugar à qualificação se a coisa furtada for de diminuto valor.
+4 - Não há lugar à qualificação se a coisa ou o animal furtados forem de diminuto valor.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 8/2017 - Diário da República n.º 45/2017, Série I de 2017-03-03](https://diariodarepublica.pt/dr/detalhe/lei/8-2017-106549655), em vigor a partir de 2017-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2013-258498), em vigor a partir de 2013-03-23
 

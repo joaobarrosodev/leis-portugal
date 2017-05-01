@@ -38,3 +38,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-08-08 | Lei n.º 81/2015 |
 | 2015-08-31 | Lei n.º 110/2015 |
 | 2016-12-24 | Lei n.º 39/2016 |
+| 2017-05-01 | Lei n.º 8/2017 |
