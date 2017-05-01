@@ -16,6 +16,10 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Anexo I](anexo-i/anexo.md)
+
+[Anexo 2 — Anexo 9-A do Regulamento da CMVM n.º 4/2015, de 26 de janeiro](anexo-2/anexo.md)
+
 ## Anexo 7 — Entidade auditada
 
 [Anexo 9.º-A — Serviços distintos de auditoria](anexo-9-o-a/anexo.md)
