@@ -17,3 +17,5 @@ e) À data da homologação, pelo comandante-geral, do parecer do Conselho Super
 3 - A data de abertura de vaga por incapacidade física ou psíquica de um militar da Guarda é a da homologação, pelo comandante-geral, do parecer da Junta Superior de Saúde.
 
 4 - A data da antiguidade do militar da Guarda a quem seja alterada a colocação na lista de antiguidade do seu posto por efeito da promoção a título excepcional é a do militar do seu quadro que, na nova posição, lhe fique imediatamente a seguir na ordem descendente, salvo se outra data for indicada no diploma que determina a alteração.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

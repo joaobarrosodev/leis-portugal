@@ -19,3 +19,5 @@
 5 - No ordenamento hierárquico ditado pela lista de antiguidade considera-se qualquer militar à esquerda de todos os que são mais antigos do que ele e à direita dos que são considerados mais modernos.
 
 6 - Os militares promovidos ao posto de cabo por habilitação com curso adequado são sempre mais antigos que os militares promovidos ao mesmo posto por antiguidade, no ano em que ocorra a sua promoção.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

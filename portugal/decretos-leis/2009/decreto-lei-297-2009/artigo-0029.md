@@ -23,3 +23,5 @@ c) Categoria profissional de guardas, que compreende os postos de cabo-mor, cabo
 4 - Os alunos dos cursos de formação de oficiais podem ter as graduações e correspondentes honras militares constantes de legislação própria.
 
 5 - O candidato a militar da Guarda, enquanto na frequência do curso de formação de guardas, é designado por guarda provisório.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

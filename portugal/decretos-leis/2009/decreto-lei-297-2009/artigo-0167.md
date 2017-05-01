@@ -9,3 +9,5 @@ b) Em caso de obtenção de desempenho relevante em três anos consecutivos, é 
 c) A alteração do posicionamento remuneratório dos militares, de acordo com o regime remuneratório aplicável.
 
 2 - Em caso de obtenção de menção de desempenho inadequado durante dois anos seguidos ou três menções do mesmo teor no período de cinco anos, são desenvolvidos os procedimentos necessários a fim de apurar se existe justificação para a aplicação do disposto no artigo 83.º
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

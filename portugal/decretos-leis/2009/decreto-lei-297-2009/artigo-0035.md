@@ -9,3 +9,5 @@
 4 - O militar transferido por razões de serviço para outro quadro mantém o posto e a antiguidade do quadro de origem e é inscrito na respectiva lista de antiguidade.
 
 5 - Ao militar transferido, a seu pedido, para outro quadro, é atribuída a antiguidade do posto fixado para início da carreira na respectiva categoria, ficando à esquerda de todos os militares desse posto.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

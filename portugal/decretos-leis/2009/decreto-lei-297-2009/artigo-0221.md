@@ -15,3 +15,5 @@ e) Ter as habilitações literárias exigidas;
 f) Ficar aprovado nas provas do concurso de admissão e ser seleccionado para preenchimento dos lugares disponíveis abertos para cada concurso.
 
 2 - Os candidatos admitidos aos cursos de formação são genericamente designados por alunos, têm a condição de militares e ficam, com as necessárias adaptações constantes de legislação própria, sujeitos ao regime geral de deveres e direitos constante no presente Estatuto.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

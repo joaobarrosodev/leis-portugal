@@ -19,3 +19,5 @@ d) A frequência de curso de estabelecimento de ensino superior necessária à o
 3 - Todo o tempo de serviço efectivo prestado na Guarda Nacional Republicana e nas Forças Armadas é aumentado da percentagem de 25 % até 31 de Dezembro de 2005 e da percentagem de 15 % a partir de 1 de Janeiro de 2006, para efeitos do disposto nos artigos 85.º e 93.º, salvo o disposto no n.º 4 do artigo 186.º
 
 4 - O tempo de serviço efectivo prestado na Guarda em situações estipuladas em legislação especial é aumentado da percentagem que seja estabelecida para as Forças Armadas que actuem na mesma área ou teatro de operações, para efeitos de contagem de tempo de serviço militar.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

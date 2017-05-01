@@ -25,3 +25,5 @@ j) Não estarem abrangidos pelo estatuto de objector de consciência;
 k) Tendo cumprido a Lei do Serviço Militar, não ter sido julgados como incapazes para o serviço militar, não terem sido considerados inaptos na respectiva junta de recenseamento, no caso de a ela terem sido submetidos ou, tendo sido julgados incapazes ou inaptos, as causas objectivas entretanto forem sanadas;
 
 l) Não tenham prestado serviço militar nas Forças Armadas, nos regimes de contrato ou voluntariado, como oficiais.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

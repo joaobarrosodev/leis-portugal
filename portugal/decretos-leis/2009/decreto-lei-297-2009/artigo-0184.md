@@ -7,3 +7,5 @@
 3 - O disposto nos números anteriores não é aplicável aos militares na sua primeira colocação após ingresso na Guarda e àqueles que sejam transferidos por motivos disciplinares, nos termos do disposto no n.º 2 do artigo 35.º e na alínea c) do n.º 1 e no n.º 4 do artigo 88.º, ambos do RDGNR.
 
 4 - O militar que usufruir desta licença deve, posteriormente, fazer prova da mudança de residência.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

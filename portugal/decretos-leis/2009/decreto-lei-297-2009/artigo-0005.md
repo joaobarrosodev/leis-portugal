@@ -5,3 +5,5 @@
 2 - As referências feitas no CJM às Forças Armadas ou a outras forças militares consideram-se, para efeitos do mesmo Código, aplicáveis à Guarda Nacional Republicana.
 
 3 - A competência prevista no n.º 2 do artigo 49.º do RMMMCFA é conferida ao comandante-geral da Guarda Nacional Republicana sempre que o agraciado no desempenho da respectiva missão se encontre sob comando operacional da Guarda.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

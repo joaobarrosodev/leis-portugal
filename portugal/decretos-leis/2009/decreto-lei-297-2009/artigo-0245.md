@@ -17,3 +17,5 @@ f) Ter menos de 36 anos de idade em 31 de Dezembro do ano de ingresso no curso;
 g) Possuir, no mínimo, o 12.º ano de escolaridade ou equivalente;
 
 h) Ter obtido aprovação nas provas de admissão.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

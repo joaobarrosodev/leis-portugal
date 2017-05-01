@@ -41,3 +41,5 @@ g) A marcação das férias deve obedecer a um planeamento, aprovado pelo comand
 9 - No caso de acumulação de férias por conveniência de serviço, o militar não pode ser impedido de gozar os dias de férias respeitantes ao ano anterior mais metade dos dias de férias a que tenha direito no ano a que as mesmas se reportam.
 
 10 - O período de férias relevante, em cada ano civil, para efeitos do abono do subsídio respectivo não pode exceder 22 dias úteis.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

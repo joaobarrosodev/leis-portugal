@@ -37,3 +37,5 @@ g) Beneficiar de assistência religiosa;
 h) Ser membro de associação profissional de militares da Guarda.
 
 3 - Não tem direito ao previsto na alínea b) do número anterior o militar a quem tenha sido aplicada pena de separação de serviço ou de dispensa de serviço.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

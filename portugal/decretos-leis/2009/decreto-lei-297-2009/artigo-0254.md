@@ -9,3 +9,5 @@ a) Ao cabo-mor e ao cabo-chefe cabem as funções de adjunto do comandante de po
 b) O cabo habilitado com curso adequado exerce funções de comandante de esquadra, chefe de equipa, de natureza executiva nos comandos, unidades e serviços e outras de natureza equivalente;
 
 c) Ao cabo promovido por antiguidade, guarda principal e ao guarda compete a execução de missões e tarefas próprias do seu posto, quadro e especialidade.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

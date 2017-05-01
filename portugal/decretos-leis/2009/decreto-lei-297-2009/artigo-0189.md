@@ -25,3 +25,5 @@ b) Em estado de sítio, guerra ou emergência, ao militar na situação de reser
 8 - O militar não pode estar na situação de licença ilimitada no activo por mais de três anos seguidos ou seis interpolados, após o que, se se mantiver nessa situação, passa à reserva ou, se a ela não tiver direito, cessa o seu vínculo funcional com a Guarda, sendo abatido ao efectivo.
 
 9 - Transita automaticamente para a situação de licença ilimitada o militar da Guarda que complete cinco anos na situação de reserva que a tenha requerido ao abrigo do disposto na alínea b) do n.º 1 do artigo 85.º
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

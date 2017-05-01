@@ -19,3 +19,5 @@ c) Os dias de ausência referidos nas alíneas anteriores não poderão exceder 
 6 - No ano lectivo subsequente àquele em que cessaram os direitos, pode ser novamente concedido ao militar o exercício dos mesmos, não podendo esta situação ocorrer mais de duas vezes.
 
 7 - Para efeitos de aplicação do presente artigo, consideram-se provas de avaliação todas as provas escritas e orais, incluindo exames, bem como a apresentação de trabalhos, quando estes as substituam.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

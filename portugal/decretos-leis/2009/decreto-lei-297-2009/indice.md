@@ -4,7 +4,11 @@
 
 ## Título I — Parte comum
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
@@ -16,11 +20,17 @@
 
 ### Capítulo II — Deveres e direitos
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 #### Secção I — Regime geral
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 5.º — Regime aplicável](artigo-0005.md)
 
 #### Secção II — Deveres
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 6.º — Princípios fundamentais](artigo-0006.md)
 
@@ -46,6 +56,8 @@
 
 #### Secção III — Direitos
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 17.º — Direitos, liberdades e garantias](artigo-0017.md)
 
 [Artigo 18.º — Honras militares](artigo-0018.md)
@@ -69,6 +81,8 @@
 [Artigo 27.º — Outros direitos](artigo-0027.md)
 
 ### Capítulo III — Hierarquia, cargos e funções
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 28.º — Hierarquia](artigo-0028.md)
 
@@ -120,6 +134,8 @@
 
 ### Capítulo IV — Carreiras profissionais
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 52.º — Carreira profissional](artigo-0052.md)
 
 [Artigo 53.º — Princípios](artigo-0053.md)
@@ -135,6 +151,8 @@
 [Artigo 58.º — Recrutamento e mobilidade](artigo-0058.md)
 
 ### Capítulo V — Nomeações e colocações
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 59.º — Princípios](artigo-0059.md)
 
@@ -154,7 +172,11 @@
 
 ### Capítulo VI — Efectivos globais, situações e mapa geral de pessoal militar da Guarda
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 67.º — Efectivos globais](artigo-0067.md)
 
@@ -163,6 +185,8 @@
 [Artigo 69.º — Efectividade de serviço](artigo-0069.md)
 
 #### Secção II — Situações
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 70.º — Situações](artigo-0070.md)
 
@@ -173,6 +197,8 @@
 [Artigo 73.º — Situação de reforma](artigo-0073.md)
 
 ##### Subsecção I — Activo
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 74.º — Situações do activo face à prestação de serviço](artigo-0074.md)
 
@@ -198,6 +224,8 @@
 
 ##### Subsecção II — Reserva
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 85.º — Condições de passagem à reserva](artigo-0085.md)
 
 [Artigo 86.º — Situações especiais de passagem à reserva](artigo-0086.md)
@@ -216,6 +244,8 @@
 
 ##### Subsecção III — Reforma
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 93.º — Condições de passagem à reforma](artigo-0093.md)
 
 [Artigo 94.º — Outras condições de passagem à reforma](artigo-0094.md)
@@ -227,6 +257,8 @@
 [Artigo 97.º — Aceitação em cargo público ou privado](artigo-0097.md)
 
 #### Secção III — Mapa geral de pessoal militar da Guarda
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 98.º — Mapa geral de pessoal militar da Guarda](artigo-0098.md)
 
@@ -255,6 +287,8 @@
 [Artigo 110.º — Contagem de antiguidade no posto](artigo-0110.md)
 
 ### Capítulo VII — Promoções e graduações
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 111.º — Promoções](artigo-0111.md)
 
@@ -324,6 +358,8 @@
 
 ### Capítulo VIII — Ensino e formação
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 144.º — Ensino](artigo-0144.md)
 
 [Artigo 145.º — Formação](artigo-0145.md)
@@ -360,6 +396,8 @@
 
 ### Capítulo IX — Avaliação
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 161.º — Modo e finalidades](artigo-0161.md)
 
 [Artigo 162.º — Princípios fundamentais](artigo-0162.md)
@@ -382,6 +420,8 @@
 
 ### Capítulo X — Aptidão física e psíquica
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 171.º — Apreciação da aptidão física e psíquica](artigo-0171.md)
 
 [Artigo 172.º — Meios de apreciação da aptidão física e psíquica](artigo-0172.md)
@@ -397,6 +437,8 @@
 [Artigo 177.º — Juntas médicas](artigo-0177.md)
 
 ### Capítulo XI — Licenças
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 178.º — Tipos de licenças](artigo-0178.md)
 
@@ -424,6 +466,8 @@
 
 ### Capítulo XII — Reclamações e recursos
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 190.º — Recurso em processo criminal militar](artigo-0190.md)
 
 [Artigo 191.º — Recurso em processo disciplinar](artigo-0191.md)
@@ -444,7 +488,11 @@
 
 ## Título II — Oficiais
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 ### Capítulo I — Quadros e funções
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 199.º — Carta-patente](artigo-0199.md)
 
@@ -454,11 +502,15 @@
 
 ### Capítulo II — Efectivos e situações
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 202.º — Ingresso na categoria](artigo-0202.md)
 
 [Artigo 203.º — Limites de idade](artigo-0203.md)
 
 ### Capítulo III — Promoções e graduações
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 204.º — Modalidades de promoção](artigo-0204.md)
 
@@ -494,6 +546,8 @@
 
 ### Capítulo IV — Formação e instrução
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 220.º — Recrutamento](artigo-0220.md)
 
 [Artigo 221.º — Condições gerais de admissão](artigo-0221.md)
@@ -514,7 +568,11 @@
 
 ## Título III — Sargentos
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 ### Capítulo I — Quadros e funções
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 229.º — Diploma de encarte](artigo-0229.md)
 
@@ -524,11 +582,15 @@
 
 ### Capítulo II — Efectivos e situações
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 232.º — Ingresso na categoria](artigo-0232.md)
 
 [Artigo 233.º — Limites de idade](artigo-0233.md)
 
 ### Capítulo III — Promoções e graduações
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 234.º — Modalidades de promoções](artigo-0234.md)
 
@@ -554,6 +616,8 @@
 
 ### Capítulo IV — Formação e instrução
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 245.º — Condições de admissão ao curso de formação de sargentos](artigo-0245.md)
 
 [Artigo 246.º — Provas de admissão ao curso de formação de sargentos](artigo-0246.md)
@@ -572,7 +636,11 @@
 
 ## Título IV — Guardas
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 ### Capítulo I — Quadros
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 253.º — Armas ou serviços](artigo-0253.md)
 
@@ -580,9 +648,13 @@
 
 ### Capítulo II — Efectivos e situações
 
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
+
 [Artigo 255.º — Ingresso na categoria](artigo-0255.md)
 
 ### Capítulo III — Promoções e graduações
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 256.º — Modalidades de promoção](artigo-0256.md)
 
@@ -605,6 +677,8 @@
 [Artigo 265.º — Promoção a cabo-mor](artigo-0265.md)
 
 ### Capítulo IV — Formação e instrução
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 266.º — Recrutamento](artigo-0266.md)
 
@@ -631,6 +705,8 @@
 [Artigo 277.º — Articulação do curso de promoção a cabo](artigo-0277.md)
 
 ## Título V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
 
 [Artigo 278.º — Transporte e alojamento](artigo-0278.md)
 

@@ -9,3 +9,5 @@ b) Para tenentes-coronéis das armas, ter exercido, como oficial superior, pelo 
 c) Para tenentes-coronéis dos serviços, ter exercido, pelo menos durante dois anos, com boas informações, cargos relacionados com a sua área técnica ou outros considerados de categoria equivalente.
 
 d) Para tenentes-coronéis médicos e médicos veterinários, a obtenção das condições constantes de diploma próprio com boas informações;
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

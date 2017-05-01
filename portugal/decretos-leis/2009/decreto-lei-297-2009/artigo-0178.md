@@ -37,3 +37,5 @@ c) Outras, de natureza específica estabelecidas em normas internas da Guarda, a
 4 - As licenças previstas no n.º 1 são concedidas sem perda de remuneração, bem como as previstas na alínea c) do n.º 2, sempre que o respectivo despacho assim o estabeleça.
 
 5 - Aos militares das Forças Armadas, em serviço na Guarda, não podem ser concedidas as licenças previstas nas alíneas a) e b) do n.º 2.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

@@ -19,3 +19,5 @@ c) Reúna as condições estabelecidas no artigo seguinte para a reforma.
 2 - Transita ainda para a situação de reforma o militar que seja colocado nesta situação nos termos do artigo 83.º do presente Estatuto.
 
 3 - A decisão de passagem à situação de reforma a que se refere o número anterior e a subalínea ii) da alínea a) do n.º 1 é da competência do membro do Governo responsável pela área da administração interna, sob proposta do comandante-geral, ouvido o Conselho de Ética, Deontologia e Disciplina.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

@@ -11,3 +11,5 @@
 5 - O comandante-geral pode, quando o entender conveniente, determinar a elaboração de lista de promoção a vigorar no primeiro ou segundo semestre do ano a que respeitam os lugares disponíveis alterando-se, em conformidade, a data de publicação da lista subsequente.
 
 6 - O disposto nos números anteriores e no artigo anterior não se aplica às promoções a oficial general e de oficial general, que se processam nos termos da LOGNR e do presente Estatuto.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

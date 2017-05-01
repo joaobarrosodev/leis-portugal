@@ -17,3 +17,5 @@ e) O segundo-sargento exerce funções de comando de postos de tipo C, de adjunt
 f) O furriel exerce as funções que lhe forem cometidas, durante a frequência do curso de formação de sargentos, nos termos do regulamento do curso.
 
 3 - Aos sargentos deve ser cometido o desempenho dos vários tipos de funções do seu quadro e posto, de forma a aprofundar as suas competências em cada posto e a sua preparação para o desempenho das funções do posto imediato.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

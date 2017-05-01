@@ -11,3 +11,5 @@ c) Comunicar com os seus superiores imediatos quando detido por autoridade compe
 2 - O militar da Guarda detido mantém-se à ordem do Comando, até ser presente ao juiz de instrução competente.
 
 3 - O cumprimento de medidas e penas de prisão por militar da Guarda é assegurado em instalações próprias ou das Forças Armadas.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01

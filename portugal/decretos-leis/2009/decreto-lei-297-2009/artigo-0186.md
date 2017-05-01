@@ -9,3 +9,5 @@
 4 - A licença para estudos não suspende a contagem do tempo de serviço efectivo, não conferindo, no entanto, os aumentos de tempo previsto no n.º 3 do artigo 109.º
 
 5 - O despacho de concessão da licença para estudos incluirá o local e as funções na Guarda, bem como o período de tempo em que o requerente tem de permanecer nessas funções após a conclusão das acções de formação referidas no n.º 1.
+
+> Revogado pelo/a Artigo 262.º do/a [Decreto-Lei n.º 30/2017 - Diário da República n.º 58/2017, Série I de 2017-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), em vigor a partir de 2017-05-01
