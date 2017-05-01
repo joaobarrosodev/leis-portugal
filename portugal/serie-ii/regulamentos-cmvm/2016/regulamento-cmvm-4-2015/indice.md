@@ -40,7 +40,7 @@
 
 ### Capítulo IV — Comunicação de informação à CMVM através da extranet
 
-[Artigo 11.º — Envio de informação](artigo-0011.md)
+[Artigo 11.º — Remissão](artigo-0011.md)
 
 [Artigo 12.º — Ficheiros ASCII e PDF](artigo-0012.md)
 
@@ -83,6 +83,8 @@
 [Anexo 8 — Relatório de transparência](anexo-8/anexo.md)
 
 [Anexo 9 — Comunicação trimestral dos relatórios emitidos](anexo-9/anexo.md)
+
+[Anexo 9-A — Serviços distintos de auditoria](anexo-9-a/anexo.md)
 
 [Anexo 10 — Informação EIP](anexo-10/anexo.md)
 
