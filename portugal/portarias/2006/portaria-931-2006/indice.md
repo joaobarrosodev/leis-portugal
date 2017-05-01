@@ -2,17 +2,19 @@
 
 [Diploma](preambulo.md)
 
+[Anexo XXXII](anexo-xxxii/anexo.md)
+
 [1.º — Objecto](anexo-xxxii/1.md)
 
 [2.º — Modelos de documentos](anexo-xxxii/2.md)
 
 [3.º — Requerimentos](anexo-xxxii/3.md)
 
-[4.º — Norma transitória](anexo-xxxii/artigo-0004.md)
+[Artigo 4.º — Norma transitória](anexo-xxxii/artigo-0004.md)
 
 [Assinatura](anexo-xxxii/assinatura.md)
 
-[ANEXO I](anexo-anexo-i/anexo.md)
+[Anexo ANEXO I](anexo-anexo-i/anexo.md)
 
 [ANEXO II](anexo-ii/anexo.md)
 
@@ -64,12 +66,12 @@
 
 [ANEXO XXVI](anexo-xxvi/anexo.md)
 
-[ANEXO XXVII](anexo-anexo-xxvii/anexo.md)
+[Anexo ANEXO XXVII](anexo-anexo-xxvii/anexo.md)
 
 [ANEXO XVIII](anexo-xviii-2/anexo.md)
 
-[ANEXO XXIX](anexo-anexo-xxix/anexo.md)
+[Anexo ANEXO XXIX](anexo-anexo-xxix/anexo.md)
 
 [ANEXO XXX](anexo-xxx/anexo.md)
 
-[ANEXO XXXI](anexo-anexo-xxxi/anexo.md)
+[Anexo ANEXO XXXI](anexo-anexo-xxxi/anexo.md)

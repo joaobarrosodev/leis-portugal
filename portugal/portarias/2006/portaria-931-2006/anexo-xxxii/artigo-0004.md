@@ -1,4 +1,4 @@
-###### 4.º — Norma transitória
+###### Artigo 4.º — Norma transitória
 
 1 - Os modelos de alvarás, licenças e outras autorizações que os interessados sejam já titulares são substituídos pelos novos modelos previstos no regulamento aprovado pela presente portaria, aquando da respetiva renovação.
 
