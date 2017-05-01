@@ -2,7 +2,7 @@
 
 Rubrica 2 = R02 (Campo 1): Registo que identifica a pessoa coletiva, tendo no primeiro campo o valor "R02", seguido dos seguintes campos:
 
-Firma (Campo2): Campo de preenchimento obrigatório, que identifica o nome da firma.
+Firma (Campo 2): Campo de preenchimento obrigatório, que identifica o nome da firma.
 
 N.º OROC (Campo 3): Campo de preenchimento obrigatório, que identifica o número de registo na OROC.
 
@@ -158,9 +158,9 @@ Rubrica 10 = R10 (Campo 1): Informação que identifica ROC associados registado
 
 Relação SROC (Campo 2): Campo de preenchimento obrigatório, que identifica a relação SROC, sendo preenchido com um dos seguintes códigos:
 
-T - Trabalhador
+T - Trabalhador (em regime de exclusividade)
 
-P - Prestador de serviços
+P - Prestador de serviços (em regime de exclusividade)
 
 O - Outra relação
 
@@ -174,9 +174,9 @@ Rubrica 11 = R11 (Campo 1): Informação que identifica ROC associados não regi
 
 Relação SROC (Campo 2): Campo de preenchimento obrigatório, que identifica a relação SROC, sendo preenchido com um dos seguintes códigos:
 
-T - Trabalhador
+T - Trabalhador (em regime de exclusividade)
 
-P - Prestador de serviços
+P - Prestador de serviços (em regime de exclusividade)
 
 O - Outra relação
 
@@ -212,14 +212,16 @@ Sítio na internet (Campo 6): Campo que identifica, sempre que exista, o sítio 
 
 Rubrica 13 = R13 (Campo 1): Informação que identifica a rede, tendo no primeiro campo o valor "R13", seguido dos seguintes campos:
 
-Tipo de rede (Campo 2): Campo de preenchimento obrigatório, que identifica o tipo de rede, sendo preenchido com um dos seguintes códigos:
+Tipo de rede (Campo 2): Campo que identifica, sempre que exista, o tipo de rede, sendo preenchido com um dos seguintes códigos:
 
 N - Nacional
 
 I - Internacional
 
-Nome da rede (Campo 3): Campo de preenchimento obrigatório, que identifica o nome da rede.
+Nome da rede (Campo 3): Campo que identifica, sempre que exista, o nome da rede.
 
-Sítio na internet (Campo 4): Campo de preenchimento obrigatório, que identifica o sítio na internet da rede.
+Sítio na internet (Campo 4): Campo que identifica, sempre que exista, o sítio na internet da rede.
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Regulamento da CMVM n.º 2/2017 - Diário da República n.º 64/2017, 2º Suplemento, Série II de 2017-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2017-106804088), em vigor a partir de 2017-05-01

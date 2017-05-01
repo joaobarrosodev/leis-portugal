@@ -4,7 +4,7 @@ Rubrica 2 = R02 (Campo 1): Registo que identifica a pessoa singular, tendo no pr
 
 Nome (Campo 2): Campo de preenchimento obrigatório, que identifica o nome.
 
-Nº OROC (Campo 3): Campo de preenchimento obrigatório, que identifica o número de registo na OROC.
+N.º OROC (Campo 3): Campo de preenchimento obrigatório, que identifica o número de registo na OROC.
 
 NIF (Campo 4): Campo de preenchimento obrigatório, que identifica o número de identificação fiscal.
 
@@ -34,13 +34,13 @@ N.º CMVM (Campo 2): Campo que identifica, sempre que exista, o número de regis
 
 Relação SROC (Campo 3): Campo de preenchimento obrigatório, que identifica a relação com a SROC, sendo preenchido com um dos seguintes códigos:
 
-T - Trabalhador
+T - Trabalhador (em regime de exclusividade)
 
-P - Prestador de serviços
+P - Prestador de serviços (em regime de exclusividade)
 
 S - Sócio
 
-G - Gerente / Administrador
+G - Gerente/Administrador
 
 O - Outra relação
 
@@ -54,13 +54,13 @@ N.º OROC (Campo 2): Campo de preenchimento obrigatório, que identifica o núme
 
 Relação SROC (Campo 3): Campo de preenchimento obrigatório, que identifica a relação com a SROC, sendo preenchido com um dos seguintes códigos:
 
-T - Trabalhador
+T - Trabalhador (em regime de exclusividade)
 
-P - Prestador de serviços
+P - Prestador de serviços (em regime de exclusividade)
 
 S - Sócio
 
-G - Gerente / Administrador
+G - Gerente/Administrador
 
 O - Outra relação
 
@@ -125,3 +125,5 @@ Atividades (Campo 5): Campo que identifica, sempre que existam, as atividades re
 Sítio na internet (Campo 6): Campo que identifica, sempre que exista, o sítio na internet do registo na autoridade competente.
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Regulamento da CMVM n.º 2/2017 - Diário da República n.º 64/2017, 2º Suplemento, Série II de 2017-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2017-106804088), em vigor a partir de 2017-05-01

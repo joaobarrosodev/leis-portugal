@@ -23,3 +23,5 @@ f) Os campos alfanuméricos admitem todos os carateres decimais 32 a 126 do cód
 g) Os campos de tipo data respeitam o formato 'AAAAMMDD', nos termos definidos na Norma ISO 8601, onde 'AAAA' representa o ano, 'MM' o mês e 'DD' o dia;
 
 h) Os campos do tipo País respeitam a ISO 3166 (Alpha-2 code).
+
+> Revogado pelo/a Artigo 6.º do/a [Regulamento da CMVM n.º 2/2017 - Diário da República n.º 64/2017, 2º Suplemento, Série II de 2017-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2017-106804088), em vigor a partir de 2017-05-01

@@ -78,12 +78,20 @@ I - Individual
 
 C - Coletivo
 
-SROC (Campo 3): Campo que identifica, sempre que aplicável, o número OROC da SROC.
+SROC (Campo 3): Campo que identifica, sempre que aplicável, o número de registo na CMVM da SROC.
 
-ROC (Campo 4): Campo que identifica, sempre que aplicável, o número OROC do ROC.
+ROC (Campo 4): Campo de preenchimento obrigatório que identifica, sempre que aplicável, o número de registo na CMVM do ROC.
 
-Data de início SROC (Campo 5): Campo que identifica, sempre que aplicável, a data de início de funções da SROC responsável pela auditoria da EIP.
+ROC representante (Campo 5): Campo de preenchimento obrigatório sempre que seja nomeada uma SROC, que identifica o número de registo na CMVM do ROC representante da SROC na auditoria à EIP.
 
-Data de início ROC (Campo 6): Campo que identifica, sempre que aplicável, a data de início de funções do ROC responsável pela auditoria da EIP.
+Mandato atual (Campo 6): Campo de preenchimento obrigatório que identifica o período do mandato que o auditor está a iniciar.
+
+1.º mandato (Campo 7): Campo de preenchimento obrigatório que identifica o ano do primeiro mandato do auditor, na EIP.
+
+Mandato atual ROC representante (Campo 8): Campo de preenchimento obrigatório sempre que seja nomeada uma SROC, que identifica o período do mandato que o ROC representante da SROC está a iniciar.
+
+1.º mandato ROC representante (Campo 9): Campo de preenchimento obrigatório sempre que seja nomeada uma SROC que identifica o ano do primeiro mandato do ROC representante da SROC, na EIP.
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Regulamento da CMVM n.º 2/2017 - Diário da República n.º 64/2017, 2º Suplemento, Série II de 2017-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2017-106804088), em vigor a partir de 2017-05-01

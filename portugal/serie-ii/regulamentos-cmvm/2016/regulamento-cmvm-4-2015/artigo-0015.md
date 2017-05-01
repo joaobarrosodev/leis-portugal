@@ -15,3 +15,5 @@ c) É recusado, nos restantes casos de violação do número anterior, sendo ger
 4 - Os ficheiros gerados pela extranet previstos nos números anteriores estão disponíveis pelo menos durante 10 dias corridos.
 
 5 - É da responsabilidade do supervisionado confirmar que o reporte foi aceite.
+
+> Revogado pelo/a Artigo 6.º do/a [Regulamento da CMVM n.º 2/2017 - Diário da República n.º 64/2017, 2º Suplemento, Série II de 2017-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2017-106804088), em vigor a partir de 2017-05-01
