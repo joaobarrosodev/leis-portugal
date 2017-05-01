@@ -1,3 +1,0 @@
-###### Artigo 27.º — Nível de protecção dos dados
-
-Sem prejuízo de disposições específicas da presente decisão, a Europol observa os princípios da Convenção do Conselho da Europa para a Protecção das Pessoas relativamente ao Tratamento Automatizado de Dados de Carácter Pessoal, de 28 de Janeiro de 1981, e da Recomendação R (87) 15 do Comité dos Ministros do Conselho da Europa, de 17 de Setembro de 1987. A Europol observa estes princípios no tratamento dos dados pessoais, nomeadamente em relação aos dados informatizados e não informatizados que conserve sob a forma de ficheiros de dados, em especial qualquer conjunto estruturado de dados pessoais acessível em conformidade com critérios específicos.

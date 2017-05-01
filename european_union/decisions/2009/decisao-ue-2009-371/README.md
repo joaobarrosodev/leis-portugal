@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-05-15 | Decisão do Conselho, de 6 de Abril de 2009 |
 | 2010-01-01 | leis-portugal (ato por identificar) |
+| 2017-05-01 | leis-portugal (ato por identificar) |

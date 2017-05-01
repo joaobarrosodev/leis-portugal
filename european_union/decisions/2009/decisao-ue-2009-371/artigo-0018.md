@@ -1,3 +1,0 @@
-###### Artigo 18.º — Regras sobre o controlo das consultas
-
-A Europol estabelece, em cooperação com os Estados-Membros, mecanismos de controlo adequados que permitam verificar a legalidade das consultas dos seus ficheiros informatizados de dados, utilizadas para tratar dados pessoais, e faculta aos Estados-Membros, a pedido destes, o acesso ao registo dos pedidos. Os dados assim recolhidos só podem ser utilizados pela Europol e pelas instâncias de controlo referidas nos artigos 33.º e 34.º para o efeito indicado e são apagados no termo de dezoito meses, excepto se continuarem a ser necessários para um controlo em curso. O Conselho de Administração determina as regras de execução desses mecanismos de controlo, após consulta da Instância Comum de Controlo.

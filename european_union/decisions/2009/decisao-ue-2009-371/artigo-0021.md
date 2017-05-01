@@ -1,3 +1,0 @@
-###### Artigo 21.º — Acesso a dados de outros sistemas de informações
-
-Na medida em que, por força de instrumentos jurídicos da União ou instrumentos jurídicos internacionais ou nacionais, a Europol tenha acesso informatizado a dados constantes de outros sistemas de informações nacionais ou internacionais, pode consultar dados pessoais por tais meios se tal for necessário para o exercício das suas funções. Se as regras em matéria de acesso e utilização de dados previstas pelas disposições aplicáveis dos referidos instrumentos jurídicos forem mais estritas do que as previstas pela presente decisão, o acesso e a utilização desses dados pela Europol são regulados por essas disposições.

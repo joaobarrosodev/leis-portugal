@@ -1,3 +1,0 @@
-###### Artigo 49.º — Luta contra a fraude
-
-São aplicáveis à Europol as disposições do Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho, de 25 de Maio de 1999, relativo aos inquéritos efectuados pela Organização Europeia de Luta Antifraude (OLAF) ([^21^](http://publications.europa.eu/resource/cellar/fddb3291-fa69-439b-8491-0caa6294ad56.0001.03/DOC_1#E0021)). Com base numa proposta do Director, e no prazo de seis meses após a data de aplicação da presente decisão, o Conselho de Administração adopta as medidas de execução necessárias, que podem consistir na exclusão dos dados operacionais do âmbito de aplicação dos inquéritos do OLAF.

@@ -1,7 +1,0 @@
-###### Artigo 40.º — Confidencialidade
-
-1. A Europol e os Estados-Membros tomam as medidas adequadas para proteger as informações sujeitas ao requisito de confidencialidade que tenham sido obtidas ou trocadas pela Europol nos termos da presente decisão. Para este efeito, o Conselho, deliberando por maioria qualificada após consulta ao Parlamento Europeu, aprova regras adequadas em matéria de confidencialidade, preparadas pelo Conselho de Administração. Essas regras incluem disposições relativas aos casos em que a Europol pode trocar com terceiros informações sujeitas ao requisito de confidencialidade.
-
-2. Caso a Europol pretenda confiar a certas pessoas actividades sensíveis do ponto de vista da segurança, os Estados-Membros comprometem-se a realizar, a pedido do Director, inquéritos de segurança relativos aos seus nacionais, conduzidos em conformidade com as respectivas disposições nacionais, e a prestar assistência mútua a este respeito. A autoridade competente nos termos das disposições nacionais comunica à Europol apenas os resultados do inquérito de segurança. Esses resultados são vinculativos para a Europol.
-
-3. Os Estados-Membros e a Europol só podem confiar o tratamento de dados na Europol a pessoas que tenham recebido formação específica e tenham sido submetidas a um inquérito de segurança. O Conselho de Administração aprova regras sobre o controlo de segurança do pessoal da Europol. O Director informa regularmente o Conselho de Administração sobre a situação dos inquéritos de segurança do pessoal da Europol.

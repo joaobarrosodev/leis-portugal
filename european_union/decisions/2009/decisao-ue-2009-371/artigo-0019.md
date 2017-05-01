@@ -1,7 +1,0 @@
-###### Artigo 19.º — Regras sobre a utilização dos dados
-
-1. Os dados pessoais obtidos a partir de qualquer dos ficheiros de tratamento de dados da Europol ou comunicados por qualquer outro meio adequado só podem ser transmitidos ou utilizados pelas autoridades competentes dos Estados-Membros para prevenir e combater as infracções que são da competência da Europol e outras formas graves de criminalidade. A Europol só pode utilizar os dados para o exercício das suas funções.
-
-2. Se, em relação a determinados dados, o Estado-Membro ou o Estado terceiro ou organismo terceiro que os comunicou determinar que nesse Estado-Membro, Estado terceiro ou organismo terceiro a utilização desses dados está subordinada a limitações especiais, o utilizador também deve respeitá-las, excepto nos casos em que a legislação nacional imponha uma derrogação a essas restrições de utilização em benefício das autoridades judiciais, das instâncias legislativas ou de qualquer outra instância independente criada por lei e responsável pelo controlo dos serviços nacionais competentes. Nestes casos, os dados apenas podem ser utilizados após consulta do Estado-Membro que os comunicou, tendo em conta na medida do possível os seus interesses e pontos de vista.
-
-3. Os dados só podem ser utilizados para uma finalidade diferente ou por autoridades diferentes das autoridades nacionais competentes com autorização prévia do Estado-Membro que os tiver transmitido e na medida em que a respectiva legislação nacional o permita.
