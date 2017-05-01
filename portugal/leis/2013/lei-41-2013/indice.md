@@ -1212,7 +1212,7 @@
 
 [Artigo 501.º — Inquirição no local da questão](anexo/artigo-0501.md)
 
-[Artigo 502.º — Inquirição por teleconferência](anexo/artigo-0502.md)
+[Artigo 502.º — Inquirição por meio tecnológico](anexo/artigo-0502.md)
 
 [Artigo 503.º — Prerrogativas de inquirição](anexo/artigo-0503.md)
 
