@@ -9,3 +9,5 @@
 4 - A informação necessária à regulação da LIC, à avaliação da actividade dos serviços cirúrgicos e blocos operatórios, à transferência dos utentes entre hospitais e à sua abordagem nos hospitais de destino é transferida diariamente dos hospitais para o SIGLIC.
 
 5 - Os estabelecimentos de saúde que contratam e convencionam com o SNS a prestação de cuidados, ficam igualmente obrigados ao registo e à transferência diária para o SIGLIC dos dados relativos aos beneficiários daquele Serviço, bem como ao cumprimento das regras constantes do presente Regulamento susceptíveis de lhes serem aplicadas.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 147/2017 - Diário da República n.º 82/2017, Série I de 2017-04-27](https://diariodarepublica.pt/dr/detalhe/portaria/147-2017-106938486), em vigor a partir de 2017-05-01.

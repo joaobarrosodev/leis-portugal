@@ -71,3 +71,5 @@ b) Motivo de saída.
 145 - O utente pode solicitar readmissão na LIC se a sua inscrição tiver sido indevidamente cancelada.
 
 146 - Desde que se mantenha a indicação cirúrgica, o utente pode solicitar reinscrição na LIC se esta tiver sido cancelada ou se tiver saído da LIC nos casos previstos neste Regulamento.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 147/2017 - Diário da República n.º 82/2017, Série I de 2017-04-27](https://diariodarepublica.pt/dr/detalhe/portaria/147-2017-106938486), em vigor a partir de 2017-05-01.

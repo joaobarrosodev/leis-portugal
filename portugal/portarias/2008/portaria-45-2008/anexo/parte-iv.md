@@ -168,4 +168,6 @@ e) Zelar e assegurar o registo no sistema de informação do hospital das propos
 
 f) Ao Diretor Clínico da unidade hospitalar compete, em especial, proceder ao agendamento para cirurgia dos utentes identificados na alínea r) do n.º 56 da Parte IV do presente regulamento, e reportar, mensalmente, à URGIC todos os utentes que ultrapassam os tempos máximos de resposta garantidos.
 
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 147/2017 - Diário da República n.º 82/2017, Série I de 2017-04-27](https://diariodarepublica.pt/dr/detalhe/portaria/147-2017-106938486), em vigor a partir de 2017-05-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 179/2014 - Diário da República n.º 175/2014, Série I de 2014-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/179-2014-56727880), em vigor a partir de 2014-09-12.

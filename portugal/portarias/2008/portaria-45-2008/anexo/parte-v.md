@@ -231,3 +231,5 @@ e) Monitorizam o tempo de resposta para realização dos procedimentos cirúrgic
 f)Auditam as unidades hospitalares para verificação da veracidade e actualidade dos dados contidos no SIGLIC;
 
 g) Asseguram o controlo de qualidade do circuito estabelecido.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 147/2017 - Diário da República n.º 82/2017, Série I de 2017-04-27](https://diariodarepublica.pt/dr/detalhe/portaria/147-2017-106938486), em vigor a partir de 2017-05-01.

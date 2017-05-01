@@ -31,3 +31,5 @@ c) Comparecer na data marcada para a realização da cirurgia e aos actos que lh
 d) Informar a UHGIC do seu hospital, se possível antecipadamente, de qualquer situação que impossibilite ou determine o adiamento da realização da intervenção cirúrgica ou dos actos referidos na alínea anterior e justificar a sua ausência nos termos deste Regulamento.
 
 46 - A reclamação prevista na alínea i) do n.º 44 deve conter a identificação completa do utente e do seu processo, bem como a exposição clara da situação verificada e ser entregue, no prazo de 20 dias úteis sobre a ocorrência ou o seu conhecimento, à Unidade Central de Gestão de Inscritos para Cirurgia ou à Unidade Regional de Gestão de Inscritos para Cirurgia da respectiva Administração Regional de Saúde que remeterá cópia à primeira.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 147/2017 - Diário da República n.º 82/2017, Série I de 2017-04-27](https://diariodarepublica.pt/dr/detalhe/portaria/147-2017-106938486), em vigor a partir de 2017-05-01.

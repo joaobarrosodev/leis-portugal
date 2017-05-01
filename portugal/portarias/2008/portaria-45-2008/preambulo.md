@@ -29,3 +29,5 @@ Nos termos do n.º 6 da Resolução do Conselho de Ministros n.º 79/2004, de 3 
 4.º É revogada a Portaria n.º 1450/2004, de 25 de Novembro.
 
 5.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 147/2017 - Diário da República n.º 82/2017, Série I de 2017-04-27](https://diariodarepublica.pt/dr/detalhe/portaria/147-2017-106938486), em vigor a partir de 2017-05-01.

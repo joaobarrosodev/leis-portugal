@@ -75,3 +75,5 @@
 42 - Entende-se por «produção base» a produção contratada no início do ano, considerando o histórico de produção do hospital, a melhoria da eficiência e a evolução da sua procura.
 
 43 - Entende-se por «produção adicional» a produção que excede a produção base contratualizada com os hospitais do SNS, bem como a efectuada pelas entidades convencionadas no âmbito do SIGIC.
+
+> Revogado pelo/a Artigo 27.º do/a [Portaria n.º 147/2017 - Diário da República n.º 82/2017, Série I de 2017-04-27](https://diariodarepublica.pt/dr/detalhe/portaria/147-2017-106938486), em vigor a partir de 2017-05-01.
