@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º](artigo-0002.md)
+[Artigo 2.º — Aprovação do regime jurídico da exploração e prática das apostas desportivas à cota de base territorial](artigo-0002.md)
 
 [Artigo 3.º — Alteração à Tabela Geral do Imposto do Selo](artigo-0003.md)
 

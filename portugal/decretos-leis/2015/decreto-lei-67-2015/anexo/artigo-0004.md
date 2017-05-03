@@ -29,3 +29,7 @@ a) Fazer empréstimos em dinheiro ou por qualquer outro meio aos apostadores;
 b) Ter participação, direta ou indireta, nos resultados das apostas.
 
 3 - Sem prejuízo das demais disposições legais e regulamentares aplicáveis, o departamento de jogos da Santa Casa da Misericórdia de Lisboa e os mediadores dos jogos sociais do Estado devem recusar o pagamento de prémios quando seja do seu conhecimento que o premiado se encontra proibido de apostar, caducando os respetivos prémios.
+
+4 - São proibidas as apostas desportivas em quaisquer eventos, provas ou competições desportivas de escalões de formação, nestes se compreendendo todos os anteriores ao da categoria sénior, como tal definido pela respetiva federação desportiva dotada do estatuto de utilidade pública desportiva.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 13/2017 - Diário da República n.º 84/2017, Série I de 2017-05-02](https://diariodarepublica.pt/dr/detalhe/lei/13-2017-106955050), em vigor a partir de 2017-05-03
