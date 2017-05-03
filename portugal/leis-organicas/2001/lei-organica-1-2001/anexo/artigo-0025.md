@@ -1,7 +1,9 @@
 ###### Artigo 25.º — Publicação das listas e verificação das candidaturas
 
-1 - Findo o prazo para a apresentação das candidaturas, é imediatamente afixada a relação das mesmas à porta do edifício do tribunal, com a identificação completa dos candidatos e dos mandatários.
+1 - Findo o prazo para a apresentação das candidaturas, é imediatamente afixada a relação das mesmas à porta do edifício do tribunal onde se encontra o juiz competente nos termos do n.º 1 do artigo 20.º e, sempre que for esse o caso, à porta das instalações do juízo de proximidade que se encontre sediado no município, com a identificação completa dos candidatos e dos mandatários.
 
 2 - Nos cinco dias subsequentes o juiz verifica a regularidade do processo, a autenticidade dos documentos que o integram e a elegibilidade dos candidatos.
 
 3 - De igual modo, no prazo referido no n.º 2, podem as entidades proponentes, os candidatos e os mandatários impugnar a regularidade do processo ou a elegibilidade de qualquer candidato.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 2/2017 - Diário da República n.º 84/2017, Série I de 2017-05-02](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2017-106955048), em vigor a partir de 2017-05-03
