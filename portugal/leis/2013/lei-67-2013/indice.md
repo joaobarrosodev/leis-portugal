@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Produção de efeitos](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
 ## Título I — Objeto e âmbito de aplicação
@@ -74,7 +76,7 @@
 
 [Artigo 24.º — Responsabilidade dos membros](anexo/artigo-0024.md)
 
-[Artigo 25.º — Estatuto dos membros](anexo/artigo-0025.md)
+[Artigo 25.º — Estatuto e remunerações dos membros](anexo/artigo-0025.md)
 
 [Artigo 26.º — Comissão de vencimentos](anexo/artigo-0026.md)
 

@@ -8,6 +8,8 @@ b) Manter, direta ou indiretamente, qualquer vínculo ou relação contratual, r
 
 c) Manter, direta ou indiretamente, qualquer vínculo ou relação contratual, remunerada ou não, com outras entidades cuja atividade possa colidir com as suas atribuições e competências.
 
+d) Realizar, diretamente ou por interposta pessoa, operações sobre instrumentos financeiros relacionados com empresas, grupos de empresas ou outras entidades destinatárias da atividade da entidade reguladora.
+
 2 - Depois da cessação do seu mandato e durante um período de dois anos os membros do conselho de administração não podem estabelecer qualquer vínculo ou relação contratual com as empresas, grupos de empresas ou outras entidades destinatárias da atividade da respetiva entidade reguladora, tendo direito no referido período a uma compensação equivalente a 1/2 do vencimento mensal.
 
 3 - No caso da entidade reguladora com competência para a aplicação das regras de defesa da concorrência, a proibição prevista no número anterior respeita às empresas ou entidades que tenham tido intervenção em processos ou sido destinatárias de atos, decisões ou deliberações daquela entidade, durante o período em que os membros do conselho de administração em causa tenham exercido funções.
@@ -27,3 +29,5 @@ c) Nos casos em que o mandato do membro do conselho de administração cesse por
 7 - Os estatutos de cada entidade reguladora podem acrescer, nos termos da lei e dos atos de direito da União Europeia aplicáveis, outras incompatibilidades e outros impedimentos aplicáveis aos membros do conselho de administração.
 
 8 - Em tudo o que não esteja especificamente regulado na presente lei-quadro e nos estatutos da entidade reguladora, os membros do conselho de administração ficam sujeitos ao regime de incompatibilidades e impedimentos estabelecido para os titulares de altos cargos públicos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2017 - Diário da República n.º 84/2017, Série I de 2017-05-02](https://diariodarepublica.pt/dr/detalhe/lei/12-2017-106955049), em vigor a partir de 2017-05-03

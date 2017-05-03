@@ -12,8 +12,12 @@ d) Transparência na atuação através da discussão pública de projetos de do
 
 e) Respeito dos princípios da prévia cabimentação e programação da realização das despesas subjacentes à assunção de compromissos e aos pagamentos em atraso das entidades públicas.
 
+f) Transparência no funcionamento dos órgãos e na gestão do pessoal.
+
 2 - Quanto à sua gestão financeira e patrimonial as entidades reguladoras regem-se segundo o disposto na presente lei-quadro, nos respetivos estatutos e, supletivamente, pelo regime jurídico aplicável às entidades públicas empresariais.
 
 3 - Os órgãos das entidades reguladoras asseguram que os recursos de que dispõem são administrados de forma eficiente e sem desperdícios, devendo sempre adotar ou propor as soluções organizativas e os métodos de atuação que representem o menor custo na prossecução eficaz das atribuições públicas a seu cargo.
 
 4 - As entidades reguladoras não podem criar ou participar na criação de entidades de direito privado com fins lucrativos, nem adquirir participações em tais entidades.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2017 - Diário da República n.º 84/2017, Série I de 2017-05-02](https://diariodarepublica.pt/dr/detalhe/lei/12-2017-106955049), em vigor a partir de 2017-05-03

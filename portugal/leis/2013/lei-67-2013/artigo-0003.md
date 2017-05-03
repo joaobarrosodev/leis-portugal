@@ -29,3 +29,9 @@ i) Entidade Reguladora da Saúde.
 5 - Até à entrada em vigor dos diplomas a que se refere o n.º 1, as entidades reguladoras atualmente existentes continuam a reger-se pelas disposições e atos normativos, regulamentares e administrativos que lhes são aplicáveis.
 
 6 - A remuneração dos membros do conselho de administração, dos trabalhadores e os pagamentos efetuados a prestadores de serviços de entidades reguladoras acompanham a alteração geral anual que vier a ser aplicada, de modo transversal, à globalidade das entidades públicas.
+
+7 - É reconhecido aos atuais trabalhadores das entidades reguladoras previstas no n.º 3 do presente artigo o direito de opção quanto à manutenção do vínculo de contrato de trabalho em funções públicas.
+
+8 - Sem prejuízo da aplicação do regime do contrato individual de trabalho em tudo quanto respeite à prestação efetiva de trabalho, os trabalhadores que optarem, nos prazos fixados estatutariamente, pela manutenção do vínculo de contrato de trabalho em funções públicas continuam a pertencer ao mapa de pessoal da entidade reguladora, em lugares a extinguir quando vagarem, e são integrados nas carreiras dos restantes trabalhadores, em igualdade de circunstâncias, garantias e direitos, mediante a adoção da figura de mobilidade intercarreiras.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2017 - Diário da República n.º 84/2017, Série I de 2017-05-02](https://diariodarepublica.pt/dr/detalhe/lei/12-2017-106955049), em vigor a partir de 2017-05-03

@@ -20,6 +20,18 @@ c) As práticas habituais de mercado no setor de atividade da entidade regulador
 
 d) A conjuntura económica, a necessidade de ajustamento e de contenção remuneratória em que o País se encontre e o vencimento mensal do Primeiro-Ministro como valor de referência;
 
-e) Outros critérios que entenda adequados atendendo às especificidades do setor de atividade da entidade reguladora.
+e) As remunerações auferidas pelos trabalhadores da entidade reguladora;
 
-4 - Os membros das comissões de vencimentos não são remunerados nem têm direito a qualquer outra vantagem ou regalia.
+f) O desenvolvimento das atividades económicas sobre as quais incide a atuação da entidade reguladora;
+
+g) Os pareceres sobre a atividade e o funcionamento da entidade reguladora;
+
+h) Outros critérios que entenda adequados atendendo às especificidades do setor de atividade da entidade reguladora.
+
+4 - A determinação das remunerações consta de relatório elaborado pela comissão de vencimentos, devidamente fundamentado, que deve ser remetido ao Governo e à Assembleia da República antes da audição dos membros do conselho de administração.
+
+5 - A comissão de vencimentos deve rever as remunerações dos membros do conselho de administração, pelo menos, a cada seis anos.
+
+6 - Os membros das comissões de vencimentos não são remunerados nem têm direito a qualquer outra vantagem ou regalia.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2017 - Diário da República n.º 84/2017, Série I de 2017-05-02](https://diariodarepublica.pt/dr/detalhe/lei/12-2017-106955049), em vigor a partir de 2017-05-03
