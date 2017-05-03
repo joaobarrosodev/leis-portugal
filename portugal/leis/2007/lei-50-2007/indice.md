@@ -10,6 +10,8 @@
 
 [Artigo 3.º — Responsabilidade penal das pessoas colectivas e equiparadas](artigo-0003.md)
 
+[Artigo 3.º-A — Medidas de coação](artigo-0003-a.md)
+
 [Artigo 4.º — Penas acessórias](artigo-0004.md)
 
 [Artigo 5.º — Concurso](artigo-0005.md)
@@ -26,11 +28,17 @@
 
 [Artigo 10.º — Tráfico de influência](artigo-0010.md)
 
+[Artigo 10.º-A — Oferta ou recebimento indevido de vantagem](artigo-0010-a.md)
+
 [Artigo 11.º — Associação criminosa](artigo-0011.md)
+
+[Artigo 11.º-A — Aposta antidesportiva](artigo-0011-a.md)
 
 [Artigo 12.º — Agravação](artigo-0012.md)
 
 [Artigo 13.º — Atenuação especial e dispensa de pena](artigo-0013.md)
+
+[Artigo 13.º-A — Apreensão e perda a favor do Estado](artigo-0013-a.md)
 
 ### Capítulo III — Disposições finais
 
