@@ -208,7 +208,7 @@
 
 #### Secção IV — Modalidades
 
-[Artigo 52.º — Valores mobiliários nominativos e ao portador](anexo/artigo-0052.md)
+[Artigo 52.º — Valores mobiliários nominativos](anexo/artigo-0052.md)
 
 [Artigo 53.º — Convertibilidade](anexo/artigo-0053.md)
 

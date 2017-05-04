@@ -1,5 +1,5 @@
-###### Artigo 52.º — Valores mobiliários nominativos e ao portador
+###### Artigo 52.º — Valores mobiliários nominativos
 
-1 - Os valores mobiliários são nominativos ou ao portador, conforme o emitente tenha ou não a faculdade de conhecer a todo o tempo a identidade dos titulares.
+Os valores mobiliários são nominativos, não sendo permitida a emissão de valores mobiliários ao portador.
 
-2 - Na falta de cláusula estatutária ou de decisão do emitente, os valores mobiliários consideram-se nominativos.
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 15/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2017-106960758), em vigor a partir de 2017-05-04

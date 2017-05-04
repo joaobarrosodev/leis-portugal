@@ -6,4 +6,4 @@
 
 3 - Em caso de transmissão por morte, o registo referido no número anterior é feito com base nos documentos comprovativos do direito à sucessão.
 
-> Nota: [Artigo 9.º, Decreto-Lei n.º 123/2017 - Diário da República n.º 185/2017, Série I de 2017-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2017-108205178) O artigo 101.º vigora no período transitório de 6 meses (a partir de 04.05.2017 até 04.11.2017).
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2017-106960758), em vigor a partir de 2017-05-04

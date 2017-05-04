@@ -2,7 +2,7 @@
 
 1 - São obrigatoriamente registados num único intermediário financeiro, quando não estejam integrados em sistema centralizado:
 
-a) Os valores mobiliários escriturais ao portador;
+a) (Revogada);
 
 b) Os valores mobiliários distribuídos através de oferta pública e outros que pertençam à mesma categoria;
 
@@ -15,3 +15,5 @@ d) As unidades de participação em instituição de investimento colectivo.
 3 - Se o emitente for um intermediário financeiro, o registo a que se refere o presente artigo é feito noutro intermediário financeiro.
 
 4 - O intermediário financeiro adopta todas as medidas necessárias para prevenir e, com a colaboração do emitente, corrigir qualquer divergência entre a quantidade, total e por categorias, de valores mobiliários emitidos e a quantidade dos que se encontram em circulação.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 15/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2017-106960758), em vigor a partir de 2017-05-04
