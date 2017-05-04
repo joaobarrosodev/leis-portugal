@@ -758,7 +758,7 @@
 
 [Artigo 271.º — (Características)](anexo/artigo-0271.md)
 
-[Artigo 272.º — (Conteúdo obrigatório do contrato)](anexo/artigo-0272.md)
+[Artigo 272.º — Conteúdo obrigatório do contrato](anexo/artigo-0272.md)
 
 [Artigo 273.º — (Número de accionistas)](anexo/artigo-0273.md)
 
@@ -828,11 +828,11 @@
 
 [Artigo 298.º — (Valor de emissão das acções)](anexo/artigo-0298.md)
 
-[Artigo 299.º — (Acções nominativas e ao portador)](anexo/artigo-0299.md)
+[Artigo 299.º — Ações nominativas](anexo/artigo-0299.md)
 
 [Artigo 300.º — (Conversão)](anexo/artigo-0300.md)
 
-[Artigo 301.º — (Cupões)](anexo/artigo-0301.md)
+[Artigo 301.º — Cupões](anexo/artigo-0301.md)
 
 [Artigo 302.º — (Categorias de acções)](anexo/artigo-0302.md)
 

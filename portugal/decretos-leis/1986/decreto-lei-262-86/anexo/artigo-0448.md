@@ -7,3 +7,5 @@
 3 - As comunicações previstas nos números anteriores são feitas, por escrito, ao órgão de administração e ao órgão de fiscalização, nos 30 dias seguintes à verificação dos factos neles previstos.
 
 4 - Em anexo ao relatório anual do órgão de administração será apresentada a lista dos accionistas que, na data do encerramento do exercício social e segundo os registos da sociedade e as informações prestadas, sejam titulares de, pelo menos, um décimo, um terço ou metade do capital, bem como dos accionistas que tenham deixado de ser titulares das referidas fracções do capital.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2017-106960758), em vigor a partir de 2017-05-04
