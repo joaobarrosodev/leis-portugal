@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Incidência subjectiva](artigo-0005.md)
 
-[Artigo 5.º-A — Repercussão das componentes A e U](artigo-0005-a.md)
+[Artigo 5.º-A — Repercussão das componentes A, U e S](artigo-0005-a.md)
 
 [Artigo 6.º — Base tributável](artigo-0006.md)
 
@@ -29,6 +29,8 @@
 [Artigo 10.º — Componente O - ocupação do domínio público hídrico do Estado](artigo-0010.md)
 
 [Artigo 11.º — Componente U - utilização de águas sujeitas a planeamento e gestão públicos](artigo-0011.md)
+
+[Artigo 11.º-A — Componente S - Sustentabilidade dos serviços urbanos de águas](artigo-0011-a.md)
 
 [Artigo 12.º — Determinação directa da matéria tributável](artigo-0012.md)
 

@@ -1,6 +1,6 @@
-###### Artigo 5.º-A — Repercussão das componentes A e U
+###### Artigo 5.º-A — Repercussão das componentes A, U e S
 
-1 - O valor das componentes A e U repercutido sobre o utilizador final pelo sujeito passivo deve ser calculado considerando o volume de água não faturado (ANF), incluindo perdas físicas e comerciais, verificadas nas entidades gestoras dos serviços de abastecimento de água, nos termos seguintes:
+1 - O valor das componentes A, U e S repercutido sobre o utilizador final pelo sujeito passivo deve ser calculado considerando o volume de água não faturado (ANF), incluindo perdas físicas e comerciais verificadas nas entidades gestoras dos serviços de abastecimento de água, nos termos seguintes:
 
 a) O valor a cobrar por metro cúbico pela 'alta' à 'baixa' apura-se pela aplicação da fórmula: TRH(índice r,a) = TRH(índice p,a) x 1/(1-ANF(índice a)), em que TRH(índice r,a) corresponde ao valor da taxa de recursos hídricos a repercutir pela 'alta', TRH(índice p,a) ao valor da taxa de recursos hídricos pago pela 'alta' e ANF(índice a) à percentagem de água não faturada pela 'alta';
 
@@ -12,4 +12,4 @@ c) Nos casos de sistemas verticalmente integrados, o valor a cobrar por metro c�
 
 3 - Até ao final de cada ano, a Entidade Reguladora dos Serviços de Águas e Resíduos estabelece e divulga, no seu sítio na Internet, os valores de ANF(índice a) e ANF(índice b) aplicáveis a cada tipo de entidade gestora para o ano subsequente, considerando os objetivos de eficiência definidos para a gestão dos serviços de abastecimento de água, não devendo os valores ser superiores aos definidos no número anterior.
 
-> Aditado pelo/a Artigo 18.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05, produz efeitos a partir de 2016-01-06
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 46/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2017-106960762), em vigor a partir de 2017-05-04

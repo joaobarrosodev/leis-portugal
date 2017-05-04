@@ -2,7 +2,7 @@
 
 1 - A componente A corresponde à utilização privativa de águas do domínio público hídrico do Estado, calculando-se pela aplicação de um valor de base ao volume de água captado, desviado ou utilizado, nomeadamente, na produção de energia hidroeléctrica ou termoeléctrica, expresso em metro cúbico, multiplicado pelo coeficiente de escassez aplicável quando não se trate de águas marinhas.
 
-2 - O valor de base da componente A é de (euro) 0,003 para a agricultura, de (euro) 0,00002 para a produção de energia hidroelétrica, de (euro) 0,0027 para a produção de energia termoelétrica, e de (euro) 0,014 para os sistemas de água de abastecimento público e para os demais casos.
+2 - O valor de base da componente A é de (euro) 0,0032 para a agricultura e para a aquicultura, de (euro) 0,00002 para a produção de energia hidroelétrica, de (euro) 0,0027 para a produção de energia termoelétrica, de (euro) 0,015 para os sistemas de água de abastecimento público e de (euro) 0,014 para os demais casos.
 
 3 - Os coeficientes de escassez aplicáveis são os seguintes:
 
@@ -31,5 +31,7 @@ e) 5 % para os sujeitos passivos detentores de certificação Eco-Management and
 a) A utilização de águas que seja realizada por meio de equipamentos de extracção cuja potência total não ultrapasse os 5 cv, excepto quando a administração de região hidrográfica, abreviadamente designada ARH, ou o instrumento de planeamento aplicável qualifique a captação como tendo impacte adverso significativo nos recursos hídricos;
 
 b) A utilização de águas fundamentada em razões de segurança de abastecimento ou outras razões estratégicas nacionais, determinada por despacho conjunto do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e do ministro responsável pelo sector afectado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 46/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2017-106960762), em vigor a partir de 2017-05-04
 
 > Alterado pelo/a Artigo 17.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2016-01-05, produz efeitos a partir de 2016-01-01

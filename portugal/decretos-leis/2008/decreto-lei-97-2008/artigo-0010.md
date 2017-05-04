@@ -4,9 +4,9 @@
 
 2 - O valor anual de base da componente O é o seguinte:
 
-a) (euro) 0,002 para a produção de energia eléctrica e piscicultura com equipamentos localizados no mar e criação de planos de água, sem prejuízo do disposto na alínea f) do n.º 6;
+a) (euro) 0,002 para a produção de energia elétrica e piscicultura com equipamentos localizados no mar e criação de planos de água, sem prejuízo do disposto na alínea f) do n.º 7;
 
-b) (euro) 0,05 para a agricultura, piscicultura, aquacultura, marinhas, culturas biogenéticas, infra-estruturas e equipamentos de apoio à pesca tradicional, saneamento, abastecimento público de água e produção de energia eléctrica;
+b) (euro) 0,0525 para a agricultura, aquicultura, infraestruturas e equipamentos de apoio à pesca tradicional, saneamento, abastecimento público de água e produção de energia elétrica;
 
 c) Entre (euro) 1,50 e (euro) 2 para a indústria;
 
@@ -20,7 +20,7 @@ g) (euro) 1 para os demais casos.
 
 3 - O valor de base previsto na alínea b) do n.º 2 é reduzido para metade quando aplicável a explorações agrícolas, piscícolas, aquícolas, marinhas e culturas biogenéticas que ocupem área superior a um hectare e na parcela correspondente ao excesso.
 
-4 - O valor da componente de base a que se referem as alíneas c) a f) do número anterior corresponderá ao maior dos valores do intervalo nelas previsto, salvo quando as ARH, por meio de decisão a tomar até ao termo do mês de Novembro, fixem valores diferentes a aplicar ao ano subsequente.
+4 - O valor da componente de base a que se referem as alíneas c) a f) do n.º 2 corresponde ao maior dos valores do intervalo nelas previsto, salvo quando as ARH, por meio de decisão a tomar até ao termo do mês de novembro, fixem valores diferentes a aplicar ao ano subsequente.
 
 5 - O valor da componente de base a que se referem as alíneas e) e f) do n.º 2 é reduzido em 10 %, no caso de apoios de praia, devidamente licenciados, que suportem custos decorrentes da vigilância a banhistas.
 
@@ -43,5 +43,7 @@ f) A ocupação de terrenos feita pelos planos de água de aproveitamentos hidro
 8 - Da aplicação da taxa às edificações destinadas a habitação e às áreas vedadas que lhe estejam anexas não pode resultar valor superior a (euro) 2500, quando essa ocupação exista já à data da entrada em vigor do presente diploma e enquanto se mantenham aqueles fins.
 
 9 - Quando a ocupação for feita por período inferior a um ano, a componente O será devida na proporção do período máximo de ocupação previsto no título de utilização, com o limite mínimo de um mês.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 46/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2017-106960762), em vigor a partir de 2017-05-04
 
 > Alterado pelo/a Artigo 17.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05, produz efeitos a partir de 2016-01-01
