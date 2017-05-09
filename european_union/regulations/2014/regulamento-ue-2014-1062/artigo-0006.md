@@ -26,7 +26,7 @@ O prazo de 365 dias referido no n.º 3 é suspenso a contar da data de envio do 
 
 (b) 180 dias, nos restantes casos.
 
-6. Se considerar que há motivos de preocupação para a saúde humana, para a saúde animal ou para o ambiente em virtude dos efeitos cumulativos decorrentes da utilização de produtos biocidas que contêm as mesmas substâncias ativas ou substâncias ativas diversas, a autoridade de avaliação competente deve documentar as suas preocupações nos termos dos requisitos aplicáveis constantes do anexo XV, secção II.3, do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/3ba8f8ec-cce0-47b3-97f4-f951c3b4b381.0015.02/DOC_1#E0008)) e incluir esses elementos nas suas conclusões.
+6. Se considerar que há motivos de preocupação para a saúde humana, para a saúde animal ou para o ambiente em virtude dos efeitos cumulativos decorrentes da utilização de produtos biocidas que contêm as mesmas substâncias ativas ou substâncias ativas diversas, a autoridade de avaliação competente deve documentar as suas preocupações nos termos dos requisitos aplicáveis constantes do anexo XV, secção II.3, do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/45866c73-e2a8-4c57-8deb-7847007b2394.0015.02/DOC_1#E0002)) e incluir esses elementos nas suas conclusões.
 
 7. Após a conclusão da sua avaliação de riscos, a autoridade de avaliação competente deve, sem demora e, o mais tardar, no momento da apresentação do relatório de avaliação, em conformidade com o n.º 3, se for caso disso:
 

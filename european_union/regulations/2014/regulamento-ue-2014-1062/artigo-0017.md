@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Procedimento de notificação
 
-1. As notificações em conformidade com o artigo 14.º, n.^os^ 2 e 3, ou com o artigo 16.º, n.º 5, devem ser apresentadas à Agência através do Registo.
+1. As notificações em conformidade com o artigo 14.º, n.º 2, ou com o artigo 16.º, n.º 5, devem ser apresentadas à Agência através do Registo.
 
 2. As notificações devem ser apresentadas no formato IUCLID. Devem conter as informações previstas no anexo I.
 
@@ -14,6 +14,6 @@
 
 7. Se uma notificação for considerada conforme ao abrigo do n.º 5, a Agência deve, sem demora:
 
-(a) Nos casos em que a notificação tenha sido apresentada nos termos do artigo 14.º, n.^os^ 2 ou 3, atualizar as informações constantes do Registo relativamente à identidade do participante e, se for caso disso, da substância;
+(a) Nos casos em que a notificação tenha sido apresentada nos termos do artigo 14.º, n.º 2, atualizar as informações constantes do Registo relativamente à identidade do participante e, se for caso disso, da substância;
 
 (b) Nos casos em que a notificação tenha sido apresentada nos termos do artigo 16.º, n.º 5, informar a Comissão da sua conformidade.

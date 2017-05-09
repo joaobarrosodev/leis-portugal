@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-10-10 | leis-portugal (ato por identificar) |
+| 2017-05-09 | REGULAMENTO DELEGADO (UE) 2017/698 |
