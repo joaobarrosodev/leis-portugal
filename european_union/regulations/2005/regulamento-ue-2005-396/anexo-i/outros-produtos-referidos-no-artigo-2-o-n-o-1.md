@@ -1,6 +1,6 @@
 ### Outros produtos referidos no artigo 2.º, n.º 1
 
-| **Referências à parte A** |  | **Número de código** | **Outros produtos ao quais de aplicam os mesmos LMR** [(^1^)](http://publications.europa.eu/resource/cellar/48e94fc3-e581-43f8-8df1-6bdf7f97d9b2.0015.03/DOC_1#E0012) |  |  |  |
+| **Referências à parte A** |  | **Número de código** | **Outros produtos ao quais de aplicam os mesmos LMR** [(^1^)](http://publications.europa.eu/resource/cellar/664d90dd-e884-4c4e-98bf-3ad99b5ca329.0019.03/DOC_1#E0012) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Categoria** | **Número de código** | **Produto principal do grupo ou subgrupo ou nome do grupo ou subgrupo** |  | **Nomes comuns/sinónimos** | **Nomes científicos** |  |
 | (1) | (2) | (3) |  | (4) | (5) | (6) |
@@ -78,7 +78,7 @@
 |  | 0140040-011 | «Plumcots» | *Prunus domestica x prunus armeniaca* |  |  |  |
 |  | 0140040-012 | Prunus Nadia® | *Prunus salicina x Prunus avium* |  |  |  |
 |  | 0140040-013 | Abrunhos | *Prunus spinosa* |  |  |  |
-| 0151010 | Uvas de mesa |  | 0151010-001 | Mini quivis [(^2^)](http://publications.europa.eu/resource/cellar/48e94fc3-e581-43f8-8df1-6bdf7f97d9b2.0015.03/DOC_1#E0013) | *Actinidia arguta* |  |
+| 0151010 | Uvas de mesa |  | 0151010-001 | Mini quivis [(^2^)](http://publications.europa.eu/resource/cellar/664d90dd-e884-4c4e-98bf-3ad99b5ca329.0019.03/DOC_1#E0013) | *Actinidia arguta* |  |
 |  | 0151010-002 | Bagas de *Schisandra chinenesis* | *Schisandra chinenesis* |  |  |  |
 | 0151020 | Uvas para vinho |  | 0151020-001 | Uvas Amur | *Vitis amurensis* |  |
 |  | 0151020-002 | Uvas muscadíneas | *Vitis rotundifolia* |  |  |  |
@@ -307,7 +307,7 @@
 | 0234000 | Subgrupo d) milho-doce |  | 0234000-001 | Milho-bebé | *Zea mays* |  |
 | 0241010 | Brócolos |  | 0241010-001 | Couves-brócolos | *Brassica oleracea* var.*italica* |  |
 |  | 0241010-002 | Brócolos-chineses | *Brassica oleracea* var.*alboglabra* |  |  |  |
-|  | 0241010-003 | Choi sum [(^3^)](http://publications.europa.eu/resource/cellar/48e94fc3-e581-43f8-8df1-6bdf7f97d9b2.0015.03/DOC_1#E0014) | *Brassica rapa* var.*parachinensis* |  |  |  |
+|  | 0241010-003 | Choi sum [(^3^)](http://publications.europa.eu/resource/cellar/664d90dd-e884-4c4e-98bf-3ad99b5ca329.0019.03/DOC_1#E0014) | *Brassica rapa* var.*parachinensis* |  |  |  |
 |  | 0241010-004 | Grelos de brócolos | *Brassica rapa,* grupo dos «broccoletto» |  |  |  |
 | 0241020 | Couves-flor |  | 0241020-001 | Romanescos | *Brassica oleracea* var.*botrytis* |  |
 | 0242020 | Couves-de-repolho |  | 0242020-001 | Couves-coração | *Brassica oleracea* var.*capitata* |  |
@@ -317,13 +317,13 @@
 | 0243010 | Couves-chinesas |  | 0243010-001 | «Tai goo choi» | *Brassica rapa* var.*rosularis* |  |
 |  | 0243010-002 | Mostardas-da-índia | *Brassica juncea* |  |  |  |
 |  | 0243010-003 | Espinafres-japoneses/«Komatsunas» | *Brassica perviridis* |  |  |  |
-|  | 0243010-004 | Couves mizuna [(^4^)](http://publications.europa.eu/resource/cellar/48e94fc3-e581-43f8-8df1-6bdf7f97d9b2.0015.03/DOC_1#E0015) | *Brassica rapa* subsp.*nipposinica* |  |  |  |
+|  | 0243010-004 | Couves mizuna [(^4^)](http://publications.europa.eu/resource/cellar/664d90dd-e884-4c4e-98bf-3ad99b5ca329.0019.03/DOC_1#E0015) | *Brassica rapa* subsp.*nipposinica* |  |  |  |
 |  | 0243010-005 | «Pak-choi» | *Brassica chinensis* |  |  |  |
-|  | 0243010-006 | Grelos de nabo/nabiças [(^5^)](http://publications.europa.eu/resource/cellar/48e94fc3-e581-43f8-8df1-6bdf7f97d9b2.0015.03/DOC_1#E0016) | *Brassica rapa* subsp.*rapa* |  |  |  |
+|  | 0243010-006 | Grelos de nabo/nabiças [(^5^)](http://publications.europa.eu/resource/cellar/664d90dd-e884-4c4e-98bf-3ad99b5ca329.0019.03/DOC_1#E0016) | *Brassica rapa* subsp.*rapa* |  |  |  |
 | 0243020 | Couves-galegas |  | 0243020-001 | Couves-frisadas/couves-forrageiras | *Brassica oleracea* var.*viridis* |  |
 |  | 0243020-002 | Couves de medula | *Brassica oleracea* var.*acephala* subvar.*medullosa* |  |  |  |
 |  | 0243020-003 | Couves «Jersey» | *Brassica oleracea* var.*longata* |  |  |  |
-|  | 0243020-004 | Folhas de couve-rábano [(^6^)](http://publications.europa.eu/resource/cellar/48e94fc3-e581-43f8-8df1-6bdf7f97d9b2.0015.03/DOC_1#E0017) | *Brassica oleracea* var.*gongylodes* |  |  |  |
+|  | 0243020-004 | Folhas de couve-rábano [(^6^)](http://publications.europa.eu/resource/cellar/664d90dd-e884-4c4e-98bf-3ad99b5ca329.0019.03/DOC_1#E0017) | *Brassica oleracea* var.*gongylodes* |  |  |  |
 |  | 0243020-005 | Couves-da-sibéria | *Brassica napus* var.*pabularia* |  |  |  |
 |  | 0243020-006 | Couves-portuguesas | *Brassica oleracea* convar.*costata* |  |  |  |
 | 0251010 | Alfaces-de-cordeiro |  | 0251010-001 | «Italian corn salad» | *Valerianella eriocarpa* |  |
