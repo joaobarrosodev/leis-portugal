@@ -40,12 +40,10 @@ C - Normalização
 
 No caso dos poluentes gasosos, o volume deve ser normalizado à temperatura de 293 K e à pressão atmosférica de 101,3 kPa. No caso das partículas em suspensão e substâncias a analisar nas partículas de suspensão (por exemplo, chumbo), o volume da amostra recolhida deve referir-se às condições ambiente, em termos de temperatura e pressão atmosférica, na data das medições.
 
-D - Introdução de equipamento para medição
-
-Os equipamentos novos adquiridos a partir de 11 de Junho de 2010 para a aplicação do presente decreto-lei devem respeitar o método de referência ou equivalente.
-
-Todos os equipamentos utilizados em medições fixas devem respeitar o método de referência ou equivalente a partir de 11 de Junho de 2013.
+D - (Revogado).
 
 E - Reconhecimento mútuo dos dados
 
 Para efeitos de homologação, tendo em vista demonstrar que o equipamento respeita os requisitos de desempenho dos métodos de referência listados na parte A, as autoridades e organismos competentes designados nos termos do artigo 3.º devem aceitar os relatórios de ensaio elaborados noutros Estados membros por laboratórios acreditados pela norma EN ISO 17025 para a realização desses ensaios.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 47/2017 - Diário da República n.º 90/2017, Série I de 2017-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2017-106982550), em vigor a partir de 2017-05-11

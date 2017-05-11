@@ -1,6 +1,4 @@
-###### Artigo 24.º
-
-Requisitos e medidas aplicáveis nas zonas onde os níveis são superiores ao valor limite, valor alvo e objectivo a longo prazo
+###### Artigo 24.º — Requisitos e medidas aplicáveis nas zonas onde os níveis são superiores ao valor-limite, valor-alvo e objetivo a longo prazo
 
 1 - As CCDR elaboram listas das zonas e aglomerações onde:
 
@@ -18,4 +16,4 @@ c) Os níveis de arsénio, cádmio, níquel e benzo(a)pireno excedam os valores 
 
 5 - Nos casos referidos na alínea c) do n.º 1, as CCDR demonstram a adopção das medidas necessárias que não impliquem custos desproporcionados, especialmente destinadas a produzir efeitos sobre as fontes de emissão predominantes, por forma a assegurar que nessas zonas e aglomerações os valores alvo estabelecidos no anexo xix do presente decreto-lei são atingidos.
 
-6 - Para efeitos do disposto no número anterior, quando estão em causa instalações abrangidas pelo regime jurídico relativo à prevenção e controlo integrados da poluição aprovado pelo Decreto-Lei n.º 173/2008, de 26 de Agosto, é obrigatória a adopção das melhores técnicas disponíveis (MTD) definidas na alínea l) do artigo 2.º do referido decreto-lei.
+6 - Para efeitos do disposto no número anterior, quando estão em causa instalações abrangidas pelo regime jurídico relativo à prevenção e controlo integrados da poluição, aprovado pelo Decreto-Lei n.º 127/2013, de 30 de agosto, é obrigatória a adoção das melhores técnicas disponíveis (MTD) definidas no n.º 1 do artigo 31.º do referido decreto-lei.

@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Técnicas de avaliação](artigo-0006.md)
 
-[Artigo 7.º](artigo-0007.md)
+[Artigo 7.º — Avaliação de dióxido de enxofre, dióxido de azoto e óxidos de azoto, partículas em suspensão, chumbo, benzeno e monóxido de carbono](artigo-0007.md)
 
 [Artigo 8.º — Avaliação de ozono](artigo-0008.md)
 
@@ -28,7 +28,7 @@
 
 [Artigo 11.º — Requisitos gerais dos pontos de amostragem](artigo-0011.md)
 
-[Artigo 12.º](artigo-0012.md)
+[Artigo 12.º — Requisitos dos pontos de amostragem para dióxido de enxofre, dióxido de azoto e óxidos de azoto, partículas em suspensão (PM(índice 10) e PM(índice 2,5)), chumbo, benzeno e monóxido de carbono no ar ambiente](artigo-0012.md)
 
 [Artigo 13.º — Requisitos dos pontos de amostragem para o ozono](artigo-0013.md)
 
@@ -52,11 +52,11 @@
 
 [Artigo 21.º — Valores alvo para o arsénio, cádmio, níquel e benzo(a)pireno](artigo-0021.md)
 
-[Artigo 22.º](artigo-0022.md)
+[Artigo 22.º — Zonas e aglomerações com níveis inferiores aos valores-limite, aos valores-alvo e aos objetivos de longo prazo](artigo-0022.md)
 
 [Artigo 23.º — Medidas aplicáveis em caso de excedência dos limiares de alerta e de informação](artigo-0023.md)
 
-[Artigo 24.º](artigo-0024.md)
+[Artigo 24.º — Requisitos e medidas aplicáveis nas zonas onde os níveis são superiores ao valor-limite, valor-alvo e objetivo a longo prazo](artigo-0024.md)
 
 [Artigo 25.º — Planos de qualidade do ar](artigo-0025.md)
 

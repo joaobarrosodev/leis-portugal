@@ -9,3 +9,5 @@
 4 - Nas situações previstas nos n.os 1 e 3, a excedência do valor limite de cada poluente não pode ultrapassar a respectiva margem de tolerância máxima fixada no anexo xii do presente decreto-lei.
 
 5 - A APA notifica a Comissão Europeia sobre as zonas e aglomerações onde considera que é aplicável o disposto nos n.os 1 e 3 e comunica os planos de qualidade do ar referidos no n.º 1, incluindo todas as informações necessárias para a Comissão Europeia avaliar se foram cumpridas as condições aplicáveis.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 47/2017 - Diário da República n.º 90/2017, Série I de 2017-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2017-106982550), em vigor a partir de 2017-05-11

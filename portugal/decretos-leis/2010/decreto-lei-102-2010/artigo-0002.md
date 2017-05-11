@@ -54,7 +54,7 @@ bb) «Óxidos de azoto» a soma das concentrações de monóxido e dióxido de a
 
 cc) «PM(índice 10)» as partículas em suspensão susceptíveis de passar através de uma tomada de ar selectiva, tal como definido no método de referência para a amostragem e medição de PM(índice 10), norma EN 12341, com uma eficiência de corte de 50  % para um diâmetro aerodinâmico de 10 (mi)m;
 
-dd) «PM(índice 2,5)» as partículas em suspensão susceptíveis de passar através de uma tomada de ar selectiva, tal como definido no método de referência para a amostragem e medição de PM(índice 2,5), norma EN 14907, com uma eficiência de corte de 50  % para um diâmetro aerodinâmico de 2,5 (mi)m;
+dd) 'PM(índice 2,5)' as partículas em suspensão suscetíveis de passar através de uma tomada de ar seletiva, tal como definido no método de referência para a amostragem e medição de PM(índice 2,5), norma EN 12341:2014, com uma eficiência de corte de 50 % para um diâmetro aerodinâmico de 2,5 (mi)m;
 
 ee) «Poluente» qualquer substância presente no ar ambiente que possa ter efeitos nocivos na saúde humana e ou no ambiente;
 
@@ -65,5 +65,7 @@ gg) «Valor alvo» um nível fixado com o intuito de evitar, prevenir ou reduzir
 hh) «Valor limite» um nível fixado com base em conhecimentos científicos com o intuito de evitar, prevenir ou reduzir os efeitos nocivos na saúde humana e ou no ambiente, a atingir num prazo determinado e que, quando atingido, não deve ser excedido;
 
 ii) «Zona» a área geográfica de características homogéneas, em termos de qualidade do ar, ocupação de solo e densidade populacional delimitada para fins de avaliação e gestão da qualidade do ar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2017 - Diário da República n.º 90/2017, Série I de 2017-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2017-106982550), em vigor a partir de 2017-05-11
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 43/2015 - Diário da República n.º 61/2015, Série I de 2015-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2015-66863795), em vigor a partir de 2015-03-28

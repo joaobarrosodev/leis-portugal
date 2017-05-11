@@ -24,4 +24,10 @@ a) Informação sobre a delimitação e o tipo de zonas e aglomerações nas qua
 
 b) Informação relativa ao regime de avaliação a aplicar no ano civil seguinte em relação a cada poluente dentro das zonas e aglomerações.
 
+4 - A APA, I. P., transmite, ainda, à Comissão Europeia, no prazo de três meses após a receção do seu pedido, a informação solicitada no âmbito da secção D do anexo iv.
+
+5 - Todos os dados transmitidos ao abrigo do disposto no presente artigo devem considerar-se definitivos, exceto quando expressamente assinalados como provisórios.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2017 - Diário da República n.º 90/2017, Série I de 2017-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2017-106982550), em vigor a partir de 2017-05-11
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 43/2015 - Diário da República n.º 61/2015, Série I de 2015-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2015-66863795), em vigor a partir de 2015-03-28

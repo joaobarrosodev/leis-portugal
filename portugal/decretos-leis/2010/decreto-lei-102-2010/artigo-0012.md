@@ -1,4 +1,4 @@
-###### Artigo 12.º
+###### Artigo 12.º — Requisitos dos pontos de amostragem para dióxido de enxofre, dióxido de azoto e óxidos de azoto, partículas em suspensão (PM(índice 10) e PM(índice 2,5)), chumbo, benzeno e monóxido de carbono no ar ambiente
 
 Requisitos dos pontos de amostragem para dióxido de enxofre, dióxido de azoto e óxidos de azoto, partículas em suspensão (PM(índice 10) e PM(índice 2,5)), chumbo, benzeno e monóxido de carbono no ar ambiente.
 

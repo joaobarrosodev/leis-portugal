@@ -22,9 +22,11 @@ a) Aprovar os sistemas de medição, nomeadamente métodos, equipamentos e labor
 
 b) Emitir directrizes que garantam a exactidão das medições;
 
-c) Coordenar a nível nacional os programas de garantia de qualidade organizados pela Comissão, a nível comunitário.
+c) Coordenar a nível nacional os programas de garantia de qualidade organizados pela Comissão Europeia, a nível europeu;
 
-3 - A APA pode contratualizar as funções de laboratório de referência nacional com laboratório acreditado pela norma NP EN ISO 17025, na matéria objecto da contratualização.
+d) Apoiar o trabalho realizado pela rede europeia de laboratórios nacionais de referência, criada pela Comissão Europeia.
+
+3 - A APA, I. P., pode contratualizar as funções de laboratório de referência nacional com laboratório acreditado segundo a norma NP EN ISO/IEC 17025, na matéria objeto da contratualização.
 
 4 - Compete às comissões de coordenação e desenvolvimento regional (CCDR), na área da respectiva competência territorial:
 
@@ -39,3 +41,5 @@ d) Garantir a comunicação das excedências aos limiares de informação e aler
 e) Elaborar, promover a aplicação e acompanhar a execução dos planos de qualidade do ar, os quais estabelecem medidas destinadas a atingir os valores limite ou valores alvo, e respectivos programas de execução;
 
 f) Emitir parecer relativo às redes de medição privadas no âmbito do procedimento de licenciamento de instalações que lhes esteja associada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2017 - Diário da República n.º 90/2017, Série I de 2017-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2017-106982550), em vigor a partir de 2017-05-11
