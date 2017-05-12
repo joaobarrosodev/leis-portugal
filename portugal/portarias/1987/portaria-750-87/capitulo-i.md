@@ -20,7 +20,9 @@ Destinatários
 
 A frequência do Centro é facultada, por ordem de prioridades:
 
-a) Aos empresários e trabalhadores das empresas associadas da APC e da AIRO;
+a) Aos empresários e trabalhadores das empresas associadas da APICER e da AIRO;
+
+> Alterado pelo/a [Portaria n.º 158/2017](https://diariodarepublica.pt/dr/detalhe/portaria/158-2017-107002719), publicado em 2017-05-11.
 
 b) Aos candidatos às profissões que se enquadrem no âmbito dos sectores de actividade dos segundos outorgantes;
 

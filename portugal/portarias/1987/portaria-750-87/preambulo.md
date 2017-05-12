@@ -24,4 +24,6 @@ O Ministro do Trabalho e Segurança Social, Luís Fernando Mira Amaral.
 
 Adaptação do protocolo do Centro de Formação Profissional para o Sector da Indústria de Cerâmica (CENCAL)
 
-O Instituto do Emprego e Formação Profissional (IEFP), a Associação Portuguesa de Cerâmica (APC) e a Associação Industrial da Região Oeste (AIRO) adaptam o protocolo que criou o Centro de Formação Profissional de harmonia com as cláusulas seguintes:
+O Instituto do Emprego e Formação Profissional, I. P. (IEFP, I. P.), a Associação Portuguesa das Indústrias de Cerâmica e de Cristalaria (APICER) e a Associação Empresarial da Região Oeste (AIRO) adotam o Protocolo que criou o Centro de Formação Profissional, de harmonia com as cláusulas seguintes:
+
+> Alterado pelo/a [Portaria n.º 158/2017](https://diariodarepublica.pt/dr/detalhe/portaria/158-2017-107002719), publicado em 2017-05-11.
