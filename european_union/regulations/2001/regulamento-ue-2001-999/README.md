@@ -45,3 +45,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-02-03 | REGULAMENTO (UE) 2016/27 |
 | 2016-09-08 | REGULAMENTO (UE) 2016/1396 |
 | 2017-02-13 | REGULAMENTO (UE) 2017/110 |
+| 2017-05-17 | REGULAMENTO DE EXECUÇÃO (UE) 2017/736 |
