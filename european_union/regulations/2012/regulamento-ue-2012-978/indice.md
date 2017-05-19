@@ -190,20 +190,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#src.E0001)) JO L 256 de 7.9.1987, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#src.E0001)) JO L 256 de 7.9.1987, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#src.E0002)) JO L 299 de 16.11.2007, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#src.E0002)) JO L 299 de 16.11.2007, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#src.E0003)) JO L 188 de 18.7.2009, p. 93.
+> ([^3^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#src.E0003)) JO L 188 de 18.7.2009, p. 93.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#src.E0004)) JO L 343 de 22.12.2009, p. 51.
+> ([^4^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#src.E0004)) JO L 343 de 22.12.2009, p. 51.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#src.E0005)) JO L 152 de 16.6.2009, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#src.E0005)) JO L 152 de 16.6.2009, p. 23.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#src.E0006)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
+> ([^6^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#src.E0006)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#src.E0008)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
+> ([^7^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#src.E0008)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#src.E0010)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
+> ([^8^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#src.E0010)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#src.E0011)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.
+> ([^9^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#src.E0011)) A presente lista inclui países para os quais as preferências podem ter sido temporariamente retiradas ou suspensas. A Comissão ou as autoridades competentes do país em causa poderão facultar uma lista atualizada.

@@ -1,4 +1,4 @@
-### Países beneficiários ([^8^](http://publications.europa.eu/resource/cellar/56e471eb-5b58-46f1-b93a-4ce062146769.0015.02/DOC_2#E0010))do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)
+### Países beneficiários ([^8^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#E0010))do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)
 
 | Coluna A | : | Código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -18,6 +18,8 @@
 | [▼M5](http://publications.europa.eu/resource/celex/32014R1015) ————— |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32016R0079) |  |
 | KG | República do Quirguistão |
+| [▼M13](http://publications.europa.eu/resource/celex/32017R0836) |  |
+| LK | Sri Lanca |
 | [▼M3](http://publications.europa.eu/resource/celex/32014R0001) |  |
 | MN | Mongólia |
 | [▼M5](http://publications.europa.eu/resource/celex/32014R1015) ————— |  |
