@@ -12,6 +12,6 @@ d) Os investimentos destinados a melhorar a resiliência, o valor ambiental e o 
 
 e) Os investimentos em tecnologias florestais e na transformação, mobilização e comercialização de produtos florestais.
 
-2. As limitações ligadas à propriedade de florestas, previstas nos artigos 22.º a 26.º, não se aplicam às florestas tropicais ou subtropicais nem às zonas florestadas dos territórios dos Açores, da Madeira, das Canárias, das ilhas menores do mar Egeu na aceção do Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/ada0c0dd-1ac1-47a0-8198-2fc8c536e21a.0015.02/DOC_3#E0023)), e das regiões ultraperiféricas francesas.
+2. As limitações ligadas à propriedade de florestas, previstas nos artigos 22.º a 26.º, não se aplicam às florestas tropicais ou subtropicais nem às zonas florestadas dos territórios dos Açores, da Madeira, das Canárias, das ilhas menores do mar Egeu na aceção do Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/9c2cb2d1-9b5d-4a01-acc3-ebf94c980289.0015.02/DOC_1#E0009)), e das regiões ultraperiféricas francesas.
 
 Em relação às explorações que ultrapassem determinada dimensão, a fixar pelos Estados-Membros no programa, o apoio está sujeito à apresentação de informação relevante proveniente de um plano de gestão florestal ou de um instrumento equivalente compatível com uma gestão sustentável das florestas, conforme definida pela Conferência Ministerial para a Proteção das Florestas na Europa de 1993.
