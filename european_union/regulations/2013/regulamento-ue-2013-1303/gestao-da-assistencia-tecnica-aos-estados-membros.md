@@ -1,0 +1,11 @@
+##### Gestão da assistência técnica aos Estados-Membros
+
+1. A pedido de um Estado-Membro que preencha as condições estabelecidas no artigo 11.º do Regulamento (UE) 2017/825 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/61c22d49-61d5-49a5-934e-7dcd2d0e9240.0016.02/DOC_2#E0015)), uma parte dos recursos previstos no artigo 59.º do presente regulamento e programados em conformidade com as regras específicas dos Fundos, pode, em concertação com a Comissão, ser transferida para assistência técnica por iniciativa da Comissão tendo em vista a execução de medidas relacionadas com o Estado-Membro em causa, em conformidade com o artigo 58.º, n.º 1, terceiro parágrafo, alínea l), do presente regulamento através de gestão direta ou indireta.
+
+2. Os recursos a que se refere o n.º 1 são adicionais em relação aos montantes estabelecidos de acordo com os limites máximos fixados nas regras específicas dos Fundos para a assistência técnica por iniciativa da Comissão. Se as regras específicas dos Fundos fixarem um limite máximo para a assistência técnica por iniciativa do Estado-Membro, o montante a transferir será tido em conta nos cálculos para determinar a conformidade com esse limite máximo.
+
+3. [**►M3**](http://publications.europa.eu/resource/celex/32017R0825) Um Estado-Membro deve solicitar a transferência a que se refere o n.º 1 para um ano civil até 31 de janeiro do ano em que deva ser efetuada uma transferência. O pedido deve ser acompanhado de uma proposta de alteração do programa ou programas a partir do qual será feita a transferência. Devem ser introduzidas no acordo de parceria, nos termos do artigo 30.º, n.º 2, as correspondentes alterações, estabelecendo o montante total anualmente transferido para a Comissão.**◄**
+
+Se um Estado-Membro preencher as condições previstas no artigo 24.º, n.º 1, em 1 de janeiro de 2014, pode apresentar o pedido para esse ano ao mesmo tempo que apresenta o seu acordo de parceria, no qual deve figurar o montante a transferir para a assistência técnica por iniciativa da Comissão.
+
+4. Os recursos transferidos por um Estado-Membro nos termos do n.º 1 do presente artigo devem ser sujeitos à regra de anulação de autorizações estabelecida no artigo 136.º do presente regulamento e no artigo 38.º do Regulamento (UE) n.º 1306/2013.

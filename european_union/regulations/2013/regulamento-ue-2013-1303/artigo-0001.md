@@ -6,7 +6,7 @@ A Parte III estabelece as regras gerais que regem o FEDER, o FSE (a seguir desig
 
 A Parte IV estabelece as regras gerais aplicáveis aos Fundos e ao FEAMP em matéria de gestão e controlo, gestão financeira, contas e correções financeiras.
 
-As regras fixadas no presente regulamento aplicam-se sem prejuízo das disposições previstas no Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/1f66ab69-b99b-467e-815a-ba51a01044a1.0016.02/DOC_1#E0001)) e das disposições específicas estabelecidas nos seguintes regulamentos («Regulamentos específicos dos Fundos»), de acordo com o quinto parágrafo do presente artigo:
+As regras fixadas no presente regulamento aplicam-se sem prejuízo das disposições previstas no Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/61c22d49-61d5-49a5-934e-7dcd2d0e9240.0016.02/DOC_2#E0001)) e das disposições específicas estabelecidas nos seguintes regulamentos («Regulamentos específicos dos Fundos»), de acordo com o quinto parágrafo do presente artigo:
 
 1. Regulamento (UE) n.º 1301/2013 («Regulamento FEDER»);
 

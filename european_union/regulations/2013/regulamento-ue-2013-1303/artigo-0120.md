@@ -35,3 +35,17 @@ A taxa de cofinanciamento máxima nos termos do primeiro parágrafo, alíneas b)
 6. A contribuição dos Fundos para cada eixo prioritário não pode ser inferior a 20 % da despesa pública elegível.
 
 7. Pode ser estabelecido um eixo prioritário separado, com uma taxa de cofinanciamento de 100 %, no âmbito de um programa operacional, para apoiar operações realizadas através de instrumentos financeiros instituídos pela União e geridos direta ou indiretamente pela Comissão. Nos casos em que seja estabelecida uma prioridade separada com esse objetivo, o apoio do eixo considerado não pode ser executado por outro meio.
+
+8. Pode ser estabelecido um eixo prioritário separado, com uma taxa de cofinanciamento até 95 %, no âmbito de um programa operacional, para apoiar operações que preencham todas as seguintes condições:
+
+a) As operações são selecionadas pelas autoridades de gestão em resposta a catástrofes naturais de grandes proporções ou catástrofes naturais regionais importantes, na aceção do artigo 2.º, n.^os^ 2 e 3.º do Regulamento (CE) n.º 2012/2002 do Conselho ([^20^](http://publications.europa.eu/resource/cellar/61c22d49-61d5-49a5-934e-7dcd2d0e9240.0016.02/DOC_2#E0020));
+
+b) As operações visam a reconstrução em resposta à catástrofe natural; e
+
+c) As operações são apoiadas no âmbito de uma prioridade de investimento do FEDER.
+
+O montante afetado às operações referidas no primeiro parágrafo não excede 5 % da dotação total do FEDER num Estado-Membro para o período de programação 2014-2020.
+
+Não obstante o disposto no artigo 65.º, n.º 9, as despesas para as operações no âmbito deste eixo prioritário são elegíveis a partir da data em que ocorra a catástrofe natural.
+
+Caso as despesas relativas às operações a que se refere o primeiro parágrafo sejam incluídas num pedido de pagamento apresentado à Comissão antes da criação do eixo prioritário separado, o Estado-Membro procede às necessárias adaptações no pedido de pagamento seguinte e, se for caso disso, nas contas apresentadas depois da adoção da alteração do programa.

@@ -28,7 +28,7 @@ j) Reforço das capacidades nacionais e regionais de planeamento do investimento
 
 k) A divulgação de boas práticas para ajudar os Estados-Membros a reforçar a capacidade dos parceiros relevantes referidos no artigo 5.º e das suas organizações de cúpula;
 
-l) Medidas para identificar, hierarquizar e aplicar reformas estruturais e administrativas em resposta a desafios económicos e sociais nos Estados-Membros que cumpram as condições definidas no artigo 24.º, n.º 1.
+l) Ações financiadas ao abrigo do Regulamento (UE) 2017/825, a fim de contribuir para a concretização da estratégia da União para um crescimento inteligente, sustentável e inclusivo.
 
 Para garantir uma maior eficiência na comunicação com o público em geral e maiores sinergias entre as ações de comunicação realizadas por iniciativa da Comissão, os recursos afetados a estas ações ao abrigo do presente regulamento contribuirão igualmente para a comunicação institucional sobre as prioridades políticas da União, desde que estas prioridades estejam relacionadas com os objetivos gerais do presente regulamento.
 
