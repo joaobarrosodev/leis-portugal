@@ -12,10 +12,12 @@ d) Divulgar o contrato celebrado, a modalidade do ensino ministrado, a gratuitid
 
 e) Garantir a matrícula efetuada nos termos gerais aos interessados até ao limite da lotação estabelecido no respetivo contrato de associação, de acordo com os critérios definidos no despacho que estabelece os procedimentos da matrícula e respetiva renovação;
 
-f) Cumprir as normas estabelecidas pelo MEC para a constituição de turmas;
+f) Cumprir as normas estabelecidas pelo ME para a constituição de turmas;
 
 g) Submeter, para validação da Direção-Geral dos Estabelecimentos Escolares (DGEstE), por via eletrónica e até ao dia 15 de julho, as propostas de turmas a constituir para o ano seguinte;
 
-h) Enviar ao serviço coordenador do sistema de informação do MEC, até 15 de setembro de cada ano, a lista com os alunos abrangidos pelo contrato de associação e respetiva turma.
+h) Enviar à DGEstE, até 15 de setembro de cada ano, a lista com os alunos abrangidos pelo contrato de associação e respetiva turma.
 
 2 - Cumprir as demais obrigações presentes no artigo 18.º do EEPC.
+
+> Alterado pelo/a [Portaria n.º 165/2017 - Diário da República n.º 97/2017, Série I de 2017-05-19](https://diariodarepublica.pt/dr/detalhe/portaria/165-2017-107038204), em vigor a partir de 2017-05-20

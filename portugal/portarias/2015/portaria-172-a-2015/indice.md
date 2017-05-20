@@ -66,6 +66,8 @@
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
 
-[Anexo I — (Minuta do contrato de associação a que se refere o artigo 20.º)](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
 
-[Anexo II — (Minuta do contrato de extensão a que se refere o artigo 20.º)](anexo-ii/anexo.md)
+[Anexo I — Minuta de Contrato de Associação (a que se refere o artigo 20.º)](anexo-i/anexo.md)
+
+[Anexo II — Minuta de Contrato de Extensão do Contrato de Associação (a que se refere o artigo 20.º)](anexo-ii/anexo.md)
