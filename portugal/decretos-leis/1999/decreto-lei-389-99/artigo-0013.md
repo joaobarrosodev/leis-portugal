@@ -9,3 +9,5 @@ b) Em situação de emergência, calamidade pública, acidentes de origem climat
 c) Em situações especiais inadiáveis em que a participação do voluntário seja considerada imprescindível para a prossecução dos objectivos do programa de voluntariado.
 
 2 - Para efeitos do disposto na alínea c) do número anterior o voluntário dispõe de um crédito de quarenta horas anuais.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 48/2017 - Diário da República n.º 98/2017, Série I de 2017-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290), em vigor a partir de 2017-05-23

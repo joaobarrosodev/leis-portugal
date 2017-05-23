@@ -23,3 +23,5 @@ i) Promover a realização de estudos sociológicos, designadamente em colabora�
 j) Sensibilizar as empresas para, em termos curriculares, valorizarem a experiência adquirida em acções de voluntariado, especialmente dos jovens à procura de emprego;
 
 l) Acompanhar a aplicação do presente diploma e propor as medidas que se revelem adequadas ao seu aperfeiçoamento e desenvolvimento.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 48/2017 - Diário da República n.º 98/2017, Série I de 2017-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290), em vigor a partir de 2017-05-23

@@ -9,3 +9,5 @@ b) Esteja integrado num programa de voluntariado, nos termos do artigo 9.º da L
 c) Não esteja abrangido por regime obrigatório de protecção social pelo exercício simultâneo de actividade profissional, nomeadamente auferindo prestações de desemprego;
 
 d) Não seja pensionista da segurança social ou de qualquer outro regime de protecção social.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 48/2017 - Diário da República n.º 98/2017, Série I de 2017-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290), em vigor a partir de 2017-05-23

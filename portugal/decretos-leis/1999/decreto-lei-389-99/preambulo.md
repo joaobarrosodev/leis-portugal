@@ -27,3 +27,7 @@ Nesta base, o presente diploma procede à regulamentação da Lei n.º 71/98, de
 Assim:
 
 Em cumprimento do previsto no artigo 11.º da Lei n.º 17/98, de 3 de Novembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Nota: [Artigo 27.º, Decreto-Lei n.º 48/2017 - Diário da República n.º 98/2017, Série I de 2017-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290) A revogação do presente diploma produz efeitos a 23-05-2017 com exceção do capítulo VI que produz efeitos à data da entrada em vigor.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 48/2017 - Diário da República n.º 98/2017, Série I de 2017-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290), em vigor a partir de 2017-05-23

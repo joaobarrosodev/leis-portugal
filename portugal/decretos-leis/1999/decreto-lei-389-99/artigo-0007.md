@@ -11,3 +11,5 @@ c) Declaração do interessado de que preenche os requisitos constantes das alí
 d) Certificação médica de aptidão para o trabalho efectuada pelo sistema de verificação de incapacidades, através do médico relator.
 
 2 - O interessado deve comunicar ao centro regional de segurança social todas as alterações da sua situação susceptíveis de influenciar o enquadramento no regime do seguro social voluntário.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 48/2017 - Diário da República n.º 98/2017, Série I de 2017-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290), em vigor a partir de 2017-05-23

@@ -13,3 +13,5 @@ c) Identificação da área de actividade do voluntário, nos termos do n.º 3 d
 3 - A suspensão ou a cessação da colaboração do voluntário determina a obrigatoriedade da devolução do cartão de identificação do voluntário à organização promotora.
 
 4 - No caso da cessação da colaboração do voluntário a organização promotora deverá dar conhecimento do facto e devolver o cartão de identificação do voluntário à entidade responsável pela sua emissão.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 48/2017 - Diário da República n.º 98/2017, Série I de 2017-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290), em vigor a partir de 2017-05-23
