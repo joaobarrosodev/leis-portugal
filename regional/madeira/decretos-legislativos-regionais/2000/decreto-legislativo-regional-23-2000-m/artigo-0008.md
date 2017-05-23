@@ -2,7 +2,7 @@
 
 1 - A iniciativa legislativa não é admitida quando:
 
-a) Não estiver subscrita nos termos previstos nos artigos 2.º e 3.º do presente diploma;
+a) Não estiver subscrita nos termos previstos no artigo 2.º e na alínea e) do n.º 1 do artigo 5.º do presente diploma;
 
 b) Não cumprir os requisitos formais prescritos no artigo 5.º;
 
@@ -10,6 +10,10 @@ c) Infringir a Constituição ou os princípios nela consignados;
 
 d) Não respeitar os limites do objecto definidos no artigo 6.º
 
-2 - O Presidente da Assembleia Legislativa Regional, quando entenda justificada a não admissão, notifica o representante dos proponentes para suprirem as deficiências encontradas, em prazo não inferior a 15 dias.
+d) Não respeitar os limites do objeto definidos no artigo 6.º e no Estatuto Político-Administrativo da Região Autónoma da Madeira.
 
-3 - Caso não haja resposta ou a correcção das deficiências não seja feita em tempo útil, a decisão do Presidente da Assembleia Legislativa Regional de não admissão é sujeita a confirmação do Plenário, com base em parecer da comissão competente, lido e votado nos termos previstos no Regimento para recursos de admissão de iniciativas legislativas.
+2 - O Presidente da Assembleia Legislativa, quando entenda justificada a não admissão, notifica o representante dos proponentes ou a comissão representativa para suprirem as deficiências encontradas, em prazo não inferior a 15 dias.
+
+3 - Caso não haja resposta ou a correção das deficiências não seja feita em tempo útil, da decisão do Presidente da Assembleia Legislativa de não admissão cabe recurso pelos deputados nos termos do Regimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2017/M - Diário da República n.º 98/2017, Série I de 2017-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2017-107047292), em vigor a partir de 2017-05-23

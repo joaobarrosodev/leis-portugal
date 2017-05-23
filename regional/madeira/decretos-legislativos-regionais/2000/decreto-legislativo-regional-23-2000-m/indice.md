@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Projectos de decreto legislativo regional](artigo-0003.md)
 
-[Artigo 4.º — Representação dos proponentes](artigo-0004.md)
+[Artigo 4.º — Proponentes e Comissão Representativa](artigo-0004.md)
 
 [Artigo 5.º — Requisitos formais e garantias](artigo-0005.md)
 
@@ -31,3 +31,5 @@
 [Artigo 14.º — Renovação](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
