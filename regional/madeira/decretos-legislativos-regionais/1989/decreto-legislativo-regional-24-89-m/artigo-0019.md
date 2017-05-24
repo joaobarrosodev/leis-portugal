@@ -1,4 +1,4 @@
-###### Artigo 14.º — Atribuições
+###### Artigo 19.º — Atribuições
 
 São atribuições do Conselho de Administração:
 
@@ -17,6 +17,8 @@ f) Pronunciar-se, sob proposta do Secretário-Geral da Assembleia, relativamente
 g) Pronunciar-se sobre as propostas relativas ao provimento de pessoal.
 
 h) Pronunciar-se sobre os regulamentos necessários à organização interna e ao funcionamento dos serviços.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 

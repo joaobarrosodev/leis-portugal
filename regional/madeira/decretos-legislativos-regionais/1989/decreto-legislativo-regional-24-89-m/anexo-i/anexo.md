@@ -1,8 +1,16 @@
-## Anexo I — Região Autónoma da Madeira
-
-Assembleia Legislativa Regional
+## Anexo I — Carreira de consultor parlamentar
 
 (ver documento original)
+
+Carreira de técnico de apoio parlamentar
+
+(ver documento original)
+
+Carreira de assistente operacional parlamentar
+
+(ver documento original)
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a [Resolução da Assembleia Legislativa Regional n.º 11/95/M - Diário da República n.º 166/1995, Série I-B de 1995-07-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regional/11-1995-491375)
 

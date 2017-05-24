@@ -1,4 +1,4 @@
-###### Artigo 39.º — Garantias de imparcialidade e isenção
+###### Artigo 52.º — Garantias de imparcialidade e isenção
 
 1 - O exercício de funções na Assembleia Legislativa da Região Autónoma da Madeira, quer em funções dirigentes, quer por funcionário ou agente, é feito em regime de exclusividade, sendo incompatível com qualquer cargo, função ou atividade, públicos ou privados, que possam afetar a isenção e a independência do funcionário parlamentar, bem como o total cumprimento dos deveres estabelecidos no presente diploma.
 
@@ -13,5 +13,7 @@ b) Atividade de representação;
 c) Atividade docente no ensino superior ou de investigação sem prejuízo do cumprimento integral da duração semanal do trabalho e desde que não se sobreponha em mais de um terço ao horário inerente à função principal;
 
 d) Realização de conferências, palestras, ações de formação de curta duração e outras atividades de idêntica natureza.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14

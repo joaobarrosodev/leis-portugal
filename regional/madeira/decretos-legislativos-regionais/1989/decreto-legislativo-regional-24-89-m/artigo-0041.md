@@ -1,4 +1,4 @@
-###### Artigo 32.º — Carreiras e constituição de relação jurídica de emprego parlamentar
+###### Artigo 41.º — Carreiras e constituição de relação jurídica de emprego parlamentar
 
 1 - Os funcionários parlamentares constituem um corpo especial e permanente e exercem as suas funções integrados em carreiras especiais.
 
@@ -21,6 +21,8 @@
 a) Do exercício de cargos dirigentes;
 
 b) De funções que, nos termos desta Estrutura, só possam ser exercidas neste regime.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814)
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 

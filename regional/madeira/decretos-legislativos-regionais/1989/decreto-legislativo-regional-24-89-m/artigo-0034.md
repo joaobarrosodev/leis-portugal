@@ -1,4 +1,4 @@
-###### Artigo 26.º-B — Âmbito funcional
+###### Artigo 34.º — Âmbito funcional
 
 1 - O Departamento de Assessoria Técnica é a unidade orgânica de apoio técnico e de assessoria na dependência do secretário-geral.
 
@@ -19,6 +19,8 @@ f) Recolher e difundir jurisprudência nacional e europeia, obtida através do a
 g) Assegurar o escrutínio das iniciativas legislativas europeias, em coordenação com as Comissões especializadas competentes.
 
 3 - O Departamento de Assessoria Técnica é superintendido pelo adjunto do secretário-geral.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 

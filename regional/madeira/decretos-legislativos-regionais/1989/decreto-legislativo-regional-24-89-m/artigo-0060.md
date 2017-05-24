@@ -1,12 +1,16 @@
-###### Artigo 47.º — Subvenção aos partidos
+###### Artigo 60.º — Subvenção aos partidos
 
-1 - Às representações parlamentares é atribuída uma subvenção mensal para encargos de assessoria, contactos com os eleitores e outras atividades correspondentes aos respetivos mandatos no valor de dois quintos do salário mínimo nacional em vigor na Madeira por deputado eleito, mais a ponderação dos seguintes fatores:
+1 - A cada partido que haja concorrido a eleição para a Assembleia Legislativa da Madeira, ainda que em coligação, e que nela obtenha representação é concedida uma subvenção anual, desde que requerida ao Presidente da Assembleia, que consiste numa quantia em dinheiro, fixada nos termos dos números seguintes, adequada às suas necessidades de organização e funcionamento.
 
-a) Representação de um só deputado e grupo parlamentar - três quintos do SMNR (salário mínimo nacional em vigor na Madeira) X o número de deputados.
+2 - A subvenção referida no n.º 1 é paga em duodécimos e transferida diretamente para os partidos, por conta de dotações especiais para esse efeito inscritas no orçamento da Assembleia Legislativa, nos seguintes termos:
 
-2 - A subvenção referida no presente artigo é paga em duodécimos, por conta de dotações especiais inscritas no orçamento da Assembleia Legislativa Regional.
+Representação de um só deputado e grupos parlamentares - 7x14xRMMG-2015 (Retribuição Mínima Mensal Garantida, para vigorar na RAM em 2015)/mês, por deputado.
 
-3 - Os partidos mantêm sempre, até final da VIII Legislatura, a subvenção mensal adquirida, em 31 de Dezembro de 2004, se da aplicação do disposto na alínea a) do n.º 1 resultar a sua diminuição.
+3 - Ao montante referido no número anterior, acresce a ponderação de 1xRMMG-2015/mês, por deputado.
+
+4 - Nos casos de coligação eleitoral, a subvenção devida a cada um dos partidos nela integrados é igual à subvenção que, nos termos dos números anteriores, corresponder à respetiva coligação eleitoral, distribuída proporcionalmente em função dos deputados eleitos por cada partido, salvo disposição expressa em sentido distinto constante de acordo da coligação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2015/M - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2015-66325239), em vigor a partir de 2015-01-27
 

@@ -1,4 +1,4 @@
-###### Artigo 41.º — Provimento
+###### Artigo 54.º — Provimento
 
 1 - O pessoal dirigente é provido em comissão de serviço por um período de três anos, que poderá ser renovado por iguais períodos.
 
@@ -13,5 +13,7 @@
 6 - O provimento dos cargos dirigentes previstos no artigo anterior é feito por despacho do Presidente da Assembleia Legislativa Regional.
 
 7 - O provimento do pessoal dirigente entende-se sempre feito por urgente conveniência de serviço, salvo se o contrário for expressamente declarado no despacho de nomeação.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)

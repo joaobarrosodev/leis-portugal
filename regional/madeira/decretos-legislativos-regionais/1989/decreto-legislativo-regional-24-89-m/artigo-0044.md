@@ -1,4 +1,4 @@
-###### Artigo 34.º — Estágio probatório
+###### Artigo 44.º — Estágio probatório
 
 1 - Findo o procedimento concursal de recrutamento, os candidatos admitidos celebram contrato de trabalho parlamentar em regime de estágio probatório, que se destina, em sede de período experimental, a comprovar se o estagiário possui as competências e o perfil exigidos pelo posto de trabalho que vai ocupar.
 
@@ -11,6 +11,8 @@
 5 - Para os efeitos do número anterior, o desempenho das funções é comprovado pelo ou pelos dirigentes do serviço da Assembleia Legislativa da Região Autónoma da Madeira onde as exerceu.
 
 6 - O período experimental começa a contar-se a partir da data contratualmente fixada para o seu início, sendo acrescido dos dias de faltas, ainda que justificadas, e licenças.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814)
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 

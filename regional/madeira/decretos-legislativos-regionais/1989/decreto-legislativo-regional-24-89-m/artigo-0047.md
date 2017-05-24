@@ -1,4 +1,4 @@
-###### Artigo 36.º — Técnico de apoio parlamentar
+###### Artigo 47.º — Técnico de apoio parlamentar
 
 1 - A carreira de técnico de apoio parlamentar desenvolve-se por duas categorias, a de técnico de apoio parlamentar e a de técnico de apoio parlamentar-coordenador.
 
@@ -7,6 +7,8 @@
 3 - O acesso à categoria de técnico de apoio parlamentar-coordenador efetiva-se através de procedimento concursal, com exceção do posicionamento decorrente do disposto no n.º 3 do artigo 59.º
 
 4 - Podem candidatar-se à categoria de técnico de apoio parlamentar-coordenador os técnicos de apoio parlamentar posicionados, pelo menos, na 6.ª posição remuneratória que tenham, nos 10 anos anteriores, obtido avaliação positiva de desempenho de funções na Assembleia Legislativa da Região Autónoma da Madeira.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814)
 
 > Retificado pelo/a [Declaração de Retificação n.º 57/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/57-2012-176366), produz efeitos a partir de 2012-08-14
 

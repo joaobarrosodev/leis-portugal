@@ -1,8 +1,10 @@
-###### Artigo 27.º — Atribuições
+###### Artigo 36.º — Atribuições
 
 1 - O Departamento Financeiro é a unidade orgânica encarregada de executar as orientações que lhe forem determinadas pelo Secretário-Geral em matéria de gestão orçamental e patrimonial.
 
 2 - Na dependência direta deste Departamento funciona o Serviço de Aprovisionamento e Gestão do Património, a quem incumbe assegurar a gestão e a manutenção das instalações e dos equipamentos, bem como do parque automóvel, e assegurar também o aprovisionamento de bens e a aquisição de serviços.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 

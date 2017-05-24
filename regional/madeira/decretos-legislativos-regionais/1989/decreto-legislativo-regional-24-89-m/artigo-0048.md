@@ -1,4 +1,4 @@
-###### Artigo 36.º-A — Carreira de assistente operacional parlamentar
+###### Artigo 48.º — Carreira de assistente operacional parlamentar
 
 1 - A carreira de assistente operacional parlamentar desenvolve-se por duas categorias, a de assistente operacional parlamentar e a de encarregado operacional parlamentar.
 
@@ -9,6 +9,8 @@
 4 - O encarregado operacional parlamentar é remunerado pela posição remuneratória da categoria imediatamente superior àquela em que se encontra na categoria de assistente operacional parlamentar se esta for mais favorável.
 
 5 - Finda a comissão de serviço, o encarregado operacional parlamentar regressa à categoria de origem, relevando para efeitos do respetivo posicionamento remuneratório o tempo de exercício de funções na categoria de encarregado operacional parlamentar.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814)
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 

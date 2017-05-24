@@ -1,4 +1,4 @@
-###### Artigo 24.º — Atribuições
+###### Artigo 30.º — Atribuições
 
 1 - A Direcção de Serviços é a unidade orgânica especialmente encarregada de superintender, orientar e coordenar os serviços da respectiva Direcção, bem como velar pela assiduidade e disciplina do pessoal que lhe está afecto.
 
@@ -79,6 +79,8 @@ d) Zelar pela limpeza das instalações;
 e) Coordenar a gestão do parque automóvel.
 
 9 - Os Serviços Gerais serão coordenados por um encarregado operacional parlamentar.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814)
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 

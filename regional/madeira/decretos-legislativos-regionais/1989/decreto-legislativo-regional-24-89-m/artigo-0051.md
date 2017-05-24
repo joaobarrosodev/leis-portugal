@@ -1,4 +1,4 @@
-###### Artigo 38.º — Deveres e direitos
+###### Artigo 51.º — Deveres e direitos
 
 1 - Constituem deveres gerais dos funcionários parlamentares, nomeadamente:
 
@@ -51,5 +51,7 @@ e) Ao desempenho das suas funções em condições de segurança e higiene;
 f) À proteção na doença, para si e para a sua família, nos termos da legislação aplicável aos trabalhadores em funções públicas, e a um sistema de proteção social, para si e para a sua família, abrangendo, designadamente, pensão de aposentação, de reforma, de sobrevivência, de invalidez, de preço de sangue e de outras formas de assistência e de apoio social;
 
 g) À participação, através do seu representante no Conselho Consultivo, em todas as matérias relacionadas com as condições de trabalho, nomeadamente implementação de medidas relativas às condições de higiene, saúde e segurança no trabalho e definição da política de formação e aperfeiçoamento profissional.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14

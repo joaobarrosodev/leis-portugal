@@ -1,26 +1,20 @@
-###### Artigo 46.º — Gabinetes dos partidos e dos grupos parlamentares
+###### Artigo 59.º — Subvenção à Atividade Parlamentar
 
-1 - Os partidos com um único deputado e os grupos parlamentares dispõem, para a utilização de gabinetes constituídos por pessoal da sua livre escolha, nomeação, exoneração e qualificação, de uma verba anual calculada nos seguintes termos:
+1 - Os grupos parlamentares e deputado único representante de um partido dispõem, para encargos de assessoria aos deputados, para a utilização de gabinetes constituídos por pessoal da sua livre escolha, nomeação, exoneração e qualificação, para atividade política e partidária em que participem e para outras despesas de funcionamento, de uma subvenção anual.
 
-a) Deputado Único/partido e grupos parlamentares - 9X14SMNR (Salário Mínimo Nacional em vigor na Madeira)/mês/número de deputados.
+2 - A subvenção anual, definida nos termos do n.º 1, corresponde a 2x14xRMMG-2015 (Retribuição Mínima Mensal Garantida, para vigorar na RAM em 2015)/mês, por deputado.
 
-2 - O Presidente da Assembleia Legislativa Regional fixa, por despacho, o quadro de pessoal do gabinete de cada grupo parlamentar, por proposta vinculativa do respectivo grupo, e desde que não ultrapasse o montante referido no número anterior.
+3 - O Presidente da Assembleia Legislativa fixa, por despacho o quadro de pessoal do gabinete de cada grupo parlamentar, por proposta vinculativa do respetivo grupo, e desde que não ultrapasse o montante referido no número anterior.
 
-3 - Os grupos parlamentares no exercício das suas funções podem dispor de secretários auxiliares, com vencimento fixado em 85% do vencimento dos secretários, sem prejuízo do n.º 2 do presente artigo.
+4 - O pessoal nomeado nos termos do n.º 1 não pode auferir remuneração mensal ilíquida superior à de deputado em exercício de funções.
 
-4 - É aplicável aos membros do gabinete dos grupos parlamentares o disposto no artigo 11.º do presente diploma.
+5 - O processamento dos vencimentos do pessoal dos gabinetes dos partidos e dos grupos parlamentares, bem como as despesas com os encargos sociais e respetivo processamento, são da responsabilidade da Assembleia Legislativa.
 
-5 - O pessoal referido neste artigo tem direito a uma indemnização mensal equivalente a 4 % da remuneração atualizável da categoria que teve nos últimos três anos ou, quando exercendo funções há menos tempo da categoria que durante mais tempo exerceu, por cada ano completo de desempenho de funções e durante o mesmo número de meses em que esteve afeto ao grupo parlamentar.
+6 - É aplicável aos membros dos gabinetes referidos no presente artigo o disposto no n.os 1 e 3 do artigo 12.º do presente diploma.
 
-6 - A indemnização referida no número anterior só tem lugar após a cessação de funções comprovada pela direcção do grupo parlamentar e tem como limite máximo 80% da remuneração referida.
+7 - Os membros dos gabinetes previstos no presente artigo são portadores de um cartão de identificação conforme anexo IV do presente diploma.
 
-7 - O direito à indemnização referido no n.º 5 deste artigo suspende-se quando o pessoal que a ele tem direito auferir qualquer tipo de remuneração da função pública.
-
-8 - A aplicação do disposto neste artigo não prejudica a situação existente em cada gabinete de apoio aos grupos parlamentares, nem a fixação do quadro previsto no n.º 2 prejudica a utilização da totalidade do montante referido no n.º 1 do presente artigo.
-
-9 - Os membros dos gabinetes dos grupos parlamentares são portadores de um cartão de identidade, conforme anexo IV ao presente diploma.
-
-10 - O processamento dos vencimentos do pessoal dos gabinetes dos partidos e dos grupos parlamentares, bem como as despesas com os encargos sociais e respectivo processamento, são da responsabilidade da Assembleia Legislativa Regional.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2015/M - Diário da República n.º 17/2015, Série I de 2015-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2015-66325239), em vigor a partir de 2015-01-27
 

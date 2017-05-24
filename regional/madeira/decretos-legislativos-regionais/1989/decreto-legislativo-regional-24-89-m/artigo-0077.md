@@ -1,4 +1,4 @@
-###### Artigo 61.º — Integração de pessoal
+###### Artigo 77.º — Integração de pessoal
 
 1 - O pessoal que à data de entrada em vigor do Orçamento da Assembleia Legislativa para o ano de 2012 se encontre a prestar serviço na Assembleia Legislativa, em regime de cedência de interesse público, mobilidade interna, comissão de serviço ou política pública de emprego, pode ser integrado no mapa de pessoal, de acordo com as seguintes regras:
 
@@ -9,5 +9,7 @@ b) Para categoria de outra carreira correspondente às funções que efetivament
 2 - A integração prevista no número anterior é efetuada através da lista nominativa e nos termos previstos no regime legal estipulado para a transição de carreiras, a publicar no Jornal Oficial da Região Autónoma da Madeira.
 
 3 - Os funcionários que atualmente se encontram na situação de licença de longa duração são abrangidos por este diploma, para efeitos de integração nas carreiras e categorias, quando, nos termos da lei geral, regressarem ao serviço da Assembleia.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Aditado pelo/a Artigo 22.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14

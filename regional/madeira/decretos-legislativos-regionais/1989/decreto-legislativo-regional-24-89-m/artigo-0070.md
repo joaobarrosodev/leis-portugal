@@ -1,8 +1,10 @@
-###### Artigo 54.º — Requisição de fundos
+###### Artigo 70.º — Requisição de fundos
 
 1 - O secretário-geral da Assembleia Legislativa pode requisitar mensalmente ao departamento competente do Governo Regional as importâncias que forem necessárias por conta da dotação global que lhe é consignada no Orçamento da Região.
 
 2 - As requisições de fundos para a Assembleia Legislativa processam-se, mensalmente, nos termos do disposto no presente artigo, por conta da dotação global que lhe é consignada no Orçamento da Região para despesas correntes e para despesas de capital, não estando sujeitas a cativações.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 31.º do/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), em vigor a partir de 2005-08-06
 

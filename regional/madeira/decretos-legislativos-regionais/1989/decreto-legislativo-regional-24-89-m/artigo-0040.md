@@ -1,8 +1,10 @@
-###### Artigo 31.º — Quadro de pessoal
+###### Artigo 40.º — Mapa de pessoal
 
 1 - A Assembleia Legislativa Regional dispõe do pessoal constante do quadro anexo I do presente diploma, do qual faz parte integrante.
 
 2 - O quadro do pessoal da Assembleia Legislativa Regional pode ser alterado por resolução da Assembleia mediante proposta no Conselho de Administração.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814)
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858)
 

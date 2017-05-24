@@ -1,5 +1,7 @@
-###### Artigo 55.º — Regime duodecimal
+###### Artigo 71.º — Regime duodecimal
 
 Compete ao Presidente da Assembleia Legislativa Regional, mediante proposta do Conselho de Administração, autorizar a dispensa do regime duodecimal de qualquer das dotações orçamentais da Assembleia, bem como a antecipação, total ou parcial, dos respectivos duodécimos.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)

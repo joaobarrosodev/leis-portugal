@@ -1,4 +1,4 @@
-###### Artigo 43.º — Mobilidade e cedência de interesse público
+###### Artigo 56.º — Mobilidade e cedência de interesse público
 
 1 - O Presidente da Assembleia Legislativa, obtido o parecer favorável do Conselho de Administração, pode autorizar a mobilidade de funcionários de outros departamentos da Administração Pública para prestarem serviço na Assembleia, não se aplicando a estas requisições os limites de duração previstos na lei geral.
 
@@ -15,6 +15,8 @@ c) Estas cedências só podem ser realizadas com a concordância dos trabalhador
 4 - Decorrido o prazo da cedência de interesse público ou uma vez caducada, nos termos do número anterior, a mobilidade e a cedência de interesse público a que se referem os n.os 1 e 2 pode ser autorizada de novo pelo Presidente da Assembleia Legislativa, mediante o parecer favorável do Conselho de Administração.
 
 5 - O pessoal em mobilidade tem de possuir as qualificações académicas e profissionais exigidas, para as mesmas categorias ou funções, aos funcionários parlamentares da Assembleia Legislativa.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 

@@ -1,4 +1,4 @@
-###### Artigo 26.º — Competências
+###### Artigo 32.º — Competências
 
 1 - Compete ao Gabinete de Informática:
 
@@ -13,6 +13,8 @@ d) Pronunciar-se nos domínios dos sistemas e tecnologias de informação, quand
 e) Estudar e promover a implementação de uma arquitectura de informação global, coerente e actualizada no âmbito da Assembleia Legislativa Regional.
 
 2 - O Gabinete de Informática é dirigido por um director equiparado a director de serviços.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814)
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858)
 

@@ -1,4 +1,4 @@
-###### Artigo 9.º — Gabinete do Presidente
+###### Artigo 10.º — Gabinete do Presidente
 
 1 - O Presidente da Assembleia Legislativa dispõe de um gabinete constituído por pessoal de sua livre escolha, nomeação e exoneração.
 
@@ -9,6 +9,8 @@
 4 - A duração, termo e remuneração dos estudos, trabalhos ou missões referidos no número anterior serão estabelecidos pelo Presidente da Assembleia Legislativa Regional, ouvido o Conselho de Administração.
 
 5 - O apoio administrativo e auxiliar ao Gabinete pode ainda ser prestado por funcionários dos serviços da Assembleia, destacados para o efeito por despacho do Presidente.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 

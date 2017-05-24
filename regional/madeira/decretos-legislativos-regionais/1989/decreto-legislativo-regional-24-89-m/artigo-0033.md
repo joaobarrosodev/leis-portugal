@@ -1,4 +1,4 @@
-###### Artigo 26.º-A — Âmbito funcional
+###### Artigo 33.º — Âmbito funcional
 
 1 - O Núcleo de Atividade Parlamentar é a unidade orgânica encarregada de prestar o apoio técnico e tecnológico à atividade parlamentar, bem como proceder à coordenação integrada dos serviços de apoio ao Plenário e de apoio às comissões.
 
@@ -27,6 +27,8 @@ g) Assegurar o registo e arquivo das atas das reuniões das comissões;
 h) Canalizar para o chefe de gabinete o expediente decorrente da relação das comissões com o pessoal e entidades estranhas à Assembleia.
 
 4 - O Núcleo de Atividade Parlamentar é dirigido por um diretor, equiparado a diretor de serviços.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 13/2017/M - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 16/2012/M - Diário da República n.º 156/2012, Série I de 2012-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275), em vigor a partir de 2012-08-14
 
