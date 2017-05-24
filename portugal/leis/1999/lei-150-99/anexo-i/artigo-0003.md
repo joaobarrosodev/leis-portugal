@@ -20,11 +20,13 @@ f) Na concessão do crédito, o utilizador do crédito;
 
 g) Nas restantes operações financeiras realizadas por ou com intermediação de instituições de crédito, sociedades ou outras instituições financeiras, o cliente destas;
 
-h)  (Revogada.)
+h) Nas operações de pagamento baseadas em cartões, previstas na verba 17.3.4. da Tabela Geral do Imposto do Selo, as instituições de crédito, sociedades financeiras ou outras entidades a elas legalmente equiparadas e quaisquer outras instituições financeiras a quem aquelas forem devidas;
 
-i) Nos cheques, o titular da conta;
+i)  (Revogada.)
 
-j) Nas letras e livranças, o sacado e o devedor;
+j) Nos cheques, o titular da conta;
+
+k) Nas letras e livranças, o sacado e o devedor;
 
 l) Nos títulos de crédito não referidos anteriormente, o credor;
 
@@ -51,6 +53,8 @@ v) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de inve
 x) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário.
 
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2017 - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/lei/22-2017-107061810), em vigor a partir de 2017-05-24
 
 > Alterado pelo/a Artigo 210.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 
