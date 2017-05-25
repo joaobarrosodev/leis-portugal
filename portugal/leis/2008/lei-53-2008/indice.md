@@ -54,6 +54,8 @@
 
 [Artigo 23.º — Unidade de Coordenação Antiterrorismo](artigo-0023.md)
 
+[Artigo 23.º-A — Ponto Único de Contacto para a Cooperação Policial Internacional](artigo-0023-a.md)
+
 [Artigo 24.º — Gabinetes coordenadores de segurança regionais e distritais](artigo-0024.md)
 
 ### Capítulo IV — Forças e serviços de segurança
@@ -89,5 +91,7 @@
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[ANEXO — (a que se refere o n.º 12 do artigo 23.º-A)](anexo-i/anexo.md)
 
 [Assinatura](anexo-ii/assinatura.md)
