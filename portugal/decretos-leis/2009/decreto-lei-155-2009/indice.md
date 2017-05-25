@@ -21,3 +21,5 @@
 [Artigo 9.º — Norma revogatória](artigo-0009.md)
 
 [Artigo 10.º — Produção de efeitos](artigo-0010.md)
+
+[Assinatura](assinatura.md)
