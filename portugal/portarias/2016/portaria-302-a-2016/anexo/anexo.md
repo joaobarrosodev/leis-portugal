@@ -1,67 +1,79 @@
 ## Anexo
 
-O ficheiro a enviar à AT, a que se refere o artigo 4.º da presente portaria, para cumprimento do disposto no artigo 3.º, deve conter a seguinte informação:
+1 - Cabeçalho (Header)
 
-1 - Um cabeçalho contendo:
+(ver documento original)
 
-- Identificação da administração fiscal que envia a mensagem;
+2 - Agente Pagador para Singulares
 
-- Identificação do país que envia a mensagem («PT»);
+2.1 - Identificação do Agente Pagador para Singulares (PersonParty_Type)
 
-- Identificação do país que recebe a mensagem («US»);
+(ver documento original)
 
-- Identificação do tipo de mensagem («FATCA»);
+2.2 - Identificação do Tipo de NIF (TIN Type)
 
-- Campo para observações;
+(ver documento original)
 
-- Identificação da mensagem (valor único, que permitirá referenciar esta mensagem mais tarde, em caso de necessidade);
+2.3 - Código do País de Residência (ResCountryCode)
 
-- Identificação de uma mensagem corretiva/alterada/anulada;
+(ver documento original)
 
-- Identificação do ano a que a mensagem diz respeito (no formato AAAA-MM-DD).
+2.4 - Tipo de Nome de Singular (NamePerson_Type)
 
-2 - Identificação de um titular de conta pessoa singular:
+(ver documento original)
 
-- Número de identificação fiscal (NIF);
+2.5 - Tipo de Morada (Address_Type)
 
-- Nome;
+(ver documento original)
 
-- Morada;
+2.6 - Nacionalidade (Nationality)
 
-- Data de nascimento.
+(ver documento original)
 
-3 - Identificação de um titular de conta que seja uma entidade:
+2.7 - Informação de Nascimento (BirthInfo)
 
-- Número de identificação fiscal (NIF);
+(ver documento original)
 
-- Nome;
+3 - Agente Pagador para Coletivos (Organisation Party_Type)
 
-- Morada.
+3.1 - Identificação de Agente Pagador para Coletivos (OrganisationParty_Type)
 
-4 - Instituição financeira reportante:
+(ver documento original)
 
-- Identificação [através do GIIN (Global Intermediary Identification Number) obtido aquando do registo efetuado junto das autoridades competentes dos EUA];
+3.2 - Identificação do Tipo de NIF (TIN Type)
 
-- Informação acerca de quem envia a informação (a própria instituição financeira);
+(ver documento original)
 
-- Informação acerca da conta:
+3.3 - Código do País de Residência (ResCountryCode)
 
-. Identificador da mensagem (dados novos/corrigidos/alterados/anulados);
+(ver documento original)
 
-. Número da conta;
+3.4 - Nome da Entidade Coletiva
 
-. Tipo de titular da conta (singular ou entidade);
+(ver documento original)
 
-. Tipo de entidade titular;
+4 - Entidade Financeira (Reporting FI)
 
-. Identificação de detentores substanciais pessoas dos EUA;
+4.1 - Identificação da Entidade Financeira (Reporting FI)
 
-. Saldo da conta ou o valor da conta sujeita a reporte;
+(ver documento original)
 
-. Moeda;
+5 - Detalhes da Informação enviada (ReportingGroup)
 
-. Informação acerca do pagamento efetuado à conta sujeita a reporte durante o período sob reporte ou efetuado a uma entidade que não é um titular de conta e que isto esteja sujeito a reporte. Esta informação pode ser repetida se houver mais do que um tipo de pagamento a reportar;
+(ver documento original)
 
-. Identificação da natureza do pagamento (dividendos, juros, rendimentos brutos/resgates, outros-FATCA);
+5.1 - Relatório sem Dados (NillReport)
 
-. Montante com a indicação da moeda.
+(ver documento original)
+
+5.2 - Detalhes da Conta (AccountReport)
+
+(ver documento original)
+
+5.3 - Informação agregada (PoolReport)
+
+(ver documento original)
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 169/2017 - Diário da República n.º 101/2017, Série I de 2017-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/169-2017-107078024), em vigor a partir de 2017-05-26
+
+> Retificado pelo/a [Declaração de Retificação n.º 24/2016 - Diário da República n.º 249/2016, Série I de 2016-12-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/24-2016-105643544), produz efeitos a partir de 2016-12-03
