@@ -35,3 +35,5 @@ b) O destinatário deve efectuar o preenchimento do campo 4 da guia de acompanha
 c) O transportador deve efectuar o preenchimento dos campos 1 e 3 da guia de acompanhamento e certificar-se que o produtor ou detentor e o destinatário preencheram de forma clara e legível os campos respectivos;
 
 d) O transportador fica na posse da guia de acompanhamento e deve mantê-la em arquivo por um período de cinco anos.
+
+> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 145/2017 - Diário da República n.º 81/2017, Série I de 2017-04-26](https://diariodarepublica.pt/dr/detalhe/portaria/145-2017-106926975), em vigor a partir de 2017-05-26
