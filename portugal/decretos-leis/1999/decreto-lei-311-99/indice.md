@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Montante da compensação e período máximo](artigo-0005.md)
 
+[Artigo 5.º-A — Pagamentos à Segurança Social](artigo-0005-a.md)
+
 [Artigo 6.º — Subsidariedade e acumulação](artigo-0006.md)
 
 [Artigo 7.º — Entidades gestoras e regulamento de gestão](artigo-0007.md)
