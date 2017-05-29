@@ -2,10 +2,16 @@
 
 1 - A apresentação de peças processuais e documentos por transmissão eletrónica de dados dispensa a remessa dos respetivos originais, duplicados e cópias, nos termos da lei.
 
-2 - O disposto no número anterior não prejudica o dever de exibição das peças processuais em suporte de papel e dos originais dos documentos juntos pelas partes por transmissão eletrónica de dados, sempre que o juiz o determine, designadamente, quando:
+2 - O disposto no n.º 1 não prejudica:
 
-a) Duvidar da autenticidade ou genuinidade das peças ou dos documentos;
+a) O dever de exibição das peças processuais em suporte de papel e dos originais dos documentos juntos pelas partes por transmissão eletrónica de dados, sempre que o juiz o determine, designadamente, quando:
 
-b) For necessário realizar perícia à letra ou assinatura dos documentos.
+i) Duvidar da autenticidade ou genuinidade das peças ou dos documentos;
 
-3 - Nos processos em que intervenham no exercício das competências previstas nas alíneas a), d), e), g) e o) do n.º 1 do artigo 3.º do Estatuto do Ministério Público e no Livro II do Código da Execução das Penas e Medidas Privativas da Liberdade, a apresentação de peças processuais e documentos pelos magistrados do Ministério Público é efetuada por transmissão eletrónica de dados, através do sistema informático de suporte à atividade dos tribunais.
+ii) For necessário realizar perícia à letra ou assinatura dos documentos.
+
+b) Que, nos processos penais e tutelares educativos, sejam integrados no suporte físico do processo os originais das peças e documentos apresentados nessa forma pelo Ministério Público.
+
+3 - A apresentação de peças processuais e documentos pelos magistrados do Ministério Público é efetuada por transmissão eletrónica de dados, através de módulo específico do sistema informático de suporte à atividade dos tribunais.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 170/2017 - Diário da República n.º 101/2017, Série I de 2017-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/170-2017-107078025), em vigor a partir de 2017-05-29
