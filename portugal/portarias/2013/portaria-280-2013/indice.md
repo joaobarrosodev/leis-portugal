@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Objeto](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
 
@@ -68,6 +68,8 @@
 
 [Artigo 27.º — Consulta de processos por advogados e solicitadores](artigo-0027.md)
 
+[Artigo 27.º-A — Consulta de processos executivos pelas partes](artigo-0027-a.md)
+
 ### Capítulo VII — Organização do processo
 
 [Artigo 28.º — Peças processuais e documentos em suporte físico](artigo-0028.md)
@@ -97,3 +99,5 @@
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 
 [Artigo 38.º — Entrada de vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)
