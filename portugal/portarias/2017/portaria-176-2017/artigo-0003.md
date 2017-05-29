@@ -1,0 +1,51 @@
+###### Artigo 3.º — Zona de proteção intermédia
+
+1 - A zona de proteção intermédia respeitante aos perímetros de proteção mencionados no artigo 1.º corresponde à área da superfície do terreno delimitada através de polígonos que resultam da união dos vértices indicados nos quadros constantes do anexo iii da presente portaria, da qual faz parte integrante.
+
+2 - Na zona de proteção intermédia a que se refere o número anterior são interditas, nos termos dos n.os 2 e 3 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de setembro, as seguintes atividades e instalações:
+
+a) Infraestruturas aeronáuticas;
+
+b) Oficinas e estações de serviço de automóveis;
+
+c) Depósitos de materiais radioativos, de hidrocarbonetos e de resíduos perigosos;
+
+d) Postos de abastecimento e áreas de serviço de combustíveis;
+
+e) Transporte de hidrocarbonetos, de materiais radioativos ou de outras substâncias perigosas;
+
+f) Canalizações de produtos tóxicos;
+
+g) Lixeiras e aterros sanitários, incluindo quaisquer tipos de aterros para resíduos perigosos, não perigosos ou inertes;
+
+h) Instalação de fossas de esgoto em zonas onde estejam disponíveis sistemas públicos de saneamento de águas residuais;
+
+i) Rejeição e aplicação de efluentes pecuários e de lamas de depuração;
+
+j) Lagos e quaisquer obras ou escavações destinadas à recolha e armazenamento de água ou quaisquer substâncias suscetíveis de se infiltrarem, no caso de não serem impermeabilizadas, incluindo a realização de sondagens de pesquisa e captação de água subterrânea que não se destinem ao abastecimento público, desde que exista a possibilidade de ligação à rede pública de abastecimento de água, devendo ser cimentadas todas as captações de água subterrânea existentes que sejam desativadas;
+
+k) Unidades industriais suscetíveis de produzir substâncias poluentes que, de forma direta ou indireta, possam vir a alterar a qualidade da água subterrânea;
+
+l) Pedreiras e explorações mineiras, bem como quaisquer indústrias extrativas;
+
+m) Depósitos de sucata ou operações de gestão de resíduos.
+
+3 - Na zona de proteção intermédia a que se refere o n.º 1, são condicionadas, nos termos do n.º 2 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de setembro, ficando sujeitas a parecer prévio vinculativo da Agência Portuguesa do Ambiente, I. P., as seguintes atividades e instalações:
+
+a) Pastorícia, que pode ser desenvolvida desde que não cause poluição da água subterrânea, nomeadamente através do pastoreio intensivo;
+
+b) Usos agrícolas e pecuários, que apenas são permitidos desde que não causem impacte significativo nos recursos hídricos;
+
+c) Aplicação de pesticidas móveis e persistentes na água ou que possam formar substâncias tóxicas, persistentes ou bioacumuláveis;
+
+d) Construção de edificações, que podem ser permitidas desde que seja assegurada a ligação à rede de saneamento municipal ou, na sua impossibilidade, a instalação de fossa do tipo estanque;
+
+e) Estradas e caminhos de ferro, que podem ser permitidos desde que sejam tomadas as medidas necessárias para evitar a contaminação dos solos e da água subterrânea;
+
+f) Espaços destinados a práticas desportivas e os parques de campismo, que podem ser permitidos desde que as instalações ou atividades não provoquem a contaminação da água subterrânea e seja assegurada a ligação das infraestruturas de saneamento à rede municipal;
+
+g) Coletores de águas residuais e estações de tratamento de águas residuais, que podem ser permitidos desde que respeitem critérios rigorosos de estanquidade, devendo as estações de tratamento de águas residuais estar, ainda, sujeitas a verificações periódicas do seu estado de conservação;
+
+h) Fossas de esgoto, que apenas podem ser permitidas caso respeitem rigorosos critérios de estanquidade, devendo as existentes ser substituídas ou reconvertidas em sistemas estanques, e desde que, logo que estejam disponíveis sistemas públicos de saneamento de águas residuais nestas zonas, sejam desativadas as fossas com a efetivação da ligação predial ao sistema de saneamento;
+
+i) Cemitérios.
