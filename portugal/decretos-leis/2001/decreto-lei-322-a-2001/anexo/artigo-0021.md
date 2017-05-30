@@ -150,6 +150,10 @@ b) Por cada prédio a mais, além do primeiro, adjudicado a cada partilhante - (
 
 20 -  [Revogado].
 
+21 - Pelo procedimento extraordinário de regularização da situação jurídico-registral dos bens do Estado, dos institutos públicos, das regiões autónomas e das autarquias locais - (euro) 550,00.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 51/2017 - Diário da República n.º 101/2017, Série I de 2017-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2017-107078023), em vigor a partir de 2017-05-30
+
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2011-10-01
