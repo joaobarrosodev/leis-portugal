@@ -18,6 +18,10 @@ f) Se sujeitar, mediante prévio consentimento, a tratamento de dependência de 
 
 3 - A proibição de o arguido se ausentar para o estrangeiro implica a entrega à guarda do tribunal do passaporte que possuir e a comunicação às autoridades competentes, com vista à não concessão ou não renovação de passaporte e ao controle das fronteiras.
 
+4 - A aplicação de obrigação ou obrigações que impliquem a restrição de contacto entre progenitores são imediatamente comunicadas ao representante do Ministério Público que exerce funções no tribunal competente, para efeitos de instauração, com caráter de urgência, do respetivo processo de regulação ou alteração da regulação do exercício das responsabilidades parentais.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 24/2017 - Diário da República n.º 100/2017, Série I de 2017-05-24](https://diariodarepublica.pt/dr/detalhe/lei/24-2017-107061862), em vigor a partir de 2017-06-23
+
 > Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

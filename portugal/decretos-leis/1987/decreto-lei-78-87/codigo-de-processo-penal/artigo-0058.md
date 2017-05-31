@@ -4,7 +4,7 @@
 
 a) Correndo inquérito contra pessoa determinada em relação à qual haja suspeita fundada da prática de crime, esta prestar declarações perante qualquer autoridade judiciária ou órgão de polícia criminal;
 
-b) Tenha de ser aplicada a qualquer pessoa uma medida de coacção ou de garantia patrimonial;
+b) Tenha de ser aplicada a qualquer pessoa uma medida de coação ou de garantia patrimonial, ressalvado o disposto nos n.os 3 a 5 do artigo 192.º;
 
 c) Um suspeito for detido, nos termos e para os efeitos previstos nos artigos 254.º a 261.º; ou
 
@@ -19,6 +19,8 @@ d) For levantado auto de notícia que dê uma pessoa como agente de um crime e a
 5 - A omissão ou violação das formalidades previstas nos números anteriores implica que as declarações prestadas pela pessoa visada não podem ser utilizadas como prova.
 
 6 - A não validação da constituição de arguido pela autoridade judiciária não prejudica as provas anteriormente obtidas.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

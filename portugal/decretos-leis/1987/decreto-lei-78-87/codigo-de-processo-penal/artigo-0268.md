@@ -10,7 +10,7 @@ c) Proceder a buscas e apreensões em escritório de advogado, consultório méd
 
 d) Tomar conhecimento, em primeiro lugar, do conteúdo da correspondência apreendida, nos termos do artigo 179.º, n.º 3;
 
-e) Declarar a perda, a favor do Estado, de bens apreendidos, quando o Ministério Público proceder ao arquivamento do inquérito nos termos dos artigos 277.º, 280.º e 282.º;
+e) Declarar a perda a favor do Estado de bens apreendidos, com expressa menção das disposições legais aplicadas, quando o Ministério Público proceder ao arquivamento do inquérito nos termos dos artigos 277.º, 280.º e 282.º;
 
 f) Praticar quaisquer outros actos que a lei expressamente reservar ao juiz de instrução.
 
@@ -19,5 +19,7 @@ f) Praticar quaisquer outros actos que a lei expressamente reservar ao juiz de i
 3 - O requerimento, quando proveniente do Ministério Público ou de autoridade de polícia criminal, não está sujeito a quaisquer formalidades.
 
 4 - Nos casos referidos nos números anteriores, o juiz decide, no prazo máximo de 24 horas, com base na informação que, conjuntamente com o requerimento, lhe for prestada, dispensando a apresentação dos autos sempre que a não considerar imprescindível.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

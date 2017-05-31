@@ -18,13 +18,15 @@ a) As disposições legais aplicáveis;
 
 b) A decisão condenatória ou absolutória;
 
-c) A indicação do destino a dar a coisas ou objectos relacionados com crime;
+c) A indicação do destino a dar a coisas ou objetos relacionados com o crime, com expressa menção das disposições legais aplicadas;
 
 d) A ordem de remessa de boletins ao registo criminal;
 
 e) A data e as assinaturas dos membros do tribunal.
 
 4 - A sentença observa o disposto neste Código e no Regulamento das Custas Processuais em matéria de custas.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 34/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448), em vigor a partir de 2009-04-20
 

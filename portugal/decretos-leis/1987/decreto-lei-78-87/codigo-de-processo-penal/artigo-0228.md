@@ -1,6 +1,6 @@
 ###### Artigo 228.º — (Arresto preventivo)
 
-1 - A requerimento do Ministério Público ou do lesado, pode o juiz decretar o arresto, nos termos da lei do processo civil; se tiver sido previamente fixada e não prestada caução económica, fica o requerente dispensado da prova do fundado receio de perda da garantia patrimonial.
+1 - Para garantia das quantias referidas no artigo anterior, a requerimento do Ministério Público ou do lesado, pode o juiz decretar o arresto, nos termos da lei do processo civil; se tiver sido previamente fixada e não prestada caução económica, fica o requerente dispensado da prova do fundado receio de perda da garantia patrimonial.
 
 2 - O arresto preventivo referido no número anterior pode ser decretado mesmo em relação a comerciante.
 
@@ -9,5 +9,9 @@
 4 - Em caso de controvérsia sobre a propriedade dos bens arrestados, pode o juiz remeter a decisão para o tribunal civil, mantendo-se entretanto o arresto decretado.
 
 5 - O arresto é revogado a todo o tempo em que e arguido ou o civilmente responsável prestem a caução económica imposta.
+
+6 - Decretado o arresto, é promovido o respetivo registo nos casos e nos termos previstos na legislação registal aplicável, promovendo-se o subsequente cancelamento do mesmo quando sobrevier a extinção da medida.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

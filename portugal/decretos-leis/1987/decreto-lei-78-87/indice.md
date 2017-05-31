@@ -468,7 +468,7 @@
 
 ### Capítulo III — Das apreensões
 
-[Artigo 178.º — (Objectos susceptíveis de apreensão e pressupostos desta)](codigo-de-processo-penal/artigo-0178.md)
+[Artigo 178.º — Objeto e pressupostos da apreensão](codigo-de-processo-penal/artigo-0178.md)
 
 [Artigo 179.º — (Apreensão de correspondência)](codigo-de-processo-penal/artigo-0179.md)
 
@@ -881,6 +881,8 @@
 [Artigo 346.º — (Declarações do assistente)](codigo-de-processo-penal/artigo-0346.md)
 
 [Artigo 347.º — (Declarações das partes civis)](codigo-de-processo-penal/artigo-0347.md)
+
+[Artigo 347.º-A — Declarações do terceiro titular dos instrumentos, produtos ou vantagens suscetíveis de ser declarados perdidos a favor do Estado](codigo-de-processo-penal/artigo-0347-a.md)
 
 [Artigo 348.º — (Inquirição das testemunhas)](codigo-de-processo-penal/artigo-0348.md)
 

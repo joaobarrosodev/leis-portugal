@@ -1,11 +1,19 @@
 ###### Artigo 227.º — (Caução económica)
 
-1 - Havendo fundado receio de que faltem ou diminuam substancialmente as garantias de pagamento da pena pecuniária, das custas do processo ou de qualquer outra dívida para com o Estado relacionada com o crime, o Ministério Público requer que o arguido preste caução económica. O requerimento indica os termos e modalidade em que deve ser prestada.
+1 - O Ministério Público requer prestação de caução económica quando haja fundado receio de que faltem ou diminuam substancialmente as garantias:
 
-2 - Havendo fundado receio de que faltem ou diminuam substancialmente as garantias de pagamento da indemnização ou de outras obrigações civis derivadas do crime, o lesado pode requerer que o arguido ou o civilmente responsável prestem caução económica, nos termos do número anterior.
+a) Do pagamento da pena pecuniária, das custas do processo ou de qualquer outra dívida para com o Estado relacionada com o crime;
 
-3 - A caução económica prestada a requerimento do Ministério Público aproveita também ao lesado.
+b) Da perda dos instrumentos, produtos e vantagens de facto ilícito típico ou do pagamento do valor a estes correspondente.
 
-4 - A caução económica mantém-se distinta e autónoma relativamente à caução referida no artigo 197.º e subsiste até à decisão final absolutória ou até à extinção das obrigações. Em caso de condenação são pagos pelo seu valor, sucessivamente, a multa, o imposto de justiça, as custas do processo e a indemnização e outras obrigações civis.
+2 - O requerimento indica os termos e as modalidades em que deve ser prestada a caução económica.
+
+3 - Havendo fundado receio de que faltem ou diminuam substancialmente as garantias de pagamento da indemnização ou de outras obrigações civis derivadas do crime, o lesado pode requerer que o arguido ou o civilmente responsável prestem caução económica, nos termos do número anterior.
+
+4 - A caução económica prestada a requerimento do Ministério Público aproveita também ao lesado.
+
+5 - A caução económica mantém-se distinta e autónoma relativamente à caução referida no artigo 197.º e subsiste até à decisão final absolutória ou até à extinção das obrigações. Em caso de condenação, são pagas pelo seu valor, sucessivamente, a multa, a taxa de justiça, as custas do processo, a indemnização e outras obrigações civis e, ainda, o valor correspondente aos instrumentos, produtos e vantagens do crime.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
