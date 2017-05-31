@@ -10,29 +10,39 @@ c) Tráfico de armas;
 
 d) Tráfico de influência;
 
-e) Corrupção activa e passiva;
+e) Recebimento indevido de vantagem;
 
-f) Peculato;
+f) Corrupção ativa e passiva, incluindo a praticada nos setores público e privado e no comércio internacional, bem como na atividade desportiva;
 
-g) Participação económica em negócio;
+g) Peculato;
 
-h) Branqueamento de capitais;
+h) Participação económica em negócio;
 
-i) Associação criminosa;
+i) Branqueamento de capitais;
 
-j) Contrabando;
+j) Associação criminosa;
 
-l) Tráfico e viciação de veículos furtados;
+l) Pornografia infantil e lenocínio de menores;
 
-m) Lenocínio e lenocínio de menores;
+m) Dano relativo a programas ou outros dados informáticos e a sabotagem informática, nos termos dos artigos 4.º e 5.º da Lei n.º 109/2009, de 15 de setembro, e ainda o acesso ilegítimo a sistema informático, se tiver produzido um dos resultados previstos no n.º 4 do artigo 6.º daquela lei, for realizado com recurso a um dos instrumentos referidos ou integrar uma das condutas tipificadas no n.º 2 do mesmo artigo;
 
 n) Tráfico de pessoas;
 
 o) Contrafacção de moeda e de títulos equiparados a moeda.
 
-2 - O disposto na presente lei só é aplicável aos crimes previstos nas alíneas j) a o) do número anterior se o crime for praticado de forma organizada.
+p) Lenocínio;
+
+q) Contrabando;
+
+r) Tráfico e viciação de veículos furtados;
+
+2 - O disposto na presente lei só é aplicável aos crimes previstos nas alíneas p) a r) do número anterior se o crime for praticado de forma organizada.
 
 3 - O disposto nos capítulos II e III é ainda aplicável aos demais crimes referidos no n.º 1 do artigo 1.º da Lei n.º 36/94, de 29 de Setembro.
+
+4 - O disposto na secção ii do capítulo iv é ainda aplicável aos crimes previstos na Lei n.º 109/2009, de 15 de setembro, quando não abrangidos pela alínea m) do n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 55/2015 - Diário da República n.º 120/2015, Série I de 2015-06-23](https://diariodarepublica.pt/dr/detalhe/lei/55-2015-67541736), em vigor a partir de 2015-06-24
 

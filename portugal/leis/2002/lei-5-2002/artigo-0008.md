@@ -7,3 +7,5 @@
 3 - Efectuada a liquidação, pode esta ser alterada dentro do prazo previsto no número anterior se houver conhecimento superveniente da inexactidão do valor antes determinado.
 
 4 - Recebida a liquidação, ou a respectiva alteração, no tribunal, é imediatamente notificada ao arguido e ao seu defensor.
+
+> Alterado pelo/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725)

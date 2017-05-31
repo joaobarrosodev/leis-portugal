@@ -22,6 +22,10 @@
 
 ### Capítulo IV — Perda de bens a favor do Estado
 
+#### Secção I — Perda alargada
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
+
 [Artigo 7.º — Perda de bens](artigo-0007.md)
 
 [Artigo 8.º — Promoção da perda de bens](artigo-0008.md)
@@ -33,6 +37,14 @@
 [Artigo 11.º — Modificação e extinção do arresto](artigo-0011.md)
 
 [Artigo 12.º — Declaração de perda](artigo-0012.md)
+
+[Artigo 12.º-A — Investigação financeira ou patrimonial](artigo-0012-a.md)
+
+#### Secção II — Perda de instrumentos
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
+
+[Artigo 12.º-B — Perda de instrumentos](artigo-0012-b.md)
 
 ### Capítulo V — Regime sancionatório
 

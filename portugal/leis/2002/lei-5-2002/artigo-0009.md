@@ -15,3 +15,5 @@ c) Foram adquiridos pelo arguido com rendimentos obtidos no período referido na
 4 - Se a liquidação do valor a perder em favor do Estado for deduzida na acusação, a defesa deve ser apresentada na contestação. Se a liquidação for posterior à acusação, o prazo para defesa é de 20 dias contados da notificação da liquidação.
 
 5 - A prova referida nos n.os 1 a 3 é oferecida em conjunto com a defesa.
+
+> Alterado pelo/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725)
