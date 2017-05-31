@@ -20,7 +20,9 @@ a) À Autoridade Tributária e Aduaneira, no âmbito das respetivas atribuiçõe
 
 b) Ao Instituto da Gestão Financeira da Segurança Social, I. P., no âmbito das respetivas atribuições relativas a cobrança de dívidas e concessão de apoios socioeconómicos;
 
-c) Aos agentes de execução, nos termos legalmente previstos, bem como, no âmbito de processos executivos para pagamento de quantia certa, aos funcionários judiciais, quando nestes processos exerçam funções equiparáveis às dos agentes de execução.
+c) Aos agentes de execução, nos termos legalmente previstos, bem como, no âmbito de processos executivos para pagamento de quantia certa, aos funcionários judiciais, quando nestes processos exerçam funções equiparáveis às dos agentes de execução;
+
+d) Ao Gabinete de Recuperação de Ativos, no âmbito das respetivas atribuições relativas à realização de investigação financeira ou patrimonial.
 
 6 - O disposto nos números anteriores não prejudica o direito de acesso do titular aos seus dados pessoais, nos termos da Lei n.º 67/98, de 26 de outubro.
 
@@ -31,5 +33,7 @@ c) Aos agentes de execução, nos termos legalmente previstos, bem como, no âmb
 9 - O Banco de Portugal pode aceder a informação constante da base de dados de identificação fiscal, gerida pela Autoridade Tributária e Aduaneira, para verificação da exatidão do nome e número de identificação fiscal dos titulares e pessoas autorizadas a movimentar contas transmitidos pelas entidades participantes, nos termos de protocolo a celebrar entre o Banco de Portugal e a Autoridade Tributária e Aduaneira.
 
 10 - O Banco de Portugal regulamenta os aspetos necessários à execução do disposto no presente artigo, designadamente no que respeita ao acesso reservado à informação centralizada e aos deveres de reporte das entidades participantes.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
