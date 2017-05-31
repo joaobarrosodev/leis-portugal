@@ -226,6 +226,8 @@
 
 [Artigo 58.º — (Cancelamento do registo de penhora e providências cautelares)](codigo-do-registo-predial/artigo-0058.md)
 
+[Artigo 58.º-A — Cancelamento do registo de apreensão em processo penal](codigo-do-registo-predial/artigo-0058-a.md)
+
 [Artigo 59.º — (Cancelamento dos registos provisórios)](codigo-do-registo-predial/artigo-0059.md)
 
 [Artigo 59.º-A — Alteração da situação dos prédios](codigo-do-registo-predial/artigo-0059-a.md)

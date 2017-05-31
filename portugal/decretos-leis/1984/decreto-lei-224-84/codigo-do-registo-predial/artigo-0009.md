@@ -4,13 +4,15 @@
 
 2 - Exceptuam-se do disposto no número anterior:
 
-a) A partilha, a expropriação, a venda executiva, a penhora, o arresto, a declaração de insolvência e outras providências que afectem a livre disposição dos imóveis;
+a) A partilha, a expropriação, a venda executiva, a penhora, o arresto, a apreensão em processo penal, a declaração de insolvência e outras providências ou atos que afetem a livre disposição dos imóveis;
 
 b) Os actos de transmissão ou oneração praticados por quem tenha adquirido no mesmo dia os bens transmitidos ou onerados;
 
 c) Os casos de urgência devidamente justificada por perigo de vida dos outorgantes.
 
 3 - Tratando-se de prédio situado em área onde não tenha vigorado o registo obrigatório, o primeiro acto de transmissão posterior a 1 de Outubro de 1984 pode ser titulado sem a exigência prevista no n.º 1, se for exibido documento comprovativo, ou feita justificação simultânea, do direito da pessoa de quem se adquire.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 

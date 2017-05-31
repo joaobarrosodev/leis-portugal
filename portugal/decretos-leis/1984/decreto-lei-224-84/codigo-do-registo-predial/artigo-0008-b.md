@@ -6,9 +6,9 @@
 
 3 - Estão ainda obrigados a promover o registo:
 
-a) Os tribunais no que respeita às acções, decisões e outros procedimentos e providências judiciais;
+a) Os tribunais no que respeita às ações, às decisões e a outros procedimentos e providências ou atos judiciais;
 
-b) O Ministério Público quando, em processo de inventário, for adjudicado a incapaz ou ausente em parte incerta qualquer direito sobre imóveis;
+b) O Ministério Público, no que respeita às apreensões em processo penal que tenha autorizado, ordenado ou validado, e quando, em processo de inventário, for adjudicado a incapaz ou ausente em parte incerta qualquer direito sobre imóveis;
 
 c) Os agentes de execução, ou o oficial de justiça que realize diligências próprias do agente de execução, quanto ao registo das penhoras, e os administradores judiciais, quanto ao registo da declaração de insolvência.
 
@@ -19,6 +19,8 @@ c) Os agentes de execução, ou o oficial de justiça que realize diligências p
 6 - [Revogado].
 
 7 - [Revogado].
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 

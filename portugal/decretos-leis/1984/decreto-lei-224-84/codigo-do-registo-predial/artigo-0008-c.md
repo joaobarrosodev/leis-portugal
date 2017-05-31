@@ -6,13 +6,15 @@
 
 3 - O registo das decisões finais proferidas nas ações referidas no número anterior deve ser pedido no prazo de um mês a contar da data do respetivo trânsito em julgado.
 
-4 - O registo das providências cautelares decretadas nos procedimentos referidos na alínea d) do n.º 1 do artigo 3.º deve ser pedido no prazo de um mês a contar da data em que os factos tiverem sido titulados.
+4 - O registo das providências cautelares decretadas nos procedimentos referidos na alínea d) do n.º 1 do artigo 3.º, assim como o registo do ato a que se refere a alínea p) do n.º 1 do artigo 2.º, devem ser pedidos no prazo de um mês a contar da data em que os factos tiverem sido titulados.
 
 5 - [Revogado].
 
 6 - [Revogado].
 
 7 - Os factos sujeitos a registo titulados em serviço de registo competente são imediatamente apresentados.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
