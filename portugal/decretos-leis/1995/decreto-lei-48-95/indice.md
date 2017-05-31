@@ -350,13 +350,15 @@
 
 ### Capítulo IX — Perda de instrumentos, produtos e vantagens
 
-[Artigo 109.º — Perda de instrumentos e produtos](codigo-penal/artigo-0109.md)
+[Artigo 109.º — Perda de instrumentos](codigo-penal/artigo-0109.md)
 
-[Artigo 110.º — Objectos pertencentes a terceiro](codigo-penal/artigo-0110.md)
+[Artigo 110.º — Perda de produtos e vantagens](codigo-penal/artigo-0110.md)
 
-[Artigo 111.º — Perda de vantagens](codigo-penal/artigo-0111.md)
+[Artigo 111.º — Instrumentos, produtos ou vantagens pertencentes a terceiro](codigo-penal/artigo-0111.md)
 
 [Artigo 112.º — Pagamento diferido ou a prestações e atenuação](codigo-penal/artigo-0112.md)
+
+[Artigo 112.º-A — Pagamento de valor declarado perdido a favor do Estado](codigo-penal/artigo-0112-a.md)
 
 ## Título IV — Queixa e acusação particular
 
