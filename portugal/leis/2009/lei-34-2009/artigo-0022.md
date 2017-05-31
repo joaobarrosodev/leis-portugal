@@ -64,7 +64,7 @@ g) Agente de execução; e
 
 h) Resultado do processo.
 
-4 - Para além das previstas no n.º 1, as categorias de dados referentes à tramitação dos processos de falência, insolvência ou recuperação de empresas incluem, designadamente, os dados da indicação da existência, ou não, de um plano de insolvência e, se for caso disso, menção ao facto de se tratar de um processo de insolvência secundário, nos termos do disposto nos n.os 2 e 3 do artigo 3.º e no artigo 27.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1346" title="Link para Regulamento da Comunidade Europeia">1346/2000</a>, do Conselho, de 29 de Maio.
+4 - Para além das previstas no n.º 1, as categorias de dados referentes à tramitação dos processos de falência, insolvência ou recuperação de empresas incluem, designadamente, os dados da indicação da existência, ou não, de um plano de insolvência e, se for caso disso, menção ao facto de se tratar de um processo de insolvência secundário, nos termos do disposto nos n.os 2 e 3 do artigo 3.º e no artigo 27.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R1346" title="Link para Regulamento da Comunidade Europeia">1346/2000</`�, do Conselho, de 29 de Maio.
 
 5 - Para além das previstas no n.º 1, podem ainda ser recolhidas, designadamente, as seguintes categorias de dados referentes à tramitação dos processos tutelares educativos ou de promoção e protecção:
 
@@ -98,6 +98,8 @@ d) Data provável da prescrição;
 
 e) Dados referentes à aplicação de medidas de intercepção e gravação de conversações ou comunicações e de obtenção e junção aos autos de dados sobre a localização celular ou de registos da realização de conversações ou comunicações.
 
+f) Dados referentes a apreensões ou medidas de garantia patrimonial, bem como ao destino final que os bens por elas abrangidos tiveram, nomeadamente a restituição, o envio a autoridade de outro Estado em cumprimento de pedido de cooperação judiciária internacional ou a declaração de perda a favor do Estado, com especificação do tipo de bem, do respetivo valor e da sua titularidade como pertencente ao arguido ou a terceiro e do facto ilícito típico previsto nas leis penais com o qual o mesmo está relacionado.
+
 9 - Para além das previstas no n.º 1, podem ainda ser recolhidas, designadamente, as seguintes categorias de dados referentes à tramitação do processo contra-ordenacional:
 
 a) Tipo de contra-ordenação; e
@@ -111,3 +113,5 @@ a) Tipo de mediação;
 b) Indicação da origem judicial ou extrajudicial do processo de mediação;
 
 c) Acordos de mediação e homologações.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31

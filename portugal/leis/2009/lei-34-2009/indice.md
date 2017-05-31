@@ -149,3 +149,5 @@
 [Artigo 60.º — Entrada em vigor do artigo 159.º da Lei de Organização e Funcionamento dos Tribunais Judiciais](artigo-0060.md)
 
 [Artigo 61.º — Entrada em vigor](artigo-0061.md)
+
+[Assinatura](assinatura.md)

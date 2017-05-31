@@ -34,9 +34,11 @@ p) Da reinserção social;
 
 q) Da Ordem dos Advogados;
 
-r) Da Câmara dos Solicitadores; e
+r) Da Câmara dos Solicitadores;
 
-s) Das demais entidades que colaborem com o sistema de justiça no âmbito dos processos judiciais, designadamente os fornecedores de serviços de comunicações electrónicas publicamente disponíveis ou de uma rede pública de comunicações e as entidades com competência para a realização de perícias, redacção de pareceres técnico-científicos, elaboração do relatório social e verificação do cumprimento de injunções, penas substitutivas e sanções acessórias.
+s) Do Gabinete de Recuperação de Ativos e do Gabinete de Administração de Bens;
+
+t) Das demais entidades que colaborem com o sistema de justiça no âmbito dos processos judiciais, designadamente os fornecedores de serviços de comunicações electrónicas publicamente disponíveis ou de uma rede pública de comunicações e as entidades com competência para a realização de perícias, redacção de pareceres técnico-científicos, elaboração do relatório social e verificação do cumprimento de injunções, penas substitutivas e sanções acessórias.
 
 2 - A comunicação de dados aos órgãos de polícia criminal ao abrigo da alínea a) do número anterior inclui, obrigatoriamente, a decisão final do processo, quando esta tenha lugar.
 
@@ -45,3 +47,5 @@ s) Das demais entidades que colaborem com o sistema de justiça no âmbito dos p
 4 - Sempre que as condições técnicas o permitam, a comunicação de dados aos magistrados e funcionários de justiça que os coadjuvam pelos órgãos de polícia criminal e pelas demais entidades que colaborem com o sistema de justiça no âmbito da investigação e dos processos judiciais efectua-se por meios electrónicos.
 
 5 - A comunicação de dados nos termos do número anterior dispensa o seu envio em suporte físico, sem prejuízo da possibilidade de os magistrados competentes para o processo a que respeitam o determinarem, quando o mesmo seja necessário para assegurar a finalidade para que os dados foram comunicados.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
