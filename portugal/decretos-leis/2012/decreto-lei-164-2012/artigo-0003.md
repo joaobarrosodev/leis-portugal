@@ -48,4 +48,6 @@ u) Exercer funções de certificação no âmbito do MJ.
 
 3 - Junto do IGFEJ, I. P., funciona o Fundo para a Modernização da Justiça que assegura a sustentabilidade de reformas essenciais, com o fim de dotar o sistema de novas fontes de financiamento e de promover a modernização dos sistemas de informação da justiça.
 
-4 - Junto do IGFEJ, I. P., funciona o Gabinete de Administração de Bens que assegura a administração dos bens apreendidos ou recuperados, no âmbito de processos nacionais ou de atos de cooperação judiciária internacional.
+4 - Junto do IGFEJ, I. P., funciona o Gabinete de Administração de Bens que assegura a administração dos bens apreendidos, recuperados ou declarados perdidos a favor do Estado, no âmbito de processos nacionais ou de atos de cooperação judiciária internacional.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
