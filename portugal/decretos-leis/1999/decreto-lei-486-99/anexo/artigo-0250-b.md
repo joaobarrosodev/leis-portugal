@@ -28,6 +28,8 @@ i) No n.º 3 do artigo 249.º, se a lei aplicável obrigar o emitente a divulgar
 
 5 - A CMVM comunica à Autoridade Europeia dos Valores Mobiliários e dos Mercados a dispensa do cumprimento dos deveres de prestação de informação ao abrigo do presente artigo.
 
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01

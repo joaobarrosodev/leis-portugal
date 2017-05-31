@@ -12,4 +12,6 @@
 
 6 - O disposto no presente artigo não se aplica à reprodução por jornalistas, em meios de comunicação social, de opiniões orais de terceiros sobre valores mobiliários, outros instrumentos financeiros ou entidades emitentes.
 
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2007-03-30

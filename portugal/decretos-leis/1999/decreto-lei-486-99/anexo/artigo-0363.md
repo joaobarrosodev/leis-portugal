@@ -22,6 +22,8 @@ c) Controlo da idoneidade dos titulares dos órgãos de gestão, das pessoas que
 
 4 - A CMVM, através de regulamento, concretiza o disposto nos números anteriores.
 
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723)
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17

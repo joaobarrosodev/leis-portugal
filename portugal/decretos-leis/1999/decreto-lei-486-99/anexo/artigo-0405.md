@@ -20,4 +20,6 @@ b) Intenção de obter, para si ou para outrem, um benefício ilegítimo ou de c
 
 c) Especial dever de não cometer a infracção.
 
-4 - Na determinação da sanção aplicável são ainda tomadas em conta a situação económica e a conduta anterior do agente.
+4 - Na determinação da sanção aplicável são ainda tomadas em conta a situação económica e a conduta anterior e posterior do agente, designadamente, a sua cooperação e colaboração, com a CMVM ou com o tribunal, no âmbito do processo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31

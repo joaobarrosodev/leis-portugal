@@ -11,3 +11,5 @@
 5 - A CMVM mantém um registo das sanções principais e acessórias aplicadas em processos de contra-ordenação, que não é acessível ao público.
 
 6 - Os registos efectuados pela CMVM podem ser integrados e tratados em aplicações informáticas, nos termos e com os limites da lei sobre protecção de dados pessoais.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723)

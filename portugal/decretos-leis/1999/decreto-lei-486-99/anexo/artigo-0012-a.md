@@ -1,7 +1,9 @@
 ###### Artigo 12.º-A — Recomendações de investimento
 
-1 - Constituem recomendações de investimento os relatórios de análise financeira ou qualquer outra informação emitida por analistas independentes, empresas de investimento, instituições de crédito, entidades cuja actividade principal seja formular recomendações e pessoas que neles exerçam a sua actividade profissional, em que se formule, directa ou indirectamente, uma recomendação ou sugestão de investimento ou desinvestimento sobre um emitente de valores mobiliários, valores mobiliários ou outros instrumentos financeiros e que se destinem a canais de distribuição ou ao público.
+1 - As recomendações de investimento, designadamente, o respetivo conteúdo, modo de apresentação, requisitos e divulgação de interesses ou existência de conflitos de interesse, regem-se pelo Regulamento (UE) n.º 596/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, e respetiva regulamentação e atos delegados.
 
-2 - Relativamente a outras pessoas singulares ou colectivas constitui recomendação de investimento qualquer informação por elas elaborada, no exercício da sua profissão ou no quadro da sua actividade, na qual seja directamente recomendada uma decisão de investimento ou desinvestimento específica num valor mobiliário ou em outro instrumento financeiro e que se destine a canais de distribuição ou ao público.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

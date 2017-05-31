@@ -34,6 +34,8 @@ e) Os emitentes de acções devem incluir, no mínimo, informações sobre as pr
 
 6 - Para efeitos da alínea e) do número anterior, as transacções entre partes relacionadas podem ser agregadas de acordo com a sua natureza, excepto se a informação separada for necessária para a compreensão dos efeitos da transacção na posição financeira do emitente.
 
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

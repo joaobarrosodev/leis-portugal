@@ -6,21 +6,31 @@ a) Entre (euro) 25 000 e (euro) 5 000 000, quando sejam qualificadas como muito 
 
 b) Entre (euro) 12 500 e (euro) 2 500 000, quando sejam qualificadas como graves;
 
-c) Entre (euro) 2500 e (euro) 500 000, quando sejam qualificadas como menos graves.
+c) Entre (euro) 5 000 e (euro) 1 000 000, quando sejam qualificadas como menos graves.
 
-2 - Sem prejuízo do disposto na alínea a) do n.º 1 do artigo 404.º, se o dobro do benefício económico exceder o limite máximo da coima aplicável, este é elevado àquele valor.
+2 - O limite máximo da coima aplicável é elevado ao maior dos seguintes valores:
 
-3 - As contra-ordenações previstas nos artigos seguintes respeitam tanto à violação de deveres consagrados neste Código e sua regulamentação como à violação de deveres consagrados em outras leis, quer nacionais, quer comunitárias, e sua regulamentação, que digam respeito às seguintes matérias:
+a) O triplo do benefício económico obtido, mesmo que total ou parcialmente sob a forma de perdas potencialmente evitadas; ou
 
-a) Instrumentos financeiros, ofertas públicas relativas a valores mobiliários, formas organizadas de negociação de instrumentos financeiros, sistemas de liquidação e compensação, contraparte central, intermediação financeira, sociedades de titularização de créditos, sociedades de capital de risco, fundos de capital de risco ou entidades legalmente habilitadas a administrar fundos de capital de risco, contratos de seguro ligados a fundos de investimento, contratos de adesão individual a fundos de pensões abertos e regime da informação e de publicidade relativa a qualquer destas matérias;
+b) No caso de contraordenações muito graves, 10 % do volume de negócios, de acordo com as últimas contas consolidadas ou individuais que tenham sido aprovadas pelo órgão de administração;
 
-b) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, contrapartes centrais ou sociedades gestoras de participações sociais nestas entidades.
+c) Nas contraordenações por uso ou transmissão de informação privilegiada e manipulação de mercado, 15 % do volume de negócios, de acordo com as últimas contas consolidadas ou individuais que tenham sido aprovadas pelo órgão de administração.
+
+3 - As contraordenações previstas nos artigos seguintes respeitam tanto à violação de deveres consagrados neste Código e sua regulamentação, como à violação de deveres consagrados em outras leis, nacionais ou da União Europeia, e sua regulamentação, que digam respeito às seguintes matérias:
+
+a) Instrumentos financeiros, ofertas públicas relativas a valores mobiliários, formas organizadas de negociação de instrumentos financeiros, sistemas de liquidação e compensação, contraparte central, intermediação financeira, sociedades de titularização de créditos, sociedades de capital de risco, fundos de capital de risco ou entidades legalmente habilitadas a administrar fundos de capital de risco, contratos de seguro ligados a fundos de investimento, contratos de adesão individual a fundos de pensões abertos, notação de risco e regime da informação e de publicidade relativa a qualquer destas matérias;
+
+b) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, contrapartes centrais ou sociedades gestoras de participações sociais nestas entidades;
+
+c) Ao regime relativo ao abuso de mercado;
 
 4 - Se a lei ou o regulamento exigirem que dever seja cumprido num determinado prazo considera-se que existe incumprimento logo que o prazo fixado tenha sido ultrapassado.
 
 5 - Considera-se como não divulgada a informação cuja divulgação não tenha sido efectuada através dos meios adequados.
 
-6 - Sempre que uma lei ou um regulamento da CMVM alterar as condições ou termos de cumprimento de um dever constante de lei ou regulamento anterior, aplica-se a lei antiga aos factos ocorridos no âmbito da sua vigência e a lei nova aos factos posteriores, salvo se perante a identidade do facto houver lugar à aplicação do regime concretamente mais favorável.
+6 - Sempre que uma lei, um regulamento europeu ou um regulamento da CMVM alterar as condições ou termos de cumprimento de um dever constante de lei ou regulamento anteriores, aplica-se a lei antiga aos factos ocorridos no âmbito da sua vigência e a lei nova aos factos posteriores, salvo se perante a identidade do facto houver lugar à aplicação do regime concretamente mais favorável.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 

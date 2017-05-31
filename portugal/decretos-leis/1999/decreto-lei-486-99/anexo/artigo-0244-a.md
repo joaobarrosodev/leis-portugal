@@ -26,6 +26,8 @@ a) Os valores mobiliários em causa estarem exclusivamente admitidos à negocia�
 
 b) Os valores mobiliários em causa estarem admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal, sendo nesse caso igualmente competentes as autoridades dos Estados membros em cujo território se situe ou funcione mercado regulamentado em que estejam admitidos à negociação os valores mobiliários, até que o emitente proceda à escolha e divulgação do Estado membro competente.
 
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-04-06
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

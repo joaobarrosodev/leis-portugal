@@ -24,6 +24,8 @@ i) Avaliar e divulgar regularmente, após consulta aos interessados, as prática
 
 3 - Para efeito do disposto na alínea i) do n.º 1, a CMVM deve ter em conta, nomeadamente, os princípios constantes do artigo 358.º, os possíveis efeitos das práticas em causa sobre a liquidez e eficiência do mercado, a sua transparência e adequação à natureza dos mercados e aos processos de negociação adoptados, a interacção entre diferentes mercados, a nível nacional e internacional, e os diversos riscos que podem estar associados às mesmas.
 
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723)
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

@@ -6,6 +6,8 @@
 
 3 - O valor apreendido nos termos dos números anteriores é afecto à reparação dos lesados que tenham feito valer a sua pretensão no processo crime, sendo 60% do remanescente declarado perdido a favor do Estado e 40% a favor do sistema de indemnização dos investidores.
 
-4 - Nos processos por crimes de abuso de informação e manipulação de mercado são aplicáveis as medidas de garantia patrimonial previstas no Código de Processo Penal, sem prejuízo do recurso às medidas de combate à criminalidade organizada e económico-financeira previstas em legislação avulsa.
+4 - Nos processos por crimes contra o mercado são aplicáveis as medidas de garantia patrimonial previstas no Código de Processo Penal, sem prejuízo do recurso às medidas de combate à criminalidade organizada e económico-financeira previstas em legislação avulsa.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

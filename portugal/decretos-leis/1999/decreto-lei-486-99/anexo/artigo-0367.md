@@ -1,10 +1,12 @@
 ###### Artigo 367.º — Difusão de informações
 
-1 - A CMVM organiza um sistema informático de difusão de informação acessível ao público que pode integrar, entre outros aspectos, elementos constantes dos seus registos, decisões com interesse público e outra informação que lhe seja comunicada ou por si aprovada, designadamente informação privilegiada nos termos do artigo 248.º, participações qualificadas, documentos de prestação de contas e prospectos.
+1 - A CMVM organiza um sistema informático de difusão de informação acessível ao público que pode integrar, entre outros aspetos, elementos constantes dos seus registos, decisões com interesse público e outra informação que lhe seja comunicada ou por si aprovada, designadamente, informação privilegiada nos termos do artigo 248.º-A, participações qualificadas, documentos de prestação de contas e prospetos.
 
 2 - Os prospectos referidos no número anterior devem ser mantidos acessíveis, pelo menos, durante um ano.
 
 3 - A CMVM disponibiliza o acesso ao sistema previsto no n.º 1 através do ponto de acesso eletrónico europeu previsto no artigo 21.º-A da Diretiva n.º 2004/109/CE, do Parlamento Europeu e Conselho, de 15 de dezembro de 2004.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04
 

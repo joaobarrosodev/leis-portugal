@@ -356,8 +356,6 @@
 
 #### Secção I — Princípios gerais
 
-[Artigo 110.º-B — Ofertas públicas de distribuição em cascata](anexo/artigo-0110-b.md)
-
 [Artigo 108.º — Direito aplicável](anexo/artigo-0108.md)
 
 [Artigo 109.º — Oferta pública](anexo/artigo-0109.md)
@@ -365,6 +363,8 @@
 [Artigo 110.º — Ofertas particulares](anexo/artigo-0110.md)
 
 [Artigo 110.º-A — Qualificação facultativa](anexo/artigo-0110-a.md)
+
+[Artigo 110.º-B — Ofertas públicas de distribuição em cascata](anexo/artigo-0110-b.md)
 
 [Artigo 111.º — Âmbito](anexo/artigo-0111.md)
 
@@ -602,6 +602,8 @@
 
 [Artigo 197.º — Igualdade de tratamento](anexo/artigo-0197.md)
 
+[Artigo 197.º-A — Proibição de manipulação de mercado](anexo/artigo-0197-a.md)
+
 ## Título IV — Negociação
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
@@ -637,6 +639,8 @@
 [Artigo 204.º — Objecto de negociação](anexo/artigo-0204.md)
 
 [Artigo 205.º — Admissão e selecção para negociação](anexo/artigo-0205.md)
+
+[Artigo 205.º-A — Informação sobre admissão, negociação e exclusão](anexo/artigo-0205-a.md)
 
 [Artigo 206.º — Membros](anexo/artigo-0206.md)
 
@@ -742,9 +746,9 @@
 
 [Artigo 243.º — Responsabilidade pelo conteúdo do prospecto](anexo/artigo-0243.md)
 
-##### Subsecção VI — Informação relativa a valores mobiliários admitidos à negociação
+#### Secção III — Informação relativa a instrumentos financeiros admitidos à negociação
 
-> Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 [Artigo 244.º — Regras gerais](anexo/artigo-0244.md)
 
@@ -752,23 +756,19 @@
 
 [Artigo 245.º — Relatório e contas anuais](anexo/artigo-0245.md)
 
-[Artigo 244.º-B — Regime linguístico](anexo/artigo-0244-b.md)
-
 [Artigo 245.º-A — Relatório anual sobre governo das sociedades](anexo/artigo-0245-a.md)
 
 [Artigo 246.º — Informação semestral](anexo/artigo-0246.md)
-
-[Artigo 245.º-B — Relatório sobre os pagamentos efetuados a Administrações Públicas](anexo/artigo-0245-b.md)
 
 [Artigo 246.º-A — Informação trimestral](anexo/artigo-0246-a.md)
 
 [Artigo 247.º — Regulamentação](anexo/artigo-0247.md)
 
-[Artigo 248.º — Informação privilegiada relativa a emitentes](anexo/artigo-0248.md)
+[Artigo 248.º — Proibição de uso e transmissão de informação privilegiada](anexo/artigo-0248.md)
 
-[Artigo 248.º-A — Diferimento da divulgação de informação](anexo/artigo-0248-a.md)
+[Artigo 248.º-A — Informação privilegiada](anexo/artigo-0248-a.md)
 
-[Artigo 248.º-B — Comunicação de transacções](anexo/artigo-0248-b.md)
+[Artigo 248.º-B — Operações de dirigentes](anexo/artigo-0248-b.md)
 
 [Artigo 248.º-C — Documento de consolidação da informação anual](anexo/artigo-0248-c.md)
 
@@ -797,6 +797,18 @@
 [Artigo 256.º — Acesso às ofertas](anexo/artigo-0256.md)
 
 [Artigo 257.º — Execução das ordens e alteração do preço oferecido](anexo/artigo-0257.md)
+
+### Capítulo IV — Negociação e informação relativa a licenças de emissão
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
+
+[Artigo 257.º-A — Proibição de uso e transmissão de informação privilegiada sobre licenças de emissão](anexo/artigo-0257-a.md)
+
+[Artigo 257.º-B — Informação privilegiada sobre licenças de emissão](anexo/artigo-0257-b.md)
+
+[Artigo 257.º-C — Operações de dirigentes relativas a licenças de emissão](anexo/artigo-0257-c.md)
+
+[Artigo 257.º-D — Difusão de informação](anexo/artigo-0257-d.md)
 
 ## Título V — Contraparte central, compensação e liquidação
 
@@ -962,6 +974,8 @@
 
 [Artigo 304.º-C — Dever de comunicação pelos auditores](anexo/artigo-0304-c.md)
 
+[Artigo 304.º-D — Comunicação de operações suspeitas](anexo/artigo-0304-d.md)
+
 ##### Subsecção II — Organização interna
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
@@ -977,6 +991,8 @@
 [Artigo 305.º-D — Responsabilidades dos titulares do órgão de administração](anexo/artigo-0305-d.md)
 
 [Artigo 305.º-E — Reclamações de investidores](anexo/artigo-0305-e.md)
+
+[Artigo 305.º-F — Comunicação interna de factos, provas e informações](anexo/artigo-0305-f.md)
 
 ##### Subsecção III — Salvaguarda dos bens de clientes
 
@@ -1246,6 +1262,10 @@
 
 ### Capítulo II — Supervisão
 
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
+
 [Artigo 358.º — Princípios](anexo/artigo-0358.md)
 
 [Artigo 359.º — Entidades sujeitas à supervisão da CMVM](anexo/artigo-0359.md)
@@ -1267,6 +1287,20 @@
 [Artigo 367.º — Difusão de informações](anexo/artigo-0367.md)
 
 [Artigo 368.º — Despesas de publicação](anexo/artigo-0368.md)
+
+#### Secção II — Comunicação de informação para efeitos de supervisão
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
+
+[Artigo 368.º-A — Informações, provas e denúncias enviadas à CMVM](anexo/artigo-0368-a.md)
+
+[Artigo 368.º-B — Sistema e procedimentos de receção de informações, provas e denúncias](anexo/artigo-0368-b.md)
+
+[Artigo 368.º-C — Informação sobre receção de informações, provas e denúncias](anexo/artigo-0368-c.md)
+
+[Artigo 368.º-D — Confidencialidade](anexo/artigo-0368-d.md)
+
+[Artigo 368.º-E — Proteção do denunciante e cooperação](anexo/artigo-0368-e.md)
 
 ### Capítulo III — Regulação
 
@@ -1294,6 +1328,8 @@
 
 [Artigo 377.º-B — Cooperação no âmbito do Sistema Europeu de Supervisores Financeiros](anexo/artigo-0377-b.md)
 
+[Artigo 377.º-C — Cooperação](anexo/artigo-0377-c.md)
+
 ## Título VIII — Crimes e ilícitos de mera ordenação social
 
 ### Capítulo I — Crimes
@@ -1302,7 +1338,19 @@
 
 [Artigo 378.º — Abuso de informação](anexo/artigo-0378.md)
 
+[Artigo 378.º-A — Abuso de informação privilegiada relativa a licenças de emissão](anexo/artigo-0378-a.md)
+
 [Artigo 379.º — Manipulação do mercado](anexo/artigo-0379.md)
+
+[Artigo 379.º-A — Manipulação de mercado de licenças de emissão](anexo/artigo-0379-a.md)
+
+[Artigo 379.º-B — Manipulação de mercado de contratos de mercadorias à vista](anexo/artigo-0379-b.md)
+
+[Artigo 379.º-C — Manipulação de índices de referência](anexo/artigo-0379-c.md)
+
+[Artigo 379.º-D — Exclusões](anexo/artigo-0379-d.md)
+
+[Artigo 379.º-E — Uso de informação falsa ou enganosa na captação de investimento](anexo/artigo-0379-e.md)
 
 [Artigo 380.º — Penas acessórias](anexo/artigo-0380.md)
 
@@ -1323,6 +1371,8 @@
 [Artigo 385.º — Prerrogativas da CMVM](anexo/artigo-0385.md)
 
 [Artigo 386.º — Encerramento do processo de averiguações](anexo/artigo-0386.md)
+
+[Artigo 386.º-A — Acesso ao processo e cooperação](anexo/artigo-0386-a.md)
 
 [Artigo 387.º — Dever de notificar](anexo/artigo-0387.md)
 
@@ -1354,6 +1404,8 @@
 
 [Artigo 399.º — Ordens da CMVM](anexo/artigo-0399.md)
 
+[Artigo 399.º-A — Abuso de mercado](anexo/artigo-0399-a.md)
+
 [Artigo 400.º — Outras contra-ordenações](anexo/artigo-0400.md)
 
 #### Secção II — Disposições gerais
@@ -1362,11 +1414,15 @@
 
 [Artigo 402.º — Formas da infracção](anexo/artigo-0402.md)
 
-[Artigo 403.º — Cumprimento do dever violado](anexo/artigo-0403.md)
+[Artigo 402.º-A — Factos sucessivos ou simultâneos e unidade de infração](anexo/artigo-0402-a.md)
+
+[Artigo 403.º — Injunções e cumprimento do dever violado](anexo/artigo-0403.md)
 
 [Artigo 404.º — Sanções acessórias](anexo/artigo-0404.md)
 
 [Artigo 405.º — Determinação da sanção aplicável](anexo/artigo-0405.md)
+
+[Artigo 405.º-A — Atenuação extraordinária da sanção](anexo/artigo-0405-a.md)
 
 [Artigo 406.º — Coimas, custas e benefício económico](anexo/artigo-0406.md)
 
@@ -1376,9 +1432,13 @@
 
 [Artigo 408.º — Competência](anexo/artigo-0408.md)
 
-[Artigo 409.º — Comparência de testemunhas e peritos](anexo/artigo-0409.md)
+[Artigo 408.º-A — Segredo de justiça e participação no processo](anexo/artigo-0408-a.md)
+
+[Artigo 409.º — Testemunhas e peritos](anexo/artigo-0409.md)
 
 [Artigo 410.º — Ausência do arguido](anexo/artigo-0410.md)
+
+[Artigo 410.º-A — Tradução de documentos em língua estrangeira](anexo/artigo-0410-a.md)
 
 [Artigo 411.º — Notificações](anexo/artigo-0411.md)
 
@@ -1387,6 +1447,10 @@
 [Artigo 413.º — Procedimento de advertência](anexo/artigo-0413.md)
 
 [Artigo 414.º — Processo sumaríssimo](anexo/artigo-0414.md)
+
+[Artigo 414.º-A — Conteúdo da acusação e exercício do direito de defesa](anexo/artigo-0414-a.md)
+
+[Artigo 414.º-B — Custas](anexo/artigo-0414-b.md)
 
 [Artigo 415.º — Suspensão da sanção](anexo/artigo-0415.md)
 
@@ -1405,3 +1469,5 @@
 [Artigo 421.º — Dever de notificar](anexo/artigo-0421.md)
 
 [Artigo 422.º — Divulgação de decisões](anexo/artigo-0422.md)
+
+[Artigo 422.º-A — Comunicação de decisões e informação](anexo/artigo-0422-a.md)

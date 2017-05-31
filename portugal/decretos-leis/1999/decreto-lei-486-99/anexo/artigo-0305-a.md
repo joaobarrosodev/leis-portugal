@@ -10,11 +10,13 @@ b) A prestação de aconselhamento às pessoas referidas no n.º 5 do artigo 304
 
 c) A identificação das operações sobre instrumentos financeiros suspeitas de branqueamento de capitais, de financiamento de terrorismo e as analisadas nos termos do n.º 3 do artigo 311.º;
 
-d) A prestação imediata ao órgão de administração de informação sobre quaisquer indícios de violação de deveres consagrados em norma referida no n.º 2 do artigo 388.º que possam fazer incorrer o intermediário financeiro ou as pessoas referidas no n.º 5 do artigo 304.º num ilícito de natureza contra-ordenacional grave ou muito grave;
+d) A identificação e comunicação de ordens e operações suspeitas de constituírem abuso de mercado, nos termos do Regulamento (UE) n.º 596/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, e respetiva regulamentação e atos delegados;
 
-e) A manutenção de um registo dos incumprimentos e das medidas propostas e adoptadas nos termos da alínea anterior;
+e) A prestação imediata ao órgão de administração de informação sobre quaisquer indícios de violação de deveres consagrados em norma referida no n.º 3 do artigo 388.º que possam fazer incorrer o intermediário financeiro ou as pessoas referidas no n.º 5 do artigo 304.º num ilícito de natureza contraordenacional grave ou muito grave;
 
-f) A elaboração e apresentação ao órgão de administração e ao órgão de fiscalização de um relatório, de periodicidade pelo menos anual, sobre o sistema de controlo do cumprimento, identificando os incumprimentos verificados e as medidas adoptadas para corrigir eventuais deficiências;
+f) A manutenção de um registo dos incumprimentos e das medidas propostas e adoptadas nos termos da alínea anterior;
+
+g) A elaboração e apresentação ao órgão de administração e ao órgão de fiscalização de um relatório, de periodicidade pelo menos anual, sobre o sistema de controlo do cumprimento, identificando os incumprimentos verificados e as medidas adoptadas para corrigir eventuais deficiências;
 
 3 - Para garantir a adequação e a independência do sistema de controlo do cumprimento, o intermediário financeiro deve:
 
@@ -27,5 +29,7 @@ c) Assegurar que as pessoas referidas no n.º 5 do artigo 304.º envolvidas no s
 d) Assegurar que o método de determinação da remuneração das as pessoas referidas no n.º 5 do artigo 304.º envolvidas no sistema de controlo do cumprimento não seja susceptível de comprometer a sua objectividade.
 
 4 - Os deveres previstos nas alíneas c) e d) do número anterior não são exigíveis se o intermediário financeiro demonstrar que o seu cumprimento não é necessário para garantir a adequação e a independência deste sistema, tendo em conta a natureza, a dimensão e a complexidade das actividades do intermediário financeiro, bem como o tipo de actividades de intermediação financeira prestadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

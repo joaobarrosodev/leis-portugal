@@ -20,7 +20,7 @@ c) Falta de envio, total ou parcial, de documentos ou de informações às entid
 
 d) Publicação ou divulgação de informação não acompanhada de relatório ou parecer elaborados por auditor ou a omissão de declaração de que a informação não foi sujeita a auditoria, quando a lei o exija;
 
-e) A violação dos regimes da informação que contenha recomendações de investimento e dos conflitos de interesses com aquela relacionados.
+e) (Revogada).
 
 4 - Constitui contra-ordenação menos grave a divulgação de informação não redigida em português ou não acompanhada de tradução para português, quando exigível.
 
@@ -33,6 +33,8 @@ b) Aprovação pela CMVM, quando exigida;
 c) Referência ao prospecto;
 
 d) Divulgação prévia de prospecto preliminar, em caso de recolha de intenções de investimento.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 148/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676), em vigor a partir de 2016-01-01
 

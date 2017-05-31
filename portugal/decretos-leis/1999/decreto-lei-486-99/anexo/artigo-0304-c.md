@@ -10,8 +10,10 @@ c) Justificar a recusa da certificação das contas ou a emissão de reservas.
 
 2 - O dever de comunicação imposto pelo presente artigo prevalece sobre quaisquer restrições à divulgação de informações, legal ou contratualmente previstas, e o seu cumprimento de boa fé não envolve qualquer responsabilidade para os respectivos sujeitos.
 
-3 - Se os factos referidos no n.º 1 constituírem informação privilegiada nos termos do artigo 248.º, a CMVM e o Banco de Portugal devem coordenar as respectivas acções, tendo em vista uma adequada conjugação dos objectivos de supervisão prosseguidos por cada uma dessas autoridades.
+3 - Se os factos referidos no n.º 1 constituírem informação privilegiada nos termos do Regulamento (UE) n.º 596/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, e respetiva regulamentação e atos delegados, a CMVM e o Banco de Portugal coordenam as respetivas ações, tendo em vista uma adequada conjugação dos objetivos de supervisão prosseguidos por cada uma dessas autoridades.
 
 4 - Os auditores referidos no n.º 1 devem apresentar, anualmente, à CMVM um relatório que ateste o carácter adequado dos procedimentos e medidas, adoptados pelo intermediário financeiro por força das disposições da subsecção iii da presente secção.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

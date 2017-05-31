@@ -18,7 +18,7 @@ g) A falta de divulgação do prospecto de admissão, das respectivas adenda e r
 
 h) A falta de divulgação da informação exigida pelos emitentes de valores mobiliários negociados em mercado regulamentado;
 
-i) A violação do regime da informação privilegiada, excepto no caso em que tal facto constitua crime.
+i) (Revogada).
 
 2 - Constitui contra-ordenação grave a violação de qualquer dos seguintes deveres:
 
@@ -43,6 +43,8 @@ h) De manter informação à disposição do público por tempo determinado, qua
 a) De representante para as relações com o mercado e com a CMVM, por entidade com valores admitidos à negociação em mercado regulamentado;
 
 b) De interlocutor perante a entidade gestora desse mercado e a CMVM, por membro do mercado regulamentado.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

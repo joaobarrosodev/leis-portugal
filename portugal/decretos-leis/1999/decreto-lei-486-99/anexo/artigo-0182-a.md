@@ -16,10 +16,12 @@ c) Quando, na sequência de oferta pública de aquisição, seja atingido pelo m
 
 5 - O oferente não é responsável pelos danos causados aos accionistas que tenham votado favoravelmente as alterações estatutárias para efeitos do n.º 1 e as pessoas que com eles se encontrem em alguma das relações previstas no artigo 20.º
 
-6 - A aprovação de alterações estatutárias para efeitos do n.º 1 por sociedades sujeitas a lei pessoal portuguesa e por sociedades emitentes de valores mobiliários admitidos à negociação em mercado regulamentado nacional deve ser divulgada à CMVM e, nos termos do artigo 248.º, ao público.
+6 - A aprovação de alterações estatutárias para efeitos do disposto no n.º 1 por sociedades sujeitas a lei pessoal portuguesa e por sociedades emitentes de valores mobiliários admitidos à negociação em mercado regulamentado nacional deve ser divulgada à CMVM e, nos termos do artigo 248.º-A, ao público.
 
 7 - As cláusulas estatutárias referentes à suspensão de eficácia das restrições relativas à transmissão e ao direito de voto referidas no n.º 1 apenas podem vigorar por um prazo máximo de 18 meses, sendo renováveis através de nova deliberação da assembleia geral, aprovada nos termos legalmente previstos para a alteração dos estatutos.
 
 8 - O disposto no presente artigo não se aplica no caso de um Estado membro ser titular de valores mobiliários da sociedade visada que lhe confira direitos especiais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 219/2006 - Diário da República n.º 211/2006, Série I de 2006-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2006-546195), em vigor a partir de 2006-11-07
