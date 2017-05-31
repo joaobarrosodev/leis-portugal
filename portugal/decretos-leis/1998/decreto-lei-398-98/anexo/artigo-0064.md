@@ -10,7 +10,7 @@ b) Cooperação legal da administração tributária com outras entidades públi
 
 c) Assistência mútua e cooperação da administração tributária com as administrações tributárias de outros países resultante de convenções internacionais a que o Estado Português esteja vinculado, sempre que estiver prevista reciprocidade;
 
-d) Colaboração com a justiça nos termos do Código de Processo Civil e Código de Processo Penal.
+d) Colaboração com a justiça nos termos do Código de Processo Civil e mediante despacho de uma autoridade judiciária, no âmbito do Código de Processo Penal;
 
 e) Confirmação do número de identificação fiscal e domicílio fiscal às entidades legalmente competentes para a realização do registo comercial, predial ou automóvel.
 
@@ -25,6 +25,12 @@ a) A divulgação de listas de contribuintes cuja situação tributária não se
 b) A publicação de rendimentos declarados ou apurados por categorias de rendimentos, contribuintes, sectores de actividades ou outras, de acordo com listas que a administração tributária deve organizar anualmente a fim de assegurar a transparência e publicidade.
 
 6 - Para efeitos do disposto na alínea a) do número anterior, considera-se como situação tributária regularizada o disposto no artigo 177.º-A do CPPT.
+
+7 - Para efeitos do disposto na alínea d) do n.º 2, e com vista à realização das finalidades dos processos judiciais, incluindo as dos inquéritos em processo penal, as autoridades judiciárias acedem diretamente às bases de dados da Autoridade Tributária e Aduaneira.
+
+8 - A concretização do acesso referido no número anterior é disciplinada por protocolo a celebrar entre o Conselho Superior da Magistratura, a Procuradoria-Geral da República e a Autoridade Tributária e Aduaneira.
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 220.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
