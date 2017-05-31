@@ -12,7 +12,7 @@ d) A promessa de alienação ou de oneração de partes de capital de sociedades
 
 e) A transmissão de partes sociais de sociedades em nome colectivo, de partes sociais de sócios comanditados de sociedades em comandita simples, a constituição de direitos reais de gozo ou de garantia sobre elas e a sua transmissão, modificação e extinção, bem como a penhora dos direitos aos lucros e à quota de liquidação;
 
-f) A constituição e a transmissão de usufruto, o penhor, arresto, arrolamento e penhora de quotas ou de direitos sobre elas e ainda quaisquer outros actos ou providências que afectem a sua livre disposição;
+f) A constituição e a transmissão de usufruto, o penhor, o arresto, o arrolamento, a penhora e a apreensão em processo penal de quotas ou direitos sobre elas e ainda quaisquer outros atos ou providências que afetem a sua livre disposição;
 
 g) A exoneração e exclusão de sócios de sociedades em nome colectivo e de sociedades em comandita, bem como a extinção de parte social por falecimento do sócio e a admissão de novos sócios de responsabilidade ilimitada;
 
@@ -69,6 +69,8 @@ h) O encerramento da liquidação ou o regresso à actividade da sociedade;
 i) Os restantes factos referentes a sociedades anónimas que, por lei, estejam sujeitos a registo.
 
 3 - [Revogado.]
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 29.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
 

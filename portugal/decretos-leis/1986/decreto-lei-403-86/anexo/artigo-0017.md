@@ -4,7 +4,7 @@
 
 2 - O disposto no número anterior não se aplica aos tribunais e ao Ministério Público.
 
-3 - O incumprimento da obrigação de registar a prestação de contas obsta ao registo de outros factos sobre a entidade, com exceção dos registos de designação e cessação de funções, por qualquer causa que não seja o decurso do tempo, dos membros dos órgãos de administração e de fiscalização, de atos emanados de autoridade administrativa, das ações, decisões, procedimentos e providências cautelares previstas no artigo 9.º, bem como do arresto, arrolamento e penhora de quotas ou direitos sobre elas, outros atos ou providências que afetem a sua livre disposição e quaisquer outros registos a efetuar por depósito.
+3 - O incumprimento da obrigação de registar a prestação de contas obsta ao registo de outros factos sobre a entidade, com exceção dos registos de designação e cessação de funções, por qualquer causa que não seja o decurso do tempo, dos membros dos órgãos de administração e de fiscalização, de atos emanados de autoridade administrativa, das ações, decisões, procedimentos e providências cautelares previstas no artigo 9.º, bem como do arresto, do arrolamento, da penhora e da apreensão em processo penal, de quotas ou direitos sobre elas, outros atos ou providências que afetem a sua livre disposição, e quaisquer outros registos a efetuar por depósito.
 
 4 - (Revogado.)
 
@@ -15,6 +15,8 @@
 7 - (Revogado.)
 
 8 - (Revogado.)
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 250/2012 - Diário da República n.º 227/2012, Série I de 2012-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2012-191168), em vigor a partir de 2012-12-01
 
