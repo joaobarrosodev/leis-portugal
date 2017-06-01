@@ -2,7 +2,7 @@
 
 1 - A admissão à formação médica de base depende da posse de um diploma ou certificado que faculte o acesso aos estudos em causa em estabelecimentos universitários.
 
-2 - A formação médica de base compreende, no total, pelo menos, seis anos de estudos ou 5500 horas de ensino teórico e prático, ministrados numa universidade ou sob a orientação de uma universidade.
+2 - A formação médica de base compreende, no total, pelo menos, cinco anos de estudos, que podem, complementarmente, ser expressos sob a forma de créditos ECTS equivalentes, e consiste em 5500 horas de ensino teórico e prático, ministrados numa universidade ou sob a orientação de uma universidade.
 
 3 - Para os requerentes que tenham iniciado os estudos antes de 1 de Janeiro de 1972, a formação referida no número anterior pode incluir uma formação prática de nível universitário de seis meses, efectuada a tempo inteiro sob a orientação dos organismos competentes.
 
@@ -15,3 +15,5 @@ b) Conhecimentos adequados da estrutura, das funções e do comportamento dos se
 c) Conhecimentos adequados das matérias e das práticas clínicas que dêem uma visão coerente das doenças mentais e físicas sob os pontos de vista da prevenção, do diagnóstico e da terapêutica, bem como da reprodução humana;
 
 d) Experiência clínica adequada sob orientação apropriada em hospitais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01

@@ -8,6 +8,18 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
+[Artigo 2.º-A — Carteira profissional europeia](artigo-0002-a.md)
+
+[Artigo 2.º-B — Requerimento de carteira profissional europeia e criação de um processo no IMI](artigo-0002-b.md)
+
+[Artigo 2.º-C — Carteira profissional europeia para a prestação temporária e ocasional de serviços diferentes dos abrangidos pelo artigo 6.º](artigo-0002-c.md)
+
+[Artigo 2.º-D — Carteira profissional europeia para estabelecimento e para a prestação temporária e ocasional de serviços nos termos do artigo 6.º](artigo-0002-d.md)
+
+[Artigo 2.º-E — Tratamento e acesso aos dados relativos à carteira profissional europeia](artigo-0002-e.md)
+
+[Artigo 2.º-F — Acesso parcial](artigo-0002-f.md)
+
 ### Capítulo II — Livre prestação de serviços
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01
@@ -57,6 +69,8 @@
 ##### Subsecção I — Disposições gerais
 
 [Artigo 17.º — Princípio do reconhecimento automático](artigo-0017.md)
+
+[Artigo 17.º-A — Procedimento de notificação](artigo-0017-a.md)
 
 [Artigo 18.º — Disposições comuns em matéria de formação](artigo-0018.md)
 
@@ -130,7 +144,17 @@
 
 [Artigo 46.º — Direitos adquiridos dos arquitectos](artigo-0046.md)
 
-#### Secção IV — Disposições comuns em matéria de estabelecimento
+#### Secção IV — Reconhecimento automático com base em princípios de formação comum
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01
+
+[Artigo 46.º-A — Quadro de formação comum](artigo-0046-a.md)
+
+[Artigo 46.º-B — Testes de formação comum](artigo-0046-b.md)
+
+#### Secção V — Disposições comuns em matéria de estabelecimento
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01
 
 [Artigo 47.º — Procedimento para o reconhecimento das qualificações profissionais](artigo-0047.md)
 
@@ -142,11 +166,29 @@
 
 [Artigo 50.º — Uso de título académico](artigo-0050.md)
 
-### Capítulo V — Competências de execução e cooperação administrativa
+[Artigo 50.º-A — Reconhecimento do estágio profissional](artigo-0050-a.md)
+
+### Capítulo V — Cooperação administrativa e responsabilidade pela execução perante os cidadãos
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01
 
 [Artigo 51.º — Autoridades competentes](artigo-0051.md)
 
-[Artigo 52.º — Entidade coordenadora e ponto de contacto](artigo-0052.md)
+[Artigo 52.º — Entidade coordenadora](artigo-0052.md)
+
+[Artigo 52.º-A — Mecanismo de alerta](artigo-0052-a.md)
+
+[Artigo 52.º-B — Balcão único eletrónico](artigo-0052-b.md)
+
+[Artigo 52.º-C — Desmaterialização](artigo-0052-c.md)
+
+[Artigo 52.º-D — Centros de assistência](artigo-0052-d.md)
+
+[Artigo 52.º-E — Base de dados europeia sobre profissões regulamentadas](artigo-0052-e.md)
+
+[Artigo 52.º-F — Revisão periódica dos requisitos de acesso e exercício de profissões](artigo-0052-f.md)
+
+[Artigo 52.º-G — Associações ou organizações profissionais](artigo-0052-g.md)
 
 [Artigo 53.º — Protecção de dados pessoais](artigo-0053.md)
 

@@ -5,3 +5,5 @@
 2 - Cada plataforma comum é aprovada pelo comité referido no n.º 2 do artigo 52.º
 
 3 - Nas situações referidas no n.º 1 do artigo anterior, caso as qualificações profissionais do requerente satisfaçam os requisitos da plataforma comum, é dispensada a frequência de estágio ou a realização de prova de aptidão.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01

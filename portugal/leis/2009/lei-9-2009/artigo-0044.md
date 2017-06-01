@@ -1,9 +1,7 @@
 ###### Artigo 44.º — Excepções quanto à formação de arquitecto
 
-1 - Sem prejuízo do disposto no artigo anterior, são consideradas satisfatórias, nos termos do artigo 17.º:
+1 - Sem prejuízo do disposto no artigo anterior, é igualmente reconhecida como conforme com o artigo 17.º a formação no âmbito de programas sociais ou de estudos universitários a tempo parcial que satisfaça as exigências definidas no n.º 2 do artigo anterior e que culmine com a aprovação num exame de arquitetura, obtida por um profissional que trabalhe no domínio da arquitetura há pelo menos sete anos sob a orientação de um arquiteto ou de um gabinete de arquitetos.
 
-a) A formação de três anos nas «Fachhochschulen» na República Federal da Alemanha, existente em 5 de Agosto de 1985, que satisfaça as exigências definidas no artigo anterior e dê acesso, nesse Estado, às actividades referidas no artigo seguinte, exercidas com o título profissional de arquitecto, desde que completada por um período de experiência profissional de quatro anos no mesmo Estado, comprovado por certificado emitido pela ordem profissional em que o requerente esteja inscrito;
+2 - O exame referido no número anterior deve ser de nível universitário e equivaler ao exame final referido na alínea b) no n.º 1 do artigo anterior.
 
-b) A formação no âmbito de programas sociais ou de estudos universitários a tempo parcial que satisfaça as exigências definidas no artigo anterior e que seja atestada pela aprovação num exame de arquitectura de nível universitário que seja equivalente ao exame final referido no artigo anterior, obtida por profissional que trabalhe no domínio da arquitectura há, pelo menos, sete anos, sob a orientação de um arquitecto ou de um gabinete de arquitectos.
-
-2 - Para efeitos da alínea a) do número anterior, a ordem profissional deve previamente estabelecer que os trabalhos de arquitectura executados pelo arquitecto constituem prova bastante do conjunto dos conhecimentos e competências previstos no artigo anterior, devendo o certificado ser emitido de acordo com o procedimento aplicável à inscrição na ordem profissional.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01

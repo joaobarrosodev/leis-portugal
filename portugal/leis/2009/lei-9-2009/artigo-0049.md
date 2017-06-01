@@ -10,4 +10,8 @@ b) Nos casos a que se refere a secção iii do capítulo iii, ou quando as quali
 
 3 - O uso por profissional estabelecido em território nacional de título profissional conferido por associação pública profissional nacional só pode ser utilizado por membros dessa associação, inscritos no termo do procedimento referido no artigo 47.º
 
+4 - A reserva do uso do título profissional aos titulares das qualificações profissionais depende de prévia notificação do reconhecimento da associação ou organização à Comissão Europeia e aos outros Estados membros, nos termos do artigo 52.º-G.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01

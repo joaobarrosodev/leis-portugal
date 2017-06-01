@@ -1,21 +1,29 @@
 ###### Artigo 51.º — Autoridades competentes
 
-1 - As autoridades nacionais competentes para proceder ao reconhecimento das qualificações profissionais, nos termos da presente lei, são designadas, no prazo de seis meses a contar da data de entrada em vigor da presente lei, por portaria dos ministros responsáveis pela actividade em causa, que especifica as profissões regulamentadas abrangidas no âmbito da respectiva competência.
+1 - As autoridades nacionais competentes para proceder ao reconhecimento das qualificações profissionais são definidas em legislação sectorial, competindo ao membro do governo que tutela a atividade em causa disponibilizar informação atualizada sobre as autoridades competentes e respetivas profissões regulamentadas junto da entidade coordenadora para os efeitos previstos na presente lei.
 
 2 - As autoridades referidas no número anterior devem:
 
 a) Colaborar com as entidades homólogas dos outros Estados membros, nomeadamente fornecendo todas as informações previstas na presente lei;
 
-b) Trocar com as entidades homólogas dos outros Estados membros as informações pertinentes sobre circunstâncias graves susceptíveis de ter consequências no exercício das profissões abrangidas pela presente lei, designadamente as relativas a sanções disciplinares ou penais, licitude do estabelecimento ou boa conduta do prestador de serviços;
+b) Trocar com as autoridades homólogas dos outros Estados membros as informações pertinentes sobre circunstâncias graves suscetíveis de ter consequências no exercício de atividades profissionais abrangidas pela presente lei, nomeadamente sobre sanções penais, contraordenacionais, profissionais e disciplinares que proíbam, suspendam ou restrinjam o exercício da profissão regulamentada, a licitude do estabelecimento ou a boa conduta do requerente;
 
 c) Assegurar a troca das informações necessárias à elaboração e apreciação de queixas apresentadas pelo destinatário de um serviço contra o seu prestador e para a comunicação do resultado das mesmas ao requerente.
 
-3 - A cooperação administrativa referida no número anterior é feita nos termos previstos no capítulo vi do Decreto-Lei n.º 92/2010, de 26 de julho.
+d) Em caso de dúvida justificada, solicitar às autoridades competentes do Estado membro de estabelecimento todas as informações pertinentes respeitantes à licitude do estabelecimento e à boa conduta do prestador de serviços;
+
+e) Caso decidam controlar as qualificações profissionais do requerente, solicitar às autoridades competentes do Estado membro de estabelecimento as informações sobre os ciclos de formação que se revelem necessárias para determinar se existem diferenças substanciais passíveis de prejudicar a saúde ou a segurança públicas.
+
+3 - (Revogado.)
 
 4 - A autoridade nacional competente deve emitir, no prazo máximo de 60 dias, os comprovativos dos requisitos referidos nas alíneas d) e e) do n.º 1 do artigo 47.º em relação a procedimentos para o reconhecimento de qualificações profissionais a decorrer noutro Estado membro, nos termos da Diretiva n.º 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de setembro, relativa ao reconhecimento das qualificações profissionais.
 
 5 - Nos casos em que o exercício da profissão noutro Estado membro depender da ausência de comportamento repreensível que afete esse exercício ou de falta profissional grave, o profissional pode comprovar que preenche os requisitos em causa, através de declaração feita sob juramento ou compromisso de honra perante notário, caso não exista autoridade nacional competente para o efeito.
 
 6 - Quando, no âmbito de procedimentos para o reconhecimento de qualificações profissionais a decorrer noutro Estado membro nos termos da diretiva referida no n.º 4, o Estado membro de acolhimento excecionalmente exigir documento emitido por autoridade competente que comprove determinada experiência profissional e a autoridade nacional competente para a profissão em causa não puder verificar a experiência profissional, ou sempre que tal autoridade não exista, o profissional pode fazer prova daquela por qualquer meio legalmente admissível, nomeadamente por declaração feita perante notário, sob juramento ou compromisso de honra, acompanhada da apresentação de documentos idóneos como declarações de remunerações e pagamentos feitos perante a administração fiscal e a segurança social nacionais.
+
+7 - Sem prejuízo dos números anteriores, no caso de profissões não regulamentadas no Estado membro de origem, os centros de assistência podem prestar as informações referidas no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2012 - Diário da República n.º 166/2012, Série I de 2012-08-28](https://diariodarepublica.pt/dr/detalhe/lei/41-2012-174571), em vigor a partir de 2012-10-01
