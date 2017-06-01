@@ -54,8 +54,10 @@ c) Exercerem funções como médicos em serviços e estabelecimentos do Serviço
 
 d) Prestarem formação profissional promovida pelo Instituto de Emprego e Formação Profissional, I. P., na qualidade de pilotos, controladores de tráfego aéreo, técnicos de manutenção aeronáutica e outro pessoal aeronáutico especializado, desde que a formação esteja circunscrita aos compromissos assumidos pelo Estado Português relativos ao desenvolvimento da indústria aeronáutica e com prévia informação ao membro do Governo responsável pela área da Administração Pública;
 
-e) Intervirem, como árbitros presidentes na arbitragem a que se refere o artigo 375.º do anexo I da Lei n.º 59/2008, de 11 de setembro, alterada pela Lei n.º 3-B/2010, de 28 de abril, pelo Decreto-Lei n.º 124/2010, de 17 de novembro, e pelas Leis n.os 64-B/2011, de 30 de dezembro, 66/2012, de 31 de dezembro, e 68/2013, de 29 de agosto.
+e) [Revogada.]
 
 4 - Os aposentados, reformados, reservistas ou equiparados abrangidos pelo número anterior optam obrigatoriamente entre perceber a totalidade da pensão ou da remuneração na reserva e uma terça parte da remuneração base que competir às funções exercidas ou receber a totalidade desta e uma terça parte da pensão ou da remuneração na reserva, com exceção dos médicos, aos quais continuam a aplicar-se os regimes de acumulação parcial e de suspensão da pensão previstos no Decreto-Lei n.º 89/2010, de 21 de julho.
 
 5 - As entidades nas quais as funções são exercidas comunicam à CGA a opção do pensionista, nos termos e com as cominações estabelecidas no Estatuto da Aposentação.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01.
