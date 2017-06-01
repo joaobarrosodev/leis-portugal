@@ -14,10 +14,12 @@ b) A perda de 10 % da remuneração diária, a partir do quarto dia e até ao tr
 
 5 - A falta por motivo de doença nas situações a que se refere a alínea a) do n.º 2 não implica a perda da remuneração base diária nos casos de internamento hospitalar, faltas por motivo de cirurgia ambulatória, doença por tuberculose e doença com início no decurso do período de atribuição do subsídio parental que ultrapasse o termo deste período.
 
-6 - As faltas por doença descontam na antiguidade para efeitos de carreira quando ultrapassem 30 dias seguidos ou interpolados em cada ano civil.
+6 - (Revogado.)
 
 7 - O disposto nos n.os 2 a 6 não se aplica às faltas por doença dadas por pessoas com deficiência, quando decorrentes da própria deficiência.
 
 8 - As faltas por doença implicam sempre a perda do subsídio de refeição.
 
 9 - O disposto nos números anteriores não prejudica o recurso a faltas por conta do período de férias.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

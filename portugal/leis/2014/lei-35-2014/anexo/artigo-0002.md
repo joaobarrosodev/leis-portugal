@@ -14,10 +14,12 @@ a) Continuidade do exercício de funções públicas, previsto no artigo 11.º;
 
 b) Garantias de imparcialidade, previsto nos artigos 19.º a 24.º;
 
-c) Planeamento e gestão de recursos humanos, previsto nos artigos 28.º a 31.º;
+c) Planeamento e gestão de recursos humanos, previsto nos artigos 28.º a 31.º, salvo no que respeita ao plano anual de recrutamento;
 
 d) Procedimento concursal, previsto no artigo 33.º;
 
 e) Organização das carreiras, previsto no n.º 1 do artigo 79.º, nos artigos 80.º, 84.º e 85.º e no n.º 1 do artigo 87.º;
 
 f) Princípios gerais em matéria de remunerações, previstos nos artigos 145.º a 147.º, nos n.os 1 e 2 do artigo 149.º, no n.º 1 do artigo 150.º, e nos artigos 154.º, 159.º e 169.º a 175.º
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

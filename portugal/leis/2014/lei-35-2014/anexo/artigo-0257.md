@@ -11,3 +11,5 @@
 5 - A lista a que se refere o número anterior produz efeitos, sem prejuízo das situações de licença sem remuneração, à data da conclusão do processo.
 
 6 - A colocação em situação de requalificação não abrange os trabalhadores referidos no n.º 2 do artigo 2.º
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

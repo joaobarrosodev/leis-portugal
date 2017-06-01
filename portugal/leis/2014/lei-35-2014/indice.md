@@ -352,6 +352,8 @@
 
 [Artigo 97.º — Duração](anexo/artigo-0097.md)
 
+[Artigo 97.º-A — Publicitação da mobilidade](anexo/artigo-0097-a.md)
+
 [Artigo 98.º — Situações excecionais de mobilidade](anexo/artigo-0098.md)
 
 [Artigo 99.º — Consolidação da mobilidade na categoria](anexo/artigo-0099.md)
@@ -588,6 +590,24 @@
 
 [Artigo 184.º — Repreensão escrita](anexo/artigo-0184.md)
 
+[Artigo 185.º — Multa](anexo/artigo-0185.md)
+
+[Artigo 186.º — Suspensão](anexo/artigo-0186.md)
+
+[Artigo 187.º — Despedimento disciplinar ou demissão](anexo/artigo-0187.md)
+
+[Artigo 188.º — Cessação da comissão de serviço](anexo/artigo-0188.md)
+
+[Artigo 189.º — Medida das sanções disciplinares](anexo/artigo-0189.md)
+
+[Artigo 190.º — Circunstâncias dirimentes e atenuantes da responsabilidade disciplinar](anexo/artigo-0190.md)
+
+[Artigo 191.º — Circunstâncias agravantes especiais da responsabilidade disciplinar](anexo/artigo-0191.md)
+
+[Artigo 192.º — Suspensão da sanção disciplinar](anexo/artigo-0192.md)
+
+[Artigo 193.º — Prescrição das sanções disciplinares](anexo/artigo-0193.md)
+
 #### Secção III — Procedimentos disciplinares
 
 ##### Subsecção I — Disposições gerais
@@ -720,9 +740,15 @@
 
 #### Secção II — Reafetação de trabalhadores em caso de reorganização e racionalização de efetivos
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
+
 ##### Subsecção I — Procedimento de reorganização ou racionalização e reafetação dos trabalhadores
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
+
 ##### Divisão I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
 
 [Artigo 245.º — Reorganização de órgão ou serviço e racionalização de efetivos](anexo/artigo-0245.md)
 
@@ -737,6 +763,8 @@
 [Artigo 250.º — Fixação de critérios gerais e abstratos de identificação do universo de trabalhadores](anexo/artigo-0250.md)
 
 ##### Divisão II — Tramitação
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
 
 [Artigo 251.º — Início do procedimento](anexo/artigo-0251.md)
 
@@ -754,7 +782,11 @@
 
 ##### Subsecção II — Enquadramento dos trabalhadores em situação de requalificação
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
+
 ##### Divisão I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
 
 [Artigo 258.º — Fases do processo de requalificação](anexo/artigo-0258.md)
 
@@ -772,6 +804,8 @@
 
 ##### Divisão II — Reinício de funções e vicissitudes da situação de requalificação
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
+
 [Artigo 265.º — Recrutamento de trabalhadores em situação de requalificação](anexo/artigo-0265.md)
 
 [Artigo 266.º — Reinício de funções em serviço](anexo/artigo-0266.md)
@@ -783,6 +817,8 @@
 [Artigo 269.º — Cessação da situação de requalificação](anexo/artigo-0269.md)
 
 ##### Divisão III — Gestão dos trabalhadores em situação de requalificação
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
 
 [Artigo 270.º — Afetação](anexo/artigo-0270.md)
 
@@ -993,6 +1029,20 @@
 [Artigo 345.º — Crédito de horas dos membros da direção de associação sindical](anexo/artigo-0345.md)
 
 [Artigo 346.º — Faltas](anexo/artigo-0346.md)
+
+#### Secção IV — Atos Eleitorais
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
+
+[Artigo 346.º-A — Participação nos processos eleitorais](anexo/artigo-0346-a.md)
+
+[Artigo 346.º-B — Formalidades](anexo/artigo-0346-b.md)
+
+[Artigo 346.º-C — Votação](anexo/artigo-0346-c.md)
+
+[Artigo 346.º-D — Votação em local diferente](anexo/artigo-0346-d.md)
+
+[Artigo 346.º-E — Extensão](anexo/artigo-0346-e.md)
 
 ## Título II — Negociação coletiva
 

@@ -13,3 +13,5 @@
 6 - O disposto nos n.os 8 a 10 do artigo 32.º da lei referida no n.º 1, aplicável às licenças extraordinárias vigentes, abrange a proibição de exercer qualquer atividade profissional remunerada em órgãos, serviços e organismos das administrações públicas, bem como associações públicas e entidades públicas empresariais, independentemente da sua duração, regularidade e forma de remuneração, da modalidade e natureza do contrato, pública ou privada, laboral ou de aquisição de serviços.
 
 7 - O disposto no número anterior é aplicável nos casos em que o trabalhador em situação de licença extraordinária se obriga pessoalmente ou em que o exercício de funções ocorre no âmbito de um contrato celebrado pelo serviço ou entidade públicos ali referidos com sociedades unipessoais ou com pessoas coletivas com as quais aquele tenha uma relação.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

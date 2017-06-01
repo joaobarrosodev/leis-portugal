@@ -9,3 +9,5 @@
 4 - A remuneração base mensal considerada para efeitos do disposto no número anterior está sujeita às ulteriores alterações, nos termos em que o seja a remuneração dos trabalhadores em exercício de funções.
 
 5 - Sem prejuízo do disposto no n.º 4 do artigo 263.º, a remuneração auferida durante o processo de requalificação não pode ser inferior à RMMG.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

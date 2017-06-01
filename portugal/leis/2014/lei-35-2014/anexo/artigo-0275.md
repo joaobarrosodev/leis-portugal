@@ -15,3 +15,5 @@ e) Quando da cessação das funções nas situações a que se refere a alínea 
 2 - No caso de regresso de situação de licença sem remuneração que, nos termos gerais, determine o regresso direto e imediato ao serviço, o trabalhador é colocado no início do processo de requalificação, com todos os respetivos direitos e deveres, aplicando-se integralmente o regime previsto nos artigos 258.º e seguintes.
 
 3 - Consideram-se abrangidas pelo disposto no número anterior as licenças previstas no n.º 4 do artigo 281.º
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

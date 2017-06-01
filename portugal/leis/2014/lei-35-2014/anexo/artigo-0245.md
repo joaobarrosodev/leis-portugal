@@ -15,3 +15,5 @@
 7 - Considera-se data de extinção do serviço a data da publicação do despacho que aprova a lista a que se refere o n.º 4 do artigo 257.º ou, no caso de inexistência desta, a data a fixar nos termos da legislação referida no n.º 1.
 
 8 - Concluído o processo de fusão, é publicado na 2.ª série do Diário da República despacho do dirigente máximo do serviço integrador ou responsável pela coordenação do processo declarando a data da conclusão do mesmo.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

@@ -11,3 +11,5 @@
 5 - No momento que antecede a aplicação do disposto no artigo 257.º, o dirigente responsável deve desenvolver as diligências que considerar adequadas para colocação em outro órgão ou serviço do respetivo ministério dos trabalhadores a que se refere o número anterior.
 
 6 - No procedimento em caso de racionalização de efetivos, a aprovação pelos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública dos mapas referidos no artigo 251.º equivale ao ato de reconhecimento de que o número, carreiras ou áreas de atividade dos trabalhadores que estão afetos ao serviço se encontra desajustado face às suas necessidades permanentes ou à prossecução de objetivos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

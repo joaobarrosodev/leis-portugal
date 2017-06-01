@@ -8,8 +8,10 @@
 
 4 - A remessa ao INA da lista referida no n.º 2 compromete o empregador público a, findo o CEAGP, integrar o correspondente número de diplomados.
 
-5 - O recrutamento para frequência do CEAGP observa o disposto nos n.os 3 a 5 do artigo 30.º
+5 - O recrutamento para o CEAGP não depende da detenção de prévio vínculo de emprego público, sendo o número de formandos a recrutar fixado pelo despacho dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública, previsto no n.º 6 do artigo 30.º
 
 6 - A integração na carreira geral de técnico superior efetua-se na segunda posição remuneratória ou naquela cujo nível remuneratório seja idêntico ou, na sua falta, imediatamente superior ao nível remuneratório correspondente ao posicionamento do candidato na categoria de origem, quando dela seja titular no âmbito de um vínculo de emprego público constituído por tempo indeterminado.
 
 7 - O CEAGP é regulamentado por portaria do membro do Governo responsável pela área da Administração Pública.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

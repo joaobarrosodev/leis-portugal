@@ -35,3 +35,5 @@ b) O valor da remuneração base mensal do trabalhador a considerar para efeitos
 8 - O pagamento da compensação prevista no número anterior é assegurado pela Secretaria-Geral do Ministério das Finanças, nos termos do Decreto-Lei n.º 74/70, de 2 de março, alterado pelos Decretos-Leis n.os 793/76, de 5 de novembro, 275-A/93, de 9 de agosto, e 503/99, de 20 de novembro, e pelas Leis n.os 67-A/2007, de 31 de dezembro, e 80/2013, de 28 de novembro, quando se trate de trabalhadores oriundos de serviços da administração direta e indireta do Estado.
 
 9 - Ao trabalhador em situação de requalificação é permitido o exercício de atividade profissional remunerada, nos termos da presente lei, sem prejuízo do cumprimento dos deveres a que se encontre sujeito no âmbito do processo de requalificação
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

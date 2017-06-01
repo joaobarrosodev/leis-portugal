@@ -21,3 +21,5 @@ b) Prestação de provas, caso em que podem ser fixadas escalas de valores e for
 6 - A pontuação final está sujeita a aprovação pelo dirigente responsável pelo processo ou pelo titular de cargo de direção superior de 2.º grau em quem aquele delegue.
 
 7 - Em caso de empate, os trabalhadores são ordenados em função da antiguidade, sucessivamente, na categoria, carreira e exercício de funções públicas, da maior para a menor antiguidade.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

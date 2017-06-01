@@ -17,3 +17,5 @@
 8 - Quando o número de postos de trabalho necessários para assegurar a prossecução e o exercício das atribuições e competências e para a realização de objetivos seja inferior ao número de efetivos existentes no órgão ou serviço, há lugar à aplicação do disposto nos artigos 252.º e seguintes, sem prejuízo do disposto no número seguinte.
 
 9 - Sendo excessivo o número de trabalhadores em funções, o órgão ou serviço começa por promover as diligências legais necessárias à cessação dos vínculos de emprego público a termo de que não careça.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

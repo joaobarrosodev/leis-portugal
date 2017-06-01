@@ -20,8 +20,12 @@ h) Os artigos 144.º a 146.º, sobre princípios gerais relativos às remuneraç
 
 i) Os artigos 176.º a 240.º, sobre o exercício do poder disciplinar;
 
-j) Os artigos 245.º a 275.º, relativos à reafetação e requalificação dos trabalhadores;
+j) (Revogada.)
 
 k) Os artigos 288.º a 313.º, relativos à extinção do vínculo;
 
 l) Os artigos 347.º a 386.º, sobre a negociação coletiva.
+
+m) As constantes do regime de valorização profissional dos trabalhadores.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

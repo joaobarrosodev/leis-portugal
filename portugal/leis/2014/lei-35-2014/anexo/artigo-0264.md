@@ -29,3 +29,5 @@ e) A não comunicação à entidade gestora do sistema de requalificação de qu
 4 - A não aceitação do reinício de funções, incluindo noutras entidades, desde que verificados os pressupostos estabelecidos na alínea b) do n.º 2, constitui fundamento para a aplicação da sanção disciplinar de despedimento ou demissão.
 
 5 - O trabalhador em situação de requalificação, que se encontre a exercer funções a título transitório, está sujeito aos deveres dos trabalhadores da entidade para a qual exerce funções, bem como aos previstos nos números anteriores, quando sejam suscetíveis de fazer cessar a situação de requalificação.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

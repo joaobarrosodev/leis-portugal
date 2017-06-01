@@ -18,7 +18,7 @@ d) Quando seja ocupado posto de trabalho previsto previamente no mapa de pessoal
 
 5 - Na consolidação da mobilidade na categoria é mantido o posicionamento remuneratório detido na situação jurídico-funcional de origem.
 
-6 - Quando se trate de trabalhador em situação de requalificação, o disposto nas alíneas a) e c) do n.º 3 não é aplicável, podendo ainda o posto de trabalho referido na alínea d) do mesmo número ser automaticamente previsto quando necessário para a consolidação.
+6 - (Revogado.)
 
 7 - Nas situações excecionais de mobilidade, a consolidação só pode fazer-se mediante acordo entre o empregador público e o trabalhador.
 
@@ -29,5 +29,7 @@ d) Quando seja ocupado posto de trabalho previsto previamente no mapa de pessoal
 10 - Para além dos requisitos do n.º 3, a consolidação da cedência de interesse público, carece de despacho de concordância do membro do Governo competente na respetiva área, bem como de parecer prévio favorável dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública.
 
 11 -(Revogado).
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
 
 > Alterado pelo/a Artigo 270.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

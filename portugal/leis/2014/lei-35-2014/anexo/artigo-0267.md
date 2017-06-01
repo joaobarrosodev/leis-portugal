@@ -5,3 +5,5 @@
 2 - O reinício de funções nos termos do número anterior tem lugar nos termos gerais, não carecendo da concordância do membro do Governo responsável pela área da Administração Pública.
 
 3 - Os trabalhadores em situação de requalificação podem reiniciar funções, nos termos dos números anteriores, em instituições particulares de solidariedade social que celebrem protocolo para o efeito com a entidade gestora do sistema de requalificação.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
