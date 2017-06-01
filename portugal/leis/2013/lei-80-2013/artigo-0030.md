@@ -15,3 +15,5 @@ i) Informando-o quanto aos procedimentos de seleção abertos;
 ii) Promovendo a sua requalificação por via da formação profissional, durante a primeira fase do processo;
 
 d) Praticar, quando necessário nos termos da presente lei, os atos relativos ao reinício de funções e à cessação de funções exercidas a título transitório.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

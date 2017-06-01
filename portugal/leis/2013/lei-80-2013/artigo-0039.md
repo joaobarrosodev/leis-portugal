@@ -53,3 +53,5 @@ Sistema de requalificação de trabalhadores
 4 - O âmbito de aplicação dos procedimentos previstos no regime de requalificação é o da área da entidade pública a que se refere o n.º 1.
 
 5 - O procedimento concursal próprio previsto para reinício de funções nos termos do regime de requalificação, opera, em primeiro lugar, para os trabalhadores em situação de requalificação no âmbito da área da respetiva área metropolitana ou comunidade intermunicipal.»
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

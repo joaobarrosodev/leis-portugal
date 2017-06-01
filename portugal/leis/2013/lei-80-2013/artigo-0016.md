@@ -17,3 +17,5 @@ b) Quando legalmente não possa ocorrer a integração no órgão ou serviço em
 6 - O trabalhador cujo órgão ou serviço de origem tenha sido extinto por fusão e que se encontre em comissão de serviço em cargo dirigente ou em funções em gabinete ministerial é integrado no serviço para o qual foram transferidas as atribuições do serviço extinto, sem prejuízo da manutenção no exercício das funções de carácter transitório até ao seu termo.
 
 7 - No caso previsto no número anterior, quando o órgão ou serviço de origem tenha sido objeto de procedimento em caso de extinção é aplicável o disposto na alínea b) do n.º 3 e nos n.os 4 e 5.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

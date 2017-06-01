@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objeto e âmbito
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação subjetivo](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Âmbito de aplicação objetivo](artigo-0003.md)
 
 ### Capítulo II — Procedimento
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
 
 [Artigo 4.º — Procedimentos](artigo-0004.md)
 
@@ -40,6 +44,8 @@
 
 ### Capítulo III — Enquadramento dos trabalhadores em situação de requalificação
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
+
 [Artigo 17.º — Processo de requalificação](artigo-0017.md)
 
 [Artigo 18.º — Remuneração durante o processo de requalificação](artigo-0018.md)
@@ -66,6 +72,8 @@
 
 ### Capítulo IV — Gestão dos trabalhadores em situação de requalificação
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
+
 [Artigo 29.º — Afetação](artigo-0029.md)
 
 [Artigo 30.º — Entidade gestora do sistema de requalificação](artigo-0030.md)
@@ -77,6 +85,8 @@
 [Artigo 33.º — Encargo com compensações](artigo-0033.md)
 
 ### Capítulo V — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
 
 [Artigo 34.º — Aplicação a trabalhadores em entidades públicas empresariais](artigo-0034.md)
 

@@ -15,3 +15,5 @@ b) A segunda fase, sem termo pré-definido, inicia-se decorrido o prazo de 12 me
 5 - A frequência de ações de formação profissional ocorre por indicação da entidade gestora do sistema de requalificação e deve corresponder a necessidades identificadas pela mesma, constituindo encargo desta.
 
 6 - Na segunda fase do processo de requalificação, o trabalhador não está sujeito ao enquadramento específico previsto nos n.os 2 e 3, sem prejuízo de outros processos de valorização profissional a que possa vir a ser afeto por iniciativa da entidade gestora do sistema de requalificação ou por iniciativa do próprio.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

@@ -21,3 +21,5 @@ c) Decurso de período experimental, na sequência de reinício de funções;
 d) Passagem a qualquer situação de licença sem vencimento ou remuneração.
 
 3 - Quando cesse qualquer das situações previstas no número anterior, o trabalhador é recolocado na fase do processo de requalificação em que se encontrava e no momento da contagem do respetivo prazo quando a iniciou, exceto quando, entretanto, tenha sido integrado em órgão ou serviço.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

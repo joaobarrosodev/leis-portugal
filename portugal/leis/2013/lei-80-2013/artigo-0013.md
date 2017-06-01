@@ -11,3 +11,5 @@
 5 - No momento que antecede a aplicação do disposto no artigo 15.º, o dirigente responsável deve desenvolver as diligências que considerar adequadas para colocação dos trabalhadores a que se refere o número anterior em outro órgão ou serviço do respetivo ministério.
 
 6 - No procedimento em caso de racionalização de efetivos, a aprovação pelos membros do Governo competentes dos mapas elaborados nos termos do artigo 9.º equivale ao ato de reconhecimento de que os trabalhadores que estão afetos ao serviço são desajustados face às suas necessidades permanentes ou à prossecução de objetivos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

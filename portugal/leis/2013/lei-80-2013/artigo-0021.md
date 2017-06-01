@@ -33,3 +33,5 @@ a) A compensação é calculada em uma remuneração base mensal por cada ano co
 b) O valor da remuneração base mensal do trabalhador a considerar para efeitos de cálculo da compensação corresponde ao valor da última remuneração base mensal auferida antes da colocação em situação de requalificação deveres a que se encontre sujeito no âmbito do processo de requalificação.
 
 8 - Ao trabalhador em situação de requalificação é permitido o exercício de atividade profissional remunerada, nos termos da lei, sem prejuízo do cumprimento dos deveres a que se encontre sujeito no âmbito do processo de requalificação.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

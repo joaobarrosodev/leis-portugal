@@ -11,3 +11,5 @@ Caso a EGRA não esteja constituída na data da aprovação, por qualquer das en
 a) O âmbito de aplicação do n.º 4 do artigo anterior é o da área da respetiva entidade pública;
 
 b) O procedimento concursal próprio previsto para reinício de funções nos termos do regime de requalificação opera, em primeiro lugar, para os trabalhadores em situação de requalificação no âmbito da respetiva entidade pública.»
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

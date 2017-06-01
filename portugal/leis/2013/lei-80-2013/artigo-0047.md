@@ -13,3 +13,5 @@
 6 - Os trabalhadores a quem tenha sido concedida licença extraordinária ao abrigo do artigo 32.º da Lei n.º 53/2006, de 7 de dezembro, alterada pelas Leis n.os 11/2008, de 20 de fevereiro, 64-A/2008, de 31 de dezembro, e 64-B/2011, de 30 de dezembro, mantêm-se nessa situação, aplicando-se-lhes o regime previsto naquela disposição, não podendo haver lugar a prorrogação da licença.
 
 7 - Sem prejuízo do regime de mobilidade previsto no Decreto-Lei n.º 40-A/98, de 27 de fevereiro, alterado pelos Decretos-Leis n.os 153/2005, de 2 de setembro, e 10/2008, de 17 de janeiro, e pelas Leis n.os 55-A/2010, de 31 de dezembro, e 66-B/2012, de 31 de dezembro, o sistema de requalificação é adaptado, no referido decreto-lei e no prazo de 120 dias após a entrada em vigor da presente lei, às especificidades das carreiras diplomáticas, com observância dos mesmos princípios e objetivos que enformam aquele sistema.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

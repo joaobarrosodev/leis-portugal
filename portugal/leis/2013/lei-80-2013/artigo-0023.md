@@ -21,3 +21,5 @@ b) Sejam observadas as regras de aplicação da mobilidade estabelecidas para as
 8 - O referido trabalhador tem o dever de comunicar à entidade gestora do sistema de requalificação qualquer alteração relevante da sua situação, designadamente no que se refere à obtenção de novas habilitações académicas ou qualificações profissionais ou à alteração do seu local de residência permanente.
 
 9 - O trabalhador em situação de requalificação, que se encontre a exercer funções a título transitório ou por tempo determinado ou determinável, está sujeito aos deveres dos trabalhadores da entidade em que exerce funções, bem como aos previstos nos números anteriores, quando sejam suscetíveis de fazer cessar a situação de requalificação.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01
