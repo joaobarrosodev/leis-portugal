@@ -23,3 +23,5 @@ g) A capacidade de autofinanciamento demonstrada.
 4 - A taxa de participação deve ser adequada às actividades a realizar e ao apoio financeiro atribuído pelo IPJ, sendo anualmente fixada por despacho da comissão executiva do IPJ.
 
 5 - No prazo de cinco dias úteis após a decisão, o IPJ comunica às entidades promotoras a rejeição ou a aprovação dos projectos apresentados.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 183/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/183-2017-107106264), em vigor a partir de 2017-06-01

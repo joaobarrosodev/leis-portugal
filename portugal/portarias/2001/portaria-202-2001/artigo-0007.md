@@ -5,3 +5,5 @@
 2 - A transferência referida no número anterior é efectuada em duas prestações, sendo a primeira de 70% do valor total, que deve ocorrer até à data acordada para o início da actividade, e a segunda que deve ocorrer nos 20 dias úteis subsequentes à entrega do relatório final da actividade e contas.
 
 3 - As entidades promotoras não podem cobrar qualquer taxa extra aos jovens participantes.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 183/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/183-2017-107106264), em vigor a partir de 2017-06-01

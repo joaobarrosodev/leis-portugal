@@ -7,3 +7,5 @@
 3 - Os campos de férias não residenciais têm uma duração máxima de 15 dias e mínima de 5 dias, devendo as actividades ocupar os períodos da manhã e da tarde.
 
 4 - Os escalões etários a que se destinam os campos de férias residenciais e não residenciais, bem como os prazos para a apresentação de projectos para a sua realização, são fixados por despacho da comissão executiva do IPJ.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 183/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/183-2017-107106264), em vigor a partir de 2017-06-01

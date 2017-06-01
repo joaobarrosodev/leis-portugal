@@ -2,13 +2,29 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
+[3.º](3.md)
+
+[4.º](4.md)
+
+## REGULAMENTO DO PROGRAMA FÉRIAS EM MOVIMENTO
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 183/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/183-2017-107106264), em vigor a partir de 2017-06-01
+
 ### Capítulo I — Princípios gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 183/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/183-2017-107106264), em vigor a partir de 2017-06-01
 
 [Artigo 1.º — Finalidade](artigo-0001.md)
 
 [Artigo 2.º — Actividades](artigo-0002.md)
 
 ### Capítulo II — Entidades promotoras
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 183/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/183-2017-107106264), em vigor a partir de 2017-06-01
 
 [Artigo 3.º — Entidades promotoras](artigo-0003.md)
 
@@ -28,6 +44,8 @@
 
 ### Capítulo III — Jovens participantes
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 183/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/183-2017-107106264), em vigor a partir de 2017-06-01
+
 [Artigo 11.º — Inscrições dos participantes](artigo-0011.md)
 
 [Artigo 12.º — Deveres do participante](artigo-0012.md)
@@ -35,6 +53,8 @@
 [Artigo 13.º — Desistências](artigo-0013.md)
 
 ### Capítulo IV — Instituto Português da Juventude
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 183/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/183-2017-107106264), em vigor a partir de 2017-06-01
 
 [Artigo 14.º — Deveres do Instituto Português da Juventude](artigo-0014.md)
 
