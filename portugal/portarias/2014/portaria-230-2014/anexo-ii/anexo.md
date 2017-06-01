@@ -18,4 +18,6 @@ Despesas não elegíveis ação 3.3 - Investimento na transformação e comercia
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 184/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/184-2017-107106265), em vigor a partir de 2017-06-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 301-B/2016 - Diário da República n.º 230/2016, 1º Suplemento, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-b-2016-105283971), em vigor a partir de 2016-12-01
