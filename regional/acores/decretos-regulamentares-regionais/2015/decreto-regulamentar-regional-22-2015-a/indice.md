@@ -40,6 +40,10 @@
 
 [Artigo 14.º — Transição de pessoal](artigo-0014.md)
 
+[Artigo 14.º-A — Ciclo de despesa](artigo-0014-a.md)
+
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Quadro de pessoal a que se refere o n.º 2 do artigo 11.º](anexo/anexo.md)
