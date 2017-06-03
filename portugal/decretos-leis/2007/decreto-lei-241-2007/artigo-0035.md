@@ -32,6 +32,10 @@ f) Estagiário.
 
 10 - O limite de idade de permanência na carreira de bombeiro voluntário é de 65 anos.
 
-11 - A Autoridade Nacional de Proteção Civil, ouvida a Escola Nacional de Bombeiros enquanto Autoridade Pedagógica do Setor e o Conselho Nacional de Bombeiros, define os conteúdos programáticos dos cursos de ingresso e promoção da carreira de bombeiro.
+11- A Autoridade Nacional de Proteção Civil, ouvida a Escola Nacional de Bombeiros enquanto autoridade pedagógica do setor e o Conselho Nacional de Bombeiros, define os conteúdos programáticos dos cursos de ingresso e promoção da carreira de bombeiro.
+
+> Alterado pelo/a [Declaração de Retificação n.º 3/2013 - Diário da República n.º 13/2013, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2013-257040), em vigor a partir de 2012-11-26
+
+> Rectificado pelo/a Anexo do/a [Declaração de Retificação n.º 4-A/2013 - Diário da República n.º 13/2013, 1º Suplemento, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-a-2013-289588), em vigor a partir de 2012-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 249/2012 - Diário da República n.º 225/2012, Série I de 2012-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2012-191076), em vigor a partir de 2012-11-26

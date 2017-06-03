@@ -72,6 +72,10 @@
 
 [Artigo 26.º — Faltas para exercício de actividade operacional](artigo-0026.md)
 
+[Artigo 26.º-A — Regime excecional de dispensa de serviço](artigo-0026-a.md)
+
+[Artigo 26.º-B — Extensão do regime excecional de dispensa de serviço](artigo-0026-b.md)
+
 [Artigo 27.º — Licenças](artigo-0027.md)
 
 [Artigo 28.º — Serviço em situação de emergência](artigo-0028.md)

@@ -28,10 +28,14 @@ e) Estagiário.
 
 9 - O acesso às restantes categorias de carreira de oficial bombeiro voluntário faz-se por promoção, mediante concurso, de entre os candidatos com, pelo menos, três anos de serviço com classificação de Muito bom ou cinco anos de serviço com classificação de Bom, na categoria anterior.
 
-10 - Os ingressos e acessos na carreira de oficial bombeiro voluntário estão condicionados ao número de vagas existentes nas respetivas categorias e são preenchidos respetivamente pela ordem de classificação obtida pelos candidatos na formação inicial ou no concurso, o qual é valido para vagas abertas no prazo máximo de dois anos.
+10- Os ingressos e acessos na carreira de oficial bombeiro voluntário estão condicionados ao número de vagas existentes nas respetivas categorias e são preenchidos respetivamente pela ordem de classificação obtida pelos candidatos na formação inicial ou no concurso, o qual é válido para vagas abertas no prazo máximo de dois anos.
 
 11 - O limite de idade para permanência na carreira de oficial bombeiro é de 65 anos.
 
 12 - A Autoridade Nacional de Proteção Civil, ouvida a Escola Nacional de Bombeiros e o Conselho Nacional de Bombeiros, define os conteúdos programáticos dos cursos de ingresso e promoção da carreira de oficial bombeiro.
+
+> Alterado pelo/a [Declaração de Retificação n.º 3/2013 - Diário da República n.º 13/2013, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2013-257040), em vigor a partir de 2012-11-26
+
+> Rectificado pelo/a Anexo do/a [Declaração de Retificação n.º 4-A/2013 - Diário da República n.º 13/2013, 1º Suplemento, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-a-2013-289588), em vigor a partir de 2012-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 249/2012 - Diário da República n.º 225/2012, Série I de 2012-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2012-191076), em vigor a partir de 2012-11-26

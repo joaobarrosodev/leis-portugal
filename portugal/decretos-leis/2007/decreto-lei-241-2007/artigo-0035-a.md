@@ -42,4 +42,6 @@ b) Tenham idade compreendida entre os 18 e os 55 anos.
 
 13 - A Autoridade Nacional de Proteção Civil, ouvida a Escola Nacional de Bombeiros e o Conselho Nacional de Bombeiros, define os conteúdos programáticos do curso de ingresso na carreira de bombeiro especialista.
 
+> Rectificado pelo/a Anexo do/a [Declaração de Retificação n.º 4-A/2013 - Diário da República n.º 13/2013, 1º Suplemento, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-a-2013-289588), em vigor a partir de 2012-11-26
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 249/2012 - Diário da República n.º 225/2012, Série I de 2012-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2012-191076), em vigor a partir de 2012-11-26
