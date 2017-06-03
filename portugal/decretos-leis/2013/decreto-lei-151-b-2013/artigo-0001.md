@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Objeto e âmbito de aplicação
 
-1 - O presente decreto-lei estabelece o regime jurídico da avaliação de impacte ambiental (AIA) dos projetos públicos e privados suscetíveis de produzirem efeitos significativos no ambiente, transpondo para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0092" title="Link para Directiva da Comunidade Europeia">2011/92/UE</a>, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à avaliação dos efeitos de determinados projetos públicos e privados no ambiente.
+1 - O presente diploma estabelece, para todo o território nacional e zonas marítimas sob soberania ou jurisdição nacional, o regime jurídico da avaliação de impacte ambiental (AIA) dos projetos públicos e privados que sejam suscetíveis de produzir efeitos significativos no ambiente, transpondo a Diretiva 2011/92/UE, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à avaliação dos efeitos de determinados projetos públicos e privados no ambiente.
 
 2 - As decisões proferidas no procedimento de AIA e no procedimento de verificação da conformidade ambiental do projeto de execução são prévias ao licenciamento ou autorização dos projetos suscetíveis de provocar efeitos significativos no ambiente, abrangidos pelo presente decreto-lei, devendo a entidade licenciadora ou competente para a autorização do projeto indeferir o pedido de licenciamento ou autorização sempre que não tenha sido previamente obtida decisão, expressa ou tácita, sobre a AIA.
 
@@ -43,5 +43,7 @@ ii) Não estando fixado limiar para a tipologia em causa ou não se caracterizan
 7 - O presente decreto-lei não se aplica a projetos destinados unicamente à defesa nacional, ou à proteção civil sempre que os membros do Governo responsáveis pelas áreas da defesa nacional ou da administração interna, respetivamente, reconheçam que o procedimento de AIA tem efeitos adversos sobre os objetivos desses projetos, sem prejuízo de a aprovação e execução dos mesmos ter em consideração o respetivo impacte ambiental.
 
 8 - Nos casos previstos nas subalíneas ii) e iii) das alíneas b) e nas alíneas c) dos n.os 3 e 4 e no n.º 5 a decisão de abertura de procedimento administrativo para avaliação da sujeição a AIA é notificada ao proponente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 37/2017 - Diário da República n.º 107/2017, Série I de 2017-06-02](https://diariodarepublica.pt/dr/detalhe/lei/37-2017-107458720), em vigor a partir de 2017-06-03
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2014 - Diário da República n.º 58/2014, Série I de 2014-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2014-572123), em vigor a partir de 2014-03-29

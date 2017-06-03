@@ -136,7 +136,7 @@
 
 [Anexo I — [a que se refere a alínea a) do n.º 3 do artigo 1.º]](anexo-i/anexo.md)
 
-[Anexo II — (a que se refere a alínea b) do n.º 3 do artigo 1.º)](anexo-ii/anexo.md)
+[Anexo II — [a que se refere a alínea b) do n.º 3 do artigo 1.º do Decreto -Lei n.º 151-B/2013, de 31 de outubro]](anexo-ii/anexo.md)
 
 [Anexo III — (a que se refere as subalíneas ii) a iii) da alínea b) e c) do n.º 3 do artigo 1.º)](anexo-iii/anexo.md)
 
