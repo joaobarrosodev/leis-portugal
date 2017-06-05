@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-01-05 | leis-portugal (ato por identificar) |
+| 2017-06-05 | DIRETIVA (UE) 2015/2376 DO CONSELHO de 8 de dezembro de 2015 e mais 1 ato |

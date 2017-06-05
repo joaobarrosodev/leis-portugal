@@ -12,8 +12,14 @@ Os Estados-Membros asseguram que cada Pessoa singular sujeita a comunicação é
 
 Os Estados-Membros renunciam a qualquer pedido de reembolso das despesas resultantes da aplicação da presente diretiva, com exceção, se for caso disso, dos honorários pagos a peritos.
 
-3. As pessoas devidamente acreditadas pela Autoridade de Acreditação de Segurança da Comissão só podem ter acesso a essas informações na medida em que tal seja necessário para o acompanhamento, a manutenção e o desenvolvimento da rede CCN.
+3. As pessoas devidamente acreditadas pela Autoridade de Acreditação de Segurança da Comissão só podem ter acesso a essas informações na medida em que tal seja necessário para o acompanhamento, a manutenção e o desenvolvimento do diretório a que se refere o n.º 5 e da rede CCN.
 
 4. Os pedidos de cooperação, incluindo os pedidos de notificação, e os documentos anexados podem ser apresentados em qualquer língua acordada entre a autoridade requerida e a autoridade requerente.
 
 Esses pedidos só são acompanhados de uma tradução na língua oficial ou numa das línguas oficiais do Estado-Membro da autoridade requerida nos casos especiais em que esta autoridade fundamente o seu pedido de tradução.
+
+5. Até 31 de dezembro de 2017, a Comissão desenvolve e presta o apoio técnico e logístico a um diretório central seguro a nível dos Estados-Membros sobre a cooperação administrativa no domínio da fiscalidade, em que sejam registadas as informações a comunicar no âmbito do artigo 8.º-A, n.^os^ 1 e 2, a fim de satisfazer as condições para a troca automática prevista nesses números. As autoridades competentes de todos os Estados-Membros têm acesso às informações registadas nesse diretório. A Comissão também tem acesso às informações registadas nesse diretório dentro das limitações, contudo, previstas no artigo 8.º-A, n.º 8. As modalidades práticas necessárias são adotadas pela Comissão pelo procedimento a que se refere o artigo 26.º, n.º 2.
+
+Enquanto esse diretório central seguro não estiver operacional, a troca automática de informações prevista no artigo 8.º-A, n.^os^ 1 e 2, realiza-se nos termos do n.º 1 do presente artigo e das modalidades práticas aplicáveis.
+
+6. As informações comunicadas por força do artigo 8.º-AA, n.º 2, são transmitidas por via eletrónica através da rede CCN. A Comissão adota, por meio de atos de execução, as modalidades práticas necessárias à modernização da rede CCN. Esses atos de execução são adotados pelo procedimento a que se refere o artigo 26.º, n.º 2.

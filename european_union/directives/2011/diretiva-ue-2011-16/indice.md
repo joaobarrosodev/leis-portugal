@@ -34,6 +34,12 @@
 
 [Artigo 8.º — Âmbito de aplicação e condições da troca automática de informações obrigatória](artigo-0008.md)
 
+[Artigo 8.º-A — Âmbito de aplicação e condições da troca automática de informações obrigatória em matéria de decisões fiscais prévias transfronteiriças e de acordos prévios sobre preços de transferência](artigo-0008-a.md)
+
+[Artigo 8.º-AA — Âmbito de aplicação e condições da troca automática de informações obrigatória sobre a declaração por país](artigo-0008-aa.md)
+
+[Artigo 8.º-B — Estatísticas sobre as trocas automáticas](artigo-0008-b.md)
+
 ## SECÇÃO III
 
 ### Troca espontânea de informações
@@ -100,6 +106,8 @@
 
 [Artigo 23.º — Avaliação](artigo-0023.md)
 
+[Artigo 23.º-A — Confidencialidade das informações](artigo-0023-a.md)
+
 ## CAPÍTULO VI
 
 ### RELAÇÕES COM PAÍSES TERCEIROS
@@ -112,7 +120,9 @@
 
 [Artigo 25.º — Protecção de dados](artigo-0025.md)
 
-[Artigo 26.º — Comité](artigo-0026.md)
+[Artigo 25.º-A — Sanções](artigo-0025-a.md)
+
+[Artigo 26.º — Procedimento de comité](artigo-0026.md)
 
 [Artigo 27.º — Apresentação de relatórios](artigo-0027.md)
 
@@ -194,20 +204,72 @@
 
 [6. Endereço do estabelecimento principal da Entidade](anexo-ii/6-endereco-do-estabelecimento-principal-da-entidade.md)
 
+## ANEXO III
+
+### REGRAS DE APRESENTAÇÃO APLICÁVEIS AOS GRUPOS DE EMPRESAS MULTINACIONAIS
+
+#### SECÇÃO I
+
+[DEFINIÇÕES](anexo-iii/definicoes.md)
+
+#### SECÇÃO II
+
+[REQUISITOS GERAIS DE RELATO](anexo-iii/requisitos-gerais-de-relato.md)
+
+#### SECÇÃO III
+
+#### DECLARAÇÃO POR PAÍS
+
+[Α. Modelo da declaração por país](anexo-iii/modelo-da-declaracao-por-pais.md)
+
+[Quadro 3: Informações adicionais](anexo-iii/quadro-3-informacoes-adicionais.md)
+
+### B. Instruções gerais de preenchimento da declaração por país
+
+[1. Objetivo](anexo-iii/1-objetivo.md)
+
+[2. Tratamento de sucursais e estabelecimentos estáveis](anexo-iii/2-tratamento-de-sucursais-e-estabelecimentos-estaveis.md)
+
+[3. Período abrangido pelo modelo anual](anexo-iii/3-periodo-abrangido-pelo-modelo-anual.md)
+
+[4. Fonte dos dados](anexo-iii/4-fonte-dos-dados.md)
+
+### C. Instruções específicas de preenchimento da declaração por país
+
+### 1. Perspetiva geral da afetação do rendimento, impostos e atividades empresariais por jurisdição fiscal (quadro 1)
+
+[1.1. Jurisdição fiscal](anexo-iii/1-1-jurisdicao-fiscal.md)
+
+[1.2. Rendimentos](anexo-iii/1-2-rendimentos.md)
+
+[1.3. Lucro (perda) antes do imposto sobre o rendimento](anexo-iii/1-3-lucro-perda-antes-do-imposto-sobre-o-rendimento.md)
+
+[1.4. Imposto sobre o rendimento pago (numa base de contabilidade de caixa)](anexo-iii/1-4-imposto-sobre-o-rendimento-pago-numa-base-de-contabilida.md)
+
+[1.5. Imposto sobre o rendimento devido (ano em curso)](anexo-iii/1-5-imposto-sobre-o-rendimento-devido-ano-em-curso.md)
+
+[1.6. Capital social](anexo-iii/1-6-capital-social.md)
+
+[1.7. Ganhos acumulados](anexo-iii/1-7-ganhos-acumulados.md)
+
+[1.8. Número de empregados](anexo-iii/1-8-numero-de-empregados.md)
+
+[1.9. Ativos tangíveis que não sejam caixa nem equivalentes de caixa](anexo-iii/1-9-ativos-tangiveis-que-nao-sejam-caixa-nem-equivalentes-de.md)
+
+### 2. Lista de todas as Entidades constituintes do Grupo de empresas multinacionais incluídas em cada agregação por jurisdição fiscal (quadro 2)
+
+[2.1. Entidades constituintes residentes na jurisdição fiscal](anexo-iii/2-1-entidades-constituintes-residentes-na-jurisdicao-fiscal.md)
+
+[2.2. Jurisdição fiscal de organização ou constituição, se diferente da jurisdição fiscal de residência](anexo-iii/2-2-jurisdicao-fiscal-de-organizacao-ou-constituicao-se-dife.md)
+
+[2.3. Atividade empresarial principal ou atividades empresariais principais](anexo-iii/2-3-atividade-empresarial-principal-ou-atividades-empresaria.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/057b1c78-e3a5-45be-8f02-23bd8575e2cc.0015.02/DOC_1#src.E0001)) Parecer de 10 de Fevereiro de 2010 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/0c401604-c32e-4cad-9940-0d8a031115f5.0015.03/DOC_1#src.E0001)) Diretiva 2003/48/CE do Conselho, de 3 de junho de 2003, relativa à tributação dos rendimentos da poupança sob a forma de juros (JO L 157 de 26.6.2003, p. 38).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/057b1c78-e3a5-45be-8f02-23bd8575e2cc.0015.02/DOC_1#src.E0002)) Parecer de 16 de Julho de 2010 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/0c401604-c32e-4cad-9940-0d8a031115f5.0015.03/DOC_1#src.E0002)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/057b1c78-e3a5-45be-8f02-23bd8575e2cc.0015.02/DOC_1#src.E0003)) JO L 336 de 27.12.1977, p. 15.
+> ([^3^](http://publications.europa.eu/resource/cellar/0c401604-c32e-4cad-9940-0d8a031115f5.0015.03/DOC_1#src.E0003)) JO L 84 de 31.3.2010, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/057b1c78-e3a5-45be-8f02-23bd8575e2cc.0015.02/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/057b1c78-e3a5-45be-8f02-23bd8575e2cc.0015.02/DOC_1#src.E0005)) JO L 281 de 23.11.1995, p. 31.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/057b1c78-e3a5-45be-8f02-23bd8575e2cc.0015.02/DOC_1#src.E0006)) JO L 8 de 12.1.2001, p.1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/057b1c78-e3a5-45be-8f02-23bd8575e2cc.0015.02/DOC_1#src.E0007)) Diretiva 2003/48/CE do Conselho, de 3 de junho de 2003, relativa à tributação dos rendimentos da poupança sob a forma de juros (JO L 157 de 26.6.2003, p. 38).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/057b1c78-e3a5-45be-8f02-23bd8575e2cc.0015.02/DOC_1#src.E0008)) JO L 84 de 31.3.2010, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/0c401604-c32e-4cad-9940-0d8a031115f5.0015.03/DOC_1#src.E0004)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
