@@ -1,6 +1,4 @@
-###### Artigo 10.º
-
-Alterações orçamentais da competência dos membros do Governo responsáveis pelas áreas setoriais e da competência dos serviços
+###### Artigo 10.º — Alterações orçamentais da competência dos membros do Governo responsáveis pelas áreas setoriais e da competência dos serviços
 
 1 - São da competência do membro do Governo responsável por cada área setorial:
 
@@ -30,4 +28,6 @@ b) Nos termos da Lei Orgânica do Governo, sempre que existam poderes partilhado
 
 4 - Sempre que, nos termos da Lei Orgânica do Governo, existam poderes partilhados sobre serviços, organismos e estruturas dos diversos membros do Governo, os membros do Governo responsáveis por cada área setorial podem, nos termos do n.º 2 do artigo 11.º da Lei do Orçamento do Estado, proceder a alterações orçamentais, independentemente de envolverem diferentes programas.
 
-5 - As instituições de ensino superior, nestas se incluindo, para efeitos do presente número, as de natureza fundacional previstas no capítulo VI da Lei n.º 62/2007, de 10 de setembro, são competentes para proceder às alterações orçamentais constantes do n.º 2 do artigo 8.º, da alínea f) do artigo 9.º e do n.º 1 do presente artigo, desde que em cumprimento da regra do equilíbrio prevista no artigo 25.º da Lei n.º 91/2001, de 20 de agosto, alterada e republicada pela Lei n.º 41/2014, de 10 de julho, aplicável por força do disposto no n.º 2 do artigo 7.º da Lei n.º 151/2015, de 11 de setembro.
+5 - As instituições de ensino superior, nestas se incluindo, para efeitos do presente número, as de natureza fundacional previstas no capítulo VI da Lei n.º 62/2007, de 10 de setembro, são competentes para proceder às alterações orçamentais constantes do n.º 3 do artigo 8.º, da alínea f) do artigo 9.º e do n.º 1 do presente artigo, desde que em cumprimento da regra do equilíbrio prevista no artigo 25.º da Lei n.º 91/2001, de 20 de agosto, alterada e republicada pela Lei n.º 41/2014, de 10 de julho, aplicável por força do disposto no n.º 2 do artigo 7.º da Lei n.º 151/2015, de 11 de setembro.
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2017 - Diário da República n.º 70/2017, Série I de 2017-04-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2017-106844787), em vigor a partir de 2017-03-04

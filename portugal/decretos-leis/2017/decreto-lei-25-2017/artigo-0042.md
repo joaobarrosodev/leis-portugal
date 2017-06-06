@@ -32,6 +32,8 @@ n) As despesas com aquisição de bens e serviços destinados aos equipamentos e
 
 o) As despesas do ICNF, I. P., relativamente aos procedimentos que respeitem diretamente à execução do Plano de Ação Nacional de Controlo do Nemátodo da Madeira do Pinheiro, bem como os procedimentos relativos ao abate e destroçamento de árvores com sintomas de declínio.
 
+p) A aquisição de serviços cofinanciados pelos programas do Portugal 2020 ou por outros fundos europeus para a contratação pela Agência de Desenvolvimento e Coesão, I. P., pelas autoridades de gestão e pelos organismos intermédios de peritos externos independentes para emissão de pareceres no âmbito dos procedimentos de análise, seleção, decisão de candidaturas a projetos com financiamento comunitário e de acompanhamento da respetiva execução, designadamente para apreciação do mérito científico-tecnológico ou inovador.
+
 2 - As disposições do artigo 49.º da Lei do Orçamento do Estado respeitantes a projetos cofinanciados aplicam-se igualmente a projetos financiados por verbas não reembolsáveis provenientes de organizações internacionais.
 
 3 - A dispensa do cumprimento do disposto nos n.os 1 e 2 do artigo 49.º da Lei do Orçamento do Estado a conferir pelo membro do Governo responsável pela área das finanças ao abrigo do n.º 3 do mesmo preceito legal pode ser conferida globalmente a um conjunto de contratos.
@@ -53,3 +55,5 @@ a) As aquisições de serviços financeiros relacionados com o pagamento de pres
 b) Excecionalmente em 2017, a aquisição de serviços para a «Iniciativa Intergovernamental sobre o Oceano», designadamente Ocean Meeting, pelos serviços e organismos tutelados pelo membro do Governo responsável pela área do mar.
 
 10 - Fica dispensada do disposto no n.º 5 do artigo 49.º da Lei do Orçamento do Estado a celebração de novos contratos cofinanciados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2017 - Diário da República n.º 108/2017, Série I de 2017-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2017-107468879), em vigor a partir de 2017-06-06

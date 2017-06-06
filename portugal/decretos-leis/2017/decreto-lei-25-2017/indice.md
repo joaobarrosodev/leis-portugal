@@ -26,7 +26,7 @@
 
 [Artigo 9.º — Alterações orçamentais da competência do membro do Governo responsável pela área das finanças](artigo-0009.md)
 
-[Artigo 10.º](artigo-0010.md)
+[Artigo 10.º — Alterações orçamentais da competência dos membros do Governo responsáveis pelas áreas setoriais e da competência dos serviços](artigo-0010.md)
 
 [Artigo 11.º — Prioridade e registo de alterações orçamentais](artigo-0011.md)
 
@@ -94,7 +94,7 @@
 
 [Artigo 43.º — Procedimento prévio à contratação de estudos, pareceres, projetos e consultoria](artigo-0043.md)
 
-[Artigo 44.º](artigo-0044.md)
+[Artigo 44.º — Disposições específicas para a celebração de contratos de aquisição de serviços no subsetor local e nas instituições de ensino superior](artigo-0044.md)
 
 [Artigo 45.º — Atualização extraordinária do preço dos contratos de aquisição de serviços](artigo-0045.md)
 
@@ -146,7 +146,7 @@
 
 ##### Subsecção VI — Programa da Justiça
 
-[Artigo 63.º — Disposições específicas respeitantes ao Programa da Justiça](artigo-0063.md)
+[Artigo 63.º — Disposições específicas respeitantes aos tribunais superiores e ao Programa da Justiça](artigo-0063.md)
 
 [Artigo 64.º — Registos e notariado](artigo-0064.md)
 
@@ -311,6 +311,8 @@
 [Artigo 135.º — Produção de efeitos](artigo-0135.md)
 
 [Artigo 136.º — Entrada em vigor](artigo-0136.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 6 do artigo 28.º)](anexo-i/anexo.md)
 

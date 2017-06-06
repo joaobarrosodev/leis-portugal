@@ -16,7 +16,7 @@ b) O conjunto dos gastos com comunicações, deslocações, ajudas de custo e al
 
 a) Que se encontrem em processo de restruturação, fusão ou cisão, sem prejuízo do disposto no número seguinte;
 
-b) Que se encontrem numa fase de aumento de atividade ou de internacionalização, desde que o aumento dos gastos se encontre incluído no orçamento aprovado da entidade;
+b) Que se encontrem numa fase de aumento de atividade ou de internacionalização, desde que o aumento dos gastos se encontre incluído no orçamento da entidade;
 
 c) Com EBITDA positivo em 31 de dezembro de 2016, desde que o volume de negócios tenha aumentado em 31 de dezembro de 2016, face a 31 de dezembro de 2015, e que se preveja o aumento do volume de negócios em 2017, face a 31 de dezembro de 2016.
 
@@ -29,3 +29,5 @@ c) Com EBITDA positivo em 31 de dezembro de 2016, desde que o volume de negócio
 9 - O membro do Governo responsável pelo respetivo setor de atividade pode, ao abrigo do disposto no n.º 2 do artigo 44.º da Lei do Orçamento do Estado, autorizar a empresa Metropolitano de Lisboa, E. P. E., a integrar, sem perda de remuneração, na categoria de maquinista, trabalhadores da mesma empresa com diferente categoria, até ao limite de 30, em situações devidamente justificadas e indispensáveis para assegurar a regular e eficiente prestação do serviço público.
 
 10 - Os relatórios de execução orçamental, incluindo os emitidos pelo órgão de fiscalização, devem incluir a análise da evolução dos gastos com pessoal e dos gastos operacionais face ao respetivo orçamento aprovado e ao disposto na Lei do Orçamento do Estado e no presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2017 - Diário da República n.º 108/2017, Série I de 2017-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2017-107468879), em vigor a partir de 2017-06-06

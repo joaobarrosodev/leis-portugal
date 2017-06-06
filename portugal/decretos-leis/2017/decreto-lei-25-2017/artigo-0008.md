@@ -8,7 +8,7 @@
 
 a) As que tenham como consequência um aumento da despesa, após aplicação dos cativos previstos na lei, sem compensação em receita, no caso dos serviços integrados, ou uma diminuição do saldo global dos serviços e fundos autónomos;
 
-b) As que envolvam uma redução das verbas orçamentadas nas despesas com pessoal, nas despesas decorrentes da implementação do princípio da onerosidade, nas despesas com os sistemas de informação contabilística salvo, quanto às despesas com pessoal, se compensadas entre os dois subagrupamentos remunerações certas e permanentes e segurança social, caso em que são da competência do dirigente do serviço e as que envolvam uma redução das verbas financiadas por receitas gerais respeitantes à dotação destinada à reserva para pagamentos em atraso;
+b) As que envolvam uma redução das verbas orçamentadas nas despesas com pessoal, nas despesas com produtos químicos, farmacêuticos e vendidos nas farmácias, nas despesas decorrentes da implementação do princípio da onerosidade, nas despesas com os sistemas de informação contabilística e as que envolvam uma redução das verbas financiadas por receitas gerais respeitantes à dotação destinada à reserva para pagamentos em atraso, exceto nas despesas com pessoal se compensadas entre os dois subagrupamentos remunerações certas e permanentes e segurança social, caso em que são da competência do dirigente do serviço;
 
 c) As que envolvam o reforço, a inscrição, a anulação de dotações ou a abertura de créditos especiais, relativas a ativos ou passivos financeiros, por contrapartida de outras rubricas, incluindo as operações previstas no artigo 105.º da Lei do Orçamento do Estado, com exceção das alterações orçamentais que resultem da aplicação do programa SOLARH, regulado pelo Decreto-Lei n.º 39/2001, de 9 de fevereiro, alterado pelos Decretos-Leis n.os 25/2002, de 11 de fevereiro, 66/2014, de 7 de maio, e 250/2015, de 25 de novembro;
 
@@ -21,3 +21,5 @@ f) As que envolvam as transferências financiadas por receitas gerais, inscritas
 g) Qualquer reforço ou anulação de dotações em receita e despesa sem adequada contrapartida;
 
 h) As alterações orçamentais entre entidades que impliquem a redução dos orçamentos de atividades ou projetos em entidades que apresentam necessidades de financiamento, com recurso a descativação ou reforços pela provisional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2017 - Diário da República n.º 108/2017, Série I de 2017-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2017-107468879), em vigor a partir de 2017-06-06
