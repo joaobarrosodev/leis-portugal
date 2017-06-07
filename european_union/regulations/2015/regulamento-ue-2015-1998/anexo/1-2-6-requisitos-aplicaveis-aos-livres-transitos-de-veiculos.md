@@ -2,9 +2,9 @@
 
 1.2.6.1. Só poderá ser emitido um livre-trânsito para um veículo se for invocada uma necessidade operacional.
 
-1.2.6.2. O livre-trânsito deve ser especificamente emitido para o veículo, devendo dele constar: a) As áreas a que o veículo está autorizado a ter acesso; e b) A data de validade. Os livres-trânsitos eletrónicos não precisam de indicar as áreas a que o veículo está autorizado a ter acesso nem a data de validade, desde que estas informações sejam legíveis eletronicamente e verificadas antes de ser concedido acesso às zonas restritas de segurança.
+1.2.6.2. O livre-trânsito deve ser especificamente emitido para o veículo, devendo dele constar: a) As áreas a que o veículo está autorizado a ter acesso; e b) A data de validade. [▼M2](http://publications.europa.eu/resource/celex/32017R0815) —————
 
-1.2.6.3. Os livres-trânsitos eletrónicos devem ser fixados aos veículos de forma a garantir a sua intransmissibilidade.
+1.2.6.3. Os livre-trânsitos eletrónicos devem: a) ser fixados aos veículos de forma a garantir a sua intransmissibilidade; ou b) estar associados ao utilizador do veículo registado através de uma base de dados segura de registos de veículos. Os livres-trânsitos eletrónicos não precisam de indicar as áreas a que o veículo está autorizado a ter acesso nem a data de validade, desde que estas informações sejam legíveis eletronicamente e verificadas antes de ser concedido acesso às zonas restritas de segurança. Os livres-trânsitos eletrónicos devem também ser legíveis eletronicamente nas zonas restritas de segurança.
 
 1.2.6.4. O livre-trânsito deve ser exibido em local bem visível, sempre que o veículo circular do lado ar.
 

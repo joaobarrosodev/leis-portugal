@@ -6,4 +6,4 @@
 
 9.0.3. As provisões consideram-se provisões do aeroporto a partir do momento em que sejam identificáveis como provisões destinadas a serem vendidas, utilizadas ou disponibilizadas nas zonas restritas de segurança de um aeroporto.
 
-9.0.4. A lista de artigos proibidos nas provisões de bordo é a mesma que consta do apêndice 1-A. Os artigos proibidos devem ser tratados em conformidade com o disposto no ponto 1.6.
+9.0.4. [**►C1**](http://publications.europa.eu/resource/celex/32015R1998R%2801%29) A lista de artigos proibidos nas provisões do aeroporto é a mesma que consta do apêndice 1-A.**◄** Os artigos proibidos devem ser tratados em conformidade com o disposto no ponto 1.6.

@@ -10,7 +10,7 @@ c) Conhecimento dos objetivos e da organização da segurança da aviação, inc
 
 d) Conhecimento dos procedimentos de controlo de acessos;
 
-e) Conhecimento dos sistemas de cartões de identificação usados no aeroporto;
+e) Conhecimento dos sistemas de cartões de identificação utilizados;
 
 f) Conhecimento dos procedimentos de interpelação de pessoas e das circunstâncias em que alguém deve ser interpelado ou denunciado;
 

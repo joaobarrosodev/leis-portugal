@@ -10,4 +10,8 @@
 
 3.0.5. Se uma área deixar de ser considerada como área crítica devido a uma mudança do estatuto de segurança, o aeroporto deve informar as transportadoras afetadas por esta mudança.
 
-3.0.6. As referências a países terceiros no presente capítulo e, quando aplicável, na Decisão de Execução C(2015) 8005 da Comissão, incluem os outros países e territórios aos quais, de acordo com o artigo 355.º do Tratado sobre o Funcionamento da União Europeia, não é aplicável o título VI da parte III do Tratado.
+3.0.6. A lista dos artigos proibidos para a verificação de segurança do interior da aeronave é a mesma que a estabelecida no apêndice 1-A. Os dispositivos explosivos e incendiários montados consideram-se artigos proibidos para efeitos de verificação de segurança do exterior da aeronave.
+
+3.0.7. Para efeitos do presente capítulo, entende-se por «painéis e escotilhas de serviço da aeronave», os pontos de acesso e compartimentos externos da aeronave que estão munidos de pegas ou painéis de fixação externa e são regularmente utilizados para a prestação de serviços de assistência em escala.
+
+3.0.8. As referências a países terceiros no presente capítulo e na Decisão de Execução C(2015) 8005 da Comissão incluem os outros países e territórios aos quais, de acordo com o artigo 355.º do Tratado sobre o Funcionamento da União Europeia, não é aplicável o título VI da parte III do Tratado.

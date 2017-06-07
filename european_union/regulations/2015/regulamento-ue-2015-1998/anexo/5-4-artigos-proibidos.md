@@ -4,4 +4,4 @@
 
 5.4.2. Pode ser concedida uma isenção ao disposto no ponto 5.4.1, na condição de: a) A autoridade competente dispor de regras nacionais que permitam o transporte do artigo em causa; e b) Serem cumpridas as normas de segurança aplicáveis.
 
-5.4.3. Os passageiros devem ser informados acerca dos artigos proibidos incluídos na lista do apêndice 5-B antes do registo (*check-in*).
+5.4.3. A transportadora aérea deve assegurar a informação dos passageiros acerca dos artigos proibidos incluídos na lista do apêndice 5-B em qualquer momento antes do registo (*check-in*).

@@ -1,0 +1,5 @@
+### 6.6.2. [►M2](http://publications.europa.eu/resource/celex/32017R0815) Proteção da carga e do correio durante o manuseamento, armazenamento e carregamento a bordo da aeronave ◄
+
+6.6.2.1. As remessas de carga e correio localizadas numa área crítica consideram-se protegidas contra interferências não autorizadas.
+
+6.6.2.2. As remessas de carga e correio localizadas numa área não crítica de uma zona restrita de segurança devem ser protegidas contra interferências não autorizadas até serem entregues a outro agente reconhecido ou à transportadora aérea. As remessas devem ser colocadas em áreas de acesso controlado das instalações de um agente reconhecido ou, quando localizadas fora dessas áreas, ser consideradas protegidas contra interferências não autorizadas se: a) Estiverem fisicamente protegidas, de modo a impedir a introdução de artigos proibidos; ou b) Não forem abandonadas sem vigilância e o respetivo acesso for limitado aos responsáveis pela proteção e pelo carregamento da carga e do correio a bordo da aeronave.

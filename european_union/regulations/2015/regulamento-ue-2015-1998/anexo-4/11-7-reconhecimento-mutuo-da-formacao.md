@@ -10,7 +10,11 @@ c) Confirmo que não possuo qualquer interesse económico ou outros interesses d
 
 d) Confirmo que não mantenho, nem mantive nos últimos 12 meses, relações comerciais, nomeadamente no domínio da formação e consultoria, para além do processo de validação, com a entidade validada em áreas relacionadas com a segurança da aviação.
 
-e) Confirmo que o relatório de validação UE para efeitos da segurança da aviação se baseia numa investigação e numa avaliação exaustivas de documentação de segurança pertinente, incluindo o programa de segurança das entidades validadas ou equivalente, e nas atividades de verificação no local.
+e) Confirmo que o relatório de validação UE para efeitos da segurança da aviação se baseia numa averiguação e numa avaliação exaustivas da documentação de segurança pertinente, incluindo
+
+— o programa de segurança das entidades validadas ou equivalente, e
+
+— nas atividades de verificação no local.
 
 f) Confirmo que o relatório de validação UE para efeitos da segurança da aviação se baseia numa avaliação de todas as áreas relevantes para a segurança relativamente às quais o agente de validação deve emitir um parecer com base na lista de controlo UE pertinente.
 
@@ -20,7 +24,7 @@ h) Confirmo que não aceitei quaisquer benefícios financeiros ou de outra natur
 
 Assumo total responsabilidade pelo relatório de validação UE para efeitos da segurança da avaliação.
 
-Nome da pessoa que procedeu à validação:
+Nome da entidade validada:
 
 Nome do agente de validação UE para efeitos da segurança da aviação:
 

@@ -8,7 +8,7 @@
 
 12.9.2.4. Uma equipa cinotécnica para deteção de explosivos certificada para detetar materiais explosivos utilizando o método de deteção remota de cheiro a explosivos apenas pode ser utilizada no rastreio de carga e em mais nenhum outro domínio incluído na norma 2.
 
-12.9.2.5. Um CDE utilizado no rastreio de materiais explosivos deve estar munido dos meios adequados que permitam a sua identificação única.
+12.9.2.5. Um CDE utilizado na deteção de materiais explosivos deve estar munido dos meios adequados que permitam a sua identificação única.
 
 12.9.2.6. No exercício da sua função de deteção de explosivos, um CDE deve sempre ser acompanhado pelo tratador que tenha sido certificado para com ele trabalhar.
 

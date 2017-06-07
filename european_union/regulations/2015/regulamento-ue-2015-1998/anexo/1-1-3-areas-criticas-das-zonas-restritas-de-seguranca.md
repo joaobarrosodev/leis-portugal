@@ -1,6 +1,6 @@
 ### 1.1.3. Áreas críticas das zonas restritas de segurança
 
-1.1.3.1. Devem ser definidas áreas críticas nos aeroportos em que mais de 40 membros do pessoal sejam detentores de cartões de identificação aeroportuária que dão acesso a zonas restritas de segurança.
+1.1.3.1. Devem ser definidas áreas críticas nos aeroportos em que mais de 60 membros do pessoal sejam detentores de cartões de identificação aeroportuária que dão acesso a zonas restritas de segurança.
 
 1.1.3.2. As áreas críticas devem abranger, no mínimo: a) Todas as áreas de um aeroporto às quais têm acesso os passageiros rastreados que partem desse aeroporto; e b) Todas as áreas de um aeroporto pelas quais pode passar, ou nas quais pode ser mantida, a bagagem de porão rastreada que parte do aeroporto, a não ser que se trate de bagagem securizada. Uma área do aeroporto deve ser considerada como área crítica, pelo menos enquanto estiverem a decorrer as atividades referidas nas alíneas a) ou b).
 

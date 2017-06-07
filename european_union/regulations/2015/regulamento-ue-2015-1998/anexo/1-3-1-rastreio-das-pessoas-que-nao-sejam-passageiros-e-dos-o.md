@@ -14,4 +14,6 @@
 
 1.3.1.7. Se as pessoas que não são passageiros e os objetos que transportam tiverem de ser submetidos a um rastreio de forma aleatória e contínua, a frequência deste deve ser determinada pela autoridade competente com base numa avaliação dos riscos.
 
-1.3.1.8. O rastreio das pessoas que não sejam passageiros e dos objetos que transportam deve ser ainda sujeito às disposições adicionais estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
+1.3.1.8. Os animais utilizados para fins operacionais e tratados por uma pessoa detentora de um cartão de identificação aeroportuária válido devem ser submetidos a um controlo visual antes de ser concedido o acesso às zonas restritas de segurança.
+
+1.3.1.9. O rastreio das pessoas que não sejam passageiros e dos objetos que transportam deve ser ainda sujeito às disposições adicionais estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
