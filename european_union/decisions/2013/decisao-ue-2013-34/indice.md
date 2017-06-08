@@ -30,10 +30,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/869708fe-6de7-44d1-bf71-ebb0f9770d28.0014.02/DOC_2#src.E0001)) JO L 343 de 23.12.2011, p. 35.
+> ([^1^](http://publications.europa.eu/resource/cellar/84dd9f9b-d239-4e3a-87b6-dda00d5ba3c3.0014.02/DOC_1#src.E0001)) Decisão (PESC) 2015/528 do Conselho, de 27 de março de 2015, que institui um mecanismo de administração do financiamento dos custos comuns das operações da União Europeia com implicações militares ou no domínio da defesa (Athena) e que revoga a Decisão 2011/871/PESC (JO L 84 de 28.3.2015, p. 39).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/869708fe-6de7-44d1-bf71-ebb0f9770d28.0014.02/DOC_2#src.E0002)) Decisão (PESC) 2015/528 do Conselho, de 27 de março de 2015, que institui um mecanismo de administração do financiamento dos custos comuns das operações da União Europeia com implicações militares ou no domínio da defesa (Athena) e que revoga a Decisão 2011/871/PESC (JO L 84 de 28.3.2015, p. 39).
+> ([^2^](http://publications.europa.eu/resource/cellar/84dd9f9b-d239-4e3a-87b6-dda00d5ba3c3.0014.02/DOC_1#src.E0002)) JO L 141 de 27.5.2011, p. 17.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/869708fe-6de7-44d1-bf71-ebb0f9770d28.0014.02/DOC_2#src.E0003)) JO L 141 de 27.5.2011, p. 17.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/869708fe-6de7-44d1-bf71-ebb0f9770d28.0014.02/DOC_2#src.E0004)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o Regulamento Interno do Conselho (JO L 325 de 11.12.2009, p. 35).
+> ([^3^](http://publications.europa.eu/resource/cellar/84dd9f9b-d239-4e3a-87b6-dda00d5ba3c3.0014.02/DOC_1#src.E0003)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o Regulamento Interno do Conselho (JO L 325 de 11.12.2009, p. 35).

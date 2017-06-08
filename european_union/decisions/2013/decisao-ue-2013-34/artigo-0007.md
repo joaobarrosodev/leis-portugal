@@ -2,7 +2,7 @@
 
 1. A AR assegura a aplicação da presente decisão, bem como a sua coerência com a globalidade da ação externa da União, incluindo os programas de desenvolvimento da União.
 
-2. Sem prejuízo da cadeia de comando, o Comandante da Missão da UE recebe orientação política a nível local do Chefe da Delegação da União em Bamako, em estreita coordenação com o coordenador da UE para o Sael.
+2. Sem prejuízo da cadeia de comando, o Comandante da Força da Missão da UE recebe orientação política a nível local do Representante Especial da União Europeia para o Sael coordenado com o Chefe da Delegação da União em Bamaco.
 
 3. A EUTM Mali coordena a sua ação com a missão da União no âmbito da PCSD no Níger (EUCAP SAHEL Niger) a fim de explorar possíveis sinergias.
 
