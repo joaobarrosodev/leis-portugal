@@ -4,7 +4,11 @@
 
 Despesas elegíveis
 
-1 - Elaboração de estudos e projetos e de ações de consultoria, designadamente jurídica, arqueológica e ambiental, desde 1 de janeiro de 2014 e com o limite de 5 % da despesa elegível total da operação;
+1 - Elaboração ou revisão de estudos e projetos e de ações de consultoria, designadamente jurídica, arqueológica e ambiental, desde 1 de janeiro de 2014 e com o limite de 5 % da despesa elegível total da operação, com as seguintes especificidades no caso de candidaturas que respeitem apenas a estudos ou projetos a que se refere o n.º 2 do artigo 6.º:
+
+a) O estudo ou projeto não estar concluído à data da apresentação da candidatura;
+
+b) O limite de 5 % não é aplicável.
 
 2 - Execução de obras, incluindo:
 
@@ -60,4 +64,4 @@ Despesas não elegíveis
 
 19 - Despesas com a constituição de cauções relativas aos adiantamentos de ajuda pública.
 
-> Nota: [Artigo 3.º, Portaria n.º 29/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/29-2022-177363480) As alterações operadas pela Portaria n.º 29/2022, de 10 de janeiro, aplicam-se às candidaturas e aos pedidos de alteração apresentados após a sua entrada em vigor.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 189/2017 - Diário da República n.º 110/2017, Série I de 2017-06-07](https://diariodarepublica.pt/dr/detalhe/portaria/189-2017-107487177), em vigor a partir de 2017-06-08

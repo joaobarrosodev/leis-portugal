@@ -22,7 +22,7 @@
 
 [Artigo 9.º — Obrigações dos beneficiários](artigo-0009.md)
 
-[Artigo 10.º — Forma e nível do apoio](artigo-0010.md)
+[Artigo 10.º — Forma, nível e limite de apoio](artigo-0010.md)
 
 ### Capítulo II — Procedimento
 

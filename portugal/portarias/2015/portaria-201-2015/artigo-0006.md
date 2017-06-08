@@ -10,9 +10,15 @@ c) Existência de plano de gestão de bacia hidrográfica notificado pelas autor
 
 d) Existência, no âmbito do investimento, de equipamento de medição de consumo de água, sem prejuízo do disposto na alínea l) do n.º 1 do artigo 9.º
 
-2 - Os investimentos para melhorar instalações de rega ou elementos de infraestruturas de rega existentes devem ainda apresentar uma poupança potencial de consumo de água mínima de 5 %, baseada numa avaliação ex ante.
+2 - São elegíveis as operações cujo objeto de apoio respeite exclusivamente a estudos ou projetos, desde que:
 
-3 - Para efeitos de aplicação do disposto no número anterior, não se consideram abrangidos os investimentos que:
+a) Reúnam as condições previstas no número anterior, quando aplicáveis;
+
+b) Obtenham parecer prévio favorável da Autoridade Nacional do Regadio, quando aplicável, ou, no caso de candidatura apresentada pela Direção-Geral da Agricultura e Desenvolvimento Rural, despacho favorável do membro do Governo responsável pelas áreas da agricultura e do desenvolvimento rural.
+
+3 - Os investimentos para melhorar instalações de rega ou elementos de infraestruturas de rega existentes devem ainda apresentar uma poupança potencial de consumo de água mínima de 5 %, baseada numa avaliação ex ante.
+
+4 - Para efeitos de aplicação do disposto no número anterior, não se consideram abrangidos os investimentos que:
 
 a) Incidam unicamente na eficiência energética;
 
@@ -21,3 +27,5 @@ b) Respeitem à criação de um reservatório;
 c) Respeitem à reutilização de águas residuais tratadas que não afetem a massa de água subterrânea ou superficial, em conformidade com o Decreto-Lei n.º 226-A/2007, de 31 de maio;
 
 d) Respeitem à intervenção em segurança de barragens, não estando diretamente relacionados com o consumo de água.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 189/2017 - Diário da República n.º 110/2017, Série I de 2017-06-07](https://diariodarepublica.pt/dr/detalhe/portaria/189-2017-107487177), em vigor a partir de 2017-06-08

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2015-07-10 | Portaria n.º 201/2015 |
 | 2016-09-16 | Portaria n.º 249/2016 |
+| 2017-06-08 | Portaria n.º 189/2017 |
