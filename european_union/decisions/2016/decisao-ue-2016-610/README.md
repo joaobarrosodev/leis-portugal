@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-04-20 | Decisão (PESC) 2016/610 do Conselho, de 19 de abril de 2016 |
+| 2017-06-08 | DECISÃO (UE) 2017/971 DO CONSELHO de 8 de junho de 2017 |
