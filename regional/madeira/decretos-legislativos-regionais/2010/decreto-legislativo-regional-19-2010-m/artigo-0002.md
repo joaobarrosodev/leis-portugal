@@ -2,7 +2,7 @@
 
 1 - O presente decreto legislativo regional aplica-se aos seguintes serviços:
 
-a) Inspecção Regional Administrativa, unidade orgânica da Direcção Regional da Administração Pública e Local;
+a) [Revogada];
 
 b) Inspecção Regional de Educação, unidade orgânica integrada na dependência do Secretário Regional de Educação e Cultura;
 
@@ -14,4 +14,10 @@ e) Inspecção Regional da Saúde e Assuntos Sociais;
 
 f) Instituto do Vinho, Bordado e do Artesanato da Madeira, I. P., relativamente às unidades orgânicas com funções inspectivas.
 
+g) Inspeção Regional de Pescas, unidade orgânica da Direção Regional de Pescas;
+
+h) Inspeção Regional de Agricultura, unidade orgânica da Direção Regional de Agricultura.
+
 2 - As carreiras de inspecção de serviços diferentes dos elencados no número anterior são regulamentadas por diploma próprio, mantendo-se os actuais regimes até à sua revisão, a qual deve obedecer, com as necessárias adaptações, aos princípios constantes do Decreto-Lei n.º 170/2009, de 3 de Agosto, e do presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2017/M - Diário da República n.º 111/2017, Série I de 2017-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2017-107494013), em vigor a partir de 2017-06-09
