@@ -1,0 +1,13 @@
+###### Artigo 3.º-G — Política de envolvimento
+
+1. Os Estados-Membros devem assegurar que os investidores institucionais e os gestores de ativos cumpram os requisitos previstos nas alíneas a) e b) ou divulguem ao público uma explicação clara e fundamentada sobre os motivos pelos quais decidiram não cumprir um ou mais desses requisitos:
+
+a) Os investidores institucionais e os gestores de ativos devem elaborar e divulgar ao público uma política de envolvimento que descreva de que forma integram o envolvimento dos acionistas na sua estratégia de investimento. Esta política deve descrever de que forma efetuam o acompanhamento das sociedades participadas no que se refere às questões relevantes, incluindo a estratégia, o desempenho financeiro e não financeiro e o risco, a estrutura de capital, o impacto social e ambiental e o governo das sociedades, de que forma dialogam com as sociedades participadas, exercem os direitos de voto e outros direitos associados às ações, cooperam com outros acionistas, comunicam com as partes interessadas das sociedades participadas e gerem os conflitos de interesses reais ou potenciais no que respeita ao seu envolvimento;
+
+b) Os investidores institucionais e os gestores de ativos devem divulgar anualmente ao público a forma como foi aplicada a sua política de envolvimento, incluindo uma descrição geral do sentido de voto, uma explicação das votações mais importantes e a utilização dos serviços de consultores em matéria de votação. Os investidores institucionais e os gestores de ativos devem divulgar ao público o seu sentido de voto nas assembleias-gerais das sociedades em que detêm ações. Essa divulgação pode excluir os votos não significativos atendendo ao objeto da votação ou à dimensão da participação na sociedade.
+
+2. As informações referidas no n.º 1 devem ser disponibilizadas gratuitamente ao público no sítio *web* do investidor institucional ou do gestor de ativos. Os Estados-Membros podem prever que as informações sejam publicadas gratuitamente por outros meios eletrónicos facilmente acessíveis ao público.
+
+Caso um gestor de ativos execute a política de envolvimento, inclusive votando, em nome de um investidor institucional, este deve indicar onde é que essas informações relativas ao voto foram publicadas pelo gestor de ativos.
+
+3. As regras de conflitos de interesses aplicáveis aos investidores institucionais e aos gestores de ativos, nomeadamente o artigo 14.º da Diretiva 2011/61/UE, o artigo 12.º, n.º 1, alínea b) e o artigo 14.º, n.º 1, alínea d), da Diretiva 2009/65/CE e as regras de execução relevantes, e o artigo 23.º da Diretiva 2014/65/UE, aplicam-se também às atividades de envolvimento.

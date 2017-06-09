@@ -1,0 +1,5 @@
+###### Artigo 3.º-K — Revisão
+
+1. A Comissão deve apresentar um relatório ao Parlamento Europeu e ao Conselho sobre a aplicação dos artigos 3.º-G, 3.º-H e 3.º-I, incluindo a avaliação da necessidade de requerer que os gestores de ativos divulguem ao público determinadas informações ao abrigo do artigo 3.º-I, tendo em conta a evolução relevante do mercado da União e do mercado internacional. O relatório deve ser publicado até 10 de junho de 2022 e deve ser acompanhado, se for o caso, de propostas legislativas.
+
+2. A Comissão deve apresentar, em estreita cooperação com a ESMA, um relatório ao Parlamento Europeu e ao Conselho sobre a aplicação do artigo 3.º-J, incluindo a adequação do seu âmbito de aplicação e a sua eficácia e a avaliação da necessidade de estabelecer requisitos regulamentares para os consultores em matéria de votação, tendo em conta a evolução relevante do mercado da União e do mercado internacional. O relatório deve ser publicado até 10 de junho de 2023 e deve ser acompanhado, se for o caso, de propostas legislativas.

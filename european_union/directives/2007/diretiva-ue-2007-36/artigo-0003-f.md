@@ -1,0 +1,5 @@
+###### Artigo 3.º-F — Informações sobre a aplicação
+
+1. As autoridades competentes informam a Comissão das dificuldades práticas substanciais encontradas na aplicação do disposto no presente capítulo ou do não cumprimento do disposto no presente capítulo pelos intermediários da União ou de países terceiros.
+
+2. Em estreita cooperação com a ESMA e com a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/2fdfda5f-22c0-4ca7-bfa3-c14e9c425ad0.0015.02/DOC_1#E0011)), a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação do presente capítulo, incluindo a sua eficácia, as dificuldades encontradas na sua aplicação prática e o seu controlo, tendo em conta a evolução relevante do mercado tanto a nível da União como a nível internacional. O relatório deve analisar igualmente a adequação do âmbito de aplicação do presente capítulo relativamente aos intermediários de países terceiros. A Comissão publica o relatório até 10 de junho de 2023.
