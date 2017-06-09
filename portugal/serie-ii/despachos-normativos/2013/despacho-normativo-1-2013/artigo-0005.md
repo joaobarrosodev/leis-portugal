@@ -26,6 +26,8 @@ c) Competições desportivas por eliminatória.
 
 6 - A não utilização da jornada dupla, exceto nos casos do número anterior e quando devidamente justificado perante o IPDJ, I.P., determina a não concessão da comparticipação financeira respeitante aos encargos com a respetiva deslocação por via aérea e/ou marítima.
 
-7 - No caso de realização de jornada dupla, nos termos do n.º 4, é concedido um valor adicional de (euro) 60 por elemento da comitiva indicada no n.º 1 do artigo 7.º.
+7 - No caso de realização de jornada dupla, nos termos do n.º 4, é concedido um valor adicional de (euro) 60,00 por elemento da comitiva indicada no n.º 1 do artigo 7.º, até ao valor máximo do apoio estabelecido no Anexo I.
 
-8 - No caso de participação de equipas desportivas de clubes do território do continente em competições da disciplina de futebol 11 que incluam equipas desportivas de clubes das Regiões Autónomas, é concedido um valor adicional de (euro) 60 por elemento da comitiva indicada no n.º 1 do artigo 7.º no caso de ser necessária a estada.
+8 - No caso de participação de equipas desportivas de clubes do território do continente em competições da disciplina de futebol 11 que incluam equipas desportivas de clubes das Regiões Autónomas, é concedido um valor adicional de (euro) 60,00 por elemento da comitiva indicada no n.º 1 do artigo 7.º no caso de ser necessária a estada, até ao valor máximo do apoio estabelecido no Anexo I.
+
+> Alterado pelo/a [Despacho Normativo n.º 4/2017](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/4-2017-107497627), publicado em 2017-06-09.
