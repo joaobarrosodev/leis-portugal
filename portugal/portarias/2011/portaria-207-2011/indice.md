@@ -72,11 +72,17 @@
 
 [Artigo 26.º — Cessação do procedimento concursal](artigo-0026.md)
 
-#### Secção VII — Garantias
+#### Secção VII — Procedimentos concursais a nível nacional e regional
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 190/2017 - Diário da República n.º 112/2017, Série I de 2017-06-09](https://diariodarepublica.pt/dr/detalhe/portaria/190-2017-107495702), em vigor a partir de 2017-06-10
+
+[Artigo 26.º-A — Especificidades dos procedimentos desenvolvidos a nível nacional ou regional](artigo-0026-a.md)
 
 [Artigo 27.º — Impugnação administrativa](artigo-0027.md)
 
-### Capítulo III — Disposições finais e transitórias
+#### Secção VIII — Garantias
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 190/2017 - Diário da República n.º 112/2017, Série I de 2017-06-09](https://diariodarepublica.pt/dr/detalhe/portaria/190-2017-107495702), em vigor a partir de 2017-06-10
 
 [Artigo 28.º — Restituição e destruição de documentos](artigo-0028.md)
 
