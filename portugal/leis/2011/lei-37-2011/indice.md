@@ -120,4 +120,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I](anexo-i/anexo.md)
+[Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
