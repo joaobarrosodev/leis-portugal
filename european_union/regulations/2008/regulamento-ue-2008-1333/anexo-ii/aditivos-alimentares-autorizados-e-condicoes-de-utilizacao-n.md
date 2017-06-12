@@ -75,7 +75,7 @@
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 100 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 100 | (60) | Unicamente produtos com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -494,12 +494,12 @@
 | E 957 | Taumatina | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente produtos com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 26 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 800 | (11)b (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 10 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -840,7 +840,7 @@
 | E 955 | Sucralose | 400 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente com baixo valor energético |  |
+| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
@@ -901,13 +901,13 @@
 | E 955 | Sucralose | 400 | (52) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
+| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente doces, geleias e citrinadas com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 10 |  | Unicamente doces, geleias e citrinadas com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -975,13 +975,13 @@
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 5 |  | Unicamente geleias de frutos como intensificador de sabor |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente doces, geleias e citrinadas com baixo valor energético |  |
+| E 960 | Glicosídeos de esteviol | 200 | (60) | Unicamente doces, geleias e citrinadas com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 961 | Neotame | 2 |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄**, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 10 |  | Unicamente doces, geleias e citrinadas com valor energético reduzido |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1054,7 +1054,7 @@
 | E 961 | Neotame | 32 |  | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar de frutas e produtos hortícolas com baixo valor energético e pastas de barrar à base de fruta seca com baixo valor energético ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 500 000 |  | Unicamente produtos com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 10 |  | Unicamente pastas de barrar à base de fruta seca, com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1131,12 +1131,12 @@
 | E 957 | Taumatina | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 270 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 270 | (60) | Unicamente produtos com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 20 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1222,14 +1222,14 @@
 | E 957 | Taumatina | 50 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 270 | (60) | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 270 | (60) | Unicamente produtos à base de cacau ou fruta seca, com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 20 |  | Unicamente produtos à base de cacau ou fruta seca, com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar à base de cacau Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente produtos com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar à base de cacau Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | E 964 | Xarope de poliglicitol | 800 000 |  | Unicamente rebuçados de mascar sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | E 964 | Xarope de poliglicitol | 990 000 |  | Unicamente rebuçados de chupar sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1243,7 +1243,7 @@
 | E 955 | Sucralose | 400 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 330 | (60) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 330 | (60) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente pastas de barrar à base de cacau, leite, fruta seca ou matérias gordas, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1263,7 +1263,7 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | Unicamente produtos de confeitaria à base de amido, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 600 000 |  | Unicamente produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 600 000 |  | Unicamente produtos de confeitaria à base de amido, com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 500 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
 | E 951 | Aspartame | 1 000 |  | Unicamente produtos de confeitaria sem adição de açúcar |  |
@@ -1518,7 +1518,7 @@
 | E 957 | Taumatina | 50 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 100 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 270 | (60) | Unicamente produtos à base de cacau ou fruta seca, com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 270 | (60) | Unicamente produtos à base de cacau ou fruta seca, com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 65 |  | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) | Unicamente produtos à base de cacau ou fruta seca, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1600,12 +1600,12 @@
 | E 955 | Sucralose | 400 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 330 | (60) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 330 | (60) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente cereais ou produtos à base de cereais para pequeno-almoço, com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 200 000 |  | Unicamente cereais ou produtos à base de cereais para pequeno-almoço, com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 10 |  | Unicamente cereais para pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1840,7 +1840,7 @@
 | E 961 | Neotame | 55 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 17 |  | Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1893,8 +1893,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente *breakfast sausages; burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 450 | (1) (3) | Unicamente salsicha fresca, *longaniza fresca, butifarra fresca* |  |
-| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
-| E 249-250 | Nitritos | 150 | (7) | Unicamente *lomo de cerdo adobado, pincho moruno, careta de cerdo adobada, costilla de cerdo adobada, Kasseler, Bräte, Surfleisch, toorvorst, šašlõkk, ahjupraad, kiełbasa surowa biała, kiełbasa surowa metka* e *tatar wołowy (danie tatarskie)* |  |
+| [▼M68](http://publications.europa.eu/resource/celex/32017R0839) |  |  |  |  |  |
+| E 249-250 | Nitritos | 150 | (7) | Unicamente *lomo de cerdo adobado, pincho moruno, careta de cerdo adobada, costilla de cerdo adobada, Kasseler, Bräte, Surfleisch, toorvorst, šašlõkk, ahjupraad, kiełbasa surowa biała, kiełbasa surowa metka, tatar wołowy (danie tatarskie) and golonka peklowana* |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 260 | Ácido acético | *quantum satis* |  | Unicamente preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
@@ -1917,7 +1917,8 @@
 | E 331 | Citratos de sódio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | E 332 | Citratos de potássio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
-| E 338-452 | Ácido fosfórico — fosfatos — di-, tri- e polifosfatos | 5 000 | (1) (4) | Unicamente *breakfast sausages*: neste produto, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo ao produto o seu aspeto típico; fiambre cinzento salgado de Natal finlandês,*burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne, *Kasseler, Bräte,* *Surfleisch, toorvorst, šašlõkk* e*ahjupraad* |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32017R0871) |  |  |  |  |  |
+| E 338-452 | Ácido fosfórico — fosfatos — di-, tri- e polifosfatos | 5 000 | (1) (4) | Unicamente *breakfast sausages*: neste produto, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo ao produto o seu aspeto típico; fiambre cinzento salgado de Natal finlandês, *burger meat* com um teor mínimo de 4 % de vegetais e/ou de cereais misturados com a carne, *Kasseler, Bräte, Surfleisch, toorvorst, šašlõkk*, *ahjupraad, Bílá klobása, Vinná klobása, Sváteční klobása* e *Syrová klobása* |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 401 | Alginato de sódio | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap,* *gyros* e *souvlaki* |  |
 | E 402 | Alginato de potássio | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap, gyros* e *souvlaki* |  |
@@ -2030,8 +2031,8 @@
 | E 249-250 | Nitritos | 100 | (7) (58) (59) | Unicamente produtos à base de carne esterilizados (Fo > 3,00) |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
-| E 315 | Ácido eritórbico | 500 | (9) | Unicamente produtos à base de carne curados e produtos à base de carne em conserva |  |
-| E 316 | Eritorbato de sódio | 500 | (9) | Unicamente produtos à base de carne curados e produtos à base de carne em conserva |  |
+| E 315 | Ácido eritórbico | 500 | (9) | [**►C9**](http://publications.europa.eu/resource/celex/32011R1129R%2809%29) Unicamente produtos de salga e charcutaria e conservas de carne**◄** |  |
+| E 316 | Eritorbato de sódio | 500 | (9) | [**►C9**](http://publications.europa.eu/resource/celex/32011R1129R%2809%29) Unicamente produtos de salga e charcutaria e conservas de carne**◄** |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | Unicamente carne desidratada |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2781,7 +2782,7 @@
 | E 955 | Sucralose | 45 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 40 | (60) | Unicamente sopas com baixo valor energético |  |
+| E 960 | Glicosídeos de esteviol | 40 | (60) | Unicamente sopas com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 5 |  | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 962 | Sal de aspartame-acessulfame | 110 | (11)b (49) (50) | Unicamente sopas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
@@ -3316,7 +3317,7 @@
 | E 955 | Sucralose | 300 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 959 | Neo-hesperidina DC | 30 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 100 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 100 | (60) | Unicamente produtos com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -3383,7 +3384,7 @@
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente bebidas aromatizadas à base de leite e derivados do leite, com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 957 | Taumatina | 0,5 |  | Unicamente bebidas aromatizadas à base de água, não alcoólicas; unicamente como intensificador de sabor |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 80 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 80 | (60) | Unicamente produtos com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 20 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 961 | Neotame | 2 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar, como intensificador de sabor |  |
@@ -3983,12 +3984,12 @@
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
 | E 959 | Neo-hesperidina DC | 50 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 100 | (60) | Unicamente produtos com baixo valor energético ou sem adição de açúcar |  |
+| E 960 | Glicosídeos de esteviol | 100 | (60) | Unicamente produtos com [**►C7**](http://publications.europa.eu/resource/celex/32011R1131R%2803%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
-| E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com baixo valor energético ou sem adição de açúcar Período de aplicação: A partir de 29 de novembro de 2012 |  |
+| E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: A partir de 29 de novembro de 2012 |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 10 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |

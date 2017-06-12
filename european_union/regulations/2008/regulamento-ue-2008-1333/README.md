@@ -46,3 +46,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-05-25 | REGULAMENTO (UE) 2016/683 DA COMISSÃO de 2 de maio de 2016 e mais 1 ato |
 | 2016-10-27 | M3 e mais 1 ato |
 | 2017-03-20 | REGULAMENTO (UE) 2017/335 |
+| 2017-06-12 | REGULAMENTO (UE) 2017/839 DA COMISSÃO de 17 de maio de 2017 e mais 2 atos |
