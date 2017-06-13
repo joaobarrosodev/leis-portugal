@@ -58,11 +58,11 @@
 
 [Artigo 21.º — Outros planos específicos](artigo-0021.md)
 
-[Artigo 22.º — Força vinculativa dos planos](artigo-0022.md)
+[Artigo 22.º — Força vinculativa do plano](artigo-0022.md)
 
-[Artigo 23.º — Aprovação dos planos](artigo-0023.md)
+[Artigo 23.º — Aprovação do plano](artigo-0023.md)
 
-[Artigo 24.º — Responsabilidade na execução dos planos](artigo-0024.md)
+[Artigo 24.º — Responsabilidade na execução do plano](artigo-0024.md)
 
 [Artigo 25.º — Financiamento](artigo-0025.md)
 

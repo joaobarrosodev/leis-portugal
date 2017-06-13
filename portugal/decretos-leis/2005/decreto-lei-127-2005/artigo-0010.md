@@ -4,11 +4,7 @@
 
 2 - Excecionalmente, o prazo referido no número anterior pode ser prorrogado pelo conselho diretivo do ICNF, I.P., mediante pedido fundamentado do núcleo fundador.
 
-3 - O requerimento a que se refere o n.º 1 deve cumprir, cumulativamente, os seguintes requisitos:
-
-a) Ser subscrito por um mínimo de 10 proprietários ou outros produtores florestais da área ZIF;
-
-b) Os subscritores devem ser detentores em conjunto de, pelo menos, metade dos espaços florestais existentes na área proposta para a ZIF.
+3 - O requerimento a que se refere o n.º 1 deve ser subscrito por proprietários ou produtores florestais que representem, pelo menos, metade dos espaços florestais existentes na área proposta para a ZIF.
 
 4 - O requerimento a que se referem os n.os 1 e 3 é instruído com os seguintes elementos:
 
@@ -37,6 +33,8 @@ d) A ata da reunião realizada no âmbito da audiência final, atestada pelo rep
 8 - Supridas as deficiências, o ICNF, I.P., comunica a decisão ao núcleo fundador, no prazo de 30 dias, a contar da receção dos últimos elementos apresentados, findo o qual o requerimento se considera tacitamente deferido.
 
 9 - A comunicação referida no número anterior efectua-se após a realização da audiência de interessados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 67/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2017-107507172), em vigor a partir de 2017-06-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 27/2014 - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2014-572470), em vigor a partir de 2014-02-19
 

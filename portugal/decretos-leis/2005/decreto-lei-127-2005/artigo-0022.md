@@ -1,10 +1,12 @@
-###### Artigo 22.º — Força vinculativa dos planos
+###### Artigo 22.º — Força vinculativa do plano
 
-1 - O PGF e o PEIF da ZIF são de cumprimento obrigatório em todo o território da ZIF.
+1 - O PGF é de cumprimento obrigatório, em todo o território da ZIF, devendo ser disponibilizado pela entidade gestora da ZIF, no seu sítio da internet, caso o possua, no sítio da internet dos municípios cuja área territorial seja abrangida pela ZIF e no sítio do ICNF, I. P.
 
 2 - Os proprietários ou outros produtores florestais não aderentes à ZIF, independentemente da área que detenham, estão obrigados a cumprir as prescrições constantes do PGF da ZIF, exceto se possuírem PGF próprio aprovado nos termos da lei, o qual deve incluir as operações silvícolas mínimas.
 
-3 - Quando o PGF próprio dos proprietários ou outros produtores florestais não aderentes não incluir os princípios e orientações previstos no n.º 2 do artigo 20.º, este deve compatibilizar-se com o PEIF da ZIF.
+3 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 67/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2017-107507172), em vigor a partir de 2017-06-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 27/2014 - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2014-572470), em vigor a partir de 2014-02-19
 

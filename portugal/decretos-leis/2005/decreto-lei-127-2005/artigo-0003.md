@@ -8,11 +8,11 @@ b) 'Aderentes' os proprietários ou outros produtores florestais da área da ZIF
 
 c) '«Baldios» os terrenos possuídos e geridos por comunidades locais, como tal definidos em diploma próprio;
 
-d) 'Coeficiente de compacidade' ou índice de Gravelius o método de caracterização da forma de bacias hidrográficas, que é calculado com base na seguinte equação: (ver documento original), sendo P o perímetro e A a respectiva área;
+d) [Revogada];
 
 e) 'Floresta' os terrenos ocupados com povoamentos florestais, áreas ardidas de povoamentos florestais, áreas de corte raso de povoamentos florestais e, ainda, outras áreas arborizadas;
 
-f) «Entidade gestora da ZIF» qualquer organização associativa de proprietários e produtores florestais ou outra pessoa coletiva, aprovada pelos proprietários e produtores florestais, cujo objeto social inclua a prossecução de atividades diretamente relacionadas com a silvicultura e a gestão e exploração florestais, e a atividade agrícola no caso de administração total, bem como a prestação de serviços a elas associadas;
+f) 'Entidade gestora da ZIF' qualquer organização associativa de proprietários e produtores florestais ou outra pessoa coletiva, aprovada pelos proprietários e produtores florestais, cujo objeto social inclua a prossecução de atividades diretamente relacionadas com a silvicultura e a gestão e exploração florestais, e a atividade agrícola no caso de administração total, bem como a prestação de serviços a elas associadas, e ainda, com as necessárias adaptações, os municípios, em parceria com organização associativa de proprietários e produtores florestais ou outra pessoa coletiva;
 
 g) 'Espaços florestais' os terrenos ocupados com floresta, matos e pastagens ou outras formações vegetais espontâneas, segundo os critérios definidos no Inventário Florestal Nacional;
 
@@ -22,17 +22,19 @@ i) «Administração total» o modelo multifuncional em que a entidade gestora p
 
 j) «Inventário da estrutura da propriedade» a representação cartográfica dos prédios e identificação dos respetivos titulares na área dos aderentes à escala adequada, de acordo com as normas técnicas estabelecidas pelo Instituto da Conservação da Natureza e das Florestas, I.P. (ICNF, I.P.);
 
-l) 'Núcleo fundador' os proprietários ou produtores florestais detentores de um conjunto de prédios rústicos, constituídos maioritariamente por espaços florestais, com uma área territorial contínua ou contígua de pelo menos 5 % da área proposta para a ZIF;
+l) 'Núcleo Fundador' os proprietários ou produtores florestais detentores de um conjunto de prédios rústicos, constituídos maioritariamente por espaços florestais, com pelo menos 5 % da área proposta para a ZIF;
 
 m) «Plano de gestão florestal» ou «PGF» o instrumento como tal definido no Decreto-Lei n.º 16/2009, de 14 de janeiro, alterado pelo Decreto-Lei n.º 114/2010, de 22 de outubro;
 
-n) «Plano específico de intervenção florestal» ou «PEIF» o instrumento como tal definido no Decreto-Lei n.º 16/2009, de 14 de janeiro, alterado pelo Decreto-Lei n.º 114/2010, de 22 de outubro;
+n) [Revogada];
 
 o) «Proprietários ou outros produtores florestais» os proprietários, usufrutuários, superficiários, arrendatários ou quem, a qualquer título, for possuidor ou detenha a administração dos terrenos que integram os espaços florestais;
 
 p) 'Rede de compartimentação' o conjunto das redes viária, de infra-estruturas e de linhas e planos de água ou de qualquer modificação estrutural do território, do seu uso ou da tipologia da vegetação que permite identificar áreas bem delimitadas;
 
-q) «Zona de intervenção florestal» ou «ZIF» a área territorial contínua e delimitada, constituída maioritariamente por espaços florestais, submetida a um plano de gestão florestal e a um plano específico de intervenção florestal e administrada por uma única entidade.
+q) 'Zona de intervenção florestal' ou 'ZIF' a área territorial contínua e delimitada, constituída maioritariamente por espaços florestais, submetida a um plano de gestão florestal, e que cumpre o estabelecido nos Planos Municipais de Defesa da Floresta Contra Incêndios, e administrada por uma única entidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 67/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2017-107507172), em vigor a partir de 2017-06-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 27/2014 - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2014-572470), em vigor a partir de 2014-02-19
 
