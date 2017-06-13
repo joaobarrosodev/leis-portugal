@@ -1,8 +1,8 @@
 ###### Artigo 21.º — Aprovação dos PGF
 
-1 - Os PGF são aprovados pela AFN, que dispõe de um prazo de 30 dias para os apreciar, findo o qual deve ser comunicada a decisão aos interessados.
+1 - Os PGF são aprovados pelo ICNF, I. P., que dispõe de um prazo de 30 dias para os apreciar, findo o qual deve ser comunicada a decisão aos interessados.
 
-2 - No decurso do prazo referido no número anterior, os PGF são submetidos a parecer da CCDR e das entidades que a AFN entenda conveniente consultar, o qual deve ser emitido no prazo de 15 dias contados da data do pedido, suspendendo-se o prazo previsto no número anterior.
+2 - No decurso do prazo referido no número anterior, os PGF são submetidos a parecer da CCDR e das entidades que o ICNF, I. P., entenda conveniente consultar, os quais devem ser emitidos no prazo de 15 dias contados da data do pedido, suspendendo-se o prazo previsto no número anterior.
 
 3 - Quando o PGF incida sobre áreas classificadas, o ICNB, I. P., elabora parecer no prazo de 15 dias contados da data do pedido, suspendendo-se o prazo previsto no n.º 1.
 
@@ -13,3 +13,7 @@
 6 - Uma vez decorrido o prazo de 30 dias previsto no n.º 1, e sem prejuízo das suspensões a que se referem os n.os 2, 3 e 5, caso não haja qualquer comunicação aos interessados, consideram-se aprovados os PGF.
 
 7 - Quando os pareceres a que se referem o n.os 2, 3 e 5 não forem emitidos no prazo previsto para o efeito, consideram-se os mesmos favoráveis.
+
+8 - Não são devidas taxas nem quaisquer outros encargos pela emissão dos pareceres obrigatórios referidos no presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170), em vigor a partir de 2017-06-13

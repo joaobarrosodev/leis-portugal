@@ -4,9 +4,9 @@
 
 2 - O documento de avaliação inclui:
 
-a) A caracterização dos recursos existentes, nomeadamente nas suas componentes florestal, silvopastoril, de caça e pesca nas águas interiores, e aproveitamento de outros recursos, como sejam os recursos geológicos e das energias renováveis;
+a) A caracterização dos recursos existentes, nomeadamente nas suas componentes florestal, silvopastoril, de caça e pesca nas águas interiores, e aproveitamento de outros recursos;
 
-b) O enquadramento territorial e social do plano.
+b) [Revogada].
 
 3 - O modelo de exploração inclui:
 
@@ -16,4 +16,8 @@ b) Programa de aproveitamento dos recursos não lenhosos e outros serviços asso
 
 c) Programa de gestão da biodiversidade, sempre que estejam abrangidos por áreas classificadas.
 
-4 - As normas técnicas de elaboração dos PGF são definidas por regulamento do presidente da AFN, homologado pelo membro do Governo responsável pela área das florestas e publicitado no sítio da Internet da AFN.
+4 - As normas técnicas de elaboração dos PGF são definidas por regulamento do conselho diretivo do ICNF, I. P., e publicitadas no seu sítio na Internet.
+
+5 - Os PGF das zonas de intervenção florestal regem-se pelo regime de criação de zonas de intervenção florestal, aprovado pelo Decreto-Lei n.º 127/2005, de 5 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170), em vigor a partir de 2017-06-13

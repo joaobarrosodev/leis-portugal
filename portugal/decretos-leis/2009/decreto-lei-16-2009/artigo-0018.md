@@ -6,16 +6,10 @@ a) Ao Estado nos territórios sob sua gestão;
 
 b) Aos órgãos de administração dos baldios nos territórios sob sua gestão;
 
-c) À entidade gestora das ZIF, nos termos da legislação especial;
+c) À entidade gestora das ZIF;
 
 d) Aos proprietários ou outros produtores florestais privados.
 
-2 - A elaboração dos PEIF é precedida de despacho de autorização do presidente da AFN, do qual devem constar, nomeadamente:
+2 - [Revogado].
 
-a) As razões técnicas fundamentadas que justificam a sua elaboração;
-
-b) A forma de elaboração;
-
-c) O prazo para a elaboração;
-
-d) O regime de acompanhamento.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170), em vigor a partir de 2017-06-13

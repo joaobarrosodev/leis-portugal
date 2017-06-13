@@ -8,11 +8,13 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Tipologia de planos](artigo-0003.md)
+[Artigo 3.º — Tipologia de programa e planos](artigo-0003.md)
 
-### Capítulo II — Planos regionais de ordenamento florestal
+### Capítulo II — Programas regionais de ordenamento florestal
 
-[Artigo 4.º — Definição de plano regional de ordenamento florestal](artigo-0004.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 65/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170), em vigor a partir de 2017-06-13
+
+[Artigo 4.º — Definição de programa regional de ordenamento florestal](artigo-0004.md)
 
 [Artigo 5.º — Âmbito geográfico](artigo-0005.md)
 
@@ -62,7 +64,19 @@
 
 [Artigo 24.º — Alteração e revisão](artigo-0024.md)
 
-### Capítulo VII — Disposições transitórias e finais
+### Capítulo VII — Fiscalização e sanções
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 65/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170), em vigor a partir de 2017-06-13
+
+[Artigo 24.º-A — Fiscalização](artigo-0024-a.md)
+
+[Artigo 24.º-B — Contraordenações](artigo-0024-b.md)
+
+[Artigo 24.º-C — Afetação do produto das coimas](artigo-0024-c.md)
+
+### Capítulo VIII — Disposições transitórias e finais
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 65/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170)
 
 [Artigo 25.º — Norma transitória](artigo-0025.md)
 

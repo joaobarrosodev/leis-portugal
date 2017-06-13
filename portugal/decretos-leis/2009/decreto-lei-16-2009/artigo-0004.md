@@ -1,9 +1,13 @@
-###### Artigo 4.º — Definição de plano regional de ordenamento florestal
+###### Artigo 4.º — Definição de programa regional de ordenamento florestal
 
-1 - O PROF é um instrumento de política sectorial à escala da região, que estabelece as normas específicas de utilização e exploração florestal dos seus espaços, de acordo com os objectivos previstos na Estratégia Nacional para as Florestas, com a finalidade de garantir a produção sustentada do conjunto dos bens e serviços a eles associados.
+1 - O PROF é o instrumento programático de concretização de política setorial à escala da região, que estabelece as normas específicas de utilização e exploração florestal dos seus espaços, de acordo com os objetivos previstos na Estratégia Nacional para as Florestas, com a finalidade de garantir a produção sustentada do conjunto de bens e serviços a eles associados.
 
 2 - O PROF estabelece as normas específicas de intervenção, utilização e exploração dos espaços florestais, de modo a promover e garantir a produção sustentada do conjunto de bens e serviços a eles associados, na salvaguarda dos objectivos previstos na Estratégia Nacional para as Florestas.
 
-3 - Em caso de sobreposição de áreas abrangidas pelo PROF e por planos especiais de ordenamento do território, o PROF deve proceder à integração das disposições neles contidas relativamente à ocupação e utilização florestal.
+3 - Em caso de sobreposição de áreas abrangidas pelo PROF e por programas especiais ou setoriais, aquele deve proceder à integração das disposições nestes contidas relativamente à ocupação e utilização florestal.
 
 4 - As normas constantes no PROF vinculam directamente todas as entidades públicas.
+
+5 - Os Planos Diretores Municipais devem adaptar as suas disposições ao conteúdo dos PROF, com os quais devam ser compatíveis, nos termos do disposto no artigo 121.º do Decreto-Lei n.º 80/2015, de 14 de maio, envolvendo, obrigatoriamente, a atualização das respetivas plantas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170), em vigor a partir de 2017-06-13
