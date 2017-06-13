@@ -6,4 +6,4 @@ Os Estados-membros preverão a declaração obrigatória de todas as armas de fo
 
 2. Os armeiros, vendedores ou particulares informarão de qualquer cessão ou entrega de uma arma de fogo da categoria C as autoridades do Estado-membro em que a mesma se tiver realizado, especificando os elementos de identificação do comprador e da arma de fogo. Se o adquirente residir noutro Estado-membro, este será informado da aquisição pelo Estado-membro onde a mesma se tiver realizado e pelo próprio adquirente.
 
-3. Em aplicação do n.º 2 do artigo 12.º, se um Estado-membro proibir ou sujeitar a autorização no seu território a aquisição e a detenção de uma arma de fogo das categorias B, C ou D, informará desse facto os outros, Estados-membros, que o mencionarão expressamente ao emitirem um cartão europeu de arma de fogo para essa arma.
+3. Se um Estado-Membro proibir ou sujeitar a autorização a aquisição e detenção no seu território de uma arma de fogo classificada nas categorias B ou C, deve informar desse facto os outros Estados-Membros, que o devem mencionar expressamente ao emitirem um cartão europeu de arma de fogo para essa arma, nos termos do artigo 12, n.º 2.

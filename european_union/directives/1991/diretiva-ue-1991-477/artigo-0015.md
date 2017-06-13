@@ -1,6 +1,6 @@
 ###### Artigo 15.º
 
-1. Os Estados-membros reforçarão os controlos da detenção de armas nas fronteiras externas da Comunidade. Zelarão em especial pela observância do disposto no artigo 12.º por parte dos viajantes provenientes de países terceiros que se dirijam a outro Estado-membro.
+1. Os Estados-membros reforçarão os controlos da detenção de armas nas fronteiras externas da [**►M2**](http://publications.europa.eu/resource/celex/32017L0853) União**◄**. Zelarão em especial pela observância do disposto no artigo 12.º por parte dos viajantes provenientes de países terceiros que se dirijam a outro Estado-membro.
 
 2. A presente directiva não prejudica os controlos efectuados pelos Estados-membros ou pelo transportador no momento do embarque num meio de transporte.
 

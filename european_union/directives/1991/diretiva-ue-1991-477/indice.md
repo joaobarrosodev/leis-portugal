@@ -20,9 +20,11 @@
 
 [Artigo 4.º-A](artigo-0004-a.md)
 
-[Artigo 4.º-B](artigo-0004-b.md)
-
 [Artigo 5.º](artigo-0005.md)
+
+[Artigo 5.º-A](artigo-0005-a.md)
+
+[Artigo 5.º-B](artigo-0005-b.md)
 
 [Artigo 6.º](artigo-0006.md)
 
@@ -34,9 +36,13 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+[Artigo 10.º-A](artigo-0010-a.md)
+
+[Artigo 10.º-B](artigo-0010-b.md)
+
 ## CAPÍTULO 3
 
-### Formalidades exigidas para a circulação de armas na Comunidade
+### Formalidades exigidas para a circulação de armas na [►M2](http://publications.europa.eu/resource/celex/32017L0853) União◄
 
 [Artigo 11.º](artigo-0011.md)
 
@@ -45,6 +51,8 @@
 [Artigo 13.º](artigo-0013.md)
 
 [Artigo 13.º-A](artigo-0013-a.md)
+
+[Artigo 13.º-B](artigo-0013-b.md)
 
 [Artigo 14.º](artigo-0014.md)
 
@@ -70,14 +78,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3e715aff-c257-486d-9d78-a724ea620fe0.0018.03/DOC_1#src.E0001)) JO n.º C 235 de 1.9.1987, p. 8 e JO n.º C 299 de 28.11.1989, p. 6.
+> ([^1^](http://publications.europa.eu/resource/cellar/80771b01-0034-463b-9c38-8cb9a5f86933.0015.02/DOC_1#src.E0001)) Diretiva 2009/43/CE do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativa à simplificação das condições das transferências de produtos relacionados com a defesa na Comunidade (JO L 146 de 10.6.2009, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3e715aff-c257-486d-9d78-a724ea620fe0.0018.03/DOC_1#src.E0002)) JO n.º C 231 de 17.9.1990, p. 69 e JO n.º C 158 de 17.6.1991, p. 89.
+> ([^2^](http://publications.europa.eu/resource/cellar/80771b01-0034-463b-9c38-8cb9a5f86933.0015.02/DOC_1#src.E0002)) Diretiva 2011/83/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva 93/13/CEE do Conselho e a Diretiva 1999/44/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 85/577/CEE do Conselho e a Diretiva 97/7/CE do Parlamento Europeu e do Conselho (JO L 304 de 22.11.2011, p. 64).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3e715aff-c257-486d-9d78-a724ea620fe0.0018.03/DOC_1#src.E0003)) JO n.º C 35 de 8.2.1988, p. 5..
+> ([^3^](http://publications.europa.eu/resource/cellar/80771b01-0034-463b-9c38-8cb9a5f86933.0015.02/DOC_1#src.E0003)) Diretiva (UE) 2017/853 do Parlamento Europeu e do Conselho, de 17 de maio de 2017, que altera a Diretiva 91/477/CEE do Conselho relativa ao controlo da aquisição e da detenção de armas (JO L 137 de 24.5.2017, p. 22).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3e715aff-c257-486d-9d78-a724ea620fe0.0018.03/DOC_1#src.E0004)) JO L 144 de 4.6.1997, p. 19. Directiva com a última redacção que lhe foi dada pela Directiva 2005/29/CE (JO L 149 de 11.6.2005, p. 22).
+> ([^4^](http://publications.europa.eu/resource/cellar/80771b01-0034-463b-9c38-8cb9a5f86933.0015.02/DOC_1#src.E0004)) JO L 179 de 8.7.2008, p. 5.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3e715aff-c257-486d-9d78-a724ea620fe0.0018.03/DOC_1#src.E0005)) JO L 179 de 8.7.2008, p. 5.
+> ([^5^](http://publications.europa.eu/resource/cellar/80771b01-0034-463b-9c38-8cb9a5f86933.0015.02/DOC_1#src.E0005)) Regulamento de Execução (UE) 2015/2403 da Comissão, de 15 de dezembro de 2015, que estabelece orientações comuns em matéria de normas e técnicas de desativação a fim de garantir a inutilização irreversível das armas de fogo desativadas (JO L 333 de 19.12.2015, p. 62).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3e715aff-c257-486d-9d78-a724ea620fe0.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^6^](http://publications.europa.eu/resource/cellar/80771b01-0034-463b-9c38-8cb9a5f86933.0015.02/DOC_1#src.E0006)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

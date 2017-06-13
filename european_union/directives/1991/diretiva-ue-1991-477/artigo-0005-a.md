@@ -1,0 +1,3 @@
+###### Artigo 5.º-A
+
+A fim de minimizar o risco de acesso a armas de fogo e a munições por parte de pessoas não autorizadas, os Estados-Membros devem estabelecer regras para a supervisão adequada de armas de fogo e munições e para o seu armazenamento correto de forma segura. As armas de fogo e respetivas munições não devem estar facilmente acessíveis em conjunto. Nestes casos, a supervisão adequada significa que o detentor da arma de fogo ou das munições assume o controlo das mesmas durante o seu transporte e uso. O nível de controlo das condições de armazenamento deve corresponder à categoria da arma de fogo em causa.

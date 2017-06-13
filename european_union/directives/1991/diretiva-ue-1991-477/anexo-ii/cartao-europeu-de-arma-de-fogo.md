@@ -12,14 +12,10 @@ d) Parte reservada às indicações de Estado-membro que emitiu o cartão (natur
 
 e) Parte reservada às indicações dos outros Estados-membros (autorização de entrada, etc.);
 
-f) A menção:
+f) As menções:
 
-«O direito de efectuar uma viagem para outro Estado-membro com uma arma ou armas das categorias B, C ou D mencionadas no presente cartão é sujeito a uma autorização ou a autorizações correspondentes prévias do Estado-membro visitado. Esta ou estas autorizações podem ser inscritas no cartão.
+«O direito de efetuar uma viagem para outro Estado-Membro com uma ou mais armas classificadas nas categorias A, B ou C mencionadas no presente cartão fica sujeito a uma ou mais autorizações prévias correspondentes do Estado-Membro visitado. Essas autorizações podem ser inscritas no cartão.
 
-A formalidade de autorização prévia acima referida não é, em princípio, necessária para efectuar uma viagem com uma arma da categoria C ou D para a prática da caça ou com uma arma da categoria B, C ou D para a prática do tiro desportivo, com a condição de a pessoa interessada estar na posse do cartão da arma e poder estabelecer a razão da viagem».
-
-«É proibido a viagem a … [Estado(s) em causa] com a arma … (identificação)»,
-
-«É sujeita a autorização a viagem a … [Estado(s) em causa] com a arma … (identificação)».
+A autorização prévia acima referida não é necessária, em princípio, para efetuar uma viagem com uma arma de fogo classificada na categoria C para a prática de atividades de caça ou de reconstituição histórica, ou com uma arma de fogo classificada nas categorias A, B ou C para a prática de tiro desportivo, desde que o viajante esteja na posse do cartão da arma e possa estabelecer a razão da viagem.»
 
 ---

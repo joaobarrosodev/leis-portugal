@@ -1,6 +1,6 @@
 ###### Artigo 11.º
 
-1. Sem prejuízo do artigo 12.º, as armas de fogo só podem ser transferidas de um Estado-membro para outro de acordo com o processo previsto nos números seguintes. Estas disposições são igualmente aplicáveis em caso de transferência de uma arma de fogo resultante de uma venda por correspondência.
+1. Sem prejuízo do artigo 12.º, as armas de fogo só podem ser transferidas de um Estado-Membro para outro de acordo com o processo previsto no presente artigo. Esse procedimento é igualmente aplicável em caso de transferência de uma arma de fogo resultante de uma venda por meio de contratos à distância, na aceção do artigo 2.º, ponto 7, da Diretiva 2011/83/UE.
 
 2. No que diz respeito às transferências de armas de fogo para outro Estado-membro, o interessado comunicará ao Estado-membro em que se encontrem tais armas, antes de qualquer expedição:
 
