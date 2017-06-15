@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Tarifas grossistas para as mensagens SMS itinerantes regulamentadas
 
-1. A partir de 1 de julho de 2012, o valor da tarifa grossista média que o operador de uma rede visitada pode cobrar pela prestação de mensagens SMS itinerantes regulamentadas com originação na referida rede visitada não pode exceder 0,03 EUR por cada mensagem SMS. O valor máximo da tarifa grossista média é reduzido para 0,02 EUR a partir de 1 de julho de 2013 e, sem prejuízo do disposto no artigo 19.º, mantém-se em 0,02 EUR até 30 de junho de 2022.
+1. Com efeito a partir de 15 de junho de 2017, o valor da tarifa grossista média que o operador de uma rede visitada pode cobrar ao prestador de serviços de itinerância pela prestação de mensagens SMS de itinerância regulamentadas com originação nessa rede visitada não pode exceder um limite de salvaguarda de 0,01 EUR por mensagem SMS, devendo esse valor manter-se em 0,01 EUR até 30 de junho de 2022, sem prejuízo do artigo 19.º.
 
 2. A tarifa grossista média a que se refere o n.º 1 é aplicável entre quaisquer dois operadores e é calculada durante um período de 12 meses ou, eventualmente, durante outro período mais curto remanescente antes de 30 de junho de 2022.
 

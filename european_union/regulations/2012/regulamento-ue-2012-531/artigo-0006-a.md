@@ -1,0 +1,3 @@
+###### Artigo 6.º-A — Abolição das sobretaxas de itinerância a nível retalhista
+
+Com efeitos a partir de 15 de junho de 2017, desde que o ato legislativo a adotar na sequência da proposta a que se refere o artigo 19.º, n.º 2, seja aplicável nessa data, os prestadores de serviços de itinerância não podem cobrar sobretaxas, para além do preço de retalho doméstico, aos clientes de itinerância em nenhum Estado-Membro por chamadas de itinerância reguladas efetuadas ou recebidas, por mensagens SMS itinerantes reguladas enviadas ou por serviços regulados de itinerância de dados utilizados, incluindo mensagens MMS, nem qualquer tarifa geral para permitir que o serviço ou equipamento terminal seja utilizado no estrangeiro, sem prejuízo dos artigos 6.º-B e 6.º-C.
