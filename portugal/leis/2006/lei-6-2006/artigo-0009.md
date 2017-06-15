@@ -16,8 +16,10 @@
 
 a) Notificação avulsa;
 
-b) Contacto pessoal de advogado, solicitador ou agente de execução, sendo feita na pessoa do notificando, com entrega de duplicado da comunicação e cópia dos documentos que a acompanhem, devendo o notificando assinar o original;
+b) Contacto pessoal de advogado, solicitador ou agente de execução, comprovadamente mandatado para o efeito, sendo feita na pessoa do notificando, com entrega de duplicado da comunicação e cópia dos documentos que a acompanhem, devendo o notificando assinar o original;
 
 c) Escrito assinado e remetido pelo senhorio nos termos do n.º 1, nos contratos celebrados por escrito em que tenha sido convencionado o domicílio, caso em que é inoponível ao senhorio qualquer alteração do local, salvo se este tiver autorizado a modificação.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12

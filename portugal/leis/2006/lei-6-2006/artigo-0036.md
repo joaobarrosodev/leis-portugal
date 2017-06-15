@@ -1,6 +1,6 @@
-###### Artigo 36.º — Arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade igual ou superior a 60 %
+###### Artigo 36.º — Arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade superior a 60 %
 
-1 - Caso o arrendatário invoque e comprove que tem idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade igual ou superior a 60 %, o contrato só fica submetido ao NRAU mediante acordo entre as partes, aplicando-se, no que respeita ao valor da renda, o disposto nos números seguintes.
+1 - Caso o arrendatário invoque e comprove que tem idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade superior a 60 %, o contrato só fica submetido ao NRAU mediante acordo entre as partes, aplicando-se no que respeita ao valor da renda o disposto nos números seguintes.
 
 2 - Se o arrendatário aceitar o valor da renda proposto pelo senhorio, a nova renda é devida no 1.º dia do 2.º mês seguinte ao da receção, pelo senhorio, da resposta.
 
@@ -16,19 +16,21 @@
 
 a) O valor da renda é apurado nos termos dos n.os 2 e 3 do artigo anterior;
 
-b) O valor da renda vigora por um período de cinco anos, correspondendo ao valor da primeira renda devida;
+b) O valor da renda vigora por um período de 10 anos, correspondente ao valor da primeira renda devida;
 
 c) É aplicável o disposto no n.º 6 do artigo anterior.
 
 8 - Quando for atualizada, a renda é devida no 1.º dia do 2.º mês seguinte ao da receção, pelo arrendatário, da comunicação com o respetivo valor.
 
-9 - Findo o período de cinco anos a que se refere a alínea b) do n.º 7:
+9 - Findo o período de 10 anos a que se refere a alínea b) do n.º 7:
 
 a) O valor da renda pode ser atualizado por iniciativa do senhorio, aplicando-se, com as necessárias adaptações, o disposto nos artigos 30.º e seguintes, não podendo o arrendatário invocar a circunstância prevista na alínea a) do n.º 4 do artigo 31.º;
 
 b) O contrato só fica submetido ao NRAU mediante acordo entre as partes.
 
 10 - No caso previsto no número anterior, o arrendatário pode ter direito a uma resposta social, nomeadamente através de subsídio de renda, de habitação social ou de mercado social de arrendamento, nos termos e condições a definir em diploma próprio.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18
 
