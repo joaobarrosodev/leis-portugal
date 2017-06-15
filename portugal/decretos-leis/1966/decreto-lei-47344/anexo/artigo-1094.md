@@ -4,7 +4,9 @@
 
 2 - No contrato com prazo certo pode convencionar-se que, após a primeira renovação, o arrendamento tenha duração indeterminada.
 
-3 - No silêncio das partes, o contrato considera-se celebrado com prazo certo, pelo período de dois anos.
+3 - No silêncio das partes, o contrato considera-se celebrado por prazo certo, pelo período de cinco anos.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
 

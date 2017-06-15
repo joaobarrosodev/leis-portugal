@@ -14,11 +14,13 @@ d) O não uso do locado por mais de um ano, salvo nos casos previstos no n.º 2 
 
 e) A cessão, total ou parcial, temporária ou permanente e onerosa ou gratuita, do gozo do prédio, quando ilícita, inválida ou ineficaz perante o senhorio.
 
-3 - É inexigível ao senhorio a manutenção do arrendamento em caso de mora igual ou superior a dois meses no pagamento da renda, encargos ou despesas que corram por conta do arrendatário ou de oposição por este à realização de obra ordenada por autoridade pública, sem prejuízo do disposto nos n.os 3 a 5 do artigo seguinte.
+3 - É inexigível ao senhorio a manutenção do arrendamento em caso de mora igual ou superior a três meses no pagamento da renda, encargos ou despesas que corram por conta do arrendatário ou de oposição por este à realização de obra ordenada por autoridade pública, sem prejuízo do disposto nos n.os 3 a 5 do artigo seguinte.
 
 4 - É ainda inexigível ao senhorio a manutenção do arrendamento no caso de o arrendatário se constituir em mora superior a oito dias, no pagamento da renda, por mais de quatro vezes, seguidas ou interpoladas, num período de 12 meses, com referência a cada contrato, não sendo aplicável o disposto nos n.os 3 e 4 do artigo seguinte.
 
 5 - É fundamento de resolução pelo arrendatário, designadamente, a não realização pelo senhorio de obras que a este caibam, quando tal omissão comprometa a habitabilidade do locado e, em geral, a aptidão deste para o uso previsto no contrato.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
 

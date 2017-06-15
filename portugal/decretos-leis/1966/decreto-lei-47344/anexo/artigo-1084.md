@@ -8,7 +8,9 @@
 
 4 - O arrendatário só pode fazer uso da faculdade referida no número anterior uma única vez, com referência a cada contrato.
 
-5 - Fica sem efeito a resolução fundada na oposição pelo arrendatário à realização de obra ordenada por autoridade pública se, no prazo de um mês, cessar essa oposição.
+5 - Fica sem efeito a resolução fundada na oposição pelo arrendatário à realização de obra ordenada por autoridade pública se, no prazo de 60 dias, cessar essa oposição.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
 

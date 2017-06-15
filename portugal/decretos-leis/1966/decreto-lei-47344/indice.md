@@ -4936,6 +4936,8 @@
 
 [Artigo 1906.º — Exercício das responsabilidades parentais em caso de divórcio, separação judicial de pessoas e bens, declaração de nulidade ou anulação do casamento](anexo/artigo-1906.md)
 
+[Artigo 1906.º-A — Regulação das responsabilidades parentais no âmbito de crimes de violência doméstica e de outras formas de violência em contexto familiar](anexo/artigo-1906-a.md)
+
 [Artigo 1907.º — Exercício das responsabilidades parentais quando o filho é confiado a terceira pessoa](anexo/artigo-1907.md)
 
 [Artigo 1908.º — (Sobrevivência do progenitor a quem o filho não foi confiado)](anexo/artigo-1908.md)
