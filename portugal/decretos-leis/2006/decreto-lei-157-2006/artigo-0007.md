@@ -12,6 +12,10 @@ c) Resulte de plano de ordenamento do território aplicável, nomeadamente de pl
 
 3 - Nas situações previstas nas alíneas a) e b) do n.º 1, o senhorio não está obrigado ao pagamento da indemnização prevista no número anterior, quando a ordem ou a necessidade de demolição não resulte de ação ou omissão culposa da sua parte.
 
+4 - À denúncia para demolição de imóveis onde se encontrem instalados estabelecimentos ou entidades de interesse histórico e cultural ou social local é aplicável o disposto nos números anteriores e no artigo seguinte.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 42/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/42-2017-107514239), em vigor a partir de 2017-06-24
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12

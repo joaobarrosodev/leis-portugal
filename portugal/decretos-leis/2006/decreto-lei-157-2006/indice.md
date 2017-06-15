@@ -22,9 +22,13 @@
 
 [Artigo 7.º — Denúncia para demolição](artigo-0007.md)
 
+[Artigo 7.º-A — Denúncia para demolição em caso de estabelecimento ou entidade de interesse histórico e cultural ou social local](artigo-0007-a.md)
+
 [Artigo 8.º — Efectivação da denúncia](artigo-0008.md)
 
 [Artigo 9.º — Suspensão](artigo-0009.md)
+
+[Artigo 9.º-A — Direito de preferência em caso de novo arrendamento](artigo-0009-a.md)
 
 [Artigo 10.º — Efectivação da suspensão](artigo-0010.md)
 
