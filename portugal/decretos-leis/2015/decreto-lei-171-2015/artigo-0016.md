@@ -4,8 +4,10 @@
 
 2 - O acesso ao portal, ou a utilização do webservice, apenas pode ser efetuado por utilizador vinculado à entidade legalmente habilitada a quem haja sido atribuído um nome de utilizador e uma palavra-chave.
 
-3 - O acesso a que se refere a alínea a) do n.º 1 do artigo 8.º da Lei n.º 37/2015, de 5 de maio, salvo indicação em contrário, pode também ser exercido pelos oficiais de justiça das unidades orgânicas onde sejam tramitados os processos que se visam instruir.
+3 - O acesso a que se refere a alínea a) do n.º 2 do artigo 8.º da Lei n.º 37/2015, de 5 de maio, salvo indicação em contrário, pode também ser exercido pelos oficiais de justiça das unidades orgânicas onde sejam tramitados os processos que se visam instruir.
 
 4 - As autoridades centrais de Estados-Membros da União Europeia solicitam a emissão de certificados utilizando o Sistema Europeu de Informação sobre Registos Criminais, através da rede de comunicações segura definida pela Comissão Europeia.
 
 5 - Em casos excecionais, designadamente de inoperacionalidade temporária de sistema informático de suporte, pode ser autorizada pelos serviços de identificação criminal a emissão de certificados solicitada por entidades legalmente habilitadas por qualquer outra via suscetível de deixar registo escrito e que permita comprovar a respetiva autenticidade.
+
+> Retificado pelo/a [Declaração de Retificação n.º 44/2015 - Diário da República n.º 191/2015, Série I de 2015-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2015-70411877), produz efeitos a partir de 2015-08-30

@@ -93,3 +93,5 @@
 [Artigo 37.º — Conservação e destruição de informação e de documentos](artigo-0037.md)
 
 [Artigo 38.º — Norma revogatória](artigo-0038.md)
+
+[Assinatura](assinatura.md)
