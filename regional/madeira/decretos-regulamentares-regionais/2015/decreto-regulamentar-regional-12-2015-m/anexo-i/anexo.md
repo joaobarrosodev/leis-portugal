@@ -4,4 +4,6 @@
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 7/2017/M - Diário da República n.º 115/2017, Série I de 2017-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2017-107522253), em vigor a partir de 2017-06-17
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 1/2016/M - Diário da República n.º 6/2016, Série I de 2016-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2016-73083504), em vigor a partir de 2016-01-12
