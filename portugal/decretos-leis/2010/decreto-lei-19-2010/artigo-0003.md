@@ -12,6 +12,12 @@
 
 6 - A SPMS, E. P. E., pode, acessoriamente, exercer quaisquer actividades, complementares ou subsidiárias do seu objecto principal, que não prejudiquem a prossecução do mesmo.
 
-7 - Para a realização do seu objecto, a SPMS, E. P. E., pode ainda constituir ou participar noutras empresas públicas ou sociedades, observados os requisitos previstos na lei aplicável e mediante autorização conjunta dos membros do Governo responsáveis pelas áreas das finanças e da saúde.
+7 - A SPMS, E. P. E., assegura o funcionamento do Centro de Atendimento do Serviço Nacional de Saúde (CASNS), bem como do Centro de Contacto do Serviço Nacional de Saúde (CCSNS) que sucede àquele e do Centro Nacional de TeleSaúde (CNTS).
+
+8 - Para efeitos do disposto no número anterior, relativamente ao CASNS e ao CCSNS, a Direção-Geral de Saúde (DGS) colabora com a SPMS, E. P. E., realizando auditorias clínicas e de qualidade.
+
+9 - Para a realização do seu objecto, a SPMS, E. P. E., pode ainda constituir ou participar noutras empresas públicas ou sociedades, observados os requisitos previstos na lei aplicável e mediante autorização conjunta dos membros do Governo responsáveis pelas áreas das finanças e da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2017 - Diário da República n.º 115/2017, Série I de 2017-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2017-107522251), em vigor a partir de 2017-06-17
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 108/2011 - Diário da República n.º 221/2011, Série I de 2011-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2011-146212), em vigor a partir de 2011-11-18
