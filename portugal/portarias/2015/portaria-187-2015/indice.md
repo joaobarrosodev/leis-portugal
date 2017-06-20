@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
 
 [Artigo 1.º — Objeto e âmbito](anexo/artigo-0001.md)
@@ -36,7 +38,9 @@
 
 [Artigo 9.º — Local de apresentação de candidatura](anexo/artigo-0009.md)
 
-[Artigo 11.º — Instrução do processo de candidatura](anexo/artigo-0010.md)
+[Artigo 10.º — Legitimidade para apresentação de candidatura](anexo/artigo-0010.md)
+
+[Artigo 11.º — Instrução do processo de candidatura](anexo/artigo-0011-2.md)
 
 [Artigo 12.º — Indeferimento liminar](anexo/artigo-0011.md)
 
