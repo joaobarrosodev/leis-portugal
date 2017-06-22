@@ -22,6 +22,8 @@ b) A compensação associada à carteira adicional de serviços, nos termos do d
 
 6 - As componentes previstas na alínea c) do n.º 3 e na alínea a) do n.º 4, ambas do presente artigo, são devidas ao grupo de médicos, divididas igualmente por todos, sendo paga, mensalmente, a cada médico, a respectiva quota-parte.
 
-7 - As componentes previstas na alínea c) do n.º 3 e na alínea a) do n.º 4 são consideradas para efeitos de aposentação ou reforma e para efeitos de abono de vencimento de exercício perdido em virtude de faltas por doença ou de protecção social na eventualidade doença.
+As componentes previstas na alínea a) do n.º 3 e na alínea a) do n.º 4 são consideradas para efeitos de aposentação ou reforma e para efeitos de abono de vencimento de exercício perdido em virtude de faltas por doença ou de protecção social na eventualidade doença.
 
 8 - A remuneração referida neste artigo implica o pagamento de subsídios de férias e de Natal nos termos da lei.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 81/2007 - Diário da República n.º 176/2007, Série I de 2007-09-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/81-2007-640279), em vigor a partir de 2007-08-27

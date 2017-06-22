@@ -12,4 +12,6 @@ b) For aprovada proposta do coordenador da USF por maioria de dois terços, no c
 
 4 - Verificando-se o aumento do número de utentes inscritos, a USF pode propor ao centro de saúde a integração de novos elementos na equipa multiprofissional, em aditamento ao processo de candidatura.
 
-5 - No caso previsto no número anterior, o centro de saúde emite parecer vinculativo no prazo máximo de 30 dias, findo o qual há lugar a deferimento tácito.
+5 - Nos casos previstos nos n.os 2 e 4, a competência para autorizar a mobilidade de profissionais do mesmo ACES é da competência do respetivo diretor executivo mediante prévia comunicação à respetiva ARS.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2017-107541409), em vigor a partir de 2017-06-22

@@ -4,8 +4,10 @@
 
 2 - A equipa multiprofissional deve potenciar as aptidões e competências de cada grupo profissional e contribuir para o estabelecimento de uma relação interpessoal e profissional estável.
 
-3 - A lista de critérios e a metodologia que permitem classificar as USF em três modelos de desenvolvimento são elaboradas pela Missão para os Cuidados de Saúde Primários, em articulação com as administrações regionais de saúde (ARS) e a Administração Central do Sistema de Saúde, I. P., e aprovadas por despacho do Ministro da Saúde.
+3 - A lista de critérios e a metodologia que permitam classificar as USF em três modelos de desenvolvimento são aprovadas por despacho do membro do Governo responsável pela área da saúde, mediante prévia participação das organizações profissionais.
 
 4 - A actividade das USF desenvolve-se com autonomia organizativa, funcional e técnica, integrada numa lógica de rede com outras unidades funcionais do centro de saúde ou da unidade local de saúde.
 
 5 - Sem prejuízo do disposto no número anterior, as USF são parte integrante do centro de saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2017-107541409), em vigor a partir de 2017-06-22

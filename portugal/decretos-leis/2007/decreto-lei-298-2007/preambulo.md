@@ -31,5 +31,3 @@ Foram observados os procedimentos decorrentes da Lei n.º 23/98, de 26 de Maio.
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido pelas bases xxxvi e xliii da Lei de Bases da Saúde, aprovada pela Lei n.º 48/90, de 24 de Agosto, com a redacção conferida pela Lei n.º 27/2002, de 8 de Novembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 23.º, Decreto-Lei n.º 103/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279) A revogação do presente Decreto-Lei não prejudica a aplicação do seu capítulo VII, nos termos dos números 5 e 6 do artigo 36.º do Regime jurídico da organização e do funcionamento das unidades de saúde familiar.

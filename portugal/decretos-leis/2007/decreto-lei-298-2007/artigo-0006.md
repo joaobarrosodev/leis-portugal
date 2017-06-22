@@ -1,16 +1,16 @@
 ###### Artigo 6.º — Plano de acção e compromisso assistencial das USF
 
-1 - O plano de acção da USF traduz o seu programa de actuação na prestação de cuidados de saúde de forma personalizada e contém o compromisso assistencial, os seus objectivos, indicadores e metas a atingir nas áreas da acessibilidade, desempenho assistencial, qualidade e eficiência.
+1 - O plano de ação da USF traduz o seu programa de atuação na prestação de cuidados de saúde de forma personalizada e contém o compromisso assistencial, os seus objetivos, indicadores e resultados a atingir nas áreas de desempenho, serviços e qualidade e inclui o plano de formação e o plano de aplicação dos incentivos institucionais.
 
 2 - O compromisso assistencial das USF é constituído pela prestação de cuidados incluídos na carteira de serviços, de acordo com o Despacho Normativo n.º 9/2006, de 16 de Fevereiro.
 
-3 - O compromisso assistencial é formalizado anualmente, mediante carta de compromisso acordada entre o coordenador da USF e o centro de saúde, da qual deve ainda constar:
+3 - O compromisso assistencial é formalizado anualmente, mediante carta de compromisso acordada entre o coordenador da USF e o diretor executivo do Agrupamento de Centros de Saúde (ACES) e objeto de publicação na página eletrónica da ARS, da qual deve ainda constar:
 
 a) A afectação dos recursos necessários ao cumprimento do plano de acção;
 
 b) O manual de articulação centro de saúde/USF;
 
-c) As actividades específicas previstas no artigo 29.º do presente decreto-lei.
+c) As atividades específicas previstas nos artigos 29.º e 38.º
 
 4 - O compromisso assistencial deve indicar:
 
@@ -54,4 +54,6 @@ e) Na prestação de outros cuidados que se mostrem pertinentes e previstos no P
 
 8 - O plano de acção e o relatório de actividades devem ser disponibilizados junto da população abrangida pelas USF.
 
-9 - A carteira básica de serviços e os princípios da carteira adicional de serviços são fixados por portaria do Ministro da Saúde.
+9 - A carteira básica de serviços e os princípios da carteira adicional de serviços são fixados por portaria do membro do Governo responsável pela área da saúde, mediante prévia participação das organizações profissionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2017-107541409), em vigor a partir de 2017-06-22

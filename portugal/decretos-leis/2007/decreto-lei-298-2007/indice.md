@@ -111,3 +111,5 @@
 [Artigo 44.º — Regime remuneratório experimental](artigo-0044.md)
 
 [Artigo 45.º — Norma revogatória](artigo-0045.md)
+
+[Assinatura](assinatura.md)

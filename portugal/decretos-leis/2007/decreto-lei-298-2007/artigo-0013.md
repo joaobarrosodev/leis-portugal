@@ -10,11 +10,15 @@ b) Aprovar a proposta da carta de compromisso;
 
 c) Zelar pelo cumprimento do regulamento interno, da carta de qualidade e do plano de acção;
 
-d) Propor a nomeação do novo coordenador;
+d) Propor a designação de novo coordenador a qual está dependente de homologação do diretor executivo do ACES;
 
 e) Aprovar a substituição de qualquer elemento da equipa multiprofissional;
 
-f) Pronunciar-se sobre os instrumentos de articulação, gestão e controlo dos recursos afectos e disponibilizados à USF.
+f) Aprovar a substituição temporária de qualquer elemento da equipa em caso de ausência por motivo de exercício de funções em outro serviço ou organismo devidamente autorizado;
+
+g) Pronunciar-se sobre os instrumentos de articulação, gestão e controlo dos recursos afectos e disponibilizados à USF.
+
+h) Deliberar sobre a extinção da USF.
 
 3 - As deliberações relativas às competências referidas no número anterior são tomadas por maioria de dois terços.
 
@@ -27,3 +31,7 @@ b) Quando está em causa o alargamento da cobertura assistencial;
 c) Quando está em causa outra questão relevante para o normal funcionamento da USF.
 
 5 - O conselho geral reúne, pelo menos, de quatro em quatro meses, ou mediante convocatória do coordenador da equipa ou a pedido de metade dos seus elementos.
+
+6 - Nas decisões tomadas por votação todos os elementos do conselho geral têm paridade de voto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2017-107541409), em vigor a partir de 2017-06-22
