@@ -19,3 +19,7 @@ b) A aplicação das coimas e sanções acessórias compete ao diretor-geral de 
 7 - Quando estejam em causa as contraordenações previstas no artigo 59.º, a instrução do processo e a decisão e aplicação das coimas e sanções acessórias competem ao INAC, I. P.
 
 8 - Quando os autos sejam levantados por entidades diversas das referidas nos n.os 4 a 7, os mesmos são remetidos às entidades neles mencionadas para instrução dos correspondentes processos de contraordenação.
+
+9 - As entidades competentes, nos termos do presente artigo, podem realizar, entre si, protocolos que visem articular o exercício das competências de fiscalização, instrução e decisão no âmbito de processos de contraordenação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2017 - Diário da República n.º 60/2017, Série I de 2017-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2017-106654351), em vigor a partir de 2017-06-22

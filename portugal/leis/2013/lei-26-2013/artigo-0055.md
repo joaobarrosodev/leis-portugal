@@ -74,7 +74,7 @@ u) A aplicação de produtos fitofarmacêuticos em zonas urbanas, zonas de lazer
 
 v) A aplicação de produtos fitofarmacêuticos em zonas urbanas, zonas de lazer e vias de comunicação, em violação dos n.os 1, 2 e 3 do artigo 32.º;
 
-w) A aplicação de produtos fitofarmacêuticos em zonas urbanas, zonas de lazer e vias de comunicação, em violação do disposto nas alíneas c), d), e), f) e g) do n.º 4 do artigo 32.º, incluindo nos casos em que estejam em causa vias de comunicação, nos termos do n.º 2 do artigo 33.º;
+w) A aplicação de produtos fitofarmacêuticos em zonas urbanas, zonas de lazer e vias de comunicação, em violação do disposto nas alíneas c), d), e) e f) do n.º 4 do artigo 32.º, incluindo nos casos em que estejam em causa vias de comunicação, nos termos do n.º 2 do artigo 33.º;
 
 x) A aplicação de produtos fitofarmacêuticos por via aérea para a qual não exista a respetiva autorização de aplicação aérea, em violação do disposto nos n.os 6, 7 e 11 do artigo 39.º e no n.º 1 do artigo 40.º;
 
@@ -88,10 +88,14 @@ bb) A não existência de ficha de registo de aplicação aérea, o não registo
 
 cc) A não manutenção, pelo operador aéreo agrícola e pelo cliente, dos registos de todos os tratamentos fitossanitários realizados por via aérea, por um período de três anos, em violação do disposto no n.º 3 do artigo 47.º
 
-3 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+3 - Constitui contraordenação punida com coima de (euro) 250 a (euro) 3740, no caso de pessoa singular, e de (euro) 500 a (euro) 22 500, no caso de pessoa coletiva, a aplicação de produtos fitofarmacêuticos em violação do disposto pelos n.os 5, 6 e 7 do artigo 32.º
 
-4 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+4 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
 
-5 - O procedimento pelas contraordenações previstas nos números anteriores prescreve logo que sobre a prática da contraordenação haja decorrido o prazo de três anos, sem prejuízo das causas de interrupção e suspensão previstas no regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, e 323/2001, de 17 de dezembro, e pela Lei n.º 109/2001, de 24 de dezembro.
+5 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
 
-6 - Às contraordenações previstas no presente artigo é subsidiariamente aplicável o regime geral do ilícito de mera ordenação social, aprovado pelo Decreto-Lei n.º 433/82, de 27 de outubro.
+6 - O procedimento pelas contraordenações previstas nos números anteriores prescreve logo que sobre a prática da contraordenação haja decorrido o prazo de três anos, sem prejuízo das causas de interrupção e suspensão previstas no regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, e 323/2001, de 17 de dezembro, e pela Lei n.º 109/2001, de 24 de dezembro.
+
+7 - Às contraordenações previstas no presente artigo é subsidiariamente aplicável o regime geral do ilícito de mera ordenação social, aprovado pelo Decreto-Lei n.º 433/82, de 27 de outubro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2017 - Diário da República n.º 60/2017, Série I de 2017-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2017-106654351), em vigor a partir de 2017-06-22

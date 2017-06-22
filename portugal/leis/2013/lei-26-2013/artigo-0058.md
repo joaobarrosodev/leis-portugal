@@ -2,7 +2,7 @@
 
 1 - Constituem contraordenações ambientais graves, nos termos da Lei n.º 50/2006, de 29 de agosto, que aprova a lei quadro das contraordenações ambientais, alterada e republicada pela Lei n.º 89/2009, de 31 de agosto:
 
-a) A violação do disposto nos n.os 5 e 6 do artigo 32.º, incluindo nos casos em que estejam em causa vias de comunicação nos termos do n.º 2 do artigo 33.º;
+a) A violação do disposto nos n.os 8 e 9 do artigo 32.º, incluindo nos casos em que estejam em causa vias de comunicação nos termos do n.º 2 do artigo 33.º;
 
 b) A violação do disposto no n.º 1 do artigo 33.º
 
@@ -23,3 +23,5 @@ b) 30 % para a APA, I. P.;
 c) 60 % para os cofres do Estado.
 
 5 - Às contraordenações previstas no presente artigo aplica-se a lei quadro das contraordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2017 - Diário da República n.º 60/2017, Série I de 2017-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2017-106654351), em vigor a partir de 2017-06-22

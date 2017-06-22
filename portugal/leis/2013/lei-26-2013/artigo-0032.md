@@ -8,7 +8,7 @@
 
 4 - Nas aplicações de produtos fitofarmacêuticos em zonas urbanas e de lazer deve ser:
 
-a) Dada preferência aos produtos fitofarmacêuticos que não contenham substâncias ativas incluídas na lista de substâncias perigosas prioritárias, estabelecida pelo Decreto-Lei n.º 77/2006, de 30 de março, alterado pelo Decreto-Lei n.º 103/2010, de 24 de setembro;
+a) Dada preferência aos produtos fitofarmacêuticos que não contenham substâncias ativas incluídas na lista de substâncias perigosas prioritárias, estabelecida pelo Decreto-Lei n.º 77/2006, de 30 de março, alterado pelos Decretos-Leis n.os 103/2010, de 24 de setembro, e 42/2016, de 1 de agosto;
 
 b) Dada preferência aos produtos fitofarmacêuticos de baixo risco ou que apresentem menor perigosidade toxicológica, ecotoxicológica e ambiental e que não exijam medidas adicionais particulares de redução do risco para o homem ou para o ambiente;
 
@@ -16,12 +16,34 @@ c) Dada preferência à utilização de equipamentos e dispositivos de aplicaç�
 
 d) Dada particular atenção à localização dos coletores de águas pluviais ou residuais, interrompendo a aplicação do produto na área circundante de modo a evitar a entrada de calda nos coletores;
 
-e) Assegurado que são previamente afixados, de forma bem visível, junto da área a tratar, avisos que indiquem com clareza o tratamento a realizar, a data a partir da qual se permite o acesso ao local tratado, estabelecida de acordo com o intervalo de reentrada que, caso não exista indicação no rótulo, deve ser pelo menos de 24 horas, bem como a identificação da entidade responsável pelo tratamento;
+e) Assegurado que são previamente afixados, de forma bem visível, junto da área a tratar, avisos que indiquem com clareza a identificação da entidade responsável pelo(s) tratamento(s), o(s) tratamento(s) a realizar, a data previsível do(s) mesmo(s) e, se necessário, a data a partir da qual pode ser restabelecido o acesso e a circulação de pessoas e animais ao local, de acordo com o intervalo de reentrada que, caso não exista indicação no rótulo, deve ser, pelo menos, até à secagem do pulverizado;
 
 f) Previamente determinado um local, junto da área onde o produto vai ser aplicado, que reúna as condições de segurança mínimas, estabelecidas no anexo iii à presente lei, da qual faz parte integrante, onde possa ser feita a manipulação e preparação da calda do produto, e a limpeza dos equipamentos de aplicação após a sua utilização;
 
-g) Ser consultada a DRAP da área sobre a localização dos apiários, pelos meios previstos no n.º 1 do artigo 64.º, para que os responsáveis pela aplicação comuniquem aos apicultores, com a antecedência de, pelo menos, 24 horas relativamente à aplicação, a necessidade de estes assegurarem a proteção dos apiários situados até 1500 m da parcela a tratar, particularmente quando sejam aplicados produtos perigosos para abelhas.
+g) [Revogada].
 
-5 - Sem prejuízo do disposto no número seguinte, deve ser respeitada uma zona de proteção de, pelo menos, 10 m entre a zona a tratar e os cursos de água adjacentes, com a adoção das condições descritas no rótulo do produto fitofarmacêutico caso sejam mais restritivas, salvo se for utilizado equipamento, dispositivo ou técnicas de aplicação que minimizem o arrastamento da calda, devendo, nesse caso, ser respeitada uma zona não tratada de, pelo menos, 5 m.
+5 - Sem prejuízo do disposto no artigo 31.º e nos n.os 1, 2, 3, 4, 9 e 10 do presente artigo, não são permitidos tratamentos fitossanitários com recurso a produtos fitofarmacêuticos:
 
-6 - Em zonas de declive superior a 5 %, só é permitida a aplicação de produtos fitofarmacêuticos junto a cursos de água com recurso a equipamentos, dispositivos ou técnicas de aplicação que minimizem o arrastamento da calda, devendo, nesse caso, ser respeitada uma zona não tratada de, pelo menos, 10 m.
+a) Nos jardins infantis, nos jardins e parques urbanos de proximidade e nos parques de campismo;
+
+b) Nos hospitais e noutros locais de prestação de cuidados de saúde bem como nas estruturas residenciais para idosos;
+
+c) Nos estabelecimentos de ensino, exceto nos dedicados à formação em ciências agrárias.
+
+6 - A aplicação de produtos fitofarmacêuticos nos casos referidos no número anterior, apenas pode ser autorizada nas seguintes condições:
+
+a) Quando, comprovadamente, não se encontrem disponíveis meios e técnicas de controlo alternativas, nomeadamente, meios de controlo mecânicos, biológicos, biotécnicos ou culturais;
+
+b) Quando seja necessário fazer face a um perigo fitossanitário que constitua um risco para a agricultura, floresta ou ambientes naturais, devendo ser dada preferência aos produtos fitofarmacêuticos cuja utilização é permitida em modo de produção biológico, produtos fitofarmacêuticos de baixo risco ou que apresentem baixa perigosidade toxicológica, ecotoxicológica e ambiental e que não exijam medidas particulares de redução do risco para o homem ou para o ambiente.
+
+7 - A aplicação, a que se refere o número anterior, depende de autorização da DGAV, a qual depende de pedido apresentado na DRAP territorialmente competente, que procede à instrução do mesmo e elabora proposta de decisão final a remeter à DGAV, com a indicação dos produtos fitofarmacêuticos cuja utilização pode ser autorizada, bem como a indicação dos períodos preferenciais de aplicação.
+
+8 - Sem prejuízo do disposto no número seguinte, deve ser respeitada uma zona de proteção de, pelo menos, 10 m entre a zona a tratar e os cursos de água adjacentes, com a adoção das condições descritas no rótulo do produto fitofarmacêutico caso sejam mais restritivas, salvo se for utilizado equipamento, dispositivo ou técnicas de aplicação que minimizem o arrastamento da calda, devendo, nesse caso, ser respeitada uma zona não tratada de, pelo menos, 5 m.
+
+9 - Em zonas de declive superior a 5 %, só é permitida a aplicação de produtos fitofarmacêuticos junto a cursos de água com recurso a equipamentos, dispositivos ou técnicas de aplicação que minimizem o arrastamento da calda, devendo, nesse caso, ser respeitada uma zona não tratada de, pelo menos, 10 m.
+
+10 - Quando em aplicação do disposto no n.º 6, for autorizada a aplicação de produtos fitofarmacêuticos, estas devem ser efetuadas preferencialmente nos períodos do dia de menor afluência de pessoas e animais, de modo a evitar o contacto não intencional com as áreas tratadas.
+
+11 - A DGAV pode delegar na DRAP territorialmente competente para a receção do pedido de autorização a competência para a decisão final referida no n.º 7.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2017 - Diário da República n.º 60/2017, Série I de 2017-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2017-106654351), em vigor a partir de 2017-06-22

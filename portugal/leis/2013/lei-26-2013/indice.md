@@ -176,6 +176,8 @@
 
 [Artigo 70.º — Norma revogatória](artigo-0070.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Parte A](anexo-i/anexo.md)
 
 [Anexo II — Princípios gerais da proteção integrada](anexo-ii/anexo.md)
