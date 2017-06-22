@@ -1,14 +1,14 @@
-#### Notas técnicas
+### Notas técnicas
 
-*1.* *«Proteção contra agentes QBRN» é um espaço interior autónomo que contém elementos como sistemas de sobrepressurização, isolamento ou ventilação, aberturas de ventilação limitadas com filtros QBRN e pontos de acesso reservado que incorporam trincos pneumáticos*.
+*1.* *'Proteção contra agentes QBRN' é um espaço interior autónomo que contém elementos como sistemas de sobrepressurização, isolamento ou ventilação, aberturas de ventilação limitadas com filtros QBRN e pontos de acesso reservado que incorporam trincos pneumáticos.*
 
-*2.* *«Sistema Pre-wet or wash down» é um sistema de aspersão com água do mar capaz de molhar simultaneamente a superstrutura externa e os conveses de um navio*.
+*2.* *'Sistema pre-wet or wash down' é um sistema de aspersão com água do mar capaz de molhar simultaneamente a superstrutura externa e os conveses de um navio.*
 
-d. Sistemas ativos anti-armas especificados em ML4.b., ML5.c. ou ML11.a. com uma das seguintes características:
+d. Sistemas ativos antiarmas especificados em ML4.b., ML5.c. ou ML11.a. com uma das seguintes características:
 
-1. «Proteção contra agentes QBRN»;
+1. 'Proteção contra agentes QBRN';
 
-2. Casco e superestrutura, especialmente concebidos para reduzir a secção transversal dos radares;
+2. Casco e superstrutura, especialmente concebidos para reduzir a secção transversal dos radares;
 
 3. Dispositivos de redução da assinatura térmica (como um sistema de arrefecimento dos gases de escape), excluindo os especialmente concebidos para aumentar a eficiência global das centrais elétricas ou diminuir o impacto ambiental; ou
 
@@ -34,8 +34,8 @@ d. Totalmente fechados;
 
 3. Motores diesel não magnéticos que possuam todas as seguintes características:
 
-a. potência igual ou superior a 37,3 KW (50 CV); e
+a. Potência igual ou superior a 37,3 kW (50 CV); e
 
 b. massa de material não magnético superior a 75 % do total da sua massa;
 
-4. Sistemas «de propulsão independente do ar atmosférico» (AIP) especialmente concebidos para submarinos;
+4. Sistemas de 'propulsão independente do ar atmosférico' (AIP) especialmente concebidos para submarinos;

@@ -1,31 +1,25 @@
-#### Nota técnica
+### Nota técnica
 
-*Para efeitos do ponto ML18, o termo «produção» compreende a conceção, a análise, o fabrico, o ensaio e a verificação.*
+*O impulso eletromagnético não se refere às interferências não intencionais causadas por radiação eletromagnética proveniente de equipamento existente na proximidade (p. ex. máquinas, aparelhos elétricos ou eletrónicos) ou descargas atmosféricas.*
 
-*Nota* *Os pontos ML18.a. e ML18.b. incluem o seguinte equipamento:*
+f. "Bibliotecas" especialmente concebidas ou modificadas para uso militar com os sistemas, equipamentos ou componentes incluídos na Lista Militar Comum da União Europeia;
 
-*a.* *Nitradores de fluxo contínuo;*
+g. Equipamento gerador ou propulsor a energia nuclear, incluindo os "reatores nucleares" especialmente concebidos para uso militar e seus componentes especialmente concebidos ou 'modificados' para uso militar;
 
-*b.* *Equipamentos ou dispositivos de teste centrífugo com qualquer das seguintes características:*
+h. Equipamento e material, revestido ou tratado para a supressão de assinaturas, especialmente concebido para uso militar, com exceção do abrangido por outros pontos da Lista Militar Comum da União Europeia;
 
-*1.* *Serem acionados por um ou mais motores com uma potência nominal total superior a 298 KW (400 CV);*
+i. Simuladores especialmente concebidos para "reatores nucleares" militares;
 
-*2.* *Serem capazes de transportar uma carga de 113 kg ou superior; ou*
+j. Oficinas móveis especialmente concebidas ou 'modificadas' para reparação e manutenção de equipamento militar;
 
-*3.* *Serem capazes de exercer uma aceleração centrífuga de 8 G ou mais sobre uma carga igual ou superior a 91 kg;*
+k. Geradores de campanha especialmente concebidos ou 'modificados' para uso militar;
 
-*c.* *Prensas de desidratação;*
+l. Contentores especialmente concebidos ou 'modificados' para uso militar;
 
-*d.* *Prensas de extrusão especialmente concebidas ou modificadas para a extrusão de explosivos militares;*
+m. Transbordadores que não estejam abrangidos por outros pontos da Lista Militar Comum da União Europeia, pontes e pontões, especialmente concebidos para uso militar;
 
-*e.* *Máquinas de corte de propulsores obtidos por extrusão;*
+n. Modelos de ensaio especialmente concebidos para o "desenvolvimento" dos artigos abrangidos pelos pontos ML4, ML6, ML9 ou ML10;
 
-*f.* *Tambores lisos de diâmetro igual ou superior a 1,85 m e com uma capacidade superior a 227 kg de produto;*
+o. Equipamento de proteção contra "laser" (ou seja, de proteção ocular e proteção de sensores) especialmente concebido para uso militar;
 
-*g.* *Misturadores contínuos para propulsores sólidos;*
-
-*h.* *Moinhos de jato de fluido para moer ou triturar ingredientes de explosivos militares;*
-
-*i.* *Equipamento para obter simultaneamente a esfericidade e a uniformidade das partículas do pó metálico referido no ponto ML8.c.8.;*
-
-*j.* *Conversores de corrente de convecção para a conversão das substâncias referidas no ponto ML8.c.3.*
+p. "Pilhas de combustível" especialmente concebidas ou 'modificadas' para uso militar, com exceção das abrangidas por outros pontos da Lista Militar Comum da União Europeia;
