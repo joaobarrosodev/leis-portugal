@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -70,6 +72,8 @@
 
 [Artigo 24.º — Mediação](anexo/artigo-0024.md)
 
+[Artigo 24.º-A — Inadmissibilidade do recurso à audição técnica especializada e à mediação](anexo/artigo-0024-a.md)
+
 [Artigo 25.º — Contraditório](anexo/artigo-0025.md)
 
 [Artigo 26.º — Dever de cooperação de agentes consulares](anexo/artigo-0026.md)
@@ -113,6 +117,8 @@
 [Artigo 43.º — Outros casos de regulação](anexo/artigo-0043.md)
 
 [Artigo 44.º — Falta de acordo dos pais em questões de particular importância](anexo/artigo-0044.md)
+
+[Artigo 44.º-A — Regulação urgente](anexo/artigo-0044-a.md)
 
 #### Secção II — Alimentos devidos a criança
 
