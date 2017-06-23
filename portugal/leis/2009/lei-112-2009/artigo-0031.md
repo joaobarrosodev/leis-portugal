@@ -14,4 +14,8 @@ d) Não contactar com a vítima, com determinadas pessoas ou frequentar certos l
 
 3 - As medidas previstas neste artigo são sempre cumuláveis com qualquer outra medida de coação prevista no Código de Processo Penal.
 
+4 - A medida ou medidas de coação que impliquem a restrição de contacto entre progenitores são imediatamente comunicadas ao representante do Ministério Público que exerce funções no tribunal competente, para efeitos de instauração, com caráter de urgência, do respetivo processo de regulação ou alteração da regulação do exercício das responsabilidades parentais.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/2017 - Diário da República n.º 100/2017, Série I de 2017-05-24](https://diariodarepublica.pt/dr/detalhe/lei/24-2017-107061862), em vigor a partir de 2017-06-23
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158), em vigor a partir de 2015-10-03
