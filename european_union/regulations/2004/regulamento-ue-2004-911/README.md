@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-04-30 | Regulamento (CE) n.° 911/2004 da Comissão, de 29 de Abril de 2004 |
 | 2007-01-01 | REGULAMENTO (CE) N. o 1792/2006 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 519/2013 |
+| 2017-06-23 | REGULAMENTO DE EXECUÇÃO (UE) 2017/949 |

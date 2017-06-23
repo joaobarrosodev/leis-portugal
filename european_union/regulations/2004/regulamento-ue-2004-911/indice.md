@@ -38,18 +38,10 @@
 
 [Artigo 12.º](artigo-0012.md)
 
-[ANEXO I](anexo-i/anexo.md)
-
 [ANEXO II](anexo-ii/anexo.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0001)) JO L 204 de 11.8.2000, p. 1. Regulamento alterado pelo Acto de Adesão de 2003.
+> ([^1^](http://publications.europa.eu/resource/cellar/dec2153c-079c-4a99-b7d1-118954696cfb.0015.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2017/949 da Comissão, de 2 de junho de 2017, que estabelece regras de aplicação do Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho no que diz respeito à configuração do código de identificação de bovinos e que altera o Regulamento (CE) n.º 911/2004 (JO L 143 de 3.6.2017, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0002)) JO L 354 de 30.12.1997, p. 9. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0003)) JO L 121 de 29.7.1964, p.1977/64. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 21/2004 (JO L 5 de 9.1.2004, p. 8).
-
-> ([^4^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0004)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1782/2003 (JO L 270 de 21.10.2003, p. 1).
-
-> ([^5^](http://publications.europa.eu/resource/cellar/17422ae9-75de-4067-8ba3-a4018054aa08.0014.02/DOC_1#src.E0005)) JO L 340 de 11.12.1991, p. 17. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 do Conselho (JO L 122 de 16.5.2003, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/dec2153c-079c-4a99-b7d1-118954696cfb.0015.02/DOC_1#src.E0002)) JO L 340 de 11.12.1991, p. 17. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 do Conselho (JO L 122 de 16.5.2003, p. 1).
