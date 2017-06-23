@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-11-19 | Lei n.º 75/98 |
 | 2013-01-01 | Lei n.º 66-B/2012 |
+| 2017-06-23 | Lei n.º 24/2017 |
