@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Objetivos O INOV Contacto tem como objetivos:](artigo-0002.md)
+[Artigo 2.º — Objetivos](artigo-0002.md)
 
 [Artigo 3.º — Destinatários](artigo-0003.md)
 
@@ -12,7 +12,7 @@
 
 [Artigo 5.º — Processo de candidatura e seleção](artigo-0005.md)
 
-[Artigo 6.º — Estrutura e duração do estágio](artigo-0006.md)
+[Artigo 6.º — Estrutura e duração das edições do INOV Contacto](artigo-0006.md)
 
 [Artigo 7.º — Programa do estágio](artigo-0007.md)
 
@@ -20,7 +20,7 @@
 
 [Artigo 9.º — Propriedade dos estudos e trabalhos](artigo-0009.md)
 
-[Artigo 10.º — Gestão e coordenação do estágio](artigo-0010.md)
+[Artigo 10.º — Gestão e coordenação do INOV Contacto](artigo-0010.md)
 
 [Artigo 11.º — Avaliação](artigo-0011.md)
 
@@ -35,3 +35,5 @@
 [Artigo 16.º — Norma transitória](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)

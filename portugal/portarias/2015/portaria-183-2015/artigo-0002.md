@@ -1,4 +1,6 @@
-###### Artigo 2.º — Objetivos O INOV Contacto tem como objetivos:
+###### Artigo 2.º — Objetivos
+
+O INOV Contacto tem como objetivos:
 
 a) Contribuir para a competitividade das empresas, dotando jovens quadros de uma formação complementar em mercados internacionais através do desenvolvimento de projetos e estudos na área da exportação e da internacionalização, bem como da experiência e vivência temporária em mercados estrangeiros;
 
@@ -16,4 +18,4 @@ g) Desenvolver estudos e projetos concretos na área da exportação, do investi
 
 h) Recolher e sistematizar informação sobre os mercados internacionais.
 
-> Nota: [Artigo 3.º, Portaria n.º 398/2023 - Diário da República n.º 232/2023, Série I de 2023-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/398-2023-225044393) A alteração introduzida no presente artigo produz efeitos à data do início do Programa.
+> Retificado pelo/a [Declaração de Retificação n.º 33/2015 - Diário da República n.º 134/2015, Série I de 2015-07-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-2015-69778943), em vigor a partir de 2015-06-23, produz efeitos a partir de 2015-06-01

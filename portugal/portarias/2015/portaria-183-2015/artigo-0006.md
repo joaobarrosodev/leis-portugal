@@ -1,14 +1,14 @@
-###### Artigo 6.º — Estrutura e duração do estágio
+###### Artigo 6.º — Estrutura e duração das edições do INOV Contacto
 
-1 - O estágio é constituído pelas seguintes fases sequenciais, todas de frequência obrigatória:
+1 - As edições do INOV Contacto são constituídas pelas seguintes fases sequenciais, todas de frequência obrigatória:
 
-a) 1.ª fase, constituída por um curso de práticas internacionais, incluindo um período de formação em contexto real de trabalho, designado por estágio em Portugal;
+a) 1.ª fase - curso de práticas internacionais que inclui um período de formação em contexto real de trabalho, designado por estágio em Portugal;
 
-b) 2.ª fase, constituída por um estágio no estrangeiro que se inicia após finalizado o estágio em Portugal;
+b) 2.ª fase - estágio no estrangeiro e elaboração e entrega do Relatório final por parte do estagiário;
 
-c) 3.ª fase, constituída por um seminário de encerramento e apoio à integração.
+c) 3.ª fase - seminário de encerramento da edição.
 
-2 - O estágio tem uma duração mínima de seis meses e uma duração máxima de nove meses.
+2 - Cada edição do INOV Contacto tem uma duração mínima de seis meses e uma duração máxima de nove meses.
 
 3 - Nos casos em que a entidade de acolhimento seja uma multinacional sem estrutura física em Portugal, o estágio no estrangeiro poderá ter início logo após o terminus do curso de práticas internacionais, referido na alínea a) do n.º 1.
 
@@ -16,4 +16,4 @@ c) 3.ª fase, constituída por um seminário de encerramento e apoio à integra�
 
 5 - A designação do local de realização do estágio, em Portugal e no estrangeiro, é da inteira responsabilidade da AICEP, E. P. E., sendo comunicada ao estagiário no final do curso de práticas internacionais.
 
-> Nota: [Artigo 3.º, Portaria n.º 398/2023 - Diário da República n.º 232/2023, Série I de 2023-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/398-2023-225044393) A alteração introduzida no presente artigo produz efeitos à data do início do Programa.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 196/2017 - Diário da República n.º 120/2017, Série I de 2017-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/196-2017-107549822), em vigor a partir de 2017-06-24
