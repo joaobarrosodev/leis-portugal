@@ -1,5 +1,5 @@
 ###### Artigo 18.º — Deliberações
 
-1 - Sem prejuízo de outras maiorias qualificadas exigidas nos presentes Estatutos, as decisões do conselho de fundadores são, em regra, tomadas por maioria absoluta dos votos, não se contando as abstenções.
+(Revogado.)
 
-2 - No caso da alienação ou oneração de bens imóveis do património privativo da Fundação é necessária uma maioria de quatro quintos dos membros do conselho de fundadores.
+> Revogado pelo/a [Decreto-Lei n.º 70/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2017-107535174), publicado em 2017-06-20.

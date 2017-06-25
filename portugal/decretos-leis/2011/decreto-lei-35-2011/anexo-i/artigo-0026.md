@@ -1,7 +1,5 @@
 ###### Artigo 26.º — Segurança social
 
-1 - Os trabalhadores da Fundação são obrigatoriamente abrangidos pelo regime geral de segurança social, nos termos da legislação respectiva.
+(Revogado.)
 
-2 - O disposto no número anterior não prejudica o direito dos trabalhadores que exerçam funções, em regime de mobilidade ou outro legalmente aplicável, de optarem pelo regime de protecção social da entidade empregadora de origem.
-
-3 - A Fundação pode promover o estabelecimento de sistemas complementares de protecção social nos termos da lei.
+> Revogado pelo/a [Decreto-Lei n.º 70/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2017-107535174), publicado em 2017-06-20.

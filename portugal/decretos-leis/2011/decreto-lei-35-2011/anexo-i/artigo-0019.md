@@ -1,57 +1,55 @@
 ###### Artigo 19.º — Composição do conselho consultivo
 
-1 - O conselho consultivo é composto por:
+O conselho consultivo é composto por:
 
-a) Um coordenador, designado pelo membro do Governo responsável pela área da cultura;
+a) Uma individualidade designada pelo membro do Governo responsável pela área da cultura, que preside;
 
-b) Um representante do IGESPAR, I. P.;
+b) Um representante da Direção-Geral do Património Cultural;
 
-c) Um representante da Entidade Regional de Turismo do Douro;
+c) Um representante da Fundação para a Ciência e a Tecnologia, I. P.;
 
-d) Um representante da ARH do Norte, I. P.;
+d) Um representante do Turismo de Portugal, I. P.;
 
-e) Um representante do município de Vila Nova de Foz Côa;
+e) Um representante da Agência Portuguesa do Ambiente, I. P.;
 
-f) Um representante da Associação de Municípios do Vale do Côa;
+f) Um representante do Instituto da Conservação da Natureza e da Biodiversidade, I. P.;
 
-g) Um representante do Instituto dos Museus e da Conservação, I. P.;
+g) Um representante do município de Vila Nova de Foz Côa;
 
-h) Um representante da Direcção Regional de Cultura do Norte;
+h) Um representante da Associação de Municípios do Vale do Côa;
 
-i) Um representante da Direcção Regional de Cultura do Centro;
+i) Um representante da Direção Regional de Cultura do Norte;
 
-j) Um representante da Universidade do Minho;
+j) Um representante da Direção Regional de Cultura do Centro;
 
-l) Um representante da Universidade de Trás-os-Montes e Alto Douro;
+k) Um representante da Comissão de Coordenação e Desenvolvimento Regional do Norte;
 
-m) Um representante da Universidade de Coimbra;
+l) Um representante da Comissão de Coordenação e Desenvolvimento Regional do Centro;
 
-n) Um representante da Universidade do Porto;
+m) Um representante da Turismo do Porto e Norte de Portugal, E. R.;
 
-o) Um representante do Governo Civil do distrito da Guarda;
+n) Um representante da Turismo do Centro, E. R.;
 
-p) Um representante do Governo Civil do distrito de Bragança;
+o) Um representante da Universidade do Minho;
+
+p) Um representante da Universidade de Trás-os-Montes e Alto Douro;
 
 q) Um representante do município de Figueira de Castelo Rodrigo;
 
-r) Um representante do município de Pinhel;
+r) Um representante do município de Meda;
 
-s) Um representante do município de Meda;
+s) Um representante do município de Pinhel;
 
-t) Um representante do Instituto da Conservação da Natureza e da Biodiversidade, I. P.;
+t) Um representante da Comissão Nacional da UNESCO;
 
-u) Um representante da Comissão de Coordenação e Desenvolvimento Regional do Norte;
+u) Um representante da ACÔA - Associação de Amigos do Parque e Museu do Côa;
 
-v) Um representante da Comissão de Coordenação e Desenvolvimento Regional do Centro;
+v) Um representante da Fundação do Museu do Douro;
 
-x) Um representante da Entidade Regional de Turismo do Centro;
+w) Um representante da Associação dos Arqueólogos Portugueses;
 
-z) Um representante da Entidade Regional de Turismo do Pólo de Desenvolvimento Turístico da Serra da Estrela;
+x) Um representante do Agrupamento de Escolas Tenente Coronel Adão Carrapatoso, de Vila Nova de Foz Côa;
 
-aa) Um representante da Comissão Nacional da UNESCO;
+y) Um representante do Parque de Siega Verde.
 
-bb) Um representante da ACÔA - Associação de Amigos do Parque e Museu do Côa;
-
-cc) Um representante da Fundação do Museu do Douro, criada pelo [Decreto-Lei n.º 70/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2006-667533), de 23 de Março;
-
-dd) Um representante do Parque de Siega Verde.
+> Alterado pelo/a [Decreto-Lei n.º 70/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2017-107535174), publicado em 2017-06-20.

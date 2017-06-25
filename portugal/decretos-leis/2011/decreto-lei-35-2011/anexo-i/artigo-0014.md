@@ -1,7 +1,9 @@
-###### Artigo 14.º — Faltas e impedimentos dos administradores
+###### Artigo 14.º — Faltas, impedimentos e cessação do mandato
 
-1 - Perdem o mandato os membros do conselho de administração que, injustificadamente, faltem a mais de três reuniões seguidas ou cinco interpoladas.
+1 - (Revogado.)
 
-2 - No caso de impedimento temporário do presidente, este é substituído por um administrador por si designado para o efeito.
+2 - Nas suas faltas e impedimentos temporários, o presidente é substituído pelo vice-presidente.
 
-3 - No caso de perda de mandato ou impedimento definitivo do presidente ou de um administrador, a entidade que o designou procede à sua substituição por novo administrador que completa o mandato em curso.
+3 - No caso de cessação do mandato ou de impedimento definitivo do presidente ou de outro membro do conselho diretivo, é designado um novo membro nos termos dos n.os 2 a 5 do artigo 9.º, o qual completa o mandato em curso.
+
+> Alterado pelo/a [Decreto-Lei n.º 70/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2017-107535174), publicado em 2017-06-20.

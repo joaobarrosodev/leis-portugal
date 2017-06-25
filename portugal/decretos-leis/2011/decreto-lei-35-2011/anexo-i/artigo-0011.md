@@ -1,21 +1,15 @@
-###### Artigo 11.º — Presidente do conselho de administração
+###### Artigo 11.º — Presidente do conselho diretivo
 
-Compete ao presidente do conselho de administração:
+Compete ao presidente do conselho diretivo:
 
-a) Zelar pelo correcto exercício das funções de serviço público a prosseguir pela Fundação, pela execução das deliberações do conselho de administração, do conselho de fundadores e do fiscal único;
+a) Zelar pelo correto exercício das funções de serviço público a prosseguir pela Fundação, bem como pela execução das deliberações do conselho diretivo e do fiscal único;
 
-b) Submeter à avaliação dos membros do Governo responsáveis pelas áreas das finanças e da cultura os assuntos que careçam da sua apreciação;
+b) Convocar reuniões conjuntas do conselho diretivo e do fiscal único, sempre que julgar conveniente;
 
-c) Convocar reuniões conjuntas do conselho de administração, do conselho de fundadores e do fiscal único sempre que julgar conveniente;
+c) Convocar, fixar a ordem de trabalhos e dirigir as reuniões do conselho diretivo e exercer o voto de qualidade em caso de empate nas votações;
 
-d) Convocar, fixar a ordem de trabalhos e presidir ao conselho de fundadores e exercer voto de qualidade em caso de empate nas votações;
+d) Atribuir a cada membro do conselho diretivo o pelouro, ou pelouros, que entenda competir-lhe;
 
-e) Presidir ao conselho de administração, fixar a ordem de trabalhos, convocar e dirigir as reuniões do conselho de administração e exercer o voto de qualidade em caso de empate nas votações;
+e) Representar a Fundação no plano nacional ou internacional e desempenhar as demais competências que lhe sejam cometidas pelo conselho diretivo.
 
-f) Atribuir a cada membro do conselho de administração o pelouro, ou pelouros, que entenda competir-lhe;
-
-g) Designar, sob proposta do conselho de administração, os responsáveis pelas diferentes áreas de intervenção da Fundação, nomeadamente o responsável técnico-científico do Museu do Côa e do PAVC;
-
-h) Representar a Fundação no plano nacional ou internacional;
-
-i) Desempenhar as demais competências que lhe são cometidas pelos presentes Estatutos.
+> Alterado pelo/a [Decreto-Lei n.º 70/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2017-107535174), publicado em 2017-06-20.

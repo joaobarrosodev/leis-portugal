@@ -1,5 +1,5 @@
 ###### Artigo 9.º — Critérios de selecção do pessoal
 
-1 - Nos termos do artigo anterior, transita para o mapa previsto no n.º 1 do artigo anterior o pessoal do ora extinto PAVC, enquanto serviço dependente do IGESPAR, I. P., afecto à prossecução das atribuições daquele serviço, ora transferidas para a Fundação.
+(Revogado.)
 
-2 - O processo de identificação do pessoal referido no número anterior obedece, com as necessárias adaptações, ao procedimento em caso de fusão previsto na [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro.
+> Revogado pelo/a [Decreto-Lei n.º 70/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2017-107535174), publicado em 2017-06-20.
