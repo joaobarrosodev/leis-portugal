@@ -1,4 +1,4 @@
-#### MALTA
+### MALTA
 
 — Amministratur Proviżorju,
 
@@ -8,6 +8,6 @@
 
 — Manager Speċjali,
 
-— Kuraturi f'każ ta' proċeduri ta' falliment,
+— Kuraturi f’każ ta’ proċeduri ta’ falliment,
 
-— Kontrolur Speċjali,
+— Kontrollur Speċjali,
