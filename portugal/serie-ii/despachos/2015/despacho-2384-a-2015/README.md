@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-03-06 | Despacho n.º 2384-A/2015 |
+| 2017-06-26 | Portaria n.º 197/2017 |
