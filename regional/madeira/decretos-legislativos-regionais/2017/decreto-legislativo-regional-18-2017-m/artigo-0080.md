@@ -1,0 +1,9 @@
+###### Artigo 80.º — Objeto
+
+1 - O plano de urbanização desenvolve e concretiza o plano diretor municipal e estrutura a ocupação do solo e o seu aproveitamento, fornecendo o quadro de referência para a aplicação das políticas urbanas e definindo a localização das infraestruturas e dos equipamentos coletivos principais.
+
+2 - O plano de urbanização pode abranger:
+
+a) Qualquer área do território do município incluída em perímetro urbano por plano diretor municipal eficaz e, ainda, os solos rústicos complementares de um ou mais perímetros urbanos, que se revelem necessários para estabelecer uma intervenção integrada de planeamento;
+
+b) Outras áreas do território municipal que possam ser destinadas a usos e a funções urbanas, designadamente à localização de instalações ou parques industriais, logísticos ou de serviços ou à localização de empreendimentos turísticos e equipamentos e infraestruturas associados.
