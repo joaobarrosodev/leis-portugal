@@ -13,3 +13,5 @@
 6 - As câmaras municipais devem facultar à Direcção Regional do Turismo o acesso ao registo do alojamento local.
 
 7 - Os estabelecimentos referidos no presente artigo devem identificar-se como alojamento local não podendo, em caso algum, utilizar a qualificação turismo e ou turístico, nem qualquer sistema de classificação.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 19/2017/M - Diário da República n.º 122/2017, Série I de 2017-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2017-107573233), em vigor a partir de 2017-06-28
