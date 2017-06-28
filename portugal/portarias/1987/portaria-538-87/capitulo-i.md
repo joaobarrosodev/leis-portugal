@@ -20,7 +20,9 @@ Destinatários
 
 A frequência do Centro é facultada, por ordem de prioridades:
 
-a) Aos empresários e trabalhadores das empresas associadas da Associação da Indústria de Ourivesaria e Relojoaria do Norte;
+a) Aos empresários e trabalhadores das empresas associadas da Associação de Ourivesaria e Relojoaria de Portugal (AORP);
+
+> Alterado pelo/a [Portaria n.º 200/2017](https://diariodarepublica.pt/dr/detalhe/portaria/200-2017-107573231), publicado em 2017-06-27.
 
 b) Aos candidatos às profissões que se enquadrem no âmbito do sector de actividade do segundo outorgante;
 

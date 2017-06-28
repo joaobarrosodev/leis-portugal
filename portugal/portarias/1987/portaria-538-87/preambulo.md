@@ -24,4 +24,6 @@ O Ministro do Trabalho e Segurança Social, Luís Fernando Mira Amaral.
 
 Adaptação do protocolo do Centro de Formação Profissional para o Sector da Indústria de Ourivesaria e Relojoaria do Norte.
 
-O Instituto do Emprego e Formação Profissional (IEFP) e a Associação das Indústrias de Ourivesaria e Relojoaria do Norte adaptam o protocolo que criou o Centro de Formação Profissional de harmonia com as cláusulas seguintes:
+O Instituto do Emprego e Formação Profissional, I. P. (IEFP, I. P.), e a Associação de Ourivesaria e Relojoaria de Portugal (AORP) adotam o Protocolo que criou o Centro de Formação Profissional, de harmonia com as cláusulas seguintes:
+
+> Alterado pelo/a [Portaria n.º 200/2017](https://diariodarepublica.pt/dr/detalhe/portaria/200-2017-107573231), publicado em 2017-06-27.
