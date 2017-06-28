@@ -38,4 +38,6 @@ V
 
 Sede e delegações
 
-O Centro tem a sua sede na Rua do Alecrim, 46, 1.º, 1000 Lisboa, e pode criar as delegações que se mostrarem comprovadamente necessárias.
+O Centro tem a sua sede em Lisboa e pode criar as delegações que se mostrarem comprovadamente necessárias.
+
+> Alterado pelo/a [Portaria n.º 26/94](https://diariodarepublica.pt/dr/detalhe/portaria/26-1994-532604), publicado em 1994-01-08.
