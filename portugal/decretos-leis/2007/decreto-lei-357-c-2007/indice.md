@@ -84,6 +84,8 @@
 
 [Artigo 32.º — Boa gestão e bom governo](artigo-0032.md)
 
+[Artigo 32.º-A — Comunicação interna de factos, provas e informações](artigo-0032-a.md)
+
 [Artigo 33.º — Conflito de interesses](artigo-0033.md)
 
 [Artigo 34.º — Auto-admissão](artigo-0034.md)
