@@ -22,4 +22,8 @@ h) Elaborar, em coordenação com o CFT, os planos de projeção, rendição e r
 
 i) Gerir o sistema de gestão ambiental no Exército;
 
-j) Assegurar a receção qualitativa e quantitativa de todos os abastecimentos e serviços adquiridos através da DA.
+j) Assegurar a receção qualitativa e quantitativa de todos os abastecimentos e serviços adquiridos através da DA;
+
+k) Assegurar e coordenar o funcionamento e gestão das messes militares do Exército.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2017 - Diário da República n.º 124/2017, Série I de 2017-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2017-107584769), em vigor a partir de 2017-06-30

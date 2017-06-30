@@ -1,6 +1,6 @@
 ###### Artigo 33.º — Direção de Material e Transportes
 
-1 - À DMT compete executar, de forma integrada, as atividades logísticas de reabastecimento, transporte, manutenção e serviços de campanha, de acordo com as diretivas superiores, exceto as referentes à aquisição e alienação de abastecimentos.
+1 - À DMT compete executar, de forma integrada, as atividades logísticas de reabastecimento, transporte, manutenção e serviços, de acordo com as diretivas superiores, exceto as referentes à aquisição e alienação de abastecimentos.
 
 2 - À DMT compete, em especial:
 
@@ -65,3 +65,5 @@ cc) Assegurar a venda de artigos de fardamento individual, artigos honoríficos 
 3 - A DMT tem na sua dependência hierárquica as UEO definidas por despacho do CEME.
 
 4 - O diretor da DMT é um major-general.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2017 - Diário da República n.º 124/2017, Série I de 2017-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2017-107584769), em vigor a partir de 2017-06-30
