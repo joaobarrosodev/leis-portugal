@@ -1,0 +1,7 @@
+###### Artigo 37.º — Medidas cautelares
+
+1. Se a autoridade competente do Estado-Membro de acolhimento tiver motivos inequívocos e demonstráveis para crer que foram cometidas irregularidades pelo emitente, pelo oferente ou pela pessoa que solicita a admissão à negociação num mercado regulamentado ou pelos intermediários financeiros responsáveis pela oferta de valores mobiliários ao público, ou que essas pessoas infringiram as obrigações que lhes incumbem nos termos do presente regulamento, notifica desse facto a autoridade competente do Estado-Membro de origem e a ESMA.
+
+2. Se, não obstante as medidas tomadas pela autoridade competente do Estado-Membro de origem, o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado ou os intermediários financeiros responsáveis pela oferta de valores mobiliários ao público continuarem a infringir o presente regulamento, a autoridade competente do Estado-Membro de acolhimento, após informar a autoridade competente do Estado-Membro de origem e a ESMA, toma todas as medidas adequadas para proteger os investidores, informando desse facto a Comissão e a ESMA sem demora injustificada.
+
+3. Caso uma autoridade competente não concorde com qualquer das medidas tomadas por outra autoridade competente nos termos do n.º 2, pode submeter a questão à ESMA. A ESMA pode exercer a competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
