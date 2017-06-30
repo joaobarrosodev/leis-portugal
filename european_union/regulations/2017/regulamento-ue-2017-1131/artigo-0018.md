@@ -1,0 +1,5 @@
+###### Artigo 18.º — Concentração
+
+1. O FMM não pode deter mais de 10 % dos instrumentos do mercado monetário, titularizações e ABCP emitidos por uma única entidade.
+
+2. O limite previsto no n.º 1 não se aplica às participações em instrumentos do mercado monetário emitidos ou garantidos pela União, pelas administrações nacionais, regionais e locais dos Estados-Membros ou pelos seus bancos centrais, pelo Banco Central Europeu, pelo Banco Europeu de Investimento, pelo Fundo Europeu de Investimento, pelo Mecanismo Europeu de Estabilidade, pelo Fundo Europeu de Estabilidade Financeira, pela autoridade central ou pelo banco central de um país terceiro, pelo Fundo Monetário Internacional, pelo Banco Internacional de Reconstrução e Desenvolvimento, pelo Banco de Desenvolvimento do Conselho da Europa, pelo Banco Europeu de Reconstrução e Desenvolvimento, pelo Banco de Pagamentos Internacionais ou por qualquer outra organização ou instituição financeira internacional relevante a que pertençam um ou mais Estados-Membros.
