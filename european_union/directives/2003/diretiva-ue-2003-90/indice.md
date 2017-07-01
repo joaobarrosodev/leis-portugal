@@ -18,22 +18,14 @@
 
 [Artigo 8.º](artigo-0008.md)
 
-[ANEXO I](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II](anexo-ii/anexo.md)
+[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea a), que devem obedecer aos protocolos de ensaio do ICVV](anexo-i/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-a-que.md)
+
+## ANEXO II
+
+[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios diretores da UPOV](anexo-ii/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-b-que.md)
 
 ## ANEXO III
 
 [CARACTERES NO QUE DIZ RESPEITO AO EXAME DO VALOR AGRONÓMICO E DE UTILIZAÇÃO](anexo-iii/caracteres-no-que-diz-respeito-ao-exame-do-valor-agronomico.md)
-
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/84e1375d-f783-44cc-9af3-365562c40a4e.0015.02/DOC_1#src.E0001)) JO L 193 de 20.7.2002, p. 1.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/84e1375d-f783-44cc-9af3-365562c40a4e.0015.02/DOC_1#src.E0002)) JO L 108 de 8.5.1972, p. 8.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/84e1375d-f783-44cc-9af3-365562c40a4e.0015.02/DOC_1#src.E0003)) JO L 37 de 7.2.2002, p. 7.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/84e1375d-f783-44cc-9af3-365562c40a4e.0015.02/DOC_1#src.E0004)) JO L 227 de 1.9.1994, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/84e1375d-f783-44cc-9af3-365562c40a4e.0015.02/DOC_1#src.E0005)) JO L 245 de 29.9.2003, p. 28.
