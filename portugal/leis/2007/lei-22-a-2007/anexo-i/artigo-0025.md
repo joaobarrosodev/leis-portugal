@@ -1,10 +1,10 @@
 ###### Artigo 25.º — Forma e prazo da liquidação
 
-1 - A liquidação do imposto sobre veículos é realizada pela Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo com base na DAV ou na DCV, dentro dos seguintes prazos:
+1 - A liquidação do imposto sobre veículos é realizada pela Autoridade Tributária e Aduaneira (AT) com base na DAV, dentro dos seguintes prazos:
 
 a) Na data da apresentação do pedido de introdução no consumo por operadores registados e reconhecidos;
 
-b) Na data da apresentação da DAV ou DCV pelos particulares;
+b) Na data da apresentação da DAV pelos particulares;
 
 c) Nos dois dias úteis seguintes à avaliação de veículos usados prevista no n.º 3 do artigo 11.º
 
@@ -15,3 +15,5 @@ c) Nos dois dias úteis seguintes à avaliação de veículos usados prevista no
 4 - Sempre que o veículo tributável tenha beneficiado de isenção de imposto ou de redução de taxa, a liquidação assenta na diferença entre o imposto a pagar e aquele que já tenha sido pago ou que o deveria ser, caso não houvesse lugar à isenção ou taxa reduzida.
 
 5 - Quando, em consequência de uma importação, for devido imposto, observa-se o disposto na regulamentação comunitária aplicável aos direitos aduaneiros, quer estes sejam ou não devidos, no que respeita aos prazos para cobrança a posteriori, reembolso e dispensa de pagamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2017-107106260), em vigor a partir de 2017-07-01

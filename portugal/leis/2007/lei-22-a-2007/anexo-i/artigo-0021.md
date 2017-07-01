@@ -2,7 +2,7 @@
 
 1 - As alfândegas devem proceder ao registo numérico da DAV na data da sua apresentação ou, quando tal se revele impossível, no dia útil seguinte.
 
-2 - Pode haver lugar a anulação da DAV já registada antes de pago ou garantido o imposto, a pedido do interessado e mediante a apresentação da DCV, quando se comprove que um veículo foi erradamente declarado para um determinado regime fiscal ou que, na sequência de circunstâncias especiais, deixou de se justificar a sujeição a esse regime.
+2 - Pode haver lugar a anulação da DAV já registada antes de pago ou garantido o imposto, a pedido do interessado, quando se comprove que um veículo foi erradamente declarado para um determinado regime fiscal ou que, na sequência de circunstâncias especiais, deixou de se justificar a sujeição a esse regime.
 
 3 - A DAV apresentada por operadores registados e reconhecidos pode ser anulada antes de pago ou garantido o imposto com os seguintes fundamentos:
 
@@ -25,3 +25,5 @@ g) Declaração indevida por duplicação da DAV.
 5 - A anulação da DAV previamente registada não prejudica a responsabilização penal ou contra-ordenacional pela prática de infracções tributárias.
 
 6 - No caso de ter sido apresentado um pedido de benefício fiscal e de o mesmo ter sido indeferido, o interessado é notificado para, no prazo de 30 dias, solicitar a anulação da DAV e declarar o destino que pretende dar ao veículo, sob pena de introdução ilegal no consumo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2017-107106260), em vigor a partir de 2017-07-01

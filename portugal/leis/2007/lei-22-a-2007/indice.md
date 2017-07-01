@@ -72,7 +72,7 @@
 
 ### Capítulo III — Introdução no consumo
 
-[Artigo 17.º — Tipos de declaração](anexo-i/artigo-0017.md)
+[Artigo 17.º — Obrigações declarativas](anexo-i/artigo-0017.md)
 
 [Artigo 18.º — Introdução no consumo por operadores registados](anexo-i/artigo-0018.md)
 

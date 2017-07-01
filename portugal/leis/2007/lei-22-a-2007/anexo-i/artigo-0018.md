@@ -6,9 +6,11 @@
 
 3 - Enquanto perdure a suspensão de imposto, o local de armazenagem usado pelos operadores registados é considerado como área de entreposto fiscal, não sendo permitido que os veículos usados dele saiam sem autorização expressa do director da alfândega territorialmente competente, considerando-se de outro modo haver introdução ilegal no consumo.
 
-4 - Os operadores registados podem requerer ao director-geral das Alfândegas e dos Impostos Especiais sobre o Consumo a impressão da DAV no domicílio, em termos a regulamentar por portaria do membro do Governo responsável pela área das Finanças, na condição de terem introduzido no consumo, pelo menos, 1000 veículos no ano em que efectuem o pedido ou no ano imediatamente anterior.
+4 - [Revogado.]
 
 5 - Os operadores registados que introduzam no consumo veículos usados ficam sujeitos à apresentação da documentação prevista no artigo 20.º
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 53/2017 - Diário da República n.º 105/2017, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2017-107106260), em vigor a partir de 2017-07-01
 
 > Alterado pelo/a Artigo 217.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
