@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-03-21 | Declaração de Rectificação n.º 60-A/2009 |
 | 2014-06-15 | Lei n.º 21/2014 |
 | 2014-08-26 | Lei n.º 51/2014 |
+| 2017-07-01 | Decreto-Lei n.º 5/2017 |
