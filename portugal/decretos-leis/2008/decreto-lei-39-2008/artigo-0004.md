@@ -24,7 +24,9 @@ a) Por portaria dos membros do Governo responsáveis pelas áreas do turismo e d
 
 b) Por portaria dos membros do Governo responsáveis pelas áreas do turismo, da administração local e da agricultura e do desenvolvimento rural, no caso das alíneas e) a g).
 
-3 - As tipologias de empreendimentos turísticos identificados no n.º 1 podem ser reconhecidas como turismo de natureza ou associadas a uma marca nacional de áreas integradas no sistema nacional de áreas classificadas (SNAC), nos termos previstos, respetivamente, nos artigos 20.º e 20.º-A.
+3 - As tipologias de empreendimentos turísticos identificados no n.º 1 podem ser reconhecidas como turismo de natureza, nos termos do artigo 20.º, ou associadas a marcas nacionais, como o sistema nacional de áreas classificadas (SNAC) ou o natural.pt.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2017-107596685), em vigor a partir de 2017-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162), em vigor a partir de 2015-09-04
 

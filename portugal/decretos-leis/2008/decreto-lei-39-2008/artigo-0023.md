@@ -2,9 +2,9 @@
 
 1 - O procedimento respeitante à instalação dos empreendimentos turísticos segue o regime previsto no presente decreto-lei e está submetido ao regime jurídico da urbanização e da edificação, com as especificidades constantes do presente regime e respectiva regulamentação, sempre que envolva a realização das operações urbanísticas ali previstas.
 
-2 - Nos casos em que nos termos do regime jurídico da urbanização e da edificação a forma do procedimento de controlo prévio da edificação de empreendimentos turísticos seja a comunicação prévia, pode o promotor optar pelo procedimento de licenciamento.
+2 - Aplica-se à edificação de empreendimentos turísticos o procedimento de comunicação prévia com prazo previsto no artigo 23.º-A ou, quando aplicável, a comunicação prévia nos termos do regime jurídico da urbanização e edificação, podendo, em qualquer caso, o promotor optar pelo procedimento de licenciamento.
 
-3 - O pedido de informação prévia, o pedido de licenciamento e a apresentação da comunicação prévia de operações urbanísticas relativas à instalação dos empreendimentos turísticos devem ser instruídos nos termos do regime jurídico da urbanização e da edificação, e respetiva regulamentação, e ainda com os elementos constantes de portaria dos membros do Governo responsáveis pelas áreas do turismo e do ordenamento do território, devendo o interessado indicar a classificação pretendida para o empreendimento turístico em determinado tipo e, quando aplicável, o grupo e categoria.
+3 - O procedimento deve ser instruído nos termos do regime jurídico da urbanização e da edificação, e respetiva regulamentação, acompanhado dos elementos constantes de portaria dos membros do Governo responsáveis pelas áreas do turismo e do ordenamento do território, devendo o interessado indicar a classificação pretendida para o empreendimento turístico.
 
 4 - [Revogado].
 
@@ -15,5 +15,7 @@
 7 - Para os projetos relativos a empreendimentos turísticos que sejam submetidos a procedimento de avaliação de impacte ambiental e que se localizem, total ou parcialmente, em áreas incluídas na Reserva Ecológica Nacional, estabelecida no Decreto-Lei n.º 166/2008, de 22 de agosto, alterado pelos Decretos-Leis n.os 239/2012, de 1 de novembro, e 96/2013, de 19 de julho, a pronúncia da comissão de coordenação e desenvolvimento regional competente no âmbito daquela avaliação compreende, também, a sua pronúncia nos termos previstos na legislação aplicável.
 
 8 - Quando os projetos relativos a empreendimentos turísticos sejam submetidos a procedimento de análise de incidências ambientais e se localizem, total ou parcialmente, em áreas incluídas na Reserva Ecológica Nacional, a pronúncia da comissão de coordenação e desenvolvimento regional competente compreende também a pronúncia nos termos do regime jurídico da Reserva Ecológica Nacional, aprovado pelo Decreto-Lei n.º 166/2008, de 22 de agosto, alterado pelos Decretos-Leis n.os 239/2012, de 1 de novembro, e 96/2013, de 19 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2017-107596685), em vigor a partir de 2017-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28

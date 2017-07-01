@@ -86,11 +86,19 @@
 
 [Artigo 23.º — Regime aplicável](artigo-0023.md)
 
+[Artigo 23.º-A — Comunicação prévia com prazo](artigo-0023-a.md)
+
 [Artigo 24.º — Estabelecimentos comerciais e de restauração e bebidas](artigo-0024.md)
 
 #### Secção II — Informação prévia
 
 [Artigo 25.º — Pedido de informação prévia](artigo-0025.md)
+
+[Artigo 25.º-A — Pedido de informação prévia em solo rústico](artigo-0025-a.md)
+
+[Artigo 25.º-B — Procedimento](artigo-0025-b.md)
+
+[Artigo 25.º-C — Decisão](artigo-0025-c.md)
 
 #### Secção III — Licenciamento ou comunicação prévia de operações urbanísticas
 
@@ -104,13 +112,17 @@
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048), em vigor a partir de 2014-01-28
 
-[Artigo 29.º — Processo](artigo-0029.md)
+[Artigo 29.º — Comunicação ao Turismo de Portugal, I. P](artigo-0029.md)
+
+[Artigo 29.º-A — Procedimento](artigo-0029-a.md)
 
 #### Secção V — Autorização ou comunicação de utilização para fins turísticos
 
 [Artigo 30.º — Autorização de utilização para fins turísticos e emissão de alvará](artigo-0030.md)
 
 [Artigo 31.º — Comunicação de abertura em caso de ausência de autorização de utilização para fins turísticos](artigo-0031.md)
+
+[Artigo 31.º-A — Comunicação de abertura em caso de ausência de emissão de autorização de utilização para fins turísticos](artigo-0031-a.md)
 
 [Artigo 32.º — Título de abertura](artigo-0032.md)
 
@@ -139,6 +151,8 @@
 [Artigo 41.º — Nomes](artigo-0041.md)
 
 [Artigo 42.º — Publicidade](artigo-0042.md)
+
+[Artigo 42.º-A — Divulgação e comercialização](artigo-0042-a.md)
 
 [Artigo 43.º — Oferta de alojamento turístico](artigo-0043.md)
 
