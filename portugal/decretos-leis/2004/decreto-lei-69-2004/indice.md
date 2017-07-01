@@ -2,8 +2,6 @@
 
 [Diploma](preambulo.md)
 
-[Anexo — (a que se refere o artigo 17.º)](anexo/anexo.md)
-
 ## Título I — Disposições gerais
 
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
@@ -29,6 +27,8 @@
 [Artigo 10.º — Forma de representação](artigo-0010.md)
 
 [Artigo 11.º — Registo de titularidade](artigo-0011.md)
+
+[Artigo 11.º-A — Certificados de dívida de curto prazo](artigo-0011-a.md)
 
 ## Título III — Ofertas e admissão
 
@@ -69,3 +69,5 @@
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o artigo 17.º)](anexo/anexo.md)
