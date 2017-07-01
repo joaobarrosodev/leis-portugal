@@ -24,27 +24,23 @@
 
 2 - (Revogado.)
 
-3 - Regimes especiais de constituição imediata de sociedades e associações e de constituição online de sociedades:
+3 - Regimes especiais de constituição imediata de sociedades, associações e cooperativas e de constituição online de sociedades:
 
 3.1 - Pela prática dos actos compreendidos no regime especial de constituição imediata de sociedades, com ou sem nomeação de órgãos sociais ou secretário da sociedade - (euro) 360.
 
 3.2 - Pela prática dos atos compreendidos no regime especial de constituição imediata de associações - (euro) 300;
 
-3.3 - Os emolumentos previstos nos n.os 3.1 e 3.2 têm um valor único, incluem a aprovação de firma ou denominação no posto de atendimento e, no caso do n.º 3.1, incluem o custo da publicação obrigatória e dos atos de registo comercial correspondentes à constituição da sociedade e de designação de órgãos sociais ou secretário da sociedade;
+3.3 - Pela prática dos atos compreendidos no regime especial de constituição imediata de cooperativas - 360 euros
 
-3.3.1 - Ao emolumento previsto no n.º 3.1, acresce no caso de constituição de sociedades com entradas de bens imóveis ou móveis ou participações sociais sujeitos a registo, (euro) 50 por imóvel, quota ou participação social, (euro) 30 por cada bem móvel, ou (euro) 20 tratando-se de bens a que se refere o artigo 25.º, n.º 1.6, do presente regulamento, até ao limite de (euro) 30 000;
+3.4 - Os emolumentos previstos nos n.os 3.1, 3.2 e 3.3 têm um valor único, incluem a aprovação de denominação no posto de atendimento e, nos casos dos n.os 3.1 e 3.3, incluem o custo da publicação obrigatória e dos atos de registo comercial efetuados.
 
-3.4 - Do emolumento previsto no n.º 3.1, deduzido da taxa devida pela publicação a que se refere o n.º 3.3, pertencem dois terços à conservatória do registo comercial e um terço ao Registo Nacional de Pessoas Colectivas (RNPC).
+3.5 - Do emolumento previsto nos n.os 3.1, 3.2 e 3.3, deduzido da taxa devida pela publicação a que se refere o n.º 3.4, pertencem dois terços à conservatória do registo comercial e um terço ao Registo Nacional de Pessoas Coletivas (RNPC).
 
-3.5 - Pela prática dos atos compreendidos no regime especial de constituição online de sociedades, com ou sem nomeação de órgãos sociais ou secretário da sociedade e com opção por pacto ou ato constitutivo de modelo aprovado - (euro) 220;
+3.6 - Pela prática dos atos compreendidos no regime especial de constituição online de sociedades, com ou sem nomeação de órgãos sociais ou secretário da sociedade e com opção por pacto ou ato constitutivo de modelo aprovado - (euro) 220;
 
-3.6 - Pela prática dos atos compreendidos no regime especial de constituição online de sociedades, com ou sem nomeação de órgãos sociais ou secretário da sociedade e com opção por pacto ou ato constitutivo elaborado pelos interessados - (euro) 360;
+3.7 - Pela prática dos atos compreendidos no regime especial de constituição online de sociedades, com ou sem nomeação de órgãos sociais ou secretário da sociedade e com opção por pacto ou ato constitutivo elaborado pelos interessados - (euro) 360;
 
-3.7 - Os emolumentos previstos nos n.os 3.5 e 3.6 têm um valor único e incluem a verificação da admissibilidade e aprovação de firma e ainda o custo da publicação obrigatória do registo.
-
-3.8 - [Revogado];
-
-3.8.1 - [Revogado].
+3.8 - Os emolumentos previstos nos n.os 3.5 e 3.6 têm um valor único e incluem a verificação da admissibilidade e aprovação de firma e ainda o custo da publicação obrigatória do registo.
 
 4 - Regime especial de criação imediata de representações permanentes:
 
@@ -123,6 +119,8 @@ previstos para as fotocópias não certificadas;
 registo e procedimento realizados ao abrigo do n.º 5 do artigo 26.º do Decreto-Lei n.º 116/2008, de 4
 
 de Julho, são facturados de forma agrupada no final de cada operação especial de registo.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 54/2017 - Diário da República n.º 107/2017, Série I de 2017-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2017-107458728), em vigor a partir de 2017-07-01
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
