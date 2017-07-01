@@ -1,6 +1,6 @@
 ###### Artigo 220.º — Fiscalização
 
-1 - O plano de insolvência que implique o encerramento do processo pode prever que a sua execução seja fiscalizada pelo administrador da insolvência e que a autorização deste seja necessária para a prática de determinados actos pelo devedor ou da nova sociedade ou sociedades; é aplicável neste último caso, com as devidas adaptações, o disposto no n.º 6 do artigo 81.º
+1 - O plano de insolvência que implique o encerramento do processo pode prever que a sua execução seja fiscalizada pelo administrador da insolvência e que a autorização deste seja necessária para a prática de determinados atos pelo devedor ou pela nova sociedade ou sociedades; é aplicável neste último caso, com as devidas adaptações, o disposto no n.º 6 do artigo 81.º
 
 2 - O administrador da insolvência:
 
@@ -17,3 +17,5 @@ c) Informa de imediato o juiz e a comissão de credores, ou, não existindo esta
 5 - O plano de insolvência fixa a remuneração do administrador da insolvência durante o período de fiscalização, bem como as despesas a cujo reembolso têm direito quer o administrador quer os membros da comissão de credores; os custos da fiscalização são suportados pelo devedor ou pela nova sociedade ou sociedades, consoante o caso.
 
 6 - A fiscalização não se pode prolongar por mais de três anos e termina logo que estejam satisfeitos os créditos sobre a insolvência, nas percentagens previstas no plano de insolvência, ou que, em novo processo, seja declarada a situação de insolvência do devedor ou da nova sociedade ou sociedades; o juiz profere decisão confirmando o fim do período de fiscalização, a requerimento do administrador da insolvência, do devedor ou da nova sociedade ou sociedades.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01

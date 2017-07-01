@@ -5,3 +5,5 @@
 2 - Se o direito do Estado do processo de insolvência previr a efectivação de registo desconhecido do direito português, é determinado o registo que com ele apresente maiores semelhanças.
 
 3 - A publicação prevista no n.º 1 do artigo 21.º do Regulamento é determinada oficiosamente se o devedor for titular de estabelecimento situado em Portugal.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01

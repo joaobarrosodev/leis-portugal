@@ -12,4 +12,6 @@ ii) O número dos seus credores não for superior a 20;
 
 iii) O seu passivo global não exceder (euro) 300000.
 
-2 - Apresentando-se marido e mulher à insolvência, ou sendo o processo instaurado contra ambos, nos termos do artigo 264.º, os requisitos previstos no número anterior devem verificar-se relativamente a cada um dos cônjuges.
+2 - Apresentando-se ambos os cônjuges à insolvência, ou sendo o processo instaurado contra ambos, nos termos do artigo 264.º, os requisitos previstos no número anterior devem verificar-se relativamente a cada um dos cônjuges.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01

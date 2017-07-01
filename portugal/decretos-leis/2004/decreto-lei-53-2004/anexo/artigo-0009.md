@@ -2,13 +2,15 @@
 
 1 - O processo de insolvência, incluindo todos os seus incidentes, apensos e recursos, tem carácter urgente e goza de precedência sobre o serviço ordinário do tribunal.
 
-2 - Salvo disposição em contrário, as notificações de actos processuais praticados no processo de insolvência, seus incidentes e apensos, com excepção de actos das partes, podem ser efectuadas por qualquer das formas previstas no n.º 5 do artigo 176.º do Código de Processo Civil.
+2 - Salvo disposição em contrário, as notificações de atos processuais praticados no processo de insolvência, seus incidentes e apensos, com exceção de atos das partes, podem ser efetuadas por qualquer das formas previstas no n.º 5 do artigo 172.º do Código de Processo Civil.
 
 3 - Todas as publicações obrigatórias de despachos e sentenças podem ser promovidas por iniciativa de qualquer interessado que o justifique e requeira ao juiz.
 
 4 - Com a publicação, no local próprio, dos anúncios requeridos neste Código, acompanhada da afixação de editais, se exigida, respeitantes a quaisquer actos, consideram-se citados ou notificados todos os credores, incluindo aqueles para os quais a lei exija formas diversas de comunicação e que não devam já haver-se por citados ou notificados em momento anterior, sem prejuízo do disposto quanto aos créditos públicos.
 
 5 - Têm carácter urgente os registos de sentenças e despachos proferidos no processo de insolvência, bem como os de quaisquer actos de apreensão de bens da massa insolvente ou praticados no âmbito da administração e liquidação dessa massa ou previstos em plano de insolvência ou de pagamentos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08
 

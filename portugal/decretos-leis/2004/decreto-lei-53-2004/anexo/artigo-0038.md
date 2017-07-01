@@ -28,6 +28,14 @@ c) Comunica a declaração de insolvência ao Banco de Portugal para que este pr
 
 8 - Todas as diligências destinadas à publicidade e registo da sentença devem ser realizadas no prazo de cinco dias.
 
+9 - A publicidade e a inscrição em registo público da decisão de abertura do processo de insolvência estrangeiro e, se for caso disso, da decisão que nomeia o administrador da insolvência, a que se referem os artigos 28.º e 29.º do Regulamento (UE) n.º 2015/848 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, devem ser solicitadas no tribunal português da área do estabelecimento do devedor, ou, não sendo esse o caso, à 1.ª Secção do Juízo de Comércio de Lisboa, podendo o tribunal exigir tradução certificada por pessoa que para o efeito seja competente segundo o direito de um Estado-membro da União Europeia.
+
+10 - Sem prejuízo do disposto no número anterior, se o direito do Estado do processo de insolvência previr a efetivação de registo desconhecido do direito português, é determinado o registo que com aquele apresente maiores semelhanças.
+
+11 - Sem prejuízo do disposto no n.º 9, a publicação regulada no n.º1 do artigo 28.º do Regulamento (UE) n.º 2015/848 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, é determinada oficiosamente pelos competentes serviços de registo se o devedor for titular de estabelecimento situado em Portugal.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492)

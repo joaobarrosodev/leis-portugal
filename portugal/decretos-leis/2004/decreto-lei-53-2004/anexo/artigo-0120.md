@@ -16,6 +16,8 @@ b) Do carácter prejudicial do acto e de que o devedor se encontrava à data em 
 
 c) Do início do processo de insolvência.
 
-6 - São insuscetíveis de resolução por aplicação das regras previstas no presente capítulo os negócios jurídicos celebrados no âmbito de processo especial de revitalização regulado no presente diploma, de providência de recuperação ou saneamento, ou de adoção de medidas de resolução previstas no título viii do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, ou de outro procedimento equivalente previsto em legislação especial, cuja finalidade seja prover o devedor com meios de financiamento suficientes para viabilizar a sua recuperação.
+6 - São insuscetíveis de resolução por aplicação das regras previstas no presente capítulo os negócios jurídicos celebrados no âmbito de processo especial de revitalização ou de processo especial para acordo de pagamento regulados no presente diploma, de providência de recuperação ou saneamento, ou de adoção de medidas de resolução previstas no título VIII do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, bem como os realizados no âmbito do Regime Extrajudicial de Recuperação de Empresas ou de outro procedimento equivalente previsto em legislação especial, cuja finalidade seja prover o devedor com meios de financiamento suficientes para viabilizar a sua recuperação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20

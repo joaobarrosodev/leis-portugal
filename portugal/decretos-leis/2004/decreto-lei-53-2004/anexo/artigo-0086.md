@@ -4,4 +4,8 @@
 
 2 - O mesmo se aplica, sendo o devedor uma sociedade comercial, relativamente aos processos em que tenha sido declarada a insolvência de sociedades que, nos termos do Código das Sociedades Comerciais, ela domine ou com ela se encontrem em relação de grupo.
 
-3 - Quando os processos corram termos em tribunais com diferente competência em razão da matéria, a apensação só é determinada se for requerida pelo administrador da insolvência do processo instaurado em tribunal de competência especializada.
+3 - A apensação prevista no n.º 2 pode ser determinada oficiosamente pelo juiz do processo ao qual são apensados os demais ou requerida por todos os devedores declarados insolventes nos processos a apensar.
+
+4 - Quando os processos corram termos em tribunais com diferente competência em razão da matéria, a apensação só é determinada se for requerida pelo administrador da insolvência do processo instaurado em tribunal de competência especializada ou se for decidida pelo juiz do mesmo processo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01

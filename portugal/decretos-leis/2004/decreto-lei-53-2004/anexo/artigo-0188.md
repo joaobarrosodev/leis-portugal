@@ -1,6 +1,6 @@
 ###### Artigo 188.º — Tramitação
 
-1 - Até 15 dias após a realização da assembleia de apreciação do relatório, o administrador da insolvência ou qualquer interessado pode alegar, fundamentadamente, por escrito, em requerimento autuado por apenso, o que tiver por conveniente para efeito da qualificação da insolvência como culposa e indicar as pessoas que devem ser afetadas por tal qualificação, cabendo ao juiz conhecer dos factos alegados e, se o considerar oportuno, declarar aberto o incidente de qualificação da insolvência, nos 10 dias subsequentes.
+1 - Até 15 dias após a assembleia de apreciação do relatório ou, no caso de dispensa da realização desta, após a junção aos autos do relatório a que se refere o artigo 155.º, o administrador da insolvência ou qualquer interessado pode alegar, fundamentadamente, por escrito, em requerimento autuado por apenso, o que tiver por conveniente para efeito da qualificação da insolvência como culposa e indicar as pessoas que devem ser afetadas por tal qualificação, cabendo ao juiz conhecer dos factos alegados e, se o considerar oportuno, declarar aberto o incidente de qualificação da insolvência, nos 10 dias subsequentes.
 
 2 - O despacho que declara aberto o incidente de qualificação da insolvência é irrecorrível, sendo de imediato publicado no portal Citius.
 
@@ -15,5 +15,7 @@
 7 - O administrador da insolvência, o Ministério Público e qualquer interessado que assuma posição contrária à das oposições pode responder-lhe dentro dos 10 dias subsequentes ao termo do prazo referido no número anterior.
 
 8 - É aplicável às oposições e às respostas, bem como à tramitação ulterior do incidente da qualificação da insolvência, o disposto nos artigos 132.º a 139.º, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20

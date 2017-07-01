@@ -1,17 +1,19 @@
 ###### Artigo 17.º-G — Conclusão do processo negocial sem a aprovação de plano de recuperação
 
-1 - Caso o devedor ou a maioria dos credores prevista no n.º 3 do artigo anterior concluam antecipadamente não ser possível alcançar acordo, ou caso seja ultrapassado o prazo previsto no n.º 5 do artigo 17.º-D, o processo negocial é encerrado, devendo o administrador judicial provisório comunicar tal facto ao processo, se possível, por meios eletrónicos e publicá-lo no portal Citius.
+1 - Caso a empresa ou a maioria dos credores prevista no n.º 5 do artigo anterior concluam antecipadamente não ser possível alcançar acordo, ou caso seja ultrapassado o prazo previsto no n.º 5 do artigo 17.º-D, o processo negocial é encerrado, devendo o administrador judicial provisório comunicar tal facto ao processo, se possível, por meios eletrónicos e publicá-lo no portal Citius.
 
-2 - Nos casos em que o devedor ainda não se encontre em situação de insolvência, o encerramento do processo especial de revitalização acarreta a extinção de todos os seus efeitos.
+2 - Nos casos em que a empresa ainda não se encontre em situação de insolvência, o encerramento do processo especial de revitalização acarreta a extinção de todos os seus efeitos.
 
-3 - Estando, porém, o devedor já em situação de insolvência, o encerramento do processo regulado no presente capítulo acarreta a insolvência do devedor, devendo a mesma ser declarada pelo juiz no prazo de três dias úteis, contados a partir da receção pelo tribunal da comunicação mencionada no n.º 1.
+3 - Estando, porém, a empresa já em situação de insolvência, o encerramento do processo regulado no presente capítulo acarreta a insolvência da empresa, devendo a mesma ser declarada pelo juiz no prazo de três dias úteis, contados a partir da receção pelo tribunal da comunicação mencionada no n.º 1.
 
-4 - Compete ao administrador judicial provisório na comunicação a que se refere o n.º 1 e mediante a informação de que disponha, após ouvir o devedor e os credores, emitir o seu parecer sobre se o devedor se encontra em situação de insolvência e, em caso afirmativo, requerer a insolvência do devedor, aplicando-se o disposto no artigo 28.º, com as necessárias adaptações, e sendo o processo especial de revitalização apenso ao processo de insolvência.
+4 - Compete ao administrador judicial provisório na comunicação a que se refere o n.º 1 e mediante a informação de que disponha, após ouvir a empresa e os credores, emitir o seu parecer sobre se aquela se encontra em situação de insolvência e, em caso afirmativo, requerer a respetiva insolvência, aplicando-se o disposto no artigo 28.º, com as necessárias adaptações, e sendo o processo especial de revitalização apenso ao processo de insolvência.
 
-5 - O devedor pode pôr termo às negociações a todo o tempo, independentemente de qualquer causa, devendo, para o efeito, comunicar tal pretensão ao administrador judicial provisório, a todos os seus credores e ao tribunal, por meio de carta registada, aplicando-se, com as necessárias adaptações, o disposto nos números anteriores.
+5 - A empresa pode pôr termo às negociações a todo o tempo, independentemente de qualquer causa, devendo, para o efeito, comunicar tal pretensão ao administrador judicial provisório, a todos os seus credores e ao tribunal, por meio de carta registada, aplicando-se, com as necessárias adaptações, o disposto nos números anteriores.
 
-6 - O termo do processo especial de revitalização efetuado de harmonia com os números anteriores impede o devedor de recorrer ao mesmo pelo prazo de dois anos.
+6 - O termo do processo especial de revitalização efetuado de harmonia com os números anteriores impede a empresa de recorrer ao mesmo pelo prazo de dois anos.
 
 7 - Havendo lista definitiva de créditos reclamados, e sendo o processo especial de revitalização convertido em processo de insolvência por aplicação do disposto no n.º 4, o prazo de reclamação de créditos previsto na alínea j) do n.º 1 do artigo 36.º destina-se apenas à reclamação de créditos não reclamados nos termos do n.º 2 do artigo 17.º-D.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20

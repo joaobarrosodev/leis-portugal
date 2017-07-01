@@ -28,13 +28,15 @@ m) Adverte os devedores do insolvente de que as prestações a que estejam obrig
 
 n) Designa dia e hora, entre os 45 e os 60 dias subsequentes, para a realização da reunião da assembleia de credores aludida no artigo 156.º, designada por assembleia de apreciação do relatório, ou declara, fundamentadamente, prescindir da realização da mencionada assembleia.
 
-2 - O disposto na parte final da alínea n) do número anterior não se aplica nos casos em que for requerida a exoneração do passivo restante pelo devedor no momento da apresentação à insolvência, em que for previsível a apresentação de um plano de insolvência ou em que se determine que a administração da insolvência seja efetuada pelo devedor.
+2 - O disposto na parte final da alínea n) do número anterior não se aplica nos casos em que for previsível a apresentação de um plano de insolvência ou em que se determine que a administração da insolvência seja efetuada pelo devedor.
 
 3 - Nos casos em que não é designado dia para realização da assembleia de apreciação do relatório, nos termos da alínea n) do n.º 1, e qualquer interessado, no prazo para apresentação das reclamações de créditos, requeira ao tribunal a sua convocação, o juiz designa dia e hora, entre os 45 e os 60 dias subsequentes à sentença que declarar a insolvência, para a sua realização.
 
 4 - Nos casos em que não é designado dia para realização da assembleia de apreciação do relatório nos termos da alínea n) do n.º 1, os prazos previstos neste Código, contados por referência à data da sua realização, contam-se com referência ao 45.º dia subsequente à data de prolação da sentença de declaração da insolvência.
 
 5 - O juiz que tenha decidido não realizar a assembleia de apreciação do relatório deve, logo na sentença, adequar a marcha processual a tal factualidade, tendo em conta o caso concreto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
 

@@ -38,7 +38,7 @@
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
 
-[Artigo 1.º — Finalidade do processo de insolvência](anexo/artigo-0001.md)
+[Artigo 1.º — Finalidade](anexo/artigo-0001.md)
 
 [Artigo 2.º — Sujeitos passivos da declaração de insolvência](anexo/artigo-0002.md)
 
@@ -86,13 +86,15 @@
 
 [Artigo 17.º-E — Efeitos](anexo/artigo-0017-e.md)
 
-[Artigo 17.º-F — Conclusão das negociações com a aprovação de plano de recuperação conducente à revitalização do devedor](anexo/artigo-0017-f.md)
+[Artigo 17.º-F — Conclusão das negociações com a aprovação de plano de recuperação conducente à revitalização da empresa](anexo/artigo-0017-f.md)
 
 [Artigo 17.º-G — Conclusão do processo negocial sem a aprovação de plano de recuperação](anexo/artigo-0017-g.md)
 
 [Artigo 17.º-H — Garantias](anexo/artigo-0017-h.md)
 
-[Artigo 17.º-I — Homologação de acordos extrajudiciais de recuperação de devedor](anexo/artigo-0017-i.md)
+[Artigo 17.º-I — Homologação de acordos extrajudiciais de recuperação de empresa](anexo/artigo-0017-i.md)
+
+[Artigo 17.º-J — Encerramento do processo especial de revitalização e cessação de funções do administrador judicial provisório](anexo/artigo-0017-j.md)
 
 ## Título II — Declaração da situação de insolvência
 
@@ -416,7 +418,7 @@
 
 [Artigo 151.º — Junção do arrolamento e do balanço aos autos](anexo/artigo-0151.md)
 
-[Artigo 152.º — Registo da apreensão](anexo/artigo-0152.md)
+[Artigo 152.º — Publicidade da composição da massa insolvente](anexo/artigo-0152.md)
 
 ### Capítulo II — Inventário, lista de credores e relatório do administrador da insolvência
 
@@ -584,6 +586,26 @@
 
 [Artigo 222.º — Publicidade](anexo/artigo-0222.md)
 
+[Artigo 222.º-A — Finalidade e natureza do processo especial para acordo de pagamento](anexo/artigo-0222-a.md)
+
+[Artigo 222.º-B — Noção de situação económica difícil](anexo/artigo-0222-b.md)
+
+[Artigo 222.º-C — Requerimento e formalidades](anexo/artigo-0222-c.md)
+
+[Artigo 222.º-D — Tramitação subsequente](anexo/artigo-0222-d.md)
+
+[Artigo 222.º-E — Efeitos](anexo/artigo-0222-e.md)
+
+[Artigo 222.º-F — Conclusão das negociações com a aprovação de acordo de pagamento](anexo/artigo-0222-f.md)
+
+[Artigo 222.º-G — Conclusão do processo negocial sem a aprovação de acordo de pagamento](anexo/artigo-0222-g.md)
+
+[Artigo 222.º-H — Garantias](anexo/artigo-0222-h.md)
+
+[Artigo 222.º-I — Homologação de acordo extrajudicial de pagamento](anexo/artigo-0222-i.md)
+
+[Artigo 222.º-J — Encerramento do processo especial para acordo de pagamento e cessação de funções do administrador judicial provisório](anexo/artigo-0222-j.md)
+
 ## Título X — Administração pelo devedor
 
 [Artigo 223.º — Limitação às empresas](anexo/artigo-0223.md)
@@ -699,6 +721,8 @@
 [Artigo 270.º — Benefício relativo ao imposto municipal sobre as transmissões onerosas de imóveis](anexo/artigo-0270.md)
 
 ## Título XIV — Execução do Regulamento (CE) n.º 1346/2000, do Conselho, de 29 de Maio
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
 [Artigo 271.º — Fundamentação da competência internacional](anexo/artigo-0271.md)
 
