@@ -10,4 +10,6 @@ b) NIPC;
 
 c) CAE principal;
 
-d) Até três CAE secundárias.
+d) CAE secundárias.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 68/2017 - Diário da República n.º 115/2017, Série I de 2017-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2017-107522250), em vigor a partir de 2017-07-01
