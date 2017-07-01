@@ -1,11 +1,7 @@
 ###### Artigo 10.º — Sanções acessórias
 
-1 - Quando a gravidade da infracção o justifique podem ainda ser aplicadas as seguintes sanções acessórias, nos termos do regime geral das contra-ordenações:
+1 - Quando a gravidade da infração o justifique podem ainda ser aplicadas sanções acessórias, nos termos do regime geral das contraordenações.
 
-a) Encerramento temporário das instalações ou estabelecimentos;
+2 - (Revogado.)
 
-b) Interdição do exercício da actividade;
-
-c) Privação do direito a subsídio ou benefício outorgado por entidade ou serviço público.
-
-2 - As sanções referidas no número anterior têm duração máxima de dois anos contados a partir da data da decisão condenatória definitiva.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2017-107541411), em vigor a partir de 2017-07-01
