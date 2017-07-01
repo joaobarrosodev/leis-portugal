@@ -1,9 +1,0 @@
-### Importação de produtos de origem animal derivados de cervídeos de criação e selvagens
-
-1. Sempre que se importar para a Comunidade, a partir do Canadá ou dos Estados Unidos da América, carne fresca, carne picada, preparados de carne e produtos à base de carne, tal como definidos no Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, derivados de cervídeos de criação, os certificados sanitários devem ser acompanhados de uma declaração assinada pela autoridade competente do país produtor, com a seguinte redacção:
-
-«Este produto contém ou é derivado exclusivamente de carne, excluindo miudezas e espinal medula, de cervídeos de criação que foram examinados por histopatologia, imuno-histoquímica ou outro método de diagnóstico reconhecido pela autoridade competente com vista a detectar a doença emaciante crónica, com resultados negativos, não sendo derivado de animais provenientes de efectivos em que a presença da doença emaciante crónica tenha sido confirmada ou dela oficialmente se suspeite.».
-
-2. Sempre que se importar para a Comunidade, a partir do Canadá ou dos Estados Unidos da América, carne fresca, carne picada, preparados de carne e produtos à base de carne, tal como definidos no Regulamento (CE) n.º 853/2004, derivados de cervídeos selvagens, os certificados sanitários devem ser acompanhados de uma declaração assinada pela autoridade competente do país produtor, com a seguinte redacção:
-
-«Este produto contém ou é derivado exclusivamente de carne, excluindo miudezas e espinal medula, de cervídeos selvagens que foram examinados por histopatologia, imuno-histoquímica ou outro método de diagnóstico reconhecido pela autoridade competente com vista a detectar a doença emaciante crónica, com resultados negativos, não sendo derivado de animais provenientes de uma região em que a presença da doença emaciante crónica tenha sido confirmada nos últimos três anos ou dela oficialmente se suspeite.».

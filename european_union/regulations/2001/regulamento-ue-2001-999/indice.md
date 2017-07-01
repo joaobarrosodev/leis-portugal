@@ -304,65 +304,29 @@
 
 ## ANEXO IX
 
-### IMPORTAÇÃO DE ANIMAIS VIVOS, EMBRIÕES, ÓVULOS E PRODUTOS DE ORIGEM ANIMAL PARA A COMUNIDADE
+### IMPORTAÇÃO DE ANIMAIS VIVOS, EMBRIÕES, ÓVULOS E PRODUTOS DE ORIGEM ANIMAL PARA A UNIÃO
 
-### CAPÍTULO B
+#### CAPÍTULO B
 
-### Importação de bovinos
+[Importações de bovinos](anexo-ix/importacoes-de-bovinos.md)
 
-#### SECÇÃO A
+#### CAPÍTULO C
 
-[Importação de um país ou região com um risco negligenciável de EEB](anexo-ix/importacao-de-um-pais-ou-regiao-com-um-risco-negligenciavel.md)
+[Importações de produtos de origem bovina, ovina ou caprina](anexo-ix/importacoes-de-produtos-de-origem-bovina-ovina-ou-caprina.md)
 
-#### SECÇÃO B
+#### CAPÍTULO D
 
-[Importação de um país ou região com um risco controlado de EEB](anexo-ix/importacao-de-um-pais-ou-regiao-com-um-risco-controlado-de-e.md)
+[Importações de subprodutos animais e produtos derivados de origem bovina, ovina e caprina](anexo-ix/importacoes-de-subprodutos-animais-e-produtos-derivados-de-o.md)
 
-#### SECÇÃO C
-
-[Importação de um país ou região com um risco indeterminado de EEB](anexo-ix/importacao-de-um-pais-ou-regiao-com-um-risco-indeterminado-d.md)
-
-### CAPÍTULO C
-
-### Importação de produtos de origem animal das espécies bovina, ovina ou caprina
-
-#### SECÇÃO A
-
-[Produtos](anexo-ix/produtos.md)
-
-#### SECÇÃO B
-
-[Importação de um país ou região com um risco negligenciável de EEB](anexo-ix/importacao-de-um-pais-ou-regiao-com-um-risco-negligenciavel-2.md)
-
-#### SECÇÃO C
-
-[Importação de um país ou região com um risco controlado de EEB](anexo-ix/importacao-de-um-pais-ou-regiao-com-um-risco-controlado-de-e-2.md)
-
-#### SECÇÃO D
-
-[Importação de um país ou região com um risco indeterminado de EEB](anexo-ix/importacao-de-um-pais-ou-regiao-com-um-risco-indeterminado-d-2.md)
-
-### CAPÍTULO D
-
-### Importação de subprodutos animais de origem bovina, ovina ou caprina e de produtos transformados derivados desses subprodutos
-
-#### SECÇÃO A
-
-[Subprodutos animais](anexo-ix/subprodutos-animais.md)
-
-#### SECÇÃO B
-
-[Exigências de certificação sanitária](anexo-ix/exigencias-de-certificacao-sanitaria.md)
-
-### CAPÍTULO E
+#### CAPÍTULO E
 
 [Importações de ovinos e de caprinos](anexo-ix/importacoes-de-ovinos-e-de-caprinos.md)
 
-### CAPÍTULO F
+#### CAPÍTULO F
 
-[Importação de produtos de origem animal derivados de cervídeos de criação e selvagens](anexo-ix/importacao-de-produtos-de-origem-animal-derivados-de-cervide.md)
+[Importações de produtos de origem animal derivados de cervídeos de criação e selvagens](anexo-ix/importacoes-de-produtos-de-origem-animal-derivados-de-cervid.md)
 
-### CAPÍTULO H
+#### CAPÍTULO H
 
 [Importação de sémen e embriões de ovinos e caprinos](anexo-ix/importacao-de-semen-e-embrioes-de-ovinos-e-caprinos.md)
 
@@ -418,58 +382,64 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0001)) Directiva 89/662/CEE do Conselho, de 11 de Dezembro de 1989, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno (JO L 395 de 30.12.1989, p. 13). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho (JO L 62 de 15.3.1993, p. 49).
+> ([^1^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0001)) Directiva 89/662/CEE do Conselho, de 11 de Dezembro de 1989, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno (JO L 395 de 30.12.1989, p. 13). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho (JO L 62 de 15.3.1993, p. 49).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0002)) Directiva 90/425/CEE do Conselho, de 26 de Junho de 1990, relativa aos controlos veterinários e zootécnicos aplicáveis ao comércio intracomunitário de certos animais vivos e produtos, na perspectiva da realização do mercado interno (JO L 224 de 18.8.1990, p. 29). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho.
+> ([^2^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0002)) Directiva 90/425/CEE do Conselho, de 26 de Junho de 1990, relativa aos controlos veterinários e zootécnicos aplicáveis ao comércio intracomunitário de certos animais vivos e produtos, na perspectiva da realização do mercado interno (JO L 224 de 18.8.1990, p. 29). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de Julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de Julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0004)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO 121 de 29.7.1964, p. 1977/64). Directiva com a última redacção que lhe foi dada pela Directiva 2000/20/CE do Parlamento Europeu e do Conselho (JO L 163 de 4.7.2000, p. 35).
+> ([^4^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0004)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO 121 de 29.7.1964, p. 1977/64). Directiva com a última redacção que lhe foi dada pela Directiva 2000/20/CE do Parlamento Europeu e do Conselho (JO L 163 de 4.7.2000, p. 35).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0005)) Directiva 91/68/CEE do Conselho, de 28 de Janeiro de 1991, relativa às condições de polícia sanitária que regem as trocas comerciais intracomunitárias de ovinos e caprinos (JO L 46 de 19.12.1991, p. 19). Directiva com a última redacção que lhe foi dada pela Decisão 94/953/CE da Comissão (JO L 371 de 31.12.1994, p. 14).
+> ([^5^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0005)) Directiva 91/68/CEE do Conselho, de 28 de Janeiro de 1991, relativa às condições de polícia sanitária que regem as trocas comerciais intracomunitárias de ovinos e caprinos (JO L 46 de 19.12.1991, p. 19). Directiva com a última redacção que lhe foi dada pela Decisão 94/953/CE da Comissão (JO L 371 de 31.12.1994, p. 14).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0006)) Directiva 91/496/CEE do Conselho, de 15 de Julho de 1991, que fixa os princípios relativos à organização dos controlos veterinários dos animais provenientes de países terceiros introduzidos na Comunidade e que altera as Directivas 89/662/CEE, 90/425/CEE e 90/675/CEE (JO L 268 de 24.9.1991, p. 56). Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE do Conselho (JO L 162 de 1.7.1996, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0006)) Directiva 91/496/CEE do Conselho, de 15 de Julho de 1991, que fixa os princípios relativos à organização dos controlos veterinários dos animais provenientes de países terceiros introduzidos na Comunidade e que altera as Directivas 89/662/CEE, 90/425/CEE e 90/675/CEE (JO L 268 de 24.9.1991, p. 56). Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE do Conselho (JO L 162 de 1.7.1996, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0007)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.11.1998, p. 9).
+> ([^7^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0007)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.11.1998, p. 9).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0008)) Directiva 82/894/CEE do Conselho, de 21 de Dezembro de 1982, relativa à notificação de doenças dos animais na Comunidade (JO L 378 de 31.12.1982, p. 58). Directiva com a última redacção que lhe foi dada pela Decisão 2000/556/CE da Comissão (JO L 235 de 19.9.2000, p. 27).
+> ([^8^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0008)) Directiva 82/894/CEE do Conselho, de 21 de Dezembro de 1982, relativa à notificação de doenças dos animais na Comunidade (JO L 378 de 31.12.1982, p. 58). Directiva com a última redacção que lhe foi dada pela Decisão 2000/556/CE da Comissão (JO L 235 de 19.9.2000, p. 27).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0009)) OJ L 300, 14.11.2009, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0009)) OJ L 300, 14.11.2009, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0010)) JO L 54 de 26.2.2011, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0010)) JO L 54 de 26.2.2011, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0011)) JO L 31 de 1.2.2002, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0011)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0012)) JO L 229 de 1.9.2009, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0012)) JO L 229 de 1.9.2009, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0013)) JO L 328 de 24.11.2006, p. 14.
+> ([^13^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0013)) JO L 328 de 24.11.2006, p. 14.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0014)) http://vla.defra.gov.uk/science/docs/sci_tse_rl_handbookv4jan10.pdf
+> ([^14^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0014)) http://vla.defra.gov.uk/science/docs/sci_tse_rl_handbookv4jan10.pdf
 
-> ([^15^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0015)) JO L 349 de 24.12.2002, p. 105.
+> ([^15^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0015)) JO L 349 de 24.12.2002, p. 105.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0016)) http://vla.defra.gov.uk/science/docs/sci_tse_rl_2blot.pdf
+> ([^16^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0016)) http://vla.defra.gov.uk/science/docs/sci_tse_rl_2blot.pdf
 
-> ([^17^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0017)) JO L 5 de 9.1.2004, p. 8.
+> ([^17^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0017)) JO L 5 de 9.1.2004, p. 8.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0018)) A prevalência de delineamento é usada para determinar a dimensão de um inquérito com testes em termos de pontuação-objectivo. Se a prevalência real for superior à prevalência de delineamento seleccionada, a probabilidade de detectar a doença com o estudo é muito elevada.
+> ([^18^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0018)) A prevalência de delineamento é usada para determinar a dimensão de um inquérito com testes em termos de pontuação-objectivo. Se a prevalência real for superior à prevalência de delineamento seleccionada, a probabilidade de detectar a doença com o estudo é muito elevada.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0023)) JO L 139 de 30.4.2004, p. 55.
+> ([^19^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0023)) JO L 139 de 30.4.2004, p. 55.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0024)) JO L 139 de 30.4.2004, p. 206.
+> ([^20^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0024)) JO L 139 de 30.4.2004, p. 206.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0025)) JO L 99 de 20.4.1996, p. 14.
+> ([^21^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0025)) JO L 99 de 20.4.1996, p. 14.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0026)) JO L 204 de 11.8.2000, p. 1.
+> ([^22^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0026)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0029)) JO L 54 de 26.2.2009, p. 1.
+> ([^23^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0029)) JO L 54 de 26.2.2009, p. 1.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0030)) Regulamento (CE) n.º 136/2004 da Comissão, de 22 de janeiro de 2004, que define os procedimentos de controlo veterinário nos postos de inspeção fronteiriços da Comunidade a aplicar a produtos importados de países terceiros (JO L 21 de 28.1.2004, p. 11).
+> ([^24^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0030)) Decisão 2009/821/CE da Comissão, de 28 de setembro de 2009, que estabelece uma lista de postos de inspeção fronteiriços aprovados, prevê certas regras aplicáveis às inspeções efetuadas pelos peritos veterinários da Comissão e determina as unidades veterinárias no sistema Traces (JO L 296 de 12.11.2009, p. 1).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0031)) JO L 300 de 14.11.2009, p. 1.
+> ([^25^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0031)) Decisão 2004/292/CE da Comissão, de 30 de março de 2004, relativa à aplicação do sistema Traces e que altera a Decisão 92/486/CEE (JO L 94 de 31.3.2004, p. 63).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0032)) Regulamento Delegado (UE) n.º 807/2014 da Comissão, de 11 de março de 2014, que complementa o Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), e que estabelece disposições transitórias (JO L 227 de 31.7.2014, p. 1).
+> ([^26^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0032)) Regulamento (CE) n.º 136/2004 da Comissão, de 22 de janeiro de 2004, que define os procedimentos de controlo veterinário nos postos de inspeção fronteiriços da Comunidade a aplicar a produtos importados de países terceiros (JO L 21 de 28.1.2004, p. 11).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0033)) Diretiva 89/361/CEE do Conselho, de 30 de maio de 1989, relativa aos animais reprodutores de raça pura das espécies ovina e caprina (JO L 153 de 6.6.1989, p. 30).
+> ([^27^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0033)) JO L 300 de 14.11.2009, p. 1.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#src.E0034)) Diretiva 92/65/CEE do Conselho, de 13 de julho de 1992, que define as condições de polícia sanitária que regem o comércio e as importações na Comunidade de animais, sémenes, óvulos e embriões não sujeitos, no que se refere às condições de polícia sanitária, às regulamentações comunitárias específicas referidas na secção I do anexo A da Diretiva 90/425/CEE (JO L 268 de 14.9.1992, p. 54)
+> ([^28^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0034)) Regulamento Delegado (UE) n.º 807/2014 da Comissão, de 11 de março de 2014, que complementa o Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), e que estabelece disposições transitórias (JO L 227 de 31.7.2014, p. 1).
+
+> ([^29^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0035)) Diretiva 89/361/CEE do Conselho, de 30 de maio de 1989, relativa aos animais reprodutores de raça pura das espécies ovina e caprina (JO L 153 de 6.6.1989, p. 30).
+
+> ([^30^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0036)) Diretiva 92/65/CEE do Conselho, de 13 de julho de 1992, que define as condições de polícia sanitária que regem o comércio e as importações na Comunidade de animais, sémenes, óvulos e embriões não sujeitos, no que se refere às condições de polícia sanitária, às regulamentações comunitárias específicas referidas na secção I do anexo A da Diretiva 90/425/CEE (JO L 268 de 14.9.1992, p. 54)
+
+> ([^31^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#src.E0037)) Decisão 2007/453/CE da Comissão, de 29 de junho de 2007, que estabelece o estatuto em matéria de EEB de Estados-Membros, países terceiros e suas regiões, em função do respetivo risco de EEB (JO L 172 de 30.6.2007, p. 84).

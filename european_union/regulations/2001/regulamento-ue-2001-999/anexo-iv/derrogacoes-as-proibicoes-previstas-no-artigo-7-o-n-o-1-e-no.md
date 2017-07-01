@@ -28,7 +28,11 @@ iii) fosfato dicálcico e fosfato tricálcico de origem animal e alimentos compo
 
 iv) produtos derivados do sangue provenientes de não ruminantes e alimentos compostos para animais que contenham esses produtos, produzidos, colocados no mercado e utilizados em conformidade com as condições gerais estabelecidas no capítulo III e com as condições específicas estabelecidas no capítulo IV, secção C;
 
-c) animais de aquicultura com proteínas animais transformadas, com exceção da farinha de peixe, provenientes de não ruminantes e alimentos compostos para animais que contenham essas proteínas animais transformadas, produzidas, colocadas no mercado e utilizadas em conformidade com as condições gerais estabelecidas no capítulo III e com as condições específicas estabelecidas no capítulo IV, secção D;
+c) animais de aquicultura com as seguintes matérias-primas para a alimentação animal e alimentos compostos para animais:
+
+i) proteínas animais transformadas provenientes de não ruminantes, com exceção da farinha de peixe e das proteínas animais transformadas provenientes de insetos de criação, e alimentos compostos para animais que contenham essas proteínas animais transformadas, produzidos, colocados no mercado e utilizados em conformidade com as condições gerais estabelecidas no capítulo III e com as condições específicas estabelecidas no capítulo IV, secção D;
+
+ii) proteínas animais transformadas provenientes de insetos de criação e alimentos compostos para animais que contenham essas proteínas animais transformadas, produzidos, colocados no mercado e utilizados em conformidade com as condições gerais estabelecidas no capítulo III e com as condições específicas estabelecidas no capítulo IV, secção F;
 
 d) ruminantes não desmamados com substitutos do leite que contenham farinha de peixe, produzidos, colocados no mercado e utilizados de acordo com as condições específicas estabelecidas no capítulo IV, secção E;
 

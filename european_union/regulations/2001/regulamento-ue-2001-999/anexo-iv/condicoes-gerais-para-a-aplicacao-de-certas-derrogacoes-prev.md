@@ -30,25 +30,23 @@ a) Os alimentos compostos para ruminantes devem ser fabricados e mantidos, duran
 
 b) Os registos detalhados das compras e das utilizações dos produtos enumerados no ponto 1 e das vendas de alimentos compostos para animais que contenham esses produtos devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos;
 
-c) Há que efetuar regularmente a colheita e análise de amostras dos alimentos compostos para ruminantes a fim de comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecido no anexo VI do Regulamento (CE) n.º 152/2009 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/c28e4203-4e48-4056-8aa4-f8b99a0087a2.0015.02/DOC_1#E0029)); a frequência da colheita e análise de amostras é determinada com base numa avaliação dos riscos levada a cabo pelo operador no âmbito dos seus procedimentos com base nos princípios de análise de riscos e pontos de controlo críticos (princípios HACCP – *Hazard Analysis and Critical Control Points*); os resultados dessa colheita e análise de amostras devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos.
+c) Há que efetuar regularmente a colheita e análise de amostras dos alimentos compostos para ruminantes a fim de comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecido no anexo VI do Regulamento (CE) n.º 152/2009 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/838f69a3-c2eb-4a01-aec9-4b3a933a8c91.0015.02/DOC_1#E0029)); a frequência da colheita e análise de amostras é determinada com base numa avaliação dos riscos levada a cabo pelo operador no âmbito dos seus procedimentos com base nos princípios de análise de riscos e pontos de controlo críticos (princípios HACCP – *Hazard Analysis and Critical Control Points*); os resultados dessa colheita e análise de amostras devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos.
 
 3. Em derrogação ao ponto 1, não é necessário atribuir uma autorização específica para a produção de alimentos completos a partir de alimentos compostos que contenham os produtos enumerados nesse ponto aos autoprodutores, desde que respeitem as seguintes condições:
 
-a) Estejam registados pela autoridade competente;
+a) Estejam registados pela autoridade competente como produzindo alimentos completos para animais a partir de alimentos compostos para animais que contenham os produtos enumerados no ponto 1;
 
 b) Mantenham unicamente animais não ruminantes;
 
-c) Produzam alimentos completos para animais para uso exclusivo na mesma exploração;
+c) Os alimentos compostos para animais que contenham farinha de peixe utilizados na produção do alimento completo contenham menos de 50 % de proteína bruta;
 
-d) Os alimentos compostos para animais que contenham farinha de peixe utilizados na produção do alimento completo contenham menos de 50 % de proteínas brutas;
+d) Os alimentos compostos que contenham fosfato dicálcico e fosfato tricálcico de origem animal utilizados na produção do alimento completo contenham menos de 10 % de fósforo total;
 
-e) Os alimentos compostos que contenham fosfato dicálcico e fosfato tricálcico de origem animal utilizados na produção do alimento completo contenham menos de 10 % de fósforo total,
-
-f) Os alimentos compostos para animais que contenham produtos derivados do sangue provenientes de não ruminantes utilizados na produção do alimento completo contenham menos de 50 % de proteína total.
+e) Os alimentos compostos para animais que contenham produtos derivados do sangue provenientes de não ruminantes utilizados na produção do alimento completo contenham menos de 50 % de proteína bruta.
 
 Antes da sua introdução em livre prática na União, os importadores devem assegurar que cada remessa das seguintes matérias-primas para a alimentação animal e de alimentos compostos para animais destinados a ser utilizados na alimentação de animais de criação não ruminantes – com exceção dos animais destinados à produção de peles com pelo, em conformidade com o capítulo II do presente anexo – é analisada em conformidade com os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo de alimentos para animais estabelecido no anexo VI do Regulamento (CE) n.º 152/2009, a fim de comprovar a ausência de constituintes de origem animal não autorizados:
 
-a) Proteínas animais transformadas, incluindo farinha de peixe, provenientes de não ruminantes;
+a) Proteínas animais transformadas provenientes de não ruminantes, incluindo farinha de peixe e proteínas animais transformadas provenientes de insetos de criação;
 
 b) Produtos derivados do sangue provenientes de não ruminantes;
 
@@ -56,7 +54,7 @@ c) Alimentos compostos para animais que contenham as matérias-primas para alime
 
 1. A utilização e a armazenagem dos alimentos para animais a seguir indicados são proibidas em explorações que mantenham espécies de animais de criação às quais esses alimentos não sejam destinados:
 
-a) Proteínas animais transformadas, incluindo farinha de peixe, provenientes de não ruminantes;
+a) Proteínas animais transformadas provenientes de não ruminantes, incluindo farinha de peixe e proteínas animais transformadas provenientes de insetos de criação;
 
 b) Fosfato dicálcico e fosfato tricálcico de origem animal;
 
