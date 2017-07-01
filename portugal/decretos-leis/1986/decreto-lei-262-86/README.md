@@ -50,3 +50,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-06-07 | Decreto-Lei n.º 98/2015 |
 | 2016-01-01 | Lei n.º 148/2015 |
 | 2017-05-04 | Lei n.º 15/2017 |
+| 2017-07-01 | Decreto-Lei n.º 79/2017 |
