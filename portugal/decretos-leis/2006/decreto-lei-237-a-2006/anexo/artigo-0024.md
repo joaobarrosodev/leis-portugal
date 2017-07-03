@@ -6,6 +6,8 @@ a) Sejam maiores ou emancipados à face da lei portuguesa;
 
 b) Não tenham sido condenados, com trânsito em julgado da sentença, pela prática de crime punível com pena de prisão de máximo igual ou superior a três anos, segundo a lei portuguesa.
 
+c) Não constituam perigo ou ameaça para a segurança ou a defesa nacional, pelo seu envolvimento em atividades relacionadas com a prática do terrorismo, nos termos da respetiva lei.
+
 2 - O requerimento é instruído com os seguintes documentos, sem prejuízo da dispensa da sua apresentação pelo interessado nos termos do artigo 37.º:
 
 a) Certidão do registo de nascimento;
@@ -17,3 +19,5 @@ b) Certificados do registo criminal emitidos pelos serviços competentes portugu
 4 - A prova de ser havido como descendente de portugueses ou de ser membro de comunidades de ascendência portuguesa é feita mediante certidões dos correspondentes registos de nascimento e, na sua falta, pode ser feita por outros meios que o Ministro da Justiça considere adequados.
 
 5 - As circunstâncias relacionadas com o facto de o requerente ter prestado ou ser chamado a prestar serviços relevantes ao Estado Português ou à comunidade nacional são provadas por documento emitido pelo departamento competente, em função da natureza daqueles serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2017-107541407), em vigor a partir de 2017-07-03

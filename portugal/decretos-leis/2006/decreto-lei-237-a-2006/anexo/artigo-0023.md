@@ -8,6 +8,8 @@ b) Conheçam suficientemente a língua portuguesa, nos termos do disposto no art
 
 c) Não tenham sido condenados, com trânsito em julgado da sentença, pela prática de crime punível com pena de prisão de máximo igual ou superior a três anos, segundo a lei portuguesa.
 
+d) Não constituam perigo ou ameaça para a segurança ou a defesa nacional, pelo seu envolvimento em atividades relacionadas com a prática do terrorismo, nos termos da respetiva lei.
+
 2 - O requerimento é instruído com os seguintes documentos, sem prejuízo da dispensa da sua apresentação pelo interessado nos termos do artigo 37.º:
 
 a) Certidão do registo de nascimento;
@@ -17,3 +19,5 @@ b) Documento comprovativo de que conhece suficientemente a língua portuguesa, n
 c) Certificados do registo criminal emitidos pelos serviços competentes portugueses, do país da nacionalidade, bem como dos países onde tenha tido residência;
 
 d) Documentos comprovativos de que, nos 10 anos imediatamente anteriores ao pedido, permaneceu habitualmente no território português, designadamente documentos que comprovem os descontos efectuados para a segurança social e para a administração fiscal, a frequência escolar, as condições de alojamento ou documento de viagem válido e reconhecido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2017-107541407), em vigor a partir de 2017-07-03

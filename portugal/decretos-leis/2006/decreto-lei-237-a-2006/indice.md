@@ -46,6 +46,8 @@
 
 [Artigo 10.º — Atribuição da nacionalidade por efeito da vontade a nascidos no território português](anexo/artigo-0010.md)
 
+[Artigo 10.º-A — Atribuição da nacionalidade por efeito da vontade a netos de nacional português](anexo/artigo-0010-a.md)
+
 [Artigo 11.º — Composição do nome](anexo/artigo-0011.md)
 
 #### Secção II — Aquisição da nacionalidade
@@ -198,4 +200,4 @@
 
 [Artigo 69.º — Alteração de nacionalidade por efeito da lei anterior](anexo/artigo-0069.md)
 
-[Artigo 70.º — Eliminação da menção da nacionalidade estrangeira dos progenitores](anexo/artigo-0070.md)
+[Artigo 70.º — Eliminação da menção da nacionalidade estrangeira dos progenitores ou sua omissão no registo de nascimento](anexo/artigo-0070.md)

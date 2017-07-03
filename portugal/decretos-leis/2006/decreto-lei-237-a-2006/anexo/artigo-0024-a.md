@@ -6,6 +6,8 @@ a) Sejam maiores ou emancipados à face da lei portuguesa;
 
 b) Não tenham sido condenados, com trânsito em julgado da sentença, pela prática de crime punível com pena de prisão de máximo igual ou superior a três anos, segundo a lei portuguesa.
 
+c) Não constituam perigo ou ameaça para a segurança ou a defesa nacional, pelo seu envolvimento em atividades relacionadas com a prática do terrorismo, nos termos da respetiva lei.
+
 2 - No requerimento a apresentar pelo interessado são indicadas e demonstradas as circunstâncias que determinam a tradição de pertença a uma comunidade sefardita de origem portuguesa, designadamente, apelidos de família, idioma familiar, descendência direta ou relação familiar na linha colateral de progenitor comum a partir da comunidade sefardita de origem portuguesa.
 
 3 - O requerimento é instruído com os seguintes documentos, sem prejuízo da dispensa da sua apresentação pelo interessado nos termos do artigo 37.º:
@@ -25,5 +27,7 @@ a) Documento autenticado, emitido pela comunidade judaica a que o requerente per
 b) Registos documentais autenticados, tais como registos de sinagogas e cemitérios judaicos, bem como títulos de residência, títulos de propriedade, testamentos e outros comprovativos da ligação familiar do requerente, por via de descendência direta ou relação familiar na linha colateral de progenitor comum a partir da comunidade sefardita de origem portuguesa.
 
 6 - Em caso de dúvida sobre a autenticidade do conteúdo dos documentos emitidos no estrangeiro, o membro do Governo responsável pela área da justiça pode solicitar, à comunidade judaica a que se refere a alínea c) do n.º 3, parecer sobre os meios de prova apresentados ao abrigo do disposto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2017-107541407), em vigor a partir de 2017-07-03
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 30-A/2015 - Diário da República n.º 41/2015, 2º Suplemento, Série I de 2015-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-a-2015-66619927), em vigor a partir de 2015-03-01

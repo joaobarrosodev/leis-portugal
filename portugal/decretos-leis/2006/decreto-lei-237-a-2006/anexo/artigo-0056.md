@@ -1,6 +1,6 @@
 ###### Artigo 56.º — Fundamento, legitimidade e prazo
 
-1 - O Ministério Público promove nos tribunais administrativos e fiscais a acção judicial para efeito de oposição à aquisição da nacionalidade, por efeito da vontade ou por adopção, no prazo de um ano a contar da data do facto de que depende a aquisição da nacionalidade.
+1 - O Ministério Público deduz nos tribunais administrativos a ação judicial para efeito de oposição à aquisição da nacionalidade, por efeito da vontade ou por adoção, no prazo de um ano a contar da data do facto de que depende a aquisição da nacionalidade.
 
 2 - Constituem fundamento de oposição à aquisição da nacionalidade portuguesa, por efeito da vontade ou da adopção:
 
@@ -10,4 +10,22 @@ b) A condenação, com trânsito em julgado da sentença, pela prática de crime
 
 c) O exercício de funções públicas sem carácter predominantemente técnico ou a prestação de serviço militar não obrigatório a Estado estrangeiro.
 
-> Nota: [Acórdão do Tribunal Constitucional n.º 522/2025 - Diário da República n.º 140/2025, Série I de 2025-07-23](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/522-2025-925934039) Declara a ilegalidade, com força obrigatória geral, da norma constante do n.º 1, do presente artigo, na parte em que dispõe sobre o momento inicial da contagem do prazo da propositura da ação judicial para efeito de oposição à aquisição da nacionalidade por efeito da vontade, por violação do disposto no artigo 10.º da Lei n.º 37/81, de 3 de outubro (Lei da Nacionalidade), na redação dada pela Lei Orgânica n.º 2/2006, de 17 abril, com efeitos a partir de 15 de dezembro de 2006.
+d) A existência de perigo ou ameaça para a segurança ou a defesa nacional, pelo seu envolvimento em atividades relacionadas com a prática do terrorismo, nos termos da respetiva lei.
+
+3 - A Conservatória dos Registos Centrais deve presumir que existe ligação efetiva à comunidade nacional quando o declarante, menor ou incapaz, no momento do pedido resida legalmente no território português nos cinco anos imediatamente anteriores ao pedido, se encontre inscrito na administração tributária e no Serviço Nacional de Saúde ou nos serviços regionais de saúde e, sendo menor em idade escolar, comprove ainda a frequência escolar em estabelecimento de ensino no território nacional.
+
+4 - A Conservatória dos Registos Centrais deve presumir que existe ligação efetiva à comunidade nacional quando o declarante, maior, no momento do pedido preencha, designadamente, um dos seguintes requisitos:
+
+a) Seja natural e nacional de país de língua oficial portuguesa, casado ou vivendo em união de facto há, pelo menos, cinco anos, com nacional português originário;
+
+b) Seja natural e nacional de país de língua oficial portuguesa e existam filhos, portugueses de origem, do casamento ou da união de facto que fundamenta a declaração;
+
+c) Conheça suficientemente a língua portuguesa, desde que esteja casado ou viva em união de facto com português originário há, pelo menos, cinco anos;
+
+d) Resida legalmente no território português nos três anos imediatamente anteriores ao pedido, se encontre inscrito na administração tributária e no Serviço Nacional de Saúde ou nos serviços regionais de saúde, e comprove frequência escolar em estabelecimento de ensino no território nacional ou demonstre conhecimento da língua portuguesa;
+
+e) Resida legalmente no território português nos cinco anos imediatamente anteriores ao pedido, se encontre inscrito na administração tributária e no Serviço Nacional de Saúde ou nos serviços regionais de saúde.
+
+5 - A residência legal no território português e o conhecimento da língua portuguesa são comprovados nos termos do artigo 25.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2017-107541407), em vigor a partir de 2017-07-03

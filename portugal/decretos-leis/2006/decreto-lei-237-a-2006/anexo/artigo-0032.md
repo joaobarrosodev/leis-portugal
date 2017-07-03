@@ -8,7 +8,7 @@
 
 a) Quando não constem do impresso de modelo aprovado para esse efeito, ou sejam omitidas menções ou formalidades nele previstas;
 
-b) Quando não sejam acompanhadas dos documentos necessários para comprovar os factos que constituem o fundamento do pedido, sem prejuízo do disposto nos n.os 4 a 7 do artigo 37.º;
+b) Quando não sejam acompanhadas dos documentos necessários para comprovar os factos que constituem o fundamento do pedido, sem prejuízo do disposto nos n.os 4 a 8 do artigo 37.º;
 
 c) Quando não sejam apresentados os documentos previstos no n.º 3 do artigo 57.º, sendo caso disso.
 
@@ -17,3 +17,5 @@ c) Quando não sejam apresentados os documentos previstos no n.º 3 do artigo 57
 5 - Em caso de indeferimento liminar, as declarações não produzem efeitos, sendo proferida decisão fundamentada por conservador ou por oficial dos registos.
 
 6 - Sendo o indeferimento objecto de recurso hierárquico ou de reacção contenciosa, o prazo para a dedução de oposição à aquisição da nacionalidade só começa a contar a partir da data da decisão do referido recurso ou do trânsito em julgado da sentença que se tiver pronunciado sobre esse acto de indeferimento, considerando-o inválido ou inexistente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2017-107541407), em vigor a partir de 2017-07-03

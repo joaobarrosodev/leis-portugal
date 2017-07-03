@@ -17,3 +17,5 @@ b) Certidões dos registos de nascimento do ascendente do segundo grau da linha 
 c) Documento comprovativo de que conhece suficientemente a língua portuguesa, nos termos do disposto no artigo 25.º;
 
 d) Certificados do registo criminal emitidos pelos serviços competentes portugueses, do país da naturalidade e da nacionalidade, bem como dos países onde tenha tido e tenha residência.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 71/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2017-107541407), em vigor a partir de 2017-07-03

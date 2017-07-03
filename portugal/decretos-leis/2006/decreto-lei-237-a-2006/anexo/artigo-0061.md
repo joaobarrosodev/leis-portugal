@@ -1,5 +1,7 @@
 ###### Artigo 61.º — Legitimidade e prazo
 
-1 - Têm legitimidade para reagir contenciosamente contra os actos e omissões praticadas no âmbito dos procedimentos de atribuição, aquisição ou perda da nacionalidade, sem sujeição a prazo, quem alegue ser titular de um interesse directo e pessoal e o Ministério Público, excepto no que respeita à reacção contenciosa contra o indeferimento liminar.
+1 - Tem legitimidade para reagir contenciosamente contra os atos e omissões praticadas no âmbito dos procedimentos de atribuição, aquisição ou perda da nacionalidade, no prazo de um ano, quem alegue ser titular de um interesse direto e pessoal e o Ministério Público, exceto no que respeita à reação contenciosa contra o indeferimento liminar.
 
 2 - O indeferimento liminar pode ser objecto de reacção contenciosa para os tribunais administrativos e fiscais, nos termos do Código de Processo nos Tribunais Administrativos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2017-107541407), em vigor a partir de 2017-07-03
