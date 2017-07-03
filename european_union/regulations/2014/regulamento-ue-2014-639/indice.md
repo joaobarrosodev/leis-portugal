@@ -30,7 +30,7 @@
 
 [Artigo 8.º — Coeficiente de redução em conformidade com o artigo 32.º, n.º 5, do Regulamento (UE) n.º 1307/2013](artigo-0008.md)
 
-[Artigo 9.º — Produção de cânhamo](artigo-0009.md)
+[Artigo 9.º — Cânhamo](artigo-0009.md)
 
 ## SECÇÃO 3
 
@@ -258,62 +258,70 @@
 
 ## «ANEXO X
 
-[Fatores de conversão e de ponderação a que se refere o artigo 46.º, n.º 3 (^28^)](anexo-ii/fatores-de-conversao-e-de-ponderacao-a-que-se-refere-o-artig.md)
+[Fatores de conversão e de ponderação a que se refere o artigo 46.º, n.º 3 (^1^)](anexo-ii/fatores-de-conversao-e-de-ponderacao-a-que-se-refere-o-artig.md)
+
+## ANEXO III
+
+### Método da União para a determinação quantitativa do Δ9-tetra-hidrocanabinol das variedades de cânhamo
+
+[1. Âmbito de aplicação](anexo-iii/1-ambito-de-aplicacao.md)
+
+[1.1. Procedimento A](anexo-iii/1-1-procedimento-a.md)
+
+[1.2. Procedimento B](anexo-iii/1-2-procedimento-b.md)
+
+### 2. Amostragem
+
+[2.1. Amostras](anexo-iii/2-1-amostras.md)
+
+[2.2. Dimensão da amostra](anexo-iii/2-2-dimensao-da-amostra.md)
+
+[2.3. Secagem e armazenagem das amostras](anexo-iii/2-3-secagem-e-armazenagem-das-amostras.md)
+
+### 3. Determinação do teor de THC
+
+[3.1. Preparação da amostra para análise](anexo-iii/3-1-preparacao-da-amostra-para-analise.md)
+
+[3.2. Reagentes e solução de extração](anexo-iii/3-2-reagentes-e-solucao-de-extracao.md)
+
+[3.3. Extração do THC](anexo-iii/3-3-extracao-do-thc.md)
+
+### 3.4. Cromatografia em fase gasosa
+
+[a) Equipamento](anexo-iii/a-equipamento.md)
+
+[b) Gama de calibração](anexo-iii/b-gama-de-calibracao.md)
+
+[c) Condições de ensaio](anexo-iii/c-condicoes-de-ensaio.md)
+
+[4. Resultados](anexo-iii/4-resultados.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0001)) JO L 347 de 20.12.2013, p. 608.
+> ([^1^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0001)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 73/2009 do Conselho, de 19 de janeiro de 2009, que estabelece regras comuns para os regimes de apoio direto aos agricultores no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores, que altera os Regulamentos (CE) n.º 1290/2005, (CE) n.º 247/2006 e (CE) n.º 378/2007 e revoga o Regulamento (CE) n.º 1782/2003 (JO L 30 de 31.1.2009, p. 16).
+> ([^2^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0002)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1120/2009 da Comissão, de 29 de outubro de 2009, que estabelece normas de execução do regime de pagamento único previsto no título III do Regulamento (CE) n.º 73/2009 do Conselho que estabelece regras comuns para os regimes de apoio direto aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores (JO L 316 de 2.12.2009, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0003)) Diretiva 2002/53/CE do Conselho, de 13 de junho de 2002, que diz respeito ao catálogo comum das variedades das espécies de plantas agrícolas (JO L 193 de 20.7.2002, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1121/2009 da Comissão, de 29 de outubro de 2009, que estabelece normas de execução do Regulamento (CE) n.º 73/2009 do Conselho no que respeita aos regimes de apoio aos agricultores previstos nos seus títulos IV e V (JO L 316 de 2.12.2009, p. 27).
+> ([^4^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0004)) Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002, relativa à comercialização de sementes de plantas oleaginosas e de fibras (JO L 193 de 20.7.2002, p. 74).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0005)) Regulamento (UE) n.º 1306/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao financiamento, à gestão e ao acompanhamento da Política Agrícola Comum e que revoga os Regulamentos (CEE) n.º 352/78, (CE) n.º 165/94, (CE) n.º 2799/98, (CE) n.º 814/2000, (CE) n.º 1290/2005 e (CE) n.º 485/2008 do Conselho (JO L 347 de 20.12.2013, p. 549).
+> ([^5^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0005)) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu (JO L 228 de 1.9.2009, p. 3).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0006)) Cf. acórdão do Tribunal de 25 de novembro de 1986 nos processos apensos 201/85 e 202/85, *Klensch*, [1986] Coletânea 3477, ponto 10.
+> ([^6^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0006)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0007)) JO L 336 de 23.12.1994, p. 22.
+> ([^7^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0007)) Diretiva 2004/35/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa à responsabilidade ambiental em termos de prevenção e reparação de danos ambientais (JO L 143 de 30.4.2004, p. 56).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0008)) Regulamento Delegado (UE) n.º 640/2014 da Comissão, de 11 de março de 2014, que completa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito ao sistema integrado de gestão e de controlo e às condições para a recusa ou retirada de pagamentos e às sanções administrativas aplicáveis aos pagamentos diretos, ao apoio ao desenvolvimento rural e à condicionalidade (ver página 48 do presente Jornal Oficial).
+> ([^8^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0008)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0009)) Cf. acórdão do Tribunal de 14 de outubro de 2010 no processo C-61/09 *Landkreis Bad Dürkheim* [2010] Coletânea I-09763, ponto 50 e seg.
+> ([^9^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0009)) Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) (JO L 277 de 21.10.2005, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0010)) Regulamento (CE) n.º 1122/2009 da Comissão, de 30 de novembro de 2009, que estabelece regras de execução do Regulamento (CE) n.º 73/2009 do Conselho no que respeita à condicionalidade, à modulação e ao sistema integrado de gestão e de controlo, no âmbito dos regimes de apoio direto aos agricultores previstos no referido regulamento, bem como regras de execução do Regulamento (CE) n.º 1234/2007 do Conselho no que respeita à condicionalidade no âmbito do regime de apoio previsto para o setor vitivinícola (JO L 316 de 2.12.2009, p. 65).
+> ([^10^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0010)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0011)) Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e que revoga o Regulamento (CE) n.º 1698/2005 do Conselho (JO L 347 de 20.12.2013, p. 487).
+> ([^11^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0011)) Regulamento (CE) n.º 21/2004 do Conselho, de 17 de dezembro de 2003, que estabelece um sistema de identificação e registo de ovinos e caprinos e que altera o Regulamento (CE) n.º 1782/2003 e as Diretivas 92/102/CE e 64/432/CEE (JO L 5 de 9.1.2004, p. 8).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0012)) Diretiva 91/676/CEE do Conselho, de 12 de dezembro de 1991, relativa à proteção das águas contra a poluição causada por nitratos de origem agrícola (JO L 375 de 31.12.1991, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0012)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001, (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0013)) Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2000, que estabelece um quadro de ação comunitária no domínio da política da água (JO L 327 de 22.12.2000, p. 1).
+> ([^*1^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0013)) Os fatores de conversão e de ponderação são também aplicáveis aos elementos incluídos nas práticas equivalentes enumeradas no anexo IX, secção III, que são os mesmos que os elementos enumerados no presente anexo e especificados no artigo 45.º do Regulamento Delegado (UE) n.º 639/2014 da Comissão, de 11 de março de 2014, que completa o Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que altera o anexo X do mesmo regulamento (JO L 181 de 20.6.2014, p. 1).»
 
-> ([^14^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0014)) Infraestrutura Verde — Valorizar o Capital Natural da Europa. COM(2013) 249 final de 6.5.2013.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0015)) Cf. acórdão do Tribunal de 25 de outubro de 2012 no processo C-592/11, *Anssi Ketelä*, ainda não publicado na Coletânea da Jurisprudência do Tribunal, ponto 56.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0016)) JO L 147 de 18.6.1993, p. 26.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0017)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
-
-> ([^18^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0018)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7).
-
-> ([^19^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0019)) Diretiva 2002/53/CE do Conselho, de 13 de junho de 2002, que diz respeito ao catálogo comum das variedades das espécies de plantas agrícolas (JO L 193 de 20.7.2002, p. 1).
-
-> ([^20^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0020)) Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002, relativa à comercialização de sementes de plantas oleaginosas e de fibras (JO L 193 de 20.7.2002, p. 74).
-
-> ([^21^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0021)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
-
-> ([^22^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0022)) Diretiva 2004/35/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa à responsabilidade ambiental em termos de prevenção e reparação de danos ambientais (JO L 143 de 30.4.2004, p. 56).
-
-> ([^23^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0023)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
-
-> ([^24^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0024)) Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) (JO L 277 de 21.10.2005, p. 1).
-
-> ([^25^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0025)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
-
-> ([^26^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0026)) Regulamento (CE) n.º 21/2004 do Conselho, de 17 de dezembro de 2003, que estabelece um sistema de identificação e registo de ovinos e caprinos e que altera o Regulamento (CE) n.º 1782/2003 e as Diretivas 92/102/CE e 64/432/CEE (JO L 5 de 9.1.2004, p. 8).
-
-> ([^27^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0027)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001, (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
-
-> ([^28^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#src.E0028)) Os fatores de conversão e de ponderação são também aplicáveis aos elementos incluídos nas práticas equivalentes enumeradas no anexo IX, secção III, que são os mesmos que os elementos enumerados no presente anexo e especificados no artigo 45.º do Regulamento Delegado (UE) n.º 639/2014 da Comissão, de 11 de março de 2014, que completa o Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que altera o anexo X do mesmo regulamento (JO L 181 de 20.6.2014, p. 1).»
+> ([^13^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#src.E0014)) Regulamento de Execução (UE) n.º 809/2014 da Comissão, de 17 de julho de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito ao sistema integrado de gestão e de controlo, às medidas de desenvolvimento rural e à condicionalidade (JO L 227 de 31.7.2014, p. 69).

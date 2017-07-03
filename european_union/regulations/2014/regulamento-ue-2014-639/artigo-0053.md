@@ -4,7 +4,11 @@
 
 2. Compete aos Estados-Membros fixar, a nível regional ou setorial, as superfícies, os rendimentos e o número de animais referidos no artigo 52.º, n.º 6, do Regulamento (UE) n.º 1307/2013. Estes parâmetros devem refletir os rendimentos, superfícies cultivadas ou número de animais máximos que foram atingidos na região ou setor visado em, pelo menos, um dos cinco anos que antecederam o ano da decisão a que se refere o artigo 53.º, n.º 1, do Regulamento (UE) n.º 1307/2013.
 
-O pagamento anual deve ser expresso em montante do apoio por unidade. O pagamento deve resultar da razão entre o montante fixado para financiamento da medida, notificado nos termos do anexo I, ponto 3, alínea i), do presente regulamento e a superfície ou o número de animais elegível para o apoio no ano em causa ou a superfície ou o número de animais fixados nos termos do presente número, primeiro parágrafo.
+O pagamento anual deve ser expresso em montante do apoio por unidade. Pode ser um dos seguintes montantes ou, se a superfície ou o número de animais elegível para o apoio não exceder a superfície ou o número de animais fixados, a que se refere o primeiro parágrafo do presente número, um montante no intervalo entre os mesmos:
+
+a) a razão entre o montante fixado para financiamento da medida, notificado nos termos do anexo I, ponto 3, alínea i), do presente regulamento, e a superfície ou o número de animais elegível para o apoio no ano em causa;
+
+b) a razão entre o montante fixado para financiamento da medida, notificado nos termos do anexo I, ponto 3, alínea i), do presente regulamento, e a superfície ou o número de animais fixado, a que se refere o primeiro parágrafo do presente número.
 
 Sem prejuízo do disposto no artigo 52.º, n.º 5, do Regulamento (UE) n.º 1307/2013, em relação ao montante de apoio por unidade a que se refere o segundo parágrafo do presente número, os Estados-Membros podem decidir aplicar montantes por unidade modulados a certas categorias de agricultores, ou ao nível da exploração agrícola, a fim de terem em conta as economias de escala resultantes da dimensão das estruturas de produção no tipo específico de agricultura ou setor agrícola específico visado, ou, se a medida visar uma região ou todo um setor, na região ou no setor em causa. À notificação dessas decisões aplica-se, *mutatis mutandis*, o artigo 67.º, n.º 1, do presente regulamento.
 
@@ -14,7 +18,7 @@ Se a superfície máxima referida no primeiro parágrafo for excedida, os Estado
 
 A Comissão fixa o coeficiente de redução referido no segundo parágrafo por meio de atos de execução adotados sem aplicação do procedimento a que se refere o artigo 71.º, n.^os^ 2 ou 3, do Regulamento (UE) n.º 1307/2013.
 
-4. Se a medida de apoio associado disser respeito a bovinos e/ou ovinos e caprinos, os Estados-Membros devem estabelecer, como condição de elegibilidade para o apoio, a exigência de identificação e registo dos animais prevista no Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#E0025)) ou no Regulamento (CE) n.º 21/2004 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#E0026)), respetivamente.
+4. Se a medida de apoio associado disser respeito a bovinos e/ou ovinos e caprinos, os Estados-Membros devem estabelecer, como condição de elegibilidade para o apoio, a exigência de identificação e registo dos animais prevista no Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#E0010)) ou no Regulamento (CE) n.º 21/2004 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#E0011)), respetivamente.
 
 Todavia, sem prejuízo de outras condições de elegibilidade, um animal é também considerado elegível para apoio se a exigência de identificação e registo referida no primeiro parágrafo for satisfeita até uma data a fixar pelo Estado-Membro, mas não posterior:
 

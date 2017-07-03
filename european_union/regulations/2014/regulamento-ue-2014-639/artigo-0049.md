@@ -26,4 +26,6 @@ b) A referência à primeira apresentação do pedido ao abrigo do regime de pag
 
 c) Sem prejuízo do presente artigo, n.º 4, a referência a «instalação» no artigo 50.º, n.º 5, segundo período, do Regulamento (UE) n.º 1307/2013 deve ser entendida como referência à instalação pelos jovens agricultores que exercem controlo sobre a pessoa coletiva em conformidade com o presente artigo, n.º 1, primeiro parágrafo, alínea b).
 
+Os jovens agricultores que exerçam controlo efetivo e duradouro sobre a pessoa coletiva, na aceção do n.º 1, alínea b), primeiro parágrafo, do presente artigo, não podem, para efeitos do artigo 50.º, n.º 2, alínea b), do Regulamento (UE) n.º 1307/2013, ter mais de 40 anos em que a pessoa coletiva sob seu controlo apresente pela primeira vez um pedido ao abrigo do regime de pagamento de base ou do regime de pagamento único por superfície.
+
 4. Se vários jovens agricultores, na aceção do n.º 1, primeiro parágrafo, alínea b), tiverem passado a exercer controlo sobre a pessoa coletiva em momentos diferentes, considera-se que a primeira aquisição de controlo constitui o momento da «instalação» referida no artigo 50.º, n.º 5, segundo período, do Regulamento (UE) n.º 1307/2013.

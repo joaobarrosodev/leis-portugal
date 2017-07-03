@@ -1,4 +1,4 @@
-### Fatores de conversão e de ponderação a que se refere o artigo 46.º, n.º 3 ([^28^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#E0028))
+### Fatores de conversão e de ponderação a que se refere o artigo 46.º, n.º 3 ([^1^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#E0013))
 
 | Elementos | Fator de conversão (m/árvore em m^2^) | Fator de ponderação | Superfície de interesse ecológico (se forem aplicados ambos os fatores) |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -22,5 +22,3 @@
 | Superfícies florestadas referidas no artigo 32.º, n.º 2, alínea b), subalínea ii) (por m^2^) | n.a. | 1 | 1 m^2^ |  |  |
 | Superfícies com culturas secundárias ou coberto vegetal (por 1m^2^) | n.a. | 0,3 | 0,3 m^2^ |  |  |
 | Superfícies com culturas fixadoras de azoto (por 1m^2^) | n.a. | 0,3 | 0,3 m^2^ |  |  |
-
----

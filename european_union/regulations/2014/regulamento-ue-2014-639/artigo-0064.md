@@ -11,5 +11,3 @@ No caso de revisão da decisão referida no artigo 30.º, n.º 7, do Regulamento
 3. Sempre que um Estado-Membro decida utilizar a opção prevista no artigo 34.º, n.^os^ 3 e 4, do Regulamento (UE) n.º 1307/2013, deve notificar à Comissão a sua decisão até 31 de janeiro do primeiro ano de aplicação de tal decisão.
 
 4. Sempre que um Estado-Membro decida utilizar as opções previstas no artigo 39.º, n.º 1, segundo parágrafo, e no artigo 40.º, n.^os^ 2 e 5, do Regulamento (UE) n.º 1307/2013, deve notificar do facto a Comissão até 31 de julho do ano anterior ao primeiro ano de aplicação dessa decisão, dos pormenores dessas decisões, bem como da justificação e, se for caso disso, dos critérios objetivos com base nos quais essas decisões foram tomadas.
-
-5. Sempre que um Estado-Membro decida aplicar o regime de pagamento único por superfície em conformidade com o artigo 36.º, n.º 1, do Regulamento (UE) n.º 1307/2013, deve notificar do facto a Comissão até 1 de setembro de cada ano, em relação ao exercício em questão, do número total de hectares declarados pelos agricultores nos termos do artigo 36.º, n.º 2, do mesmo regulamento.

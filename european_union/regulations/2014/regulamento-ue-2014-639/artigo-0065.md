@@ -16,7 +16,7 @@ c) Até 15 de dezembro de cada ano, em relação ao exercício em causa:
 
 i) o número total de agricultores que têm de aplicar, pelo menos, uma obrigação de ecologização referida no artigo 43.º, n.^os^ 2 e 3, do Regulamento (UE) n.º 1307/2013 e o número total de hectares declarados por esses agricultores,
 
-ii) o número total de agricultores isentos de uma ou mais práticas de ecologização e o número de hectares declarados por esses agricultores, o número de agricultores isentos de todas as práticas por cumprirem os requisitos do Regulamento (CE) n.º 834/2007, o número de agricultores isentos da obrigação de diversificação das culturas e o número de agricultores isentos da obrigação relativa às superfícies de interesse ecológico, bem como o respetivo número de hectares declarados por esses agricultores. Esses números não incluem os agricultores que participam no regime para os pequenos agricultores,
+ii) o número total de agricultores isentos de uma ou mais práticas de ecologização e o número de hectares declarados por esses agricultores, o número de agricultores isentos de todas as práticas por cumprirem os requisitos do Regulamento (CE) n.º 834/2007, o número de agricultores participantes no regime para os pequenos agricultores, o número de agricultores isentos da obrigação de diversificação das culturas e o número de agricultores isentos da obrigação relativa às superfícies de interesse ecológico, bem como o respetivo número de hectares declarados por esses agricultores,
 
 iii) o número total de agricultores que aplicam medidas equivalentes, distinguindo entre os agricultores que aplicam a equivalência nos termos do artigo 43.º, n.º 3, alíneas a) ou b), do Regulamento (UE) n.º 1307/2013 e o respetivo número de hectares declarados por esses agricultores,
 
@@ -24,13 +24,15 @@ iv) o número total de agricultores sujeitos à diversificação das culturas, d
 
 v) o número total de agricultores tidos em conta para o cálculo da proporção da superfície de prados permanentes em relação à superfície agrícola total e o número total de hectares cobertos por prados permanentes declarados por esses agricultores,
 
-vi) o número total de agricultores que declararam prados permanentes ambientalmente sensíveis, o número total de hectares cobertos por prados permanentes ambientalmente sensíveis declarados por esses agricultores e o número total de hectares de prados permanentes ambientalmente sensíveis designados,
+vi) o número total de agricultores que declararam prados permanentes ambientalmente sensíveis, o número total de hectares cobertos por prados permanentes ambientalmente sensíveis declarados por esses agricultores, o número total de hectares de prados permanentes ambientalmente sensíveis designados e o número total de hectares de prados permanentes em zonas abrangidas pela Diretiva 92/43/CEE ou 2009/147/CE,
 
 vii) o número total de agricultores sujeitos à obrigação relativa às superfícies de interesse ecológico, o número total de hectares de terras aráveis declarados por esses agricultores e o número total de hectares declarados como superfície de interesse ecológico antes da aplicação dos fatores de ponderação, discriminados por tipos de superfície de interesse ecológico conforme constantes do artigo 46.º, n.º 2, primeiro parágrafo, do Regulamento (UE) n.º 1307/2013,
 
 viii) o número total de agricultores que aplicam a obrigação relativa às superfícies de interesse ecológico a nível regional ou coletivo e o número total de hectares de terras aráveis declarados por esses agricultores;
 
-d) Até 15 de dezembro de cada ano, a proporção de referência e a proporção anual das superfícies de prados permanentes em relação à superfície agrícola total, bem como as informações relativas às obrigações estabelecidas a nível da exploração em conformidade com o artigo 45.º, n.º 2, quinto parágrafo, do Regulamento (UE) n.º 1307/2013 e com o artigo 44.º do presente regulamento.
+d) Até 15 de dezembro de cada ano, a proporção de referência e a proporção anual das superfícies de prados permanentes em relação à superfície agrícola total, bem como as informações relativas às obrigações estabelecidas a nível da exploração em conformidade com o artigo 45.º, n.º 2, quinto parágrafo, do Regulamento (UE) n.º 1307/2013 e com o artigo 44.º do presente regulamento;
+
+e) Até 1 de agosto de cada ano, o período a ter em conta para o cálculo das partes das diferentes culturas em conformidade com o artigo 40.º, n.º 1, do presente regulamento, bem como o nível geográfico a que esse período é fixado.
 
 2. Na sua notificação a efetuar até 1 de agosto de 2014 em conformidade com o artigo 46.º, n.º 8, do Regulamento (UE) n.º 1307/2013, os Estados-Membros devem notificar à Comissão os seguintes elementos:
 

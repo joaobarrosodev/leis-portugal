@@ -1,6 +1,6 @@
 ###### Artigo 54.º — Coerência e cúmulo de apoio
 
-1. Para efeitos do artigo 52.º, n.º 8, do Regulamento (UE) n.º 1307/2013, as medidas previstas no Regulamento (UE) n.º 1305/2013 e no Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/1b24366b-72c2-44fd-888e-1bbfa37eba79.0015.02/DOC_1#E0027)) são consideradas «outras medidas e políticas da União».
+1. Para efeitos do artigo 52.º, n.º 8, do Regulamento (UE) n.º 1307/2013, as medidas previstas no Regulamento (UE) n.º 1305/2013 e no Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/54176f37-e3d3-4c4a-b848-dceaa33f8a6c.0015.02/DOC_1#E0012)) são consideradas «outras medidas e políticas da União».
 
 2. Os Estados-Membros devem assegurar a coerência entre:
 
