@@ -276,56 +276,16 @@
 
 ## ANEXO X
 
-[Fatores de conversão e de ponderação a que se refere o artigo 46.º, n.º 3 (^24^)](anexo-x/fatores-de-conversao-e-de-ponderacao-a-que-se-refere-o-artig.md)
+[Fatores de conversão e de ponderação a que se refere o artigo 46.º, n.º 3](anexo-x/fatores-de-conversao-e-de-ponderacao-a-que-se-refere-o-artig.md)
+
+[Fatores de conversão e de ponderação a que se refere o artigo 46.º, n.º 3, a aplicar aos elementos incluídos nas práticas equivalentes enumeradas no anexo IX, secção III](anexo-x/fatores-de-conversao-e-de-ponderacao-a-que-se-refere-o-artig-2.md)
 
 [ANEXO XI](anexo-xi/anexo.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0001)) Parecer de 8 de março de 2012 (ainda não publicado no Jornal Oficial)
+> ([^1^](http://publications.europa.eu/resource/cellar/e43100a6-d6c8-4637-b6ac-9a6859635ffa.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de Dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1601/96, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (Ver página 671 do presente Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0002)) JO C 191 de 29.6.2012, p. 116, e JO C 44 de 15.2.2013, p. 159.
+> ([^2^](http://publications.europa.eu/resource/cellar/e43100a6-d6c8-4637-b6ac-9a6859635ffa.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1122/2009 da Comissão, de 30 de novembro de 2009, que estabelece regras de execução do Regulamento (CE) n.º 73/2009 do Conselho no que respeita à condicionalidade, à modulação e ao sistema integrado de gestão e de controlo, no âmbito dos regimes de apoio direto aos agricultores previstos no referido regulamento, bem como regras de execução do Regulamento (CE) n.º 1234/2007 do Conselho no que respeita à condicionalidade no âmbito do regime de apoio previsto para o setor vitivínicola (JO L 316 de 2.12.2009, p. 65).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0003)) JO C 225 de 27.7.2012, p. 174.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0004)) Posição do Parlamento Europeu de 20 de novembro de 2013 (ainda não publicada no Jornal Oficial).
-
-> ([^5^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0005)) Regulamento (CE) n.º 73/2009 do Conselho, de 19 de janeiro de 2009, que estabelece regras comuns para os regimes de apoio direto aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores, que altera os Regulamentos (CE) n.º 1290/2005, (CE) n.º 247/2006 e (CE) n.º 378/2007 e revoga o Regulamento (CE) n.º 1782/2003 (JO L 30 de 31.1.2009, p. 16).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0006)) Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, de 17 de Dezembro de 2013, relativo ao financiamento, à gestão e à acompanhamento da Política Agrícola Comum e que revoga os Regulamentos (CEE) n.º 352/78, (CE) n.º 165/94, (CE) n.º 2799/98, (CE) n.º 814/2000, (CE) n.º 1290/2005 e (CE) n.º 485/2008 do Conselho (Ver página 549 do presente Jornal Oficial).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0007)) Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União e revoga o Regulamento (CE) n.º 247/2006 do Conselho (JO L 78 de 20.3.2013, p. 23).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0008)) Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio agrícola a favor das ilhas menores do mar Egeu e revoga o Regulamento (CE) n.º 1405/2006 do Conselho (JO L 78 de 20.3.2013, p. 41).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0009)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução da Comissão (JO L 55 de 28.2.2011, p. 13).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0010)) Regulamento (CE) n.º 1782/2003 do Conselho, de 29 de setembro de 2003, que estabelece regras comuns para os regimes de apoio direto no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores e altera os Regulamentos (CEE) n.º 2019/93, (CE) n.º 1452/2001, (CE) n.º 1453/2001, (CE) n.º 1454/2001, (CE) n.º 1868/94, (CE) n.º 1251/1999, (CE) n.º 1254/1999, (CE) n.º 1673/2000, (CEE) n.º 2358/71, e (CE) n.º 2529/2001 (JO L 270 de 21.10.2003, p. 1).
-
-> ([^11^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0011)) Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) (JO L 277 de 21.10.2005, p. 1).
-
-> ([^12^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0012)) Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, de 17 de Dezembro de 2013, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e que revoga o Regulamento (CE) n.º 1698/2005 do Conselho (Ver página 487 do presente Jornal Oficial).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0013)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0014)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7),
-
-> ([^15^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0015)) Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de outubro de 2000, que estabelece um quadro de ação comunitária no domínio da política da água (JO L 327 de 22.12.2000, p. 1).
-
-> ([^16^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0016)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
-
-> ([^17^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0017)) Regulamento (CE) n.º 637/2008 do Conselho, de 23 de junho de 2008, que altera o Regulamento (CE) n.º 1782/2003 e institui programas nacionais de reestruturação para o setor do algodão (JO L 178 de 5.7.2008, p. 1).
-
-> ([^18^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0018)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
-
-> ([^19^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0019)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
-
-> ([^20^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0020)) JO C 35 de 9.2.2012, p. 1.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0021)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de Dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1601/96, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (Ver página 671 do presente Jornal Oficial).
-
-> ([^22^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0022)) Regulamento (CE) n.º 1122/2009 da Comissão, de 30 de novembro de 2009, que estabelece regras de execução do Regulamento (CE) n.º 73/2009 do Conselho no que respeita à condicionalidade, à modulação e ao sistema integrado de gestão e de controlo, no âmbito dos regimes de apoio direto aos agricultores previstos no referido regulamento, bem como regras de execução do Regulamento (CE) n.º 1234/2007 do Conselho no que respeita à condicionalidade no âmbito do regime de apoio previsto para o setor vitivínicola (JO L 316 de 2.12.2009, p. 65).
-
-> ([^23^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0025)) Práticas sujeitas ao método de cálculo referido no artigo 43.º, n.º 12, alínea c)
-
-> ([^24^](http://publications.europa.eu/resource/cellar/0a015ddd-621f-4a1d-9484-ec2411fc30ce.0015.03/DOC_3#src.E0026)) Os fatores de conversão e de ponderação são também aplicáveis aos elementos incluídos nas práticas equivalentes enumeradas no anexo IX, secção III, que são os mesmos que os elementos enumerados no presente anexo e especificados no artigo 45.º do Regulamento Delegado (UE) n.º 639/2014 da Comissão, de 11 de março de 2014, que completa o Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que altera o anexo X do mesmo regulamento (JO L 181 de 20.6.2014, p. 1).
+> ([^*1^](http://publications.europa.eu/resource/cellar/e43100a6-d6c8-4637-b6ac-9a6859635ffa.0015.02/DOC_1#src.E0005)) Práticas sujeitas ao método de cálculo referido no artigo 43.º, n.º 12, alínea c)
