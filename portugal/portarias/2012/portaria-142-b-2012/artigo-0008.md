@@ -6,7 +6,7 @@
 
 3 - Os encargos resultantes do transporte para as sessões de diálise são da responsabilidade da Administração Regional de Saúde (ARS) da área de residência do utente, independentemente da entidade que prescreve o programa terapêutico.
 
-4 - Os encargos resultantes do transporte no âmbito do Sistema Integrado de Gestão de Inscritos para Cirurgia (SIGIC) são da responsabilidade do hospital onde o utente se inscreveu para cirurgia pela primeira vez.
+4 - [Revogado.]
 
 5 - Os encargos resultantes do transporte para consultas de pré-transplante são da responsabilidade da ARS da área de residência do utente.
 
@@ -23,6 +23,8 @@ b) Os encargos com o transporte não urgente de doentes transferidos para a equi
 c) Os encargos com o transporte decorrente de tratamentos programados prescritos pelo hospital.
 
 9 - Os encargos com o transporte referidos nos n.os 2 e 3 do artigo 11.º são suportados pelos serviços e estabelecimentos do SNS com serviços de urgência, que receberam o doente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 194/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/portaria/194-2017-107541410), em vigor a partir de 2017-07-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 83/2016 - Diário da República n.º 71/2016, Série I de 2016-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/83-2016-74115577), em vigor a partir de 2016-05-01
 
