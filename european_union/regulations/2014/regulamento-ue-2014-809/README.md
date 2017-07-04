@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-07-31 | Regulamento de Execução (UE) n. ° 809/2014 da Comissão, de 17 de julho de 2014 |
 | 2016-01-01 | REGULAMENTO DE EXECUÇÃO (UE) 2015/2333 |
 | 2016-08-22 | REGULAMENTO DE EXECUÇÃO (UE) 2016/1394 |
+| 2017-07-04 | REGULAMENTO DE EXECUÇÃO (UE) 2017/1172 |

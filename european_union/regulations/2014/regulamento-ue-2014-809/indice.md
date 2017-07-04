@@ -158,8 +158,6 @@
 
 [Artigo 44.º — Regras relativas aos resultados do controlos sobre superfícies de interesse ecológico regional ou coletivo](artigo-0044.md)
 
-[Artigo 45.º — Verificação do teor de tetra-hidrocanabinol do cânhamo](artigo-0045.md)
-
 ## TÍTULO IV
 
 ### MEDIDAS DE DESENVOLVIMENTO RURAL NÃO RELACIONADAS COM SUPERFÍCIES NEM COM ANIMAIS
@@ -278,70 +276,28 @@
 
 [Artigo 76.º — Entrada em vigor e aplicação](artigo-0076.md)
 
-## ANEXO
-
-### Método da União para a determinação quantitativa do Δ9-tetra-hidrocanabinol das variedades de cânhamo
-
-[1. Objeto e âmbito de aplicação](anexo/1-objeto-e-ambito-de-aplicacao.md)
-
-[1.1. Procedimento A](anexo/1-1-procedimento-a.md)
-
-[1.2. Procedimento B](anexo/1-2-procedimento-b.md)
-
-### 2. Amostragem
-
-[2.1. Amostras](anexo/2-1-amostras.md)
-
-[2.2. Dimensão da amostra](anexo/2-2-dimensao-da-amostra.md)
-
-[2.3. Secagem e armazenagem das amostras](anexo/2-3-secagem-e-armazenagem-das-amostras.md)
-
-### 3. Determinação do teor de THC
-
-[3.1. Preparação da amostra para análise](anexo/3-1-preparacao-da-amostra-para-analise.md)
-
-[3.2. Reagentes e solução de extração](anexo/3-2-reagentes-e-solucao-de-extracao.md)
-
-[3.3. Extração do Δ9-THC](anexo/3-3-extracao-do-9-thc.md)
-
-### 3.4. Cromatografia em fase gasosa
-
-[a) Equipamento](anexo/a-equipamento.md)
-
-[b) Gama de calibração](anexo/b-gama-de-calibracao.md)
-
-[c) Condições de ensaio](anexo/c-condicoes-de-ensaio.md)
-
-### d) Volume injetado: 1 μl
-
-[4. Resultados](anexo/4-resultados.md)
-
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0001)) Regulamento Delegado (UE) n.º 640/2014 da Comissão, de 11 de março de 2014, que completa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito ao sistema integrado de gestão e de controlo e às condições de recusa ou retirada de pagamentos, assim como às sanções administrativas aplicáveis aos pagamentos diretos, ao apoio ao desenvolvimento rural e à condicionalidade (JO L 181 de 20.6.2014, p. 48).
+> ([^1^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0001)) Regulamento Delegado (UE) n.º 640/2014 da Comissão, de 11 de março de 2014, que completa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito ao sistema integrado de gestão e de controlo e às condições de recusa ou retirada de pagamentos, assim como às sanções administrativas aplicáveis aos pagamentos diretos, ao apoio ao desenvolvimento rural e à condicionalidade (JO L 181 de 20.6.2014, p. 48).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0002)) Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União e revoga o Regulamento (CE) n.º 247/2006 do Conselho (JO L 78 de 20.3.2013, p. 23).
+> ([^2^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0002)) Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União e revoga o Regulamento (CE) n.º 247/2006 do Conselho (JO L 78 de 20.3.2013, p. 23).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio agrícola a favor das ilhas menores do mar Egeu e revoga o Regulamento (CE) n.º 1405/2006 do Conselho (JO L 78 de 20.3.2013, p. 41).
+> ([^3^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio agrícola a favor das ilhas menores do mar Egeu e revoga o Regulamento (CE) n.º 1405/2006 do Conselho (JO L 78 de 20.3.2013, p. 41).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader) (JO L 277 de 21.10.2005, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader) (JO L 277 de 21.10.2005, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0005)) Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002, relativa à comercialização de sementes de plantas oleaginosas e de fibras (JO L 193 de 20.7.2002, p. 74).
+> ([^5^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0005)) Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002, relativa à comercialização de sementes de plantas oleaginosas e de fibras (JO L 193 de 20.7.2002, p. 74).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0006)) Regulamento (CE) n.º 73/2009 do Conselho, de 19 de janeiro de 2009, que estabelece regras comuns para os regimes de apoio direto aos agricultores no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores, que altera os Regulamentos (CE) n.º 1290/2005, (CE) n.º 247/2006 e (CE) n.º 378/2007 e revoga o Regulamento (CE) n.º 1782/2003 (JO L 30 de 31.1.2009, p. 16).
+> ([^6^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0006)) Regulamento (CE) n.º 73/2009 do Conselho, de 19 de janeiro de 2009, que estabelece regras comuns para os regimes de apoio direto aos agricultores no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores, que altera os Regulamentos (CE) n.º 1290/2005, (CE) n.º 247/2006 e (CE) n.º 378/2007 e revoga o Regulamento (CE) n.º 1782/2003 (JO L 30 de 31.1.2009, p. 16).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0007)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
+> ([^7^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0007)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0008)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7).
+> ([^8^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0008)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0009)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0009)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0010)) Regulamento de Execução (UE) n.º 908/2014 da Comissão, de 6 de agosto de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito aos organismos pagadores e outros organismos, gestão financeira, apuramento das contas, controlos, garantias e transparência (JO L 255 de 28.8.2014, p. 59).
+> ([^10^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0010)) Regulamento de Execução (UE) n.º 908/2014 da Comissão, de 6 de agosto de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito aos organismos pagadores e outros organismos, gestão financeira, apuramento das contas, controlos, garantias e transparência (JO L 255 de 28.8.2014, p. 59).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0011)) Diretiva 2002/53/CE do Conselho, de 13 de junho de 2002, que diz respeito ao catálogo comum das variedades das espécies de plantas agrícolas (JO L 193 de 20.7.2002, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0013)) Regulamento de Execução (UE) n.º 808/2014 da Comissão, de 17 de julho de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader) (ver página 18 do presente Jornal Oficial).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0012)) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu (JO L 228 de 1.9.2009, p. 3).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0013)) Regulamento de Execução (UE) n.º 808/2014 da Comissão, de 17 de julho de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader) (ver página 18 do presente Jornal Oficial).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/e792eb0e-7a69-4026-95fa-5d23b71e660a.0015.02/DOC_1#src.E0014)) Regulamento Delegado (UE) n.º 807/2014 da Comissão, de 11 de março de 2014, que complementa o Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader), e que estabelece disposições transitórias (ver página 1 do presente Jornal Oficial).
+> ([^12^](http://publications.europa.eu/resource/cellar/4d957d75-963c-469f-8822-a1ec86d9f43c.0015.02/DOC_1#src.E0014)) Regulamento Delegado (UE) n.º 807/2014 da Comissão, de 11 de março de 2014, que complementa o Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader), e que estabelece disposições transitórias (ver página 1 do presente Jornal Oficial).
