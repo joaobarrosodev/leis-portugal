@@ -1,0 +1,7 @@
+###### Artigo 2.º — Efetivos e limiares financeiros que definem as categorias de empresas
+
+1. A categoria das micro, pequenas e médias empresas («PME») é constituída por empresas que empregam menos de 250 pessoas e cujo volume de negócios anual não excede 50 milhões de euros ou cujo balanço total anual não excede 43 milhões de euros.
+
+2. Na categoria das PME, uma pequena empresa é definida como uma empresa que emprega menos de 50 pessoas e cujo volume de negócios anual ou balanço total anual não excede 10 milhões de EUR.
+
+3. Na categoria das PME, uma microempresa é definida como uma empresa que emprega menos de 10 pessoas e cujo volume de negócios anual e/ou balanço total anual não excede 2 milhões de EUR.
