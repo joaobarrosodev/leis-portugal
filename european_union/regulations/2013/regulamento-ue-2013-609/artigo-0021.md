@@ -1,0 +1,7 @@
+###### Artigo 21.º — Medidas transitórias
+
+1. Os alimentos a que se refere o artigo 1.º, n.º 1, do presente regulamento que não cumpram o presente regulamento, mas cumpram a Diretiva 2009/39/CE, e, se for caso disso, o Regulamento (CE) n.º 953/2009 e as Diretivas 96/8/CE, 1999/21/CE, 2006/125/CE e 2006/141/CE, e que sejam colocados no mercado ou rotulados antes de 20 de julho de 2016, podem continuar a ser comercializados depois dessa data até ao esgotamento das existências desses alimentos.
+
+Caso a data de aplicação dos atos delegados a que se refere o artigo 11.º, n.º 1, do presente regulamento seja posterior a 20 de julho de 2016, os alimentos a que se refere o artigo 1.º, n.º 1, que cumpram o presente regulamento e, se for caso disso, o Regulamento (CE) n.º 953/2009 e as Diretivas 96/8/CE, 1999/21/CE, 2006/125/CE e 2006/141/CE, mas não cumpram esses atos delegados, e que sejam colocados no mercado ou rotulados antes da data de aplicação desses atos delegados, podem continuar a ser comercializados depois dessa data até ao esgotamento das existências desses alimentos.
+
+2. Os alimentos não abrangidos pelo artigo 1.º, n.º 1, do presente regulamento, mas colocados no mercado ou rotulados nos termos da Diretiva 2009/39/CE e do Regulamento (CE) n.º 953/2009, e, se for aplicável, da Diretiva 96/8/CE e do Regulamento (CE) n.º 41/2009 antes de 20 de julho de 2016, podem continuar a ser comercializados depois dessa data até ao esgotamento das existências desses alimentos.
