@@ -1,0 +1,21 @@
+###### Artigo 9.º — Critérios específicos de cálculo de preço
+
+São estabelecidos os seguintes critérios específicos de cálculo do preço:
+
+a) No GDH 91, procedimentos major na cabeça e/ou pescoço, em qualquer nível de severidade, ao valor apurado de acordo com os artigos 5.º e 6.º do presente Regulamento, sempre que um dos procedimentos realizados corresponda aos códigos ICD-10-C/PCS enunciados na tabela III do Anexo III à presente portaria, da qual faz parte integrante, acresce o valor de aquisição da prótese de 18.750 (euro) (no caso de implante coclear unilateral) ou 32.500 (euro) (no caso de implante coclear bilateral);
+
+b) No GDH 363, craniotomia exceto por traumatismo, qualquer nível de severidade, quando o procedimento realizado corresponda aos códigos da ICD-10-CM/PCS presentes na tabela IV do Anexo III à presente portaria, da qual faz parte integrante, ao valor apurado de acordo com os artigos 5.º e 6.º do presente Regulamento acresce o valor de aquisição da prótese de 18.856,18 (euro);
+
+c) Nos GDH previstos na tabela V do Anexo III à presente portaria, da qual faz parte integrante, quando os procedimentos realizados correspondam aos códigos da ICD-10-CM/PCS ali previstos, ao valor apurado de acordo com os artigos 5.º e 6.º do presente Regulamento acresce o valor de aquisição da prótese de 19.883,69 (euro);
+
+d) Independentemente dos GDH em que o episódio seja agrupado, os procedimentos realizados em ambulatório, a que correspondem os códigos de procedimento da ICD-10-CM/PCS previstos na tabela VI do Anexo III à presente portaria, da qual faz parte integrante, são faturados ao preço de 864 (euro).
+
+e) Independentemente dos GDH em que o episódio seja agrupado, os procedimentos realizados em ambulatório, a que correspondem os códigos de procedimento da ICD-10-CM/PCS previstos na tabela VII do Anexo III à presente portaria, da qual faz parte integrante, são faturados ao preço de 513 (euro).
+
+f) Os episódios a que correspondem os procedimentos enunciados nas alíneas d) e f) obedecem às regras gerais de codificação em GDH, não sendo contudo objeto de faturação por GDH;
+
+g) No GDH 484, outros procedimentos do aparelho reprodutor masculino e/ou outros procedimentos relacionados, nos níveis de severidade 1 a 3, quando se verifique a realização do procedimento de braquiterapia prostática correspondente ao código da ICD-10-CM/PCS previstos na tabela VIII do Anexo III à presente portaria, da qual faz parte integrante, aplica-se o preço de 6.407 (euro);
+
+h) No GDH 161, implante de desfibrilhador cardíaco ou de sistema de assistência cardíaco, todos os níveis de severidade, sempre que os procedimentos realizados correspondam aos códigos ICD-10-CM/PCS previstos na tabela IX do Anexo III à presente portaria, da qual faz parte integrante, ao valor apurado de acordo com os artigos 5.º e 6.º do presente Regulamento acresce o valor de aquisição da prótese de 17.135,40 (euro);
+
+i) Os serviços, departamentos ou Hospitais de Psiquiatria e Saúde Mental que ainda não classificam os episódios de internamento de doentes em fase aguda em GDH devem faturá-los por diária ao valor de 136 (euro).
