@@ -8,7 +8,7 @@ i) referidos no artigo 1.º, n.º 2, alínea b), subalínea ii), do Regulamento 
 
 ii) referidos no artigo 15.º do Regulamento (CE) n.º 1187/2009;
 
-b) Se for caso disso, que não foram, nesse dia, solicitados certificados, excepto quando nenhum dos produtos referidos no anexo I, parte 9, do Regulamento (CEE) n.º 3846/87 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/56312e05-2c2c-4aff-9859-d0d118a7100b.0015.02/DOC_1#E0009)) esteja sujeito a restituição ou quando esta tenha sido fixada à taxa zero;
+b) Se for caso disso, que não foram, nesse dia, solicitados certificados, excepto quando nenhum dos produtos referidos no anexo I, parte 9, do Regulamento (CEE) n.º 3846/87 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/40e5585c-72ca-49ce-8d0a-db8d37260d54.0015.02/DOC_1#E0001)) esteja sujeito a restituição ou quando esta tenha sido fixada à taxa zero;
 
 c) As quantidades, repartidas por pedido, por código da nomenclatura dos produtos lácteos para as restituições à exportação e por código de destino, para as quais tenham sido solicitados, nesse dia, certificados provisórios referidos no artigo 8.º do Regulamento (CE) n.º 1187/2009, indicando:
 

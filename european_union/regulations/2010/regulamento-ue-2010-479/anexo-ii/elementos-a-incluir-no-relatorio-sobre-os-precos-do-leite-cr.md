@@ -1,4 +1,4 @@
-### Elementos a incluir no relatório sobre os preços do leite cru e dos produtos lácteos a transmitir à Comissão ([^12^](http://publications.europa.eu/resource/cellar/56312e05-2c2c-4aff-9859-d0d118a7100b.0015.02/DOC_1#E0015))em conformidade com o artigo 3.º
+### Elementos a incluir no relatório sobre os preços do leite cru e dos produtos lácteos a transmitir à Comissão ([^1^](http://publications.europa.eu/resource/cellar/40e5585c-72ca-49ce-8d0a-db8d37260d54.0015.02/DOC_1#E0007))em conformidade com o artigo 3.º
 
 1. Organização e estrutura do mercado:
 
