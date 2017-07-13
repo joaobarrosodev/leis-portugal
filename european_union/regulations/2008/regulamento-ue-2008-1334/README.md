@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-05-25 | REGULAMENTO (UE) 2016/692 DA COMISSÃO de 4 de maio de 2016 |
 | 2016-08-18 | REGULAMENTO (UE) 2016/1244 |
 | 2017-03-24 | REGULAMENTO (UE) 2017/378 DA COMISSÃO de 3 de março de 2017 |
+| 2017-07-13 | REGULAMENTO (UE) 2017/1250 |

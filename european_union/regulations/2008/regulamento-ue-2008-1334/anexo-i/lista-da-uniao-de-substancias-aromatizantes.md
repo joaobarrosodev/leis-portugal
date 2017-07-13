@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#E0005) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/d1385651-6941-40a4-85be-5d65ddb42970.0015.02/DOC_1#E0005) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/ccd3ad34-6fb6-490a-8353-30795abf8616.0015.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/d1385651-6941-40a4-85be-5d65ddb42970.0015.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -2707,7 +2707,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 16.060 | Ácido glicirrízico, amoniado | 53956-04-0 |  | 2221 |  | Na categoria 1 – não mais de 40 mg/kg Na categoria 3 – não mais de 90 mg/kg Na categoria 5 – não mais de 1 500 mg/kg Na categoria 5.3 – não mais de 5 000 mg/kg Na categoria 6 – não mais de 45 mg/kg Nas categorias 7 e 13 – não mais de 60 mg/kg Na categoria 9 – não mais de 300 mg/kg Na categoria 11 – não mais de 100 mg/kg Na categoria 12 – não mais de 50 mg/kg Nas categorias 14.1 e 14.2 – não mais de 200 mg/kg Na categoria 15 – não mais de 150 mg/kg |  | AESA |
 | 16.061 | Neo-hesperidina di-hidrocalcona | 20702-77-6 |  |  |  | Restrições de utilização como substância aromatizante: Nas categorias 1, 3, 4.2, 6, 8, 9, 10, 12 e 14 – não mais de 3 mg/kg Nas categorias 2, 5 e 7 – não mais de 4 mg/kg Na categoria 15 – não mais de 5 mg/kg |  | AESA |
 | 16.062 | trans-2-Metil-4-propil-1,3-oxatiano | 59324-17-3 |  |  |  |  |  | AESA |
-| 16.071 | 4,5-Epoxidec-2(trans)-enal | 188590-62-7 | 1570 |  | No mínimo 87 %; componente secundário: 8-9 % de 4,5-epoxidec-2(cis)-enal |  | 1 | AESA |
+| [▼M16](http://publications.europa.eu/resource/celex/32017R1250) ————— |  |  |  |  |  |  |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.073 | Diacetato de sódio | 126-96-5 |  |  |  |  |  | AESA |
 | 16.075 | Etilvanilina-beta-D-glucopiranósido | 122397-96-0 | 892 |  |  |  |  | AESA |
 | 16.080 | Ácido tânico | 72401-53-7 |  | 746 |  |  |  | CCAH/CdE |
