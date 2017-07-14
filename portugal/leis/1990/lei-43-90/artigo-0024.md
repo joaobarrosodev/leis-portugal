@@ -8,7 +8,7 @@ b) Seja elaborado relatório e parecer favorável à sua apreciação em Plenár
 
 2 - As petições que, nos termos do número anterior, estejam em condições de ser apreciadas pelo Plenário são enviadas ao Presidente da Assembleia da República, para agendamento, acompanhadas dos relatórios devidamente fundamentados e dos elementos instrutórios, se os houver.
 
-3 - As petições são agendadas para Plenário no prazo máximo de 30 dias após o seu envio ao Presidente da Assembleia da República, nos termos do número anterior.
+3 - As petições são agendadas para Plenário no prazo máximo de 30 dias após o seu envio ao Presidente da Assembleia da República, nos termos do número anterior, descontados os períodos de suspensão do funcionamento da Assembleia da República ou aqueles em que não forem convocadas reuniões plenárias por período superior a uma semana.
 
 4 - A matéria constante da petição não é submetida a votação, sem prejuízo do disposto nos números seguintes.
 
@@ -21,6 +21,8 @@ b) Seja elaborado relatório e parecer favorável à sua apreciação em Plenár
 8 - Sempre que for agendado debate em Plenário cuja matéria seja idêntica a petição pendente, que reúna as condições estabelecidas no n.º 1, será esta igualmente avocada, desde que o peticionário manifeste o seu acordo.
 
 9 - Do que se passar é dado conhecimento ao primeiro signatário da petição, a quem é enviado um exemplar do número do Diário da Assembleia da República em que se mostre reproduzido o debate, a eventual apresentação de qualquer proposta com ele conexa e o resultado da respectiva votação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2017 - Diário da República n.º 134/2017, Série I de 2017-07-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2017-107684442), em vigor a partir de 2017-07-14
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 45/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/45-2007-640910), em vigor a partir de 2007-08-29
 
