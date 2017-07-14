@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-06-04 | Lei n.º 17/2003 |
 | 2012-07-29 | Lei n.º 26/2012 |
 | 2016-10-01 | Lei Orgânica n.º 1/2016 |
+| 2017-07-14 | Lei n.º 52/2017 |
