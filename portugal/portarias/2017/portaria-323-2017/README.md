@@ -1,0 +1,16 @@
+# Portaria n.º 323/2017
+
+Estabelece, para o continente, no âmbito do programa nacional, as normas de execução do regime de apoio à reestruturação
+
+- Identificador: `pt:dre:114099655:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2017-123218475)
+- Registo no leis-portugal: `data/portugal/portarias/2017/portaria-323-2017.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2017-07-17 | leis-portugal (ato por identificar) |
