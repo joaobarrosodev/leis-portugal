@@ -8,17 +8,17 @@ a) Elegibilidade do beneficiário;
 
 b) Critérios de elegibilidade, compromissos e outras obrigações inerentes à operação para a qual é pedido o apoio;
 
-c) Cumprimento dos critérios de seleção;
+c) Cumprimento dos critérios de seleção, quando aplicáveis;
 
 d) Elegibilidade dos custos da operação, incluindo a conformidade com a categoria de custos ou método de cálculo a utilizar se a operação ou parte da mesma cair no âmbito do artigo 67.º, n.º 1, alíneas b), c) e d), do Regulamento (UE) n.º 1303/2013;
 
-e) Verificação da razoabilidade dos custos apresentados, para os custos referidos no artigo 67.º, n.º 1, alínea a), do Regulamento (UE) n.º 1303/2013, com exclusão das contribuições em espécie e das amortizações. Os custos devem ser avaliados através de um sistema de avaliação adequado, como custos de referência, comparação das diversas propostas ou comité de avaliação.
+e) Verificação da razoabilidade dos custos apresentados, para os custos referidos no artigo 67.º, n.º 1, alínea a) do Regulamento (UE) n.º 1303/2013, excluindo as contribuições em espécie e as amortizações. Os custos devem ser avaliados através de um sistema de avaliação adequado — por exemplo, custos de referência, comparação de várias propostas ou comité de avaliação. Para operações com uma taxa de apoio até 30 % ou para operações apoiadas ao abrigo do artigo 35.º do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, pode-se efetuar a verificação da razoabilidade dos custos na fase dos controlos administrativos dos pedidos de pagamento. Para operações com custos elegíveis até 5 000 EUR, a razoabilidade dos custos pode ser estabelecida por um projeto de orçamento previamente aprovado pela autoridade de gestão.
 
 3. Os controlos administrativos dos pedidos de pagamento devem incluir, nomeadamente, se adequado ao pedido em causa, a verificação:
 
-a) Da operação concluída, por comparação com a operação para a qual o pedido de apoio foi apresentado e concedido;
+a) Da operação concluída, por comparação com a operação para a qual o pedido de apoio foi acordado;
 
-b) Os custos assumidos e os pagamentos efetuados.
+b) Os custos assumidos e os pagamentos efetuados, salvo se se aplicar uma forma ou método referido no artigo 67.º, n.º 1, alínea b), c) ou d), do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho.
 
 4. Os controlos administrativos devem incluir procedimentos para evitar o duplo financiamento irregular por outros regimes, da União ou nacionais, e anteriores períodos de programação. Sempre que existam outras fontes de financiamento, os controlos devem assegurar que a ajuda total recebida respeita os limites máximos admissíveis de montantes ou taxas de apoio.
 
@@ -33,3 +33,5 @@ b) A autoridade competente considera a operação em questão um pequeno investi
 c) A autoridade competente considera que o risco de incumprimento das condições para beneficiar do apoio ou de não-realização do investimento é reduzido.
 
 Devem ser registadas a decisão referida no segundo parágrafo e sua justificação.
+
+6. No que diz respeito aos instrumentos financeiros referidos no artigo 38.º, n.º 1, alínea b), do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, os n.^os^ 1 a 5 do presente artigo não se aplicam à contribuição para o instrumento financeiro nem ao apoio ao beneficiário final. Aplicam-se, contudo, os artigos 58.º e 59.º do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho e o artigo 9.º do Regulamento Delegado (UE) n.º 480/2014 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/09e6fafc-d910-470b-845e-39941492c41e.0015.02/DOC_1#E0013)).

@@ -9,3 +9,5 @@ Verificando-se a delegação referida no primeiro parágrafo, a autoridade compe
 A autoridade competente deve efetuar também os controlos no local a que se refere o artigo 49.º do presente regulamento. No que diz respeito à amostra de controlo das despesas referentes a LEADER, deve aplicar-se, no mínimo, a percentagem referida no artigo 50.º do presente regulamento.
 
 3. No que diz respeito às despesas efetuadas ao abrigo do artigo 35.º, n.º 1, alíneas a), d) e e), do Regulamento (UE) n.º 1303/2013, se o beneficiário do apoio for o próprio grupo de ação local, os controlos administrativos devem ser efetuados por pessoas independentes do grupo de ação local em causa.
+
+4. Em derrogação do artigo 48.º, n.º 2, alínea e), relativo a operações executadas por um grupo de ação local e que abranjam um grupo de projetos ao abrigo de um tema comum, pode-se efetuar a verificação da razoabilidade dos custos na fase dos controlos administrativos dos pedidos de pagamento referentes a esse grupo de projetos.

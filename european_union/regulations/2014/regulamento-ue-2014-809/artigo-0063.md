@@ -12,4 +12,4 @@ Se o montante estabelecido nos termos da alínea a), segundo parágrafo, exceder
 
 Não devem ser aplicadas sanções se o beneficiário demonstrar, de forma que a autoridade competente considere satisfatória, que a inclusão do montante não elegível lhe não é imputável, ou se a autoridade competente concluir que ao beneficiário em causa não é imputável qualquer infração.
 
-2. A sanção administrativa referida no n.º 1 aplica-se, *mutatis mutandis*, às despesas não elegíveis detetadas durante as verificações no local a que se refere o artigo 49.º. Neste caso, as despesas a examinar são as despesas cumuladas efetuadas para a operação em causa. Esta disposição não prejudica os resultados de anteriores controlos no local das operações em causa.
+2. A sanção administrativa referida no n.º 1 aplica-se, *mutatis mutandis*, às despesas não elegíveis detetadas durante os controlos no local previstos no artigo 49.º.

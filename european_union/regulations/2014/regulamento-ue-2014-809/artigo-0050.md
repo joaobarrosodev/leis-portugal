@@ -1,10 +1,12 @@
 ###### Artigo 50.º — Taxa de controlo e amostragem dos controlos no local
 
-1. As despesas objeto dos controlos no local devem representar, pelo menos, 5% das despesas a que se refere o artigo 46.º, que são financiadas pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader) e devem ser pagas pelo organismo pagador em cada ano civil.
+1. [**►M4**](http://publications.europa.eu/resource/celex/32017R1242) As despesas objeto dos controlos no local devem representar pelo menos 5 % das despesas a que se refere o artigo 46.º e cofinanciadas pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader), declaradas para pagamento ao organismo pagador em cada ano civil e que não digam respeito a operações para as quais apenas os adiantamentos tenham sido declarados para pagamento.**◄**
 
 Sempre que uma operação sujeita a um controlo no local tenha recebido adiantamentos ou pagamentos intercalares, esses pagamentos devem ser tidos em conta para as despesas abrangidas pelos controlos no local a que se refere o primeiro parágrafo.
 
-2. Só os controlos realizados até final do ano civil em causa devem ser tidos em conta para o cumprimento do nível mínimo referido no n.º 1.
+No atinente aos instrumentos financeiros, devem ser tidos em conta, para as despesas abrangidas pelos controlos no local referidos no primeiro parágrafo, apenas os pagamentos aos beneficiários finais objeto de controlos no local.
+
+2. [**►M4**](http://publications.europa.eu/resource/celex/32017R1242) Só os controlos realizados até à data prevista para a apresentação dos dados e estatísticas de controlo referidos no n.º 9 devem ser tidos em conta para o cumprimento do nível mínimo referido no n.º 1.**◄**
 
 Os pedidos de pagamento considerados ilegíveis na sequência dos controlos administrativos não devem ser tidos em conta para o cumprimento do nível mínimo referido no n.º 1.
 

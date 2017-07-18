@@ -1,3 +1,0 @@
-###### Artigo 58.º — Criação de agrupamentos e organizações de produtores
-
-Em relação à medida prevista no artigo 27.º do Regulamento (UE) n.º 1305/2013, os Estados-Membros devem reconhecer o agrupamento de produtores após verificarem o cumprimento, pelo mesmo, dos critérios definidos no n.º 1 do mesmo artigo, assim como das normas nacionais. Após o reconhecimento, a autoridade competente deve verificar a continuidade do cumprimento dos critérios de reconhecimento e do plano de atividades, em conformidade com o artigo 27.º, n.º 2, do referido regulamento, através de controlos administrativos e, pelo menos uma vez, durante o período quinquenal, de um controlo no local.

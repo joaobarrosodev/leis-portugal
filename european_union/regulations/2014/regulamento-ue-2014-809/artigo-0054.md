@@ -1,3 +1,0 @@
-###### Artigo 54.º — Transferência de conhecimentos e ações de informação
-
-A autoridade competente deve verificar o cumprimento do requisito de capacidades adequadas, de que dispor os organismos prestadores dos serviços de transferência de conhecimentos e de informação, por força do artigo 14.º, n.º 3, do Regulamento (UE) n.º 1305/2013. A autoridade competente deve verificar o conteúdo e a duração dos programas de intercâmbio e visitas a explorações agrícolas e florestais, de acordo com o artigo 14.º, n.º 5, do mesmo regulamento. As verificações devem ser efetuadas através de controlos administrativos e, baseando-se em amostras, através de controlos no local.

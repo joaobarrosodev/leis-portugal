@@ -28,4 +28,10 @@ a) A data ou o período a que se refere o segundo parágrafo são claramente ide
 
 b) O beneficiário tem conhecimento de que os animais potencialmente elegíveis em relação aos quais se verifique que não estão corretamente identificados ou registados no sistema de identificação e registo de animais serão contabilizados como animais em relação aos quais foram detetados casos de incumprimento, nos termos do artigo 31.º do Regulamento Delegado n.º 640/2014.
 
+4-A. No caso de espécies do ciclo de produção curto apoiadas ao abrigo do artigo 33.º do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, os Estados-Membros podem, na ausência de uma base de dados informatizada, instituir procedimentos que permitam a utilização de dados constantes dos certificados de abate ou de outros documentos comprovativos para efeitos de pagamentos ao abrigo de medidas de apoio «animais». Esses dados devem proporcionar o nível de segurança e de execução necessário à gestão correta da medida de apoio em causa ao nível de cada animal.
+
+Os procedimentos referidos no primeiro parágrafo podem consistir num sistema em que o beneficiário se candidate a apoio em relação a todos os animais que, numa data ou num período a determinar pelo Estado-Membro, sejam elegíveis para apoio com base em dados dos certificados de abate ou de outros documentos comprovativos.
+
+Nesse caso, os Estados-Membros devem tomar as medidas necessárias para garantir que, em conformidade com as disposições aplicáveis à medida de apoio em causa, a data ou o período referido no segundo parágrafo sejam claramente identificadas e do conhecimento do beneficiário.
+
 5. Os Estados-Membros podem determinar igualmente que algumas das informações referidas no n.º 1 possam ou devam ser transmitidas por intermédio de um ou mais organismos aprovados pelo Estado-Membro. Contudo, o beneficiário permanece responsável pelos dados transmitidos.

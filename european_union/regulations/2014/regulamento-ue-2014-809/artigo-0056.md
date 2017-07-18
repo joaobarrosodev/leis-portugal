@@ -1,3 +1,0 @@
-###### Artigo 56.º — Regimes de qualidade dos produtos agrícolas e géneros alimentícios
-
-Em relação à medida prevista no artigo 16.º do Regulamento (UE) n.º 1305/2013, a autoridade competente pode, se for caso disso, utilizar os elementos de prova recebidos de outros serviços, organismos ou organizações para verificar o cumprimento das obrigações e critérios de elegibilidade. A autoridade competente deve, no entanto, garantir que o serviço, o organismo ou o nível de funcionamento da organização é suficiente para o controlo do cumprimento das obrigações e critérios de elegibilidade. Para o efeito, a autoridade competente deve proceder a controlos administrativos e, com base numa amostra, a controlos no local.

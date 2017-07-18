@@ -1,3 +1,0 @@
-###### Artigo 55.º — Serviços de aconselhamento, de gestão agrícola e de substituição nas explorações agrícolas
-
-Para as operações previstas no artigo 15.º, n.º 1, alíneas a), e c), do Regulamento (UE) n.º 1305/2013, a autoridade competente deve verificar o cumprimento do requisito dos recursos adequados, de que devem dispor as autoridades ou os organismos selecionados para prestar serviços de aconselhamento, e a observância, no processo de seleção, do direito dos contratos públicos, conforme disposto no artigo 15.º, n.º 3, do mesmo regulamento. A verificação deve ser efetuada por controlos administrativos e, com base numa amostra, por controlos no local.
