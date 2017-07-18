@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-08-20 | Resolução da Assembleia da República n.º 37/2007 |
 | 2012-09-01 | Resolução da Assembleia da República n.º 122/2012 |
+| 2017-07-18 | Resolução da Assembleia da República n.º 148/2017 |

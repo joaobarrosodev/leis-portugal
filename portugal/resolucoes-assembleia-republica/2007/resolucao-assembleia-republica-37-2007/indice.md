@@ -4,9 +4,13 @@
 
 ##### Divisão I — Canal Parlamento e portal da Assembleia da República
 
+> Revogado pelo/a Artigo 14.º do/a [Resolução da Assembleia da República n.º 148/2017 - Diário da República n.º 134/2017, Série I de 2017-07-13](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/148-2017-107684444), em vigor a partir de 2017-07-18
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 ##### Divisão II — Canal Parlamento
+
+> Revogado pelo/a Artigo 14.º do/a [Resolução da Assembleia da República n.º 148/2017 - Diário da República n.º 134/2017, Série I de 2017-07-13](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/148-2017-107684444), em vigor a partir de 2017-07-18
 
 [Artigo 2.º — Canal Parlamento](artigo-0002.md)
 
@@ -18,11 +22,15 @@
 
 ##### Divisão III — Portal da Assembleia da República
 
+> Revogado pelo/a Artigo 14.º do/a [Resolução da Assembleia da República n.º 148/2017 - Diário da República n.º 134/2017, Série I de 2017-07-13](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/148-2017-107684444), em vigor a partir de 2017-07-18
+
 [Artigo 6.º — Portal da Assembleia da República](artigo-0006.md)
 
 [Artigo 7.º — Conteúdo obrigatório](artigo-0007.md)
 
 ##### Divisão IV — Disposições comuns
+
+> Revogado pelo/a Artigo 14.º do/a [Resolução da Assembleia da República n.º 148/2017 - Diário da República n.º 134/2017, Série I de 2017-07-13](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/148-2017-107684444), em vigor a partir de 2017-07-18
 
 [Artigo 8.º — Superintendência](artigo-0008.md)
 
