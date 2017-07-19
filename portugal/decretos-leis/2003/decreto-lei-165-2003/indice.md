@@ -38,6 +38,4 @@
 
 [Anexo I — Prescrições para os planos portuários de recepção e gestão dos resíduos](anexo-i/anexo.md)
 
-## Anexo II — (ver modelo no documento original)
-
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2009-604671), em vigor a partir de 2009-03-08
+[Anexo II — (ver modelo no documento original)](anexo-ii/anexo.md)
