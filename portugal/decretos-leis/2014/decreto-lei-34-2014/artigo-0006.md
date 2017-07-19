@@ -1,3 +1,5 @@
 ###### Artigo 6.º — Norma revogatória
 
-São revogadas a subalínea i) da alínea a) do n.º 2 do artigo 2.º e a parte E do anexo IV ao Decreto-Lei n.º 329/2007, de 8 de outubro, alterado pelo Decreto-Lei n.º 53/2010, de 27 de maio.
+(Revogado.)
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 82/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2017-107703391), publicado em 2017-07-18.
