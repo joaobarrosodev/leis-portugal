@@ -6,4 +6,6 @@
 
 3 - Constitui contra-ordenação leve a violação do n.º 2 do artigo 4.º, dos n.os 1 e 2 do artigo 5.º e da parte final do n.º 2 do artigo 32.º
 
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 114/99 - Diário da República n.º 179/1999, Série I-A de 1999-08-03](https://diariodarepublica.pt/dr/detalhe/lei/114-1999-345122), em vigor a partir de 1999-12-01

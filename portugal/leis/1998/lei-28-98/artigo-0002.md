@@ -13,3 +13,5 @@ d) Empresário desportivo a pessoa singular ou colectiva que, estando devidament
 e) Entidade formadora as pessoas singulares ou colectivas desportivas que garantam um ambiente de trabalho e os meios humanos e técnicos adequados à formação desportiva a ministrar;
 
 f) Formando os jovens praticantes que, tendo cumprido a escolaridade obrigatória, tenham idades compreendidas entre os 14 e os 18 anos e tenham assinado o contrato de formação desportiva, tendo por fim a aprendizagem ou o aperfeiçoamento de uma modalidade desportiva.
+
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19

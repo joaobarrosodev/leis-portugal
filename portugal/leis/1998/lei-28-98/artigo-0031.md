@@ -13,3 +13,5 @@ b) Idade compreendida entre 14 e 18 anos.
 4 - A celebração do contrato depende da realização de exame médico, a promover pela entidade formadora, que certifique a capacidade física e psíquica adequada ao desempenho da actividade.
 
 5 - O incumprimento dos requisitos previstos no presente artigo determina a anulabilidade do contrato.
+
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19

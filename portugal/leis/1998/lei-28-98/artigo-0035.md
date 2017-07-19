@@ -13,3 +13,5 @@ d) Informar regularmente o representante legal do formando sobre o desenvolvimen
 e) Proporcionar ao formando a frequência e a prossecução dos seus estudos.
 
 2 - A entidade formadora é responsável pela realização de um exame médico anual, se periodicidade mais curta não for exigida pelo desenvolvimento do processo de formação, por forma a assegurar que das actividades desenvolvidas no âmbito da formação não resulte perigo para a saúde e para o desenvolvimento físico e psíquico do formando.
+
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19

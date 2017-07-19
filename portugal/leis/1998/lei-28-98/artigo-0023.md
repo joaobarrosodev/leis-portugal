@@ -7,3 +7,5 @@
 3 - O registo a que se refere o número anterior é constituído por um modelo de identificação do empresário, cujas características serão definidas por regulamento federativo.
 
 4 - Os contratos de mandato celebrados com empresários desportivos que se não encontrem inscritos no registo referido no presente artigo, bem como as cláusulas contratuais que prevejam a respectiva remuneração pela prestação desses serviços, são considerados inexistentes.
+
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19

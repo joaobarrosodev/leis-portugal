@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -28,6 +30,8 @@
 
 ### Capítulo II — Direitos, deveres e garantias das partes
 
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19
+
 [Artigo 12.º — Deveres da entidade empregadora desportiva](artigo-0012.md)
 
 [Artigo 13.º — Deveres do praticante desportivo](artigo-0013.md)
@@ -44,6 +48,8 @@
 
 ### Capítulo III — Cedência e transferência de praticantes desportivos
 
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19
+
 [Artigo 19.º — Cedência do praticante desportivo](artigo-0019.md)
 
 [Artigo 20.º — Contrato de cedência](artigo-0020.md)
@@ -51,6 +57,8 @@
 [Artigo 21.º — Transferência de praticantes desportivos](artigo-0021.md)
 
 ### Capítulo IV — Dos empresários desportivos
+
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19
 
 [Artigo 22.º — Exercício da actividade de empresário desportivo](artigo-0022.md)
 
@@ -61,6 +69,8 @@
 [Artigo 25.º — Limitações ao exercício da actividade de empresário](artigo-0025.md)
 
 ### Capítulo V — Cessação do contrato de trabalho desportivo
+
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19
 
 [Artigo 26.º — Formas de cessação](artigo-0026.md)
 
@@ -73,6 +83,8 @@
 [Artigo 30.º — Convenção de arbitragem](artigo-0030.md)
 
 ### Capítulo VI — Contrato de formação desportiva
+
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19
 
 [Artigo 31.º — Capacidade](artigo-0031.md)
 
@@ -97,6 +109,8 @@
 [Artigo 41.º — Norma revogatória](artigo-0041.md)
 
 ### Capítulo VII — Sanções
+
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 54/2017 - Diário da República n.º 135/2017, Série I de 2017-07-14](https://diariodarepublica.pt/dr/detalhe/lei/54-2017-107692694), em vigor a partir de 2017-07-19
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 114/99 - Diário da República n.º 179/1999, Série I-A de 1999-08-03](https://diariodarepublica.pt/dr/detalhe/lei/114-1999-345122), em vigor a partir de 1999-12-01
 
