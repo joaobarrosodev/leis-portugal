@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Critérios de elegibilidade das operações
 
-1 - Podem beneficiar dos apoios à operação 3.2.2, «Pequenos investimentos na exploração agrícola», os projetos de investimento que se enquadrem nos objetivos previstos no artigo 2.º e tenham um custo total elegível, apurado em sede de análise, igual ou superior a 1.000 euros e inferior ou igual a 25.000 euros.
+1 - Podem beneficiar dos apoios à operação 3.2.2, 'Pequenos investimentos na exploração agrícola', os projetos de investimento que se enquadrem nos objetivos previstos no artigo 2.º e tenham um custo total elegível, apurado em sede de análise, igual ou superior a 1000 euros e inferior ou igual a 40 000 euros.
 
 2 - Podem beneficiar dos apoios à ação 3.3.2, «Pequenos investimentos na transformação e comercialização de produtos agrícolas», os projetos de investimento que se enquadrem nos objetivos previstos no artigo 2.º e que reúnam as seguintes condições:
 
@@ -16,7 +16,7 @@ e) Evidenciem viabilidade económica e financeira, medida através do valor atua
 
 3 - Os projetos de investimento previstos nos n.os 1 e 2 do presente artigo devem ainda reunir as seguintes condições:
 
-a) Não se enquadrem na mesma tipologia de operações previstas e aprovadas no âmbito de regimes de apoio ao abrigo da OCM única e respeitem quaisquer restrições à produção ou outras condicionantes do apoio a título da mesma;
+a) (Revogada);
 
 b) Tenham início após a data de apresentação da candidatura;
 
@@ -29,3 +29,5 @@ d) Cumpram as disposições legais aplicáveis aos investimentos propostos, desi
 a) Intervenção de natureza ambiental;
 
 b) Eficiência energética.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 213-A/2017 - Diário da República n.º 138/2017, 1º Suplemento, Série I de 2017-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/213-a-2017-107709527), em vigor a partir de 2017-07-20
