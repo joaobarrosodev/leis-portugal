@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-04-29 | Directiva 2011/35/UE do Parlamento Europeu e do Conselho, de 5 de Abril de 2011 |
 | 2013-07-01 | DIRETIVA 2013/24/UE DO CONSELHO de 13 de maio de 2013 |
 | 2014-07-02 | DIRETIVA 2014/59/UE |
+| 2017-07-20 | leis-portugal (ato por identificar) |

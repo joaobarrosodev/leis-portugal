@@ -1,3 +1,0 @@
-###### Artigo 24.º
-
-Os Estados-Membros regulam, para as sociedades sujeitas à sua legislação, a operação pela qual uma ou várias sociedades se dissolvem sem liquidação e transferem o conjunto do seu património activo e passivo para uma outra sociedade titular de todas as respectivas acções e dos títulos que confiram direito de voto na assembleia geral. Estas operações estão sujeitas às disposições do capítulo III. Contudo, os Estados-Membros não impõem os requisitos previstos nas alíneas b), c) e d) do n.º 2 do artigo 5.º, nos artigos 9.º e 10.º, nas alíneas d) e e) do n.º 1 do artigo 11.º, na alínea b) do n.º 1 do artigo 19.º e nos artigos 20.º e 21.º.
