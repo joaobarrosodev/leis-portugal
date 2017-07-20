@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-12-07 | DIRECTIVA 2007/63/CE |
 | 2009-10-22 | DIRECTIVA 2009/109/CE |
 | 2014-07-02 | DIRETIVA 2014/59/UE |
+| 2017-07-20 | leis-portugal (ato por identificar) |
