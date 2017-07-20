@@ -1,9 +1,0 @@
-###### Artigo 1.º
-
-1. Os actos e indicações relativos às sucursais criadas num Estado-membro por sociedades reguladas pelo direito de outro Estado-membro, às quais se aplica a Directiva 68/151/CEE, serão publicados segundo o direito do Estado-membro onde a sucursal está situada, nos termos do artigo 3.º da referida directiva.
-
-2. Sempre que a publicidade feita ao nível da sucursal for diferente da publicidade feita ao nível da sociedade, prevalecerá a primeira para as operações efectuadas com a sucursal.
-
-3. Os documentos e indicações a que se refere o artigo 2.º, n.º 1, devem ser disponibilizados ao público através do sistema de interconexão dos registos centrais, registos comerciais e registos das sociedades, estabelecido nos termos do artigo 4.º-A, n.º 2, da Diretiva 2009/101/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa à coordenação das garantias que, para proteção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na aceção do segundo parágrafo do artigo 54.º do Tratado, a fim de tornar essas garantias equivalentes ([^8^](http://publications.europa.eu/resource/cellar/39bdc7a1-6168-4791-85a4-4cb6770dd2f6.0018.03/DOC_1#E0008)) (a seguir designado «sistema de interconexão dos registos»). O artigo 3.º-B e o artigo 3.º-C, n.º 1, da presente diretiva são aplicáveis com as necessárias adaptações.
-
-4. Os Estados-Membros devem assegurar que as sucursais disponham de um identificador único que permita a sua identificação inequívoca na comunicação entre registos através do sistema de interconexão dos registos. Esse identificador único deve incluir, pelo menos, os elementos que permitam a identificação do Estado-Membro do registo, o registo nacional de origem e o número da sucursal nesse registo e, se for caso disso, características para evitar erros de identificação.
