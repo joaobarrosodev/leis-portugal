@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-10-01 | Directiva 2009/101/CE do Parlamento Europeu e do Conselho, de 16 de Setembro de 2009 |
 | 2012-07-06 | DIRETIVA 2012/17/UE |
 | 2013-07-01 | DIRETIVA 2013/24/UE DO CONSELHO de 13 de maio de 2013 |
+| 2017-07-20 | leis-portugal (ato por identificar) |
