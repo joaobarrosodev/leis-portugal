@@ -22,7 +22,7 @@ ii) não conferirem o direito de subscrição ou aquisição de outros tipos de 
 
 iii) certificarem a recepção de depósitos reembolsáveis,
 
-iv) serem abrangidos por um regime de garantia de depósitos ao abrigo da Directiva 94/19/CE do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativa aos sistemas de garantia de depósitos ([^12^](http://publications.europa.eu/resource/cellar/c5ded55f-5617-4189-9381-494eae56e393.0014.02/DOC_1#E0012));
+iv) serem abrangidos por um regime de garantia de depósitos ao abrigo da Directiva 94/19/CE do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativa aos sistemas de garantia de depósitos ([^1^](http://publications.europa.eu/resource/cellar/60c2f3ac-1c9b-4fea-8921-34c92017f775.0015.02/DOC_1#E0001));
 
 g) Às participações de capital não fungíveis cujo objectivo principal seja o de proporcionar ao detentor o direito de ocupar um apartamento ou outro tipo de bem imóvel ou parte destes, quando as partes não possam ser vendidas sem renúncia a esse direito;
 
