@@ -1,5 +1,0 @@
-###### Artigo 11.º — Fiscalização da legalidade das fusões transfronteiriça
-
-1. Cada Estado-Membro designará o tribunal, o notário ou outra autoridade competente para fiscalizar a legalidade da fusão transfronteiriça no que diz respeito à parte do processo respeitante à finalização da fusão e, se for caso disso, à constituição de uma nova sociedade resultante da fusão transfronteiriça, quando a sociedade resultante da fusão estiver abrangida pela sua legislação nacional. Esta entidade verificará, em especial, se as sociedades objecto de fusão aprovaram, nos mesmos termos, o projecto comum de fusão transfronteiriça e, se for caso disso, se as disposições relativas à participação dos trabalhadores foram fixadas de acordo com o artigo 16.º
-
-2. Cada sociedade objecto de fusão enviará, para o efeito, à entidade competente referida no n.º 1 o certificado previsto no n.º 2 do artigo 10.º no prazo de seis meses a contar da data da sua emissão, juntamente com o projecto comum de fusão transfronteiriça, aprovado pela assembleia geral mencionada no artigo 9.º
