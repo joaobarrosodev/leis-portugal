@@ -26,4 +26,6 @@ d) Considerar a qualidade intrínseca do conteúdo científico da atividade, sel
 
 e) Considerar a especificidade disciplinar.
 
-5 - O processo de avaliação pode incluir uma entrevista ou uma sessão de apresentação ou demonstração pública pelos candidatos, ou por uma parte dos candidatos a selecionar pelo júri, dos resultados da sua investigação, na sequência da qual os membros do júri devem estimular um debate aberto sobre o seu conteúdo e caráter inovador.
+5 - O processo de avaliação pode incluir uma entrevista ou uma sessão de apresentação ou demonstração pública pelos candidatos, ou por uma parte dos candidatos a selecionar pelo júri, que se destina exclusivamente à clarificação de aspetos relacionados com os resultados da sua investigação e tem um peso máximo de 10 % do total da avaliação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2017 - Diário da República n.º 138/2017, Série I de 2017-07-19](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), em vigor a partir de 2017-07-24

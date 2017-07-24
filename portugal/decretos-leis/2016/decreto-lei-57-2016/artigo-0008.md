@@ -13,3 +13,9 @@ d) Comunicar, atempadamente, ao doutorado, as regras de funcionamento da institu
 e) Adotar, no que se refere à higiene, segurança e saúde no trabalho, as medidas que decorram, para a instituição ou para a atividade, da aplicação das prescrições legais e convencionais vigentes;
 
 f) Definir contratualmente com o doutorado as condições referentes a direitos de propriedade intelectual e industrial, nos termos estabelecidos sobre a matéria no Estatuto da Carreira de Investigação Científica.
+
+g) Efetivar o direito dos doutorados de integrar os órgãos de gestão e científico das instituições;
+
+h) Cumprir os demais deveres decorrentes da legislação e regulamentos aplicáveis, bem como do respetivo contrato.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2017 - Diário da República n.º 138/2017, Série I de 2017-07-19](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), em vigor a partir de 2017-07-24

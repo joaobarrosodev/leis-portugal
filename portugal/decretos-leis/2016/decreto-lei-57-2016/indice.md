@@ -67,3 +67,5 @@
 [Artigo 25.º — Aplicação no tempo](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+[Assinatura](assinatura.md)

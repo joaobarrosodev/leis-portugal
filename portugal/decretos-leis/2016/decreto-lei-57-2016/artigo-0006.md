@@ -12,4 +12,10 @@ b) Contrato de trabalho a termo incerto, nos termos do Código do Trabalho, no c
 
 4 - Nos casos em que na entidade contratante não exista órgão científico, o órgão executivo da instituição é competente para emitir a proposta prevista no n.º 2.
 
-5 - De todos os contratos constam as referências que, nos termos da lei aplicável, assumem caráter obrigatório, para além das que se encontram previstas no presente decreto-lei.
+5 - A instituição, em função do seu interesse estratégico, procede à abertura de procedimento concursal para categoria da carreira de investigação científica ou da carreira de docente do ensino superior, de acordo com as funções desempenhadas pelo contratado doutorado, até seis meses antes do termo do prazo de seis anos referido no n.º 2.
+
+6 - Independentemente do prazo a que alude o número anterior, as instituições podem, a todo o tempo, proceder à abertura de procedimento concursal nos termos legais.
+
+7 - O tempo de vigência dos contratos de trabalho celebrados ao abrigo do presente diploma é contabilizado para o preenchimento do período experimental exigido para a contratação por tempo indeterminado com vista ao exercício de funções de investigador ou docente, desde que cumprido na mesma área científica e instituição.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2017 - Diário da República n.º 138/2017, Série I de 2017-07-19](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), em vigor a partir de 2017-07-24
