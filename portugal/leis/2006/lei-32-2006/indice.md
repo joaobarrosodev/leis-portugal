@@ -40,6 +40,8 @@
 
 [Artigo 17.º — Encargos](artigo-0017.md)
 
+[Artigo 16.º-A — Destino dos espermatozoides, ovócitos, tecido testicular e tecido ovárico](artigo-0016-a.md)
+
 [Artigo 18.º — Compra ou venda de óvulos, sémen ou embriões e outro material biológico](artigo-0018.md)
 
 ### Capítulo III — Inseminação artificial
