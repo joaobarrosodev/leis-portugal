@@ -6,7 +6,7 @@ a) Géneros alimentícios não transformados, nomeadamente fruta, produtos hort�
 
 b) Bebidas com um título alcoométrico superior a 1,2 %, com excepção, e em derrogação do n.º 2 do artigo 3.º, dos produtos:
 
-i) referidos nos n.ºs 6 e 13 do artigo 44.º do Regulamento (CE) n.º 1493/1999, de 17 de Maio de 1999, que estabelece a organização comum do mercado vitivinícola ([^9^](http://publications.europa.eu/resource/cellar/f1677007-369d-4745-bea9-f53becd4c1ab.0015.02/DOC_1#E0009)), e
+i) referidos nos n.ºs 6 e 13 do artigo 44.º do Regulamento (CE) n.º 1493/1999, de 17 de Maio de 1999, que estabelece a organização comum do mercado vitivinícola ([^2^](http://publications.europa.eu/resource/cellar/7a2de785-e605-42f6-90da-cdcc55f84754.0015.02/DOC_1#E0002)), e
 
 ii) que tenham sido colocados no mercado antes da aprovação do presente regulamento, e
 

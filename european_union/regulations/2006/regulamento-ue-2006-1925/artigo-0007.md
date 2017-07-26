@@ -4,7 +4,7 @@
 
 2. A rotulagem, a apresentação e a publicidade dos alimentos aos quais foram adicionados vitaminas e minerais não podem induzir o consumidor em erro nem iludi-lo quanto ao valor nutricional do alimento que possa resultar da adição daqueles nutrientes.
 
-3. É obrigatória a rotulagem nutricional dos produtos aos quais tenham sido adicionados vitaminas e sais minerais e que sejam abrangidos pelo presente regulamento. As informações a prestar são as especificadas no n.º 1 do artigo 30.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho, de 25 de Outubro de 2011, relativo à prestação de informação aos consumidores sobre os géneros alimentícios ([^10^](http://publications.europa.eu/resource/cellar/f1677007-369d-4745-bea9-f53becd4c1ab.0015.02/DOC_1#E0010)), bem como as quantidades totais presentes de vitaminas e sais minerais, quando adicionados ao género alimentício.
+3. É obrigatória a rotulagem nutricional dos produtos aos quais tenham sido adicionados vitaminas e sais minerais e que sejam abrangidos pelo presente regulamento. As informações a prestar são as especificadas no n.º 1 do artigo 30.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho, de 25 de Outubro de 2011, relativo à prestação de informação aos consumidores sobre os géneros alimentícios ([^3^](http://publications.europa.eu/resource/cellar/7a2de785-e605-42f6-90da-cdcc55f84754.0015.02/DOC_1#E0003)), bem como as quantidades totais presentes de vitaminas e sais minerais, quando adicionados ao género alimentício.
 
 4. A rotulagem dos produtos aos quais foram adicionados vitaminas e minerais pode ostentar uma menção dessa adição nas condições previstas no Regulamento (CE) n.º 1924/2006.
 
