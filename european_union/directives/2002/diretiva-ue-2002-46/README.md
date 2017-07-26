@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-12-05 | REGULAMENTO (UE) N. o 1161/2011 |
 | 2014-02-28 | REGULAMENTO (UE) N. o 119/2014 |
 | 2015-04-02 | REGULAMENTO (UE) 2015/414 DA COMISSÃO de 12 de março de 2015 |
+| 2017-07-26 | REGULAMENTO (UE) 2017/1203 DA COMISSÃO de 5 de julho de 2017 |

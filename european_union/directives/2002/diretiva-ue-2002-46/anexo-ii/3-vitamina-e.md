@@ -10,6 +10,6 @@ d) acetato de DL-alfa-tocoferilo
 
 e) succinato ácido de D-alfa-tocoferilo
 
-f) tocoferóis mistos ([^10^](http://publications.europa.eu/resource/cellar/c2ba3928-a443-4505-916d-d873328fe6d5.0015.02/DOC_1#E0010))
+f) tocoferóis mistos ([^4^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#E0004))
 
-g) tocotrienol tocoferol ([^11^](http://publications.europa.eu/resource/cellar/c2ba3928-a443-4505-916d-d873328fe6d5.0015.02/DOC_1#E0011))
+g) tocotrienol tocoferol ([^5^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#E0005))
