@@ -43,3 +43,5 @@ A pedido da Comissão, a entidade homologadora deve facultar informações sobre
 11. O fabricante deve garantir que, durante todo o período de vida normal de um veículo homologado nos termos do Regulamento (CE) n.º 715/2007, as suas emissões determinadas em conformidade com os requisitos estabelecidos no anexo III-A e produzidas durante um ensaio RDE realizado em conformidade com o referido anexo, não devem exceder os valores nele indicados.
 
 A homologação de acordo com o Regulamento (CE) n.º 715/2007 só pode ser emitida se o veículo pertencer a uma família de ensaio PEMS validada segundo o apêndice 7 do anexo III-A.
+
+Os requisitos do anexo III-A não são aplicáveis às homologações relativas às emissões concedidas aos microfabricantes em conformidade com o Regulamento (CE) n.º 715/2007.

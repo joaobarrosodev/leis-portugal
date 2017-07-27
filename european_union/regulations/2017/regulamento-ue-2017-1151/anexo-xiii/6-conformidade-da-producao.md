@@ -1,0 +1,5 @@
+### 6. CONFORMIDADE DA PRODUÇÃO
+
+6.1. As medidas destinadas a garantir a conformidade da produção devem ser tomadas nos termos do disposto no artigo 12.º da Diretiva 2007/46/CE.
+
+6.2. **Disposições especiais** 6.2.1. As verificações referidas no anexo X, ponto 2.2, da Diretiva 2007/46/CE devem incluir a conformidade com as características definidas no artigo 2.º, n.º 8, do presente regulamento. 6.2.2. No que diz respeito à aplicação do artigo 12.º, n.º 2, da Diretiva 2007/46/CE, podem ser efetuados os ensaios descritos no ponto 4.4.1 do presente anexo e no ponto 5.2 do Regulamento n.º 103 da UNECE (requisitos relativos às emissões). Neste caso, o titular da homologação pode solicitar, como alternativa, utilizar como base de comparação, não o dispositivo de controlo da poluição de origem, mas o dispositivo de substituição para controlo da poluição que foi utilizado durante os ensaios de homologação (ou outra amostra que esteja comprovadamente em conformidade com o tipo homologado). Os valores das emissões medidos na amostra sob análise não devem, em média, exceder em mais de 15 % os valores médios medidos com a amostra utilizada como referência.

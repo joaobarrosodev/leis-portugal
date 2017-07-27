@@ -1,0 +1,3 @@
+### 4.2.1. Generalidades
+
+Para além dos requisitos de linearidade definidos para cada analisador no ponto 3, o fabricante deve demonstrar que os tipos de analisadores estão em conformidade com as especificações estabelecidas nos pontos 4.2.2 a 4.2.8. Os analisadores devem ter uma gama de medição e um tempo de resposta adequados para medir com a exatidão necessária as concentrações dos componentes dos gases de escape com base na norma de emissões aplicável e em condições transitórias e estacionárias. A sensibilidade dos analisadores aos choques, vibrações, envelhecimento, variação da temperatura e da pressão atmosférica, interferências eletromagnéticas e outros impactos relacionados com o veículo e o funcionamento do analisador deve ser limitada tanto quanto possível.

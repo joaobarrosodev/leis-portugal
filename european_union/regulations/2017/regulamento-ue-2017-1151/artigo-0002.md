@@ -2,13 +2,13 @@
 
 Para efeitos do disposto no presente regulamento, entende-se por:
 
-1) «Modelo de veículo no que respeita às emissões e à informação relativa à reparação e manutenção dos veículos», um grupo de veículos que: a) não diferem entre si quanto aos critérios que constituem uma «família de interpolação», tal como definidos no ponto 5.6 do anexo XXI; b) estão incluídos numa única «gama de interpolação de CO2», nos termos do anexo XXI, subanexo 6, ponto 1.2.3.2; c) não diferem entre si no que diz respeito a quaisquer características que influenciem significativamente as emissões de escape, nomeadamente as seguintes: — tipos e a sequência dos dispositivos de controlo da poluição (por exemplo, catalisador de três vias, catalisador de oxidação, coletor de NOx de mistura pobre, SCR, catalisador de NOx de mistura pobre, coletor de partículas ou combinações destes elementos numa única unidade); — recirculação dos gases de escape (com ou sem, interna/externa, com arrefecimento /sem arrefecimento, baixa/alta pressão)
+1) «Modelo de veículo no que respeita às emissões e à informação relativa à reparação e manutenção dos veículos», um grupo de veículos que:
 
 a) não diferem entre si quanto aos critérios que constituem uma «família de interpolação», tal como definidos no ponto 5.6 do anexo XXI;
 
 b) estão incluídos numa única «gama de interpolação de CO2», nos termos do anexo XXI, subanexo 6, ponto 1.2.3.2;
 
-c) não diferem entre si no que diz respeito a quaisquer características que influenciem significativamente as emissões de escape, nomeadamente as seguintes: — tipos e a sequência dos dispositivos de controlo da poluição (por exemplo, catalisador de três vias, catalisador de oxidação, coletor de NOx de mistura pobre, SCR, catalisador de NOx de mistura pobre, coletor de partículas ou combinações destes elementos numa única unidade); — recirculação dos gases de escape (com ou sem, interna/externa, com arrefecimento /sem arrefecimento, baixa/alta pressão)
+c) não diferem entre si no que diz respeito a quaisquer características que influenciem significativamente as emissões de escape, nomeadamente as seguintes:
 
 — tipos e a sequência dos dispositivos de controlo da poluição (por exemplo, catalisador de três vias, catalisador de oxidação, coletor de NOx de mistura pobre, SCR, catalisador de NOx de mistura pobre, coletor de partículas ou combinações destes elementos numa única unidade);
 
@@ -16,11 +16,11 @@ c) não diferem entre si no que diz respeito a quaisquer características que in
 
 2) «Certificado de homologação CE de um veículo no que respeita às emissões e à informação relativa à reparação e manutenção dos veículos», uma homologação CE dos veículos abrangidos por um «modelo de veículo no que respeita às emissões e à informação relativa à reparação e manutenção» relativamente a emissões pelo tubo de escape, emissões de gases do cárter, emissões por evaporação, consumo de combustível e acesso à informação relativa ao sistema OBD e à informação relativa à reparação e manutenção de veículos;
 
-3) «Conta-quilómetros», a parte do equipamento do conta-quilómetros que indica ao condutor a distância total registada pelo veículo desde a sua entrada em serviço;
+3) «Conta-quilómetros», um instrumento que indica ao condutor a distância total percorrida pelo veículo desde a sua produção;
 
 4) «Dispositivo auxiliar de arranque», velas de pré-aquecimento, modificações da regulação da bomba de injeção e outros dispositivos que facilitam o arranque do motor, sem que haja enriquecimento da mistura ar/combustível do motor;
 
-5) «Cilindrada do motor», a) no que respeita aos motores de êmbolos de movimento alternado, a cilindrada nominal do motor; b) no que respeita aos motores de êmbolos rotativos (Wankel), o dobro da cilindrada nominal do motor;
+5) «Cilindrada do motor»,
 
 a) no que respeita aos motores de êmbolos de movimento alternado, a cilindrada nominal do motor;
 
@@ -30,7 +30,7 @@ b) no que respeita aos motores de êmbolos rotativos (Wankel), o dobro da cilind
 
 7) «Dispositivo de controlo da poluição de origem», um dispositivo de controlo da poluição ou um conjunto de dispositivos de controlo da poluição cujos tipos estão indicados no anexo, apêndice 4, do presente regulamento, mas são apresentados no mercado, pelo titular da homologação do veículo, como unidades técnicas;
 
-8) «Tipo de dispositivo de controlo da poluição», catalisadores e filtros de partículas que não diferem entre si em nenhum dos seguintes aspetos essenciais: a) Número de substratos, estrutura e material; b) Tipo de atividade de cada substrato; c) Volume, razão da superfície frontal e comprimento do substrato; d) Conteúdo do material catalisador; e) Razão do material catalisador; f) Densidade das células; g) Dimensões e forma; h) Proteção térmica.
+8) «Tipo de dispositivo de controlo da poluição», catalisadores e filtros de partículas que não diferem entre si em nenhum dos seguintes aspetos essenciais:
 
 a) Número de substratos, estrutura e material;
 
@@ -64,7 +64,7 @@ h) Proteção térmica.
 
 16) «Veículo híbrido elétrico» (HEV, sigla inglesa), um veículo híbrido em que um dos conversores de energia de propulsão é uma máquina elétrica;
 
-17) «Veículos com a devida manutenção e uso», no que respeita a veículos de ensaio, veículos que cumprem os critérios de aceitação de um veículo selecionado enunciados no apêndice 3, ponto 2, do Regulamento n.º 83 da UNECE [([^6])](http://publications.europa.eu/resource/cellar/7d1c640d-62d8-11e7-b2f2-01aa75ed71a1.0018.03/DOC_1#ntr6-L_2017175PT.01000101-E0006);
+17) «Veículos com a devida manutenção e uso», no que respeita a veículos de ensaio, veículos que cumprem os critérios de aceitação de um veículo selecionado enunciados no apêndice 3, ponto 2, do Regulamento n.º 83 da UNECE ([^1^](http://publications.europa.eu/resource/cellar/8f58e3ad-3d68-4a95-b83d-d2835e9f3d4b.0015.02/DOC_786#E0001));
 
 18) «Sistema de controlo das emissões», no contexto do sistema OBD, o sistema eletrónico de controlo responsável pela gestão do motor e qualquer componente do sistema de escape ou do sistema de evaporação relacionado com as emissões que envie ou receba sinais a esse/ou desse sistema de controlo;
 
@@ -94,9 +94,19 @@ h) Proteção térmica.
 
 31) «Operação ou unidade de tomada de potência», uma unidade acionada pelo motor cuja função é alimentar equipamentos auxiliares montados no veículo;
 
-32) «Pequenos fabricantes», os fabricantes de veículos cuja produção anual à escala mundial seja inferior a 10 000 unidades;
+32) «Pequenos fabricantes», os fabricantes cuja produção anual à escala mundial seja inferior a 10 000 unidades no ano anterior àquele para o qual a homologação é concedida e:
 
-33) «Grupo motopropulsor elétrico», um sistema que consiste num ou mais dispositivos de armazenamento de energia elétrica, um ou mais dispositivos de acondicionamento de potência elétrica e uma ou mais máquinas que convertem energia elétrica armazenada em energia mecânica enviada às rodas para a propulsão do veículo.
+a) não esteja integrado em grupos de fabricantes ligados; ou
+
+b) esteja integrado em grupos de fabricantes ligados cuja produção anual à escala mundial seja inferior a 10 000 unidades no ano anterior àquele para o qual a homologação é concedida; ou
+
+c) esteja integrado num grupo de fabricantes ligados, mas tenha instalações próprias de produção e de conceção;
+
+32-A) «Instalação própria de produção», uma linha de fabrico ou de montagem utilizada pelo fabricante para o fabrico ou a montagem de veículos novos para esse fabricante, incluindo, se for caso disso, veículos destinados à exportação;
+
+32-B) «Instalação própria de conceção», uma instalação na qual todo o veículo é concebido e desenvolvido, que está sob o controlo do fabricante e se destina à sua utilização exclusiva.
+
+32-C) «Microfabricantes», um pequeno fabricante tal como definido no ponto 32 que tenha tido menos de 1 000 registos na Comunidade no ano anterior ao da concessão da homologação.
 
 34) «Veículo elétrico puro» (PEV, sigla inglesa), um veículo equipado com um grupo motopropulsor contendo exclusivamente máquinas elétricas como conversores de energia de propulsão e sistemas de armazenagem de energia de propulsão são sistemas de armazenamento de energia elétrica recarregáveis.
 
@@ -108,7 +118,7 @@ h) Proteção térmica.
 
 38) «Potência nominal do motor (Prated)», a potência máxima do motor em kW, de acordo com os requisitos do anexo XX do presente regulamento;
 
-39) «Potência máxima durante trinta minutos», a potência útil máxima de uma unidade de tração elétrica em corrente contínua (CC), conforme definido no ponto 5.3.2 do Regulamento n.º 85 da UNECE [([^7])](http://publications.europa.eu/resource/cellar/7d1c640d-62d8-11e7-b2f2-01aa75ed71a1.0018.03/DOC_1#ntr7-L_2017175PT.01000101-E0007).
+39) «Potência máxima durante trinta minutos», a potência útil máxima de uma unidade de tração elétrica em corrente contínua (CC), conforme definido no ponto 5.3.2 do Regulamento n.º 85 da UNECE ([^2^](http://publications.europa.eu/resource/cellar/8f58e3ad-3d68-4a95-b83d-d2835e9f3d4b.0015.02/DOC_786#E0002)).
 
 40) «Arranque a frio», no contexto da monitorização do coeficiente de rendimento em circulação, a temperatura do fluido de arrefecimento do motor no arranque do motor ou temperatura equivalente inferior ou igual a 35 °C e inferior ou igual a 7 °C acima da temperatura ambiente, se disponível;
 
@@ -124,6 +134,8 @@ h) Proteção térmica.
 
 46) «Fator de permeabilidade (FP, sigla inglesa)», as emissões de hidrocarbonetos tal como refletidas na permeabilidade do sistema de armazenagem de combustível;
 
-47) «Reservatório monocamada», um reservatório de combustível construído com uma única camada de material;
+47) «Reservatório monocamada», um reservatório de combustível construído com uma única camada de material, excluindo reservatórios metálicos, mas incluindo materiais fluorados/sulfonados.
 
-48) «Reservatório multicamadas», um reservatório de combustível construído com pelo menos duas camadas de material, uma das quais impermeável aos hidrocarbonetos, nomeadamente o etanol.
+48) «Reservatório multicamadas», um reservatório de combustível construído com pelo menos duas camadas de material, uma das quais impermeável aos hidrocarbonetos.
+
+49) «Categoria de inércia», uma categoria de massas de ensaio do veículo correspondente a uma inércia equivalente, como estabelecido no quadro A4a/3 do anexo 4 do Regulamento n.º 83 da UNECE, quando a massa de ensaio é igual à massa de referência.

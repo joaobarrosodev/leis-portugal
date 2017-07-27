@@ -1,0 +1,3 @@
+### 3.1. Veículo
+
+3.1.1. O veículo deve estar em bom estado mecânico, ter feito a rodagem e percorrido, pelo menos, 3 000 km antes do ensaio. Para efeitos da determinação das emissões por evaporação, deve registar-se a quilometragem e a idade do veículo usado para a certificação. Durante o período de rodagem, o sistema de controlo das emissões por evaporação deve ter estado ligado e a funcionar corretamente e os coletores de vapores de combustível devem ter sido sujeitos a uma utilização normal, sem terem sofrido qualquer purga ou carga anormais. Os coletores de vapores, envelhecidos de acordo com o procedimento estabelecido no ponto 5.1, devem ser ligados tal como descrito na figura VI.1.

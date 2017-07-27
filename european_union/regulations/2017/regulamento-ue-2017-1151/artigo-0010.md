@@ -8,7 +8,7 @@ Consideram-se cumpridos os requisitos pertinentes se estiverem reunidas todas as
 
 a) Estão cumpridos os requisitos do artigo 13.º;
 
-b) Os dispositivos de controlo da poluição de substituição foram homologados nos termos do Regulamento n.º 103 da UNECE [([^8])](http://publications.europa.eu/resource/cellar/7d1c640d-62d8-11e7-b2f2-01aa75ed71a1.0018.03/DOC_1#ntr8-L_2017175PT.01000101-E0008).
+b) Os dispositivos de controlo da poluição de substituição foram homologados nos termos do Regulamento n.º 103 da UNECE ([^3^](http://publications.europa.eu/resource/cellar/8f58e3ad-3d68-4a95-b83d-d2835e9f3d4b.0015.02/DOC_786#E0003)).
 
 As disposições do artigo 14.º são também aplicáveis à situação prevista no terceiro parágrafo.
 

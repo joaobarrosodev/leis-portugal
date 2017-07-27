@@ -1,0 +1,3 @@
+### 5. MEDIÇÃO DAS EMISSÕES DURANTE A PARAGEM DO MOTOR DE COMBUSTÃO
+
+Registam-se as medições de quaisquer emissões instantâneas ou caudais dos gases de escape obtidos enquanto o motor de combustão está desativado. Posteriormente, os valores registados devem ser repostos a zero numa etapa distinta no âmbito do pós-tratamento dos dados. Considera-se que o motor de combustão está desativado se se aplicarem dois dos seguintes critérios: a velocidade de rotação do motor é < 50 rpm; o caudal mássico dos gases de escape é medido a < 3 kg/h; o caudal mássico dos gases de escape medidos cai para < 15 % do caudal mássico dos gases de escape em condições estacionárias e marcha lenta sem carga.

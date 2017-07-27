@@ -40,12 +40,6 @@ Para avaliar a aplicação dos requisitos estabelecidos nestes pontos, as entida
 
 10. As alterações à marca de um sistema, componente ou unidade técnica que ocorram após uma homologação não invalidarão automaticamente uma homologação, a menos que os seus parâmetros técnicos ou características originais sejam alterados de tal modo que a funcionalidade do motor ou do sistema de controlo da poluição seja afetada.
 
-11. O fabricante deve igualmente apresentar um dossiê alargado com as seguintes informações:
+11. Para que as entidades homologadoras possam avaliar a correta utilização das AES, tendo em conta a proibição de dispositivos manipuladores prevista no artigo 5.º, n.º 2, do Regulamento (CE) n.º 715/2007, o fabricante deve igualmente apresentar um dossiê alargado, tal como descrito no apêndice 3-A do anexo I do presente regulamento.
 
-a) Dados sobre o funcionamento de todas as estratégias AES e BES, incluindo uma descrição dos parâmetros que são alterados por qualquer AES e as condições-limite em que funciona a AES, bem como uma indicação quanto às AES e BES suscetíveis de funcionar nas condições dos procedimentos de ensaio estabelecidos no presente regulamento;
-
-b) Descrição da lógica de comando do sistema de combustível, estratégias de regulação da ignição/injeção e os pontos de comutação durante todos os modos de funcionamento;
-
-c) Descrição do modo de desaceleração livre, tal como referido no anexo XXI, subanexo 4, ponto 4.2.1.8.5, e uma descrição do modo de funcionamento do dinamómetro do veículo, tal como referido no anexo XXI, subanexo 6, ponto 1.2.4.
-
-12. O dossiê alargado referido no n.º 11, alíneas a) e b), deve permanecer estritamente confidencial. Pode ser conservado pela entidade homologadora ou, ao critério desta mesma entidade, ser conservado pelo fabricante. Se o dossiê ficar na posse do fabricante, deve ser identificado e datado pela entidade homologadora uma vez examinado e aprovado. Deve ser facultado para inspeção pela entidade homologadora por ocasião da homologação ou a qualquer momento durante o período de validade da mesma.
+O dossiê alargado referido no n.º 11 deve permanecer estritamente confidencial. O dossiê deve ser identificado e datado pela entidade homologadora e conservado pela mesma durante, pelo menos, dez anos após ter sido concedida a homologação. O dossiê alargado deve ser transmitido à Comissão, a pedido desta.

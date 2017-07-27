@@ -1,0 +1,7 @@
+### 3.1.1. Panorâmica
+
+3.1.1.1. Deve ser utilizado um sistema de diluição do fluxo total. O fluxo total dos gases de escape do veículo deve ser diluído de modo contínuo com ar ambiente, em condições controladas e utilizando um amostrador a volume constante. Pode ser utilizado um Venturi de escoamento crítico (CFV) ou múltiplos Venturis de escoamento crítico dispostos em paralelo, uma bomba volumétrica (PDP), um Venturi subsónico (SSV) ou um medidor de caudais ultrassónico (UPM). Mede-se o volume total da mistura de gases de escape e ar de diluição e recolhe-se, para análise, uma amostra de proporção constante deste volume. As quantidades de compostos de gases de escape são determinadas a partir das concentrações na amostra, corrigidas da respetiva concentração no ar de diluição e do caudal totalizado durante o período de ensaio.
+
+3.1.1.2. O sistema de diluição dos gases de escape deve ser composto por um tubo de ligação, um dispositivo misturador e um túnel de diluição, um dispositivo de condicionamento do ar de diluição, um dispositivo de aspiração e um medidor de caudais. As sondas de recolha de amostras devem ser instaladas no túnel de diluição, conforme indicado nos pontos 4.1., 4.2 e 4.3. do presente subanexo.
+
+3.1.1.3. O dispositivo misturador referido no ponto 3.1.1.2 do presente subanexo deve ser um recipiente como ilustrado na figura A5/3, no qual os gases de escape do veículo e o ar de diluição possam ser combinados de forma a produzir uma mistura homogénea no ponto de amostragem.

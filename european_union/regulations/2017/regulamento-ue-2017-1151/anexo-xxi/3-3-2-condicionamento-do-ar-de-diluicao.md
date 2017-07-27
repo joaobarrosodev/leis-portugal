@@ -1,0 +1,5 @@
+### 3.3.2. Condicionamento do ar de diluição
+
+3.3.2.1. Deve fazer-se passar o ar de diluição utilizado para a diluição primária dos gases de escape no túnel de amostragem a volume constante (túnel CVS) através de um dispositivo capaz de capturar, pelo menos, 99,95 % das partículas mais penetrantes ou através de um filtro, no mínimo, da classe H13, conforme definido na norma EN 1822:2009. Tal corresponde às características dos filtros de partículas de alta eficiência (HEPA). A título facultativo, o ar de diluição pode ser sujeito a uma depuração com carvão antes de ser filtrado pelo filtro HEPA. É recomendada a utilização de um filtro de partículas grosseiras adicional entre a depuração com carvão, se utilizada, e o filtro HEPA.
+
+3.3.2.2. A pedido do fabricante do veículo, podem ser colhidas amostras do ar de diluição de acordo com as boas práticas de engenharia para determinar os níveis de partículas de fundo presentes no túnel, que podem depois ser subtraídos dos valores medidos nos gases de escape diluídos. Ver ponto 1.2.1.3 do subanexo 6.

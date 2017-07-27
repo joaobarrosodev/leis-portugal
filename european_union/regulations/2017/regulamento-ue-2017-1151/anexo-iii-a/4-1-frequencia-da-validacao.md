@@ -1,0 +1,3 @@
+### 4.1. Frequência da validação
+
+Além de cumprir os requisitos de linearidade do ponto 3 do apêndice 2 em estado estacionário, a linearidade dos medidores de caudal mássico dos gases de escape ou o caudal mássico dos gases de escape calculado mediante sensores ou sinais ECU não rastreáveis devem ser validados em condições transientes para cada veículo de ensaio com referência a um medidor do caudal mássico dos gases de escape calibrado ou CVS. A validação pode ser efetuada sem a instalação do PEMS, mas deve cumprir, em geral, os requisitos definidos no anexo 4 do Regulamento n.º 83 da UNECE, série 07 de alterações, e os requisitos pertinentes para medidores de caudal mássico dos gases de escape definido no apêndice 1.

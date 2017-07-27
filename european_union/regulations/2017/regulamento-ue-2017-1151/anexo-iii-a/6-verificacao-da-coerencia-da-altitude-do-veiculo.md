@@ -1,0 +1,3 @@
+### 6. VERIFICAÇÃO DA COERÊNCIA DA ALTITUDE DO VEÍCULO
+
+Caso haja suspeitas fundamentadas de que a viagem tenha sido efetuada acima da altitude admissível, conforme especificado no ponto 5.2 do presente anexo e no caso de a altitude ter sido medida apenas com GPS, é necessário verificar a coerência dos dados de altitude do GPS e, se necessário, corrigi-los. A coerência dos dados deve ser verificada comparando os dados de latitude, longitude e altitude provenientes do GPS com a altitude indicada por um modelo digital do terreno ou um mapa topográfico à escala adequada. As medições que se afastem mais de 40 m da altitude representada no mapa topográfico são corrigidas e marcadas manualmente.

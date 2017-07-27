@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-07-07 | Regulamento (UE) 2017/1151 da Comissão, de 1 de junho de 2017 |
+| 2017-07-27 | REGULAMENTO (UE) 2017/1154 DA COMISSÃO de 7 de junho de 2017 e mais 1 ato |
