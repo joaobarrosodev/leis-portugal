@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-01-01 | REGULAMENTO (UE) 2015/1005 e mais 1 ato |
 | 2016-03-11 | REGULAMENTO (UE) 2016/239 |
 | 2016-04-01 | leis-portugal (ato por identificar) |
+| 2017-07-28 | REGULAMENTO (UE) 2017/1237 DA COMISSÃO de 7 de julho de 2017 |
