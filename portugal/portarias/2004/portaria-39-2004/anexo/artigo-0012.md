@@ -4,7 +4,7 @@
 
 a) Mediante a apresentação dos bilhetes emitidos pelo Departamento de Jogos nos quais se tenham inscrito os prognósticos de acordo com as normas do presente Regulamento;
 
-b) Por digitação no terminal, nos termos do n.º 4 do artigo 6.º dos prognósticos do jogador.
+b) Por digitação dos prognósticos do jogador no terminal, nos termos do n.º 4 do artigo 6.º;
 
 c) Pela utilização do cartão de jogador nos outros canais da plataforma de acesso multicanal do Departamento de Jogos, nomeadamente o sítio da internet www.jogossantacasa.pt, nos termos do Decreto-Lei n.º 282/2003, de 8 de novembro.
 
@@ -24,13 +24,13 @@ b) Concurso(s) e semana(s) em que participa;
 
 c) Prognósticos efectuados;
 
-d) Número do JOKER, se o houver ou «NÃO» ao JOKER;
+d) (Revogada.)
 
 e) Número de apostas;
 
 f) Valor das apostas;
 
-g) Números de identificação comercial (NIC) e de controlo;
+g) Número de controlo;
 
 h) Dia e hora em que é efectuado o registo e validação no sistema central.
 
@@ -59,5 +59,7 @@ b) A cópia de segurança dos referidos suportes se encontre em poder do júri d
 16 - O Departamento de Jogos poderá autorizar a utilização de outros meios e suportes para o registo de apostas, nomeadamente telefone fixo ou móvel, Internet, televisão ou outro.
 
 17 - Relativamente às apostas efectuadas com utilização dos meios previstos no número anterior, as únicas provas de participação nos concursos são os registos informáticos do sistema central do Departamento de Jogos da Santa Casa da Misericórdia de Lisboa e as respectivas cópias de segurança.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 232/2017 - Diário da República n.º 144/2017, Série I de 2017-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/232-2017-107761912), em vigor a partir de 2017-07-28, produz efeitos a partir de 2017-08-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 116/2013 - Diário da República n.º 58/2013, Série I de 2013-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/116-2013-259403), em vigor a partir de 2013-03-23

@@ -30,6 +30,8 @@ b) Quando o resultado do sorteio do jogo base determinar o símbolo 'X', será e
 
 c) Quando o resultado do sorteio do jogo base determinar o símbolo '2', será extraída uma de quatro bolas marcadas com os resultados 0-1, 0-M, 1-M e M-M.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 232/2017 - Diário da República n.º 144/2017, Série I de 2017-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/232-2017-107761912), em vigor a partir de 2017-07-28, produz efeitos a partir de 2017-08-04
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 116/2013 - Diário da República n.º 58/2013, Série I de 2013-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/116-2013-259403), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a [Portaria n.º 237/2004 - Diário da República n.º 53/2004, Série I-B de 2004-03-03](https://diariodarepublica.pt/dr/detalhe/portaria/237-2004-551662), em vigor a partir de 2004-03-04

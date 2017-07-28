@@ -40,6 +40,8 @@
 
 [Artigo 17.º — Escrutínio](anexo/artigo-0017.md)
 
+[Artigo 17.º-A — Cálculo da quantidade de prémios com jogos base cancelados em apostas múltiplas](anexo/artigo-0017-a.md)
+
 [Artigo 18.º — Divulgação das apostas premiadas](anexo/artigo-0018.md)
 
 [Artigo 19.º — Pagamento de prémios](anexo/artigo-0019.md)
