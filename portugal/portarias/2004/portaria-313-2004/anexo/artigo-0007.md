@@ -16,9 +16,11 @@ f) Proceder com correcção e urbanidade no seu relacionamento com o público e 
 
 g) Prestar ao público os esclarecimentos necessários e inerentes às normas de cada jogo;
 
-h) Informar o DJSCML da colocação dos bilhetes vendidos, por extração, quer da Lotaria Clássica, quer da Lotaria Popular, na semana anterior;
+h) Guardar sigilo sobre quaisquer informações, relacionadas com os jogadores, que venham a tomar conhecimento no exercício da atividade de mediação de jogos sociais do Estado;
 
-i) Disponibilizar aos jogadores a impressão do registo no sítio www.jogossantacasa.pt e dos atos praticados no mesmo.
+i) Informar o DJSCML da colocação dos bilhetes vendidos, por extração, quer da Lotaria Clássica, quer da Lotaria Popular, na semana anterior;
+
+j) Disponibilizar aos jogadores a impressão do registo no sítio www.jogossantacasa.pt e dos atos praticados no mesmo.
 
 2 - Constitui também obrigação dos mediadores afixar no estabelecimento onde exercem a actividade de mediação dos jogos da SCML, em local bem visível para o público:
 
@@ -57,5 +59,7 @@ e) Encerramento por mais de dois dias consecutivos do local onde se exerce a act
 10 - Os mediadores são responsáveis pelo pagamento dos custos da instalação, utilização e manutenção do equipamento fornecido pelo DJSCML, incluindo reparação de avarias e comunicações, nos termos a aprovar pelo DJSCML.
 
 11 - Os mediadores são igualmente responsáveis pelo licenciamento dos elementos de identificação exteriores e respetivos encargos.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 232/2017 - Diário da República n.º 144/2017, Série I de 2017-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/232-2017-107761912), em vigor a partir de 2017-07-28, produz efeitos a partir de 2017-08-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 216/2012 - Diário da República n.º 138/2012, Série I de 2012-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/216-2012-179527), em vigor a partir de 2012-07-19

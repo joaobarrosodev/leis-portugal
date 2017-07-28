@@ -34,7 +34,7 @@ g) Não obtenção, dentro do prazo estipulado, dos objetivos comerciais fixados
 
 h) Alteração das condições da autorização para o exercício da atividade de mediador sem prévia comunicação e autorização do DJSCML.
 
-i) Incumprimento da obrigação de restituição ao DJSCML do valor dos prémios indevidamente pagos.
+i) Não cumprimento do procedimento de identificação previsto na alínea g) do n.º 1 do artigo 6.º
 
 j) Cobrança aos jogadores de qualquer quantia para além da remuneração a que se refere o artigo 8.º do presente Regulamento.
 
@@ -51,5 +51,7 @@ j) Cobrança aos jogadores de qualquer quantia para além da remuneração a que
 8 - Pode ainda o DJSCML, a qualquer momento, extinguir a autorização para a actividade de um mediador ou de um seu estabelecimento, com aviso prévio de 15 dias, quando razões comerciais, morais ou sociais o justifiquem, sem lugar a indemnização.
 
 9 - A extinção da autorização para a actividade de mediação dos jogos da SCML pode ser cumulativa com a indemnização por perdas e danos, incluindo os danos morais, provocados pelo mediador ao DJSCML.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 232/2017 - Diário da República n.º 144/2017, Série I de 2017-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/232-2017-107761912), em vigor a partir de 2017-07-28, produz efeitos a partir de 2017-08-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 216/2012 - Diário da República n.º 138/2012, Série I de 2012-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/216-2012-179527), em vigor a partir de 2012-07-19

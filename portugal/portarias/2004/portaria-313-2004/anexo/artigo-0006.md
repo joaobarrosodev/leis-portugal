@@ -14,6 +14,8 @@ e) Devolver antes do sorteio respectivo os bilhetes de Lotaria Nacional não ven
 
 f) Disponibilizar gratuitamente o acesso dos jogadores ao sítio da Internet www.jogossantacasa.pt e demais necessários à celebração do contrato de jogo e auxiliá-los no uso deste meio.
 
+g) Recolher e verificar a identificação dos beneficiários dos prémios de apostas ou lotarias de montante igual ou superior a (euro) 2.000 e inferior a (euro) 5.000, nos termos da lei e das regras e procedimentos definidos pelo DJSCML.
+
 2 - O DJSCML estabelecerá as regras relativas à aquisição dos bilhetes e pagamento de prémios de Lotaria Nacional e de Lotaria Instantânea, sem prejuízo do disposto no regulamento de cada jogo.
 
 3 - Os mediadores têm direito à substituição dos bilhetes fornecidos com defeitos técnicos de impressão, os quais são devolvidos ao DJSCML, e ao reembolso dos prémios que hajam pago.
@@ -23,6 +25,8 @@ f) Disponibilizar gratuitamente o acesso dos jogadores ao sítio da Internet www
 5 - Os mediadores têm acesso gratuito a todo o material publicitário e de divulgação que o DJSCML julgue necessário à promoção dos jogos sociais do Estado e ou seja obrigatório nos termos do regulamento de cada jogo.
 
 6 - Os mediadores podem solicitar ao DJSCML autorização para alteração do estabelecimento e dos terminais de jogos, correndo por sua conta os encargos, nomeadamente desinstalação da infra-estrutura de telecomunicações e dos terminais num local, e a instalação da infra-estrutura de telecomunicações e ou do(s) terminal(is) no novo local.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 232/2017 - Diário da República n.º 144/2017, Série I de 2017-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/232-2017-107761912), em vigor a partir de 2017-07-28, produz efeitos a partir de 2017-08-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 216/2012 - Diário da República n.º 138/2012, Série I de 2012-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/216-2012-179527), em vigor a partir de 2012-07-19
 
