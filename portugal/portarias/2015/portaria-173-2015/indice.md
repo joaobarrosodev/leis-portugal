@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO DO JOGO APOSTAS DESPORTIVAS À COTA DE BASE TERRITORIAL](anexo/anexo.md)
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
