@@ -1,0 +1,5 @@
+###### Artigo 14.º — Fórum de Consulta
+
+1. Na exercício das suas atividades ao abrigo do presente regulamento, a Comissão assegura, relativamente a cada ato delegado adotado por força do artigo 16.º e a cada ato de execução adotado por força do artigo 12.º, n.º 12, do presente regulamento, uma participação equilibrada dos representantes dos Estados-Membros e das partes interessadas no grupo de produtos em causa, como, por exemplo, a indústria, incluindo as PME e o artesanato, os sindicatos, os operadores comerciais, os retalhistas, os importadores, os grupos de proteção ambiental e as organizações de consumidores. Para o efeito, a Comissão estabelece um Fórum de Consulta no qual essas partes se reúnem. O Fórum de Consulta é combinado com o Fórum de Consulta referido no artigo 18.º da Diretiva 2009/125/CE.
+
+2. Se for caso disso, aquando da elaboração de atos delegados, a Comissão testa o grafismo e o conteúdo das etiquetas para grupos de produtos específicos com grupos representativos de clientes da União, a fim de assegurar a sua clara compreensão.
