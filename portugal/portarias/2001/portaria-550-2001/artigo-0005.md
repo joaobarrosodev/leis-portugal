@@ -20,6 +20,10 @@ f) Ao 6.º prémio, para cada aposta cujo número de impressão corresponda aos 
 
 4 - Quando não for escrutinada qualquer aposta sobre o número do JOKER, o montante que couber ao 1.º prémio na divisão do remanescente necessário ao pagamento dos outros prémios acresce ao montante do 1.º prémio do concurso imediatamente seguinte.
 
+5 - Sem prejuízo do disposto nos números anteriores, pode o Departamento de Jogos determinar, desde que assegurada a respetiva publicitação antes do início do registo da aceitação das apostas, que quando não for escrutinada qualquer aposta sobre o número do Joker e restantes categorias de prémios, o montante que couber ao 1.º prémio e às restantes categorias de prémios seja distribuído pelo número de acertantes da categoria imediatamente inferior em que haja, pelo menos, uma aposta premiada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 232/2017 - Diário da República n.º 144/2017, Série I de 2017-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/232-2017-107761912), em vigor a partir de 2017-07-28
+
 > Alterado pelo/a [Portaria n.º 973/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/973-2009-488495), em vigor a partir de 2009-09-01, produz efeitos a partir de 2009-09-06
 
 > Alterado pelo/a [Portaria n.º 699/2009 - Diário da República n.º 126/2009, Série I de 2009-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/699-2009-491913), em vigor a partir de 2009-07-05
