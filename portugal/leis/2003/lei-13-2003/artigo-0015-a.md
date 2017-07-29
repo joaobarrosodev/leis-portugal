@@ -8,4 +8,6 @@
 
 4 - Na determinação dos rendimentos de trabalho a que se referem os n.os 1 e 2 são considerados os duodécimos referentes aos subsídios de férias e de Natal.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
+
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01

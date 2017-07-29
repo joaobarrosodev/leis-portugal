@@ -8,15 +8,15 @@
 
 [Artigo 2.º — Prestação](artigo-0002.md)
 
-[Artigo 3.º — Contrato de inserção](artigo-0003.md)
+[Artigo 3.º — Programa de inserção](artigo-0003.md)
 
 [Artigo 4.º — Titularidade](artigo-0004.md)
 
 [Artigo 5.º — Conceito de agregado familiar](artigo-0005.md)
 
-[Artigo 6.º — Requisitos e condições gerais de atribuição](artigo-0006.md)
+[Artigo 6.º — Condições de atribuição](artigo-0006.md)
 
-[Artigo 6.º-A — Dispensa das condições gerais de atribuição](artigo-0006-a.md)
+[Artigo 6.º-A — Dispensa das condições de atribuição](artigo-0006-a.md)
 
 [Artigo 7.º — Condições específicas de atribuição](artigo-0007.md)
 
@@ -36,7 +36,7 @@
 
 [Artigo 14.º — Situações especiais](artigo-0014.md)
 
-[Artigo 15.º — Rendimentos a considerar](artigo-0015.md)
+[Artigo 15.º — Rendimentos a considerar no cálculo da prestação](artigo-0015.md)
 
 [Artigo 15.º-A — Rendimentos de trabalho](artigo-0015-a.md)
 
@@ -66,7 +66,7 @@
 
 [Artigo 17.º — Instrução do processo e decisão](artigo-0017.md)
 
-[Artigo 18.º — Elaboração, conteúdo e revisão do contrato de inserção](artigo-0018.md)
+[Artigo 18.º — Contrato de inserção](artigo-0018.md)
 
 [Artigo 18.º-A — Medidas de activação](artigo-0018-a.md)
 
@@ -74,9 +74,11 @@
 
 [Artigo 20.º — Apoios à contratação](artigo-0020.md)
 
-### Capítulo IV — Duração e cessação do direito
+### Capítulo IV — Duração do direito à prestação
 
-[Artigo 21.º — Início e duração da prestação](artigo-0021.md)
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
+
+[Artigo 21.º — Duração da prestação](artigo-0021.md)
 
 [Artigo 21.º-A — Revisão da prestação](artigo-0021-a.md)
 
@@ -94,7 +96,7 @@
 
 ### Capítulo V — Fiscalização e articulação
 
-[Artigo 25.º — Fiscalização](artigo-0025.md)
+[Artigo 25.º — Acompanhamento e fiscalização](artigo-0025.md)
 
 [Artigo 26.º — Articulação com outras prestações](artigo-0026.md)
 
@@ -108,7 +110,7 @@
 
 [Artigo 30.º — Incumprimento do contrato de inserção](artigo-0030.md)
 
-[Artigo 31.º — Falsas declarações](artigo-0031.md)
+[Artigo 31.º — Falsas declarações e prática de ameaças ou coação](artigo-0031.md)
 
 [Artigo 31.º-A — Recusa da celebração do plano pessoal de emprego](artigo-0031-a.md)
 

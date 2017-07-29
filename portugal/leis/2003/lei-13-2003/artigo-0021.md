@@ -1,14 +1,18 @@
-###### Artigo 21.º — Início e duração da prestação
+###### Artigo 21.º — Duração da prestação
 
-1 - O rendimento social de inserção é devido a partir da data de celebração do contrato de inserção pelo período de 12 meses, sendo suscetível de ser renovado mediante a apresentação de pedido de renovação da prestação, sem prejuízo do disposto no número seguinte.
+1 - O rendimento social de inserção é devido desde a data da apresentação do requerimento devidamente instruído e é atribuído pelo período de 12 meses, renovável.
 
-2 - Nas situações em que o contrato de inserção não seja celebrado no prazo previsto no n.º 1 do artigo 18.º, por facto não imputável ao requerente, o rendimento social de inserção é devido a partir do termo desse prazo.
+2 - Considera-se que o requerimento está devidamente instruído na data em que é apresentado o último documento comprovativo das condições de atribuição para o reconhecimento do direito.
 
-3 - O pedido de renovação da prestação deve ser apresentado pelo titular em qualquer serviço da entidade gestora competente, com a antecedência de dois meses em relação ao final do período de concessão, em modelo próprio a aprovar por despacho do membro do Governo responsável pela área da solidariedade e da segurança social, instruído com os meios de prova legalmente previstos, relativamente aos quais existam alterações face aos elementos existentes no processo.
+3 - A renovação a que se refere o n.º 1 é efetuada mediante verificação oficiosa de rendimentos, nos termos a regulamentar.
 
-4 - A decisão sobre a renovação da prestação deve ser proferida no prazo máximo de 30 dias após a apresentação do pedido de renovação.
+4 - A alteração das condições que determinaram o reconhecimento do direito à prestação implica a sua modificação, suspensão ou cessação.
 
-5 - O titular do direito ao rendimento social de inserção é obrigado a comunicar, no prazo de 10 dias, à entidade gestora competente as alterações suscetíveis de influir na modificação ou extinção daquele direito, bem como a alteração de residência.
+5 - O titular do direito ao rendimento social de inserção é obrigado a comunicar, no prazo de 10 dias úteis, à entidade gestora competente as alterações suscetíveis de influir na modificação, suspensão ou cessação do direito, bem como a alteração da residência.
+
+> Nota: [Artigo 6.º, Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651) Até à verificação do disposto no n.º 2 do artigo 9.º do Decreto-Lei n.º 90/2017, mantém-se transitoriamente em vigor, a redação dada pelo Decreto-Lei n.º 133/2012, de 27 de junho, ao presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-10-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 

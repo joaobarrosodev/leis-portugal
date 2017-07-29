@@ -1,19 +1,25 @@
 ###### Artigo 21.º-C — Suspensão e retoma da prestação
 
-1 - A prestação é suspensa nas seguintes situações:
+1 - O direito à prestação do rendimento social de inserção suspende-se quando se verifique uma das seguintes situações:
 
-a) Quando o titular não realize as ações necessárias ao exercício dos direitos a que se refere o n.º 1 do artigo 16.º, no prazo de 90 dias após o despacho de atribuição da prestação ou após o conhecimento pelos serviços de situações supervenientes ocorridas no decurso da respetiva atribuição;
+a) Recusa injustificada de celebração do contrato por parte do titular da prestação;
 
-b) Quando se verifique o incumprimento da obrigação prevista no n.º 5 do artigo 21.º;
+b) Incumprimento injustificado do contrato de inserção por recusa de emprego conveniente, de trabalho socialmente necessário, de atividade socialmente útil ou de formação profissional, por parte do titular;
 
-c) Após o início de exercício de atividade profissional, frequência de cursos de formação ou atribuição de subsídios de parentalidade, durante o período máximo de 180 dias, sempre que o valor das respetivas remunerações, considerado nos termos do n.º 2 do artigo 15.º-A, ou o valor dos subsídios determinem a cessação da prestação por inobservância da condição de atribuição prevista na alínea c) do n.º 1 do artigo 6.º;
+c) Após decorridos 30 dias do incumprimento da obrigação prevista no n.º 5 do artigo 21.º;
 
-d) Não disponibilização de elementos relevantes para avaliação da manutenção do direito à prestação;
+d) Sempre que o titular ou algum dos beneficiários da prestação aufira rendimentos superiores ao montante da prestação determinado nos termos do artigo 10.º, durante o período máximo de 180 dias;
 
-e) No termo do período de concessão da prestação quando não tenha sido apresentado, no prazo legalmente previsto, o pedido de renovação devidamente instruído;
+e) Não disponibilização de elementos relevantes para avaliação da manutenção do direito à prestação;
 
-f) Cumprimento de prisão preventiva em estabelecimento prisional.
+f) Cumprimento de prisão preventiva em estabelecimento prisional;
+
+g) Institucionalização em equipamentos financiados pelo Estado, incluindo quando se encontre transitoriamente acolhido em respostas sociais de natureza temporária com plano pessoal de inserção definido ou em situações de internamento em comunidades terapêuticas ou em unidades de internamento da rede nacional de cuidados continuados integrados.
 
 2 - Quando deixe de se verificar a situação que determinou a suspensão do direito à prestação, é retomado o seu pagamento no mês seguinte àquele em que a entidade gestora competente tenha conhecimento dos factos determinantes da retoma.
+
+3 - Nas situações previstas na alínea g) do n.º 1, o início ou reinício do pagamento da prestação ocorre no mês da saída ou da alta.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01

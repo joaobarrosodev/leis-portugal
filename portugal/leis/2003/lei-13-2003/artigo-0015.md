@@ -1,22 +1,6 @@
-###### Artigo 15.º — Rendimentos a considerar
+###### Artigo 15.º — Rendimentos a considerar no cálculo da prestação
 
-1 - Para efeitos da determinação do montante da prestação do rendimento social de inserção nos termos do n.º 1 do artigo 10.º, consideram-se os seguintes rendimentos do requerente e do seu agregado familiar:
-
-a) Rendimentos de trabalho dependente;
-
-b) Rendimentos empresariais e profissionais;
-
-c) Rendimentos de capitais;
-
-d) Rendimentos prediais;
-
-e) Pensões;
-
-f) Prestações sociais;
-
-g) Apoios à habitação com caráter de regularidade;
-
-h) Outros rendimentos.
+1 - Para efeitos da determinação do montante da prestação do rendimento social de inserção nos termos do n.º 1 do artigo 10.º aplica-se o disposto no Decreto-Lei n.º 70/2010, de 16 de junho, alterado pela Lei n.º 15/2011, de 3 de maio, e pelos Decretos-Leis n.ºs 113/2011, de 29 de novembro, e 133/2012, de 27 de junho, sem prejuízo do disposto nos números seguintes.
 
 2 - (Revogado.)
 
@@ -26,9 +10,29 @@ h) Outros rendimentos.
 
 5 - (Revogado.)
 
-6 - Para efeitos do disposto no n.º 1 é considerada a totalidade dos rendimentos do agregado familiar no mês anterior à data da apresentação do requerimento de atribuição, ou, sempre que os rendimentos sejam variáveis, a média dos rendimentos auferidos nos três meses imediatamente anteriores ao da data do requerimento, com exceção dos rendimentos de capitais e prediais, cuja determinação é efetuada, respetivamente, nos termos dos artigos 15.º-E e 15.º-F.
+6 - Para efeitos do disposto no n.º 1 é considerada, com as devidas adaptações, a totalidade dos rendimentos do agregado familiar, auferidos no mês anterior à data do facto determinante da proteção ou da apresentação do requerimento, consoante o caso, sem prejuízo do disposto nas alíneas seguintes:
 
-7 - Para efeitos de manutenção da prestação de rendimento social de inserção, o respetivo valor não é contabilizado como rendimento relevante para a verificação da condição de recursos.
+a) Rendimento de trabalho dependente, o correspondente à média da totalidade das remunerações registadas nos três meses anteriores ao da data do facto determinante da proteção ou da apresentação do requerimento, consoante o caso, não sendo considerados os rendimentos perdidos pela ocorrência do evento, quer do titular, quer de qualquer dos elementos do seu agregado familiar, com exceção das situações previstas no número seguinte;
+
+b) Rendimentos empresariais e profissionais, o rendimento a que se refere o artigo 7.º do Decreto-Lei n.º 70/2010, de 16 de junho, alterado pela Lei n.º 15/2011, de 3 de maio, e pelos Decretos-Leis n.os 113/2011, de 29 de novembro, e 133/2012, de 27 de junho, mensualizado, não podendo, no entanto, ser inferior à base de incidência contributiva para o regime geral de segurança social dos trabalhadores independentes, correspondendo a 50 % do indexante dos apoios sociais (IAS) nas situações de início de atividade sem enquadramento no respetivo regime.
+
+7 - Sempre que no mês anterior existam rendimentos de trabalho, prestações substitutivas de rendimentos de trabalho ou pensões, os rendimentos a considerar correspondem à soma do valor das prestações com o rendimento de trabalho.
+
+8 - Para efeitos de determinação dos rendimentos de trabalho dependente a que se refere a alínea a) do n.º 6 e o número anterior e consequente cálculo do montante da prestação de rendimento social de inserção, são considerados 80 % dos rendimentos de trabalho, após a dedução dos montantes correspondentes às quotizações devidas pelos trabalhadores para os regimes de proteção social obrigatórios.
+
+9 - Durante o período de concessão do rendimento social de inserção, quando o titular ou membro do agregado familiar em situação de desemprego inicie uma nova situação laboral, apenas são considerados 50 % dos rendimentos de trabalho, deduzidos os montantes referentes às quotizações obrigatórias para os regimes de proteção social obrigatórios, obtidos durante os primeiros 12 meses, seguidos ou interpolados.
+
+10 - A renovação do direito ao rendimento social de inserção não determina alteração da percentagem referida no número anterior.
+
+11 - Na determinação dos rendimentos a que se referem a alínea a) do n.º 6 e os n.os 8 e 9 são considerados os duodécimos do subsídio de férias e de Natal.
+
+12 - Consideram-se equiparados a rendimentos de trabalho 80 % do montante recebido pelos beneficiários do rendimento social de inserção no exercício de atividades ocupacionais de interesse social no âmbito de programas de emprego.
+
+13 - Para efeitos de determinação dos rendimentos e consequente cálculo do montante da prestação de rendimento social de inserção, é considerado o valor efetivamente recebido a título de pensão de alimentos ou de prestação atribuída no âmbito do Fundo de Garantia de Alimentos a Menores, bem como outros rendimentos de natureza análoga.
+
+14 - Os montantes das remunerações auferidas no mês anterior ao da apresentação do requerimento que se reportem a atividades exercidas em período anterior não são considerados no cálculo da prestação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 

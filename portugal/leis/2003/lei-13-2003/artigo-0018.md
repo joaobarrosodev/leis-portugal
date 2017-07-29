@@ -1,6 +1,6 @@
-###### Artigo 18.º — Elaboração, conteúdo e revisão do contrato de inserção
+###### Artigo 18.º — Contrato de inserção
 
-1 - O contrato de inserção deve ser celebrado pelo técnico gestor do processo, pelo requerente e pelos membros do agregado familiar que o devam cumprir, no prazo máximo de 60 dias após a apresentação do requerimento da prestação, devidamente instruído.
+1 - O contrato de inserção deve ser celebrado pelo técnico gestor do processo, pelo titular e, se for caso disso, pelos restantes membros do agregado familiar que o devam cumprir, no prazo máximo de 45 dias após a atribuição da prestação do rendimento social de inserção.
 
 2 - (Revogado.)
 
@@ -35,6 +35,8 @@ j) Incentivos à criação de actividades por conta própria ou à criação do 
 7 - Nos casos em que se verifique a necessidade de rever as ações previstas no contrato de inserção ou de prever novas ações, o técnico gestor do processo deve programá-las com os signatários do contrato de inserção.
 
 8 - As alterações a que se refere o número anterior são formalizadas sob a forma de adenda ao contrato de inserção, passando a fazer parte integrante deste.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
 
