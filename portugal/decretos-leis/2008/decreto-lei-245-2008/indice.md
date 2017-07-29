@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Republicação do Decreto-Lei n.º 176/2003, de 2 de Agosto
 
 ### Capítulo I — Disposições gerais

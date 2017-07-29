@@ -1,3 +1,5 @@
 ###### Artigo 2.º — Rendimento anual relevante
 
-O rendimento anual no domínio das actividades dos trabalhadores independentes relevante para os efeitos a que se refere o n.º 1 do artigo anterior é apurado para todos os beneficiários através da aplicação dos coeficientes previstos no n.º 2 do artigo 31.º do Código do Imposto sobre o Rendimento das Pessoas Singulares ao valor das vendas de mercadorias e de produtos e ao valor dos serviços prestados.
+O rendimento anual no domínio das atividades dos trabalhadores independentes para os efeitos a que se refere o n.º 1 do artigo anterior é apurado nos termos previstos no artigo 7.º do Decreto-Lei n.º 70/2010, de 16 de junho, alterado pela Lei n.º 15/2011, de 3 de maio, e pelos Decretos-Leis n.os 113/2011, de 29 de novembro, e 133/2012, de 27 de junho.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
