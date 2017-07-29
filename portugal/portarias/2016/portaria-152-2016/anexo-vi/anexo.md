@@ -6,6 +6,8 @@
 
 2 - Serviços de recreação e lazer - CAE 93293; 91042; 93294.
 
-3 - Outras CAE a definir pelos GAL em sede de avisos de abertura dos concursos, com exceção da CAE 031.
+3 - Outras CAE a definir pelos GAL em sede de avisos de abertura dos concursos, com exceção da CAE 03.
 
 4 - Nas CAE da divisão 01 são elegíveis as atividades dos serviços relacionados com a agricultura (01610) ou com a silvicultura e exploração florestal (024).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 238/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/238-2017-107773653), em vigor a partir de 2017-07-29, produz efeitos a partir de 2016-05-26

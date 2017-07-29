@@ -24,4 +24,6 @@ h) Obrigarem-se a que o montante dos suprimentos ou empréstimos de sócios ou a
 
 4 - O indicador referido na alínea g) do n.º 1 pode ser comprovado com informação mais recente, desde que se reporte a uma data anterior à da apresentação da candidatura, devendo para o efeito ser apresentados os respetivos balanço intercalar e demonstração de resultados devidamente certificados por um revisor oficial de contas.
 
-5 - A disposição da alínea g) do n.º 1 não se aplica aos candidatos que, até à data de apresentação da candidatura, não tenham desenvolvido qualquer atividade, desde que suportem com capitais próprios pelo menos 25 % do custo total elegível do investimento.
+5 - A disposição da alínea g) do n.º 1 não se aplica aos candidatos que até à data de apresentação da candidatura não tenham desenvolvido qualquer atividade ou que detenham um regime de contabilidade simplificada, desde que suportem com capitais próprios pelo menos 25 % do custo total elegível do investimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 238/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/238-2017-107773653), em vigor a partir de 2017-07-29, produz efeitos a partir de 2016-05-26

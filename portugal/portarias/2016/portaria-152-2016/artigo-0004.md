@@ -12,7 +12,7 @@ d) «Capacidade profissional adequada», as competências do responsável pela o
 
 e) «Contrato de parceria», o documento de constituição de uma parceria com ou sem personalidade jurídica, por via do qual entidades públicas e ou privadas se obrigam a assegurar o desenvolvimento de atividades tendentes à satisfação de necessidades comuns e no qual se encontram estabelecidos os objetivos dessa parceria e as obrigações, deveres e responsabilidades dos seus membros, bem como a designação da entidade coordenadora;
 
-f) «Criação líquida de postos de trabalho», o aumento líquido do número de trabalhadores diretamente empregados na empresa, calculado pela diferença entre o número de trabalhadores da empresa no momento da apresentação do último pedido de pagamento e a média mensal do número de trabalhadores nos seis meses anteriores à data de apresentação da candidatura, a demonstrar através dos mapas de remunerações da segurança social, e desde que reúna cumulativamente as seguintes condições:
+f) 'Criação líquida de postos de trabalho', o aumento líquido do número de trabalhadores a tempo inteiro, correspondente a 1800 h/ano, diretamente empregados na empresa, calculado pela diferença entre o número de trabalhadores da empresa no momento da apresentação do último pedido de pagamento e a média mensal do número de trabalhadores nos seis meses anteriores à data de apresentação da candidatura, a demonstrar através dos mapas de remunerações da segurança social, e desde que reúna cumulativamente as seguintes condições:
 
 i) Ter por base a celebração de contrato de trabalho escrito entre a empresa beneficiária e o trabalhador;
 
@@ -54,4 +54,6 @@ u) «Titular de exploração agrícola», o detentor, a qualquer título, do pat
 
 v) «Vendas de proximidade», as vendas efetuadas pelos produtores agrícolas ou agroalimentares ao consumidor, diretamente ou através de um único intermediário, em que se incluem, designadamente, as vendas realizadas em mercados locais, feiras de produtos locais, pontos de venda coletivos, e as vendas para entidades coletivas de direito público ou privado, como sejam as cantinas de escolas, dos hospitais e das instituições particulares de solidariedade social;
 
-w) «Vendas à distância», as vendas em que os bens são objeto de expedição pelo vendedor com destino aos adquirentes, nas quais se incluem, designadamente, as vendas pela internet.
+w) 'Membro de agrupamento ou organização de produtores reconhecidos', a pessoa singular ou coletiva associada da entidade reconhecida como agrupamento ou organização de produtores ou, ainda, no caso do setor leiteiro, os associados de cooperativas associadas da entidade reconhecida.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 238/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/238-2017-107773653), em vigor a partir de 2017-07-29

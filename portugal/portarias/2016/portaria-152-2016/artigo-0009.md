@@ -6,8 +6,10 @@ a) Tenham um custo total elegível, apurado em sede de análise, igual ou superi
 
 b) Incidam na área geográfica correspondente ao território de intervenção do GAL;
 
-c) Tenham início após a data de apresentação da candidatura;
+c) Tenham início após a data da apresentação da candidatura, ou em data posterior a definir no anúncio de apresentação de candidaturas;
 
 d) Apresentem coerência técnica, económica e financeira;
 
 e) Cumpram as disposições legais aplicáveis aos investimentos propostos, designadamente em matéria de licenciamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 238/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/238-2017-107773653), em vigor a partir de 2017-07-29

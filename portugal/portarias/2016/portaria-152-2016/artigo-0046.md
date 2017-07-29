@@ -8,7 +8,15 @@ b) Insiram-se na área de intervenção dos territórios rurais abrangidos pela 
 
 c) Tenham um custo total elegível, apurado em sede de análise, igual ou superior a 5.000 euros e inferior ou igual a 200.000 euros;
 
-d) Apresentarem um plano de intervenção, incluindo as atividades a desenvolver, em modelo a definir em Orientação Técnica Específica (OTE);
+d) Apresentarem um plano de intervenção, do qual conste, relativamente ao património objeto de intervenção:
+
+i) Enquadramento territorial da sua relevância;
+
+ii) Caraterização da titularidade;
+
+iii) Localização da área de intervenção;
+
+iv) Plano operacional no qual constem os objetivos, a intervenção a realizar, a calendarização, os recursos humanos, físicos e financeiros a afetar, as atividades de dinamização e promoção e os meios de manutenção e sustentabilidade da intervenção;
 
 e) Assegurem, quando aplicável, as fontes de financiamento de capital alheio;
 
@@ -19,3 +27,5 @@ g) Tenham início após a data de apresentação da candidatura;
 h) Cumpram as disposições legais aplicáveis aos investimentos propostos, designadamente em matéria de licenciamento;
 
 i) Terem reconhecido interesse para as populações ou para a economia local, certificado pela entidade competente identificada em OTE, tendo em conta a estratégia de desenvolvimento local.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 238/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/238-2017-107773653), em vigor a partir de 2017-07-29
