@@ -6,9 +6,11 @@ a) Prestações por encargos familiares;
 
 b) (Revogada).
 
-c) Subsídio social de desemprego;
+c) Rendimento social de inserção;
 
-d) Subsídios sociais no âmbito da parentalidade.
+d) Subsídio social de desemprego;
+
+e) Subsídios sociais no âmbito da parentalidade.
 
 2 - As regras previstas no presente decreto-lei são ainda aplicáveis aos seguintes apoios sociais ou subsídios, quando sujeitos a condição de recursos:
 
@@ -18,7 +20,7 @@ b) Comparticipação de medicamentos;
 
 c) Pagamento das prestações de alimentos, no âmbito do Fundo de Garantia de Alimentos a Menores;
 
-d) Comparticipação da segurança social aos utentes das unidades de média duração e reabilitação e aos utentes das unidades longa duração e manutenção, no âmbito da Rede Nacional de Cuidados Continuados Integrados;
+d) Comparticipação da segurança social aos utentes no âmbito da Rede Nacional de Cuidados Continuados Integrados;
 
 e) Apoios sociais à habitação atribuídos pelo Estado quando tal atribuição dependa da verificação da condição de recursos dos beneficiários;
 
@@ -35,6 +37,8 @@ c) Decreto-Lei n.º 176/2003, de 2 de Agosto, alterado pelos Decretos-Leis n.os 
 d) Decreto-Lei n.º 283/2003, de 8 de Novembro, alterado pelo Decreto-Lei n.º 42/2006, de 23 de Fevereiro;
 
 e) Decreto-Lei n.º 91/2009, de 9 de Abril.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01, produz efeitos a partir de 2012-07-01
 

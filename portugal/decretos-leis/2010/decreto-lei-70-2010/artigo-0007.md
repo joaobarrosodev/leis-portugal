@@ -1,3 +1,5 @@
 ###### Artigo 7.º — Rendimentos empresariais e profissionais
 
-Consideram-se rendimentos empresariais e profissionais o rendimento anual no domínio das actividades dos trabalhadores independentes, a que se refere o Decreto-Lei n.º 328/93, de 25 de Setembro, apurados através da aplicação dos coeficientes previstos no n.º 2 do artigo 31.º do Código do IRS ao valor das vendas de mercadorias e de produtos e ao valor dos serviços prestados.
+Consideram-se rendimentos empresariais e profissionais dos trabalhadores independentes o rendimento relevante apurado nos termos do disposto no Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
