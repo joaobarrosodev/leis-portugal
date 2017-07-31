@@ -1,0 +1,3 @@
+## Anexo II — (a que se refere o artigo 9.º)
+
+Republicação do Decreto-Lei n.º 123/2009, de 21 de maio
