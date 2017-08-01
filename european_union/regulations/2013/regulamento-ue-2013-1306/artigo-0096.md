@@ -4,7 +4,7 @@
 
 Os Estados-Membros podem utilizar os sistemas de gestão e de controlo de que já disponham para garantir o cumprimento das regras relativas à condicionalidade.
 
-Esses sistemas, nomeadamente o sistema de identificação e registo de animais estabelecido nos termos da Diretiva 2008/71/CE do Conselho ([^40^](http://publications.europa.eu/resource/cellar/16d6adb9-d1cf-11e3-8cd4-01aa75ed71a1.0016.02/DOC_2#E0040)) e dos Regulamentos (CE) n.º 1760/2000 e (CE) n.º 21/2004, devem ser compatíveis com o sistema integrado referido no Título V, Capítulo II, do presente regulamento.
+Esses sistemas, nomeadamente o sistema de identificação e registo de animais estabelecido nos termos da Diretiva 2008/71/CE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/2c79a29d-873a-42ff-98a3-792483136c2f.0016.02/DOC_2#E0012)) e dos Regulamentos (CE) n.º 1760/2000 e (CE) n.º 21/2004, devem ser compatíveis com o sistema integrado referido no Título V, Capítulo II, do presente regulamento.
 
 2. Consoante os requisitos, normas, atos ou domínios abrangidos pela condicionalidade, os Estados-Membros podem decidir proceder a controlos administrativos, nomeadamente aos já previstos no âmbito dos sistemas de controlo aplicáveis ao requisito, norma, ato ou domínio abrangido pela condicionalidade em causa.
 

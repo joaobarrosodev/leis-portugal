@@ -8,7 +8,7 @@ b) Pagamentos diretos a agricultores, previstos no âmbito da PAC;
 
 c) Contribuição financeira da União para as ações de informação e de promoção dos produtos agrícolas no mercado interno da União e em países terceiros, realizadas pelos Estados-Membros com base em programas que não os referidos no artigo 5.º e selecionadas pela Comissão;
 
-d) Contribuição financeira da União para o regime da União de distribuição de fruta e produtos hortícolas nas escolas referido no artigo 23.º do Regulamento (UE) n.º 1308/2013 e para as medidas relacionadas com as doenças dos animais e a perda de confiança dos consumidores referida no 155.º do mesmo regulamento.
+d) A contribuição financeira da União para as medidas relativas às doenças dos animais e à perda de confiança dos consumidores, referidas no artigo 220.º do Regulamento (UE) n.º 1308/2013.
 
 2. O FEAGA financia de forma direta, e nos termos do direito da União, as despesas a seguir indicadas:
 
