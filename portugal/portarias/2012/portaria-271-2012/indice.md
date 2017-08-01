@@ -20,6 +20,8 @@
 
 [Artigo 2.º — Âmbito de aplicação subjetivo](anexo-i/artigo-0002.md)
 
+[Artigo 2.º-B — Situações excecionais e de comprovada urgência médico-cirúrgica](anexo-i/artigo-0002-b.md)
+
 [Artigo 3.º — Definições](anexo-i/artigo-0003.md)
 
 ### CAPÍTULO II — Valor da produção cirúrgica
