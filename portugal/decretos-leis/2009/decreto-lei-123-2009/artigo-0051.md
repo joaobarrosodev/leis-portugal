@@ -2,9 +2,9 @@
 
 1 - A todos os equipamentos, dispositivos e materiais utilizados nas ITUR são aplicáveis os seguintes requisitos de protecção:
 
-a) Os relativos à saúde e à segurança do utilizador ou de qualquer outra pessoa, incluindo os contidos no Decreto-Lei n.º 6/2008, de 10 de Janeiro, no que se refere aos requisitos de segurança, e demais legislação aplicável;
+a) Os relativos à saúde e à segurança do utilizador ou de qualquer outra pessoa, incluindo os contidos no Decreto-Lei n.º 21/2017, de 21 de fevereiro, no que se refere aos requisitos de segurança, e demais legislação aplicável;
 
-b) Os contidos no Decreto-Lei n.º 325/2007, de 28 de Setembro, no que se refere à compatibilidade electromagnética, e demais legislação aplicável.
+b) Os contidos no Decreto-Lei n.º 31/2017, de 22 de março, no que se refere à compatibilidade eletromagnética, e demais legislação aplicável.
 
 2 - A instalação das ITUR deve respeitar:
 
@@ -13,3 +13,5 @@ a) Os parâmetros como tal definidos nas especificações técnicas dos interfac
 b) Os guias de instalação dos fabricantes dos materiais, dispositivos e equipamentos;
 
 c) As regras técnicas das instalações eléctricas de baixa tensão, aprovadas pela Portaria n.º 949-A/2006, de 11 de Setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01

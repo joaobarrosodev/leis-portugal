@@ -20,8 +20,12 @@ d) Medições e mapas de quantidade de trabalhos, dando a indicação da naturez
 
 e) Orçamento baseado na espécie e quantidade de trabalhos constantes das medições;
 
-f) Outros elementos estruturantes do projecto, nomeadamente, fichas técnicas, plantas topográficas, esquemas da rede de tubagem e cablagem, quadros de dimensionamento, cálculos de níveis de sinal, esquemas de instalação eléctrica e terras das infra-estruturas, análise das especificidades das ligações às infra-estruturas de telecomunicações das empresas de comunicações electrónicas.
+f) Outros elementos estruturantes do projecto, nomeadamente, fichas técnicas, plantas topográficas, esquemas da rede de tubagem e cablagem, quadros de dimensionamento, cálculos de níveis de sinal, esquemas de instalação eléctrica e terras das infra-estruturas, análise das especificidades das ligações às infra-estruturas de telecomunicações das empresas de comunicações electrónicas;
+
+g) Data e assinatura.
 
 2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 47/2013 - Diário da República n.º 131/2013, Série I de 2013-07-10](https://diariodarepublica.pt/dr/detalhe/lei/47-2013-497859), em vigor a partir de 2013-09-08

@@ -10,4 +10,8 @@ b) Rede de tubagens ou tubagem para a instalação dos diversos cabos, equipamen
 
 3 - No projecto, na instalação e na utilização das infra-estruturas de telecomunicações deve ser assegurado o sigilo das comunicações, a segurança e a não interferência entre as infra-estruturas de cablagem instaladas.
 
-4 - O cumprimento das obrigações previstas no presente artigo recai sobre o promotor da operação urbanística.
+4 - O início da obra deve ser previamente comunicado ao projetista ITUR.
+
+5 - O cumprimento das obrigações previstas no presente artigo recai sobre o promotor da operação urbanística.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01

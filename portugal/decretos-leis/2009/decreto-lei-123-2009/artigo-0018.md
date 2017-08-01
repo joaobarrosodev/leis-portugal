@@ -1,4 +1,4 @@
-###### Artigo 18.º — Procedimentos e condições aplicáveis ao acesso e utilização das infra-estruturas aptas ao alojamento de redes de comunicações electrónicas
+###### Artigo 18.º — Procedimentos e condições aplicáveis ao acesso e utilização das infraestruturas aptas
 
 1 - As entidades sujeitas ao dever de acesso devem elaborar e disponibilizar no SIC regras relativas aos procedimentos e condições para o acesso e utilização das infra-estruturas, que devem conter, entre outros, os seguintes elementos:
 
@@ -21,3 +21,5 @@ h) Outras exigências que condicionem a atribuição de direitos de utilização
 2 - Os procedimentos e condições aplicáveis ao acesso e utilização, a estabelecer pelas entidades concessionárias previstas na alínea b) do artigo 2.º, carecem de prévia aprovação da entidade concedente, a qual deve ser proferida no prazo máximo de 20 dias a contar da sua recepção.
 
 3 - Caso o prazo referido no número anterior seja excedido sem que tenha havido qualquer decisão, consideram-se os respectivos procedimentos e condições aprovados.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01

@@ -1,3 +1,5 @@
 ###### Artigo 95.º — Fixação dos elementos que instruem a comunicação prévia
 
-A portaria a que se refere o n.º 7 do artigo 7.º deve ser emitida no prazo máximo de 30 dias após a data da publicação do presente decreto-lei.
+(Revogado.)
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01

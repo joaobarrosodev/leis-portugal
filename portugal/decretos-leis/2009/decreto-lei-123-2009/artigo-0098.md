@@ -1,3 +1,5 @@
 ###### Artigo 98.º — Comunicação de acordos de partilha
 
-No prazo máximo de 30 dias após a data da publicação do presente decreto-lei, as empresas de comunicações electrónicas devem dar cumprimento à obrigação de comunicação prevista no n.º 2 do artigo 23.º, relativamente aos acordos que já tenham celebrado com outras empresas com vista à partilha de condutas, locais ou recursos, instalados ou a instalar.
+(Revogado.)
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01

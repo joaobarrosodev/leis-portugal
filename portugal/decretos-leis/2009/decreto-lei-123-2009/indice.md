@@ -12,61 +12,71 @@
 
 [Artigo 4.º — Princípios gerais](artigo-0004.md)
 
-### Capítulo II — Construção e ampliação de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas
+### Capítulo II — Construção e ampliação de infraestruturas aptas
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01
 
 [Artigo 5.º — Expropriações, servidões e direitos de passagem das empresas de comunicações electrónicas](artigo-0005.md)
 
 [Artigo 6.º — Procedimentos para a atribuição de direitos de passagem em domínio público às empresas de comunicações electrónicas](artigo-0006.md)
 
-[Artigo 7.º — Procedimento de controlo prévio de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0007.md)
+[Artigo 7.º — Construção por empresas de comunicações eletrónicas de infraestruturas aptas](artigo-0007.md)
 
 [Artigo 8.º — Obrigações das empresas de comunicações electrónicas perante os municípios](artigo-0008.md)
 
-[Artigo 9.º — Publicitação de realização de obras de construção ou ampliação de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0009.md)
+[Artigo 9.º — Publicitação de realização de obras de construção ou ampliação de infraestruturas](artigo-0009.md)
 
-[Artigo 10.º — Custos associados à construção ou ampliação de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0010.md)
+[Artigo 9.º-A — Exceções às obrigações de publicitação e de associação](artigo-0009-a.md)
 
-[Artigo 11.º — Instruções técnicas aplicáveis à construção ou ampliação de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0011.md)
+[Artigo 10.º — Custos associados à construção ou ampliação de infraestruturas aptas](artigo-0010.md)
+
+[Artigo 11.º — Instruções técnicas aplicáveis à construção ou ampliação de infraestruturas aptas](artigo-0011.md)
 
 [Artigo 12.º — Taxas pela utilização e aproveitamento do domínio público e privado](artigo-0012.md)
 
 ### Capítulo III — Acesso a infra-estruturas aptas ao alojamento de redes de comunicações electrónicas
 
-[Artigo 13.º — Direito de acesso a infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0013.md)
+[Artigo 13.º — Direito de acesso a infraestruturas aptas](artigo-0013.md)
 
-[Artigo 14.º — Proibição de utilização exclusiva das infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0014.md)
+[Artigo 14.º — Proibição de utilização exclusiva das infraestruturas aptas](artigo-0014.md)
 
-[Artigo 15.º — Recusa de acesso às infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0015.md)
+[Artigo 15.º — Recusa de acesso às infraestruturas aptas](artigo-0015.md)
 
-[Artigo 16.º — Procedimentos em caso de recusa de acesso às infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0016.md)
+[Artigo 16.º — Procedimentos em caso de recusa de acesso às infraestruturas aptas](artigo-0016.md)
 
-[Artigo 17.º — Obrigações gerais das entidades detentoras das infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0017.md)
+[Artigo 17.º — Obrigações gerais das entidades detentoras das infraestruturas aptas](artigo-0017.md)
 
-[Artigo 18.º — Procedimentos e condições aplicáveis ao acesso e utilização das infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0018.md)
+[Artigo 18.º — Procedimentos e condições aplicáveis ao acesso e utilização das infraestruturas aptas](artigo-0018.md)
 
-[Artigo 19.º — Remuneração do acesso às infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0019.md)
+[Artigo 19.º — Remuneração do acesso às infraestruturas aptas](artigo-0019.md)
 
-[Artigo 20.º — Pedidos de acesso às infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0020.md)
+[Artigo 20.º — Pedidos de acesso às infraestruturas aptas](artigo-0020.md)
 
-[Artigo 21.º — Instruções técnicas para instalação de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0021.md)
+[Artigo 20.º-A — Diferendos relativos à titularidade das infraestruturas aptas](artigo-0020-a.md)
 
-[Artigo 22.º — Utilização de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0022.md)
+[Artigo 21.º — Instruções técnicas para instalação em infraestruturas aptas](artigo-0021.md)
+
+[Artigo 22.º — Utilização de infraestruturas aptas](artigo-0022.md)
 
 [Artigo 23.º — Partilha de locais e recursos pelas empresas de comunicações electrónicas](artigo-0023.md)
 
-### Capítulo IV — Sistema de informação centralizado (SIC)
+### Capítulo IV — Sistema de Informação de Infraestruturas Aptas
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01
 
 [Artigo 24.º — Dever de elaboração e manutenção de cadastro](artigo-0024.md)
 
-[Artigo 25.º — Informação disponível no SIC](artigo-0025.md)
+[Artigo 24.º-A — Exceções à obrigação de disponibilização de informação no SIIA](artigo-0024-a.md)
 
-[Artigo 26.º — Acesso ao SIC](artigo-0026.md)
+[Artigo 25.º — Informação disponível no SIIA](artigo-0025.md)
+
+[Artigo 26.º — Acesso ao SIIA](artigo-0026.md)
 
 ### Capítulo V — Infra-estruturas de telecomunicações em loteamentos, urbanizações e conjuntos de edifícios (ITUR)
 
 #### Secção I — Disposições gerais relativas às ITUR
 
-[Artigo 27.º — Objecto do capítulo v](artigo-0027.md)
+[Artigo 27.º — Infraestruturas de telecomunicações em loteamentos, urbanizações e conjuntos de edifícios](artigo-0027.md)
 
 [Artigo 28.º — Constituição das ITUR](artigo-0028.md)
 
@@ -124,7 +134,7 @@
 
 #### Secção VI — Alteração de infra-estruturas de telecomunicações em ITUR privadas
 
-[Artigo 50.º — Condições para a alteração de infra-estruturas de telecomunicações em ITUR privadas](artigo-0050.md)
+[Artigo 50.º — Alteração de infraestruturas de telecomunicações em ITUR](artigo-0050.md)
 
 #### Secção VII — Avaliação de conformidade de equipamentos e infra-estruturas das ITUR
 
@@ -146,7 +156,7 @@
 
 #### Secção I — Disposições gerais relativas às ITED
 
-[Artigo 57.º — Objecto do capítulo vi](artigo-0057.md)
+[Artigo 57.º — Infraestruturas de telecomunicações em edifícios](artigo-0057.md)
 
 [Artigo 58.º — Constituição das ITED](artigo-0058.md)
 
@@ -282,8 +292,16 @@
 
 [Artigo 108.º-A — Cooperação administrativa](artigo-0108-a.md)
 
+[Artigo 108.º-B — Resolução alternativa de litígios](artigo-0108-b.md)
+
 [Artigo 109.º — Norma revogatória](artigo-0109.md)
 
 [Artigo 110.º — Entrada em vigor](artigo-0110.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — Encargos com ações de fiscalização ITED e ITUR](anexo-i/anexo.md)
+
+[Anexo II — Modelo da declaração e certificação previstas no n.º 7 do artigo 20](anexo-ii/anexo.md)
+
+[Anexo III — Modelo do rótulo previsto no n.º 3 do artigo 57.º](anexo-iii/anexo.md)
