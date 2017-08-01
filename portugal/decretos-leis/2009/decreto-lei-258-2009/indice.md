@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 7.º)](anexo/anexo.md)
 
 ### Capítulo I — Objecto, princípios e definições

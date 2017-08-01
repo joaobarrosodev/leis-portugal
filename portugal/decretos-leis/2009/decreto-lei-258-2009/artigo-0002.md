@@ -4,4 +4,6 @@
 
 2 - O disposto no presente decreto-lei não prejudica o regime aplicável às redes e serviços de comunicações electrónicas previsto na Lei das Comunicações Electrónicas, aprovada pela Lei n.º 5/2004, de 10 de Fevereiro, nomeadamente as disposições que, por força da mesma, são aplicáveis ao acesso a condutas, postes, outras instalações e locais detidos pela concessionária do serviço público de telecomunicações.
 
-3 - À concessionária do serviço público de telecomunicações não se aplica o regime de acesso a condutas, postes, outras instalações e locais detidos pela concessionária previsto no capítulo III do Decreto-Lei n.º 123/2009, de 21 de Maio, continuando aquela a reger-se pela Lei das Comunicações Electrónicas, aprovada pela Lei n.º 5/2004, de 10 de Fevereiro.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01
