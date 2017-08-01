@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 72/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2017-107541408), em vigor a partir de 2017-08-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Incentivos](artigo-0002.md)
@@ -14,7 +16,11 @@
 
 ### Capítulo II — Dispensa do pagamento de contribuições
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 72/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2017-107541408), em vigor a partir de 2017-08-01
+
 #### Secção I — Contratos de trabalho sem termo
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 72/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2017-107541408), em vigor a partir de 2017-08-01
 
 [Artigo 5.º — Direito à dispensa temporária do pagamento de contribuições](artigo-0005.md)
 
@@ -34,6 +40,8 @@
 
 #### Secção II — Contratos de trabalho a termo
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 72/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2017-107541408), em vigor a partir de 2017-08-01
+
 [Artigo 13.º — Direito à dispensa parcial do pagamento de contribuições](artigo-0013.md)
 
 [Artigo 14.º — Montante e duração da dispensa](artigo-0014.md)
@@ -44,6 +52,8 @@
 
 ### Capítulo III — Apoio financeiro
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 72/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2017-107541408), em vigor a partir de 2017-08-01
+
 [Artigo 16.º — Direito ao apoio financeiro](artigo-0016.md)
 
 [Artigo 17.º — Criação líquida de emprego](artigo-0017.md)
@@ -52,7 +62,11 @@
 
 ### Capítulo IV — Requerimento e procedimento
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 72/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2017-107541408), em vigor a partir de 2017-08-01
+
 #### Secção I — Dispensa de contribuições
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 72/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2017-107541408), em vigor a partir de 2017-08-01
 
 [Artigo 19.º — Requerimento](artigo-0019.md)
 
@@ -70,11 +84,15 @@
 
 #### Secção II — Apoio financeiro
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 72/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2017-107541408), em vigor a partir de 2017-08-01
+
 [Artigo 26.º — Requerimento](artigo-0026.md)
 
 [Artigo 27.º — Prazo para apreciação do requerimento](artigo-0027.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 72/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2017-107541408), em vigor a partir de 2017-08-01
 
 [Artigo 28.º — Folhas de remunerações](artigo-0028.md)
 
