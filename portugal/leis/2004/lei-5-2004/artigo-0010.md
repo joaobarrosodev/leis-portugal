@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Resolução administrativa de litígios
 
-1 - Compete à ARN, a pedido de qualquer das partes, resolver, através de decisão vinculativa, quaisquer litígios relacionados com as obrigações decorrentes da presente lei, entre empresas a elas sujeitas, no território nacional, sem prejuízo da possibilidade de recurso aos tribunais.
+1 - Compete à ARN, a pedido de qualquer das partes, resolver, através de decisão vinculativa, quaisquer litígios relacionados com as obrigações decorrentes da presente lei, entre empresas a elas sujeitas, no território nacional, ou entre estas e outras empresas que beneficiam de obrigações de acesso no território nacional, sem prejuízo da possibilidade de recurso aos tribunais.
 
 2 - A intervenção da ARN deve ser solicitada no prazo máximo de um ano a contar da data do início do litígio.
 
@@ -11,3 +11,7 @@
 5 - No decurso da resolução de um litígio devem todas as empresas que oferecem redes e serviços de comunicações electrónicas cooperar plenamente com a ARN, designadamente no cumprimento do que neste âmbito lhes seja solicitado.
 
 6 - Das decisões da ARN proferidas ao abrigo do presente artigo cabe recurso nos termos do n.º 2 do artigo 13.º
+
+7 - Às decisões adoptadas ao abrigo do presente artigo não é aplicável o procedimento previsto no artigo 8.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

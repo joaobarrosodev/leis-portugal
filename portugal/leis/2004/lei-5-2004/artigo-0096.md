@@ -18,8 +18,10 @@ a) Aos elementos dos serviços determinados que serão forçosamente oferecidos 
 
 b) A utilizadores finais ou grupos de utilizadores finais específicos, que, atendendo ao custo da oferta da rede e serviço especificados, às receitas geradas e ao eventual nivelamento geográfico dos preços imposto pela ARN, só podem ser servidos com prejuízo ou em condições de custo que não se insiram nas práticas comerciais normais.
 
-3 - Para efeitos do disposto na alínea b), consideram-se incluídos nesta categoria os utilizadores finais ou grupos de utilizadores finais que não seriam servidos por um operador comercial que não tivesse a obrigação de prestar o serviço universal.
+3 - Para efeitos do disposto na alínea b) do número anterior, consideram-se incluídos nesta categoria os utilizadores finais ou grupos de utilizadores finais que não seriam servidos por um operador comercial que não tivesse a obrigação de prestar o serviço universal.
 
 4 - Os prestadores de serviço universal devem disponibilizar todas as contas e informações pertinentes para o cálculo referido no presente artigo, as quais são objecto de auditoria efectuada pela ARN ou por outra entidade independente das partes interessadas e posteriormente aprovadas pela ARN.
 
 5 - Compete à ARN manter disponíveis os resultados dos cálculos e da auditoria a que se refere o presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

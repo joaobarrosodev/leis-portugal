@@ -26,8 +26,10 @@ l) Decreto-Lei n.º 287/2001, de 8 de Novembro;
 
 m) Decreto-Lei n.º 133/2002, de 14 de Maio.
 
-2 - O serviço de telefone é excluído do âmbito de aplicação da Lei n.º 23/96, de 26 de Julho, e do Decreto-Lei n.º 195/99, de 8 de Junho.
+2 - (Revogado).
 
-3 - A concessionária do serviço público de telecomunicações é excluída do âmbito de aplicação da alínea e) do n.º 1 do artigo 7.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, na redacção que lhe foi dada pelo Decreto-Lei n.º 177/2001, de 4 de Junho.
+3 - A concessionária do serviço público de telecomunicações é excluída do âmbito de aplicação da alínea e) do n.º 1 do artigo 7.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, na redacção que lhe foi dada pelo Decreto-Lei n.º 26/2010, de 30 de Março.
 
 4 - A Portaria n.º 791/98, de 22 de Setembro, aprovada ao abrigo do Decreto-Lei n.º 241/97, de 18 de Setembro, mantém-se em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

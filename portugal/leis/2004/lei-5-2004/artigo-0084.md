@@ -11,3 +11,5 @@ b) Através de uma pré-selecção, com possibilidade de anulação, chamada-a-c
 3 - Compete à ARN garantir que os preços de acesso e de interligação relacionados com a oferta dos recursos referidos no n.º 1 respeitem o princípio da orientação para os custos e que os encargos directos que possam decorrer para os assinantes não desincentivem a sua utilização.
 
 4 - Compete à ARN, após o procedimento geral de consulta previsto no artigo 8.º, determinar as regras necessárias à execução da selecção e pré-selecção.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

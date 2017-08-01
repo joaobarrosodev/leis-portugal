@@ -5,3 +5,5 @@
 2 - Compete à ARN fomentar o desenvolvimento de mecanismos de resolução extrajudicial de conflitos entre as empresas que oferecem redes e serviços de comunicações electrónicas e os utilizadores finais.
 
 3 - Para efeitos do disposto no número anterior, a ARN pode cooperar na criação dos referidos mecanismos ou estabelecer acordos com as entidades que já os tenham constituído, nomeadamente prevendo um sistema de informação periódica à ARN relativamente às queixas de consumidores que lhes tenham sido submetidas tendo em vista o exercício das suas competências de supervisão e fiscalização.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

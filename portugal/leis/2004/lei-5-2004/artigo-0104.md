@@ -24,4 +24,6 @@ c) «Serviço protegido» qualquer serviço de televisão, de radiodifusão sono
 
 5 - O procedimento criminal depende de queixa.
 
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 176/2007 - Diário da República n.º 88/2007, Série I de 2007-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2007-520839), em vigor a partir de 2007-05-09

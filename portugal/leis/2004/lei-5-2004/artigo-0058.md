@@ -6,4 +6,6 @@
 
 3 - A ARN pode definir mercados diferentes dos constantes da recomendação da Comissão Europeia, sendo aplicável o procedimento previsto no artigo 57.º
 
-4 - A definição dos mercados deve ser revista sempre que a recomendação da Comissão Europeia seja modificada ou quando a ARN entenda justificável.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

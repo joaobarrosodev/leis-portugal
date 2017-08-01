@@ -4,36 +4,40 @@
 
 2 - A ARN, ao avaliar se duas ou mais empresas gozam de uma posição dominante conjunta num mercado, deve deliberar em conformidade com o direito comunitário e tomar em conta as linhas de orientação.
 
-3 - A ARN pode considerar que duas ou mais empresas gozam de uma posição dominante conjunta quando, mesmo na ausência de relações estruturais ou outras entre elas, operam num mercado cuja estrutura seja considerada como conducente a efeitos coordenados.
+3 - A ARN pode considerar que duas ou mais empresas gozam de uma posição dominante conjunta quando, mesmo na ausência de relações estruturais ou outras entre elas, operam num mercado que se caracteriza por uma falta de concorrência efectiva e no qual nenhuma empresa comum tenha poder de mercado significativo.
 
-4 - Sem prejuízo da jurisprudência do Tribunal de Justiça das Comunidades Europeias sobre dominância conjunta, a ARN deve, na sua avaliação, utilizar critérios baseados em determinadas características do mercado em análise em termos de concentração e transparência, ponderando designadamente os seguintes factores:
+4 - Sem prejuízo da jurisprudência do Tribunal de Justiça das Comunidades Europeias sobre dominância conjunta, a ARN deve, na sua avaliação, utilizar critérios baseados em determinadas características do mercado em análise em termos de concentração, ponderando designadamente os seguintes factores:
 
-a) Mercado plenamente desenvolvido;
+a) (Revogada).
 
-b) Falta de crescimento ou crescimento moderado da procura;
+b) (Revogada).
 
 c) Pouca elasticidade da procura;
 
-d) Homogeneidade do produto;
+d) (Revogada).
 
-e) Estruturas de custos semelhantes;
+e) (Revogada).
 
 f) Quotas de mercado semelhantes;
 
-g) Falta de inovação técnica ou tecnologia plenamente desenvolvida;
+g) (Revogada).
 
-h) Ausência de excesso de capacidade;
+h) Integração vertical com recusa colectiva de fornecimento;
 
-i) Barreiras elevadas ao acesso;
+i) Barreiras legais ou económicas elevadas ao acesso;
 
 j) Falta de um contrapoder dos compradores;
 
 l) Falta de concorrência potencial;
 
-m) Vários tipos de laços informais ou de outro tipo entre as empresas em questão;
+m) (Revogada).
 
-n) Mecanismos de retaliação;
+n) (Revogada).
 
-o) Falta de concorrência de preços ou pouca margem para essa concorrência.
+o) (Revogada).
 
-5 - Caso uma empresa tenha um poder de mercado significativo num mercado específico, pode considerar-se que também o detém num mercado adjacente se as ligações entre os dois mercados forem de molde a permitir a essa empresa utilizar num mercado, por alavancagem, o poder detido no outro reforçando o seu poder de mercado.
+5 - Caso uma empresa tenha um poder de mercado significativo num mercado específico, pode considerar-se que também o detém num mercado adjacente se as ligações entre os dois mercados forem de molde a permitir a essa empresa utilizar neste mercado adjacente, por alavancagem, o poder detido no primeiro reforçando o seu poder de mercado.
+
+6 - Nos casos previstos no número anterior, a ARN pode impor, no mercado adjacente, obrigações destinadas a impedir o efeito de alavancagem, em conformidade com os artigos 67.º, 68.º, 69.º, 70.º, 71.º, 74.º, 75.º e 76.º e, se estas se revelarem insuficientes, em conformidade com o artigo 85.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

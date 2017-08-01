@@ -2,10 +2,14 @@
 
 1 - Compete à ARN desempenhar as funções de regulação, supervisão, fiscalização e sancionamento previstas na presente lei, nos termos das suas atribuições.
 
-2 - Os estatutos da ARN garantem:
+2 - É garantida pela presente lei e pelos Estatutos da ARN:
 
-a) A independência como entidade orgânica, financeira e funcionalmente separada do Governo, dotada dos meios necessários ao desempenho das suas funções;
+a) A independência como entidade orgânica, financeira e funcionalmente separada do Governo, dotada dos recursos financeiros e humanos necessários e adequados ao desempenho das suas funções, incluindo a participação activa no ORECE;
 
 b) A independência como entidade orgânica, financeira e funcionalmente separada das empresas que oferecem redes e serviços de comunicações electrónicas e equipamento;
 
 c) A separação efectiva entre as funções de regulação e as competências ligadas à propriedade ou à direcção das empresas do sector sobre as quais o Estado detenha a propriedade ou o controlo.
+
+3 - A ARN deve exercer as suas competências de forma imparcial, transparente e tempestiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

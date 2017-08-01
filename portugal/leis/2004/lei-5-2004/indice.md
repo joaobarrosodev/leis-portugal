@@ -8,6 +8,8 @@
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
 
+[Artigo 2.º-A — Segurança e emergência](artigo-0002-a.md)
+
 [Artigo 3.º — Definições](artigo-0003.md)
 
 ## Título II — Autoridade reguladora nacional e princípios de regulação
@@ -42,6 +44,8 @@
 
 [Artigo 16.º — Quadro nacional de atribuição de frequências](artigo-0016.md)
 
+[Artigo 16.º-A — Neutralidade tecnológica e de serviços na gestão do espectro](artigo-0016-a.md)
+
 [Artigo 17.º — Numeração](artigo-0017.md)
 
 [Artigo 18.º — Mercados](artigo-0018.md)
@@ -58,6 +62,8 @@
 
 [Artigo 21.º — Procedimentos](artigo-0021.md)
 
+[Artigo 21.º-A — Registo das empresas](artigo-0021-a.md)
+
 [Artigo 22.º — Direitos das empresas que oferecem redes ou serviços acessíveis ao público](artigo-0022.md)
 
 [Artigo 23.º — Direitos das empresas que oferecem redes ou serviços não acessíveis ao público](artigo-0023.md)
@@ -65,6 +71,8 @@
 [Artigo 24.º — Direitos de passagem](artigo-0024.md)
 
 [Artigo 25.º — Partilha de locais e recursos](artigo-0025.md)
+
+[Artigo 25.º-A — Instalação de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas](artigo-0025-a.md)
 
 [Artigo 26.º — Acesso às condutas](artigo-0026.md)
 
@@ -76,27 +84,27 @@
 
 ### Capítulo III — Direitos de utilização
 
-[Artigo 30.º — Direitos de utilização de frequências](artigo-0030.md)
+[Artigo 30.º — Atribuição de direitos de utilização de frequências](artigo-0030.md)
 
 [Artigo 31.º — Limitação do número de direitos de utilização de frequências](artigo-0031.md)
 
 [Artigo 32.º — Condições associadas aos direitos de utilização de frequências](artigo-0032.md)
 
-[Artigo 33.º — Direitos de utilização de números](artigo-0033.md)
+[Artigo 33.º — Prazo e renovação dos direitos de utilização de frequências](artigo-0033.md)
 
-[Artigo 34.º — Condições associadas aos direitos de utilização de números](artigo-0034.md)
+[Artigo 34.º — Transmissão e locação dos direitos de utilização de frequências](artigo-0034.md)
 
-[Artigo 35.º — Atribuição de direitos de utilização](artigo-0035.md)
+[Artigo 35.º — Acumulação de direitos de utilização de frequências](artigo-0035.md)
 
-[Artigo 36.º — Prazo e renovação dos direitos de utilização de frequências](artigo-0036.md)
+[Artigo 36.º — Atribuição de direitos de utilização de números](artigo-0036.md)
 
-[Artigo 37.º — Transmissibilidade dos direitos de utilização de frequências](artigo-0037.md)
+[Artigo 37.º — Condições associadas aos direitos de utilização de números](artigo-0037.md)
 
 [Artigo 38.º — Transmissibilidade dos direitos de utilização de números](artigo-0038.md)
 
-### Capítulo IV — Regras de exploração
+### Capítulo IV — Regras de exploração aplicáveis às empresas que oferecem redes de comunicações públicas e serviços acessíveis ao público
 
-#### Secção I — Empresas que oferecem redes e serviços acessíveis ao público
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
 
 [Artigo 39.º — Defesa dos utilizadores e assinantes](artigo-0039.md)
 
@@ -108,29 +116,55 @@
 
 [Artigo 43.º — Obrigações de transporte](artigo-0043.md)
 
-[Artigo 44.º — Números não geográficos](artigo-0044.md)
+[Artigo 44.º — Indicativos telefónicos de acesso europeu](artigo-0044.md)
 
-[Artigo 45.º — Barramento dos serviços de áudio-texto](artigo-0045.md)
+[Artigo 44.º-A — Números harmonizados destinados a serviços de valor social](artigo-0044-a.md)
+
+[Artigo 45.º — Barramento selectivo de comunicações](artigo-0045.md)
 
 [Artigo 46.º — Mecanismos de prevenção de contratação](artigo-0046.md)
 
-#### Secção II — Empresas que oferecem redes e serviços telefónicos acessíveis ao público
-
 [Artigo 47.º — Obrigação de publicar informações](artigo-0047.md)
+
+[Artigo 47.º-A — Obrigação de prestar informações aos assinantes](artigo-0047-a.md)
 
 [Artigo 48.º — Contratos](artigo-0048.md)
 
-[Artigo 49.º — Integridade da rede](artigo-0049.md)
+[Artigo 48.º-A — Reclamações de utilizadores finais](artigo-0048-a.md)
 
-[Artigo 50.º — Serviços de listas e serviços com a assistência de telefonista](artigo-0050.md)
+[Artigo 48.º-B — Resolução extrajudicial de conflitos](artigo-0048-b.md)
 
-[Artigo 51.º — Número único de emergência europeu](artigo-0051.md)
+[Artigo 49.º — Disponibilidade dos serviços](artigo-0049.md)
 
-[Artigo 52.º — Suspensão e extinção do serviço](artigo-0052.md)
+[Artigo 50.º — Serviços de informações de listas telefónicas](artigo-0050.md)
+
+[Artigo 51.º — Serviços de emergência e número único de emergência europeu](artigo-0051.md)
+
+[Artigo 52.º — Suspensão e extinção do serviço prestado a assinantes não consumidores](artigo-0052.md)
+
+[Artigo 52.º-A — Suspensão e extinção do serviço prestado a assinantes consumidores](artigo-0052-a.md)
 
 [Artigo 53.º — Oferta de recursos adicionais](artigo-0053.md)
 
 [Artigo 54.º — Portabilidade dos números](artigo-0054.md)
+
+### Capítulo V — Segurança e integridade das redes e serviços
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
+
+[Artigo 54.º-A — Obrigações das empresas em matéria de segurança e integridade](artigo-0054-a.md)
+
+[Artigo 54.º-B — Obrigações de notificação](artigo-0054-b.md)
+
+[Artigo 54.º-C — Medidas de execução](artigo-0054-c.md)
+
+[Artigo 54.º-D — Requisitos adicionais](artigo-0054-d.md)
+
+[Artigo 54.º-E — Obrigações de informação da ARN](artigo-0054-e.md)
+
+[Artigo 54.º-F — Auditorias e prestação de informações](artigo-0054-f.md)
+
+[Artigo 54.º-G — Instruções vinculativas e investigação](artigo-0054-g.md)
 
 ## Título IV — Análise de mercados e controlos regulamentares
 
@@ -142,11 +176,15 @@
 
 [Artigo 57.º — Procedimento específico de consulta](artigo-0057.md)
 
+[Artigo 57.º-A — Procedimento para aplicação coerente de obrigações regulamentares](artigo-0057-a.md)
+
 ### Capítulo II — Definição e análise de mercado
 
 [Artigo 58.º — Definição de mercados](artigo-0058.md)
 
 [Artigo 59.º — Análise dos mercados](artigo-0059.md)
+
+[Artigo 59.º-A — Revisão da análise de mercados](artigo-0059-a.md)
 
 [Artigo 60.º — Poder de mercado significativo](artigo-0060.md)
 
@@ -172,7 +210,7 @@
 
 [Artigo 68.º — Ofertas de referência](artigo-0068.md)
 
-[Artigo 69.º — Oferta de referência de acesso ao lacete local (ORALL)](artigo-0069.md)
+[Artigo 69.º — Elementos mínimos a incluir nas ofertas de referência](artigo-0069.md)
 
 [Artigo 70.º — Obrigação de não discriminação](artigo-0070.md)
 
@@ -187,6 +225,10 @@
 [Artigo 75.º — Demonstração da orientação para os custos](artigo-0075.md)
 
 [Artigo 76.º — Verificação dos sistemas de contabilização de custos](artigo-0076.md)
+
+[Artigo 76.º-A — Obrigação de separação funcional](artigo-0076-a.md)
+
+[Artigo 76.º-B — Separação funcional voluntária](artigo-0076-b.md)
 
 #### Secção III — Obrigações aplicáveis a todas as empresas
 
@@ -208,7 +250,7 @@
 
 [Artigo 84.º — Selecção e pré-selecção](artigo-0084.md)
 
-[Artigo 85.º — Outros controlos](artigo-0085.md)
+[Artigo 85.º — Controlos nos mercados retalhistas](artigo-0085.md)
 
 ## Título V — Serviço universal e serviços obrigatórios adicionais
 
@@ -220,7 +262,7 @@
 
 [Artigo 87.º — Âmbito do serviço universal](artigo-0087.md)
 
-[Artigo 88.º — Ligação à rede e acesso aos serviços telefónicos num local fixo](artigo-0088.md)
+[Artigo 88.º — Ligação à rede e prestação de serviço telefónico num local fixo](artigo-0088.md)
 
 [Artigo 89.º — Lista e serviço de informações](artigo-0089.md)
 
@@ -284,7 +326,7 @@
 
 [Artigo 111.º — Medidas provisórias](artigo-0111.md)
 
-[Artigo 112.º — Fiscalização](artigo-0112.md)
+[Artigo 112.º — Funções de fiscalização e obrigação de colaboração](artigo-0112.md)
 
 [Artigo 113.º — Contra-ordenações e coimas](artigo-0113.md)
 
@@ -306,11 +348,11 @@
 
 ## Título VIII — Disposições transitórias e finais
 
-[Artigo 121.º — Regularização de títulos](artigo-0121.md)
+[Artigo 121.º — Reavaliação de direitos de utilização de frequências](artigo-0121.md)
 
 [Artigo 121.º — Itinerância internacional nas redes telefónicas móveis públicas da Comunidade](artigo-0121-2.md)
 
-[Artigo 122.º — Manutenção de obrigações](artigo-0122.md)
+[Artigo 122.º — Manutenção de direitos e obrigações](artigo-0122.md)
 
 [Artigo 123.º — Normas transitórias](artigo-0123.md)
 

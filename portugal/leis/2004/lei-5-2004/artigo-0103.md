@@ -12,4 +12,6 @@ b) Reproduzir sinais que tenham sido transmitidos sem codificação, desde que, 
 
 4 - A tomada de interface referida no número anterior deve ser normalizada ou conforme com a norma adoptada por um organismo de normalização europeu reconhecido, podendo em alternativa ser conforme com uma especificação utilizada pela indústria.
 
-5 - Compete à ARN publicar, por aviso na 3.ª série do Diário da República, as referências das normas mencionadas nos n.os 2 e 4.
+5 - Compete à ARN publicitar no respectivo sítio na Internet as referências das normas mencionadas nos n.os 2 e 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

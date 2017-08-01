@@ -1,7 +1,13 @@
-###### Artigo 51.º — Número único de emergência europeu
+###### Artigo 51.º — Serviços de emergência e número único de emergência europeu
 
-1 - Constitui direito dos utilizadores finais de serviços telefónicos acessíveis ao público, incluindo os utilizadores de postos públicos, aceder gratuitamente aos serviços de emergência utilizando o número único de emergência europeu - 112, devidamente identificado no Plano Nacional de Numeração.
+1 - Constitui direito dos utilizadores finais de serviços de comunicações electrónicas que permitam efectuar chamadas nacionais para números incluídos no Plano Nacional de Numeração, incluindo os utilizadores de postos públicos, aceder gratuitamente e sem ter de recorrer a qualquer meio de pagamento aos serviços de emergência utilizando o número único de emergência europeu '112' e qualquer outro número nacional de emergência especificado pela ARN, devidamente identificado no referido Plano.
 
-2 - Na medida em que tal seja tecnicamente viável, as empresas que oferecem redes e serviços telefónicos acessíveis ao público devem disponibilizar às autoridades responsáveis pelos serviços de emergência as informações sobre a localização da pessoa que efectua a chamada, no que respeita a todas as chamadas para o número único de emergência europeu.
+2 - As empresas que fornecem um serviço de comunicações electrónicas que permite efectuar chamadas para um número ou números incluídos no Plano Nacional de Numeração devem assegurar o direito de acesso referido no número anterior e disponibilizar gratuitamente à autoridade responsável pelo tratamento das chamadas de emergência as informações sobre a localização da pessoa que efectua a chamada, no momento em que esta é recebida, no que respeita a todas as chamadas para o número único de emergência europeu.
 
-3 - Sem prejuízo do disposto nos números anteriores, a ARN pode atribuir outros números de emergência específicos, devidamente identificados no Plano Nacional de Numeração.
+3 - Compete à ARN estabelecer, por regulamento, os critérios de precisão e de fiabilidade da informação sobre a localização a fornecer à autoridade responsável pelo tratamento das chamadas de emergência.
+
+4 - A entidade responsável pelo atendimento e tratamento das chamadas de emergência deve adoptar as medidas necessárias a garantir a adequada divulgação, em Portugal, da existência e da utilização do número único europeu de chamadas de emergência, designadamente através de iniciativas destinadas a cidadãos estrangeiros que se encontrem em viagem no território nacional, bem como assegurar o apropriado e eficiente atendimento e tratamento das chamadas efectuadas para o número único europeu de emergência '112' ou para o número ou números nacionais de emergência que permaneçam em actividade.
+
+5 - As empresas referidas no n.º 2 devem disponibilizar aos utilizadores finais com deficiência o acesso aos serviços de emergência de nível equivalente ao dos restantes utilizadores finais, devendo sempre que possível seguir as normas e especificações europeias publicadas nos termos previstos no artigo 29.º, sem prejuízo da adopção de requisitos suplementares mais exigentes destinados a assegurar o acesso aos referidos serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

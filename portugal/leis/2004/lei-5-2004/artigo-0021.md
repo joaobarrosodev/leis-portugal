@@ -12,4 +12,6 @@
 
 6 - O disposto nos números anteriores é aplicável sempre que haja alterações dos elementos previamente fornecidos.
 
-7 - As empresas que cessem a oferta de redes e serviços de comunicações electrónicas devem comunicar esse facto à ARN.
+7 - As empresas que cessem a oferta de redes e ou serviços de comunicações electrónicas devem comunicar esse facto à ARN com uma antecedência mínima de 15 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

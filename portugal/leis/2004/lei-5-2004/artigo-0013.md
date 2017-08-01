@@ -26,6 +26,10 @@
 
 13 - O tribunal da Relação, no âmbito da competência prevista no número anterior, decide em última instância, não cabendo recurso ordinário dos seus acórdãos.
 
+14 - A ARN deve manter informação actualizada sobre os recursos das decisões previstas no n.º 2, nomeadamente sobre o número de pedidos de recurso, o seu objecto e a duração dos respectivos processos, bem como sobre o número de decisões que imponham medidas cautelares, devendo, mediante pedido devidamente fundamentado, disponibilizar estes dados à Comissão Europeia e ao ORECE.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
+
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 258/2009 - Diário da República n.º 187/2009, Série I de 2009-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2009-490675), em vigor a partir de 2009-09-26

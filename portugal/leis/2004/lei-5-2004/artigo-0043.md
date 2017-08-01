@@ -5,3 +5,5 @@
 2 - As obrigações previstas no número anterior apenas podem ser impostas quando tal seja necessário para a realização de objectivos de interesse geral claramente definidos e devem ser razoáveis, proporcionadas, transparentes e sujeitas a uma revisão periódica.
 
 3 - A ARN pode determinar uma remuneração adequada como contrapartida das obrigações de transporte impostas, a qual deve ser aplicada de modo proporcionado e transparente, competindo-lhe ainda garantir que, em circunstâncias análogas, não haja discriminação no tratamento das empresas que oferecem redes de comunicações electrónicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

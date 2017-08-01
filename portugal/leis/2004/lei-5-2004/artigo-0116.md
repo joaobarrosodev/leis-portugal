@@ -1,6 +1,6 @@
 ###### Artigo 116.º — Sanções pecuniárias compulsórias
 
-1 - Sem prejuízo de outras sanções aplicáveis, em caso de incumprimento de decisões da ARN que imponham sanções administrativas ou ordenem, no exercício dos poderes que legalmente lhe assistem, a adopção de comportamentos ou de medidas determinadas às empresas que oferecem redes e serviços de comunicações electrónicas, pode esta, quando tal se justifique, impor uma sanção pecuniária compulsória, nomeadamente nos casos referidos nas alíneas a), e), f), g), p), v), x), z), gg), mm), pp), rr), ss), tt), zz), aaa), ccc), fff), hhh), lll), nnn), ttt), uuu) e xxx) do n.º 1 do artigo 113.º
+1 - Sem prejuízo de outras sanções aplicáveis, em caso de incumprimento de decisões da ARN que imponham sanções administrativas ou ordenem, no exercício dos poderes que legalmente lhe assistem, a adoção de comportamentos ou de medidas determinadas às empresas que oferecem redes e serviços de comunicações eletrónicas, pode esta, quando tal se justifique, impor uma sanção pecuniária compulsória, nomeadamente nos casos referidos nas alíneas a) e g) do n.º 1, d), e), jj) e nn) do n.º 2, a), b), c), d), h), i), m), n), q), s), bb), cc), ff), hh), ii), jj), ll), mm), oo), qq), ss), tt), aaa), bbb) e ccc) do n.º 3 e b) dos n.os 4 e 5, todos do artigo 113.º
 
 2 - A sanção pecuniária compulsória consiste na imposição à empresa que oferece redes ou serviços de comunicações electrónicas do pagamento de uma quantia pecuniária por cada dia de atraso que, para além do prazo fixado para o cumprimento da obrigação, se verifique.
 
@@ -11,6 +11,10 @@
 5 - O montante da sanção aplicada reverte para o Estado em 60% e para a ARN em 40%.
 
 6 - Dos actos da ARN praticados ao abrigo do presente artigo cabe recurso para o tribunal da concorrência, regulação e supervisão, quando praticados no âmbito de um processo de contra-ordenação, e para os tribunais administrativos, nos restantes casos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2016 - Diário da República n.º 115/2016, Série I de 2016-06-17](https://diariodarepublica.pt/dr/detalhe/lei/15-2016-74717229)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
 

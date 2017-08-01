@@ -4,4 +4,8 @@
 
 2 - Nos casos referidos no número anterior, a ARN deve, após a adopção das medidas, dar à empresa em causa a oportunidade de se pronunciar, nomeadamente apresentando propostas.
 
-3 - O disposto nos números anteriores não prejudica a aplicação do regime de medidas provisórias previsto no Código do Procedimento Administrativo.
+3 - Após a audição prevista no número anterior, a ARN pode confirmar as medidas provisórias, cuja vigência pode ser prorrogada por mais três meses, no máximo, no caso de a decisão final não estar tomada.
+
+4 - O disposto nos números anteriores não prejudica a aplicação do regime de medidas provisórias previsto no Código do Procedimento Administrativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

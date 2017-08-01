@@ -1,6 +1,6 @@
 ###### Artigo 115.º — Processamento e aplicação
 
-1 - A aplicação das coimas e sanções acessórias previstas na presente lei bem como o arquivamento dos processos de contra-ordenação são da competência do conselho de administração da ARN.
+1 - A aplicação de admoestações e das coimas e sanções acessórias previstas na presente lei bem como o arquivamento dos processos de contra-ordenação são da competência do conselho de administração da ARN.
 
 2 - A instauração dos processos de contra-ordenação é da competência do conselho de administração da ARN, cabendo a instrução dos mesmos aos respectivos serviços.
 
@@ -8,6 +8,8 @@
 
 4 - O montante das coimas reverte para o Estado em 60% e para a ARN em 40%.
 
-5 - Revertem para a ARN os objectos declarados perdidos por força da aplicação da alínea a) do artigo 114.º
+5 - (Revogado).
 
-6 - Exceptua-se do disposto nos números anteriores o incumprimento das condições previstas no n.º 3 e 4 do artigo 46.º, cabendo à CNPD a instauração e instrução do processo de contra-ordenação, bem como a aplicação das respectivas coimas, cujo montante reverte em 40% para esta entidade.
+6 - Exceptua-se do disposto nos números anteriores o incumprimento das condições previstas nos n.os 3 e 4 do artigo 46.º, cabendo à CNPD a instauração e instrução do processo de contra-ordenação, bem como a aplicação das respectivas coimas, cujo montante reverte em 40 % para esta entidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

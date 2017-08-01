@@ -24,4 +24,6 @@ c) Prazo típico de reparação: o período de tempo decorrido desde o momento d
 
 6 - A ARN deve manter disponíveis informações com um nível de detalhe adequado sobre os sistemas de contabilidade de custos adoptados pelas empresas, devendo, quando solicitado, apresentá-las à Comissão Europeia.
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 32-A/2004 - Diário da República n.º 85/2004, 1º Suplemento, Série I-A de 2004-04-10](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2004-477295)

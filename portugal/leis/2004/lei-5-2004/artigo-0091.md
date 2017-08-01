@@ -2,14 +2,24 @@
 
 1 - Os prestadores de serviço universal devem disponibilizar ofertas específicas por forma a garantir o acesso dos utilizadores finais com deficiência, de modo equivalente aos restantes utilizadores finais, aos serviços telefónicos acessíveis ao público, incluindo o acesso aos serviços de emergência e à lista telefónica e serviço de informações de listas.
 
-2 - As ofertas específicas podem consistir, nomeadamente, no seguinte:
+2 - Sem prejuízo do que for determinado pela ARN nos termos do número seguinte, o prestador do serviço universal deve assegurar a disponibilização a título gratuito das seguintes ofertas específicas, sem prejuízo do n.º 3 do artigo 86.º:
 
-a) Disponibilização de telefones e ou postos públicos com texto, ou medidas equivalentes, para pessoas surdas ou com deficiências na comunicação oral;
+a) Equipamento amplificador de microtelefone, de forma a aumentar o volume de som no auscultador, para pessoas com deficiências auditivas;
 
-b) Fornecimento de serviços de informações telefónicas, ou medidas equivalentes, a título gratuito, para pessoas cegas ou com deficiências visuais;
+b) Avisador luminoso de chamadas, que consiste num dispositivo que activa um sinal visual quando o equipamento terminal recebe uma chamada;
 
-c) Fornecimento de facturação detalhada em formatos alternativos, a pedido de uma pessoa cega ou com deficiências visuais.
+c) Factura simples em braille;
 
-3 - Compete à ARN, após o procedimento geral de consulta previsto no artigo 8.º, definir os termos e as condições das ofertas a disponibilizar.
+d) Linha com destino fixo, que permita o estabelecimento automático de chamadas para um determinado destino definido pelo cliente;
 
-4 - A ARN pode tomar medidas específicas para garantir que os utilizadores finais com deficiência possam também beneficiar da escolha de prestadores de serviços que existe para a maioria dos utilizadores finais.
+e) Possibilidade de fazer chamadas até um número predefinido de chamadas gratuitas para o serviço de informação de listas.
+
+3 - Compete à ARN, após o procedimento geral de consulta previsto no artigo 8.º, avaliar a necessidade de disponibilização pelos prestadores do serviço universal de ofertas específicas para utilizadores com deficiência, bem como decidir sobre os termos e as condições das ofertas a disponibilizar.
+
+4 - Para efeitos do disposto no número anterior, a ARN não deve impor aos prestadores de serviço universal a disponibilização de ofertas específicas para os utilizadores com deficiência quando, em resultado de obrigações impostas às empresas que oferecem serviços de comunicações electrónicas acessíveis ao público, sejam alcançados os objectivos previstos no n.º 1.
+
+5 - A ARN pode tomar medidas específicas para garantir que os utilizadores finais com deficiência possam também beneficiar da escolha de prestadores de serviços que existe para a maioria dos utilizadores finais.
+
+6 - Na adopção das medidas previstas nos números anteriores, a ARN deve obedecer ao disposto no artigo 29.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

@@ -1,7 +1,9 @@
 ###### Artigo 124.º — Concessionária
 
-1 - É aplicável à concessionária do serviço público de telecomunicações o regime constante da presente lei, nos termos do n.º 3 do artigo 121.º
+1 - É aplicável à concessionária do serviço público de telecomunicações o regime constante da presente lei.
 
-2 - A convenção de preços do serviço universal celebrada ao abrigo do Decreto-Lei n.º 458/99, de 5 de Novembro, vigora até à implementação do regime previsto no artigo 93.º e no máximo até 31 de Dezembro de 2003.
+2 - Mantêm-se em vigor todas as obrigações constantes das bases da concessão do serviço público de telecomunicações aprovadas pelo Decreto-Lei n.º 31/2003, de 17 de Fevereiro, salvo quando da aplicação da presente lei resulte um regime mais exigente para a concessionária, caso em que será este a vigorar.
 
-3 - No caso de em 31 de Dezembro de 2003 não estar implementado o regime previsto no artigo 93.º, mantêm-se em vigor as regras de fixação de preços constantes da convenção até à referida implementação.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

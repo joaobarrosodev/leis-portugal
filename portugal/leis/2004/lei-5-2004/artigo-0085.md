@@ -1,10 +1,10 @@
-###### Artigo 85.º — Outros controlos
+###### Artigo 85.º — Controlos nos mercados retalhistas
 
 1 - Compete à ARN impor às empresas declaradas com poder de mercado significativo num determinado mercado retalhista, previamente definido e analisado nos termos da presente lei, obrigações regulamentares adequadas, sempre que, cumulativamente:
 
 a) Verifique a inexistência de concorrência efectiva nesse mercado retalhista;
 
-b) Considere que da imposição das obrigações previstas no capítulo III do presente título ou no artigo 84.º não resultaria a realização dos objectivos de regulação fixados no artigo 5.º
+b) Considere que da imposição das obrigações previstas nos artigos 67.º a 76.º não resultaria a realização dos objectivos de regulação fixados no artigo 5.º
 
 2 - As obrigações regulamentares a que se refere o número anterior devem atender à natureza do problema identificado, ser proporcionadas e justificadas relativamente aos objectivos fixados no artigo 5.º e podem incluir, nomeadamente, a exigência de que as empresas identificadas:
 
@@ -24,4 +24,6 @@ d) Não agreguem excessivamente os serviços.
 
 6 - Compete à ARN, ou a outra entidade independente por si designada, efectuar uma auditoria anual ao sistema de contabilização de custos destinada a permitir o controlo de preços, de modo a verificar a sua conformidade, bem como emitir e publicar a respectiva declaração.
 
-7 - A ARN deve transmitir à Comissão Europeia, quando solicitado, informações sobre os controlos de retalho aplicados e, se adequado, os sistemas de contabilidade dos custos utilizados.
+7 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

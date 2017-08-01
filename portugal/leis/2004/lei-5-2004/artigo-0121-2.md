@@ -14,4 +14,6 @@ c) A violação de determinações emitidas pela Autoridade Reguladora Nacional 
 
 4 - É aplicável às sanções previstas no presente artigo o regime contra-ordenacional previsto nos n.os 4 e 5 do artigo 113.º, nos n.os 1 a 4 do artigo 115.º e nos artigos 116.º e 117.º da presente lei.
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
+
 > Aditado pelo/a Artigo 1.º do/a [Lei n.º 35/2008 - Diário da República n.º 144/2008, Série I de 2008-07-28](https://diariodarepublica.pt/dr/detalhe/lei/35-2008-454782), em vigor a partir de 2008-07-29

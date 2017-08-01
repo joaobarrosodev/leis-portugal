@@ -1,13 +1,15 @@
-###### Artigo 121.º — Regularização de títulos
+###### Artigo 121.º — Reavaliação de direitos de utilização de frequências
 
-1 - Compete à ARN proceder às alterações e adaptações necessárias aos registos e licenças emitidos ao abrigo do Decreto-Lei n.º 381-A/97, de 30 de Dezembro, às autorizações emitidas ao abrigo do Decreto-Lei n.º 241/97, de 18 de Setembro, bem como aos procedimentos de declaração previstos no Decreto-Lei n.º 290-C/99, de 30 de Julho, com dispensa da correspondente taxa.
+1 - Os titulares de direitos de utilização de frequências atribuídos antes de 25 de Maio de 2011 e que se mantenham válidos até 25 de Maio de 2016 podem até esta mesma data apresentar à ARN um pedido de reavaliação das restrições de neutralidade tecnológica e de serviços aos seus direitos, enquadráveis nas restrições previstas nos n.os 2 a 5 do artigo 16.º-A.
 
-2 - Para efeitos do disposto no número anterior, devem todas as empresas por ele abrangidas prestar e fornecer à ARN todas as informações e documentos que lhes sejam solicitados.
+2 - A ARN, na análise dos pedidos de reavaliação das restrições aos direitos de utilização que lhe são apresentados nos termos do número anterior, deve adoptar as medidas adequadas para promover a lealdade da concorrência.
 
-3 - Mantêm-se em vigor todas as obrigações constantes das bases da concessão do serviço público de telecomunicações aprovadas pelo Decreto-Lei n.º 31/2003, de 17 de Fevereiro, salvo quando da aplicação da presente lei resulte um regime mais exigente, caso em que será este a vigorar.
+3 - A ARN deve notificar o titular do direito de utilização do resultado da sua reavaliação, dando-lhe a possibilidade de, num prazo não inferior a 10 dias, se pronunciar ou retirar o pedido.
 
-4 - As empresas mantêm os direitos de utilização dos recursos de numeração e frequências atribuídos antes da publicação da presente lei até ao termo do prazo fixado no respectivo título de atribuição, quando tal prazo exista.
+4 - Se o titular do direito de utilização retirar o pedido, o direito de utilização mantém-se inalterado até à data da sua caducidade ou até 25 de Maio de 2016, consoante o que ocorrer mais cedo.
 
-5 - Mantêm-se ainda aplicáveis todas as obrigações assumidas pelas empresas licenciadas em concursos realizados antes da publicação da presente lei, pelo que se mantêm em vigor na parte relevante os respectivos instrumentos de concurso.
+5 - Após 25 de Maio de 2016, a ARN deve adoptar as medidas necessárias para garantir a aplicabilidade do artigo 16.º-A a todas as autorizações gerais, direitos de utilização de frequências e atribuições de espectro utilizadas para serviços de comunicações electrónicas existentes em 25 de Maio de 2011.
 
-6 - Se do processo de regularização de títulos a que se refere o n.º 1 resultar uma redução de direitos ou extensão de obrigações, a ARN pode prorrogar a validade desses direitos e obrigações no máximo até 25 de Abril de 2004, desde que não sejam afectados os direitos de outras empresas, notificando dessa decisão a Comissão Europeia.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

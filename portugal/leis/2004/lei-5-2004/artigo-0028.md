@@ -4,8 +4,10 @@ A definição de condições nos termos do artigo anterior não prejudica a impo
 
 a) Em matéria de acesso e interligação, nos termos do n.º 1 do artigo 63.º e dos artigos 66.º, 73.º, 77.º e 78.º;
 
-b) Em matéria de outros controlos regulamentares, nos termos dos artigos 82.º a 85.º;
+b) Em matéria de controlos nos mercados retalhistas, nos termos do artigo 85.º;
 
 c) Em matéria de serviço universal, aos respectivos prestadores;
 
-d) Decorrentes da manutenção de obrigações, nos termos do artigo 122.º
+d) (Revogada).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

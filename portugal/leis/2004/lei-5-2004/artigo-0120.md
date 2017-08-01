@@ -4,9 +4,9 @@
 
 a) Aplicação do presente quadro regulamentar;
 
-b) Procedimentos de consulta em curso nos termos dos artigos 8.º e 57.º, bem como os resultados dos processos concluídos, salvo informações confidenciais;
+b) Procedimentos de consulta em curso nos termos dos artigos 8.º, 57.º e 57.º-A, bem como os resultados dos processos concluídos, salvo informações confidenciais;
 
-c) Direitos, condições, procedimentos, taxas e decisões referentes às autorizações gerais e aos direitos de utilização;
+c) Direitos, condições, procedimentos, taxas e decisões referentes às autorizações gerais e aos direitos de utilização e de instalação de recursos;
 
 d) Transmissão de direitos de utilização;
 
@@ -20,7 +20,7 @@ h) Um relatório relativo aos custos do serviço universal nos termos do artigo 
 
 i) Resultado do cálculo do custo líquido do serviço universal e da auditoria efectuada nos termos do artigo 96.º;
 
-j) Mecanismos de arbitragem e mediação existentes nos termos do n.º 1 do artigo 107.º
+j) Mecanismos de arbitragem e mediação existentes nos termos do n.º 1 do artigo 48.º-B.
 
 2 - As informações referidas no número anterior podem ser disponibilizadas, nomeadamente, em formato digital na Internet, na sede da ARN e em todas as suas delegações, bem como na sua publicação oficial, conforme a natureza da matéria o aconselhe.
 
@@ -32,4 +32,8 @@ a) Cópia de todas as informações publicadas referidas na alínea f) do n.º 1
 
 b) Notificação das empresas que forem consideradas detentoras de poder de mercado significativo e respectivas alterações que ocorram;
 
-c) Todas as informações que lhe sejam solicitadas pela Comissão Europeia, tendo em vista o reexame periódico da aplicação das directivas das comunicações electrónicas.
+c) Identificação das empresas designadas como prestadores de serviço universal, bem como as obrigações impostas às referidas empresas;
+
+d) Todas as informações que lhe sejam solicitadas pela Comissão Europeia, tendo em vista o reexame periódico da aplicação das directivas das comunicações electrónicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)

@@ -1,21 +1,23 @@
-###### Artigo 37.º — Transmissibilidade dos direitos de utilização de frequências
+###### Artigo 37.º — Condições associadas aos direitos de utilização de números
 
-1 - É admissível a transmissão de direitos de utilização de frequências como tal identificadas no QNAF.
+1 - Sem prejuízo de outras condições que resultem da lei geral e das constantes do n.º 1 do artigo 27.º, os direitos de utilização de números apenas podem estar sujeitos às seguintes condições:
 
-2 - Para efeitos do número anterior, os titulares dos direitos de utilização devem comunicar previamente à ARN a intenção de transmitir esses direitos, bem como as condições em que o pretendem fazer.
+a) Designação do serviço para o qual o número deve ser utilizado e eventuais requisitos ligados à oferta desse serviço, incluindo princípios de fixação de preços e preços máximos que podem aplicar-se na série específica de números tendo em vista garantir a protecção dos consumidores;
 
-3 - Em caso de transmissão de direitos de utilização de frequências, incumbe à ARN garantir que:
+b) Utilização efectiva e eficiente dos números, em conformidade com a alínea b) do n.º 2 do artigo 17.º;
 
-a) A transmissão não provoca distorções de concorrência;
+c) Exigências relativas à portabilidade dos números, em conformidade com o artigo 54.º;
 
-b) As frequências sejam utilizadas de forma efectiva e eficiente;
+d) Obrigações em matéria de serviços de listas para efeitos dos artigos 50.º e 89.º;
 
-c) A utilização a que estão destinadas as frequências será respeitada sempre que a mesma tenha sido harmonizada mediante a aplicação da Decisão n.º <a href="eurlex.asp?ano=2002&id=302D0676" title="Link para Decisão da Comunidade Europeia">676/2002/CE</a> (decisão espectro de radiofrequências) ou outras medidas comunitárias;
+e) Transmissibilidade dos direitos, por iniciativa do respectivo titular, e condições dessa transmissibilidade, com base no artigo 38.º;
 
-d) As restrições previstas na lei em matéria de radiodifusão sonora e televisiva sejam salvaguardadas.
+f) Taxas, em conformidade com o artigo 105.º;
 
-4 - Compete à ARN pronunciar-se no prazo máximo de 45 dias sobre o conteúdo da comunicação prevista no n.º 2, podendo opor-se à transmissão de direitos de utilização projectada, bem como impor condições necessárias ao cumprimento do disposto no número anterior, devendo a decisão ser fundamentada.
+g) Eventuais compromissos que a empresa que obtém os direitos de utilização tenha assumido no decurso de um procedimento de selecção por concorrência ou por comparação das ofertas;
 
-5 - Nos casos referidos no número anterior, a ARN deve pedir parecer prévio da Autoridade da Concorrência, o qual deve ser emitido no prazo de 10 dias contados da respectiva solicitação.
+h) Obrigações decorrentes dos acordos internacionais aplicáveis em matéria de utilização de números.
 
-6 - A transmissão de direitos de utilização não suspende nem interrompe o prazo pelo qual foram atribuídos os direitos de utilização nos termos da presente lei, sem prejuízo da sua renovação nos termos do n.º 2 do artigo 36.º
+2 - É aplicável aos direitos de utilização de números o disposto nos n.os 2 e 3 do artigo 27.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2011 - Diário da República n.º 176/2011, Série I de 2011-09-13](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004)
