@@ -268,6 +268,36 @@
 
 ## Título V — Processo de execução
 
+### Capítulo I — Título executivo
+
+[Artigo 88.º — Espécies de títulos executivos](anexo/artigo-0088.md)
+
+### Capítulo II — Execução baseada em sentença de condenação em quantia certa
+
+[Artigo 89.º — Notificação para nomeação de bens à penhora](anexo/artigo-0089.md)
+
+[Artigo 90.º — Execução de direitos irrenunciáveis](anexo/artigo-0090.md)
+
+[Artigo 91.º — Termos a seguir em caso de oposição](anexo/artigo-0091.md)
+
+[Artigo 92.º — Pluralidade de execuções sobre os mesmos bens](anexo/artigo-0092.md)
+
+[Artigo 93.º — Comunicação ao tribunal da penhora](anexo/artigo-0093.md)
+
+[Artigo 94.º — Sustação da execução com penhora anterior](anexo/artigo-0094.md)
+
+[Artigo 95.º — Suspensão e extinção da execução](anexo/artigo-0095.md)
+
+[Artigo 96.º — Dispensa de publicação de anúncios](anexo/artigo-0096.md)
+
+### Capítulo III — Disposições finais
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
+
+[Artigo 98.º — Exclusão da reclamação de créditos](anexo/artigo-0098.md)
+
+[Artigo 98.º-A — Remissão](anexo/artigo-0098-a.md)
+
 ## Título VI — Processos especiais
 
 ### Capítulo I — Acção de impugnação judicial da regularidade e licitude do despedimento
@@ -582,13 +612,15 @@
 
 [Artigo 186.º-N — Termos posteriores aos articulados](anexo/artigo-0186-n.md)
 
-[Artigo 186.º-O — Audiência de partes e julgamento](anexo/artigo-0186-o.md)
+[Artigo 186.º-O — Julgamento](anexo/artigo-0186-o.md)
 
 [Artigo 186.º-P — Recurso](anexo/artigo-0186-p.md)
 
 [Artigo 186.º-Q — Valor da causa e responsabilidade pelo pagamento das custas](anexo/artigo-0186-q.md)
 
 [Artigo 186.º-R — Prazos](anexo/artigo-0186-r.md)
+
+[Artigo 186.º-S — Procedimento cautelar de suspensão de despedimento subsequente a auto de inspeção previsto no artigo 15.º-A da Lei n.º 107/2009, de 14 de setembro](anexo/artigo-0186-s.md)
 
 ## Título VII — Processo de contra-ordenação
 

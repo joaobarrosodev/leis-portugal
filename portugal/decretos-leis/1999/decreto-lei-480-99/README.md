@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-09-15 | Decreto-Lei n.º 38/2003 |
 | 2010-01-01 | Declaração de Rectificação n.º 86/2009 e mais 1 ato |
 | 2013-09-01 | Lei n.º 63/2013 |
+| 2017-08-01 | Lei n.º 55/2017 |

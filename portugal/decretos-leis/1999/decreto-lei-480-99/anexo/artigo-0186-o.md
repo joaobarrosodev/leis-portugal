@@ -1,8 +1,8 @@
-###### Artigo 186.º-O — Audiência de partes e julgamento
+###### Artigo 186.º-O — Julgamento
 
-1 - Se o empregador e o trabalhador estiverem presentes ou representados, o juiz realiza a audiência de partes, procurando conciliá-los.
+1 - O julgamento inicia-se com a produção das provas que ao caso couberem.
 
-2 - Frustrando-se a conciliação, inicia-se imediatamente o julgamento, produzindo-se as provas que ao caso couberem.
+2 - (Revogado.)
 
 3 - Não é motivo de adiamento a falta, ainda que justificada, de qualquer das partes ou dos seus mandatários.
 
@@ -16,6 +16,8 @@
 
 8 - A sentença que reconheça a existência de um contrato de trabalho fixa a data do início da relação laboral.
 
-9 - A decisão proferida pelo tribunal é comunicada à ACT e ao Instituto da Segurança Social, I. P.
+9 - A decisão proferida é comunicada oficiosamente pelo tribunal à ACT e ao Instituto da Segurança Social, I. P., com vista à regularização das contribuições desde a data de início da relação laboral fixada nos termos do número anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 55/2017 - Diário da República n.º 136/2017, Série I de 2017-07-17](https://diariodarepublica.pt/dr/detalhe/lei/55-2017-107693725), em vigor a partir de 2017-08-01
 
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 63/2013 - Diário da República n.º 164/2013, Série I de 2013-08-27](https://diariodarepublica.pt/dr/detalhe/lei/63-2013-499519), em vigor a partir de 2013-09-01
