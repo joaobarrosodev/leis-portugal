@@ -8,6 +8,8 @@ b) Ao Instituto da Segurança Social, I. P. (ISS, I. P.), quando estejam em caus
 
 2 - Sempre que se verifique uma situação de prestação de actividade, por forma aparentemente autónoma, em condições características de contrato de trabalho, que possa causar prejuízo ao trabalhador ou ao Estado ou a falta de comunicação de admissão do trabalhador na segurança social, qualquer uma das autoridades administrativas referidas no número anterior é competente para o procedimento das contra-ordenações por esse facto.
 
-3 - A ACT é igualmente competente e deve instaurar o procedimento previsto no artigo 15.º-A da presente lei, sempre que se verifique uma situação de prestação de atividade, aparentemente autónoma, que indicie características de contrato de trabalho, nos termos previstos no n.º 1 do artigo 12.º do Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro.
+3 - A ACT é igualmente competente e instaura o procedimento previsto no artigo 15.º-A da presente lei, sempre que se verifique, na relação entre a pessoa que presta uma atividade e outra ou outras que dela beneficiam, a existência de características de contrato de trabalho, nos termos previstos no n.º 1 do artigo 12.º do Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 55/2017 - Diário da República n.º 136/2017, Série I de 2017-07-17](https://diariodarepublica.pt/dr/detalhe/lei/55-2017-107693725), em vigor a partir de 2017-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2013 - Diário da República n.º 164/2013, Série I de 2013-08-27](https://diariodarepublica.pt/dr/detalhe/lei/63-2013-499519), em vigor a partir de 2013-09-01

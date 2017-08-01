@@ -42,7 +42,7 @@
 
 [Artigo 15.º — Elementos do auto de notícia, da participação e do auto de infracção](artigo-0015.md)
 
-[Artigo 15.º-A — Procedimento a adotar em caso de utilização indevida do contrato de prestação de serviços](artigo-0015-a.md)
+[Artigo 15.º-A — Procedimento a adotar em caso de inadequação do vínculo que titula a prestação de uma atividade em condições correspondentes às do contrato de trabalho](artigo-0015-a.md)
 
 [Artigo 16.º — Impedimentos](artigo-0016.md)
 
