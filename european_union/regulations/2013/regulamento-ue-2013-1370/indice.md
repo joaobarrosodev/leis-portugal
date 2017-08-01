@@ -12,9 +12,7 @@
 
 [Artigo 4.º — Ajuda ao armazenamento privado](artigo-0004.md)
 
-[Artigo 5.º — Ajuda ao fornecimento de frutas e produtos hortícolas às crianças](artigo-0005.md)
-
-[Artigo 6.º — Ajuda ao fornecimento de leite e de produtos lácteos às crianças](artigo-0006.md)
+[Artigo 5.º — Ajuda à distribuição de fruta, produtos hortícolas e leite nas escolas, medidas educativas de acompanhamento e custos conexos](artigo-0005.md)
 
 [Artigo 7.º — Encargos de produção do setor do açúcar](artigo-0007.md)
 
@@ -38,14 +36,20 @@
 
 [Artigo 17.º — Entrada em vigor e aplicação](artigo-0017.md)
 
-## ANEXO
+## [►M2](http://publications.europa.eu/resource/celex/32016R0795) ANEXO II◄
 
 ### TABELA DE CORRESPONDÊNCIA
 
-[referida no artigo 16.º](anexo/referida-no-artigo-16-o.md)
+[referida no artigo 16.º](referida-no-artigo-16-o.md)
+
+## ANEXO I
+
+### DOTAÇÕES INDICATIVAS
+
+### para o período compreendido entre 1 de agosto de 2017 e 31 de julho de 2023
+
+[(conforme referido no artigo 5.º, n.º 4, segundo parágrafo)](anexo-i/conforme-referido-no-artigo-5-o-n-o-4-segundo-paragrafo.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0e61b1bf-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (JO L 347, 20.12.2013, p. 320).
-
-> ([^2^](http://publications.europa.eu/resource/cellar/0e61b1bf-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1216/2009 do Conselho, de 30 de novembro de 2009, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas (JO L 328 de 15.12.2009, p. 10).
+> ([^1^](http://publications.europa.eu/resource/cellar/5dc155ac-299d-4fec-b63e-95094618e6ed.0015.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1216/2009 do Conselho, de 30 de novembro de 2009, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas (JO L 328 de 15.12.2009, p. 10).

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-04-20 | REGULAMENTO (UE) 2016/591 DO CONSELHO de 15 de abril de 2016 |
 | 2016-06-30 | REGULAMENTO (UE) 2016/1042 |
 | 2016-12-08 | REGULAMENTO (UE) 2016/2145 |
+| 2017-08-01 | REGULAMENTO (UE) 2016/795 DO CONSELHO de 11 de abril de 2016 |
