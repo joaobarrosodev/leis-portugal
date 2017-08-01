@@ -1,5 +1,0 @@
-###### Artigo 9.º — Contratos públicos e incentivos
-
-3. Caso concedam incentivos a um produto abrangido por um acto delegado, os Estados-Membros devem visar os níveis de desempenho mais elevados, incluindo a classe de eficiência energética mais elevada, estabelecidos no acto delegado aplicável. As medidas tributárias e fiscais não constituem incentivos para efeitos da presente directiva.
-
-4. Caso concedam incentivos em relação a produtos, quer aos utilizadores finais que utilizem produtos com elevada eficiência energética quer às indústrias que os promovam e produzam, os Estados-Membros devem expressar os níveis de desempenho em termos das classes definidas no acto delegado aplicável, excepto quando impuserem níveis de desempenho mais elevados do que o limiar da classe de eficiência energética mais elevada estabelecido no acto delegado. Os Estados-Membros podem impor níveis de desempenho superiores ao limiar da classe de eficiência energética mais elevada estabelecido no acto delegado.

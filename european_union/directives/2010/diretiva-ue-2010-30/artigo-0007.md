@@ -1,3 +1,0 @@
-###### Artigo 7.º — Venda à distância e outras formas de venda
-
-Caso os produtos sejam postos à venda, em locação ou em locação com opção de compra por correspondência, por catálogo, via internet, por televendas ou por qualquer outro meio que implique a impossibilidade de o potencial utilizador final ver o produto exposto, os actos delegados devem conter disposições destinadas a garantir que os potenciais utilizadores finais disponham das informações constantes do rótulo e da ficha antes de comprarem o produto. Os actos delegados devem, se necessário, especificar a forma como o rótulo, a ficha, ou as informações neles contidas devem ser apresentados ou fornecidos ao potencial utilizador final.
