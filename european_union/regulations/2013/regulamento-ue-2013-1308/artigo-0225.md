@@ -8,4 +8,8 @@ b) Até 30 de junho de 2014 e também até 31 de dezembro de 2018, um relatório
 
 c) Até 31 de dezembro de 2014, um relatório sobre a possibilidade de alargar o âmbito dos regimes de distribuição nas escolas para incluir o azeite e as azeitonas de mesa;
 
-d) Até 31 de dezembro de 2017, um relatório sobre a aplicação de regras de concorrência ao setor da agricultura em todos os Estados-Membros, em especial sobre a aplicação dos artigos 209.º e 210.º, e dos artigos 169.º, 170.º e 171.º nos setores em causa.
+d) Até 31 de dezembro de 2017, um relatório sobre a aplicação de regras de concorrência ao setor da agricultura em todos os Estados-Membros, em especial sobre a aplicação dos artigos 209.º e 210.º, e dos artigos 169.º, 170.º e 171.º nos setores em causa;
+
+e) Até 31 de julho de 2023, sobre a aplicação dos critérios de atribuição de dotações referidos no artigo 23.º-A, n.º 2;
+
+f) Até 31 de julho de 2023, sobre o impacto das transferências referidas no artigo 23.º-A, n.º 4, na eficácia do regime escolar no que diz respeito à distribuição de fruta e produtos hortícolas nas escolas e de leite escolar.

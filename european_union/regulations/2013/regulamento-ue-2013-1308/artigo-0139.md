@@ -6,7 +6,7 @@ a) Utilizados na elaboração de determinados produtos, a que se refere o artigo
 
 b) Objeto de reporte para a quota de produção da campanha de comercialização seguinte, nos termos do artigo 141.º;
 
-c) Utilizados no âmbito do regime específico de abastecimento das regiões ultraperiféricas, nos termos do Capítulo III do Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0019));
+c) Utilizados no âmbito do regime específico de abastecimento das regiões ultraperiféricas, nos termos do Capítulo III do Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0020));
 
 d) Exportados, dentro de limites quantitativos a ser fixados pela Comissão, por meio de atos de execução, no respeito dos compromissos decorrentes dos acordos internacionais celebrados nos termos do TFUE;
 

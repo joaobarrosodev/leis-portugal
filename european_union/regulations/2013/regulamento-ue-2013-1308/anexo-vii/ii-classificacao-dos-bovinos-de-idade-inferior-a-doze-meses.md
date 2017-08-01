@@ -6,4 +6,4 @@ A) Categoria V: bovinos de idade inferior a oito meses
 
 B) Categoria Z: bovinos de idade igual ou superior a oito meses, mas inferior a doze meses
 
-Esta classificação é realizada com base nas informações constantes do passaporte que acompanha os bovinos ou, na sua falta, nos dados constantes da base de dados informatizada prevista no artigo 5.º do Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0039)).
+Esta classificação é realizada com base nas informações constantes do passaporte que acompanha os bovinos ou, na sua falta, nos dados constantes da base de dados informatizada prevista no artigo 5.º do Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0040)).

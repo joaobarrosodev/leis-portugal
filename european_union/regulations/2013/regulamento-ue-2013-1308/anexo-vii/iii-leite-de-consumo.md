@@ -18,7 +18,7 @@ d) Leite desnatado ou leite magro: leite tratado termicamente cujo teor de maté
 
 a) A fim de respeitar os teores de matéria gorda prescritos para o leite de consumo, modificação do teor natural de matéria gorda do leite por eliminação ou adição de nata ou por adição de leite gordo (ou leite inteiro), leite parcialmente desnatado (ou leite meio-gordo), ou leite desnatado (ou leite magro);
 
-b) Enriquecimento do leite em proteínas lácteas, sais minerais ou vitaminas, nos termos do Regulamento (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0042));
+b) Enriquecimento do leite em proteínas lácteas, sais minerais ou vitaminas, nos termos do Regulamento (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho ([^34^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0043));
 
 c) Redução do teor de lactose por conversão desta em glicose e galactose.
 

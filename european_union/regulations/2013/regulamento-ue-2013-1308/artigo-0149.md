@@ -36,7 +36,7 @@ As decisões referidas no presente número não são aplicáveis antes da data d
 
 7. Para efeitos do presente artigo, entende-se por:
 
-a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^20^](http://publications.europa.eu/resource/cellar/6a138417-c6e3-445c-91b5-aa0eaa4ad6c3.0015.02/DOC_2#E0020));
+a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0021));
 
 b) «PME», uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE.
 

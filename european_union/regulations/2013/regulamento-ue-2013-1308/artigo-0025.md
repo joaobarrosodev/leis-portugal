@@ -1,13 +1,15 @@
-###### Artigo 25.º — Competências de execução de acordo com o procedimento de exame
+###### Artigo 25.º — Competências de execução nos termos do procedimento de exame
 
-A Comissão pode adotar atos de execução que estabeleçam as medidas necessárias para a aplicação da presente subsecção, incluindo:
+A Comissão pode adotar, por meio de atos de execução, as medidas necessárias à aplicação da presente secção, incluindo medidas relativas:
 
-a) As informações a incluir nas estratégias dos Estados-Membros;
+a) à informação a incluir nas estratégias dos Estados-Membros;
 
-b) Os pedidos e pagamentos da ajuda;
+b) aos pedidos de ajuda e aos pedidos de pagamento, incluindo a simplificação dos processos resultantes do quadro comum para o regime escolar;
 
-c) Os métodos de divulgação do regime e as ações conexas de ligação em rede;
+c) aos métodos de divulgação e às ações conexas de trabalho em rede relativos ao regime escolar;
 
-d) A apresentação, formato e conteúdo dos relatórios de acompanhamento e avaliação elaborados pelos Estados-Membros participantes no regime da União de distribuição de fruta e de produtos hortícolas nas escolas.
+d) à entrega, ao formato e ao conteúdo dos pedidos de ajuda anuais e dos relatórios de monitorização e avaliação dos Estados-Membros que participam no regime escolar;
 
-Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 229.º, n.º 2.
+e) À aplicação do artigo 23.º-A, n.º 4, inclusive no que diz respeito aos prazos para as transferências e à apresentação, ao formato e ao conteúdo das notificações das transferências.
+
+Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 229.º, n.º 2.
