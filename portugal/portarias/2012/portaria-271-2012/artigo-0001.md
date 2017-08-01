@@ -1,3 +1,5 @@
 ###### Artigo 1.º
 
-É aprovado como anexo i à presente portaria, da qual faz parte integrante, o Regulamento das Tabelas de Preços a praticar para a produção adicional realizada no âmbito do SIGIC pelas unidades prestadoras de cuidados de saúde públicas e entidades privadas e sociais convencionadas.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 207/2017](https://diariodarepublica.pt/dr/detalhe/portaria/207-2017-107669157), publicado em 2017-07-11, com efeitos a partir de 2017-08-01.
