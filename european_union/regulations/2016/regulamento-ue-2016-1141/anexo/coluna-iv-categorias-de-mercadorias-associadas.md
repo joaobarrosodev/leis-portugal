@@ -1,0 +1,29 @@
+### Coluna (iv): Categorias de mercadorias associadas
+
+Esta coluna indica, quando pertinente, os códigos NC das mercadorias às quais as espécies exóticas invasoras estão geralmente associadas. As mercadorias correspondentes aos códigos NC indicados nesta coluna não são sujeitas a controlos oficiais nos termos do artigo 15.º do Regulamento (UE) n.º 1143/2014. Ver também nota respeitante à coluna (ii). Concretamente, os números mencionados na coluna (iv) referem-se aos seguintes códigos NC:
+
+(1) 0301 11 00: Peixes ornamentais de água doce
+
+(2) 0301 93 00: Carpas (*Cyprinus carpio*, *Carassius carassius, Ctenopharyngodon idellus, Hypophthalmichthys* spp., *Cirrhinus* spp., *Mylopharyngodon piceus*)
+
+(3) 0301 99 11: Salmões-do-pacífico (*Oncorhynchus nerka*, *Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou* e *Oncorhynchus rhodurus*), salmão-do-atlântico (*Salmo salar*) e salmão-do-danúbio (*Hucho hucho*)
+
+(4) [**►M1**](http://publications.europa.eu/resource/celex/32017R1263) 0301 99 17 **◄**: Outros peixes de água doce
+
+(5) ex 06 02: Vegetais para plantação com suportes de cultura
+
+(6) 1211 90 86: Outras plantas, partes de plantas, sementes e frutos, das espécies utilizadas principalmente em perfumaria, medicina ou como inseticidas, parasiticidas e semelhantes, frescos ou secos, mesmo cortados, triturados ou em pó
+
+(7) ex 2530 90 00: Solo e suportes de cultura
+
+(8) 4401: Lenha em qualquer estado; madeira em estilhas ou em partículas; serradura, desperdícios e resíduos, de madeira, mesmo aglomerados em toros, briquetes, *pellets* ou em formas semelhantes
+
+(9) 4403: Madeira em bruto, mesmo descascada, desalburnada ou esquadriada
+
+(10) ex 6914 90 00: Vasos de cerâmica para jardinagem
+
+(11) ex capítulo 10: Sementes de cereais para sementeira
+
+(12) ex 2309 90: Preparações alimentícias para aves
+
+---
