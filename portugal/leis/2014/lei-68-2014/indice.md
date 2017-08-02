@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Norma revogatória](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO DA ATIVIDADE DE NADADOR-SALVADOR](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
