@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Administração e gestão do Fundo
 
-1 - A administração e gestão do Fundo compete ao Instituto de Gestão Financeira e de Infra-Estruturas da Justiça, I. P., doravante designado por IGFIJ, através do seu conselho directivo, no prosseguimento das orientações estratégicas aprovadas pelo Ministro da Justiça, nos termos do artigo 7.º do Decreto-Lei n.º 14/2011, de 25 de Janeiro.
+1 - A administração e gestão do Fundo compete ao Instituto de Gestão Financeira e Equipamentos da Justiça, I. P., doravante designado por IGFEJ, I. P., através do seu conselho diretivo, no prosseguimento das orientações estratégicas aprovadas pelo membro do Governo responsável pela área da justiça, nos termos do artigo 7.º do Decreto-Lei n.º 14/2011, de 25 de janeiro.
 
 2 - No exercício das competências de administração e gestão, cabe ao conselho directivo do IGFIJ:
 
@@ -15,5 +15,7 @@ d) Aprovar relatórios trimestrais de gestão do Fundo.
 3 - O conselho directivo do IGFIJ pode delegar competências de gestão do Fundo em dirigentes de unidades orgânicas daquele Instituto desde que essa delegação não implique aumento de despesa.
 
 4 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 243/2017 - Diário da República n.º 147/2017, Série I de 2017-08-01](https://diariodarepublica.pt/dr/detalhe/portaria/243-2017-107791616), em vigor a partir de 2017-08-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 210/2016 - Diário da República n.º 147/2016, Série I de 2016-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/210-2016-75079789), em vigor a partir de 2016-08-03

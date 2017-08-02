@@ -8,4 +8,6 @@ b) As alíneas d) e e) não podem exceder individualmente 20 % do montante dispo
 
 2 - [Revogado.]
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 243/2017 - Diário da República n.º 147/2017, Série I de 2017-08-01](https://diariodarepublica.pt/dr/detalhe/portaria/243-2017-107791616), em vigor a partir de 2017-08-02
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 210/2016 - Diário da República n.º 147/2016, Série I de 2016-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/210-2016-75079789), em vigor a partir de 2016-08-03
