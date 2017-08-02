@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-04-01 | Decreto Legislativo Regional n.º 3/98/M |
 | 2002-11-17 | Decreto Legislativo Regional n.º 20/2002/M |
+| 2017-08-02 | Decreto Legislativo Regional n.º 20/2017/M |
