@@ -182,6 +182,8 @@
 
 [Artigo 66.º-A — Anexo às contas](anexo/artigo-0066-a.md)
 
+[Artigo 66.º-B — Demonstração não financeira](anexo/artigo-0066-b.md)
+
 [Artigo 67.º — (Falta de apresentação das contas e de deliberação sobre elas)](anexo/artigo-0067.md)
 
 [Artigo 68.º — (Recusa de aprovação das contas)](anexo/artigo-0068.md)
@@ -1410,6 +1412,8 @@
 
 [Artigo 508.º-F — Anexo às contas consolidadas](anexo/artigo-0508-f.md)
 
+[Artigo 508.º-G — Demonstração não financeira consolidada](anexo/artigo-0508-g.md)
+
 ## Título VII — Disposições penais e de mera ordenação social
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 174/1987, 1º Suplemento, Série I de 1987-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-449770), em vigor a partir de 1987-05-21
@@ -1493,3 +1497,5 @@
 [Artigo 544.º — (Perda de metade do capital)](anexo/artigo-0544.md)
 
 [Artigo 545.º — (Equiparação ao Estado)](anexo/artigo-0545.md)
+
+[Artigo 546.º — Sistema de Certificação de Atributos Profissionais](anexo/artigo-0546.md)

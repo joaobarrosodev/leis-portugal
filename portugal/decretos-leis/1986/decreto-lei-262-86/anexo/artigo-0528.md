@@ -1,6 +1,6 @@
 ###### Artigo 528.º — Ilícitos de mera ordenação social
 
-1 - O gerente ou administrador de sociedade que não submeter, ou por facto próprio impedir outrem de submeter, aos órgãos competentes da sociedade, até ao fim do prazo previsto no n.º 1 do artigo 376.º, o relatório da gestão, as contas do exercício e os demais documentos de prestação de contas previstos na lei, e cuja apresentação lhe esteja cometida por lei ou pelo contrato social, ou por outro título, bem como viole o disposto no artigo 65.º-A, é punido com coima de (euro) 50 a (euro) 1500.
+1 - O gerente ou administrador de sociedade que não submeter, ou por facto próprio impedir outrem de submeter, aos órgãos competentes da sociedade, o relatório de gestão, incluindo a demonstração não financeira, as contas do exercício e os demais documentos de prestação de contas previstos na lei, cuja apresentação lhe esteja cometida por lei ou pelo contrato social, ou por outro título, até ao fim do prazo previsto no n.º 1 do artigo 376.º, ou não submeter, ou por facto próprio impedir outrem de submeter, aos órgãos competentes da sociedade, o relatório separado, incluindo a demonstração não financeira, até ao fim do prazo previsto na alínea b) do n.º 9 do artigo 66.º-B e alínea b) do n.º 9 do artigo 508.º-G, quando aplicáveis, bem como viole o disposto no artigo 65.º-A, é punido com coima de (euro) 50 a (euro) 1500.
 
 2 - A sociedade que omitir em actos externos, no todo ou em parte, as indicações referidas no artigo 171.º deste Código será punida com coima de (euro) 250 a (euro) 1500.
 
@@ -17,6 +17,8 @@
 8 - A organização do processo e a decisão sobre aplicação da coima competem ao conservador do registo comercial da conservatória situada no concelho da área da sede da sociedade, bem como ao director-geral dos Registos e do Notariado, com possibilidade de delegação.
 
 9 - O produto das coimas reverte para a Direcção-Geral dos Registos e do Notariado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2017-107773645), em vigor a partir de 2017-08-02, produz efeitos a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
