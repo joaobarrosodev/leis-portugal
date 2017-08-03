@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-04-29 | Decreto Regional n.º 23/78/M |
+| 2017-08-03 | Decreto Legislativo Regional n.º 23/2017/M |

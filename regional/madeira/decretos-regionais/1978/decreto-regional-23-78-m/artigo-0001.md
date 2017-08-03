@@ -1,5 +1,13 @@
-###### Artigo 1.º — (Âmbito)
+###### Artigo 1.º — Âmbito e objeto
 
-1 - Os inquéritos da Assembleia Regional têm por função vigiar pelo cumprimento da Constituição, do Estatuto Político Administrativo da Região e das leis, e a apreciação dos actos do Governo Regional e da Administração Regional.
+1 - Os inquéritos da Assembleia Legislativa têm por função vigiar o cumprimento da Constituição, do Estatuto Político-Administrativo da Região e das leis, e a apreciação dos atos do Governo Regional e da Administração Regional.
 
-2 - Os inquéritos parlamentares podem ter por objecto qualquer matéria de interesse público relevante para o exercício das atribuições da Assembleia Regional.
+2 - Os inquéritos parlamentares podem ter por objeto qualquer matéria de interesse público relevante para o exercício das atribuições da Assembleia Legislativa.
+
+3 - Os inquéritos parlamentares apenas podem ter por objeto atos do Governo ou da Administração ocorridos em legislaturas anteriores à que estiver em curso quando se reportarem a matérias ainda em apreciação, factos novos ou factos de conhecimento superveniente.
+
+4 - Durante o período de cada sessão legislativa não é permitida a constituição de novas comissões de inquérito que tenham o mesmo objeto que dera lugar a outra comissão que está em exercício de funções ou que as tenha terminado no período referido, salvo se surgirem factos novos.
+
+5 - O objeto do inquérito parlamentar não é suscetível de alteração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 23/2017/M - Diário da República n.º 148/2017, Série I de 2017-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2017-107797868), em vigor a partir de 2017-08-03
