@@ -174,6 +174,8 @@
 
 [Artigo 71.º — Não adjudicação](artigo-0071.md)
 
+[Artigo 71.º-A — Regime Subsidiário](artigo-0071-a.md)
+
 ##### Subsecção III — Negociação
 
 [Artigo 72.º — Objeto](artigo-0072.md)
@@ -239,3 +241,5 @@
 [Artigo 95.º — Norma revogatória](artigo-0095.md)
 
 [Artigo 96.º — Entrada em vigor](artigo-0096.md)
+
+[Assinatura](assinatura.md)

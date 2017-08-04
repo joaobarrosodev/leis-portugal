@@ -30,4 +30,6 @@ j) Quando o adquirente seja fundo de investimento imobiliário cujas unidades de
 
 k) Por razões de excecional interesse público, devidamente fundamentado.
 
-5 - À venda por ajuste direto referida nas alíneas a) a g) é imposto um ónus de inalienabilidade pelo período de cinco anos a contar da data da celebração do contrato.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 24/2017/M - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2017-107805902), em vigor a partir de 2017-08-04
