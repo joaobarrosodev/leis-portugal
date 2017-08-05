@@ -2,18 +2,20 @@
 
 1 - Para além dos requisitos gerais estabelecidos no artigo 77.º, só é concedida autorização de residência para exercício de actividade profissional subordinada a nacionais de Estados terceiros que tenham contrato de trabalho celebrado nos termos da lei e estejam inscritos na segurança social.
 
-2 - Excepcionalmente, mediante proposta do director-geral do SEF ou por iniciativa do Ministro da Administração Interna, pode ser dispensado o requisito previsto na alínea a) do n.º 1 do artigo 77.º, desde que o cidadão estrangeiro, além das demais condições gerais previstas nessa disposição, preencha as seguintes condições:
+2 - Mediante manifestação de interesse apresentada através do sítio do SEF na Internet ou diretamente numa das suas delegações regionais, é dispensado o requisito previsto na alínea a) do n.º 1 do artigo 77.º, desde que o cidadão estrangeiro, além das demais condições gerais previstas naquela disposição, preencha as seguintes condições:
 
-a) Possua um contrato de trabalho ou tenha uma relação laboral comprovada por sindicato, por associação com assento no Conselho Consultivo ou pela Inspecção-Geral do Trabalho;
+a) Possua um contrato de trabalho ou promessa de contrato de trabalho ou tenha uma relação laboral comprovada por sindicato, por representante de comunidades migrantes com assento no Conselho para as Migrações ou pela Autoridade para as Condições do Trabalho;
 
-b) Tenha entrado legalmente em território nacional e aqui permaneça legalmente;
+b) Tenha entrado legalmente em território nacional;
 
-c) Esteja inscrito e tenha a sua situação regularizada perante a segurança social.
+c) Esteja inscrito na segurança social, salvo os casos em que o documento apresentado nos termos da alínea a) seja uma promessa de contrato de trabalho.
 
-3 - A concessão de autorização de residência nos termos dos números anteriores é comunicada pelo SEF, por via electrónica, ao Instituto do Emprego e da Formação Profissional e nas Regiões Autónomas aos correspondentes serviços regionais, para efeitos de execução do contingente definido nos termos do artigo 59.º
+3 - (Revogado.)
 
 4 - A concessão de autorização de residência nos termos dos números anteriores é comunicada pelo SEF, por via electrónica, à Inspecção-Geral do Trabalho ou, nas Regiões Autónomas, à respectiva secretaria regional, de modo que estas entidades possam fiscalizar o cumprimento de todas as obrigações legais da entidade patronal para com o titular da autorização de residência, bem como à administração fiscal e aos serviços competentes da segurança social.
 
 5 - O titular de uma autorização de residência para exercício de uma atividade profissional subordinada pode exercer uma atividade profissional independente, mediante substituição do título de residência, sendo aplicável, com as necessárias adaptações, o disposto no artigo seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 59/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/lei/59-2017-107781373), em vigor a partir de 2017-08-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

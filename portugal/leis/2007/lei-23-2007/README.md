@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-10-08 | Lei n.º 63/2015 e mais 1 ato |
 | 2015-06-24 | Lei n.º 56/2015 |
 | 2015-07-01 | Lei n.º 63/2015 |
+| 2017-08-05 | Lei n.º 59/2017 |
