@@ -14,8 +14,10 @@ e) Divulgar boas práticas em matéria de procriação medicamente assistida e c
 
 f) Promover o acesso à informação em matéria de saúde sexual e reprodutiva;
 
-g) No âmbito da proteção da saúde face a riscos ambientais, coordenar ações nos domínios dos riscos físicos, nomeadamente das radiações ionizantes e não ionizantes, das substâncias químicas e agentes biológicos;
+g) No âmbito da proteção da saúde face a riscos ambientais, coordenar ações nos domínios dos riscos físicos, das substâncias químicas e dos agentes biológicos, com exceção da avaliação e gestão de riscos associados a radiações;
 
 h) Assegurar a colaboração no domínio da promoção e proteção da saúde com entidades governamentais e não-governamentais pertinentes e facilitar o estabelecimento de parcerias;
 
 i) Colaborar, no âmbito do planeamento de emergências de saúde, com o Instituto Nacional de Emergência Médica, I. P., atendendo ao disposto na Lei n.º 81/2009, de 21 de agosto, e ao previsto na Base XX da Lei n.º 48/90, de 24 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2017 - Diário da República n.º 150/2017, Série I de 2017-08-04](https://diariodarepublica.pt/dr/detalhe/portaria/247-2017-107951591), em vigor a partir de 2017-08-05
