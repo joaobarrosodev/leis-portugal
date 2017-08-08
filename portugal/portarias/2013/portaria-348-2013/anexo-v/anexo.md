@@ -10,6 +10,8 @@ Polo de captação de Caridade
 
 Polo de captação de Olival
 
+AC6 e SL2
+
 (ver documento original)
 
 Polo de captação de Caxarias
@@ -35,3 +37,5 @@ Polo de captação de Valada
 Polo de captação de Carvalhal
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 250/2017 - Diário da República n.º 151/2017, Série I de 2017-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/250-2017-107963499), em vigor a partir de 2017-08-08
