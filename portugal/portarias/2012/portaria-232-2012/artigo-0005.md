@@ -8,7 +8,7 @@ b) A realização das provas é publicitada anualmente nos portais das institui�
 
 c) O acesso à prova é de inscrição obrigatória, sendo devida propina de inscrição a fixar por despacho conjunto dos ministérios responsáveis pela área dos negócios estrangeiros e da educação;
 
-d) As provas têm a duração máxima de 90 minutos em função dos níveis e faixas etárias dos alunos;
+d) As provas têm a duração máxima de 120 minutos em função dos níveis e faixas etárias dos alunos;
 
 e) A realização das provas é assegurada pelas coordenações de ensino em cada país abrangido pelas áreas de atuação do Ensino Português no Estrangeiro ou no âmbito das missões diplomáticas, posteriormente enviadas para o júri;
 
@@ -17,3 +17,5 @@ f) A classificação de cada prova é realizada de acordo com os critérios de a
 g) A classificação das provas é comunicada aos alunos após validação pelo júri das provas nomeado pelo Camões, I. P., e pela DGE;
 
 h) A publicitação dos resultados é feita através dos sítios eletrónicos do Camões, I. P., da DGE e das Coordenações de Ensino Português no Estrangeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 246/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/246-2017-107805901), em vigor a partir de 2018-01-01

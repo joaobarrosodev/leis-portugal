@@ -16,4 +16,12 @@
 
 [Artigo 7.º — Certificados](artigo-0007.md)
 
+[Artigo 7.º-A — Pedido de revisão de prova](artigo-0007-a.md)
+
+[Artigo 7.º-B — Revisão de prova](artigo-0007-b.md)
+
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
+
+[CERTIFICADO](certificado/anexo.md)
