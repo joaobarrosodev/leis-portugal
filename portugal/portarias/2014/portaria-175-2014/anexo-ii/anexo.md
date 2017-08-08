@@ -38,9 +38,11 @@ Mina de Terreiro da Serra
 
 (ver documento original)
 
+Polo de captação 2
+
 Furo de São João da Mata
 
-(ver documento original)
+[Revogado.]
 
 Mina do Carriçal
 
@@ -81,3 +83,5 @@ Mina da Ortiga
 (ver documento original)
 
 Nota: As coordenadas das captações e dos vértices que delimitam as zonas de proteção encontram-se no sistema de coordenadas EPSG 3763 (PT-TM06/ETRS89, origem no ponto central).
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 251/2017 - Diário da República n.º 151/2017, Série I de 2017-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/251-2017-107963500), em vigor a partir de 2017-08-08
