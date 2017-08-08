@@ -54,6 +54,8 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis do apoio «Atividades de Cooperação dos GAL»](anexo-i/anexo.md)
 
 [Anexo II — Nível e limite de apoios](anexo-ii/anexo.md)
