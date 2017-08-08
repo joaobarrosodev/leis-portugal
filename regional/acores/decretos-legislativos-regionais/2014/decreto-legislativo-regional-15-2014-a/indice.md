@@ -14,6 +14,8 @@
 
 [Artigo 4.º — Beneficiários](artigo-0004.md)
 
+[Artigo 4.º — Veículos de apoio à pesca](artigo-0004-2.md)
+
 ### Capítulo III — Sistema de Abastecimento de Gasóleo à Pesca
 
 [Artigo 5.º — Beneficiários](artigo-0005.md)
@@ -35,3 +37,5 @@
 [Artigo 10.º — Regulamentação](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
