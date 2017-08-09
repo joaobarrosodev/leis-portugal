@@ -1,6 +1,8 @@
 ###### Artigo 31.º — Valor do rendimento social de inserção
 
-O valor do rendimento social de inserção corresponde a 43,173 % do valor do indexante dos apoios sociais (IAS).
+O valor do rendimento social de inserção corresponde a 43,634 % do valor do indexante dos apoios sociais (IAS).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 5/2017 - Diário da República n.º 2/2017, Série I de 2017-01-03](https://diariodarepublica.pt/dr/detalhe/portaria/5-2017-105687068), produz efeitos a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2016 - Diário da República n.º 3/2016, Série I de 2016-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2016-73017523), em vigor a partir de 2016-03-01
 

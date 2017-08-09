@@ -10,15 +10,15 @@
 
 [Artigo 2.º — Requerimento](artigo-0002.md)
 
-[Artigo 3.º — Documentação obrigatória](artigo-0003.md)
+[Artigo 3.º — Documentação](artigo-0003.md)
 
 [Artigo 4.º — Falta de apresentação de documentos](artigo-0004.md)
 
-[Artigo 5.º — Averiguação oficiosa de rendimentos](artigo-0005.md)
+[Artigo 5.º — Verificação oficiosa de rendimentos](artigo-0005.md)
 
 [Artigo 6.º — Informação para despacho](artigo-0006.md)
 
-[Artigo 7.º — Indeferimento liminar](artigo-0007.md)
+[Artigo 7.º — Indeferimento da prestação](artigo-0007.md)
 
 [Artigo 8.º — Remessa para elaboração do contrato de inserção](artigo-0008.md)
 
@@ -36,7 +36,7 @@
 
 #### Secção II — Renovação da prestação
 
-[Artigo 15.º](artigo-0015.md)
+[Artigo 15.º — Renovação do direito à prestação](artigo-0015.md)
 
 ### Capítulo II — Contrato de inserção
 
@@ -72,7 +72,7 @@
 
 [Artigo 29.º — Regiões Autónomas](artigo-0029.md)
 
-[Artigo 30.º — Formulários](artigo-0030.md)
+[Artigo 30.º — Formulário](artigo-0030.md)
 
 [Artigo 31.º — Valor do rendimento social de inserção](artigo-0031.md)
 

@@ -1,6 +1,6 @@
-###### Artigo 3.º — Documentação obrigatória
+###### Artigo 3.º — Documentação
 
-1 - O requerimento deve ser obrigatoriamente instruído com a seguinte documentação relativa ao requerente e aos membros do seu agregado familiar:
+1 - O requerimento deve ser instruído com a seguinte documentação relativa ao requerente e aos membros do seu agregado familiar, sem prejuízo do disposto no n.º 3:
 
 a) Fotocópia dos documentos de identificação civil;
 
@@ -12,7 +12,7 @@ d) Fotocópia dos recibos comprovativos das remunerações efetivamente auferida
 
 e) Fotocópia dos recibos comprovativos das remunerações efetivamente auferidas nos três meses anteriores ao de apresentação do requerimento, no caso de rendimentos variáveis;
 
-f) Certificado de incapacidade temporária para o trabalho por estado de doença (CIT) comprovativo das situações previstas nas alíneas a) e c) do n.º 1 do artigo 6.º-A, da Lei n.º 13/2003, de 21 de maio;
+f) Certificado de incapacidade temporária para o trabalho por estado de doença (CIT) comprovativo das situações previstas nas alíneas a) e e) do n.º 1 do artigo 6.º-A da Lei n.º 13/2003, de 21 de maio;
 
 g) Prova da deficiência comprovativa da situação prevista na alínea a) do n.º 2 do artigo 4.º da Lei n.º 13/2003, de 21 de maio;
 
@@ -26,6 +26,14 @@ a) Fotocópia comprovativa da emissão dos recibos de renda;
 
 b) Fotocópias de documentos comprovativos do valor dos créditos depositados em contas bancárias e dos valores mobiliários admitidos à negociação em mercado regulamentado, bem como dos respetivos rendimentos, nomeadamente extratos de conta.
 
-3 - Quando o requerente ou algum dos membros do seu agregado familiar declarar possuir bens móveis sujeitos a registo deve ser apresentada fotocópia do respetivo título de propriedade.
+3 - Para efeitos do disposto na alínea a) do n.º 1 do artigo 6.º da Lei n.º 13/2003, de 21 de maio, a comprovação da residência legal em Portugal é feita nos termos seguintes:
 
-4 - Sempre que os dados de identificação do requerente ou dos membros do seu agregado familiar já constem atualizados no sistema de informação da segurança social, dispensa-se a apresentação dos respetivos documentos de prova.
+a) Através de certidão do registo do direito de residência emitida pela câmara municipal da área de residência do interessado relativamente aos nacionais de Estado membro da União Europeia, de Estado que faça parte do Espaço Económico Europeu ou de um Estado terceiro que tenha celebrado um acordo de livre circulação de pessoas com a União Europeia;
+
+b) Através de visto de estada temporária, visto de residência, autorização de residência temporária e autorização de residência permanente, concedidos ao abrigo do regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional, desde que se encontrem em território nacional e nele tenham permanecido com qualquer dos títulos atrás mencionados pelo menos durante um ano, salvo se ao requerente tiver sido concedido o estatuto de refugiado, no que respeita aos nacionais de Estados não mencionados na alínea anterior.
+
+4 - O requerente fica obrigado a instruir o requerimento com os documentos referidos nos números anteriores sempre que estes lhe sejam solicitados pelos serviços da entidade gestora por não constarem do sistema de informação da segurança social.
+
+5 - Sempre que os dados de identificação do requerente ou dos membros do seu agregado familiar já constem atualizados no sistema de informação da segurança social, dispensa-se a apresentação dos respetivos documentos de prova.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 253/2017 - Diário da República n.º 152/2017, Série I de 2017-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/253-2017-107976097), em vigor a partir de 2017-08-09, produz efeitos a partir de 2017-08-27

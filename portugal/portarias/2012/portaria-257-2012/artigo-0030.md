@@ -1,3 +1,5 @@
-###### Artigo 30.º — Formulários
+###### Artigo 30.º — Formulário
 
-O modelo de requerimento e de pedido de renovação da prestação de RSI consta do anexo à presente portaria, da qual faz parte integrante.
+O requerimento da prestação de RSI é efetuado através de formulário de modelo próprio, disponível no portal da segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 253/2017 - Diário da República n.º 152/2017, Série I de 2017-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/253-2017-107976097), em vigor a partir de 2017-08-09, produz efeitos a partir de 2017-08-27

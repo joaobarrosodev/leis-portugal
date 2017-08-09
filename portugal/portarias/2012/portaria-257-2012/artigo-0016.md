@@ -16,4 +16,8 @@ f) Identificação das capacidades e potencialidades, reveladas pelo requerente 
 
 g) Identificação das ações que o requerente e os membros do seu agregado familiar devem prosseguir com vista à plena integração social e profissional, nomeadamente no âmbito do plano pessoal de emprego, elaborado pelos serviços públicos de emprego, com vista à sua integração no contrato de inserção.
 
-2 - O relatório social tem natureza confidencial, sem prejuízo de deverem ser extraídos os elementos necessários à confirmação ou não das declarações constantes do requerimento para a atribuição da prestação e à fundamentação do contrato de inserção.
+2 - Na elaboração do diagnóstico social a efetuar aos beneficiários acolhidos nos equipamentos sociais elencados na alínea l) do n.º 1 do artigo 6.º da Lei n.º 13/2003, de 21 de maio, deve ser tida em conta a informação constante do plano pessoal de inserção efetuado pela equipa técnica dos referidos equipamentos.
+
+3 - O relatório social tem natureza confidencial, sem prejuízo de deverem ser extraídos os elementos necessários à confirmação ou não das declarações constantes do requerimento para a atribuição da prestação e à fundamentação do contrato de inserção.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 253/2017 - Diário da República n.º 152/2017, Série I de 2017-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/253-2017-107976097), em vigor a partir de 2017-08-09, produz efeitos a partir de 2017-08-27
