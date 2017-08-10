@@ -103,3 +103,5 @@
 [Artigo 42.º — Norma revogatória](artigo-0042.md)
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
+
+[Assinatura](assinatura.md)
