@@ -4,7 +4,7 @@
 
 a) Possua pelo menos 20 cooperadores;
 
-b) Não seja uma cooperativa de produção operária, de artesanato, de pescas, de consumo ou de solidariedade social.
+b) Não seja uma cooperativa de produção operária, de artesanato, de pescas, de consumidores ou de solidariedade social.
 
 2 - Os estatutos só podem estabelecer que o voto plural seja atribuído em função da atividade do cooperador na cooperativa.
 
@@ -23,3 +23,5 @@ b) Cinco, caso a cooperativa tenha mais de 50 cooperadores.
 7 - Os membros investidores não podem, no total, ter direitos de voto superiores a 30 % do total de votos dos cooperadores.
 
 8 - É aplicável ao voto dos membros investidores, o disposto no n.º 4 do presente artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10

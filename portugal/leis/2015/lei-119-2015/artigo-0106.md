@@ -14,4 +14,6 @@ b) Pode aderir a uma federação, desde que esta a aceite, uma cooperativa do pr
 
 c) Pode aderir a uma federação, desde que esta a aceite, uma união que abranja cooperativas pertencentes a um ramo diferente.
 
-5 - É aplicável às federações de cooperativas, com as devidas adaptações, o disposto nos artigos 99.º a 101.º deste Código.
+5 - É aplicável às federações de cooperativas, com as devidas adaptações, o disposto nos artigos 102.º, 104.º e 105.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10

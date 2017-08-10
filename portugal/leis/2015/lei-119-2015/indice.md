@@ -258,7 +258,9 @@
 
 [Artigo 111.º — Nulidade da transformação](artigo-0111.md)
 
-#### Secção II — Dissolução e liquidação
+#### Secção II — Dissolução, liquidação e partilha
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
 
 [Artigo 112.º — Dissolução](artigo-0112.md)
 
@@ -285,3 +287,5 @@
 [Artigo 121.º — Contraordenações](artigo-0121.md)
 
 [Artigo 122.º — Revogação e entrada em vigor](artigo-0122.md)
+
+[Assinatura](assinatura.md)

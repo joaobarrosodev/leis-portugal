@@ -6,4 +6,6 @@
 
 3 - Os estatutos podem prever que, quando num exercício económico o montante dos títulos de capital a reembolsar supere uma determinada percentagem do montante do capital social que neles se estabeleça, o reembolso fique dependente de uma decisão do órgão de administração.
 
-4 - A suspensão do reembolso deve ser fundamentada e sujeita a ratificação da assembleia geral.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10

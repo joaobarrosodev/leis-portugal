@@ -16,7 +16,7 @@ e) Exclusão.
 
 3 - Devem constar do processo escrito a indicação das infrações, a sua qualificação, a prova produzida, a defesa do arguido e a proposta de aplicação da sanção.
 
-4 - Não pode ser suprimida a nulidade resultante de:
+4 - Não pode ser suprida a nulidade resultante de:
 
 a) Falta de audiência do arguido;
 
@@ -31,3 +31,5 @@ d) Omissão de quaisquer diligências essenciais para a descoberta da verdade.
 6 - A aplicação das sanções referidas nas alíneas d) e e) do n.º 1 compete à assembleia geral.
 
 7 - A aplicação da sanção prevista na alínea c) do n.º 1 tem como limite um ano.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10

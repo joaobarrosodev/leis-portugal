@@ -2,10 +2,12 @@
 
 1 - A assembleia geral que decidir a emissão de títulos de investimento fixa a taxa de juro e demais condições de emissão.
 
-2 - Os títulos de investimento são nominativos e transmissíveis, nos termos da lei, e obedecem aos requisitos previstos no n.º 2 do artigo 91.º
+2 - Os títulos de investimento são nominativos e transmissíveis, nos termos da lei, e obedecem aos requisitos do n.º 2 do artigo 82.º
 
 3 - Cabe à assembleia geral decidir se nela podem participar, embora sem direito a voto, os subscritores de títulos de investimento que não sejam membros da cooperativa.
 
 4 - As cooperativas não podem emitir títulos de investimento que excedam a importância do capital realizado e existente, nos termos do último balanço aprovado, acrescido do montante do capital aumentado e realizado depois da data de encerramento daquele balanço.
 
 5 - Não pode ser decidida uma emissão de títulos de investimento enquanto não estiver subscrita e realizada uma emissão anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10

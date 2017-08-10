@@ -4,6 +4,8 @@
 
 2 - O número de delegados à assembleia geral a eleger em cada assembleia sectorial é estabelecido, conforme disposto nos estatutos, em função do número de cooperadores ou do volume de atividade de cada secção ou de ambos.
 
-3 - O número de delegados à assembleia geral a eleger por cada assembleia sectorial deve ser anualmente apurado pela direção, nos termos do número anterior.
+3 - O número de delegados à assembleia geral a eleger por cada assembleia setorial deve ser anualmente apurado pelo órgão de administração da cooperativa, nos termos do número anterior.
 
 4 - Aplicam-se às assembleias sectoriais, o disposto nos artigos 33.º a 43.º, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
