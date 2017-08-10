@@ -18,4 +18,6 @@ c) Pode aderir a uma federação, desde que esta a aceite, uma união que abranj
 
 6 - As federações têm finalidades de representação, de coordenação e de prestação de serviços, podendo exercer qualquer actividade permitida por lei e consentânea com os princípios cooperativos.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
@@ -26,6 +28,8 @@
 
 ### Capítulo II — Constituição
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 10.º — Forma de constituição](artigo-0010.md)
@@ -45,6 +49,8 @@
 [Artigo 17.º — Responsabilidade antes do registo](artigo-0017.md)
 
 ### Capítulo III — Capital social, jóia e títulos de investimento
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
 
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
@@ -76,6 +82,8 @@
 
 ### Capítulo IV — Dos cooperadores
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 31.º — Cooperadores](artigo-0031.md)
@@ -96,9 +104,13 @@
 
 ### Capítulo V — Dos órgãos das cooperativas
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 #### Secção I — Princípios gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
 
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
@@ -113,6 +125,8 @@
 [Artigo 43.º — Funcionamento dos órgãos](artigo-0043.md)
 
 #### Secção II — Assembleia geral
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
 
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
@@ -140,6 +154,8 @@
 
 #### Secção III — Direcção
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 55.º — Composição da direcção](artigo-0055.md)
@@ -154,6 +170,8 @@
 
 #### Secção IV — Conselho fiscal
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 60.º — Composição](artigo-0060.md)
@@ -165,6 +183,8 @@
 [Artigo 63.º — Quórum](artigo-0063.md)
 
 #### Secção V — Da responsabilidade dos órgãos das cooperativas
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
 
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
@@ -180,6 +200,8 @@
 
 ### Capítulo VI — Reservas e distribuição de excedentes
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 69.º — Reserva legal](artigo-0069.md)
@@ -194,6 +216,8 @@
 
 ### Capítulo VII — Da fusão e cisão das cooperativas
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 74.º — Formas de fusão de cooperativas](artigo-0074.md)
@@ -203,6 +227,8 @@
 [Artigo 76.º — Protecção dos cooperadores e de terceiros nos casos de fusão e de cisão](artigo-0076.md)
 
 ### Capítulo VIII — Dissolução, liquidação e transformação
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
 
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
@@ -215,6 +241,8 @@
 [Artigo 80.º — Nulidade de transformação](artigo-0080.md)
 
 ### Capítulo IX — Uniões, federações e confederações
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
 
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
@@ -232,6 +260,8 @@
 
 ### Capítulo X — Do Instituto António Sérgio do Sector Cooperativo (INSCOOP)
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
+
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
 [Artigo 87.º — Atribuições do INSCOOP](artigo-0087.md)
@@ -241,6 +271,8 @@
 [Artigo 89.º — Dissolução das cooperativas](artigo-0089.md)
 
 ### Capítulo XI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 66/2017 - Diário da República n.º 153/2017, Série I de 2017-08-09](https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649), em vigor a partir de 2017-08-10
 
 > Revogado pelo/a Artigo 122.º do/a [Lei n.º 119/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955), em vigor a partir de 2015-09-30
 
