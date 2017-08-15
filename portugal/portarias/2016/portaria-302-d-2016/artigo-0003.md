@@ -22,7 +22,7 @@
 
 7) Austrália;
 
-8) Áustria
+8) Áustria;
 
 9) Barbados;
 
@@ -68,7 +68,7 @@
 
 30) Finlândia;
 
-31) França;
+31) França:
 
 32) Alemanha;
 
@@ -84,98 +84,112 @@
 
 38) Guernsey;
 
-39) Hungria;
+39) Hong Kong;
 
-40) Islândia;
+40) Hungria;
 
-41) Índia;
+41) Islândia;
 
-42) Indonésia;
+42) Índia;
 
-43) Irlanda;
+43) Indonésia;
 
-44) Israel;
+44) Irlanda;
 
-45) Ilha de Man;
+45) Israel;
 
-46) Itália;
+46) Ilha de Man;
 
-47) Japão;
+47) Itália;
 
-48) Jersey;
+48) Japão;
 
-49) Coreia;
+49) Jersey;
 
-50) Koweit;
+50) Coreia;
 
-51) Letónia;
+51) Koweit;
 
-52) Liechtenstein;
+52) Letónia;
 
-53) Lituânia;
+53) Líbano;
 
-54) Luxemburgo;
+54) Liechtenstein;
 
-55) Malásia;
+55) Lituânia;
 
-56) Malta;
+56) Luxemburgo;
 
-57) Ilhas Marshall;
+57) Malásia;
 
-58) Maurícias;
+58) Malta;
 
-59) México;
+59) Ilhas Marshall;
 
-60) Mónaco;
+60) Ilhas Maurícias;
 
-61) Montserrat;
+61) México;
 
-62) Holanda;
+62) Mónaco;
 
-63) Nauru;
+63) Montserrat;
 
-64) Nova Zelândia;
+64) Nauru;
 
-65) Niue;
+65) Holanda;
 
-66) Noruega;
+66) Nova Zelândia;
 
-67) Polónia;
+67) Niue;
 
-68) Roménia;
+68) Noruega;
 
-69) Federação da Rússia;
+69) Paquistão;
 
-70) São Cristóvão e Nevis;
+70) Polónia;
 
-71) Santa Lúcia;
+71) Roménia;
 
-72) São Vicente e Granadinas;
+72) Federação da Rússia;
 
-73) Samoa;
+73) São Cristóvão e Nevis;
 
-74) São Marino;
+74) Santa Lúcia;
 
-75) Arábia Saudita;
+75) São Vicente e Granadinas;
 
-76) Seicheles;
+76) Samoa;
 
-77) Sint Maarten;
+77) São Marino;
 
-78) República Eslovaca;
+78) Arábia Saudita;
 
-79) Eslovénia;
+79) Seicheles;
 
-80) África do Sul;
+80) Singapura;
 
-81) Espanha;
+81) Sint Maarten;
 
-82) Suécia;
+82) República Eslovaca;
 
-83) Suíça;
+83) Eslovénia;
 
-84) Ilhas Turcos e Caicos;
+84) África do Sul;
 
-85) Reino Unido;
+85) Espanha;
 
-86) Uruguai.
+86) Suécia;
+
+87) Suíça;
+
+88) Turquia;
+
+89) Ilhas Turcos e Caicos;
+
+90) Emirados Árabes Unidos;
+
+91) Reino Unido;
+
+92) Uruguai.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 255/2017 - Diário da República n.º 156/2017, Série I de 2017-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/255-2017-108002087), em vigor a partir de 2017-08-15

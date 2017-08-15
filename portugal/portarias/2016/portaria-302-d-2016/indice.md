@@ -11,3 +11,5 @@
 [Artigo 4.º — Existência de um nível de proteção adequado](artigo-0004.md)
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
+
+[Assinatura](assinatura.md)
