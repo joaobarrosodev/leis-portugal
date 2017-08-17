@@ -217,3 +217,5 @@
 [Artigo 83.º — Norma revogatória](artigo-0083.md)
 
 [Artigo 84.º — Início de vigência](artigo-0084.md)
+
+[Assinatura](assinatura.md)
