@@ -7,7 +7,7 @@
 | E 210 | Ácido benzóico |  |  |
 | E 211 | Benzoato de sódio |  |  |
 | E 212 | Benzoato de potássio |  |  |
-| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/94271ead-ea23-4af1-bb5f-bf71799f5d98.0015.02/DOC_2#E0039) |
+| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/55e56c5e-37e8-4498-b5cb-8b8e04a0d3aa.0015.02/DOC_1#E0039) |
 | E 320 | Butil-hidroxianisole (BHA) | 20 mg/kg, estremes ou em combinação (expresso em relação à matéria gorda) na preparação; 0,4 mg/kg no produto final (estremes ou em combinação) | Emulsionantes que contenham ácidos gordos |
 | E 321 | Butil-hidroxitolueno (BHT) |  |  |
 | E 338 | Ácido fosfórico | 40 000 mg/kg, estremes ou em combinação, na preparação (expresso em P2O5) | Preparações do corante E 163 antocianinas |
@@ -40,6 +40,8 @@
 | E 551 | Dióxido de silício | 5 000 mg/kg na preparação | E 1209 copolímero de enxerto de álcool polivinílico-polietilenoglicol |
 | [▼M55](http://publications.europa.eu/resource/celex/32015R1362) |  |  |  |
 | E 551 | Dióxido de silício | 30 000 mg/kg na preparação | Extratos de alecrim secos em pó (E 392) |
+| [▼M72](http://publications.europa.eu/resource/celex/32017R1271) |  |  |  |
+| E 551 | Dióxido de silício | 10 000 mg/kg na preparação | E 252 Nitrato de potássio |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
 | E 900 | Dimetilpolissiloxano | 200 mg/kg na preparação; 0,2 mg/l no género alimentício final | Preparações de corantes de E 160a carotenos, E 160b anato, bixina, norbixina, E 160c extracto de pimentão, capsantina, capsorubina, E 160d licopeno e E 160e beta-apo-8’-carotenal |
 | E 903 | Cera de carnaúba | 130 000 mg/kg na preparação; 1 200 mg/kg no produto final a partir de todas as fontes | Como estabilizante em preparações de edulcorantes e/ou ácidos para utilização em gomas de mascar |

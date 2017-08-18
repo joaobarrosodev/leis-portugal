@@ -561,6 +561,8 @@
 | E 333 | Citratos de cálcio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | [▼M46](http://publications.europa.eu/resource/celex/32014R0969) |  |  |  |  |  |
 | E 401 | Alginato de sódio | 2 400 | (82) | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir, para venda ao consumidor final |  |
+| [▼M71](http://publications.europa.eu/resource/celex/32017R1270) |  |  |  |  |  |
+| E 501 | Carbonato de potássio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | [▼M46](http://publications.europa.eu/resource/celex/32014R0969) |  |  |  |  |  |
