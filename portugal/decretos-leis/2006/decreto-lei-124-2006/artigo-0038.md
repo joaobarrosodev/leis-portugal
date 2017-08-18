@@ -1,38 +1,38 @@
 ###### Artigo 38.º — Contra-ordenações e coimas
 
-1 - As infracções ao disposto no presente decreto-lei constituem contra-ordenações puníveis com coima, de (euro) 140 a (euro) 5000, no caso de pessoa singular, e de (euro) 800 a (euro) 60 000, no caso de pessoas colectivas, nos termos previstos nos números seguintes.
+1 - As infrações ao disposto no presente decreto-lei constituem contraordenações puníveis com coima, de (euro) 140 a (euro) 5000, no caso de pessoa singular, e de (euro) 1500 a (euro) 60 000, no caso de pessoas coletivas, nos termos previstos nos números seguintes.
 
 2 - Constituem contra-ordenações:
 
-a) A infracção ao disposto nos n.os 1, 8, 9, 11 e 12 do artigo 15.º;
+a) A infração ao disposto nos n.os 1, 2, 9, 10, 12, 13 e 14 do artigo 15.º;
 
-b) A infracção ao disposto no n.º 2 do artigo 15.º;
+b) (Revogada.)
 
-c) A infracção ao disposto no n.º 13 do artigo 15.º;
+c) (Revogada.)
 
 d) A violação dos critérios de gestão de combustível, definidos no anexo do presente decreto-lei e que dele faz parte integrante;
 
-e) A infracção ao disposto no n.º 3 do artigo 16.º,
+e) A infração ao disposto nos n.os 3 e 4 do artigo 16.º, exceto no caso do n.º 4 nas situações previstas no n.º 7 do mesmo artigo;
 
-f) A infracção ao disposto nos n.os 3 e 4 do artigo 17.º;
+f) A infração ao disposto nos n.os 3, 4 e 6 do artigo 17.º;
 
-g) A infracção ao disposto no n.º 6 do artigo 17.º;
+g) (Revogada.)
 
-h) A infracção ao disposto no n.º 1 do artigo 19.º;
+h) A infração ao disposto nos n.os 1 e 2 do artigo 19.º;
 
-i) A infracção ao disposto na alínea a) do n.º 2 e nos n.os 3 e 4 do artigo 22.º;
+i) A infração ao disposto na alínea a) e b) do n.º 2 e nos n.os 3 e 4 do artigo 22.º;
 
-j) A infracção ao disposto na alínea b) do n.º 2 do artigo 22.º;
+j) (Revogada.)
 
-l) A infracção ao disposto nos n.os 1 e 3 do artigo 26.º;
+l) A infração ao disposto nos n.os 1, 2, 3, 4 e 5 do artigo 26.º;
 
-m) A infracção ao disposto no n.º 2 do artigo 26.º;
+m) (Revogada.)
 
-n) A infracção ao disposto no n.º 4 do artigo 26.º;
+n) (Revogada.)
 
 o) A infracção ao disposto nos n.os 2, 3 e 4 do artigo 27.º;
 
-p) A infracção ao disposto nos n.os 1 e 2 do artigo 28.º e no artigo 29.º;
+p) A infração ao disposto nos n.os 1, 2 e 6 do artigo 28.º e no artigo 29.º;
 
 q) A infracção ao disposto no artigo 30.º;
 
@@ -41,5 +41,7 @@ r) A infracção ao disposto no artigo 36.º
 3 - A determinação da medida da coima é feita nos termos do disposto no regime geral das contra-ordenações.
 
 4 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

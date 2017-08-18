@@ -1,71 +1,97 @@
 ###### Artigo 3.º — Definições
 
-Para efeitos do disposto no presente decreto-lei, entende-se por:
+1 - Para efeitos do disposto no presente decreto-lei, entende-se por:
 
-a) «Aglomerado populacional» o conjunto de edifícios contíguos ou próximos, distanciados entre si no máximo 50 m e com 10 ou mais fogos, constituindo o seu perímetro a linha poligonal fechada que, englobando todos os edifícios, delimite a menor área possível;
+a) «Aglomerado populacional», o conjunto de edifícios contíguos ou próximos, distanciados entre si no máximo 50 m e com 10 ou mais fogos, constituindo o seu perímetro a linha poligonal fechada que, englobando todos os edifícios, delimite a menor área possível;
 
-b) «Áreas edificadas consolidadas» áreas que possuem uma estrutura consolidada ou compactação de edificados, onde se incluem as áreas urbanas consolidadas e outras áreas edificadas em solo rural classificadas deste modo pelos instrumentos de gestão territorial vinculativos dos particulares;
+b) «Áreas edificadas consolidadas», as áreas de concentração de edificações, classificadas nos planos municipais e intermunicipais de ordenamento do território como solo urbano ou como aglomerado rural;
 
-c) «Carregadouro» o local destinado à concentração temporária de material lenhoso resultante da exploração florestal, com o objectivo de facilitar as operações de carregamento, nomeadamente a colocação do material lenhoso em veículos de transporte que o conduzirão às unidades de consumo e transporte para o utilizador final ou para parques de madeira;
+c) «Carregadouro», o local destinado à concentração temporária de material lenhoso resultante da exploração florestal, com o objetivo de facilitar as operações de carregamento, nomeadamente a colocação do material lenhoso em veículos de transporte que o conduzirão às unidades de consumo e transporte para o utilizador final ou para parques de madeira;
 
-d) «Contrafogo» o uso do fogo no âmbito da luta contra os incêndios florestais, consistindo na ignição de um fogo ao longo de uma zona de apoio, na dianteira de uma frente de incêndio de forma a provocar a interacção das duas frentes de fogo e a alterar a sua direcção de propagação ou a provocar a sua extinção;
+d) «Contrafogo», o uso do fogo no âmbito da luta contra os incêndios florestais, consistindo na ignição de um fogo ao longo de uma zona de apoio, na dianteira de uma frente de incêndio de forma a provocar a interação das duas frentes de fogo e a alterar a sua direção de propagação ou a provocar a sua extinção;
 
-e) «Detecção de incêndios» a identificação e localização precisa das ocorrências de incêndio florestal com vista à sua comunicação rápida às entidades responsáveis pelo combate;
+e) «Deteção de incêndios», a identificação e localização precisa das ocorrências de incêndio florestal com vista à sua comunicação rápida às entidades responsáveis pelo combate;
 
-f) «Espaços florestais» os terrenos ocupados com floresta, matos e pastagens ou outras formações vegetais espontâneas, segundo os critérios definidos no Inventário Florestal Nacional;
+f) «Edificação», a atividade ou o resultado da construção, reconstrução, ampliação, alteração ou conservação de um imóvel destinado a utilização humana, bem como de qualquer outra construção que se incorpore no solo com carácter de permanência, excecionando-se as obras de escassa relevância urbanística para efeitos de aplicação do presente decreto-lei;
 
-g) «Espaços rurais» os espaços florestais e terrenos agrícolas;
+g) «Edifício», construção permanente dotada de acesso independente, coberta, limitada por paredes exteriores ou paredes meeiras que vão das fundações à cobertura, destinada à utilização humana ou a outros fins, com exceção dos edifícios que correspondam a obras de escassa relevância urbanística;
 
-h) «Fogo controlado» o uso do fogo na gestão de espaços florestais, sob condições, normas e procedimentos conducentes à satisfação de objectivos específicos e quantificáveis e que é executada sob responsabilidade de técnico credenciado;
+h) «Espaços florestais», os terrenos ocupados com floresta, matos e pastagens ou outras formações vegetais espontâneas, segundo os critérios definidos no Inventário Florestal Nacional;
 
-i) «Fogo de supressão» o uso do fogo no âmbito da luta contra os incêndios florestais, compreendendo o fogo táctico e o contrafogo;
+i) «Espaços rurais», os espaços florestais e terrenos agrícolas;
 
-j) «Fogo táctico» o uso do fogo no âmbito da luta contra os incêndios florestais, consistindo na ignição de um fogo ao longo de uma zona de apoio com o objectivo de reduzir a disponibilidade de combustível, e desta forma diminuir a intensidade do incêndio, terminar ou corrigir a extinção de uma zona de rescaldo de maneira a diminuir as probabilidades de reacendimentos, ou criar uma zona de segurança para a protecção de pessoas e bens;
+j) «Floresta», o terreno, com área maior ou igual a 0,5 hectares e largura maior ou igual a 20 metros, onde se verifica a presença de árvores florestais que tenham atingido, ou com capacidade para atingir, uma altura superior a 5 metros e grau de coberto maior ou igual a 10 %;
 
-l) «Fogo técnico» o uso do fogo que comporta as componentes de fogo controlado e de fogo de supressão;
+l) «Fogo controlado», o uso do fogo na gestão de espaços florestais, sob condições, normas e procedimentos conducentes à satisfação de objetivos específicos e quantificáveis e que é executada sob responsabilidade de técnico credenciado;
 
-m) «Fogueira» a combustão com chama, confinada no espaço e no tempo, para aquecimento, iluminação, confecção de alimentos, protecção e segurança, recreio ou outros afins;
+m) «Fogo de gestão de combustível», o uso do fogo que, em condições meteorológicas adequadas, e em espaços rurais de reduzido valor, permite a evolução do incêndio rural dentro de um perímetro preestabelecido, com um menor empenhamento de meios de supressão no interior do mesmo;
 
-n) «Gestão de combustível» a criação e manutenção da descontinuidade horizontal e vertical da carga combustível nos espaços rurais, através da modificação ou da remoção parcial ou total da biomassa vegetal, nomeadamente por pastoreio, corte e ou remoção, empregando as técnicas mais recomendadas com a intensidade e frequência adequadas à satisfação dos objectivos dos espaços intervencionados;
+n) «Fogo de supressão», o uso técnico do fogo no âmbito da luta contra os incêndios rurais compreendendo o fogo tático e o contrafogo, quando executado sob a responsabilidade do Comandante das Operações de Socorro (COS);
 
-o) «Índice de risco temporal de incêndio florestal» a expressão numérica que traduza o estado dos combustíveis florestais e da meteorologia, de modo a prever as condições de início e propagação de um incêndio;
+o) «Fogo tático», o uso do fogo no âmbito da luta contra os incêndios florestais, consistindo na ignição de um fogo ao longo de uma zona de apoio com o objetivo de reduzir a disponibilidade de combustível, e desta forma diminuir a intensidade do incêndio, terminar ou corrigir a extinção de uma zona de rescaldo de maneira a diminuir as probabilidades de reacendimentos, ou criar uma zona de segurança para a proteção de pessoas e bens;
 
-p) «Índice de risco espacial de incêndio florestal» a expressão numérica da probabilidade de ocorrência de incêndio;
+p) «Fogo técnico», o uso do fogo que comporta as componentes de fogo controlado e de fogo de supressão;
 
-q) «Instrumentos de gestão florestal» os planos de gestão florestal (PGF), os elementos estruturantes das zonas de intervenção florestal (ZIF), os projectos elaborados no âmbito dos diversos programas públicos de apoio ao desenvolvimento e protecção dos recursos florestais e, ainda, os projectos a submeter à apreciação de entidades públicas no âmbito da legislação florestal;
+q) «Fogueira», a combustão com chama, confinada no espaço e no tempo, para aquecimento, iluminação, confeção de alimentos, proteção e segurança, recreio ou outros afins;
 
-r) «Mosaico de parcelas de gestão de combustível» o conjunto de parcelas do território no interior dos compartimentos definidos pelas redes primária e secundária, estrategicamente localizadas, onde através de acções de silvicultura se procede à gestão dos vários estratos de combustível e à diversificação da estrutura e composição das formações vegetais, com o objectivo primordial de defesa da floresta contra incêndios;
+r) «Gestão de combustível», a criação e manutenção da descontinuidade horizontal e vertical da carga combustível nos espaços rurais, através da modificação ou da remoção parcial ou total da biomassa vegetal, nomeadamente por pastoreio, corte e ou remoção, empregando as técnicas mais recomendadas com a intensidade e frequência adequadas à satisfação dos objetivos dos espaços intervencionados;
 
-s) «Período crítico» o período durante o qual vigoram medidas e acções especiais de prevenção contra incêndios florestais, por força de circunstâncias meteorológicas excepcionais, sendo definido por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas;
+s) «Incêndio agrícola», o incêndio rural em que a área ardida agrícola é superior à área ardida florestal e a área ardida florestal é inferior a 1 hectare;
 
-t) «Plano» o estudo integrado dos elementos que regulam as acções de intervenção no âmbito da defesa da floresta contra incêndios num dado território, identificando os objectivos a alcançar, as actividades a realizar, as competências e atribuições dos agentes envolvidos e os meios necessários à concretização das acções previstas;
+t) «Incêndio florestal», o incêndio rural em que a área ardida florestal é superior à área agrícola e a área ardida total é inferior a 1 hectare ou sempre que a área ardida florestal seja superior a 1 hectare;
 
-u) «Povoamento florestal» a área ocupada com árvores florestais que cumpre os critérios definidos no Inventário Florestal Nacional, incluindo os povoamentos naturais jovens, as plantações e sementeiras, os pomares de sementes e viveiros florestais e as cortinas de abrigo;
+u) «Incêndio rural», o incêndio florestal ou agrícola que decorre nos espaços rurais;
 
-v) «Proprietários e outros produtores florestais» os proprietários, usufrutuários, superficiários, arrendatários ou quem, a qualquer título, for possuidor ou detenha a administração dos terrenos que integram os espaços florestais do continente, independentemente da sua natureza jurídica;
+v) «Índice de risco de incêndio rural», a expressão numérica que, traduzindo o estado dos combustíveis por ação da meteorologia e os parâmetros meteorológicos relevantes, auxilia à determinação dos locais onde são mais favoráveis as condições para ignição ou propagação do fogo;
 
-x) «Queima» o uso do fogo para eliminar sobrantes de exploração, cortados e amontoados;
+x) «Índice de perigosidade de incêndio rural», a probabilidade de ocorrência de incêndio rural, num determinado intervalo de tempo e numa dada área, em função da suscetibilidade do território e cenários considerados;
 
-z) «Queimadas» o uso do fogo para renovação de pastagens e eliminação de restolho e ainda, para eliminar sobrantes de exploração cortados mas não amontoados;
+z) «Instrumentos de gestão florestal», os planos de gestão florestal, os elementos estruturantes das zonas de intervenção florestal, os projetos elaborados no âmbito dos diversos programas públicos de apoio ao desenvolvimento e proteção dos recursos florestais e, ainda, os projetos a submeter à apreciação de entidades públicas no âmbito da legislação florestal;
 
-aa) «Recuperação» o conjunto de actividades que têm como objectivo a promoção de medidas e acções de recuperação e reabilitação, como a mitigação de impactes e a recuperação de ecossistemas;
+aa) «Mosaico de parcelas de gestão de combustível», o conjunto de parcelas do território estrategicamente localizadas, onde, através de ações de silvicultura, se procede à gestão dos vários estratos de combustível e à diversificação da estrutura e composição das formações vegetais, com o objetivo primordial de defesa da floresta contra incêndios;
 
-bb) «Rede de faixas de gestão de combustível» o conjunto de parcelas lineares de território, estrategicamente localizadas, onde se garante a remoção total ou parcial de biomassa florestal, através da afectação a usos não florestais e do recurso a determinadas actividades ou a técnicas silvícolas com o objectivo principal de reduzir o perigo de incêndio;
+bb) «Período crítico», o período durante o qual vigoram medidas e ações especiais de prevenção contra incêndios florestais, por força de circunstâncias meteorológicas excecionais;
 
-cc) «Rede de infra-estruturas de apoio ao combate» o conjunto de infra-estruturas e equipamentos afectos às entidades responsáveis pelo combate e apoio ao combate a incêndios florestais, relevantes para este fim, entre os quais os aquartelamentos e edifícios das corporações de bombeiros, dos sapadores florestais, da Guarda Nacional Republicana, das Forças Armadas e das autarquias, os terrenos destinados à instalação de postos de comando operacional e as infra-estruturas de apoio ao funcionamento dos meios aéreos;
+cc) «Plano», o estudo integrado dos elementos que regulam as ações de intervenção no âmbito da defesa da floresta contra incêndios num dado território, identificando os objetivos a alcançar, as catividades a realizar, as competências e atribuições dos agentes envolvidos e os meios necessários à concretização das ações previstas;
 
-dd) «Rede de pontos de água» o conjunto de estruturas de armazenamento de água, de planos de água acessíveis e de pontos de tomada de água, com funções de apoio ao reabastecimento dos equipamentos de luta contra incêndios;
+dd) «Povoamento florestal», o terreno, com área maior ou igual a 0,5 hectares e largura maior ou igual a 20 metros onde se verifica a presença de árvores florestais que tenham atingido, ou com capacidade para atingir, uma altura superior a 5 metros e grau de coberto maior ou igual a 10 %;
 
-ee) «Rede de vigilância e detecção de incêndios» o conjunto de infra-estruturas e equipamentos que visam permitir a execução eficiente das acções de detecção de incêndios, vigilância, fiscalização e dissuasão, integrando designadamente a Rede Nacional de Postos de Vigia, os locais estratégicos de estacionamento, os troços especiais de vigilância móvel e os trilhos de vigilância, a videovigilância ou outros meios que se revelem tecnologicamente adequados;
+ee) «Baldios», os terrenos com as suas partes e equipamentos integrantes, possuídos e geridos por comunidades locais, conforme definição no Regime aplicável aos baldios e aos demais meios de produção comunitários (Lei n.º 75/2017, de 17 de agosto);
 
-ff) «Rede viária florestal» o conjunto de vias de comunicação integradas nos espaços que servem de suporte à sua gestão, com funções que incluem a circulação para o aproveitamento dos recursos naturais, para a constituição, condução e exploração dos povoamentos florestais e das pastagens;
+ff) «Proprietários e outros produtores florestais», os proprietários, usufrutuários, superficiários, arrendatários ou quem, a qualquer título, for possuidor ou detenha a administração dos terrenos que integram os espaços florestais do continente, independentemente da sua natureza jurídica;
 
-gg) «Rescaldo» a operação técnica que visa a extinção do incêndio;
+gg) «Queima», o uso do fogo para eliminar sobrantes de exploração, cortados e amontoados;
 
-hh) «Sobrantes de exploração» o material lenhoso e outro material vegetal resultante de actividades agro-florestais;
+hh) «Queimadas», o uso do fogo para renovação de pastagens e eliminação de restolho e ainda, para eliminar sobrantes de exploração cortados mas não amontoados;
 
-ii) «Supressão» a acção concreta e objectiva destinada a extinguir um incêndio, incluindo a garantia de que não ocorrem reacendimentos, que apresenta três fases principais: a primeira intervenção, o combate e o rescaldo.
+ii) «Recuperação», o conjunto de atividades que têm como objetivo a promoção de medidas e ações de recuperação e reabilitação, como a mitigação de impactes e a recuperação de ecossistemas;
 
-2 - Os critérios de gestão de combustível são definidos no anexo do presente decreto-lei, que dele faz parte integrante, e devem ser aplicados nas actividades de gestão florestal e na defesa de pessoas e bens.
+jj) «Rede de faixas de gestão de combustível», o conjunto de parcelas lineares de território, estrategicamente localizadas, onde se garante a remoção total ou parcial de biomassa florestal, através da afetação a usos não florestais e do recurso a determinadas atividades ou a técnicas silvícolas com o objetivo principal de criar oportunidades para o combate em caso de incêndio rural e de reduzir a suscetibilidade ao fogo;
+
+ll) «Rede de infraestruturas de apoio ao combate», o conjunto de infraestruturas e equipamentos afetos às entidades responsáveis pelo combate e apoio ao combate a incêndios florestais, relevantes para este fim, entre os quais os aquartelamentos e edifícios das corporações de bombeiros, dos sapadores florestais, da GNR, das Forças Armadas e das autarquias, os terrenos destinados à instalação de postos de comando operacional e as infraestruturas de apoio ao funcionamento dos meios aéreos;
+
+mm) «Rede de pontos de água», o conjunto de estruturas de armazenamento de água, de planos de água acessíveis e de pontos de tomada de água, com funções de apoio ao reabastecimento dos equipamentos de luta contra incêndios;
+
+nn) «Rede de vigilância e deteção de incêndios», o conjunto de infraestruturas e equipamentos que visam permitir a execução eficiente das ações de deteção de incêndios, vigilância, fiscalização e dissuasão, integrando designadamente a rede nacional de postos de vigia (RNPV), os locais estratégicos de estacionamento, os troços especiais de vigilância móvel e os trilhos de vigilância, a videovigilância ou outros meios que se revelem tecnologicamente adequados;
+
+oo) «Rede viária florestal», o conjunto de vias de comunicação integradas nos espaços que servem de suporte à sua gestão, com funções que incluem a circulação para o aproveitamento dos recursos naturais, para a constituição, condução e exploração dos povoamentos florestais e das pastagens;
+
+pp) «Rescaldo», a operação técnica que visa a extinção do incêndio;
+
+qq) «Risco de incêndio rural», a probabilidade de que um incêndio rural ocorra num local específico, sob determinadas circunstâncias, e impactes nos elementos afetados, sendo função da perigosidade e dos danos potenciais aos elementos em risco;
+
+rr) «Sobrantes de exploração», o material lenhoso e outro material vegetal resultante de atividades agroflorestais;
+
+ss) «Suscetibilidade de incêndio rural», a propensão de uma dada área ou unidade territorial para ser afetada pelo fenómeno em apreço, avaliada a partir das propriedades que lhe são intrínsecas, sendo mais ou menos suscetível conforme melhor permita a deflagração e a progressão de um incêndio;
+
+tt) «Supressão», a ação concreta e objetiva destinada a extinguir um incêndio, incluindo a garantia de que não ocorrem reacendimentos, que apresenta três fases principais: a primeira intervenção, o combate e o rescaldo;
+
+uu) «Turismo de habitação», os estabelecimentos de natureza familiar instalados em imóveis antigos particulares que, pelo seu valor arquitetónico, histórico ou artístico, sejam representativos de uma determinada época, nomeadamente palácios e solares, podendo localizar-se em espaços rurais ou urbanos;
+
+vv) «Turismo no espaço rural», os estabelecimentos que se destinam a prestar, em espaços rurais, serviços de alojamento a turistas, preservando, recuperando e valorizando o património arquitetónico, histórico, natural e paisagístico dos respetivos locais e regiões onde se situam, através da reconstrução, reabilitação ou ampliação de construções existentes, de modo a ser assegurada a sua integração na envolvente.
+
+2 - Os critérios de gestão de combustível são definidos no anexo do presente decreto-lei, que dele faz parte integrante, e devem ser aplicados nas atividades de gestão florestal e na defesa de pessoas e bens.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

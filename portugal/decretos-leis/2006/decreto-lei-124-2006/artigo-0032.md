@@ -1,8 +1,8 @@
 ###### Artigo 32.º — Sistemas de detecção
 
-1 - A RNPV é constituída por postos de vigia públicos e privados instalados em locais previamente aprovados pelo comandante da Guarda Nacional Republicana, ouvidos a Autoridade Florestal Nacional, a Autoridade Nacional de Protecção Civil e o Instituto de Conservação da Natureza e da Biodiversidade, I. P., e homologados pelo membro do Governo responsável pela área da protecção civil.
+1 - A RNPV é constituída por postos de vigia públicos e privados instalados em locais previamente aprovados pelo Comandante-Geral da GNR, ouvida o ICNF, I. P., e a ANPC e homologados pelo membro do Governo responsável pela área da proteção civil.
 
-2 - A cobertura de detecção da RNPV pode ser complementada por sistema de videovigilância, meios de detecção móveis ou outros meios que venham a revelar-se tecnologicamente adequados, a regulamentar por portaria dos membros do Governo responsáveis pelas áreas da administração interna e das florestas.
+2 - A cobertura de deteção da RNPV pode ser complementada por sistema de videovigilância, meios de deteção móveis ou outros meios que venham a revelar-se tecnologicamente adequados, a regulamentar por portaria dos membros do Governo responsáveis pelas áreas da proteção civil e das florestas.
 
 3 - A coordenação da RNPV é da competência da Guarda Nacional Republicana, que estabelece as orientações técnicas e funcionais para a sua ampliação, redimensionamento e funcionamento.
 
@@ -15,5 +15,7 @@
 7 - A obrigação prevista no n.º 5 pode ser regulada por acordo, reduzido a escrito, a estabelecer entre a entidade detentora do posto de vigia e os proprietários ou produtores florestais que graciosamente consintam a sua instalação, utilização e manutenção ou proprietários de área circundante.
 
 8 - A instalação de qualquer equipamento que possa interferir com a visibilidade e qualidade de comunicação radioeléctrica nos postos de vigia ou no espaço de 30 m em seu redor carece de parecer prévio da Guarda Nacional Republicana.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

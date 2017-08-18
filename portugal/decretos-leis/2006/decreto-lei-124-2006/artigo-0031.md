@@ -8,8 +8,12 @@
 
 a) Qualquer pessoa que detecte um incêndio é obrigada a alertar de imediato as entidades competentes;
 
-b) Pela Rede Nacional de Postos de Vigia (RNPV), que assegura em todo o território do continente as funções de detecção fixa de ocorrências de incêndios;
+b) Pela RNPV, que assegura em todo o território do continente as funções de deteção fixa de ocorrências de incêndios;
 
-c) Por rede de vigilância móvel que pode associar-se às funções de vigilância e detecção, de dissuasão e as intervenções em fogos nascentes;
+c) Por rede de videovigilância, que complementa e reforça em todo o território do continente, as funções de deteção fixa de ocorrências de incêndios;
 
-d) Por meios aéreos.
+d) Por rede de vigilância móvel que pode associar-se às funções de vigilância e detecção, de dissuasão e as intervenções em fogos nascentes;
+
+e) Por rede de vigilância aérea.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18

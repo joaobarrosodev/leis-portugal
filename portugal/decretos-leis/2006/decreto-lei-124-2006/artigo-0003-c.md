@@ -4,17 +4,17 @@
 
 a) (Revogada).
 
-b) O responsável regional pela área das florestas, que preside;
+b) O responsável regional do ICNF, I. P., que preside;
 
 c) (Revogada).
 
 d) Um representante de cada município, indicado pelo respectivo presidente de câmara;
 
-e) O comandante operacional distrital da Autoridade Nacional de Protecção Civil;
+e) O comandante operacional distrital da ANPC;
 
 f) O comandante do comando territorial respectivo da Guarda Nacional Republicana;
 
-g) Um representante do Instituto da Conservação da Natureza e da Biodiversidade, I. P., nos concelhos que integram áreas protegidas;
+g) (Revogada.)
 
 h) Um representante das Forças Armadas;
 
@@ -26,15 +26,23 @@ l) Um representante da comissão de coordenação e desenvolvimento regional ter
 
 m) Dois representante das organizações de produtores florestais;
 
-n) Um representante dos conselhos directivos de baldios;
+n) (Revogada.)
 
 o) Um representante da Liga dos Bombeiros Portugueses.
 
-2 - O apoio técnico às comissões distritais é assegurado pela direcção regional de florestas da Autoridade Florestal Nacional.
+p) Um representante da Infraestruturas de Portugal, S. A. (IP, S. A.), um representante do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), e dois representantes dos concessionários da distribuição e transporte de energia elétrica;
 
-3 - Para acompanhamento da elaboração e implementação do plano distrital de defesa da floresta contra incêndios, pode a comissão distrital nomear, de entre os seus membros, uma comissão técnica especial.
+q) Outras entidades e personalidades a convite do presidente da comissão.
 
-4 - O desempenho de funções na comissão prevista no presente artigo não confere direito a qualquer remuneração.
+2 - Nos concelhos onde existam unidades de baldio há um representante dos respetivos conselhos diretivos.
+
+3 - O apoio técnico às comissões distritais é assegurado pelo serviço do ICNF, I. P., territorialmente competente.
+
+4 - Para acompanhamento da elaboração e implementação do plano distrital de defesa da floresta contra incêndios, pode a comissão distrital nomear, de entre os seus membros, uma comissão técnica especial.
+
+5 - O desempenho de funções na comissão prevista no presente artigo não confere direito a qualquer remuneração.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
 

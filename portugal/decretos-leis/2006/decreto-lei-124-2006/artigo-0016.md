@@ -1,9 +1,43 @@
 ###### Artigo 16.º — Condicionalismos à edificação
 
-1 - A classificação e qualificação do solo definida no âmbito dos instrumentos de gestão territorial vinculativos dos particulares deve reflectir a cartografia de risco de incêndio, que respeita a zonagem do continente e as zonas críticas definidas respectivamente nos artigos 5.º e 6.º, e que consta nos PMDFCI.
+1 - A classificação e qualificação do solo definidas no âmbito dos instrumentos de gestão territorial vinculativos dos particulares devem considerar a cartografia de perigosidade de incêndio rural definida em PMDFCI a integrar, obrigatoriamente, na planta de condicionantes dos planos municipais e intermunicipais de ordenamento do território.
 
-2 - A construção de edificações para habitação, comércio, serviços e indústria, fora das áreas edificadas consolidadas, é proibida nos terrenos classificados nos PMDFCI com risco de incêndio das classes alta ou muito alta, sem prejuízo das infra-estruturas definidas nas RDFCI.
+2 - Fora das áreas edificadas consolidadas não é permitida a construção de novos edifícios nas áreas classificadas na cartografia de perigosidade de incêndio rural definida no PMDFCI como de alta e muito alta perigosidade.
 
-3 - As novas edificações no espaço florestal ou rural fora das áreas edificadas consolidadas têm de salvaguardar, na sua implantação no terreno, as regras definidas no PMDFCI respectivo ou, se este não existir, a garantia de distância à estrema da propriedade de uma faixa de protecção nunca inferior a 50 m e a adopção de medidas especiais relativas à resistência do edifício à passagem do fogo e à contenção de possíveis fontes de ignição de incêndios no edifício e respectivos acessos.
+3 - A construção de novos edifícios ou a ampliação de edifícios existentes apenas são permitidas fora das áreas edificadas consolidadas, nas áreas classificadas na cartografia de perigosidade de incêndio rural definida em PMDFCI como de média, baixa e muito baixa perigosidade, desde que se cumpram, cumulativamente, os seguintes condicionalismos:
+
+a) Garantir, na sua implantação no terreno, a distância à estrema da propriedade de uma faixa de proteção nunca inferior a 50 m, quando confinantes com terrenos ocupados com floresta, matos ou pastagens naturais, ou a dimensão definida no PMDFCI respetivo, quando inseridas, ou confinantes com outras ocupações;
+
+b) Adotar medidas relativas à contenção de possíveis fontes de ignição de incêndios no edifício e nos respetivos acessos;
+
+c) Existência de parecer vinculativo do ICNF, I. P., solicitado pela câmara municipal.
+
+4 - Para efeitos do disposto no número anterior, quando a faixa de proteção integre rede secundária ou primária estabelecida, infraestruturas viárias ou planos de água, a área destas pode ser contabilizada na distância mínima exigida para aquela faixa de proteção.
+
+5 - A construção de novos edifícios ou o aumento da área de implantação de edifícios existentes, destinados exclusivamente ao turismo de habitação, ao turismo no espaço rural, à atividade agrícola, silvícola, pecuária, aquícola ou atividades industriais conexas e exclusivamente dedicadas ao aproveitamento e valorização dos produtos e subprodutos da respetiva exploração, pode, em casos excecionais e a pedido do interessado, ser reduzida até 10 metros a distância à estrema da propriedade da faixa de proteção prevista na alínea a) do n.º 3, caso sejam verificadas as seguintes condições a aprovar pela câmara municipal, ouvida a CMDFCI, decorrente da análise de risco apresentada:
+
+a) Medidas excecionais de proteção relativas à defesa e resistência do edifício à passagem do fogo;
+
+b) Medidas excecionais de contenção de possíveis fontes de ignição de incêndios no edifício e nos respetivos acessos;
+
+c) Existência de parecer vinculativo do ICNF, I. P., solicitado pela câmara municipal;
+
+d) Para o efeito do disposto nas alíneas anteriores, é aprovado um normativo que enquadra as regras a que obedecem a análise de risco e as medidas excecionais, por portaria dos membros do Governo responsáveis pelas áreas da proteção civil e das florestas.
+
+6 - Aos proprietários de terrenos confinantes com os indicados no número anterior não é aplicável o disposto no n.º 2 do artigo anterior.
+
+7 - Os condicionamentos previstos neste artigo não se aplicam aos edifícios inseridos nas áreas previstas nos n.os 9 e 12 do artigo anterior.
+
+8 - As ampliações dos aglomerados populacionais, das infraestruturas, equipamentos e demais áreas mencionadas nos n.os 9, 10 e 11 do artigo anterior ou novas áreas destinadas às mesmas finalidades podem, no âmbito dos planos municipais ou intermunicipais de ordenamento do território, ser admitidas em áreas classificadas na cartografia de perigosidade de incêndio rural definida em PMDFCI como alta e muito alta perigosidade se verificado cumulativamente o seguinte:
+
+a) Ser tecnicamente viável a minimização do perigo de incêndio;
+
+b) Serem concretizadas através de unidades operativas de planeamento e gestão que identifiquem as medidas de controlo do risco e o programa de instalação e manutenção das faixas de gestão de combustíveis, de acordo com o estabelecido no referido artigo;
+
+c) Existência de parecer vinculativo do ICNF, I. P., solicitado pela câmara municipal.
+
+9 - Os regulamentos municipais devem definir as regras decorrentes das medidas de defesa estabelecidas nos PMDFCI para as áreas edificadas consolidadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

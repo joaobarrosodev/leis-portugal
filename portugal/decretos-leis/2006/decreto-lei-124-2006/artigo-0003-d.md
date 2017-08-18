@@ -4,13 +4,13 @@
 
 a) O presidente da câmara municipal ou seu representante, que preside;
 
-b) Um presidente de junta de freguesia designado pela respectiva assembleia municipal;
+b) Até cinco representantes das freguesias do concelho, a designar pela assembleia municipal;
 
-c) Um representante da Autoridade Florestal Nacional;
+c) Um representante do ICNF, I. P.;
 
-d) Um representante do Instituto da Conservação da Natureza e da Biodiversidade, I. P., nos concelhos que integram áreas protegidas;
+d) (Revogada.)
 
-e) Um elemento das estruturas de comando dos corpos de bombeiros existentes no concelho;
+e) O coordenador municipal de proteção civil;
 
 f) Um representante da Guarda Nacional Republicana;
 
@@ -18,7 +18,9 @@ g) Um representante da Polícia de Segurança Pública, se esta estiver represen
 
 h) Um representante das organizações de produtores florestais;
 
-i) Outras entidades e personalidades, a convite do presidente da câmara municipal.
+i) Um representante da IP, S. A., um representante do IMT, I. P., e dois representantes dos concessionários da distribuição e transporte de energia elétrica, sempre que se justifique;
+
+j) Outras entidades e personalidades a convite do presidente da comissão.
 
 2 - Nos concelhos onde existam unidades de baldio há um representante dos respectivos conselhos directivos.
 
@@ -27,6 +29,8 @@ i) Outras entidades e personalidades, a convite do presidente da câmara municip
 4 - As comissões podem ser apoiadas por um gabinete técnico florestal da responsabilidade da câmara municipal.
 
 5 - O desempenho de funções na comissão prevista no presente artigo não confere direito a qualquer remuneração.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 20/2009 - Diário da República n.º 51/2009, Série I de 2009-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-2009-605319), em vigor a partir de 2009-02-13
 

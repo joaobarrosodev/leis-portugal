@@ -16,16 +16,22 @@ c) Função de isolamento de potenciais focos de ignição de incêndios.
 
 a) As redes viárias e ferroviárias públicas;
 
-b) As linhas de transporte e distribuição de energia eléctrica;
+b) As linhas de transporte e distribuição de energia elétrica e gás natural (gasodutos);
 
 c) As envolventes aos aglomerados populacionais e a todas as edificações, aos parques de campismo, às infra-estruturas e parques de lazer e de recreio, aos parques e polígonos industriais, às plataformas logísticas e aos aterros sanitários.
 
 5 - As redes terciárias de faixas de gestão de combustível, de interesse local, cumprem a função referida na alínea c) do n.º 2 deste artigo e apoiam-se nas redes viária, eléctrica e divisional das unidades locais de gestão florestal ou agro-florestal, sendo definidas no âmbito dos instrumentos de gestão florestal.
 
-6 - As especificações técnicas em matéria de defesa da floresta contra incêndios relativas a equipamentos florestais de recreio são definidas em regulamento da Autoridade Florestal Nacional homologado pelo membro do Governo responsável pela área das florestas, ouvida a Autoridade Nacional de Protecção Civil.
+6 - As especificações técnicas em matéria de defesa da floresta contra incêndios relativas a equipamentos florestais de recreio são definidas em regulamento do ICNF, I. P., homologado pelo membro do Governo responsável pela área das florestas, ouvida a ANPC.
 
-7 - Sem prejuízo do disposto nos artigos seguintes, as especificações técnicas relativas à construção e manutenção das redes de faixas e dos mosaicos de parcelas de gestão de combustível são objecto de regulamento da Autoridade Florestal Nacional homologado pelo membro do Governo responsável pela área das florestas.
+7 - (Revogado.)
 
-8 - Quando as faixas de gestão de combustíveis e os mosaicos de parcelas ocorram em áreas ocupadas por sobreiros e azinheiras, a Autoridade Florestal Nacional pode autorizar desbastes com o objectivo de reduzir a continuidade dos combustíveis.
+8 - Quando as faixas de gestão de combustíveis e os mosaicos de parcelas ocorram em áreas ocupadas por sobreiros e azinheiras, o ICNF, I. P., pode autorizar desbastes com o objetivo de reduzir a continuidade dos combustíveis.
+
+9 - O ICNF, I. P., tem a responsabilidade de desenvolver os instrumentos de perequação necessários à instalação da rede primária.
+
+10 - O Governo define os mecanismos de aplicação dos instrumentos previstos no número anterior e a garantia de compensação dos proprietários afetados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

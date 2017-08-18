@@ -16,14 +16,16 @@ e) Rede de vigilância e detecção de incêndios;
 
 f) Rede de infra-estruturas de apoio ao combate.
 
-3 - A monitorização do desenvolvimento e da utilização das RDFCI incumbe à Autoridade Florestal Nacional.
+3 - A monitorização do desenvolvimento e da utilização das RDFCI incumbe ao ICNF, I. P.
 
-4 - O acompanhamento da componente prevista na alínea d) do n.º 2 é da responsabilidade da Autoridade Florestal Nacional em articulação com a Autoridade Nacional de Protecção Civil.
+4 - O acompanhamento da componente prevista na alínea d) do n.º 2 é da responsabilidade do ICNF, I. P., em articulação com a ANPC.
 
-5 - No que se refere às componentes previstas na alínea e) do n.º 2, a monitorização do desenvolvimento e da utilização incumbe à Guarda Nacional Republicana, em articulação com a Autoridade Florestal Nacional e com a Autoridade Nacional de Protecção Civil.
+5 - No que se refere às componentes previstas na alínea e) do n.º 2, a monitorização do desenvolvimento e da utilização incumbe à GNR em articulação com o ICNF, I. P., e com a ANPC.
 
-6 - Quanto à componente prevista na alínea f) do n.º 2, a monitorização do desenvolvimento e da utilização é da responsabilidade da Autoridade Nacional de Protecção Civil, em articulação com a Autoridade Florestal Nacional e com a Guarda Nacional Republicana.
+6 - Quanto à componente prevista na alínea f) do n.º 2, a monitorização do desenvolvimento e da utilização é da responsabilidade da ANPC em articulação com o ICNF, I. P., e a GNR.
 
-7 - A recolha, registo e actualização da base de dados das RDFCI deve ser efectuada pelas autarquias locais, mediante protocolo e procedimento divulgado em norma técnica pela Autoridade Florestal Nacional, ouvido o Conselho Florestal Nacional.
+7 - A recolha, registo e atualização da base de dados das RDFCI deve ser efetuada pelas autarquias locais, mediante protocolo e procedimento divulgado em norma técnica pelo ICNF, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13
