@@ -8,6 +8,8 @@
 
 [Artigo 2.º — Sistema de Defesa da Floresta contra Incêndios](artigo-0002.md)
 
+[Artigo 2.º-A — Duração do período crítico](artigo-0002-a.md)
+
 [Artigo 3.º — Definições](artigo-0003.md)
 
 ### Capítulo II — Planeamento de defesa da floresta contra incêndios
@@ -26,9 +28,9 @@
 
 #### Secção II — Elementos de planeamento
 
-[Artigo 4.º — Índice de risco temporal de incêndio florestal](artigo-0004.md)
+[Artigo 4.º — Índice de risco de incêndio rural](artigo-0004.md)
 
-[Artigo 5.º — Zonagem do continente segundo o risco espacial de incêndio](artigo-0005.md)
+[Artigo 5.º — Classificação do continente segundo a perigosidade de incêndio rural](artigo-0005.md)
 
 [Artigo 6.º — Zonas críticas](artigo-0006.md)
 
@@ -88,6 +90,10 @@
 
 [Artigo 26.º — Fogo técnico](artigo-0026.md)
 
+[Artigo 26.º-A — Fogo de gestão de combustível](artigo-0026-a.md)
+
+[Artigo 26.º-B — Levantamento cartográfico das áreas ardidas](artigo-0026-b.md)
+
 [Artigo 27.º — Queimadas](artigo-0027.md)
 
 [Artigo 28.º — Queima de sobrantes e realização de fogueiras](artigo-0028.md)
@@ -110,13 +116,15 @@
 
 #### Secção II — Combate de incêndios florestais
 
-[Artigo 35.º — Combate, rescaldo e vigilância pós-incêndio](artigo-0035.md)
+[Artigo 35.º — Combate, rescaldo e vigilância ativa pós-rescaldo](artigo-0035.md)
 
 [Artigo 36.º — Recuperação de áreas ardidas](artigo-0036.md)
 
 ### Capítulo VII — Fiscalização
 
 [Artigo 37.º — Competência para fiscalização](artigo-0037.md)
+
+[Artigo 37.º-A — Identificação de proprietários](artigo-0037-a.md)
 
 ### Capítulo VIII — Contra-ordenações, coimas e sanções acessórias
 

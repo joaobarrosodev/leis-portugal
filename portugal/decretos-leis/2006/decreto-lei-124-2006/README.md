@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-15 | Decreto-Lei n.º 15/2009 |
 | 2011-12-01 | Decreto-Lei n.º 114/2011 |
 | 2014-05-24 | Decreto-Lei n.º 83/2014 |
+| 2017-08-18 | Declaração de Retificação n.º 27/2017 e mais 1 ato |
