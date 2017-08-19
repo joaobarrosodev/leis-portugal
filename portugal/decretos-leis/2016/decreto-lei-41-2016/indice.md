@@ -49,3 +49,5 @@
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor e produção de efeitos](artigo-0015.md)
+
+[Assinatura](assinatura.md)
