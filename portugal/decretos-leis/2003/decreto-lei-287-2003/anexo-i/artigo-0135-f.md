@@ -8,4 +8,8 @@
 
 4 - Para os prédios que sejam propriedade de entidades sujeitas a um regime fiscal mais favorável, a que se refere o n.º 1 do artigo 63.º-D da Lei Geral Tributária, a taxa é de 7,5 %.
 
+5 - O disposto no número anterior não se aplica aos prédios que sejam propriedade de pessoas singulares.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 85/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/85-2017-108021180), em vigor a partir de 2017-08-19
+
 > Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
