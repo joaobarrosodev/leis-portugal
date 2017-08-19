@@ -8,23 +8,25 @@ b) Direitos de personalidade;
 
 c) Igualdade e não discriminação;
 
-d) Parentalidade;
+d) Assédio;
 
-e) Trabalhador com capacidade reduzida e trabalhadores com deficiência ou doença crónica;
+e) Parentalidade;
 
-f) Trabalhador estudante;
+f) Trabalhador com capacidade reduzida e trabalhadores com deficiência ou doença crónica;
 
-g) Organização e tempo de trabalho;
+g) Trabalhador estudante;
 
-h) Tempos de não trabalho;
+h) Organização e tempo de trabalho;
 
-i) Promoção da segurança e saúde no trabalho, incluindo a prevenção;
+i) Tempos de não trabalho;
 
-j) Comissões de trabalhadores, associações sindicais e representantes dos trabalhadores em matéria de segurança e saúde no trabalho;
+j) Promoção da segurança e saúde no trabalho, incluindo a prevenção;
 
-k) Mecanismos de resolução pacífica de conflitos coletivos;
+k) Comissões de trabalhadores, associações sindicais e representantes dos trabalhadores em matéria de segurança e saúde no trabalho;
 
-l) Greve e lock-out.
+l) Mecanismos de resolução pacífica de conflitos coletivos;
+
+m) Greve e lock-out.
 
 2 - Sem prejuízo do disposto no número seguinte, quando da aplicação do Código do Trabalho e legislação complementar referida no número anterior resultar a atribuição de competências ao serviço com competência inspetiva do ministério responsável pela área do trabalho, estas devem ser entendidas como atribuídas ao serviço com competência inspetiva do ministério que dirija, superintenda ou tutele o empregador público em causa e, cumulativamente, à Inspeção-Geral de Finanças (IGF), no que se refere às suas competências de coordenação, enquanto autoridade de auditoria neste domínio.
 
@@ -35,5 +37,7 @@ l) Greve e lock-out.
 5 - O regime do Código do Trabalho e legislação complementar, em matéria de acidentes de trabalho e doenças profissionais, é aplicável aos trabalhadores que exercem funções públicas nas entidades referidas nas alíneas b) e c) do n.º 1 do artigo 2.º
 
 6 - Para efeitos de fiscalização do cumprimento da legislação relativa à segurança e saúde no trabalho é aplicável o regime das contraordenações laborais previsto no Código do Trabalho e legislação complementar, com as adaptações a fixar em diploma próprio.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 73/2017 - Diário da República n.º 157/2017, Série I de 2017-08-16](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), em vigor a partir de 2017-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

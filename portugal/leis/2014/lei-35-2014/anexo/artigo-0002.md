@@ -8,7 +8,7 @@ b) Entidades públicas empresariais;
 
 c) Entidades administrativas independentes com funções de regulação da atividade económica dos setores privado, público e cooperativo e Banco de Portugal.
 
-2 - A presente lei não é aplicável aos militares das Forças Armadas, aos militares da Guarda Nacional Republicana e ao pessoal com funções policiais da Polícia de Segurança Pública, cujos regimes constam de lei especial, sem prejuízo do disposto nas alíneas a) e e) do n.º 1 do artigo 8.º e do respeito pelos seguintes princípios aplicáveis ao vínculo de emprego público:
+2 - A presente lei não é aplicável aos militares das Forças Armadas, aos militares da Guarda Nacional Republicana, ao pessoal com funções policiais da Polícia de Segurança Pública, ao pessoal da carreira de investigação criminal, da carreira de segurança e ao pessoal com funções de inspeção judiciária e de recolha de prova da Polícia Judiciária e ao pessoal da carreira de investigação e fiscalização do Serviço de Estrangeiros e Fronteiras, cujos regimes constam de lei especial, sem prejuízo do disposto nas alíneas a) e e) do n.º 1 do artigo 8.º e do respeito pelos seguintes princípios aplicáveis ao vínculo de emprego público:
 
 a) Continuidade do exercício de funções públicas, previsto no artigo 11.º;
 
@@ -21,5 +21,7 @@ d) Procedimento concursal, previsto no artigo 33.º;
 e) Organização das carreiras, previsto no n.º 1 do artigo 79.º, nos artigos 80.º, 84.º e 85.º e no n.º 1 do artigo 87.º;
 
 f) Princípios gerais em matéria de remunerações, previstos nos artigos 145.º a 147.º, nos n.os 1 e 2 do artigo 149.º, no n.º 1 do artigo 150.º, e nos artigos 154.º, 159.º e 169.º a 175.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 70/2017 - Diário da República n.º 156/2017, Série I de 2017-08-14](https://diariodarepublica.pt/dr/detalhe/lei/70-2017-108002086), em vigor a partir de 2017-08-19
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

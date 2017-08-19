@@ -22,6 +22,8 @@ i) Fornecer ao trabalhador a informação e a formação adequadas à prevençã
 
 j) Manter permanentemente atualizado o registo do pessoal em cada um dos seus órgãos ou serviços, com indicação dos nomes, datas de nascimento e de admissão, modalidades de vínculo, categorias, promoções, remunerações, datas de início e termo das férias e faltas que impliquem perda da remuneração ou diminuição dos dias de férias.
 
+k) Adotar códigos de boa conduta para a prevenção e combate ao assédio no trabalho e instaurar procedimento disciplinar sempre que tiver conhecimento de alegadas situações de assédio no trabalho.
+
 2 - O empregador público deve proporcionar ao trabalhador ações de formação profissional adequadas à sua qualificação, nos termos de legislação especial.
 
-> Nota: [Artigo 3.º, Lei n.º 82/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/82-2019-124346833) A presente lei entra em vigor com o Orçamento do Estado subsequente à sua publicação.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 73/2017 - Diário da República n.º 157/2017, Série I de 2017-08-16](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), em vigor a partir de 2017-10-01
