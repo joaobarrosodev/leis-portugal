@@ -26,6 +26,8 @@
 
 [Artigo 10.º — Planos de emergência externos](artigo-0010.md)
 
+[Artigo 10.º-A — Planos de emergência nacionais, distritais e municipais](artigo-0010-a.md)
+
 [Artigo 11.º — Equipas especiais de intervenção](artigo-0011.md)
 
 [Artigo 12.º — Informação da população](artigo-0012.md)
@@ -43,6 +45,8 @@
 ### Capítulo IV — Disposições finais
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Formação do pessoal das equipas de intervenção](anexo-i/anexo.md)
 
