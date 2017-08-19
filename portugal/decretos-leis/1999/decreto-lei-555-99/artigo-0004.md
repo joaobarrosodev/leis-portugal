@@ -16,11 +16,13 @@ e) Obras de reconstrução das quais resulte um aumento da altura da fachada ou 
 
 f) As obras de demolição das edificações que não se encontrem previstas em licença de obras de reconstrução;
 
-g) (Revogada);
+g) (Revogada.)
 
 h) As obras de construção, reconstrução, ampliação, alteração ou demolição de imóveis em áreas sujeitas a servidão administrativa ou restrição de utilidade pública, sem prejuízo do disposto em legislação especial;
 
-i) As demais operações urbanísticas que não estejam sujeitas a comunicação prévia ou isentas de controlo prévio, nos termos do presente diploma.
+i) Operações urbanísticas das quais resulte a remoção de azulejos de fachada, independentemente da sua confrontação com a via pública ou logradouros;
+
+j) As demais operações urbanísticas que não estejam sujeitas a comunicação prévia ou isentas de controlo prévio, nos termos do presente diploma.
 
 3 - A sujeição a licenciamento dos actos de reparcelamento da propriedade de que resultem parcelas não destinadas imediatamente a urbanização ou edificação depende da vontade dos proprietários.
 
@@ -38,13 +40,17 @@ e) A edificação de piscinas associadas a edificação principal;
 
 f) As operações urbanísticas precedidas de informação prévia favorável, nos termos dos n.ºs 2 e 3 do artigo 14.º;
 
-g) (Revogada);
+g) (Revogada.)
 
-h) (Revogada).
+h) (Revogada.)
+
+i) As obras resultantes de uma intimação da câmara municipal, nos termos previsto no artigo 90.º-A.
 
 5 - Está sujeita a autorização a utilização dos edifícios ou suas fracções, bem como as alterações da utilização dos mesmos.
 
 6 - Nas operações urbanísticas sujeitas a comunicação prévia pode o interessado, no requerimento inicial, optar pelo regime de licenciamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

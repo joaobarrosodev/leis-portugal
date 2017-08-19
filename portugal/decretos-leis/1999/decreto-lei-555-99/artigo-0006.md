@@ -4,7 +4,7 @@
 
 a) As obras de conservação;
 
-b) As obras de alteração no interior de edifícios ou suas fracções que não impliquem modificações na estrutura de estabilidade, das cérceas, da forma das fachadas e da forma dos telhados ou coberturas;
+b) As obras de alteração no interior de edifícios ou suas frações que não impliquem modificações na estrutura de estabilidade, das cérceas, da forma das fachadas, da forma dos telhados ou coberturas ou que não impliquem a remoção de azulejos de fachada, independentemente da sua confrontação com a via pública ou logradouros;
 
 c) As obras de escassa relevância urbanística;
 
@@ -31,6 +31,10 @@ b) Na parcela restante se respeite a área mínima fixada no projecto de interve
 9 - A certidão emitida pela câmara municipal, comprovativa da verificação dos requisitos do destaque, constitui documento bastante para efeitos de registo predial da parcela destacada.
 
 10 - Os actos que tenham por efeito o destaque de parcela com descrição predial que se situe em perímetro urbano e fora deste devem observar o disposto nos n.ºs 4 ou 5, consoante a localização da parcela a destacar, ou, se também ela se situar em perímetro urbano e fora deste, consoante a localização da área maior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 79/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/79-2017-108016474), em vigor a partir de 2017-08-19.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

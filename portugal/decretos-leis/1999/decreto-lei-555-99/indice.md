@@ -192,7 +192,7 @@
 
 [Artigo 68.º — Nulidades](artigo-0068.md)
 
-[Artigo 69.º — Participação, acção administrativa especial e declaração de nulidade](artigo-0069.md)
+[Artigo 69.º — Participação, ação administrativa e declaração de nulidade](artigo-0069.md)
 
 [Artigo 70.º — Responsabilidade civil da Administração](artigo-0070.md)
 
@@ -258,6 +258,8 @@
 
 [Artigo 90.º — Vistoria prévia](artigo-0090.md)
 
+[Artigo 90.º-A — Obras determinadas pela câmara municipal](artigo-0090-a.md)
+
 [Artigo 91.º — Obras coercivas](artigo-0091.md)
 
 [Artigo 92.º — Despejo administrativo](artigo-0092.md)
@@ -314,6 +316,8 @@
 
 [Artigo 109.º — Cessação da utilização](artigo-0109.md)
 
+[Artigo 108.º-B — Arrendamento forçado](artigo-0108-b.md)
+
 ### Capítulo IV — Garantias dos particulares
 
 [Artigo 110.º — Direito à informação](artigo-0110.md)
@@ -363,3 +367,7 @@
 [Artigo 130.º — Entrada em vigor](artigo-0130.md)
 
 [Assinatura](assinatura.md)
+
+[Artigo 88.º-A — Dever de utilização](artigo-0088-a.md)
+
+[Artigo 108.º-C — Arrendamento forçado de habitações devolutas](artigo-0108-c.md)

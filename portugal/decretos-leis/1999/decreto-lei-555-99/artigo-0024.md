@@ -8,11 +8,13 @@ b) Existir declaração de utilidade pública para efeitos de expropriação que
 
 c) Tiver sido objecto de parecer negativo ou recusa de aprovação ou autorização de qualquer entidade consultada nos termos do presente diploma cuja decisão seja vinculativa para os órgãos municipais.
 
-2 - Quando o pedido de licenciamento tiver por objecto a realização das operações urbanísticas referidas nas alíneas a) a e) do n.º 2 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento em:
+2 - Quando o pedido de licenciamento tiver por objeto a realização das operações urbanísticas referidas nas alíneas a) a e) e i) do n.º 2 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento em:
 
 a) A operação urbanística afectar negativamente o património arqueológico, histórico, cultural ou paisagístico, natural ou edificado;
 
 b) A operação urbanística constituir, comprovadamente, uma sobrecarga incomportável para as infra-estruturas ou serviços gerais existentes ou implicar, para o município, a construção ou manutenção de equipamentos, a realização de trabalhos ou a prestação de serviços por este não previstos, designadamente quanto a arruamentos e redes de abastecimento de água, de energia eléctrica ou de saneamento.
+
+c) A operação urbanística implicar a demolição de fachadas revestidas a azulejos, a remoção de azulejos de fachada, independentemente da sua confrontação com a via pública ou logradouros, salvo em casos devidamente justificados, autorizados pela Câmara Municipal em razão da ausência ou diminuto valor patrimonial relevante destes.
 
 3 - (Revogado.)
 
@@ -21,6 +23,10 @@ b) A operação urbanística constituir, comprovadamente, uma sobrecarga incompo
 5 - O pedido de licenciamento das obras referidas na alínea c) do n.º 2 do artigo 4.º deve ser indeferido na ausência de arruamentos ou de infra-estruturas de abastecimento de água e saneamento ou se a obra projectada constituir, comprovadamente, uma sobrecarga incomportável para as infra-estruturas existentes.
 
 6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 79/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/79-2017-108016474), em vigor a partir de 2017-08-19.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 

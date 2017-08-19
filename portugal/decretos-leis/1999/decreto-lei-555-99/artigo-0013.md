@@ -20,7 +20,7 @@
 
 10 - A realização de vistoria, certificação, aprovação ou parecer, pelo município ou por entidade exterior, sobre a conformidade da execução dos projectos das especialidades e outros estudos com o projecto aprovado ou apresentado é dispensada mediante emissão de termo de responsabilidade por técnico legalmente habilitado para esse efeito, de acordo com o respectivo regime legal, que ateste essa conformidade.
 
-11 - O disposto no número anterior não se aplica às especialidades de eletricidade e de gás que são reguladas por legislação especial que assegure a segurança das instalações.
+11 - (Revogado.)
 
 12 - No termo do prazo fixado para a promoção das consultas, o interessado pode solicitar a passagem de certidão dessa promoção, a qual é emitida pela câmara municipal no prazo de oito dias e, se esta for negativa, promover diretamente as consultas que não hajam sido realizadas, nos termos do artigo 13.º-B, ou pedir ao tribunal administrativo que intime a câmara municipal, nos termos do artigo 112.º
 
@@ -29,6 +29,10 @@
 a) Obter comprovativo eletrónico da promoção ou não promoção da consulta das entidades externas pela câmara municipal;
 
 b) Promover diretamente a consulta das entidades externas.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 97/2017 - Diário da República n.º 154/2017, Série I de 2017-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2017-107987278), em vigor a partir de 2018-01-01.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
 
 > Alterado pelo/a [Lei n.º 28/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/28-2010-344261), em vigor a partir de 2026-09-07.
 
