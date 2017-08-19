@@ -1,6 +1,6 @@
-## Anexo II — Informação em caso de emergência radiológica referida no artigo 3.º
+## Anexo II — (Informação em caso de emergência radiológica a que se refere o artigo 3.º)
 
-1 - De acordo com os planos de intervenção previamente estabelecidos a população realmente afectada em caso de emergência radiológica receberá de forma rápida e contínua:
+1 - De acordo com os planos de intervenção previamente estabelecidos, a população realmente afetada em caso de emergência radiológica ou acidente nuclear recebe de forma rápida e contínua:
 
 a) Informações sobre o caso de emergência ocorrido e, na medida do possível, sobre as suas características (tais como origem, extensão e evolução previsível);
 
@@ -12,7 +12,7 @@ Ser acompanhadas, se necessário, de instruções especiais destinadas a determi
 
 c) Conselhos de cooperação, no, âmbito das instruções ou dos pedidos das autoridades competentes.
 
-2 - Se uma situação de emergência for precedida de uma fase de pré-alarme, a população susceptível de ser afectada em caso de emergência radiológica deve receber informações e instruções já durante essa fase, tais como:
+2 - Se uma situação de emergência ou acidente for precedida de uma fase de pré-alarme, a população suscetível de ser afetada em caso de emergência radiológica ou acidente nuclear deve receber informações e instruções já durante essa fase, tais como:
 
 Convite à população em causa para que siga as emissões de rádio e televisão;
 
@@ -21,3 +21,5 @@ Instruções preparatórias aos estabelecimentos que tenham responsabilidades co
 Recomendações às profissões particularmente envolvidas.
 
 3 - Essas informações e instruções serão completadas, em função do tempo disponível, por uma recapitulação das noções básicas sobre radioactividade e os seus efeitos sobre o ser humano e o ambiente.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 84/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/84-2017-108021179)

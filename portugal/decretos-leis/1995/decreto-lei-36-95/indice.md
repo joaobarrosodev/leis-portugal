@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Informação prévia](artigo-0002.md)
 
-[Artigo 3.º — Informação em caso de emergência radiológica](artigo-0003.md)
+[Artigo 3.º — Informação em caso de emergência radiológica ou acidente nuclear](artigo-0003.md)
 
 [Artigo 4.º — Informação das pessoas susceptíveis de intervir na organização dos socorros](artigo-0004.md)
 
@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
-[Anexo I — Informação prévia referida no artigo 2.º](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
 
-[Anexo II — Informação em caso de emergência radiológica referida no artigo 3.º](anexo-ii/anexo.md)
+[Anexo I — (Informação prévia a que se refere o artigo 2.º)](anexo-i/anexo.md)
+
+[Anexo II — (Informação em caso de emergência radiológica a que se refere o artigo 3.º)](anexo-ii/anexo.md)
