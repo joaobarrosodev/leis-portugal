@@ -24,6 +24,8 @@ d) Promoção da estabilidade dos programas de estudos e dos instrumentos didác
 
 e) Apoio à aquisição e à utilização dos manuais escolares;
 
-f) Formação dos docentes e responsáveis educativos em avaliação de manuais escolares.
+f) Fomento, desenvolvimento e generalização da desmaterialização dos diversos recursos educativos;
 
-> Nota: [Artigo 4.º, Lei n.º 96/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/96-2019-124417109) As alterações operadas entram em vigor com o Orçamento do Estado subsequente à sua publicação.
+g) Formação dos docentes e responsáveis educativos em avaliação de manuais escolares.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2017 - Diário da República n.º 157/2017, Série I de 2017-08-16](https://diariodarepublica.pt/dr/detalhe/lei/72-2017-108001408), em vigor a partir de 2017-08-21
