@@ -20,8 +20,12 @@ h) Obras públicas.
 
 2 - A Secretaria Regional dos Assuntos Parlamentares e Europeus exerce a tutela sobre as seguintes entidades:
 
-a) Empresa Jornal da Madeira, Lda.;
+a) (Revogado.)
 
 b) VIAMADEIRA - Concessão Viária da Madeira, S. A.
 
-3 - São ainda cometidas à Secretaria Regional dos Assuntos Parlamentares e Europeus as atribuições referentes à manutenção, gestão e apoio às Casas da Madeira de Lisboa, Porto e Coimbra em território continental e na Região Autónoma dos Açores.
+3 - As competências e definição das orientações na Concessionária de Estradas - VIAEXPRESSO da Madeira, S. A., e na VIALITORAL - Concessões Rodoviárias da Madeira, S. A., empresas participadas integradas no setor empresarial da Região Autónoma da Madeira, são cometidas à Secretaria Regional dos Assuntos Parlamentares e Europeus.
+
+4 - São ainda cometidas à Secretaria Regional dos Assuntos Parlamentares e Europeus as atribuições referentes à manutenção, gestão e apoio às Casas da Madeira de Lisboa, Porto e Coimbra em território continental e na Região Autónoma dos Açores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 9/2017/M - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2017-108028574), em vigor a partir de 2017-08-22

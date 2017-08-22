@@ -38,7 +38,7 @@ b) Instituto de Desenvolvimento Regional, IP-RAM.
 
 3 - A Secretaria Regional das Finanças e da Administração Pública exerce a tutela sobre as seguintes entidades:
 
-a) ADERAM - Agência de Desenvolvimento da Região Autónoma da Madeira;
+a) (Revogado.)
 
 b) PATRIRAM - Titularidade e Gestão do Património Público Regional, S. A.;
 
@@ -50,6 +50,8 @@ e) Sociedade Metropolitana de Desenvolvimento, S. A.;
 
 f) Ponta do Oeste - Sociedade de Promoção e Desenvolvimento da Zona Oeste da Madeira, S. A.
 
-4 - As competências e definição das orientações na SDM - Sociedade de Desenvolvimento da Madeira, S. A., na Concessionária de Estradas - VIAEXPRESSO da Madeira, S. A., e na VIALITORAL - Concessões Rodoviárias da Madeira, S. A., empresas participadas integradas no setor empresarial da Região Autónoma da Madeira, são cometidas à Secretaria Regional das Finanças e da Administração Pública.
+4 - As competências e definição das orientações na SDM - Sociedade de Desenvolvimento da Madeira, S. A., são cometidas à Secretaria Regional das Finanças e da Administração Pública.
 
 5 - A Secretaria Regional das Finanças e da Administração Pública exerce ainda, em relação às demais empresas públicas do setor empresarial da Região Autónoma da Madeira, as competências que lhe são cometidas por lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 9/2017/M - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2017-108028574), em vigor a partir de 2017-08-22
