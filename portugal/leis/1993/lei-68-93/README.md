@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-09-04 | Lei n.º 68/93 |
 | 1997-08-04 | Lei n.º 89/97 |
 | 2014-10-02 | Declaração de Retificação n.º 46/2014 e mais 1 ato |
+| 2017-08-22 | Lei n.º 75/2017 |

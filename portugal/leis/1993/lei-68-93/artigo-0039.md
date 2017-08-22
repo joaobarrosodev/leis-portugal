@@ -12,4 +12,6 @@
 
 6 - Se a água do aqueduto não for toda necessária ao seu proprietário e a assembleia de compartes do baldio deliberar ter parte no excedente, poderá essa parte ser concedida à respectiva comunidade local, mediante prévia indemnização e pagando ela, além disso, a quota proporcional à despesa feita com a sua condução até ao ponto donde pretende derivá-la.
 
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
+
 > Alterado pelo/a Artigo único do/a [Lei n.º 89/97 - Diário da República n.º 174/1997, Série I-A de 1997-07-30](https://diariodarepublica.pt/dr/detalhe/lei/89-1997-144794), em vigor a partir de 1997-08-04

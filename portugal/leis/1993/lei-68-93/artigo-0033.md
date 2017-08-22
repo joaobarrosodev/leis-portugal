@@ -13,3 +13,5 @@
 6 - Em caso de renitente inexistência de recenseamento dos compartes, por inércia de todas as entidades referidas nos números 3 e 4 e até ao suprimento efectivo dessa falta, aplicam-se as regras consuetudinárias, quando inequivocamente existam e, na falta delas, supre a falta do recenseamento dos compartes o recenseamento eleitoral dos residentes na comunidade local a que o baldio pertence, com as adaptações e correcções aprovadas nas reuniões da assembleia de compartes convocadas com base nele.
 
 7 - A convocação prevista na parte final do número anterior compete ao conselho directivo, quando exista, ou, na sua falta, a grupos de 10 membros da comunidade local usualmente reconhecidos como compartes, constituídos em comissão ad hoc.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
+
 [Artigo 1.º — Noções](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º — Apropriação ou apossamento](artigo-0004.md)
 
 ### Capítulo II — Uso e fruição
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
 
 [Artigo 5.º — Regra geral](artigo-0005.md)
 
@@ -28,7 +32,11 @@
 
 ### Capítulo III — Organização e funcionamento
 
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
+
 #### Secção I — Gestão
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
 
 [Artigo 11.º — Administração dos baldios](artigo-0011.md)
 
@@ -37,6 +45,8 @@
 [Artigo 13.º — Actas](artigo-0013.md)
 
 #### Secção II — Assembleia de compartes
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
 
 [Artigo 14.º — Composição](artigo-0014.md)
 
@@ -52,6 +62,8 @@
 
 #### Secção III — Conselho directivo
 
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
+
 [Artigo 20.º — Composição](artigo-0020.md)
 
 [Artigo 21.º — Competência](artigo-0021.md)
@@ -62,11 +74,15 @@
 
 #### Secção IV — Comissão de fiscalização
 
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
+
 [Artigo 24.º — Composição](artigo-0024.md)
 
 [Artigo 25.º — Competência](artigo-0025.md)
 
 ### Capítulo IV — Extinção dos baldios
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
 
 [Artigo 26.º — Causas de extinção dos baldios](artigo-0026.md)
 
@@ -81,6 +97,8 @@
 [Artigo 31.º — Alienação por razões de interesse local](artigo-0031.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
 
 [Artigo 32.º — Regra de jurisdição](artigo-0032.md)
 

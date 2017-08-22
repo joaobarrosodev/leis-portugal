@@ -42,4 +42,6 @@ s) Deliberar sobre a disponibilização de terrenos do baldio na bolsa de terras
 
 3 - Quando não exista conselho diretivo ou comissão de fiscalização, a assembleia de compartes assume a gestão e representação do baldio e exerce as demais competências que estejam atribuídas àqueles órgãos nos termos da presente lei.
 
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820), em vigor a partir de 2014-10-02

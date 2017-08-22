@@ -10,4 +10,6 @@ b) 10 % dos respetivos compartes ou o mínimo de 50 compartes, nos restantes cas
 
 3 - Caso não se verifique o quórum de funcionamento previsto no número precedente, o presidente da mesa convocará de imediato uma nova reunião para um dos 5 a 14 dias seguintes, a qual funcionará com qualquer número de compartes presentes.
 
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820), em vigor a partir de 2014-10-02

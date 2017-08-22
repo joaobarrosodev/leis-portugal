@@ -8,4 +8,6 @@
 
 4 - Independentemente do disposto no n.º 2, o ICNF, I. P., pode fazer-se representar nas reuniões da assembleia de compartes de cuja ordem de trabalhos constem intervenções na área do baldio, quando integrada no sistema nacional de áreas classificadas, procedendo aos esclarecimentos julgados convenientes.
 
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820), em vigor a partir de 2014-10-02

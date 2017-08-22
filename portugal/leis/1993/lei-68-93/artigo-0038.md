@@ -9,3 +9,5 @@
 4 - No caso previsto no n.º 1, os serviços da Administração em cuja posse se encontrarem os montantes farão entrega dos mesmos, no prazo previsto no número anterior, à junta ou juntas de freguesia da área do baldio, para os efeitos do disposto no número seguinte.
 
 5 - As juntas de freguesia referidas no número anterior elaborarão, no prazo de 90 dias a contar do respectivo recebimento, um plano de utilização dos montantes recebidos, a submeter à aprovação da assembleia de compartes ou, no caso de esta não existir ou não funcionar, à da respectiva assembleia ou assembleias de freguesia, no qual proporão a afectação dos mesmos montantes a empreendimentos e melhoramentos na área correspondente ao respectivo baldio, ou na área territorial da respectiva comunidade.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22
