@@ -1,8 +1,8 @@
 ###### Artigo 63.º-D — Países, territórios ou regiões com um regime fiscal claramente mais favorável
 
-1 - O membro do Governo responsável pela área das finanças aprova, por portaria, a lista dos países, territórios ou regiões com regime claramente mais favorável.
+1 - O membro do Governo responsável pela área das finanças aprova, por portaria, após parecer prévio da Autoridade Tributária e Aduaneira, a lista dos países, territórios ou regiões com regime claramente mais favorável.
 
-2 - Na elaboração da lista a que se refere o número anterior devem ser considerados, nomeadamente, os seguintes critérios:
+2 - Na elaboração do parecer e da lista a que se refere o número anterior, devem ser considerados, nomeadamente, os seguintes critérios:
 
 a) Inexistência de um imposto de natureza idêntica ou similar ao IRC ou, existindo, a taxa aplicável seja inferior a 60 % da taxa de imposto prevista no n.º 1 do artigo 87.º do Código do IRC;
 
@@ -23,6 +23,8 @@ a) Os códigos e leis tributárias o refiram expressamente;
 b) Existam relações especiais, nos termos do n.º 4 do artigo 63.º do Código do IRC, entre pessoas ou entidades aí residentes e residentes em território português.
 
 6 - O disposto no n.º 5 não é aplicável quando os países, territórios ou regiões correspondam a Estado membro da União Europeia ou a Estado membro do Espaço Económico Europeu, neste último caso desde que esse Estado esteja vinculado a cooperação administrativa no domínio da fiscalidade equivalente à estabelecida no âmbito da União Europeia.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 91/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/91-2017-108030504), em vigor a partir de 2017-08-23
 
 > Alterado pelo/a Artigo 228.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
