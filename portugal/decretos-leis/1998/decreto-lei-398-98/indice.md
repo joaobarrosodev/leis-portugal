@@ -186,6 +186,8 @@
 
 [Artigo 63.º-D — Países, territórios ou regiões com um regime fiscal claramente mais favorável](anexo/artigo-0063-d.md)
 
+[Artigo 63.º-E — Proibição de pagamento em numerário](anexo/artigo-0063-e.md)
+
 [Artigo 64.º — Confidencialidade](anexo/artigo-0064.md)
 
 [Artigo 64.º-A — Garantias especiais de confidencialidade](anexo/artigo-0064-a.md)
