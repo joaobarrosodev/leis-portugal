@@ -1,10 +1,12 @@
-###### Artigo 129.º — Violação da obrigação de possuir e movimentar contas bancárias
+###### Artigo 129.º — Violação da obrigação de possuir e movimentar contas bancárias e de transações em numerário
 
 1 - A falta de conta bancária nos casos legalmente previstos é punível com coima de (euro) 270 a (euro) 27 000.
 
 2 - A falta de realização através de conta bancária de movimentos nos casos legalmente previstos é punível com coima de (euro) 180 a (euro) 4500.
 
-3 - A realização de pagamento através de meios diferentes dos legalmente previstos é punível com coima de (euro) 180 a (euro) 4500.»
+3 - A realização de transações em numerário que excedam os limites legalmente previstos é punível com coima de (euro) 180 a (euro) 4 500.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 92/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/92-2017-108030505), em vigor a partir de 2017-08-23
 
 > Alterado pelo/a Artigo 155.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

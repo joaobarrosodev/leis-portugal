@@ -40,3 +40,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-08-23 | Lei n.º 24/2016 |
 | 2016-10-16 | Decreto-Lei n.º 64/2016 |
 | 2017-01-01 | Lei n.º 42/2016 |
+| 2017-08-23 | Lei n.º 92/2017 |

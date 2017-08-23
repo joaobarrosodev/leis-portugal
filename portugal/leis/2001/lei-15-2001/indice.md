@@ -352,7 +352,7 @@
 
 [Artigo 128.º — Falsidade informática e software certificado](anexo/artigo-0128.md)
 
-[Artigo 129.º — Violação da obrigação de possuir e movimentar contas bancárias](anexo/artigo-0129.md)
+[Artigo 129.º — Violação da obrigação de possuir e movimentar contas bancárias e de transações em numerário](anexo/artigo-0129.md)
 
 ## CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO
 
