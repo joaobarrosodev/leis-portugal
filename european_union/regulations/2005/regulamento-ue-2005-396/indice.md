@@ -198,8 +198,6 @@
 
 > (+): Fenamifos — código 0233010: O limite máximo de resíduos foi definido temporariamente na pendência da conclusão da revisão ao abrigo do artigo 12.º, n.º 2
 
-> Fenepropimorfe — código 1000000: fenepropimorfe forma ácido carboxílico (BF 421-2), expresso em fenepropimorfe
-
 > Metabolito 490M1 = ácido 2-metoxi-imino-2-[2-(o-toliloximetil)fenil]acético. Metabolito 490M9 = ácido 2-[2-(4-hidroxi-2-metilfenoximetil)fenil]-2-metoxi-iminoacético
 
 > Lambda-cialotrina - código 1000000 exceto 1040000: lambda-cialotrina, incluindo outras misturas de isómeros constituintes (soma dos isómeros)
