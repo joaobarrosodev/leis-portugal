@@ -2,7 +2,7 @@
 
 1 - As entidades de gestão coletiva representativas das diversas categorias de titulares de direitos, em conjunto com as entidades representativas de utilizadores eventualmente interessadas, disponibilizam aos utilizadores procedimentos de licenciamento de atos de execução pública de obras, prestações, fonogramas e videogramas protegidos, designados «balcões de licenciamento conjunto».
 
-2 - Os balcões de licenciamento conjunto devem permitir aos utilizadores solicitar e obter, num único procedimento, os licenciamentos ou autorizações para a execução pública de obras, prestações, fonogramas e videogramas protegidos, sendo as referidas licenças ou autorizações emitidas em representação dos respetivos titulares de direitos representados pelas diversas entidades de gestão coletiva.
+2 - Os procedimentos de licenciamento referidos no número anterior devem permitir aos utilizadores, através de balcões de licenciamento conjunto eletrónicos ou presenciais, solicitar e obter, num único procedimento, os licenciamentos ou autorizações para a execução pública de obras, prestações, fonogramas e videogramas protegidos, sendo as licenças ou autorizações emitidas em representação dos respetivos titulares de direitos.
 
 3 - Os balcões de licenciamento conjunto devem salvaguardar:
 
@@ -25,3 +25,5 @@ g) A autonomia da sua organização e funcionamento relativamente aos das entida
 5 - Subsistindo ausência de acordo, a IGAC propõe, junto do membro do Governo responsável pela área da cultura, medidas adequadas à efetiva implementação dos mecanismos de licenciamento.
 
 6 - O disposto no presente artigo não prejudica a possibilidade das entidades de gestão coletiva promoverem e emitirem, simultaneamente, licenciamentos autónomos e exercerem, separadamente, os direitos entregues à sua gestão, em relação a todos os utilizadores que não tenham solicitado e obtido o licenciamento ou autorização através dos balcões de licenciamento conjunto, nos termos dos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

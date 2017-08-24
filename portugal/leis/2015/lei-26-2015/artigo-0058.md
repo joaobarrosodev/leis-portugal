@@ -1,6 +1,6 @@
 ###### Artigo 58.º — Desmaterialização de procedimentos
 
-1 - Todos os pedidos, comunicações e notificações, ou, em geral, quaisquer declarações entre os interessados e as autoridades competentes nos procedimentos previstos na presente lei devem ser efetuados por meios eletrónicos através do balcão único eletrónico dos serviços, a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, acessível através dos Portais do Cidadão e da Empresa.
+1 - Todos os pedidos, comunicações e notificações, ou, em geral, quaisquer declarações entre os interessados e as autoridades competentes nos procedimentos previstos na presente lei devem ser efetuados por meios eletrónicos através do balcão único eletrónico dos serviços a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, acessível através do Portal do Cidadão.
 
 2 - O disposto no número anterior não se aplica aos procedimentos contraordenacionais e aos procedimentos coletivos ou individuais de fixação de tarifários.
 
@@ -10,6 +10,8 @@
 
 5 - É ainda aplicável aos procedimentos referidos no presente artigo o disposto no n.º 1 do artigo 7.º do Decreto-Lei n.º 92/2010, de 26 de julho.
 
-6 - Sempre que um elemento que deva instruir um dos pedidos, comunicações e notificações ou declarações a que se refere o n.º 1 já se encontrar na posse de qualquer entidade administrativa nacional, pode o revisor oficial de contas ou sociedade de revisores oficiais de contas optar por substituir a sua entrega pela indicação expressa da identificação e localização do mesmo, cabendo à IGAC a sua obtenção oficiosa.
+6 - Sempre que um documento ou informação que deva instruir um dos pedidos, comunicações, notificações ou declarações a que se refere o n.º 1 já se encontrar na posse de qualquer entidade administrativa nacional, a sua entrega pode ser substituída por indicação expressa da identificação e localização do mesmo, cabendo à IGAC a sua obtenção oficiosa através da Plataforma de Interoperabilidade da Administração Pública.
 
 7 - O balcão único previsto no presente artigo cumpre o disposto na Lei n.º 36/2011, de 21 de junho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

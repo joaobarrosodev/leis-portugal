@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Objeto](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
@@ -52,7 +52,9 @@
 
 [Artigo 21.º — Assembleia geral](artigo-0021.md)
 
-[Artigo 22.º — Obrigações dos membros dos órgãos de administração ou direção](artigo-0022.md)
+[Artigo 21.º-A — Conselho fiscal](artigo-0021-a.md)
+
+[Artigo 22.º — Obrigações dos membros dos órgãos sociais](artigo-0022.md)
 
 [Artigo 23.º — Funcionamento dos órgãos](artigo-0023.md)
 
@@ -61,6 +63,8 @@
 [Artigo 25.º — Responsabilidade dos titulares dos órgãos sociais](artigo-0025.md)
 
 [Artigo 26.º — Regime financeiro](artigo-0026.md)
+
+[Artigo 26.º-A — Relatório anual sobre a transparência](artigo-0026-a.md)
 
 ### Capítulo III — Relações com titulares de direitos e utilizadores
 
@@ -72,13 +76,15 @@
 
 [Artigo 29.º — Função social e cultural](artigo-0029.md)
 
-[Artigo 30.º — Comissão de gestão](artigo-0030.md)
+[Artigo 30.º — Comissão de gestão e outras deduções](artigo-0030.md)
 
 [Artigo 31.º — Direitos dos titulares](artigo-0031.md)
 
 [Artigo 32.º — Contrato de gestão e representação](artigo-0032.md)
 
-[Artigo 33.º — Distribuição](artigo-0033.md)
+[Artigo 32.º-A — Utilização de receitas](artigo-0032-a.md)
+
+[Artigo 33.º — Distribuição dos montantes](artigo-0033.md)
 
 [Artigo 34.º — Prescrição](artigo-0034.md)
 
@@ -87,6 +93,8 @@
 [Artigo 36.º — Relações com os utilizadores](artigo-0036.md)
 
 [Artigo 37.º — Balcões de licenciamento conjunto](artigo-0037.md)
+
+[Artigo 37.º-A — Procedimentos de reclamação](artigo-0037-a.md)
 
 #### Secção II — Fixação de tarifários
 
@@ -104,7 +112,7 @@
 
 [Artigo 44.º — Comissão de peritos](artigo-0044.md)
 
-[Artigo 45.º — Procedimento coletivo para a fixação de um tarifário](artigo-0045.md)
+[Artigo 45.º — Procedimento coletivo de fixação de um tarifário geral](artigo-0045.md)
 
 [Artigo 46.º — Procedimento individual para a fixação de um tarifário](artigo-0046.md)
 
@@ -112,11 +120,35 @@
 
 [Artigo 48.º — Regimes especiais](artigo-0048.md)
 
-### Capítulo IV — Tutela inspetiva e fiscalização
+### Capítulo IV — Concessão de licenças multiterritoriais por entidades de gestão coletiva de direitos em linha sobre obras musicais
 
-#### Secção I — Tutela inspetiva
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24
 
-[Artigo 49.º — Tutela inspetiva](artigo-0049.md)
+[Artigo 48.º-A — Tratamento de licenças multiterritoriais](artigo-0048-a.md)
+
+[Artigo 48.º-B — Transparência das informações constantes de repertórios multiterritoriais](artigo-0048-b.md)
+
+[Artigo 48.º-C — Rigor das informações constantes de repertórios multiterritoriais](artigo-0048-c.md)
+
+[Artigo 48.º-D — Informação e faturação](artigo-0048-d.md)
+
+[Artigo 48.º-E — Pagamento rigoroso e tempestivo aos titulares de direitos](artigo-0048-e.md)
+
+[Artigo 48.º-F — Acordos entre entidades de gestão coletiva sobre concessões de licenças multiterritoriais](artigo-0048-f.md)
+
+[Artigo 48.º-G — Obrigação de representar outra entidade de gestão coletiva quanto a licenças multiterritoriais](artigo-0048-g.md)
+
+[Artigo 48.º-H — Derrogação relativa aos direitos de música em linha necessários para utilização em programas de rádio e de televisão](artigo-0048-h.md)
+
+### Capítulo V — Fiscalização e sanções aplicáveis
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24
+
+#### Secção I — Fiscalização
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24
+
+[Artigo 49.º — Âmbito da fiscalização](artigo-0049.md)
 
 [Artigo 50.º — Âmbito da tutela](artigo-0050.md)
 
@@ -128,13 +160,17 @@
 
 [Artigo 53.º — Contraordenações](artigo-0053.md)
 
+[Artigo 53.º-A — Da sanção aplicável](artigo-0053-a.md)
+
 [Artigo 54.º — Sanções acessórias](artigo-0054.md)
 
 [Artigo 55.º — Instrução dos processos e aplicação das coimas e sanções acessórias](artigo-0055.md)
 
 [Artigo 56.º — Produto das coimas](artigo-0056.md)
 
-### Capítulo V — Disposições complementares, transitórias e finais
+### Capítulo VI — Disposições complementares, transitórias e finais
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24
 
 [Artigo 57.º — Relatório anual sobre a transparência](artigo-0057.md)
 
@@ -149,3 +185,7 @@
 [Artigo 62.º — Norma revogatória](artigo-0062.md)
 
 [Artigo 63.º — Entrada em vigor](artigo-0063.md)
+
+[Anexo I — (a que se refere o artigo 26.º-A)](anexo-i/anexo.md)
+
+[Assinatura](anexo-i/assinatura.md)

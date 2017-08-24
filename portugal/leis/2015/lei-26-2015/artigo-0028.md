@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Dever de informação
 
-1 - As entidades de gestão coletiva devem informar os terceiros interessados, bem como sobre as condições e preços de utilização de qualquer obra, prestação ou produto que lhes sejam confiados.
+1 - As entidades de gestão coletiva devem informar os terceiros interessados sobre as condições e preços de utilização de qualquer obra, prestação ou produto dos seus representados.
 
 2 - As entidades de gestão coletiva publicitam no respetivo sítio na Internet as seguintes informações:
 
@@ -30,16 +30,36 @@ l) Identificação do número total de beneficiários, com informação do total
 
 m) Identificação das verbas alocadas ao abrigo do artigo 29.º
 
+n) Contratos de concessão de licenças normalizados ou termos e condições gerais de licenciamento;
+
+o) Lista de acordos de representação e entidades de gestão coletiva com as quais esses acordos foram celebrados;
+
+p) Política geral de utilização dos montantes afetos à função social e cultural e outros montantes não distribuíveis.
+
 3 - As entidades de gestão coletiva devem atualizar anualmente as informações referidas no número anterior.
 
 4 - Na relação com os titulares de direitos, as entidades de gestão coletiva asseguram a existência de procedimentos que permitam a cada titular de direitos que representam, o acesso, por meios eletrónicos, às seguintes informações:
 
-a) Quaisquer dados pessoais que tenham autorizado a entidade de gestão coletiva a utilizar, incluindo dados sobre a sua identificação e localização;
+a) A quaisquer dados pessoais que tenham autorizado a entidade de gestão coletiva a utilizar, incluindo dados sobre a sua identificação e localização;
 
-b) As receitas de direitos cobradas em seu nome ou, em caso de licenciamento coletivo ou de direitos de remuneração que não permitam a individualização das receitas de direitos no ato de cobrança, o valor que lhe seja devido após a distribuição;
+b) Às receitas de direitos cobradas em seu nome ou, em caso de licenciamento coletivo ou de direitos de remuneração que não permitam a individualização das receitas de direitos no ato de cobrança, o valor que lhe seja devido após a distribuição, incluindo as receitas pendentes;
 
-c) Os montantes que lhe são devidos por categoria de direitos geridos e tipo de utilização, pagos e a pagar pela entidade de gestão coletiva;
+c) Aos montantes que lhe são devidos por categoria de direitos geridos e tipo de utilização, pagos e a pagar pela entidade de gestão coletiva;
 
-d) As deduções de comissões de gestão efetuadas no período em causa;
+d) Às deduções de comissões de gestão efetuadas no período em causa bem como às deduções efetuadas para quaisquer outros fins, que não as relacionadas com as comissões de gestão, incluindo as quantias deduzidas para a função social e cultural previstas no artigo 29.º;
 
-e) Os procedimentos de tratamento de queixas e resolução de litígios disponíveis.
+e) Aos procedimentos de tratamento de queixas e resolução de litígios disponíveis;
+
+f) Ao período durante o qual ocorreu a utilização pela qual os montantes foram atribuídos e pagos ao titular dos direitos, salvo se razões fundadas e associadas à comunicação de informações pelos utilizadores impedirem a entidade de gestão coletiva de fornecer esta informação em tempo útil.
+
+5 - As entidades de gestão coletiva devem fornecer a informação referida no número anterior preferencialmente no momento da distribuição de direitos, ou anualmente, a cada titular de direitos destinatário de receitas de direitos ou a quem efetuaram pagamentos no período a que as informações se referem.
+
+6 - As entidades de gestão coletiva que atribuam receitas de direitos e tenham como seus membros entidades responsáveis pela distribuição das receitas de direitos aos titulares devem fornecer-lhes as informações previstas no n.º 4 de que disponham, sempre que estas últimas não disponham dessa informação.
+
+7 - Sem prejuízo do disposto no artigo 48.º-B, as entidades de gestão coletiva devem, em resposta a pedidos devidamente fundamentados, disponibilizar aos titulares de direitos, a outra entidade de gestão coletiva com a qual tenham acordos de representação ou aos utilizadores, pelo menos uma das seguintes informações, através de meios eletrónicos e sem demora injustificada:
+
+a) As obras ou outras prestações que representam, os direitos que gerem, diretamente ou ao abrigo de acordos de representação e os territórios abrangidos;
+
+b) Os tipos de obras ou outras prestações que gerem, os direitos que representam e os territórios abrangidos, nos casos em que não se possam determinar essas obras ou outras prestações devido ao âmbito de atividades da entidade de gestão coletiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

@@ -1,9 +1,17 @@
 ###### Artigo 18.º — Órgãos da entidade de gestão coletiva
 
-1 - As entidades de gestão coletiva são dotadas de uma assembleia geral, de um órgão de administração ou direção e de um conselho fiscal.
+1 - São órgãos das entidades de gestão coletiva:
 
-2 - Os estatutos podem prever a existência de um órgão executivo, singular ou coletivo, subordinado ao órgão de administração, e por este designado, com funções de gestão corrente e de representação da entidade de gestão coletiva.
+a) Uma assembleia geral;
 
-3 - O órgão executivo é composto por pessoas singulares e possui as competências previstas nos estatutos e as que lhe forem expressamente delegadas pelo órgão de administração.
+b) Um conselho de administração ou direção;
 
-4 - O conselho fiscal deve integrar um revisor oficial de contas.
+c) Um conselho fiscal.
+
+2 - Os estatutos das entidades de gestão coletiva podem também prever a existência de um órgão executivo, singular ou coletivo, subordinado ao conselho de administração ou direção e por este designado, para exercer funções remuneradas de gestão corrente e de representação da entidade de gestão coletiva.
+
+3 - O órgão executivo previsto no número anterior possui as competências previstas nos estatutos da entidade de gestão coletiva, e as que lhe foram expressamente delegadas pelo conselho de administração ou direção.
+
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

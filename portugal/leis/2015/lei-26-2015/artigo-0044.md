@@ -16,12 +16,16 @@ b) A fixação, através de um procedimento individual, de um tarifário aplicá
 
 6 - A decisão deve ser proferida no prazo máximo de seis meses a contar da data da constituição da comissão de peritos.
 
-7 - As decisões da comissão de peritos são tomadas tendo em conta o disposto nos n.os 2 e 3 do artigo 38.º
+7 - As decisões da comissão de peritos são tomadas tendo em conta o disposto nos n.os 3 a 5 do artigo 38.º
 
-8 - A comissão de peritos fixa o montante pecuniário a pagar aos seus membros, o qual é suportado em montantes iguais, pelas partes.
+8 - A comissão de peritos fixa, nos termos da portaria referida no n.º 4, o montante pecuniário a pagar aos seus membros, o qual é suportado, em montantes iguais, pelas partes.
 
 9 - As decisões da comissão de peritos integram os tarifários gerais da entidade de gestão coletiva, sendo objeto de depósito nos termos do artigo 41.º
 
 10 - Cabe recurso, com efeito meramente devolutivo, para o Tribunal da Relação das decisões da comissão de peritos.
 
 11 - Sem prejuízo do disposto no n.º 4, aplica-se o disposto na lei da arbitragem voluntária em tudo o que não estiver regulado na presente lei.
+
+12 - Os conflitos a que se refere o n.º 1 podem ser também submetidos a centros de arbitragem voluntária tecnicamente competentes em direito da propriedade intelectual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

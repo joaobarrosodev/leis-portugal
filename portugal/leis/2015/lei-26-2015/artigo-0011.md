@@ -16,4 +16,6 @@ b) Identificação dos mandatos dos titulares de direitos conferidos para o exer
 
 6 - Compete à IGAC verificar, através do IMI, a veracidade das declarações realizadas, podendo, em caso de falsidade, rejeitar o pedido de registo ou cancelar o registo efetuado nos termos do n.º 4.
 
-7 - Os procedimentos administrativos relativos à apreciação dos pedidos de registo estão sujeitos ao pagamento de taxas, nos termos a fixar por portaria dos membros do Governo responsáveis pelas áreas das finanças e da cultura.
+7 - Os procedimentos administrativos relativos à apreciação dos pedidos de registo estão sujeitos ao pagamento de taxas, através da Plataforma de Pagamento da Administração Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

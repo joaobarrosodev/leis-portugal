@@ -1,13 +1,15 @@
 ###### Artigo 53.º — Contraordenações
 
-1 - Sem prejuízo da responsabilidade penal, as entidades de gestão coletiva que violem os requisitos de acesso à atividade e seu exercício incorrem em contraordenação punível com coima de (euro) 2500 a (euro) 25 000.
+1 - Constitui contraordenação punível com coima entre (euro) 250 e (euro) 2 500, no caso das pessoas singulares, e de (euro) 500 a (euro) 15 000, no caso das pessoas coletivas, a violação do disposto nos n.os 2 e 3 do artigo 19.º, nos n.os 1, 3 e 4 do artigo 20.º, nos n.os 1 a 7 do artigo 28.º, no n.º 5 do artigo 29.º, no n.º 2 do artigo 32.º, no n.º 1 do artigo 35.º, nos n.os 1, 2, 4 e 5 do artigo 36.º, no n.º 1 do artigo 37.º, nos n.os 1 e 2 do 37.º-A, no n.º 1 do artigo 38.º, no n.º 3 do artigo 47.º, nos n.os 1 e 2 do artigo 48.º-A, nos n.os 1 e 2 do artigo 48.º-B, no n.º 1 do artigo 48.º-C, nos n.os 2, 5 e 6 do artigo 48.º-D e nos n.os 3 e 4 do artigo 48.º-F.
 
-2 - Incorrem ainda em contraordenação as pessoas singulares que atuem por conta ou em representação das entidades de gestão coletiva, sendo o limite mínimo e máximo da coima prevista no número anterior reduzido para um terço.
+2 - Constitui contraordenação punível com coima entre (euro) 600 e (euro) 3 000, no caso das pessoas singulares, e de (euro) 1 200 a (euro) 30 000, no caso das pessoas coletivas, a violação do disposto no n.º 2 do artigo 7.º, no n.º 2 do artigo 8.º, no n.º 1 do artigo 11.º, no n.º 2 do artigo 14.º, no n.º 3 do artigo 22.º, nos n.os 1 e 3 do artigo 26.º, nos n.os 1 a 3 do artigo 26.º-A, nos n.os 1 e 2 do artigo 27.º, nos n.os 1 a 3 do artigo 29.º, nos n.os 1, 2 e 5 do artigo 30.º, nos n.os 4 e 5 do artigo 33.º, nos n.os 3 a 6 do artigo 34.º, nos n.os 2, 4, 5 e 6 do artigo 35.º, nos n.os 2, 4 e 6 do artigo 39.º, no n.º 1 do artigo 41.º e nos n.os 1 a 3 do artigo 48.º-E.
 
-3 - A violação dos deveres previstos nas alíneas a) a g) do n.º 1 no artigo 27.º e nas alíneas a) a l) do n.º 2 do artigo 28.º constitui contraordenação punível com coima de (euro) 250 a (euro) 3750.
+3 - Incorrem ainda em contraordenação as pessoas singulares que atuem por conta ou em representação das entidades de gestão coletiva, sendo reduzidos para um terço os limites mínimos e máximos das coimas previstas nos números anteriores.
 
-4 - O incumprimento das obrigações previstas nos n.os 4, 5 e 7 do artigo 36.º constitui contraordenação punível com coima de (euro) 250 a (euro) 2500.
+4 - A negligência e a tentativa são puníveis, sendo os montantes mínimos e máximos das coimas reduzidos para metade, em caso de negligência, e a sanção especialmente atenuada, em caso de tentativa.
 
-5 - A negligência é punível, sendo os limites mínimos e máximos das coimas aplicáveis reduzidos para metade.
+5 - (Revogado.)
 
-6 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

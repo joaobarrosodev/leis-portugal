@@ -1,19 +1,11 @@
-###### Artigo 49.º — Tutela inspetiva
+###### Artigo 49.º — Âmbito da fiscalização
 
-1 - O membro do Governo responsável pela área da cultura, através da IGAC, exerce tutela inspetiva sobre as entidades de gestão coletiva.
+1 - A fiscalização do disposto na presente lei compete à IGAC.
 
-2 - Para o normal desempenho dos poderes enunciados no número anterior, devem as entidades de gestão coletiva prestar anualmente à IGAC os seguintes elementos:
+2 - Sem prejuízo da responsabilidade civil e criminal, as entidades de gestão coletiva incorrem em responsabilidade contraordenacional por infrações cometidas no exercício das suas funções, em violação das disposições da presente lei.
 
-a) Indicação dos membros que compõem os órgãos sociais;
+3 - No exercício da sua função de fiscalização, a IGAC pode solicitar a intervenção da Inspeção-Geral de Finanças e da Autoridade Tributária e Aduaneira, sempre que exista necessidade de apuramento de matérias relacionadas com indícios de infrações de natureza financeira ou de matérias específicas cuja fiscalização e competência de intervenção incumba às referidas entidades.
 
-b) Cópia dos estatutos e respetivas alterações;
+4 - A IGAC é a entidade competente para rececionar e avaliar as questões submetidas pelos membros, titulares de direitos, utilizadores, entidades de gestão coletiva e outras partes interessadas, sempre que considerem existir quaisquer atividades ou circunstâncias que violem alguma das disposições da presente lei.
 
-c) Cópia dos relatórios de gestão e contas do exercício, bem como dos planos de atividade e do orçamento;
-
-d) Lista dos preços e tarifas em vigor na instituição;
-
-e) Lista dos contratos celebrados com entidades estrangeiras para efeitos de representação;
-
-f) Lista dos acordos celebrados com entidades representativas de utilizadores.
-
-3 - As entidades de gestão coletiva devem informar a IGAC, no prazo máximo de 30 dias a contar da sua verificação, de qualquer alteração aos elementos referidos no número anterior.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

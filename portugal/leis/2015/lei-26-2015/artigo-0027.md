@@ -2,26 +2,32 @@
 
 1 - As entidades de gestão coletiva estão obrigadas a:
 
-a) Aceitar a gestão do direito de autor e dos direitos conexos que lhes sejam solicitados, de acordo com a sua natureza e atribuições, nos termos dos respetivos estatutos e da lei;
+a) Agir no interesse dos titulares de direitos que representam não lhes impondo obrigações que não sejam objetivamente necessárias para a proteção dos seus direitos e interesses ou para a gestão eficaz dos seus direitos;
 
-b) Exercer a gestão de direitos no respeito pelo mandato concedido, com salvaguarda dos interesses públicos envolvidos;
+b) Aceitar a gestão do direito de autor e dos direitos conexos que lhes sejam solicitados, de acordo com o seu objeto e o âmbito de gestão, em função dos direitos, categorias de titulares e utilizações incluídas nos termos dos respetivos estatutos e mandatos, assentes em critérios objetivos, transparentes e não discriminatórios;
 
-c) Elaborar e publicitar a lista dos titulares que representam, respeitando os princípios da transparência e da não discriminação;
+c) Exercer a gestão de direitos no respeito pelo mandato concedido, com salvaguarda dos interesses públicos envolvidos;
 
-d) Prestar a informação pertinente às pessoas interessadas na utilização dos bens intelectuais que assim o requeiram sobre os representados e as condições e critérios que presidem às tarifas fixadas;
+d) Elaborar e publicitar a lista dos titulares que representam;
 
-e) Assegurar a existência de mecanismos de comunicação com os seus membros por meios eletrónicos, nomeadamente para que estes possam exercer os respetivos direitos;
+e) Prestar a informação pertinente às pessoas interessadas na utilização dos bens intelectuais que assim o requeiram sobre os representados e as condições e critérios que presidem às tarifas fixadas;
 
-f) Contratar com os interessados autorizações não exclusivas dos direitos cuja gestão lhes tenha sido confiada, em termos não discriminatórios, equitativos e razoáveis e mediante o pagamento da remuneração ou tarifa estabelecida;
+f) Assegurar a existência de mecanismos de comunicação com os seus membros por meios eletrónicos, nomeadamente para que estes possam exercer os respetivos direitos;
 
-g) Negociar as adequadas contrapartidas pecuniárias correspondentes às autorizações solicitadas por terceiros interessados, bem como as remunerações devidas pelas utilizações não sujeitas a autorização ou licenciamento.
+g) Contratar com os interessados autorizações não exclusivas dos direitos cuja gestão lhes tenha sido confiada, em termos não discriminatórios, equitativos e razoáveis e mediante o pagamento da remuneração ou tarifa estabelecida;
 
-2 - O disposto na alínea g) do número anterior aplica-se quando os terceiros interessados sejam entidades representativas de um número significativo de utilizadores do respetivo setor, devendo a negociação nesse caso estabelecer as condições gerais de licenciamento, incluindo os respetivos tarifários gerais, com associações cujos membros explorem ou utilizem obras, prestações ou direitos protegidos ou sejam obrigados, nos termos da lei, a pagar uma remuneração ou compensação equitativa.
+h) Negociar as adequadas contrapartidas pecuniárias correspondentes às autorizações solicitadas por terceiros interessados, bem como as remunerações devidas pelas utilizações não sujeitas a autorização ou licenciamento.
 
-3 - As entidades de gestão coletiva não podem recusar a negociação com as entidades referidas no número anterior quando as utilizações estejam compreendidas no objeto e âmbito da sua gestão.
+2 - Sem prejuízo do disposto na alínea b) do número anterior, se uma entidade de gestão coletiva recusar aceitar um pedido de filiação, deve fundamentar por escrito junto do titular de direitos os motivos da decisão.
 
-4 - O disposto no número anterior não se aplica às associações de utilizadores que não sejam representativas do respetivo setor, designadamente por terem um reduzido número de membros face ao universo total de utilizadores do setor em causa.
+3 - O disposto na alínea h) do n.º 1 aplica-se quando os terceiros interessados sejam entidades representativas de um número significativo de utilizadores do respetivo setor, devendo a negociação, nesse caso, estabelecer as condições gerais de licenciamento, incluindo os respetivos tarifários gerais, com associações cujos membros explorem ou utilizem obras, prestações ou direitos protegidos ou sejam obrigados, nos termos da lei, a pagar uma remuneração ou compensação equitativa.
 
-5 - Para aferir a representatividade das entidades representativas de utilizadores deve ter-se em conta o objeto, o âmbito territorial e o número de representados em relação a outras entidades representativas de utilizadores que exerçam idênticas atividades.
+4 - As entidades de gestão coletiva não podem recusar a negociação com as entidades referidas no número anterior quando as utilizações estejam compreendidas no objeto e âmbito da sua gestão.
 
-6 - Nos casos em que haja lugar a um direito de remuneração, podem as entidades de gestão coletiva acordar com entidades representativas de utilizadores as tarifas que melhor se adequem às características, necessidades e natureza da atividade destes.
+5 - O disposto no número anterior não se aplica às associações de utilizadores que não sejam representativas do respetivo setor, designadamente por terem um reduzido número de membros face ao universo total de utilizadores do setor em causa.
+
+6 - Para aferir a representatividade das entidades representativas de utilizadores deve ter-se em conta o objeto, o âmbito territorial e o número de representados em relação a outras entidades representativas de utilizadores que exerçam idênticas atividades.
+
+7 - Nos casos em que haja lugar a um direito de remuneração, podem as entidades de gestão coletiva acordar com entidades representativas de utilizadores as tarifas que melhor se adequem às características, necessidades e natureza da atividade destes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

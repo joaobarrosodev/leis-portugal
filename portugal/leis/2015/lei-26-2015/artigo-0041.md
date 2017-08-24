@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Depósito dos acordos de fixação de tarifários gerais
 
-1 - O acordo de fixação de tarifários gerais celebrado nos termos do artigo anterior deve ser depositado por qualquer das partes junto da IGAC.
+1 - O acordo de fixação de tarifários gerais celebrado nos termos do artigo anterior deve ser depositado por qualquer das partes junto da IGAC, que o publica no seu sítio na Internet, aplicando-se o n.º 2 do artigo 38.º
 
 2 - Quando várias entidades representativas de utilizadores tiverem participado nas negociações, o acordo só é objeto de depósito se for subscrito por entidades representativas de maior número de utilizadores do respetivo setor.
 
@@ -10,10 +10,12 @@
 
 5 - O depósito caduca automaticamente na data em que o acordo deixar de produzir efeitos em virtude da sua caducidade, denúncia, resolução, revogação, anulação ou declaração de nulidade.
 
-6 - Do ato de depósito deve ser dada publicidade no sítio na Internet da IGAC.
+6 - (Revogado.)
 
 7 - No prazo de 30 dias a contar da data do depósito do acordo, a entidade representativa de maior número de potenciais utilizadores do respetivo setor, tendo em conta o respetivo objeto, o âmbito territorial e o número de representados pelas entidades em causa, pode obstar à produção dos efeitos previstos no n.º 3.
 
 8 - Para efeitos do disposto no número anterior, a entidade representativa de utilizadores deve dar início às negociações com as entidades de gestão coletiva em causa, através do envio da proposta a que se refere o n.º 1 do artigo 40.º, dando conhecimento de tal facto à IGAC.
 
 9 - Nos casos referidos nos n.os 2, 7 e 8 é aplicável, com as necessárias adaptações, o disposto nos n.os 7 e 8 do artigo 39.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

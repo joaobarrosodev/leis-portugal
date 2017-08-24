@@ -1,14 +1,14 @@
 ###### Artigo 47.º — Efeitos da pendência dos procedimentos de fixação de tarifários
 
-1 - Na pendência dos procedimentos coletivos ou individuais de fixação de tarifários mantêm-se provisoriamente em vigor:
+1 - Na pendência dos procedimentos coletivos ou individuais referidos nos números anteriores mantêm-se provisoriamente em vigor:
 
-a) Os tarifários gerais determinados por acordo com as entidades representativas de utilizadores;
+a) Os tarifários gerais determinados por acordo com as entidades representativas de utilizadores, depositados junto da IGAC;
 
-b) Os tarifários resultantes de acordos anteriormente firmados com os utilizadores que tenham tido intervenção em procedimento individual;
+b) Os tarifários resultantes de acordos anteriormente firmados entre as partes no procedimento individual previsto no artigo 46.º;
 
 c) Os tarifários que tenham sido objeto de anterior depósito junto da IGAC;
 
-d) Os tarifários determinados na sequência de decisões anteriormente proferidas em procedimento coletivo.
+d) Os tarifários determinados na sequência de decisões anteriormente proferidas no procedimento coletivo previsto no artigo 45.º
 
 2 - O disposto no número anterior é aplicável ainda que os referidos acordos, atos de depósito ou decisões tenham deixado de vigorar por força da sua denúncia ou caducidade.
 
@@ -23,3 +23,5 @@ b) O início da utilização em causa, tratando-se de procedimento individual.
 5 - O recurso a qualquer um dos procedimentos para a fixação de um tarifário previstos nos artigos anteriores não dispensa a obtenção, por parte dos utilizadores, da autorização ou licença necessária para a respetiva utilização de obras, prestações, fonogramas, videogramas ou emissões, nem prejudica o recurso aos tribunais judiciais por parte dos titulares de direitos ou das entidades de gestão coletiva que os representem para reagirem contra a utilização ilícita de repertório protegido.
 
 6 - O disposto no número anterior é aplicável sempre que a remuneração ou compensação a determinar não seja contrapartida de uma utilização livre ou de uma licença compulsiva expressamente prevista na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

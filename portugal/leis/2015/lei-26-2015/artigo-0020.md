@@ -8,8 +8,10 @@
 
 a) Os interesses ou direitos de que sejam titulares;
 
-b) Os interesses ou direitos de um seu ascendente, descendente, até ao segundo grau da linha reta;
+b) Os interesses ou direitos de um seu cônjuge, unido de facto, parente ou afim até ao segundo grau da linha reta, ou terceiro grau da linha colateral;
 
 c) Os interesses ou direitos de qualquer entidade em que desempenhe direta ou indiretamente quaisquer funções profissionais ou integre os respetivos órgãos sociais, inclusive daquelas que se encontram em relação de grupo com a primeira.
 
 4 - Na hipótese prevista no número anterior, o titular do cargo deve invocar, de imediato, o impedimento, sendo que, caso se trate de um órgão colegial, os votos de que seja titular não serão contabilizados para efeitos de cálculo do quórum deliberativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

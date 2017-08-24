@@ -2,14 +2,14 @@
 
 1 - A obrigação de pagamento aos titulares de direitos das receitas obtidas com a gestão de direitos prescreve no prazo de três anos.
 
-2 - O prazo referido no número anterior conta-se:
-
-a) A partir da data do lançamento da respetiva distribuição, caso o titular do direito seja associado, cooperador, beneficiário dos serviços ou representado pela entidade de gestão coletiva em virtude da celebração de contrato de gestão e representação; ou
-
-b) A partir da data da efetiva utilização da obra, prestação, fonograma, videograma ou emissão, caso a utilização em causa seja legalmente submetida a gestão coletiva obrigatória e o titular seja representado pela entidade de gestão coletiva em virtude de presunção legal.
+2 - O prazo referido no número anterior conta-se a partir do fim do exercício em que ocorreu a cobrança das receitas de direitos.
 
 3 - As entidades de gestão coletiva só podem invocar a prescrição caso demonstrem ter tomado todas as medidas necessárias para identificar, localizar e comunicar aos titulares de direitos os montantes que lhes são devidos.
 
-4 - Para efeitos do disposto no número anterior, as entidades de gestão coletiva devem verificar os registos públicos e disponibilizar no seu sítio na Internet uma lista de obras e de outras prestações cujos titulares não tenham sido identificados ou localizados.
+4 - Para efeitos do disposto no número anterior, as entidades de gestão coletiva devem verificar os seus registos bem como outros registos disponíveis e facultar, até três meses após o termo do prazo fixado para a distribuição dos montantes aos titulares de direitos, aos membros e às entidades de gestão coletiva com quem celebram acordos de representação, uma lista de obras e de outras prestações cujos titulares não tenham sido identificados ou localizados, incluindo, sempre que disponível, o título da obra ou outras prestações, o nome do titular de direitos, o nome do editor ou produtor e quaisquer informações pertinentes suscetíveis de ajudar a identificar o titular de direitos.
 
-5 - Operada a prescrição, os valores revertem para o fundo social e cultural previsto no artigo 29.º
+5 - Se as medidas referidas nos números anteriores forem ineficazes, as entidades de gestão coletiva devem colocar as informações referidas no número anterior no seu sítio na Internet, até um ano após o termo do prazo de três meses.
+
+6 - Operada a prescrição, os valores revertem para a função social e cultural prevista no artigo 29.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

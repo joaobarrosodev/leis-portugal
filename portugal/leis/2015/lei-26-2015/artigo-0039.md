@@ -2,15 +2,15 @@
 
 1 - Os tarifários gerais são fixados por negociação entre as entidades de gestão coletiva e as entidades representativas de utilizadores.
 
-2 - Cabe às entidades de gestão coletiva e às entidades representativas de utilizadores celebrar por escrito os contratos que resultam da fixação dos tarifários gerais por negociação, os quais são depositados junto da IGAC uma vez celebrados.
+2 - Cabe às entidades de gestão coletiva e às entidades representativas de utilizadores celebrar, por escrito, os acordos que resultam da fixação dos tarifários gerais por negociação, os quais são depositados junto da IGAC, nos termos do artigo 41.º
 
 3 - O disposto no número anterior não prejudica a possibilidade das entidades de gestão coletiva fixarem os respetivos tarifários, em cumprimento da presente lei e enunciando os critérios e métodos da sua formação.
 
-4 - Os contratos gerais devem regular com exatidão os requisitos e condições da sua aplicabilidade e das utilizações do repertório a que respeitem.
+4 - Os acordos devem regular com exatidão os termos e condições das utilizações do repertório a que respeitem.
 
-5 - Sem prejuízo do disposto quanto aos efeitos do depósito dos acordos, o contrato geral vincula as partes e os membros da entidade representativa de utilizadores nele interveniente, bem como os utilizadores por esta representados, e serve de referência para terceiros que não figurem como parte outorgante.
+5 - (Revogado.)
 
-6 - As entidades de gestão coletiva estão obrigadas à negociação e à celebração dos contratos gerais acordados, nos termos dos números seguintes, quando as entidades representativas de utilizadores que as solicitem demonstrem representar efetivamente um número significativo de empresas, empresários ou profissionais que, no exercício da sua atividade, sejam típica ou habitualmente utilizadores, nos seguintes casos:
+6 - As entidades de gestão coletiva estão obrigadas à negociação e à celebração de acordos quando as entidades representativas de utilizadores que os solicitem demonstrem representar efetivamente um número significativo de empresas, empresários ou profissionais que, no exercício da sua atividade, sejam típica ou habitualmente utilizadores, nos seguintes casos:
 
 a) Quando não se encontre a vigorar um acordo depositado que tenha por objeto a definição de um tarifário ou vários tarifários aplicáveis à utilização ou utilizações em causa;
 
@@ -21,3 +21,5 @@ c) Dois anos após o depósito junto da IGAC da última decisão da comissão de
 7 - Para os efeitos previstos da alínea b) do número anterior, sempre que se suscitem dúvidas quanto à efetiva representatividade das entidades representativas de utilizadores, a IGAC deve, a requerimento de qualquer das partes interessadas na negociação, notificar as entidades que sejam parte no acordo e as entidades que pretendam dar início a uma nova negociação, para apresentarem, no prazo de cinco dias úteis, o comprovativo do número de associados ou representados.
 
 8 - Recebido o comprovativo referido no número anterior, a IGAC informa as entidades representativas de utilizadores em causa do número efetivo de associados ou representados por cada uma delas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

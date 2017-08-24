@@ -1,7 +1,11 @@
 ###### Artigo 38.º — Tarifas e tarifários gerais
 
-1 - As entidades de gestão coletiva publicitam as tarifas de licenciamento de direitos exclusivos e de exercício de direitos de remuneração ou compensação equitativa nos respetivos sítios na Internet, bem como os tarifários gerais que sejam contrapartida das licenças gerais que concedam.
+2 - As tarifas e tarifários gerais referidos no número anterior devem igualmente ser objeto de depósito e publicitação no sítio na Internet da IGAC, vinculando as entidades de gestão coletiva e os utilizadores ou entidades representativas de utilizadores apenas a partir da data da respetiva publicação.
 
-2 - As tarifas devem refletir o valor económico da utilização dos direitos em causa e atender ao funcionamento real do mercado.
+3 - As tarifas devem refletir o valor económico da utilização dos concretos direitos em causa e devem traduzir o resultado de uma negociação em condições reais de mercado.
 
-3 - Os tarifários gerais devem ter em conta, designadamente, o valor económico do proveito que a utilização do repertório tem para as diversas categorias de beneficiários das respetivas autorizações ou licenças, corresponder à justa remuneração dos titulares de direitos pela utilização das suas obras, prestações artísticas, fonogramas, videogramas ou emissões e, sempre que possível, ter ainda em conta o volume real da sua utilização.
+4 - Os tarifários gerais devem ter em conta, designadamente, o valor económico da utilização do repertório para as diversas categorias de beneficiários das respetivas autorizações ou licenças, corresponder à justa remuneração dos titulares de direitos pela utilização das suas obras, prestações artísticas, fonogramas, videogramas ou emissões e, sempre que possível, ter em conta o volume real da sua utilização e difusão.
+
+5 - As entidades de gestão coletiva devem ainda estabelecer tarifas e tarifários especiais com montantes especialmente reduzidos, aplicáveis a pessoas coletivas que prossigam fins não lucrativos e não comerciais, quando as respetivas atividades ou eventos se realizem em local de acesso livre e gratuito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

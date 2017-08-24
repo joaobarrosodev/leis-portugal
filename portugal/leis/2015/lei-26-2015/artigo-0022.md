@@ -1,10 +1,10 @@
-###### Artigo 22.º — Obrigações dos membros dos órgãos de administração ou direção
+###### Artigo 22.º — Obrigações dos membros dos órgãos sociais
 
-1 - Os membros dos órgãos de administração ou direção das entidades de gestão coletiva estão obrigados a gerir os destinos da entidade de forma diligente, idónea e prudente, devendo assegurar a existência de procedimentos administrativos e contabilísticos e de mecanismos de controlo interno adequados.
+1 - Os membros dos órgãos de administração, direção e fiscalização das entidades de gestão coletiva vinculam-se a gerir os destinos da entidade de forma diligente, idónea e prudente, devendo assegurar a existência de procedimentos administrativos e contabilísticos corretos e de mecanismos de controlo interno adequados.
 
-2 - Os membros dos órgãos de administração ou direção das entidades de gestão coletiva asseguram ainda a existência de procedimentos destinados a evitar conflitos de interesses e que permitam nomeadamente identificar, gerir, acompanhar e divulgar os conflitos e evitar prejuízos para os interesses dos seus membros.
+2 - Os membros dos órgãos de administração, direção e fiscalização asseguram ainda a existência de procedimentos destinados a evitar conflitos de interesses, garantindo, em caso de identificação de conflitos reais ou potenciais, a existência de medidas que permitam gerir, acompanhar e divulgar esses conflitos de modo a evitar prejuízos para os interesses dos titulares de direitos.
 
-3 - Para os efeitos previstos no número anterior, os membros dos órgãos de administração ou direção das entidades de gestão coletiva apresentam anualmente à IGAC, em conjunto com os documentos de prestação de contas, uma declaração que contenha as seguintes informações:
+3 - Para os efeitos previstos no número anterior, os membros dos órgãos de administração, direção e fiscalização devem apresentar, na assembleia geral antes de assumirem funções, e posteriormente, uma vez por ano, uma declaração que contenha as seguintes informações:
 
 a) Quaisquer interesses detidos na entidade de gestão coletiva;
 
@@ -13,3 +13,7 @@ b) Quaisquer remunerações recebidas da entidade de gestão coletiva, incluindo
 c) Quaisquer montantes recebidos da entidade de gestão coletiva, enquanto titular de direitos;
 
 d) Eventuais conflitos, reais ou potenciais, entre os seus interesses pessoais e os da entidade de gestão coletiva, ou entre quaisquer obrigações para com a entidade e qualquer dever para com qualquer outra pessoa singular ou coletiva.
+
+4 - O disposto no presente artigo aplica-se a todas as pessoas que, em virtude de contrato de trabalho, de mandato, de representação ou de prestação de serviços, exerçam gestão de negócios e tomem decisões em nome da entidade de gestão coletiva, com ou sem poderes de representação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24
