@@ -1,6 +1,6 @@
-###### Artigo 68.º — Contra-ordenações
+###### Artigo 68.º — Contraordenações
 
-1 - Constituem contra-ordenações puníveis pelo director-geral de Veterinária com coima cujo montante mínimo é de (euro) 25 e o máximo de (euro) 3740:
+1 - Constituem contraordenações puníveis pelo diretor-geral de Alimentação e Veterinária com coima cujo montante mínimo é de (euro) 200 e o máximo de (euro) 3740:
 
 a) A falta da mera comunicação prévia ou da permissão administrativa previstas no n.º 1 do artigo 3.º;
 
@@ -10,7 +10,7 @@ c) A realização de circos, espectáculos, competições, concursos ou manifest
 
 d) A negação ou inviabilização de dados ou de informações requeridas pelas autoridades competentes ou seus agentes, em ordem ao cumprimento de funções estabelecidas neste diploma, assim como a prestação de informações inexactas ou falsas;
 
-e) A venda ambulante de animais de companhia;
+e) A venda ambulante de animais de companhia, bem como o anúncio ou transmissão de propriedade de animais de companhia com inobservância dos requisitos referidos nos artigos 53.º, 53.º-A, 54.º e 56.º a 58.º;
 
 f) O alojamento de animais de companhia em desrespeito das condições fixadas no presente diploma;
 
@@ -24,9 +24,9 @@ j) A violação do dever de cuidado previsto no artigo 6.º que crie perigo para
 
 k) A recusa de transporte de animais que se encontrem nas condições estabelecidas no n.º 3 do artigo 10.º;
 
-l) (Revogada).
+l) A exposição de animais em contrariedade com o disposto no n.º 3 do artigo 55.º
 
-2 - Constituem contra-ordenações puníveis pelo director-geral de Veterinária com coima cujo montante mínimo é (euro) 500 e o máximo de (euro) 3740:
+2 - Constituem contraordenações puníveis pelo diretor-geral de Alimentação e Veterinária com coima cujo montante mínimo é de (euro) 500 e o máximo de (euro) 3 740:
 
 a) A violação do disposto nos n.os 3 e 4 do artigo 2.º;
 
@@ -42,6 +42,8 @@ f) As intervenções cirúrgicas e as amputações destinadas a modificar a apar
 
 g) Os espectáculos ou outras manifestações similares que envolvam lutas entre animais de companhia.
 
+h) A publicidade ou venda de animais selvagens em contrariedade com o disposto nos n.os 1 e 2 do artigo 55.º
+
 3 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
 
 4 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
@@ -49,6 +51,10 @@ g) Os espectáculos ou outras manifestações similares que envolvam lutas entre
 5 - As coimas aplicadas às pessoas colectivas poderão elevar-se até ao montante máximo de (euro) 44890.
 
 6 - Sem prejuízo dos montantes máximos fixados, a coima deverá, sempre que possível, exceder o benefício económico que o agente retirou da prática do acto ilícito.
+
+7 - Sem prejuízo dos montantes máximos fixados, a coima deverá, sempre que possível, exceder o benefício económico que o agente retirou da prática do ato ilícito.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 95/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/95-2017-108038374), em vigor a partir de 2017-08-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 260/2012 - Diário da República n.º 240/2012, Série I de 2012-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-2012-190815), em vigor a partir de 2012-12-17
 

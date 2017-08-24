@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Procedimento para o exercício da atividade de exploração de alojamentos](artigo-0003.md)
+[Artigo 3.º — Procedimento para o exercício da atividade de exploração de alojamentos e criação comercial de animais de companhia](artigo-0003.md)
 
 [Artigo 3.º-A — Mera comunicação prévia](artigo-0003-a.md)
 
@@ -140,25 +140,31 @@
 
 [Artigo 52.º — Pessoal](artigo-0052.md)
 
-### Capítulo VII — Normas para circos, espectáculos, competições, concursos, exposições, publicidade e manifestações similares
+### Capítulo VII — Normas relativas às condições de transmissão
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 95/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/95-2017-108038374), em vigor a partir de 2017-08-24
 
 > Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 255/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2009-490439), em vigor a partir de 2009-09-25
 
-[Artigo 53.º — Disposições gerais](artigo-0053.md)
+[Artigo 53.º — Requisitos de validade do anúncio de venda de animal de companhia](artigo-0053.md)
 
-[Artigo 54.º — Condições de utilização dos animais](artigo-0054.md)
+[Artigo 53.º-A — Plataformas de Internet para anunciar a venda de animais](artigo-0053-a.md)
 
-[Artigo 55.º — Condições de alojamento e maneio](artigo-0055.md)
+[Artigo 53.º-A — Plataformas de Internet para anunciar a venda de animais](artigo-0053-a-2.md)
 
-[Artigo 56.º — Áreas de exercício durante os períodos de actividade e inactividade circense](artigo-0056.md)
+[Artigo 54.º — Requisitos de validade da transmissão de propriedade de animal de companhia](artigo-0054.md)
 
-[Artigo 57.º — Abate compulsivo](artigo-0057.md)
+[Artigo 55.º — Proibição de venda na Internet de animais selvagens](artigo-0055.md)
+
+[Artigo 56.º — Importação de animais de companhia](artigo-0056.md)
+
+[Artigo 57.º — Local de venda dos animais](artigo-0057.md)
+
+[Artigo 58.º — Transporte dos animais transmitidos](artigo-0058.md)
 
 ### Capítulo VIII — Normas para a detenção e o alojamento de animais selvagens ou de animais potencialmente perigosos
 
 > Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22
-
-[Artigo 58.º — Disposições gerais](artigo-0058.md)
 
 [Artigo 59.º — Licença de detenção de animais selvagens ou de animais potencialmente perigosos](artigo-0059.md)
 
@@ -192,7 +198,7 @@
 
 #### Secção II — Das contra-ordenações
 
-[Artigo 68.º — Contra-ordenações](artigo-0068.md)
+[Artigo 68.º — Contraordenações](artigo-0068.md)
 
 [Artigo 69.º — Sanções acessórias](artigo-0069.md)
 
