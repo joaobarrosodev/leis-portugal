@@ -196,9 +196,9 @@
 
 [Artigo 81.º — Objetivos específicos](artigo-0081.md)
 
-[Artigo 82.º — Tipologias de operações](artigo-0082.md)
-
 [Artigo 83.º — Beneficiários](artigo-0083.md)
+
+[Artigo 82.º — Tipologias de operações](artigo-0082.md)
 
 [Artigo 84.º — Critérios Específicos de Elegibilidade das Operações](artigo-0084.md)
 
