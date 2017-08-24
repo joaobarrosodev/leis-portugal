@@ -7,3 +7,5 @@ a) Formulário aprovado por despacho do director-geral do Ensino Superior e publ
 b) Cópia do documento a que se refere a alínea a) do n.º 1 do artigo 3.º, verso e anverso, realizada após o registo, e respectiva tradução, se tiver sido solicitada;
 
 c) A tese ou dissertação, quando for caso disso, e respectiva tradução da folha de rosto, se tiver sido solicitada.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 227/2017 - Diário da República n.º 142/2017, Série I de 2017-07-25](https://diariodarepublica.pt/dr/detalhe/portaria/227-2017-107745748), em vigor a partir de 2017-08-24

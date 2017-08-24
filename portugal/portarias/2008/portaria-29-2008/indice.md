@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+## Anexo — Regulamento do Processo de Registo de Graus Estrangeiros ao abrigo do Decreto-Lei n.º 341/2007, de 12 de outubro
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 227/2017 - Diário da República n.º 142/2017, Série I de 2017-07-25](https://diariodarepublica.pt/dr/detalhe/portaria/227-2017-107745748), em vigor a partir de 2017-08-24
+
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Requerimento](anexo/artigo-0002.md)
@@ -10,7 +14,7 @@
 
 [Artigo 4.º — Confirmação de autenticidade](anexo/artigo-0004.md)
 
-[Artigo 5.º — Número de registo](anexo/artigo-0005.md)
+[Artigo 5.º — Registo único](anexo/artigo-0005.md)
 
 [Artigo 6.º — Registo](anexo/artigo-0006.md)
 
@@ -22,4 +26,4 @@
 
 [Artigo 10.º — Comunicação à Direcção-Geral do Ensino Superior](anexo/artigo-0010.md)
 
-[Artigo 11.º — Remessa da dissertação](anexo/artigo-0011.md)
+[Artigo 11.º — Depósito legal](anexo/artigo-0011.md)

@@ -1,7 +1,11 @@
-###### Artigo 11.º — Remessa da dissertação
+###### Artigo 11.º — Depósito legal
 
-Até ao dia 10 de cada mês, a Direcção-Geral do Ensino Superior, em relação aos registos de reconhecimento que lhe foram comunicados, ou por ela realizados, no mês anterior:
+1 - Cada registo realizado nos termos deste Regulamento fica sujeito ao registo na Plataforma RENATES.
 
-a) Transmite a informação relevante ao Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais do Ministério da Ciência, Tecnologia e Ensino Superior, para divulgação nos termos que venham a ser fixados;
+2 - Os documentos previstos nas alíneas b) e c) do artigo 3.º do presente Regulamento ficam sujeitos ao depósito obrigatório de uma cópia digital num repositório integrante da rede do Repositório Científico de Acesso Aberto de Portugal, operado pela Fundação para a Ciência e a Tecnologia, I. P.
 
-b) Remete à Biblioteca Nacional, para depósito, as teses ou dissertações, quando existam.
+3 - Os documentos previstos na alínea c) do artigo 3.º do presente Regulamento estão, ainda, sujeitos ao depósito de um exemplar em papel na Biblioteca Nacional.
+
+4 - As obrigações referidas nos números anteriores são da responsabilidade das entidades competentes para a atribuição do registo objeto do presente Regulamento, e devem ser cumpridas em prazo não superior a 60 dias a contar da data de concessão do mesmo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 227/2017 - Diário da República n.º 142/2017, Série I de 2017-07-25](https://diariodarepublica.pt/dr/detalhe/portaria/227-2017-107745748), em vigor a partir de 2017-08-24
