@@ -64,22 +64,24 @@ k) Memórias USB - (euro) 0,016 por cada GB de capacidade de armazenamento ou fr
 
 l) Cartões de memória - (euro) 0,016 por cada GB de capacidade de armazenamento ou fração, com o limite de (euro) 7,5;
 
-m) Memórias e discos rígidos integrados em aparelhos com funções de cópia de fonogramas e/ou videogramas - (euro) 0,016 por cada GB de capacidade ou fração, com o limite de (euro) 15;
+m) Memórias e discos rígidos integrados em aparelhos com funções de cópia de conteúdos previstos na lei - (euro) 0,016 por cada GB de capacidade ou fração, com o limite de (euro) 15;
 
-n) Suportes ou dispositivos de armazenamento, como discos externos denominados «multimédia» ou outros que disponham de uma ou mais saídas ou entradas de áudio e vídeo e que permitam o registo de sons e ou imagens animadas - (euro) 0,016 por cada GB de capacidade de armazenamento ou fração, com o limite de (euro) 15;
+n) Discos externos denominados 'multimédia' ou outros que disponham de uma ou mais saídas ou entradas de dados - (euro) 0,016 por cada GB de capacidade de armazenamento ou fração, com o limite de (euro) 15;
 
 o) Memórias e discos rígidos integrados em aparelhos com função de televisor e em aparelhos que assegurem o interface entre o sinal de televisão e o televisor, incluindo os descodificadores ou aparelhos de acesso a serviços de televisão por subscrição, que permitam armazenar sons e imagens animadas - (euro) 0,016 por cada GB de capacidade ou fração, com o limite de (euro) 15;
 
 p) Memórias ou discos rígidos integrados em computadores que não se incluam na alínea anterior - (euro) 0,004 por cada GB de capacidade ou fração, com o limite de (euro) 7,5;
 
-q) Discos rígidos internos ou externos que dependam de um computador ou de outros equipamentos ou aparelhos para desempenhar a função de reprodução e que permitam o armazenamento de imagens animadas e sons - (euro) 0,004 por cada GB de capacidade ou fração, com o limite de (euro) 7,5;
+q) Discos rígidos internos ou externos que dependam de um computador ou de outros equipamentos ou aparelhos para desempenhar a função de reprodução e que permitam o armazenamento de quaisquer obras, prestações ou outros conteúdos protegidos - (euro) 0,004 por cada GB de capacidade ou fração, com o limite de (euro) 7,5;
 
 r) Memórias e discos rígidos integrados em aparelhos dedicados à reprodução, leitura e armazenamento de fonogramas, quaisquer obras musicais e outros conteúdos sonoros em formato comprimido - (euro) 0,20 por cada GB de capacidade de armazenamento ou fração, com o limite de (euro) 15;
 
-s) Memórias e discos rígidos integrados em telefones móveis que permitam armazenar, ouvir obras musicais e ver obras audiovisuais - (euro) 0,12 por cada GB de capacidade de armazenamento ou fração, com o limite de (euro) 15;
+s) Memórias e discos rígidos integrados em telefones móveis que permitam armazenar quaisquer obras, prestações ou outros conteúdos protegidos - (euro) 0,12 por cada GB de capacidade de armazenamento ou fração, com o limite de (euro) 15;
 
-t) Memórias ou discos rígidos integrados em aparelhos tabletes multimédia que disponham de ecrãs táteis e permitam armazenar obras musicais e audiovisuais - (euro) 0,12 por cada GB de capacidade de armazenamento ou fração, com o limite de (euro) 15.
+t) Memórias ou discos rígidos integrados em aparelhos tabletes multimédia que disponham de ecrãs táteis e permitam armazenar quaisquer obras, prestações ou outros conteúdos protegidos - (euro) 0,12 por cada GB de capacidade de armazenamento ou fração, com o limite de (euro) 15".
 
 3 - Ao mesmo aparelho, dispositivo ou suporte apenas pode ser aplicada uma compensação equitativa ao abrigo de uma das alíneas referidas nos números anteriores, de cuja aplicação resulte o valor mais elevado.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 49/2015 - Diário da República n.º 109/2015, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/lei/49-2015-67409481), em vigor a partir de 2015-07-05

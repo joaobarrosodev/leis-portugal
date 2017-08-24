@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-09-01 | Lei n.º 62/98 |
 | 2004-09-23 | Lei n.º 50/2004 |
 | 2015-07-05 | Lei n.º 49/2015 |
+| 2017-08-24 | Decreto-Lei n.º 100/2017 |
