@@ -530,7 +530,7 @@
 
 [Artigo 210.º-H — Arresto](anexo/artigo-0210-h.md)
 
-[Artigo 210.º-I — Sanções acessórias](anexo/artigo-0210-i.md)
+[Artigo 210.º-I — Perda de instrumentos e bens](anexo/artigo-0210-i.md)
 
 [Artigo 210.º-J — Medidas inibitórias](anexo/artigo-0210-j.md)
 
