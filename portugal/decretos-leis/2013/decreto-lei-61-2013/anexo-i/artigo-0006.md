@@ -70,7 +70,7 @@ b) Seja detetado algum dos indícios constantes das alíneas a) a e) do número 
 
 9 - Nos casos em que na pesquisa eletrónica se detetar a menção «posta restante» ou «ao cuidado de» no endereço e não seja identificado, em relação ao titular da conta, nenhum outro endereço ou qualquer outro dos indícios enumerados nas alíneas a) a e) do n.º 7, a instituição financeira reportante deve, na ordem mais adequada às circunstâncias, efetuar a pesquisa nos registos em papel indicada no artigo 8.º, n.º 3, ou procurar obter do titular da conta uma autocertificação ou documento comprovativo a fim de determinar a residência ou residências para efeitos fiscais desse titular da conta.
 
-10 - Quando, nos casos referidos no artigo anterior, a pesquisa em papel não permitir encontrar um indício e a tentativa para obtenção da autocertificação ou documento comprovativo falhar, a instituição financeira reportante deve comunicar a conta à Autoridade Tributária e Aduaneira como conta não documentada.
+10 - Quando, nos casos referidos no número anterior, a pesquisa em papel não permitir encontrar um indício e a tentativa para obtenção da autocertificação ou documento comprovativo falhar, a instituição financeira reportante deve comunicar a conta à Autoridade Tributária e Aduaneira como conta não documentada.
 
 11 - Sem prejuízo da deteção de indícios nos termos do n.º 7, uma instituição financeira reportante não é obrigada a equiparar um titular de conta a residente de um determinado Estado-Membro nos seguintes casos:
 
@@ -86,4 +86,4 @@ i) Uma autocertificação do titular da conta do(s) Estado(s)-Membro(s) ou de ou
 
 ii) Documentos comprovativos de que o titular da conta não está sujeito a comunicação.
 
-> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25

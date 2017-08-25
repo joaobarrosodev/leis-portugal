@@ -64,7 +64,7 @@ d) Qualquer participação, incluindo contratos de futuros, forward ou opções,
 
 8 - Consideram-se abrangidos no conceito de entidade de investimento a que se refere a alínea c) do n.º 2, designadamente:
 
-a) As instituições e crédito e as empresas de investimento que estejam autorizadas a exercer atividades de intermediação financeira em Portugal;
+a) As instituições de crédito e as empresas de investimento que estejam autorizadas a exercer atividades de intermediação financeira em Portugal;
 
 b) As instituições de investimento coletivo e a entidades responsáveis pela respetiva gestão autorizados autorizadas a exercer essa atividade em Portugal, nomeadamente:
 
@@ -79,5 +79,7 @@ iv) Organismos de investimento em capital de risco, organismos de empreendedoris
 v) Fundos de pensões;
 
 vi) Fundos de titularização de créditos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01

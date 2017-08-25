@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Formulários normalizados e informatizados
 
-1 - Os pedidos de informações e de diligências administrativas apresentados ao abrigo do artigo 5.º, bem como as respetivas respostas, os avisos de receção, os pedidos de informações complementares de carácter geral e as declarações de impossibilidade ou de recusa são, na medida do possível, transmitidos através de um formulário normalizado, adotado pela Comissão Europeia em conformidade com o procedimento previsto no n.º 2 do artigo 26.º da Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0016" title="Link para Directiva da Comunidade Europeia">2011/16/UE</`�, do Conselho, de 15 de fevereiro de 2011.
+1 - Os pedidos de informações e de diligências administrativas apresentados ao abrigo do artigo 5.º, bem como as respetivas respostas, os avisos de receção, os pedidos de informações complementares de carácter geral e as declarações de impossibilidade ou de recusa são, na medida do possível, transmitidos através de um formulário normalizado, adotado pela Comissão Europeia em conformidade com o procedimento previsto no n.º 2 do artigo 26.º da Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0016" title="Link para Directiva da Comunidade Europeia">2011/16/UE</a>, do Conselho, de 15 de fevereiro de 2011.
 
 2 - Os formulários normalizados podem ser acompanhados de relatórios, declarações e quaisquer outros documentos, cópias autenticadas ou extratos dos mesmos.
 
@@ -13,5 +13,9 @@
 a) O conteúdo e estrutura dos formatos eletrónicos para a troca obrigatória e automática de informações a que se referem os n.os 3 a 5 do artigo 6.º que devem ser utilizados pelas instituições financeiras reportantes;
 
 b) As condições para a respetiva submissão por via eletrónica.
+
+6 - Sem prejuízo do regime linguístico definido no formulário normalizado adotado pela Comissão Europeia, em conformidade com o procedimento a que se refere o n.º 4, na troca obrigatória e automática de informações em matéria de decisões fiscais prévias, transferências e de acordos sobre preços de transferência a comunicação pode ser efetuada em qualquer das línguas oficiais e de trabalho da União Europeia.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01

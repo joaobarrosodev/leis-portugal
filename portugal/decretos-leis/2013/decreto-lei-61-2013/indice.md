@@ -40,6 +40,10 @@
 
 [Artigo 6.º — Troca obrigatória e automática de informações](artigo-0006.md)
 
+[Artigo 6.º-A — Condições para a troca obrigatória e automática de informações relativas a decisões e acordos transfronteiriços](artigo-0006-a.md)
+
+[Artigo 6.º-B — Informação estatística sobre troca obrigatória e automática de informações](artigo-0006-b.md)
+
 [Artigo 7.º — Troca espontânea de informações](artigo-0007.md)
 
 ### Capítulo IV — Obrigações das instituições financeiras para efeitos da troca obrigatória e automática de informações
@@ -90,7 +94,7 @@
 
 [Artigo 19.º — Disposições diversas](artigo-0019.md)
 
-[Artigo 20.º — Norma transitória](artigo-0020.md)
+[Artigo 20.º — Prazos para a troca obrigatória e automática de informações](artigo-0020.md)
 
 [Artigo 21.º — Extensão do âmbito de aplicação](artigo-0021.md)
 
@@ -222,4 +226,4 @@
 
 [Artigo 36.º — Aplicação a titulares residentes noutras jurisdições incluídas no âmbito da Diretiva 2014/107/UE, do Conselho, de 9 de dezembro de 2014](anexo-i/artigo-0036.md)
 
-[Artigo 37.º — Aplicação alargada independentemente da residência](anexo-i/artigo-0037.md)
+[Artigo 37.º — Aplicação alargada a outros não residentes em território português](anexo-i/artigo-0037.md)
