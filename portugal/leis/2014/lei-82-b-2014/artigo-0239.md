@@ -24,7 +24,7 @@ d) 'Empresa de seguros especificada'.
 
 2 - Para efeitos do disposto no número anterior entende-se por:
 
-a) 'Instituição de depósito', a instituição de crédito ou qualquer outra entidade legalmente autorizada a exercer a atividade de receção de depósitos ou outros fundos reembolsáveis;
+a) Os fundos de pensões e equiparáveis que se constituam e operem de acordo com a legislação nacional para a concessão de benefícios conexos com pensões de reforma, invalidez ou morte, ou qualquer combinação destes, que verifiquem os requisitos a definir em decreto-lei;
 
 b) 'Instituição de custódia', o intermediário financeiro, ou qualquer outra entidade, autorizado a prestar o serviço de registo e o depósito de instrumentos financeiros e cujos rendimentos brutos decorrentes da detenção dos ativos financeiros por conta de terceiros ou dos serviços financeiros relacionados sejam iguais ou superiores a 20 % do rendimento bruto dessa entidade obtido no mais curto dos seguintes períodos de tempo:
 
@@ -339,3 +339,5 @@ c) O desenvolvimento das regras e procedimentos de diligência devida relacionad
 d) As regras, procedimentos e prazos aplicáveis no âmbito da obtenção e transmissão à Autoridade Tributária e Aduaneira de informações pelas instituições financeiras, bem como da troca automática de informações e outros aspetos administrativos que se revelem necessários.
 
 2 - Os procedimentos de identificação e diligência devida ao abrigo do presente regime não prejudicam as disposições legais e regulamentares em matéria de prevenção do branqueamento de capitais e do financiamento do terrorismo.»
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25, produz efeitos a partir de 2017-01-01
