@@ -47,3 +47,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-05-04 | Lei n.º 14/2017 |
 | 2017-05-31 | Lei n.º 30/2017 |
 | 2017-08-23 | Lei n.º 92/2017 e mais 1 ato |
+| 2017-08-25 | Lei n.º 98/2017 |
