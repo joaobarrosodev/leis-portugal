@@ -398,7 +398,9 @@
 
 [Artigo 121.º — Declaração anual de informação contabilística e fiscal](anexo/artigo-0121.md)
 
-[Artigo 121.º-A — Informação financeira e fiscal de grupos multinacionais](anexo/artigo-0121-a.md)
+[Artigo 121.º-A — Declaração financeira e fiscal por país](anexo/artigo-0121-a.md)
+
+[Artigo 121.º-B — Requisitos gerais de relato](anexo/artigo-0121-b.md)
 
 [Artigo 122.º — Declaração de substituição](anexo/artigo-0122.md)
 

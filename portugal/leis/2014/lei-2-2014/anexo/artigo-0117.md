@@ -8,6 +8,8 @@ b) Declaração periódica de rendimentos, nos termos do artigo 120.º;
 
 c) Declaração anual de informação contabilística e fiscal, nos termos do artigo 121.º
 
+d) Declaração financeira e fiscal por país, nos termos do artigo 121.º-A.
+
 2 - As declarações a que se refere o número anterior são de modelo oficial, aprovado por despacho do membro do Governo responsável pela área das finanças, devendo ser-lhes juntos, fazendo delas parte integrante, os documentos e os anexos que para o efeito sejam mencionados no referido modelo oficial.
 
 3 - São regulamentados por portaria do membro do Governo responsável pela área das finanças o âmbito de obrigatoriedade, os suportes, o início de vigência e os procedimentos do regime de envio de declarações por transmissão eletrónica de dados.
@@ -25,6 +27,8 @@ c) Declaração anual de informação contabilística e fiscal, nos termos do ar
 9 - A não tributação em IRC das entidades abrangidas pelo regime de transparência fiscal nos termos do artigo 6.º não as desobriga de apresentação ou envio das declarações referidas no n.º 1.
 
 10 - Relativamente às sociedades ou outras entidades em liquidação, as obrigações declarativas que ocorram posteriormente à dissolução são da responsabilidade dos respetivos liquidatários ou do administrador da falência.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25, produz efeitos a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
