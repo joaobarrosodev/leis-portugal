@@ -8,7 +8,7 @@ b) «Estados Unidos da América (EUA)» os Estados Unidos da América, incluindo
 
 c) «Entidade que não é dos EUA» uma «entidade» que não constitui uma «pessoa dos EUA», tal como estas expressões são definidas, respetivamente, no n.º 5 do artigo 2.º e na alínea b) do n.º 2 do artigo 6.º do RCIF;
 
-d) «Entidade relacionada» se uma das entidades controlar a outra, ou se ambas estiverem sujeitas a um controlo comum, considerando-se, para este efeito, que o «controlo» inclui a titularidade, direta ou indireta, de mais de 50 % dos direitos de voto ou do capital de uma entidade, não se considerando, contudo, que uma entidade é uma «entidade relacionada» com outra entidade quando estas não pertençam ao mesmo grupo alargado de sociedades afiliadas, nos termos definidos na secção 1471 (e) (2) do Internal Revenue Code dos EUA;
+d) «Entidades relacionadas», se uma das entidades controlar a outra, ou se ambas estiverem sujeitas a um controlo comum, considerando-se, para este efeito, que o «controlo» inclui a titularidade, direta ou indireta, de mais de 50 % dos direitos de voto ou do capital de uma entidade, não se considerando, contudo, que uma entidade é uma «entidade relacionada» com outra entidade quando estas não pertençam ao mesmo grupo alargado de sociedades afiliadas, nos termos definidos na secção 1471 (e) (2) do Internal Revenue Code dos EUA;
 
 e) «Instituição financeira» uma instituição de depósito, uma instituição de custódia, uma entidade de investimento ou uma empresa de seguros especificada, aplicando-se as definições constantes nos n.os 2 a 4 do artigo 2.º do RCIF;
 
@@ -61,3 +61,5 @@ l) Um corretor (broker), tal como definido na secção 6045(c) do Internal Reven
 m) Um trust (estrutura fiduciária) isento de imposto ao abrigo de um plano descrito na secção 403(b) ou na secção 457(g) do Internal Revenue Code dos EUA.
 
 3 - Não obstante o disposto nos números anteriores, as instituições financeiras podem utilizar, para efeitos do RCIF e da presente regulamentação, as correspondentes definições contidas nas Treasury Regulations dos EUA relevantes, desde que essa aplicação não frustre as finalidades do RCIF e da legislação FATCA.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25, produz efeitos a partir de 2017-01-01

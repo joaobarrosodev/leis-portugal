@@ -38,6 +38,8 @@
 
 [Artigo 14.º — Entrada em vigor e produção de efeitos](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — (a que se refere o artigo 3.º)
 
 [Artigo 1.º — Objeto](anexo-i/artigo-0001.md)

@@ -8,4 +8,6 @@
 
 4 - As contas inativas só devem ser encerradas após a divulgação das informações obrigatórias exigidas pelo formulário da troca de informações.
 
-5 - Para efeitos do número anterior, considera-se conta inativa a conta financeira que cumpra os requisitos previstos nos n.os 4 ou 5 do artigo 6.º do anexo ao Decreto-Lei n.º 61/2013, de 10 de maio, salvo se for aplicável outra definição, nos termos do Internal Revenue Codedos EUA, das Treasury Regulations dos EUA ou das publicações do Internal Revenue Service (IRS) dos EUA.
+5 - Para efeitos do número anterior, considera-se conta inativa a conta financeira que cumpra os requisitos previstos nos n.os 4 ou 5 do artigo 6.º do anexo ao Decreto-Lei n.º 61/2013, de 10 de maio, salvo se for aplicável outra definição, nos termos do Internal Revenue Code dos EUA, das Treasury Regulations dos EUA ou das publicações do Internal Revenue Service (IRS) dos EUA.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25, produz efeitos a partir de 2017-01-01

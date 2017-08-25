@@ -8,7 +8,7 @@ b) Os beneficiários dos fundos sejam, ou tenham sido, trabalhadores dependentes
 
 i) Beneficiem de isenção do IRC sobre os rendimentos de capitais;
 
-ii) Recebam, pelo menos, % do total das suas contribuições da entidade empregadora associada, com exceção das transferências provenientes de outros fundos de pensões considerados beneficiários efetivos isentos ou de contas-poupança de pensões ou reforma não consideradas contas financeiras previstas na alínea a) do n.º 2 do artigo 5.º do RCIF;
+ii) Recebam, pelo menos, 50 % do total das suas contribuições da entidade empregadora associada, com exceção das transferências provenientes de outros fundos de pensões considerados beneficiários efetivos isentos ou de contas-poupança de pensões ou reforma não consideradas contas financeiras previstas na alínea a) do n.º 2 do artigo 5.º do RCIF;
 
 iii) As distribuições ou levantamentos sejam permitidos apenas mediante a ocorrência de determinados eventos associados à reforma, invalidez ou morte, excetuadas as transferências para outros fundos de pensões considerados beneficiários efetivos isentos ou de contas-poupança de pensões ou reforma não consideradas contas financeiras, ou estejam previstas sanções para as distribuições ou levantamentos que ocorram antes da verificação desses eventos; e
 
@@ -29,3 +29,5 @@ e) Os fundos estejam sujeitos à supervisão da Autoridade de Supervisão de Seg
 3 - São ainda qualificados como beneficiários efetivos isentos os fundos constituídos por um beneficiário efetivo isento para a concessão de benefícios conexos com reforma, invalidez ou morte, aos beneficiários ou participantes que sejam, ou tenham sido, trabalhadores dependentes do beneficiário efetivo isento, ou pessoas designadas por estes trabalhadores dependentes, ou que, não sendo nem tendo sido trabalhadores dependentes, os benefícios sejam concedidos a estes beneficiários ou participantes em contrapartida de serviços pessoais prestados ao beneficiário efetivo isento.
 
 4 - São igualmente consideradas beneficiários efetivos isentos as instituições financeiras qualificadas como tal, exclusivamente, por serem consideradas entidades de investimento, desde que todos os titulares diretos de uma participação no capital dessas entidades sejam beneficiários efetivos isentos e todos os detentores diretos de direitos de crédito sobre essas entidades sejam instituições de depósito, relativamente a empréstimos efetuados a essas entidades, ou beneficiários efetivos isentos.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25, produz efeitos a partir de 2017-01-01
