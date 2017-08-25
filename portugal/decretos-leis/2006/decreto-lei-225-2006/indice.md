@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
+
 [Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -18,7 +20,11 @@
 
 ### Capítulo II — Apoios directos
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
+
 #### Secção I — Processo simplificado
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
 
 > Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07
 
@@ -27,6 +33,8 @@
 [Artigo 8.º — Entidades de criação](artigo-0008.md)
 
 #### Secção II — Apresentação de candidaturas
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
 
 [Artigo 9.º — Apoio quadrienal](artigo-0009.md)
 
@@ -44,9 +52,13 @@
 
 #### Secção III — Formalização
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
+
 [Artigo 14.º — Formalização do apoio financeiro](artigo-0014.md)
 
 #### Secção IV — Acompanhamento, avaliação e fiscalização
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
 
 [Artigo 15.º — Comissões de acompanhamento e avaliação](artigo-0015.md)
 
@@ -62,7 +74,11 @@
 
 ### Capítulo III — Apoio indirecto e apoio em articulação com outras políticas sectoriais
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
+
 #### Secção I — Apoio indirecto
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
 
 [Artigo 21.º — Modalidades](artigo-0021.md)
 
@@ -78,9 +94,13 @@
 
 #### Secção II — Apoios em articulação com outras políticas sectoriais
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
+
 [Artigo 26.º — Co-financiamento](artigo-0026.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
 
 [Artigo 27.º — Cumulação de apoios](artigo-0027.md)
 

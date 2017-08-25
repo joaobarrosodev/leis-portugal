@@ -43,5 +43,3 @@ Foram ouvidos os agentes culturais do sector e foi promovida a audição da Asso
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07

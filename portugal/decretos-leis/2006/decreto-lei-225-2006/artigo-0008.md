@@ -14,4 +14,6 @@ e) Obter parecer favorável da comissão de acompanhamento e avaliação.
 
 2 - Para efeitos do disposto no artigo 7.º e na alínea b) do n.º 1 do artigo 8.º, às entidades de criação na área transdisciplinar, com, pelo menos, quatro anos de apoio nesta área, é considerado o exercício da actividade nas áreas da dança, da música e do teatro.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 103/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), em vigor a partir de 2017-08-25
+
 > Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07
