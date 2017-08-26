@@ -32,6 +32,8 @@
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 2 do artigo 2.º)](anexo/anexo.md)
 
 ### Capítulo I — Denominação, sede e objeto social
