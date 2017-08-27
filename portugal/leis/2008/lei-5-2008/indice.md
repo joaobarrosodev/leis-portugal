@@ -42,17 +42,19 @@
 
 [Artigo 16.º — Entidade responsável pela base de dados](artigo-0016.md)
 
-[Artigo 17.º — Competências do INML](artigo-0017.md)
+[Artigo 17.º — Competências do INMLCF, I. P.](artigo-0017.md)
 
 #### Secção II — Inserção, comunicação, interconexão e acesso aos dados
 
 [Artigo 18.º — Inserção dos dados](artigo-0018.md)
 
-[Artigo 19.º — Comunicação dos dados](artigo-0019.md)
+[Artigo 19.º — Interconexão de dados no âmbito da base de dados de perfis de ADN](artigo-0019.md)
 
-[Artigo 20.º — Interconexão de dados no âmbito da base de dados de perfis de ADN](artigo-0020.md)
+[Artigo 19.º-A — Interconexão do perfil de arguido em processo criminal pendente](artigo-0019-a.md)
 
-[Artigo 21.º — Interconexão de dados no âmbito da cooperação internacional](artigo-0021.md)
+[Artigo 20.º — Comunicação dos dados](artigo-0020.md)
+
+[Artigo 21.º — Interconexão e comunicação de dados no âmbito da cooperação internacional](artigo-0021.md)
 
 [Artigo 22.º — Acesso de terceiros](artigo-0022.md)
 

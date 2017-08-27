@@ -1,19 +1,41 @@
 ###### Artigo 26.º — Conservação de perfis de ADN e dados pessoais
 
-1 - Os perfis de ADN e os correspondentes dados pessoais são:
+1 - Os perfis de ADN e os correspondentes dados pessoais:
 
-a) Conservados por tempo ilimitado, quando integrados no ficheiro que contém a informação relativa a amostras de voluntários, previsto na alínea a) do n.º 1 do artigo 15.º, salvo no caso de o titular revogar, de modo expresso, o consentimento anteriormente realizado;
+a) Quando integrados no ficheiro previsto na alínea a) do n.º 1 do artigo 15.º, são conservados por tempo ilimitado, salvo se, por meio de requerimento escrito, o titular revogar expressamente o consentimento anteriormente prestado;
 
-b) Conservados por tempo ilimitado, quando integrados no ficheiro previsto na alínea b) do n.º 1 do artigo 15.º, sendo eliminados quando for obtida a identificação;
+b) Quando integrados no ficheiro previsto na alínea b) do n.º 1 do artigo 15.º, são conservados por tempo ilimitado, salvo se for obtida a identificação, caso em que os perfis são eliminados mediante despacho do magistrado titular do processo;
 
-c) Conservados até que haja identificação, quando integrados no ficheiro previsto na alínea c) do n.º 1 do artigo 15.º, relativo aos perfis de ADN, referentes a «amostras referência» de pessoas desaparecidas, bem como os relativos a amostras de parentes, salvo se os parentes pedirem expressamente para eliminar o seu perfil do ficheiro;
+c) Quando integrados no ficheiro previsto na alínea c) do n.º 1 do artigo 15.º, são conservados até que haja identificação, caso em que são eliminados mediante despacho do magistrado titular do processo, ou até ser solicitada pelos parentes a eliminação do perfil de que sejam titulares, mediante requerimento escrito.
 
-d) Eliminados, quando a amostra for identificada com o arguido, no termo do processo crime ou no fim do prazo máximo de prescrição do procedimento criminal, previsto no Código Penal, quando integrados no ficheiro criado ao abrigo do disposto na alínea d) do n.º 1 do artigo 15.º;
+2 - Quando integrados no ficheiro relativo a 'amostras problema' para investigação criminal, previsto na alínea d) do n.º 1 do artigo 15.º, os perfis de ADN e os dados que lhe correspondam:
 
-e) Eliminados, quando a amostra não for identificada com o arguido, passados 20 anos após a recolha, quando integrados no ficheiro criado ao abrigo do disposto na alínea d) do n.º 1 do artigo 15.º;
+a) São transferidos para o ficheiro de guarda provisória, previsto na alínea g) do n.º 1 do artigo 15.º, e posteriormente eliminados nos termos do n.º 7, se a amostra for identificada com o arguido;
 
-f) Eliminados na mesma data em que se proceda ao cancelamento definitivo das respectivas decisões no registo criminal, quando integrados no ficheiro criado ao abrigo do disposto na alínea e) do n.º 1 do artigo 15.º;
+b) São eliminados, oficiosamente, 20 anos após a inserção do perfil, se a amostra não for identificada com o arguido.
 
-g) Eliminados 20 anos após a cessação das funções, quando integrados no ficheiro criado ao abrigo da alínea f) do n.º 1 do artigo 15.º que contém a informação relativa a amostras dos profissionais.
+3 - Quando integrados no ficheiro relativo a amostras obtidas de pessoas condenadas, previsto na alínea e) do n.º 1 do artigo 15.º, os perfis de ADN e os correspondentes dados pessoais são eliminados, oficiosamente, decorrido, sobre a inserção do perfil na base de dados, o tempo de duração da pena de prisão concretamente aplicada ou da duração da medida de segurança:
 
-2 - Nos casos previstos na alínea d) do número anterior, quando o termo do processo crime conduza a uma condenação por crime doloso, com trânsito em julgado, em pena igual ou superior a 3 anos de prisão, o perfil de ADN e os respectivos dados pessoais, actualizados, transitam para o ficheiro previsto na alínea e) do n.º 1 do artigo 15.º, de acordo com o disposto no artigo 8.º
+a) Acrescido de 5 anos, quando a pena tiver sido inferior a 5 anos;
+
+b) Acrescido de 7 anos, quando a pena se situe entre 5 e 8 anos;
+
+c) Acrescido de 10 anos, quando a pena seja superior a 8 anos;
+
+d) Acrescido de 23 anos, no caso de condenação por crime previsto no capítulo V do título I do livro II do Código Penal, aprovado pelo Decreto-Lei n.º 400/82, de 23 de setembro;
+
+e) Acrescido de 5, 7, 10 ou 23 anos se a duração da medida de segurança tiver sido inferior a 5 anos, entre 5 e 8 anos, superior a 8 anos ou se a medida de segurança tiver sido aplicada por crime previsto no capítulo V do título I do livro II do Código Penal, aprovado pelo Decreto-Lei n.º 400/82, de 23 de setembro, respetivamente.
+
+4 - Nos casos a que se reporta o número anterior, se ocorrer nova condenação em medida de segurança ou por crime doloso com pena concreta de prisão igual ou superior a 3 anos, ainda que tenham sido substituídas, que possa implicar atualização da data de eliminação do perfil no ficheiro de dados pessoais, esta tem lugar após o trânsito em julgado da nova condenação.
+
+5 - Caso se verifique alguma das causas de extinção da pena ou da cessação da sua execução previstas no artigo 128.º do Código Penal, aprovado pelo Decreto-Lei n.º 400/82, de 23 de setembro, é atualizada a data de eliminação do perfil no ficheiro de dados pessoais, oficiosamente ou mediante requerimento escrito do titular ou, no caso de morte deste, de qualquer interessado.
+
+6 - Quando integrados no ficheiro previsto na alínea f) do n.º 1 do artigo 15.º, os perfis de ADN e os correspondentes dados pessoais são eliminados 20 anos após a cessação de funções, oficiosamente ou mediante requerimento escrito.
+
+7 - Quando integrados no ficheiro previsto na alínea g) do n.º 1 do artigo 15.º, os perfis de ADN e os correspondentes dados pessoais são eliminados no termo do processo criminal, mediante despacho do magistrado competente, ou, oficiosamente, no fim do prazo máximo de prescrição do procedimento criminal, previsto no Código Penal, aprovado pelo Decreto-Lei n.º 400/82, de 23 de setembro.
+
+8 - Ressalva-se do disposto no número anterior, o caso de o termo do processo criminal conduzir a uma condenação por crime doloso, com trânsito em julgado, em pena igual ou superior a 3 anos de prisão, em que o perfil de ADN e os respetivos dados pessoais, atualizados, transitam para o ficheiro relativo a pessoas condenadas previsto na alínea e) do n.º 1 do artigo 15.º, mediante despacho judicial, que pode determinar ser necessária nova recolha de amostra, oficiosamente ou a requerimento escrito, nos termos do n.º 7 do artigo 8.º
+
+9 - No caso de revogação do consentimento por parte de voluntário, nos termos da alínea a) do n.º 1, os perfis são imediatamente eliminados pelo INMLCF, I. P., a requerimento escrito do titular dos dados, exceto se o titular não tiver feito a declaração a que se refere o n.º 4 do artigo 6.º, caso em que a revogação do consentimento apenas produz efeitos decorridos seis meses, sendo os perfis eliminados no termo deste prazo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 90/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/90-2017-108030503), em vigor a partir de 2017-08-27

@@ -4,7 +4,7 @@ Para efeitos da presente lei, entende-se por:
 
 a) «ADN» o ácido desoxirribonucleico;
 
-b) «Amostra» qualquer vestígio biológico de origem humana destinado a análise de ADN, obtido directamente de pessoa ou colhido em cadáver, em parte de cadáver, em coisa ou em local onde se proceda a recolha com finalidades de identificação;
+b) 'Amostra' qualquer vestígio biológico de origem humana destinado a análise de ADN, obtido diretamente de pessoa ou colhido em cadáver, em parte de cadáver, em animal, em coisa ou em local onde se proceda a recolha com finalidades de identificação;
 
 c) «Amostra problema» a amostra, sob investigação, cuja identificação se pretende estabelecer;
 
@@ -27,3 +27,7 @@ l) «Base de dados de perfis de ADN» o conjunto estruturado constituído por fi
 m) «Biobanco» qualquer repositório de amostras biológicas ou seus derivados, recolhidos com as finalidades exclusivas de identificação;
 
 n) «Consentimento do titular dos dados» a manifestação de vontade livre e informada, sob a forma escrita, nos termos da qual o titular aceita que os seus dados pessoais sejam objecto de tratamento.
+
+o) 'Pessoa não identificada' a pessoa que não possa identificar-se e relativamente à qual não existam elementos suficientes que conduzam à sua identificação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 90/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/90-2017-108030503), em vigor a partir de 2017-08-27

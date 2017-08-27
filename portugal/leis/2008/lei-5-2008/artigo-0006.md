@@ -4,4 +4,10 @@
 
 2 - O interessado deve endereçar, por escrito, o seu pedido de recolha de amostras às entidades competentes para a análise laboratorial, as quais, após a obtenção do perfil de ADN, o devem remeter ao INML para que seja inserido no ficheiro previsto na alínea a) do n.º 1 do artigo 15.º
 
-3 - O arguido na pendência do processo criminal apenas pode ser entendido como voluntário na recolha de amostras que não impliquem a respectiva utilização para fins de investigação criminal.
+3 - É admitida a recolha de amostra em menor ou incapaz para fins de identificação civil, mediante pedido do seu representante legal previamente autorizado pelo Ministério Público nos termos da alínea b) do n.º 1 do artigo 2.º do Decreto-Lei n.º 272/2001, de 13 de outubro, alterado pelo Decreto-Lei n.º 324/2007, de 28 de setembro, pela Lei n.º 61/2008, de 31 de outubro, e pelo Decreto-Lei n.º 122/2013, de 26 de agosto.
+
+4 - Os voluntários estão isentos do pagamento de custos com a obtenção de perfil de ADN referida no n.º 2, exceto se, aquando da recolha da amostra respetiva, declararem não autorizar o cruzamento do seu perfil para efeitos de investigação criminal.
+
+5 - Os menores ou incapazes estão sempre isentos do pagamento de custos com a obtenção de perfil de ADN, não se aplicando a exceção prevista no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 90/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/90-2017-108030503), em vigor a partir de 2017-08-27

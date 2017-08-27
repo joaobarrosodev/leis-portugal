@@ -2,6 +2,8 @@
 
 1 - Para efeitos da presente lei, e salvo o disposto no artigo 23.º, as análises de ADN visam exclusivamente finalidades de identificação civil e de investigação criminal.
 
-2 - As finalidades de identificação civil são prosseguidas através da comparação de perfis de ADN relativos a amostras de material biológico colhido em pessoa, em cadáver, em parte de cadáver ou em local onde se proceda a recolhas com aquelas finalidades, bem como a comparação daqueles perfis com os existentes na base de dados de perfis de ADN, com as limitações previstas no artigo 20.º
+2 - As finalidades de identificação civil são prosseguidas através da comparação de perfis de ADN relativos a amostras de material biológico colhido em pessoa, em cadáver, em parte de cadáver ou em local onde se proceda a recolhas com aquelas finalidades, bem como a comparação daqueles perfis com os existentes na base de dados de perfis de ADN, com as limitações previstas nos artigos 19.º e 19.º-A.
 
-3 - As finalidades de investigação criminal são prosseguidas através da comparação de perfis de ADN, relativos a amostras de material biológico colhidas em locais de crimes com os das pessoas que, directa ou indirectamente, a eles possam estar associadas, com vista à identificação dos respectivos agentes, e com os perfis existentes na base de dados de perfis de ADN, com as limitações previstas no artigo 20.º
+3 - Para efeitos da presente lei, as finalidades de investigação criminal são prosseguidas através da comparação de perfis de ADN relativas a amostras de material biológico colhidas em locais de crimes e em pessoas que, direta ou indiretamente, a eles possam estar associadas, com os perfis de ADN existentes na base de dados de perfis de ADN, com vista à identificação dos respetivos agentes, sem prejuízo das limitações previstas nos artigos 19.º e 19.º-A.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 90/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/90-2017-108030503), em vigor a partir de 2017-08-27
