@@ -14,6 +14,8 @@ e) As instruções que o conselho de fiscalização emita e desde que entenda se
 
 2 - Todas as deliberações referidas no número anterior são também publicadas na página da Internet do conselho de fiscalização, bem como outras deliberações e instruções cuja publicidade se afigure necessária.
 
-3 - Após aprovação pela Assembleia da República, os relatórios apresentados nos termos da alínea h) do n.º 3 do artigo 2.º são publicitados na página oficial do conselho de fiscalização.
+3 - Após apreciação pela Assembleia da República, os relatórios apresentados nos termos da alínea h) do n.º 3 do artigo 2.º são publicitados na página oficial do conselho de fiscalização.
 
 4 - Em qualquer dos casos referidos nos números anteriores, com exceção dos documentos entregues diretamente à Assembleia da República, o conselho de fiscalização reserva-se a possibilidade de omitir quaisquer elementos que permitam a identificação das pessoas envolvidas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 90/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/90-2017-108030503), em vigor a partir de 2017-08-27

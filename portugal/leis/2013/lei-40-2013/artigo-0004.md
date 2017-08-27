@@ -10,4 +10,6 @@
 
 5 - O conselho de fiscalização deve comunicar à CNPD sempre que tenha conhecimento de uma eventual violação das regras constantes da Lei n.º 5/2008, de 12 de fevereiro, respeitantes aos dados pessoais, bem como da Lei n.º 67/98, de 26 de outubro (Lei da Proteção de Dados Pessoais).
 
-6 - Ao conselho de fiscalização devem ser comunicados, pelo INMLCF, I. P., no prazo máximo de três dias úteis, os pedidos formulados no âmbito do artigo 8.º da Lei n.º 5/2008, de 12 de fevereiro, quando a resposta incluir a comunicação de perfis de ADN inseridos na base nacional, reservando-se o conselho de fiscalização a possibilidade de emitir parecer posterior.
+6 - Ao conselho de fiscalização devem ser comunicados, pelo INMLCF, I. P., no prazo máximo de três dias úteis, todos os pedidos formulados no âmbito da cooperação internacional em matéria civil ou penal cuja resposta implique a comunicação de perfis de ADN, bem como dos dados pessoais correspondentes, inseridos na base nacional, reservando-se o conselho de fiscalização a possibilidade de emitir parecer posterior.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 90/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/90-2017-108030503), em vigor a partir de 2017-08-27

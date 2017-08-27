@@ -20,7 +20,7 @@ ii) Parecer, a par da Comissão Nacional de Proteção de Dados (CNPD), sobre qu
 
 iii) Parecer vinculativo, a par da CNPD, sobre a comunicação dos dados constantes da base de dados de perfis de ADN a outras entidades, para fins de estatística ou de investigação científica;
 
-iv) Parecer vinculativo prévio, a par da CNPD e perante requerimento fundamentado, sobre interconexões de dados não previstos no artigo 20.º da Lei n.º 5/2008, de 12 de fevereiro;
+iv) Parecer vinculativo prévio, a par da CNPD e perante requerimento escrito fundamentado, sobre interconexões de dados não previstos nos artigos 19.º e 19.º-A da Lei n.º 5/2008, de 12 de fevereiro;
 
 e) Solicitar e obter os esclarecimentos e informações, por parte do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. (INMLCF, I. P.), ou de qualquer entidade que detenha ou intervenha na obtenção de perfis de ADN com fins de investigação criminal ou de identificação civil, que considere necessários ao cabal exercício dos seus poderes de fiscalização;
 
@@ -34,11 +34,11 @@ i) Ordenar ao presidente do INMLCF, I. P., a eliminação de perfis de ADN que r
 
 j) Ordenar ao presidente do INMLCF, I. P., a eliminação de perfis de ADN, de acordo com o disposto no artigo 26.º da Lei n.º 5/2008, de 12 de fevereiro;
 
-l) Ordenar ao presidente do INMLCF, I. P., a destruição das amostras, nos termos do artigo 34.º da Lei n.º 5/2008, de 12 de fevereiro;
+l) Ordenar ao presidente do INMLCF, I. P., e ao Diretor do Laboratório de Polícia Científica da Polícia Judiciária (LPC), a destruição de amostras, nos termos do artigo 34.º da Lei n.º 5/2008, de 12 de fevereiro;
 
 m) Ordenar a destruição de bases de dados de perfis de ADN não autorizadas ao abrigo da Lei n.º 5/2008, de 12 de fevereiro, bem como ordenar a destruição das amostras correspondentes;
 
-n) Autorizar a comunicação de dados de perfis de ADN, numa fase anterior à fase de investigação, às entidades previstas na Lei n.º 74/2009, de 12 de agosto, que aprova o regime aplicável ao intercâmbio de dados e informações de natureza criminal entre as autoridades dos Estados membros da União Europeia, transpondo para a ordem jurídica interna a Decisão Quadro n.º <a href="eurlex.asp?ano=2006&id=32006F0960" title="Link para Decisão da Comunidade Europeia">2006/960/JAI</a>, do Conselho, de 18 de dezembro de 2006, após pedido fundamentado nos termos do artigo 7.º da referida lei;
+n) (Revogada.)
 
 o) Fiscalizar o cumprimento do disposto no artigo 7.º da Lei n.º 5/2008, de 12 de fevereiro, pelos Serviços de Estrangeiros e Fronteiras quando estes procedam à recolha de amostras para obtenção de perfis de ADN com finalidades de investigação civil, ao abrigo do disposto nos n.os 1 e 4 do artigo 212.º da Lei n.º 23/2007, de 4 de julho, que aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional, alterada pela Lei n.º 29/2012, de 9 de agosto;
 
@@ -47,3 +47,5 @@ p) Emitir instruções sobre questões específicas analisadas oficiosamente ou 
 q) Apresentar sugestões de iniciativas legislativas sobre a matéria regulada pela presente lei e emitir parecer sempre que esteja em curso alguma iniciativa legislativa sobre a mesma matéria;
 
 r) Promover o relacionamento e intercâmbio de ideias e experiências com outros organismos internacionais com funções idênticas nos Estados membros da União Europeia.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 90/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/90-2017-108030503), em vigor a partir de 2017-08-27

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-06-25 | Lei n.º 40/2013 |
+| 2017-08-27 | Lei n.º 90/2017 |

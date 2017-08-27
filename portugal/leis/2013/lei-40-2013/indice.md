@@ -71,3 +71,5 @@
 [Artigo 28.º — Alteração à Lei n.º 5/2008, de 12 de fevereiro](artigo-0028.md)
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
+
+[Assinatura](assinatura.md)
