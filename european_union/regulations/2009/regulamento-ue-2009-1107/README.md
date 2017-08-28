@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-11-24 | Regulamento (CE) n. o 1107/2009 do Parlamento Europeu e do Conselho, de 21 de Outubro de 2009 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 518/2013 |
 | 2014-06-30 | REGULAMENTO (UE) N. o 652/2014 |
+| 2017-08-28 | REGULAMENTO (UE) 2017/1432 |

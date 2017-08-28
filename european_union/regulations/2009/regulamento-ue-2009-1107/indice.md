@@ -312,7 +312,11 @@
 
 [4. Candidato para substituição](anexo-ii/4-candidato-para-substituicao.md)
 
-[5. Substâncias activas de baixo risco](anexo-ii/5-substancias-activas-de-baixo-risco.md)
+### 5. Substâncias ativas de baixo risco
+
+[5.1. Substâncias ativas que não sejam microrganismos](anexo-ii/5-1-substancias-ativas-que-nao-sejam-microrganismos.md)
+
+[5.2. Microrganismos](anexo-ii/5-2-microrganismos.md)
 
 ## ANEXO III
 
@@ -334,44 +338,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0001)) JO C 175 de 27.7.2007, p. 44.
+> ([^1^](http://publications.europa.eu/resource/cellar/f4ec0590-be57-450b-b25c-0d83b46bf112.0015.02/DOC_1#src.E0001)) JO L 353 de 31.12.2008, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0002)) JO C 146 de 30.6.2007, p. 48.
+> ([^2^](http://publications.europa.eu/resource/cellar/f4ec0590-be57-450b-b25c-0d83b46bf112.0015.02/DOC_1#src.E0002)) JO L 106 de 17.4.2001, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 23 de Outubro de 2007 (JO C 263 E de 16.10.2008, p. 181), posição comum do Conselho de 15 de Setembro de 2008 (JO C 266 E de 21.10.2008, p. 1) e posição do Parlamento Europeu de 13 de Janeiro de 2009 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 24 de Setembro de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/f4ec0590-be57-450b-b25c-0d83b46bf112.0015.02/DOC_1#src.E0003)) JO L 50 de 20.2.2004, p. 44.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0004)) JO L 230 de 19.8.1991, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/f4ec0590-be57-450b-b25c-0d83b46bf112.0015.02/DOC_1#src.E0004)) JO L 41 de 14.2.2003, p. 26.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0005)) JO C 187 E de 7.8.2003, p. 173.
+> ([^5^](http://publications.europa.eu/resource/cellar/f4ec0590-be57-450b-b25c-0d83b46bf112.0015.02/DOC_1#src.E0005)) JO L 169 de 29.6.2007, p. 10.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0006)) JO L 33 de 8.2.1979, p. 36.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0007)) JO L 31 de 1.2.2002, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0008)) JO L 327 de 22.12.2000, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0009)) Ver página 71 do presente Jornal Oficial.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0010)) JO L 270 de 21.10.2003, p. 1.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0011)) JO L 358 de 18.12.1986, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0012)) JO L 200 de 30.7.1999, p. 1.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0013)) JO L 165 de 30.4.2004, p. 1.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0014)) JO L 70 de 16.3.2005, p. 1.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0015)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0016)) JO L 353 de 31.12.2008, p. 1.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0017)) JO L 106 de 17.4.2001, p. 1.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0018)) JO L 50 de 20.2.2004, p. 44.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0019)) JO L 41 de 14.2.2003, p. 26.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0020)) JO L 169 de 29.6.2007, p. 10.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/80430f12-7783-4882-94a9-479ad03d94e2.0015.02/DOC_1#src.E0021)) JO L 15 de 18.1.2008, p. 5.
+> ([^6^](http://publications.europa.eu/resource/cellar/f4ec0590-be57-450b-b25c-0d83b46bf112.0015.02/DOC_1#src.E0006)) JO L 15 de 18.1.2008, p. 5.
