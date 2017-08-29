@@ -24,7 +24,15 @@
 
 12 - As garantias bancárias, caução e seguros-caução previstas neste artigo são constituídas a favor da administração tributária por via electrónica, nos termos a definir por portaria do Ministro das Finanças.
 
+13 - Os pagamentos em prestações ao abrigo de plano de recuperação no âmbito de processo de insolvência ou de processo especial de revitalização ou em acordo sujeito ao regime extrajudicial de recuperação de empresas em execução ou em negociação que decorra do plano ou do acordo não dependem da prestação de quaisquer garantias adicionais.
+
+14 - As garantias constituídas à data de autorização dos pagamentos em prestações referidos no número anterior mantêm-se até ao limite máximo da quantia exequenda, sendo reduzidas anualmente no dobro do montante efetivamente pago em prestações ao abrigo daqueles planos de pagamentos, desde que não se verifique, consoante os casos, a existência de novas dívidas fiscais em cobrança coerciva cuja execução não esteja legalmente suspensa ou cujos prazos de reclamação ou impugnação estejam a decorrer.
+
+15 - Os n.os 13 e 14 são correspondentemente aplicáveis, com as necessárias adaptações, aos planos de pagamentos em prestações aprovados ao abrigo do n.º 7 do artigo 196.º
+
 > Nota: [Artigo 154.º, Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) A alteração efetuada a este artigo pela Lei 64-B/2011, de 30 de dezembro, tem aplicação imediata em todos os processos de execução fiscal que se encontrem pendentes a partir da sua entrada em vigor (01-01-2012).
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 100/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/100-2017-108063581), em vigor a partir de 2017-08-29
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

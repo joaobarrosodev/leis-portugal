@@ -30,12 +30,10 @@ k) Quaisquer outras indicações úteis para o eficaz seguimento da execução.
 
 4 - As certidões de dívida podem ser emitidas por via electrónica, sendo autenticadas pela assinatura electrónica avançada da entidade emitente, nos termos do Sistema de Certificação Electrónica do Estado - Infra-Estrutura de Chaves Públicas.
 
-5 - As certidões de dívida servirão de base à instauração do processo de execução fiscal a promover
+5 - As certidões de dívida servem de base à instauração do processo de execução fiscal.
 
-pelos órgãos periféricos locais, nos termos do título IV.
+6 - A extracção das certidões de dívidas poderá ser cometida, pelo órgão dirigente da administração tributária, aos serviços que disponham dos elementos necessários para essa actividade.
 
-6 - A extracção das certidões de dívidas poderá ser cometida, pelo órgão dirigente da administração
-
-tributária, aos serviços que disponham dos elementos necessários para essa actividade.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 100/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/100-2017-108063581), em vigor a partir de 2018-01-01.
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01.

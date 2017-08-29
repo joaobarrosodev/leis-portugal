@@ -548,7 +548,7 @@
 
 [Artigo 180.º — Efeito do processo de recuperação da empresa e de falência na execução fiscal](anexo/artigo-0180.md)
 
-[Artigo 181.º — Deveres tributários do liquidatário judicial da falência](anexo/artigo-0181.md)
+[Artigo 181.º — Deveres tributários do administrador judicial da insolvência](anexo/artigo-0181.md)
 
 [Artigo 182.º — Impossibilidade da declaração de falência](anexo/artigo-0182.md)
 
