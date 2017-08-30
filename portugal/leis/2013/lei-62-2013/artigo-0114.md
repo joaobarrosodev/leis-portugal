@@ -26,7 +26,7 @@ i) Declarar perdidos e dar destino aos objetos ou valores apreendidos aos reclus
 
 j) Decidir sobre a modificação da execução da pena de prisão, bem como da substituição ou da revogação das respetivas modalidades, relativamente a reclusos portadores de doença grave, evolutiva e irreversível ou de deficiência grave e permanente ou de idade avançada;
 
-k) Ordenar o cumprimento da prisão em regime contínuo em caso de faltas de entrada no estabelecimento prisional não consideradas justificadas por parte do condenado em prisão por dias livres ou em regime de semidetenção;
+k) Decidir sobre a homologação do plano de reinserção social e das respetivas alterações, as autorizações de ausência, a modificação das regras de conduta e a revogação do regime, quando a pena de prisão seja executada em regime de permanência na habitação;
 
 l) Rever e prorrogar a medida de segurança de internamento de inimputáveis;
 
@@ -53,3 +53,5 @@ v) Proferir a declaração de contumácia e decretar o arresto de bens, quanto a
 w) Decidir sobre o cancelamento provisório de factos ou decisões inscritos no registo criminal;
 
 x) Julgar o recurso sobre a legalidade da transcrição nos certificados do registo criminal.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
