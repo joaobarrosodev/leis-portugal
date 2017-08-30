@@ -1,23 +1,37 @@
-###### Artigo 9.º — Rede de Lojas do Cidadão
+###### Artigo 9.º — Rede de Lojas de Cidadão
 
 1 - Sempre que possível, e garantindo-se a racionalização de custos da Administração Pública com instalações e equipamentos, os espaços de atendimento ao público (front-offices) dos serviços e organismos do Estado devem ser concentrados num mesmo local, de modo a privilegiar a utilidade e comodidade para o cidadão.
 
 2 - A concentração referida no número anterior determina a instituição de uma Loja do Cidadão e deve prever a instalação no mesmo local de um Espaço do Cidadão, nos termos previstos no n.º 7 do artigo 5.º, de modo a possibilitar o atendimento digital assistido de outros serviços públicos que não hajam sido objeto dessa concentração.
 
-3 - Anualmente, o Governo aprova, através de resolução do Conselho de Ministros, um plano de concretização do disposto nos números anteriores.
+3 - O Governo aprova, através de resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela área da modernização administrativa, um plano de concretização do disposto nos números anteriores.
 
-4 - A gestão de uma Loja do Cidadão constituída nos termos do presente artigo é objeto de acordo entre os serviços e organismos públicos neles instalados, podendo a mesma ser atribuída:
+4 - A instalação de qualquer Loja de Cidadão deve integrar, pelo menos, dois dos seguintes serviços públicos:
 
-a) A um dos serviços e organismos públicos instalados na Loja do Cidadão;
+a) Serviços da Segurança Social;
 
-b) A todos os serviços e organismos públicos instalados na Loja do Cidadão, através de uma gestão em condomínio da mesma; ou
+b) Serviços da Autoridade Tributária e Aduaneira;
 
-c) À AMA, I. P., enquanto entidade gestora da rede das Lojas do Cidadão.
+c) Serviços do Instituto dos Registos e Notariado.
 
-5 - O disposto no número anterior não prejudica que a gestão possa ser exercida diretamente pela autarquia proprietária do imóvel onde são concentrados os espaços de atendimento, por acordo entre ela e os serviços e organismos do Estado presentes nessa Loja do Cidadão.
+5 - Nas Lojas de Cidadão devem ser criados espaços que permitam o atendimento ocasional por serviços públicos não sediados na Loja.
 
-6 - As Lojas do Cidadão constituídas nos termos do presente artigo integram-se na rede das Lojas do Cidadão, cabendo à AMA, I. P., para além da celebração de um protocolo com vista à instalação de um Espaço do Cidadão, nos termos do n.º 2:
+6 - A instalação de novas Lojas de Cidadão é da iniciativa dos municípios, em articulação com a entidade gestora da rede das Lojas de Cidadão e dos Espaços Cidadão, aos quais cabe posteriormente a sua gestão.
 
-a) Emitir recomendações em matéria de boas práticas e de qualidade de atendimento dos serviços públicos;
+7 - A gestão de uma Loja de Cidadão é formalizada mediante protocolo a celebrar entre os municípios, a AMA, I. P., e os serviços e organismos públicos nela instalados, para os quais é fixada uma transferência mensal devida a título de reembolso das despesas suportadas pela entidade gestora, nomeadamente de:
 
-b) Garantir a inserção da imagem, marca e sistema local de gestão do atendimento na rede das Lojas do Cidadão.
+a) Serviços de higiene e limpeza;
+
+b) Serviços de segurança;
+
+c) Serviços essenciais;
+
+d) Comunicações;
+
+e) Serviços técnicos;
+
+f) Utilização do espaço.
+
+8 - A instalação referida no n.º 6 e o protocolo referido no número anterior são realizados ao abrigo do regime previsto nos artigos 124.º e seguintes da Lei n.º 75/2013, de 12 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2017 - Diário da República n.º 166/2017, Série I de 2017-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2017-108068704), em vigor a partir de 2017-08-30

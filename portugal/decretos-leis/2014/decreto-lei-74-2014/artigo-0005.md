@@ -1,4 +1,4 @@
-###### Artigo 5.º — Espaços do Cidadão
+###### Artigo 5.º — Espaços Cidadão
 
 1 - Para suprir as dificuldades no acesso direto pelos cidadãos aos serviços públicos prestados através do recurso aos meios digitais, é promovido o acesso a esses serviços através do atendimento digital assistido nos Espaços do Cidadão.
 
@@ -32,4 +32,8 @@ g) As obrigações de reporte da entidade parceira, a definição da sua respons
 
 9 - A aplicação aos Espaços do Cidadão do disposto nos artigos 7.º, 9.º, 10.º, 35.º-A e 39.º-A do Decreto-Lei n.º 135/99, de 22 de abril, republicado pelo Decreto-Lei n.º 73/2014, de 13 de maio, é feita com as adaptações previstas nos protocolos referidos no n.º 2.
 
-10 - Podem também ser instalados, em moldes idênticos ao que se dispõe no presente artigo, locais de prestação de atendimento digital assistido especificamente vocacionados para a atividade empresarial.
+10 - Podem também ser instalados, em moldes idênticos ao disposto no presente artigo, locais de prestação de atendimento digital assistido especificamente vocacionados para a atividade empresarial.
+
+11 - Podem ainda ser instalados locais de prestação de atendimento digital assistido no âmbito da rede consular da República Portuguesa, sujeitos ao disposto na Convenção de Viena sobre Relações Consulares.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2017 - Diário da República n.º 166/2017, Série I de 2017-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2017-108068704), em vigor a partir de 2017-08-30
