@@ -1,0 +1,3 @@
+###### Artigo 23.º — Regra geral
+
+A escolha do procedimento nos termos do disposto no presente capítulo permite a celebração de contratos de qualquer valor, sem prejuízo das exceções expressamente previstas.
