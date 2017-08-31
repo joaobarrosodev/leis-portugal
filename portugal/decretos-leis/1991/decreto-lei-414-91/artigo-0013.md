@@ -74,6 +74,8 @@ k) A colaboração no planeamento das instalações de trabalho apresentando exi
 
 l) O estudo do equipamento necessário à sua actividade antes e durante a sua instalação.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 109/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2017-108074438), em vigor a partir de 2017-08-31
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 501/99 - Diário da República n.º 270/1999, Série I-A de 1999-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), em vigor a partir de 1999-11-20
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 241/94 - Diário da República n.º 220/1994, Série I-A de 1994-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1994-604441), em vigor a partir de 1994-09-27
