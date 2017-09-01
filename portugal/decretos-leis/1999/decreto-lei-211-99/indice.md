@@ -44,6 +44,8 @@
 
 [Artigo 21.º — Entrada em vigor e disposições transitórias](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Requisitos essenciais de segurança](anexo-i/anexo.md)
 
 [Anexo II — Tabelas de avaliação de conformidade](anexo-ii/anexo.md)

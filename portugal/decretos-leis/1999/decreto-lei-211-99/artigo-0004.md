@@ -45,3 +45,5 @@ ii) Tubagens para fluidos do grupo 2 cuja PS seja superior a 10 bar, com uma DN 
 4 - Os equipamentos sob pressão e ou conjuntos cujas características sejam inferiores ou iguais aos limites indicados, respectivamente, nos n.os 1.1, 1.2 e 1.3 e no n.º 2 podem ser colocados no mercado e em serviço, desde que concebidos e fabricados segundo as regras da boa prática de engenharia que garantam a sua utilização em condições de segurança.
 
 5 - Os equipamentos sob pressão e ou conjuntos referidos no número anterior deverão, se necessário, ser acompanhados de instruções de utilização suficientes e ter apostas marcações adequadas que permitam identificar o fabricante ou o seu mandatário estabelecido na comunidade, sendo que não podem ter aposta a marcação «CE».
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01

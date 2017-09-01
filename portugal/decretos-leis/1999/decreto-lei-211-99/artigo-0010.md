@@ -13,3 +13,5 @@
 6 - Os materiais utilizados no fabrico de equipamentos sob pressão, conformes com as aprovações europeias de materiais cujas referências foram publicadas no Jornal Oficial das Comunidades Europeias, satisfazem os requisitos essenciais aplicáveis do anexo I do presente diploma.
 
 7 - O organismo notificado que emitiu a aprovação europeia de materiais para equipamentos sob pressão retirará essa aprovação se verificar que esta não deveria ter sido emitida ou que o tipo de material em causa é abrangido por uma norma harmonizada, devendo comunicar imediatamente essa retirada aos outros Estados membros, aos organismos notificados e à Comissão.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01

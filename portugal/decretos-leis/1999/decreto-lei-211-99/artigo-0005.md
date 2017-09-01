@@ -6,6 +6,10 @@
 
 3 - Por ocasião de feiras, exposições e demonstrações, é permitida a exibição de equipamentos sob pressão ou conjuntos que não estejam em conformidade com o disposto no presente diploma, desde que um painel visível indique claramente a sua não conformidade e a impossibilidade de aquisição dos mesmos naquelas condições.
 
-4 - As demonstrações referidas no número anterior dependem de autorização da direcção regional do Ministério da Economia da área onde ocorrem, devendo ainda ser tomadas medidas de segurança adequadas, a fim de que seja garantida a protecção das pessoas.
+4 - As demonstrações referidas no número anterior dependem de autorização do Instituto Português da Qualidade, I. P. (IPQ, I. P.), devendo ser adotadas as medidas de segurança adequadas a garantir a proteção das pessoas, dos animais domésticos ou dos bens.
 
 5 - As condições de instalação, utilização e reparação dos equipamentos sob pressão e dos conjuntos serão definidas em diploma próprio.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2015 - Diário da República n.º 44/2015, Série I de 2015-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2015-66655593), produz efeitos a partir de 2015-06-01

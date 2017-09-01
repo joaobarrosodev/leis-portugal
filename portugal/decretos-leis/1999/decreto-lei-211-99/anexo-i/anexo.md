@@ -509,3 +509,5 @@ Para os recipientes sob pressão, a pressão de ensaio hidroestático referida n
 7.5 - Características dos materiais:
 
 A menos que sejam exigidos valores diferentes ao abrigo de outros critérios a que seja necessário atender, um aço será considerado suficientemente dúctil para satisfazer a alínea a) do n.º 4.1 se o seu alongamento após ruptura num ensaio à tracção efectuado por um método normalizado for, no mínimo, igual a 14% e se a sua resiliência determinada em provete ISO-V for pelo menos igual a 27 J a uma temperatura no máximo igual a 20ºC mas não superior à temperatura mínima de funcionamento prevista.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01

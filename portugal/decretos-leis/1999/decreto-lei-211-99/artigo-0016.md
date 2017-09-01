@@ -2,12 +2,16 @@
 
 1 - Constitui contra-ordenação, punível com coima:
 
-a) De 500000$00 a 9000000$00, a infracção do disposto no artigo 4.º, nos n.os 1 e 2 do artigo 5.º e nos artigos 8.º e 9.º;
+a) De (euro) 1 500 a (euro) 3 740 ou de (euro) 5 000 a (euro) 15 000, consoante se trate de pessoa singular ou coletiva, pela violação do disposto no artigo 4.º, nos n.os 1 e 2 do artigo 5.º e nos artigos 8.º e 9.º;
 
-b) De 100000$00 a 500000$00, a infracção do disposto nos n.os 3 e 4 do artigo 5.º e no artigo 11.º
+b) De (euro) 750 a (euro) 2 250 ou de (euro) 1 500 a (euro) 4 500, consoante se trate de pessoa singular ou coletiva, pela violação do disposto nos n.os 3 e 4 do artigo 5.º e no artigo 11.º
 
-2 - No caso de o infractor ser uma pessoa singular, o montante máximo da coima a aplicar é de 750000$00.
+2 - A negligência é punível, sendo reduzidos para metade os limites mínimo e máximo das coimas estabelecidas no número anterior.
 
-3 - A negligência e a tentativa são puníveis.
+3 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
 
-4 - A aplicação das coimas previstas neste diploma compete ao director da delegação regional do Ministério da Economia em cuja área a contra-ordenação tiver sido verificada, a quem devem ser enviados após instrução os respectivos processos de contra-ordenação.
+4 - A aplicação das coimas estabelecidas no presente diploma compete ao inspetor-geral da ASAE.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2015 - Diário da República n.º 44/2015, Série I de 2015-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2015-66655593), produz efeitos a partir de 2015-06-01

@@ -11,3 +11,5 @@
 5 - No caso de um ou mais desses diplomas a que se refere o número anterior deixarem ao fabricante, durante um período transitório, a escolha do regime a aplicar, a marcação «CE» indica apenas a conformidade com as disposições dos diplomas aplicados pelo fabricante, devendo, neste caso, as referências dos mesmos ser inscritas nos documentos, manuais ou instruções que acompanham o equipamento ou conjunto.
 
 6 - Sem prejuízo do disposto no artigo seguinte, a aposição indevida da marcação «CE» implica, por parte do fabricante ou do seu mandatário, a obrigação de repor esse produto em conformidade com as disposições deste artigo e de fazer cessar a infracção, sob pena de ser proibida ou limitada a colocação do equipamento no mercado, ou assegurada a sua retirada do mesmo, no caso de a não conformidade persistir, de acordo com os procedimentos previstos no artigo 12.º
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01

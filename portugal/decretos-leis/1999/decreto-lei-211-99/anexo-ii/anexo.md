@@ -91,3 +91,5 @@ Tubagens referidas no n.º 1.3, alínea b), primeiro travessão, do artigo 4.º
 TABELA N.º 9
 
 Tubagens referidas no n.º 1.3, alínea b), segundo travessão, do artigo 4.º
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01

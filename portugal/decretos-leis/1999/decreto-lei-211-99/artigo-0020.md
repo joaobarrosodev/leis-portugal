@@ -13,3 +13,5 @@ ii) De uma aplicação incorrecta das normas referidas no n.º 2 do artigo 6.º;
 iii) De uma lacuna das próprias normas a que se refere o número anterior ou de uma aprovação europeia de materiais para equipamentos sob pressão;
 
 b) Informará a Comissão e os Estados membros de quaisquer outras medidas tomadas contra quem tiver aposto indevidamente a marcação «CE» em recipientes ou conjuntos abrangidos pelo presente diploma.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01

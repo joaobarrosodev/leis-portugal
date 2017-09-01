@@ -23,3 +23,5 @@ a) A avaliação de conformidade de cada um dos equipamentos sob pressão referi
 b) A avaliação da integração dos diferentes elementos do conjunto, nos termos dos n.os 2.3, 2.8 e 2.9 do anexo I, determinada em função da mais elevada das classes de risco dos equipamentos implicados, excluindo equipamentos com funções de segurança;
 
 c) A avaliação da protecção do conjunto para que não sejam excedidos os limites de funcionamento admissíveis, nos termos dos n.os 2.10 e 3.2.3 do anexo I, que deverá ser efectuada em função da mais elevada das classes de risco dos equipamentos a proteger.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 111-D/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-d-2017-108086623), em vigor a partir de 2017-09-01
