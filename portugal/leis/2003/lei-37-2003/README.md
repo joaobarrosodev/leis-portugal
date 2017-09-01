@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-08-22 | Lei n.º 37/2003 |
 | 2005-09-04 | Lei n.º 49/2005 |
 | 2007-10-10 | Lei n.º 62/2007 |
+| 2017-09-01 | Lei n.º 68/2017 |
