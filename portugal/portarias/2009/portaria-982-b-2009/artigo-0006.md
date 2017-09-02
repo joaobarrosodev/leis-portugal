@@ -9,3 +9,7 @@
 4 - Os pagamentos são efectuados mensalmente pela Direcção-Geral do Tesouro e Finanças (DGTF) a cada um dos operadores de transporte nos termos constantes do Acordo a que se refere o n.º 4 do artigo 3.º do Decreto-Lei n.º 203/2009, de 31 de Agosto.
 
 5 - O cálculo das compensações financeiras, bem como a certificação da informação exigida para efeito de pagamento, ficam cometidos ao IMTT, I. P., sem prejuízo das competências da Inspecção-Geral de Finanças (IGF).
+
+6 - O direito à compensação financeira prevista no n.º 1 está condicionado à manutenção da oferta de passes de estudante (com esta ou outra designação) existentes à data de 1 de janeiro de 2017.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 261/2017 - Diário da República n.º 169/2017, Série I de 2017-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/261-2017-108086610), em vigor a partir de 2017-09-02

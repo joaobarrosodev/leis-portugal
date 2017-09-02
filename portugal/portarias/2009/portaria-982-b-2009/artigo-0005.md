@@ -8,17 +8,21 @@ a) Em qualquer posto de venda dos operadores em que os respectivos passes se enc
 
 b) Exclusivamente nos postos de venda assistida, se o utilizador pretender alterar o tipo de passe, casos em que o operador de transporte deve proceder à respectiva reinscrição no cartão.
 
-3 - O título de transporte passe «sub23@superior.tp» terá os seguintes descontos:
+3 - O «passe sub23@superior.tp» tem os seguintes descontos:
 
-a) 60 % para os estudantes beneficiários da Ação Social no Ensino Superior;
+a) 60 % para os estudantes beneficiários da Ação Social Direta no Ensino Superior;
 
-b) 25 % para estudantes inseridos em famílias que cumpram o critério estabelecido na alínea c) do n.º 2 do artigo 3.º-A da Portaria n.º 272/2011, de 23 de setembro, alterada pela Portaria n.º 36/2012, de 8 de fevereiro.
+b) 25 % para os restantes estudantes do ensino superior não abrangidos pelo disposto na alínea anterior.
 
 4 - Os descontos referidos no número anterior são calculados em relação ao valor da tarifa inteira dos passes mensais em vigor, designadamente intermodal, combinado e de rede ou de linha, sendo o preço final arredondado aos 5 cêntimos mais próximos.
 
-5 - Para beneficiarem dos descontos previstos na alínea a) do n.º 3, os estudantes devem apresentar declaração, segundo o modelo constante do anexo à presente portaria da qual faz parte integrante, emitida pelo estabelecimento de ensino, que ateste que estão abrangidos pelo regime de Ação Social no Ensino Superior.
+5 - Para beneficiarem dos descontos previstos na alínea a) do n.º 3, os estudantes devem apresentar declaração, segundo o modelo constante do anexo à presente portaria da qual faz parte integrante, emitida pelo estabelecimento de ensino, que ateste que estão abrangidos pelo regime de Ação Social Direta no Ensino Superior.
 
-6 - Para beneficiarem dos descontos previstos na alínea b) do n.º 3, os estudantes devem apresentar declaração, segundo o modelo constante do anexo à presente portaria da qual faz parte integrante, emitida pelo estabelecimento de ensino e cumprir com os critérios estabelecidos nos artigos 3.º-B, 3.º-C, 4.º, 6.º-A e 6.º-B da Portaria n.º 272/2011, de 23 de setembro, alterada pela Portaria n.º 36/2012, de 8 de fevereiro.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 261/2017 - Diário da República n.º 169/2017, Série I de 2017-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/261-2017-108086610), em vigor a partir de 2017-09-02
+
+> Retificado pelo/a [Declaração de Retificação n.º 52/2012 - Diário da República n.º 185/2012, Série I de 2012-09-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/52-2012-176040), em vigor a partir de 2012-09-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 268-A/2012 - Diário da República n.º 169/2012, 2º Suplemento, Série I de 2012-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-2012-139030), em vigor a partir de 2012-09-01
 
