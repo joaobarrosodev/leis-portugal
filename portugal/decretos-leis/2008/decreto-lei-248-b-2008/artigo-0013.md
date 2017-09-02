@@ -26,4 +26,8 @@ j) Ao uso da qualificação «utilidade pública desportiva» ou, abreviadamente
 
 3 - Sem prejuízo das demais obrigações que resultam da lei, as federações desportivas devem cumprir os objectivos de desenvolvimento e generalização da prática desportiva, garantir a representatividade e o funcionamento democrático internos, em especial através da limitação de mandatos, bem como assegurar a transparência e a regularidade da sua gestão.
 
+4 - As federações desportivas devem ainda aprovar e executar programas de prevenção, formação e educação sobre o combate à manipulação de competições e corrupção desportiva, prestando a todos os seus agentes desportivos informação atualizada e rigorosa, nomeadamente sobre as respetivas consequências para a carreira desportiva, as suas responsabilidades, direitos, deveres e obrigações nesse âmbito, e sobre as sanções aplicáveis aos comportamentos suscetíveis de afetar a verdade, a lealdade e a correção da competição e do seu resultado na atividade desportiva.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 101/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/101-2017-108063582), em vigor a partir de 2017-09-02
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2014 - Diário da República n.º 118/2014, Série I de 2014-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2014-25676922), em vigor a partir de 2014-06-28

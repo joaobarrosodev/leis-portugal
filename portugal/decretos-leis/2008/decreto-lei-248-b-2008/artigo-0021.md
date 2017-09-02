@@ -4,7 +4,7 @@
 
 a) Prática de ilegalidades ou irregularidades graves, por ação ou omissão, no exercício dos poderes públicos conferidos pelo estatuto de utilidade pública desportiva, violação reiterada das regras legais de publicitação da atividade ou violação das regras de organização e funcionamento internos das federações desportivas constantes do presente decreto-lei;
 
-b) Não cumprimento da legislação contra a dopagem no desporto, bem como da relativa ao combate à violência, à corrupção, ao racismo e à xenofobia;
+b) Não cumprimento da legislação contra a dopagem no desporto, bem como da relativa à defesa da integridade das competições desportivas, designadamente dos deveres de transparência relativos à titularidade das sociedades desportivas, e das obrigações relativas ao combate à corrupção e viciação de resultados, à violência, ao racismo e à xenofobia;
 
 c) Não cumprimento de obrigações fiscais ou de prestações para com a segurança social;
 
@@ -33,5 +33,7 @@ g) Impossibilidade de atribuição de efeitos desportivos e regulamentares aos r
 4 - O prazo e o âmbito da suspensão são fixados pelo despacho referido no n.º 1 até ao limite de um ano, eventualmente renovável por idêntico período, podendo aquela ser levantada a requerimento da federação desportiva interessada com base no desaparecimento das circunstâncias que constituíram fundamento da suspensão.
 
 5 - O despacho de renovação da suspensão do estatuto de utilidade pública desportiva pode fixar efeitos diversos dos inicialmente fixados.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 101/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/101-2017-108063582), em vigor a partir de 2017-09-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2014 - Diário da República n.º 118/2014, Série I de 2014-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2014-25676922), em vigor a partir de 2014-06-28
