@@ -20,6 +20,10 @@ h) Calendário e prazo global de execução do programa de desenvolvimento despo
 
 i) Destino dos bens adquiridos ou construídos ao abrigo do programa, se a sua titularidade não ficar a pertencer à entidade outorgante do contrato, bem como a definição da entidade responsável pela sua gestão e manutenção.
 
+j) Articulação do programa de desenvolvimento desportivo com os programas de prevenção, formação e educação relativos à defesa da integridade das competições da respetiva federação desportiva.
+
 2 - Quando o programa tiver em vista a construção de instalações ou equipamentos desportivos deve, ainda, além dos elementos referidos no número anterior, conter a planta da respectiva localização e os estudos prévios ou descrições técnicas necessários à sua apreciação.
 
 3 - Se estiver prevista a participação de terceiras entidades no contrato-programa, devem estas ser igualmente identificadas na proposta, com indicação dos respectivos direitos e obrigações.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 101/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/101-2017-108063582), em vigor a partir de 2017-09-02

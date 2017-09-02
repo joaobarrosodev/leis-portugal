@@ -52,7 +52,7 @@
 
 [Artigo 23.º — Suspensão do estatuto de utilidade pública desportiva](artigo-0023.md)
 
-[Artigo 24.º — Combate à violência e à dopagem associadas ao desporto](artigo-0024.md)
+[Artigo 24.º — Defesa da integridade e combate à violência, à corrupção e à dopagem associadas ao desporto](artigo-0024.md)
 
 [Artigo 25.º — Obrigações fiscais e para com a segurança social](artigo-0025.md)
 
@@ -81,3 +81,5 @@
 [Artigo 34.º — Norma revogatória](artigo-0034.md)
 
 [Artigo 35.º — Entrada em vigor](artigo-0035.md)
+
+[Assinatura](assinatura.md)

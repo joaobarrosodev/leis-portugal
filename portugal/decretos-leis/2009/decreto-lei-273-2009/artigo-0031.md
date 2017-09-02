@@ -2,6 +2,8 @@
 
 1 - Os litígios emergentes da execução dos contratos-programa de desenvolvimento desportivo são submetidos a arbitragem.
 
-2 - À constituição e ao funcionamento da arbitragem referida no número anterior é aplicável o disposto na Lei n.º 31/86, de 29 de Agosto.
+2 - (Revogado).
 
-3 - Da decisão arbitral cabe recurso, de facto e de direito, para o tribunal administrativo competente.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 74/2013 - Diário da República n.º 172/2013, Série I de 2013-09-06](https://diariodarepublica.pt/dr/detalhe/lei/74-2013-499251)
