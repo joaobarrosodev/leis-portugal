@@ -4,4 +4,6 @@
 
 2 - A restrição prevista no número anterior aplica-se, também a sociedades relativamente às quais a sociedade anónima desportiva e o acionista se encontrem em posição de domínio ou de grupo.
 
-3 - A entidade dominante de uma sociedade desportiva, nos termos do disposto no artigo 21.º do Código dos Valores Mobiliários, não pode deter em sociedade desportiva concorrente mais de 10 % do respetivo capital.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 101/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/101-2017-108063582), em vigor a partir de 2017-09-02

@@ -84,7 +84,7 @@
 
 ### Capítulo V — Disposições comuns às sociedades desportivas
 
-[Artigo 28.º — Registo e publicidade](artigo-0028.md)
+[Artigo 28.º — Deveres de transparência](artigo-0028.md)
 
 [Artigo 29.º — Regime fiscal](artigo-0029.md)
 
