@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Extinção das tarifas reguladas](artigo-0002.md)
 
+[Artigo 2.º-A — Direito de opção](artigo-0002-a.md)
+
 [Artigo 3.º — Mecanismos de incentivo à transição para o mercado](artigo-0003.md)
 
 [Artigo 4.º — Tarifas transitórias](artigo-0004.md)
