@@ -6,4 +6,10 @@
 
 3 - O contrato interadministrativo referido no número anterior pode ser celebrado por um período máximo de sete anos.
 
-4 - Ao procedimento de formação do contrato interadministrativo de delegação e partilha de competências referido no n.º 2 do presente artigo não se aplica o disposto no n.º 5 do artigo 10.º do RJSPTP.
+4 - A execução do contrato é acompanhada e monitorizada nos termos fixados pelas partes no mesmo.
+
+5 - Ao procedimento de formação do contrato interadministrativo de delegação e partilha de competências referido no n.º 2 do presente artigo não se aplica o disposto no n.º 5 do artigo 10.º do RJSPTP.
+
+6 - Nas peças contratuais que concretizam a delegação de gestão são estabelecidos mecanismos de acompanhamento do contrato.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 103/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/103-2017-108074431), em vigor a partir de 2017-09-04
