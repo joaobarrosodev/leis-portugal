@@ -46,6 +46,8 @@
 
 [Artigo 18.º — Direcção-Geral da Qualificação dos Trabalhadores em Funções Públicas](artigo-0018.md)
 
+[Artigo 18.º-A — Fundo de Estabilização Tributário](artigo-0018-a.md)
+
 #### Secção II — Organismos da administração indirecta do Estado
 
 [Artigo 19.º — Caixa Geral de Aposentações, I. P.](artigo-0019.md)
