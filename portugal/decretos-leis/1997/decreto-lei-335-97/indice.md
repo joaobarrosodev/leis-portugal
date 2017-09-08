@@ -22,7 +22,7 @@
 
 [Artigo 10.º — Competências do conselho de administração](artigo-0010.md)
 
-[Artigo 11.º — Comissão de fiscalização](artigo-0011.md)
+[Artigo 11.º — Fiscal único](artigo-0011.md)
 
 [Artigo 12.º — Competências da comissão de fiscalização](artigo-0012.md)
 

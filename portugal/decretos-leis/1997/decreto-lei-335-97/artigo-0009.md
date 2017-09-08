@@ -2,16 +2,18 @@
 
 1 - O conselho de administração tem a seguinte composição:
 
-a) Director-geral dos Impostos, que será o presidente;
+a) Diretor-geral da AT, que será o presidente;
 
-b) Director-geral da Informática e Apoio aos Serviços Tributários e Aduaneiros;
+b) Dois dirigentes em funções na AT, indicados pelo conselho de administração da AT;
 
-c) Director de serviços de Planeamento e Estatística da DGCI;
+c) Dois trabalhadores em funções na AT, indicados pelo conselho de administração da AT;
 
-d) Director dos Serviços Financeiros da DGCI;
+d) (Revogada.)
 
-e) Dois funcionários, sendo um da DGCI e outro da DGITA, a designar pelos respectivos directores-gerais.
+e) (Revogada.)
 
-2 - Nas suas faltas e impedimentos, os membros referidos nas alíneas a) e b) do número anterior serão substituídos pelos subdirectores-gerais por eles designados e os referidos nas alíneas c) e d) pelos respectivos substitutos legais.
+2 - Nas suas faltas e impedimentos, o diretor-geral da AT será substituído pelo respetivo substituto legal nas funções de presidente do conselho de administração do FET.
 
-3 - A duração do mandato dos membros referidos na alínea e) do n.º 1 do presente artigo é de dois anos, renováveis por igual período.
+3 - A duração do mandato dos membros referidos nas alíneas b) e c) do n.º 1 é de três anos, renováveis por iguais períodos de tempo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 113/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2017-108113698), em vigor a partir de 2017-09-08
