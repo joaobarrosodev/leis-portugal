@@ -24,7 +24,7 @@ g) Mecanismos de monitorização, designadamente dos montantes de encargos, na p
 
 h) Definição clara e precisa das responsabilidades dos diversos intervenientes na realização das ações referidas nas alíneas anteriores e dos recursos a afetar às mesmas;
 
-i) Existência de um período limitado no tempo, findo o qual se procede à redução do montante de comparticipação, com equivalente redução do PVP da tecnologia de saúde, ou à respetiva exclusão da comparticipação;
+i) Existência de um período limitado no tempo, findo o qual se procede à redução do montante de comparticipação, com equivalente redução do preço da tecnologia de saúde, ou à respetiva exclusão da comparticipação;
 
 j) Existência de um período limitado no tempo, durante o qual deve ser apresentado um conjunto adicional de evidências que fundamentem as decisões de manter a comparticipação ou de alterar o respetivo escalão, no caso da comparticipação, ou de permitir a aquisição da tecnologia de saúde pelas entidades tuteladas pelo membro do Governo responsável pela área da saúde, no caso da avaliação prévia;
 
@@ -41,3 +41,5 @@ o) Vigência, renovação, modificação e cessação do contrato.
 5 - Os contratos de comparticipação e de avaliação prévia devem refletir, de modo claro, que o titular da tecnologia de saúde assume não só o risco inerente ao eventual incumprimento das metas fixadas no contrato, mas também o risco inerente à eventual não obtenção de informação suficiente relativa à implementação dessa tecnologia e à consequente incerteza quanto à maior efetividade relativa reclamada.
 
 6 - Os contratos de comparticipação e de avaliação prévia podem ser resolvidos a todo o tempo, em caso de incumprimento por uma das partes das obrigações neles previstas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700), em vigor a partir de 2017-09-08

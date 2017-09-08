@@ -12,7 +12,7 @@
 
 [Artigo 4.º — Sistema de Informação para a Avaliação das Tecnologias de Saúde](artigo-0004.md)
 
-[Artigo 5.º — Avaliação das tecnologias de saúde](artigo-0005.md)
+[Artigo 5.º — Avaliação e reavaliação de tecnologias de saúde](artigo-0005.md)
 
 [Artigo 6.º — Contratos](artigo-0006.md)
 
@@ -32,7 +32,7 @@
 
 #### Secção II — Dispositivos médicos
 
-[Artigo 12.º — Preços dos dispositivos médicos](artigo-0012.md)
+[Artigo 12.º — Regimes de preços máximos de dispositivos médicos e outras tecnologias de saúde](artigo-0012.md)
 
 ### Capítulo III — Comparticipação das tecnologias de saúde
 
@@ -42,7 +42,7 @@
 
 [Artigo 14.º — Condições de comparticipação de medicamentos por referência ao preço de venda ao público](artigo-0014.md)
 
-[Artigo 15.º — Exclusão da comparticipação](artigo-0015.md)
+[Artigo 15.º — Exclusão ou modificação da comparticipação](artigo-0015.md)
 
 [Artigo 16.º — Decisão de comparticipação](artigo-0016.md)
 
@@ -71,6 +71,8 @@
 [Artigo 26.º — Contrato de avaliação prévia de medicamentos](artigo-0026.md)
 
 [Artigo 27.º — Regime simplificado de avaliação prévia para os medicamentos biológicos similares](artigo-0027.md)
+
+[Artigo 27.º-A — Comercialização](artigo-0027-a.md)
 
 ### Capítulo V — Avaliação de dispositivos médicos
 
@@ -107,3 +109,5 @@
 [Artigo 41.º — Referências legais](artigo-0041.md)
 
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
+
+[Assinatura](assinatura.md)

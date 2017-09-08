@@ -24,12 +24,18 @@ b) Redução de preço, no mínimo, em 10 % em relação à alternativa, no caso
 
 c) No caso da alínea d) do número anterior, a redução referida na alínea anterior pode ser obtida mediante uma redução de 5 % no preço do medicamento e uma redução do preço noutros medicamentos comparticipados que tenha um efeito equivalente em termos de valor global de despesa do SNS;
 
-d) No caso de existir grupo homogéneo pelo sistema de preços de referência, nos termos do artigo 19.º;
+d) Pelo sistema de preços de referência no caso de existir grupo homogéneo no qual se inclua, pelo menos, um medicamento genérico existente no mercado, nos termos do artigo 19.º;
 
-e) No caso dos medicamentos genéricos, nos termos do artigo 20.º
+e) No caso dos medicamentos genéricos, nos termos do artigo 20.º a partir do 5.º medicamento genérico inclusive;
 
-4 - Sem prejuízo do disposto nos números anteriores, os medicamentos aprovados ao abrigo do artigo 22.º do Decreto-Lei n.º 176/2006, de 30 de agosto, ou cujo pedido de AIM seja instruído conjuntamente nos termos do artigo 15.º do mesmo diploma e que tenham acordo de licenciamento ou cujos titulares exerçam práticas conjuntas para a colocação do mesmo medicamento em vários Estados-Membros, podem ainda ser comparticipados se apresentarem preço igual ao do medicamento de referência.
+f) No caso dos medicamentos biológicos similares, nos termos do artigo 21.º
 
-5 - A comparticipação pode ser condicionada à melhor adequação da dimensão da embalagem autorizada, relativamente ao tratamento a que o medicamento se destina, nos termos de regulamento a aprovar pelo conselho diretivo do INFARMED, I. P.
+4 - Da aplicação da alínea e) do número anterior e no caso de existir grupo homogéneo pelo sistema de preços de referência, não pode resultar um preço superior ao que resultaria da aplicação dos critérios previstos no artigo 19.º
 
-6 - Cabe ao titular da AIM do medicamento o ónus da prova quanto à eficácia, ao valor terapêutico acrescentado ou à sua equivalência terapêutica e à sua vantagem económica.
+5 - Sem prejuízo do disposto nos números anteriores, os medicamentos aprovados ao abrigo do artigo 22.º do Decreto-Lei n.º 176/2006, de 30 de agosto, ou cujo pedido de AIM seja instruído conjuntamente nos termos do artigo 15.º do mesmo diploma e que tenham acordo de licenciamento ou cujos titulares exerçam práticas conjuntas para a colocação do mesmo medicamento em vários Estados-Membros, podem ainda ser comparticipados se apresentarem preço igual ao do medicamento de referência.
+
+6 - A comparticipação é condicionada à melhor adequação da dimensão da embalagem autorizada, relativamente ao tratamento a que o medicamento se destina, nos termos de regulamento a aprovar pelo conselho diretivo do INFARMED, I. P.
+
+7 - Cabe ao titular da AIM do medicamento o ónus da prova quanto ao valor terapêutico acrescentado ou à sua equivalência terapêutica e à sua vantagem económica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700), em vigor a partir de 2017-09-08

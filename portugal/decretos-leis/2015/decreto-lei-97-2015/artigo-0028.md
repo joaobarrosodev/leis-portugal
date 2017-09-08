@@ -1,12 +1,8 @@
 ###### Artigo 28.º — Avaliação prévia de dispositivos médicos
 
-1 - Sem prejuízo da faculdade de emissão de recomendações quanto à sua utilização, os dispositivos médicos podem ser sujeitos a uma avaliação prévia com vista a:
+1 - Sem prejuízo da faculdade de emissão de recomendações quanto à sua utilização, os dispositivos médicos podem ser sujeitos a avaliação prévia com vista a estabelecer as condições de aquisição e utilização pelas entidades tuteladas pelo membro do Governo responsável pela área da saúde.
 
-a) Permitir a sua utilização ou instalação;
-
-b) Estabelecer as condições de aquisição e utilização pelas entidades tuteladas pelo membro do Governo responsável pela área da saúde.
-
-2 - Os tipos de dispositivos médicos sujeitos a avaliação prévia e a finalidade desta avaliação são estabelecidos por portaria do membro do Governo responsável pela área da saúde.
+2 - Por portaria do membro do Governo responsável pela área da saúde vão sendo estabelecidos os tipos de dispositivos médicos que ficam sujeitos a avaliação prévia.
 
 3 - A decisão resultante da avaliação prévia de dispositivos médicos é da competência do membro do Governo responsável pela área da saúde, com faculdade de delegação no conselho diretivo do INFARMED, I. P.
 
@@ -16,4 +12,8 @@ a) Uma inovação terapêutica demonstrada para as finalidades clínicas reivind
 
 b) Uma vantagem económica demonstrada.
 
-5 - A avaliação prévia deve estabelecer um preço máximo de aquisição para as entidades tuteladas pelo membro do Governo responsável pela área da saúde.
+5 - A avaliação prévia pode estabelecer um preço máximo de aquisição para as entidades tuteladas pelo membro do Governo responsável pela área da saúde.
+
+6 - A avaliação prévia de um dispositivo médico determina a atribuição de um código pelo INFARMED, I. P., do qual depende a sua aquisição.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700), em vigor a partir de 2017-09-08

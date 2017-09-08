@@ -12,8 +12,10 @@ c) Sistemas de gestão integrada de doenças;
 
 d) Medicamentos qualificados, por despacho do membro do Governo responsável pela área da saúde, como imprescindíveis em termos de sustentação de vida.
 
-3 - Os regimes excecionais de comparticipação obedecem a procedimento que pode incluir avaliação prévia determinada pelo órgão que autorizar a comparticipação, nos termos a definir na portaria referida no n.º 4 do artigo 5.º
+3 - Os regimes excecionais de comparticipação obedecem a procedimento que pode incluir avaliação prévia determinada pelo órgão que autorizar a comparticipação, nos termos a definir na portaria referida no n.º 7 do artigo 5.º
 
 4 - Nos regimes excecionais de comparticipação, esta pode ser graduada em função das entidades que o prescrevem ou dispensam.
 
 5 - São comparticipados os medicamentos manipulados incluídos em lista a aprovar anualmente por portaria do membro do Governo responsável pela área da saúde, que determina igualmente a respetiva percentagem de comparticipação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700), em vigor a partir de 2017-09-08

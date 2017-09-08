@@ -16,10 +16,12 @@ e) O fornecimento de informação em termos diversos dos que forem legal ou regu
 
 a) Os previstos no n.º 1 do artigo 30.º do regime geral da comparticipação do Estado no preço dos medicamentos, constante do anexo I ao Decreto-Lei n.º 48-A/2010, de 13 de maio, entendendo-se a referência aí feita como dizendo respeito aos n.os 1, 2 e 4 do artigo 17.º;
 
-b) A omissão do dever de comunicação ao INFARMED, I. P., das listagens de preços a praticar no âmbito do processo de revisão anual, nos termos e prazos previstos para esse processo, previstos na portaria referida no n.º 4 do artigo 5.º;
+b) A omissão do dever de comunicação ao INFARMED, I. P., das listagens de preços a praticar no âmbito do processo de revisão anual, nos termos e prazos previstos para esse processo, previstos na portaria referida no n.º 7 do artigo 5.º;
 
-c) A comunicação ao INFARMED, I. P., de uma incorreta ou inadequada atualização dos preços resultantes da aplicação das regras de revisão anual de preços previstos na alínea a) do n.º 4 do artigo 5.º;
+c) A comunicação ao INFARMED, I. P., de uma incorreta ou inadequada atualização dos preços resultantes da aplicação das regras de revisão anual de preços previstos na alínea a) do n.º 7 do artigo 5.º;
 
 d) A prática de preços superiores aos comunicados pelo INFARMED, I. P., nos termos do n.º 7 do artigo 11.º
 
 3 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700), em vigor a partir de 2017-09-08

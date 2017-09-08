@@ -8,4 +8,12 @@
 
 4 - A avaliação no âmbito do SiNATS abrange todas as tecnologias de saúde.
 
-5 - A avaliação das tecnologias de saúde abrange, nomeadamente, a avaliação técnica, a avaliação de diagnóstico e ou terapêutica e a avaliação económica.
+5 - A avaliação das tecnologias de saúde abrange, nomeadamente, a avaliação técnica, a avaliação de diagnóstico e ou terapêutica e ou a avaliação económica.
+
+6 - A Comissão de Avaliação das Tecnologias de Saúde (CATS) é uma comissão do INFARMED, I. P., de apoio ao SiNATS, criada nos termos e condições previstas no artigo 8.º do Decreto-Lei n.º 46/2012, de 24 de fevereiro, alterado pelo Decreto-Lei n.º 97/2015, de 1 de junho.
+
+7 - A CATS integra um grupo alargado de peritos nas várias áreas das tecnologias de saúde, que intervêm na avaliação das tecnologias sempre que para tal sejam solicitados.
+
+8 - A CATS exerce as suas competências através de uma comissão executiva constituída por um número mínimo de três elementos designados de entre os seus membros, pelo conselho diretivo do INFARMED, I. P., nos termos previsto no seu regulamento de funcionamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700), em vigor a partir de 2017-09-08
